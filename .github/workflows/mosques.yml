@@ -1,9 +1,9 @@
-# Takes the mosques of the world from OpenStreetMap again. Only by hand, or when the script changes.
+# Takes the mosques of the world again. By hand it asks OpenStreetMap too; when the second script changes, only Overture.
 name: Mosques
 on:
   workflow_dispatch:
   push:
-    paths: [tools/mosques.py]
+    paths: [tools/more_mosques.py]
 permissions:
   contents: write
 concurrency: mosques
@@ -13,8 +13,10 @@ jobs:
     timeout-minutes: 170
     steps:
       - uses: actions/checkout@v7
-      - run: python3 tools/mosques.py
+      - if: ${{ github.event_name == 'workflow_dispatch' }}
+        run: python3 tools/mosques.py
+      - run: pip install -q duckdb && python3 tools/more_mosques.py
       - run: |
           git config user.name mosques && git config user.email mosques@localhost
-          git add mosques && (git diff --cached --quiet || git commit -q -m "The mosques of the world, from OpenStreetMap")
+          git add mosques && (git diff --cached --quiet || git commit -q -m "The mosques of the world, from OpenStreetMap and Overture Maps")
           git pull -q --rebase && git push -q
