@@ -3,7 +3,7 @@
 4136054	211696	Mesquita Al Fath		Avinguda de Vilanova، l'Hospitalet de Llobregat
 4136622	207101	Comunidad Islámica de Sant Joan Despí		
 4136925	207869	Mesquita Al-Tauba		Carrer dels Cirerers، Cornellà de Llobregat
-4137026	213864	Jama Masjid Sufiya Barcelona جامع مسجد صوفیاء بارسلونا		Asociacion de Padres Bordeta San Medin, Carrer d'Almeria, 57، Barcelona
+4137026	213864	Jama Masjid Sufiya Barcelona	جامع مسجد صوفیاء بارسلونا	Asociacion de Padres Bordeta San Medin, Carrer d'Almeria, 57، Barcelona
 4137413	217045	Faydan Madina Mosque		Carrer de Cabanes, 12، Barcelona
 4137634	216814	Mesquita Numan Bin Sabit Barcelona		Carrer de la Reina Amàlia, 36، Barcelona
 4137801	216849	Mesquita Shah Jalal Jame		
@@ -36,8 +36,8 @@
 4150355	203424			
 4151538	219657	Mezquita Al Salam		Calle girona, 16، La Llagosta
 4152508	221355	Mesquita As-Salam		
-4154345	208803	Mezquita Sa' ada مسجد السعادة		carretera gustavo adolfo becquer، Sabadell
-4156715	202581	Comunidad Musulmana de Terrassa الجمعية الإسلامية بطراسة		
+4154345	208803	Mezquita Sa' ada	مسجد السعادة	carretera gustavo adolfo becquer، Sabadell
+4156715	202581	Comunidad Musulmana de Terrassa	الجمعية الإسلامية بطراسة	
 4160738	227822	Comunidad islamica achoura de granollers		Travessia de Jordi Camp, 11، Granollers
 4162749	269539			
 4168021	278144	Mesquita Ar-Rahma		Ctra. Tordera, 24، Blanes

@@ -163,7 +163,7 @@
 -859486	11863601	Mushalla		
 -859458	11865783			
 -859333	11870930			
--859213	11869639	Masjid Al-Ikhlas (مسجد الإخلاص)		Nusa Tenggara
+-859213	11869639	Masjid Al-Ikhlas	مسجد الإخلاص	Nusa Tenggara
 -859163	11842754	Musholla Nurul Qolbi		
 -859150	11869386			
 -859063	11869770	Mushalla		

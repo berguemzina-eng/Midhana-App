@@ -17,7 +17,7 @@
 4813089	1151695	Mosque Omar		München
 4813120	1162690	Das Islamische Zentrum der E. Afghanen in Bayern e.V.		Neumarkter Straße
 4813187	1169132	Gebetsraum Riem Arcaden		Erika-Cremer-Straße
-4813211	1159144	moschee al-quds | مسجد القدس | AlQuds mosque		Kellerstraße 1، Munich
+4813211	1159144	moschee al-quds | | AlQuds mosque	مسجد القدس	Kellerstraße 1، Munich
 4813424	1149091	Agnes Bernauer Camii		München
 4813495	1154270	Islamische Gemeinschaft Dzemat Tevhid e.V.		Ligsalzstraße، München
 4813495	1165662	Moschee der Zukunft		Am Moosfeld، München
@@ -50,7 +50,7 @@
 4820209	1154522	Dzemat Ikre - Bürgerforum München		
 4820332	1154448	Deutsch-Afghanische Begegnungsstätte		Tagetesstraße، München
 4820817	1156228	Hasenbergl Camii		Schleißheimer Straße
-4820980	1153988	مسجد المحسنين بميونخ Al-Mohssinin Moschee München		Lerchenstraße 66، München
+4820980	1153988	Al-Mohssinin Moschee München	مسجد المحسنين بميونخ	Lerchenstraße 66، München
 4821035	1163410	Islamisches Zentrum München		Wallnerstraße، München
 4827047	1143854	DITIB Dachau Türkisch islamische Gemeinde		Von-Herterich-Straße، Dachau
 4828246	1155610	DITIB Fatih Moschee Unterschleißheim		
@@ -75,7 +75,7 @@
 4866679	1146301	Mevlana Diyanet Camii		Am Bahnhof، Baar-Ebenhausen
 4871354	1147888	Manching - Camii		Schlosserstraße 6، Manching
 4872327	1119541	Mevlana Moschee (DITIB)		Paul-Winter-Straße، Neuburg a. d. Donau
-4875503	1143975	Al Nour Moschee (مسجد النور)		Asamstraße، Ingolstadt
+4875503	1143975	Al Nour Moschee	مسجد النور	Asamstraße، Ingolstadt
 4876788	1143852	Ayasofya Moschee		Schillerstraße، Ingolstadt
 4877088	1143460	Xhamia ASR e.V Ingolstadt		Am Nordbahnhof 23، Ingolstadt
 4877438	1141718	Zaytounah Moschee		Ettinger Str. 20، Ingolstadt

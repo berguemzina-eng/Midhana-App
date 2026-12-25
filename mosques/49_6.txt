@@ -39,9 +39,9 @@
 4962429	603756	Centre Culturel Islamique		
 4970365	657952	Haci Bayram Camii		Dammstraße، Konz
 4970825	658760	Albukhary Moschee		Brunostraße، Konz
-4974804	610380	Masjid Hamza Ben Abd El mottalib ,مسجد حمزة بن عبد المطلب بوسعادة		Cité 20 Aout، Mersch
+4974804	610380	Masjid Hamza Ben Abd El mottalib	مسجد حمزة بن عبد المطلب بوسعادة	Cité 20 Aout، Mersch
 4975005	662473	Islamisches Kulturzentrum Trier e.V.		Luxemburger Straße، Trier
-4975913	611735	Masjid Hamza Ben Abd El mottalib ,مسجد حمزة بن عبد المطلب بوسعادة		Cité 20 Aout، Mersch
+4975913	611735	Masjid Hamza Ben Abd El mottalib	مسجد حمزة بن عبد المطلب بوسعادة	Cité 20 Aout، Mersch
 4976571	664786	Imam Husain Verein e.V.	جمعية الإمام الحسين	
 4987138	615890	Centre culturel islamique Nordstadt		
 4996857	652420	Bitburger Moschee		Auf dem Stock، Bitburg

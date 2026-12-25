@@ -67,9 +67,9 @@
 2662510	8491603	Jama_masjid_Dariyapur		jama majid dariyapur، Motihari
 2663909	8493493	Tameer-E-Jama Masjid, Bathna		GACHHI TOLA, BATHNA, KESARIA، Motihari
 2664412	8490410	Old Masjid		Motihari
-2664413	8490786	Agarwa Jama Masjid اگروہ جامع مسجد		Opposite Zila School، Motihari
+2664413	8490786	Agarwa Jama Masjid	اگروہ جامع مسجد	Opposite Zila School، Motihari
 2665129	8491483	Jama_masjid_Dariyapur		jama majid dariyapur، Motihari
-2666403	8490511	Banjariya Masjid بنجریا مسجد		Motihari
+2666403	8490511	Banjariya Masjid	بنجریا مسجد	Motihari
 2668953	8403783	Jama Masjid Pipara Rajjab		Nh 28 Road, Pipara Rajjab، Kasya
 2669272	8418311	मदरसा गौसिया इमदादुल उलूम		Masjid Road، Tamkuhi Raj
 2669433	8418367	Masjid-E-Haarun		Main Road Tamkuhi Raj

@@ -2087,7 +2087,7 @@
 -683148	11084315	Pelataran Masjid Wali Loram Kulon		Jl. Masjid At-Taqwa Jalan، Kudus
 -683129	11086291	Masjid Al-Arif		Gg. Rindu، Kudus
 -683120	11083735	Masjid Jami Baitul Muminin		Jl. Sentot Prawirodirjo، Kudus
--683108	11087202	Masjid Roudhotul Jannah مسجدروضةالجنة		Kudus
+-683108	11087202	Masjid Roudhotul Jannah	مسجدروضةالجنة	Kudus
 -683095	11082628	Mushola Baitul Iman		Gg. Gatut Koco، Kudus
 -683076	11055309	Masjid Baitul Atiq		Morodemak, Bonang، Demak
 -683074	11084757	Masjid Al-Huda		Kudus
@@ -2109,7 +2109,7 @@
 -682658	11084595	Masjid An-Nur		Jl. Karang Rejo, RT.03/RW.01، Kudus
 -682612	11084023	Masjid Baiturrochim		Gg. Karang Manggis 2، Kudus
 -682542	11085017	Al-Falah Jami' Mosque		
--682528	11086681	Masjid Al-Amin مسجدالامين		Gang Al-Amin، Kudus
+-682528	11086681	Masjid Al-Amin	مسجدالامين	Gang Al-Amin، Kudus
 -682504	11082784	Musolla Darussalam		RW 5, jati kulon, kudus، Kudus
 -682468	11090255	Masjid Baitul Muttaqin Hadiwarno		Kudus
 -682405	11081209			Jalan Lingkar Barat Kudus، Kudus
@@ -2250,7 +2250,7 @@
 -678766	11071218	Masjid Umum		
 -678703	11072264	Masjid Jami Nurul Falah		Jl. Gedang Morosebo No.18، Jepara
 -678638	11093854			
--678626	11084219	Masjid jami' Roudhotus Solihinمسجد جامع روضة الصالحين		peganjaran kec Bae kabupaten kudus، Kudus
+-678626	11084219	Masjid jami' Roudhotus Solihin	مسجد جامع روضة الصالحين	peganjaran kec Bae kabupaten kudus، Kudus
 -678623	11066062	Masjid Jami' Baitul Muttaqin		Demak
 -678553	11090684	Masjid Jami' Al Muqorrobin		Jl. Masjid Al Muqorrobin، Kudus
 -678545	11071164	Mushollah Umum		

@@ -6,7 +6,7 @@
 202361	4531395	Masjidka Cali Jimcaale		Waberi، مقديشو
 202369	4530706	Masjidka Cali Jimcaale		Waberi، مقديشو
 202383	4530808	Masaajidka Cali Jimcaale مسجد علي جمال	مسجد علي جمال	
-202503	4529693	Masjidka Al Catiiq مسجد العتيق		مقديشو
+202503	4529693	Masjidka Al Catiiq	مسجد العتيق	مقديشو
 202721	4528610	Masjid Alhaji Muhammad مسجد الحاج محمد	مسجد الحاج محمد	طريق أكارا، مقديشو
 202836	4528934	Masjid Abubakr Sadiiq مسجد أبو بكر الصديق	مسجد أبو بكر الصديق	Jid Cadaha، مقديشو
 203079	4526162			
@@ -28,7 +28,7 @@
 204169	4502588			
 204182	4529487	Masjidka nuurul bayaan		Zone key، مقديشو
 204230	4524444			
-204264	4530288	المسجد التركي Turkish Mosque		
+204264	4530288	Turkish Mosque	المسجد التركي	
 204425	4531388	Masjidka Sheekh Cali Suufi		Shiiq cali suufi، مقديشو
 204532	4533667			
 204678	4532346	Masaajidka Biimaalow		
@@ -36,7 +36,7 @@
 204782	4532526			
 204809	4532839			
 204978	4507153			
-205010	4523945	Masjidu Fatxi raxman مسجد فتح الرحمن		2aad Street, Kaxda, Banadir، مقديشو
+205010	4523945	Masjidu Fatxi raxman	مسجد فتح الرحمن	2aad Street, Kaxda, Banadir، مقديشو
 205186	4532999	Xerta Sheikh Aadan Dheere		
 205252	4537009	Masjidka Sh Aadam Dheere		Kaaran، مقديشو
 205307	4533584			
@@ -53,7 +53,7 @@
 206216	4533844			
 206379	4533985			
 206396	4533466	Masjidka Mogadishu		
-206658	4534296	Masjidka Marwaas مسجد مرواس		Suwak2012@hotmail.com، مقديشو
+206658	4534296	Masjidka Marwaas	مسجد مرواس	Suwak2012@hotmail.com، مقديشو
 206740	4520574			
 206781	4533849			
 207277	4535869			

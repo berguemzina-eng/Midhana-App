@@ -56,7 +56,7 @@
 734191	12547254	Masjid Al-Bushra		Davao City
 735913	12570212	Masjid Carmen		Carmen
 736015	12570603	Carmen, Muballigeen,Markaz Mosque		Carmen، Carmen
-737453	12580911	Al Noor Mosque مسجد النور		Tagum City
+737453	12580911	Al Noor Mosque	مسجد النور	Tagum City
 737695	12575339			Tagum City
 740518	12577502	Canocotan Mosque		National Hwy، Tagum
 745000	12580191	COVENANT Islamic Center, Tagum City		Roxas Ext. Park, Unit 10, AC Bacaltos Complex, 1st Ave, Pag-asa، Tagum

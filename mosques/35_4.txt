@@ -180,7 +180,7 @@
 3572380	454110			
 3572605	451556	Mosquée Abou Hamed El Ghazali;مسجد أبو حامد الغزالي	مسجد أبو حامد الغزالي	
 3572742	454521			المسيلة
-3572746	450493	Mosquée Cheikh Ahmed Hamani; مسجد الشيخ أحمد حماني		
+3572746	450493	Mosquée Cheikh Ahmed Hamani;	مسجد الشيخ أحمد حماني	
 3572815	453728			
 3572864	452052			
 3572891	439692			
@@ -232,7 +232,7 @@
 3589451	489525	Mosquée Abou Bakr Seddik		
 3589705	487980	مسجد الدريمعات		
 3589708	494824			
-3589803	488559	"Mosquée Ali Ibn Abi Taleb مسجد علي بن ابي طالب"""		
+3589803	488559	"Mosquée Ali Ibn Abi Taleb """	مسجد علي بن ابي طالب	
 3589841	487705	المسجد العتيق الشوادي		
 3589960	489083	Mohamed El Bachir El Ibrahimi Mosque		
 3590097	489740	Mosquée Omar Ibn Abdelaziz		

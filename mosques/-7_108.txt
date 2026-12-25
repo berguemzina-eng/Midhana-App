@@ -218,7 +218,7 @@
 -694555	10833974			
 -694529	10848748	Masjid Baiturrahim Ciloa		Kuningan
 -694511	10886111	Masjid Baitul Mujahidin		
--694454	10853651	Masjid Miftahul Hidayah Cimaranten مسجد مفتاح الهداية جمارانتن		Cimaranten المسجد مفتاح الهداية جمارانتن، Kuningan
+-694454	10853651	Masjid Miftahul Hidayah Cimaranten	مسجد مفتاح الهداية جمارانتن	Cimaranten المسجد مفتاح الهداية جمارانتن، Kuningan
 -694413	10880213	Masjid Nurul Islam		Brebes
 -694381	10830446	Masjid Jami Al - Ikhlas		
 -694340	10886289			

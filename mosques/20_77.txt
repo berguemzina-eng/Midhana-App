@@ -31,7 +31,7 @@
 2093609	7773756	Nagina Masjid		
 2093666	7774912	Ratanganj Masjid		
 2093812	7774146	Masjid Siddique-E-Akbar		
-2093868	7773956	Masjid E Arafat مسجد عرفات		
+2093868	7773956	Masjid E Arafat	مسجد عرفات	
 2093963	7773806	Mosque		
 2093963	7774316	Masjid-E-Noor		
 2094016	7774038	AQSA Masjid		

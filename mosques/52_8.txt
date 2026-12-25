@@ -43,7 +43,7 @@
 5228958	892706	Barboros Merkez Camii		Kaiserstraße، Minden
 5228958	892753	Al Nour Moschee		
 5229002	893248	Deutsch-muslimische Gemeinde e. V.		
-5229190	893316	Al-Madina Moschee Minden مسجد المدينة مندن		Friedrich-Wilhelm-Straße 2، Minden
+5229190	893316	Al-Madina Moschee Minden	مسجد المدينة مندن	Friedrich-Wilhelm-Straße 2، Minden
 5229484	891311	Ar-Rahman Moschee		
 5230061	800518	Basharat Moschee		Atterstraße، Osnabrück
 5230238	840868	Sultan Murad Moschee		Buersche Straße، Bad Essen
@@ -59,7 +59,7 @@
 5271561	828871	Fatih Sultan Camii		Diepholzer Straße
 5272099	828506	Sultanahmet Merkez Moschee		Rombergstraße، Vechta
 5275156	827758	Baitul Qadir Moschee		Gutenbergstraße، Vechta
-5279227	892318	المركز الإسلامي بمدينة دوسلدورف Islamisches Zentrum Düsseldorf Germany		Worringer Straße 63، Düsseldorf
+5279227	892318	Islamisches Zentrum Düsseldorf Germany	المركز الإسلامي بمدينة دوسلدورف	Worringer Straße 63، Düsseldorf
 5284227	807450	Ditib Mevlana Moschee		Hohe Tannen 18، Cloppenburg
 5288216	841243	Imam Al Harariye Moschee		Daimlerstraße، Wildeshausen
 5291490	881058	Osmanli Camii - DITIB Turkische-Islamische Gemeinde zu Syke		Bahnhofstraße 29، Syke

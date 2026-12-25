@@ -13,7 +13,7 @@
 1313303	7812600			
 1313543	7813361	Masjid E Latifa Banu		
 1313692	7813112	Khansab Masjid		Kolar
-1313737	7813348	Masjid E Azam مسجدِ اعظم		Darvesh Mohala، Kolar
+1313737	7813348	Masjid E Azam	مسجدِ اعظم	Darvesh Mohala، Kolar
 1313782	7812712	Masjid E Niyamat Bi		Kolar
 1313882	7800185	Noorani Masjid		
 1314638	7812754	Aqsa Masjid		

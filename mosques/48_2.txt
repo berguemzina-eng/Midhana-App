@@ -43,7 +43,7 @@
 4870155	238676	Salle de prière ABPE		Avenue du 18 Avril 1944، Athis-Mons
 4870349	236941			
 4870557	240960	Mosquée de Vigneux sur Seine		Rue Galilée، Vigneux sur Seine
-4870732	251987	Mosquée de Brunoy - مسجد الصراط-		101 Rue de Cerçay، Brunoy
+4870732	251987	Mosquée de Brunoy	مسجد الصراط	101 Rue de Cerçay، Brunoy
 4871139	226048	Mosquée de Palaiseau		Rue Salvador Allende، Palaiseau
 4871762	250029	Mosquée Annour		
 4872612	227205	Mosquée de Massy		
@@ -215,7 +215,7 @@
 4895060	239205	Mosquée Al Rawda		
 4895166	256450	Grande Mosquée de Tremblay-en-France		
 4895181	262242	Mosquée Othman Ibn Affan		
-4895204	249468	Mosquée d'Aulnay - ACMA - مسجد السلام		12 Rue des Oliviers، Aulnay-sous-Bois
+4895204	249468	Mosquée d'Aulnay - ACMA	مسجد السلام	12 Rue des Oliviers، Aulnay-sous-Bois
 4895219	255037	Mosquée de Villepinte		Avenue Emile Dambel، Villepinte
 4895220	223481	Mosquée Al Ihsan d'Argenteuil		
 4895251	249365	Mosquée Masjid Assalam		

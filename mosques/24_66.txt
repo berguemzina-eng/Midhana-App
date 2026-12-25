@@ -93,7 +93,7 @@
 2486007	6699492	Baghdadi		
 2486021	6666371	Madina Masjid		
 2486042	6698560	Tahha		
-2486051	6699016	Maryum Masjid مریم مسجد		"VX6R+633, Daryabad"، Karachi
+2486051	6699016	Maryum Masjid	مریم مسجد	"VX6R+633, Daryabad"، Karachi
 2486067	6699689	Noor Muhammadi		
 2486069	6699106	Masjid Noor-e-Habib		"VX6R+7CP, Naw Abad Nawabad,"، Karachi
 2486086	6698108	Aqsa		
@@ -174,25 +174,25 @@
 2488016	6689296			
 2488145	6697170	صحرا		
 2488175	6698816	MUHAMMADI IMAM BARGAH		"STREET 26 Muhammadi Rd, Block B SHERSHAH, Karachi, Karachi City, Sindh, Pakista
-2488293	6699007	Jamia Masjid Noor جامع مسجد نور		"Muhammadi Rd, Shershah Colony, Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2488293	6699007	Jamia Masjid Noor	جامع مسجد نور	"Muhammadi Rd, Shershah Colony, Karachi, Karachi City, Sindh, Pakistan"، Karachi
 2488317	6695089	Eid Gah		
-2488328	6698345	جامع مسجد رفیع Jamiah Masjid Rafiah		"Shershah Colony, Karachi, Karachi City, Sindh, Pakistan"، karachi
+2488328	6698345	Jamiah Masjid Rafiah	جامع مسجد رفیع	"Shershah Colony, Karachi, Karachi City, Sindh, Pakistan"، karachi
 2488344	6697593			Estate Avenue، Karachi
 2488354	6699673	Tawheedi		
 2488356	6698591			
 2488389	6695160	Masjid Ali Murtaza		
-2488459	6699503	Al-Safa Masjid۔ مسجد الصفاء		"Sher Shah Village Shershah Village, Karachi, Karachi City, Sindh, Pakistan"، Ka
+2488459	6699503	Al-Safa Masjid	۔ مسجد الصفاء	"Sher Shah Village Shershah Village, Karachi, Karachi City, Sindh, Pakistan"، Ka
 2488461	6699298	Haqani Masjid		"Sher Shah Village Shershah Village, Karachi, Karachi City, Sindh, Pakistan"، Ka
 2488511	6698764	Subhani masjid		"Street Number 77, Shershah Colony, Karachi, Karachi City, Sindh, Pakistan"، kar
 2488524	6699082	Hanafia		SITE، Karachi
 2488545	6698176	Jamia masjid siddiquia toor baba road		"shah, Toor baba road street no.16 sher shah Sher, colony, Karachi, 75730, Pakis
-2488556	6698785	Jamah Masjid Mustafa(جامعہ مسجد مصطفیٰ)		"Falah-e-Darain Quran Academy Rd, Shershah Colony, Karachi, Karachi City, Sindh,
+2488556	6698785	Jamah Masjid Mustafa	جامعہ مسجد مصطفیٰ	"Falah-e-Darain Quran Academy Rd, Shershah Colony, Karachi, Karachi City, Sindh,
 2488559	6699196	مسجدِ رحمانیہ		"نمبر33 نزد گل مالک حسن زئ کڑاھی ھوٹل, عمر فاروق کالونی بلاک""پی, نارتھ ناظم آبا
 2488626	6698378	Jama Masjid Jaki Mualla		"Street Number 24, Nawa Lane Shershah Colony, Karachi, Karachi City, Sindh, Paki
 2488635	6698173	Jamia masjid mubrak		"Toor Baba Rd, Shershah Colony, Karachi, Karachi City, Sindh, Pakistan"، Karachi
 2488662	6697927	Jamia Masjid Al Kareem		"Estate Ave, Sher Shah Colony, Karachi, Sindh, Sindh Industrial Trading Estate, 
 2488665	6695411	Masjid Hassan		
-2488776	6698829	Sabra Jamia Masjid & Sabra School (صابرہ جامع مسجد اور صابرہ اسکول)		"Shershah Colony, Karachi, Karachi City, Sindh, Pakistan"، karachi
+2488776	6698829	Sabra Jamia Masjid & Sabra School	صابرہ جامع مسجد اور صابرہ اسکول	"Shershah Colony, Karachi, Karachi City, Sindh, Pakistan"، karachi
 2488850	6690862	Jama Masjid rabia rehmaan		
 2488867	6698300	AFZAL MOTORS (PVT.)LTD. Jamia Masjid Banu Hashim		"Shershah Colony, Karachi, Karachi City, Sindh 75950, Pakistan"، Karachi
 2488880	6698943	Jamia Masjid Ibrahimi		"Sindh Industrial Trading Estate, Karachi, Karachi City, Sindh, Pakistan"، Karac
@@ -204,22 +204,22 @@
 2489230	6699457	"Dada Steel Mills Pvt. Limited D-178, SITI, Karachi"		"Haroonabad Sindh Industrial Trading Estate, Karachi, Karachi City, Sindh, Pakis
 2489404	6699650	Bilal Masjid		"222, Haroonabad Shershah Village, Karachi, Karachi City, Sindh 75730, Pakistan"
 2489405	6698362	Amin Masjid		site area، Karachi
-2489471	6699059	Ashfaq Masjid - اشفاق مسجد		"Sindh Industrial Trading Estate, Karachi, Karachi City, Sindh, Pakistan"، Karac
+2489471	6699059	Ashfaq Masjid	اشفاق مسجد	"Sindh Industrial Trading Estate, Karachi, Karachi City, Sindh, Pakistan"، Karac
 2489658	6687597			
 2489719	6697381	Jama Masjid Madina		"S.F Unit No 3 Mahajar Canp No 2, Sindh Industrial Trading Estate, Karachi, Kara
 2489749	6699505	Zainab Masjid		"Estate Ave, SITE Industrial Area, SITE, Karachi, Sindh, Sindh Industrial Tradin
 2489787	6674177	Suleman Jalkani Masjid		
 2489791	6698369	Jamia Masjid (GCT)		"Sindh Industrial Trading Estate, Karachi, Pakistan"، کراچی
 2489917	6674733	Markazi Masjid Allah Banu		
-2490003	6699754	Bismillah Masjid بسمہ اللہ مسجد		"Estate Ave, Metroville Sindh Industrial Trading Estate, Karachi, Karachi City, 
-2490062	6697315	Mustafa masjid jama (دعوت اسلامی)		"Sindh Industrial Trading Estate, Karachi, Karachi City, Sindh, Pakistan"، karac
+2490003	6699754	Bismillah Masjid	بسمہ اللہ مسجد	"Estate Ave, Metroville Sindh Industrial Trading Estate, Karachi, Karachi City, 
+2490062	6697315	Mustafa masjid jama	دعوت اسلامی	"Sindh Industrial Trading Estate, Karachi, Karachi City, Sindh, Pakistan"، karac
 2490070	6696950	Jama Noor Masjid		Hub Chowki Road، Karachi
 2490184	6697884	Mosque daeood		"Unnamed Road, Sindh Industrial Trading Estate, Karachi, Karachi City, Sindh, Pa
 2490187	6675332	Faizan Madina Masjid		
 2490233	6699334	Masjid		"E-13, SITE, Karachi, Sindh, 74600, Pakistan"، Karachi
 2490267	6675204	Eid Gah Allah Banu		
 2490423	6696680	دہلی		کراچی
-2490432	6698162	Jama Masjid Fatima جامع مسجد فاطمہ رضی اللہ عنہا		"F 87, Sindh Industrial Trading Estate, Karachi, Karachi City, Sindh 75700, Paki
+2490432	6698162	Jama Masjid Fatima	جامع مسجد فاطمہ رضی اللہ عنہا	"F 87, Sindh Industrial Trading Estate, Karachi, Karachi City, Sindh 75700, Paki
 2490441	6698627	Khadija Masjid		"Metroville Sindh Industrial Trading Estate, Karachi, Karachi City, Sindh, Pakis
 2490452	6698336	Jamia Masjid Quba Labour Square S.I.T.E		"Metroville Labor Square Sindh Industrial Trading Estate, Karachi, Karachi City,
 2490493	6698426	Madina Masjid		"Metroville Labor Square Sindh Industrial Trading Estate, Karachi, Karachi City,
@@ -286,7 +286,7 @@
 2491738	6696323	Bilal Jamia Masjid		"Sector 5-J Sector 5 Gulshan e Habib, Karachi, Karachi City, Sindh, Pakistan"، k
 2491743	6696331	Haqqania Bilal		
 2491802	6699802	Muhammadi Masjid Metroville		Muhammadi masjid road, Muhammadi Masjid, Metroville Rd، سائٹ ٹاؤن
-2491809	6696638	Jamia Suffah جامعه الصّفه		"Sector A-3 Baldia town، Karachi, Karachi City, Sindh 75760, Pakistan"، karachi
+2491809	6696638	Jamia Suffah	جامعه الصّفه	"Sector A-3 Baldia town، Karachi, Karachi City, Sindh 75760, Pakistan"، karachi
 2491810	6696905	Faizan e Hashmi Masjid		"WX99+6JR, Sector A-3 Sector 3,"، karachi
 2491816	6696636	Noorani		
 2491818	6696610	نورانی مسجد		"Sector A-3 Sector 3, Karachi, Karachi City, Sindh, Pakistan"، karachi
@@ -301,7 +301,7 @@
 2491929	6697255	Bab-ul-Islam		
 2491937	6699579	Farooq-e-Azam		
 2491944	6698571	Faizan-e-Habibia Masjid		"WX9P+Q6, Baldia Town Block C Abidabad,"، Karachi
-2491975	6696807	Jama Masjid Baldia Town - جامع مسجد بلدیہ ٹاؤن		"WX99+V65, 19-D Rd, A3 Sector 3,"، karachi
+2491975	6696807	Jama Masjid Baldia Town	جامع مسجد بلدیہ ٹاؤن	"WX99+V65, 19-D Rd, A3 Sector 3,"، karachi
 2491997	6699301	AISHA MASJID 6 floor		"WX9V+X5X, Metroville Block B&D Sindh Industrial Trading Estate,"، Karachi
 2492013	6699753	Usman Ghani		
 2492045	6698961	Jamia Masjid Momin		"WXCQ+5V2 Graveyard, near Mominabad, Metroville Mominabad,"، Karachi

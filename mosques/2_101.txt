@@ -956,7 +956,7 @@
 294724	10158610	Surau An-Nur		Jalan SP 4/19، Bandar Saujana Putra
 294743	10177878	Surau As-Sobah		
 294759	10177415	Surau Al-Ehsan		
-294765	10171118	Surau Alam Shah سوراو عالم شاه		Sekolah Sultan Alam Shah, Parcel G, Presint 1، Putrajaya
+294765	10171118	Surau Alam Shah	سوراو عالم شاه	Sekolah Sultan Alam Shah, Parcel G, Presint 1، Putrajaya
 294788	10145544	Surau Haji Manaf		Jalan Batu 7، Teluk Panglima Garang
 294794	10184707	Surau Al Mansuriah - SAM Semenyih		45 Jalan Semenyih، Semenyih
 294799	10146551	Surau Al-Muhsin		Jalan Batu 7 Sijangkang، Teluk Panglima Garang
@@ -977,7 +977,7 @@
 295068	10161974	Surau Al Muhajirin		Puchong
 295113	10184488	Masjid Raja Muda Musa		
 295153	10157829	Surau Al-Ikhlas, Bandar Saujana Putra		Lot 67215 Flr - Surau Al-Ikhlas, Jalan SP 3/2, Bandar Saujana Putra, 42610 Jenja
-295153	10177759	Surau Jubli Perak Al-Ikhwan (سوراو جوبلي ڤراق الإخوان)		Jalan 4/1، Bangi
+295153	10177759	Surau Jubli Perak Al-Ikhwan	سوراو جوبلي ڤراق الإخوان	Jalan 4/1، Bangi
 295204	10157494	Masjid Bandar Saujana Putra		
 295223	10169885	Surau Al-Jazari E3, KKM Putrajaya		Aras 1, Blok E3, Kompleks E، Putrajaya
 295240	10167622	Surau Abu Bakar As - Siddiq @ Presint 9		Putrajaya
@@ -1000,7 +1000,7 @@
 295464	10158049	Surau Al-Hijrah		
 295489	10157545	Masjid Bandar Saujana Putra		2 Jalan SP 2/7، Jenjarom
 295497	10180988	Surau Ar-Rahmaniah		
-295502	10178008	Surau Jubli Perak Al-Ikhwan (سوراو جوبلي ڤراق الإخوان)		Jalan 4/1، Bangi
+295502	10178008	Surau Jubli Perak Al-Ikhwan	سوراو جوبلي ڤراق الإخوان	Jalan 4/1، Bangi
 295524	10132893	Surau Al-Mubarak Pulau Indah		Kg Sg Pinang, Pulau Indah، Pelabuhan Klang
 295554	10168440	Surau al-Furqan		Presint 11، Putrajaya
 295606	10157973	Surau Plaza Tol Elite Saujana Putra		Jenjarom
@@ -1270,7 +1270,7 @@
 299784	10150433	Masjid Nangker Taman Ktp Laok.		Shah Alam
 299786	10140109			
 299805	10163590	Surau & Tadika Taman Orang Asli Saujana Puchong		Seri Kembangan
-299810	10146539	Masjid Al-Barakah (مسجد البركة)		Taman Sentosa، Klang
+299810	10146539	Masjid Al-Barakah	مسجد البركة	Taman Sentosa، Klang
 299843	10146405	Masjid Al-Baraqah		
 299880	10165214	Masjid Lestari Putra		Seri Kembangan
 299914	10181340			

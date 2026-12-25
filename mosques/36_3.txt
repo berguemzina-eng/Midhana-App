@@ -404,7 +404,7 @@
 3668710	362942			
 3668772	303555	massjid		Lotissement Adda حي عدة
 3668783	317988	Mosquée Malek Ibn Anes	مسجد مالك بن انس	
-3668788	303568	masjid elNoor - مسجد النور		lotissement adda حي عدة، Lotissement Adda حي عدة
+3668788	303568	masjid elNoor	مسجد النور	lotissement adda حي عدة، Lotissement Adda حي عدة
 3668793	307354	مسجد الاخلاص		
 3668796	325897	Masjid An-Nour مسجد النور	مسجد النور	
 3668857	358726	Mosquée Abi Dharr al Ghifari	مسجد أبي ذر الغفاري	
@@ -548,7 +548,7 @@
 3672334	320949	Mosquée El Khoulafa Errachidine	مسجد الخلفاء الراشدين	Cité mokhtari، Dar El Beïda
 3672383	303521	Zaouia Belkaïdia	الزاوية البلقائدية	
 3672385	355630	مسجد الفتح		
-3672400	312055	مسجد الأمير عبد القادر. الصومعة Amir Mosque-Soumaa		Rue Amiar Mahfoudh، الجزائر
+3672400	312055	. Amir Mosque-Soumaa	مسجد الأمير عبد القادر الصومعة	Rue Amiar Mahfoudh، الجزائر
 3672412	361467	Mosquée at-Tawba		
 3672425	306798	Sidi El Garidi	مسجد سيدي القريدي	
 3672460	341111	مسجد عبد الحميد بن باديس بودواو		
@@ -571,7 +571,7 @@
 3672655	311130	مسجد الفتح		
 3672664	346094			
 3672666	362308	Mosquée Abou Bakr as Siddiq		
-3672673	306708	مسجد الانصار - Garidi		الجزائر
+3672673	306708	Garidi	مسجد الانصار	الجزائر
 3672685	311949	مسجد النصر ، حي الهواء الجميل ، بلدية باش جراح		بلدية باش جراح.، الجزائر
 3672709	307451	طالبة مسجد عبد اللطيف سلطاني		مسجد الشيخ عبد اللطيف سلطاني، الجزائر
 3672729	312164	Masjid Maled Ben Nabi		

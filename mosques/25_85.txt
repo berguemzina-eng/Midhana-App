@@ -36,7 +36,7 @@
 2557496	8567438	Jama Masjid Chowk		Barauni Rd، Mohiuddinagar
 2557531	8505840	Jama Masjid New Millat Colony Sector 1		New Millat Colony Rd, opposite of sabajpura more، Patna
 2557560	8507405	Sangi Masjid		Patna
-2557590	8506617	Alamgir Nagar Masjid - عالمگیر نگر مسجد		Fiya Colony, Janipur Road, Alamgir Nagar, Phulwari Sharif، Patna
+2557590	8506617	Alamgir Nagar Masjid	عالمگیر نگر مسجد	Fiya Colony, Janipur Road, Alamgir Nagar, Phulwari Sharif، Patna
 2557755	8504187	masque at badi fatak		badi fatak، "khagaul,patna"
 2557799	8506927	Bibi Sadrunissa Masjid		Patna
 2558092	8507302	Milli Masjid		APJ Abdul Kalam Road, Road No. 3، Patna
@@ -58,7 +58,7 @@
 2559987	8522282	Begu Hajjam Ki Masjid		Khajekalan، Patna
 2560034	8520825	Dadar Mandi Mosque		Dadar Mandi, jagarnath Das Gali, near Shiv Mandir، Patna
 2560048	8521377	Bowli Mosque		Patna
-2560077	8522484	Rauza Ki Masjid روزہ کی مسجد		Maharaj Ghat Ln، Patna
+2560077	8522484	Rauza Ki Masjid	روزہ کی مسجد	Maharaj Ghat Ln، Patna
 2560263	8520694	Jama Masjid		800007, Shershah Rd، Patna
 2560326	8513547			Patna
 2560478	8521090	Chhoti Masjid		Patna
@@ -72,7 +72,7 @@
 2561244	8518499	Terahe Ki Masjid		Patthar Ki Masjid, Dargah Rd، Patna
 2561268	8518042	Dargah Ghera Masjid		Dargah Rd، Patna
 2561291	8519584	Aalamganj Masjid		Ashok Rajpath Rd، Patna
-2561312	8514391	Jama Masjid Abdul Hai Complex جامع مسجد		Exhibition Road، Patna
+2561312	8514391	Jama Masjid Abdul Hai Complex	جامع مسجد	Exhibition Road، Patna
 2561332	8518530	Chhar Ki Masjid		Dargah Rd، Patna
 2561422	8518639	Patther Ki Masjid. Patna		Patna
 2561511	8516528	Ramna Road Ki Masjid		Patna

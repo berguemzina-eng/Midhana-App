@@ -82,7 +82,7 @@
 3414389	7172362	Ali Masjid		Adil Shah Bacha Street، Charsadda
 3414401	7172764	Masjid Mian Syed Noor		Babra Road، Charsadda
 3414424	7173298	Hassan Khel Mosque		Hassan Khel، Charsadda
-3414498	7175644	مسجد نور تبلیغی مرکزچارسدہ Masjid Noor Tableghi Markaz Charsadda		DHQ Hospital Rd، تحصیل چارسدہ
+3414498	7175644	Masjid Noor Tableghi Markaz Charsadda	مسجد نور تبلیغی مرکزچارسدہ	DHQ Hospital Rd، تحصیل چارسدہ
 3414643	7173773	Mazar-e-Mian Syed Noor Baba		
 3419669	7165634	Maolvi Fazli Rabbani Masjid		
 3421132	7156899			

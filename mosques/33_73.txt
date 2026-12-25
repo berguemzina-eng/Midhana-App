@@ -366,7 +366,7 @@
 3362374	7305131	Rehmania		
 3362378	7309948	Ameer Hamza		
 3362395	7306673	فیروز پور مسجد		
-3362396	7310621	Jamia Masjid Rahmat Al-Noor Colony, Rawalpindi جامع مسجد رحمت		Rawalpindi
+3362396	7310621	Jamia Masjid Rahmat Al-Noor Colony, Rawalpindi	جامع مسجد رحمت	Rawalpindi
 3362427	7305784	Shrine of Baba Sarkar		
 3362443	7305816	Pir Choa		
 3362453	7304510	Amir Farooq		
@@ -634,7 +634,7 @@
 3370671	7308879	Shuhada Masjid		
 3370706	7304611	Jamia Masjid Rahmatulil Alameen		Nazim ud Din Road، اسلام آباد
 3370732	7307369			
-3370768	7307048	King Faisal Mosque - شاہ فیصل مسجد - جامع الملك فيصل		Hill Side Rd, E-7 44000 Islamabad, Pakistan، Islamabad
+3370768	7307048	King Faisal Mosque	شاہ فیصل مسجد جامع الملك فيصل	Hill Side Rd, E-7 44000 Islamabad, Pakistan، Islamabad
 3370873	7304686	Najam Market Mosque		
 3370876	7308576			
 3370877	7306418	مسجد الحیرہ		گلی 34، اسلام آباد
@@ -660,7 +660,7 @@
 3371508	7308104	Ibrahim Mosque		Street 30، اسلام آباد
 3371516	7308963	Imam Bargah		Street 60، اسلام آباد
 3371577	7307813	Dar-ul-Islam Mosque		Street 29، اسلام آباد
-3371591	7302902	Jamia Masjid Dar-ul-Ilm جامع مسجد دارالعلم		
+3371591	7302902	Jamia Masjid Dar-ul-Ilm	جامع مسجد دارالعلم	
 3371597	7304262	Jamia Masjid Abbasia		Street 1، اسلام آباد
 3371598	7305522	Masjid F-7/1		Street 38، اسلام آباد
 3371599	7301844	PAF Mosque		Younas Avenue، اسلام آباد

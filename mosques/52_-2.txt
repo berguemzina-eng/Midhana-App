@@ -36,7 +36,7 @@
 5244312	-186046	Jamatia Islamic Centre		Woodlands Road، Birmingham
 5244326	-185666	South Birmingham Central Masjid		1 College Road، Birmingham
 5244507	-186324	Islamic Cultural & Education Centre		Greswolde Road، Birmingham
-5244549	-185975	Masjid Ahl Al-Sham - مسجد أهل الشام		743 Stratford Road، Birmingham
+5244549	-185975	Masjid Ahl Al-Sham	مسجد أهل الشام	743 Stratford Road، Birmingham
 5244744	-186238	Darul Qurra and Islamic Research Centre & Mosque		26 Oakwood Rd، Birmingham
 5244769	-185794	Al-Bhokari Education Centre		Knowle Road، Birmingham
 5244839	-184795	MahmudSabir Masjid		279 Formans Rd، Birmingham
@@ -119,11 +119,11 @@
 5249626	-185071	Jamia Mosque and Islamic Study Centre		B8, 260 Washwood Heath Rd، Birmingham
 5249765	-185529	Masjid Ali Ahle Sunnat Wal Jamaat		
 5249889	-192133	Madina Mosque and All Muslim Welfare Society		7 Park Ave، Birmingham
-5249932	-194436	Masjid Runaky Birmingham-مسجد روناكي بيرمنغهام		Woodburn road، Birmingham
+5249932	-194436	Masjid Runaky Birmingham	مسجد روناكي بيرمنغهام	Woodburn road، Birmingham
 5249972	-189456	As-Suffa Mosque		25 Park Ln، Birmingham
 5250056	-196593	Bangladeshi Islamic Association Centre		
 5250126	-191182	Jamia Mosque and Islamic Welfare Association Lozells		
-5250157	-191867	Ikhewa Centre مسجد الإخوة		Hamstead Rd، Birmingham
+5250157	-191867	Ikhewa Centre	مسجد الإخوة	Hamstead Rd، Birmingham
 5250160	-191016	Bangladeshi Islamic Centre & Jami Mosque		
 5250164	-188567	Masjid E Noor		
 5250201	-196783	Masjid-e-Baitul Amaan		
@@ -152,7 +152,7 @@
 5251813	-147221	Nuneaton Mosque		
 5252040	-199960	Sandwell Grand Masjid		
 5252364	-192875	Masjid Aisha		The Grange، Birmingham
-5253496	-193674	مزگەوتی شافعی - Shafi Mosque - م.ياسين گلالى		Birmingham
+5253496	-193674	Shafi Mosque - .	مزگەوتی شافعی م ياسين گلالى	Birmingham
 5253648	-137752	Madinah Masjid		Rugby Road، Hinckley
 5256830	-182346	Sutton Coldfield Masjid		Lichfield Road، Sutton Coldfield
 5257552	-199139	Masjid Abu Bakr (Palfrey Walsall West Midlands)		154 Wednesbury Road، Walsall

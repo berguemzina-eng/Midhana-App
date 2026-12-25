@@ -37,7 +37,7 @@
 1301217	7761001	Masjid e Quraish		Devarajivanahalli Rd، Bengaluru
 1301276	7762030	Masjide Naseer Fathima		3/1 3/1, 11th Main Road، Bengaluru
 1301301	7760753	Husaini Masjid		Bengaluru
-1301314	7761630	Masjid E Nauman مسجدِ نعمان		3, Arabic College Main Rd، Bengaluru
+1301314	7761630	Masjid E Nauman	مسجدِ نعمان	3, Arabic College Main Rd، Bengaluru
 1301318	7761126	Masjid-E-Khalandariya		4th Cross Road، Bengaluru
 1301363	7760976	Lababee Masjid-Main Entrance		Bengaluru
 1301391	7760273	Modi Zia Masjid		4th Cross Road، Bengaluru
@@ -180,7 +180,7 @@
 1333062	7709229	Masjid Riyaz Ul Jannah		Melekote, Tuda Layout، Tumakuru
 1333329	7709238	Masjid E Badar		1st Cross، Tumakuru
 1333415	7708571	Masjid Al Rayyan		Tumakuru
-1333469	7709031	Masjid e Sultan Mosque مسجدِ سلطان		Tumakuru
+1333469	7709031	Masjid e Sultan Mosque	مسجدِ سلطان	Tumakuru
 1333655	7709210	Masjid E Touhid		
 1333821	7704960	Mecca Masjid		
 1333866	7709316	Masjid-e-Aqsa		Aqsa Masjid Rd، Tumakuru
@@ -197,7 +197,7 @@
 1339469	7786585	Masjid E Billal		Sidlaghatta
 1339781	7786436	Aamiri Masjid		Azad، Sidlaghatta
 1339923	7712420	Makkah Masjid		
-1340006	7786399	Masjid e Firdous مسجدِ فردوس		Sidlaghatta
+1340006	7786399	Masjid e Firdous	مسجدِ فردوس	Sidlaghatta
 1341572	7701811	Jamiya Masjid		
 1343198	7772669	Jamia masjid		Jamia Masjid Mohalla, sadhuatta road, near water tank، Chik Ballapur
 1343416	7772399			
@@ -217,7 +217,7 @@
 1383393	7749615	Madina Masjid		1-8-52/4، Hindupur
 1383496	7749335	Jamiaeidgah Masjid		Hindupur
 1383794	7749133	Masjidi-e-Ansar		Madakasira - Hindupur Rd، Hindupur
-1384072	7748545	Mosque Alzahra مسجد الزهرة + الكلية الرشيدية		Al-mataaf Layout Near Rismillah Nagar , Parigi Road , Hindupur . Anantapur Dist.
+1384072	7748545	Mosque Alzahra +	مسجد الزهرة الكلية الرشيدية	Al-mataaf Layout Near Rismillah Nagar , Parigi Road , Hindupur . Anantapur Dist.
 1384189	7749689	Jamiya Masjid		Gorantla Hindupur Banglore Road, Mudireddipalli، Hindupur
 1398307	7776997	Jamia Masjid		Kadiri Hindupur Rd، Gorantla
 1398554	7776941	Madeena Masjid		Gorantla - Gangampalli Rd، Gorantla

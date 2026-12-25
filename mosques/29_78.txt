@@ -20,7 +20,7 @@
 2932596	7857234	Ali Masjid		Dhampur
 2933980	7843567	Masjid Rsheed		Mitq, Sedha، Dhampur
 2935119	7866974	Jama Masjid		Aasfabad chaman، Dhampur
-2936666	7813453	Mirdagan Jama Masjid مردگان جامع مسجد		Bijnor
+2936666	7813453	Mirdagan Jama Masjid	مردگان جامع مسجد	Bijnor
 2937051	7813709	Jama Masjid Chahshirin		Chahshirin، Bijnor
 2937162	7813027	Imli Wali Masjid		Bijnor
 2937658	7845703	Jama Masjid Kalyanpur		Nagina Dhampur Road, Kalyanpur، Dhampur

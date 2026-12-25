@@ -3,9 +3,9 @@
 3615736	883270			
 3616100	802817			
 3616218	871212			
-3617023	869919	Mosquée Bilel Ibn Rabah Ain Mnakh El Kef جامع بلال بن رباح عين مناخ الكاف		Cite Ain Mnakh el Kef Tunisia، Le Kef
+3617023	869919	Mosquée Bilel Ibn Rabah Ain Mnakh El Kef	جامع بلال بن رباح عين مناخ الكاف	Cite Ain Mnakh el Kef Tunisia، Le Kef
 3617212	804218	Mosquée Ali Ibn Abi Talib		Taoura
-3617932	870746	Mosquée Bilel Ibn Rabah Ain Mnakh El Kef جامع بلال بن رباح عين مناخ الكاف		Cite Ain Mnakh el Kef Tunisia، Le Kef
+3617932	870746	Mosquée Bilel Ibn Rabah Ain Mnakh El Kef	جامع بلال بن رباح عين مناخ الكاف	Cite Ain Mnakh el Kef Tunisia، Le Kef
 3618047	872849	Cité Eddir		
 3618093	871362	سيدي علي التركي		
 3618121	871705	Dar El Kadria		
@@ -32,7 +32,7 @@
 3645016	844307	مسجد الرحمة		غار الدماء
 3645739	843659	جامع التقوى		غار الدماء
 3646449	805797			
-3648985	878908	mosquée Assalam | جامع السلام		av. Liberté، جندوبة
+3648985	878908	mosquée Assalam	جامع السلام	av. Liberté، جندوبة
 3649699	878526	مسجد السلام		جندوبة
 3650344	810565	مسجد عبد الحميد ابن باديس		Bouhadjar
 3650736	876206			جندوبة

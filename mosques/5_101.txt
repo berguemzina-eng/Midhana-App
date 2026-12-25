@@ -103,7 +103,7 @@
 582111	10190861	Masjid Kampung Jakar		Tanah Merah
 582150	10196898	Masjid Mukim Panglima Bayu		
 582157	10189557			
-582476	10195068	Masjid اَلسَّلَام		Daerah Jedok
+582476	10195068	Masjid	اَلسَّلَام	Daerah Jedok
 582829	10191992	Masjid Kampung Nibong		
 583084	10190880	Masjid Kg Nibong		Jedok
 583119	10195976	Masjid Saidina Osman Mukim Tepi Sungai, Tanah Merah, Kelantan		Tepi Sungai، Kusial

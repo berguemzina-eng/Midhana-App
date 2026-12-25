@@ -257,7 +257,7 @@
 5156612	-991	Menzil Trust Masjid		High Road Leyton، London
 5157188	-2152	Lea Bridge Road Mosque		
 5157228	-866	Noor Ul Islam		High Road، London
-5157674	-507	Al-Nabi Mosque مسجد النّبی		Mir Sharifi St., Valiasr Ave.، London
+5157674	-507	Al-Nabi Mosque	مسجد النّبی	Mir Sharifi St., Valiasr Ave.، London
 5157756	-37021	Rayners Lane Islamic Centre		16 Village Way East، Harrow
 5157769	-23909	Hendon Mosque & Islamic Centre		Brent view road
 5157778	-12529	MTO Shahmaghsoudi		Edison Road، London

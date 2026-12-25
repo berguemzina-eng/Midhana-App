@@ -68,7 +68,7 @@
 2638494	8591491	Jama Masjid Parsauni South		Parsauni، Benipatti
 2640010	8579800	Madilman Masjid		Madilman, ps، Jale
 2641812	8590585	Masjid Ahlehadees junoobi mohallah raghepura		Benipatti
-2644792	8526933	कासमी मस्जिद قاسمی مسجد Qasmi Masjid		Millat Nagar Rampurkesho، Dumri Katsari
+2644792	8526933	कासमी मस्जिद Qasmi Masjid	قاسمی مسجد	Millat Nagar Rampurkesho، Dumri Katsari
 2653327	8504819	Iman Masjid,Itwa		Motihari، Pakri Dayal
 2655502	8506353	AC Masjid		Dhaka Pakari Dyal Road, Pakridayal، Pakri Dayal
 2658412	8550407	Madarsa Rabbaniya Jama Masjid		Sitamarhi

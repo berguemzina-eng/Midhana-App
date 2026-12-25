@@ -23,7 +23,7 @@
 1620278	7736078	Bahauddin Masjid		
 1620314	7735265	Masjid-E-Ek Minar		Raichur
 1620315	7735423	Noorani Masjid		
-1620315	7735839	Shahi Jamia Masjid Raichur شاہی جامع مسجد رائچور		Sharoff bazaar, Netaji Road، Raichur
+1620315	7735839	Shahi Jamia Masjid Raichur	شاہی جامع مسجد رائچور	Sharoff bazaar, Netaji Road، Raichur
 1620343	7734972	Jama Masjid		
 1620465	7734864	Hazara Baig Masjid		2-6-46, Tippu Sultan Rd، Raichur
 1620640	7734838	Moti Masjid		

@@ -542,13 +542,13 @@
 -772574	11123045	Mushola Kh Imam Sayuti		rt 12 RW 02 Kopen Gonggang Poncol magetan، Kecamatan Poncol
 -772515	11105307	Masjid Al-Huda		
 -772454	11109856	Masjid Al-Musthofa		
--772442	11102178	Masjid Agung Goro-المسجد الكبير		Unnamed Road، Karanganyar
+-772442	11102178	Masjid Agung Goro	المسجد الكبير	Unnamed Road، Karanganyar
 -772430	11150515			
 -772378	11104143	Masjid Darussalam		Karanganyar
 -772354	11124944			
 -772349	11177332	Masjid Al Rois		Jl. Sedudo No.15، Nganjuk
 -772236	11111224			
--772209	11101846	533. Masjid Hasna' - مسجد حسناء (حفظها الله)		Karanganyar
+-772209	11101846	533. Masjid Hasna'	مسجد حسناء حفظها الله	Karanganyar
 -772117	11194807	Masjid Al-Hidayah		Jl. Sendang، Kediri Kabupaten
 -772090	11111760			
 -772084	11103422			

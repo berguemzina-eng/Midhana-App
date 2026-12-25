@@ -192,7 +192,7 @@
 3395464	7509812	Markazi Jamia Masjid		
 3395593	7511766			Nahir road
 3395605	7511948			Nahir road
-3395913	7530339	Eid Gaah veersiran عید گاہ ویرسرن		markazi jamia masjid veersiran، pahalgam
+3395913	7530339	Eid Gaah veersiran	عید گاہ ویرسرن	markazi jamia masjid veersiran، pahalgam
 3396235	7514882	Jamia Masjid Lalpora Kahlil		Kahlil، Lalpora (Kahlil)
 3396302	7516376	Jamia Masjid Machama		Machama، Tral
 3397098	7508118	Masjid Ahle Hadith Seer Jagir		"New Colony, Seer Jagir"، Tral

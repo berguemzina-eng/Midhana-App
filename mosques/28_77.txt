@@ -157,7 +157,7 @@
 2855758	7729262	Masjid Ahle Hadees Complex		Masjid Ahle Hadith, Abul Fazal Enclave Rd، Delhi
 2855799	7734195	Madina Masjid		Block D, Chhalera, Sector 44، Noida
 2855820	7722478	Noori Masjid		Sadiq، Delhi
-2855897	7727158	Masjid e Zakir Bagh ذاکر باغ مسجد		MFH Beg marg، New Delhi
+2855897	7727158	Masjid e Zakir Bagh	ذاکر باغ مسجد	MFH Beg marg، New Delhi
 2855914	7728764	Musa Masjid		Musa Masjid, N، Delhi
 2855989	7729419	Makki Masjid		C-35، Delhi
 2856003	7707168			
@@ -205,7 +205,7 @@
 2858786	7724069	Lal Masjid Madrasa Habib		
 2858859	7725329	Hazrat Nizamuddin Railway Station Masjid		
 2858877	7711911			
-2858965	7721206	صفدر جنگ مسجد Safdarjung Mosque		Lodhi Gardens، Delhi
+2858965	7721206	Safdarjung Mosque	صفدر جنگ مسجد	Lodhi Gardens، Delhi
 2858980	7732728	Garib Nawaz Masjid		Vyapar Marg، Noida
 2858988	7708549	Mosque		
 2858994	7724331	Kali Masjid		
@@ -366,7 +366,7 @@
 2865162	7722038	Masjid Anar Wali		Delhi
 2865186	7723645	Dargah & Masjid Hazrat Shaikh Kalimullah		111, Meena Bazar، Delhi
 2865211	7709633	Jama Masjid Khyala		
-2865217	7722361	Sabz Masjid - سبز مسجد		3571, Lalkuan Bazar Rd، Delhi
+2865217	7722361	Sabz Masjid	سبز مسجد	3571, Lalkuan Bazar Rd، Delhi
 2865225	7723470	Jannat Masjid		Esplande Road, Meena Bazaar, Jama Masjid, Old Delhi، Delhi
 2865251	7722228	Masjid Imli Wali		gali imli wali, rodgran، Delhi
 2865281	7742835	Jama masjid		Sector 5، Ghaziabad
@@ -425,7 +425,7 @@
 2867406	7725755	Chand Masjid		Block F, /174, H225, Gali No. 6، Delhi
 2867570	7719764	Shah Wajid Mosque		
 2867585	7741123	Noor-e-Ilahi Masjid		43, Meerut Rd، Ghaziabad
-2867620	7705932	Bilal Masjid - مسجدِ بیلال		Delhi
+2867620	7705932	Bilal Masjid	مسجدِ بیلال	Delhi
 2867621	7752283	Masjid E Khaif		Ward No 8، Ghaziabad
 2867686	7726802	Jamia Masjid		Delhi
 2867765	7730338	Peer Wali Masjid		Dilshad Garden Road، Delhi
@@ -578,7 +578,7 @@
 2895381	7772493	Masjid Ummul Qura		Shastri Nagar Sector 11 Meerut City، Meerut
 2895481	7771950	Madina Masjid		Jakir Colony، Meerut
 2895659	7770651	Jamia Arabia Madinatul Uloom Masjid		Meerut
-2895698	7772442	Faisal Masjid - فیصل مسجد		Sector 10, Shatri Nager، Meerut
+2895698	7772442	Faisal Masjid	فیصل مسجد	Sector 10, Shatri Nager، Meerut
 2895785	7772100	Jkariya Masjid		Ansari Block, Karim Nager، Meerut
 2895965	7772186	Imli Wali Masjid		1064, near Imli Wali Masjid، Meerut
 2896153	7770901	Bilal Masjid		Ahmed، Meerut

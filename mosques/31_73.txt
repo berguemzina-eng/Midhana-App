@@ -1,6 +1,6 @@
 3100994	7301499	دربار عالیہ وڑائچاں شریف چک نمبر 443 گ ب تحصیل سمندری ضلع فیصل آباد پاکستان		
 3101048	7301524	Darbar Warraich Shareef		Samundri
-3101670	7385000	Jamia Masjid Maryam Majeed جامع مسجد مریم مجید		Khajoor wala Bazar، Pattoki
+3101670	7385000	Jamia Masjid Maryam Majeed	جامع مسجد مریم مجید	Khajoor wala Bazar، Pattoki
 3102115	7312653	جامع مسجد غوثیہ محلہ ممتاز آباد تاندلیانوالہ		06، Tandlianwala
 3102135	7301642	جامعہ مسجد چک ۴۴۳ گ ب واڑآئچاں		
 3102214	7301906	مسجد چک ۴۴۳ گ ب واڑآئچاں		
@@ -32,7 +32,7 @@
 3133696	7361983			
 3133779	7361849			
 3134056	7307803	Ibrahimi Masjid		فیصل آباد
-3134363	7306448	Jamia Masjid Ali Al-Murtazaجامع مسجد علی المرتضی		Masjid, Ali Road، Four Seasons Housing
+3134363	7306448	Jamia Masjid Ali Al-Murtaza	جامع مسجد علی المرتضی	Masjid, Ali Road، Four Seasons Housing
 3135350	7342155	Minhaj Ul Quran Islamic center Jarranwala		Minhaj Ul Quran Islamic Center، تحصیل جڑانوالہ
 3136158	7314546	الحجت ٹرسٹ غازی جامع مسجد		P-82, Fatima (A.S) Street, Kareem Garden, Wali Block, Satiyana Road, Faisalabad،
 3136276	7306263	Masjid Al Harmain		Rana Aslam Road، فیصل آباد
@@ -65,7 +65,7 @@
 3138508	7307995	Jamia Masjid Ghosia		
 3138572	7308667	Jamia Masjid Gulzar e Madina Ahl e sunnat wal jamaat zulifqar colony		Jamia Masjid Madni Zulifqar Colony، Faisalabad
 3138652	7311898	Jamia Masjid Iffat		تحصیل فیصل آباد شہر
-3138668	7307674	Jamiah Masjid Rehmaan جامعہ مسجد رحمان		Ghausia Chownk, F block.\nAllama Iqbal Colony, Samundari Road.\n، Faisalabad
+3138668	7307674	Jamiah Masjid Rehmaan	جامعہ مسجد رحمان	Ghausia Chownk, F block.\nAllama Iqbal Colony, Samundari Road.\n، Faisalabad
 3138686	7306729	مدنی مسجد		
 3138699	7306752	Madni Masjid		D Type Colony Road، فیصل آباد
 3138810	7307994	Jamia Masjid Umer		H Block، faisalabad

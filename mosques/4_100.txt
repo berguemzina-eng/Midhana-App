@@ -25,7 +25,7 @@
 414414	10072287			
 414426	10072188	Masjid Hj. Isa		
 415140	10097218	Masjid Kg. Raja, Kg. Gajah, Perak		
-415699	10096738	Masjid Al Ghufraniah مسجد الغفرانية		Kampung Gajah
+415699	10096738	Masjid Al Ghufraniah	مسجد الغفرانية	Kampung Gajah
 415756	10071830	Surau Al-Muafiqiyyah		Sitiawan
 416088	10064211	Surau		
 416255	10072437	Masjid Ar-Raudhah		Lorong Seroja I، "Kampung Tersusun Batu 7 Lekir, Sitiawan, Perak"
@@ -231,7 +231,7 @@
 459545	10087923	Surau Al - Falah, Taman Desa Pelancongan		Senggang
 459698	10088773	Masjid Kampung Seberang Manong		Jalan Kampung Manong Seberang، Senggang
 460008	10068207	Surau		
-460119	10068284	Surau Kampung Sungai Baru (سوراو کامڤوڠ سوڠاي بارو)		Kampung Sungai Baru، Sungai Linggi
+460119	10068284	Surau Kampung Sungai Baru	سوراو کامڤوڠ سوڠاي بارو	Kampung Sungai Baru، Sungai Linggi
 460904	10087511	Masjid Mukhlisin		Manong
 461734	10071492	Masjid As-Syarif		
 462551	10087528	Masjid Sultan Yusuf		
@@ -258,7 +258,7 @@
 475317	10071978	Masjid Al-Husaniah		
 475353	10074899	Masjid Jamek Kampung Senduk		
 475472	10092307	Masjid Sultan Abdul Jalil		Kuala Kangsar
-475554	10072050	Surau Ar-Raudhah معهد المعارف الإسلامية		SABK Maahad Al-Maarif Al-Islamiah، Changkat Jering
+475554	10072050	Surau Ar-Raudhah	معهد المعارف الإسلامية	SABK Maahad Al-Maarif Al-Islamiah، Changkat Jering
 475642	10092539	Surau Al-Aman		Taman Jasa, Jalan Sultan Iskandar Shah، Kuala Kangsar
 475644	10095766	Surau Al-Amin		Kampung Senawar
 475726	10073502	Masjid Al Ahmadi		
@@ -333,7 +333,7 @@
 478848	10092640	Masjid Taman Kuala Kangsar		Kuala Kangsar
 479048	10094939	Masjid Kota Lama Kanan		Kuala Kangsar
 479080	10085079	Surau Madrasah At-Tarbiah Al-Islamiah		Kampung Kroh Seberang
-479116	10072639	Surau Ar-Raudhah معهد المعارف الإسلامية		SABK Maahad Al-Maarif Al-Islamiah، Changkat Jering
+479116	10072639	Surau Ar-Raudhah	معهد المعارف الإسلامية	SABK Maahad Al-Maarif Al-Islamiah، Changkat Jering
 479120	10084664	Masjid Al-Khairiah		
 479196	10093414	Masjid Sayong		Sayong Hulu، Kuala Kangsar
 479251	10072883	Surau Kampung Banggol Pasir		Kampung Banggol Pasir، Changkat Jering
@@ -346,7 +346,7 @@
 479685	10084312	Musolla Al-Ehsan Paya Purnama		Kampung Paya Ranggam، Kuala Kangsar
 479767	10089737	Surau al-Sobirin		
 479814	10071714	Surau Qariah Batu 6		
-479817	10073096	Surau Ar-Raudhah معهد المعارف الإسلامية		SABK Maahad Al-Maarif Al-Islamiah، Changkat Jering
+479817	10073096	Surau Ar-Raudhah	معهد المعارف الإسلامية	SABK Maahad Al-Maarif Al-Islamiah، Changkat Jering
 480489	10073874	Masjid Kampung Air Kuning		
 480732	10074377	Surau Taman Kuningsari		331, Jalan 21، Tupai
 480768	10071432	Surau Batu 5		Pengkalan Aor

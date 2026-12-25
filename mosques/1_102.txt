@@ -182,7 +182,7 @@
 185809	10291613	Surau An Nur Kampung Bintang		
 185938	10293471	Surau Ar Rahmah		
 186031	10294054	Kampung Kenangan Dato Onn Musolla		
-186123	10295627	Masjid Kampung Istana مسجد کامڤوڠ ايستان		Jalan Anggerik، Batu Pahat
+186123	10295627	Masjid Kampung Istana	مسجد کامڤوڠ ايستان	Jalan Anggerik، Batu Pahat
 186190	10295903	Masjid Jamek Kg. Istana		Jalan Kenanga, Kampung Istana، Batu Pahat
 186196	10293568	Surau Al-Rahman		
 186210	10294705	Surau Al Khaled		Batu Pahat

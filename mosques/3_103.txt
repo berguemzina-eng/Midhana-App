@@ -39,7 +39,7 @@
 350312	10338114	Masjid Diraja Pekan,pahang		
 350361	10314346	Masjid Kg Serambi		Kampung Serambi
 350838	10341892	Masjid Pulau Tambun		Pekan
-351016	10339725	مسجيد سري ماولانا / Masjid Sri Maulana		
+351016	10339725	Masjid Sri Maulana	مسجيد سري ماولانا	
 351079	10316492	surau Nur Ehsan Kampung Pulau Rumput		Kampung Pulau Rumput
 351108	10339610	Masjid Taman Seri Maulana		C102, Taman Sri Maulana، Pekan
 351313	10339211	Masjid Pekan Lama		Pekan Lahad Datu، Kampung Kelat Rendang

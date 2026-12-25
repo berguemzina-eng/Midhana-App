@@ -80,7 +80,7 @@
 2508366	5523534			
 2508466	5522202			
 2508468	5514827	مسجد ، صلاة ، الجمعه		Plaza Level, above Starbucks In Marina Walk، دبي
-2508544	5514758	Male Prayer Room - Dubai Marina Mall مصلى الرجال		Dubai Marina Mall، Dubai
+2508544	5514758	Male Prayer Room - Dubai Marina Mall	مصلى الرجال	Dubai Marina Mall، Dubai
 2508668	5520392			
 2508900	5514743	Gran Mesquita Sheikh Zayed		دبي
 2508927	5514550	Mosque Sheikh Rashid bin Mohammed		
@@ -115,7 +115,7 @@
 2510907	5538050	مسجد الواحة		
 2510912	5537506			
 2510977	5586750			
-2511014	5520388	Masjid Assalam, Al Barsha, Dubai - مسجد السّلام، البرشاء، دبي		Muslim Town 3، دبي
+2511014	5520388	Masjid Assalam, Al Barsha, Dubai	مسجد السّلام، البرشاء، دبي	Muslim Town 3، دبي
 2511119	5518804			
 2511207	5514326	Abu Dabi Sheikh Zayed Grand Mosque		دبي
 2511230	5519007	Al Barsha Mosque		دبي
@@ -200,7 +200,7 @@
 2515124	5521573			
 2515130	5519988	مسجد ام سقيم		
 2515188	5524563			
-2515267	5531789	Nad Alshiba Grand Mosque مسجد ند الشبا الكبير		Nad Alshiba 1، دبي
+2515267	5531789	Nad Alshiba Grand Mosque	مسجد ند الشبا الكبير	Nad Alshiba 1، دبي
 2515291	5532556	Nad Al Sheba Grand Mosque		
 2515316	5520269	مسجد جعفر بن أبي طالب		
 2515376	5533116			
@@ -237,8 +237,8 @@
 2516638	5522759			
 2516662	5538917			
 2516720	5521209	Al Manara Mosque		Umm Suqeim 1، دبي
-2516734	5523405	مسجد الشيخة موزة آل مكتوم Sheikha Mouza Al Maktoum Mosque		Street 18c، Al Safa 1
-2516788	5526211	Mosque Naif Muhammd Ahmad Al Shanqeeti - مسجد محمد احمد الشنقيطي		دبي
+2516734	5523405	Sheikha Mouza Al Maktoum Mosque	مسجد الشيخة موزة آل مكتوم	Street 18c، Al Safa 1
+2516788	5526211	Mosque Naif Muhammd Ahmad Al Shanqeeti	مسجد محمد احمد الشنقيطي	دبي
 2516818	5541451	The Mosque of International City		دبي
 2516827	5541571			
 2516827	5593610			
@@ -269,7 +269,7 @@
 2517538	5539035	Abdul Rahman Mohammed Kiteet Mosque		
 2517548	5522812			Al Jesh Street
 2517554	5523285	مسجد الفاروق عمر بن الخطاب		Al Wasl Rd، دبي
-2517645	5522043	جامع جميرا الثالثة - Jumeira 3 Mosque		
+2517645	5522043	Jumeira 3 Mosque	جامع جميرا الثالثة	
 2517662	5536066	Masjid Ras Al Khor		96 11 B St، دبي
 2517693	5538854			
 2517694	5597227			
@@ -428,7 +428,7 @@
 2522386	5538239			15a Street
 2522407	5527111	Abu Bakir Mosque		دبي
 2522423	5527255	Omer Farook Bin Al Kattab Masjid Dubai Uae		دبي
-2522441	5529984	مسجد الشيخ راشد بن سعيد المكتومSheikh Rashid bin Saeed Al Maktoum Mosque		ند الشيبا ١، دبي
+2522441	5529984	Sheikh Rashid bin Saeed Al Maktoum Mosque	مسجد الشيخ راشد بن سعيد المكتوم	ند الشيبا ١، دبي
 2522459	5531746			
 2522459	5541726	مسجد الامام ابو حنيفه		شارع الجزائر 9 2, 41418 91197، دبي
 2522499	5534006			
@@ -442,7 +442,7 @@
 2522821	5530695			
 2522823	5532315	DEWA Mosque		
 2522847	5526505	مسجد الشعبية.زين		22b Street
-2522860	5527661	Steel Masjid, Al Satwa, Dubai. مسجد الحدید، السطوه،دبي.		Al Satwa Road، دبي
+2522860	5527661	Steel Masjid, Al Satwa, Dubai. .	مسجد الحدید، السطوه،دبي	Al Satwa Road، دبي
 2522884	5543144			
 2522890	5538837	Zaid Bin Haritha Mosque		30 Street
 2522946	5542522	Mosque		دبي
@@ -539,7 +539,7 @@
 2524561	5540162			
 2524575	5544385			
 2524592	5544972	Al Jabri Mosque		Al Mizhar, 42. St، دبي
-2524594	5539423	Masjid Bin Dafous مسجد بن دعفوس		
+2524594	5539423	Masjid Bin Dafous	مسجد بن دعفوس	
 2524605	5559821			
 2524606	5528222	Abu Bakr Al Siddique Mosque		Al Mankhool، دبي
 2524606	5542809	Mosque Al Sahaba, Muhaisnah		2 21st St، دبي
@@ -573,7 +573,7 @@
 2525106	5544366			24d Street
 2525120	5550262			
 2525164	5546577			
-2525182	5556399	Al Badea Mosque مسجد البديع		Al Qusais، الشارقة
+2525182	5556399	Al Badea Mosque	مسجد البديع	Al Qusais، الشارقة
 2525188	5529427	Abu Dhabi Seyh Zeyd Mosque		دبي
 2525276	5530214	Masjid Of BurJman Mall-Dubai (Emirates)		دبي
 2525278	5527838			
@@ -699,7 +699,7 @@
 2527323	5537515			
 2527328	5530545	Al Zarooni Mosque		
 2527351	5530409	Saifee Masjid		
-2527359	5533192	Masjid Hor Al Anz Grand Mosque هور العنز المسجد		
+2527359	5533192	Masjid Hor Al Anz Grand Mosque	هور العنز المسجد	
 2527374	5530317	Shiek Zayed Grand Mosque		Abu Dhabi، دبي
 2527397	5551858	جامع التوبة		
 2527401	5542707	مسجد أبو ذر الغفاري		
@@ -718,7 +718,7 @@
 2527556	5532005	مسجد الزهراء		
 2527597	5589302			
 2527605	5540102	Masjid Fatima Al Zahra		
-2527609	5533726	Masjid @ Hor Al Anz 22Nd Street Dubai - مسجد هور العنز 22شارع دبي		
+2527609	5533726	Masjid @ Hor Al Anz 22Nd Street Dubai - 22	مسجد هور العنز شارع دبي	
 2527626	5536506			
 2527628	5532084	Mosque Khalifa Tajir		At city center back، دبي
 2527640	5531255	Al Futtaim Masjid		
@@ -730,7 +730,7 @@
 2527690	5587760			
 2527694	5530714	Somali Masjid		
 2527712	5578839			
-2527714	5533255	Masjid Ayesha Mosque Hor Al Anz Dubai. مسجد عائشة		شارع هور العنز 10، دبي
+2527714	5533255	Masjid Ayesha Mosque Hor Al Anz Dubai.	مسجد عائشة	شارع هور العنز 10، دبي
 2527732	5532980			
 2527740	5541193			
 2527743	5573929			
@@ -761,7 +761,7 @@
 2528080	5531378	مسجد راشد عبدالله حمد الفطيم		
 2528112	5535056	مسجد فاطمة الزرعوني		Hor Al Anz East 234، دبي
 2528116	5585899			
-2528120	5533995	Masjid Mosque Abu Hail Dubai مسجد أبو هيل في دبي		دبي
+2528120	5533995	Masjid Mosque Abu Hail Dubai	مسجد أبو هيل في دبي	دبي
 2528124	5569637	Desert Park		Al Dhaid road، Dubai
 2528144	5541084	Abdul raheem mohammad kunyat masjid		Behind lulu village، دبي
 2528167	5539002			
@@ -810,7 +810,7 @@
 2528914	5533319	مسجد البدور		3 Street
 2528951	5535469			46 Street
 2528958	5599561			
-2528998	5533664	Mousqe - Al Naboodah مسجد النابودة		Al Wehaida الوحيدة، دبي
+2528998	5533664	Mousqe - Al Naboodah	مسجد النابودة	Al Wehaida الوحيدة، دبي
 2529016	5532574	حمد بن سلطن		
 2529018	5532795	المقداد بن عمرو		Al Hamriyah Street
 2529031	5533876	مسجد النور		دبي
@@ -910,7 +910,7 @@
 2531949	5538173	مسجد البحيرة		شارع 8، الشارقة
 2532035	5538712	مسجد الطرفا		شارع9، الشارقة
 2532063	5546689	Masjid Al Tilawah		
-2532168	5552018	مسجد مطار الشارقة الدولي Sharjah Airoport Mosque		Sharjah International Airoport، الشارقة
+2532168	5552018	Sharjah Airoport Mosque	مسجد مطار الشارقة الدولي	Sharjah International Airoport، الشارقة
 2532216	5538259			Al Entifada
 2532236	5537810	مسجد القصباء		
 2532274	5534817			
@@ -925,7 +925,7 @@
 2532624	5538899	مسجد التقوى		
 2532729	5537722	مسجد مالك بن أوس		Al Qasba'a Street
 2532771	5545020	Abdullah Ibn Abi Motei		
-2532904	5536706	Masjid Al Ikhlas مسجد اﻹخلاص		
+2532904	5536706	Masjid Al Ikhlas ﻹ	مسجد ا خلاص	
 2532937	5544931			
 2532997	5542255	Ind-6 mosque		
 2533008	5550403			
@@ -1224,7 +1224,7 @@
 2540012	5542706	Masjid Fatima Bint Ali Al Nuaimi		
 2540038	5544825			
 2540058	5547528			
-2540061	5544466	مسجد عثمان بن عفان Masjid Usman bin Affan Mosque		
+2540061	5544466	Masjid Usman bin Affan Mosque	مسجد عثمان بن عفان	
 2540094	5550775			
 2540107	5547942	مسجد الشيخ زايد		Jarf , Ajman، عجمان
 2540189	5543980	مسجد سعود عجمان		
@@ -1269,7 +1269,7 @@
 2541161	5549356			
 2541169	5548078			
 2541183	5547326	مسجد		عجمان
-2541210	5544610	Eid's Musalaa مصلى العيد Ajman		عجمان
+2541210	5544610	Eid's Musalaa Ajman	مصلى العيد	عجمان
 2541215	5550644	مسجد جامعة عجمان		
 2541329	5543678			
 2541415	5544025			

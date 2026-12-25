@@ -869,7 +869,7 @@
 -791927	11203300	Masjid Jami' Thoriqotul Jannah		Jl. Raya Kandat No.151, RW.3، Kediri
 -791906	11265384	Baitun Nur Mosque		Jl. Raya Karanglo، Malang Kota
 -791898	11259112	Masjid Besar Baiturrahman		Jl. Raya Jetis No.55، Malang Kabupaten
--791883	11258932	Masjid Al Furqon - Jetis (الفرقان)		Jalan Margobasuki 1 No.41، Malang Kabupaten
+-791883	11258932	Masjid Al Furqon - Jetis	الفرقان	Jalan Margobasuki 1 No.41، Malang Kabupaten
 -791879	11257554	Masjid Syajaroh Indonesia		Jl. Jambu, Dusun Semanding, Desa Sumbersekar, Kec. Dau, Kab. Malang، Malang
 -791824	11263145	Masjid Al Islakh		Jalan Polowijen I 21، Malang
 -791815	11264375	Masjid Bentoel		Raya Karanglo، Malang Kota
@@ -881,7 +881,7 @@
 -791730	11256444	Masjid Pelita Harapan Umat		Jl. Kembang Sepatu
 -791725	11263296	Masjid Al-Kautsar ITN Malang		
 -791658	11258512	Masjid Al Maun		Jl. Seruni
--791652	11259339	Masjid Darussalam - Tegalgondo (دار السلام)		Jalan، Malang Kabupaten
+-791652	11259339	Masjid Darussalam - Tegalgondo	دار السلام	Jalan، Malang Kabupaten
 -791574	11260807	Masjid Ar Ridho		Jl. Langsep، Malang
 -791534	11204379	Masjid At-Taqwa Tegalan		Kediri Kabupaten
 -791520	11212444	Masjid At Taqwa Wates		Jl. Raya Kediri، Kediri
@@ -3606,7 +3606,7 @@
 -735854	11273462	Masjid Fathur Rohman		Kurek Sari, Waru، Sidoarjo
 -735821	11268901	Masjid Al Istiqomah		
 -735812	11270568	Masjid Jami' Kedungturi		Jl. Gajah Mada No.34, RT.16/RW.06، Sidoarjo
--735735	11268889	Al-Masjid Al-Haram المسجد الحرام (Mecca, Makkah Province)		Sidoarjo
+-735735	11268889	Al-Masjid Al-Haram (Mecca, Makkah Province	المسجد الحرام	Sidoarjo
 -735726	11260953	Masjid Baitul Makmur		
 -735702	11267390	Masjid Al-Muttaqin		Jl. Raya Perum No.45، Sidoarjo
 -735700	11273926	Masjid Raudhotul Muttaqin		Jl. Pandean Gg. Masjid No.29، Sidoarjo

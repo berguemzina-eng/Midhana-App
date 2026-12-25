@@ -21,7 +21,7 @@
 3413015	7263682			
 3414971	7202110			
 3418902	7203441	مسجد بلال		
-3419403	7202818	Nehar masjid / نہر مسجد		Nisata Road، Mardan
+3419403	7202818	Nehar masjid	نہر مسجد	Nisata Road، Mardan
 3419509	7206503	Madrassa Khair ul Madris		Hoti Road
 3419667	7204160	Cricket Ground Masjid		Mardan
 3419801	7204409	Bagh Masjid Mardan		Bagh Masjid Near Khatme Nabowat Chock(Pakistan Chock)، Mardan
@@ -37,7 +37,7 @@
 3440814	7206267	Masjid Abuhurira Likpani Chawk		
 3441156	7246862	مسجد بلال		
 3441238	7206268	مسجد		
-3441817	7206546	Jenazgah Charchur جنازگاہ		
+3441817	7206546	Jenazgah Charchur	جنازگاہ	
 3441945	7206676	Masjid Baghwanabad		
 3441958	7206388	مسجد پختونوں پلو		
 3441982	7206439	مسجد کوز پلو		

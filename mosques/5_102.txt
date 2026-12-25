@@ -310,7 +310,7 @@
 576763	10256435	Surau Al-Jannah		2, Lrg Seri Nangka 2، Kampung Raja
 576771	10253062	Masjid Kg Gong Mak Som		Kubang Bemban
 576811	10246695	Masjid Air Terjun		
-576870	10222741	Surau Ar-Rahmah (سوراو الرحمه)		Kg Cherodok، Machang
+576870	10222741	Surau Ar-Rahmah	سوراو الرحمه	Kg Cherodok، Machang
 576886	10245612	Masjid Kampung Gong Kemuning		Jerteh
 576901	10222028	Masjid Al-Ihsan		
 576954	10248913	Masjid Haji Ishak (Masjid Kampung Denger)		
@@ -410,7 +410,7 @@
 582550	10256989	Masjid Haji Ismail		Kg. Kayu Kelat، Kuala Besut
 582605	10239923	Masjid Al-Abrar		Pasir Puteh
 582628	10253166	Masjid Nurul Iman, Kg Tok Saboh		Kampung Tok Saboh, 22300 Kuala Besut, Terengganu\n، Kuala Besut
-582770	10238553	Masjid Darul Qarar مسجد دار القرار		Parlimen، Pasir Puteh
+582770	10238553	Masjid Darul Qarar	مسجد دار القرار	Parlimen، Pasir Puteh
 582828	10240472	Masjid Mukim Gong Kulim		Pasir Puteh
 582864	10256363	Kampung Seberang Kastam Mosque (Town Mosque)		Masjid Kampung Seberang Kastam، Kuala Besut
 582890	10220913	Surau Taman JPN		Jalan Joh، Labok

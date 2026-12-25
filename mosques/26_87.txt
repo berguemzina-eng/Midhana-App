@@ -21,7 +21,7 @@
 2626339	8783541	Darul Uloom Mosque		Darul Uloom Rd، Kishanganj
 2626835	8719834	Jama Masjid Khabdah		Rahimpur Khabdah Ward No 16 Narpatganj Araria Bihar India، Narpatganj
 2627343	8717867	Jama Masjid Rahimpur Khabdah जामा मस्जिद रहीमपुर खाब्दह		Rahimpur Khabdah post Kanhaily Narpatganj Araria Bihar، Narpatganj
-2628361	8720348	Madeena Masjid مدینہ مسجد		Parwaha
+2628361	8720348	Madeena Masjid	مدینہ مسجد	Parwaha
 2629713	8729962	Shia Jama Masjid		mir kachari، Forbesganj
 2629949	8726879	Jama Masjid Pokhar Basti W No.15 Forbesganj		Pokhar Basti Ward No 15، Forbesganj
 2639215	8723521	Jama Masjid, Ghuskipatti, Rahmanganj-02		Jogbani
@@ -55,6 +55,6 @@
 2650263	8724692			
 2650803	8707337	"Al-Amaan Eid Gah, Babuan"		
 2652149	8724419			
-2655649	8726825	Jaame Masjid(جامع مسجد) Prastoki.		Duhabi Bhaluwa
+2655649	8726825	Jaame Masjid( ) Prastoki.	جامع مسجد	Duhabi Bhaluwa
 2666174	8770730	Sunni Madhina		
 2666220	8770200	Jamay Mosque		

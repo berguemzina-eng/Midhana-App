@@ -533,7 +533,7 @@
 2499624	5592044			
 2499656	5517472	DIP Mosque		
 2499702	5515500			
-2499737	5566137	Saad Bin Muaath Mosque مسجد سعد بن معاذ		Nazwa، دبي
+2499737	5566137	Saad Bin Muaath Mosque	مسجد سعد بن معاذ	Nazwa، دبي
 2499871	5591517			
 2499914	5592086			
 2499949	5510104	Mosque Al Fatah - Jebel Ali, Dubai - U A E		دبي

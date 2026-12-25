@@ -9,10 +9,10 @@
 1820958	7324765	Jama Masjid		Jama Masjid, Morba، Mangaon
 1833969	7384848	Kamar Ali Durwesh Masjid {khed shiwapur}		Dargaah Rd، Haveli
 1841444	7321741	Jama Masjid Kolad Mohalla		Roha - Kolad Rd، Roha
-1845318	7391181	Hazrat Ayesha masjid(حضرت عائشہ مسجد)		"Bellagio, Undri"، Pune
+1845318	7391181	Hazrat Ayesha masjid	حضرت عائشہ مسجد	"Bellagio, Undri"، Pune
 1845464	7388419	Jama Masjid		Pune
 1845760	7376982	Jilani Masjid		Pune
-1846290	7391456	"Suffa Tul Ulam Masjid, Education centre & Orphanage ( صفة العما"		"chowk, Kad Nagar, Mohammed Wadi"، Pune
+1846290	7391456	"Suffa Tul Ulam Masjid, Education centre & Orphanage ( "	صفة العما	"chowk, Kad Nagar, Mohammed Wadi"، Pune
 1846316	7389050	Maulana Yonus Masjid		
 1846390	7388705	Bismillah Masjid		6/1/16, Kondhwa Khurd، Pune
 1846404	7390407	Masjid Abubakar Siddique (Isharat Baug)		"Mohammadwadi, Palace Orchard, Mohammed Wadi"، Pune
@@ -63,7 +63,7 @@
 1851617	7385983	Tamboli Masjid		
 1851666	7386474	Chand Tara Masjid, pune		Vednath S Marg، Pune
 1851670	7386876	Mannu Shah Masjid		Jawaharlal Nehru Road, New Nana Peth, Ganesh Peth، Pune
-1851732	7386951	Pension wala Masjid(پنشن والا مسجد)		Pensionwala Complex, Swami Bodhraj Rd, next to Pension-wala masjid، Pune
+1851732	7386951	Pension wala Masjid	پنشن والا مسجد	Pensionwala Complex, Swami Bodhraj Rd, next to Pension-wala masjid، Pune
 1851733	7387485	Tandel Masjid		932 Synagogue Street, Gawaliwada, Modi Colony، Pune
 1851821	7377826	Masjid Hazarat Bilal		Pashan-Bavdhan Road، Pune
 1851922	7386217	Daruwala Pool Masjid		500, Ganesh Peth Rd، Pune

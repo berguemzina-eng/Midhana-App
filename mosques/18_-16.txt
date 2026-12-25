@@ -83,7 +83,7 @@
 1802741	-1593109			
 1802754	-1597184			نواكشوط
 1802763	-1595696			
-1802776	-1597464	Centre Hamed ben Jasme مركز حمد بن ناصر بن جاسم آل ثاني		Nouakchott
+1802776	-1597464	Centre Hamed ben Jasme	مركز حمد بن ناصر بن جاسم آل ثاني	Nouakchott
 1802790	-1597307			نواكشوط
 1802803	-1597977			
 1802805	-1593499			
@@ -235,7 +235,7 @@
 1806538	-1598424	Mosquée Thierno Daoud Tall		
 1806572	-1595750			
 1806573	-1594992			
-1806582	-1592946	Jamie Zaouïa El-Mohammadia مسجد الزاوية المحمدية		Nouakchott
+1806582	-1592946	Jamie Zaouïa El-Mohammadia	مسجد الزاوية المحمدية	Nouakchott
 1806619	-1598684			
 1806637	-1594315			
 1806644	-1592346			
@@ -261,8 +261,8 @@
 1807007	-1592207	Rouge		
 1807027	-1594823	Mosquée Al-Huda مسجد الهدى	مسجد الهدى	Nouakchott
 1807044	-1594723	Mosquée Al-Mukhtar مسجد محمد رسول الله	مسجد محمد رسول الله	Nouakchott نواكشوط
-1807053	-1592297	Mosquée Rouge المسجد الأحمر		Nouakchott
-1807067	-1593611	Mosquée Talha جامع أبي طلحة		Carrefour 24، Nouakchott
+1807053	-1592297	Mosquée Rouge	المسجد الأحمر	Nouakchott
+1807067	-1593611	Mosquée Talha	جامع أبي طلحة	Carrefour 24، Nouakchott
 1807080	-1594536			
 1807083	-1598688			
 1807091	-1591799	Mosquée Al-Fajr	مسجد	Nouakchott نواكشوط

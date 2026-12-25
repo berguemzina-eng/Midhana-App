@@ -27,7 +27,7 @@
 3208327	7266384	Jamia Musjid Hamid Ali Shah		
 3208396	7266148	Jamia Masjid o Imam Bargah Block No 7		تحصیل سرگودھا
 3208500	7266524	مسجد بلال		
-3208530	7266987	Grain Market غلہ منڈی		
+3208530	7266987	Grain Market	غلہ منڈی	
 3208537	7265881			
 3208547	7266739	Markazi Jama		
 3208692	7266766	Rehmania		
@@ -46,7 +46,7 @@
 3209176	7266908			
 3209327	7267530			
 3209559	7267347	Jamia Masjid Riaz-ul-Jannah (Deoband)		Iqbal Colony، sargodha
-3209562	7267730	Usmania Masjid Kot Fareed Road (Deoband) عثمانیہ مسجد کوٹ فرید روڈ، دیوبند		Kot Fareed Road، Sargodha
+3209562	7267730	Usmania Masjid Kot Fareed Road (Deoband	عثمانیہ مسجد کوٹ فرید روڈ، دیوبند	Kot Fareed Road، Sargodha
 3209669	7266420	Jamia Masjid Noori		1st St، تحصیل سرگودھا
 3209940	7270570	Jamia Masjid Johar Colony		
 3210884	7277682	Muhammdiya Ghossiya		
@@ -136,7 +136,7 @@
 3285609	7214312	Mosque Amir Hussein		
 3285993	7214883	جامع مسجد	مسجد جامع	
 3288820	7217855	Jamia Masjid Wanhar		
-3292378	7282978	Masjid Saad Bin Abi Waqas Chakwal مسجد بن ابی وقاص چکوال		Block E, Street 10, Mohallah Yasirabaad, Chakwal, Punjab, Pakistan، Chakwal
+3292378	7282978	Masjid Saad Bin Abi Waqas Chakwal	مسجد بن ابی وقاص چکوال	Block E, Street 10, Mohallah Yasirabaad, Chakwal, Punjab, Pakistan، Chakwal
 3292579	7240675	Masjid Eid Gah talagang		Chakwal Rd, opposite Masjid Eid Gaah، تحصیل تلہ گنگ
 3292625	7241598	Jamia Masjid Plot Wali		
 3292627	7243063	Masjid Ibrahim		Talagang

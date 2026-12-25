@@ -57,9 +57,9 @@
 2679862	8337558	shahid baba mazar		
 2688677	8397406	Madina Masjid		Kasia - Padrauna Rd، Padrauna
 2688829	8353477	Bailo Masjid		Bailo Masjid, Bhathat Pipraich Link Road، Gorakhpur
-2690480	8398116	جامع مسجد Jama Masjid		Padrauna
+2690480	8398116	Jama Masjid	جامع مسجد	Padrauna
 2692236	8307755	Jama Masjid Amardobha		Sh 88، Khalilabad
-2692494	8371148	جامع مسجد Jama Masjid		Hata
+2692494	8371148	Jama Masjid	جامع مسجد	Hata
 2694046	8351751	Jama Masjid Barahara Ganjan		Barahara Baraipar Maharajganj U.P، Maharajganj Sub-District
 2694234	8352407	Jama Masjid Barahara Ganjan		Barahara Baraipar Maharajganj U.P، Maharajganj Sub-District
 2696668	8358842	Partawal Masjid		Maharajganj Sub-District

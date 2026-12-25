@@ -281,7 +281,7 @@
 3410490	7479414	Aali Masjid		Eidgah
 3410496	7482513	Masjid Shams		Khajayarbal Rd, Central Jail Rd، Srinagar
 3410522	7480792	Masjid Arkam(ra)		hawal، srinagar
-3410555	7480129	Masjid e Abu Turab أبو تراب Sanzipora		Sanzipora Bk pora، Srinagar
+3410555	7480129	Masjid e Abu Turab Sanzipora	أبو تراب	Sanzipora Bk pora، Srinagar
 3410562	7488224	Masjid Bulle		
 3410578	7464525	Masjid-e-Asraar		
 3410623	7488132	Masjid Al-Huda Jamiat Ahli Hadith		

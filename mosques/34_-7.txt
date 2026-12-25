@@ -20,7 +20,7 @@
 3401382	-684768			Avenue Hassan II
 3401383	-685387	Mosquée Al Houda مسجد الهدى	مسجد الهدى	Zenkat Seddik H'sain
 3401388	-676621	مسجد بلال		
-3401484	-685281	Mosquée El Houda مسجد الهدى		Rue el hind، الرباط
+3401484	-685281	Mosquée El Houda	مسجد الهدى	Rue el hind، الرباط
 3401497	-685003	Mosquée Attazi		
 3401546	-676473	Mosquée Nasr مسجد النصر	مسجد النصر	
 3401565	-685927	Masjid Douar Askar		
@@ -45,7 +45,7 @@
 3402410	-682289	مسجد حسان العمر		مسجد حسان العمر، الرباط
 3402418	-684909	Mosquée Taqwa		
 3402450	-683923			الرباط
-3402468	-683824	Mosque Moulay Sliman مسجد مولاي سليمان		25 زنقة سيدي فاتح، Rabat
+3402468	-683824	Mosque Moulay Sliman	مسجد مولاي سليمان	25 زنقة سيدي فاتح، Rabat
 3402504	-676221	Mosquée Anas ibn Malik		
 3402546	-682956	Mosquée El Mellah		
 3402564	-683894			الرباط
@@ -133,7 +133,7 @@
 3406824	-680224			
 3406881	-678153	Mosquée An Naim		
 3406889	-677826	مسجد الألفة		
-3406897	-676241	Mosquée Saada مسجد السعادة		
+3406897	-676241	Mosquée Saada	مسجد السعادة	
 3407031	-676801	مسجد تجزئة بلاد بنداود		
 3407047	-678657	Masjid Iqra مسجد اقرأ	مسجد اقرأ	
 3407302	-677006	Masjid Marwa		
@@ -143,7 +143,7 @@
 3407633	-676618	Area of the mosque sidi abdellah		sale
 3407644	-678983	Mosquée Ali Ibn Abi Talib		
 3407902	-679220	Masjid Al Houda		
-3408107	-677283	Mosquée Al Amir Moulay Rachid مسجد الأمير مولاي رشيد		
+3408107	-677283	Mosquée Al Amir Moulay Rachid	مسجد الأمير مولاي رشيد	
 3408167	-678715	Masjid Najah		
 3408334	-675572	مسجد صلاح الدين الأيوبي بيت المستقبل		
 3408471	-675024	مسجد بيتي سكن		
@@ -212,7 +212,7 @@
 3425065	-662249	Masjid Al Moustafa		
 3425095	-661872	Masjid al-Ihlas		
 3425217	-652173	Masjid Fouarat		
-3425260	-663850	Mosquée At-tissir مسجد التيسير		
+3425260	-663850	Mosquée At-tissir	مسجد التيسير	
 3425279	-654635	Masjid as-Sakinah		
 3425293	-667634	Masjid Mehdia		
 3425316	-655741	Masjid AlFath		
@@ -240,7 +240,7 @@
 3426006	-656359	Masjid Indonesia		
 3426022	-658988	Masjid Chaabi		
 3426039	-658032	Mosqueé Saida Aicha		
-3426055	-655147	Mosquée Idriss 1er مسجد ادريس الأول		
+3426055	-655147	Mosquée Idriss 1er	مسجد ادريس الأول	
 3426065	-659728	Masjid al-Buraq		
 3426082	-662684	Masjid al Khalil		
 3426106	-658585			

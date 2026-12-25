@@ -1456,7 +1456,7 @@
 -780350	11041570	Masjid Al Mutiin Maguwo		
 -780343	11036732	Masjid BMIF		
 -780332	11042760	Masjid Sulthoni Wotgaleh		
--780319	11039051	Masjid al-Mahkamah || مسجد المحكمة		Jalan Prof.Dr.Soepomo، Yogyakarta
+-780319	11039051	Masjid al-Mahkamah	مسجد المحكمة	Jalan Prof.Dr.Soepomo، Yogyakarta
 -780317	11044429	Masjid Asy-Syifa Berbah (ꦩꦱ꧀ꦗꦶꦣ꧀ꦄꦱ꧀ꦪ꧀ꦱꦾꦶꦥ꦳ꦧꦼꦂꦧꦃ)		Sleman
 -780316	11036116	Musholla Aisyiyah		
 -780311	11041039	Masjid Az Zahrotun		Wonocatur, RT.06/RW.24، Bantul
@@ -2879,7 +2879,7 @@
 -771684	11025872	MASJID JAMI' SUTAN		
 -771676	11027524	Masjid Al-Barakah		
 -771671	11024268			
--771670	11062541	856. Masjid Mut'ib wawalidaihi متعب ووالديه وزوجته وذريته (Al Kirom)		Jl. Bima No.1، Klaten
+-771670	11062541	856. Masjid Mut'ib wawalidaihi (Al Kirom	متعب ووالديه وزوجته وذريته	Jl. Bima No.1، Klaten
 -771660	11004205			
 -771655	11002685			
 -771641	11032955	As Siddiq		

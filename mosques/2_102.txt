@@ -415,7 +415,7 @@
 222216	10230389	Masjid Lama Bkt Bayan		Jalan Sidang Hasan، Bukit Lintang
 222217	10218626	Masjid Batu 5 Batang Tiga Klebang Besar Melaka		Bukit Rambai
 222232	10219406	Surau Al-Naim Taman Sayang Selaseh		Jalan Meranti 3، Klebang Besar
-222321	10267947	Surau Miftahul Jannah (سوراو مفتاح الجنّة)		
+222321	10267947	Surau Miftahul Jannah	سوراو مفتاح الجنّة	
 222334	10263007	Surau 3 Parit Kasan		TL PR, 93, Parit Kasan Lapis، Bukit Gambir
 222350	10226616	Surau Al-Mutaqin		Jalan Desa Bakti، Bukit Baru
 222351	10229937	Masjid Raudhatul Jannah Bukit Katil Melaka		

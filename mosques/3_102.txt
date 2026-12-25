@@ -199,7 +199,7 @@
 353302	10207834	Masjid Al-Huda Felda Lakum		Felda Lakum, Lanchang\n، Semantan
 353363	10239467	Surau Kampung Desa Murni		Songsang
 353370	10214362	Masjid Felda Bukit Damar		Felda Bukit Damar، Lanchang
-353584	10264803	Masjid Ar-Rusydan (مسجد الرشدان)		Kampung Paya Pasir، Maran
+353584	10264803	Masjid Ar-Rusydan	مسجد الرشدان	Kampung Paya Pasir، Maran
 353816	10212104	Masjid Felda Bukit Damar		Temerloh
 353929	10261797	Masjid Ar Rusydan Paya Pasir		maran، Pahang Tua
 353935	10215625	Masjid Kampong Bolok		Kampong Bolok

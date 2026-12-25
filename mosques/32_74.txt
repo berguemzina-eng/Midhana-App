@@ -110,7 +110,7 @@
 3225300	7427031			
 3225840	7465325	Daska-Pasrur Road		Gujranwala Pasrur Road، Pasrur
 3226122	7466296	Lal Masjid Pasrur		Lal Masjid Pasrur، Sialkot
-3226670	7490000	Masjid Qasar Aal e Imran Joekay Thathar مسجد قصر آل عمران جیوکے ٹھیٹھر		Dhamthal
+3226670	7490000	Masjid Qasar Aal e Imran Joekay Thathar	مسجد قصر آل عمران جیوکے ٹھیٹھر	Dhamthal
 3227626	7439946			
 3228779	7435612			
 3229304	7459943	Jamia Masjid Godha,Tehsil Pasrur , District Sialkot		تحصیل پسرور
@@ -220,8 +220,8 @@
 3246659	7455607	Daska-Pasrur Road		Sialkot - Pasrur - Narowal Road، Sialkot
 3246705	7455946	Madrassah		Javaid Iqbal Chaudhry Road
 3246722	7428577	جامع مسجد محمدی اڈا بیگووالہ		Masjid Al-Hadees Street، Begowala
-3246838	7456096	Jamia Masjid Mehar Town جامع مسجد مہر ٹاؤن		Deen Iqbal Chaudhry Road، "Mehar Town, Sialkot"
-3246838	7456107	Mehar Faqir Mohammad & Mohammad Bibi Quran School مہر فقیر محمد اور محمد بی بی ق		Deen Iqbal Chaudhry Road، "Mehar Town, Sialkot"
+3246838	7456096	Jamia Masjid Mehar Town	جامع مسجد مہر ٹاؤن	Deen Iqbal Chaudhry Road، "Mehar Town, Sialkot"
+3246838	7456107	Mehar Faqir Mohammad & Mohammad Bibi Quran School	مہر فقیر محمد اور محمد بی بی ق	Deen Iqbal Chaudhry Road، "Mehar Town, Sialkot"
 3246998	7451737	Mubarik Masjid		Syed Bashir Shah Colony, Daska، تحصیل سیالکوٹ
 3247012	7429659	Rehman masjid		
 3247083	7451545	Tablighee Markaz		
@@ -466,7 +466,7 @@
 3264596	7427319	جامعہ مسجد گلزار حبیب رامکے۔		Lahore
 3264779	7427423	Jamia Masjid Gulzar-e-Habib		Ramkay، Gujrat
 3264819	7490418	Jama Masjid		Bari Brahmana
-3265761	7449179	Masjid-E dar-E Mustafa PBUH مسجدِ درِ مصطفٰیﷺ		Sialkot
+3265761	7449179	Masjid-E dar-E Mustafa PBUH ﷺ	مسجدِ درِ مصطفٰی	Sialkot
 3266427	7488754			
 3266822	7425095	جامعہ غوثیہ لکھنوال		Lakhanwal Khas
 3266852	7425740	جامعہ غوثیہ لکھنوال		Lakhanwal Khas

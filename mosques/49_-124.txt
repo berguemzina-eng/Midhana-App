@@ -11,8 +11,8 @@
 4926162	-12307057	Masjid Omar Al-Farooq		East 10th Avenue، Vancouver
 4926442	-12311899	Al-Masjid al-Jamia Vancouver		West 8th Avenue
 4926485	-12301739	Abu Bakr Siddiq Islamic Centre Brentwood		Henning Drive
-4927966	-12311597	Vancouver's Downtown Musalla - مصلى داون تاون فانكوفر		695 Smithe St، Vancouver
-4927969	-12312085	Vancouver's Downtown Musalla - مصلى داون تاون فانكوفر		695 Smithe St، Vancouver
+4927966	-12311597	Vancouver's Downtown Musalla	مصلى داون تاون فانكوفر	695 Smithe St، Vancouver
+4927969	-12312085	Vancouver's Downtown Musalla	مصلى داون تاون فانكوفر	695 Smithe St، Vancouver
 4928003	-12310857	Ajyal Islamic Centre		181 Keefer Pl #202، Vancouver
 4929198	-12313436	West End Musalla and Community Services		708 Denman St #2nd، Vancouver
 4932237	-12311296	Masjid Ar-Rahman		West 15th Street

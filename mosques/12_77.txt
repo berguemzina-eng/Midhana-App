@@ -273,7 +273,7 @@
 1299635	7776415	Haji Sir Ismail Sait Masjid		
 1299671	7771968	Bilal Masjid		31، Bengaluru
 1299688	7778531	Masjid E Al Kareem		Appajipura، Hoskote
-1299773	7752680	Masjid E Aqsa مسجدِ اقصیٰ		1st Cross Rd، Bengaluru
+1299773	7752680	Masjid E Aqsa	مسجدِ اقصیٰ	1st Cross Rd، Bengaluru
 1299779	7770707	Noorani Masjid		Bengaluru
 1299825	7776492	Masjid Noorun Ala Noor		Kadugodi
 1299843	7761302	Masjid Osmania		16, Robertson Rd، Bengaluru

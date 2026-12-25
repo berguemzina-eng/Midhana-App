@@ -30,7 +30,7 @@
 3358099	7152536			
 3358608	7143668			
 3358778	7147404	Mazar Sharif of Hazrat Syed Shah Ismail Sherazi		
-3358903	7194135	جامعة الفاروقية .مسجد / jamia al farooqia		chorlakai
+3358903	7194135	. / jamia al farooqia	جامعة الفاروقية مسجد	chorlakai
 3359108	7142528			
 3359806	7145732			
 3359820	7128216	Masjid Ali ibne Abi Talib sherkot		Sherkot
@@ -150,7 +150,7 @@
 3399724	7142478	Madrassa Junaidayya Ghafoorayya		
 3399739	7148872	Spin Jumat		
 3399750	7148483	KTH Masjid		
-3399826	7156277	جامعه اسلاميه دارالعلوم سرحد Jamia Islamia Darul uloomi Sarhad		Beron Asia Gate Peshawar، Pakistan
+3399826	7156277	Jamia Islamia Darul uloomi Sarhad	جامعه اسلاميه دارالعلوم سرحد	Beron Asia Gate Peshawar، Pakistan
 3399846	7190403	Qamar Khel Juma'at		
 3399864	7153404	Darwish Mosque		Darwesh Mosque، Peshawar Cantonment
 3399874	7157463	دتقوى		

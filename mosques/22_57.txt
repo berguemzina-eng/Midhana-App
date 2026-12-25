@@ -37,7 +37,7 @@
 2283027	5775571	مسجد سوق قديم		
 2285463	5753027	Sultan Qaboos Mosque Nizwa		Al Dakhiliah Region، Nizwá
 2285544	5753016	Sultan Qaboos Grand Mosque Nizwa		
-2285619	5752069	Sultan Qaboos Nizwa Mosque | جامع السلطان قابوس بنزوى		نزوى
+2285619	5752069	Sultan Qaboos Nizwa Mosque	جامع السلطان قابوس بنزوى	نزوى
 2286068	5755264	مسجد حيل فرق		
 2286323	5753759	جامع		
 2286942	5755125	مسجد الهدى		

@@ -19,13 +19,13 @@
 2749144	7916927	Gausiya Masjid Nadrala		Road Nadrala Aliganj، Aliganj
 2753053	7983810	Sabri Masjid		Abid Nagar Bargad Chauraha، Sawayajpur
 2753123	7943157	Kaisar Masjid		Sikandarpur Mahmood-Shamshabad Rd، Kaimganj
-2755217	7934150	Jama Masjid kayamganj جامع مسجد قائم گنج		MDR 110W، Kaimganj
+2755217	7934150	Jama Masjid kayamganj	جامع مسجد قائم گنج	MDR 110W، Kaimganj
 2760272	7914306	Chishtiya Masjid		Mohalla Ahmad Thock, Bhargain Police Station، Patiyali
 2764484	7993551	Shahi Jama Masjid		Jaama Masjid, Purani Galla Mandi Rd، Shahabad
 2772075	7966756	Barah Paththar Wali Masjid		Sikenderpur Afgnan، Jalalabad
 2779928	7979459	Rawatpur Masjid		Rawatpur، Shahjahanpur Sub-District
 2786381	7990728	Badi Jama Masjid		
-2786736	7991034	Sunehri Masjid سنہری مسجد		near Punjab National Bank، Shahjahanpur
+2786736	7991034	Sunehri Masjid	سنہری مسجد	near Punjab National Bank، Shahjahanpur
 2787938	7990861	Masjid Jhanda Kalan		Kazikhel Road, Tajukhel, Lal، Shahjahanpur
 2788124	7991023	Masjid Tareen Tikli jumma 1:15		Tareen Tikli، Shahjahanpur
 2788493	7920354	Bagh Wali Masjid		Dataganj

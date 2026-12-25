@@ -106,7 +106,7 @@
 1343883	-1671934			
 1344072	-1668796	Dippa Kunda Central Mosque Diasporan Chapter		100 Kolongba Road, Dippa Kunda، Serekunda
 1344112	-1670525	Masjid ad-Da'wat al-Islamiyyah		Kombo North/Saint Mary
-1344296	-1667075	Masjid Zubair Ibn Al Awwam مسجد الزبير بن العوام		Nawec Silo، Serekunda
+1344296	-1667075	Masjid Zubair Ibn Al Awwam	مسجد الزبير بن العوام	Nawec Silo، Serekunda
 1344362	-1668450	Serekunda Central Mosque		mosque road Serekunda، Serekunda
 1344422	-1657478	Half-Die-Mosque		
 1344427	-1668021			
@@ -117,7 +117,7 @@
 1345771	-1667561	MDI Mosque		
 1345847	-1658218	New Perseverance Mosque		
 1345859	-1658030	Banjul Mosque		
-1346314	-1665720	Masjid Abdoul Lah Ibn Mubarak مسجد عبد الله بن المبارك		Kanifing Estate، Kanifing
+1346314	-1665720	Masjid Abdoul Lah Ibn Mubarak	مسجد عبد الله بن المبارك	Kanifing Estate، Kanifing
 1346626	-1667551	Masjidul Taqwa		
 1347279	-1667546			
 1347818	-1667135	Mosque		

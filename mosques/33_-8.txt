@@ -39,7 +39,7 @@
 3326629	-758595	La Grande Mosquée المسجد الأعظم	المسجد الأعظم	
 3326663	-759178			
 3326664	-756653	Mosquée Al-Qods مسجد القدس	مسجد القدس	
-3326936	-757358	Ancienne mosquée de Bloc مسجد البلوك القديم		
+3326936	-757358	Ancienne mosquée de Bloc	مسجد البلوك القديم	
 3326977	-757341	Mosquée Al-Hay Al-Hasani مسجد الحي الحسني	مسجد الحي الحسني	
 3327021	-791911	مسجد أولاد عيسى		دوار العويسات؛ بني مجريش_جماعة الغنيميين، Berrechid
 3327066	-757724	Mosquée Omar Ibn Abdoulaziz مسجد عمر بن عبد العزيز	مسجد عمر بن عبد العزيز	
@@ -218,7 +218,7 @@
 3356161	-760957	Mosquée essouna	مسجد السنة	Avenue 2 Mars شارع 2 مارس، Casablanca ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ الدار البيضاء
 3356179	-756124	Mosquée Ali Ibn Abi Talib		
 3356181	-767158	مسجد المحسنين		
-3356215	-760875	Mosquée Assounna | جامع السنة		Bd Modeibo Keita، الدار البيضاء
+3356215	-760875	Mosquée Assounna	جامع السنة	Bd Modeibo Keita، الدار البيضاء
 3356238	-764686	مسجد الرضوان		
 3356383	-758971			
 3356421	-757337	مسجد السعود		Rue 46
@@ -328,7 +328,7 @@
 3358868	-755346	Mosque Al Israa & Miraj		
 3358893	-754846	The Hassan II Mosque		BD My Youssef، الدار البيضاء
 3358987	-757981	Masjid Redouane		
-3358990	-749826	مسجد الأندلسMosquée Al Andalous |		الدار البيضاء
+3358990	-749826	Mosquée Al Andalous	مسجد الأندلس	الدار البيضاء
 3359096	-750254	مسجد النهضة أناسي		
 3359140	-755542	Masjid Dar al-Aman مسجد دار الامان	مسجد دار الامان	
 3359209	-757902	ﻣﺴﺠﺪ ﺍﻟﺮﺿﻮﺍﻥ - Mosquée Ar-Ridouan		الدار البيضاء
@@ -351,13 +351,13 @@
 3359780	-751178	مسجد الياسين		
 3359780	-751053	مسجد الكرم		
 3359837	-761324	La Grande Mosquée De Casablanca		الدار البيضاء
-3359857	-766486	Mosquée Hassan II مسجد الحسن الثاني		Boulevard mohamed ben abdellah، الدار البيضاء
+3359857	-766486	Mosquée Hassan II	مسجد الحسن الثاني	Boulevard mohamed ben abdellah، الدار البيضاء
 3359879	-748712	مسجد الإمام مالك		
 3359887	-752220	Masjid Al Doha		
 3359912	-758381	Mosqué ALQODS		
 3359914	-756706	مسجد سلسبيل		
 3359932	-761974	Mosque		الدار البيضاء
-3359953	-758142	مسجد القدس - Mosquée Al Qods		الدار البيضاء
+3359953	-758142	Mosquée Al Qods	مسجد القدس	الدار البيضاء
 3359995	-753693	Masjid as-Salam		
 3360088	-748513			
 3360142	-761825	Mosquée Ould el-Hamra		

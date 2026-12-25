@@ -13,11 +13,11 @@
 3417356	6904699	مسجدشکارقلعه		
 3420244	6908499	مسجد ولسوالی محمدآغه		
 3426489	6989339			
-3427753	6980523	Dagyan Masjid د ډاګیانو جومات		Dagyan way
-3428144	6980780	shahi kala Masjid د شاهی کلا جومات		shahi kala Road شاهی کلا سرک
+3427753	6980523	Dagyan Masjid	د ډاګیانو جومات	Dagyan way
+3428144	6980780	shahi kala Masjid	د شاهی کلا جومات	shahi kala Road شاهی کلا سرک
 3428246	6981097	د کوز کلی جومات		
-3428391	6980256	Shabak Masjid شبک مسجد		
-3428827	6980925	shabak Masjid د شبک جومات		"shabak village, Hesarak, Nangarhar, Afghanistan"، Nangarhar
+3428391	6980256	Shabak Masjid	شبک مسجد	
+3428827	6980925	shabak Masjid	د شبک جومات	"shabak village, Hesarak, Nangarhar, Afghanistan"، Nangarhar
 3429245	6913256			
 3429773	6980746	hesarak jami jomat		
 3430953	6924980			

@@ -152,7 +152,7 @@
 2538633	6837293	Mohammadi Ahl-e-Hadith		Pakka Qila Road، حیدرآباد
 2538656	6833946	Eidgah		National Highway، حیدرآباد
 2538659	6837085	Jamia Masjid Muhammadi		Pakka Qilla Rd، حیدرآباد
-2538700	6837721	Jama Ilahi Masjid / جامع الہیٰ مسجد		Guru Nagar , Peshawari Muhalla, JAMA Masjid Ilahi، Hyderabad
+2538700	6837721	Jama Ilahi Masjid	جامع الہیٰ مسجد	Guru Nagar , Peshawari Muhalla, JAMA Masjid Ilahi، Hyderabad
 2538710	6833365	Tableeghi Markaz		Hosh Muhammad shidi، حیدرآباد
 2538764	6836907	Pakka Pir		
 2538775	6833613	مسجد بلال		Hosh Muhammad shidi، حیدرآباد

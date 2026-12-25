@@ -42,7 +42,7 @@
 4819335	1639386	Mitte Mosque		Steingasse 26، Wien
 4819524	1631442	Offene Türe - International Islamischer Kulturverein		Goldschlagstraße، Wien
 4819640	1631747	MJÖ Muslimische Jugend in Österreich		Märzstraße، Wien
-4819669	1636090	Schura Mousque مسجد الشورى		Wien
+4819669	1636090	Schura Mousque	مسجد الشورى	Wien
 4819704	1639804	Haci Bayram Camii		Keinergasse، Wien
 4819755	1632846	Bangladesh Islamic Center Baitul Mukarram - Bangladesch Islamischer Kulturverein		Schweglerstraße، Wien
 4819767	1633066	Mazedonisch-islamischer Kultur- und Sozialverein - Al Nur		Goldschlagstraße، Wien
@@ -87,7 +87,7 @@
 4823656	1638030	Rıdvan-Moschee		Dresdner Straße، Wien
 4823929	1638500	Veysel Karani Camii		
 4824320	1639911	Vienna Islamic Centre		Am Bruckhaufen، Wien
-4824356	1637759	Baitul Mamur Masjid مسجد البيت المعمور		Leystraße 33، Wien
+4824356	1637759	Baitul Mamur Masjid	مسجد البيت المعمور	Leystraße 33، Wien
 4824494	1639548	Tek Minareli Camii		Wien
 4824515	1639775	Islamisches Zentrum Wien		Am Bruckhaufen، Wien
 4825051	1643833	Selam-Moschee		Donaufelder Straße، Wien

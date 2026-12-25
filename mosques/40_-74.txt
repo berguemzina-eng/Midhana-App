@@ -77,7 +77,7 @@
 4068878	-7384198	Masjid Al Jama		102nd Street
 4068915	-7392430	Brooklyn Broadway Jame Masjid		986 Gates Ave، New York
 4068983	-7385056	Jamiah Islamic Center		8950 Woodhaven Blvd، Woodhaven
-4069079	-7399334	Masjid Dawood - مسجد داود		143 State St، Brooklyn
+4069079	-7399334	Masjid Dawood	مسجد داود	143 State St، Brooklyn
 4069090	-7380475	Masjid Al-koaba		107-06 Inwood St، New York
 4069141	-7352635	ICON - Islamic Center of Nassau		
 4069143	-7386611	Woodhaven Jame-masjid		86-50 78th St، New York
@@ -228,7 +228,7 @@
 4085554	-7386184	Gulzar e Madinah Masjid		2162 Muliner Ave، New York
 4085557	-7390706	Baitul Islam Masjid & Community Center		2107 Davidson Ave، Bronx
 4085671	-7388442	Islamic Center		East 189th Street
-4085811	-7390325	مسجد عباد الرحمن Masjid Ibahdou AR-Rahaman		2269 Walton Ave، New York
+4085811	-7390325	Masjid Ibahdou AR-Rahaman	مسجد عباد الرحمن	2269 Walton Ave، New York
 4086148	-7305710	Selden Masjid		10 Park Hill Dr، Selden
 4086321	-7385605	Sultan Jamia Masjid		2501 Laconia Ave، New York
 4086338	-7389680	Masjid Omar		2535 Grand Concourse، New York
