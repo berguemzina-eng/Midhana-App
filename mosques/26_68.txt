@@ -2,13 +2,22 @@
 2613905	6827719			
 2614357	6826817	Gosia Masjid		
 2614455	6826802	Masjid Al Aqsa		
+2621195	6851916	Jama Masjid Noor جامع مسجد نور		NOOR MASJID LIAQUATABAD NAWABSHAH، Nawabshah
+2623569	6841349	Jame Masjid Ibrahim Khalil جامع مسجد ابراہیم خلیل اہلحدیث		26.2410793,68.4191618، Nawabshah
 2623581	6841213			
+2623928	6841495	جامعہ مسجد صمدیہ سلامیہ منہاجیہ ھاشم ٹاؤننوابشاہ		ہاشم ٹاؤن نوابشاہ، Nawabshah
 2624051	6840753			
 2624273	6840588			
+2624356	6840815	Masjid Road, Nawabshah		Nawabshah
 2624494	6841128			
+2624723	6842514	Masjid Ameer Hamza and Madarsa		Sanghar Rd، Nawabshah
+2624913	6839328	Jamia Masjid Society		Society Rd، Pakistan
+2634396	6834124	Jamia Masjid Al Rehman		Daur
 2635455	6836439			
 2642959	6801702	Masjid Khizra		National Highway 5، Aliabad
 2652637	6823754	Rahmania Masjid Kathri		Village Kathri، Kazi Ahmed
+2662242	6801561	مُحمدي مسجد و مدرسہ دارلعُلوم قادریہ درگاه سائين حافظ علي مراد مست		Village Sain Hafiz Ali Murad، Moro
+2678355	6828218	Jamia Masjid Aqsa		Nusrat canal
 2683531	6812405	Maddersa Molvi Muhammad Hassan Langah		Naushahro Feroze-Padidan Road، Naushahro Feroze
 2683935	6812341	Piran Ji Masjid		Naushahro Feroze-Padidan Road، Naushahro Feroze
 2684121	6812165	Jamia Masjid Qadriya Sikandariya		Naushahro Feroze-Padidan Road، Naushahro Feroze
@@ -20,4 +29,5 @@
 2687681	6837392	Qadariya Sikandariya		
 2690827	6819272	Memon Masjid		Bhirya Tharushah Road، Bhiria City
 2690903	6819254	Makki Masjid		Bhirya Tharushah Road، Bhiria City
+2694090	6811568	Tharushah Mosque		Makka Masjid، Tharu Shah
 2699080	6820158	Masjid Al Riaz		National Highway 5، Kandiaro

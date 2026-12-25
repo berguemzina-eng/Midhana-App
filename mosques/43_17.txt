@@ -10,6 +10,7 @@
 4311786	1781073	Džamija Opličići		
 4313095	1785212			
 4313437	1773183	Šišman Ibrahim-pašina džamija		
+4313476	1773083	Džamija		Pocitelj
 4313632	1779188			
 4315500	1778212			
 4318716	1789849			
@@ -43,7 +44,7 @@
 4334803	1781228	Hadži Tere-Jahja džamija		
 4335356	1781051	"Džamija ""Bosanskih mudžahida"" Sjeverni logor"		
 4335883	1781967	Džamija Gornji Zalik		
-4337442	1785013			
+4337442	1785013	Džamija		
 4339999	1788680	Džamija Livač		
 4341519	1788693	Džamija Potoci		
 4342591	1789027	Džamija Lišani		
@@ -60,6 +61,7 @@
 4365299	1796014	Vardačka džamija		
 4365367	1775900	Džamija Podbriježje		1. mart
 4365509	1796122	Gradska džamija		
+4366003	1775901	Džemat Jablanica 1-Podbreška džamija		1. Mart 41، Jablanica
 4366217	1776279	Gradska džamija		
 4366516	1791306	Džamija Orahovica		Orahovica، Konjic
 4368346	1782535			
@@ -75,8 +77,9 @@
 4375701	1795468	Džamija Tuhobić		
 4376487	1722701			
 4379017	1755648			
-4381771	1761318			Prozor
+4381771	1761318	Čaršijska Džamija Prozor		Prozor
 4381926	1748942			Varvara
+4382114	1761020	Čaršijska Džamija Prozor		Prozor
 4382144	1761163			Prozor
 4382533	1700541	Džamija Čurčinica		
 4382921	1700709	Lala-pasha Mosque		Kraljice Katarine، Livno
@@ -85,11 +88,13 @@
 4383033	1700950	Hajji Ahmed the Ducat Minter's Mosque		
 4383146	1701093	Balagija džamija		
 4383146	1701095	Balagija		
+4383334	1700000	Mosquée de Hadži Ahmed Dukatar		Livno
 4383842	1719005			
 4387517	1767347			
 4387798	1765928			
 4387891	1766082			
 4393510	1759276	Gafića džamija		
+4393723	1758544	Memića-Gafića Džamija		Gradska bb، Gornji Vakuf
 4393755	1758822	Džamija Mehmed-bega Stočanina		
 4394433	1757689			
 4395756	1775144			

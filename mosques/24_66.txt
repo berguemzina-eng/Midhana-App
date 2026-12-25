@@ -9,10 +9,13 @@
 2481913	6699656	Allah Wali Masjid		Shahrah e Ghalib، Karachi
 2481913	6699985	Hamza Masjid		Shahrah e Ghalib، Karachi
 2482070	6699491	Saedya Masjid		Karachi
+2482100	6697989	Markazi Masjid Toheed (Toheed Trust#943)		RG Railway Bungalows, Masjid-E-Tauheed Rd، کیماڑی ٹاؤن
 2482278	6696123	عرفات		
 2482286	6699633	Subhanallah		
 2482315	6697784	Syed Wilayat Ali Shah Shrine Mosque		
 2482358	6699392	رحمانیہ		
+2482364	6698843	Jamia Masjid Ḥizbu'llāh		Panjri Street، Karachi
+2482480	6699865	Minaara masjid		Usman Ghani Road Kemari، Karachi
 2482526	6696227	جامعہ		
 2482620	6698159	Al-Shifa		East Wharf Road Keamari، Kemari Town Karachi
 2483912	6665963	Mubarak Village Mazaar		
@@ -54,8 +57,10 @@
 2485501	6698830	Karma Wali		
 2485517	6699751	Iranian Hussainia		
 2485547	6699975	بلال	مسجد بلال	Embarkment Road، Karachi
+2485566	6699057	Momin Masjid		Khadda Market Lyari، Karachi
 2485585	6699652	امام راشدی		کراچی
 2485592	6691114	Umm e Saleh Masjid		
+2485603	6699508	Jama Masjid Abu Attar DAWAT E ISLAMI		Ghans Gali Khadda Lyari، Karachi
 2485623	6699385	Ali-ul-Murtaza		
 2485634	6699686	Pattni Jamaat Khana		
 2485636	6699252	Eid Gah Khadda		
@@ -65,6 +70,8 @@
 2485700	6697441	عمر بن خطاب		
 2485700	6699640	Kausar		
 2485701	6698941	Aqsa		
+2485713	6699832	Jama Masjid Muhammadi		Muhammadi Masjid Moosalane، Karachi
+2485726	6699400	Kausar Masjid		Karachi
 2485750	6699108	Khulafa-e-Rashideen		
 2485758	6668658	جامع مسجدمولاحسین علیہ السلام جمعہ گوٹھ		
 2485783	6699722	Pathan Masjid		
@@ -93,8 +100,10 @@
 2486090	6699687	Arbi Sheedi		
 2486091	6697793	Bukhari		
 2486103	6697878	جعفرالعلوم		
+2486114	6698829	جامعہ قمر العلوم فریدیہ رضویہ کراچی		JAMIA QAMAR-UL-ULAM FARIDIA RIZVIA، Karachi
 2486128	6699562	Gulzar-e-Madina		
 2486163	6697678			
+2486220	6699709	Nagman Masjid Lyari		Nadra Office، Karachi
 2486290	6697921	Gulzar-e-Madina		
 2486290	6699307	Saifi Lane		
 2486305	6698933	Noorani		
@@ -276,6 +285,7 @@
 2491729	6698011	Siddiqui		
 2491738	6696323	Bilal Jamia Masjid		"Sector 5-J Sector 5 Gulshan e Habib, Karachi, Karachi City, Sindh, Pakistan"، k
 2491743	6696331	Haqqania Bilal		
+2491802	6699802	Muhammadi Masjid Metroville		Muhammadi masjid road, Muhammadi Masjid, Metroville Rd، سائٹ ٹاؤن
 2491809	6696638	Jamia Suffah جامعه الصّفه		"Sector A-3 Baldia town، Karachi, Karachi City, Sindh 75760, Pakistan"، karachi
 2491810	6696905	Faizan e Hashmi Masjid		"WX99+6JR, Sector A-3 Sector 3,"، karachi
 2491816	6696636	Noorani		
@@ -327,6 +337,7 @@
 2492734	6696434	Jamia Masjid Siddiq e Akbar		"Sector 4/H 142 New Abadi, Baldia Town, Sector 4 - E Sector 4 Baldia,"، karachi
 2492737	6696482	Sadeek Akbar		
 2492754	6697887	سیڑھی والی مسجد		"Zikri Mohalla, Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2492760	6695591	Jama Masjid Khadija tul Kubra sa		Near Baldia Football Stadium، Karachi
 2492769	6697036	Makkah		
 2492780	6697916	Gulzar-E-Muhammadi sidi wali masjid		"Faqeer Colony Faqir Colony Shah muhalle pareshan, chok, Karachi, Sindh, Pakista
 2492829	6698362	Rehmania		
@@ -429,6 +440,7 @@
 2494759	6695448			
 2494774	6699760	Quba		
 2494791	6696072	Khalid-bin-Walid Masjid		
+2494854	6699537	Jama Masjid Qadriya Bakhshia		Jama Masjid Qadriya Bakhshia Near Khanqah Bakhshia Ground Thorani Goth، مومن آبا
 2494871	6697758			
 2494903	6698279	Masjid e Quba		Karachi
 2494954	6695400			
@@ -436,6 +448,7 @@
 2495083	6699769	Subhani		
 2495126	6697888	Bait-ul-Mukarram		
 2495147	6696084	Jamia Masjid Ayoubia		Orangi Town، Karachi
+2495150	6698542	Jamia Masjid Bait-ul-Moazzam		Baitul Moazzam Jamia Masjid، مومن آباد ٹاؤن
 2495182	6697487	Makka Masjid Mosque		Karachi
 2495197	6699991	Al Habib		
 2495222	6695713	Ibrahimi masjid		
@@ -516,6 +529,7 @@
 2498147	6698685	Tayyaba Jama Masjid		Northern ByPass Orangi Link Road Karachi Pakistan، Karachi
 2498391	6691081	Jamia Masjid Rehman		
 2498391	6698444	Masjid Al Shams Eidgah		Karachi
+2498435	6699125	Jamia Masjid-O-Madarsa Amna		Main Shahrah-e-Qaddafi، مومن آباد ٹاؤن
 2498479	6690292	Muhammad bin Qasim Grand Mosque		
 2498762	6698395	Masjid Al Rahman		Karachi
 2498922	6698468	Masjid Al Khaliq		Karachi

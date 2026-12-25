@@ -1,6 +1,8 @@
 -199836	11622032	Mushola		
 -199796	11633799	Masjid Nurul Hidayatullah		
 -199624	11621813	Masjid Raudhatul Jannah		
+-199235	11618389	Masjid Miftahul Jannah		RW.04، Paser
+-198585	11618691	masjid nurul amin		Paser
 -198414	11626290	Musholla Baiturrohman		
 -195346	11620960	Masjid Baiturrahman		
 -194789	11621081	Masjid Jami Nurul Ibadah		
@@ -10,21 +12,41 @@
 -194033	11620864	Masjid Al Amin		
 -192543	11619959	Masjid Raudhah		
 -192294	11623989	Musholla Al-Yunusiah		
+-192047	11619759	Musholla Babul Khair		Paser
+-191758	11619199	Masjid Bina Islam (Ponpes)		Paser
 -191746	11619939	Masjid At-Taqwa		
 -191665	11619074	Masjid Baiturrohim		
+-191310	11619682	Musholla Nurul Fajar		Jl. Jenderal Sudirman، Paser
 -191137	11618852	Masjid Fajrul Aman		
 -191035	11619898	Masjid Agung Nurul Falah		
 -190964	11618921	Langgar Al-Ikhlas		
+-190803	11620077	Masjid Al-Muttaqin		Paser
 -190768	11619030	Masjid Nurul Huda		
+-190732	11619746	Masjid Agung		Jalan Kyai Haji Akhmad Dahlan، Paser
+-190723	11620318	Masjid Abu Bakar Ash-Shiddiq Tanah Grogot		Jl. Yos Soedarso، Paser
 -190611	11623432	Masjid Al-Hafidz		
+-190450	11620776	Masjid Abu Bakar Ash-Shiddiq Tanah Grogot		Jl. Yos Soedarso، Paser
+-190275	11620756	Masjid Agung Nurul Fallah		Jalan Andenoko، Paser
+-190253	11619903	Musholla Miftahul Jannah		Paser
+-190008	11619225	Masjid Agung		Jalan Kyai Haji Akhmad Dahlan، Paser
+-189976	11620338	Masjid Insanul Kamil		Perumahan Pondok Jone Indah Jl. Apel No 1, RT 9، Paser
 -189911	11619342	Masjid Syuhada		
+-189643	11618299	Masjid YAMP Nurul Hidayah		Paser
 -188279	11620964	Masjid Al Ikhlas		
+-188226	11608605	Masjid Darul Falah Lolo		Paser
+-187758	11620119	Masjid Rahmatul Ummah		Paser
 -187534	11619662	Masjid Al-Amin		
+-186727	11617734	Masjid Al-Kahfi		Paser
 -185840	11608410	Masjid Nurul Jannah		
+-185299	11623232	Masjid Nurul Iman		Paser
+-184829	11623865	Masjid Muhammad Ponpes Trubus Iman		Paser
 -183289	11609093	Langgar Nurul Islam		
 -183134	11608697	Langgar Ar-Raudhah		
+-182475	11608668	Masjid Besar Al-Jihad		Jalan lintas propinsi، Tanahgrogot
 -182282	11608239	Masjid Al-Jihad		
 -182237	11615858			
+-182054	11608430	Masjid Al Amien, Kuaro		Bundaran Kuaro، Paser
+-180808	11624823	Masjid Al Iklas Pondong		Paser
 -179757	11605541			
 -179741	11605881			
 -179590	11605537			
@@ -38,11 +60,18 @@
 -178976	11605534	Nurul Iman		
 -178796	11605854	Langgar Baitusysyakirin		
 -178770	11605518			
+-178209	11610310	Nurul Hidayah Mosque		Jl. Penajam-Kuaro، Paser
 -177150	11609819	Masjid Raudhatul Muttaqin		
+-166449	11615262	Al-Haq Samuntai Mosque		Paser
 -164190	11633216	Masjid Al-Karomah		
 -163230	11615136	Masjid Baitul Millah		
 -162142	11651277	Masjid Nurul Khair		
+-161996	11615565	Masjid Al Hijrah		
+-160993	11616319	Masjid Al Muhajirin		Paser
+-160302	11616875	Masjid Al Mukarram		simpang pait No.rt.3، Paser
 -160082	11618174			
+-159098	11619455	Masjid Nurul Falah Long Ikis		Paser
+-158740	11620727	Masjid Baitul Mukminin		Desa Krayan Bahagia، Longikis
 -156752	11638975	Langgar Nur Fajar		
 -156752	11647525	Masjid Jami Baiturrohman		
 -156091	11614060	Masjid Hubbul Khoir		Jalana Poros Desa Sekurou jaya kecamatan Long Ikis kabupaten Paser، Paser
@@ -50,18 +79,22 @@
 -154374	11647863	Masjid Assidik		
 -154142	11644818	Masjid Darun Na'im		
 -152493	11639186	Masjid Nurul Falaq		
+-152243	11651573	Masjid Nurul Iman		Penajam Paser Utara
 -151908	11632783	Langgar Al-Muttaqin		
+-151892	11632280	Masjid Besar Nurul Ijtihad		Jl. Penajam-Kuaro No.14، Paser
 -151288	11647148	Masjid Darussa'adah		
 -151145	11637646	Masjid Nur Ikhlas		
 -150693	11644957	Masjid Nurul Hidayah		
 -150183	11645738	Masjid Jami Baburrahman		
 -149930	11638482	Masjid Nurussalam I		
 -149842	11637913	Masjid Nurussalam II		
--149056	11647263			
+-149828	11646200	Masjid Baburroudhoh		Penajam Paser Utara
+-149056	11647263	Masjid Nurul Hikmah Babulu		
 -148321	11648575	Masjid Nurul Huda		
 -148012	11649503	Masjid Istiqomah		
 -146276	11626952	Masjid Jami Al-Ikhlas		
 -146192	11633328	Masjid Baitul Makmur		
+-146160	11650804	Masjid Jami Nurul Islam		Penajam Paser Utara
 -146040	11631976	Masjid Nurul Istiqomah		
 -145726	11627529	Langgar Al-Ihlas		
 -145606	11627828	Masjid Jami Baiturrahman		
@@ -81,6 +114,7 @@
 -138819	11661213	Masjid Darul Qaramah		
 -138707	11662798	Langgar Darul Hidayah		
 -138661	11661647	Langgar Al-Ichsan		
+-138554	11661499	Masjid Al-Irsyad		Kecamatan waru، Penajam Paser Utara
 -138494	11663546	Masjid Babus Salam		
 -138462	11661566	Langgar Darul Muttaqin		
 -138378	11661306	Langgar Darussalam		
@@ -89,24 +123,29 @@
 -137837	11661071	Masjid Nurul Falah		
 -137504	11672671	Masjid Al-Mujahadah		
 -137190	11673922	Masjid Jami Nurul Mustafa		
+-137001	11664840	Masjid Nurul Falah		Penajam Paser Utara
 -136699	11675056	Masjid Al-Hikmah		
 -136541	11665394	Masjid Al-Mujahidin		
 -136377	11667894	Mushola Nurul Iman		
 -135728	11666446			
 -135541	11676092	Langgar Al-Iman		
 -135526	11666445	Masjid Jami Al-Falah		
+-135299	11666553	Masjid Darul Ibad		RT.06، Penajam Paser Utara
 -135273	11666958			
 -135266	11672654	Masjid Al-Mustofa		
+-135095	11666727	Masjid Nurul Huda		Kel، Penajam Paser Utara
 -134875	11667247	Masjid Manunggal		
 -134287	11666135	Masjid Al-Muhajirin		
 -134286	11667905	Masjid Al-Hidayah		
 -134274	11666929	Masjid Nurul Hikmah		
+-133993	11668482	Masjid An-Nur		Jl. Strat 7، Penajam Paser Utara
 -133627	11668913	Masjid Miftahul Ulum		
 -133413	11669235	Mushola Al-Bitrul		
 -133086	11669665	Masjid Al-Huda		
 -132750	11675328	Masjid		Jalan Manunggal، Penajam Paser Utara
 -132309	11670886	Masjid Babul Jannah		
 -131577	11674515	Masjid Raudahtul Jannah		Penajam Paser Utara
+-131270	11674214	Musholla Al Muttaqin		Unnamed Road، Penajam Paser Utara
 -131075	11666491	Masjid Fathul Jannah		
 -131029	11673160	Musholla Al-Iman		
 -131014	11673462			
@@ -119,82 +158,177 @@
 -129569	11673602	Masjid Miftahul Jannah		
 -129483	11673673	Masjid Husnul Khatimah		
 -129435	11674162	Masjid Al-Amin		
+-128577	11674198	Masjid Nurul Yaqin		Penajam Paser Utara
+-127888	11683987	Musholla Executive Central Park		No.mor 1, Plaza Balikpapan, Jl. Jenderal Sudirman، Balikpapan
 -127864	11681442	Masjid Istiqomah		
+-127811	11681837	Masjid Asy-Syifa RS Pertamina		Jalan Yos Sudarso، Balikpapan
+-127770	11683978	Masjid Al Hikmah		Jl. Jenderal Sudirman No.01، Balikpapan
+-127687	11683646	Masjid Baitul Aman		Jalan Jenderal Sudirman No. 69, Klandasan Ilir, Balikpapan Kota، Balikpapan
 -127682	11682925	Masjid At Taqwa		
 -127669	11680894	Masjid Al Muna		
 -127654	11682291	Masjid Sudirman Kodam Mulawarman		
+-127649	11682152	Masjid al-Banjari km 20		Jalan soekarno hatta km 19، Balikpapan
 -127649	11686281	Masjid As Salam		Jalan Jenderal Sudirman، Balikpapan
+-127575	11686607	Masjid Al-Iklas stal kuda		Jalan Jenderal Sudirman RT، Balikpapan
+-127560	11683916	Masjid Al-Falah		Jalan Aw Syahrani,Air Putih,Samarinda Ulu، Balikpapan
+-127535	11682008	Masjid Nurul Qiyam		Jalan Serobong، Balikpapan
+-127529	11684428	Masjid Raudhatul Jannah		JL. Gajahmada No.RT. 27، Balikpapan
 -127527	11681170	Masjid Miftaahul Khoyr		
+-127502	11685002	Masjid Baitul Mumin		Jl. Jenderal Sudirman No.30، Balikpapan
 -127493	11681095	Masjid Al Ikhwan		
 -127481	11675229	Masjid Al-Isra		
 -127472	11682892	Mushola Ash Sholihin		
+-127444	11686975	Masjid Besar Al-Ikhlas		Jl. Jenderal Sudirman No.RT. 25، Balikpapan
+-127442	11684303	Masjid Assyuadaa		Jalan Blora II 37، Balikpapan
+-127431	11681997	Musholla NU Prapatan		Jalan Prapatan 13، Balikpapan
 -127415	11684111	Musholla Darussalam Klandasan Ilir		
 -127406	11682209	Mushola		
+-127387	11684602	Masjid Nurul Qamar		Jl. Mayjend Sutoyo No.9، Balikpapan
 -127377	11682608	Masjid Baitul Ghufron		
+-127374	11685934	Musholla eWalk		Mall eWalk BSB Jl. Jenderal Sudirman Kav 47 Sel.، Balikpapan
 -127335	11680987	Mushola Al Muttaqin		
+-127272	11687158	Masjid Baitul Khairat		Komplek Kanwil Ditjen Pajak dan Kaltara, Jl. Jenderal Sudirman، Balikpapan
+-127270	11685836	Masjid Agung at Taqwa Balikpapan		Balikpapan
+-127238	11683469	Masjid Ath Thoyyibah		Jl. Milono Gg. Swadaya، Balikpapan
 -127236	11686115	Masjid Ar-Raudhah		
 -127233	11682438	Masjid Nurul Haq		
+-127231	11683913	Masjid Al-Hilal		Jl. Nusa Indah، Balikpapan
+-127225	11684744	Masjid Ruhui Rahayu		Jl. Markoni Atas, RT.47/RW.13، Balikpapan
+-127221	11684602	Masjid Al Hasan		Jalan Markoni Atas, RT. 08، Balikpapan
 -127220	11682180	Mushola Nurul Fajar		
+-127187	11687624	Masjid Nurul Jannah		Jl. Marsma R. Iswahyudi، Balikpapan
 -127167	11682805			
 -127117	11676591			
 -127104	11683763	Masjid Al Ihsan		
+-127101	11685528	Masjid Nurul Anshor		Jalan Jenderal Sudirman, BPP Permai, Damai, Balikpapan Kota، Balikpapan
+-127086	11685120	Masjid An-Noor		Gg. Astek No.68, RT.09، Balikpapan
+-127073	11682358	Masjid Jabal Rahim		Jl. Prapatan Dalam No.18، Balikpapan
 -127069	11683217	Musholla Baitul Ilmi		
 -127032	11682822	Masjid Nurul Ibadah		
 -127026	11683089	Masjid Nurul Islam		
+-126987	11685494	Masjid Jami Darul Qahhar		Jl. Jenderal Sudirman No.22، Balikpapan
 -126976	11684222	Masjid Al Fatihah		
--126973	11684735			Jl.Markoni Atas، Balikpapan
+-126973	11684394	Masjid Nurul Ilham		Jl. Mayjend Sutoyo No.RT. 39 No. 48، Balikpapan
+-126973	11684735	Masjid Al Mubarok		Jl.Markoni Atas، Balikpapan
+-126971	11675708	Masjid Al Munawwar		Jl. Penajam-Kuaro No.44، Penajam Paser Utara
+-126903	11687678	Masjid Attaubah Balikpapan		Mayjen Soetoyo، Balikpapan
+-126895	11682402	Mushola Nurul Karim		RT. 44 Sel، Balikpapan
+-126889	11685078	Masjid Al-Ikhwan		Central Baru, West Balikpapan، Balikpapan
 -126866	11683705	Masjid Nurul Ihsan		Jalan Jenderal Ahmad Yani، Balikpapan
 -126842	11665598	Masjid Nurul Jadid		
 -126816	11684093	Langgar Al Kautsar		
+-126816	11687737	Masjid Al Aqsha		Jalan Marsma R Iswahyudi 36، Balikpapan
+-126809	11687936	Masjid Mikrajul Mukminin		Jl. Marsma R. Iswahyudi No.124a، Balikpapan
 -126761	11682347	Musholla Nurul Ilmi		
+-126753	11682654	Nurul Jannah Musalla		Jl. Prapatan، Balikpapan
 -126753	11683823	Masjid Al Muhni		
--126749	11683191			
+-126749	11683191	Masjid Nurul Falah		
 -126714	11675694	Musholla Al-Muhajirin		
 -126708	11685917	Masjid Darussalam		
+-126659	11684955	Masjid At Tin		Gg. Bukit Mutiara No.94، Balikpapan
 -126656	11685173	Masjid Ar-Rahman		Jl.Siaga، balikapan
+-126639	11685754	Masjid Al Qabul		Jalan Letjen MT Haryono، Balikpapan
+-126593	11683015	Masjid At Taubah		JL. 21 Januari, Rt. 09/ 13, Balikpapan Barat، Balikpapan
 -126588	11682428	Masjid Nurul Khoir		
 -126562	11688634	Masjid Al-Aqsa		
 -126546	11683360			
+-126540	11682281	Masjid Baitul Ghofur		Jl. Batam V، Balikpapan
+-126532	11685891	Masjid Al Islah DAMAI (LDII)		Jalan Letjen M. T. Haryono، Balikpapan
+-126526	11686713	Masjid Amirul Haq UNIBA		Jalan Pupuk Raya، Balikpapan
 -126477	11684375	Masjid Raudatul Muta'alimin		
+-126461	11682748	Masjid Al Fattah		Gunung 4, Balikpapan Barat, Komplek Pertamina, Telaga Sari, Balikpapan Kota، Bal
 -126459	11675980			
 -126383	11684724	Masjid At Taubah		Jalan Mayjen Sutoyo، Kota Balikpapan
+-126367	11676241	Masjid Nurul Iman		Jl. Propinsi No.5، Penajam Paser Utara
 -126307	11683734	Masjid Nurul Amin		
 -126292	11685933	Masjid Jami Al-Aman		
 -126286	11684060	Mushola Jabal Nur		
+-126279	11683016	Masjid Nurul Qiyam		Jalan Serobong، Balikpapan
+-126269	11683957	Masjid Da'watul Khair		Jl. Mayjend Sutoyo Simpang Gunung Malang، Balikpapan
+-126267	11682886	Masjid Darul Muna		Jalan R. Sukma K. Api, Penajam, Telaga Sari, Balikpapan Kota، Balikpapan
+-126220	11682787	Masjid Nurul Huda		Sei Beruang Labangka, Babulu, Telaga Sari, Balikpapan Kota، Balikpapan
+-126214	11683675	Mushola Nurul Firdaus		Jl Karya Murni No.RT. 65، Balikpapan
+-126186	11688189	Masjid Al-Muttahidah POKA		Pondok Karya Agung, Jl. Danau Batur Blok RC-50A, RT.18/RW.Kel. Sungainangka، Bal
 -126178	11688988	Masjid Nurul Hidayah Sepinggan		
+-126166	11686238	Masjid Nurul Haq		Jl. Flamboyan، Balikpapan
 -126163	11689650	Masjid Assalam Bandara Sepinggan		Angkasa Pura 1، Balikpapan
+-126118	11689063	Masjid Nurul Hidayah		Jalan Marsma R Iswahyudi 49، Balikpapan
 -126109	11684616	Masjid Da'watul Huda		
+-126055	11683462	Masjid Al Islamiyah		Jalan Martadinata, Rt. 20، Balikpapan
+-126044	11690087	Islamic Center Samarinda		Jl. Slamet Riyadi، Balikpapan
 -126043	11683840	Masjid Baburrahman Balikpapan Tengah		
+-126024	11687886	Masjid Al-Hidayah		PERUM BDS 2 BLOK D RT.43 Kelurahan Sungai Nangka, Selatan، Balikpapan
 -125998	11686927			Jl. AMD Manunggal، Balikpapan
+-125962	11690667	Masjid al-Ikhlash		Gang Kutilang، Balikpapan
+-125944	11683568	Al-Islamiyah Martadinata Mosque		Jl. RE Martadinata، Balikpapan
 -125936	11686135	Masjid Al Ma'mur		
+-125931	11689835	masjid AN-NUR basarnas sepinggan		Balikpapan
+-125928	11691703	Masjid Al-Amin		Jalan Marsma R. Iswahyudi No. 10, RT. 31 Sepinggan، Balikpapan
+-125882	11681919	Masjid Jabal Rahmah		Jl. Sambu No.1، Balikpapan
+-125861	11691053	Masjid Al Hidayah SMK Negeri 1 Balikpapan		Komplek SMK Negeri 1، Balikpapan
+-125855	11691470	Masjid As-Sajadah		Jalan Perhubungan Udara 23، Balikpapan
 -125851	11683335	Masjid Al Muwafaqoh		
+-125823	11687139	Masjid Jabalussuada		Comp. Bukit Damai Indah، Balikpapan
+-125768	11690824	Masjid Jannatul Falah		Jalan Mulawarman - Batakan، Balikpapan
 -125758	11686001			
+-125741	11692084	Masjid Da'watul Falah		Jl. Mulawarman - Batakan، Balikpapan Timur
+-125727	11690894	Masjid Jami Al Falah		Jl. Marsm R Iswahyudi Sepinggan Raya، Balikpapan
+-125712	11691805	Mushola Al-Barokah		Gg. Slamet Riyadi، Balikpapan
+-125706	11683762	Masjid Nurul Huda		Jl. RE Martadinata Gg. Bahagia No.25، Balikpapan
 -125705	11683996	Masjid Sucofindo		
+-125697	11690532	Masjid Fajrul Fallah		Jalan Sepinggan Handil 7، Balikpapan
 -125677	11675875			
+-125656	11691312	Masjid Miftahul Falah		Jl. Prona III No.54، Balikpapan
+-125645	11684679	Masjid Al-Muhajirin		Jl. Letjen S. Parman No.14، Balikpapan
+-125641	11690269	Masjid Baitul Ala		Jl. Syarifuddin Yoes، Balikpapan
 -125625	11691052	Mushola 'Ainul Falah		Gang Sepinggan، Balikpapan
+-125622	11690107	Masjid Al Muttaqin		Balikpapan
 -125620	11683785	Masjid An Nur Balikpapan		
 -125593	11683562	Masjid Al Muhazirin		
+-125548	11690942	Mushola Al-Ikhlas 30 Bpn		Gang Sumber Baru 35، Balikpapan
 -125530	11684100	Masjid as Seddieq		
 -125517	11682690	Baitul Mubarok		
+-125492	11686777	Masjid An Nur		Gg. Semeru No.24, Kelurahan Damai Baru، Kecamatan Balikpapan Selatan
+-125365	11684229	Musholla al-muttaqien		Aurora, Jl. Letjen S. Parman Gg. Borneo, RT.23، Balikpapan
+-125364	11688369	Masjid Al-Adzim		Balikpapan
 -125333	11676890	Masjid Al-Muhajirin BTN km. 1		Jalan BTN
+-125319	11692474	Masjid Al-Ikhlas		Palm Hills City، Balikpapan
 -125294	11683304	Masjid Hidayatullah		Jalan Sultan Allaudin، Balikpapan
+-125288	11691711	Masjid Al-Haromain Ponpes Syaichona Cholil Balikpapan		Balikpapan
+-125279	11684435	Masjid Nurul Hijrah		Jl. D.I Panjaitan، Balikpapan
 -125270	11683901	Masjid Al Huda		
+-125250	11690430	Masjid An Nur		Jalan Sepinggan Baru 11، Balikpapan
+-125244	11683456	Masjid Agung Hidayatullah		Jalan S.Alauddin, Karang Jati, Mekar Sari، Balikpapan
 -125227	11690528	Masjid Al-Mujtahidin		Jalan Taman Sepinggan، Balikpapan
+-125213	11686662	Masjid Al Manshurin (LDII)		Jl. Kalimaya، Balikpapan
+-125210	11689610	Masjid Al Imam An Nasa'i		jalan Syarifudin Yoes Rt 41Masjid Al Imam An-Nasa'i, Jl. Syarifuddin Yoes No.RT.
+-125203	11692437	Al. Ikhlas Mosque . Balikpapan		Jalan Marsma Iswahyudi، Balikpapan
 -125152	11683611	Masjid Nurul Islam		
 -125084	11684034	Masjid Ar Rahmah		
 -125056	11683361	Masjid Al Mahmud		
 -125025	11676621	Masjid Al-ikhlas Gunung Seteleng		Jalan Masjid
+-125006	11686949	Masjid Al Hikmah		Ring Road, Jl. MT Haryono Gg. Binjai No.RT.11 No. 92، Balikpapan
+-124994	11684460	Masjid Al Musabiqun		Gang Rachmat 2، Balikpapan
 -124980	11664524	Musholla Al-Fathimah		
--124976	11683380			
+-124976	11683380	Masjid Nurul Iman		
+-124975	11689892	Masjid Miftahul Jannah		Jl. Ruhui Rahayu II No.Rt. 2، Balikpapan
+-124974	11677402	Masjid Ar Rahman		Jalan Propinsi KM/1، Penajam Paser Utara
+-124960	11691013	Musholla Al Mukmin		Jl. Rajawali، Balikpapan
 -124946	11684848	Masjid Al-Anshar		
+-124927	11684702	Masjid Nurul Hijrah		Jalan Mayjen D. I. Panjaitan, Sumber Rejo، Balikpapan
 -124907	11687101	Masjid Shahibussalam		
 -124902	11688848	Masjid Baitul Ilmi		
+-124871	11689043	Mushola Darul Arifin		Baru, JL. Kol. H Jl. Syarifuddin Yoes No.1، Balikpapan
+-124868	11686758	Masjid Sabilillah		Gg : Damai, Kel : Gn. Bahagia, Jl : Agung Tunggal، Balikpapan
 -124848	11684049	Masjid Al Muharram		
 -124809	11685566	Masjid Alkautsar		Jl. Jokotole 2، Balikpapan
 -124708	11677502	Masjid Ar-Rahman Penajam		
+-124708	11690385	Masjid Al Hijrah		Jalan Sepinggan Baru, Rt. 76 No. 133، Balikpapan
 -124694	11657856	Masjid Darul Hijrah		
 -124672	11685948	Masjid Namirah		Balikpapan
 -124654	11685138	Musholla Darul Istiqomah Sumber Rejo		
+-124644	11690452	Masjid Al Iman		Jl. Sepinggan Baru No.Rt. 42، Balikpapan
+-124643	11690887	Masjid Fajrul Fallah		Jalan Sepinggan Handil 7، Balikpapan
 -124636	11685560	Masjid Al-Amir		
 -124618	11683420	Masjid Jami Al Wustho		
 -124618	11684320	Masjid Nurul Huda		
@@ -202,116 +336,250 @@
 -124588	11683887	Langgar Ar-Ramadhan		
 -124551	11687564	Musholla Al Hidayah		
 -124548	11683850	Masjid Wahdattuttulab		
+-124499	11690761	Masjid Babussalam Sepinggan		Balikpapan
+-124498	11688432	Masjid Al Falah		Vila Damai Permai No.2A BIok A-2, RW.Damai، Balikpapan
 -124493	11686775	Masjid Al Ikhwan Balikpapan Baru SDIT Balikpapan Islamic School		
 -124484	11688653	Masjid Raudhatul Ibadah		
 -124481	11682984	Masjid Istiqlal		
+-124478	11688156	Masjid Al-Jihad		JL. Sepala Rengganis No.5 C، Balikpapan
+-124474	11691737	Masjid An-Nur Puri Alamanda Mentari		Puri Alamanda - Puri Mentari No.RT.07، Balikpapan
+-124473	11687345	Masjid Nurul Muhajirin		JL MT. Haryono, Komplek PLN Pikitring، Balikpapan
+-124472	11684407	Gang Masjid Nurul Huda Karang Rejo		Jl. Sumber Rejo، Balikpapan
+-124440	11689597	Masjid Darul Iman		VI Perum Korpri, Jl. Praja Bakti V Jl. Sepinggan Baru Blok H، Balikpapan
+-124437	11684791	Masjid Baitul Muttaqin		Jl. Sumber Rejo I، Balikpapan
 -124435	11683639	Masjid Al Muqorrobin		
+-124431	11693480	Masjid Hidayaturrahmah		Balikpapan
 -124428	11685071	Mesjid Al-Hijroh		
 -124420	11677615	Masjid Jami Sayyidul Ayyam		
+-124290	11683743	Masjid Nurul Kautsar Gang Buntu		Jln. Sulawesi Rapak GG. Buntu، Balikpapan
 -124274	11684671	Masjid Jam'iyyatul Mustaqim		
 -124243	11683473	Masjid Al-Munawwar		Jl. Ahmad Yani، Balikpapan
+-124234	11684223	Masjid Al-Hidayah		Jl. Senayan، Balikpapan
+-124213	11690132	Masjid Al Hikmah		Jalan Mandiri، Balikpapan
+-124193	11687740	Masjid Nurul Fikri		Jalan Ruhui Rahayu، Balikpapan
+-124187	11688577	Masjid Al Husna		Jalan Tiung, RT. 13، Balikpapan
+-124163	11687988	Masjid Nur Ibadah		Jl. Belibis I، Balikpapan
+-124162	11690414	Masjid Hijratul Ala Sepinggan		Jl. Cikurai No.24، Balikpapan
+-124133	11684005	Masjid Al Muharam		Jl. Soekarno Hatta، Balikpapan
 -124127	11689381	Masjid Imanul Wafa		
 -124126	11682653	Masjid Al Awwabin Mekar Sari		
+-124108	11688265	Masjid Nurul Huda		Jl. Serindit III No.RT. 6، Balikpapan
+-124102	11693665	Masjid Hidayaturrahmah		Batakan، Balikpapan
+-124036	11682602	Masjid Nurul Iman		Jalan Karang Anyar, Rt. 61، Balikpapan
 -124014	11676847	Masjid Darul Munaa		
 -123996	11683662	Masjid Nurul Mustaqiem		
+-123981	11693032	Masjid Miftakhul Khair		Perumahan Batakan Asri 2, Jl. Pemuda No.Rt 52، Balikpapan
 -123959	11683973	Masjid Al-Muroqobah		
+-123954	11682445	Masjid Asy Sya’ban		Jl. Pandan Wangi No.08, RT.28، Balikpapan
 -123916	11683652	Masjid Nidaul Khair		
 -123905	11689346	Musholla Al Ikhlas		
 -123874	11689912	Masjid Khairul Jihad		
+-123861	11684280	Masjid Al Ghofur		Jalan D. I. Panjaitan، Balikpapan
+-123850	11682889	Masjid Babussalam		Jalan Dahor I, Rt. 53 RW 7، Balikpapan
+-123838	11681390	Masjid Al Istiqomah Sepaku Laut		Balikpapan
+-123835	11694672	Masjid As Salam		Jl. Mulawarman no. 22, batakan، Balikpapan
+-123818	11689754	Mushola Al Ikhlas		Jl. Jamrud VI، Balikpapan
 -123810	11688244	Balikpapan Islamic Center		
+-123809	11688454	Masjid Tarbiyatul Mujahiddin		SMKN 3, Gn. Bahagia، Balikpapan
+-123789	11687188	Masjid Ishlahul Ummah Balikpapan Baru		Jl. Boulevard Raya، Balikpapan
 -123772	11689412	Masjid Al Yadul Ulya		
 -123729	11682532	Masjid Manuntung		
+-123717	11688572	Masjid Baitul Hamdi		Komplek PGRI Ringroad RT 80 Gn. Bahagia، Balikpapan
+-123711	11683278	Masjid Al Mu'awanah		Jalan Klamono, Rt. 18، Balikpapan
+-123682	11683814	Masjid Aswaja Babul Hidayah		Jl. Soekarno Hatta No.6، Balikpapan
+-123672	11683495	Masjid Baabul Khair		Jl. Klamono I، Balikpapan
+-123668	11682264	Masjid An Nur		Jalan Pandan Barat, RT. 05 RW. 48، Balikpapan
+-123634	11683958	Masjid Babulhidayah		Balikpapan
+-123620	11682640	Masjid Nur Hidayah		Jl. Letjen Suprapto No.8، Balikpapan
 -123584	11687062	Masjid Baitul Makmur		
+-123561	11687909	Masjid Baitul Jannah		Balikpapan
+-123554	11681565	Masjid At-Taubah		Jl. Telaga Mas، Balikpapan
+-123549	11682932	Masjid Al Makmur		Jalan Gunung Polisi، Balikpapan
+-123544	11686129	Masjid Mathlaail Badrain		Jl. Rambai No.25، Balikpapan
+-123542	11695171	Masjid Jami' Hidayaturahman		Jl. Manggar Damai No.1200، Balikpapan
+-123540	11681828	Masjid Ash-Shiddiq		Jl. Sepaku No.RT. 09/27، Balikpapan
 -123538	11683225	Masjid Al Hikmah		
+-123480	11682343	Musholla At Taslim		Pasar Inpres Kebun Sayur، Balikpapan
+-123470	11689800	Masjid Jami' Baitul Hasanah		Jl. Berlian XII No.15، Balikpapan
+-123468	11683547	Masjid Ahlussunnah Wal Jama'ah		Jl. Klamono III، Balikpapan
+-123452	11684306	Masjid Jami Darussalam		Jalan Soekarno Hatta, Km. 1, 5، Balikpapan
+-123448	11683971	Masjid Darus Salam Km 1,5		Jalan Soekarno Hatta KM/1، Balikpapan
+-123425	11685151	Masjid Nur Salam		Jalan Indrakila 7، Balikpapan
+-123416	11685020	Masjid Al Falah Start 3		Jalan Indrakila، Balikpapan
 -123412	11686550	Masjid As-Salaam Perumahan Wika		
+-123403	11685664	Musholla Al-Hidayah		perumahan kumala residence, Jl. Wonorejo No.22 Blk A، Balikpapan
+-123387	11688770	Masjid Jabal Nuur		Balikpapan
 -123374	11682340	Masjid Nurul Iman		
 -123354	11682258	Masjid Jami As Siddiq		
 -123311	11683055	Nurul A'la		
 -123310	11683045	Masjid Nurul A'la		
+-123280	11681689	Masjid Nurul Jadid		Gg. Murni Jl. Riko، Balikpapan
+-123277	11681264	Masjid Mishbahush Shudur		Balikpapan
 -123266	11681403	Masjid Syamsul Falah		
+-123261	11684425	Masjid Al Munawwaroh		Jalan Gurinda 4 RT. 36، Balikpapan
 -123260	11682169	Langgar As Sadiqin		Kebun Sayur
 -123257	11682486	Mushola Assalam		
+-123243	11684245	Masjid Al-Munawarroh		Jalan Gurinda 4 34، Balikpapan
 -123226	11694547	Masjid Al-Huda		
--123029	11694883			Jalan Manggar Damai، Balikpapan
+-123155	11685792	Masjid Baiturrahim		Jalan MT Haryono، Balikpapan
+-123088	11688216	Masjid Al Imam An Nasa'i		Jl. Syarifuddin Yoes No.RT. 41، Balikpapan
+-123064	11689757	Masjid Fauzan Adzima		Balikpapan
+-123054	11685174	Masjid Aljammi		Balikpapan
+-123049	11684739	Masjid Babul Jihad		Jl. Gn. Steling, RT.33/RW.34، Balikpapan
+-123044	11681769	Masjid Babul Jannah		Gunung Meriyam Sidodadi Kampung، Balikpapan
+-123041	11694720	Masjid Camping Abdurrahman bin Auf Balikpapan		Jalan Batakan Mas 5، Balikpapan
+-123033	11685393	Mushola Al-Mukhlisun		Jl. Wonorejo 3 utara، Balikpapan
+-123029	11694883	Masjid Al Amin		Jalan Manggar Damai، Balikpapan
 -123026	11664268	Masjid Al-Muthmainnah		
 -123024	11687634	Masjid Madinatul Iman		
+-123004	11681279	Masjid Jami Al Ula		Jalan Letjen Suprapto, Baru Ulu, Balikpapan Bar، Balikpapan
+-123003	11682203	Masjid Alfurqon		Jl. Sidomulyo 3، Balikpapan
 -122972	11688524	Masjid POLDA		
 -122908	11681826	Masjid Hayya Alal Falah		
+-122879	11683455	Masjid Nurul Haq		Jl. Cendrawasih Gatu، Balikpapan
+-122852	11684278	Masjid Al-Qomar		Jl. Enam, RT.49/RW.no 34، Balikpapan
 -122847	11689324	Masjid Mutmainnah Kintamani		Jalan Kintamani 3، Balikpapan
 -122814	11683042	Masjid Nur Salikhin		
+-122755	11682523	Mushola miftahul jannah		Jl. Sidomulyo RT41/40 NO1، Balikpapan
+-122753	11693011	Masjid Jami' Al Yusuf		Perumahan Bukit Batakan Permai، Balikpapan
+-122751	11681590	Masjid Al Istiqomah		Jalan Sultan Hasanuddin 39، Balikpapan
 -122733	11682124			
+-122714	11688201	Masjid Cordoba		Jl. Syarifuddin Yoes Komp. Ruko Pelangi B Point، Balikpapan
 -122704	11689971	Ar Rahim		
 -122702	11689964	Masjid Raya Arrahim		Regency، Balikpapan
 -122698	11682910	Masjid Jabal Rahmah		
+-122684	11696284	Masjid Al Mabrur		Jalan Mulawarman، Balikpapan
 -122656	11682484	Masjid Haya Alas Sholah		
 -122617	11681992	Masjid Babus Salam		
 -122575	11681493	Masjid Darul Ulum		
 -122561	11689969	Masjid Al Muhajirin		Blok CC، Balikpapan
+-122528	11686497	Masjid Al-Jama'ah		Batu Ampar Balikpapan Utara، Balikpapan
 -122506	11688256	Masjid Sepinggan Pratama		
+-122505	11687257	Musholla Ibadurrahman		Jl. MT. Haryono Gg. Tumaritis، Balikpapan
 -122486	11681269	Masjid Jami Ummi Maryam Madinatul Ilmi		
+-122462	11686132	Masjid Al Ikhlas		Jl. Pattimura Perum, Lestari Tahap IV No.RT. 50، Balikpapan
 -122438	11695212			
+-122415	11691811	Masjid Tuanku Tunggang Parangan		Jl. Mukmin Faisal، Balikpapan
 -122399	11682829			
 -122365	11686338	Masjid Multazam		Jalan Pelangi Metro Residence، Balikpapan
 -122363	11689488	Masjid Baiturrahman Besakih		
+-122353	11681448	Masjid Al Hidayah		Jl. Wolter Monginsidi No.Rt. 26، Balikpapan
 -122350	11681041			
--122324	11686830			
+-122327	11684029	Masjid Al Islah Padat Karya		jl. padat karya، Balikpapan
+-122327	11685543	Masjid Baitus Syakur		Jl. Melati No.1، Balikpapan
+-122324	11686830	Masjid Baiturrahim RSKD Balikpapan		
 -122277	11683465	Masjid Al Kahfi		
+-122262	11695892	Masjid al-Ishan		Gang Ar Rahman، Balikpapan
 -122253	11681718	Masjid At Taufiq		
--122181	11694461			
+-122181	11694461	Masjid Nurul Mukminin		
+-122161	11691071	Masjid Al Akbar		Jl. Sepinggan Baru No.RT. 49، Balikpapan
 -122137	11684715	Masjid Al-Mubarak		
+-122131	11685271	Masjid Kholbul Jannah		Balikpapan
 -122115	11681196	Masjid Al Furqan		
+-122072	11695970	Masjid Syuhada		Jalan arrahman, Gg Masjid Syuhada No.Rt.55، Balikpapan
+-121983	11686310	Masjid Al Auliya		Graha Indah, Jl. MT Haryono Kel No.137, RT.43، Balikpapan
 -121968	11682691	Masjid Asy-Syifa		Jalan BTN Guru Gunung Empat، Balikpapan
 -121966	11684118	Masjid Jami Al Azhar		
 -121958	11682709	Aula Masjid Asy-Syifa		Jalan BTN Guru Gunung Empat
 -121957	11684523	Masjid Al Mabrur LDII		
+-121900	11686761	Masjid Rahmatullah		Jl. Olympic Komplek Perumahan Bhumi Nirwana Balikpapan، Balikpapan
+-121674	11685495	Mushola Nurul Yaqien		Jl. Pattimura No.96، Balikpapan
+-121671	11686201	Masjid Ar Rahmah		Jl. Bhumi Nirwana Indah No.19، Balikpapan
 -121662	11683781	Mushalla At Taubah		Jl.Telindung Baru 2
 -121618	11685985	Mesjid		Balikpapan
 -121604	11684454	Masjid Al-Majid		Jalan LKMD، Balikpapan
+-121587	11697147	Masjid Jami Ad'Din		76116, Jl. Mulawarman No.8، Balikpapan
+-121523	11685224	Masjid Al-Husna Balikpapan		Masjid Al-Husna Jl. Perintis II, RT.44, Kel. Batu Ampar, Kec. Balikpapan Utara, 
+-121497	11696004	Masjid Nur Hawa		Perumahan Bukit Permata Sakinah، Balikpapan
 -121474	11683838	Masjid An-Nasa'iy Somber		
 -121445	11684155	Masjid Addiniyyah		Gang Damai I، Balikpapan
+-121443	11697240	Masjid Nurul Hidayah		Balikpapan
+-121399	11683939	Masjid Jami an-Nasaiy		Balikpapan
+-121357	11697475	Masjid al Israa		Jalan Rekreasi، Balikpapan
+-121258	11686167	Masjid Nurul Aman		Samping Hotel Platinum, Jl. Soekarno Hatta No.253، Balikpapan
+-121234	11697871	K. H. Ahmad Dahlan Muhammadiyah Mosque		Balikpapan
 -121188	11685036	Surau Alkah Dzikrullah Mujibul Amin IV		
 -121155	11683765	Masjid Ath-Thoyyibah		
 -121136	11681435			
+-121106	11684557	Masjid Mansyaul Huda		Balikpapan
+-120942	11683717	Masjid Nurul Khair		JL.AW.SYAHRANI، Balikpapan
+-120929	11687311	Masjid Baitul Muttaqin		Jalan Soekarno Hatta, Km. 14، Balikpapan
+-120923	11661723	Musholla Baitul Islam		Jl. Silkar، Penajam Paser Utara
+-120917	11683884	Masjid al ridho		Gang podomoro No.rt 55، Balikpapan
 -120836	11687076	Langgar Al-Qolam		
+-120638	11686426	Musholla Baabuttaubah		Jl. Wono Agung، Balikpapan
+-120602	11694447	Masjid Al Anshar		Jl. Pasir Putih No.. rt 095، Manggar
 -120542	11687640	Masjid Al-Ikhlash		
+-120535	11697848	Masjid Al Kahfi		Jl. Mulawarman No.RT.15، Balikpapan
+-120499	11696267	Masjid Nurul Qomar		Tim., Kota Balikpapan, Kalimantan، Balikpapan
+-120472	11681853	Masjid Dwima Assalam		Jalan Sultan Hasanuddin 10، Balikpapan
 -120456	11686831	Masjid As-Salam		
+-120432	11685907	Yayasan Masjid Nurul Khoir		Jl. Projakal، Balikpapan
+-120178	11688427	Masjid NURUL HIDAYAH		Jalan Soekarno Hatta 15، Balikpapan
+-120168	11698190	Raudhatul Jannah Mosque		Jl. Mulawarman No.25، Balikpapan
 -120167	11687068	Masjid Baitus Sholihin		
 -119975	11685288	Musholla Madinatul Iman		
 -119947	11686359	Masjid Nurul Hijrah		Jalan Adiguna Unggul، Balikpapan
+-119769	11698466	Baiturrahman Mosque		Jl. Mulawarman No.25، Balikpapan
+-119699	11698630	Masjid Jami Al Fajar lamaru		jl. Mulawarman، Balikpapan
+-119650	11699530	Masjid Nurul Huda		Gg. Taqwa، Balikpapan
 -119611	11662401	Masjid Da'watul Khair		
 -119610	11684920	Masjid Luqmanul Hakim		
+-119530	11686033	Masjid Al Hidayah		Jl. Projakal Gg. Sidomakmur, kelurahan Graha Indah No.148، Balikpapan
+-119467	11699137	Masjid Ar Rahman		Gang Arjuna، Balikpapan
 -119412	11688293	Masjid Jabal Nur		
+-119376	11686571	Masjid Al Bataki		Jl. Bhayangkara No.RT.28، Balikpapan
 -119172	11661089	Masjid Al-Huda		
+-119086	11685420	Masjid Jammi Santalia Al-Munawaroh		Jl. Projakal No.15، Balikpapan
+-119078	11685039	Masjid Raudatul Jannah		Jl. Projakal، Balikpapan
 -119057	11688431	Nurul Iman		
 -119024	11661840	Masjid At-Taqwa		
--118882	11686576			
+-118928	11699515	Masjid Jami Al Fajar		Jl. Mulawarman، Balikpapan
+-118882	11686576	Masjid Ath-Thariq		
 -118784	11699752	Masjid Muhammad Cheng Hoo		
+-118523	11699858	Masjid Al Hidayah No.032		Jl.Mulawarman RT.01 Kelurahan Teritip Ajiraden، Balikpapan
 -118443	11676396	Masjid Al-Umm (Salafi)		
+-118302	11687264	Masjid Berkahbox Indonesia		Jalan Batu Ratna 20، Balikpapan
+-118264	11686167	Masjid Berkah Box		Jl. Batu Ratna، Balikpapan
 -118213	11688378	Masjid Da'watul-Islam		
+-118035	11684386	Masjid Dwima Assalam		Perum GDA / DMR , RT 10، Balikpapan
+-117910	11684771	Masjid Al Ishlah		Perumahan Griya Kariangau Baru، Balikpapan
 -117789	11661612	Masjid Al-Ikhlas		
 -117761	11664959	Masjid Baitul Iman		
+-117701	11674081	Masjid Nurul Hidayah		Jenebora Penajam
 -117446	11674226	Musholla Nurul Iman		
 -116686	11679139			
+-116662	11687974	Masjid Al Muqarrabun		Jl. Soekarno Hatta No.Km. 13، Balikpapan
 -116366	11662086	Masjid Hidayatussalikin		
--115279	11687732			
+-115913	11686837	Masjid Al-Husna Balikpapan		Masjid Al-Husna Jl. Perintis II, RT.44, Kel. Batu Ampar, Kec. Balikpapan Utara, 
+-115597	11687865	Masjid Kapal Munzalan As-Samad Balikpapan		Jalan Ksatrian RT 8, Karang Joang, Balikpapan Utara، Balikpapan
+-115279	11687732	Mushola Baitul Anshor		
 -115228	11699827	Masjid		
 -115155	11662452	Musholla Al-Hidayah		
 -114283	11699894	Masjid		
 -113783	11688010	Masjid Nurul A'la		
+-113494	11699841	Masjid Ar Riyadh		Ponpes Hidayatullah, JL Km No.32، Balikpapan
 -113424	11685591	Mushola		
+-113043	11699511	Mushola Almukhlishin Teritip		Jalan Mulawarman 30، Balikpapan
 -113028	11688262			
 -112670	11663377	Masjid Hidayatul Khoir		
 -112588	11699223	MASJID NURUL FALAH		
 -111926	11688252			
 -111409	11667337	Musholla Al-Munawarah		
 -110360	11688634	Masjid Nurul Masful		
+-109218	11669557	Masjid At Taqwa		Penajam Paser Utara
+-108920	11670098	Masjid Fathul Jannah		Tj. Tengah Road، Penajam Paser Utara
+-108891	11695621	Masjid Hayatul Mubarokah		Kutai Kartanegara
+-108847	11669138	Musholla Al-Falah		Penajam Paser Utara
 -108348	11699297	Masjid Al Hidayah		Jl. Poros Balikpapan-Handil، Samarinda
 -108005	11699230	aula pengajian		jl.pelita 3
 -107977	11692387	Masjid Al-Mukarromah		
 -105902	11693976			
 -104959	11694561	Masjid Al-Muhajirin		
 -104330	11666307	Masjid Miftahul Firdaus		
+-103742	11695354	Masjid Al-Muttaqin		Jl. Balikpapan - Samarinda، Kutai Kartanegara
 -103718	11666906	Masjid Hidayatullah		
+-102576	11697499	Masjid Al-Mubaroq		Kutai Kartanegara
 -102284	11695662	Masjid Nurul Falah		
 -102067	11676708	Masjid Al-Muttaqin		
 -101995	11696209	Ar-Rahman		

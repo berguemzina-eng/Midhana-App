@@ -27,7 +27,14 @@
 1317054	7587637			
 1324531	7502293	Jamiya Masjid		
 1331926	7577491	Jamiya Masjid		
+1332642	7575978	Shaduli Masjid		Chikkamagaluru
+1332928	7576857	Badriya Masjid		Chikkamagaluru
+1333157	7576838	Noorani Masjid Frant road		Noorani Masjid، Chikkamagaluru
+1335072	7546744	Sunni Jamiya Masjid		Chikkamagaluru - Sringeri Road، Koppa
 1343291	7575480	Dada Hayat Kalandar		
+1352149	7530106	Jamia Masjid		SH 65، Koppa
+1353467	7535800	Madeena Masjid Upperpet		Upperpet، Koppa
+1365779	7517890	Al Firdoss Masjid		Hosanagara
 1369233	7524297	Mosque		
 1370318	7581765	Jamiya Masjid		
 1370628	7582426	Madeena Masjid		
@@ -41,15 +48,21 @@
 1385755	7570632	Hafezya Masjid		
 1389260	7569258	Madeena Masjeed Tank		
 1390232	7570213	Masjid-e-mohammedi Ahle Hadees Tadasa		
+1390555	7557866	Masjid E Kousar		Shivamogga
 1390590	7561610	Al-huda Jumma Masjid & Arabic School		
 1391458	7557188	Masjid E Ameena		
 1391831	7556097	Hanfiya Masjid		
+1391921	7557043	Sunni Khudadath Masjid		Savi Palya Road, Imam Layout, Muradh، Shivamogga
 1392017	7556200	Kalandariya Masjid		
 1392312	7556520	Quba Masjid		
 1392684	7555486	Masjid E Shahwali Ullah		
 1392780	7556156	Taqwa Masjid		
 1392815	7557366	Masjid E Rizwan		
+1392992	7558274	Barlane Masjid		Shivamogga
 1393032	7555648	Al Quba Masjid		
 1393656	7557539	Khadri Masjid		
+1393941	7558279	Anjan Faizane Hussainia Masjid		Shivamogga
 1394877	7558783	Masjid E Ayesha		
 1395237	7558901	Mohammadiya Masjid		
+1395518	7559154	Masjid E Noor		Main Rd، Shivamogga
+1399069	7525812	Mohiyuddin Juma Masjid		Sh 52, Ripponpet، Hosanagara

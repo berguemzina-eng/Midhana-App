@@ -28,6 +28,8 @@
 3976875	6439997	Xalifa Xudoydod jom`e masjidi	مسجد خليفة هودويد	Xalifa Xudoydod ko'chasi، Buxoro
 3976880	6439437	XIYOBON jom`e masjidi		
 3976892	6441974	Xo'ja Abdulloh Safedmo'y jom`e masjidi	جامع الخوجة عبد الله صفدي موي الكاتدرائية	Arabon ko'chasi، Buxoro
+3976963	6442788	Boloi Havz Jome’ Masjidi, Bukhara, Uzbekistan		Buxoro
+3977054	6442317	Boloi Havz Jome’ Masjidi, Bukhara, Uzbekistan		Buxoro
 3977138	6441249	мечеть Забиён Дабиён		
 3977157	6440504	Masjidi baland jom`e masjidi	مسجد الكاتدرائية مسجد بالياند	
 3977158	6438904	Mahmud Tarobiy jom`e masjidi	جامع الكاتدرائية محمود الطروبي	
@@ -37,6 +39,7 @@
 3977264	6441596	Xo'ja Kalon masjidi		
 3977265	6441211	Imom G'azzoliy jom`e masjidi	مسجد الكاتدرائية الامام الجزولي	
 3977265	6441453	Pochchoqul Xo'ja masjidi		
+3977338	6442503	Hammomi Kunjak Masjidi		Old City Boxoro، Buxoro
 3977366	6441672	Magʻoki Koʻrpa masjidi		
 3977369	6442303	Oybinok jom`e masjidi		Xo'ja Porso ko'chasi
 3977379	6440952	мечеть Равгангарон		
@@ -46,8 +49,10 @@
 3977484	6442002	Poyi Ostona jom`e masjidi	مسجد كاتدرائية بويا أوستونا	
 3977500	6442417	мечеть Абдуллы Кучкара		Gulshan 1-tor koʻchasi
 3977503	6441795	Бозори Гул		
+3977517	6441333	Мечеть Кунжак		Buxoro
 3977522	6440850	Куй Ханако мечеть 17в		
 3977541	6442554	Xo'ja Tabband jom`e masjidi	مسجد خوجة تابند الكاتدرائية	Chor Minor ko'chasi، Buxoro
+3977585	6441696	Соборная мечеть Бухара		Buxoro
 3977589	6441414	Masjidi kalon jom`e masjidi	مسجد الكاتدرائية مسجد كاليان	Xo'ja Nurobod ko'chasi، Buxoro
 3977604	6441913	Said po Bandi Kusho jom`e masjidi		
 3977611	6434732	jom`e masjid emas		

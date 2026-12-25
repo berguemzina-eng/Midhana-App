@@ -1,11 +1,15 @@
 5452974	-155658	Jamie Mosque & Islamic Society of Darlington		North Lodge Terrace، Darlington
 5454712	-132487	Tees Valley Muslim Community Centre		Sopwith Close، Stockton-on-Tees
+5455135	-125244	Masjid Ar-Rahma		Masjid Maryam, Green Lane، Middlesbrough
 5455162	-124921	Masjid Maryam		Green Lane، Middlesbrough
 5455292	-129876	Thornaby Mosque		
+5455727	-131751	Jamia Masjid Farooq E Azam		Bowesfield Lane، Stockton-on-Tees
 5455800	-131950	Jamia Masjid Usman-e-Ghani		Northcote Street، Stockton-on-Tees
+5455954	-132274	Jamia Masjid Al-Bilal		30-32 Yarm Rd، Stockton-on-Tees
 5455968	-131847	Farooq-e-Azam Mosque & Islamic Centre		Bowesfield Lane، Stockton-on-Tees
 5456799	-123845	Masjid-E-Ali Ibn Abu Talib		
 5456830	-123110	Jamia Masjid Al-Madina		Waterloo Road، Middlesbrough
+5456928	-123130	Dar ul Islam Central Mosque (Middlesbrough Cleveland)		30 Southfield Road، Middlesbrough
 5457041	-125425	Al-Mustafa Centre		
 5457049	-124311	Madrisa Zia-Ul-Quran		
 5457049	-123118	Middlesbrough Central Masjid		Southfield Road، Middlesbrough
@@ -13,19 +17,27 @@
 5457623	-124817	New Abu Bakr Mosque		
 5457827	-117382	South Bank Mosque		
 5457963	-117869	Masjid-E-Nomira		
+5468616	-121968	Jamia Masjid Muslim Welfare Association		8-6 Murray St، Hartlepool
 5469306	-121625	Nasir Mosque		Brougham Terrace، Hartlepool
 5476580	-157584	Islamic Prayer Room		
+5477512	-156858	Durham Islamic Society Mosque		The Dun Cow, Old Elvet، Durham
 5490209	-137686	Hendon Jami Masjid		
 5490261	-139751	Sunderland Jami-Masjid		
 5490585	-140121	Masjid e Anwaar e Madinah		St Mark's Road North، Sunderland
+5495470	-160797	Gateshead Central Mosque & Al-Hadi Islamic Centre		169 Coatsworth Road، Gateshead
+5495577	-160798	Al-Furqan Mosque		Villa Pl، Gateshead
 5495620	-160335	Masjid Awliya Allah		Ely Street، Gateshead
+5496888	-164621	Tawheed Islamic Centre		111 Bentinck Rd، Newcastle upon Tyne
 5496918	-164005	Bilal Jamia Masjid		Malvern Street، Newcastle upon Tyne
 5497015	-164540	Newcastle Tawheed Islamic Centre		Bentinck Road، Newcastle upon Tyne
 5497057	-164863	Kotku Mosque		Grainger Park Road، Newcastle upon Tyne
 5497124	-163841	Shahjal Mosque		
 5497214	-166146	Masjid Darul Arqam		Condercum Road Back، Newcastle upon Tyne
+5497338	-164928	Newcastle Bilal Jamia Masjid		Malvern street، Newcastle upon Tyne
 5497357	-164730	Newcasyle Central Mosque		
+5497397	-164039	Newcastle Central Mosque		The White House, Grainger Park Rd، Newcastle upon Tyne
 5498008	-164882	Madina Masjid		Wingrove Gardens، Newcastle upon Tyne
 5498581	-158165	Heaton Mosque & Islamic Centre		
 5499023	-144004	Al Azhar Mosque		South Shields
 5499259	-153974	Baitul Ata		North Road، Wallsend
+5499997	-142860	South Tyneside Jame Masjid		3-5 Baring St، South Shields

@@ -125,6 +125,7 @@
 1263061	-802824			
 1263141	-804498			
 1263145	-801997	Association Mondiale de l'Appui Islamique		
+1263286	-803861	Mosquée Ousmane boun affane Kalaban Coura Bamako		258، Bamako
 1263432	-805221			
 1263653	-804982	Mosquée de Thiam		
 1263811	-803209	Mosque Al-Firdous		
@@ -133,9 +134,12 @@
 1264007	-802070			
 1264038	-800849			
 1264178	-803052			
+1264271	-802369	Centre Islamique De Hamdallaye Bamako Mali		Bamako
 1264277	-801143	Mosquée de Dravela Bolibana		rue Soundiata Keita
 1264363	-801833			
+1264370	-800080	Mosquée Dar Salam		Bamako
 1264497	-802327			
+1264500	-800090	Mosquée Banankôkou		Lafiabougou، Bamako
 1264912	-800173			
 1265006	-800582			
 1265365	-802840	MOSQUÉE AL HOUDA		

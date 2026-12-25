@@ -1,12 +1,19 @@
+4003169	-359499	Centro Cultural Islámico Aranjuez		Travesía de Santiago, 4، Aranjuez
 4019716	-367813	Islamic mosque Valdemoro		
 4021479	-384960			
+4023910	-376958	Mezquita Al Huda		Calle Dos Hermanas, 20، Parla
 4023922	-370445			Calle del Doce de Octubre، Pinto
+4027902	-380354	Centro Cultural Islámico de Fuenlabrada-Mezquita Al-Ummah		C. del Aconcagua, 12، Fuenlabrada
+4028102	-380029	C.R.I Mezquita Al Sunna		C. de Veleta, 11، Fuenlabrada
+4031591	-386737	Comunidad Islámica Mezquita Assalam		C. Roma, 2، Móstoles
+4032858	-378162	Mezquita Alfatah		Puerto De Oncala، Leganés
 4032918	-386878			Calle Pintor Ribera posterior، Móstoles
 4036695	-355239	Centro Cultural Annur		
 4037502	-355056			
 4037592	-375379	Mezquita Al Ihsane		
 4038510	-370748	Mezquita Bangladesh Usera		
 4039443	-348915	Asociación musulmana		Calle de Santa Rosa، Mejorada del Campo
+4039641	-373105	مسجد الرسالة كربانتشيل باخو مدريد		Calle del Gorrión, 52، Madrid
 4040742	-370170	Baitul Mukarram		Calle de Provisiones، Madrid
 4040793	-370613	Comunidad Musulmana del Centro de Madrid “Los Siervos de Dios”		Calle de Peña de Francia، Madrid
 4040852	-370385	Centro Religioso de Pakistaníes de España		Calle de Sombrerete، Madrid
@@ -14,12 +21,16 @@
 4040982	-370459	Comunidad Islámica Camino de la Paz (Madrid)		Calle del Oso، Madrid
 4041246	-370050	Comunidad Islámica Mezquita Al-Huda		Calle de la Magdalena
 4043475	-381235	Mezquita Al Gofran		
+4043707	-369384	Mesquita de Cordoba		Madrid
 4043846	-365802	Centro Cultural Islámico de Madrid	المركز الثقافي الإسلامي بمدريد	Calle de Salvador de Madariaga
 4045454	-347104	Mezquita Al-Andalus		
 4045676	-370087	Mezquita Central de Madrid		Calle de Anastasio Herrero، Madrid
+4045980	-348195	Comunidad Islámica Torrejón de Ardoz		C. Manuel Sandoval, 12، Torrejón de Ardoz
 4047110	-369400	Centro Cultural Islámico La Ventilla		
 4047537	-357939	Mezquita Abu Bakr		Calle de Penélope
 4048937	-335955			
+4056525	-326561	Centro Islámico La Hermandad Azuqueca De Henares		Calle Comendador, 2، Azuqueca de Henares
 4056678	-326568			
 4065731	-376945	Mezquita Al Hiiyra		
 4078572	-370314	Mazquita		
+4080931	-376848	Mezquita AL TAUBA		Calle Altozano 8 Bajo، Miraflores de la Sierra

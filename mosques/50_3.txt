@@ -13,6 +13,7 @@
 5035123	351405	Mosquée de Valenciennes		Rue François Colliez، Valenciennes
 5035548	340681	Mosquée d'Haveluy		Rue Ferdinand Decarpentry، Haveluy
 5035580	311009	Mosquée de l'Union		Sin-le-Noble
+5035637	313296	Grande Mosquee de Dechy		56 Rue Carnot، Dechy
 5036995	306900	Mosquée de Douai	مسجد دووي	Rue d'Albergotti، Douai
 5037495	317459	Mosquée Nour	مسجد النور	Rue Maurice Ravel
 5037744	350132	Salle de prière		Rue de Roubaix، Anzin
@@ -33,10 +34,13 @@
 5042959	368872	Mosquée Al Mouhagirine	مسجد الهاجرين	Rue de Villers، Hensies
 5043090	357812	Mosquée Abou Bakr	مسجد أبي بكر	Square du 19 Mars 1962، Fresnes-sur-Escaut
 5043332	368404	Mosquée Ömer		Rue Haute، Hensies
+5043846	390899	Masjid Al Imane 🕌		Rue Commandant Lemaire 159، Mons
+5044000	386519	Quaregnon Aksemsettin camii		Quaregnon
 5044832	343191	Mosquée de Saint-Amand-les-Eaux		Rue du 18 Juin، Saint-Amand-les-Eaux
 5045936	303577	Mosquée Khalid Ibn Walid		Rue Florent Evrard، Ostricourt
 5046331	300891	Mosquée de Oignies		Rue de Madagascar، Oignies
 5046955	360969	Mosquée Souna	مسجد السنة	Rue du Gras Bœuf، Condé-sur-l'Escaut
+5047032	392415	Masjid Assalam		Rue des Coquelicots 2، Mons
 5047070	361227	Mosquée Rahma	مسجد الرحمة	Route de Bernissart، Condé-sur-l'Escaut
 5048216	366763	Mosquée Tarik Ibnou Ziad	مسجد طارق ابن زياد	Rue de Valenciennes، Bernissart
 5054850	302492	Salle Mossa		Seclin
@@ -51,6 +55,7 @@
 5062305	305747			
 5062561	313466	Mosquée		
 5062561	313646	Centre Islamique de Villeneuve d'Ascq		Rue Baudouin IX، Villeneuve-d'Ascq
+5062738	315122	Centre Islamique de Villeneuve d'Ascq		rue Baudoin IX، Villeneuve-d'Ascq
 5062807	378194	Mosquée Atawhid		
 5062901	302565	Mosquée Omar ibn Al Khattab	مسجد عمر بن الخطاب	
 5063103	309932	Association Culturelle Des Travailleurs Turcs		
@@ -58,13 +63,17 @@
 5063487	310761	Mosquée Al Wifaq		
 5063989	305649	Mosquée El Moustafa		
 5064189	309145	Mosquée de Lille el Forkane	مسجد الفرقان	Rue du Faubourg de Roubaix، Lille
+5064648	300504	Mosquée Annour de Lomme		231 Rue de la Mitterie، Lille
 5064748	300249	Mosquée Ennour	مسجد النور	
 5066625	308450	Mosquée de Marcq-en-Barœul		Rue Georges Bizet، Marcq-en-Barœul
 5066696	319499	Mosquée al-Fateh	مسجد الفتج	Avenue Laennec، Hem
 5068284	318653	Association cultuelle musulmane de la Potennerie		
+5068630	316216	Mosquée Ar-Rahma		3 Rue de Croix، Roubaix
 5068660	315883	Mosquée Bilal	مسجد بلال	Rue de l'Épeule، Roubaix
+5068715	316028	Mosquée Ar-Rahman		43 Rue Watt، Roubaix
 5068906	320292	Mosquée Arrahma	مسجد الرحمة	Rue d'Anzin، Tourcoing
 5068992	319032	Mosquée Abou Bakr Essedik	مسجد أبو بكر الصديق	Rue Franklin
+5069133	318835	Association Islamique Mosquée Abbou Bakr		3 place Général Faidherbe, Alma-Gare، Roubaix
 5069818	317116	Mosquée Da'wa	مسجد الدعوة	Rue Archimède، Roubaix
 5069846	321256	Mosquée Omar Ibn al-Kattab	مسجد عمر بن الخطاب	Rue de Stalingrad، Wattrelos
 5070020	317265	Mosquée Es-Sunna	مسجد السنة	Rue Saint-Maurice، Roubaix
@@ -81,7 +90,9 @@
 5075052	359208	Moskee El Forkan	مسجد الفرقان	Spinstersstraat، Ronse
 5076203	300878	Mosquée Er-Rahma	مسجد الرحمة	Rue Gambetta، Comines
 5078487	311858	Mosquée Tawhid	مسجد التوحيد	Rue de la Lys، Halluin
+5083116	328283	Islamitische en Culturele vereniging Atakwa Kortrijk		Stasegemsestraat 136، Kortrijk
 5084727	329772	Bader		
 5086946	362107	Ensar		
 5088951	335919	Assounah		
 5088998	341975	Islamitische Geloofsgemeenschap El Azhar	مسجد الأزهر	
+5094984	313399	Masjid El Nour Roeselare		Spinnersstraat 6A، Roeselare

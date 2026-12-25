@@ -8,13 +8,16 @@
 355589	11662149	Masjid ISTIQOMAH		
 355830	11660756	Masjid Darul Falah		
 356999	11660409	Masjid Agung		
+357441	11660707	Musholla Al-Hikmah		Jl. Raja Pandita، Malinau
 357828	11665417	Masjid Al-Muhajirin		
 357955	11661938	Masjid Al Kautsar		
 358592	11661960	Masjid Washiatul Islam		
-358833	11662779			
+358626	11662330	Masjid Al-Jihad		Malinau
+358833	11662779	Masjid At-Tauhid		
 359059	11690170			
 359082	11662511	Masjid An-Nur		
 359383	11662811	Masjid Al-Khairaat		
+359398	11662196	Masjid Jami' At-Taqwa		Malinau
 359507	11663465	Masjid Raudhatul Jannah		
 360139	11662703	Islamic Center Malinau		
 360231	11691282	Mushollah Al Muhajirin		

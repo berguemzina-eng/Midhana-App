@@ -1,6 +1,6 @@
 3900102	3452077	Çiğdem Köyü Camii		Nevşehir
 3900379	3482671			
-3900823	3476837			
+3900823	3476837	Kızılağıl Kasabası Yeni Camii		
 3900920	3446933			
 3900974	3498345			
 3901744	3426349			
@@ -38,7 +38,7 @@
 3909513	3416198	Suna Ethem Yeşilli Cami		Kırşehir
 3909688	3438549	Şatıroğlu Mahallesi Camiii		
 3910000	3447756			
-3910056	3421294			
+3910056	3421294	Kırşehir Fatih Camii		
 3910134	3498038			
 3910311	3421519			
 3911059	3475766			
@@ -50,12 +50,14 @@
 3912079	3419379	Hazreti Ebubekir Sıddık Cami		Kırşehir
 3912409	3416531	Sultan Ahmet Cami		Kırşehir
 3912440	3417236	Hicret Cami		Kırşehir
+3912548	3417917	Bahçelievler Mahallesi Nenehatun Camii Yaptirma Ve Yaşatma Derneği		BAHÇELİEVLER MAHALLESİ 1708 sokak، Kırşehir
 3912685	3460772			
 3912810	3418552	Koşu Yeri Cami		Kırşehir
 3912903	3465523			
 3912938	3420906	Büyük Kındam Veliddin Cami		Kırşehir
 3912952	3415934			
 3913064	3419219	Mescid-i Kuba Cami		Kırşehir
+3913111	3412905	Kırşehir Ahi Evran Üniversitesi Camii		Kırşehir
 3913150	3419969	H. İhsan Karademir Cami		Kırşehir
 3913186	3432774			
 3913207	3416647	Selgah Cami		
@@ -72,6 +74,7 @@
 3913997	3413288	Bağlarbaşı Toki Camii		
 3914063	3415847	Sanayi Cami		Kırşehir
 3914090	3412595	Ahi Evran Üni. Cami		Kırşehir
+3914095	3412176	Ahi Evran Üniversitesi Camii		Kırşehir
 3914100	3415219			
 3914206	3419225	Değirmendere Cami		
 3914242	3417516	27 Evler Cami		Kırşehir
@@ -81,6 +84,7 @@
 3914460	3415971	Çarşı Camii		
 3914471	3415618			
 3914514	3416148	Cacabey Medresesi		Kırşehir
+3914525	3416771	Şeyh Edebali Camii		İnaç Köyü، Kırşehir
 3914581	3415873	Alaaddin Keykubat Camii		
 3914618	3416345	Hoca Ahmet Yesevi Cami		Kırşehir
 3914807	3415949	Ahi Evran Cami		Kırşehir
@@ -105,6 +109,7 @@
 3916040	3416645	Çamlıtepe Cami		Kırşehir
 3916157	3481976			
 3916246	3416017	Mevlana Cami		Kırşehir
+3916418	3414183	Taşlık Camii		Nasuhdede Mahallesi Nasuhdede Mah., Ş.M, Şht. Mustafa Atasoy Cd.، Kırşehir
 3916563	3415265	Hasan Yüceer Cami		Ahi Evran Bulvarı، Kırşehir
 3916613	3416003	Serindağ Cami		Kırşehir
 3916710	3485414			
@@ -122,13 +127,16 @@
 3920158	3468429			
 3920354	3484699	Akkent Çinili Cami		Nevşehir
 3920378	3470776			
+3920746	3485066	Altınsu Camii		ALTINSU Mahallesi Şehit Jandarma Komanda Er Mustafa YILMAZ Sk. 50600، Kozaklı
 3920760	3486279	Kaplıca Camii		Nevşehir
 3920803	3499786	Yukarı Camii		
 3920915	3484363			
 3920930	3485436	Emek Mahallesi Camii		Nevşehir
+3921201	3486372	Kozaklı 80evler Camii		Kozaklı
 3921256	3414465			
 3921366	3485341	Kozaklı Altınsu Camii		Nevşehir
 3921453	3499531	Fatih Camii		
+3921503	3414281	Kırşehir Özbağ Merkez Camii		Kırşehir
 3921886	3484388			
 3921897	3481697			
 3922286	3426198			
@@ -207,7 +215,7 @@
 3949482	3475882			
 3949644	3484229			
 3949829	3475091			
-3949849	3475249			
+3949849	3475249	Şefaatli çarşı camii derneği		
 3949851	3452762			
 3950148	3458554			
 3950227	3474860	İmamı Azam Camii		
@@ -266,7 +274,7 @@
 3962400	3409683			
 3962522	3490574			
 3962535	3447284			
-3962553	3496364			
+3962553	3496364	Emirci Sultan Turbesi ve Camii		
 3962694	3430708			
 3962760	3446875			
 3962945	3444966			
@@ -282,6 +290,7 @@
 3963753	3446795	Çarşı Camii		Yozgat
 3963893	3446687	Bedri Aydın Camii		Yozgat
 3963920	3447000	Molla Hüsrev Camii		Yozgat
+3963953	3447492	Karacaşar mahallesi camii		Yerköy
 3964005	3468159			
 3964298	3446905	Ofis Camii		Yozgat
 3964299	3447566	Ebubekir Camii		Yozgat
@@ -309,11 +318,12 @@
 3967368	3498152			
 3968151	3458895			
 3968186	3438719			
-3968819	3465385			
+3968819	3465385	Saray Kasabasi Nadir Camii		
 3969396	3414004			
 3969547	3440647			
 3969586	3488237			
 3969677	3478918			
+3969679	3439530	Molla Hüsrev Camii		
 3969701	3466791			
 3969729	3414026			
 3969745	3491049			
@@ -344,11 +354,12 @@
 3977016	3418150			
 3977294	3460371	Dayılı Camii		
 3977310	3472764			
-3977542	3479814			
+3977542	3479814	Erdoğan Akdağ Camii		
 3978320	3451046			
 3978763	3414448			
 3979376	3490737			
 3979539	3477978			
+3979553	3477621	Hz Bilal Camii		Yozgat
 3979733	3476270			
 3980105	3478160			
 3980304	3479016			
@@ -368,10 +379,12 @@
 3981502	3480007	Namazgah Cami		Yozgat
 3981551	3481452			
 3981608	3480955	Şeyh Hacı Ahmed Efendi Cami ve Türbesi		
+3981642	3481242	Seyhzade Camii		Yozgat
 3981671	3480409			
 3981705	3479553			
 3981710	3482356			
 3981738	3480126	Cevizli Pınar Cami		Yozgat
+3981754	3479708	Şahin Sitesi Camii		Hacı Eyüp Sk. No:30، Yozgat
 3981905	3480693	Nakıp Zade Cami		
 3982021	3481320			
 3982029	3480762	Hamamcıoğlu Cami		Yozgat
@@ -396,6 +409,7 @@
 3982702	3479985			
 3982715	3480730			
 3982725	3483776			
+3982759	3479454	Yozgat Merkez Mehmet Hulusi Efendi Mah. Hz.Ebubekir Sıddık Camii		mehmet hulusi efendi mah، Yozgat
 3982768	3481672	Hazreti Osman Cami		Yozgat
 3982779	3479221	Eyüp Sultan Cami		Yozgat
 3982781	3479582			
@@ -447,7 +461,7 @@
 3993615	3479352			
 3994109	3409966			
 3994208	3402612			
-3994330	3403313			
+3994330	3403313	Delice Merkez Fatih Camii		
 3995139	3402868			
 3995191	3415499			
 3995459	3432772			

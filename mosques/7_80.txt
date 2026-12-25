@@ -1,19 +1,33 @@
 701362	8066764	Masjidhun Nooraniyyah Thaikkah		
+702689	8027310	An-Noor Jumma Masjid		yatiyanthota,garagoda، Yatiyantota
+702904	8030364	An-Noor Jumma Masjid		yatiyanthota,garagoda، Yatiyantota
 704443	8052788	Selam Bridge Jumma Masjid		
 704909	8052789	Masjid Al Noor		
 704920	8053083	Al Jamiyathul Islamiyyah		
 705169	8053194	Masjid Yousuffiyah		
+705225	8053045	Town Jumma Masjid Nawalapitiya		Soysakela road، Nawalapitiya East
 705351	8053456	Town Jumma Mosque		Soysakelle road، Nawalapitiya
 705367	8053137	Zaviyyah Mosque		
+705411	8052939	Mohideen Jumma Masjid Nawalapitiya		ِAmbagamuwa Road، Nawalapitiya North
 705461	8053218	Dharul Uloom Hashimiyyah		
 705479	8053190	Mohideen Jumma Masjid		
 705625	8057123	Masjidhul Minhaj (Jumma Masjidh)		Hurihela Road
 705768	8056735	Masjidhul Hijra		Hurihela Road، Hapugastalawa
 706151	8056843	Masjidhul Noor (Jumma Masjidh);Al Hamidhiyyah Arabic College		Downside Road، hapugastalawa
 706373	8054601	Mallanda Mosque		
+706615	8057180	Abu Bakkar Siddeeq Jummu'aa Masjidh, Hapugastalawa		Abu Bakkar Siddeek Jumma Masjidh، Hapugastalawa
+706667	8056670	Abu Bakkar Siddeeq Jummu'aa Masjidh, Hapugastalawa		Abu Bakkar Siddeek Jumma Masjidh، Hapugastalawa
 708018	8067181			
+708211	8027209	Kannattota Munawwara Jummah Mosque		Kannattota
+709759	8011217	Muhiyaddeen Jumma Masjid		Muhiyaddeen Jumma Masjid، Gampaha District
+710601	8063725	Pussellawa Jummah Mosque		Pussellawa
+711638	8006620	Masjidul Ibrahimiya		Nabiritta Watta, Thihariya, Kalagedihena، Kalagedihena
+712890	8007244	Jamiuth Thowheedh Jumma Mosque		A10، Thihariya North
+714456	8046119	Wilpola Jumma Masjid		Wilpola، Aranayaka
+715324	8012911	Masjidul Jamiel Khairath Grand Jummah Mosque		Muslim Masjid Bus Stop, Pasyala - Attanagalla Rd، Ellakkala West
 716408	8045967	Mawathagoda Jummah Mosque		Mawanella-Aranayaka-Horawala Road
 716471	8056837	Town Jumma Masjid		
+716619	8072449	Al Husna Jumma Masjid Pallegama Deltota		Pallegama Deltota، Deltota
 716886	8057317	Jummah Masjid		Zahira College Rd، Gampola
 717095	8057502	Kahapitiya Jummah Masjid		Peradeniya-Badulla-Chenkaladi Road، Gampola
 717168	8012581	Baitul Basit Mosque		Colombo - Kandy Road، Pasyala
@@ -23,30 +37,46 @@
 717410	8050007	Town Masjid		
 717469	8045124	Wilpola Jummah Mosque		
 717470	8045124	Al manar jummah Masjith		Wilpola - Dippitiya Road
+717538	8050643	Hijragama Thakkiya Masjid		Hijragama، Gampola
+717538	8070813	Al Masjidul Jamiun Noor Medhakekila		Medakakila، Deltota
 717840	8050083	Hemmathagama Grand Mosque		
+719259	8055079	Watadeniya Town Jumma Mosque		
+719316	8010654	Al-Masjidul Subhani Grand Mosque		Corner Ibrahim Avenue, Al-Masjidus Subhani, Abdul Carder Mawatha، Gampaha Distri
 719470	8011089	"Al Masjidus Sook, Kal-Eliya"		
 719728	8066909	Masjidul Akram - Jumma Mosque		
+719983	8015920	wewaldeniya jummah masjid		
 720665	8058652	Masjidur Rahman Jummah Masjid		Muruthagahamula
+720847	8058473	Masjidul Lamih Jumma Masjid		Mosque Rd، Kandy District
 722087	8058814	Al Hudha Jummah Masjid		Meewala Deniya
 722099	8056803			
 722784	8019994			
 724474	8044910	Keraminiya mosque		
+724651	8044403	Al Muneera Masjid - Official		Thalgaspitiya, Aranayaka, Sri Lanka، Mawanella
 724824	8044646	Al-Noor Jum'aah Masjidh		Mawanella
+724974	8048066	Masjidhur Rahman Grand Mosque		Kandy - Colombo Rd، Kegalle District
+725258	8034229	kegalle jumma Mosque		Kegalle، Ranwala
 725380	8045486	Masjidul Hudha jumma Mosque		
 725450	8060107	Peradeniya University Mosque		
+725822	8044579	Mahawathe Jumma Mosque		
+726007	8021569	Nangalla Jummah Masjid 🕌		Kegalle District
 726080	8054042			
+726203	8021664	Nangalla Jumma Masjid		Nangalla، Warakapola
 726849	8062167	Heerassagala Jummah Mosque		
 727789	8063385			
+728308	8030133	Masjid Al-Abrar		143/7 maradana rated beruwala, Beruwala، Beruwala
 728603	8062355	Katukele Jumma Masjid		
 728637	8066029			
-729119	8063090			
+729119	8063090	Malay Jumma Masjid මැලේ පල්ලිය		
 729152	8063611	Malay Military Mosque		
-729471	8063681			Kotugodella Veediya، Kandy
+729471	8063681	Hanafi Mosque		Kotugodella Veediya، Kandy
 729472	8055917	Ismathenna Old Jumma Mosque		
+729494	8063776	King's Street Jumma Mosque		King Street، Kandy
+729501	8031053	Masjidul Abraar		Batuwatta
 729543	8056152	Masjidussulh		
 729600	8055617	Dehianga Jumma Mosque		
 729641	8055741	Rawahiya Arabic collage		Dehianga Road، Kandy
 729765	8085188	Jumma Mosque		Hunnasgiriya
+729831	8063536	Meera Maccam Jummah Masjid		2 Wariyapola Sri Sumangala Mawatha، Kandy
 729901	8055559	Nikakolla Masjid		
 730190	8055616	Masjid-ul Hudha		
 730436	8063342	Jamiul Khairath Jummah Masjid Mahaiyawa		
@@ -58,9 +88,16 @@
 732294	8062476	Katugastota Grand Mosque		
 732754	8066811	Jamiul Khairath Jumma Masjid		Katutasgota-Madawala-Bambarella Road، Madawala
 733080	8067038	Akbar Mosque		Bangalagedara Road، Madawala
+733339	8067085	Madawala Jamiul Khairath Jummah Masjid		kandy road، Madawala Madige
+734240	8065166	Masjidul Hikma		Udathalawinna madige، Kandy District
+735475	8003173	Al Masjidun Noor Jummah Mosque		Elabadagama Sinhala Maha Vidyalaya, Bammanna Road، Kurunegala District
 736522	8006245	Jamiul Hairath Jummah Masjith		
+736525	8061797	Asna Central Masjid		A9، Waragashinna
 736696	8062116	Azhariya jumma masid		
 736978	8061521	Grand Mosque		Grand Mosque Rd
+737096	8060223	Muneer Masjid		Kasawattha، Akurana
+737395	8061949	Kurugoda Jumma Masjid		Akurana
+738406	8061481	Masjidul Hudha		Malwanahinna، Akurana
 740495	8065301	masjidul Hudha Jumma Mosque		
 741189	8064386	Masjidul Noor Jummah Mosque		
 741634	8047572	Jamiuth Thowheed Jummah Mosque		Kurunegala - Kandy Road، Paragahadeniya
@@ -68,21 +105,27 @@
 741841	8064220	Maberiya Jummah Masjidh		
 742130	8063499	Ukuwela Town Masjidh		
 742916	8021447	Narammala Mosque		
+743333	8063330	Muhiyaddin Masjid		S.B.YALEGAMA MAWATHA, PORCELAIN ROAD، Warakamure
+746021	8061930	Town Mosque Matale Town		MATALE، Kandy
+746264	8046758	Jamiul Ashar Jummah Masjid Thalgaspitiya		THALGASPITIYA AMBAKOTE، Mawathagama
 746791	8062422	Gongawela Jumma Masjid		
 747045	8062721	Raheemiya Jumma Masjid		
 747254	8037982	Mosque		theliyagonna، Kurunegala
-747297	8062402			
+747297	8062402	Town Jummah Mosque		
 747604	8062272			
 747625	8033463	Mohideen Jumma Masjid		Malkaduwa
 747640	8038163	THELIYAGONNA JUMMA MOSQUE		"Kurunegala - Kandy Road,THELIYAGONNA"، Kurunegala
+747986	8038173	Jumma Masjid, Theliyagonna, Kurunegala		Theliyagonna, Kurunegala.، Kurunegala
 748975	8036392			
 749044	8036486	Malay Jumma Mosque		
 749965	8033982	Aswedduma Jumma Masjid		Aswedduma
 750813	8040654			
+752608	8043111	Bakmeegolla Jummah Mosque in Kurunegala		Dambulla Road Bakmeegolla Ibbagamuwa، Kurunegala
 754974	8037049	Hadirawala Mosque		Hadirawalana Road، Wellawa
 755975	8045823			
 761942	8024517			Chilaw Road، Wariyapola
 770915	8065335	Jumma Masjid		Dambulla Road، Naula
+785844	8065248	Dambulla Mosque		Dambulla
 789414	8011284	MASJID		BANJUL
 796518	8032679	Jumma Mosque		
 799085	8026824	Galgamuwa Mosque		

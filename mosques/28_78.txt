@@ -1,17 +1,78 @@
 2804021	7841419	Inayatpur Darga		inayatpur، aligarh
 2804440	7840751			
+2813071	7891050	Jama Masjid		Bilsi
+2819233	7838584	Madina Masjid		Gunnaur
+2826295	7840430	Masjid Babrala		Gunnaur
+2828266	7801056	Masjid Hazrat Ali		Qazi Wara، Shikarpur
+2830794	7893396	Shahi Badi Masjid		Eidgah - Bisauli Rd، Bisauli
+2840375	7810426	Hazrat Bilal Masjid		Seelampur، Anupshahr
+2842063	7835234	Jama masjid gawan		Jumma masjid، Gunnaur
+2845087	7878399	Badi Masjid		Jari Gate 202412، Chandausi
+2854539	7856350	Sunni Khateeja Tul Qubs Masjid		Mohalla Mangalpua, Sarai Tarin، Sambhal
+2854869	7856169	Bismillah Masjid		Saraitarin Link Road، Sambhal
+2854885	7856535	Masjid Abdul Qadar Khan		Sarai Tarin، Sambhal
+2855074	7856469	Sunehri Masjid		Sambhal
+2855117	7856379	Akbari Masjid		Jama Masjid Rd، Sambhal
+2855182	7856488	Laal Masjid		123/115, behind LAL MASJID، Sambhal
+2855318	7856245	Markaz Masjid		Saraitarin Link Road، Sambhal
+2855337	7856608	Hamza Masjid		Sambhal
 2858073	7856717	Shahi Jama Masjid		
+2858768	7857076	Kamboh Wali Masjid		Ajenty Choraha Hoj Bhadasra، Sambhal
+2859327	7856069	Tilango Wali Masjid		Sambhal Joya Marg, Deepa Sarai، Sambhal
+2859365	7856517	Masjid Dipa Sarai		Deepa Sarai، Sambhal
+2862322	7880132	Razaa Masjid		Bilari
+2863808	7864346	Masjid Mohallah Sadat		near imambada sharqi، Sambhal
+2868164	7878732	Masjid Station Wali		Bilari
+2870249	7851606	Masjid Imam Jafar Sadiq		Sambhal
 2871716	7828099	Jama Masjid Hasanpur		
 2871891	7828036	Jama Masjid		
 2872072	7827959	Masjid Kala Shaheed		
+2872122	7803234	Shia Jama Masjid		Rajheti، Garhmukteshwar Sub-District
 2872148	7827944	Masjid Gehri Wali		
 2872198	7828340	Majid Angoor wali		
 2872306	7828089	Masjid NABAWAN		
 2872335	7828048	Majid Bagh Wali		
 2872347	7828089	Masjid Bagh wali NABAWAN		
+2872393	7801935	Jama Masjid Harauda		Haroda، Garhmukteshwar Sub-District
 2872410	7828029	Masjid Pathar wali		
 2872470	7827838	Lal Masjid		
 2872515	7827744	Majid Bilal		
 2872539	7827770	Safia Masjid		
+2877485	7826865	Manota Masjid		Uchagoan Mantha Road، Hasanpur
+2880673	7876006	Rashid Masjid		M.I.G 20, Azad Nagar Rd، Moradabad
+2881054	7876864	Moti Masjid		Dheemri Road، Moradabad
+2882179	7861316	Mohammdiyah Masjid		Gate 5A, Payanti Kala Village Road, Paramount Enclave,Akhtar Complex,، Sambhal
+2882302	7856045	Sarbari Masjid Dhakiya Chaman		Amroha Sub-District
+2882602	7867228	Jama Masjid Pakbara		Republic of، Moradabad Sub-District
+2882629	7878249	Lajpat Nagar Masjid		Moradabad
+2882723	7878964	Hazeere Wali Masjid		Maqbara 2nd Katghar Beech Hazeera، Moradabad
+2882940	7879097	Bari Masjid Maqbara		Moradabad
+2882995	7878967	Gosiya Masjid		Moradabad
+2882995	7879178	Nal Wali Masjid		Barwalan Ka Tiraha, Jama Masjid Road، Moradabad
+2883122	7878246	Markas Mosque		Moradabad
+2883196	7878980	Khwaja Mustufa Masjid		Moradabad
+2883233	7877960	Chand Masjid		Moradabad
+2883271	7877848	Harichug Wali Masjid		Moradabad
 2883365	7879192	Jama Masjid		Moradabad
+2883522	7878005	Shahi Masjid		Faiz Gunj-Government College Rd، Moradabad
 2883590	7878867	Quile Wali Masjid		Moradabad
+2883841	7877634	Lal Masjid		Lal Masjid Raod، Moradabad
+2884014	7877618	Kuiyan Wali Masjid		146, Bara Rd، Moradabad
+2884087	7877722	Masjid Takhat Wali		Mohd Ali Road, Ghurathy، Moradabad
+2884150	7877117	Gurhatti Wali Masjid		Moradabad
+2884203	7882502	Masjid QILA		Moradabad Kashipur Road, Barwara Mazra, Moradabad Sub-District 244001, India، Mo
+2885399	7869844	Mansoori Masjid		Mansoori Masjid Khadana، Moradabad
+2888246	7890895	Masjid Ek Minar Sarkara Khas		Sarkara Khas، Moradabad Sub-District
+2888897	7873872	Sabri Masjid		Sabri Masjid Rd، Moradabad
+2889323	7800072	Muhammadi Masjid		Mawana
+2889771	7846906	Lal Masjid		Amroha
+2889894	7846601	Masjid Chilla		144، Amroha
+2890301	7846981	Ashraful Masjid		Shia Jama Masjid, Maulana Mohammad Ibadat Rd، Amroha
+2890330	7846785	Masjid Jhandashaheed		Mohalla Maja Pota، Amroha
+2890388	7847081	Masjid Gher Munaf		Amroha Main Market, Mohalla Maja Pota، Amroha
+2890522	7846535	Jama Masjid Amroha		Shahvilayat Rd، Amroha
+2890610	7891209	Madina Masjid Khairkhata		Patupura، Moradabad Sub-District
+2892375	7823464	Choudhary Wali Masjid		Salik seth building, near choudhary wali maajid، Dhanaura
+2892533	7823391	Jama Masjid		Peerzadjan، Dhanaura
+2892644	7823217	Lal Masjid		Dhanaura
+2894839	7882742	Noori Masjid Ghas Mandi Bhojpur		Ghass، Moradabad Sub-District

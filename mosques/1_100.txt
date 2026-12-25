@@ -1,14 +1,70 @@
 106406	10006909	Masjid Nurul Huda		
+106450	10052892	Surau MZA Sei Emas Kepenuhan		Kepenuhan
 106516	10010667	Mesjid Baburrohman		
 106639	10011952	Mesjid Jami'atul Muslimin Gunung Intan		
+106668	10068034	Masjid Jami' Al-Ikhlas		Bonai Darussalam
+106712	10015855	Masjid Raya Al-Miftahul Jannah		Jl. Tambusai، Rokan Hulu
+107295	10053902	Masjid Al-Isti'ala		Kepenuhan
+108082	10024302	Masjid Al Islah Dalu Dalu		Rokan Hulu
+108216	10053904	Masjid Al-Madjid		Rokan Hulu
 108502	10033997	Masjid Al-Anwar		
+108699	10055363	Masjid Al-Hidayah		Jl. Syekh Abdul Wahab Rokan، Rokan Hulu
+108825	10055369	Masjid Baiturrahman Usau Kota Tengah		Usau، Kotatengah
+109019	10054878	Masjid As Salam		Jln. Sawah، Rokan Hulu
+109345	10056006	Masjid Baiturrahman Usau Kota Tengah		Usau، Kotatengah
+109873	10059241	Masjid Darul Islam		Kepenuhan
+110147	10059925	Masjid Raya Tajul Islam, Pasir Pandak		Pasir Pandak، Kotatengah
+110443	10059332	Masjid Raya Tajul Islam, Pasir Pandak		Pasir Pandak، Kotatengah
+114525	10064359	Masjid Baiturrahman		Dusun UPT III PIR Trans, Kepenuhan، Kepenuhan
+115811	10021791	Masjid An Nur		Kud Kota Bangun، Kotabangun
+120595	10026290	Masjid Raya Al-Ittihad		Rokan Hulu
+124176	10035622	Masjid LDII Baitul Atiq Bangun Jaya		Pasir Pangaraian
+125266	10036936	Masjid Raya Sultan Zainal Abidin Syah		kasi, Jl. Raya Rantau Kasai، Rokan Hulu
+136860	10041422	Masjid Baitul Makmur		Jalan Riau Ujung 15، Pekanbaru
+137452	10033666	Masjid Raya Nurul Iman		Tambusai Utara
 138523	10095937	Masjid Taqwa Sekapas		
 148245	10081314	Masjid Raya Manggala Kota		"Menggala Sakti, Tanah Putih"، Rokan Hilir
 151879	10098124	Masjid Al-Istiqamah Sintong		
 155731	10088807	Mushalla At-Taqwa		
+159984	10095958	Masjid Nurul Iman		Jl. Mutiara، Tanah Putih
+160339	10097523	Masjid Al Muhajirin Kampus IPDN RIAU		KAMPUS IPDN ROKAN HILIR Jl. Lintas riau -sumut km. 167 banjar XII ujung tanjung 
+163829	10090121	Masjid Nurul Ikhwan		Jl. Lintas sumut pematang binjai، Bangko Pusako
+166365	10044740	Masjid Baittur Rahman		Simpang Pujud، Rokan Hilir
+166896	10076434	Masjid Jami' Abdurrahman		Jl. Lintas Sumatra No.km12، Bangko Pusako
+167098	10080376	Masjid Al-Anshor		KM 8، Bangko Pusako
+167403	10049357	Masjid Al Amin		Bagan Sinembah
+167811	10041894	Masjid Nurul Iman		Jl. Nangka No.kelurahan، Bagan Batu
+168346	10042940	Masjid Jami' Nurul Hidayah		kota، Rokan Hilir
+168407	10082360	Masjid Raya Al-Awwalin, KM 5		Bangko Pusako
+168533	10083842	Masjid Rayaannur Bagan Batu		Jl. Jend. Sudirman، Rokan Hilir
+168710	10071986	Masjid Al-Istiqomah		Jl. Lintas Sumatera Sumut No.KM 19، Rokan Hilir
+169580	10069400	Masjid Baiturrahman		Bangko Sempurna, Kec. Bangko Pusako Km.. 2,2، Rokan Hilir
+169792	10040866	Masjid Raya An-Nur		Jl. Lintas Sumatera، Rokan Hilir
+170245	10066068	Masjid Nurul Iman		Balai Jaya
+170939	10028683	Masjid Nurul Idzni		Labuhanbatu Selatan
+170989	10039745	Masjid Nurul Yaqin		Rokan Hilir
+171477	10039234	Masjid Al Fath		Rokan Hilir
 171794	10041300	Mesjid At Taqwa		
 172193	10099965	Musholla Al-Ikhlas		
+175417	10000301	Masjid Al Khairiyah		Jl. Kota Pinang - Gunung Tua No.44444، Labuhanbatu Selatan
+176474	10058326	Masjid Asy Syafii		
+177539	10041071	Masjid Sabilul Jannah		Bagan Sinembah Raya
+177672	10040917	Masjid Fastabiqul Khairat		Bagan Sinembah Raya
+183466	10018332	Masjid Ar-Raudha Pinang Awan		Simpang PT. Milano, Pinang Awan، Labuhanbatu Selatan
+185898	10014552	Masjid Baiturrahman Aek Batu		Jl. Lintas Sumatera، Labuhanbatu Selatan
+186126	10029600	Masjid Nurul Syahada		Rokan Hilir
+187715	10018819	Masjid Miftahul Huda		Labuhanbatu Selatan
+188249	10005425	Masjid Basilam Baru		Desa، Labuhanbatu Selatan
+188474	10095096	Masjid Al-Huda		Jl. Lintas Bagansiapiapi - Ujung Tj.، Rimba Melintang
+188860	10009167	Masjid Al-Hikmah Kampung Banjar		Jln.Kampung Banjar 1 Kelurahan/Kecamatan Kotapinang Labuhanbatu Selatan، Labuhan
 189055	10008789			
-189486	10007243			
+189232	10009289	Masjid Raya Al Musthafa		Jl. Masjid Raya، Labuhanbatu Selatan
+189402	10008846	Masjid Utsman bin Affan		Jl. Bukit Kota Pinang Gang Uncu، Labuhanbatu Selatan
+189486	10007243	Masjid Amaliyah Simaninggir		
+189632	10018785	Masjid Nurul Iman		Unnamed Road، Labuhanbatu Selatan
+189676	10008997	Masjid Taqwa Muhammadiyah		Jl. Kalapane، Labuhanbatu Selatan
+189780	10008454	Masjid Jamik Kotapinang		Jalinsum Bedagai Kotapinang، Labuhanbatu Selatan
 189976	10009033			
 190113	10008751			
+193815	10009341	Masjid Baiturrahman Blok Songo Kota Pinang		Aek Nabara-Simpang Kota Pinang، Labuhanbatu Selatan
+195964	10076448	Masjid Arrahman		PT. Jatim Jaya Perkasa، Pekaitan

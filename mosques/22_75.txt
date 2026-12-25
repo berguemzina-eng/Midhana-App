@@ -1,9 +1,39 @@
+2212716	7561125	Sufi Masjid		Kasrawad
+2212780	7560983	Jama Masjid		Kasrawad
 2217536	7565871	masjid		
+2223417	7508718	Jamali Masjid		Manawar
 2233024	7540203	Mosque of Malik Mughis		
 2234841	7539737	Jami Masjid		
+2235790	7539208	Dilawar Khan's Mosque		Dilawar Khan's Mosque, Jahaj Mahal Internal Rd، Dhar Sub-District
+2259055	7529507	Jama Masjid Baba Kamal		Dhar
+2259374	7530164	Dhar Bus Stand Masjid		Dhar
+2259761	7530199	Rehmat Masjid		Ghoda Chopati، Dhar
+2261281	7568213	Nuri Jama Masjid		Rauab Road، Dhar Sub-District
+2269050	7588727	Gulzaar Colony Masjid		Mathurawala Colony, Madina، Indore
+2269204	7588520	Fatma Masjid		Indore
+2269293	7588854	Ya Rasool Allah Masjid		22-A، Indore
+2269351	7585501	New Saifee Nagar Masjid		New Saify Nagar, Ashoka Colony, Nandanvan Colony، Indore
+2269440	7588671	Madina Masjid		Madina Nagar, Azad Nagar، Indore
 2269641	7585667	Bohra Mosque		A B Road، Indore
 2269695	7585459	Gulzar colony masjid (mosque)		
+2270441	7584940	Karbala Maidan Masjid		Karbala Ground, Triveni Colony، Indore
+2270807	7587431	Anjuman Islahul Muslemeen Jama Masjid		Indore
+2270823	7580648	Masjid E Ya Rasool Allah		umar ,masjid, 164, Dhar Rd, near celebration garden، Indore
 2270881	7584493	dargah sarif		indore
+2271338	7584779	Zakariya Masjid		32 Tatpati, Kasera Bakhal Rd, near Kagdipura Road، Indore
+2271559	7585132	Minar Masjid		128, Jawahar Marg, Sanghvi Market, Kadhav Ghat, Jawahar Marg، Indore
+2271564	7586288	Pakki Masjid		32/1، Indore
+2271819	7584629	Lohar patti masjid		Indore
+2272004	7584608	Hari Masjid Malharganj		Ram Gunj Main Road، Indore
+2272038	7584797	Jama Masjid Indore		Indore
+2272162	7589582	Tilak Nagar Masjid		Kanadia Road, Savindnagar, Vinoba Nagar, Sanvid، Indore
+2272213	7585317	Masjid Bazariya		Indore
+2272342	7584605	Kaali Masjid		Agrasen، Indore
 2272406	7588669			
+2272413	7586236	Masjid Chamda Godam		Jail Rd, Devi Ahilya Marg، Indore
+2272518	7586439	Ghadi Wali Masjid		Nayapura Main Rd، Indore
 2273006	7589440	Sri Nagar Colony Masjid		
 2273085	7591328	Ayesha Masjid		
+2273255	7589411	Umme Haani Masjid		N-37B، Indore
+2273494	7591978	Madina Masjid		Madina masjid, B101، Indore
+2273579	7591113	Bangali Colony Masjid		Nahar Shah Wali Road, Bengali Colony, Habib Colony, Khajrana، Indore

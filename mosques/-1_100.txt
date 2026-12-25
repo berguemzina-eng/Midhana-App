@@ -1,19 +1,26 @@
+-99567	10036971	Masjid Raya Teluk Bayur		Padang
 -99440	10038576	Mushola Ikhwanul Muslimin		
 -99218	10038355	Masjid Nurul Jannah		
 -98989	10036397	Mushola Raudah		
 -98956	10036022	Mushola Yusuf		
 -98803	10036133	Masjid Taqwa		
 -98709	10068037	Musola		
+-98655	10038199	Masjid Nurul Ikhlas		Padang
 -98608	10040042	Masjid Jabal Tariq		
 -98551	10036219	Masjid Nurul Ikhsan		
 -98466	10038417	Masjid Raya Taghrib		
+-98251	10071545	Masjid Nurul Iman		Kampung Batu Utara,Kampung Batu Dalam, Kec.، Solok
 -98235	10038265			
 -98215	10039927	Masjid Nurul Hidayah		
+-98163	10038930	Masjid Darul Dzikir		Jl. Pampangan، Padang
 -98163	10040133	Masjid Jami Quatul Ummah		
 -98108	10039525	Masjid Jihad Muhammadiah		
+-98103	10038676	Masjid Baitul Makwa		Padang
 -98087	10040216	Masjid Al Munnawarah		
 -98064	10040514			
--98009	10038491			
+-98009	10038491	Masjid Syukur		
+-97895	10039073	Masjid Ikhlas Muhammadiyah		Jl. Pampangan No.23، Padang
+-97893	10040067	Masjid Darul Hikmah		Jl. Intan IV No.VI، Padang
 -97893	10040470	Masjid Baitul Makmur		
 -97830	10040609	Masjid Jabal Nur		
 -97826	10039616	Masjid Nurul Ikhlas		
@@ -23,22 +30,33 @@
 -97675	10040395	Mushola Surau Zam Zam		
 -97539	10040230	Masjid Ikhwanul Muslimin		
 -97446	10040543	Masjid Nurul Ikhsan		
+-97395	10037695	Masjid Muhajirin		Jalan Sutan Syahrir Gang Muhajirin Mata Air، Padang
+-97299	10038789	Masjid Al Muhajirin		Perum. Jala Utama Kel. Parak Laweh، Padang
+-97277	10038192	Masjid Darussalam		Jl. Kolam Indah Raya No.2، Padang
 -97270	10040310	Masjid Nurul Salam		
+-97218	10038669	Masjid Bahrul Hidayah		Jalan Ikan Pari 3، Padang
 -97155	10038033	Mesjid Darussalam		
 -97139	10040509	Masjid Thaibah		
+-97100	10039088	Masjid Baitun Ni'mah		Padang
+-97060	10071783	Masjid Al Ihsan Salayo Tanang		jorong data، Solok
+-97026	10038126	Masjid Darul Hikmah		Komplek Cendana Tahap 5 Koto Baru, Kecamatan Lubuk Begalung، Padang
 -97020	10039165	MASJID AT TAQWA		
 -97002	10038524	Masjid Al-Quait		
 -96970	10039045	MASJID MUKHSININ		
 -96944	10046363	Mushola Uswatun Khasanah		
 -96937	10038836	Masijd Baitul Arafah		
+-96906	10041021	Masjid Thaibah Batu Kasek		Jl. Bandes Batu Kasek, RT.01/RW.01، Padang
+-96877	10040108	Masjid An Najmi		Jl. Batuang Taba، Padang
 -96832	10036328	Masjid Zabadin		
 -96778	10038975	MASJID AL MUHAJIRIN		
 -96763	10039044	MUSHOLA AL HUDA		
 -96759	10039160	MASJID AL FURQAN		
 -96745	10038988	MUSHOLA ASSABIRIN		
 -96717	10038979	MUSHALA JIHADUL MUSLIMIN		
+-96699	10040974	Masjid Nur Janah		Jl. Kp. Jua Jl. Bandes Batu Kasek، Padang
 -96697	10039059	MUSHALA RYADUL JANNAH		
 -96686	10035132	Masjid Al Mukharamah		
+-96671	10038835	Masjid Raya Banuaran		Banuaran، Padang
 -96616	10041933	Masjid Jabal Qudus		
 -96613	10035771	Masjid Nurul Huda		
 -96604	10039452	SURAU AS SA'ADAH		
@@ -48,15 +66,26 @@
 -96578	10059338	Masjid Aburrahman		
 -96536	10036970	MUSHOLA TJABAL TSUR		
 -96533	10039646	Masjid Raya Nurul Iman Buah Patai		
+-96529	10037119	Masjid Darussalam Seberang Palinggam		Seberang Palinggam، Padang
+-96494	10038715	Masjid Muta'allimin Banuaran		Jl. Raya Banuaran No.1، Padang
 -96445	10037246	MUSHOLA DARUS SYUHADA		
+-96402	10035489	Masjid Syariatul Ihsan		Jl. Berok l No.40، Padang
 -96400	10041051	Masjid Al-Rasul		
+-96397	10041872	Surau Baitul Hikmah		Padang
+-96378	10039962	Masjid Baiturrahman		Jalan Batung Taba، Padang
+-96363	10035211	Masjid Madinatul Munawwarah		Berok, Tapi Laut Muaro، Padang
+-96361	10061922	Mushola Nurul mukmin		Solok
 -96345	10039315	At-Taubah Mosque Wisma Utama		
 -96340	10036395	Masjid Al Mubarok		
 -96315	10037000	MASJID DARUSSALAM		
 -96304	10036867	MUSHOLA NURUS SHABAH		
+-96297	10038480	Masjid Syuhada		Jl. Raya Koto Baru No.75، Padang
 -96293	10047749	Masjid Ilmul Yaqin		
 -96264	10039017	Mesjid Al-Muhajirin		
+-96254	10038136	Masjid Ishlah Pariangan		Jorong Pariangan, Nagari Pariangan, Kab Tanah Datar، Tanah Datar
 -96242	10039429	MASJID SURAU ZAM-ZAM		
+-96230	10038030	Masjid At-Taubah		Raya RT 01 RW 03, KEL. KEC. LUBEG, Jl. Koto Baru I، Padang
+-96228	10039536	Masjid Mukhlisin		Jalan Pulau Air, Rt.03، Padang
 -96205	10046252	Masjid Nurul Iman		
 -96179	10037336	Masjid Darussalam		
 -96159	10036972	Masjid Amal		
@@ -66,6 +95,7 @@
 -96113	10036785	Mushola Batu		
 -96112	10047536			
 -96079	10061309			
+-96060	10036874	Masjid Darussalam		Jalan Pemancungan, Pasa Gadang, Padang Sel، Padang
 -96052	10035321	Masjid Al-Hakim		
 -96037	10037494	Masjid Al-Jadid		
 -96036	10057784	Masjid Hj Alisma Alius		
@@ -74,6 +104,7 @@
 -95988	10048557	Mushola Nurul Ikhlas		
 -95975	10038215	Masjid Al Ijtihad		
 -95969	10036989	Mushola Melati		
+-95960	10040079	Masjid Al-Qadar		Jl. Dalam Gadung No.66، Padang
 -95955	10039940	Masjid Al Ikhlas		
 -95950	10035870	Masjid Jami Ansharullah		
 -95939	10036853	Masjid Raya Pasa Gadang		
@@ -82,23 +113,31 @@
 -95925	10037613	Masjid Baitul Atiq		
 -95922	10036693	Puskesmas Pembantu Pasa Gadang		
 -95911	10039763	mushala nurul hudda		
+-95897	10039131	Masjid Nurul Iqdam		Jl. Gurun Laweh، Padang
+-95892	10046709	Masjid Nurul Iman		Kelurahan، Padang
 -95892	10048050	Musala Muhajirin		
 -95890	10036716	Mushola Sumpur		
 -95881	10036556			
+-95864	10036094	Masjid Jami' Nurush Shadiqin		Jl. Tepi Pisang No.91، Padang
 -95851	10040182	Masjid Nurul Huda		
 -95840	10037822	Masjid Jabal Nur		
 -95827	10045171			
 -95818	10045795	Masjid Nurul Hidayah		
+-95776	10043014	Masjid Baiturrahman		Padang
 -95768	10040392	Masjid Buah Manggis		
+-95766	10038187	Masjid Assa'adah		Jl. Air mati Jl. Aur Duri، Padang
 -95760	10036048			
 -95754	10037072	Mushola Mardhotilah		
 -95723	10045160	Masjid Jamik Padang Besi		
 -95722	10040010	Mushala Khusnul Khatimah		
+-95718	10041814	Masjid Husnul Khatimah		Padang
 -95705	10039733	Masjid Nurussa'adah		
 -95703	10040724	Surau Cangkiang		
+-95703	10040845	Masjid Al-Anhar		Padang
 -95698	10039885	Musala Nurul Yaqon		
 -95695	10039587	MASJID UPI		
 -95686	10036051			
+-95675	10046639	Masjid Raya Al Ittihad		Jalan Raya Indarung 25، Padang
 -95667	10039339	MASJID NURUL HUDA		
 -95665	10047764	Mushola Al Hijrah		
 -95656	10039460	MASJID AL MUJAHIDIN		
@@ -106,108 +145,156 @@
 -95630	10036786	Masjid Maryam		
 -95614	10048270	Masjid Nurul Hidayah		
 -95613	10046503	Mesjid Jabal Rahmah		
+-95606	10038583	Masjid Baitul Haadi		Jl. Aur Duri Indah، Padang
 -95591	10036730	Masjid Taufiq		
 -95585	10038863	MASJID DARUL DJAMIL		
--95584	10036408			
+-95584	10036408	Masjid Nailussaadah		
 -95584	10040600	Masjid Taqwa Muhammadiyah - Tanjung Saba		
 -95547	10039728	Mesjid Rahmah		Padang
 -95546	10037535	Masjid Al-Fath		
 -95539	10042168	Masjid Mujahidin		
--95528	10038242			
+-95528	10038242	Masjid Nurul Iman		
+-95523	10047279	Masjid Agung Al-Muhsinin		Jl. Datuak Parpatiah Nan Sabatang، Padang
 -95510	10037245			
+-95489	10036726	Masjid Nurul Iman		Jalan MH Thamrin,Alang Lawas Koto,Padang Selatan, PADANG, Indonesia، Padang
+-95489	10041177	Masjid Baiturrahmah		Jl. Tanah Sirah No.N0.63, RT.04 RW05، Padang
 -95485	10035881			
 -95484	10047114			
+-95483	10041874	Masjid Baitul Haadi		Jl. Taruko No.2، Padang
 -95472	10036225	Masjid Agung Nurul Iman		
 -95453	10036945	Masjid Raya Ganting		
 -95426	10047422	Masjid Al Itihad		
 -95415	10039543	MUSHOLA AL MUNARAH		
+-95410	10045361	Masjid Khairul Ummah		Padang Besi, Lubuk Kilangan, Komplek Griya Insani, Limau Manis Sel., Pauh، Padan
+-95409	10036613	Masjid Nailul Khairat		Jl. Thamrin No.30، Padang
+-95397	10041174	Masjid Raya Nurul Akhlak Cangkeh		Jalan Raya padang indarung, RT. 02 RW. 4، Padang
 -95352	10042077	Mushola Anajdi		
+-95340	10040875	Masjid Asmaul Husna		Perumahan Mentari & Pitameh Garden، Padang
 -95331	10039333	MASJID AL IHSAN		
 -95327	10039114	Masjid Baitul Amal		
 -95318	10041373	Masjid Baitu Salam		
 -95315	10041675	Masjid Nurul Akhlak		
--95312	10035306			
--95310	10061880			
+-95312	10035306	Masjid Al-Munawwarah		
+-95310	10061880	Masjid Raya Al Ikhlas Ar Rahman Arosuka		
 -95291	10047864	Masjid An Nur Syukur		
+-95287	10041886	Masjid Thayyibah Muhammadiyah Cangkeh		Jl. Raya Cangkeh No.12، Padang
 -95281	10040087	Musala Al Bina		
 -95240	10043039	Mushalla Uswatun Hasanah		
 -95199	10038905	Masjid Nurul Yaqin		
+-95191	10035694	Musholla Syarif		Jl. Belakang Tangsi I No.183، Padang
 -95186	10035979	Masjid Taqwa Muhammadiyah		Jalan M. Yamin، Kota Padang
 -95178	10038542	Masjid Al Hijrah		
 -95157	10042729	Masjid Nurul Ilmi		
 -95151	10042159	Masjid Nurul Hidayah		
--95120	10037616			
+-95145	10043623	Masjid Raya Jabal Rahmah PT. Semen Padang		Komplek PT. Semen Padang، Padang
+-95120	10037616	Masjid Istighfar		
 -95118	10035366	Masjid Al Muqamah		
 -95112	10039393	Masjid Raya Parak Karakah		
 -95108	10043384	MUSHOLLA RAUDHATUL JANNAH		
+-95104	10035783	Masjid Jami Darul Mujahiddin		pasar raya Kel, RW.4، Padang
+-95086	10038036	Masjid Al-Haddad		Padang
 -95086	10048020			
+-95082	10035558	Masjid Raya Al-Azhar Komplek Universitas Negeri Padang		Jalan Prof Dr Hamka، Padang
+-95076	10041372	Masjid Al Khair Padang		Tanah Sirah Piai Nan XX, Kec Lubeg، Padang
 -95068	10037439	MESJID		
 -95053	10041902	Masjid Al Ikhlas		
 -95050	10036643	Masjid Al Munawwarah		
+-95014	10037317	Masjid Al Kautsar		Jalan Air Camar، Padang
+-95009	10035291	Masjid Al Huda		Padang No.19، Padang
 -95000	10042914	Masjid Istiqomah		
 -94981	10037009	Masjid Al Irsyad		
 -94978	10044450	Masjid Al Kausar		
+-94976	10039038	Masjid Muhajirin		Komplek Puti Gando Permai Lubuk Indah Kubu Dalam Parak Karakah، Padang
 -94963	10043976	Masjid Ihsan Muhamadiyah		
 -94962	10042104	Masjid Assalam		
+-94960	10035568	Masjid Al Hidayah Plaza Andalas		Jl. Pemuda، Padang
+-94957	10037652	Masjid Jiran Saiyo		Parak Gadang 9 No.17، Padang
 -94925	10045180	Masjid Baitussalam		
+-94900	10041022	Masjid Al Hasanah		Jalan Tanah Sirah Nan XX، Padang
 -94886	10043012	Mushollah Baitullah		
 -94879	10043890	Masjid Mutatohirin		
 -94878	10038162	MUSHOLA NURUL YAQIN		
 -94877	10038066	MASJID AL HADAD		
+-94853	10035815	Nurul Islam Mosque		Jl. Kp. Jawa Dalam No.4، Padang
 -94853	10038451	Masjid Ar Rahman		
 -94844	10043583	Masjid Ikhlas		
 -94839	10036839	Masjid Baitul Ikhsan		
 -94810	10036823	masjid baitul ikhsan		
--94779	10035994			
+-94779	10035994	Masjid Mutathahhirin		
+-94773	10037479	Masjid Al-Jadid Padang Area		Jalan Sisingamangaraja، Padang
+-94766	10036467	Masjid Mubarak		Jl. H. Agus Salim، Padang
 -94762	10035341	Masjid Nurul Warshilah		
+-94749	10039306	Masjid Darussakinah		Komplek Filano Jaya 1، Padang
 -94733	10038215	MUSHALA DARUL MUTTAQIN		
 -94715	10044599	Masjid Al Hidayah		
+-94704	10038139	Surau Lakuak Padang		Tim، Padang
+-94683	10039870	Masjid Jamiatul Ibadah		Jl. Parak Karakah No.10، Padang
 -94647	10036600	Masjid Istiqamah		
 -94639	10036981	Masjid Babus Salam		
 -94636	10035631	Masjid Abrar		
+-94631	10038730	Masjid Jannatul Mukmin		gang 3، Padang
 -94607	10045093	Mushalla Al-Ikhlas		
+-94588	10039165	Musholla An Nur Halaqoh Padang Timur		Residence، Padang
+-94586	10040731	Masjid Baitul Ihsan		Padang
+-94562	10038381	Masjid Al-Jihad		Simpang Koto Tingga، Padang
 -94529	10037285			
 -94510	10061163			
--94481	10036473			
+-94506	10036771	Masjid Nurul Falah		Jl. Sawahan II No.13-17، Padang
+-94481	10036473	Mushola Miftahul Jannah		
+-94470	10039400	Masjid Baitul Jihad		Filano Parak Karakah، Padang
 -94454	10038013	Masjid Nurul Amin		
 -94445	10038239	Masjid Trantang		
 -94434	10035552	Masjid Nurul Ulya		
--94433	10036107			
+-94433	10036107	Masjid Jihad Kp Perak		
 -94431	10041288			
 -94412	10041481			
 -94397	10037818			
 -94394	10037907	Mesjid Nurul Ilmi		
 -94387	10036498	Masjid Darul Ulum		
+-94385	10040323	Masjid Al Ishlah		Jl. Pisang No.53، Padang
 -94384	10037563	Masjid Ukhuwwah Muhammadiyah		
 -94378	10037052			
+-94371	10037202	Masjid LDII Baitul Munir		Jl. Jawa No.7b، Padang
 -94338	10035271	Masjid Asra Al' Bakhri		
+-94290	10035915	Masjid Baiturahman		Padang
 -94284	10036823			
+-94257	10037364	Masjid Al-Minangkabawi		Jl. St. No.1، Padang
 -94254	10036980			
+-94241	10036362	Masjid Baiturrahman Jati V		Jl. Jati IV No.2، Padang
 -94216	10037090			
+-94215	10043079	Pondok Tahfidz Nabawi - by Yayasan Nabawi Islamic Center		Jalan Sungai Belang 10، Padang
 -94203	10042369			
 -94189	10045686	Masjid Darul Ulum		
+-94170	10044383	Masjid Bahrul Ulum		Jl. Kalumpang، Padang
 -94167	10036069	MASJID ATTAQWA		
 -94163	10037832	Mushalla Firdaus		
 -94140	10045921	Masjid Almarhamah		
--94137	10062703			
+-94137	10062703	Masjid Nurul Hidayah		
 -94133	10043123			
 -94096	10041741			
 -94093	10035260	Mushalla Al Ikhlas		
+-94075	10046590	Masjid Al-Ikhlas LIK Ulu Gadut, Kel. Limau Manis Selatan, Kec. Pauh, Padang		Padang
+-94074	10040958	Masjid Uswatun Hasanah		Jl. Lubuk Gajah No.50، Padang
 -94069	10042767			
 -94065	10037918	Mushalla Jihad		
+-94052	10039840	Masjid Muslimin Padang		Jl. Lubuk Ipuh، Padang
 -94050	10038196	Masjid Raya Andalas		
--94036	10035838			
+-94036	10035838	Masjid Sahara Padang Pasir		
+-94020	10036403	Masjid Al Furqan Muhammadiyah		Jl. Abdul Muis، Padang
 -93998	10038410	Mushalla Suwarul Hayat		
 -93988	10038674	Mesjid		
 -93981	10035725	MASJID TAQWA		
+-93969	10036688	Masjid Darul Muttaqin		Jl. Minahasa Raya، Padang
 -93959	10036894	Masjid Dawaul Ilmi		
 -93955	10038799	Masjid Al-Furqon		
 -93948	10040024	Mesjid Raya Al Mutaqien		
+-93945	10044199	Surau Taqwa		Padang
 -93944	10037682	Masjid Al-Hidayah		
 -93941	10037941	Masjid Khairul Mannar		
 -93931	10037890	Mushalla Sakinah		
 -93927	10038905	Masjid Al-Iman		
 -93914	10043088			
+-93883	10037361	Musholla Nurul Haq		jalan Nurul Haq tepi bandar bekali utara، Padang
 -93866	10035162	Masjid Al Kamil		
 -93839	10038096	Masjid Ikhwatul		
 -93819	10035486	MASJID AL WUSTHA		
@@ -215,43 +302,67 @@
 -93810	10038490	Masjid M.Nur		
 -93803	10035981	Masjid Baitul Auliya Kantor Gubernur SUMBAR		Jl Komplek Kantor Gubernur Sumatera Barat، Padang
 -93795	10043366	Masjid Nurul Huda Simpang Piai		
+-93794	10036528	Masjid Al-Mukarramah		Jati - Baru، Padang
+-93775	10045243	Masjid Nurul Haq		Komp. Rindang Alam RT. 02 Kel. Koto Luar Kec. Pauh، Padang
 -93773	10037854	Masjid Amilin		
--93765	10037395			
--93756	10041644			
+-93765	10037395	Masjid Al-Ikhwan		
+-93759	10040640	Masjid Arafah		Jl. Djamaluddin Wak Ketok، Padang
+-93756	10041644	Masjid Istighfar Pulau		
 -93728	10036000	Masjid Kantor Gubernur		
 -93721	10035312	Mushola Al Hidayah		
 -93700	10036627	Mesjid Baitul Mukminin		
+-93640	10036005	Masjid Komp Polda		Padang
+-93608	10035345	Masjid Nurul Ihsan		Jalan Purus Utara, Purus, Padang Bar، Padang
+-93604	10036430	Masjid Ar-Raudah		Padang
 -93590	10036296			
 -93581	10035765	Masjid Fathul Jannah		
+-93577	10039180	Masjid Raya Kebenaran		Jl. Dr. Moh. Hatta، Padang
+-93566	10036972	Masjid Al-Huda		Jalan Jati Koto Panjang 35، Padang
 -93548	10035607	MASJID AL HIDAYAH		
+-93531	10035838	Masjid AT TAQWA Korem		Jl. Padang Pasir No.Selatan، Padang
 -93528	10038954			
+-93526	10039663	Masjid Jami'aturrahmah		Jl. Pepaya، Padang
 -93494	10037522	Mesjid Al Hikmah		
--93472	10037278			
+-93489	10036352	Masjid Al-Firdaus		Jalan Sikaladi، Kota Padang
+-93472	10037278	Masjid Al Jihad Parak Salai		
 -93455	10035938	Masjid Al Marhamah		Jalan Ujung Gurun
 -93437	10038861	Masjid Al Jamiah		
 -93403	10040287	Masjid Al Hidayah		
 -93377	10039788	Mushola Istiqlal		
+-93375	10039971	Masjid Jamiek Pauah		Pasar ambacang، Padang
 -93344	10036477	Masjid Nurul Ikhlas Aspol Jati		
 -93332	10035235	Mesjid Al-Iman		
 -93326	10041231			
 -93320	10039824	Mesjid Jamiatul Huda		
--93292	10039367			
+-93292	10039367	Masjid Baitul Mukminin		
+-93281	10039896	Masjid raya besar		Jl. By Pass، Padang
+-93275	10036775	Masjid Raya Adabiah		Jl. Jati Adabiah No.1، Padang
 -93270	10035455	Masjid Mujahid		
 -93267	10037351	MASJID NUR ISLAM		
--93250	10043142			
+-93250	10043142	Masjid Nur Ikhlas		
+-93247	10040273	Masjid Jamiek Pauah		Pasar ambacang، Padang
 -93240	10035789	Masjid Quwatul Ummah		
 -93216	10038065	Mesjid Al Bahri		Jalan Raya Parak Jigarang
 -93215	10038800	Masjid Al FAtih		Jl.Dr.M.Hatta
 -93199	10040756	Masjid Jami'		
+-93195	10043067	Masjid Al Muttaqin Muhammadiyah		Jalan Ps. Baru, Kp. Jao، Padang
 -93185	10042574	Masjid Raya		
 -93150	10035288	Masjid Al Isra		
 -93145	10037436	MUSHOLA NUR YAKIN		
+-93145	10041264	Masjid Al Sharaya		Jl. Dr. Moh. Hatta No.10، Padang
+-93129	10045660	Masjid Ainul Muttaqin		Koto Luar، Padang
 -93126	10042337	Masjid Istiqlal		
+-93075	10038197	Masjid Raya Surau		Padang
 -93064	10036414	MASJID MUHAJIRIN		
 -93043	10038645			
+-93021	10042605	Surau Baru Pauh		Jalan Muhammad Hatta No 5, Jl. Psr. Baru No.Kelurahan، Padang
 -93015	10035335	Masjid Bustanul Ulum SMA N 2 Padang		
+-93006	10035633	Masjid Baitul Hikmah		Jl. Siak GOR H Agus Salim، Padang
 -93005	10042934	Masjid al-Muttaqin Muhammadiyah Pasar Baru		
+-92997	10040402	Masjid Harapan Jaya		Koto Tingga, Pasar Ambacang, Kuranji, Ps. Ambacang، Padang
+-92996	10041189	Masjid Al Hijrah		Jalan D. XI, Kuranji, Blok A Perum. Belimbing, Ps. Ambacang، Padang
 -92987	10045684	Musallah Darussalam		
+-92970	10044697	Masjid Darul Ishlah		Jl. Limau Manis، Padang
 -92963	10040856			
 -92962	10041575	Masjid Jihad		
 -92955	10043075	Masjid Ahlussunnah		
@@ -259,78 +370,124 @@
 -92948	10035994	Mushala Pemuda KNPI Sumbar		"Jallan Batang Antokan No. 1, Rimbo Kaluang, Komplek GOR. H.Agus Salim"، Padang
 -92938	10035434	Masjid Istiqlal		
 -92928	10039782	Masjid Taufiq		
+-92921	10046259	Masjid Darul Falah		Padang
 -92894	10041407	Masjid Abrar		
 -92846	10042781	Masjid Raya Pasar Baru		
+-92841	10043104	Masjid Sendik BRI		Jalan Dr. M. Hatta, Pasar Baru، Padang
 -92836	10036563	MASJID NURUL IHSAN		
+-92818	10071515	Masjid Raya Bukik Sileh		Solok
 -92815	10041211	Masjid Abrar		
--92813	10036104			
--92807	10035140			
+-92813	10036104	Masjid Muhsinin		
+-92807	10035140	Masjid Al Bahrain		
 -92717	10037341	Masjid Baitul Huda		
 -92652	10038707	Masjid Al Jihad		
 -92643	10035357			
+-92631	10045277	Masjid Raya Limau Manis		Padang
 -92610	10036772	Masjid Iqra'		
+-92605	10035246	Musholla Nurul Islam		Jl. Ir. H. Juanda، Padang
+-92544	10041695	Masjid Mujahidin Kuranji		Jalan Gunung Sarik، Padang
 -92539	10040578	Masjid Raya Durian Tarung		
 -92533	10037014	MASJID ISTIGHFAR		
 -92520	10035034	Masjid Mujahidin		
+-92510	10035323	Masjid Nurul Ihsan		Gg. Cimpago No.23، Padang
+-92501	10039951	Masjid Al-Jadid		Jl. Kp. Lalang، Padang
 -92488	10036515	MASJID MUKMININ		
 -92471	10039692	Masjid Taubah		
+-92458	10037706	Masjid Al Jamaah		Jl. Raya Ampang No.35، Padang
 -92450	10036985	MASJID MUSTAGHFIRIN		
 -92442	10043733	Mesjid An-Nur		
+-92429	10043198	Masjid Ainul Yaqin		Jl. Irigasi No.73، Padang
 -92423	10036262	Masjid Raya Sumatera Barat		Jalan Khatib Sulaiman، Padang
 -92423	10037152	MASJID MUTAZAKKIRIN		
+-92419	10035532	Masjid Jami Ukhuwwah		Jl. Mawar No.13، Padang
 -92387	10036660	Masjid Nurussobirin		
 -92387	10062185			
+-92342	10044708	Masjid Al Jadid Muhammadiyah Koto Panjang		Jl. M.Hatta، Padang
 -92322	10036759	Masjid Istihadul Muslimin		
 -92321	10036185			
+-92320	10037785	Masjid Raya Ampang		Jl. Raya Ampang No.32A، Padang
+-92296	10038958	Masjid Raya Istiqlal		Jl. Kp. Kalawi No.1، Padang
+-92292	10037217	Masjid Al-Amanah		Jl. Alai Tim. I، Padang
+-92283	10038381	Masjid Al Falah		Jl. Alai Tim.، Padang
+-92280	10041027	Masjid Istighfar		Simpang tigo korong gadang، Padang
+-92273	10039169	Masjid Raya Kampung Kalawi		Jalan Kampung Kalawi 1، Padang
 -92251	10044671			
 -92236	10036599	Masjid Ikhlas		
 -92234	10036957	"Masjid Mukhlishin, Alai, Padang"		"komp blok B, Jl. Pesona Inanta,"، Kota Padang
 -92217	10045928			
 -92206	10035202	Masjid Taqwa		
 -92200	10063406			
+-92187	10035069	Masjid Asy Syahidin		No Jl. S. Parman No.152، Padang
 -92159	10035687	Masjid Darul Mukhlisin		
 -92152	10041616			
 -92117	10035443	Masjid Darul Jadid		
+-92116	10036715	Masjid Asy-Syifa RSI IBNU SINA		Rumah sakit Ibnu Sina padang، Padang
+-92079	10039730	Masjid Raya Tasykurun		Jl. Taratak Paneh No.7، Padang
 -92049	10043803	Masjid Nurul Hiadayah		
+-92038	10037005	Surau Ukhuwwah		Padang
 -92027	10036637	Masjid Al Faizin		
 -92023	10046271			
+-91996	10070226	Masjid Raya Nurul Yaqin		Solok
 -91980	10041778	Mesjid Raya Kuranji		
 -91929	10035358	Fauzul Azhiim		Jalan Belanti Raya، Padang
 -91917	10035297	Masjid Nurul Haq		
--91917	10063356			
+-91917	10063356	Masjid Raya Koto Gadang Guguk		
 -91913	10036823	Surau Tanjuang		
 -91893	10040003	Masjid Muhajirin		Komp. Mawar Putih
 -91864	10036366	Masjid Al Iman		
 -91860	10037037	Mushola Muta'alimim		
 -91854	10039245	Masjid Nurul Qudus		
+-91843	10046778	Surau Al Ihsan		Jalan Kapuih 1، Padang
+-91828	10036843	Masjid Assalam		Jalan Pinus 1، Padang
+-91790	10035080	Masjid Iman Ketaping		Jl. S. Parman No.144، Padang
 -91790	10035885	Masjid Nurul Yakin		
+-91786	10036971	Surau Ittihadul Mukminin		Jl. Gn. Ledang، Padang
+-91784	10035255	Masjid Nurul Yaqin		Jalan Kedondong، Padang
 -91762	10036169	Masjid Nurul Sidiq		
+-91760	10064634	Masjid Tabek Dangka		Solok
 -91749	10038574			
 -91748	10045739	Masjid Nurul 'Ilmi		
 -91725	10039538	Masjid Nurul Ikhsan		
 -91724	10046040			
+-91719	10037403	Masjid Al-Hidayah Gunung Ledang		Jalan Tebing Banda Gadang، Padang
 -91713	10038964	Mushola Muthmainah		
 -91699	10044809			
 -91687	10035228	Masjid Darul Jannah		Jalan Belanti Barat 7، Padang
+-91657	10041080	Musholla Rambutan		Padang
 -91650	10036475	Masjid Nurul Islam		
 -91644	10046144	Mushala FIB Unand		
 -91625	10063226			
+-91620	10035001	Masjid Jami Bustanul Huda		Jalan paus,bulak karang padang، Padang
 -91556	10039349	Masjid Jabal Rahmah		
 -91525	10036371	Surau Jambak		
 -91497	10038861	Masjid Marhamah		
+-91471	10035838	masjidraya_sumbar		Jalan khatib sulaiman، Padang
 -91468	10038272			
--91413	10046689			
+-91413	10046689	Masjid Jami'atul 'Ilmi Politeknik Negeri Padang		
 -91406	10037811			
+-91394	10040260	Masjid Jamiatul Muslimin		Jl. Durian Tigo, Komplek Taruko I Blok I No. 5، Padang
 -91368	10045780	As Salam		
 -91322	10038256			
+-91303	10037219	Masjid Al-Hijrah		Unnamed Rd, Samping Perumahaan Taruko No.G.21، Padang
 -91274	10039923	Masjid Baitu Muhminin		
+-91264	10038096	Masjid Nurul Aqsa		Jl. Gurun Laweh No.2، Padang
 -91264	10045912			
+-91234	10035025	Masjid Hidayah		Jalan Sunan Ampel، Padang
 -91234	10036761	Masjid Nurul Ihsan		
+-91229	10034942	Masjid Al Ikhlash		Jalan Tenggiri 10، Kota Padang
+-91212	10036290	Nurul Huda Mosque		Jl. Gajah Mada Dalam No.22a، Padang
+-91204	10041095	Masjid Nurul Huda Tampat Durian		Padang
 -91178	10035949	Masjid Al Jihad		
 -91166	10036184	Masjid Nurul Huda		
 -91166	10045993			
+-91164	10034803	Masjid Jamik		Jl. Paus No.19، Padang
 -91136	10036567	Masjid Ikhwanusshafa		
+-91119	10041602	Masjid Nurul Hasanah		Jl. Tui Kuranji، Padang
 -91092	10035761	Masjid Iqrar		
+-91087	10037016	Masjid Darul Mukminin		Kelurahan، Padang
+-91076	10039050	Masjid Marhamah Kalumbuk (PANAS MESJIDNYA)		Simpang Tiga Kalumbuk - Kampung Marapak, Kalumbuk, Padang، Padang
+-91059	10039365	Masjid Raya Bukittinggi		Padang
+-91013	10036388	Masjid Mukhlishin		Jalan Gajah Mada 23A، Padang
 -90914	10035484	Mesjid Al Azhar		
 -90898	10035904	Masjid Nurul Awal		
 -90868	10040047	Masjid Darusalam		
@@ -339,176 +496,328 @@
 -90762	10045593			
 -90726	10035981	Masjid Imaduddin		
 -90688	10034401	masjid Nurjannah		
--90619	10034756			
+-90636	10042390	Nurul Ihsan Mosque		Jl. Raya Kelok Kuranji، Padang
+-90619	10034756	Masjid Babussalam		
 -90598	10036286	Masjid Ar-Raudah		
 -90543	10036093	Masjid Imanuddin		
--90515	10037288			
+-90542	10037624	Masjid Al Habib		Jalan، Padang
+-90515	10037288	Masjid Nur Hikmah		
+-90510	10035326	Masjid Taufiq		Gg. Atlas 2، Padang
+-90483	10035955	Masjid Annur		Jalan Jeruk 6، Padang
 -90468	10040018			
 -90465	10036913	Mushalla Istiqomah		
 -90413	10036020	Masjid Baiturahman		
+-90378	10036523	Masjid Al-Mujahidin		Gg Shinta Kenanga, Kampung Olo,Nanggalo، Padang
 -90360	10064851	Masjid Agung Al Munawarah Talang		Jalan Aro Talang، Solok
+-90336	10037135	Masjid Raya Surau Gadang Nanggalo		Jl. Gurun Laweh، Padang
+-90333	10035935	Masjid Baiturrahim		Jl. Jhoni Anwar No.3a, RT.02/RW/RW.RT 02، Padang
 -90331	10035568	Masjid Jami'		
 -90272	10034629	masjid baitul makmur		
 -90257	10035750	Masjid Muttaqin		
 -90256	10034904			jalan murai، kota padang
+-90248	10041637	Masjid Assakinah		Perumnas Belimbing Jl. Mangga Raya، Padang
 -90219	10039616	MASJID BAYPASS		
+-90210	10036332	Masjid Assyifa'		Padang
 -90175	10039863			
+-90169	10040662	Masjid Batu Aru		Jalan Aru, Gunung Sari, Kuranji, Gn. Sarik، Padang
 -90163	10064694			
+-90145	10034959	Masjid Nurul Islam Air Tawar Barat		Jalan Kasuari 3، Padang
+-90092	10037572	Islamic Center Dar el Iman Sumatera Barat		Jalan Gurun Laweh، Padang
 -90072	10064608	Masjid Raya Talang		
+-90067	10036070	Masjid Al-Mujahidin		Jl. Shinta Kenanga، Padang
 -90027	10034762	Masjid Al-Madani		
 -89941	10034517	Mesjid At-Taqwa		
 -89941	10034824	Musala FBSS UNP		
+-89913	10042223	Masjid Al Hijrah Belimbing		Jl. Delima VIII No.332، Padang
 -89907	10035882	Masjid Ittihadul Muslimin		
 -89881	10038465	Mushola Nurul Hikmah		
+-89878	10042059	Masjid Ukhuwwah		Jalan Apel Raya 4، Padang
+-89873	10038660	Masjid An-Nur		Masjid An-Nur Lolong، Padang
 -89851	10035100	Mesjid Raya Al-Azhar UNP		
+-89848	10036679	Al-Muqarrabin Mosque		Jalan Komplek Kodam 9، Padang
 -89813	10036189	Masjid Al Hakiim		Jalan Gajah Mada Gang BPKP، Padang
+-89805	10037298	Mosque Jannat Ma'wa		Jl. Raya Siteba A Simp. Poltekes No.53, RT.2/RW.1، Padang
 -89674	10036869	Masjid Al Hidayah		
 -89667	10040400	Masjid Nurul Islam		
+-89654	10037589	Masjid Raya Taqwa Kurao		Jalan Raya Pagang 1، Padang
+-89644	10034562	Masjid afdhal		Jl. Gajah VII، Padang
 -89635	10040176	Mushalla Al-Hadhori		
 -89629	10038190	Masjid Baiturahim		
 -89596	10035096	Mushala FIS UNP		
 -89590	10037124	Masjid Darul Muttaqin		
 -89525	10035435	Masjid Nurul Ikhlas		Jln. Polonia، Padang
+-89519	10037312	Masjid Baitussalam		Jalan Handayani 2، Padang
 -89495	10034871	Masjid Hijrah LPMP		
 -89490	10040415	Mushalla Nurussakinah		
+-89484	10037560	Masjid Baiturrahim		Siteba، Padang
 -89429	10037645	Masjid Baiturahim		
--89372	10037112			
+-89377	10036030	Masjid arafah S.A		Jl. Berok Jemb. Lama X No.21، Padang
+-89372	10037112	masjid darul huda		
+-89371	10039918	Masjid Nurul Islam		Rimbo Tarok, RT. 02 RW. 12, Gunung Sarik، Padang
+-89350	10036478	Masjid Nurul Yaqin Berok		Jl. Merpati, RT.05/RW.03، Padang
 -89340	10042447	Mesjid Muthma' innah		
 -89324	10035063	Mesjid Baitussalam		
+-89284	10035760	Masjid Al-Hakim		Jalan Komplek Jondul 2 4، Padang
 -89266	10041384			
+-89215	10036752	Masjid Al Munawarah SETEBA Padang		Jalan Payakumbuh Raya, Perumnas Siteba, Kelurahan Surau gadang, Kecamatan Nangga
+-89214	10036525	Masjid Nurul Awal		Jl. Berok Raya No.92، Padang
 -89211	10036225	Masjid Al Hikmah		
--89189	10039965			
+-89189	10039965	Masjid Al Wustha		
+-89187	10075473	Masjid Nurul Iman		Jl.Sirukam، Solok
 -89185	10040752			
+-89171	10069015	Masjid Raya Darussalam		Jl. Solok - Danau Kembar، Solok
 -89166	10034452	Mesjid Muhajirin		
 -89117	10037384	Masjid Nurul Ikhlas		
 -89105	10037596	Musholah Nurul Yaqin		
 -89088	10035108	Mesjid Nurul Islam		
+-89068	10036023	Masjid Raya Ansharullah		Jalan perjuangan Raya I Jl. Tj. Berok, RT.05/RW.03، Padang
 -89052	10034802	MASJID IHWANUL MUSLIMIN		jalan srigunting، padang
 -89035	10064454			
+-89033	10042547	Masjid Nurul Yaqin		Jalan، Padang
 -88999	10037741	Mushola Nur Sa'adah		
 -88959	10036432	Masjid Fajrul Islam		
+-88943	10038911	Masjid Al Jihad		Villaku Indah III No.1A Blok L, RT.004/RW.003، Padang
 -88913	10034920			
+-88891	10041875	Masjid Muthmainnah		Jl. Raya Belimbing No.184، Padang
 -88880	10034469	Mushala Istiqomah		
 -88859	10034387	Mushala Mukmin		
 -88845	10036827	Masjid At Taqwa		
 -88844	10036683	Mushola Al Iman		
+-88734	10036893	Masjid Raya Taqwa Kurao		Jalan Raya Pagang 1، Padang
+-88717	10041769	Surau Kedondong		Jl. Kp. Tanjung No.184، Padang
 -88713	10035876	Masjid		Jalan Angkasa Raya
 -88640	10034392			
+-88615	10034924	Masjid Nurussalam		Jalan Pasir Parupuk، Padang
+-88601	10034730	Surau Darul Ishlah		Padang
+-88596	10038548	Masjid Jabal Rahmah Komp.Jabal Rahmah		Komplek, Jl. Jabal Rahmah، Padang
 -88591	10065334			
--88494	10035901			
+-88494	10035901	Masjid Nurul Ihsan		
+-88478	10034925	Masjid Al Ikhlas Parupuk III		Jl. Parupuk Tabing، Padang
 -88469	10036165	Babussalam		
--88203	10065224			
+-88468	10065507	surau bungo		Jl pahlawan balai pandan nagari cupak, kecamatan gunung talang kabupaten solok، 
+-88451	10039317	Masjid Raya Kurao Kapalo Banda		Jalan Air Paku، Padang
+-88430	10040820	Masjid Al Hidayah		Jl. Gunung Sarik، Padang
+-88334	10034684	Masjid Al Muzakkirin		Jondul 4 No.6C Blok DD، Padang
+-88270	10034874	Masjid Nurul huda		Padang
+-88220	10036774	Masjid Al Hidayah Dadok Tunggul Hitam		Jl. Utama Dadok Kelirahan Dadok Tunggul Hitam، Padang
+-88203	10065224	Surau Balai Tangah Cupak		
 -88192	10064560			
+-88124	10072022	Masjid Nurul Huda		Solok
+-88106	10064928	Masjid Raya Cupak		Jl. Raya Cupak، Solok
 -88102	10038549	Masjid Istiqamah		
+-88045	10035165	Masjid A-Nur pekanbaru		Pekanbaru، Padang
 -87957	10036222	Mesjid Muhajirin		
--87868	10034582			
+-87909	10036958	Masjid Nurul Ikhsan		Jalan Raya Tunggul Hitam 6، Padang
+-87868	10034582	Masjid Darul Hujjaj		
 -87822	10064994			
+-87807	10034468	Masjid Ikhwatun		Padang
 -87704	10038401	Masjid Asiah Kampus 2 UBH		
 -87703	10038400	Masjid Asyiah Kampus 2 UBH		
 -87689	10065074			
 -87669	10065471			
+-87587	10034191	Masjid Jihad		Padang
+-87453	10036530	Masjid Al-Hijrah		Jl. Utama، Padang
+-87430	10038464	TPQ Masjid Nurul Haq Padang		Jalan Maransi 03، Padang
+-87356	10037091	Masjid Al Hamid		Jl. Mandiangin، Padang
+-87281	10034558	Masjid Baiturrahman		Jl. Prof. Dr. Hamka No.20، Padang
+-87162	10038344	Masjid Agung An Nur Riau Province		Hang Tuah St، Padang
+-87143	10038255	Masjid Baiturrahmah, Aia Pacah, Koto Tangah, Padang		Masjid Baiturrahmah, Aia Pacah, Koto Tangah, Padang، Padang
 -87125	10063704			
+-87061	10036060	Masjid Nurul Islah		Padang
 -87037	10038266	Masjid Baiturrahmah		
+-87035	10040149	Masjid Mab'atsul Iman		Jl. Raya Sei Lareh، Padang
 -86892	10064821			
--86815	10033897			
+-86858	10034042	Masjid Baiturrahim		Jl Parak Anau Tabing، Padang
+-86815	10033897	Masjid Darussalam Wisma Indah V		
 -86754	10035988			
--86590	10034264			
+-86751	10069952	Masjid Raya Al Istiqomah Kinari		Jl. Muara Panas - Kinari، Solok
+-86710	10035621	Mushola Babussalam		Padang
+-86705	10034553	Masjid Nurul Falah		Jl. Nurul Falah، Padang
+-86694	10040180	Masjid Al Barkah		Komplek Perumahan KOREM، Padang
+-86657	10070277	Surau Macang Kinari		Tanjuang Kinari، Solok
+-86590	10034264	Masjid Nurul Yaqin		
+-86578	10036732	Masjid Darul Amal		perumahan bunga mas, tahap 3، Padang
 -86563	10033589	Mesjid Al Muhajirin		Padang
--86539	10064712			
+-86539	10064712	Masjid Nurul Mukminin		
 -86497	10065665			
+-86483	10037756	Masjid Baiturrahmah, Aia Pacah, Koto Tangah, Padang		Masjid Baiturrahmah, Aia Pacah, Koto Tangah, Padang، Padang
+-86475	10036427	Masjid Baitul Akbar		Komplek Bungo Masi، Padang
+-86428	10062119	Masjid Raya Gantung Ciri		Solok
 -86393	10033330	Mushalla Al Falah		
 -86365	10034564	Mesjid Al Raudah		Padang
 -86290	10064736			
 -86245	10063585			
+-86153	10034986	Masjid Jami' Bungo Pasang		Jl. Masjid Jami، Padang
 -86108	10033949	Masjid Al Furqan		
 -85971	10039945	Masjid Darussalikin		Jalan Raya Sungai Lareh، Padang
 -85911	10034069	eka		
+-85878	10039750	Surau Arrahmanul Mursyida		Sungai Lareh، Padang
 -85824	10064393			
--85786	10033801			
+-85788	10034539	Masjid Darul Muhajirin		Citra Berlindo، Padang
+-85786	10033801	Masjid Darussalam		
+-85706	10038827	Masjid Mardhatillah		Padang
+-85694	10035278	Masjid al Wustha		Padang
 -85688	10036785	Masjid Pagai		
 -85639	10038167			
+-85626	10038608	Surau Salwa		Padang
 -85613	10033208	Masjid Kampus UM		
+-85608	10033661	Masjid Alfi Syahrin		Jl. Adinegoro No.6، Padang
 -85557	10065198			
+-85529	10033988	Masjid Raya Darul Maruf Batang Kabung		Jln. Simpang Lalang, RT.01/RW.02، Padang
 -85502	10037495	Masjid Al-Muhajirin		
 -85492	10033521	Baitul Rahman		
 -85439	10037041			
 -85438	10039657	Masjid Nur Zikrulla		Jalan Raya Sungai Lareh، Padang
+-85404	10068932	Surau Malereng		Simp.IV No.27381، Solok
 -85403	10032896	Masjid Tarbiyatul Ulum		
 -85338	10034424			
 -85227	10037766			
 -85183	10065282			
 -85168	10035850	Masjid Raya Ikua Koto		
 -85165	10032772			
+-85157	10037524	Masjid Sabilil Muttaqin, Koto Panjang Ikua Koto		Jalan Bakti Abri 12، Padang
 -85076	10064879			
--85044	10033483			
+-85044	10033483	Masjid Raya Nailus Saadah		
 -85031	10037876			
+-84994	10068734	Masjid Raya Muara Panas		Jl. Cupak - Muara Panas، Solok
 -84979	10036365	Masjid Baituljannah		
+-84968	10037437	Masjid Miftahul Huda		Jl. Bhakti Abri, RT.02/RW.05، Padang
+-84895	10037288	Masjid al Furqon		Padang
 -84889	10064500			
+-84750	10032635	Masjid Iqra		Unnamed Rd, Koto Tangah, Sumatera Bar.، Padang
 -84731	10038061			
 -84709	10035174			
+-84698	10033356	Masjid Raya Nailus Sa'adah		Jalan Adinegoro KM/16، Padang
+-84685	10036153	Masjid Al Adami Surau Gadang Kpik Koto Tangah		Padang
 -84677	10032933	Mesjid		
--84615	10033118			
+-84615	10033118	Masjid Nurul Istiqlal		
 -84550	10035426			
--84541	10033241			
+-84541	10033241	Masjid Al Ikram		
+-84522	10062473	Masjid Nur Ilham Pakan Sinayan		Jl. Salayo - Gantung Ciri، Solok
 -84518	10036861	Mushola Nurul Hidayah		
+-84453	10036979	Masjid Darussalikin Sei. Lareh, Lubuk Minturun		Sei. Lareh, Lubuk Minturun، Padang
 -84447	10037181	Masjid Al Taqwa		
+-84369	10032846	Masjid Al Hijrah		Komplek Lubuk Gading Permai V، Padang
+-84354	10069310	Masjid Al Muttaqin Sawah Ampang		Kandih, Sawah Ampang, Bukit Sundi، Solok
+-84217	10033037	Masjid Raya Nailus Sa'adah		Jalan Adinegoro KM/16، Padang
+-84203	10036746	mushola nurul anhar		Padang
+-84131	10033175	Masjid Al Istiqamah		Komplek Kharismatama، Padang
 -84124	10036274			
--83766	10065069			
+-84120	10038067	Masjid Nurul Falah Muhammadiyah		Jl. Pertanian، Padang
+-84025	10036488	Masjid Raya Kanagarian Koto Tangah		Padang
+-83766	10065069	Masjid Ihsan Kajai		
 -83761	10036302			
+-83750	10036895	Mushola Nurul Sakinah		Komplek Perumahan Graha Perdana Sakinah، Padang
 -83726	10035792			
 -83685	10032712			
+-83681	10036002	Masjid Ar-Rahman Tanjung Aur		Padang
 -83680	10064958			
+-83496	10038786	Masjid Jabal Nur		Jalan Ahmad Khatib، Padang
+-83486	10031348	Musholla Ihdinasshi Rotol Mustaqim		Jl. Pasir Jambak, RT.01/RW.07، Padang
+-83436	10033479	Masjid Al Hakim		Padang
 -83435	10031488	Masjid Asra Pasir Jambak		
 -83429	10065269			
 -83381	10037625			
+-83358	10032069	Musholla Darussalam		Padang
+-83306	10035381	Masjid Baitul Muhaimin		Jalan Hidayah، Padang
+-83287	10034059	Mushalla abdullah (Surau Kolam)		Jl. Raya Kp. Jambak، Padang
+-83282	10032578	Masjid Al-Ihsan		Pasar، Padang
 -83153	10032264	Masjid An-nur		Padang
--83080	10065294			
--82963	10032475			
+-83080	10065294	Masjid Islamic Center Koto Baru		
+-83003	10032172	Masjid al amin		Lubuk Buaya، Padang
+-82981	10039140	Masjid Madinatur Risalah		Unnamed Rd، Padang
+-82974	10036082	Masjid Ar Rahman		Jalan Empat Lima Balai Gadang، Padang
+-82963	10032475	Masjid Al Iman		
+-82905	10036687	Masjid Baitul Hidayah		Padang
 -82788	10032195	Mushola		
+-82770	10032793	Masjid Nurul Mutaalim		Jalan Adinegoro No.23, Batang Kabung Ganting، Padang
 -82759	10065377			
 -82642	10065485			
--82249	10032613			
+-82596	10031933	Masjid Al-Aqsha		Lubuk Gading Permai IV، Padang
+-82413	10033375	Masjid Al-Anshar		Jl. Bagindo Aziz Chan No.6a، Padang
+-82249	10032613	Masjid Darul Ishlal		
 -82220	10033895			
--82092	10065428			
+-82092	10065428	Masjid Istiqamah		
 -82064	10031673	Masjid Al-Furqon		
+-82039	10065704	Masjid Raya Koto Baru		JL. Jr. Mesjid Koto Baru, Kubung، Solok
 -82037	10032434	Mushola		
--81866	10032460			
+-81980	10069334	Masjid Nagari Panyakalan		Solok
+-81866	10032460	Masjid Nurussakinah Lbk Buaya		
 -81845	10031405			
+-81842	10065344	Masjid Jabal Nur Suliti		Jl. Raya Padang - M. Labuah، Solok
+-81816	10063822	Masjid Baitunnur		Sawah Sudut، Solok
+-81787	10031629	Masjid Nahdatul Fikri		Unnamed Road، Padang
 -81745	10032567			
 -81734	10032392			
--81539	10032419			
+-81718	10068441	Masjid Baitul Ikhsan		Jl. Raya Panyakalan، Solok
+-81718	10070081	masjid JIHAD		Jl. Hilir Bandar، Solok
+-81656	10032045	Masjid At Taqwa		No Jl. Adinegoro No.17، Padang
+-81546	10030457	Masjid Jannatul Firdaus		Komplek Perumahan, Jl. Komp. Taman Firdaus، Padang
+-81539	10032419	Masjid Mukhlisin		
 -81454	10064614			
+-81359	10030309	Musholla Al Hidayah Komplek Asabri		Komplek Asabri، Padang
+-81339	10032388	Masjid Baiturrahim		No Jl. Adinegoro No.17، Padang
 -81303	10065490			
 -81254	10033967			
+-81242	10029913	Surau Gobah Padang Sarai		sasok ubi، Padang
 -81114	10065009			
+-81031	10030611	Masjid Inayah		Pratama, Komplek، Padang
+-81025	10031730	Masjid Rahmat Baiturrahman		Jalan Adinegoro 17، Kota Padang
+-81020	10062027	Masjid Baitul Makmur		Jalan Sarik Bayang, Lembah Gumanti, Selayo، Solok
+-81006	10067753	Masjid Al Ikhwan		Jalan Simpang Rumbio، Solok
+-80927	10031029	Masjid Nurul Hasanah		Padang
+-80892	10067062	Masjid Sabilul Haq		Solok
 -80850	10065207			
 -80831	10031601			
+-80822	10031964	Masjid Nurul Mubin		Jl. Perwira Kayu Kalek، Padang
+-80750	10065166	Masjid Nurul Yatim		Jr. Pasar Jum`at, Tanjung Bingkung, Koto Baru, Kubung، Solok
+-80713	10031514	Masjid Rahmat Baiturrahman		Jl. Adinegoro No.17، Padang
+-80665	10067354	Masjid Al-Amin		Aie Tajun، Solok
+-80582	10064124	Masjid Al Kautsar Munggu Tanah		Jl. Munggu Tanah، Solok
 -80559	10031053			
--80437	10065334			
+-80544	10061671	Masjid Al Falah		Jalan Kubang Nan Duo, Payung Sekaki, Selayo، Solok
+-80465	10065839	Surau Latiah Cagar Budaya		Jl. Tj. Paku No.133، Solok
+-80437	10065334	Masjid Al Firdaus		
 -80339	10033378			
--80336	10066065			
+-80336	10066065	Masjid Nurut Taqwa		
+-80310	10064446	Taman Pendidikan Alquran Masjid Raya Muara Panas		PERHENTIAN BENDI، Solok
+-80274	10064072	Masjid Nurul Akbar		Kayu Jao, Gunung Talang, Selayo، Solok
 -80231	10066721	Surau Aur Kuning		
+-80195	10067156	Masjid Nurul Ilmi		Komplek PLN، Solok
 -80173	10065268			
--79979	10066686			
+-80133	10066188	Masjid Al-Hikmah		Aro IV Korong, Tanah Garam، Solok
+-80131	10060983	Masjid Babussalam		Jalan Aro Talang, Gunung Talang, Tanah Garam، Selayo
+-80107	10064668	Masjid Darulhikmah		Jalan Lakuak، Solok
+-80096	10064499	Masjid Ikhwanul Muslimin		Jalan Kandang Aur، Solok
+-80088	10066874	Masjid Agung Kodya Solok		Jalan Simpang Rumbio,Simpang Rumbio,Lubuk Sikarah، Solok
+-79979	10066686	Masjid Syukur		
+-79733	10067338	Masjid Al Ikhwan		Jalan Simpang Rumbio، Solok
+-79716	10065351	Masjid Lubuk Sikarah		Jalan، Solok
 -79600	10066320	Masjid Agung Al-Muhsinin Solok		
+-79182	10065512	Masjid Ikhlas Koto Panjang Kota Solok		Solok
+-79164	10065691	Masjid Al Furqan		Koto Panjang، Solok
 -79119	10065432	Masjid at-Tauhid		
--79035	10065792			
+-79035	10065792	Masjid An Nur		
+-79028	10063835	Masjid al-Amien		Solok
 -78999	10034043			
 -78977	10066348			
--78940	10065217			
+-78952	10065690	Masjid Sahara		Jl. Terminal، Solok
+-78940	10065217	Masjid Al-Hidayah		
 -78910	10034341			
 -78882	10031538	Masjid Raya Nurul Falah		
 -78876	10031713			
--78863	10066317			
+-78863	10066317	Masjid Syura Pandan		
 -78853	10030762			
 -78852	10033937			
 -78845	10065779			
 -78834	10065969			
+-78820	10064026	Surau Kincia		Jl. Sersan Basir No.2، Solok
 -78790	10066192			
--78770	10034108			
+-78770	10034108	Masjid Raya Kasang		
 -78718	10063699			
 -78703	10064148	Masjid Nurul Iman		
 -78665	10065966	Masjid al-Fithrah		
+-78661	10067481	Masjid Ashriyah Saok Laweh		Jalan Lubuk Selasih-Bts. Kota Solok، Solok
 -78649	10034189			
 -78647	10034949			
 -78638	10034321			
@@ -518,44 +827,65 @@
 -78580	10034209			
 -78556	10066237			
 -78531	10034670			
--78527	10029013			
+-78527	10029013	Masjid Ukhuwah Bandara Internasional Minangkabau		
 -78507	10065381			
 -78357	10063401	Musholla Fisabilillah		
+-78348	10064839	Masjid Muhammadiyah		Jalan Galagah, Bukit Sundi, Kp. Jawa, Tj. Harapan، Solok
+-78267	10066420	Masjid Darul Ubudiyah		Jalan Linjuang K. Tinggi, Gunung Talang, Tj. Paku, Tj. Harapan، Solok
+-78209	10062595	Masjid Nurul Islam		Jl. Kaili، Solok
 -78192	10064978			
--78189	10063958			
+-78189	10063958	Masjid Nur Syuhada		
+-78050	10066418	Masjid Nurul Falah		Solok
+-77790	10065795	Masjid Taqwa		Jalan Rawang Sulit Air, Danau Kembar, Nan Balimo, Tj. Harapan، Solok
+-77682	10064841	Masjid Ainul Yaqin		Jalan Marah Hadin، Solok
 -77631	10029677			
+-77630	10068262	Masjid agung muaro bungo		Muaro bungo
 -77619	10063501			
 -77573	10062942	Masjid Nurul Hidaiyah		
+-77534	10066749	Masjid Al Ikhsan		Tanjung Paku، Solok
 -77487	10031320			
--77482	10031411			
+-77482	10031411	Masjid Rayatul Akbar Kasai Palapa		
 -77416	10031808			
 -77364	10031425			
 -77027	10031732			
 -76994	10062498	Mushalla Nurul Yatim		
--76902	10064268			
+-76902	10064268	Masjid Qadarul Yaqin		
 -76687	10062413	Mushalla Nurul Haq		
 -76540	10062363			
 -76524	10061822			
+-76472	10026947	Masjid Istiqamah Olo Bangau Katapiang		Padang Pariaman
 -76450	10063215			
+-76365	10065902	Masjid An Nur		Pandan Dekat Kel. PPA، Solok
 -76356	10062177			
--76351	10031599			
+-76351	10031599	Masjid Jami'atul Mukminin		
+-75746	10060445	Masjid Baiturrahman		belimbing koto sani، Solok
 -75678	10062260			
 -75646	10061391			
 -75619	10031420			
+-75327	10024416	Masjid Raya Nagari Katapiang		Padang Pariaman
+-75113	10075394	Masjid Jihad		Batang Pamo، Solok
+-75017	10060548	Masjid Raya Padang Belimbing		Jl. Aie Angek, Padang Belimbing، Solok
+-74970	10064288	Masjid Raya Nurul Yaqin		Kampung Jawa, Tanjung Harapan, Solok City, West Sumatra 27323، Solok
 -74912	10061762			
 -74842	10062261			
--74683	10031202			
+-74683	10031202	Masjid Raya JANNATUS SALAM		
+-74489	10089726	Masjid Darul Ikhlas		Sijunjung
 -73871	10059790			
--73640	10031279			
+-73640	10031279	Masjid Syuhada		
 -73443	10061014	Masjid Taqwa		
+-73365	10096749	Masjid Jihad Pematang Panjang		Jalan Lintas Sumatera Jorong Duri Pematang Panjang، Padang
 -73178	10032274	Masjid Sungai Buluah Timur		
 -73155	10030980			
 -73093	10059112			
 -73078	10060840	Masjid Jami' Aur Duri		
 -72754	10059217			
 -72709	10031216			
+-72614	10076004	Masjid Surau Manggis		Sawahlunto
+-72446	10031184	Masjid Darul Ikhlas		Padang Pariaman
 -72370	10060231			
 -72352	10076411	Masjid Raya Silungkang		
+-72246	10027827	Masjid Raya Al-Muqarrabin Aie Tajun		Korong Kampuang Paneh Nagari Aie Tajun Lubuk Alung، Padang Pariaman
+-72229	10076167	Surau Tepi Air InsyaAllah		Jalan، Sawahlunto
 -71623	10059618	Masjid Raya Sumani		
 -71543	10059319			
 -71524	10059572			
@@ -564,96 +894,157 @@
 -71361	10059294			
 -71292	10075339	Masjid Baiutun Nur		
 -71143	10079007	Masjid Al Falah		
+-71038	10088631	Masjid Istiqlal		Jorong Tanjung Pauh, Nagari، Sijunjung
 -70969	10089173	Masjid Syuhada' Palangki		Jalan Lintas Sumatera – Palangki
 -70722	10079132	Mushallal Nurul Mukmin		
+-70579	10088263	Masjid Raya Darussalam		Simpang Muaro Bodi، Sijunjung
 -70504	10019441			
+-70350	10053748	Surau Tauhid		Solok
+-70248	10091945	Masjid Istiqomah Koto Tuo		Sijunjung
+-70233	10082755	Masjid Al-Furqon		Jl. Mercu No, RT.1، Sijunjung
+-70084	10082719	Masjid Jami'		Jl. Lintas Sumatera No.14، Sijunjung
+-70063	10097854	Masjid Raya Al Ikhlas		Jl. Dipoenogoro، Sijunjung
+-69842	10022653	Masjid Raya Tapakis		Nagari Tapakis, Kecuali Ulakan Tapakis, Kabupaten Padang Pariaman، Padang Pariam
 -69842	10060168	Masjid al-Anshar		
+-69840	10018487	Masjid Agung Syekh Burhanuddin, Ulakan, Ulakan-Tapakis, Padang Pariaman		Masjid Agung Syekh Burhanuddin, Ulakan, Ulakan-Tapakis, Padang Pariaman، Padang 
 -69808	10020115	Surau Sakato Saiyo		
--69754	10018675			
+-69788	10084274	Masjid Al-Ikhlas Simancung		Jl. Lintas Sumatera، Sijunjung
+-69754	10018675	Masjid AT TAQWA Ulakan		
 -69592	10060236			
 -69358	10020686	Surau Gadang		
+-69347	10029021	Masjid Baitul Hajar		jln raya lubuk alung - bukittinggi، Padang Pariaman
 -69331	10019584	Surau		
 -69164	10019671	Mesjid		
+-69111	10060069	Masjid Raya Singkarak		Jalan lintas Solok-Padang panjang، Solok
+-69015	10020203	مسجد الشيخ برهان الدين الكبير		Padang Pariaman
+-68744	10021057	Masjid Raya Syekh Madinah		Jl. Syekh Burhanuddin، Padang Pariaman
+-68616	10020087	Surau Pondok Ketek		Koto Panjang Timur, Nagari Sandi، Padang Pariaman
+-68605	10077776	Masjid Agung Nurul Islam		Sawahlunto
+-68492	10023738	Surau Toboh Tangah		Padang Pariaman
+-68490	10020647	Masjid Raya Tapakis		Nagari Tapakis, Kecuali Ulakan Tapakis, Kabupaten Padang Pariaman، Padang Pariam
+-68468	10028682	Masjid Al Furqan		Padang Pariaman
 -68345	10020859	Mesjid		
 -68320	10027459	Mesjid Raya Punggung Kasik		
 -68251	10028053			
 -68211	10029087	Masjid Baiturrahmah		
 -68099	10025270			
 -68084	10077815			
+-68059	10024492	Surau Toboh Durian		Padang Pariaman
+-68005	10026177	Surau Ambacang Pungguang Kasiak		Jl. Raya Pariaman Punggung Kasiak، Padang Pariaman
 -67957	10028840	Surau		
 -67921	10028595	Surau Pondok		
 -67908	10026750			
+-67885	10016713	Masjid Raya Al-Falah		Jl. Syekh Burhanuddin No.2، Padang Pariaman
+-67866	10055917	Masjid Raya Al-Kautsar Muaro Pingai		Solok
 -67786	10028760	Masjid Nurul Islam		
 -67769	10025149			
 -67737	10028938	Surau Dagang		
 -67680	10028967	Masjid Raya Mujahidin		Padang - Bukittinggi
+-67581	10077708	Masjid al-Fur Qan		Sawahlunto
 -67535	10029461	Surau Balenggek		Lubuk Alung - Asam Pulau
 -67338	10025909			
 -67303	10059291			
 -67188	10026164			
--67173	10024373			
--67158	10025853			
+-67173	10024373	Masjid Berkah		
+-67158	10025853	Masjid Al Hasanatain		
+-67153	10020261	Surau Diaur		Medan Baik، Koto Padang
 -67098	10023437	MESJID RAYA TOBOH GADANG		
+-67092	10054446	Masjid Baitussalam		Masjid Baitussalam Gando، Solok
 -67078	10026224			
 -66943	10026851			
+-66862	10028856	Masjid IV Lingkuang		Padang Pariaman
+-66850	10076230	Nurul Huda Mosque		Sawahlunto
+-66783	10015295	Masjid Raya Al Mukmin		Jl. Syekh Burhanuddin، Pariaman
+-66718	10095127	Masjid Istiqamah Muaro Sijunjung		Sijunjung
 -66681	10024807			
 -66669	10026085			
+-66644	10015142	Mushola Lereng		Jalan Syech Burhanuddin، Padang Pariaman
 -66633	10059436			
+-66624	10076096	Masjid Nurul Falah		Sawahlunto
+-66611	10075752	Musholla Darul Ikhlas		Durian II, Kec. Barangin, Kota Sawahlunto, Sumatera Barat 27355، Kecamatan Baran
+-66547	10053659	Masjid Baitul Makmur		Solok
 -66512	10024065			
+-66474	10021175	Surau Baru Pinang Gadang		Padang Pariaman
 -66474	10023572	Surau Korong Toboh Kandang Gadang		
 -66441	10023881	Masjid Al - Hasyar		
+-66422	10020616	Surau Gunung Basi		Padang Pariaman
 -66410	10094284	Mesjid Taqwa		Jln. Prof. M. Yamin، Muaro Sijunjung
 -66394	10025218			
+-66337	10075658	Masjid Baitul Amal		Sawah Lunto, Bar.، Sawahlunto
 -66264	10060109			
 -66202	10023630	Masjid Baburahman		Padang Pariaman
 -66117	10027110			
 -66070	10093121	Mesjid Istiqlal		Muaro Sijunjung
 -66012	10024373			
 -65924	10025384			
+-65733	10028107	Batas Renville Grand Mosque		Batang Tapakis، Padang Pariaman
+-65721	10075383	Masjid Quba		Jl. Soekarno Hatta No.18، Sawahlunto
 -65657	10023234	Surau Korong Toboh Olo		
 -65644	10015871	Masjid Raya Marunggi		
 -65643	10023835	Surau Korong Toboh Lua Parik		
+-65436	10017152	Masjid Raya Sunua		Jalan Raya Nagari Sunur
+-64975	10075381	Masjid Nurul Haq		Sawahlunto
 -64883	10030406	Mesjid		
 -64772	10030457	Mushola		
 -64613	10013684			
+-64609	10016709	Masjid Raya Kampung Apar		Pariaman
+-64583	10015868	Masjid Babussalam		Palak Aneh South Pariaman، Pariaman
+-64559	10066084	Masjid Besar Al-Kautsar Tanjung Balit		Solok
+-64527	10019698	Surau Gadang Sungai Laban		Unnamed Road، Padang Pariaman
 -64445	10013197			
+-64315	10021034	Masjid Baitul Makmur		Nagari Kapalo Koto Pariaman، Padang Pariaman
 -64252	10012951			
+-64196	10061563	Masjid Raya Tanjuang Alai		Solok
+-64194	10031586	Masjid Raya Taqwa		Padang Pariaman
 -64186	10033137	Masjid Taqwa		
 -64015	10013226			
 -63888	10013325			
 -63576	10016282			
 -63533	10016856			
+-63507	10012964	Masjid Dekat Kp.Baru Pariaman		Pariaman
 -63486	10017277			
+-63469	10015039	Masjid Raya Marabau		Jalan Kompi Bakipeh، Pariaman
+-63469	10023058	Surau Lubuk		Padang Pariaman
 -63444	10017044			
 -63271	10027835			
 -63266	10017208			
--63191	10016937			
+-63191	10016937	Masjid Kurai Taji		
 -63124	10012755	Mesjid Raya Kampung Baru		Pariaman
 -63116	10026876			
+-63074	10014365	Surau Ketek Subarang		Pariaman
 -63035	10027090			
+-62940	10025286	Masjid At Taqwa Muhammadiyah		Padang Pariaman
 -62871	10017102			
 -62866	10011961			
 -62852	10027524	Masjid an-Nur		
 -62830	10013161	"Mesjid Taqwa, Taratak"		Pariaman
+-62824	10011890	Mesjid Raya Kota Pariaman (Surau Pasa)		Pariaman
 -62786	10012037			
 -62755	10013337			
 -62738	10011624			
 -62663	10016603			
 -62648	10012702			
+-62627	10015210	Masjid Annur Zainul Kampuang Paneh		Jl. Imam Bonjol, Kampung Paneh, Desa، Pariaman
 -62625	10027309			
 -62569	10016233			
 -62563	10014669			
--62538	10011920			
+-62555	10012462	Masjid Raya Air Pampan		Jalan Jenderal Sudirman 125، Pariaman
+-62538	10011920	Masjid Piaman		
 -62503	10016014			
 -62474	10012139	Masjid Tarandam		
+-62433	10025815	Ponpes Darul Ikhlas Surau Lubuak - Pakandangan		Jl. Syekh Burhanuddin Korong Sarang Gagak، Padang Pariaman
 -62380	10012529			
--62360	10012589			
+-62360	10012589	Masjid Mujahiddin		
 -62251	10011562	Mesjid Terapung Kota Pariaman		
 -62247	10011743	Mushola AL Bahari		
+-62180	10030811	Masjid Raya Padang Pariaman		Komplek IKK Padang Pariaman، Padang Pariaman
+-62126	10012025	Masjid Nurul Hidayah		Jl. Diponegoro No.38، Pariaman
 -62097	10015039			
+-62095	10018470	Masjid Awaluddin Limau Hantu		Padang Pariaman
 -62078	10014611			
 -62078	10016042			
 -62057	10014319			
+-62047	10064343	Masjid RUHUL IMAN Gando		Solok
 -62034	10014706			
 -61947	10015118			
 -61802	10015276			
@@ -661,17 +1052,46 @@
 -61629	10015455			
 -61598	10015118			
 -61557	10011665	MTQPRM17 MTSN 1 PARIAMAN		
+-61521	10013957	Masjid Raya Jati Pariaman		Pariaman
 -61493	10011617	Mushalla Mujahidin		
+-61476	10027269	Masjid Raya Nagari Lubuk Pandan		Nagari Lubuk Pandan Kec 2 X 11 Enam Lingkung، Padang Pariaman
 -61351	10011857	Mesjid Raya Pauh		
 -61330	10013607			
 -61326	10013263			
+-61306	10057331	Masjid At-Taqwa		Kubu Kerambil-Batas Kota Solok، Solok
+-61143	10086864	Mushola Miftahul Jannah		jorong taruko، Sijunjung
+-61117	10087272	Masjid Nurul Ilmi Koto Tanjung		Jorong Koto Tanjung، Sijunjung
+-61055	10050316	Masjid Nurul Iman Kanang Malalo		Dusun Kanter Leans Jorong Guguak، Batipuah Selatan
+-60862	10012331	Masjid Al Ikhlas Kotomandakek		Jl Nan Tongga، Pariaman
 -60623	10011667	Masjid Raya An-Nur		
--59560	10010936			
+-60484	10014371	Masjid Raya Nurul Jihad		Batang Kabung, East Pariaman، Pariaman
+-60477	10013581	Masjid Aur		Pariaman
+-60375	10012775	Masjid Raya Padusunan		Kampung Gadang, East Pariaman، Pariaman
+-60373	10074242	Masjid An-Nur		Jalan Prof. DR Jl. Prof.M.Yamin، Sawahlunto
+-60368	10074076	Nurul Ikhlas Mosque		Sawahlunto
+-60254	10061897	Masjid Baitul Ma'mur Talago Laweh		Talago Laweh، Solok
+-60199	10018304	Masjid Raya Kalampaian		ampalu tinggi، Padang Pariaman
+-60181	10013624	Masjid baiturrahim		Jl. Kayu Belanti، Pariaman
+-60077	10013070	Masjid Raya Padusunan		Kampung Gadang, East Pariaman، Pariaman
+-59986	10073982	Masjid Nurul Ikhlas		Dusun Siambalau Desa Talawi Hilir، Sawahlunto
+-59763	10028459	Mushola Umar Bin Khatab		Padang Pariaman
+-59652	10073862	Masjid Darul Huda		Sawahlunto
+-59603	10073618	Masjid Muttaqin		Jl. Prof.M.Yamin No.37، Sawahlunto
+-59560	10010936	Masjid Raya Nagari Mangguang		
 -59555	10010704			
--58526	10010244			
+-59223	10073544	Rumah Tahfidz Masjid Taqwa Nagari Talawi		Masjid Taqwa Nagari Talawi, Jl. Prof. M. Yamin, SH. Kecamatan Talawi، Sawahlunto
+-59069	10075311	Surau Nurul Huda		Unnamed Road، Sawahlunto
+-59053	10013973	Masjid Raya Pakasan		Pakasai, East Pariaman، Pakasai
+-58765	10021778	Masjid An-Nur		Nagari Lareh Nan Panjang Sungai Sariak، VII Koto Sungai Sariak
+-58526	10010244	Masjid Raya Ketaping		
 -58261	10056202			
 -58249	10010215			
+-57920	10021535	Surau Limau Sundai		Lareh Nan Panjang, VII Koto Sei. Sarik, Padang Pariaman، Padang Pariaman
+-57913	10021938	Masjid Buya Ungku Saliah		Padang Pariaman
 -57905	10010043			
+-57844	10022433	Surau Kandis		Padang Pariaman
+-57746	10028755	Surau Cubadak		JL. Sungai Asam Pesantren, Secincin Hilir, Payakumbuh Timur، Padang Pariaman
+-57729	10021444	Surau Lakuak		Padang Pariaman
 -57566	10055954			
 -57334	10056181			
 -57195	10009668			
@@ -681,21 +1101,30 @@
 -56933	10027186			
 -56886	10027665			
 -56824	10056166			
--56583	10027865			
+-56775	10014351	Masjid Nurul Iman Padang Kajai		Tim، Padang Pariaman
+-56583	10027865	Masjid Jami' Muhammadiyah Sicincin		
+-56465	10064145	Masjid Jami'lubuk Batapuak Unggan		Unggan Sumpur Kudus، Sijunjung
 -56443	10026291			
 -56422	10013931			
+-56404	10019398	Surau Batu Toboh Binu Guguak		guguak، Padang Pariaman
 -56375	10027357			
--56366	10028079			
+-56366	10028079	Surau baru al-mu'min		
 -56355	10009499			
--56304	10033902			
+-56304	10033902	Masjid Usang		
 -56176	10055057			
+-56132	10023885	Masjid Raya Sungai Durian		Padang Pariaman
 -56105	10028919			
+-56076	10053844	Masjid Jihad Ombilin Danau Singkarak		Batusangkar
 -56004	10034236			
+-55825	10025616	Surau Anak Air {Gobah Buya Haji Ungku Mudo}		Jln raya pariaman sicincin، Padang Pariaman
 -55805	10028693			
 -55736	10027977			
+-55726	10025672	Masjid Al Manar		Padang Pariaman
 -55658	10034141			
+-55620	10010393	Masjid Raya Toboh		Jalan Siti Manggopoh، Padang Pariaman
 -55554	10028854			
 -55457	10034623			
+-55379	10025146	Masjid Raya Kanagarian Koto Mambang Kampuang Tanjuang		Jl. Raya Sicincin Malalak Balingka, Kanagarian Kampuang Tanjuang Koto Mambang، P
 -55370	10014890	Masjid Raya Nagari Limau Purut		
 -55355	10033314			
 -55353	10015117			
@@ -709,7 +1138,8 @@
 -55240	10029314	Mushalla al-Munawwarah		
 -55170	10031617	Masjid Nurul 'Ilmi		Jalan Raya Padang – Bukittinggi
 -55158	10028889			
--55110	10033396			
+-55131	10053848	Masjid Nurul Huda Ombilin		Batusangkar
+-55110	10033396	Masjid Besar Kayu Tanam		
 -55075	10056336			
 -55003	10029476			
 -55001	10020886	Mesjid/Surau Padang Sago Randah		
@@ -720,17 +1150,22 @@
 -54924	10019970	Surau Padang Bungo		
 -54747	10052952	Masjid Ikhlas		
 -54744	10019015	Surau Manggih		
+-54698	10021813	Masjid Nurul Huda Batunyariang		Kapuah, Koto baru, Padang Sago، Padang Pariaman
 -54602	10008430	Mesjid Sungai Sirah		
 -54463	10019212	Mesjid Raya Koto Dalam		
+-54154	10007765	Masjid Raya Lohong		Jl. Raya Lohong، Padang Pariaman
+-54138	10015366	Surau Dama		Padang Pariaman
 -54112	10011898	Mesjid Raya Ismail		Kampung Dalam
 -53882	10012173	Mesjid Raya Kampung Tanjung		Kampung tanjung
 -53881	10020928	Masjid/Surau Kampung Lambah		
 -53879	10051567	Masjid Raya Batu Taba		
+-53820	10073759	Masjid Jami'ul Amal		Nagari Atar, Batusangkar، Batusangkar
 -53817	10021721			
 -53720	10021863			
 -53677	10022275			
 -53661	10007283			
 -53661	10021594	Surau Dagang		
+-53576	10055692	Masjid Jami Siturah		Jorong Siturah, Nagari Kec.، Batusangkar
 -53431	10008993	Mesjid Pilubang		
 -53420	10023357	Masjid/Surau Punco Ruyung		
 -53313	10021321	Surau Ungku Rabun		
@@ -741,56 +1176,114 @@
 -52771	10078866	Surau Basorah		
 -52760	10023618			
 -52749	10023796	Surau		
+-52730	10067930	Masjid Baburrahmah Rajo Dani Padang Ganting		
+-52683	10069014	Masjid Syuhada Padangganting		Jalan، Padang Gantiang
+-52667	10048859	Masjid Besar Sumpur		Dekat masjid nesar، Tanah Datar
 -52611	10078692	Surau Loban		
 -52566	10078611	Surau Pincuran		
+-52557	10017813	Surau Tabek Tanjung Mutus		Padang Pariaman
 -52556	10079056	Masjid Raya Taluk		
 -52543	10078848	Surau Sumur Darek		
 -52541	10056912			
 -52425	10078485	Surau Lokuak		
 -52412	10023558			
 -52362	10006086	Mesjid Raya Sungai Limau		Jalan Lintas Sumatera، Kab Pdang Pariaman
+-52296	10070965	Masjid Baitul Amal		Tanah Datar
+-52234	10056735	Masjid Baitul Aman		Jl. Balimbing Baliak، Tanah Datar
 -52225	10011109	Mushala Nurul Yaqin		
+-52218	10006049	Masjid Raya Sungai Limau		Padang Pariaman
 -52195	10023622	Surau		
 -52171	10078434	Surau Seghawang		
+-52134	10054619	Masjid Raya Padang Luar III Koto		Jl. Padang Luar، Tanah Datar
 -52129	10023824	Mushola		
 -51976	10078806	Surau Nibuang		
+-51778	10047599	Masjid Nurul Huda Kapuh Bunga Tanjuang		Batipuah
 -51568	10077919	Surau		
+-50965	10010877	Masjid Raya Padang Galo		Padang Pariaman
+-50752	10013529	Masjid Raya Nurul Jamiak		Padang Pariaman
+-50057	10053314	Masjid Akbar Galogandang		Jorong galogandang، Tanah Datar
+-49794	10033951	Masjid Ukhuwah		Jalan Raya Padang Bukittinggi، Padang Pariaman
+-49710	10047573	Surau Sa'aman Aisyah		Jalan Lintas Padang Panjang - Solok Km. 11, Pitalah Bungo Tanjung, Batipuh، Tana
+-49431	10025433	Surau Tampaik Paraman Talang		Padang Pariaman
+-49052	10067144	Masjid Nurul Uwa		Tanjuang Ameh
+-49034	10021144	Surau Pinang Bolak/Sughau Bukik		Pinang Bolak, Korong Gunuang, Kenagarian Gunuang Padang Alai, Kecamatan V Koto T
+-48942	10002900	Surau Camin Kalampayan		Jl. Lintas Padang Pasaman Barat No.1615، Padang Pariaman
+-48621	10052422	TPA/TPSA Masjid Baburrahim Batu Basa		Pariangan
+-48619	10067518	Masjid Al-Ma'arif		Tanjuang Ameh
 -48469	10034088	Masjid Hidayatullah Lembah Anai		
+-48435	10045804	Masjid Taufiq Subang Anak		Desa Subang Anak, Batipuah، Tanah Datar
 -48309	10065599	Mushallah Nurul Falah Koto Tangah		
 -47882	10065583	Masjid Nurul Iklhas Koto Tangah		
+-47854	10057592	Surau Jambak Kalawi		Korong Sei. Durian, Patamuan، Tanah Datar
 -47788	10060860	Masjid Darussalam		
--47772	10041288			
+-47772	10041288	Masjid Aufu Bil Uqud		
 -47716	10045860	Surau Lubuk Ngarai		
 -47679	10041030	Islamic Center Padang Panjang		
+-47650	10001719	Masjid Raya Paingan		Padang Pariaman
+-47650	10047324	Masjidil ula		Jorong Lubuk Bauk, Batipuh, Tanah Datar, Batusangkar، Village
 -47527	10061434			
+-47450	10043887	Masjid Falah		Batipuh Baruh، Tanah Datar
+-47372	10062302	Nurul Amin Mosque Pagaruyung		Masjid Nurul Amin، Tanah Datar
 -47333	10044964	Masjid Qura		
+-47279	10043031	Surau Ransam		Jl. DR. Hamka No.219، Padang Panjang
+-47233	10042513	Masjid Nurul Islam Ekor Lubuk		Jl. Syech Ibrahim Musa، Padang Panjang
+-47228	10076144	Masjid Alqubra		Jl. Kotogadang، Tanah Datar
 -47208	10062178			
+-47188	10041588	Masjid At Taqwa Ngalau Gunung		Padang Panjang
+-46987	10037630	Masjid Nurul Hidayah		Jalan Lintas Padang-Bukit Tinggi، Padang Panjang
+-46972	10039582	Musholla Al - Hadi		Jl. Anas Karim, Kp. Manggis, Kec. Padang Panjang Bar, Kota Padang Panjang, Sumat
 -46965	10040876			
+-46957	10051062	Masjid Darussalam Koto Tuo		Koto Tuo, Simabur, Pariangan، Tanah Datar
+-46939	10038601	Masjid Muttaqin		Jl. Rasuna Said No.43-69، Padang Panjang
+-46923	10042720	Masjid Asasi		Jl. Syech Ibrahim Musa No.40، Padang Panjang
+-46832	10038193	Masjid Nurul Iman		Jalan Sutan Syahrir 171، Padang Panjang
 -46820	10042671	Masjid Asasi Nagari Gunuang		
 -46818	10040992			
+-46745	10058041	Masjid Al-Amin Piliang		Batu sangka، Batusangkar
+-46742	10023634	Masjid Raya Abu Hani		Koto Tinggi، Padang Pariaman
 -46668	10040458			
+-46662	10091938	Masjid Nurul Qudsi		Sumpur Kudus, Sumpur Kudus، Sijunjung
+-46636	10040066	Masjid Nur Taqwa		Jl. Imam Bonjol No.1، Padang Panjang
+-46601	10040327	Masjid Nurul Furqan		Jalan Urip Sumoharjo، Padang Panjang
 -46550	10040197	Jihad		
+-46542	10040097	Masjid Mardhiyah		Padang Panjang
 -46539	10039599			
 -46530	10040655			
+-46515	10038551	Masjid Jami Nurul Huda		Jl. Sutan Syahrir، Padang Panjang
 -46497	10039764			
 -46484	10040495	Masjid Taqwa Muhammadiyah		
--46347	10040757			
+-46364	10056331	Masjid Nurul Falah Limo Kaum		Batusangkar
+-46347	10040757	Masjid Hidayah		
 -46333	10059934	Masjid Hurriyah		
 -46325	10055807	Surau Kariang Lima Kaum		
 -46320	10057436	Masjid Mustaqim Kubu Rajo V Kaum		
 -46290	10040541	Misbahul 'Ulum		
 -46231	10040485	Masjid Nurul Amri		
--46225	10039923			
+-46225	10039923	Masjid Zuama		
+-46221	10039219	Masjid Nurul Iman		Jl. Sutan Syahrir No.171، Padang Panjang
+-46199	10057748	Masjid Nurul Falah		Lima Kaum، Batusangkar
 -46163	10040077	Jihaadu Walidaina		
--46115	10039777			
+-46148	10054414	Masjid Nurul Haq		Cubadak، Batusangkar
+-46115	10039777	Masjid Agung Ashliyah Padang Panjang		
+-46067	10057999	Masjid Nurul Iman Simpang Kiambang		Jl. Jenderal Sudirman No.37، Tanah Datar
+-45969	10041840	Masjid Asy-Syifa RSUD Padang Panjang		Padang Panjang
+-45933	10058622	Masjid Al-Faizin		Jl. Raya Batusangkar No.465، Tanah Datar
+-45919	10018787	Surau Sariak		Padang Pariaman
 -45902	10055750	Masjid Lasykar Koto Gadih		
+-45900	10042004	Masjid Nurul Huda		Ganting, East Padang Panjang، Padang Panjang
+-45896	10058978	Masjid Baiturrahman		Jalan Balai Gadang, Batusangkar، Batusangkar
 -45895	10039849			
+-45845	10049238	Masjid Ishlah		Nagari Tuo Pariangan, Kecamatan Pariangan, Kabupaten Tanah Datar، Tanah Datar
+-45823	10056305	Surau Umum Balai Batu		Tanah Datar
 -45768	10040091			
 -45733	10040234			
+-45705	10040505	Masjid Al Azhar ISI Padang Panjang		Jl. Abu Hanifah، Padang Panjang
+-45608	10059210	Masjid Ihsan		JL. Mayjen DI Panjaitan، Tanah Datar
 -45585	10002150	Surau Ambacang		
--45517	10040582			
+-45557	10059077	Masjid Muhammadiyah		Batusangkar
+-45517	10040582	Masjid Barid Al Munnawarah		
 -45505	10040286			
--45473	10040002			
+-45473	10040002	Masjid Babussalam		
 -45465	10040454			
 -45309	10040687	Mushalla Al Mujahadah		
 -45309	10059904	Masjid Muhammadiyah Tanah Datar		
@@ -799,14 +1292,23 @@
 -45226	10002639	Surau Jariang Padang Jambu		Korong Padang Jambu، Padang Pariaman
 -45169	10057731	Masjid Baiturrahim Baringin		
 -45143	10039944			
+-44969	10042255	Masjid Jami Al Wustha Paninjauan		Hilie Balai، Tanah Datar
 -44948	10040121			
 -44930	10040749			
 -44902	10049643			
+-44835	10090797	Masjid Rajo Ibadat Sumpur Kudus		Sijunjung
+-44701	10058536	Masjid Al-Furqan		Jl. Raya Batusangkar No.310، Tanah Datar
 -44697	10002608	Masjid Nurul Iman		Korong Padang Jajaran، Padang Pariaman
 -44663	10059231	Masjid Nurul Hudha Simpuruik		
+-44450	10075166	Masjid Nurul Huda		Jl. Raya Payakumbuh - Lintau، Tanah Datar
+-44423	10058333	Masjid Babussalam		Tanah Datar
+-44407	10040390	Masjid Nurul Ikhlas		Pincuran tinggi، Tanah Datar
+-44299	10006882	Masjid Raya Nagari Batu Gadang		Padang Pariaman
+-44244	10055801	Masjid Saadah		Jl. Mesjid saadah، Tanah Datar
 -44240	10039991	Masjid Al-Hidayah Bintungan Panyalaian		
 -44133	10040179	Surau Tahfidz Jorong Bintungan		
 -43918	10040113			
+-43772	10023688	Surau Pinang Bolak/Sughau Bukik		Pinang Bolak, Korong Gunuang, Kenagarian Gunuang Padang Alai, Kecamatan V Koto T
 -43747	10040125	Masjid Nur Ilahi Pincuran Tinggi		
 -43735	10042055			
 -43683	10055150	Masjid Baiturrahman		
@@ -815,244 +1317,532 @@
 -43063	10040053	Masjid Jami'		
 -42725	10040241			
 -42723	10040507			
+-42663	10074230	Masjid Raya Lubuak Jantan		jalan masjid, jorong cempaka، Tanah Datar
+-42497	10039178	Masjid Tuanku Pamansiangan		X Koto
 -42421	10054414	Masjid Thauhid		
+-42403	10059399	Masjid An-Nur		Jln kubu batu,jrg.Minang jaya، Tanah Datar
 -42378	10041267			
--42313	10040345			
+-42313	10040345	Nurul Falah Mosque		
 -42260	10053213	Masjid Nurul A'la Talang Tangah		
+-42195	10057588	Masjid Makmur Tiga Batur		Sungai Tarab
 -42164	10040413			
 -42138	10040485			
+-42090	10073789	Masjid Raya Nurul Amal		Unnamed Rd, Provinsi Sumatera Bar.، Tanah Datar
 -42049	10008847	Masjid Taqwa Sungai Geringging		
 -41884	10054285	Masjid Akbar Padang Laweh		
+-41483	10073365	Masjid Raya Balai Tangah		Tanah Datar
+-41478	10056654	Masjid Raya Sungai Tarab		Jl. Raya Batusangkar No.9، Batusangkar
 -41422	10040657			
+-41279	10059367	Islamic Center		Kompleks Islamic Centre Taratak Indah Sungayang, Kab. Tanah Datar, Sumatera Bara
+-41189	10038344	Masjid Fastabiqul Khairat		Tanah Datar
+-41183	10008793	Masjid Raya Sungai Geringging		Jl. Raya Sungaigeringging، Padang Pariaman
+-41110	10040661	Masjid Arraudhah Aie Angek		Jl. Raya Padang Panjang - Bukittinggi No.Km.6، Tanah Datar
 -41057	10059472	Al-Huda		
--40840	10041193			
+-40840	10041193	Masjid Nurussalam		
+-40794	10072375	Masjid Raya Batu Bulek		Jorong Pasar Senen، Tanah Datar
 -40747	10040677			
 -40611	10038442	Masjid Nurul Ihsan		
 -40609	10040757	Mushalla Ikhsan		
 -40528	10039417	Masjid Haji Miskin		
+-40296	10060190	Masjid Baiturrahman		Jalan Nagari Sungayang، Tanah Datar
+-40142	10040836	Masjid Nurul Iman Kayu Tanduak Aie Angek		Tanah Datar
+-40088	10040033	Masjid Jami' Darussalam Kotobaru		Jalan Raya Kotobaru، Tanah Datar
+-40054	10072749	Masjid Raya Tanjung Bonai		Tanjung Bonai، Tanah Datar
+-40018	10056241	Masjid Nur Iman		Jl. Raya Batu Sangkar Bukittinggi Km.7، Batusangkar
+-39812	10055114	Masjid Babussalam		Sungai Tarab
 -39786	10040529			
 -39525	10061049	masjid raya tanjung		
 -39523	10061270	Mushalla ....		
 -39444	10040336	Mesjid Jami' Darrussalam Koto Baru		
+-39162	10026842	Masjid NURUL HUDA Sigiran		Sigiran، Agam
+-38778	10008801	Masjid Istiqomah, Nagari III Kota Amal Selatan		Padang Pariaman
+-38571	10027679	Masjid Nurul Falah		Agam
+-38458	10056813	Masjid Amarullah		Sungai Tarab
+-38422	10039512	Masjid Raya Al Mujahadah Nagari Padang Laweh		Jalan Raya Bukit Tinggi-Maninjau 18، Agam
+-38402	10068812	Masjid Nurul Iman Ladang Laweh		Jorong Ladang Laweh، Tanah Datar
+-38368	10021957	Masjid Pandan Baru		Agam
+-38362	10069666	Masjid Ittihad Alua Tangah		Lintau Buo Utara
+-38225	10007553	Surau Kabun		Padang Pariaman
+-38151	10040471	Masjid Jami' Batu Palano		Jorong Simpang IV، Agam
+-38121	10057800	Masjid Jamik Sumanik		sumanik، Tanah Datar
 -37368	10055510	Masjid Raya Rao-Rao		
+-37273	10054716	Rao Rao Mosque		
+-37243	10055489	Surau Subarang		Sungai Tarab
+-36874	10039121	Masjid Raya Batagak		Agam
+-36813	10055443	Masjid Quba		Rao Rao Tarab River
+-36789	10008249	Masjid Raya Nurul Huda		Iii، Padang Pariaman
 -36699	10038271			
--35981	10038256			
+-36133	10038779	Masjid At Taqwa		Agam
+-36064	10057527	Surau Al-Ikhlas Piliang Situmbuk		Tanah Datar
+-35981	10038256	Masjid Syekh Talaludin Al Khusa'i		
+-35907	10057497	Masjid Jamik Situmbuk		Situmbuk Salimpaung، Tanah Datar
 -35800	10039096			
--35368	10038658			
+-35368	10038658	Masjid Jamik Cingkariang		
 -35344	10039285			
 -35288	10037784			
--35099	10041111			
+-35099	10041111	Masjid Raya Limo Suku		
+-35069	10038496	Masjid Jami' Galuang		Jl. Tuangku Galuang No.14, Ladang Laweh, Banuhampu, Kabupaten Agam,، Agam
+-34829	10042466	Masjid Syaufiah		Agam
+-34690	10037369	Masjid Jami Sungai Tanang		Jl. Sungai Tanang، Agam
+-34521	10039718	Masjid Jami' Koto Baru Kubang Putiah		Jl. Koto Baru No.31، Agam
+-34368	10041342	Masjid Baiturrahman		Gg. Baiturrahman 2 Jl. Raya Limo Suku، Agam
+-34205	10038291	masjid jami' padang luar		Padang Luar، Bukittinggi
+-34141	10040658	Surau Al-Muttaqin		Jalan، Agam
+-34113	10031879	Surau Medan Suri		Unnamed Rd، Agam
+-33998	10038932	Masjid Baabussalam		Jl. Datuak Tan Malaka No.1000، Agam
+-33960	10041251	Masjid Al-Mujaddidin		pincuran basobok، Agam
+-33898	10035735	Masjid Nurul Ilmi		Jl. Padang Lua - Maninjau، Agam
+-33803	10040402	Masjid Raya Kubang putiah		Banuhampu، Bukittinggi
 -33780	10038275	Mesjid Safinatullah		
+-33776	10003403	Masjid Tanjung Bahagia		Agam
+-33753	10035637	Masjid Taqwa Guguak Randah		Guguak Randah، Bukittinggi
+-33749	10016475	Masjid Taqwa Muhammadiyah Sigiran		Agam
+-33705	10035024	Masjid Al Mubarak Pakan Usang		Jl. Kampuang Caniago No.120، Agam
+-33700	10032017	Masjid Raya Pahambatan Balingka		Agam
 -33684	10074462	Mesjid Muwahiddin Atas		
+-33666	10034885	Masjid Al-Imamah		Jalan Raya Bukit Tinggi-Maninjau، Agam
+-33607	10037233	Masjid Jami' Parabek		Simpang Parabek، Agam
+-33330	10040120	Masjid Raya Kubang putiah		Banuhampu، Bukittinggi
+-33327	10032713	Surau Syekh Inyiak Daud Rasyidi		Jl. Padang Lua - Maninjau، Agam
+-33281	10037977	Masjid Jami' Tabek Gadang		Jalan Sungai Tanang، Agam
+-33127	10039320	Masjid Agung Aia Kaciak		Agam
+-33095	10032716	Masjid Raya Subarang		Agam
+-32992	10037898	Masjid Jami Kapeh Panji		Jl. Kapeh Panji، Agam
+-32922	10053487	Masjid Nurul Hidayah Tabek Patah		Jl. Raya Batusangkar No.70، Batusangkar
+-32878	10036606	Masjid Jami' Rambuti		Jl. Rambuti, Jorong, Jl. Guguak Tinggi، Agam
 -32822	10005786			
+-32778	10038832	Masjid Jami' Taluak		Jalan Padang Luar، Agam
+-32573	10003016	Masjid Jihad		Bawah Simpang III Bundaran، Kabupaten Agam
+-32564	10038269	Masjid Arraudhah Jambu Aie Bukittinggi		Bukittinggi
+-32507	10006181	Masjid Istiqlal Pincuran 7 Jorong II		Agam
 -32459	10005301			
 -32458	10038079	Masjid An-Nur		
+-32456	10002309	Masjid Muhammadiyah Batu Galeh		Batu Galeh، Agam
+-32448	10005788	Masjid Raya Lubuk Basung		Jl. Gajah Mada No.203، Agam
 -32400	10037894	Masjid Al-Falah Jambu Air		Jalan Padang Panjang - Bukittinggi
+-32352	10004387	Masjid Badriah Abdul Aziz Ismail		Lansano Sangkir, Lubuk Basung، Agam
 -32315	10005678			
+-32289	10039703	Masjid Ulul Albab		Kompleks, Kampus IAIN، Agam
 -32201	10003808			
 -32190	10005834			
--32167	10005920			
+-32172	10061752	Masjid Al-Akhdar		Lima Puluh Kota
+-32167	10005920	Masjid Salman		
+-32149	10006435	Masjid Akbar Kabun		Kabun Lubuk Basung، Kecamatan Lubuk Basung
 -32138	10038579	Mesjid Jamiak Aur Kuning		
+-32131	10007452	Masjid An-Har Banda Baru		Agam
+-32131	10040994	Masjid Al-Ihsan		Kubu Tangah Jorong Tigo Jorong Nagari Batu Taba Kecamatan Ampek Angkek، Agam
 -32082	10002746			
 -32051	10003011	Masjid Al Hikmah		
 -32022	10005686			
--31974	10001977			
+-32005	10038625	Mushola Al Ikhlas		Jl. Kapalo Koto، Bukittinggi
+-31974	10001977	Masjid Nurul Falah Monggong		
 -31936	10038566	Darul Wustha		
--31904	10004814			
+-31934	10003622	Masjid Al Madaniy		Jln. SDIT/SMPIT Al Madaniy, Kawasan GOR Rang Agam، Kecamatan Lubuk Basung
+-31927	10037677	masjid jami' padang luar		Padang Luar، Bukittinggi
+-31904	10004814	Masjid Baitul Amal		
 -31879	10044960	Lasi Tuo		
+-31873	10038407	Masjid Maghfirah		Jalan Tangah Jua 1، Bukittinggi
+-31864	10004019	Masjid Imam Asy Syafi'i Lubuk Basung		Agam
 -31861	10039065			
 -31847	10035735	Masjid Raya Koto Gadang		
 -31830	10037679	jamik		
+-31752	10048422	Masjid Jama'atul Amaliyah Jorong 100 Janjang		Jl. Raya Jorong100Janjang، Agam
+-31746	10010619	Masjid Al Ikhsan		Lubukbasung
+-31704	10037357	Baitul Amin Mosque		Jl. Sudirman No.12، Bukittinggi
+-31647	10038182	Masjid Tangah Jua		Gg. Tomat، Bukittinggi
+-31612	10003300	Musholla Disdikbud		Samping GOR Rang Agam، Kecamatan Lubuk Basung
 -31603	10039243	Masjid Jami' Tigo Baleh		Jalan Parik Antang، Bukittinggi
 -31585	10043865	Masjid Baiturrahman		
+-31582	10047245	Masjid Nurul Yaqin		Labuang، Agam
 -31548	10005211			
 -31507	10003069	Masjid Nurul Falah		
 -31478	10038634	Masjid Al-Ijtihad		
+-31451	10041013	Masjid Darul Makmur		Jalan Raya Sungai Rotan، Agam
+-31443	10030032	Masjid Al Istiqamah		Kpg Baruah، Agam
+-31286	10001244	Masjid Jamik Darussalam		Sungai Lansiangan Jorong JBU, Malalak, Agam، Agam
 -31274	10003932			
 -31264	10039012	Surau Balai Banyak		Jalan Kurai، Bukittinggi
+-31258	10038503	Masjid and MDTA Darul Falah		Jl. Simpang Aur Dalam، Bukittinggi
 -31229	10044570	Musholla Nurul Ikhlas		Jl.Paniang-paniang - Lasi Tuo، Kenagarian Lasi
--31202	10037480			
+-31202	10037480	Masjid Al-Hanif Kodim Bukittinggi		
+-31189	10038683	Masjid Al-Munawwarah		Jl. Bonjo Baru، Bukittinggi
+-31188	10040059	Masjid Nurul Iman		Jl. Tigobaleh، Bukittinggi
 -31156	10044164	Musholla Katimbuang		
--31149	10037134			
+-31149	10037134	Masjid Asy Syifak		
+-31146	10047401	Masjid Bingkudu		Jorong Bingkudu، Agam
+-31112	10038029	Masjid Tarok Bukittinggi		Jalam Prof. Dr Hamka، Bukittinggi
 -31079	10038319	Masjid Ahmad Karim		
 -31072	10044421	Nurul Ikhlas		Simpang Paniang-Paniang، Kenagarian Lasi
+-31067	10038425	Masjid Nurul Huda		Jl. Nurul Huda، Bukittinggi
 -31057	10039203			Jalan Parik Antang، Bukittinggi
--31010	10003619			
+-31010	10003619	Masjid Baiturrahmah Mato Aia		
+-30943	10037323	Masjid Mubarak		Jl. Moh. Syafei، Bukittinggi
 -30915	10036977	Mesjid Nurul Yaqin		
+-30882	10032544	Masjid Jamik Sungai Jaring		Sungai Jaring، Agam
 -30854	10002193			
+-30844	10041326	Masjid Jami' Pasia		Agam
+-30825	10040844	Masjid An-Nur Piladang		Jalan Raya Payakumbuh-Bukittinggi Km 8 Piladang، Bukittinggi
+-30802	10001424	Masjid AL WUSTHA Pulai		Sungai Jariang، Agam
+-30797	10051331	Masjid Nurul Hidayah Puncak Alai		Jl. Raya Batusangkar KM.20، Tanjuang Baru
 -30786	10036613	musholla Taman Panorama Lobang jepang		
 -30784	10058273			
 -30722	10036447	Al-Ikhwan		
+-30663	10035278	Masjid Jamik Sianok		Ngarai Cafe, Jalan Binuang 32، Bukittinggi
 -30632	10038000	mushala asyabirin		
+-30615	10037373	Masjid Jamiak Agung		Jalan Syekh Ibrahim Musa, Aur Tajungkang Tengah Sawah، Bukittinggi
+-30584	10037096	Mushola Al-Ikhlas		Belakang Bekas Penjara Belanda، Bukittinggi
 -30494	10037241	Mesjid Agung		
 -30489	10037716	mesjid darusalam		
 -30482	10039023	Masjid Jamiak Gunjo		Jl Nj. Dt. Mangkuto Ameh، Bukittinggi
--30464	10059184			
+-30474	10038737	Masjid Al-Muthathahhirin		Bukittinggi
+-30464	10059184	Masjid Baitul Huda Tungkar		
+-30419	10040705	Masjid Jami' Bonjo Alam		Jl. Bonjo Alam، Agam
 -30370	10037278	Surau Inyiak Djambek		
 -30313	10037360	Masjid Al-Akram SMAN 1 Bukittinggi		Bukittinggi
+-30301	10053288	Masjid Raya Tanjung Alam		Tanah Datar
 -30294	10036971	Masjid Raya Bukittinggi		
--30287	10036836			
--30258	10034904			
+-30287	10036836	Masjid Nurul Haq		
+-30284	10041214	Masjid Jorong Ampang Gadang		4 Angkat Candung، Agam
+-30258	10034904	Masjid Nurul Amal - Lambah		
+-30246	10039133	Masjid Jamik Gunjo		Jalan N.J.Dt.Mangkuto Ameh 26، Bukittinggi
+-30244	10037079	Surau Baitul Jalil		Jl. Pemuda No.40 A، Bukittinggi
+-30220	10024959	Masjid Syuhada		dekat matua mudik,matur,sumatra barat، Agam
+-30211	10040096	Masjid Al-Jihad		Jl. Surau Pinang، Agam
+-30204	10042848	Masjid Darussalam		Jl. Ampang Gadang Jl. Lasi - Biaro، Agam
 -30176	10003416			
+-30099	10029923	Masjid Istiqlal Pauh		Agam
 -30090	10036747			
 -30066	10037015			
--30046	10037359			
+-30065	10053722	Masjid Al multazam		MGXQ+X48, Jl. Raya Batusangkar-Payakumbuh, Tj. Alam, Kec. Tj. Baru, Kabupaten Ta
+-30046	10037359	Masjid Baitul Jalal		
+-30040	10035776	Masjid Baiturrahman		Jl. Bukit Apit، Bukittinggi
+-30040	10037836	Masjid Jamiak Gansala		Jl. Anak Air، Bukittinggi
 -29947	10037051	Masjid Darul Ikhlas		
+-29913	10038499	Masjid Al Mawaris		Jl. Bahar kamil, Jl. Belakang Hotel Pusako Jalan، Bukittinggi
+-29872	10036314	Masjid Baiturrahman		Jalan Bukit Apit Puhun Tembok Kec. Mandiangin Koto Selayan، Bukittinggi
 -29864	10035396	Mushalla Al Hidayah		
 -29864	10035396	mushalla al hidayah		
 -29856	10037724			
+-29785	10045332	Masjid Al Khaira		Agam
+-29778	10022438	Masjid At Taqwa		Jl. Muaro Pisang, Jorong Pasa Maninjau، Agam
 -29772	10056395			
--29758	10038159			
+-29758	10038159	Masjid Mukhlishin		
 -29755	10059982			
 -29727	10037480	Masjid Syukra		
--29710	10036756			
+-29710	10036756	Masjid Al Falah Tembok		
 -29686	10035122			
 -29677	10039204	Masjid Tablighiyah		
--29635	10038608			
--29593	10036175			
+-29635	10038608	Masjid Al-Wustha		
+-29604	10039436	Kajian Surau Al Imamah koto Baru - Koto Tuo		jl raya bukittinggi maninjau km 8. bukittinggi sumatra barat، Bukittinggi
+-29593	10036175	Masjid Al-Muttaqin		
 -29562	10040056			
 -29560	10056197			
 -29502	10036007			
 -29426	10035904			
--29376	10035680			
+-29424	10038160	Kajian Surau Al Imamah koto Baru - Koto Tuo		jl raya bukittinggi maninjau km 8. bukittinggi sumatra barat، Bukittinggi
+-29424	10056198	Masjid TAQWA		Ganting Ateh، Tanah Datar
+-29376	10035680	Masjid Nurul Huda Panganak		
 -29356	10057439			
--29354	10061641			
+-29354	10061641	Masjid Wustha		
 -29251	10056132			
 -29242	10036492	Masjid Muslimin		
 -29237	10038346	MESJID IHSAN INKORBA		BUKITTINGGI
 -29237	10040952	"masjid Nurul Huda, Tanjung Alam"		Bukittinggi - Payokumbuah، Kabupaten Agam
 -29182	10036280			
+-29141	10014784	Masjid Antokan Muko-muko		Jalan Raya Maninjau-Lubuk Basung، Agam
+-29109	10038470	Masjid Baiturrahman		Jl. Mr. Asa'at Jl. Banto Darano، Bukittinggi
+-29099	10037733	Surau Gadang, Bukittinggi		Bukittinggi
+-29091	10037484	Masjid Jamik Mandiangin		Jl. H. Miskin No.1، Bukittinggi
 -29086	10061960			
+-29065	10041535	Masjid Nurul Huda Tanjung Alam		Tanjung Alam، Agam
+-29060	10040229	Masjid mujtahidin		Pilubang، Bukittinggi
 -29047	10040332			
--28969	10037961			
+-28988	10047968	Masjid Bingkudu		Agam
+-28969	10037961	Masjid Al-Furqan		
+-28944	10038829	Masjid Jihad Talao		Jalan Paninjauan, Talao، Bukittinggi
+-28870	10043615	Baitussalaam Mosque		Jl. Raya Bukittinggi - Payakumbuh، Agam
+-28843	10022633	Musholla Alfirdaus Gasang		Gasang, Maninjau، Kecamatan Tanjung Raya
+-28837	10005872	Masjid Baiturrahmah		Jl. Tuanku Nan Renceh، Lubukbasung
+-28764	10036827	Raudhatul Jannah Mosque		Jl. Patanangan، Bukittinggi
 -28707	10036552	Masjid Baburrahmah		
 -28662	10040382	Mushala Mujtahidin		
+-28656	10022553	Masjid Al-Ihsan Gasang		Danau Maninjau، Agam
 -28652	10057321			
+-28644	10043187	Surau Jirek Biaro		Agam
 -28565	10037163			
+-28515	10043166	Masjid Raudhatul Ilmi		Jl. Tangah Jl. Ampek Angkek، Agam
 -28508	10040028	Mesjid Mujtahidin		Jl. Pilubang
 -28353	10056770			
 -28233	10040162	Mushala Barkah		
 -28213	10045397	Nurul Islam Bonjo		
 -28188	10066286	Mushola Pejuang 45 Talang		Jalan Talang، Lima Puluh Kota
 -28187	10065725	Masjid Abrar Sikabu-kabu		Jln Utama Nagari Tj Haro Sikabu-kabu Pd Panjang، Lima Puluh Kota
+-28098	10039391	Masjid Nur Rahmi Induring Kapau		Nur Rahmi Induriang Kapau، Agam
 -28057	10040916	"Masjid Jami', Lungguk Muto"		
+-28042	10044375	Masjid Nurul Iman Lundang		lundang panampuang، Agam
+-28029	10027367	Musholla Al Waqiah Paparangan		Agam
+-28026	10028565	Masjid Raya Matua		Matua Hilia Matur، Agam
+-27977	10029140	Masjid Pincuran Gadang		Agam
 -27961	10042248	Mesjid Jami'k Koto Marapak		Jalan Raya Koto Marapak، Agam
 -27853	10051556			
--27800	10036552			
+-27800	10036552	Masjid Nurul Huda		
+-27794	10071060	Masjid Al-Ikhlas Kapalo Bukik		Lima Puluh Kota
+-27771	10045325	Masjid BAITUL ULUM		Agam
+-27742	10028027	Masjid Taqwa Kp. Tasia		Jl. Pasar، Agam
+-27667	10043264	Masjid Assaadah Surau Lauik		Agam
 -27561	10065261	Masjid Baitul Huda Bukik Kanduang		Bukik Kanduang، Lima Puluh Kota
 -27550	10036777			
 -27534	10022070	Mesjid Raya Bayur		
 -27322	10065633	Masjid Al-Khalis Lakuak Dama		Lima Puluh Kota
--27308	10057366			
+-27308	10057366	Masjid Raya Baitun Naim		
+-27205	10061421	Masjid Said Warafiatu Ghomid		Payakumbuh
+-27067	10052679	Musholla Nurul Iman Talang Andih		Agam
+-27037	10041325	Masjid Asyifaa		Agam
+-26965	10051283	Masjid Al-Huda		Agam
+-26886	10044331	Masjid Nurul Ihsan		Agam
+-26797	10027164	Masjid Alam		Agam
+-26717	10055430	Masjid Ar-Rahmah		Unnamed Road، Lima Puluh Kota
+-26701	10015742	Masjid Raya Koto Malintang		Agam
+-26692	10038348	Masjid Raya Bukittinggi		Jl. Minangkabau، Bukittinggi
+-26646	10026389	Masjid Jihad Bansa		Unnamed Road، Agam
 -26640	10027380	Masjid Jami' Lawang Tigo Balai		
 -26606	10038636	Mushalla Al Hijrah		
+-26582	10043567	Masjid Mukhlisin		Agam
 -26522	10055733	Musholla Muslimin		
 -26501	10057039	Mushola Muslimin		
--26417	10052310			
+-26417	10052310	Masjid Nurul Huda		
 -26399	10056410			
 -26386	10057508	Masjid Al-Furqan		
--26330	10061744			
+-26347	10053085	Masjid Ittihadul Muslimin		Titih، Agam
+-26344	10058770	Masjid Annur Piladang		Payakumbuh
+-26330	10061744	Masjid Darul Fallah		
 -26303	10058852			
 -26233	10045720			
--26215	10061251			
+-26215	10061251	Masjid Ubudiyah		
 -26210	10057167	Masjid Raya Piladang		
+-26197	10028655	Masjid DARUSSALAM Andaleh		Andaleh، Agam
+-26170	10048661	Masjid Shabar Koto Tuo Simarasok		Agam
 -26073	10060987			
+-26029	10051015	Masjid Al-Ihsan Mancuang		Agam
 -25982	10061875			
+-25939	10041454	Masjid At Taqwa		Jl. Kamang Magek Jl. Bukareh، Agam
 -25936	10055889			
 -25933	10039107	Masjid Al-Munawwarah		
+-25895	10037786	Masjid Babul Ihsan		SD Negri 25 Gadut, Pulai Anak Air, Tilatang Kamang, Jln. Pulai، Agam
 -25883	10061122			
--25715	10062201			
+-25796	10076023	Masjid Baiturrahman		Lima Puluh Kota
+-25780	10050354	Masjid At Taqwa Sungai Angek		Jl. Sungai Angek، Agam
+-25715	10062201	Masjid Baitul Inabah		
+-25715	10070307	Masjid Baitul Ihsan		Jorong Koto Bakuruang Nagari Mungo، Tanjunggadang
+-25704	10065805	Masjid Ihsan		Lima Puluh Kota
+-25564	10042274	Masjid Rawang Bunian		Agam
+-25541	10020126	Masjid Miftahul Huda		Kularian Pasar Rabaa، Agam
 -25481	10056991			
--25476	10061095			
+-25476	10061095	Masjid Ubudiyah		
+-25458	10048598	Masjid Muhsinin		jambak، Agam
+-25105	10017918	Masjid Baitul Halim		Jln Raya Rabaa Maninjau - Lubuk Basung، Kecamatan Tanjung Raya
+-25032	10017551	Masjid Jamiak Nurul Huda		Jl. Raya، Agam
 -25025	10061050	Masjid Nurul Falah		
 -24986	10019833	Mesjid Istiqomah		
 -24977	10020351	Surau Pincuran Ruyuang		
 -24977	10044907	Masjid Al-Muslimin		"Kampuang Tangah, Salo"، Bukittinggi
+-24956	10062241	Masjid Mujahadah		Sawah Padang، Payakumbuh
 -24916	10058177			
 -24869	10019620	Mushala Tj. Batuang		
 -24813	10044705	Mushalla		
+-24801	10062896	Masjid Mujahadah		Sawah Padang، Payakumbuh
 -24785	10034610			
 -24779	10061258			
 -24716	10034712			
--24689	10060910			
+-24689	10060910	Masjid Al-Amanah		
 -24685	10020418	Surau Pincuran Tujuah		
 -24627	10020416	Surau Tangah		
 -24627	10020469	Surau Gadang Usang		
+-24607	10016742	Masjid Raya Al-Karim		Agam
 -24606	10020400	Mesjid Syuhada Koto Baru		Agam
 -24606	10020562	Surau Asahan		
+-24550	10034860	Masjid Taqwa Batang Palupuh		Jorong Batang Palupuh, Kecamatan Palupuh، Bukittinggi
 -24515	10020351	Surau Aua		
+-24508	10068935	Masjid Nurul Ihsan		Lima Puluh Kota
 -24475	10020252	Surau Tinggi		
 -24466	10020336	Surau Guguak		
--24466	10061172			
+-24466	10061172	Masjid Agung Istiqamah		
 -24465	10020222	Surau Bancah		
 -24456	10020285	Surau Kapeh		
+-24422	10043845	Mushola Nurul Amin ( surau bateh )		Agam
 -24346	10020916	Surau Situpo		
 -24305	10061090			
 -24304	10034203	Surau An-Nas		
+-24242	10018011	Masjid Babussalam Pauah		Jrg Pauah Nagari Paninjauan، Kecamatan Tanjung Raya
 -24198	10061643			
 -24187	10061538			
 -24096	10019620	Surau Inyiak		
+-24005	10038818	Masjid Jami' Asy-Syarif		Agam
 -23931	10061336			
 -23904	10020103	Surau Taban		
+-23838	10060397	Masjid Salsabill		Payakumbuh
 -23829	10020520	Surau Nurul Iman Hulumambu		
+-23803	10062851	Masjid Nurul Yaqin		Jalan Gatot Subroto No.78, Ibuh, Payakumbuh Barat، Payakumbuh
 -23781	10062398	Masjid Nurul Ikhlas		
+-23775	10065572	Masjid Baitul Karim		Jl. Panglima Polim، Payakumbuh
+-23684	10017220	Masjid Taqwa Balaibelo		Balaibelo، Kecamatan Tanjung Raya
 -23683	10019644	Mesjid Nurul Iman Koto Tinggi		
 -23625	10061839	Masjid al-Ihsan		
 -23624	10061397			
+-23569	10063502	Masjid Nurul Iman		Jl. Riau No.24, RT.01/RW.04، Payakumbuh
 -23552	10062013			
 -23549	10062270			
+-23490	10068738	Masjid Mutaqoddimin Jorong Andaleh		Lima Puluh Kota
+-23461	10061919	Masjid Godang Koto nan Ompek		Balai Nan Duo Koto nan Ompek Kota Payakumbuh Sumatera Barat، Payakumbuh
 -23361	10061874			
--23313	10062253			
+-23357	10063358	Masjid Makmur		Payakumbuh
+-23349	10069922	مسجد بالاي غادانغ مونغو		
+-23343	10062096	Masjid Gadang Balai Nan Duo (Koto Nan Ampek)		Kel. Balai Nan Duo Koto Nan Ampek، Payakumbuh
+-23313	10062253	Masjid Tuo Koto Nan Ampek		
+-23291	10068909	Masjid Darul Hikmah		Lima Puluh Kota
+-23283	10060544	Surau Suluk Nurul Jannah		Jl. Flamboyan، Payakumbuh
 -23214	10061925			
--23043	10062153			
--23020	10062627			
+-23055	10043549	Masjid Wustha Ampang		Kamang Hilia Kamang Magek، Agam
+-23043	10062153	Musola Surau Bendang		
+-23020	10062627	Masjid Perguruan Sakinah		
 -22992	10061898			
+-22990	10061754	Masjid Hidayah		Padang Tinggi West Payakumbuh، Payakumbuh
 -22965	10062276			
 -22930	10062866	Mushala Nurul Iman.		
 -22895	10062422			
+-22884	10064546	Masjid Amaliyah Balai Nan Tuo Tiaka		Jl. Pemuda I، Payakumbuh
+-22861	10063627	Masjid Makmur		Taman Jembatan Ratapan Ibu, Ibuh, West Payakumbuh، Payakumbuh
 -22846	10061795			
 -22789	10062961	Mushala Nurul ikhlas.		
 -22762	10062542	Masjid Tafakut.		
 -22742	10062179	masjid almukarammah		
+-22740	10059815	Masjid Muflihin		Payakumbuh
+-22739	10040781	Masjid Nurul Iman		Ladang Tibarau, Koto Tangah، Agam
 -22735	10062833			
 -22692	10063065	mushala nurul iman		
 -22689	10062500	Musholla Muslimat		
 -22658	10062875			
 -22655	10063193	Masjid Mukhlisin		
+-22653	10060053	Musholla Raihul Jannah		perumahan pulai indah، Payakumbuh
+-22648	10042081	Masjid Al-Manar		Agam
 -22638	10062252			
 -22612	10062519			
--22547	10062756			
+-22552	10063642	Masjid Baitul Mukmin		Jl. H. Piobang No.49، Payakumbuh
+-22547	10062756	Masjid Batirai		
 -22544	10062842			
 -22535	10062960	Masjid Jami' Parak Batuang		
+-22455	10063496	Masjid Muslimin		Jln Arisun Kel Labuh Baru Kec Payakumbuh Barat، Payakumbuh
+-22415	10044841	Masjid Ridha Solok Kamang		Agam
+-22380	10042527	Masjid Taqwim		Ds. Dangau Baru, Jl. H. Rijal Abdullah، Agam
+-22371	10039167	Dewan Kemakmuran Masjid Istiqamah Sonsang		Jorong Sonsang Nagari Koto Tangah Kecamatan Tilatang Kamang Kabupaten Agam، Agam
 -22354	10063325	Masjid Ansharullah Muhammadiyah		
--22353	10063011			
+-22353	10063011	Masjid At Taqwa Parak Batuang		
+-22335	10065507	Masjid Muhsinin Balai Batimah Tiaka Payokumbuah		Jl. Rangkayo Rasuna Said، Payakumbuh
+-22321	10063919	Masjid Amanah		Payakumbuh
+-22255	10000585	Masjid Nurul Islam Durian Tinggalang		Jl. Lintas Raya Pasaman Bawan barat، Agam
 -22224	10063931			
+-22192	10062971	Masjid Muqarrabin		Payakumbuh
+-22114	10052671	Surau Tinggi		Jl. Sawah Padang، Lima Puluh Kota
+-22079	10063773	Masjid AN NUR		Jl. Jend Sudirman No.43، Payakumbuh
+-21969	10033141	Masjid Taqwa Batang Palupuh		Jorong Batang Palupuh, Kecamatan Palupuh، Bukittinggi
+-21955	10061740	Masjid Nurul Jihad		Payakumbuh
+-21912	10064007	Masjid Gadang		Jalan Raya Bukittinggi-Payakumbuh، Payakumbuh
+-21647	10064346	Masjid Muslimin		Jl. Jenderal Sudirman - Kota Payakumbuh (RAS)، Payakumbuh
+-21646	10066215	Masjid Sabilillah, Sicincin, Payakumbuh		Jl. H. Agus Salim Kel. Sicincin Kec. Payakumbuh Timur Kota Payakumbuh Propinsi S
 -21394	10062297	mesjid napar		
+-21381	10040797	Masjid H. Abdul Manan		Agam
+-21220	10066558	Masjid Baiturrahman Payobasuang		Jl. Kirab Remaja، Payakumbuh
 -21152	10060195			
 -21106	10062913			
 -21056	10061582			
+-21037	10057510	Masjid Tawakkal Gando		Lima Puluh Kota
 -20881	10061954			
+-20798	10059399	Masjid Al Muttaqin		RT.02/RW.02، Payakumbuh
+-20788	10041285	Masjid Jami Tuanku Nan Renceh		Agam
 -20771	10061623	Mesjid Nurul Iklas		
+-20700	10063630	Masjid Baiturrahim		Padang Kaduduk North Payakumbuh، Payakumbuh
 -20590	10060537	Mesjid Al-muttahidin		Jalan Rasyid Taher، Parambahan
+-20542	10064568	Arsyad Mosque		Jl. Jend Sudirman، Payakumbuh
+-20536	10061796	Musholla Arofah		Jl. Tan Malaka، Payakumbuh
+-20354	10039578	Masjid Imam Syafii		Jorong Durian, Kamang Mudiak, Kamang Magek، Agam
+-20338	10057397	Masjid Raya Piobang		Unnamed Rd، Lima Puluh Kota
 -20115	10061698			
+-20109	10001748	Masjid Babussalam		Pasar Bawan, Nagari Bawan, Ampek Nagari, Agam، Agam
+-20094	10064763	Masjid Nurul Jannah		Payakumbuh
+-19997	10061658	Masjid Baitul Islam Lampasi		Jalan Tan Malaka, Sungai Durian, Payakumbuh Utara، Payakumbuh
+-19925	10063367	Masjid Al-Husna		Payakumbuh
+-19919	10066651	Masjid Nurul Falah		Payakumbuh
+-19889	10042293	Masjid TAQWA Jorong Halang		Agam
+-19799	10068377	Masjid Nurul Ikhsan		Payakumbuh
+-19756	10063145	Masjid Nurul Huda		Jl. KH. Ahmad Dahlan، Payakumbuh
 -19671	10060926			
+-19503	10008974	Masjid Nurul Iman Tandikek		Unnamed Road، Agam
+-19234	10063973	Masjid Al-Mutawahidah		Jl. Camar، Payakumbuh
+-19053	10007854	Masjid Jami Nagari Sitalang		Agam
+-18698	10061067	Masjid Jami' Simalanggang		Simalanggang Payakumbuh، Lima Puluh Kota
+-18618	10061905	Masjid Al-Muttaqin		Lima Puluh Kota
+-18570	10066685	Masjid istiqomah		jorong padang ambacang, kecamatan hatau، Lima Puluh Kota
+-18467	10070013	Masjid Jami'k Jorong Ganting		Lima Puluh Kota
+-18456	10022875	Masjid Jami Pasar Palembayan		Jln Pasar، Agam
+-18446	10059844	Masjid Al Muhsinin		Jl. Tan Malaka، Lima Puluh Kota
 -18306	10047147	Masjid Taqwa Soriak		
+-18189	10022849	Musholla al- Faizin Tanah Luruah Palembayan		Agam
 -17841	10048434	Masjid Nurul Hidayah		
 -17676	10048336	Masjid Nurul Falah		
 -17554	10047298	Masjid Agung Sawah Baruah		
+-17466	10014336	Masjid Al Wustha		Jl. Alahan Anggang، Agam
 -17293	10048781	Masjid Istiqlal		
+-17252	10064702	Masjid Koto Tuo		Lima Puluh Kota
+-17238	10037785	MasjidTawakkal		Jl. Lurah Ateh, Magek, Kamang Magek, Kabupaten Agam, Sumatera Barat 26152، Kaman
+-16250	10015949	Masjid Raya Gumarang		Agam
 -16053	10056285	Mushalla Ar-Rahmah Tiakar		
+-16047	10020969	Masjid Raya Lubuak Gadang		Agam
+-15935	10014054	Masjid Nurul Aman		Agam
+-15845	10062542	Masjid Quba		Gurun, Harau، Lima Puluh Kota
+-15666	10065884	Mesjid Surau Godang Kunci Loyang		Kompl. Perkantoran Bupati Lima Puluh Kota Jln. Negara KM. 10، Kabupaten Limapulu
+-15518	10029928	Masjid Syukra		Palupuh,sumatra Barat، Sungaipuar
 -15453	10055573	Mushalla Al-Wathan Tiakar		
+-15408	10058469	Surau Tobek H.Marzuki		taeh baruah، Lima Puluh Kota
+-15174	10058156	Masjid Nurul Falah		Taeh baruah، Lima Puluh Kota
 -15170	10055359	Masjid Baburrahmah Tiaka		
+-15167	10065968	Masjid Surau Godang Kunci Loyang		Komplek Kantor Bupati، Lima Puluh Kota
 -15075	10012031	Masjid Nurul Huda		
+-15059	10067024	Masjid Taqwa		Datar Koto Tangah, Bukit Barisan, Sarilamak, Harau، Lima Puluh Kota
 -14950	10055547	Kubu		
+-14669	10068082	Masjid Nurul Iman		Sarilamak Harau، Lima Puluh Kota
+-14629	10056010	Masjid Al-Amin		Jl. Tan Malaka، Lima Puluh Kota
+-14419	10057714	Masjid Ar Rahim		Lima Puluh Kota
+-14070	10025980	Masjid Jami' Jorong Kuran Kuran		Agam
+-13584	10054628	Masjid Raya Dangung-Dangung		Lima Puluh Kota
+-13490	10052068	Masjid Raya Kubang		Kubang, Guguak, 50 Koto، Lima Puluh Kota
+-13433	10053687	Masjid Jami' Balai Mansiro		Lima Puluh Kota
+-13296	10053775	Masjid Raya Pincuran Botuang		Pincuran Botuang kanagarian، Lima Puluh Kota
 -13029	10069589			
+-12873	10057404	Masjid Sa'adiyah		Lima Puluh Kota
+-12335	10052606	Masjid Raya Talago		Vii Koto Talago Guguak، Lima Puluh Kota
 -11997	10022933			
+-11818	10056528	Masjid Muhsinin		Mungka Tengah، Lima Puluh Kota
+-11701	10052957	Masjid Al Ihsan Ampang Godang		Jalan Raya Gadang, Ampang، Lima Puluh Kota
+-11581	10051717	Masjid Raya Tanjung Jati		Lima Puluh Kota
+-11457	10053097	Masjid Tuo Ampang Gadang		Lima Puluh Kota
+-11032	10066343	Masjid Al-Muttaqin		Unnamed Road، Lima Puluh Kota
+-10844	10054191	Masjid Raya Padang Japang		Lima Puluh Kota
 -10818	10022150			
+-10565	10052217	Masjid Raudatul Mukminin		Congkong_Koto Kociak، Lima Puluh Kota
+-10235	10050107	Masjid At-Taqwa Limbanang		Jorong Ko Dalam Nagari Limbanang، Limbanang
+-9617	10058726	Masjid Istigfar		Tanjung Barulak, Guguk، Lima Puluh Kota
+-7331	10020439	Masjid Akbar		JL Sawah Bukik, Bt. Badinding, Limo Koto, Bonjol، Pasaman
 -6251	10020884	Masjid Baiturrahman		
+-6162	10020795	Musholla Darul Aman		Batas Kota Bukit Tinggi-Kumpulan، Pasaman
+-5986	10048708	Masjid Nurul Amal,bukik Bulek.		Jorong Bukik Bulek, Nagari، Lima Puluh Kota
 -5806	10020829	Masjid Taqwa		
+-5795	10001635	Masjid Raya Kapunduang		Jalan Padang - Pasaman، Pasaman Barat
+-5676	10033453	Masjid Fii Sabilillah Palangkitangan		Lima Puluh Kota
+-5411	10037201	Masjid Raya		Bonjol
 -5331	10019419			
 -5288	10020969			
 -5144	10035824	Masjid Raya Koto Tinggi		
 -3987	10023253			
+-3365	10043470	Masjid Taqwa Datar		Jorong Datar Nagari Koto Tangah، Payakumbuh
 -3170	10022039			
+-1347	10022795	Masjid Imam Bonjol, Tanjung Bungo		Pasaman

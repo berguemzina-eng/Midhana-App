@@ -1,64 +1,140 @@
 200199	10331093			
-200315	10304620			
+200315	10304620	Surau Toll Yong Peng		
+200343	10307426	Surau An Nur		Yong Peng
 200353	10306870	Surau Salasmasakin		
-200774	10328346			
+200397	10335423	Masjid Jamek Bandar Seri Impian		Masjid Jamek Bandar Seri Impian، Kluang
+200477	10330955	Masjid Taman Delima Kluang		Taman Delima، Kluang
+200735	10331685	Surau At Taqwa		Jln Hang Tuah 1، Kluang
+200774	10328346	Masjid Jamek Al Yahya		
 200819	10305620			
+200826	10327730	Masjid Jamek Kluang Barat		Kluang
 200866	10331066	Mosque Taman Delima		
 200872	10332569	Surau Taman Kluang Indah		
+200913	10330625	Surau Nurul Hidayah		Jalan Intan 5، Kluang
 200939	10306573	Surau Taman Rakyat JPN		
 200990	10306087	Surau An Nur Kampung Melayu Jalan Lama		
+201097	10386186	Masjid Jamek Felcra Sg Ara		Jalan Masjid
+201205	10329579	Surau Al-Hidayah		Kluang
 201214	10305725	Masjid Tunku Laksamana Abdul Jalil		
+201320	10386629	Surau		
 201405	10307635	Surau Al-Amin Taman Kota		
 201486	10329791	Surau		
+201500	10329435	surau an-nur, IKWAS		Kluang
 201549	10327786			
+201620	10329987	Surau Al Rahman		Jalan Intan 2/11، Kluang
+201710	10332363	Surau Jalan Sawi		Perumahan Awam, Jalan Sawi 2, Jalan Sawi، Kluang
 201756	10330666	Surau		
+201916	10329403	Surau Al-Khairiah		Jalan Berlian 9، Kluang
 201971	10306893	Surau Taman Sri Aman		
-201978	10328638			
+201978	10328638	Surau Nurul Ulum Taman Desa		
+202095	10330149	Surau Taman Emas Kluang Johor		11-29, Jalan Sahabat، Kluang
+202112	10333813	Masjid Jamek Kampung Abdul Rahman Yassin		Kampung Abdul Rahman Yassin، Kluang
+202285	10329185	Surau Ad Dauliah		Kluang
+202532	10330331	Masjid Al-Ikram		Taman Sri Kluang, Johor، Kluang
+202656	10331633	Surau Darul Iman		Kluang
+202857	10330164	Masjid Taman Sri Kluang		7 Jalan 1، Kluang
 202935	10332695			
 202968	10331478			
 202972	10305499	Surau Kampung Temehel		
+203078	10332640	Surau Taman Kluang Indah		Kluang
+203081	10333782	Surau Al Naim		Jalan Majupadu 7، Kluang
+203084	10329691	Surau Jam'iyyah		Jalan Bunga Raya، Kluang
 203236	10332555	Masjid India		
-203361	10334252			
+203360	10331899	Dewan Masjid Kg Melayu, Kluang Johor		Kluang
+203361	10334252	Masjid Kg Rahman Yassin		
 203443	10331750	Surau Bandar Jalan Omar		
-203706	10332369			
+203472	10333221	Surau Kampung Majid		Mersing Rd، Kluang
+203566	10342088	Masjid Jamek Felda Kahang Barat		1442, Jln Rambutan، Kluang
+203706	10332369	Surau At Tarbiah		
+203831	10332980	Surau At-Tarbiah		Surau At-Tarbiah Kampung Melayu Kluang 2,، Kluang
 203850	10332088	Surau Al-Ghaffur mosque		
-204359	10332542			
-204402	10332923			
+203886	10332835	Masjid Jamek Kampong Melayu		Jalan Penghulu Kassim، Kluang
+203896	10332518	Surau Al Falah Jln Kg Melayu		Kampung Melayu Rd، Kluang
+204025	10332107	Surau Tingkat 2 Kluang Mall		Tingkat 2، Kluang
+204359	10332542	Jamek Mosque Jasa Sepakat		
+204402	10332923	Surau		
+204535	10331577	Masjid Jamek Al Islah		Jalan Haji Manan، Kluang
 204648	10335674	Surau		
-204928	10331540			
-204986	10334194			
+204686	10332117	Surau An Nur		Kluang
+204713	10331953	Masjid Saidina Abu Bakar, Kg Melayu Niyor		5 Jalan Hj Ithnin Maarof، Kluang
+204928	10331540	Surau Saiyidina Othman		
+204943	10329714	Masjid Jamek Kampung Bentong		Jln Masjid، Kluang
+204980	10331461	Masjid Jalan Haji Manan, Kluang, Johor		Kluang
+204986	10334194	Surau Taman Ilham		
 205011	10333158	Surau Jumaat Kampung Paya		
 205287	10334612	Surau Al-Hadi (STABK)		
+205454	10334305	Surau Arraudhah Tmn Matahari, Kluang		Kluang
+205517	10319605	Masjid Jamek Nurul Ehsan,		Jalan Kampung Sri Semangat، Batu Pahat
+205554	10398696	Masjid Jamek Felda Tenggaroh 6		Tenggaroh
+205558	10334457	Masjid Kampung Tengah		Kluang
 205631	10334768	Surau		
-205654	10335120			
+205654	10335120	Masjid Taman Kasih,kampung Baru.		
+205846	10334309	Masjid Jamek Kampung Tengah Kluang		Kampung Tengah، Kluang
+205970	10319769	Masjid Kg Seri Semangat		Kampung Seri Semangat
+206293	10312117	Masjid Jamek Nurul Arafah		Yong Peng
 206295	10333876	Masjid Jamek Kampung Tengah		Jalan Kampong Tengah، Kluang
 206557	10352617	Surau lelaki		
 206578	10352596	Surau perempuan		
+206579	10334619	Surau Al-Taqwa		86000, Unnamed Road، Kluang
+206608	10398228	Masjid Jamek Felda Tenggaroh 6		Tenggaroh
+207251	10393741	Surau Al Azim Felda Tenggaroh 2		Peringkat 1، Mersing
+207570	10335464	Surau Taman Puteri, Kluang		Taman Puteri، Kluang
+207918	10393644	Masjid Umar Al-Khattab, Felda Tenggaroh 2		Masjid Umar Al-Khattab, Felda Tenggaroh 2، Mersing
+207929	10394336	Masjid Felda Tenggaroh 2		Mersing
+208712	10349056	Masjid Jamek Felda Kahang Timur		Jalan Tiong, Felda، Kluang
+209016	10394579	Masjid Umar Al-Khattab, Felda Tenggaroh 2		Masjid Umar Al-Khattab, Felda Tenggaroh 2، Mersing
 209019	10398942			
+209331	10327602	Masjid Saidina Abu Bakar, Kg Melayu Niyor		Jalan Niyor 5، Niyor
+209407	10339149	Masjid Jamek Al-Muhaimin, Penjara Kluang		Penjara Kluang, Kluang، Kluang
 209640	10338962			
 210562	10340498	Surau		
+215405	10390912	Masjid Jamek An-Nur Felda Tenggaroh 5		Jalan Melur Felda Tenggaroh 5, 86810 Jemaluang Mersing, Johor، Mersing
+215546	10303876	Masjid Kampung Seri Sepakat		Masjid Kampung Seri Sepakat, Mukim 17، Yong Peng
+216251	10348919	Surau PPNJ Kahang		Kahang
+217269	10391243	Surau Al-Amin Felda Tenggaroh 7		Surau Felda Tenggaroh 7، Mersing
+218653	10319172	Masjid Jamek Paloh		Masjid Jamek Paloh، Paloh
+218807	10319341	Masjid Pekan Paloh		Paloh
+218818	10319109	Surau al-Munawwarah Taman Melati		Paloh
+218862	10319002	Masjid Taman Melati Paloh, Kluang Johor		Paloh
+218970	10303841	Masjid Desa Temu Jodoh		Jalan Yong Peng، Chaah
 220656	10352890	Masjid Kg Contoh		
-224836	10303969			
+224836	10303969	Masjid Jamek Chaah		
+226236	10360261	Masjid Ar-Rahman		Kg Sri Lukut, Bt 28
+226318	10360375	Masjid Jamek Al-Rahman Kg Sri Lukut		Kahang
+226414	10360465	Masjid Jamek, Kg. Sri Lukut, Kahang, Kluang		Kahang
 227901	10311488	Surau		
 229136	10313430	Surau Rakyat Bekok		
 229675	10312679	Masjid Jamek Bekok		
+229693	10309740	Masjid Jamek Pekan Bekok		
 232147	10384703	Surau Al-Itqan		
 234608	10384048	Surau Kg Wak Salam		
 234636	10391233	Masjid Kem Iskandar		
 236904	10383339	Surau Kampung Gajah Mati		
 237761	10376800	Masjid At-Taqwa		
+238068	10302036	SURAU AT Takzim		Labis، Labis
+238108	10301955	Surau An-Naim Labis, Johor.		Labis
 238147	10301874	Masjid Labis		
 238532	10370827	Masjid Jamek Felda Nitar 01		
+238591	10302645	Surau An		Labis
 239177	10385798	Masjid Jamek Dato Ghulam		
 239423	10367464	Masjid Jamek Felda Nitar 2		
+239679	10301594	Masjid Al-Islah		Labis
 240057	10386633	Surau Kampung Teluk Iskandar		
+241410	10382849	Surau Al-Irsyad Politeknik Mersing		Politeknik، Mersing
 241504	10384410			
+241589	10384410	Surau Taman Seri Mersing Johor		Mersing
+241635	10384300	Masjid Taman Sri Mersing		Mersing
 241730	10383891	Surau Taman Wawasan		
-241955	10383416			
+241880	10383669	Masjid KG SAWAH DATO - MKSD		kampung sawah dato، Tenglu
+241955	10383416	Masjid Jamek Pengkalan Batu		
 241976	10385587	Masjid Kampung Air Puteri		
+242113	10383875	Surau Mersing Kecil		Jalan Mahkota، Mersing
+242858	10383525	Masjid Jamek Bandar Mersing		Jalan Masjid، Mersing
 242875	10384164	Masjid Jamek Mersing		
 243045	10383046	Masjid Taman Sri Bayu		
+243092	10383743	Masjid Jamek Dato Kalam		11, Jalan Dato Mohd Ali، Mersing
 243127	10382451	Surau Kg. Bahagia		
+243216	10383720	Masjid Taman Sri Mersing		Mersing
 243662	10383830	Surau Tuan Haji Uda		
 243725	10382559			
 243933	10383452	Surau Jalan Abdullah		Jalan Abdullah، Mersing
@@ -67,33 +143,53 @@
 244547	10303946	Masjid Jamek An-Nur		
 245946	10382492	Surau Kampung Makam		
 245990	10381657	Surau An-Nur		
+246253	10305682	Surau Kampung Juaseh		Labis
+246617	10381809	Masjid Felda Nitar 1		Felda Nitar 1، Mersing
 246859	10305009	Surau		
 247009	10381521	Masjid Jamek Kampung Sawah Datok		
+247161	10381342	Masjid KG SAWAH DATO - MKSD		kampung sawah dato، Tenglu
 247240	10382386	Surau Kampung Tanjung Genting		
 247398	10305270	Masjid Jamek		
+247615	10306666	Masjid Jamek Darul Iman Kampung Tenang		Labis
 247715	10381601			
-248771	10381655			
-249575	10380039			
+248771	10381655	Masjid Tenglu Laut		
+249575	10380039	Masjid Kg Tenglu Besar Mersing		
 249962	10381689	Surau		
+250637	10301797	Masjid Nurul Falah Felda Redong		Labis
 250883	10383322	Masjid Kampung Air Papan		
 252063	10383093	Musolah Kampung Air Papan Laut		
 257646	10380425	Masjid Jamek Kampung Tanjung Resang		
 257781	10381622			
 257842	10381655			
+261994	10300374	Masjid Al-Ansar Felda Selancar 3		Muazzam Shah، Keratong
 262589	10363185	Surau Kg Semaloi		
+262733	10374703	Masjid Jamek Simpang Penyabong		J182، Penyabong
+262759	10375000	Masjid Kampung Simpang Penyabong Endau		
+262810	10364140	Masjid Kampung Baru/Air Tawar		Jalan Kampung Hubong, Kampung Baru، Endau
+262912	10372033	Masjid Kampung Triang Besar		Masjid Kampung Triang Besar, Jalan Masjid Kampung Triang Besar, Endau, Johor، Me
 263360	10363984	Masjid Kampung Baru Air Tawar		
 263500	10365755	Surau Kg. Air Tawar		
+263928	10365743	Masjid Kg. Belukar Juling		
+264047	10363126	Surau Haji Mahadi		Padang Endau
 264188	10342983	Masjid Al-Furqan		
+264301	10368769	Masjid Kampung Sungai Mengkuang		Masjid Kampung Sungai Mengkuang, Jalan Penyabung, Kampung Sungai Mengkuang، Tria
 264933	10358867	Masjid Kampung Pianggu		
+264945	10363565	Masjid jamek bandar endau		endau، Padang Endau
 265027	10366162			
 265071	10362122	Masjid Bandar Endau		
 265083	10343779	Masjid Firdaus Gugusan Selendang		
 265521	10363790	Masjid Jamek Al-Tanwir		
 265562	10364967	Surau Noorhidayah		
 265744	10342600	Surau Al-Hajar		
-267032	10361387			
+267032	10361387	Masjid Tanjung Gemuk		
 269765	10358384	Masjid Mansuriyyah		
+272911	10354985	Masjid Al-Falah		Kg. Janglau
+275097	10351557	Masjid Kg. Parit Raja		
 275223	10351436	Masjid Nurul Huda		
+277536	10346748	Masjid Al Hidayah		Kuala Rompin
 278277	10349515			
 279259	10348749	Masjid Tengku Mahkota Abdullah		
+280821	10348228	Masjid Al-Hikmah		Rompin
 281211	10345147	Masjid Al-Taqwa Sungai Puteri		
+288642	10342889	Masjid al-Iman		Jln. Leban Chondong 3, Kg. Leban Chondong، Rompin
+289616	10337811	Masjid Kg Bangkong Rompin		Rompin

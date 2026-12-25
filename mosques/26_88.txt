@@ -86,6 +86,7 @@
 2614235	8869979	"Mashum Bedding Store, Mosque"		
 2614351	8829383	লাহিড়ী পশ্চিম মসজিদ		
 2614449	8870591	Laxmirhat Jame Mosque Muazzins House		
+2614571	8803066	Jama Masjid Panjipara bazar		Goalpokhar-I
 2614805	8853694	Khosabajara chalehiya darucchunnata orphanage Mosque		
 2614820	8869462	"Tati Para Jame Masjid, Mosque"		
 2615010	8892630	কলেজ মসজিদ		
@@ -126,6 +127,7 @@
 2619699	8855240	"দারুন নাজাত জামে মাসজিদ, বোদা"		Boda - Atwari Highway Road، বোদা
 2619754	8855556	"বোদা বাজার কেন্দ্রীয় জামে মসজিদ, বোদা, পঞ্চগড় ৫০১০, রংপুর বিভাগ, বাংলাদেশ"		কাঁচাবাজার রোড، বোদা বাজার
 2619754	8855563	"বোদা কেন্দ্রীয় মসজিদ, বোদা বাজার"		বোদা বাজার، বোদা শহর
+2619777	8804432	Jama Masjid Borobari		Borobari, Panisal، Kishanganj
 2619888	8855894	"Baitul Mamur Jame Mosque, Mosque"		
 2620072	8855471	"Boda Upazilla Parishad Jame Masjid, Mosque"		বোদা শহর
 2620147	8855803	"Nagar Kumari Jame Masjid, Mosque"		Boda
@@ -152,6 +154,9 @@
 2623681	8865036			
 2623989	8856408	"Vimpukur Technical College Mosjid, Mosque"		
 2624090	8865791			
+2624132	8819241	Mohabbatpur Mosque		Mohabbatpur، Islampur
+2624858	8821814	Al Mustafa Jama Masjid		Ruhia, Islampur Basti Rd، Islampur
+2624938	8825345	Matikunda Bazaar Gousia Jame Masjid		Matikunda Bazar, Patagora Road, Matikunda، Islampur
 2624994	8855751	"Elahibag Jame Mosjid, Moydandighi, Mosque"		
 2625079	8872665	Shaha para Mosque		
 2625372	8855840	"Maidandighi Bazar Central Mosque, Mosque"		
@@ -169,10 +174,13 @@
 2626534	8818975	Eid Gah		
 2626535	8818600	Islampur Basti Madjid		Apsara Road، Islampur
 2626706	8887949	Beltoli Jame Masjid		Kaliganj Road
+2626858	8818979	Islampur Noori Masjid		Islampur
 2627137	8882125			
 2627458	8855844	"Muslimbag Gemjute Jame Masjid, Mosque"		
+2627945	8877834	গোসাইগঞ্জ উম্মে রাবিয়াহ জামে মসজিদ		GOSHAIGONJ, MUKTIRHAT, DOMAR, NILPHAMARI
 2628374	8854914	"Baitun Najat Jame Masjid, Mosque"		
 2628565	8855319	"Dokkhin Ghaighata Jane Mosjid, Mosque"		
+2629800	8808850	Chhattargachh Jama Masjid		Kishanganj - Tayyabpur - Thakurganj - Galgaliya Rd، Pothia
 2630213	8854998	"Araji shikarpur New Mosjid, Mosque"		
 2630651	8856050	"Kholapara Mosque, Mosque"		
 2630725	8854834	"Purboshikarpur Masjid, Mosque"		
@@ -220,28 +228,48 @@
 2638077	8856259	"West Dariyapara Jame Masjid, Mosque"		
 2638878	8855873	"East Moulovi Para Mosque, Mosque"		
 2639276	8855497	"Baitul Mamur Zama Mosjid, Mosque"		
+2639408	8894028	বুড়িমারী কেন্দ্রীয় জামে মসজিদ		বুড়িমারী, পাটগ্রাম, লালমনিরহাট ।، Burimari
 2639738	8855402	"South Goalpara Baitun Noor Jame Masjid, Mosque"		
 2639939	8889562	Bhotbari Baro Jame Masjid		Pramanik Para Road، Mekliganj
 2639979	8889645	Bhotbari Pramanik Para Jame Masjid		Pramanik Para Road، Mekliganj
+2640000	8893330	বুড়িমারী কেন্দ্রীয় জামে মসজিদ		বুড়িমারী, পাটগ্রাম, লালমনিরহাট ।، Burimari
 2640161	8856147	Master para Madrasa masjid		
 2640502	8855889	Jagdal Madrasha Masjid		
 2640946	8855981	Jagdal Bazar Purbo Jame Masjid		
 2641007	8855712	Jogdal Bazaar Jame Masjid		
 2641140	8855690	"Jagdal Bazar Ahlul Hadith Central Jame Mosque, Mosque"		
 2641289	8855897	"Jagdal Bazar Uttar Jame Masjid, Mosque"		
+2641798	8836709	Tunikhari Jama Masjid		Choprajhar, Sukanto Pally، Chopra
 2641817	8856130	"Jagdal College Masjid, Mosque"		
 2641833	8856145	Jagdal College Masjid জগদল কলেজ মসজিদ		
 2642115	8856352	Thutapakhuri Jame Masjid		
 2642723	8856479	"Chaitanya Para Masjid, Mosque"		
 2642735	8856481	Chaitanya Para Masjid চৈতন্য পাড়া মসজিদ		
+2642902	8813123	Jama Masjid Thakurganj		Main Road، Thakurganj
 2643022	8856375	"Boalimari shahi mosque, Mosque"		
+2643582	8836794	Molani Jama Masjid		Chopra
+2643757	8833097	Bhaishpita Khaza Garib Nawaz Masjid		Chopra
 2644084	8856490	"Board Bazar Jame Mosjid, Mosque"		
+2644195	8833622	Bhaishpita Jama Masjid		Bhaispita Rd، Chopra
 2645109	8856533	"Omorkhana Dangapara Mosque, Mosque"		
 2651767	8872784			
 2652061	8871073	Hazrat Kalu Shah Rahman Mazhar Sharif		
+2652138	8871111	Kalu Sahu Baba Purna Masjid		Jalpaiguri
+2657381	8880687	Uttar mouamari masjid		DOMOHANI، Jalpaiguri
 2658836	8839529	সিপাইপাড়া বাজার জামে মসজিদ		Pancagarh
 2661575	8840911	বাংলাবান্ধা জামে মসজিদ		Banglabandha، Panchagarh
 2663090	8837435			
 2663099	8837512			
+2663181	8826287	Fakirdhip Masjid		Rizwan All In One Store Fakirdhip، Phansidewa
+2663750	8817173	Jama Masjid		Nh 12, Tukriajhar Forest، Kharibari
 2667206	8841550	Kamrangaguri Masjid		
+2667958	8844048	Choti Noori Jama Masjid		Shubham Rd، Siliguri
+2668298	8820029	Naxalbari-Jama Masjid		Ghatani More، Naxalbari
+2669964	8832058	Sunni Sirajia Jama Masjid Masjidpara, Lower Bagdogra		Masjidpara Lower Bagdogra، Bagdogra
+2670950	8841711	Karbala Masjid		Ward No 4، Siliguri
 2671043	8842628			
+2672768	8844254	Ashraful Masjid		Ward No. 40, Masjid Rd، Siliguri
+2673526	8840613	Sivnagar Mosque New Darjeeling More		Siliguri
+2674412	8869081	Dhalabari Masjid		Mal
+2675593	8834785	Pachkalguri Mosque		Panchakulguri، Matigara
+2686634	8874960	Masjid		Bazar Road، Mal

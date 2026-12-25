@@ -72,6 +72,7 @@
 3816601	3521719	Çadırkaya Mahallesi Camii		Kayseri
 3816652	3500262			
 3816727	3555712	Süleymanfakılı Mahallesi Camii		Kayseri
+3816818	3533503	Kayseri Hunat Camii		
 3817248	3540534	Ağcaşar Mahallesi Camii		Kayseri
 3817395	3592563	Saraycık Mahallesi Camii		Kayseri
 3817471	3580231	Büyükkünye Mahallesi Camii		Kayseri
@@ -176,6 +177,7 @@
 3836785	3554911	Ayvazhacı Yeni Camii		Kayseri
 3836923	3548711	Yüzevler Camii		Kayseri
 3836928	3547052	Argıncık Camii		Kayseri
+3837233	3504778	Keslik Koyu Mosque		Kayseri
 3837343	3549207	Zöhre Ana Camii		Kayseri
 3837367	3504854	Keşlik Mahallesi Camii		Kayseri
 3837428	3546697	Cezmi Kaya Camii		Kayseri
@@ -215,10 +217,12 @@
 3839974	3548863	Yeni Camii		Kayseri
 3840339	3548592	Mustafa Asım Köksal Camii		Kayseri
 3840369	3549243	İmam-I Azam Camii		Kayseri
+3840383	3573052	Pusatli KÖYÜ CAMİİ		Kayseri/Tomarza، Tomarza
 3840469	3573129	Pusatlı Mahallesi Camii		Kayseri
 3841643	3507075	Erdemli Mahallesi Camii		Kayseri
 3841988	3529546	Çayırözü Mahallesi Camii		Kayseri
 3842064	3562718	Çaylıca Mahallesi Camii		Kayseri
+3842204	3549443	Erciyes CAMİİ		Aşık Seyrani Caddesi، Develi
 3842819	3597781	Köprübaşı Mahallesi Camii		Kayseri
 3842949	3596416	Bostanlık Mahallesi Camii		
 3842983	3558397	İncesu Mahallesi Camii		Kayseri
@@ -273,6 +277,7 @@
 3854608	3521647	Sürtme Camii		Kayseri
 3854844	3581349	Şiraz Mahallesi Camii		Kayseri
 3854884	3521780	Subaşı Mahallesi Camii		1699. Sokak، Kayseri
+3854935	3552366	Kalemdar Camii		Melikgazi
 3855051	3508339	Fatih Camii		Nevşehir
 3855174	3568227	Örencik Mahallesi Camii		Kayseri
 3855522	3508233	Başdere Ulu Camii		Nevşehir
@@ -463,6 +468,7 @@
 3868154	3547287	M. Fişekçioğlu Cami		
 3868176	3550507	Mehmet Kiraz Cami		
 3868181	3568609	Kuruköprü Yukarı Camii		Kayseri
+3868191	3547584	Hacı Mustafa Fişekçioğlu Camii		Melikgazi
 3868209	3556155	Harman Cami		
 3868213	3551360	Billur Cami		
 3868219	3547935	Şehitler Cami		
@@ -482,12 +488,14 @@
 3868663	3540334	Arif Bostancı Cami		
 3868714	3554721	Nuri Efendi Camii		Kayseri
 3868738	3555851	Ali Saip Paşa Cami		
+3868746	3556359	Talas yeni camii		Yeni Cami Sk. No:7، Talas
 3868784	3550028	Gediris Merdivenli Cami		
 3868784	3556477	Yaman Dede Camii		
 3868800	3555672	Altıntepe Cami		
 3868813	3544752	Leblebici Ahmet Efendi Camii		Kayseri
 3868839	3543480	Mustafa Yılmaz Camii		Kayseri
 3868860	3561995	Hacı Sami Boydak Camii		Mimarsinan Osb، Kayseri
+3868880	3547409	Osmanlı Merkez Camii		Melikgazi
 3868883	3533824	Gelbula Çiftliği Camii		Kayseri
 3868883	3546905	Ahmet Durmuş Cami		
 3868906	3518401	Garipçe Mahallesi Yeni Camii		Kayseri
@@ -505,7 +513,9 @@
 3869158	3555081	Dedeoğlu Cami		
 3869177	3556921	Erciyes Camii		Kayseri
 3869178	3536851	Kuyucak Camii		Kayseri
+3869300	3554616	Talas Yeni Camii		Talas
 3869305	3553999	Çaybağları Yeni Camii		Kayseri
+3869325	3549149	Kürtüncü Camii		Melikgazi
 3869405	3531835	Hürmetci Camii		Kayseri
 3869463	3548129	Pakize Çiftlikçioğlu Cami		
 3869483	3554098	Miraboğlu Cami		
@@ -555,11 +565,14 @@
 3870843	3547637	Şükür Cami		
 3870853	3544895	Takva Camii		
 3870919	3557062	Mustafa Büyükperdah Camii		Kayseri
+3870945	3549426	Esenyurt Camii		Melikgazi
 3870975	3547161	Fatma Kemal Şallıoğlu Camii		
+3871007	3538138	Merkez Camii		Melikgazi
 3871093	3549265	Safa Vakfi Camii		Kayseri
 3871096	3544253	Akkaya Cami		
 3871110	3550696	Cami		
 3871110	3555983	Hacı Halil Bayraktar Camii		Kayseri
+3871140	3545738	Nasrullahzade Camii		Altınoluk Mah، Melikgazi
 3871151	3544799	Mercan Cami		
 3871178	3548793	Hacı Kasım Cami		
 3871185	3548074	Karacaoğlu Camii		Kayseri
@@ -588,6 +601,7 @@
 3871546	3548100	H.Ahmet Özderici Cami		
 3871552	3559443	Toki Hz. Ömer Camii		Kayseri
 3871553	3547945	Peynirli Cami		
+3871559	3547771	Orgeneral Hulusi Akar Camii		Şht. Miralay Nazım Bey Bulvarı، Melikgazi
 3871566	3549391	Hakırdaklı Mescidi		
 3871574	3549415	Silver Cami		
 3871575	3549819	Kalem Kırdı Camii		
@@ -634,6 +648,7 @@
 3871920	3547766	Siviş Mescidi Camii		Kayseri
 3871960	3547850	Bozatli Paşa Camii		Kayseri
 3871962	3556117	Hamdi Ercan Camii		1727. Sokağı، Kayseri
+3871985	3548722	Argıncık Camiileri		Argıncık، Kocasinan
 3871997	3549495	Yanıkoğlu Cami		
 3871998	3548572	Camii Kebir		
 3872016	3525763	Kekricek Camii		Kayseri
@@ -658,6 +673,8 @@
 3872220	3548508	Kurşunlu Cami		
 3872222	3556011	Ayten Hacı Ömer Kara Camii		Avanos Caddesi، Kayseri
 3872246	3554587	Seher Camii		Kayseri
+3872256	3553484	Ahmet Zeki Yurttaş Camii		Melikgazi
+3872258	3536414	Ezinç Camii		Melikgazi
 3872260	3548147	Hasbekkümbet Cami		
 3872308	3546993	Bilali Habeşi Cami		
 3872310	3548089	Hacı Sakioğlu Cami		
@@ -701,6 +718,7 @@
 3872719	3552168	Ferideana Cami		
 3872799	3520547	Hamurcu Mahallesi Camii		Kayseri
 3872800	3559399	Güneyler Camii		Kayseri
+3872827	3549051	Sahabiye Camii		Sahabiye Mahallesi Prof Fevzi Fevzioğlu Cad، Kayseri
 3872840	3545818	Anatamir Fab. Camii		Kayseri
 3872851	3556503	Ali Çelikoyar Camii		Kayseri
 3872859	3550818	Baldöktü Cami		
@@ -728,9 +746,11 @@
 3873128	3554807	Elmacıoğlu Camii		Şükran Caddesi
 3873135	3546292	Gaziosman Camii		Kayseri
 3873139	3552876	Mustafa Çorakçı Cami		
+3873169	3546176	Gazi Osman Paşa Camii		Kocasinan
 3873176	3544086	Mescidi Aksa Camii		Kayseri
 3873200	3559508	Mimarsinan Aşağı Camii		Kayseri
 3873203	3552061	Ertuğrul Gazi Cami		
+3873220	3548530	Garnizon Köşk Kışlası Camii		Kocasinan
 3873226	3544765	DSI Cami		
 3873235	3548662	Kocasinan Müflülük Sitesi Camii		Kayseri
 3873278	3547109	Barbaros Cami		
@@ -747,8 +767,11 @@
 3873380	3540951	Şeker Devetaşı Camii		Kayseri
 3873412	3544382	Ahi Evran Cami		
 3873417	3539991	Mustafa Suluhan Camii		Kayseri
+3873420	3544117	O.S. B Camii		Kocasinan
+3873462	3556564	Germir Camii		Melikgazi
 3873481	3543066	Hediye Büyükmıhçı Camii		Kayseri
 3873489	3538213	Mustafa Eraslan Cami		
+3873490	3544053	Kayseri Organize Sanayi Merkez camii		Kocasinan
 3873522	3545195	Hacımallı Camii		Kayseri
 3873552	3548402	Plevne Cami		
 3873577	3549218	Mevlana Cami		
@@ -773,6 +796,7 @@
 3873891	3551429	Kuloğlu Cami		
 3873902	3538819	Tınaztepe Cami		
 3873914	3553542	Hacı Mustafa Yelkenoğlu Camii		Kayseri
+3873915	3539355	Belsin Kocatepe Camii		Melikgazi
 3873935	3546506	Fatih Sultan Mehmet Cami		
 3873943	3558109	Şirintepe Camii		Kayseri
 3873951	3556085	Germir Aşağı Cami		
@@ -790,6 +814,7 @@
 3874178	3551169	12 Evler Camii		Kayseri
 3874193	3508936	Karahüyük Camii		Kayseri
 3874202	3538583	Hayrullah Özaşır Cami		
+3874208	3540354	Kayseri Organize Sanayi Merkez camii		Kocasinan
 3874247	3540206	Keykubat Bedir Cami		
 3874247	3548332	Yeni Mahallesi Meydan Camii		Kayseri
 3874273	3539692	Latif Başkal Camii		Kayseri
@@ -798,6 +823,7 @@
 3874322	3552925	Yıldızevler Cami		
 3874376	3544017	Abdülkadir Geylani Cami		Milli Egemenlik Caddesi
 3874380	3552297	Tevhid Camii		Kayseri
+3874390	3548834	Garnizon Köşk Kışlası Camii		Kocasinan
 3874406	3589873	Yenisüksün Camii		Kayseri
 3874417	3542244	Şeker Fabrikası Camii		Kayseri
 3874430	3547776	Furkan Cami		
@@ -831,11 +857,13 @@
 3874974	3540446	Mehmet Özderici Cami		
 3874981	3546889	Mehmet Akif Cami		
 3875015	3536219	Osman Kavuncu Camii		Kayseri
+3875021	3548322	Kocasinan Müftülüğü Camii		Kocasinan
 3875026	3547814	Narence Camii		Kayseri
 3875035	3549806	Hacı Mehmet Çolakbayrakdar Camii		Kayseri
 3875036	3533883	Gülsoy Camii		Kayseri
 3875040	3548759	Türkistan Cami		
 3875051	3553251	Doğu Sanayi Camii		Kayseri
+3875101	3539606	Kayseri Hacı Kılıç Camii		İstasyon Caddesi، Melikgazi
 3875120	3543468	Ali Ramazan Dinç Camii		Kayseri
 3875139	3552447	Argıncık Eser Camii		Kayseri
 3875171	3539177	Sultan Cami		
@@ -903,6 +931,7 @@
 3876940	3543428	Karpuzatan Nur Camii		Kayseri
 3877034	3544659	Ömeriye Camii		Kayseri
 3877045	3559921	Haci Resul Talo Camii		Kayseri
+3877048	3555925	Cırgalan Merkez Camii		Cırgalan Cad، Kocasinan
 3877097	3557837	Besime Özderici Cami		
 3877135	3541484	İsmet Özkan Camii		Kayseri
 3877187	3557159	Necmettin Nursaçan Tatbikat Camii		Kayseri
@@ -924,12 +953,14 @@
 3877912	3545844	Polis Meslek Yüksek Okulu Mescidi		Kayseri
 3878049	3541805	Mobilya Kent Camii		Kayseri
 3878060	3548408	Boztepe Cami		
+3878117	3558150	Beyazşehir Camii		Beyaz Şehir، Kocasinan
 3878158	3565345	Gesi Bahçeli Camii		Kayseri
 3878174	3558250	Mahmut Özakkaş Camii		Kayseri
 3878177	3545171	Erkilet Aliye Tarman Camii		Kayseri
 3878190	3512895	Tahirini Mahallesi Camii		Kayseri
 3878190	3537242	Oymaağaç Mahallesi Camii		Kayseri
 3878254	3545937	Mehmet - Emel Tarman Camii		Kayseri
+3878271	3558776	Beyazşehir Camii		Beyaz Şehir، Kocasinan
 3878284	3508459	Cengiz Önal Camii		Kayseri
 3878390	3559338	Ahmet Özderici Cami		
 3878416	3547772	Ebu Bekir Sıddık Cami		
@@ -1010,6 +1041,7 @@
 3884717	3585606	Bayramlı Camii		Kayseri
 3884856	3519788	Veli Durmuş Efendi Camii		Kayseri
 3884867	3550887	Yazır Mahallesi Camii		Kayseri
+3884874	3585920	Bünyan Ulu Camii		Bünyan
 3885005	3586714	Nuh Efendi Camii		Kayseri
 3885163	3586108	Sağlık Camii		
 3885167	3585296	Cumhuriyet Camii		

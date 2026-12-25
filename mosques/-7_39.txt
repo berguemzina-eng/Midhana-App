@@ -2,6 +2,7 @@
 -699378	3953351			
 -697854	3924969			
 -697115	3912377			Dar es salaam
+-694265	3923296	Masjid Salaam, Mnazi Mmoja Daresalam		Mbagala
 -693997	3933151			Dar es salaam
 -693379	3910570	Amani Masjid and Madrasat Islamiya		Dar es salaam
 -691982	3920852			Dar es salaam
@@ -145,6 +146,7 @@
 -686366	3916517	Masjid Rahman		Dar es salaam
 -686360	3908509	Lailat Kadir Mosque		Dar es salaam
 -686360	3924292	Masjid Mazongela		Dar es Salaam
+-686314	3920508	Airport Mosque		Nyerere Road، Dar es Salaam
 -686248	3908877	Swali Suni Mosques		Dar es salaam
 -686244	3922421	Masjid Bilali		Dar es Salaam
 -686218	3914464			Dar es salaam
@@ -187,6 +189,7 @@
 -684854	3919213	Migomba Mosque		Dar es salaam
 -684841	3918097	Fil Sabili Llahi Masjid		Dar es salaam
 -684830	3919471			Dar es salaam
+-684791	3926887	Masjid Fatma		chang'ombe، Dar es Salaam
 -684748	3923006	Madrasa		Amiri Juto Street، Dar es salaam
 -684686	3916892	Kwamnenga Mosque		Dar es salaam
 -684675	3922457	Masjid Zavara		Dar es salaam
@@ -326,6 +329,7 @@
 -682531	3916748	msikitini		Dar es salaam
 -682483	3921661	Mzee Ramadhani Mosque		Dar es salaam
 -682436	3925322	Quadiriya Islamic Centre		Dar es salaam
+-682428	3927085	Masjid mobile plaza		Third floor, Office 310, China Plaza، Dar es Salaam
 -682414	3919504	Dalueshi Mosque		Dar es salaam
 -682392	3912022	Magauni Mosque		Dar es salaam
 -682386	3918703	Masjid Muzdalifa		Dar es salaam
@@ -336,15 +340,19 @@
 -682345	3923293	Masjid Swabul Mosque		Dar es salaam
 -682336	3927007	Al-Noozlah Islamic Center		Muheza، Dar es Salaam
 -682328	3926708			Dar es Salaam
+-682325	3927305	Masjid Bilal, Aggrey Na Msimbazi		Tandamuti Street، Dar es Salaam
 -682294	3925375			Dar es salaam
 -682288	3922861	Masjid Nuur		Dar es salaam
 -682275	3909996	Bbupoa mosque		Dar es salaam
+-682273	3927792	MSIKITI WA KIPATA (Masjid Kipata)		kipata and, Sikukuu St، Dar es Salaam
 -682243	3909616	Kwatalani Mosque		Dar es salaam
 -682227	3921050	Masjid Al Rauf		Dar es salaam
 -682226	3924050	Masjid Rahman		Kilihindi، Dar es Salaam
 -682219	3909324	Masqat Madinah Mosque		Dar es salaam
 -682204	3923325	Masjid Islamia		Dar es Salaam
 -682203	3923266	Masjid Islam Mosque		Dar es salaam
+-682184	3927642	Masjid Qiblatein		Aggrey St، Dar es Salaam
+-682184	3930335	Kigamboni Mosque		Dar es Salaam
 -682178	3927084	Masjid Madina		Dar es Salaam
 -682174	3926321	Almasjid Ilala querter		Dar es salaam
 -682162	3921451	Masjid Noor		Dar es salaam
@@ -358,7 +366,8 @@
 -682092	3921651	Masjid Nuru ( Kwa Ngunde)		Dar es Salaam
 -682080	3922841	Jamia Masjid Imail Giga		Chengula، Dar es Salaam
 -682057	3925125			Msako، Dar es Salaam
--682042	3927199			Dar es Salaam
+-682042	3927199	Masjid Idrissa		Dar es Salaam
+-682038	3927713	Masjid Mtoro		Mahiwa St، Dar es Salaam
 -681990	3928392	Darkhana Jamatkhana [17]		India Street، Dar es salaam
 -681978	3926977	Masjid Bagdad		Dar es Salaam
 -681976	3928288	Al Jumaa Mosque Kitumbini		Indira Ghandi Street
@@ -465,7 +474,7 @@
 -680656	3923890	Mangala		Dar es Salaam
 -680654	3915862	Mtolo Mosque		Dar es salaam
 -680647	3924197	Almasjid Ummu Kailan Mosque		Dar es Salaam
--680631	3927675			United Nation، Dar es Salaam
+-680631	3927675	Masjid Tambaza		United Nation، Dar es Salaam
 -680629	3926082	Almadrat Shadhuly		Dar es salaaam
 -680563	3921375	Masjid Suratal Mustaqim		Dar es Salaam
 -680560	3922579	Kibraten		Dar es Salaam
@@ -505,7 +514,7 @@
 -680079	3913353	Mtakuja mosque		Dar es salaam
 -680072	3925783	Shazria Mosque		Dar es salaaam
 -680044	3927486	Muhumbili Musjid		Dar es salaam
--680043	3922662			Dar es salaam
+-680043	3922662	Masjid Jumuiya Manzese		Dar es salaam
 -680030	3924788	Al Madrasat-Hidaya muslim		Ngala Street، Dar es salaaam
 -680010	3923876	Nurul huda mosque		Dar es salaaam
 -679988	3923330	Al Madrasa Hassanayn Islamiya		Dar es salaam
@@ -556,12 +565,13 @@
 -679145	3920742	Masjid jamiil-Muslimiina		Dar es Salaam
 -679137	3925410	Maarifa Islamiya		Dar es salaaam
 -679126	3924570	AL-Madrasa-Nuur-Fatma		Dar es salaaam
--679119	3923737			Dar es salaaam
+-679119	3923737	Tandale Muhalitan Mosque		Dar es salaaam
 -679102	3925259			Mchangani، Dar es salaaam
 -679102	3926848	Suleiman Bin Hamoud		Brazil، Dar es Salaam
 -679090	3919761	Masjid Baitil Muqaddas Ubungo Kibo		Dar es Salaam
 -679078	3924226	Masjid Mubarakat		Dar es salaaam
 -679075	3924041	Masjid Omary Farouk		Dar es salaaam
+-679060	3925020	Masjid Makuti		Kwa mama zakaria، Dar es Salaam
 -679022	3924587	Masjid Shura		Dar es salaaam
 -678991	3915720	Daruli Mustafa		Dar es salaam
 -678989	3908242			Dar es salaam
@@ -580,6 +590,8 @@
 -678770	3923874	Waluguru Mosque		Dar es salaaam
 -678769	3923254	Masjid Fisajibillahj		Dar es salaam
 -678753	3923855	Waruguru Mosque		Dar es salaaam
+-678752	3926178	Masjid Taqwa - Mubarak Ishqir		Mabibo-Sahara، Dar es Salaam
+-678747	3926368	Masjid Mtambani		Karafuu street Morroco Rd، Dar es Salaam
 -678701	3925013	Masjid Hidaya		Dar es salaaam
 -678663	3923616	Masjid Sham		Dar es salaaam
 -678637	3920410	Water institute mosque		Dar es salaam
@@ -591,8 +603,10 @@
 -678485	3925904	AL-Madrasat		Msisiri، Dar es Salaam
 -678439	3926724	Tauba Mosque		Dar es Salaam
 -678437	3922706	Jiddah masjid		Dar es salaam
+-678405	3924749	Masjid Makuti		Kwa mama zakaria، Dar es Salaam
 -678369	3924979	Masjid Islamic Mosque		Dar es salaaam
 -678313	3923811	Masjid Taqwa		Dar es salaaam
+-678259	3922247	Masjid Nuur		Shekilango Rd، Dar es Salaam
 -678243	3924967			Dar es salaaam
 -678201	3924661	Masjid Salami		Dar es salaaam
 -678113	3919343	Masjid Nuurul Yaqiin		Dar es Salaam
@@ -601,6 +615,7 @@
 -678023	3924270	Masjid Kijitonyama		Dar es salaaam
 -677953	3923278	Masjid Quuba		Dar es salaaam
 -677944	3926624	Masjid Swahilina		Dar es Salaam
+-677758	3922058	Masjid Rahman		Dar es Salaam
 -677729	3922370	Sinza Islamic centre		Dar es salaam
 -677715	3920475	Msaud Mosque		Dar es Salaam
 -677685	3925391			Dar es salaaam
@@ -625,6 +640,7 @@
 -676322	3926353	Mosque Abubakar Swaddiq		Dar es Salaam
 -676283	3926357	Masjid Abubakar		Dar es salaaam
 -676275	3924484	Munawwar Mosque		Dar es salaaam
+-676093	3924325	Ali Hassan Mwinyi Mosque (Mikocheni B)		Dar es Salaam
 -676002	3926928	Masjid Anwaar		Dar es Salaaam
 -675752	3924464			Dar es salaaam
 -675730	3919704	Masjid Toab Mosque		Dar es salaaam
@@ -649,6 +665,7 @@
 -671141	3922807	Kwa Zena Masjid		Dar es salaaam
 -670560	3922364	Masjid Akram		Msikitini، Dar es salaaam
 -670412	3920506	Masjid Shura Moja		Dar es Salaam
+-670381	3919954	Masjid Sara		Dar es Salaam
 -669546	3916842	Masjid Makuti		Dar es Salaam
 -668689	3916334	Kwa Wasambaa Masjid		Dar es Salaam
 -668490	3916935	Maasjid Mahmood Islamiya		Dar es Salaam
@@ -698,6 +715,7 @@
 -620330	3921049	Mahafoudh Mosque		
 -620081	3925450	Ijitimai		
 -619812	3921473	OFSI YA MUFTI ZANZIBAR		
+-619777	3920916	Masjid Jamia Zinjibari, Zanzibar		Kiembesamaki، Zanzibar
 -619775	3929347	MASJID TWAHIR		
 -619748	3930612	Masjid		
 -619617	3922248	Masjid Arafa		
@@ -712,6 +730,7 @@
 -618516	3921560	masjid ameir tajo		
 -618459	3920845	masjid Iman		
 -618356	3923303			
+-618336	3924998	Masjid mina fuoni meli tano zanzibar tanzania		MELI TANO, FUONI، Fuoni
 -618290	3922301	Masjid Noor Muhammad (S.A.W)		
 -618198	3921140	Masdjid Makuti		
 -618131	3921454	masjid thimaru		
@@ -770,6 +789,7 @@
 -616613	3919621	Msikiti Makuti		kisiwandui
 -616574	3919550	msikiti_mabati		
 -616536	3919147	Masjid		Vuga
+-616518	3920024	Masjid Jamia Zinjibari, Zanzibar		Kiembesamaki، Zanzibar
 -616499	3921922	Masjid		
 -616486	3920138	Masjid Rahaleo		
 -616472	3922301			
@@ -783,7 +803,7 @@
 -616304	3919640	Masjid Sharif Aboud		
 -616289	3919530	Masjid Ba-Alawi		
 -616285	3921906	Masjid Ridhaa		
--616284	3919208			
+-616284	3919208	Masjid Jibril		
 -616283	3920804	Masjid Mabluu		
 -616270	3918657			
 -616259	3919775			
@@ -793,10 +813,11 @@
 -616231	3920358	Msikiti wa bizredi		
 -616229	3921055	Madrasatul-Farhiyal-khairiyya		
 -616209	3920189	masjid ihinja		
--616194	3919284			
+-616194	3919284	Agha Khan Mosque		
 -616178	3920229	mskiti makuti		
 -616167	3920007	BARASTE KIPANDE		
 -616165	3919910	MASJID ASSALAMI		
+-616153	3919127	Masjid Maamur		Changa Bazaar St، Zanzibar
 -616153	3921470	Masjid Kahfi		
 -616141	3919624	Masjid Mtendeni		
 -616122	3921596	zainul abidin		
@@ -809,6 +830,7 @@
 -616015	3920071	Masjid Baruan		
 -615994	3919602	mbuyuni mosque		
 -615977	3922095	Masjid Nuru		
+-615945	3919884	Masjid Jamia Zinjibari, Zanzibar		Kiembesamaki، Zanzibar
 -615945	3920436			
 -615923	3922630	Masjid Ngamia		
 -615915	3919237	Ijumaa Mosque		Mizingani Rd، Zanzibar Stone Town

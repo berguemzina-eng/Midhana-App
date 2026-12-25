@@ -1,28 +1,44 @@
+4802343	948959	DITIB Eyüp Sultan Moschee		Schwarzachstraße 10، Bad Saulgau
+4809075	921240	Sigmaringen Ditib Camii		Sigmaringen
+4810937	979329	IGMG El-Aksa Moschee		Freiburger Str. 71، Biberach an der Riß
 4821904	902634	Bilal-i Habeşi Camii		Truchtelfinger Straße
 4821987	987750	Laupheim Cami		Berblingerstraße، Laupheim
+4822960	986307	Mimar Sinan Camii DITIB Laupheim		Wendelinsgrube 2، Laupheim
 4823686	964723	Christopherushaus		Rottenackerstraße، Munderkingen
 4824965	921116	DITIB Gammertingen		Hechinger Straße، Gammertingen
 4825332	901815	Eyyüb Sultan Merkez Camii		Georgstraße، Albstadt
-4828992	972874			Siedlung
+4828992	972874	Mevlana Camii		Siedlung
 4835996	997083	Islamische Gemeinschaft Millî Görüş		
 4839566	998119	Osmangazi-Moschee		
+4839850	998392	Osmangazi Moschee		Schillerstraße 29، Ulm
 4840072	995187	Islamische Gemeinschaft der Bosniaken		
 4840156	995095	Türkisch-Islamischer Kultur-Verein e.V.		Herrlinger Straße، Ulm
+4840400	979113	Islamisch-Albanischer Kulturverein Xhamia Drita e.V		Bahnhofstraße 8، Blaubeuren
 4840815	905491	Ensar Moschee		Karl-Jaggy-Straße، Mössingen
+4841221	948915	DITIB Mevlana-Moschee		Wiesentalstraße 6، Münsingen
+4842814	963204	Annur Moschee Karlsruhe مسجد النور بكارلسروه - ألمانيا		
 4847884	922058	Muslim Gemeinde Yunus Emre Camii		Wörthstraße، Reutlingen
 4848147	925339	Kulturgemeinschaft Bosnien-Herzegowina e.V.		Am Kappelbach، Eningen unter Achalm
+4849065	969017	DITIB Alb Mevlana Camii		Wilhelmstraße 21، Laichingen
 4849238	921426	Merkez Camii - Zentral Moschee Reutlingen		Gartenstraße، Reutlingen
+4849383	939744	DITIB Mevlana Camii Bad Urach		Stuttgarter Str. 12، Bad Urach
 4851502	906456	IGMG Moschee Tübingen		Reutlinger Straße، Tübingen
 4852006	904193	DITIB Moschee		
+4852972	934743	Dettingen/Erms Mevlana Camii Müslimische Gemeinde		Hülbener Straße 3، Dettingen an der Erms
 4853668	928299	Gebetsraum		
+4853798	928615	DITIB Ayasofya Moschee Metzingen		Schloßstraße 9، Metzingen
 4854683	991588			Talstraße
+4862436	935308	Mevlana Moschee Nürtingen		Tiefenbachstraße 4، Nürtingen
 4862877	984131	Yavus Sultan Salim Moschee		Heidenheimer Straße، Geislingen an der Steige
 4864332	945031	Sultan Ahmet Moschee		Lohmühlgasse، Kirchheim unter Teck
 4867263	922726	Ulu Camii		Seestraße، Filderstadt
+4867974	976854	Süssen Ditib Camii		An der Lauter 3، Süßen
 4868184	979517	Donzdorf Camii		Öschstraße، Donzdorf
 4868239	936333	Kuba Moschee Köngen		Kiesweg، Köngen
+4869513	917138	Echterdingen Camii		Karlsruher Straße 15، Leinfelden-Echterdingen
 4869709	900590	Deutsch-Türkisches Kulturzentrum		Max-Eyth-Straße، Sindelfingen
 4869749	900592	Bosnische Moschee Böblingen/Sindelfingen		Max-Eyth-Straße، Sindelfingen
+4869785	941198	DITIB Selimiye-Moschee		Esslinger Str. 7/1، Wernau (Neckar)
 4869831	900549	Ulu-Moschee		Am Hirnach، Sindelfingen
 4869863	965442	Göppingen Camii		Jahnstraße، Göppingen
 4869932	900608	Islamische Kulturgemeinschaft		Am Hirnach، Sindelfingen
@@ -31,15 +47,20 @@
 4870986	957703	Verein Fathi Camii		Schmiedefelder Straße، Uhingen
 4870993	958642	"Islamische Gemeinschaft Göppingen, Uhingen, Geislingen e.V."		Haldenbergstraße، Uhingen
 4871004	930986	Nuru Osmaniye		Felix-Wankel-Straße، Ostfildern
-4871693	953125			
+4871693	953125	DITIB Moschee		
 4871860	911819	DITIB - Mescidi Aksa Moschee		
 4871897	940902	ATIB Plochingen - Türkisch-Islamischer Kulturverein e.V.		Esslinger Straße، Plochingen
 4872149	900277	Milli Türk İşçiler Cemiyeti		Pfarrwiesenallee، Sindelfingen
 4872954	932575	Moschee Esslingen Fatih Camii		
+4873092	911104	Vaihingen Masjid		Vaihinger Markt 20، Stuttgart
 4873307	931643	Yunus Emre Camii		Rennstraße، Esslingen
+4873316	932206	Imam Hüseyin Moschee und Kulturverein E.V		Otto-Bayer-Straße 4، Esslingen am Neckar
 4873701	931010	Esslinger Kulturzentrum zur Integration-und Bildungsförderung e.V.		Mörikestraße، Esslingen am Neckar
+4873815	931641	Hoca Ahmet Yesevi Camii		Blumenstraße 25، Esslingen am Neckar
 4876535	925227	Islamische Gemeinschaft Stuttgart e.V.		
 4876770	917345	AL UMMA		
+4878085	922856	Kuba Mosque – IGMG		Ulmer Str. 174، Stuttgart
+4879157	901924	Ditib Moschee Leonberg		Berliner Straße 31، Leonberg
 4879456	918027	VIKZ Moschee		Friedhofstraße، Stuttgart
 4879560	993336	Ulu Moschee Heubach		Beiswanger Straße، Heubach
 4879960	980230	IGMG Mevlana Camii Schwäbisch Gmünd		Königsturmstraße، Schwäbisch Gmünd
@@ -52,20 +73,29 @@
 4880575	921596	Al-Madina-Moschee		
 4880778	953979	Ditib Islamische Gemeinde		Hammerschlag، Schorndorf
 4880786	953272	IGMG		Heinkelstraße، Schorndorf
+4880817	953387	IGMG Schorndorf Moschee		Heinkelstraße 27، Schorndorf
 4880876	920845	Islamisches Kulturzentrum für Bosnier e.V.		Haldenstraße، Stuttgart
 4880992	916135			Stuttgarter Straße، Stuttgart
+4881269	915876	Islamisches Sozialdienst- und Informationszentrum e.V.		Kärntner Straße 40A، Stuttgart
 4881301	922361	Khaled Ben El-Walid		Viaduktstraße، Stuttgart
 4881727	917082	künftige DITIB Mosche		
+4881895	920489	Islamic Center for Albanians		Kölner Str. 12، Stuttgart
 4882271	996324	Milli Görus Moschee		Hauptstraße، Mögglingen
 4882312	906978	DITIB Ditzingen		
+4882569	927315	Fellbach Mosque		Salierstraße 25/1، Fellbach
 4882572	930232	Nasir Moschee		Innerer Weidach، Waiblingen
+4882725	921936	Islamisches Kulturzentrum für Jugoslawen e. V.		Haldenstraße 28، Stuttgart
+4883035	929864	DITIB Waiblingen Sultan-Ahmed-Moschee		Max-Eyth-Straße 28، Waiblingen
 4883357	916830	Islamische Gemeinde Zuffenhausen		Markgröninger Straße
 4885184	916705	Ayasofya Moschee Kornwestheim		
 4886254	904054	DITIB-HEMMINGEN e.V.		
 4886474	917977	Atib Merkez Camii		Bahnhofstraße، Kornwestheim
 4886985	962912	Bilal-i Habeşi Cami		Silcherstraße، Welzheim
+4888227	939286	DITIB Kocatepe Moschee Winnenden		Ziegeleistraße 23، Winnenden
+4888437	918304	IGL Hacı Bayram Veli Camii Ludwigsburg "Güncel sayfamız"		Solitudeallee 56، Ludwigsburg
 4890256	918884	Zentralmoschee Ludwigsburg		Heilbronner Straße، Ludwigsburg
 4890493	908292	Ahi-Evran-Moschee		Ostergasse، Markgröningen
+4890549	907373	Ditib Mimar Sinan Moschee Sachsenheim		Steingrube 4، Sachsenheim, Baden-Württemberg
 4896076	919745	Fatih-Camii-Moschee		Am Kanal، Pleidelsheim
 4896460	907394	Türkisch Islamischer Kultur- und Sportverein		Steingrube، Sachsenheim
 4898367	956060	Mehmet Akif Ersoy		Chemnitzer Straße، Murrhardt

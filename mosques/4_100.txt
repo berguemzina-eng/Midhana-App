@@ -1,100 +1,205 @@
 402070	10091824	Masjid Taqiuddin		Teluk Intan
 404191	10090368	Masjid Nur Sa'adah		Kota Setia
+404277	10095758	Masjid Al-Hidayah		Teluk Intan
+404407	10081411	Surau Insaniah Kg Parit Jerman		Kg Gajah، Kota Setia
 404432	10081573	Surau Ihsaniah		
 404605	10079692	Masjid Ikramiah		Sitiawan
 406088	10092817			
 407905	10097557	Masjid Kampung Sungai Buaya		
-411001	10078843			
+409192	10079023	Surau Al-Islamiah Batu 15 Lekir		Sitiawan
+409771	10095257	Masjid Al-Muhajirin		Seberang perak، Kampung gajah
+410393	10079488	Masjid AL-Khairiah Batu 14 Lekir		Batu 14 Lekir، Sitiawan
+410805	10076651	Masjid Al-Ismailiah		Lekir
+411001	10078843	Masjid Al Khairiah		
+411186	10076579	Masjid Al Ismailiah Kampung Sungai Tiram Lekir		Kampung Sungai Tiram، Lekir
 411912	10095863	Masjid Al-Muzakirin		Kampong Gajah
 412638	10076374	Surau Nur Al-Hidayah		Sitiawan
 412874	10075726	Masjid Batu 10 Lekir		
 413041	10074845	"Surau Aziziah, Lekir."		
 413544	10090903	Surau Ibadur Rahman		Kampong Gajah
+413626	10090998	Surau Tmn Changkat Lada Raya		49 Persiaran Lada 1، Pasir Salak
 413941	10089227	Surau Al-Aziziah		Kampong Gajah
+414186	10090197	Masjid Jamek Al Ansar,felcra Seberang Perak		Pasir Salak
 414324	10090020	Masjid Jamek Al-Ansar		Kampong Gajah
+414370	10089690	Masjid Jamek Al Ansar,felcra Seberang Perak		Pasir Salak
 414414	10072287			
-414426	10072188			
+414426	10072188	Masjid Hj. Isa		
+415140	10097218	Masjid Kg. Raja, Kg. Gajah, Perak		
+415699	10096738	Masjid Al Ghufraniah مسجد الغفرانية		Kampung Gajah
 415756	10071830	Surau Al-Muafiqiyyah		Sitiawan
 416088	10064211	Surau		
 416255	10072437	Masjid Ar-Raudhah		Lorong Seroja I، "Kampung Tersusun Batu 7 Lekir, Sitiawan, Perak"
+416515	10097061	Masjid Jamek Kampung Pulau Juar		Kampung Gajah
 416929	10068772	Masjid Al-Wataniah		Seri Manjung
+417176	10092519	masjid jamek pulau juar, kg gajah		Pasir Salak
 417248	10094811	Masjid Ar-Rahmaniah		Kampong Gajah
 417259	10071144	Surau Al-Ittihad		Sitiawan
+417270	10067469	Masjid Wataniah Pasir Panjang Laut		Kampung Pasir Panjang Laut، Sitiawan
 417587	10095164	Masjid Tok Jabor		Kampong Gajah
+417662	10064972	Surau Kg Permatang		Sitiawan
+417708	10065193	Surau Al-Khairiah		Surau Al Khairiah، Sitiawan
+417917	10065564	Surau Nurul Iman		447, Persiaran Seri Melur، Sitiawan
 418015	10066136	Surau Nahdatul Syiffa		Seri Manjung
+418099	10065840	Surau Raudhatul Muslimin		Jalan Warisan Utama، Sitiawan
 418199	10065280	Masjid Sultan Alang Iskandar Shah		Seri Manjung
+418278	10064938	Masjid Sultan Alang Iskandar Shah		Sitiawan
+418300	10065320	Masjid KDSK, Manjung		Sitiawan
 418313	10093414	Masjid Jamek Lama Kampong Gajah		Kampong Gajah
 418332	10070749	Surau Nurul Iman		Sitiawan
+418508	10094328	Masjid Sultan Azlan Shah, Kg. Gajah, Perak		Kampung Gajah
+418531	10093665	Masjid Haji Jaiz		Kampung Gajah
 418569	10093546	Masjid Sultan Azlan Shah		Kampong Gajah
+418590	10066225	Surau Nahdatul Syiffa Fasa 3c Seri Manjung Perak		Seri Majung، Sitiawan
 418854	10065674	Surau Al-Qassam		Seri Manjung
+418891	10094615	Surau Tok Embin		Kampung Gajah
 418926	10066542	Surau Ar-Rahman		Seri Manjung
 419011	10075797	Masjid Al-Muttaqin		Sitiawan
+419154	10066262	Masjid Arfiah Kg Bt 3 Segari Lumut		Sitiawan
+419335	10065651	Surau Al-Makmur IKM Lumut		Institut Kemahiran MARA Lumut، Sitiawan
+419462	10057916	Masjid Terapong		Lumut
 419546	10057941	Masjid Al-Badr 1000 Selawat		Pulau Pangkor
 419584	10070627	Surau Nurul Hasanah		Sitiawan
+419701	10075547	Masjid Al Mutaqin,felcra Gugusan Lekir		Felcra Gugusan Lekir، Sitiawan
 419708	10095932	Masjid Al-Munzirin		Kampong Gajah
 419812	10066400	Masjid Nurul Hidayah		Seri Manjung
 419857	10067485	Surau An-Nur		Seri Manjung
+419883	10065080	Surau Taman Melati		Jalan Melati 1، Lumut
 419888	10068619	Surau Al-Jamiah		Sitiawan
+420046	10065865	Surau Islahiyyah Taman Samudera		Taman Samudera، Lumut
 420060	10057633	Surau Al-Majid		Pulau Pangkor
 420211	10067370	Surau Madah		Seri Manjung
-420350	10065694			
+420219	10065643	Surau Al-Islahiyyah		Barat، Lumut
+420350	10065694	Masjid Salahuddin		
 420412	10096241			
+420494	10064172	Surau Nurul Naim		Lorong Orkid، Lumut
+420546	10066644	Masjid Jamek Al-Ihsan		Lorong Gelama 3، Sitiawan
 420569	10063594	Surau Bukit Permata		Lumut
 420674	10057698	Surau Al-Amir		Pulau Pangkor
+420696	10091675	Masjid Tanjung Bidara		Pulau
+420766	10062604	Surau Padang Tembak		Lumut
 420819	10064415	Masjid Jamek Al-Ikhwan		Lumut
+420923	10065978	Surau Al-Hidayah		Lumut
+420940	10066271	Masjid Jamek Al-Ikhsan Taman Samudera		Sitiawan
+420952	10065440	Masjid Jamek Al-Ikhwan Desa Manjung Raya		Desa Manjung Raya، Lumut
+420980	10067459	Surau Al-Fath		286, Tmn Berpadu، Sitiawan
 421073	10057440	Masjid Teluk Raja Bayang		Pulau Pangkor
-421109	10061218			Jalan Teluk Muroh، Lumut
+421109	10061218	Masjid Sultan Idris Shah II		Jalan Teluk Muroh، Lumut
+421162	10057283	Masjid Telok Raja Bayang		Lumut
+421326	10067310	Masjid Al-Ikram		Lorong Sejati 4، Sitiawan
 421428	10069485	Masjid An-Nasriyah		Sitiawan
+421628	10092017	Masjid Fadhlullah		Pulau
+421667	10056699	Masjid Seribu Doa Pulau Pangkor		Lumut
+421758	10078306	Surau Diri Jumaat Al-Amaliah Bandar Baru Setia Awan Perdana		Sitiawan
+421788	10098120	Masjid Kampung Changkat Rambai		Kampung Gajah
 421795	10061145	Masjid An-Nur		Lumut
+421835	10065415	Surau Al Jannah DMP2		Lumut
 422636	10057473	Masjid Al-Khairiah		Pulau Pangkor
+422699	10069756	Masjid Mahmudiah		11530, Lorong Dewan، Sitiawan
+422886	10069890	Surau Kg Serdang		Sitiawan
+423026	10078423	Surau Al-Qarar PR1MA BBSAP		Sitiawan
 423191	10069211	Surau Al-Azim		Sitiawan
 423248	10054584	Surau Teluk Nipah		Pulau Pangkor
 423346	10063466	Masjid Al-Adly		Jalan Iskandar Shah، Lumut
+423437	10063290	Musolla Asy-Syakirin		SK METHODIST (ACS) LUMUT، Lumut
 424249	10069298	Masjid Al-Khairiah		Sitiawan
+424615	10070125	Masjid Al-Khairiah Kg Sitiawan		Masjid Al-Khairiah Kg Sitiawan، Sitiawan
 424895	10055290	Surau Kampung Teluk Dalam		Pulau Pangkor
+425629	10061308	Surau Kampung Tanjung Batu		Lumut
 426040	10072700	Masjid Ar-Rahmaniah		Ayer Tawar
+426073	10073277	Masjid Ar Rahmaniah		Sitiawan
+426078	10089478	Masjid Lambor		Kampung Lambor
 426857	10072204	Surau Al-Ekhsaniah		Ayer Tawar
-427314	10090554			
-427347	10089424			
+427314	10090554	Masjid Al Ridzuaniah		
+427347	10089424	Masjid Al Jabariah		
+427538	10062473	Masjid Arfiah Kg Batu 3		Kampung Batu 3, Segari، Lumut
+427632	10066922	Masjid Jamek Kg Baru		Masjid Jamek Kg. Baru Jalan Raja Alang, 50300 Kuala Lumpur، Lumut
 427944	10062658	Masjid Al-Arfiah		Lumut
+428830	10075108	Masjid At-Taqwa		5, Lor Dinding 6، Sitiawan
+429285	10063911	Surau Al Adliah		Sitiawan
 429428	10067070	Masjid Nurul Takzim		Ayer Tawar
-429785	10090413			
-431817	10088123			
+429758	10075511	Surau Al-Madrasatul Ihsaniyah		Sitiawan
+429785	10090413	Masjid Shukuriah, Telok Bakong, Bota		
+430085	10075832	Masjid At-Taqwa Ayer Tawar		Sitiawan
+430347	10089372	Surau Al Ehsaniah		Jalan Bota Kiri, Kampung Teluk Kepayang, 32600 Lambor Kiri, Perak, Malaysia، Bot
+431817	10088123	Masjid Fadzlullah		
 432042	10087987			
-432121	10077244			
-432326	10094888			Bota
-432576	10090794			
+432121	10077244	Masjid Al-Falah		
+432203	10066542	Masjid Kampung Telaga Nenas		Lumut
+432326	10094888	Masjid Al-Muhajirin Felcra Nasaruddin		Bota
+432576	10090794	Masjid Ar-Rahmaniah		
+434509	10079107	Masjid Al-Falah,Kampung Air Tawar,Perak		Sitiawan
+434624	10081660	Masjid An-Nuriah		Ayer Tawar
 434678	10088400	Masjid Lama Bota Kanan		
 435123	10088194	Masjid Jamek Bota Kanan		Bota
+435204	10096552	Surau seri iskandar		Dekat area muhebak، Bota
 435294	10096540	Masjid As-Siddiq		Seri Iskandar
 435522	10087242	Masjid Iskandar Shah		"Batu 13, Kampung Aji, Bota Kiri, Bota, Perak Tengah, Perak Darul Ridzuan"
+435539	10099479	Masjid Jaiziah, Teluk Sareh		Bota
 435628	10095465	Pusat Islam UiTM Seri Iskandar		
 435635	10062669	Masjid Khairul Jariah		
+435777	10087858	Masjid Ar-Rahmah		Kg Ekor Bota، Bota
+435818	10098960	Masjid seri iskandar		Dekat area muhebak، Bota
+435974	10099026	Surau Al-Ikhlas Bandar Universiti		Bota
 436010	10096213	Surau Iskandar Bestari		Seri Iskandar
 436059	10085907	Masjid Al-Ghufraniah		Bota
+436101	10084293	Masjid Titi Gantung, Bota Kiri, Perak		Bota
 436194	10084149	Surau Al-Furqan		Bota
+436194	10098212	Masjid Bandar Universiti		Bota
 436198	10098585	Surau Al-Ikhlas		
-436311	10089298			
+436224	10083858	Masjid Kg Sungai Ramai		Bota
+436242	10088029	Masjid Iskandar Shah		Bota Kiri، Bota
+436303	10084528	Surau Al Jamil Wal Rahman		Taman Binjai Jaya، Bota
+436311	10089298	Masjid Ra'isiah Padang Tenggala		
 436405	10095206	Masjid Sultan Yussuf Izzuddin Shah		Seri Iskandar
+436513	10089448	Surau Othmaniah, Titi Gantung		Surau Othmaniah Parit 9, Titi Gantung، Bota
+436570	10081679	Surau An-Naqliah DSB		DESA SERI BAYU، Bota
+436626	10097680	Surau Al-Amin		Jalan Maju، Bota
+436879	10093343	Surau Al-Mustaqim		Jalan Aman 7، Seri Iskandar
+437012	10082355	Masjid At - Taufiqiah, RPA Gelung Pepuyu		Kampung Gelung Pepuyu, Perak، Bota
 437025	10088704	Masjid Al-Fata		Bota
-437199	10079385			
+437199	10079385	Masjid Al-Rabbaniah		
+437252	10093096	Masjid Sultan Yussuf Izzuddin Shah Seri iskandar Perak		
+437318	10095821	Surau Al-Munawwarah		Lot 15001, Persiaran Puncak Iskandar 2C/2، Bota
 437451	10094554	surau An Nur		
 437563	10097770	Surau Lestari IUS		
-438566	10097378			
+437812	10068903	Masjid Sultan Idris Shah 1		Jalan Besar، Pengkalan Baharu
+438205	10096966	An-Nur Islamic Centre, UTP		Universiti Teknologi PETRONAS, Seri Iskandar, Perak Darul Ridzuan، Bota
+438555	10070892	Surau Kampung Lubuk Pusing		Changkat Keruing
+438566	10097378	Masjid An-Nur		
+438644	10097325	An-Nur Islamic Centre, UTP		Universiti Teknologi PETRONAS, Seri Iskandar, Perak Darul Ridzuan، Bota
 438726	10096539	Surau V3		
+438800	10099201	Surau@Nadi_UTP		UTP، Bota
 438907	10089943	Madrasah Al-Falahiah		
+438961	10088411	Surau Ihsaniah		Parit
 438995	10078695			
+439170	10089123	Masjid Qassimiah Kg Selat		Kampong Selat Layang Layang Kiri 32800 Parit Perak، Liang Liang
+439631	10078526	Masjid Darul Naim		Kampung Bakar Bata، Ayer Tawar
+439851	10088874	Masjid Al-A'tar		Layang-layang Kanan، Parit
 440370	10099116	Surau Bali Emas (Al Hidayah)		
-441364	10077664			
+441113	10088039	Masjid Al-Attar Layang-Layang Kanan		kg baru layang-layang kanan، Parit
+441364	10077664	Masjid Jamek Kampung Kedah		
 442331	10099192	Masjid Ar-Rahmaniah		Tronoh
+442431	10099193	Masjid Ar Rahmaniah Baharu Tronoh		Belanja
+442458	10070425	Masjid Al-Khairiah Kg 40 Rantai		Kampung 40 Rantai، Changkat Kruing
 442781	10097785	Surau Al-Muttaqin		Tronoh
+443371	10062592	Masjid Al Khairiah, Kpg Sungai Batu		Kampung Sungai Batu، Pengkalan Baharu
+443487	10089946	Masjid Naqliah Padang Kangar		Parit
 444441	10090559	Masjid As-Salam		
+444738	10062707	Masjid Al-Ulum Wattoiyibah - Pantai Remis Perak		Pantai Remis، Pengkalan Baharu
+445027	10064532	Surau Hamdiah tmpt solat		Lorong Bintang 10، Pengkalan Baharu
+445693	10099570	Surau Al Hidayah		Belanja
 445733	10062950	Masjid Al Aliah Pekan Pantai Remis		
 446132	10099874	Surau Al-Muwafiqin		Siputeh
+446153	10089943	Masjid Latifiah Kampung Sungai Korok		Parit
+446500	10063738	Al-Ikhlas Mosque		Jln Kampung Matang Kerian، Pengkalan Baharu
 446635	10099480	Masjid Siputeh		Siputeh
 447539	10090843	Masjid Radhiatul Mardhiah		Parit
-447605	10078225			
+447605	10078225	Masjid Muhammadiah		
+447748	10091007	Masjid Al Sallam		Kg. Bukit Chupak، Belanja
 448023	10063697	Masjid An-Nawawi	مسجد النواوي	
+448038	10090527	Masjid Jauhariah Kg Belanja Kiri Parit		Kg Belanja Kiri، Parit
+448066	10088089	masjid nurul huda manong		Parit
+448617	10090792	Masjid AsSaadah		Kampung Tua، Parit
 448797	10082670	Masjid At-Taufiqiah		Beruas
 449203	10091986	Masjid Kampung Raja		Parit
 449573	10079036	Masjid Al-Qadim		Beruas
@@ -102,8 +207,11 @@
 449950	10064282	Surau Islamiah		
 450051	10078426	Masjid As-Saadah		Beruas
 450273	10081719	Masjid Khairil Huda		Beruas
+450401	10074165	Surau Al-Saa'diah Kg Che Puteh		Kampung Che Puteh Jalan Taiping، Beruas
 450869	10091937	Masjid Daimiah		Parit
+451966	10065236	Masjid padang serai, Bruas, Perak		Pengkalan Baharu
 452211	10088738			
+452270	10091969	Masjid Kampung Raja		Masjid Kampung Raja، Belanja
 452338	10065287	Masjid Hasaniah	مسجد حسانية	
 452637	10093248	Masjid Al-Ehsaniah		Parit
 452642	10086550	Masjid Jamek Ahmadiah		Parit
@@ -116,35 +224,63 @@
 456525	10067380	Surau Al Hidayah		
 457126	10087297	Masjid Al-Ehsaniah		Manong
 457731	10092042	Masjid Kampung Bekor		Manong
+458069	10074326	Surau R&R Sungai Nyior (Northbound)		R&R Sungai Nyior (Northbound)، Terung
 458435	10067875	Masjid Jamek Kampung Sungai Tinggi		
 459115	10088122	Masjid Nurul Huda		
+459487	10088158	Masjid Kampung Jeliang Manong Perak		Senggang
+459545	10087923	Surau Al - Falah, Taman Desa Pelancongan		Senggang
+459698	10088773	Masjid Kampung Seberang Manong		Jalan Kampung Manong Seberang، Senggang
 460008	10068207	Surau		
+460119	10068284	Surau Kampung Sungai Baru (سوراو کامڤوڠ سوڠاي بارو)		Kampung Sungai Baru، Sungai Linggi
 460904	10087511	Masjid Mukhlisin		Manong
-461734	10071492			
-462551	10087528			
-464007	10071271			
+461734	10071492	Masjid As-Syarif		
+462551	10087528	Masjid Sultan Yusuf		
+462682	10087612	Masjid Kampung Jeliang Manong Perak		Senggang
+464007	10071271	Masjid Al-Khairiah Kg. Air Terjun		
 465824	10090000	Masjid Al-Maarif		Manong
 465879	10069242	Masjid Al-Mahmudiah		
 466495	10092995	Masjid Jamek Al-Ansar		Kuala Kangsar
+467005	10093027	Masjid Jamek Al Ansar, Kampung Senggang		Kampung Senggang، Kuala Kangsar
 468166	10069528	Surau Al-Hidayah		
 468179	10090174	Masjid Raja Chulan		Manong
 468801	10097419	Masjid Ad-Diniah		Kampung Rambai Tujuh، Kuala Kangsar
+470097	10071783	Surau al-Islahiah		Terung
 470211	10094248	Masjid Kampung Kubang Pekan		Kuala Kangsar
 470881	10069532	Masjid Nurul Hidayah	مسجد نور الهداية	
+471000	10094083	Masjid Kuala Kenas		Kg Benteng, Kuala Kenas، Kuala Kangsar
 471351	10091834	Masjid Aziziah		Kuala Kangsar
-471365	10071902			
+471365	10071902	Masjid Rahmaniah ,Terong		
+473677	10089812	Masjid Sultan Abdul Jalil		Kampung Bendang Panjang، Kuala Kangsar
 474390	10072930			
 474528	10092259	Surau Al-Ihsaniah		Kuala Kangsar
+475019	10077308	Surau ihsaniah		Jalan Rezeki، Changkat Jering
 475150	10094670	Masjid USAS		Kuala Kangsar
 475317	10071978	Masjid Al-Husaniah		
 475353	10074899	Masjid Jamek Kampung Senduk		
 475472	10092307	Masjid Sultan Abdul Jalil		Kuala Kangsar
+475554	10072050	Surau Ar-Raudhah معهد المعارف الإسلامية		SABK Maahad Al-Maarif Al-Islamiah، Changkat Jering
+475642	10092539	Surau Al-Aman		Taman Jasa, Jalan Sultan Iskandar Shah، Kuala Kangsar
 475644	10095766	Surau Al-Amin		Kampung Senawar
+475726	10073502	Masjid Al Ahmadi		
+475761	10092680	Surau Ihsaniah RPA 3 Kuala Kangsar		RPA 3 Jalan Sultan Iskandar Shah، Kuala Kangsar
+475822	10094410	Surau Kampung Sungai Siput Chandan		Kuala Kangsar
 475891	10093810	Surau Taman Chandan Putri		Kuala Kangsar
+475996	10094289	Masjid Kolej Islam Darul Ridzuan		Kuala Kangsar
+476023	10073864	Masjid Changkat Ibol		Kampung Changkat Ibol
 476039	10074116	Masjid Al-Ahmadi		
+476238	10072008	Musolla Darussolehah		Changkat Jering
 476305	10091358	Surau Al-Hijrah		
+476377	10092352	Surau Al-Aman		Taman Jasa, Jalan Sultan Iskandar Shah، Kuala Kangsar
 476417	10095085	Masjid Ubudiah		Jalan Istana، Kuala Kangsar
+476551	10095050	Surau Muhammadiah Bukit Chandan		Bukit Chandan, K Kangsar, Jalan Istana، Kuala Kangsar
+476553	10073865	Surau Kampung Tengah		Lorong 1، Changkat Jering
+476667	10085001	Masjid Kampung Kroh Hilir, Padang Rengas, Kuala Kangsar		Kampung Keroh Hilir، Kampong Buaya
+476667	10093301	Masjid Jamek Al-Marbawi		Pekan Lubuk Merbau، Kuala Kangsar
+476747	10074738	Surau Ahmadiah		Changkat Jering
 476872	10072026	"Masjid Al-Wusta, Batu 8"		
+476879	10089736	Masjid Al Wahidiah		Kampung Kuala Dal، Kuala kangsar
+476958	10090087	Surau Kuala Kangsar Toll		Kuala Kangsar
+477106	10091279	Kampung Talang Masjid,kuala Kangsar,perak		Kuala Kangsar
 477116	10096200	Masjid Sayong Tengah		Kuala Kangsar
 477126	10087516	Masjid Al-Khairiyah		Padang Rengas
 477153	10090162	Surau Al-Karimiah		Talang
@@ -153,123 +289,233 @@
 477224	10086831	Surau Nurul Ehsan		
 477232	10089338	Masjid Al-Wahidiah		Kuala Kangsar
 477237	10089367	Masjid Ihsaniah Iskandariah		Kuala Kangsar
+477247	10094100	Masjid Raja Permaisuri Bainun, Universiti Sultan Azlan Shah, Perak		Kuala Kangsar
+477251	10092576	Surau Plus		Kuala Kangsar
+477271	10095614	Surau HJ Nazir		56A, A164، Sayong
+477276	10089979	Masjid Ihsaniah Iskandariah		Kampung Kuala Dal، Kuala Kangsar
+477281	10094226	Masjid India Muslim Kuala Kangsar		12a, Jalan Daeng Selili، Kuala Kangsar
 477285	10076320	Surau		North-South Expressway Northbound، Taiping
+477289	10086768	Masjid Ihsaniah Iskandariah		Kampung Kuala Dal، Kuala Kangsar
+477295	10089478	Masjid Ihsaniah Iskandar		Kampung Buaya
+477379	10094353	Surau Al-Karimiah Talang Hulu		Kampung Talang Hulu، Kuala Kangsar
 477402	10075357	Surau		
+477412	10084425	Surau Tmn Sendayan		Kampung Buaya
+477413	10091388	Masjid Kuala Kenas		Kg Benteng, Kuala Kenas، Kuala Kangsar
+477452	10091234	Masjid Al-Hashimiah Kampung Talang		Jalan Taiping، Kuala Kangsar
+477462	10091125	Kampung Talang Masjid,kuala Kangsar,perak		Kuala Kangsar
 477500	10094012	Masjid Ridzwaniah		Kuala Kangsar
+477508	10071043	Surau Al'-Saadah Kampung Pak Darus		Pengkalan Aor
 477608	10084381	Masjid Al-Hadri		Kuala Kangsar
+477614	10085904	SURAU Nur Al Hidayah		Kampung Buaya
 477649	10095353	Surau Kuning		
 477650	10096218	Surau Falahiah		
 477699	10078781	Madrasah Al-Hadi Batu 11		
 477714	10085902			
+477730	10091243	Masjid Jame Almarbawi Lubuk Merbau		Kg Lubuk Merbau، Kuala Kangsar
+477735	10096583	Masjid Khairiah Sayong Lembah		Kampung Sayong Lembah، Sayong
 477865	10091212	Surau Imam Al-Bukhari		Taman Bunga Raya، Kuala Kangsar
+477871	10097254	Masjid al-Syukriah Kg. Kepala Bendang		Sayong
+477976	10089268	Surau Al-Muttaqin, Taman Puncak Bougainvillea		Taman Puncak Bougainvillea، Kampung Buaya
+478010	10069278	Surau Azaziah Kampung Perak		Jalan Kampung Perak، Taiping
+478069	10074341	Masjid Al-Rusydiah		Masjid Al-rusidah Kg Jelutong، Changkat Jering
+478128	10074104	Surau Addiniah		SM Addiniah، Changkat Jering
 478219	10077658	Masjid Al-Naim		"Kampung Pauh, Bukit Gantang"
 478227	10073306	Surau Kampung Paya		
 478296	10072073	Surau Haji Abdul Latif		
+478311	10067970	Masjid Matang Gelugor		Matang Road، Matang
 478345	10086026	Masjid Al-Ihsani		Kampung Stor
 478376	10090032	Surau Taman Seroja		Kuala Kangsar
 478384	10076139	Masjid Jamek Bukit Gantang		
 478396	10085122	Masjid Al-Huriah		Kuala Kangsar
 478422	10072627	Masjid Jamek Changkat Jering		
 478429	10094348	Madrasatul Hilaliah		Kuala Kangsar
+478498	10094901	Surau Kota Lama Kanan		37, Jalan Masjid، Kuala Kangsar
 478848	10092640	Masjid Taman Kuala Kangsar		Kuala Kangsar
 479048	10094939	Masjid Kota Lama Kanan		Kuala Kangsar
 479080	10085079	Surau Madrasah At-Tarbiah Al-Islamiah		Kampung Kroh Seberang
+479116	10072639	Surau Ar-Raudhah معهد المعارف الإسلامية		SABK Maahad Al-Maarif Al-Islamiah، Changkat Jering
 479120	10084664	Masjid Al-Khairiah		
+479196	10093414	Masjid Sayong		Sayong Hulu، Kuala Kangsar
+479251	10072883	Surau Kampung Banggol Pasir		Kampung Banggol Pasir، Changkat Jering
 479267	10094559	Masjid Hidayatul Ummah		Kuala Kangsar
 479371	10072912	Surau Nurul Amin		
 479519	10071977	Surau Taman Menteri		
-479767	10089737			
+479525	10089504	Surau Al-Husna Taman Impiana		Taman Impiana، Lubok Merbau
+479570	10085878	Masjid Kg. Stor		Padang Rengas
+479678	10084800	Masjid Kampung Kroh Hilir, Padang Rengas, Kuala Kangsar		Kampung Keroh Hilir، Kampong Buaya
+479685	10084312	Musolla Al-Ehsan Paya Purnama		Kampung Paya Ranggam، Kuala Kangsar
+479767	10089737	Surau al-Sobirin		
 479814	10071714	Surau Qariah Batu 6		
+479817	10073096	Surau Ar-Raudhah معهد المعارف الإسلامية		SABK Maahad Al-Maarif Al-Islamiah، Changkat Jering
 480489	10073874	Masjid Kampung Air Kuning		
+480732	10074377	Surau Taman Kuningsari		331, Jalan 21، Tupai
+480768	10071432	Surau Batu 5		Pengkalan Aor
 480953	10084664	Masjid Al-Mubarak		Kuala Kangsar
 480961	10089479	Masjid Jamek Al-Marbawi		Kuala Kangsar
 481162	10067794			
+481162	10072157	Surau Al-Firdaus		Pengkalan Aor
 481197	10091276	Masjid Kampung Tanah Merah		Kuala Kangsar
 481326	10072857	Surau Al Ersyad		
-481989	10067474			
+481333	10071838	Surau Al Munir		218, Lorong 6، Pengkalan Aor
+481348	10072552	Surau Al-Ersyad,Taman Kaya		Pengkalan Aor
+481367	10069327	Surau Aziziah Kg Sungai Mati		Jalan Taiping - Kuala Sepetang، Pengkalan Aor
+481680	10095974	Masjid Kampung Jamuan		Kota Lama Kiri
+481899	10094769	Surau Seri Desa (Surau Puan Hajah Selamah)		Kampung Seri Desa, Enggor، Kota Lama Kiri
+481960	10096241	Masjid Jamek Kg. Jamuan		Kota Lama Kiri
+481989	10067474	Masjid Tengku Menteri		
 482002	10094065	Masjid Jamek Kampung Beluru		Kuala Kangsar
 482061	10070412	Masjid Al-Ikhwaniah		
+482172	10094762	Masjid Hidayatul Ummah - Projek Pembinaan Fasa 2		Kota Lama Kiri, 29 Jalan Daeng Selili، Kuala Kangsar
 482183	10069996	Surau		
+482380	10069479	Surau Al-Irsyad Kg Jelapang Jaya		Jebong
+482423	10070781	Surau Ridzuaniah		Surau Ridzuaniah، Asam Kumbang
+482455	10087358	Surau Al-Khairiah Kampung Labu Kubong		Lubok Merbau
+482463	10096269	Surau Al Falah Desa Seri Iskandar		Persiaran 4، Kota Lama Kiri
 482520	10086327	Masjid Al-Raufiah		Kuala Kangsar
 482547	10071717	Surau Nurul Hikmah		
 482555	10072260	Masjid Al-Islah Pengkalan Aur		
 482583	10070410	Surau Al-Hidayah		
+482667	10095905	Masjid As-Saudah Kampung Jamuan		Kampung Jamuan، Kota Lama Kiri
 482678	10096842	Masjid Kampung Enggor		Kuala Kangsar
+482905	10072173	Surau Al Fakiah		76, Kampung Pengkalan Aor، Asam Kumbang
+482987	10072815	Masjid Al-Khairiah		Tin sambungan, 22, Lorong 1 LTS، Pengkalan Aor
 483003	10067473			
+483036	10072426	Surau Al-Fakiah		Belakang Shell RnR Batu 2 1/2، Taiping
+483112	10070918	Surau Al-Ikhlas		Lorong SB 5، Asam Kumbang
+483112	10074862	Surau Al-Rodiah, Kg Aman		Unnamed، Tupai
+483152	10067577	Surau R&R Taiping		
+483180	10073878	Masjid Al-Taufiqiatul Khairiah		Pokok Asam، Tupai
 483236	10074131	Masjid Al Taufiqiah Khairiah		Jalan Masjid، Taiping
+483315	10071720	Surau Noorul Ihsan		desa، Asam Kumbang
 483507	10073148	Masjid Al Falah		
+483627	10072720	Surau B-36		Tupai
+483642	10099155	Masjid Kampung Enggor		Kota Lama Kanan
 483655	10062810			
+483725	10071418	Surau An Najihin		Asam Kumbang
 483830	10063425	Masjid Al-Taufiqiah		
+483838	10071384	Surau Taman Paduka Setia		Asam Kumbang
 483967	10099058			
+483984	10066830	Surau Kampung Jebong Kiri		
 484007	10098496	Masjid Qariah Salak Utara		Kuala Kangsar
-484317	10066018			
+484067	10099737	Surau Al-Falahiah		1، Kampung Tersusun Salak Stesen
+484317	10066018	Masjid Al-Hadhri		
 484596	10074637	Madrasah Khairiah Islamiah		
 484672	10073866	Taiping District Mosque		
 484676	10073884	Masjid Daerah Taiping		Jalan Long Jaafar، Taiping
+484712	10071472	Surau Nurul Huda		Asam Kumbang
 484757	10073446	Masjid India		
 484769	10073447	Taiping India Muslim Mosque		
 484790	10072231	Masjid Kampung Boyan		
+484883	10073807	Masjid An Najihin Taman Paduka Setia Taiping Perak		Masjid An Najihin Taman Paduka Setia Kpg Boyan 34000 Taiping Perak، Taiping
 484933	10095604	Masjid Jamek Kampung Loh		Kuala Kangsar
 484955	10073730	Malay Mosque Taiping		
 484958	10073715	Masjid Melayu Bandar Taiping		
+485064	10071238	Masjid Nurul Islam		Aulong، Asam Kumbang
 485279	10076188	Surau Wakaf Mardhotillah		
+485425	10073890	Masjid Al-Rahmaniah		Kampung Matang Gelugor Taiping MY، Taiping
+485496	10073242	Masjid Al Hidayah Asam Kumbang Taiping Perak		jalan muzaffar shah، Taiping
+485514	10095206	Masjid Kg. Temong		Kg. Temong Hilir، Kampong Karai Kiri
 485524	10075159			
 485610	10094691	Masjid Asy-Syaakiriin		Kuala Kangsar
+485679	10076122	Surau Al Firdaus		Jalan Taman Sentosa، Tupai
 485697	10069104			
 485881	10074156	Masjid Hanafi Taiping		Jalan Temenggong، Taiping
-486179	10071861			
+486051	10072800	Surau Min FathulJannah		Lot 33601, Jalan Selayang Kampung Melayu Assam Kumbang 34000 Taiping Perak، Taip
+486102	10073006	Surau Al-Ghufran : SMK Taman Panglima		Assam Kumbang، Taiping
+486179	10071861	Masjid Al Hidayah Assam Kumbang Taiping		
 486205	10070970	Surau Nurul Iman		
-486307	10073001			
+486307	10073001	Surau Al Islahiah		
 486367	10068434	Surau Al-Barakah		
 486427	10072858	Surau Nor Aminah		
-486607	10069825			
+486607	10069825	Masjid Diri Jumaat ADTEC Taiping		
 486653	10075359	Masjid Telekom		
 486865	10093552	Masjid As-Sakinah		Kuala Kangsar
+486946	10074262	Surau Othmaniah		Lorong 23، Taiping
+487072	10068288	Surau Hidayah Taman Jebong Aman		Jebong
+487121	10074870	Surau Kampung Klian Pauh Baru		Regat Damai، Kamunting
 487257	10072302	Surau Al Khairiah		
+487295	10074818	Masjid Mujahadah Garison Taiping		7103, Danero Line Road، Kamunting
+487658	10093449	Masjid Ismailliah Kampung Cheh		Kampung Cheh Hilir kati، Kuala Kangsar
+487775	10074236	Muslim Mosque		Kamunting
 488212	10067955	Masjid Al-Alaa		
 488312	10072597	Madrasah Al-Hurriyah		
+488314	10072466	Surau Kampung Pinang		Kampung Pinang, Perak، Kamunting
 488436	10095109	Masjid Nur Jamilah		Kuala Kangsar
 488439	10071541	Masjid Jamek Al-istiqlal		
-488605	10070594			
+488490	10071304	surau taman mewah		Asam Kumbang
+488605	10070594	Masjid Jamek, Taman Yayasan		
+488649	10067718	Masjid Kampung Ayer Puteh		Jebong
 488681	10072130	Masjid Maimun		
+488720	10074123	Surau As Syakirin		1 Jalan 2، Kamunting
+488840	10074191	Surau Nurul Ikhwan		3, Jln Taman Desa Jaya 2، Kamunting
 489058	10073271	Masjid Jamek Kamunting		
+489119	10074065	Masjid Jamek Al Istiqlal, Taman Mewah, Kamunting		Taman Mewah Fasa 3، Kamunting
+489181	10072578	Surau Al Abrar		Kg Jana Sambungan، Kamunting
+489278	10072502	Surau Stesen Bas Kamunting		Kamunting
 489349	10073768	Surau Al Munauwarah		
+489381	10067885	Surau Kampung Air Putih		Matang
 489487	10074106	Masjid Jamek Bukit Jana		
+489612	10072538	Surau Rumah Awam		Jalan Stesyen, Kamunting، Kamunting
+489637	10072218	Surau Ar-Ridwaniah		325, Lorong Mawar، Asam Kumbang
 489688	10090358	Masjid Al-Taufiqiah		Kuala Kangsar
+489741	10074864	Surau Nurul Hidayah Kg Bukit Jana		Lorong Surau، Kamunting
+489785	10073055	Masjid Jamek Kampung Pasir		1 Lorong 2، Asam Kumbang
 489888	10097305	Masjid Al-Ihsaniah		Kuala Kangsar
 490267	10073137	Surau Batu 4		
 490337	10072229	Masjid Kampung Expo		
 490655	10072998	Masjid Jamek Batu 4 1/2 Kampung Pasir		
+490664	10071146	Surau al-Barakah		Asam Kumbang
 491081	10071271	Masjid Jamek Kampung Kurnia Jaya		
 491152	10066219	Masjid Jamek Kampung Dew		
 491223	10070873	Surau Kampung Kurnia Jaya		
 491371	10099406	Masjid Kampung Bekut		Sungai Siput
 491582	10071959			
+491638	10059961	Masjid Nurul Jannah		Jalan Gula، Simpang Empat (Semanggol)
 491717	10096296	Masjid Kampung Bendang Selinsing		Kuala Kangsar
+491913	10061736	Masjid Al-Amin		Selinsing
+492315	10095094	Masjid Al-Ibrahimi Kg Bendang Selinsing		Kampung Bendang Selinsing، Sauk
+492375	10072478	Surau Nurul Hasanah		Kamunting
 492492	10065018	Surau Pak Long Lazim		
+492621	10082288	Kampung Sempeneh Cempaka Mosque		Batu Kurau
+492761	10072616	Masjid Raja Muda Musa Cangkat Larah		Kamunting
+492777	10072530	Surau Nurul Khairiah Taman Lela1		Kamunting
+492903	10082573	Masjid Tajul Qamar		Jalan Kampung Sempeneh Seberang، Kg. Sempeneh
 493302	10072341			
 493415	10092283	Masjid Rahmaniah		Kuala Kangsar
 493603	10093534	Surau Al-Mukminun		Kuala Kangsar
+493656	10081271	Masjid Kampung Perik		Kampung Perik، Batu Kurau
+493929	10046682	Masjid Al-Taufiqiah		Kampung Tersusun، Kuala Kurau
 494484	10081816			
 494659	10063167	Masjid Simpang Empat Selinsing		
+494755	10063157	Surau Simpang Tiga Selinsing		
 494885	10082054	Masjid Kampung Repoh		
+495059	10062682	Masjid Jamek Simpang Empat Selinsing		Jalan Gula، Selinsing
 495102	10060247			
-495144	10062843			
+495144	10062843	Surau Mau'idzatul Hasanah		
 495249	10065043	Masjid An-Nur Kampung Bukit Semanggol		
+495338	10061595	Surau Darul Taqwa		345, Lrg Taqwa، Selinsing
+495408	10092798	Masjid KG Jenalik		
 495507	10064287	Surau		
 495669	10067078			
 495963	10092728			
-496166	10065152			
+496140	10080511	Masjid al-Ala		Batu Kurau
+496166	10065152	Masjid Ar-Rahmaniah		
 496583	10073106	Masjid Mohd Ali Raouse		
 496680	10053849			
-497065	10060884			
+497065	10060884	Masjid Sungai Kepar		
 497206	10066722	Surau sekolah		
 497514	10079767	Masjid Al Kurauwi		
+497541	10077264	masjid batu 14 , batu kurau		Batu Kurau
 497785	10092666	Masjid Al-Ahmadiah		Kuala Kangsar
-498414	10058372			
+498414	10058372	Masjid Al-Ridzuan		
 498520	10066810			
 498580	10068826			
+498630	10067188	Masjid Al-Huda		Sungai Kecil Ulu، Gunung Semanggol
 498699	10065197	Masjid At-Taqwa		
+498915	10057082	Surau Al-Istiqamah		Jalan Bagan Serai - Kuala Kurau، Bagan Serai
 498920	10066540	Surau RnR Gunung Semanggol		
+498932	10063248	Masjid Al-Huda Tebuk Matau		Unnamed Road، Gunung Semanggol
+499027	10066460	Surau		Gunung Semanggol
 499171	10056779	Masjid Tinggi		
 499464	10093379	Masjid Jamek An-Nur		Lenggong
+499488	10065287	Surau Parit Dua, Kubu Gajah		Gunung Semanggol

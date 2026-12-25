@@ -1,6 +1,9 @@
 501250	11976948	Simandagit Mosque		Bongao
 502080	11976938	Masjid Housing		Brgy. Tubig Boh، Bongao
+502173	11977030	Masjid Darul Aman		GNA Subdivision، Bongao
+502609	11975269	Masjid Raayat Tawi-Tawi		Garahe, Pahut، Bongao
 502632	11977400			
+502648	11977641	Masjid Sheik Karimul Makhdum		Bongao
 502847	11977435	Tubig Mampallam Mosque		
 502865	11977661	Lamion Mosque		Bongao
 502903	11974069	Masjid Raayat		
@@ -9,5 +12,14 @@
 503255	11977325	Masjid Jamih		Ilmoh Street
 503260	11977612	Fisheries Mosque		
 503801	11974186			
+503896	11974299	Tawi-Tawi Central Mosque		Nalil، Bongao
 507248	11988407	Golden Masjid		Panglima Sugala
+507430	11907524	Masjid Al-Huda, Felda Wilayah Sahabat, Sabah		Lahad Datu
+507548	11907870	Masjid Al-Huda, Felda Wilayah Sahabat, Sabah		Lahad Datu
+507764	11907256	Masjid Al Huda Bandar Sahabat		Jalan Kayu Manis، Lahad Datu
+507914	11906021	Masjid Jamek Al Ubudiah		Lahad Datu
 514472	11987723			
+515277	11900056	Masjid Nurul Iman		Kg Cenderawasih، Lahad Datu
+515316	11900860	Masjid Nurul Iman		Kg Cenderawasih، Lahad Datu
+515622	11900484	Masjid Cenderawasih		Lahad Datu
+532534	11906016	Masjid Kembara Sakti		Jalan Sahabat، Bandar Kembara Sakti

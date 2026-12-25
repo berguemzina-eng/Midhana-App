@@ -24,9 +24,11 @@
 3801997	3252532	Yeşilkaya Kardeşler Camii		Konya
 3802012	3200763	Rahmet camii		
 3802095	3218275			
+3802204	3251381	Kampüs Camii Ve Külliyesi		Selçuklu
 3802268	3211701	Güneyköy Mahallesi Camii		Konya
 3802349	3267989	Tömek Mahallesi Cami		Konya
 3802447	3203084			
+3802626	3250677	Kampüs Camii Ve Külliyesi		Selçuklu
 3802662	3251252	Selçuk Üniversitesi Kampüs Camii		
 3803623	3260044	Safa Camii		Konya
 3803997	3212017	Tepekent Mahallesi Uzundere Camii		Konya
@@ -94,6 +96,7 @@
 3818510	3237656	Ladik Mahallesi Testiciler Camii		Konya
 3818780	3214754	Salih Hoca Cami		Konya
 3818806	3237370	Ladik Mahallesi Medrese Camii		Konya
+3818854	3214915	Osmancık Merkez camii		Kadınhanı
 3818919	3214427	Hz.Hüseyin Cami		Konya
 3818949	3238046	Ladik Mahallesi Harmanyeri Camii		Konya
 3818988	3214886	Osmanlı Cami		Konya
@@ -116,6 +119,7 @@
 3820201	3237641	Ladikli Ahmet Hüdai Anadolu İmam Hatip Lisesi Tatbikat Camii		Konya
 3820351	3254702	Kınık Mahallesi Hediye Nur Solmaz Camii		Konya
 3820405	3238796	Alaeddin Keykubat Camii		Konya
+3820426	3238045	Ladik Petrol Camii		Sarayönü
 3820574	3238064	Ladik Mahallesi Bosnalı Camii		Konya
 3820691	3238376	Ladik Mahallesi Petrol Camii		Konya
 3820728	3210922	Karasevinç Mahallesi Camii		Konya
@@ -201,6 +205,7 @@
 3829446	3200456	Ilgın Şeker Camii		Konya
 3829567	3203200	Zaferiye Mahallesi Camii		Konya
 3830029	3233775	Yenicekaya Mahallesi Camii		
+3830048	3287636	Altınekin Merkez Ali Paşa Camii		Ölmez Mah.Belediye Meydanı Altınekin/KONYA، Altınekin
 3830309	3233897	Yenicekaya Mahallesi Yeni Camii		Konya
 3830329	3237163	Konuklar T.İ.M. Camii		Konya
 3830456	3286433	Gürpınar Camii		Konya
@@ -280,6 +285,7 @@
 3864964	3292968	Rahmaniye Camii		Konya
 3865331	3291493	Karşıyaka Mahallesi Camii		
 3865423	3252682	Kuyulusebil Mahallesi Hz.Ebubekir Cami		Konya
+3865491	3291680	Cihanbeyli Karşıyaka Mahallesi Merkez seher camii		Cihanbeyli
 3865519	3246238	Kayıören Mahallesi Cami		
 3865608	3253272	Kuyulusebil Mahallesi Hz.Ömer Camii		Konya
 3865612	3292594	Cihanbeyli Yeni Cami		Konya
@@ -294,6 +300,7 @@
 3866474	3289661	Pekmeztepe Mahallesi Camii		Konya
 3866537	3224265	Başkuyu Mahallesi Mescidi		Konya
 3866736	3223972	Başkuyu Mahallesi Yeni Camii		Konya
+3866952	3224323	Başkuyu Büyük Camii		
 3868294	3202002	Kuyubaşı Mahallesi Pınar Camii		Konya
 3868442	3282654	İnsuyu Mahallesi Köledağı Camii		Konya
 3868956	3298411	Karatepe Mahallesi Camii		Karatepe Caddesi، Konya

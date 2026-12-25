@@ -1,54 +1,110 @@
+134	10931901	Masjid Nurul Ilham		Jl. Khatulistiwa No.300، Pontianak
+319	10934527	Masjid Jamiul Jihad		Jl. Budi Utomo، Pontianak
 346	10951597			
 508	10930207	Surau Saidil Mursaliin		
+661	10932178	Masjid Baitul Ghufran		Jl. Kebangkitan Nasional، Pontianak
+690	10930244	Masjid Jami Baiturrahman		Jl. Khatulistiwa، Pontianak
 1018	10955945			
+1026	10930888	Masjid Baitul Muminin		Pontianak
 1043	10956415			
+1521	10935883	Masjid Cheng Ho		Siantan Hulu
 1544	10952300			
 1544	10955657			
+1595	10936522	Masjid Taman Yasmin I		Jl. Kebangkitan Nasional، Siantan Hulu
+1755	10928870	Masjid Nurul Madinah		Mempawah
 2138	10934980			
-2140	10938537			
+2140	10938537	Masjid Darurrahman		
 2269	10936488			
+2289	10926695	Masjid Jami' Nurul Iman		Jongkat
 2327	10929291			
+2376	10929136	Masjid Jami' Sungai Pandan		Unnamed Road، Pontianak Kabupaten
 2599	10938294			
 2607	10929885			
 3461	10951437			
+4410	10923151	Masjid Jami' Al-Falah Parit Langgar		Jl. Raya Wajok Hilir No.km. 14,6، Jongkat
 5369	10951424			
 5675	10952459			
 6261	10920388	Masjid Besar Shaibul Kahfi		
 6342	10948461			
+6528	10920055	Surau Darul Anwar		Jl. Raya Jungkat، Pontianak Kabupaten
 6950	10953564			
 7184	10952696			
 7923	10953812			
+8174	10918339	Remaja Masjid Shaibul Kahfi		Jalan Raya Jungkat، Pontianak
 13089	10949924			
 16261	10920488			
+22527	10913747	Masjid Al-Mubarok		Batas Desa, RT./RW/RW.022/010، Sungai Pinyuh
+27550	10907416	Masjid Besar Nikmatullah,S.Pinyuh		Mempawah
+27900	10907629	Masjid Jami' Khairiyah		Mempawah
 28002	10906744	Masjid Sabilul Muttaqin		
 28631	10905731	Masjid Sungai Batang		
 29240	10904447	Masjid Baitul Khoir		
+29561	10910892	Masjid Baburrahman		Dusun Sungai Dayak RT/RW 012/006 Desa Peniraman, Kecamatan Sungai Pinyuh، Mempaw
 29792	10903345	Masjid Al Falah1		
 30030	10902873	Surau at Taqwa		
 30494	10901918	Masjid at Taqwa Parit Banjar		
 30808	10956741			
+31102	10900940	Masjid Sabilul Khairat		Kuala
 31867	10933660	Masjid Baitul Jamaiyah		
 32085	10966740	Masjid Al-Ikhlas		
+32091	10938077	Masjid Nurul Islam		Jalan Raya Mandor
+33064	10939714	Masjid Ilhamiyah		Landak
 33381	10940333	Surau Darul Falah		
+33480	10961739	Masjid Nurul Iman		Sengah Temila
+33972	10915269	Masjid Nurul Jannah		Anjongan
 34492	10940985	Masjid Miftahul Jannah		
 35008	10915722	Masjid Nurul Islam		
+35864	10916887	Masjid Shiratussa'adah		Mempawah
 36206	10916368			
+36808	10991952	Masjid Iqra		Landak
 37199	10956804			
 37350	10993631	Masjid at Taubah		
 37520	10955920			
 38068	10995334	Masjid Besar Sujuzlah		
+38351	10997222	Masjid Babunni'mah		Jl. Raya Ngabang، Landak
+38613	10996149	Surau Al-Hikmah		Jl. Raya Jemb. Baru No.73، Landak
+38665	10996590	Masjid Jami' Baiturrahman		Jl. Raya Pulau Bendu، Landak
 38725	10985874			
 39557	10995193	Surau at Taqwa		
+39561	10994378	Masjid Agung Babul Ulum		Jl. Ilong، Landak
+39607	10995009	Masjid At-Taqwa		Jl. Pangeran Cinata، Landak
 39750	10995626	Masjid Jami Keraton Landak		
 39866	10975583			
+39869	10924454	Masjid Husnul Amaliyah		Raya toho، Toho
 40671	10981264			
+42041	10922894	Masjid Jamiatul Muhajirin		Jl. Anjungan - Bengkayang، Mempawah
 45636	10990285			
 46226	10994023			
+47156	10933816	Masjid Nurul Yaqin		Menjalin
 51191	10947580			
 52581	10997923			
-55642	10937562			
-59070	10962568			
+55642	10937562	Masjid Besar Nurul Bustanul Jannah		
+59070	10962568	Masjid Al-Ikhlas Darit		
+59528	10962252	Surau Baitul Iman Pemantas		Jl. Bengkayang - Ngabang، Menyuke
 67157	10938919			
+81232	10947568	Masjid Al Mujahidin		Jl. Mesjid Jami No.Kelurahan، Bengkayang
 81650	10948077			
+81717	10947898	Masjid Jami Bengkayang		Masjid jami، Bengkayang
+81864	10947538	Masjid Nurus Salam		Jl. Bambang Ismoyo، Bengkayang
+82398	10919041	Masjid Al Fatwa		Jalan Raya Samalantang Salamantan Marunsu Bengkayang، Bengkayang
+82620	10948319	Masjid Agung Syuhada Bengkayang		Jl. Jerendeng Abdul Rahman، Bengkayang
+85119	10950299	Masjid An Nur		Komplek Polres Bengkayang، Bengkayang
 85972	10915762			
+87750	10904437	Masjid Besar Al-Hidayah Poteng		Jalan Raya Pajintan، Singkawang Timur
 89376	10901632	Masjid Al-Munawwarah		
+90554	10901260	Masjid Al-Mukminun		Jalan Manggis, Roban, Singkawang Tengah, Roban، Singkawang
+90648	10900185	Masjid Nurul Huda Roban		Jl. Jenderal Sudirman No.69، Singkawang
+90799	10901037	Masjid Nurul Iman		Jl. Sungai Mahakam، Singkawang
+90813	10900546	Hidayatul Muttaqien Mosque		Jl. Veteran، Singkawang
+91068	10901263	Masjid Baitul Hadi		Jl. Nenas No.114، Singkawang
+91164	10900988	Masjid DPD LDII Kota Singkawang		Singkawang
+91252	10900388	Masjid Nurul Iman Roban		Jl. Angkasa، Singkawang
+91553	10900953	Surau Al-Mizan Roban		Jl. Veteran Gg. Persatuan I، Singkawang
+92007	10901238	Masjid Riyadhus Sholihin		Jalan Veteran Rt. 36 Rw. 05، Singkawang
+92654	10901822	Masjid Nurul Hidayah Roban		Jl. Veteran, RT.62/RW.04، Singkawang Tengah
+93024	10900287	Masjid Al-Mughni Bukit Batu		Jl. Murni No.35, RT.04/RW.02، Singkawang
+93136	10900159	Masjid At Taqwa		Jalan RA. Kartini, Sekip Lama، Singkawang
+93614	10900692	Masjid miftaahul huda		Jalan pramuka, RT.002/RW.001، Singkawang
+94411	10904000	Masjid Komplek Cv Arli		Singkawang Utara
+96001	10902171	Masjid Baiturrahim		Jl. Demang Akub، Singkawang
+96950	10901928	Masjid Sirojul Mu'minin		Jl. Hamid Matali، Singkawang

@@ -1,3 +1,10 @@
+2100021	8654491	Jama Masjid Jamiat Ahle Hadith		Gujidarada، Bhadrak
+2104747	8652221	Masjid Ahla Sunnat		banka bazar، Bhadrak
+2105311	8651889	Jama Masjid		Bhadrak
+2105728	8651811	Chadakmohalla Masjid		Bhadrak
+2105951	8650960	Mullashahi Masjid		Bhadrak
+2106367	8652223	Khanquah Sharif Bhadrak Masjid		Sarkar Nagar, Bypass، Bhadrak
+2127923	8669057	Masjid Pathan Mohalla		Soro
 2147904	8694930	Jame Masjid		"Mallikashpur, Chandipur Road"، "Balasore, Odisha"
 2147982	8694835	Shrine of Hazrat Sheikh Ahmed Shah Peer Baba (RAH)		"Sahu Rd, Mallikashpur"، "Balasore, Odisha"
 2148159	8694988	Hazrat Sheikh Anwar Ahmed Baba (RAH)		Chandipur Road، Balasore
@@ -7,3 +14,4 @@
 2148569	8694756	Masjid Gawsia		Balasore
 2148930	8694695	Dargah Mosque		Purana Balasore Road، Balasore
 2148969	8693873	Hazrat Faqir Shah Pir Baba		"Fakir Mohan College Road, Mallikashpur"، Balasore
+2154034	8686080	Ganipur Masjid		Remuna

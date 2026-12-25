@@ -1,182 +1,428 @@
+204803	10169540	Masjid AL - Huda		Jl. Pahlawan، Rupat Utara
 212328	10165829			
 236847	10199424	Masjid An Nur Al Alam		
+237029	10199709	Masjid An Nur Al ALAM		Kg Tanjung Dahan, Kuala Sungai Baru، Kuala Sungai Baru
+237047	10199055	Masjid Nur Alam Kg. Tg. Dahan		Kg. Tg. Dahan، Kuala Sungai Baru
 237485	10198245	Surau Ar-Raudah		
+237513	10199737	Surau		Jalan Kuala Permai 11، Kuala Sungai Baru
+237776	10198042	Masjid Al-Muttaqin, Kuala Linggi		KM 51, Kampung Kuala Linggi, Kuala Sg. Baru، Kuala Linggi
 238237	10197928			
 238331	10197424	Masjid Almuttaqin		
-238630	10197517			
+238630	10197517	Surau Nur Iman		
 240307	10197468	Masjid Kariah Tanjong Agas		
 241246	10185518			
 242243	10187946	Surau At-Taqwa		Port Dickson
+242245	10193817	Surau An-Nur		N171، Pasir Panjang
 242313	10195965	Surau Al-Hidayah		
 242420	10188673	Masjid Kariah Telok Pelandok		Port Dickson
 242519	10186217	Masjid Kem Segenting		Port Dickson
 242723	10193020	Masjid Jamek Pasir Panjang		Pasir Panjang
 242752	10195592	Masjid Kariah Sungai Raya		
+242876	10192849	Masjid Kariah Tanjung Agas		Jalan Pasir Panjang-Port Dickson، Pasir Panjang
 243309	10194549			
 243688	10186922	Surau Ubudiah		Port Dickson
 243809	10196637	Surau An-Nur		
-244029	10186695			
+244029	10186695	Dato' Sheikh Mohd Murtadza Mosque		
 244520	10191011			
+245216	10187424	Surau Al Ehsaniah Taman Intan Perdana		Taman Intan Perdana، Si Rusa
 245409	10186220	Surau Raudhotul Ulum		Jalan Rumah Rakyat، Port Dickson
+245558	10185529	Surau Al-Ikhlas		2 PD Wellness Walk، Port Dickson
+245664	10187585	Surau Al Ehsaniah Taman Intan Perdana		Taman Intan Perdana، Si Rusa
 246085	10185660	Masjid Kariah Teluk Kemang		Port Dickson
 246332	10185470	Masjid Warisan		Port Dickson
+248055	10186478	Masjid Qariah Kg Sawah Sunggala		Lot 2250 Kg Sawah Sunggala، Si Rusa
 248402	10186369	Masjid Qariah Kampung Sawah Sunggala		Port Dickson
+248463	10186079	Surau Al Hijrah Bandar Sunggala		Jalan Anggerik 3، Si Rusa
+248723	10186002	SURAU AL HIDAYAH IJED KEM KG SAWAH - Surau Solat Jumaat		404, Lorong Anggerik 15، Si Rusa
 248921	10186061	Surau Al-Hijrah		Port Dickson
+249295	10186407	Surau An-Nur, Taman Sunggala Hartamas		Surau An-Nur، Si Rusa
 249529	10184457	Masjid RAMD		Port Dickson
+249577	10184215	Surau Ar Raudah, Sirusa		Si Rusa
+249930	10184037	Masjid Kg Baru Sirusa		Si Rusa
 250025	10184607	Surau Al-Ansar		Port Dickson
 250277	10186477			
 250310	10183584			
+250433	10185535	Masjid Kg. Baru Si Rusa		Si Rusa
 250818	10183039	Masjid Qariah Bagan Pinang		Port Dickson
+251013	10195988	Masjid Taman Desa PD		Linggi
+251018	10196203	Surau Taman Desa Pd		Unnamed Road، Linggi
 251136	10183791	Surau Taman Dato Hj Abd Samad		Jalan Pinang 6، Port Dickson
-252593	10179484			
+251330	10184184	Surau Al-Jamaliah Taman Intan Duyung		Port Dickson
+251898	10183112	Surau An Nur PD Utama		Port Dickson
+251940	10183008	Surau As Syakirin		Surau As-Syakirin, Jalan Mawar 14، Si Rusa
+252165	10181812	Surau An-Nur		Taman PD Utama، Port Dickson
+252326	10179557	Masjid kg bagan Pinang		Port Dickson
+252593	10179484	Masjid Lama Port Dickson		
 252601	10180605	Masjid Daerah Port Dickson		Port Dickson
+252824	10179649	Masjid Qariah Kampung Paya Port Dickson		2 Jalan Kampung Arab، Port Dickson
 253417	10179696	Surau Kampung Gelam		Port Dickson
 253525	10180591	Surau Al-Nooriah		Port Dickson
+254426	10181673	Surau Kg Paya Lama Port Dickson		Port Dickson
+254543	10181380	Masjid Depot Ramd Gen2		Masjid Depoh Askar Melayu Diraja، Si Rusa
 254565	10181283	Masjid Kariah Kampung Paya		Port Dickson
 254774	10179921			
 254880	10180477	Surau Al-Khadijah		Port Dickson
+255153	10179480	Masjid Jamek Dato' Haji Abdullah Sijang		masjid jamek Dato'haji Abdullah Sijang، Port Dickson
+255187	10181086	Surau Taman Desa Permai		4246, Jalan Kerapu، Port Dickson
 255193	10181860	Surau Taman Selasih		Jalan Selasih 4، Port Dickson
 255457	10181020	Surau Rumah Rakyat Kampung Paya		Port Dickson
+255839	10180633	Surau Taman Pantai Mas		Port Dickson
 255918	10181623	Surau Darul Riedha		Port Dickson
-256472	10194227			
+256318	10195277	Masjid Kariah Kampung Linsum		Rhb Bank Rantau, Kampung Linsum، Seremban
+256472	10194227	Masjid Kampung Siliau		
 257142	10183088	Masjid Qariah Lukut		Port Dickson
+257347	10186145	Surau Ar Raudhah (Surau Solat Jumaat)		Surau Ar Raudhah Taman Vista Jaya Lukut، Port Dickson
+257436	10195184	Masjid Khariah Kampung Linsum		Kampung Linsum، Rantau
 257623	10194304			
 257710	10193038	Surau Pekan Sagga		
+257901	10182656	Surau Taman Lukut Makmur		Lorong Lukut Makmur 8، Port Dickson
 258191	10184443	Surau Nur Iman		Port Dickson
 258951	10196376	Surau Pekan Rantau		Jalan Rantau - Linggi، Pekan Rantau
+259219	10182038	surau syadina abu bakar as sidiq		Lukut, port dickson، Jimah
 259488	10195858	Masjid Imam Haji Kahar		Rantau
 259639	10197580	Surau Kg Kanchong (Tengah)		Rantau
 259679	10198145	Surau		
 259687	10185465	Surau Al-Hijrah		Port Dickson
+259819	10199192	Masjid At-Taqwa IKTBN Temerloh		IKTBN TEMERLOH، Kampong Lanchang
+259823	10198535	Surau Kanchong,rantau, N9		Rantau
+259858	10198430	Surau Lama Kanchong, Ngr. Sembilan		Rantau
+259962	10170036	Surau An-Nur		Sepang
 260013	10186063	Masjid Bandar Springhill		
-260449	10176539			
+260088	10196552	Masjid Jamek Rantau		Rantau
+260177	10169051	Surau PGA Al Qamar		Pos PGA Bagan Lalang، Sepang
+260449	10176539	Masjid Kariah Kg. Chuah		
+260585	10196741	Surau		Rantau
+260948	10193311	Masjid Kariah Kampung Sega		Kampung Sega، Rantau
+260976	10193488	Masjid Kariah Kg Sega		Jalan Besar Kuala Sawah، Rantau
+260995	10170039	Surau Bagan Lalang, Sepang, Malaysia		Sepang
+261061	10169952	Surau Ar Rahman Kg Bagan Lalang		Sepang
 261113	10186804	Surau An Nur		Port Dickson
+262146	10175909	Masjid Kampung Sawah		Kampong Jimah
+262439	10169418	Surau Al-Hidayah		Kg Bkt Bangkong، Sepang
 262475	10175943	Masjid Kampung Sawah		
+262659	10194928	Masjid Kariah Kampung Kuala Sawah		Kampung Kuala Sawah، Rantau
 262659	10195061	Masjid Kuala Sawah		
+262716	10175983	Masjid Qaryah Kampung Gajah Mati		Masjid Kariah Kampung Gajah Mati، Serting Ulu
+263603	10184011	Masjid Kariah Kampung Jimah		Sendayan
 263942	10175470			
+263946	10190424	Masjid Besar Pasir Panjang		Pasir Panjang
 264103	10171543	Masjid Pekan Sungai Pelek		
 264169	10195030	Surau		
+264398	10191079	Masjid Qaryah Kampung Bemban		Batu 7, SPDH، Seremban
+264417	10171654	Masjid Kariah Pekan Sg Pelek		23 Jalan Sungai Pelek، Sepang
+264575	10171947	surau petronas bagan lalang		Bagan Lalang، Sepang
 264699	10194791	Surau Kampung Nyatoh		
+264836	10172710	Surau Al-Hidayah		43950 Sungai Pelek, Selangor، Sepang
+264849	10192137	Masjid Al-Hidayah Taman Angsamas		Lorong Gunung Datok 11/1، Rasah
+265038	10199656	Surau At-Taufiqah, Pinggiran Senawang		Rantau
+265090	10167396	Masjid Al-Ulum Kampung Bukit Bangkong		Jalan Bukit Bangkong، Sepang
 265095	10178190			
 265207	10190683	Surau Taman Kelab Tuanku		Seremban
+265222	10157986	Masjid Kampung Tumbuk Darat		Jalan besar، Tanjong Sepat
+265327	10187907	Masjid Kariah Sendayan.		jalan felda sendayan، Labu
 265445	10194291	surau	مصلى	
+265466	10187931	Surau As-Syakirin Taman Sendayan Indah		Taman Sendayan Indah، Labu
 265473	10166877	Surau Al-Mannan		
+265787	10156326	Surau Baitul Rohman, Tanjung Sepat		Tanjong Sepat, Selangor, Malaysia، Tanjong Sepat
+265810	10173199	Surau At-Taqwa Batu 2, Sepang		Sepang
+265908	10192300	Surau Cenderawasih		Rasah
 265998	10167351	Masjid Al-Ulum		Kampung Bukit Bangkong
+266018	10198731	Surau An Naim		Rantau
+266032	10188863	Surau Taman Nusari Bayu		Jalan Nusari Bayu 2/6, Taman Nusari Bayu 1، Labu
 266042	10187961	Masjid Sheikh Haji Ahmad		
+266159	10198460	Surau Annur BSS Fasa 2		Rantau
 266234	10156107	Surau Baitul Rahman		
+266234	10198367	Surau An-Nur Fasa 3a		Jalan Bss 3/3، Rantau
 266284	10167084	Surau Az-Zaid		Kampung Bukit Bangkong
 266416	10188607	Surau Nusari Bayu 2		
-266985	10199411			
+266484	10191695	Surau Mambau		Rasah
+266528	10167285	Masjid Al-Ulum Kg Bukit Bangkong		Jalan Besar, Kampung Bukit Bangkong,، Sepang
+266582	10197643	Surau An Nur Fasa 2		Jalan Bss 2/5i، Rantau
+266600	10198338	Surau Haji Mohamad Musa		Fasa 1, Jalan Bbs 1/3, Bandar Seremban Selatan, Sungai Gadut، Rantau
+266689	10198801	Masjid Saidatina Aisyah		3 Jalan BSS 1/3A، Rantau
+266950	10198116	Surau Nur Ikhwan		Jalan SJ 9/5، Rantau
+266985	10199411	Masjid Kariah Tuanku Jaafar		
+267018	10197202	LRT Masjid Jamek		Rantau
+267021	10198652	Surauhubbul Watan Tmn Sbn Jaya		Fasa 10,Tmn Sbn Jya، Rantau
 267073	10197661	Masjid Baharu Taman Seremban Jaya		
+267113	10197590	Masjid Taman Seremban Jaya		Jalan SJ5/10C, Taman Seremban Jaya، Rantau
 267235	10166713	Masjid Ar-Raudhah		Jalan 1، Kg. Ulu Teris
+267241	10193626	Islamic Center of Sheikh Haji Ahmad Said		Persiaran Seremban Tiga 1، Rasah
+267255	10198337	Surau Hubbul Watan		Rantau
 267318	10155507	Surau		
+267350	10158916	Masjid Al-Ehsan		JALAN BALAIRAYA، Tanjong Sepat
 267354	10191840	Masjid Kariah Mambau		Seremban
 267496	10184784	Masjid Kariah Felda Sendayan		Seremban
 267520	10168495	Masjid An-Nur		Kampung Hulu Chuchoh
-267632	10155952			
-267722	10151130			
+267522	10151549	Masjid Inayatur Rahman, Kg. Batu Laut		kampung batu laut، Tanjong Sepat
+267530	10199570	Surau An-Nur, Kampung Sentosa Jaya, Paroi, Seremban.		Surau An-Nur, Kampung Sentosa Jaya, Paroi, Seremban.، Ampangan
+267557	10168282	Surau Alhidayah - Jalan Seri Jaya Kg Hulu Chuchoh		Sepang
+267584	10190606	Surau Arowana Impian		Rasah
+267632	10155952	Al-Makmur Mosque Kg. Tanjong Sepat		
+267662	10154124	Raudhatus Solihin Mosque (Surau Kariah)		Jalan Haji Salleh، Tanjong Sepat
+267722	10151130	Masjid Kampung Batu Laut		
+267741	10197126	Masjid Nurul Hidayah		Tmn Seremban Jaya، Seremban
+267746	10150945	Masjid Inayatur Rahman, Kg. Batu Laut		kampung batu laut، Tanjong Sepat
+267946	10192587	Surau Al Munawwarah		Seremban
 267994	10185479			
-268082	10194745			
+268052	10153531	Jamiul Muhsinin Mosque (Town Mosque)		Jalan Masjid، Tanjong Sepat
+268082	10194745	Masjid Kariah Rasah Jaya		
+268115	10191267	Surau Al-Ibrahim Garden Homes		Jalan S2 E14، Rasah
 268116	10193636	Madrasah Al-Huda		Seremban
-268125	10189990			
+268125	10189990	Surau Nur Asyura		
 268171	10196504	Surau Al A'zim Taman Senangin		
+268247	10190612	Surau Al-Ikhlas		Garden Homes, Fasa F, Seremban 2, Negeri Sembilan، Rasah
+268359	10190669	Masjid S2		Rasah
+268372	10151180	Masjid Inayaturrahman Kampung Batu Laut		Tanjong Sepat
 268406	10196918	Surau Taman Seremban Jaya		
 268491	10184467	Masjid Sri Sendayan		
+268500	10191859	Surau Al-Istiqamah		Rasah
+268631	10199373	Surau Taman Jasmin		Jalan Jasmin 19، Ampangan
 268682	10188113	Surau Nurul Ihsan		Seremban
+268751	10188193	Surau Nurul Ihsan Rasah Kemayan		Rasah
 268874	10191819	Masjid Hussain		
+268934	10196862	Surau Al Mukmin		Jalan Bukit Emas 4، Rantau
 268941	10198859	Masjid Kariah Taman Senawang Jaya		
+268986	10190528	Surau At-Taqwa		Jalan S2 D23، Rasah
+269068	10199715	Surau al-Hira		Ampangan
+269077	10149025	Surau kg Tanjong layang		Jalan Banting - Port Dickson، Tanjung Sepat
+269077	10199290	Surau Taman Senawang Jaya		Lorong Delima 3,Taman Senawang Jaya,Seremban,Neger، Ampangan
+269207	10190578	Masjid Al-Hussein		Rasah
+269264	10179753	Surau Al-Kautsar		Jalan Jerneh 1/3، Labu
+269306	10197321	Surau Taman Sri Telawi		4 Jalan Sri Mawar 2/4، Ampangan
+269307	10199335	Surau Nurul Hidayah Taman Desa Anggerik		Ampangan
+269329	10199905	Surau Taman Senawang Indah		Jalan Orkid 9، Ampangan
+269351	10183014	Surau Almustaqim Taman Gadong Labu		Labu
 269366	10185324	Surau An-Nur		Seremban
 269382	10198553	Surau Taman Kemuning		
+269442	10197548	Surau Flat Sri Mawar		Ampangan
 269451	10175228	Masjid Pekan Sepang		Sepang
 269457	10198126	Masjid Kariah Senawang Taman Marida		
+269458	10174914	Masjid Pekan Sepang		Jalan Kelab، Sepang
+269475	10198945	Surau Taman Alamanda		1, Jalan Alamanda، Ampangan
 269485	10189860	Surau Al-Muttaqin		Seremban
-269510	10192882			
+269496	10197185	Surau Taman Sri Mawar 1		Jalan Sri Mawar 4، Ampangan
+269501	10199552	Surau Taman Widuri Indah		Jalan Widuri Indah 4، Ampangan
+269506	10185051	Surau An Nur, Bandar Sri Sendayan, Seremban		Bandar Sri Sendayan، Labu
+269510	10192882	Masjid Kariah Taman Bukit Chedang		
+269520	10199165	Surau Al Barakah Taman Desa Dahlia		Taman Desa Dahlia، Ampangan
 269617	10193640	Masjid Jamek Dato Bandar Hj Ahmad Rasah		Seremban
+269696	10194164	Surau Raudhatul Jannah		Jalan Dato Mansor 4، Seremban
 269744	10197767			
+269814	10199651	Surau Taman Kobena		Jalan Ros Merah 3، Ampangan
+269861	10197073	Masjid Muhammad Al-Fateh, Forest Heights, Seremban, Negeri Sembilan - Rasmi		Masjid Muhammad Al-Fateh, Forest Heights، Ampangan
+269885	10185036	Masjid Gadong Jaya		Malaysia، Labu
+269887	10188229	Surau Al Ikhlasiah TMI3		3, Jalan Mantau Indah 3/9، Rasah
+270000	10191024	Surau Al-Qudwah		Jalan, Persiaran Utama S2/1، Rasah
 270012	10197154	Muhammad Al-Fateh Mosque		
+270040	10182683	Masjid Kariah Gadong Jaya		Gadong Jaya، Labu
+270044	10199796	Surau Taman Teratai		Surau, Jalan Teratai 1، Ampangan
+270048	10183221	Surau Al-Jannah Taman Gadong Jaya		Labu
 270184	10198835	Surau Al-Nahdhoh		
-270253	10199336			
+270253	10199336	Masjid Bandar Baru Senawang		
+270254	10199855	Surau Irsyadiah		Ampangan
+270340	10198186	Masjid Kariah Taman Rasa Sayang		Jalan Melor 3، Ampangan
+270469	10199258	Masjid Kariah Taman Bandar Senawang		Taman Bandar Senawang، Seremban
 270487	10195086	Surau Kampung Semarak		Seremban
-270805	10198544			
+270516	10188578	Surau Saujana Indah Sakura		Rasah
+270549	10188168	Surau Al-Amin		255, Jalan Mantau Indah 9، Rasah
+270577	10197615	Masjid Al-Muallimin		Jalan Kekwa 7، Ampangan
+270771	10195311	Masjid Jamek Rahang (MJR)		315, Jalan Tuanku Antah، Seremban
+270805	10198544	Surau Taman Sri Pagi		
+270817	10185363	Masjid Kariah Gadong Lama		Labu
+270827	10199776	Surau M.A.C		Ampangan
+270833	10199365	Surau Al Muflihun		Surau Al Muflihun، Seremban
+270835	10197569	Masjid Arraudhah		Taman Rasa Sayang, Senawang، Seremban / Taman Rasa Sayang
+270955	10194499	Surau Ar-Rayyan		Hospital Tuanku Ja'afar، Seremban
 271011	10192840	Surau Taman Permai 2		Seremban
-271347	10198452			
+271032	10198083	Surau Al Muflihun		Surau Al Muflihun، Seremban
+271049	10198248	Surau Al Amin		Persiaran Senawang 7، Ampangan
+271282	10197636	Surau Taman Desa Ros		137, Jln Desa Ros 6، Ampangan
+271347	10198452	Surau Al Nadzi Taman Desa orkid		
 271350	10196397	Surau Al Badru		
 271398	10195422	Surau	مصلى فرومهن رعيت	
+271417	10195699	Surau Rumah Rakyat Dusun Nyior Pkt 2A		Seremban
+271463	10195853	Surau Al Linggi Dusun Nyior		Rumah Rakyat Dusun Nyior، Seremban
+271471	10192342	Surau Al Falah, Taman Permai 1		Jalan Kurau 7، Seremban
+271539	10199681	Surau Desa Jaya		Ampangan
+271570	10191051	Masjid Al-Ikhlas		Masjid Taman Bukit Kepayang، Seremban
+271582	10198330	Surau An-Nur, Kampung Sentosa Jaya, Paroi, Seremban.		Surau An-Nur, Kampung Sentosa Jaya, Paroi, Seremban.، Ampangan
 271586	10195165	Kompleks As Saadah		
-271620	10194819			
+271620	10194819	Surau India Muslim		
 271635	10198211	Surau An Nur		
+271638	10195621	Surau Al-fatihin		Lorong Dusun Nyior 3/1، Seremban
+271659	10199332	Surau Taman Tasik Jaya		Ampangan
+271661	10191943	Surau Seremban Gateway		2m Jalan Labu، Seremban
 271769	10196019	Surau Raudhatussyakirin Taman Purba		
 271772	10197963	Surau Al Ikhlas		
 271853	10197428	Surau		
+271859	10190495	Masjid Al Ikhlas Taman Bukit Kepayang , Seremban , Negeri Sembilan		Taman Bukit Kepayang، Labu
+271880	10198808	Surau Al ISLAH KG Sentosa Paroi N Sembilan		63 Jalan Selaseh 10، Ampangan
+271952	10198461	Surau Kampung Sentosa		Jalan Selasih 13، Ampangan
+271960	10192130	Masjid Dulang Jelebu		Seremban
+271984	10179714	Masjid Al-Qasar		Politeknik، Labu
 272002	10196590	Surau		
+272070	10196854	Masjid Dato' Klana Petra Dato' Haji Mubarak		MASJID DATO' KLANA PETRA MUBARAK AL-HAJ, Jalan Sungai Landak، Ampangan
 272145	10199880			
 272150	10199261	Masjid At-Taqwa		
 272162	10196080			
+272199	10190245	Surau Tmn Bukit Kepayang		Labu
 272212	10194243	Masjid Negeri		Jalan Dato Hamzah، Seremban
+272285	10188869	Surau At-Thohir		Jalan 1A/4، Labu
 272293	10198178	Masjid Pusat Dakwah Islamiah Paroi		
 272326	10198184	"Pusat Dakwah Islamiah, Paroi"		
 272396	10196493	Surau Baru Dato' Kelana		
 272427	10197624	Surau Taman Dato Wan Ampangan		
 272462	10197183	"Surau Gedong Lalang 162, Ampangan"		
+272483	10199377	Surau Al-Muttaqin		Jalan Cengal Utama 1/1, Taman Cengal Utama، Ampangan
+272508	10188789	Surau Al Aulia		Labu
+272531	10193900	Masjid Qaryah Ibnu Khaldun Lavender Heights		Seremban
 272542	10197837	Surau		
+272591	10199718	Surau Musabul Khair		Jalan Cengal 9، Ampangan
+272611	10171735	Surau Hangar 5		Hangar 5، Kuala Lumpur International Airport
+272657	10172581	Surau Hangar 6		Kuala Lumpur International Airport
+272659	10191069	Surau Taman Bukit Galena		Jalan Bukit Galena 2، Seremban
+272699	10198402	Surau Paroi Jaya Indah		Taman Paroi Jaya، Ampangan
 272733	10197536	Surau Al-Mustafa		
-272738	10197043			
+272738	10197043	Surau Besar Gedong Lalang 50		
+272774	10178538	Masjid Kariah Kampung LBJ		Felda Lbj، Labu
+272819	10199893	Surau As-Salam		Jalan Semarak 37, Taman Panchor Jaya Fasa 5&6، Ampangan
 272831	10196120	Masjid Jamek Dato' Kelana Petra Sendeng		Jalan Jelebu taman setia jaya، seremban
 272855	10198212	Masjid Taman Paroi Jaya		
 272871	10196499	Surau Kampung Ismail		"Jalan Kg Ismail 2, Kampung Ismail"، seremban
-273072	10199127			
+272924	10199473	Surau An-Najah		1377, Jalan Semarak 37، Ampangan
+273056	10171771	Sultan Abdul Samad Mosque		Kuala Lumpur International Airport
+273072	10199127	Surau Paroi Jaya Indah		
+273075	10171577	Masjid PMIM, South Support Zone, Cargo		Jalan KLIA S3، Kuala Lumpur International Airport
 273082	10193831	Masjid Jamek Bandar Seremban		Seremban
 273143	10194057	Surau Polis		
-273261	10196829			
-273290	10146987			
+273241	10199485	Surau Nurul Hidayah		Persiaran Semarak 2، Ampangan
+273261	10196829	Surau Ar-Raudah		
+273290	10146987	Masjid At_toyyibin Kampong Endah_banting		
+273295	10179878	Surau As-Syakirin IPGMKPT		IPG Kampus Pendidikan Teknik, Kompleks Pendidikan Nilai,، Labu
 273441	10193341	Surau Rumah Pangsa Fasa 2		Jalan Tun Dr. Ismail، Seremban
 273580	10197494	Surau As Salam		
 273598	10193584	Surau Al Jamiah		
 273682	10198937	Surau PJ Perdana		
+273716	10171780	Masjid KLIA Sepang		Kuala Lumpur International Airport
+273803	10168611	Masjid Putrajaya , Malaysia		putrajaya، Kuala Lumpur International Airport
+273873	10189930	Surau Al-Hidayah Taman Mutiara Galla		Taman Mutiara Galla، Labu
+273895	10198289	Surau Batu 4 Jalan Pantai		Jln Jelebu، Ampangan
+273928	10172133	Surau		Low Cost Carrier Terminal، Kuala Lumpur International Airport
+274020	10172352	Masjid KLIA Sepang		Kuala Lumpur International Airport
+274036	10189973	Surau Taman Mutiara Galla		Labu
 274063	10197003	Surau Al Hadi		"Jalan Palas 1, Taman Desa Permai, Batu 3 Jalan Jelebu"، Seremban
+274114	10169086	Surau Wing P Klia2 Departure		
+274139	10168483	National Mosque		Jalan Perdana، Kuala Lumpur
+274158	10190224	Masjid Al Hidayah		235, Jalan Mutiara Galla 9، Labu
 274179	10194343	Surau Besar Kampung Bukit Temiang		Seremban
 274270	10185098	Masjid Pasir Putih		Labu
+274284	10195288	Surau An Nur		Jalan Tuanku Kurshiah Atas 2، Seremban
+274296	10185638	Masjid Kariah Pasir Putih Labu		Batu 8، Labu
+274355	10168604	Surau Level 3		Kuala Lumpur International Airport
+274399	10149133	Surau Darul Rahim		Jalan Kampung Endah، Banting
+274440	10184398	Surau Kg Batu 9		Labu
 274510	10176295	Bandar Enstek Mosque		
-274554	10197524			
-274581	10196214			
+274518	10197963	Surau Ar-Raudhah		Ampangan
+274542	10196320	Masjid Qariah Sikamat		Jalan Desa Rhu، Seremban
+274554	10197524	Surau Al Hidayah Bandar Warisan Puteri		
+274581	10196214	Masjid Dato' Klana Petra Lela Mohd Yusof		
 274675	10194073	Masjid India Muslim Seremban		
 274719	10195785	Surau		
 274728	10183815	Surau Kampung Tebing Tinggi		
+274766	10196631	Surau Nurul Hidayah		Lorong Desa Kiara 1/4، Ampangan
+274798	10196123	Surau Al-Falah Taman Desa Rhu		Housing street, KEDAI SURAU AL FALAH, Persiaran Desa Rhu 1، Ampangan
+274890	10196062	Sekolah Rendah Agama Rakyat Masjid Sikamat		Seremban
+274896	10195045	Surau Nasimul Hikmah		40 3, Persiaran Sri Pulai، Seremban
+274927	10145469	Surau Darul Aminin		Morib
+274953	10149660	Masjid An Nur		Jalan Saga, Kampung Kanchong Tengah، Banting
+274999	10149581	Masjid Kanchong Tengah, Banting Selangor		Banting
 275096	10144464	Masjid Jamek Jamaiyah		
 275183	10183215	Surau Kg. Labu Batu 10		
 275202	10197843	Masjid Al-Amin		
 275234	10196174	Surau Taman Jujur		
-275306	10182245			
+275241	10194945	Surau Ar Rahman		Seremban
+275242	10195589	Surau Tmn Temiang		Tmn. Temiang Jaya، Seremban
+275302	10197015	Surau Al-Mukminin Taman College Heights Sikamat		Jalan College Height 8، Ampangan
+275306	10182245	Masjid Kristal Labu		
+275356	10170470	Surau Al-Medina		Surau Al-Medina Ibu Pejabat Polis Daerah KLIA، Kuala Lumpur International Airpor
+275362	10149819	Masjid Kanchong Tengah, Banting Selangor		Banting
+275366	10195228	Surau Al-Ansar		Persiaran Bukit Coral 1، Seremban
+275421	10170828	Surau Baggage Collection		Arrival Hall، Klia
+275502	10178198	Masjid Kampung Jijan		Labu
+275502	10198536	Surau Al Hijrah		Precint 9, Jalan Warisan Puteri A45، Ampangan
 275507	10170276	Musolla KLIA		
+275527	10170454	Mosque KLIA		KLIA، Kuala Lumpur International Airport
+275616	10148595	Masjid Kanchong Tengah, Banting Selangor		Banting
+275661	10184695	Surau R&R Seremban (Arah Utara)		Lebuhraya Utara Selatan، Labu
 275708	10182178	Masjid Kariah Pekan Labu Bt. 10		
+275716	10169759	Surau @ Landside Operational Building		Landside Operational Building، Kuala Lumpur International Airport
+275746	10184447	Surau Petronas Hentian Seremban		PETRONAS, 3 Jalan Tun Dr. Ismail، Seremban
 275845	10174035			
 275880	10176224	Surau Al Hidayah		
 275884	10173179	Surau		
+276043	10144987	Surau An Nur Tmn Seri Desa		Morib
+276123	10176596	Masjid Kampung Jijan		Labu
+276133	10192773	Surau As-Sakinah, Taman Bukit Mutiara		Taman Bukit Mutiara، Seremban
+276141	10196574	Masjid Nilai		Ampangan
+276188	10144038	Surau Darul Falah (Surau Kariah)		Kampung Orang Asli, Jalan Tongkah، Morib
 276455	10183021			
 276507	10177996	Masjid Saidina Abu Bakar		
-276601	10181092			
-276757	10176449			Nilai
+276511	10145243	Surau An Nur Tmn Seri Desa		Morib
+276601	10181092	Masjid Kariah Kg Pulau Lambar		
+276757	10176449	Masjid Kuarters KLIA		Nilai
 276841	10168123	Surau		
-276860	10169814			
+276860	10169814	Surau Fatimah (Surau Awam)		
 276972	10162512	Surau Al-Ehsan		Banting
+276972	10177203	Masjid Sayyidina Abu Bakar		Kampung Jijan، Nilai
 276973	10175179	Surau Kampung Lembah Paya		
 276997	10191677			
+277513	10148239	Surau Darul Aman (Surau Kariah)		Banting
+277629	10148830	Surau Haji Muhamad Harawi Bin Haji Dahalan		Lot 707, Jalan Pulai، Banting
 278141	10180169	Masjid Kariah Labu Hilir		
 278235	10199260	Masjid Kariah Pantai		
+278237	10177857	Surau Al-Islah Kota Seriemas		Kota Seriemas، Nilai
 278279	10148321	SURAU HAJI HASSAN		
 278281	10148631	SURAU HAJJAH ZUBAIDAH		
-278746	10170555			
+278343	10147980	Surau Darul Maarif		Jalan Sultan Alam Shah، Banting
+278493	10147798	Surau Darul Husna (Surau Kariah)		Lorong Haji Joned، Banting
+278507	10152658	Surau Darul Anuar		Banting
+278682	10199468	Masjid Kariah Pantai, Seremban		Kampung Pantai، Pantai
+278746	10170555	Surau An-Nur Desa RTB Pinggiran KLIA		
+278752	10168014	Surau Al-Medina		Surau Al-Medina Ibu Pejabat Polis Daerah KLIA، Kuala Lumpur International Airpor
 278786	10167633	Masjid Sultan Abdul Samad		Jalan Masjid KLIA، KLIA
+278830	10178088	Surau Al Kauthar		71800, Jln Laman Kenanga 3، Nilai
 278865	10141191			
+278903	10167581	Masjid Saujana KLIA		Dengkil
+278960	10155173	Surau Haji Usap		Banting
+278962	10199878	Surau Al-Aziz		Taman Desa Dato Klana، Pantai
+278965	10152152	Masjid Al Ehsan Sg Lang Tengah Banting		Banting
 278966	10149892	SURAU DARUL IKRAM (SURAU JUMAAT)		
 279068	10148454	Masjid Jamek As-Solihin Kanchong Darat		"Jalan Masjid, Kanchong Darat"، Banting
 279068	10148456	Masjid Jamek As-Solihin		
-279320	10171890			
+279078	10176459	Surau Kampung Kubang		Nilai
+279100	10154042	Masjid Ar-Raudhah		Jalan Semarak 1، Banting
+279186	10181120	Masjid Pasir Putih, Batu 8 Labu, Nismilan		
+279194	10172075	surau as-syakirin IKTBN		Bandar Baru Salak Tinggi
+279320	10171890	Masjid As-Syakirin		
+279358	10151812	Surau Nurul Iman, Zon 2, Sg. Lang Tengah		Jalan Mulia Kiri, Kg. Sungai Lang، Banting
+279380	10150474	Masjid Kampung Sungai Lang Baru		Masjid، Banting
+279441	10148841	Surau Darul Ulum Kanchong Darat		Jalan Sultan Alam Shah، Banting
+279461	10179305	Surau Nur Hidayah		Nilai
 279467	10174832	Masjid Salak Tinggi		
+279520	10161955	Surau As-Salam		Banting
 279553	10142840			
 279564	10173612	Masjid Al Makmur Kampung Giching		
-279791	10144244			
+279580	10176427	Masjid Desa Cempaka NILAI		Taman Desa Cempaka 2,3، Nilai
+279627	10150489	Surau Imam Hanafiah (Surau Kariah)		Jalan Seri Pekan 2، Banting
+279693	10149578	Surau Darul Iman (Surau Kariah)		Banting
+279726	10191788	Surau Kampung Batu 8		
+279731	10149764	Surau Imam Haji Hanafiah		Banting, Selangor, Malaysia، Banting
+279737	10178147	Masjid Kariah Bukit Kadir		Nilai
+279791	10144244	Masjid Kg. Klanang		
+279796	10175767	Surau Al Ikhlas Desa Cempaka Nilai		Jalan BBN 7a/1a، Nilai
 279798	10176740			
+279882	10147582	Surau Darul Karim (Surau Kariah)		Jalan Masudi، Banting
 279891	10160052	Surau		
 279937	10161210	Masjid Lama Ar-Rahman		Kampung Labohan Dagang
 279945	10162192			
@@ -186,60 +432,128 @@
 280200	10179402	Masjid Lama Nilai		
 280222	10179636	Masjid Pekan Nilai		
 280241	10166223			
+280284	10177329	Surau Ar-Rahmah Cempaka Puri		71800 Nilai, Negeri Sembilan، Nilai
+280333	10161404	Masjid Al Mutmainnah Labohan Dagang		Jalan Bahagia، Banting
 280335	10161866	Masjid Al-Mutmainnah		Banting
 280342	10180382	Surau Al-Ikhlas Nilai Perdana		
 280344	10165548	Masjid Ar-Rahmah		Banting
-280422	10174007			
-280430	10149904			
+280417	10150261	Surau Nurul Iman SK Bandar Banting		persiaran majlis، Banting
+280422	10174007	Surau Al-Mizan IPD Sepang		
+280430	10149904	Surau Raudhatul Muttaqin (Surau Solat Jumaat)		
+280445	10162305	Masjid Kampung Labohan		Banting
+280447	10149300	Masjid IPK Selangor		Banting
+280448	10170348	Surau Desa Restu - Official		Taman Desa Restu، Labu
 280456	10161169	Surau Al-Faqihin		
+280469	10149496	Surau Imam Haji Hanafiah		Banting, Selangor, Malaysia، Banting
+280554	10148565	Surau Raudhatul Muttaqin		Banting Selangor، Banting
+280589	10172344	Surau Admal		Bandar Baru Salak Tinggi
 280592	10191859	"Surau Al-Kautsar Kampung Batu 8, Mantin"		Jalan Kajang-Seremban، Kampung Batu 8 Mantin
+280622	10171626	Surau Petronas		Bandar Baru Salak Tinggi
+280679	10161287	Surau Al-Muttaqin Labohan Dagang		Banting
+280844	10171595	Surau Al Khubaizah		Jalan Bunga Raya 7، Bandar Baru Salak Tinggi
+280888	10148540	Surau Taman Sejahtera Jenjarom		9 Jalan Semilang 9، Banting
 280899	10161516	Surau Darul Falah		
-280965	10173759			
+280965	10173759	Surau Al-Falah		
 281041	10149189	Masjid At Taqwa		
+281103	10180993	Klia Mosque		Nilai
+281126	10145448	Surau Al-Firdaus Taman Banting Baru		Jalan Cengal Taman Banting Baru، Banting
+281164	10173767	Surau Al-Fateh Taman Mawar, Bandar Baru Salak Tinggi, Sepang, Selangor		Lot 2278, Jalan Mawar 3B, Taman Mawar, Bandar Baru Salak Tinggi, 43900, Sepang، 
 281190	10145503			
+281196	10188711	Masjid Kariah Mantin Dalam		N177, Mantin Dalam، Seremban
+281245	10150311	Surau Al-Falah Pekan Banting		Jalan Bunga Pekan, Tanjung Dua Belas, 42700 Banting, Selangor, Malaysia، Banting
 281280	10190616			
 281346	10177755	Surau		
+281380	10176927	Surau Al-Hidayah		Taman desa kolej، Nilai
+281499	10180222	Surau Al-Mahabbah, Taman Desa Indah, Bandar Baru Nilai		Taman Desa Indah، Nilai
+281561	10180115	Surau Jumaat Al Mahabbah		Jalan Indah 12، Nilai
+281561	10180952	Surau Taman Semarak 1		Nilai
+281600	10173405	Masjid Bandar baru salak tinggi		Bandar Baru Salak Tinggi
 281607	10172670	Surau Balai Islam Taman Ixora		Jalan Ixora 1/15، Sepang
+281629	10190395	Surau Al-Hidayah		Jalan Mantin، Mantin
 281722	10144867	Masjid Sultan Abdul Samad		Jalan Simpang Jugra، Banting
+281767	10179184	Musolla AEON Mall Nilai		AEON Mall Nilai، Nilai
+281799	10152029	Masjid As-Syarif		247, Jalan Teratai، Banting
+281819	10169012	Musolla Saujana Klia		Persiaran Saujana KLIA 1/1، Sepang
 281826	10163068	Surau Al-Ehsaniah		Banting
+281963	10149463	Masjid Sultan Abdul Samad Kampung Seri Jugra		Banting
 281990	10147020	Surau IKBN		
+281995	10179005	Masjid Jamek Kuala Lumpur		Nilai
 282010	10145274			
+282014	10147962	Surau Nurul Najah Taman Permai		Jalan Sungai Buaya، Bandar
 282028	10173308	Masjid Sultan Hisamuddin		
-282053	10144168			
+282053	10144168	Surau As-Sufi		
+282072	10162442	Surau An-Nur Kolej MARA Banting		Banting
 282108	10145600	Surau		
 282110	10173508	Surau Raudhatul Faizin		
 282175	10178804	Masjid Dato' Klana Petra Putra		Nilai
 282187	10156910	Surau Al-Ameen		Bandar Mahkota Banting
+282191	10179148	Dewan Kuliah, Masjid Putra Nilai		Bandar Baru، Nilai
 282209	10157652	Surau An-Nur		Bandar Mahkota Banting
-282571	10170623			
+282259	10189264	Masjid Kariah Pekan Mantin		71700, Mantin, Negeri Sembilan، Mantin
+282281	10190520	Surau Uwais Al-Qarni		Mantin
+282324	10169981	Pembinaan Masjid Kota Warisan Sepang		2 Jalan Warisan Megah 1/7، Dengkil
+282345	10170523	Putrajaya Mosque		Dengkil
+282406	10181289	Masjid Al - Azim Taman Semarak 2 , Nilai.		Taman Semarak 2، Nilai
+282447	10136662	Masjid Darul Tahsis		Kampung Melayu
+282571	10170623	Surau Al-Hijrah		
+282578	10153984	Masjid Ar Rahman Sungai Manggis		Lot 2485 Sungai Manggis، Banting
 282660	10172744	Surau Taman Seroja		
+282692	10172259	Surau Al-Hikmah		Jalan Dahlia Perwira، Sepang
+282717	10168803	Masjid Sultan Ahmad Shah, Kg Ketam Kerdau, Temerloh, Pahang		Kg Ketam, Kerdau, Temerloh، Dengkil
 282726	10144465	Surau Al-Fateh		
+282804	10171970	Surau’ SMKBBST (Jumaat)		SMKBBST، Sepang
+282816	10153690	Masjid Ar-Rahman Sg Manggis		Kampung Sungai Manggis، Banting
+282843	10173918	Surau Al-Wardah Taman Mawar		Bandar Baru Salak Tinggi
+282915	10186997	Surau Raudatusolihin		Sri Palma Villa Condominium، Setul
 283002	10162904	Masjid As-Sobirin		Banting
-283045	10178576			
+283045	10178576	Surau At-Taqwa, Desa Anggerik		
 283074	10161996	Surau Al-Islah		Banting
 283177	10159847	Surau Ummi Yatimah		Banting
+283178	10176655	Surau An-Nur Kasturi Heights		1, Jalan Kasturi 6، Nilai
+283221	10179591	Masjid Dato' Penghulu Menteri Sungei Ujong		TAMAN MEMANCING ISTANA BUNIAN, 71800 NILAI, NEGERI SEMBILAN، Nilai
 283251	10173018	Surau Al-Amin		
+283259	10172256	Surau al-Hikmah, Taman Dahlia		Bandar Baru Salak Tinggi
 283270	10172369	Surau Al Islah		
 283282	10158344	Surau Hj Salleh		Banting
 283292	10153136	Masjid Ar-Rahman		Banting
+283316	10173837	Surau Al-Fateh Taman Mawar, Bandar Baru Salak Tinggi, Sepang, Selangor		Lot 2278, Jalan Mawar 3B, Taman Mawar, Bandar Baru Salak Tinggi, 43900, Sepang، 
+283345	10161198	Surau Al-Jamaiyah Boundry Bukit Changgang		Jalan Banting-Dengkil، Banting
 283439	10185806			
 283512	10178927	Surau Raudhah Al-Mukhlisin		
 283523	10168247	Surau Al-Munir		
 283543	10159756	Surau Al-Bajuri		Banting
+283553	10188322	Surau Al-Hidayah		Susur Pinggiran Tanjung 2g/4، Mantin
 283559	10163564	Surau Hj Moksin		Banting
 283565	10186296	Masjid Nurul Iman		
+283585	10176081	Surau Rahmatan Lil A'lamin		Nilai
 283652	10175052	Surau Al-Ikhsan		
-283749	10142969			
+283749	10142969	Masjid Al Muttaqin Kampung Permatang Pasir		
 283752	10158644	Masjid Nurul Huda		Banting
 283770	10157214	Masjid Al-Khairat		Banting
+283919	10177949	Surau Al-Abrar Kolej PERMATA Insan		Nilai
 284084	10180443	Masjid Abu Al Darda		
 284098	10164228	Surau Al-Jamaiyah		Banting
+284105	10166744	Surau Al-Munir, Taman Warisan Bestari		
 284235	10184505	Surau Al-Ikhlas		
+284279	10179659	Masjid Abu Al-Darda' Nilai Impian - Madani		Jalan Nilam 2, Nilai Impian، Nilai
+284280	10180074	Masjid Abu Al-Darda' Nilai Impian - Madani		2 Jalan Nilai Impian 4، Nilai
 284433	10182685	Masjid Batang Benar		
+284502	10145053	Surau Hj Azhor		Lrg Hj Azhor، Banting
 284540	10178035	Kompleks Islam Tuanku Muhriz USIM		Nilai
-284683	10146114			
+284683	10146114	Masjid Al-Istiqamah		
+284921	10145645	Surau Haji Taib (Surau Kariah)		Lorong Surau Haji Taib، Bandar
 284929	10165121	Surau As-Syakirin		Dengkil
+285000	10189999	Masjid Kariah Kg Sg Machang Hilir		Seremban
+285009	10173479	Surau Saidina Ali, UniKL MIAT		Unikl Miat، Dengkil
+285160	10192349	Surau Kg. Rawa Tengah Lenggeng N.9		Kg. Rawa Tengah، Lenggeng
+285221	10145233	Surau Haji Abdul Majid (Surau Kariah)		Bandar
+285286	10186732	Surau, Bayu Lakehomes		Setul
+285307	10182076	Surau Al Huda		Nilai
 285351	10183847	Surau Al-Falah		
+285439	10144299	Surau as Soleha		Jalan Kurau، Bandar
+285441	10180424	Surau Nilai 3		281, Jalan Nilai 3/9، Nilai
+285455	10195551	Masjid Kariah Kampung Mendum		Lenggeng
+285543	10165446	Surau Al Iman Taman Arked		Kampung Dengkil, Dengkil, Selangor, Malaysia، Kampung Dengkil
 285789	10168946	Surau Taman Gemilang		Dengkil
 285820	10167899	Masjid Jameatus Solehah		Dengkil
 285910	10144489			
@@ -248,270 +562,600 @@
 286249	10168212			
 286328	10143983	Masjid Diraja Sultan Alaeddin		
 286340	10169629	Surau Al-Falah Kg Lalang		Dengkil
-286501	10145698			
+286390	10190299	Masjid Kariah Sg.machang Ulu,lenggeng		Jalan Broga، Semenyih
+286501	10145698	Masjid Al-Islah		
+286508	10179521	Surau Taman Desa Saga Nilai		Taman Desa Saga، Nilai
 286531	10179600	Surau Desaria		
+286595	10193999	Surau Hijr Ismail, Kampung Daching Seberang		Surau Hijr Ismail, Kampung Daching Seberang، Lenggeng
 286628	10167492	Surau Al-Hidayah		Dengkil
+286635	10167367	Surau Taman Gemilang, Dengkil		3 Jalan Aman، Dengkil
 286637	10167780	Surau Al-Jabbar		Jalan Emas 2، Dengkil
-286722	10166646			
+286716	10181390	Surau Ar Rahman bkt mahkota		Bangi
+286722	10166646	Koperasi masjid assyakirin		
 286757	10163646	Surau Al-Iman		Taman Arked
+286806	10179404	Surau Taman Desa Saga Nilai		Taman Desa Saga، Nilai
+286916	10194061	Surau Darul Ukhwah		N34، Lenggeng
 286947	10173062	Masjid Ar-Redha		
+286954	10169399	Surau Kg Semarang		Dengkil
+286971	10188880	Masjid Kariah Kampung Sungai Jai		Sungai Jai، Lenggeng
+287056	10185661	Surau Tengah Jln Enam Kaki		Jalan Enam Kaki، Beranang
 287071	10166814	Pusat Islam Kampus UiTM Dengkil		
+287083	10181589	Surau Ar-Raudhah		Bangi
 287140	10184364	Masjid Kariah Kampung Kuala Pajam		
+287206	10181350	Surau Al-Buhairah		Jalan BM 6/9c، Bangi
+287217	10193391	Masjid Khairiah Lenggeng		Masjid Khairiah Lenggeng، Lenggeng
+287222	10184484	Masjid Kg Kuala Pajam, Beranang, Selangor		Beranang
 287265	10159452	Surau Al-Furqan		
 287402	10187054	Masjid Raja Alang		
 287410	10167044	Surau Al-Iman		Dengkil
+287499	10164882	Surau Al-Fateh		Kita @ Bayu، Dengkil
+287531	10183173	Surau R & R Lekas Southbond		Beranang
+287611	10192501	Surau Abas Bts		Lenggeng
+287768	10191515	Surau Al Amin S7 BTS		7 Jalan Tasik Senangin 9/7، Lenggeng
+287896	10149806	Surau Taman Sejahtera (Surau Kariah)		2, Jalan Langsat 7، Jenjarom
+287914	10166148	Surau Raudhatul Jannah, Kita Mekar, Cybersouth		Kita Mekar, Cybersouth, Dengkil، Dengkil
 287932	10166927	Masjid Al-Ilmi		Dengkil
 288024	10172589	Masjid Al-Jenderami		
+288034	10186401	Masjid Raja Alang, Beranang		Jalan Kajang-Seremban، Beranang
 288043	10180955	Masjid At-Taqwa		
 288114	10183036			
+288173	10191648	Masjid Bandar Tasik Senangin		Jalan Tasik Senangin 12/1, Bandar Tasik Senangin,71750 Lenggeng، Lenggeng
+288179	10176341	Masjid Sungai Buah		Dengkil
+288196	10190507	Surau Al Amin S7 BTS		7 Jalan Tasik Senangin 9/7، Lenggeng
+288221	10179131	Surau Al-Muhammadi, Bandar Puteri Bangi		Bangi
+288234	10178962	Musolla Al-Ehsan, Blok E, Pangsapuri Putra, Taman Putra Impian		Blok E, Pangsapuri Putra, Taman Putra Impian, Bandar Seri Putra، Bangi
 288263	10166408	Surau Desa Timah Langat		Dengkil
 288274	10178447	Surau Saidina Umar Al-Khattab		
+288276	10179827	Musolla Residensi Bandar Bukit Mahkota		Jalan BM 9/3، Kajang
+288324	10180119	Surau Al-Muhajirin		Bangi
+288352	10180798	Surau Flat Bukit Mahkota		Bangi
 288354	10182700			
 288391	10161796			
-288457	10151891			
+288409	10189154	Surau Al-Fateh Bandar Tasik Senangin		11596, Jalan Tasik Senangin 1/15، Lenggeng
+288457	10151891	Masjid Al Falah		
+288460	10166305	Masjid Dengkil		Dengkil
 288490	10167377	Musolla Taman Selatan Presint 20		Putrajaya
 288503	10172244	Masjid As Syakirin		Dengkil
 288600	10161743			
+288624	10188144	Surau Al-Jamaliyah		Jalan Kampung Sesapan Batu Minangkabau، Beranang
 288628	10149116	Masjid Al-Firdaus		Jenjarom
+288664	10177671	Surau alHijrah		Jalan Seri Putra 6/3، Bangi
 288672	10155092	Masjid Nurul Hidayah		
+288698	10181118	Masjid Kampung Sungai Kembong Hilir		Kampung Sungai Kembong Hilir , Bangi, Bangi, B24، Bangi
+288703	10181287	Masjid Sungai Kembung Hilir Bangi		Bangi
 288728	10170381	Surau Al Ridwan		
 288751	10178836	Masjid Bandar Seri Putra		Bandar Seri Putra
+288773	10171358	Koperasi masjid assyakirin		masjid assyakirin jenderam hilir، Dengkil
+288815	10177823	Masjid KUIS		Bangi
 288818	10173485	Surau Al-Hidayah		Simpang 3 Jenderam Hilir
 288840	10167826	"Surau Jumaat Jannatul Firdaus Presint 5, Putrajaya"		Putrajaya
+288846	10191396	Masjid Kariah Kg. Daching		Kg. Daching
 288856	10178189	Surau As-Syakirin		
+288915	10153131	Surau Haji Karim (Surau Kariah)		Jalan Haji Idris، Jenjarom
+288917	10178327	Musolla Pangsapuri Putra		Jalan Putra Impian، Bangi
+288923	10177815	Surau Ar-Rahman Tmn Impian Putra Fasa 6		Bangi
 288940	10167414	Surau Al-Huda 5R4		
+288958	10177341	Surau Al Faizin		No 2, Jalan Seri Putra 8/4, Putra Hill Residency, Bandar Seri Putra,، Kajang
 288999	10168066	Surau Jumaat Al-Muttaqin 5R6		Putrajaya
+289067	10177831	Surau Seri Dahlia		Jalan Seri Putra 4، Bangi
+289071	10184128	Surau An-Nur Setia Ecohill 2		Beranang
 289105	10182705	Masjid Sg. Kembung Hulu		
 289110	10176120	Masjid Raudhatul Jannah		
+289116	10178180	Musolla As-Siddiq Blok C&D Pangsapuri Putra Impian		Blok C&D, Pangsapuri Putra Impian, Taman Putra Impian، Bangi
+289121	10151284	Surau Muzir (Surau Solat Jumaat)		Jln Haji Damansor 2، Jenjarom
+289143	10189687	Surau Suluk Daching Hilir		Lot 3216-I، Beranang
 289152	10178786	Masjid Al-Azhar UIS		
-289282	10173075			
+289184	10178125	Musolla Al-Ehsan, Blok E, Pangsapuri Putra, Taman Putra Impian		Blok E, Pangsapuri Putra, Taman Putra Impian, Bandar Seri Putra، Bangi
+289215	10136006	Masjid Pulau Carey		Jugra
+289224	10177506	Surau Al-Ikhlas		61, Jalan Impian Putra 2/1، Bangi
+289263	10187121	Surau Taman Pkns		Beranang
+289268	10189258	Surau Madrasatul Ehsaniah		Madrasatul Ehsaniah (Surau Sempadan) Kampung Sesapan Batu Minangkabau Beranang S
+289282	10173075	Surau Al-Muhajirin		
+289311	10179809	Surau Al Amin		Jalan 6، Bangi
+289374	10176997	Surau Ar Rahman		Jln Impian Putra 4/2، Bangi
+289392	10187026	masjid kariah sasapan batu rembau		beranang، beranang
+289411	10176137	Surau Ikhwanul Muslimin		560, Jalan Delima، Dengkil
+289483	10167683	Surau PICC		Putrajaya International Convention Centre (PICC)، Putrajaya
 289521	10188313	Masjid Sesapan		
 289557	10153531	Surau Haji Ngadimin		
 289569	10146041	Surau Darul Islam		
-289772	10178013			
+289587	10166319	Surau Al-Munawwarah		Exit Lebuh Gemilang، Putrajaya
+289631	10192776	Masjid MKMSU		Jalan Broga 71750, Kampung Lenggeng، Lenggeng
+289647	10187366	Surau Sementara As Sobahah		Beranang
+289673	10166792	Surau 'Ibadurrahman KPT		Aras 1, Bangunan Kementerian Pengajian Tinggi, Presint 5، Putrajaya
+289746	10166851	Surau Kementerian Pelancongan Malaysia		Kementerian Pelancongan Malaysia (KPL)، Putrajaya
+289772	10178013	Surau Ar-Raudah		
 289779	10170134	Masjid Al-Hijrah		Kajang
 289813	10192837	Masjid Qariah Ulu Beranang		
-289818	10178893			
+289818	10178893	Surau Al Ibtida'iyah		
+289823	10175653	Masjid Raudhotul Jannah		Kampung Sungai Buah، Dengkil
 289848	10170700	Surau Al-Mukhlisin		Kajang
-289988	10187372			
+289945	10166058	Surau 1 Apartment PPA1M Larai		Cyberjaya
+289988	10187372	Surau Al-Kauthar		
+290014	10166959	Surau Double Tree		Presint 5، Putrajaya
 290060	10178549	Masjid Pekan Bangi		
+290064	10179736	Surau Riyadhus Solihin		LOT 48804, SEKSYEN 6, TAMAN، Bangi
 290079	10163228	Masjid Cyber 10		
+290122	10162991	Musolla Masreca19		Blok C, Apartment Masreca19, Persiaran Rimba Permai, Cyber 10, Selangor Darul Eh
+290196	10184562	Musolla Al-Firdaus		Beranang
 290267	10181062	Masjid Rinching Hilir		
-290291	10176497			
+290291	10176497	Surau Southville		
+290294	10185939	Surau Al Falah Fasa 6, Bandar Tasik Kesuma		Bandar Tasik Kesuma، Beranang
+290301	10168157	Surau Al-Bayt, KPKT		Putrajaya
+290343	10186736	Surau An-Nuriah Kg Sg Jai		Beranang, Selangor, Malaysia، Beranang
+290347	10184991	Musolla As-Salam		Beranang
+290378	10178572	Surau ar rahman		Taman seri putra، Bangi
 290447	10146688	Masjid Al-Hidayah		
 290457	10186415	Surau Riyadussolihin MJII Beranang		
 290458	10161499	Surau		
+290498	10186990	Surau An-Nur Villa Mutiara, Semenyih		Bandar Tasik Kesuma Fasa 5E,، Beranang
 290539	10170637	Surau Al-Ikhwan		Kajang
+290592	10168281	Surau Jabatan Imigresen Putrajaya		Putrajaya
+290692	10168261	Surau Ali bin Abu Talib		Concourse, AGC، Putrajaya
+290715	10146422	Masjid Al-Hidayah		Telok Panglima Garang، Teluk Panglima Garang
 290753	10161027	Surau R&R Dengkil		
 290805	10187011	Surau		
-290870	10147445			
-290901	10147904			
+290868	10149802	Surau Haji Abd Wahid (Surau Kariah)		2906, Jalan Mawar، Telok Panglima Garang
+290870	10147445	Surau At-taqwa		
+290901	10147904	Surau As-Syakirin Taman Pahlawan		
+290906	10171070	Surau Al-Mukhlisin DPP		Desa Pinggiran Putra، Dengkil
+290950	10174869	Surau Al-Husna, Taman Desa Sentosa, Teras Jernang		Dengkil
 291036	10163043	Musolla		
+291099	10186832	Surau At-Taqwa Fasa 1M		Fasa 1M, Jalan Kesuma 5/1m، Beranang
+291150	10177235	Musolla Ar Raudhah Southvillecity		Musolla Ar Raudhah Southville City، Bangi
+291186	10172741	Surau Al-Khawarizmi KV Sepang		Jalan Desa Putra, Off Jalan Dengkil-Bangi، Dengkil
 291195	10165668			
 291208	10172440	Masjid Al Iman		
+291216	10149915	Masjid Nurul Iman Batu 10 Kebun Baharu dan surau-surau kariahnya		Jalan Masjid Batu 10 Kebun Baharu، Telok Panglima Garang
 291220	10148385	Surau Al-Hidayah		Teluk Panglima Garang
 291230	10173820	Surau Al Firdaus		
 291231	10172899	Surau		
+291241	10187699	Surau Al-Ihsan		12, Jalan Kesuma 6/1d، Beranang
+291248	10165760	Surau Bomba Cyberjaya		Bomba، Cyberjaya
 291253	10187245	Surau Nur Muhammad		
-291298	10185407			
+291276	10175283	Surau Desa Sentosa		Dengkil
+291280	10168925	Surau Istiqamah (Surau Solat Jumaat)		Putrajaya
+291293	10169042	Surau istiqamah presint 18R8		Presint 18R8، Putrajaya
+291298	10185407	Surau Al-Fateh Bandar Tasik Kesuma Fasa 7		
 291348	10186592	Surau al-Ikhwan		Jalan Kesuma 4C/3، Beranang
+291353	10150851	Surau Annur Jalan Sukepi - Rasmi		3937 Jalan Sukepi، Telok Panglima Garang
 291381	10149124	Masjid Nurul Iman		Teluk Panglima Garang
+291390	10168465	Surau Al-Firdaus		Department of Civil Aviation Malaysia (DCA)، Putrajaya
+291391	10183904	Surau Ar-Raudhah Eco Majestic		Jalan Eco Majestic 2/5, Eco Majestic, 43500 Semenyih, Selangor Darul Ehsan, Mala
+291444	10188300	Surau Al-Uzma		Lot 10409, Jalan Kesuma 8/4d، Beranang
 291475	10171143	Masjid Jamiurrahmah		
+291563	10164141	Surau Prima Avenue		3506 Prima Avenue. B1، Cyberjaya
+291570	10182151	Surau batu 3 semenyih		Semenyih
 291578	10181807	Masjid Batu 3		
-291606	10175231			
+291583	10168272	Surau Wisma Tani		Wisma Tani، Putrajaya
+291606	10175231	Masjid Desa Sentosa		
+291609	10165005	Surau Ali Bashah		Cyberjaya
 291629	10186771	Surau Mukhlisin		
-291635	10147529			
+291635	10147529	Surau Al Faizin		
 291641	10163173	Surau Ar-Rayyan Ceria		
+291643	10169683	Surau Al Mukhlisin		Blok B T00-U01، Putrajaya
 291850	10169500	Masjid Mahmoodiah		Putrajaya
+291857	10168427	Surau Kompleks Perbadanan Putrajaya		Kompleks Perbadanan Putrajaya، Putrajaya
 291874	10173688	Surau Dataran Iman		
 291880	10165914	Surau Petronas		
 291889	10163720	Surau		
 291891	10163894	Surau Smk Cyberjaya		
 291905	10169408	Surau Al-Kauthar		Putrajaya
 291909	10186036	Masjid Rinching Hulu		
+291911	10170461	Surau Pudina		No 2, Jalan P17، Putrajaya
 291922	10168125	Masjid Tuanku Mizan Zainal Abidin		Putrajaya
+291928	10149204	Surau Al Jaafar		Jalan Sekolah Kg BT. 9 Kebun Baharu\nKuala Langat Selangor، Telok Panglima Garan
+291948	10175095	Masjid Saidina Ali Bukit Sentosa 2 Rawang		Bukit Sentosa 2, Rawang, Selangor.، Dengkil
+291948	10175485	Surau Ar-Rahmaniah		Jalan Rahmat، Dengkil
 291978	10163669	Surau		
+291979	10168530	Masjid Tunku Mizan Zainal Abidin (Masjid Besi)		Putrajaya
+291982	10163278	Surau Jaecoo Cyberjaya		17, Jalan Autoville 2، Cyberjaya
 291986	10177458	Surau Za'ba		
+292012	10168448	Masjid Mizan Putrajaya		Putrajaya
+292023	10150872	Tabung Pembinaan Surau An-Nur, Jalan Sukepi		3937 Jalan Sukepi، Telok Panglima Garang
+292026	10169308	Surau Wahbah Al-Zuhaily		Fasa 18R12, Jalan P18b، Putrajaya
+292032	10185954	Masjid Kampung Rinching		Kampung Rinching Hulu، Beranang
+292053	10131973	Surau Haji Muhammad		Jln Dato Ahmad Razali، Bandaraya Klang
+292055	10180853	Surau Haramain Serene Heights		Semenyih
 292080	10173748	re	سوراو كوندو	
+292089	10168661	Surau Aras 1		Kementerian Perdagangan Dalam Negeri, Koperasi & Kepenggunaan، Putrajaya
+292095	10146993	Surau Al'Azim		Jalan Nyior، Telok Panglima Garang
+292105	10184612	Musolla Al Muhibbin		Jln Ecohill 1/2, Setia Ecohill,، Semenyih
+292107	10168475	Surau Al-Mawaddah		Jabatan Pendaftaran Negara، Putrajaya
+292131	10175890	Pembinaan Masjid Sentosa, Teras Jernang , Bdr Baru Bangi		Desa Sentosa , Teras Jernang, Sg Merab , Bdr Baru Bangi، Bandar Baru Bangi
+292153	10184957	Musolla Cassia		Pangsapuri D'Cassia, Jalan Ecohill 1/2, Setia Ecohill، Semenyih
 292158	10184847	Surau Al-Faqeh @ D'cerrum		
+292178	10168516	Surau Menara Usahawan		Menara Usahawan، Putrajaya
+292198	10185293	Musolla Annur D'Kristal		4395, Jalan Rinching Hulu، Semenyih
+292206	10165097	Surau Dpulze		TimurCyber 1263000, Level UG, Dpulze Cyberjaya, DPulze Lingkaran Cyberjaya Point
 292207	10164230			
+292217	10185471	Musolla Ar-Rayyan		Pangsapuri Selangorku Baiduri Jaya, 31 Jalan P2/13، Semenyih
+292222	10170457	Surau Al-Farabi		Putrajaya
+292285	10166234	Surau An-Nur MCMC		Level 5, MCMC Tower, 1, Jalan Impact، Cyberjaya
 292306	10186468			
 292338	10145066	Musolla Hj Razman		Jalan Manggis
-292398	10130596			
+292350	10170496	Surau Kasturi		No7 Jalan Kasturi P17, Presint 17، Putrajaya
+292398	10130596	Masjid Sultan Abdul Aziz Pulau Indah		
+292415	10184412	Surau An-Nur SEH2		7 Jalan Ecohill 2/1، Semenyih
 292425	10164303	Surau Al Hidayah		
+292433	10179254	Surau Al-Hafi		Bangi
+292449	10172026	Surau Al - Barakah Desa Putra Tengah Sg Merab		Putrajaya
+292463	10170087	Surau Imam Abu Hassan Asy'ari		PPA1M Selasih، Putrajaya
+292467	10165599	Masjid Raja Haji Fi Sabilillah - Cyberjaya - Selangor		Cyberjaya
+292508	10169160	Surau Wisma Putra		Wisma Putra (Ministry of Foreign Affairs)، Putrajaya
 292510	10136855	Surau Al-Maunnah		
+292557	10186027	Surau tesco		Tesco، Semenyih
+292582	10175841	Masjid Teras Jernang		Jalan Teras، Bandar Baru Bangi
 292609	10179742	Masjid Baiturrahman Alam Sari		
+292621	10168882	Surau Muhammad Al-Fateh		KEMENTERIAN KEWANGAN, ePerolehan Centre Ministry Of Finance, Putrajaya Unit Pend
+292646	10167074	Surau JPNM Putrajaya		6 Persiaran Perdana، Petaling Jaya
+292677	10165656	Surau Bomba Cyberjaya		Persiaran apec، Cyberjaya
 292681	10174023	Surau		
 292706	10178907	Surau Almukminin		
+292726	10167969	Surau As Syifa Tamara, Ayer 8, Putrajaya		Putrajaya
+292747	10168340	Masjid Besi putrajaya		Putrajaya، Putrajaya
 292755	10143756	Surau Tasmin		Jalan Tanjung
+292760	10170541	Surau Al-Wehdah		Parcel 17RK1, Jalan P17A، Putrajaya
+292760	10175000	Surau Khamisah Ali		Jalan Pesona 4، Dengkil
+292766	10144373	Surau Haji Ismail (Surau Kariah)		B127، Telok Panglima Garang
 292766	10153136	Musolla Halaman 11		Halaman 11، Bandar Rimbayu
+292789	10168916	Surau At-Tijarah KPDN Putrajaya		KPDN Presint 2، Putrajaya
 292791	10145560	Surau Unwanul Saadah		
 292797	10146303	Surau Al-Ahmadi		
+292840	10185319	Surau Al-syumul		43500 Semenyih, Selangor، Semenyih
+292863	10168969	Surau JKDRM		Putrajaya
+292866	10162971	Musolla Al-Ikhwan		Lakefront Homes, Persiaran Sepang، Cyberjaya
 292871	10179424	Surau Al-Amin		
+292878	10170435	Masjid Negara		Putrajaya
 292915	10177712	Masjid Universiti		
 292915	10184538	Masjid Bandar Rinching Seksyen 3		
+292919	10148209	Surau Nurul Sham Jalan Merbuk		8 Jalan Kebun Baru Batu 9، Telok Panglima Garang
+292962	10168068	Masjid Putra Presint 1		Dataran Putra، Putrajaya
 293007	10147271	Masjid Al-Jamiyah Al-Islamiyah		Teluk Panglima Garang
 293034	10167911	Surau Putra Al-Amin		Putrajaya
+293068	10132003	Masjid Ar-Raudhah Pulau Indah		Lot 4828 Jalan Sidang Sulaiman Kampung Kembong، Pelabuhan Klang
 293077	10165776	Surau Al Falah TM Cyberjaya		
+293081	10185316	Surau Al Mansuriah - SAM Semenyih		45 Jalan Semenyih، Semenyih
+293099	10167536	Surau Amaniah Ipd Putrajaya		Ibu Pejabat Polis، Putrajaya
 293100	10186307	Surau Al-Mustaqim		Jalan 5/29، Semenyih
 293115	10175933	Surau KPTM Bangi		
-293173	10175326			
-293220	10170732			
+293129	10132539	Surau Haji Muhammad		Jalan Dato Ahmad Razali, Kampung Sungai Kembung، Pelabuhan Klang
+293153	10176727	Surau Ibnu Sina Seksyen 15 Bangi		Jalan 15/3, Seksyen 15 Bandar Baru Bangi, 43650 Bandar Baru Bangi, Selangor, Mal
+293154	10167012	Surau Putrajaya Sentral		Putrajaya Sentral، Putrajaya
+293173	10175326	Masjid Kampung Sungai Merab		
+293193	10177908	University Mosque, National University of Malaysia		Bangi
+293220	10170732	Surau Ar Rahman		
 293222	10164805	Masjid Raja Haji Fi Sabilillah		Persiaran Semarak Api، Cyberjaya
+293225	10167961	Surau Al-Ghazali		Putrajaya
 293227	10143873	Surau Al-Ikhlas		
 293232	10145562	Surau Haji Mansor		
+293255	10179572	Masjid Baiturrahman Alam Sari		Jalan Sari Ilmia 2، Kajang
 293259	10177269			
 293263	10149255	Masjid Al-Amin		Jalan Kebun Baru Batu 9، Teluk Panglima Garang
+293264	10150050	Surau Darul Ahyar		Jalan Bangau، Telok Panglima Garang
 293276	10180470	Surau Al-Abqori		Jalan Cerdik، kajang
-293330	10175294			
-293383	10184983			
+293306	10168108	Cadangan Tapak Surau Al-Ittifaqiyyah, Presint 8		Putrajaya
+293307	10168275	Surau Saidina Umar Al Khattab 8R2		Presint 8, Putrajaya, Wilayah Persekutuan, Malaysia، Putrajaya
+293330	10175294	Surau as-Sakinah		
+293350	10170860	Surau Petronas P16		Jalan P16g، Putrajaya
+293354	10176849	Masjid Al-Umm - Rasmi		1 Jalan 1/2، Bandar Baru Bangi
+293382	10167654	Surau Al-Islah Fasa 7 Presint 9		Pangsapuri Penjawat Awam, Fasa 7, Jln P9c/1، Putrajaya
+293383	10184983	Surau Al-Makmur		
 293384	10185570	PGA Mosque		
+293391	10160097	Surau Assobirin		Seroja Apartments, Jalan Putra Perdana 10، Puchong
 293436	10179886	Surau An-Najah		
+293472	10171085	Surau Ar-Raudhah		Jalan P16G، Putrajaya
+293487	10169984	Surau Ar-Raudhah As-Sakinah MOSTI		Pusat Pentadbiran Kerajaan Persekutuan، Putrajaya
+293533	10145473	Surau (Biru, warna) Haji Hassan		8 Jalan Sijangkang 5، Telok Panglima Garang
 293537	10160961	Surau Al Muttaqeen		
 293560	10147521	Surau Al-Ansar		
 293561	10164386			
+293579	10168985	Masjid Merah Putra Jaya		Putrajaya
+293604	10160397	Surau Abu Talhah		9, Surau abu talhah, Rosanavilla 2B, Jalan، Puchong
 293607	10168907	Masjid Putra		Putrajaya
+293617	10168005	Surau Al-Ghazali Fasa 4B, Presint 8		Putrajaya
+293624	10171124	Surau PPAM Jintan Presint 16		PPAM Jintan، Putrajaya
 293627	10161931	Surau Amanputra		Jalan Amanputra 1، Puchong
+293636	10170833	Surau Alamanda		Putrajaya
+293637	10174245	Surau al-Hidayah PLPP Bangi		Jalan Sg Merab، Dengkil
+293638	10171014	Surau Al-Qudus		PPA1M Saderi، Putrajaya
+293653	10167850	Surau Al-Ridhuan		Jln P9c/1، Putrajaya
+293658	10191082	Masjid Kariah Sg.machang Ulu,lenggeng		Jalan Broga، Semenyih
 293665	10163768	Surau Setia Eco Glades		
 293684	10156239	Surau Al-Hidayah		Jalan Desa Kemandol 1
 293696	10177742	Surau Ar-Raudhah		Bandar Baru Bangi
-293704	10176791			
+293704	10176791	Surau Al Falah		
+293718	10180180	Surau An-Najah German Malaysian Institute		Kajang
+293727	10183593	Surau Al Ikhlas		Jalan Bangi، Semenyih
 293740	10177533	Surau An- Nur		
+293746	10186282	Surau An-Nur, Taman Pelangi Semenyih		Semenyih
 293748	10171556	Surau Al Rahim		
+293767	10167484	Musalla Ar-Raudhah		Jalan P9a, Presint 9, 62250 Putrajaya, Wilayah Persekutuan Putrajaya، Putrajaya
 293786	10179361	Surau Al-Falah ELC		
-293793	10174939			
+293787	10176015	Surau Sony		Sony EMCS K.L Tech، Bandar Baru Bangi
+293793	10174939	Masjid Al-Istiqamah		
+293802	10167145	Surau Al-Hidayah		Pangsapuri Putra Harmoni، Putrajaya
+293829	10170383	Surau Al-Zahrawi, Blok E6 IPKKM		Aras 2, Blok E6, Kompleks E, Pusat Pentadbiran Kerajaan Persekutuan، Putrajaya
+293845	10167551	Surau As-Salam		Pangsapuri Fasa, 10, Jalan P9c، Putrajaya
 293869	10174150			
-293896	10174436			
+293870	10169229	Surau Al-Zahrawi, Blok E6 IPKKM		Aras 2, Blok E6, Kompleks E, Pusat Pentadbiran Kerajaan Persekutuan، Putrajaya
+293874	10167422	Surau An-Najah		Jalan P9a، Putrajaya
+293891	10160670	Masjid Taman Putra Perdana Puchong		Jalan Putra Perdana 7/19، Puchong
+293894	10167960	Surau Al-Husna Presint 9 Putrajaya		Precinct 9، Putrajaya
+293896	10174436	Surau Al-Umumiyah		
+293896	10177527	Masjid UKM		Dalam kawasan UKM، Bandar Baru Bangi
+293902	10171140	Surau Alamanda		Putrajaya
 293913	10144579	Masjid Jamiul Ehsani		Teluk Panglima Garang
+293920	10172091	Surau Al-Najihin		Parcel 15-12b, Jalan P15, Presint 15، Putrajaya
 293927	10143833			
+293930	10174545	Masjid Al-Istiqamah Sungai Merab Luar		Jalan Rangkaian Selatan, Kampung Sungai Merab Luar, 43000 Kajang، Dengkil
 293938	10177449	Surau Al-Mawaddah		Bandar Baru Bangi
 293946	10168365	Surau Al-Mizan		Putrajaya
 293949	10176647	Surau At-Taqwa		
 293955	10176192	Surau SRAI BBB		
+293962	10145493	Surau Al-Mohsin, Sijangkang		Jalan batu 7 kampung sijangkang، Telok Panglima Garang
+293971	10160959	Surau Nur Hikmah Ruvena Villa		Puchong
+293982	10175980	Puncak Bangi Islamic Centre - PBIC		1 Persiaran Bangi، Bandar Baru Bangi
 293982	10186155	Surau Annur		
 293985	10145352	Surau Kiyai Haji Husin		
 293990	10158668	Surau Al Hidayah		
+294009	10137138	Surau Darul Ehsan		Kampung Tengah, Telok Gong، Pelabuhan Klang
+294029	10167690	Surau Saidina Ali		Jalan P9f، Putrajaya
 294047	10147016	Surau Haji Hassan		Batu 8 Sijangkang
 294052	10147438	Surau Fatimah Sheikh Soltan		Teluk Panglima Garang
 294111	10178168	Surau Abdul Rahman Auf		
+294119	10170736	Surau Al-Jazari E3, KKM Putrajaya		Aras 1, Blok E3, Kompleks E، Putrajaya
+294119	10177704	Surau Al-Sobah (Surau Jumaat)		Jalan 3، Bandar Baru Bangi
 294163	10137740	Masjid Al-Ubudiah		
 294174	10177853	Surau Al Madani		
-294182	10135467			
+294182	10135467	Surau Asy-Syakirin (Surau Solat Jumaat)		
 294182	10176455	Surau Ar-Ridhuan		
+294184	10170673	Surau Al-Razi E10		Blok E10, Parcel E، Putrajaya
+294184	10178990	Surau Al Firdaus - Villa Tropika		Kajang
 294189	10167852	School Surau		
+294194	10179607	Surau An Najah Taman Universiti		Jalan Pintar، Kajang
+294198	10151902	Musolla Al-Ukhuwah		Jalan Punai 9/5، Telok Panglima Garang
+294208	10183646	surau al-imtiyaaz		Taman Jaya 2، Semeyih
+294245	10171775	Surau An-Nur Dwiputra		Dwiputra، Putrajaya
+294254	10176736	Masjid Al-Umm - Rasmi		1 Jalan 1/2، Bandar Baru Bangi
 294257	10187475	Islamic Centre		
+294266	10167571	Surau Saidina Usman Al Affan Presint 9		6D, PRESINT 9، Putrajaya
 294271	10167130	Surau Al Iman		P9B1، Putrajaya
+294307	10172083	Surau Al-Fatih		12A, Jalan P15، Putrajaya
 294311	10174549	Surau Nur Ramadhan		
+294313	10133202	Masjid Ar-Rahman		5108, Persiaran Masjid Sultan، Pelabuhan Klang
 294324	10179003	Surau Al-Amin		
+294334	10146110	Surau Al-Ikhwan		Jalan Bunga، Teluk Panglima Garang
+294355	10168153	Surau Al Mustoffa		BLOK, Fasa 4 Presint 9, 1, Jalan P9b1/4، Putrajaya
 294375	10160992	Masjid Taman Putra Perdana		
+294393	10183504	Surau Nurul Ukhwah		Jalan SJ9، Semenyih
 294397	10177994			
+294399	10144931	Surau Haji Hussein, Sijangkang		Telok Panglima Garang
 294407	10177084	Masjid Al-Umm		
-294437	10177422			
+294437	10177422	Surau Damai Bangi		
 294449	10168224	Surau Al-Falah		
 294458	10147301	Surau		
-294460	10176770			
+294460	10176770	Surau Al-Ittihad		
+294476	10179658	Surau Al-Munawwar		Blok A, Taman Tropika، Kajang
 294516	10144500	Surau Kariah Haji Sarbini		
-294558	10176282			
+294539	10179085	Surau Al-Hidayah Kg Sg Tangkas		Jln Kelisa 1، Kajang
+294553	10183182	Surau Ar-Rahman		Semenyih
+294558	10176282	Surau Al Istiqamah		
+294562	10167981	Surau Putra Fasa 1B P9		Apartment Fasa 1, Blok 1B, Jalan P9G, Presint 9, Wilayah Persekutuan، Putrajaya
+294583	10186478	Surau Al Ittihad		Persiaran Taman Tasik Semenyih، Semenyih
+294590	10145052	Surau Kiyai Haji Husin		Surau Kiyai Haji Husin، Telok Panglima Garang
+294590	10184852	Surau At-Taqwa Kampung Sentosa		Semenyih
 294610	10162204	Surau As-Sakinah		
 294620	10183686			
-294650	10174910			
+294625	10168158	Surau Al-Insanniah Fasa 2 Precint 9		Putrajaya
+294650	10174910	Masjid Imam As-Syafie		
 294659	10186828	Surau Al-Ittihad		
+294660	10161263	Masjid Taman Putra Perdana		Bulatan Putra Perdana, Taman Putra Perdana، Puchong
 294662	10166936	Surau Garden Residence		
 294693	10178117	Surau Bangi Perdana		
 294724	10158610	Surau An-Nur		Jalan SP 4/19، Bandar Saujana Putra
 294743	10177878	Surau As-Sobah		
 294759	10177415	Surau Al-Ehsan		
+294765	10171118	Surau Alam Shah سوراو عالم شاه		Sekolah Sultan Alam Shah, Parcel G, Presint 1، Putrajaya
 294788	10145544	Surau Haji Manaf		Jalan Batu 7، Teluk Panglima Garang
+294794	10184707	Surau Al Mansuriah - SAM Semenyih		45 Jalan Semenyih، Semenyih
 294799	10146551	Surau Al-Muhsin		Jalan Batu 7 Sijangkang، Teluk Panglima Garang
-294803	10167945			
+294803	10167945	Surau An-Nur		
 294808	10154830	Musolla @ McDonald's		
 294816	10145600	Surau Al-Falah		Jalan Mawar
 294816	10158088	Surau Plaza Tol SKVE Saujana Putra		
 294828	10176863	Surau An- Nur		
 294850	10171722	Surau Al-Manar		
+294874	10159864	Surau La Cottage		Jalan PP 14، Puchong
+294890	10171793	Surau Nasyrul Quran		1 Jalan P14 B1، Putrajaya
+294917	10130711	Surau Nurul Mina Westports		West Port Businesses Centre، Pelabuhan Klang
+294929	10167957	Koperasi Surau Al-Furqan Putrajaya Berhad		8 Jalan P11 K/8، Putrajaya
 295013	10144172	Surau Haji Saliman		
+295019	10183669	Masjid Jabatan Penjara Malaysia		Penjara، Semenyih
+295041	10168549	Surau Nur Perdana (Surau Solat Jumaat)		461, Jalan P10c، Putrajaya
+295058	10183482	Masjid Kariah Batu 3		\tKampung Batu 3 Jalan Bangi، Semenyih
+295068	10161974	Surau Al Muhajirin		Puchong
 295113	10184488	Masjid Raja Muda Musa		
+295153	10157829	Surau Al-Ikhlas, Bandar Saujana Putra		Lot 67215 Flr - Surau Al-Ikhlas, Jalan SP 3/2, Bandar Saujana Putra, 42610 Jenja
+295153	10177759	Surau Jubli Perak Al-Ikhwan (سوراو جوبلي ڤراق الإخوان)		Jalan 4/1، Bangi
 295204	10157494	Masjid Bandar Saujana Putra		
+295223	10169885	Surau Al-Jazari E3, KKM Putrajaya		Aras 1, Blok E3, Kompleks E، Putrajaya
+295240	10167622	Surau Abu Bakar As - Siddiq @ Presint 9		Putrajaya
+295251	10177843	Putra Jaya Mosque		Bandar Baru Bangi
 295257	10172214	Surau Al-hidayah		
+295260	10178914	Surau Al-Ukhuwwah		Jln TB 1/1، Kajang
 295262	10184832			
+295289	10158130	Surau Al Mukmin		Jenjarom
+295296	10137263	Surau Rabiatul Ehsan		Pelabuhan Klang
 295304	10185008	Surau		
+295307	10182912	Surau Al		11, Jalan Semenyih Mewah، Semenyih
+295333	10167630	Surau Flora Rosa Presint 11 (Surau Kariah)		Jalan P11، Putrajaya
+295344	10167729	Surau Intisar		Zon, 6B, Jalan P11j، Putrajaya
 295359	10177835	Surau Jubli Perak Al-Ikhwan		
+295371	10133820	Surau Imam Haji Omar		Persiaran Masjid Sultan، Pelabuhan Klang
 295382	10178308	Surau Al Amirin		
-295424	10187665			
+295385	10170393	Masjid Putra Jaya,Malaysia		Putrajaya
+295424	10187665	Surau An Nashr		
 295434	10181883			
 295464	10158049	Surau Al-Hijrah		
+295489	10157545	Masjid Bandar Saujana Putra		2 Jalan SP 2/7، Jenjarom
 295497	10180988	Surau Ar-Rahmaniah		
+295502	10178008	Surau Jubli Perak Al-Ikhwan (سوراو جوبلي ڤراق الإخوان)		Jalan 4/1، Bangi
+295524	10132893	Surau Al-Mubarak Pulau Indah		Kg Sg Pinang, Pulau Indah، Pelabuhan Klang
+295554	10168440	Surau al-Furqan		Presint 11، Putrajaya
+295606	10157973	Surau Plaza Tol Elite Saujana Putra		Jenjarom
+295617	10167278	Surau An-Naurah Residensi Sakura P11		Residensi Sakura, 2 Jalan P11 H/2، Putrajaya
+295622	10138548	Surau darul ehsan		No. 8 Jalan Telok Gong، Pelabuhan Klang
 295647	10173006	Masjid Kampung Abu Bakar Baginda		
-295733	10179167			
+295666	10174371	Surau Al Ridhwan KDABB		Lorong DB 12, Jalan Desa Baginda، Dengkil
+295696	10167439	Surau Abdul Rahman Auf (Surau Kariah)		Blok C, D & E,, 2, Jalan P11b/1، Putrajaya
+295710	10181502	Surau At-Taqwa		Seksyen 5، Semenyih
+295733	10179167	Surau Hentian Kajang		
 295735	10168053			
-295781	10152794			
+295769	10168478	Surau Al-Firdaus - SAFi Putrajaya		Presint 11، Putrajaya
+295781	10152794	Surau Madrasah Hj Mohd Ali		
+295810	10173598	Surau Al-Istiqlal		Dengkil
+295839	10178638	Surau Nur Idaman		14, Jalan 5c/5، Bandar Baru Bangi
+295841	10176024	Puncak Bangi Islamic Centre - PBIC		1 Persiaran Bangi، Bandar Baru Bangi
 295842	10177969	Surau Al-Kauthar		
 295892	10175294	Masjid Al-Hasanah		Bandar Baru Bangi
+295902	10152383	Surau Ikhwanul Muslimin		Jalan Rabingan, Kampong Jalan Kebun, Seksyen 30، Shah Alam
+295977	10179854	Musolla Kristal Villa		Pangsapuri Kristal Villa, Jalan Kajang Villa 3، Bandar Baru Bangi
 295982	10179025	Surau Jumaat Asy-Syakirin		Bandar Baru Bangi
 295983	10184853	Surau Al-Mansuriah		
+295999	10178636	Surau Al-Ikhwan		Bandar Baru Bangi
+296015	10134873	Surau Asy Syakirin, Laguna Park, Pulau Indah		Laguna Park, Pulau Indah، Pelabuhan Klang
 296054	10176798	Surau Al-Munawwarah		
 296094	10178160	Surau al-Falah		
+296096	10180006	Surau Ar-Raudhah Tmn Tropika2		2 Jalan 2/2، Kajang
 296097	10182376			
+296102	10178416	Surau Al Islah at Taman Langat Jaya		Seksyen, 5, Jalan 5a/5، Bandar Baru Bangi
+296183	10153049	Surau Al-Mukminun		Lot 3250A, Lorong Universiti، Shah Alam
 296215	10153995	Masjid Al-Falah		
+296215	10166647	Surau al-Firdaus (SAFi)		Jalan P11/2، Putrajaya
+296244	10153386	Surau Tazkiah		Desa Bestari, Salak Tinggi، Shah Alam
 296286	10177973	Surau Al-Ikhlas		Jalan 4/12G، Bandar Baru Bangi
+296294	10173135	Surau Al-hidayah		Jalan Permai 4، Dengkil
 296321	10184197	Surau Desa Mewah		Semenyih
+296400	10178534	Surau Al-Hidayah		Jalan 5/11، Bandar Baru Bangi
+296417	10166585	Surau Az-Zakirin		Pangsapuri Putra Damai, Blok A, Presint 11E، Putrajaya
+296417	10178006	Masjid Seksyen 5 Bandar Baru Bangi		Seksyen 5، Bandar Baru Bangi
+296436	10176247	Surau (ClubHouse Hall) Taman Seri Bangi Seksyen 8 Bandar Baru Bangi		Bandar Baru Bangi
 296449	10161361			
+296452	10180567	Surau Al-Ikhwan		3A, 1, Jalan Tropicana Heights 1/2، Semenyih
 296470	10175726	Surau Al-Amin		Bandar Baru Bangi
-296531	10138641			
+296522	10173655	Surau INFRA		Bandar Baru Bangi
+296526	10176352	Surau Ar-Raudhah		Bandar Baru Bangi
+296531	10138641	Masjid Al-Islah		
+296532	10166778	Surau Al-Aziz		Surau Al-Aziz, Apartment PR1MA, Jalan P11E/5، Putrajaya
+296537	10166576	Surau Dar (Surau Solat Jumaat)		Jln P11G، Putrajaya
+296619	10178943	Masjid asy-syakirin		Masjid asy-syakirin، Kajang
+296684	10152853	Surau Al-Aziziah		Lot 4078, Jalan Haji Abdul Aziz, Batu 7 Kampung Jalan Kebun, Seksyen 30,، Shah A
 296691	10176628	Surau Ar-Rahim		Bandar Baru Bangi
-296712	10182060			
+296712	10182060	Surau Ar-Raihan		
+296719	10175950	Surau nur ehsan		Kg. Sg. Ramal Dalam، Kajang
+296725	10178147	Surau Seri Tanjung		Bandar Baru Bangi
 296749	10159520	Surau Al-Hidayah		
 296762	10177600	Surau Al-Abrar		Jalan 7/1D، Bandar Baru Bangi
 296769	10162994	Surau		
+296774	10161340	Surau Muwafakatul U'la		Puchong
+296796	10166744	Surau Fathurrahman		PPAM Melinjau, Jalan P11E,، Putrajaya
+296824	10167154	Surau P11		Putrajaya
 296833	10182556	Masjid Jamek Bandar Teknologi Kajang		
+296854	10184615	Musolla Al Kauthar, Idaman Abadi 2		2 Jalan Idaman 8، Semenyih
+296857	10176951	Surau Al Munawwarah Bangi Golf Resort		Kajang
 296859	10184102	Surau Raudhatul Jannah		Semenyih
-296873	10151282			
+296865	10161775	Masjid Bandar Bukit Puchong		Bandar Bukit Puchong 2، Puchong
+296873	10151282	Surau An-Nur Al-Idrisiah		
 296881	10175744	Masjid Al-Falah		Kajang
 296892	10153049	Surau Al Aziziah		
+296904	10175409	Masjid Jabatan Penjara Malaysia		Masjid Jabatan Penjara Malaysia، Kajang
+296908	10175603	Tanah Perkuburan Islam, Masjid Al Falah Sg Ramal Dalam		Kajang
+296918	10171314	Surau Ioi City Mall West Lg		IOI City Mall West LG، Serdang
 296922	10164069	Masjid Meranti		
+296961	10178214	Surau As-Sumayyah		Pangsapuri Intana Ria, Jalan 7/4، Bandar Baru Bangi
 296970	10179181	Surau Ar-Rahman		
+296983	10171598	Musalla		LG، Putrajaya
 296990	10179971	"Surau Al Muhajirin, Kajang Utama"		
+297005	10177887	Surau d'wakaf, Jln 7/3		Bandar Baru Bangi
+297017	10186592	Surau Al-Ehsan		Jalan Sri Haneco 3/2، Semenyih
+297018	10182351	Surau Babul Jannah		27-33, Jalan 3/16، Semenyih
+297030	10155993	Surau Nurul Iman (Surau Solat Jumaat)		Jalan Kampung Lombong، Shah Alam
 297034	10176757	Surau Al-Mujahidin		Bandar Baru Bangi
-297035	10178282			
-297040	10145838			
+297035	10178282	Surau Al-Muhajirin		
+297040	10145838	Surau Nur Sakinah (Surau Solat Jumaat)		
+297098	10145602	Masjid Kg Pendamar		Klang
 297115	10177080	Surau Al-Ukhuwah		Bandar Baru Bangi
 297199	10173228	Masjid UNITEN		
 297250	10151655	Masjid An-Naim		
-297291	10152662			
+297254	10179195	Surau Az Zahrah SK bangi		10 Jalan Kajang Jaya، Kajang
+297256	10161176	Surau Al Mubarak		Jalan meranti 6، Puchong
+297261	10177484	Masjid Atap Hijau		Bandar Baru Bangi
+297268	10175069	Surau Petronas Jln Kayanis		Jalan Pusat Bandar 2، Bandar Baru Bangi
+297283	10154113	Surau Ar-Rawdhah		6, Jln Tanjung Dahan 30/16، Shah Alam
+297283	10156419	Surau Nurul Iman -SNI- Kg.Lombong Seksyen 29 Shah Alam		28 Jalan Lombong Timah 29/9، Shah Alam
+297291	10152662	Surau ArRahman		
+297302	10159238	Surau Al-Hidayah X2		Jalan Putra Prima Utama, Taman Putra Prima، Puchong
 297304	10177963	Surau Al-Islah		Kajang
+297309	10182187	Surau Al-Iman		B2-05 Taman Anggerik Villa 2 Jalan Anggerik Villa 2/1, Off, Jalan Semenyih، Seme
+297348	10152600	Surau al-falah lorong haji said		Shah Alam
 297371	10176058	Surau Raudhah Al-Hasanah		Kajang
+297379	10157995	Surau An-Nur Taman Mas		17973, Jalan Pinggiran Mas 2، Puchong
+297391	10158092	Surau An-Nur		Jalan Dagang Mas 5, Golden Business Park, Puchong، Puchong
+297405	10167873	Surau Al-Ansar		Seri Kembangan
+297417	10153743	Al-Aqsa Mosque,		Peninsular Gaza، Shah Alam
 297433	10180239	Surau At-Tawqa		Kajang
 297469	10180984	Surau Al-Makmur		
-297500	10148219			
+297478	10145670	Surau Nur Sakinah Bandar Parkland		Bukit Tinggi 3, Bandar Parkland، Klang
+297481	10148308	Masjid Kg Pendamar		Klang
+297500	10148219	Surau Al-Ikhwan		
 297512	10149860			
 297537	10176847	Surau Al-Ittifaqiah		Kajang
 297550	10176218	Surau Al-Umm		Jalan Teratai، Kajang
+297568	10175042	Surau Petronas Selaman		3 Jalan 3/2K، Bandar Baru Bangi
+297641	10172264	Surau Kuarters Hospital Serdang		Hospital Serdang، Serdang
 297649	10173800	Masjid Ikram		
+297673	10148225	Surau Petronas Setia Alam		Jalan Setia Murni، Klang
+297720	10180608	Surau As-Salam		Jalan Bukit Mewah 70، Kajang
 297722	10173589	Surau ILSAS		
+297813	10152745	Surau Lot 4012		Shah Alam
 297813	10179533	Surau Al-Huda		Kajang
-297829	10150257			
+297821	10171561	Surau Khulafa' Ar-Rasyiddin K17		Upm، Seri Kembangan
+297829	10150257	Surau Al-Munawwarah		
 297835	10165667	Surau Baiturrahman		
-297849	10148474			
-297849	10181693			
+297849	10148474	Masjid Kampung Johan Setia		
+297849	10181693	Surau As-Syakirin		
 297876	10157869			
 297877	10177546	Surau Al-Ikmal		Jalan Semarak 1، Kajang
+297899	10174805	Surau Taman Selaman		16 Jalan P10/19، Bandar Baru Bangi
 297910	10143159	Masjid Kampung Pendamar		
-297929	10182764			
+297915	10179237	Surau Az Zahrah SK bangi		10 Jalan Kajang Jaya، Kajang
+297917	10162908	Surau Nur Baiduri		Puchong
+297929	10182764	Masjid Bandar Teknologi Kajang		
 297931	10134445	Masjid Al-Qayyum		
+297966	10145770	Masjid Al-Hidayah		Kampung Johan Setia، Klang
+297979	10143491	Masjid Kampung Pendamar		Lot 3120, Jalan Pendamaran، Klang
 297984	10156650	Masjid Hidayatul Muttaqin		
+298012	10175261	Surau Al Ikhwan		10, Jalan Ramal Suria 1، Kajang
+298016	10134682	Surau Sri Bahtera		Pelabuhan Klang
+298024	10143147	Masjid Kg. Pendamar		Lot 3120 Batu 3 1/2, Kampung Pendamar، Klang
 298070	10162128	Masjid Bandar Bukit Puchong		
 298080	10160118	Surau Ar-Rahman		
-298101	10181958			
+298101	10181958	Surau Taman Maju		
 298103	10161104	Masjid Asy-Syakirin		
 298107	10177823	Surau Al-Hikmah		Kajang
+298128	10175294	Surau al-Hamidiah		Jalan Sungai Ramal، Kajang
+298169	10138650	Masjid Kg Hulu Melaka		Pelabuhan Klang
+298179	10174129	IKRAM Mosque		IUKL، Bandar Baru Bangi
+298190	10141161	Surau Nurul Mina, Westports Malaysia Sdn Bhd		Pelabuhan Klang
 298223	10179532	Surau Al-Hidayah		Kajang
 298233	10140235	Surau Al-Kautsar		Pelabuhan Klang
 298236	10175711	Surau Taman Ramal		Kajang
-298253	10180527			
-298259	10142477			
+298253	10180527	Surau Al-Amin		
+298259	10142477	Surau Sabilul Huda Tmn Pendamar Indah 1		
 298285	10178126	Surau Al-Ikhlas	مصلى الإخلاص	Kajang
-298316	10181005			
-298317	10175039			
+298316	10181005	Surau Taman Jasmin		
+298317	10175039	Surau Al Hamidiah		
 298326	10154060	Masjid Al-Hijrah		
 298333	10167259	Surau Nurul Ikhlas		
 298404	10166094	Surau Al-Mawaddah		Jalan KP 4/1، "Kota Perdana, Bandar Putra Permai, Seri Kembangan"
@@ -519,69 +1163,119 @@
 298444	10176411	Masjid Sungai Ramal Luar		
 298445	10175292	Surau An-Nur		Kajang
 298461	10160606	Surau		
-298464	10140478			
+298464	10140478	Surau An-Nubuwwah (Surau Kariah)		
 298465	10142531	Surau		
-298475	10141001			
+298465	10181082	Masjid Taman Jasmin		Kajang
+298475	10141001	Surau Al-Ehsan		
+298489	10175999	Gema 100 Masjid		31 Jalan Meringin، Kajang
 298493	10156371	Surau Al-Hayy		
 298494	10153279			
+298499	10186336	Surau Janatul Firdaus Semenyih		Semenyih
 298506	10154946	Surau Al-Firdaus		
 298530	10179002	Masjid India Kajang		Jalan Reko، Kajang
 298547	10167832	Masjid Al-Quddus		
 298565	10142184	Surau Sabilulhuda		
+298615	10158733	Masjid Kg Seri Aman Puchong Selangor Malaysia		Jalan Aman Kg Seri Aman، Puchong
+298625	10151736	Surau Al Amin		Gerai Berjaya Park, 32 Jalan Sungai Renggam 32/4، Shah Alam
 298631	10158630	Masjid Kampung Sri Aman		Jalan Aman، Puchong
+298648	10166475	Masjid Sri Indah		tmn sri indah، Seri Kembangan
 298663	10142520	Surau		
-298679	10149673			
+298679	10149673	Surau Al Ikhlas		
+298699	10163428	Masjid Bdr Bkt Puchong		Puchong
 298724	10167340	Surau Al-Munawwarah		
 298741	10168230	Surau R&R MEX Seri Kembangan (Utara)		
 298745	10180553	Surau Al-Musawwir		
 298750	10176698	Surau Tholabiah		
 298779	10174052	Surau An-Nur		
+298780	10156574	Surau Al-Aiman Putra Heights		Subang Jaya
 298780	10156865	Surau Al Aiman		Jalan Putra Permai 10/2G، Subang Jaya
-298792	10153585			
+298792	10153585	Surau Eria		
 298792	10180230			
+298837	10168006	Masjid Kariah Nerasau		Seri Kembangan
 298853	10179961	Surau An-Naim		
 298858	10167041	Surau Shell Equine Park		
+298859	10163402	Surau Al-Taqwa		Kampung Sungai Rasau Hilir, Batu 14، Puchong
 298863	10181448	Surau Al-Fallahiah		
+298875	10177908	Surau Al- Ikmal Taman Semarak		Kajang
+298876	10187214	Surau Arrayyan		Lot 1051, Off, 9, Jalan Semenyih Impian 6، Hulu Semenyih
 298887	10163083	Surau At-Toyibah		
 298894	10161005	Surau Al Iman		
 298928	10142526	Surau		
+298939	10158376	Masjid Kg Seri Aman Puchong Selangor Malaysia		Jalan Aman Kg Seri Aman، Puchong
 298946	10176724	Madrasah Nurul Huda		Kajang
 298970	10168420	Surau R&R MEX Seri Kembangan (Selatan)		
 298979	10138815			
 299008	10146688	Surau An-Nur		"Jalan Pending 2b, Bandar Puteri"، Klang
 299032	10180685	Surau		
+299043	10178423	Masjid At-Taqwa, Bandar Bukit Mahkota		Bandar Bukit Mahkota، Kajang
+299050	10154870	Surau As Solehin		Sri Kemuning, Pangsapuri، Shah Alam
+299063	10162900	Masjid Jamek Batu 14		Kampung Baru Batu 14، Puchong
+299077	10167557	Masjid Al Quddus1		Pp22، Seri Kembangan
 299107	10141269	Surau Al Shuhada		Pelabuhan Klang
 299124	10150188	Masjid Himmatul 'Aliyah		Jalan Kampung Batu 6
+299131	10169883	Surau Pusat RIC MARDI		Seri Kembangan
+299169	10171268	Surau Al Madrasatul Al Muflihah		Kuarters Ladang 1, Universiti Putra Malaysia، Seri Kembangan
+299191	10158051	Surau Usmaniah		Surau Usmaniah، Puchong
 299194	10155986	Surau Al-Mutawakkil Billah		
+299209	10167004	Masjid Lestari Perdana		Jalan LP8/1, Taman Lestari Perdana، Seri Kembangan
 299209	10177003	Surau Taman Sri Kenari		Kajang
 299216	10166859	Masjid Al-Muttaqin		
+299251	10159623	Surau Al-Muqaddim		Puchong
+299254	10180173	Surau At Taqwa, Taman Kajang Baru, Sungai Jelok, Kajang		JALAN 1, TAMAN KAJANG BARU, SUNGAI JELOK، Kajang
 299273	10156304	Surau Baitur Rahman		Jalan Putra Indah 9/4، Subang Jaya
+299299	10182133	Surau At-Taufiqiyyah		Jalan Kajang Perdana 2/12، Kajang
+299307	10176247	Surau Jabal Nur,Setia Impian,Kajang		Setia Impian, Jalan Setia Menanti, Taman Residensi Impian، Kajang
 299307	10178307	Surau An-Najah		
+299308	10171601	Surau Serumpun		UPM, Jalan Maklumat، Seri Kembangan
+299317	10176476	Masjid Selat		Kajang
 299322	10152632	Surau An-Namira Bukit Rimau		
 299323	10160466	Surau Al Ikhwan		
 299339	10142466	Masjid Al Falah		Jalan Idaman 11، Pelabuhan Klang
+299355	10179346	Surau Ibnu Sina Hospital Kajang		Kajang
 299357	10156054	Surau Ar Raudah		
+299359	10164252	Surau Al Iman Presint 9		9 Jalan SP 9/9، Seri Kembangan
+299395	10175938	Musolla Al-Rayyan		Pangsapuri Gapura Bayu , Jadehills، Kajang
 299399	10162470	Masjid Jamek Batu 14 Puchong		
 299400	10165938	Surau Ar-Rahim		Jalan KP 2/9
 299404	10163685	Masjid Saujana Puchong		
+299432	10149834	Surau Jalan Universiti Kg Jalan Kebun		Surau Jalan Universiti, Lot 3248, Jalan Universiti, Kampung Jalan Kebun, Seksyen
+299439	10178835	Surau Al-Amin		Kajang
 299456	10142513	Surau		Jalan Idaman 14، Pelabuhan Klang
 299461	10140954	Surau As Sajidin		Pelabuhan Klang
-299462	10139935			
+299462	10139935	Surau Ismail Kharofa (Surau Kariah)		
 299475	10142190	Surau WIT		
+299477	10142792	Surau Al-Insyirah Bandar Bukit Tinggi 2 Klang		Jalan Batu Nilam 34, Bandar Bukit Tinggi 2, 41200 Klang, Selangor, Malaysia، Kla
+299483	10161777	Surau Al Mawaddah		Jalan PU 5/3، Puchong
 299494	10174763	Surau Assolihin		
-299518	10177705			
+299496	10181285	Surau Al-Asmah		Persiaran Surau، Kajang
+299515	10146130	Surau Ar-Raudhah Botanik		Jalan Impian 11A، Klang
+299516	10164127	Pembinaan Masjid Saujana Puchong		Lot 78982, Persiaran Saujana Puchong, Taman Saujana Puchong,، Seri Kembangan
+299518	10177705	Surau Muhibbah		
+299535	10149210	Surau An-Nur Bandar Putera 2		Lebuh Kebun Nenas 3/KS8، Klang
+299563	10181872	Surau Al Hudaa		Persiaran Jelok Impian 2، Kajang
 299578	10170089	Masjid Kompleks Pertanian Serdang		
 299592	10147586			
-299642	10174480			
+299596	10163950	Surau Nurul Iman Saujana Puchong		Jalan SP8/1، Puchong
+299642	10174480	Surau An Nadwah		
+299659	10159859	Surau Al Solihin Desa Idaman		Puchong
+299681	10148166	Surau As-Salam		Lorong Hulubalang 10c، Klang
+299688	10165945	Surau Ar Rahman LEP3		Lot 80702, Jalan LEP 3/15، Seri Kembangan
+299701	10147733	Surau Taman Sri Sentosa Fasa 2		Jalan Dato Dagang 39، Klang
 299718	10180476	Surau At Taqwa		"Jalan 1, Taman Kajang Baru"، Kajang
+299731	10179945	Surau Al-Muflihun		1 Jalan Saga Emas، Kajang
 299742	10157645	Masjid Putra Heights		
 299749	10178846	Masjid Kajang		
 299757	10178744	Madrasah Attaufiqiah		Jalan Sungai Kantan، Kajang
 299773	10166432	Surau Al-Munir		
+299784	10150433	Masjid Nangker Taman Ktp Laok.		Shah Alam
 299786	10140109			
+299805	10163590	Surau & Tadika Taman Orang Asli Saujana Puchong		Seri Kembangan
+299810	10146539	Masjid Al-Barakah (مسجد البركة)		Taman Sentosa، Klang
 299843	10146405	Masjid Al-Baraqah		
+299880	10165214	Masjid Lestari Putra		Seri Kembangan
 299914	10181340			
 299947	10156302	Surau Nurul Islah		
 299964	10142942	Surau Al Insyirah		Jalan Batu Nilam 34، Klang
+299976	10180399	Surau Al-Hidayah		Jalan Megah، Kajang
 299986	10179979	Surau Taman Angkasa Indah		
 299994	10144434	Masjid Jamek Cina Muslim Klang		

@@ -1,28 +1,72 @@
+3940776	-7503156	Garden State Islamic Center		1101 Wheaton Ave، Millville
+3942714	-7521672	Bridgeton Islamic Center		22 Coral Ave، Bridgeton
+3949831	-7507114	Garden Islamic Center		633 Maurice River Pkwy، Vineland
+3951077	-7570434	Masjid Al-Noor - Middletown		486 Boyds Corner Rd، Middletown
+3960052	-7574327	Glasgow Masjid		2555 Glasgow Ave، Newark
+3961101	-7582917	Masjid Aisha		1 Brown Ct، Elkton
+3962896	-7516165	Murat Camii		379 Monroeville Rd، Monroeville
+3964567	-7571599	Masjid Isa Ibn-e-Maryam		Open for 5 Daily Prayers - Friday Prayer Starts 1:15 and ends around 1:45, 706 S
+3965059	-7563042	Diyanet Mosque of Delaware		249 Appleby Rd، New Castle
 3967589	-7569617	Masjid Ibrahim		Salem Church Road، Newark
+3967819	-7576162	Rawdah Islamic Center of Delaware		Newark
+3970374	-7510306	Glassboro Mosque and Community Center		101 Liberty St، Glassboro
+3974652	-7555942	Masjid Al -Razzaq		1000 W 7th St، Wilmington
+3974656	-7553043	Masjid Al-Kauthar		2102 Northeast Blvd، Wilmington
+3975536	-7553345	Masjid Ar Razzaaq		2800 N Market St، Wilmington
+3975788	-7549359	Tri-State Bab-ul-ilm Islamic Center		1413 Lore Ave، Wilmington
+3975814	-7553601	Muhammad Mosque 35		2800 N Washington St، Wilmington
+3978472	-7505528	Al-Manar Masjid and Learning Center		1125 S Black Horse Pike، Blackwood
+3983411	-7538913	Muhammad Mosque #102		501 Edgmont Ave، Chester
 3983600	-7538275	Masjid Al Fajr		West 3rd Street، Chester
 3983986	-7537532	Nation of Islam Chester Study Group		West 3rd Street، Chester
+3984006	-7538547	Muhammad Mosque #102		701 Yarnall St، Chester
 3984294	-7538255	Central Mosque		West 9th Street، Chester
+3984783	-7536097	Muhammad Mosque #102		501 Edgmont Ave، Chester
 3984991	-7537592	Masjid As-Sabiqun		Concord Avenue، Chester
 3985046	-7536170	Islamic Center of Chester		East 7th Street، Chester
 3985834	-7514226	House of Peace		Pilgrim Avenue، West Deptford
+3986115	-7502311	Masjid Free Haven		280 Ashland Ave، Lawnside
+3990602	-7524680	Masjid Ar-Rahman		2611 S 78th St، Philadelphia
+3991573	-7523804	Masjid Fouta Islamic Center		2525-27 S 71st St، Philadelphia
+3991984	-7515906	Masjid Al Ash'ariyya		2326 S 7th St، Philadelphia
+3992176	-7523037	Masjid Ibn Uthaymeen		6502 Elmwood Ave، Philadelphia
 3992360	-7523757	Masjid Ahlil Hadeeth		
 3992490	-7522925	Masjid Ahlus-Sunnah Wal-Jammah		
+3992861	-7523204	Masjid Quran & Sunnah Center		2103-07 Cemetery Ave، Philadelphia
+3992912	-7521989	Masjid Al-Amin Community Center		5722 Elmwood Ave، Philadelphia
+3993019	-7518347	Masjid Ibn Baaz		1741 Point Breeze Ave، Philadelphia
+3993061	-7510374	Masjidun-Nur, Inc. - Food Distribution Center		1231 Mechanic St، Camden
+3993095	-7517309	Masjid Al-Falah		1603 S 17th St، Philadelphia
 3993587	-7510942	Masjid Muhammad Abdul Wahab		Spruce Street، Camden
+3994034	-7521079	Masjid Uthman Dan Fodiyo		4821 Paschall Ave، Philadelphia
 3994073	-7516806	United Muslim Movement		South 15th Street، Philadelphia
+3994129	-7514479	Masjid Nurul Iman		121 South St، Philadelphia
+3994298	-7505196	Imam Ali Masjid		5801 Magnolia Ave، Pennsauken Twp
+3994427	-7523751	Masjid Al-Wasatiyah		5727 Hoffman Ave، Philadelphia
+3994609	-7511948	Muhammads Mosque #20		111 N 6th St، Camden
+3995126	-7516101	Center City Mosque		1328 Walnut St، Philadelphia
 3995464	-7520839	Masjid Al-Jamia		Walnut Street، Philadelphia
 3995511	-7524195	Masjid Mujahideen		South 60th Street، Philadelphia
 3995547	-7521135	A.I.C. Islamic Center		Walnut Street، Philadelphia
-3995629	-7525754			South 69th Street، Upper Darby
+3995629	-7525754	Masjid Al-Madinah		South 69th Street، Upper Darby
+3995712	-7520848	Baitul Mukarram Jame Mosque		18 S 43rd St، Philadelphia
+3996061	-7522802	West Philly Jameh Masjid & Islamic Center (WPJMIC)		5329 Market St، Philadelphia
 3996102	-7524075	Turning Paige's Islamic Learning Center		
+3996120	-7525738	Masjid Al-Madinah		6800 Ludlow St، Upper Darby
+3996211	-7527243	Masjid Omar		51 S State Rd، Upper Darby
 3996592	-7529932	Islamic Center of Delaware County		Township Line Road، Havertown
 3996951	-7513826	Albanian American Muslim Society		West Girard Avenue، Philadelphia
+3997041	-7521613	Philadelphia Masjid Inc		4700 Wyalusing Ave، Philadelphia
+3997109	-7521508	Masjid Quba		4639 Lancaster Ave، Philadelphia
 3997391	-7514136	Al-Aqsa Islamic Society		Germantown Avenue، Philadelphia
 3997409	-7520665	Masjid Salaam		
 3997541	-7561497	Islamic Society of Chester County		Pottstown Pike، West Goshen Township
 3998356	-7513213	Nigerian Muslim Association of Philadelphia		North Front Street، Philadelphia
 3998635	-7515472	Makkah Masjid		West Susquehanna Avenue، Philadelphia
+3998759	-7581073	Masjid Ar-Rahman		723 Merchant St، Coatesville
 3998949	-7518420	Ridge Avenue Islamic Center		Ridge Avenue، Philadelphia
 3999089	-7524187	Bawa Muhaiyaddeen Fellowship		Overbrook Avenue، Philadelphia
 3999130	-7515537	Muhammad Mosque #12 Nation of Islam	مسجد محمد رقم 12 أمة الإسلام	North Broad Street، Philadelphia
+3999495	-7511605	Masjid taubah		3093 Kensington Ave، Philadelphia
 3999773	-7516699	Masjid Al-Hashar		North 22nd Street، Philadelphia
 3999806	-7515146	Bait-ul-Aafiyat Mosque		West Glenwood Avenue، Philadelphia

@@ -4,14 +4,24 @@
 -281258	12158606	Mesjid BABURRAHMAN		JL. Trans Rante Angin، Luwu Timur
 -281185	12159082	Masjid FATIHUL KHAIR		Luwu Timur
 -280584	12157727			
+-272024	12109586	Masjid Nurul Falah		Luwu Timur
+-271112	12111443	Masjid Babul Jannah Balambano		Balambano
+-265739	12142650	Masjid Babussalam Desa Timampu		Luwu Timur
 -265666	12142394			
 -265242	12143574			
--264159	12136832			
--263843	12136381			
+-264178	12137415	Masjid Babul Ilmi		Jl. Rusa No.24، Luwu Timur
+-264159	12136832	Masjid Raya AT TAQWA Towuti		
+-264020	12108315	Masjid Babul Iman		Unnamed Road، Luwu Timur
+-263843	12136381	Masjid Jami' Haqqul Yaqin		
+-263751	12109405	Masjid Baiturrahman Patande		Jl. Mawar No.raya، Luwu Timur
+-263671	12137253	Masjid BABUL-JANNAH. Wawondula		Jl. Kubis No.14، Luwu Timur
 -263625	12108749	Masjid Al Ikhlas		
 -263588	12109503	MASJID AGUNG MALILI		
--263381	12136970			
+-263432	12109958	Masjid Haqqul Yaqin Malili		Jalan Andi Djemma 45، Luwu Timur
+-263381	12136970	Masjid Al-Kautsar		
+-263355	12110039	Masjid Haqqul Yaqin		Jl. Andi Djemma No.45، Luwu Timur
 -263280	12109059	Masjid Quba		
+-261677	12110400	Masjid Syuhada 45		Luwu Timur
 -261236	12110795	MASJID		
 -261076	12110960	Musolah Al Hidayah		
 -260986	12111388	MASJID BABUL KHAER		
@@ -21,23 +31,39 @@
 -258704	12128396	Masjid Nurul Amin		
 -258683	12100489	Nurul Taqwa Pabeta		
 -258497	12108640	Masjid Al Ikhlas Green Residence		
--258452	12128085			
--258344	12127600			
+-258452	12128085	Masjid Jami Wasuponda		
+-258344	12127600	Masjid Nurul Hijriyah Wasuponda		
 -258095	12127410			
 -257874	12127605			
+-256529	12137868	Plant Site Mosque		Plant Site, PT Vale Indonesia Tbk, Sorowako، Luwu Timur
+-256306	12195585	Masjid Nurul Hudah		Sakita, Bungku Tengah, Morowali
+-254452	12197083	Islamic Center Morowali		Taman Masjid, Jl. Wolter Monginsidi، Morowali
+-254380	12197124	Masjid Tua Bungku		Morowali
+-254022	12196246	Masjid Nurul Iman		Bungi Central Bungku، Morowali
+-252689	12195985	Masjid Nurul Anwar		Unnamed Rd، Morowali
 -252647	12138661			
 -252587	12136570	Masjid Istiqomah		
 -252560	12137358	Masjid Al Hijrah		
 -252550	12135703	Masjid Al Ikhwan		
+-252504	12134051	Masjid Miftahul Khair		Luwu Timur
 -252378	12136044	Masjid Babul Ilmi		
 -252240	12136182	Masjid Nurul Afiat		
+-251956	12135397	Masjid LDII Al-Fattah		Jl. Pongkia No.33، Luwu Timur
 -251845	12134270	Masjid Al Fath		
 -250712	12195098			
+-248614	12193781	Masjid Agung Bungku		Bungku, Sulawesi Tengah, Indonesia، Morowali
+-248249	12193528	Masjid Agung Kabupaten Morowali		Bente Central Bungku، Morowali
 -247416	12106892			
 -247078	12192924			
 -245502	12121644	Masjid Nurul Iman		
--235186	12184700			
+-235186	12184700	Masjid Nurul Iman Wosu		
 -233042	12183569			
 -227986	12178546			
 -226387	12177175			
+-222158	12167760	Masjid Hidayatullah		Jl. Trans Sulawesi, RT.1، Bungku
 -221683	12171117			
+-216983	12125229	Masjid Al-Ikhlas Korobonde		Morowali Utara
+-214605	12128109	Masjid Al-Muhajirin Beteleme		Morowali Utara
+-213883	12128825	Masjid Jami' Al Furqan		Morowali Utara
+-207412	12143839	Masjid RAYA Al-Muhajirin Bahomakmur		Jl. Trans Bahomakmur, Blok.C, Desa Bahomakmur، Morowali
+-204224	12137094	Masjid Trans Bunta		Morowali Utara

@@ -1,27 +1,50 @@
 4143962	-8729482	Northwest Indiana Islamic Center		Colorado Street، Crown Point
 4152281	-8783269			
 4154114	-8759682	Light of Islam Mosque		South Cottage Grove Avenue، Glenwood
+4157883	-8764106	The Mosque Cares - Ministry Of Imam W. Deen Mohammed		929 171st St، East Hazel Crest
 4158758	-8735571	Gary Muslim Center		West 15th Avenue، Gary
 4158957	-8787241	The Prayer Center of Orland Park		104th Avenue، Orland Park
 4159183	-8738318	Masjid Al-Amin		
 4159753	-8770005	Markham Islamic Center		
 4161342	-8764493	South Suburban Islamic Center Of Harvey		Broadway Avenue، Harvey
+4161601	-8764503	Ghousia Islamic Center		15028 Broadway Ave، Harvey
 4162237	-8764526	Ghousia Islamic Center		East 147th Street، Harvey
 4162242	-8765339	Light of Islam Masjid		East 147th Street، Harvey
 4166688	-8781661	Palos Islamic Center		South 80th Avenue، Palos Park
+4168228	-8778648	Worth Masjid and Islamic Center		11512 S Normandy Ave، Worth
 4168674	-8762067	Mosque of Umar		South Michigan Avenue، Chicago
 4172284	-8780297	Mosque Foundation		West 93rd Street، Bridgeview
 4172394	-8794798	Mecca Center		91st Street، Willowbrook
+4172538	-8755376	Masjid Al-Taqwa		9333 S Escanaba Ave، Chicago
 4172553	-8794579	Anjuman-e-Saifee Chicago		Kingery Highway، Willowbrook
 4173012	-8773338	Hometown Mercy Mosque		South Kostner Avenue، Hometown
+4173174	-8758585	Masjid Al Farooq		8950 S Stony Island Ave، Chicago
+4173529	-8764378	Tawheed Islamic Center		8726 S Halsted St، Chicago
 4173979	-8771556	Masjid Al Muhajireen		West Columbus Avenue، Chicago
 4174726	-8776120	Masjid Al-Istiqamah		South Central Avenue، Burbank
+4174968	-8766318	Masjid Al Rasul Foundation		7919 S Ashland Ave، Chicago
+4175109	-8756261	Masjid Furqaan - Chicago AKA Furqaan Dawah Center		7920 S Kingston Ave St، Chicago
+4175832	-8761002	Masjid Al-Hafeez		607 E 75th St، Chicago
 4176091	-8758502	Mosque Maryam		South Stony Island Avenue، Chicago
+4176643	-8757184	Masjid Al Farooq		8950 S Stony Island Ave، Chicago
+4177012	-8766187	Sufi Masjid of Chicago		6806 S Laflin St، Chicago
+4177859	-8770784	Chicago Islamic Center		3357 W 63rd St، Chicago
+4177936	-8768644	Masjid Al-Ansar		2506 W 63rd St، Chicago
+4177965	-8766457	Mu'salla Bilal Moorish Islamic Center		6254 S Ashland Ave، Chicago
+4178739	-8796602	Al Mustafa Westmont Mosque		Westmont
+4179747	-8797720	Madani Masjid		40 N Lincoln St، Westmont
 4181004	-8759643	Masjid Al-Faatir		East 47th Street، Chicago
 4181328	-8762490	Al Sadiq Mosque		South Wabash Avenue، Chicago
 4182370	-8761840	Masjid Al Ihsan		East Pershing Road، Chicago
+4185382	-8779390	Ojala Islamic Center		1900 Oak Park Ave، Berwyn
+4185558	-8797329	Icna Center & Mosque		1S270 Summit Ave، Oakbrook Terrace
+4186635	-8772186	Masjid al Muminun		3840 Roosevelt Rd، Chicago
+4187304	-8775809	Masjid Dawah		5316 W Harrison St، Chicago
+4187409	-8762904	Masjid Al-rabia		637 S Dearborn St، Chicago
 4187870	-8762727	Downtown Islamic Center		South State Street، Chicago
+4188504	-8771117	Masjid Dawah		210 N Homan Ave، Chicago
 4188908	-8791419	Albanian-American Islamic Center		Saint Charles Road، Berkeley
+4190243	-8775978	Ar rahman Mosque		5330 W Division St، Chicago
 4193022	-8787316	SABAH Islamic Cultural Center		West Grand Avenue، Franklin Park
 4193801	-8778774	Islamic Community Center of Illinois (ICCI)		West Belmont Avenue، Chicago
 4194343	-8765513	Masjid-e-Abubakr	مسجد أبو بكر	West Roscoe Street، Chicago
@@ -39,7 +62,11 @@
 4199418	-8766748	Masjid e Noor		North Greenview Avenue، Chicago
 4199420	-8769923	Masjid Rahmat-e-Alam		North California Avenue، Chicago
 4199477	-8769980	Da'wah Center Chicago		North California Avenue، Chicago
+4199574	-8767558	Masjid Faizan e Babul Madinah		6305 N Ridge Blvd، Chicago
+4199586	-8768654	Bait Ul Huda Mosque		6258 N Bell Ave، Chicago
 4199617	-8766000	Ismaili Jamatkhana		North Broadway، Chicago
 4199703	-8769291	Jamia Masjid of Chicago		North Campbell Avenue، Chicago
 4199755	-8768810	Dar ul Eimaan Islamic Community Center		West Devon Avenue، Chicago
+4199765	-8769040	Masjid e Ayesha Chicago		2409 W Devon Ave، Chicago
 4199800	-8772611	Sacred Learning Center		West Devon Avenue، Lincolnwood
+4199845	-8765663	Baitu Salam Mosque - Loyola University Chicago		1020 W Sheridan Rd، Chicago

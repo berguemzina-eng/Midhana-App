@@ -12,15 +12,24 @@
 770206	12384895			
 770210	12388453			
 772717	12305996	Masjid Al-Noor Mosque		
+773886	12309554	Boyugan Mosque		Lanao-Pagadian-Zamboanga City Rd، Buug
+774410	12310049	Buug Mosque		Lanao-Pagadian-Zamboanga City Rd، Buug
 779658	12372008			
+780032	12370105	Sheikh Mustapha Masjid Darul Khair		Northern Mindanao
 781165	12369793			Sultan Naga Dimaporo
+781549	12369579	Dobleston Mosque		Malabang-Dobleston-Tukuran Rd، Sultan Naga Dimaporo
 781777	12344974			Pagadian City
 781892	12343529	Mosque ng Santa Lucia		
 781941	12343759	Pagadian Mosque		
-782062	12344189			
+781988	12368214	Dangola-an Mosque		Malabang-Dobleston-Tukuran Rd، Sultan Naga Dimaporo
+782042	12344969	Masjid Al-Muhajirin		Kawit Jehovens، Pagadian City
+782062	12344189	Masjidurrahman		
+782084	12343420	Pagadian Islamic center Mosque		Pagadian City
 782150	12344200			
+782451	12343697	Pagadian Islamic Center Mosque		Pagadian City
 782863	12345249			
 783682	12342474			
+785176	12349052	Labangan Mosque		Pagadian City-Zamboanga City Rd، Labangan
 785451	12384170			
 785500	12385150			
 785586	12384482			

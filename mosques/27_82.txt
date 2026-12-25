@@ -1,4 +1,29 @@
+2702909	8236033	Ujagar Pur Jama Masjid		Mankapur
+2704987	8240984	Pathan Tola Masjid		Hathiyagarh Gonda، Mankapur
+2709252	8298518	Jama Masjid		Pachmohni, Khesraha، Bansi
+2711052	8208075	Siswaria Masjid		Siswaria، Gonda Sub-District
+2711881	8269731	Jama Masjid Chaukonia		Chaukonia، Domariyaganj
+2714721	8283428	Masjid Tediya		Bansi
+2716005	8269608	Hanfiya Mosque		Kathwatiya Alam، Domariyaganj
+2717332	8264736	Jama Masjid		Hallaur، Domariaganj
 2717857	8264390			
+2718818	8257619	Bitharya Masjid		Baudihar، Hallaur
+2720090	8264890	Masjid E Afra		Domariyaganj
+2722227	8214640	Puarani Masjid		Gonda Sub-District
+2722347	8245603	Dhunnijot Sunni Masjid		Utraula
+2729307	8203013	Itiyathok Masjid		Balrampur Road, Itiyathok Bazar، Gonda Sub-District
+2729549	8234428	Dhanpurwa Sunni Masjid		Khan House, Dhanpurwa Bajar, Agya Bujurg, Mahdeiya Bazar، Utraula
+2730994	8241284	Raza Masjid Utraula		SH 9, Amwa Deoria، Utraula
+2731408	8241759	Chand Masjid		Utraula
+2731902	8241727	Badi Masjid		Utraula
+2732021	8241884	Madina Masjid		Utraula
+2732027	8242051	Jama Masjid		Uttar Mohalla، Utraula
+2734243	8290147	Masjid of Sirsiya Raja		Shohratgarh
+2742293	8288376	Jama Masjid Roamndei		Roman Dei، Shohratgarh
+2742760	8218532	shaikh wali masjid		Govind Bagh Near Old Water Tank، Balrampur
+2743194	8218816	Masjid Hakeem Ji		Balrampur
+2744262	8282915	Masjid Madrahiya Gaon		Itwa Badhayan Road، Shohratgarh
+2748048	8206123	Elhawa Masjid		Biduhni، Balrampur
 2748323	8297516	मस्जिद		
 2748642	8294519	नुरी मस्जिद		
 2748764	8298403	मस्जिद		
@@ -8,8 +33,10 @@
 2750026	8295587	गौसिया अहिले सुन्नत मस्जिद सिग्राहा		
 2750054	8299147	मदरसा सिहोखोर		
 2750421	8293769	मस्जिद		
+2751220	8264271	Raza Choti Masjid		पुरानी बाजार, hussnpur Road، Tulsipur
 2751983	8296194	मस्जिद		
 2752299	8297802	मस्जिद		
+2752388	8264968	Noori Jama Masjid		Bishunpur Tantanwa، Tulsipur
 2752955	8298299	मस्जिद		
 2753182	8295927	मस्जिद		
 2754341	8298177	मस्जिद		

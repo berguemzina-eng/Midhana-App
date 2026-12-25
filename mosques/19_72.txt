@@ -1,119 +1,340 @@
+1900176	7285453	Mukddas Masjid		Sewri Cross Road، Mumbai
+1900267	7285427	Bilal Masjid		Rak Road, Shivaji Nagar, Sewri West، Mumbai
+1900334	7282154	Noor E Mohammedi Masjid		DN Wakrikar Marg، Mumbai
+1900336	7283858	Sunni Usmaniya Takiya Masjid		Shop No. 7, Sunni Usmaniya Takiya Masjid Doctor Babasaheb Ambedkar Road, Flyover
+1900616	7283378	Pathan Masjid		Mumabai, Saidham Nagar, Parel، Mumbai
+1900765	7283998	Sunni Dargah Masjid		Ganpat Marut Nagara Marg، Mumbai
+1901063	7285412	Rafi Kidwai Nagar Masjid		Mumbai
+1901546	7284304	Haji Jan Mohommed Masjid		Dada Saheb Phalke Marg، Mumbai
 1901691	7281903			
 1901933	7284080	Pir Baghdadi Masjid		
+1902004	7287178	Husainiya Masjid		Salt Pan Rd، Mumbai
 1902497	7286514	Haji Ismail Haji Allana Sanatorium		
+1902772	7287280	Karbala Masjid		Bhartiya Kamla Nagar S P Road Antophill، Mumbai
+1902889	7290459	Masjid Wa Madarasa Jamia Asraful Uloom		Mumbai
+1903129	7289650	Sunni Jama Masjid		6, Ramkrishna Chemburkar Marg, Mahul Rd, opp. manish vijay complex، Mumbai
+1903156	7289431	Jamate Noorul Islam Masjid		Shiv Shakti Nagar Rd، Mumbai
+1903239	7287165	Sayyed-E-Aalam Masjid		Garib Nawaz Nagar, Kokri Agar Rd، Mumbai
+1903519	7294587	Pailipada Masjid		Br Patil Marg، Mumbai
 1903585	7295068	gulshane madina masjid		
+1903695	7285015	Asrafia Masjid		Ambedkar Nagar, Matunga، Mumbai
 1903736	7295073	sunni islakiya masjid		
 1903739	7295080	sunni islamiya masjid		
 1903821	7292088	Anushaktinagar Mosque		
+1903824	7284153	Sunni Hanafi Wanjawadi Masjid		Lady Jamshedji Rd، Mumbai
 1903886	7285692			
 1903933	7294874	Kerala Masjid		Cheeta Camp Market Road، Mumbai
+1903961	7285393	Sunni Gousiya Shafi Masjid		90 Feet Rd، Mumbai
 1904018	7283883	Makhdoom Ali Shah Mahimi Dargah		
 1904047	7294908	Meraj Masjid		M G Ramchandran Marg، Mumbai
+1904050	7285413	Tekda Masjid		Palwadi Cross Road، Mumbai
 1904051	7294919	Meraaj Masjid		M G Ramchandran Marg، Mumbai
+1904081	7285323	Qadriya Masjid		Dharavi Cross Road، Mumbai
 1904098	7284427	Dargah Hazrat Qurban Shah		
+1904154	7285086	Ibrahimya Masjid		Bhatiya Nagar Dharavi Road، Mumbai
+1904178	7294678	Masjid and Madrasa Darul Uloom Gul E Baghdad		Deonar، Mumbai
 1904208	7286222	Sunni masjid		Jain Mandir Road، Mumbai
+1904240	7285675	Madina Masjid		90 Feet Road, Dharavi، Mumbai
+1904307	7285833	Kussania Masjid		Sion، Mumbai
 1904373	7284696	Ahl e Hadid		
+1904403	7285988	Usmaniya Masjid		Mumbai
+1904431	7285181	Sunni Jama Masjid		Main Road, Dharavi، Mumbai
 1904449	7284645	Moiniya Jama Masjid		Mumbai
+1904503	7286001	Noor-Ul-Huda Masjid		90 Feet Rd، Mumbai
+1904639	7285958	Sunni Noori Masjid		90 Feet Rd، Mumbai
 1904921	7293279			
 1905178	7283859	Jama Masjid		
 1905193	7283639			
 1905254	7282283	Shia Imami Ismaili Jamatkhana		
+1905282	7289019	Masjid E Aqsa		St Road, Swastik Park، Mumbai
 1905318	7283238			
 1905384	7282848			
-1905390	7283196			
+1905390	7283196	Khoja Shia Mosque		
 1905439	7283999	Sunni Jama Masjid		
-1905495	7283395			
+1905495	7283395	Bohra Masjid Building		
 1905511	7291405	hari masjid		Deonar Road، Mumbai
+1905553	7284481	Faizul Uloom Madrasa & Masjid		Water Pipe Line Road، Mumbai
+1905560	7284163	Faizane Muzaffar Garib Nawaz Masjid		Ak Road, Bandra West، Mumbai
+1905665	7284363	Sunni Hari Jama Masjid		ground floor, Sunni Hari Masjid, Bandra East Bairam Nauada Shop No, 24, Anant Ka
 1905669	7283119			
+1905730	7291328	Kena Market Masjid		Deonar Road، Mumbai
 1905803	7283921	Navpada Jama Masjid		
-1905899	7282261			
+1905877	7292531	Hashmati Masjid		Govandi West, Kamala، Mumbai
+1905878	7292764	Sunni Mohammadiya Jama Masjid and Madarsa		Mumbai
+1905899	7282261	Perry Road Masjid		
 1905956	7292487	Raza Masjid		mumbai
+1905968	7291256	Gausiya Masjid		9-C, PL Lokhande Marg، Mumbai
+1905980	7287209	Masjid E Baitul Hamd		B-10, Lal Bahadur Shastri Marg، Mumbai
+1906027	7290146	Chembur Muslim Islahai Jamat Masjid		Road Number 21، Mumbai
+1906032	7291484	Sunni Barelvi Masjid		26 P L Lokhande Marg، Mumbai
+1906035	7284038	Bombay & Bandra Bakar Kasai Jamat Mosques Trust-Navpada Kabrastan Masjid		Navpada Road، Mumbai
+1906044	7292386	Masjid Umar		1، Mumbai
+1906067	7292084	Madrasa e Sabria masjid Sunni Dawat e Islami Trust & Masjid		Deonar sunni muslim Qabrastan, Ghatkopar Mankurd Link Road, Near Baiganwadi Junc
 1906070	7291677	Gausiya Masjid		P.L. Lokhande Marg، mumbai
+1906100	7287679	Kurla Station Road Masjid		Mumbai
+1906107	7292817	Bharat Nagar Masjid		30/172, plot no 37A Road Number 13, Indra Nagar, Aadarsh Nagar، Mumbai
 1906108	7290409	shahid siddque		
+1906108	7292725	Madresa Nashir Ul Uloom Masjid		Road No 12, Baiganwadi, Govandi West، Mumbai
 1906112	7291622	masjid e quba		P.L. Lokhande Marg، mumbai
+1906204	7290593	Madina Masjid		636/82, Chembur West, 636/82, PL Lokhande Marg، Mumbai
 1906224	7287668	QURESHI MASJID		A H Wadia Marg، MUMBAI
 1906231	7282403	Sunni Noori Masjid		
 1906238	7290438	Nurani Masjid		
+1906246	7282895	Pali Naka Masjid		49, 79, Pali Mala Rd، Mumbai
+1906258	7287333	Sunni Rizvi Hari Masjid		Lal Bahadur Shastri Marg، Mumbai
+1906273	7290644	Hussaini Masjid		Mumbai
 1906273	7292915	Anjuman Tamir-E-Millat Masjid		Mumbai
+1906274	7287807	Sunni Qabristan Masjid		46 Kureshi Nagar Road، Mumbai
 1906279	7290542	Masjid	مسجد	
+1906280	7285798	Anjuman Madarsa Darussalam Masjid		8، Mumbai
 1906294	7292221	madina		mumbai
+1906334	7291715	Shia Jama Masjid Govandi		Bada ImamBada, Lotus Colony, Abdul Hamid Marg، Mumbai
 1906350	7292203	kokan mazjid		
+1906382	7292688	Haqqani Masjid		hakkani masjid, new bus depo, PLOT NO 13, Rd Number 10، Mumbai
+1906390	7288205	Sunni Bilali Masjid(سنیّ بلال مسجد)		SG Barve Marg، Mumbai
+1906398	7293086	Qalandariya Masjid		40, Road No. 14، Mumbai
+1906414	7287577	Jama Masjid Lane		Jamali Building, SG Barve Marg، Mumbai
+1906422	7292912	Rahamate-Alam Masjid		Mumbai
+1906423	7284606	Sunni Gausiya Jama Masjid - Bandra East		Sunni Gausiya, Masjid Compound، Mumbai
 1906449	7289992	Gulshan Baug		P.L. Lokhande Marg، MUMBAI
+1906468	7292350	Anwar Jama Masjid		Plot No Govandi, 31, Road Number 5, Govandi Slums, Govandi West, Phase 1، Mumbai
+1906471	7291904	Raza Jama Masjid		Abdul Hamid Marg، Mumbai
+1906482	7292752	Noorani Masjid (Sunni)		Plot No 32، Mumbai
+1906522	7292949	Jahangiri Masjid		Ahilyabai Holkar Marg، Mumbai
 1906549	7289842	Noori Masjid		
 1906550	7292229	HARI MASJID		Road Number 3، MUMBAI
 1906571	7292323	Ummul Qura		video road، MUMBAI
 1906593	7292245	Hari Masjid Road no3		Road Number 3، MUMBAI
 1906597	7292399	Ajmare Masjid		Road Number 5، MUMBAI
+1906602	7291888	Al Madina Masjid		Mumbai
+1906650	7292623	Masjid Kanzul Iman		39, J-Line, Plot No, Road No. 8، Mumbai
 1906700	7292274	Shaikh Saba Class		Road Number 3، MUMBAI
+1906701	7292127	Sunni Madina Masjid		Govandi West, Phase 1، Mumbai
+1906724	7292498	Madarsa Hussainia & Masjid Ali-Almurtaza		Chhatrapati Shivaji Nagar Road No 5، Mumbai
 1906728	7288276	fhatak majid		railway Colony Road، mumbai
+1906786	7287774	Kurla Station Road Masjid		Mumbai
 1906798	7292276	chishtiya masjid		Road Number 2، MUMBAI
 1906800	7292128	noorya bakaiya madarsa		
 1906889	7292050	Faiz-ul-Rasool Masjid		Mumbai
+1906958	7287744	Imam Bada Haji Ali Masjid		New Mill Road، Mumbai
 1906968	7292075	Bismillah Masjid		Madarase bahiste zehra s.a (shia imambada)، Mumbai
 1907003	7292060	Rafiq Nagar Shia Imambada		
+1907017	7283876	Jama Masjid Khar Tablig Markaz		2 Chitrakar Dhurandhar Road, Ram Krishna Nagar, Khar West، Mumbai
 1907047	7292153	Gazi Masgid		Mumbai
 1907049	7288017	markaz masjid		
+1907063	7287466	Taximens Colony Masjid		7/D, Near Gate number 2, BKC road Taximens colony, Lal Bahadur Shastri Marg، Mum
 1907137	7292100	Bab-e-Rahmat Masjid		kurla، Mumbai
-1907279	7287352			
+1907183	7291648	Gausia Masjid		Ramabai Ambedkar Nagar No. 4 Road، Mumbai
+1907202	7291779	Masjid-e-Taqwa		Mumbai
+1907279	7287352	Sunny Raza Jama Masjid		
+1907392	7287644	Gosia Masjid		Mumbai
+1907401	7284319	Madina Masjid		Golibar Santa 7th Road, Santacruz East، Mumbai
+1907410	7287396	Sunni Raza Masjid, Kapadia Nagar		Mumbai
 1907414	7287149			Mumabi
-1907458	7287228			
+1907458	7287228	Ittehadul Muslimeen Jama Masjid		
 1907489	7287840	Masjid & Madarsa Arfat Ul Uloom		
+1907507	7286056	Kalina Masjid		Kalina، Mumbai
+1907509	7288453	Sunni Mohammadiya Masjid		Mumbai
 1907541	7299222	Noor Masjid		
 1907580	7287096	Umar Masjid		
-1907668	7287747			LBS Marg
+1907636	7288404	Masjid e Bilal.		Mumbai
+1907668	7287747	Haji Ali Mosque		LBS Marg
 1907731	7288068	Suleman Masjid		
-1907743	7286531			
+1907743	7286531	Jama Masjid		
 1907793	7287952			
-1907846	7288183			
+1907846	7288183	Kurla Shia Jama Masjid		
 1907889	7288307	Rehmaniya Masjid		
-1908491	7283434			
+1907930	7286734	Badriya Masjid and Nooral Islam Madrasa		15, Air India Rd، Mumbai
+1908116	7284021	Ezzy Masjid Santacruz (West)		Mumbai
+1908157	7285622	Vakola Jumma Masjid		Masjid lane, Pandit Jawaharlal Nehru Rd، Mumbai
+1908161	7288014	Sonapur Gali Masjid		Magan Nathuram Marg، Mumbai
+1908491	7283434	Masjid		
+1908814	7289323	Makkah Masjid		Narayan Nagar, Ghatkopar West، Mumbai
+1908847	7289448	Gausiya Masjid		Netaji Palkar Marg, Gurunanak Nagar, Narayan Nagar, Sakinaka، Mumbai
+1908931	7289117	Sunni Mahamuddin Jama Masjid		Mumbai
+1909083	7289608	Gulshane Baghdad Masjid		Mumbai
 1909085	7291212			
+1909121	7283455	Daulat Nagar Masjid		Relief Road, Santacruz West، Mumbai
+1909146	7288930	Madinah Jama Masjid		Kurla Andheri Road Near Bus Stop Jarimari, opp. Lucky Hotel، Mumbai
+1909153	7289702	Salfiya Masjid		Mumbai
 1909158	7290800	Tahera Masjid		
+1909223	7289164	Gazi Masjid		Mumbai
+1909285	7288268	Hari Masjid. Jarimari		Hari Masjid, Police Chowki, Road, opp. Jarimari، Mumbai
+1909333	7288110	Gousia Masjid		Mumbai
+1909425	7288260	Haidari Shia Masjid		Mumbai
+1909454	7289053	Fazile Barelvi Jama Masjid		Mumbai
+1909481	7289528	Ahmedi Masjid		Nari Sewa Sadan Road، Mumbai
+1909587	7291114	Masjid-E-Munnavarah Jamat-E-Islahul Muslemin		Near Lal Bahadur Shastri Road, Sanghani Estate, garlden lane، Mumbai
 1909650	7291491	Dargah		
+1909727	7289037	Qasmiya Masjid		Mumbai
 1909728	7299843	Koparkhairane Jama Masjid		
 1909742	7299854	Masjid		
+1909876	7289071	Ajmeri Masjid		Annasagar Society Rd، Mumbai
+1910131	7289107	Noori Jama Masjid		WING-B, Andheri - Ghatkopar Link Rd، Mumbai
+1910152	7289615	Jama Masjid Ahle Hadees		Ahle Hadees, Wajid Ali Compound, Jama Masjid, Khairani Rd، Mumbai
+1910205	7291278	Masjid e Mufti Azam-e-Hind		Mufti-E-Azam Hind, Masjid, Gadge Maharaj Colony، Mumbai
+1910298	7287706	Airport Masjid		Nest to JW Marriott Hotel, Chhatrapati Shivaji Maharaj Int'l Airport Rd، Mumbai
+1910317	7291547	Madina Jama Masjid		Madina Jama Masjid, Road No. 1، Mumbai
+1910332	7290283	Sunni Mohammediya Masjid		Chandivali Farm Rd، Mumbai
+1910336	7286899	Masjid Wa Madrasa Baitul		Sahar Road، Mumbai
 1910496	7289350	Shia Masjid		Saki Naka، Mumbai
-1910529	7287793			Mumbai
+1910529	7287793	Sunni Noori Masjid		Mumbai
+1910633	7291372	Masjid E Aqsa		Anand Gadh, Park Site, Vikhroli west، Mumbai
+1910658	7287025	Gausiya Masjid and Madarsa		Gausiya Masjid, Technical area, Front Qureshi Ground, Marol Pipeline Rd، Mumbai
+1910678	7289524	Hassnia Mosque		Durga Mandir Road، Mumbai
+1910704	7289285	Mohammadi Jama Masjid		Mohammadi Jama Masjid Lane Khairani Road Sakinaka، Mumbai
+1910862	7289353	Ahle Hadith Masjid		Andheri East, Kherani Road, Yadav Nagar, Sakinaka، Mumbai
+1910992	7289269	Madina Masjid		Haji Compd, Shree Nagar Khairani Road Sakinaka، Mumbai
+1910993	7289558	Yusuf Qadri Masjid		Mumbai
+1910997	7287159	Jama Masjid Faizane E Mustafa		A.K. Rd، Mumbai
+1911132	7287619	Mapkhan Nagar Masjid		Sunni Gausulwara Mosque, near Heena Bldg، Mumbai
+1911215	7283764	Irla Jama Masjid		Noor- E- Mohammad Muslim Jamat، Mumbai
+1911252	7290310	Jama Masjid Chandivli		Mumbai
+1911343	7293475	Sunni noori masjid Vikhroli East		Mumbai
 1911411	7287592	Saifee Masjid		Church Rd، Mumbai
+1911428	7283729	Barkati Noori Masjid Madarsa		Samta Nagar Gulmohar Cross Road 7 Andheri west، Mumbai
+1911647	7283659	Mohammadi Hussaini Masjid		Nasar Associate Building, Juhu Ln، Mumbai
+1911739	7283918	Aqsa Masjid		Wireless Road, Juhu Ln، Mumbai
+1911795	7285050	Sunni Madina Masjid		Teli Gali، Mumbai
+1911812	7292961	Sunni Jama Masjid Vikhroli		Plot No 2, Tagore Nagar, Vikhroli East، Mumbai
+1911814	7288012	Jama Masjid Ahlehadees Marol		Mumbai
 1911887	7283815			Juhu Lane، Mumbai
+1911910	7292392	Surya Nagar Masjid		Mumbai
+1911976	7284098	Noor Masjid		Vitthalbhai Patel Rd، Mumbai
+1912001	7293382	Sunni Gausiya Masjid		Mumbai
+1912056	7284131	Al-Madina Madrasa Masjid		Mumbai
+1912115	7283772	Mubarak Masjid		Mubarak Masjid, Patkar Compound, Gilbert Hill Rd، Mumbai
+1912164	7284655	Jama Masjid		Masjid Galli, SM Rd، Mumbai
+1912214	7292939	Sunni noori masjid Vikhroli East		Mumbai
+1912294	7284097	Ajmeri Masjid		Cama Road Balwadi Andheri West، Mumbai
 1912565	7282251	Masjid Talimul Quran		
 1912582	7283823			
 1912591	7291886			
 1912653	7283417	Eidgah Masjid		
+1912733	7285983	Aghadi Nagar Masjid		Pump House، Mumbai
 1912804	7291986			
 1912845	7282870	Andheri Muslim Qabrastan Masjid		
-1912889	7283403			
+1912889	7283403	Tep Dargah Mosque		
+1912984	7287045	Garib Nawaz Masjid		Trans Apartment, 2, Mahakali Caves Rd، Mumbai
+1913178	7285865	Sunni Noorani Masjid (hari nagar)		Hari Nagar Rd، Mumbai
+1913209	7285993	Sunni Muhammadi Masjid		22, Shani Maharaj Mandir Rd، Mumbai
+1913300	7285672	Aman Masjid		Mumbai
+1913415	7292854	Masjid and Dargah Hazrat Sayyed Shamshuddin		Lal Bahadur Shastri Marg، Mumbai
+1913437	7285950	Juni Masjid Prem nagar		Unnamed Road، Mumbai
 1913482	7278200	Hazrat Nizamuddin Hussain Shah Bagdadi Rahmatullah Alaih Mosque		
+1913512	7284763	Shabri Masjid		Sv Road، Mumbai
 1913732	7280830			
+1913743	7281082	Mecca Masjid - Hyderabad		Char Minar، Hyderabad
+1913795	7284360	Noor Masjid and Kabrastan		Mumbai
+1913859	7283572	Bilali Sunni Masjid		Veera Desai Rd, opposite PRAMUKH HEIGHTS، Mumbai
+1913893	7284871	Habibiya Masjid		Station Rd، Mumbai
 1913932	7290491	Chand Shah Wali Masjid		
+1913996	7280930	Madina Masjid - Yari Road		Shop 1, 102, Yari Rd، Mumbai
+1914029	7280634	Versova Jama Masjid		Versova Village, Buddha Gally, Main Road, Andheri West، Mumbai
+1914049	7284317	Madni Markaz Masjid		Swami Vivekanand Rd، Mumbai
+1914059	7285498	Sunni Madina Masjid		Eidd Gah Maidan Near National urdu high school Jogeshwari east، Mumbai
+1914107	7283669	Makka Masjid		next to Ismail Abdullah Qureshi School، Mumbai
+1914118	7292545	Jama Masjid Al-Zehra s.a Trust (Bhandup Shia Jama Masjid)		456, Jamil Nagar Rd، Mumbai
 1914262	7283607	Badar Masjid		"Behind New Ujala SRA, Behram Baug, Jogeshwari W"، Mumbai
+1914275	7284211	Raj Nagar Masjid		Behram Baug Rd، Mumbai
 1914429	7283625	Noor Masjid		
 1914459	7283532			
+1914527	7284538	Sunni Taiba Masjid		Oshiwara Garden Rd، Mumbai
+1914720	7283952	Masjid-E-Ahle Hadees		opp Garib Nawaz Hotel, Kadam Estate، Mumbai
 1914932	7283484	Sunni Madina Masjid		
-1915240	7282758			
+1915240	7282758	Masjid Us Salaam		
 1915358	7299449	Jama Masjid		
+1915549	7293212	Masjid-Gaondevi Road		Mumbai
+1915731	7283309	Tayeba Masjid		Bhagat Singh I، Mumbai
+1915907	7285627	Masjid Madarsa Sunni Nurool Uloom		Cama Estate, Wallbhatt Road, 1, St Yadav Rd، Mumbai
+1916081	7283731	Gausiya Masjid		Pmc Road، Mumbai
+1916203	7283567	Aqsa Masjid		Near Muncipal Garden، Mumbai
 1916234	7293536	Ahle e Hadis Masjid		
 1916256	7293746	Jama Masjid		
 1916327	7293334	Sunni Jama Masjid and Madrassa		
+1916432	7283508	Masjid-e-Noor		Room no. 31, 1, Link Rd, behind bus stop, near masjid e noor، Mumbai
 1916518	7292901	Dargah Qutbul-u-Auliya		
 1916636	7292877	Syed Sultan Shah Qadri Arabi Madrassa		
+1916642	7285099	Sunni Jama Masjid		Masjid Compound, Aarey Rd، Mumbai
 1916679	7292821	Shah Gaiban Jama Masjid		Goregaon Mulund Link Road
+1916695	7283674	Bazm E Etemad Badi Masjid		Swayabhu Shiv Mandir Marg، Mumbai
+1917222	7299897	Masjid Madarsa Talimul Quran Salafiya Ahle Hadees		Thane - Belapur Rd، Navi Mumbai
 1917323	7293262	Hazrat Sayyed Allauddin Shah Dargah		
+1917432	7285055	Sunni Hanafi Jama Masjid Furqaniya		Squatters Colony, Gate, Maulana Azad Road، Mumbai
+1917495	7280854	Islamiya Masjid		Mumbai
+1917857	7286713	Sunni Hanfi Barelvi Mohammadia Masjid		Rani Sati Rd، Mumbai
+1917859	7281540	Madrasa Talimul Islam Masjid		Mumbai
+1917997	7287185	Tanjeem-ul-Hilal Madarsa Qadriya Madina Masjid		C-311, Pimpripada Rd، Mumbai
 1918097	7295842			
-1918179	7284622			
+1918175	7286291	Koknipada Masjid		9, Kurar Village Rd، Mumbai
+1918179	7284622	Kabristan Masjid		
+1918251	7281694	Ac Masjid		Mumbai
+1918578	7285678	Gausiya Masjid Kasam Baug		K D Heights K D Heights 4-B, 4-B, Khot Kua Road، Mumbai
+1918580	7282227	mohommadiya masjid Malwani		Mumbai
 1918670	7281877	Jama Masjid		Malvani Malad West، Malad west mumbai
+1918678	7282177	Madarsa Gausiya Rizvia Masjid		Mumbai
+1918759	7282156	Noor ul Islam Masjid		Plot No 14, Rd Number 6، Mumbai
 1918776	7298458	Hazrat Satpeer Dargah		
+1918806	7281530	Raza Masjid		Mumbai
+1918817	7282375	Qadri Masjid		Mumbai
+1918990	7297547	Naupada Jama Masjid		Chhatrapati Sambhaji Road، Thane
+1919041	7298252	Jama Masjid Mahagiri Thane		Jama Masjid Road، Thane
+1919082	7295839	Masjid E Rabbani		Jilani Wadi, Road Number 9Q, Waghle estate, Rd Number 9، Thane
+1919236	7287437	Choti Masjid		Mumbai
+1919374	7298850	Takoli Masjid		mohalla, 400 605, Teli Building, Shivram Patil Rd، Thane
+1919397	7298068	Jumma Masjid Mahagiri		Panch Pakhadi, Thane West، Thane
+1919459	7297911	Mohammad Ali Road Bori Masjid		Off Koliwada Road, Panch Pakhadi, Thane West، Thane
+1919596	7298870	Jama Masjid		Mg Road, Kalwa، Thane
 1919840	7297030	Nuri Baba Darga		
+1920159	7298526	Masjid-E-Siddiq Akbar		Late Kashibai Laxman Patil Marg، Thane
+1920248	7298219	Sunni Circle Masjid		Vasnik Chawl, 1، Thane
 1920416	7284107	Mosque		
+1920455	7283263	Sabriya Masjid		Mumbai
+1920602	7295033	Badar Masjid Indira Nagar Thane		Indira Nagar Naka، Thane
+1920639	7287754	Sunni Hanafi Barelvi Gausiya Masjid		GAUSIYA MASJID, Social Welfare Society، Mumbai
+1920686	7297741	Qadriya Masjid		First Floor, Navnit Bharat CHS 2, above pakiza popular auto works, opp. Cafe, In
+1920777	7282084	Masjid-wa-Madrasa Darussalam		Mahatma Gandhi Road، Mumbai
 1920960	7288012	babri masjid		
 1921183	7285168	Madina Masjid		Swami Vivekanand Road، Mumbai
+1921266	7285715	Poisar Masjid		Mumbai
+1922023	7285949	Sunni Masjid		Shreeji Society Rd، Mumbai
 1922312	7297874	Dawoodi Bohra Masjid		
+1923061	7286068	Madarsha Islamia Masjid Darul Falah		No-9, Kasthurba Rd، Mumbai
+1923445	7284608	Eksar Masjid		Eksar Road, Borivali West، Mumbai
+1926256	7287074	Usmaniya Masjid		Swargiya Deepak, Dharmaji Patil Marg، Mira Bhayander
 1927077	7286089	Sana Masjid		100 Feet Rd، Mira Road(E)
-1927330	7296917			
+1927330	7296917	Jama Masjid		
 1928215	7278498	kabarsatan and dargha (Fusion)		uttan naka road، Uttan
+1928225	7287909	Sunni Darul Uloom Mustafa Raza Masjid		Hatkesh Road، Mira Bhayander
+1928317	7285881	Alig Tower masjid		opp. asmita super market، Mira Bhayander
 1928387	7278650	UTTAN SUNNAT JAMAT MASJID		Church Road، Uttan
 1928426	7285717	Jama Masjid Al Shams		front of nursing home، Mira Road East
+1928665	7285938	Haidery Jama Masjid		Lodha Road, Naya Nagar, Mira Road East، Mira Bhayander
 1928680	7286844	Masjid-e-Masood		
+1928804	7285585	Gulistan Masjid		Puja Nagar Rd، Mira Bhayander
+1928887	7285764	Mohammedi Masjid		Mira Bhayander
+1929148	7285947	Abu Hureira Masjid & Madrasa		Kanungo Estate Rd، Mira Bhayander
 1929356	7289038	Khoja Jamat Khana		Ghodbunder Fort Road
-1969455	7277070			
+1929570	7285763	Jamia Rahmania Madarsa and Masjid		Haidery Jama Masjid، Mira Bhayander
+1933992	7280503	Musaji Galli Jumma Masjid		Bhandar Ali Rd، Vasai
+1937303	7283050	Manikpur Masjid		Manickpur, Vasai West، Vasai
+1938116	7283205	Al Noor Masjid		Anand Nagar, Vasai West, Navghar، Vasai
+1940545	7283921	Madarsa e Gausiya Masjid		VASANT NAGAR, Evershine City Rd، Vasai
+1940849	7287160	Sativali Masjid		Adarsh Nagar, Post Sativali، Vasai
+1941156	7285904	Raza Masjid		Vasai
+1941212	7280138	Masjid E Gulam Muhammed Dada		Dada Karari Nagar, Burhan Chowk, Sopara Gaon، Nalasopara
+1941613	7280334	Bait Un Nasr Masjid		Nalasopara
+1941783	7282180	Achola Old Masjid		Achole Road، Nalasopara
+1941802	7286518	Bazi-Lul-Khair Islamic Center		Gala no. 17, SAGAR CITY BUILDING, behind Shalimar Hotel، Vasai
+1944571	7288465	Jama Masjid		Dam Road، Nalasopara
+1945354	7281171	Jama Masjid Virar		Subway، Virar
+1946518	7281235	Gausiya Masjid		Gopchar pada, Veer Savarkar Marg، Virar
+1947382	7282975	Sarvari Sunni Masjid		Sarvari Sunni Masjid Chandansir, Vartak i Road، Virar
+1969455	7277070	Sunni Jama Masjid		
+1969873	7271383	Shirgaon Masjid		New Satpati Road، Palghar Sub-District
+1972573	7270446	Jama Masjid		Palghar
+1973331	7292019	Masjid Minar		National Highway 48, Nandgaon T، Palghar Sub-District
+1978452	7278138	Ten naka Masjid		Boisar
+1979711	7274797	jma masjid awadh nagar		Boisar
+1979823	7274884	Madarsa Jamia Imam Bukhari Masjid		Boisar
 1990683	7296006	varoti jama masjit		

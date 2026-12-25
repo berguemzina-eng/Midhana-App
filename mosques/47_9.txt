@@ -1,43 +1,65 @@
-4706684	905985			Kleinzaun، Netstal
+4706684	905985	Xhamia-Glarus		Kleinzaun، Netstal
 4709063	934225	Islamisch Albanischer Kulturverein Flums		
+4711934	951772	Yeşil Camii		Triesen
+4714556	948571	Xhamia "Bashkimi" Buchs SG		Churerstrasse 157، Buchs
+4714973	982633	Dzemat Oberland - Moschee - مسجد		Sankt-Peter-Straße 23، Bludenz
 4715273	981807			
+4716452	946419	Islamischer Kulturverein El Nur (Das Licht) Buchs SG, Xhamia Kulturore El Nur (D		Moosweg 11، Buchs
 4718986	971458	Atib Nenzing		Austraße، Nenzing
 4722351	962811	Atib Frastanz		Feldkircher Straße، Frastanz
 4724713	961176	AIF Feldkirch		Amberggasse، Feldkirch
+4728509	959141	ATIB-Moschee Rankweil		Schweizer Str. 111، Rankweil
 4730005	964287	Alevitischer Kulturverein Vorarlberg		Zehentweg، Weiler
 4730096	908462	Türkisch-Islamisches Zentrum		
+4730287	908471	Rickenstr 9 Wattwil Diyanet Camii		Wattwil
 4731186	908416	Muslimischer Verein		
 4735865	968722	Islamisches Kulturzentrum		Friedhofstraße، Hohenems
+4737070	919544	Xhamia Degersheim - Moschee - مسجد		Bahnhofstrasse 25، Degersheim
 4738440	987178			Reuthe
 4740147	958811	Islamische Gemeinschaft al-Shems		Gewerbestrasse، Rebstein
+4740836	962763	Fatih Camii Heerbrugg (CH)		Rietstrasse 1، Au
 4741960	935285	Exüp Sultan		
 4742029	974369	ATIB Dornbirn Anadolu Camii		Quellengasse، Dornbirn
 4742392	965287	ATIB Lustenau		Tavernhofstraße، Lustenau
 4742919	974016	AIF Dornbirn		Schwefel، Dornbirn
 4743360	939238	Bosnisch Islamisches Zentrum		Lindentalstrasse، St. Gallen
 4745544	904041			Rosenstrasse، Wil SG
+4745967	904491	Moschee Wil ;-)		Wil
 4746485	904127	Moschee Es-Selam		
+4746528	904385	Wil Diyanet Camii		Wil
+4747511	948236	Moschee Ikre Rorschach		Industriestrasse 40B، Rorschach
 4748083	976057			Hofsteigstraße
 4748123	973197	Cem Alevitischer Kulturverein Vorarlberg	جمع جمعية أليفي الثقافية فورارلبرغ	Bundesstraße، Lauterach
 4748726	973266	alikerim		Arlbergstraße، Bregenz
 4748733	969847	Türkisch Islamischer Verein für kulturelle und soz. Zusammenarbeit		Eschlestraße، Hard
 4748832	970019			Rauhholzstraße، Hard
 4748850	970535	alikerim		Hofsteigstraße، Hard
+4749501	969213	imam Hüseyin Camii		Lochbachstraße 8، Hard
 4749974	973272	ATIB Bregenz		Vorklostergasse، Bregenz
+4750264	974565	Selimiye Camii Bregenz		Neugasse 1، Bregenz
 4754512	918415	Moschee Buhara		Romanshornstrasse، Sulgen
+4754805	915105	Bürglen Fatih Moschee / Diyanet Camii		Industriestrasse 2v، Bürglen
+4755106	974106	ATIB Hörbranz Camii/Moschee		Lochauer Str. 2، Hörbranz
 4755182	972314	Lindauer Fatih Moschee		Von-Behring-Straße، Lindau (Bodensee)
+4755270	914778	SIG Bürglen Moschee		Bürglen
+4755410	936795	Xhamia Shqiptare në Salmsach / Romanshorn		Schulstrasse 19، Salmsach
 4758429	902259	Nuur Moschee		Haslistrasse
 4764224	918641	Albanisch-Islamische Gemeinschaft		
+4764397	917098	Anadolu Moschee		Bergstrasse 5A، Kreuzlingen
 4765270	947772	Camii Moschee		
+4766845	916501	Turkische Moschee konstanz		Konstanz
 4767101	949314	Haus der islamischen Jugend e.V.		Rheinstraße، Friedrichshafen
 4767123	917129	Mevlâna Moschee		Reichenaustraße، Konstanz
 4767617	948115	Mehmet Akif Camii		Teuringer Straße، Friedrichshafen
 4768129	982864			
+4768894	983375	DITIB Moschee Ayyildiz		Ravensburger Str. 9، Wangen im Allgäu
+4776008	919772	DITIB Überlingen Merkez Camii		Rengoldshauser Straße 47، Überlingen
 4778548	959078	Fatih Camii / Islamska Zajednica Bodensee Ravensburg		Höll، Ravensburg
 4779121	961717	Mevlana-Moschee Ravensburg		Schützenstraße، Ravensburg
 4781702	905691	Ahlulbait Gemeinschaft e.V.	مسجد أهل البيت	Hauptstraße، Bodman-Ludwigshafen
 4790667	987977	Ditib Moschee		Waldburgstraße، Bad Wurzach
 4791039	989273	Moschee Camii		Biberacher Straße، Bad Wurzach
+4792282	925267	DITIB Pfullendorf Fatih Camii		Bergwaldstraße 6، Pfullendorf
 4792632	924949			Mühlweg، Pfullendorf
 4795292	964158			
 4799537	912000	DITIB		

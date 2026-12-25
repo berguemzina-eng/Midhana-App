@@ -1,3 +1,4 @@
+-137344	13107571	Masjid Al Muttaqin Aimas		jalan buncis، Seget
 -132165	13102057	Masjid An-Najah		
 -130344	13102253	Masjid Miftahul Jannah		
 -127931	13128655	Masjid Al-Falah		
@@ -5,7 +6,12 @@
 -119302	13124668	Masjid K.H. Ahmad Dahlan		
 -118963	13124769	Masjid Al Furqon		
 -116078	13125220	Masjid Darul Abror.		
+-115896	13126408	Masjid Baitul Haram		Sorong
 -115849	13125495	Masjid Attaqwa Majener		
 -115419	13145261			
 -114114	13145727	Masjid		
+-106980	13128446	Masjid Baiturahhman		Sorong
+-103133	13129060	Dkm Masjid Ar Riyadh Sp 3		Sorong
+-101824	13131767	Masjid At-Taqwa		Bar.، Sorong
 -100970	13131847			
+-100477	13134538	Masjid Al Huda		Sorong

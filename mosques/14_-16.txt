@@ -91,6 +91,7 @@
 1479053	-1586927			
 1479402	-1554523			
 1479590	-1591026	Mosquée Mbacké Khewar		
+1479690	-1590540	Mosquée Massaalikul jinaan Mboussobe - Mbacke		Mbacké
 1479734	-1590155	Mosquée Tiijane		
 1479869	-1591239			
 1480099	-1554627	Mosquée de Ndomène		
@@ -99,7 +100,7 @@
 1480230	-1590168			
 1480367	-1590706			
 1480892	-1590779			
-1481071	-1589347			
+1481071	-1589347	Grande Mosquée de Darou Salam		
 1481098	-1589422	Mosquée de Darou Salam		
 1481218	-1589896			
 1481275	-1540094			
@@ -151,7 +152,7 @@
 1485102	-1588308	Pallène		
 1485124	-1588160	Keur Serigne Cheikh Fall Baayi Goor		
 1485271	-1587002			
-1485298	-1590257			
+1485298	-1590257	Touba Darou Miname Mosquee		
 1485337	-1590880			
 1485347	-1586524			
 1485507	-1590319	Keur Serigne Saliou MBACKE		

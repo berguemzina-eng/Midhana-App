@@ -1,3 +1,4 @@
+5000091	864820	DITIB Langen Ulu Camii		Otto-Hahn-Straße 4، Langen (Hessen)
 5000625	824911	Al-Nur Moschee	مسجد النور	Mombacher Straße، Mainz
 5000648	821658	Islamisches Kulturzentrum der Bosniaken		Canisiusstraße، Mainz
 5000663	824844	Eyüp Sultan Camii		Mombacher Straße، Mainz
@@ -5,11 +6,15 @@
 5000850	879163	DITIB Dietzenbach Fatih Moschee		
 5000971	825053	Türkisches Kulturzentrum		Barbarossaring، Mainz
 5001002	830020	"Islamischer Kulturverein e.V. ""Ali Moschee"""		Anton-Hehn-Straße، Wiesbaden
+5001043	827971	Xhamia Shqiptare , Mainz-Wiesbaden		Rampenstraße 14، Wiesbaden
 5001208	824321	Yunus-Emre-Moschee		Rheingauwall، Mainz
+5001385	843013	Mehmet-Akif-Moschee		Wickerer Str. 1، Flörsheim am Main
+5001428	878671	DAR - UL - Islamisches Kulturzentrum e.V. Verein		Marktheidenfelder Weg 2، Dietzenbach
 5001491	845191	Moschee Assadaka		
 5001506	823600	Al-Ikhlas-Moschee		Hartmühlenweg، Mainz
 5001595	846179	Bait-ul-Qayyum Moschee		Raunheim
 5001604	843024	Ata-Moschee		Altkönigstraße، Flörsheim am Main
+5001764	845675	Assadaka Moschee		Frankfurter Str. 52-54، Raunheim
 5002042	878974	Bait-ul-Baqi Moschee		
 5002429	821878	Masjid Attauba		An der Wieslücke، Mainz
 5002509	889672	Anwar-Moschee		Justus-von-Liebig-Straße، Rodgau
@@ -25,6 +30,7 @@
 5006523	819415	MUSE e.V. Muslimische Seelsorge Wiesbaden		Ludwig-Erhard-Straße، Wiesbaden
 5006606	852980	IGMG Kelsterbach e.V.		Bergstraße، Kelsterbach
 5007021	849292	Fatih Moschee		Vogelweidestraße، Hattersheim am Main
+5007118	896334	DITIB Beyazit Moschee Hainburg		Siemensstraße 6A، Hainburg
 5007234	821223	DITIB - Merkez Camii		Holzstraße، Wiesbaden
 5007340	850197	Marokkanischer Gemeindeverein Hattersheim e. V.		Schützenstraße
 5007424	820602	Mubarak Moschee		Sommerstraße، Wiesbaden
@@ -38,6 +44,7 @@
 5008570	869633	Nuur Moschee		Babenhäuser Landstraße، Frankfurt am Main
 5008670	876299	Bosnische Moschee		Jacques-Offenbach-Straße
 5008750	875022	Al Huda Moschee		
+5008822	845282	DITIB Hofheim Camii		Ostendstraße 2، Hofheim am Taunus
 5008866	864828	Mevlana Moschee		Kelsterbacher Straße، Frankfurt am Main
 5009217	860085	Hazrat Fatima Moschee		
 5009463	860263	Markaz Islamisches Zentrum Frankfurt		
@@ -62,6 +69,7 @@
 5010367	876918	Ditib - Yavuz Sultan Selim Camii		Bleichstraße
 5010379	875884	Baitul Gafur Moschee		
 5010385	861541	Tarik ben Ziad		Mönchhofstraße، Frankfurt am Main
+5010507	875032	Selimiye Camii Offenbach		Marienstraße 105، Offenbach am Main
 5010609	876897	Masjid Tauhid		Karlstraße، Offenbach am Main
 5010643	876663	Mevlana Moschee		Sandgasse، Offenbach am Main
 5010651	866653	BAITUL HAMDH MOSCHEE		Münchener Straße
@@ -77,6 +85,7 @@
 5012821	892915	DITIB Merkez Camii		Leipziger Straße، Hanau
 5013003	891893	Islamischer Verein Hanau		Gärtnerstraße، Hanau
 5013010	874487	Gamaat Bismi Allah e. V.		Sontraer Straße، Frankfurt am Main
+5013128	891894	Islamisches Informations- und Begegnungszentrum		Schnurstraße 15، Hanau
 5013131	874364	Islamische Informations- und Serviceleistungen e.V. (IIS)		Wächtersbacher Straße، Frankfurt am Main
 5013172	874351	Anssar Moschee - Afghanisches Kulturzentrum Maihan e.V.		Wächtersbacher Straße
 5013427	884072	Maintal Camii		
@@ -86,10 +95,13 @@
 5014129	892843	Islamisches Kultur Zentrum		Lamboystraße، Hanau
 5014143	874592	Imam Abu Hanifa - Afghanischer Kulturverein		Edisonstraße، Frankfurt am Main
 5014361	855931	Eschborn Camii		Schwalbacher Straße، Eschborn
+5014384	890998	Islamisches Informations- und Begegnungszentrum		Bruchköbeler Landstraße 41A، Hanau
 5014389	865426	Falah Moschee		Raimundstraße، Frankfurt am Main
 5014573	807835	Türkische Moschee		
 5014659	892116	Bosnisch-islamischer Kulturverein		
 5014749	892455	Badr Moschee		Breslauer Straße، Hanau
+5015766	897548	DITIB Fatih-Moschee		Hainstraße 63، Erlensee
+5016179	868709	Nord Omar Moschee		August-Schanz-Straße 33، Frankfurt
 5016352	861969	As-Salam-Moschee e.V.		Thomas-Mann-Straße، Frankfurt am Main
 5016426	863726	TUN-Moschee Frankfurt e.V.		Oberschelder Weg، Frankfurt am Main
 5019194	874356	DITIB Türkisch Islamische Gemeinde e.V.		Büdinger Straße، Bad Vilbel
@@ -97,18 +109,25 @@
 5020480	866120	Bait-ul-Qayyum		Homburger Landstraße، Frankfurt am Main
 5021809	826455	Mescid-i Aksa		Wiesbadener Straße، Idstein
 5022009	861091	Türkisch-Islamische Union		Schaberweg، Bad Homburg v. d. Höhe
+5023055	860714	مسجد		Germany، Bad Homburg
 5023412	859436	Al Hikma Moschee		Gartenfeldstraße، Bad Homburg v.d. Höhe
+5023670	877181	DITIB-Turkisch Islamische Gemeinde zu Karben e.V. Genc Osman Camii		Bahnhofstraße 9، Karben
 5024568	874925	Sadiq Moschee		Am Spitzacker، Karben
 5027144	896616	KUBA CAMII Türkisch Islamische Gemeinde		
 5031840	885987	Mubarak Moschee		Willy-Brandt-Straße، Florstadt
 5032316	874246	Dar-ul-Amaan Moschee		Straßheimer Straße، Friedberg (Hessen)
 5032553	875897	Friedberg Ayasofya Camii		Königsberger Straße، Friedberg (Hessen)
+5033055	852381	Serefiye-Moschee		Am Arnsbacher Pfad 7، Usingen
 5033252	851945	Bait-ul-Huda-Moschee		Raiffeisenstraße، Usingen
 5036410	873492	Türkisch-Islamische Union		
-5038323	806321			Blumenröder Straße، Limburg an der Lahn
+5038323	806321	Bilal-i Habeşi Camii		Blumenröder Straße، Limburg an der Lahn
 5038536	806641			Eisenbahnstraße، Limburg an der Lahn
+5039318	805095	Moschee Masjid Al Nour		Glashüttenweg 5، Limburg
 5039603	806104			
 5039738	806455	Bait-ul-Ahad Moschee		Offheimer Weg، Limburg an der Lahn
+5043155	837561	DITIB Weilmünster Camii		Marktplatz 8، Weilmünster
+5043548	866947	DITIB Türkisch-Islamische Gemeinde zu Butzbach e. V. - Fatih-Moschee		Ludwigstraße 14، Butzbach
+5047525	891009	DITIB Mevlana Moschee		Schottener Str. 29، Hungen
 5049164	825571	Kuba Camii		An der Backstania، Weilburg
 5056760	850205	Alevitische. Gemeinde Wetzlar		Niedergirmeser Weg، Wetzlar
 5056800	850166	DITIB - Türkisch Islamische Gemeinde zu Wetzlar e.V.		Niedergirmeser Weg، Wetzlar
@@ -118,18 +137,23 @@
 5059708	837925			
 5059743	868286	DITIB		Marburger Straße، Gießen
 5060523	869523	Buhara Moschee		Marburger Straße، Gießen
+5064754	870442	IGMG Ulu Camii		Bleichstraße 17، Lollar
 5064846	833260	Moschee		
 5068015	830508	DITIB-Türkisch Islamische Gemeinde zu Herborn e.V.		Hauptstraße، Herborn
 5073870	829237			Hindenburgstraße، Dillenburg
+5074355	820363	IGMG Haiger Merkez Camii		Kühlhausstraße 18، Haiger
 5075884	854053	Hira Camii - Türkisch Islamischer Kulturverein		
-5078443	801481			In der Au، Neunkirchen
+5078443	801481	DITIB Fatih-Moschee		In der Au، Neunkirchen
 5078888	877405	Dar Al Salem		Friedrich-Ebert-Straße، Marburg
 5080363	877779	Islamische Gemeinde Marburg		Bei St. Jost، Marburg
 5081218	875992	Orient Brücke		Marbacher Weg، Marburg
 5081474	877309	Marburg-Moschee		Bunsenstraße، Marburg
 5082251	892623			
+5086894	800462	Masjid Al-Rashidin		Effertsufer 104، Siegen
 5087157	802422	Türkisch-Islamischer-Kulturverein		
-5089123	846536			
+5088330	846667	Breidenbach Mevlana Camii		Breidenbach، Breidenbach
+5089123	846536	Breidenbach Mevlana Camii		
+5089880	802730	Masjid Bilal Siegen - Marokkanischer Kulturverein Siegen e.V.		Weidenauer Str. 155، Siegen
 5090298	853389	Türkisch-Islamische Gemeinde		Industriestraße، Biedenkopf
 5090668	801262	Selimiye Camii		Zum Wildgehege، Siegen
 5091169	801220	Islamisches Gemeindezentrum Siegen e.V.		Königstraße، Siegen

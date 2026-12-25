@@ -3,6 +3,7 @@
 502263	9724975	Mesjid Baitul Muhabbah		
 502326	9730964	Mesjid Baitul Ibad		
 502389	9727230	Masjid Cubrek Pirak		
+502759	9730776	Masjid Baitul Karaamah		Aceh Utara
 502913	9729386	Mesjid Baitul Jami'		
 503087	9732344			
 503134	9726866	Masjid Baitul Ma'arif		
@@ -11,14 +12,20 @@
 503678	9726664	Masjid Baitul Muttaqin		
 503822	9723909	Masjid Baitul Aman		
 504100	9731128	Masjid Al-Mukarramah		
+504170	9762730	Masjid Al-Kubra		Sa، Aceh Timur
 504171	9732271	MASJID RAYA BAITURRAHHIM		
+504223	9732025	masjid tuha lhoksukon		Jl.pangnanggro، Aceh Utara
 504574	9732959	Masjid Al-Ihsan Matang Ubi		
+504709	9725108	Masjid Ta'abbud Matang Teungoh		Tanah Luas
 504747	9726855	Masjid Tanah Laut		
 505184	9731499	Masjid Baitul 'Atiiq		
 505839	9730807	Masjid LPTQ		
+506156	9731104	Masjid H.muhammad Hanafiah		Jalan Medan - Banda Aceh، Kecamatan Lhoksukon
 506657	9726369	MASJID BESAR AN-NUR		
 506659	9725114	Masjid Baitul Karim		
 507028	9730754	Mesjid Alue Mudem		
+507122	9756310	Masjid Baitul Karim		Desa kampung blang, Simpang Ulim، Simpang Ulim
+507312	9734268	Masjid At-taqwa Rambot Ara Bungkok Official		Aceh Utara
 507501	9756009	Mesjid Matang Kumbang		
 507579	9725717	Masjid Nurul Iman		
 507980	9728613	Madrasah		
@@ -27,36 +34,43 @@
 508669	9730583	Masjid Tanah Luas		
 508878	9743817	Masjid Baitul Munawarah		
 509130	9729876	Mesjid Baitut Taqwa Desa Pulo U		
+509161	9752705	Masjid Ba'alawi		Masjid Ba'alawi Aceh، Aceh Timur
 509257	9754264	Masjid Baitul Abrar Peulalu		Aceh Timur
 509406	9726653	Masjid Baitul Aman		
 509448	9708379			
 509897	9748366			
 509928	9727532	Meunasah Manyang Baroh		
 509968	9729843	MESJID BAITUL MANNAN		
+510440	9708967	Masjid Babul Falah		Kuta Makmur
 510602	9727219	Masjid Baiturrahman		
 510682	9728701	Masjid Darul Huda		
 510761	9728665	Bustanul Arifin		
+510778	9751315	Masjid Baitul Akmal		Madat
 511209	9707807			
-511249	9723136			
+511249	9723136	Masjid Al-Ikhlas		
+511411	9745847	Masjid Baitul Mukminin Tanjung Ara. Aceh Utara - Indonesia		Aceh Utara
 511520	9746068	Masjid Tuha		Jalan Pendidikan، panton labu
 511524	9716790	Masjid Ubudiah Punteuet		
 511535	9718408	Masjid Syuhada		
 511540	9720496			
 511589	9718756			
 511611	9745730	mesjid raya pase panton labu		Jalan Raya Medan-Banda Aceh، Panton Labu
-511657	9721306			
+511657	9721306	Masjid Besar Sultan Malikussaleh		
 511689	9715241			
-511881	9718989			
+511812	9751660	Musalla Matang Keupula Dua		Madat
+511814	9716055	Masjid Raudhatul Jannah		Lhokseumawe
+511881	9718989	Masjid Besar Mideun Syuhada		
 511954	9736436	MASJID BAITUL MUKHLISIN		
 512050	9744687			
 512088	9711585			
-512270	9720778			
+512270	9720778	Masjid Baiturrahim		
+512398	9737130	Masjid Baitul Muntaha		Jalan Batas Lhokseumawe-Panton Labu، Aceh Utara
 512735	9744319			
 512911	9725955	Meunasah Prie		
 512967	9744648	Masjid Baitul Qaramah		
 512991	9739511	Masjid Baitul Maghfirah Matang Kumbang		
 513001	9724673	Mesjid Al Huda tanah pasir		
-513039	9715204			
+513039	9715204	Masjid Buket Rata		
 513116	9743584			
 513132	9740563	Masjid Besar Baiturrahman Baktiya		
 513261	9740599	Meunasah Alue Ie Puteh		
@@ -68,44 +82,67 @@
 513831	9721233	Masjid Jami' Malikussaleh		
 514098	9722156	Meunasah Gampong Kuta Geulumpang		
 514243	9716288			
-514683	9714183			
+514683	9714183	Masjid Jami' At-Tahrir Kandang		
 514684	9713970			
 515578	9713729	Masjid Syura Kandang		
 515779	9701848			
+515924	9732438	Masjid Meurandeh Paya		Unnamed Road، Baktiya Barat
+515961	9709907	Masjid Al-Hikmah		Jl. Buloh، Lhokseumawe
+516034	9712009	Masjid Raudhatul Jannah		Lhokseumawe
 516409	9729689	Masjid Lapang		
 516523	9712872			
 516722	9737581	Masjid Baitul Akram		Dusun Balee teungku، Aceh Utara
 516899	9713013			
 516971	9701863			
 517006	9737933	MEUNASAH DESA ALUE BUYA		DUSUN BALEE TEUNGKU، ACEH UTARA
-517302	9712991			
+517021	9712321	Masjid Az-Zikra		Lhokseumawe
+517102	9712396	Masjid Tgk Bullah Unimal Reuleut		Lhokseumawe
+517146	9714979	Masjid Al-Azhar		JL. Pusong Lama, Banda Sakti، Lhokseumawe
+517302	9712991	Masjid Al-Hikmah Cunda		
 517554	9714305			
 517717	9715224			
 517749	9713908	Mesjid Syuhada Mongeudong		Lhokseumawe
 517751	9712475	Masjid Al-Mabrur		Jalan Raya Medan-Banda Aceh، Lhokseumawe
+517907	9714091	Remaja Masjid Agung Islamic Centre Lhokseumawe		Jl. T Hamzah Bendahara، Lhokseumawe
 517940	9714883			
 517968	9714784	Masjid Jamek Lhokseumawe		Jalan Samudera، Lhokseumawe
 517985	9712151			
 518001	9714208	Islamic Centre Lhokseumawe		Lhokseumawe
 518069	9714503	Masjid Baiturrahim		Jalan Merdeka، Lhokseumawe
+518147	9715124	Masjid Al Fitrah		Jl. Iskandar Muda No.6، Lhokseumawe
+518247	9714130	Masjid Darussalaam		Kp Jawa Lama، Lhokseumawe
 518321	9708370			
 518339	9707400	mesjid cot trieng		
 518364	9713525	Masjid Baitul Huda		
 518568	9714865	"Mesjid Syuhada Kampung Jawa lama,Kota lhokseumawe"		Jalan Samudera
+518621	9736880	Masjid Baitul 'Ula		Seunuddon
+518678	9713902	Masjid Al Mukhlisin		Tumpok Tengoh, Banda Sakti، Lhokseumawe
 518682	9711885	Mushola Panggoi Bawah		Jalan Raya Medan-Banda Aceh، Lhokseumawe
+518795	9714062	Masjid Jamik Syuhada		Jalan Pase,Wilayah Kec Banda Sakti Lainnya، Lhokseumawe
+518797	9713923	Masjid Al Azhar		Jalan Nelayan Pusong,Wilayah Kec Banda Sakti Lainnya، Lhokseumawe
+518824	9714359	Masjid Darussalaam		Kp Jawa Lama، Lhokseumawe
+518896	9713969	Masjid Madrasah Islam Al-Falah		Keude Aceh، Lhokseumawe
 518924	9711858	Meunasah Manyang		Jalan Raya Medan-Banda Aceh، Lhokseumawe
+518974	9714664	Masjid Darussalam		Jl. Darussalam No.70A، Lhokseumawe
 519244	9703552			
 519342	9711581	Masjid Babul Huda		Jalan Raya Medan-Banda Aceh، Lhokseumawe
-519512	9714497			
+519512	9714497	Yayasan Masjid Al Muttaqin		
 519570	9711230			
 519865	9708427			
 519991	9708508			
 520085	9709098			
-520153	9713759			
+520089	9713223	Masjid Baitul Khairat		Lhokseumawe
+520153	9713759	Masjid Darul Bahar		
+520391	9708622	Masjid At Taqwa Paloh		Paloh Meuria، Lhokseumawe
+520542	9710738	Masjid Blang Panyang		Lhokseumawe
 520659	9738377	MASJID		
+520680	9710468	Masjid At Taqwa Paloh		Paloh Meuria، Lhokseumawe
 520792	9704406			Jalan Tarakan، Lhokseumawe
 520881	9707686			
+520918	9712115	Masjid Nurul Yaqin		Lhokseumawe
 521021	9708423	Masjid Attaqwa		Jalan Raya Medan-Banda Aceh، Lhokseumawe
+521118	9706686	Masjid Jamik At-Taqwa Paloh		Medan - Banda Aceh، Lhokseumawe
+521187	9706827	Masjid Al-Munawwarah		Gp، Lhokseumawe
 521736	9705188	Masjid Istiqamah		Jalan Cilacap، Lhokseumawe
 521830	9705600	Masjid Batuphat		Jalan Raya Medan-Banda Aceh، Lhokseumawe
 522373	9703193	Masjid al-Muntaha		

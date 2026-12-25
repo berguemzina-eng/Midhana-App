@@ -1,11 +1,64 @@
+2301695	8734724	Morar Jame Masjid		Bishnupur Sub-District
 2307082	8789377			Kabikankan Road، Raina
 2307200	8789262			Kabikankan Road، Raina
+2319632	8768876	Shyamadanga Masjid		Barisiali، Khandaghosh
+2320208	8796510	Saktigarh Masjid		Grand Trunk Road, Saktigarh، Burdwan-II
+2320741	8776015	Khorkol Masjid		Khandaghosh
+2320853	8768495	Bisna Masjid		Bisna، Khandaghosh
+2322174	8786628	Jama Masjid		Baranilpur Bazar Road، Bardhaman
+2322277	8707398	Kethardanga Masjid		Bankura
 2322547	8785350			
+2322999	8785737	Golahat Fulwari Jame Masjid		Bardhaman
+2323539	8706504	Bankura Jama Masjid		Masjid Road، Bankura
+2323645	8785142	Ghora Sahid Masjid		Bardhaman
+2324072	8785037	Verikhana Masjid		Bardhaman
 2324268	8786543	Mosque		
-2325279	8787118			Burdwan
+2324282	8785991	Khosbagan Masjid		Khosbagan Main Road، Bardhaman
+2324780	8788071	Khalasipara Mosque		269/B, Khalasi Para, Kalna Link Road, Railway Loco Colony، Bardhaman
+2324986	8785819	Nazrul Pally Jam E Masjid		Bardhaman
+2325174	8783971	Goda Baro Masjid		Goda Main Road، Bardhaman
+2325279	8787118	Solapukur Masjid		Burdwan
+2325449	8787375	Dubrajdighi Jame Masjid		Dubrajdighi, Burdwan, WB, 713101، Bardhaman
 2325590	8785016	Golapbag Masjid		
-2352708	8731734			
+2325944	8785561	Khagragarh Masjid		Khagragorh، Bardhaman
+2325946	8784452	Kamal Sayar Shaahi Jama Masjid		Bardhaman
+2326067	8787373	Hatudewan Masjid		Bajepratappur، Bardhaman
+2326728	8780456	Yusufabad Masjid		Isufabad، Burdwan - I
+2326786	8787649	Nerodighi Mosque		Nerodgi، Bardhaman
+2327072	8787357	Bhotarpara Masjid		Bardhaman
+2330552	8749433	Dubrajpur Masjid		Purba، Sonamukhi
+2330783	8781464	Talit Paschimpara Jama Masjid		Paschim Para, Talit، Burdwan-I
+2333242	8782750	Masjid Junara		Nh 2B, Junara, Jiara، Burdwan-I
+2333978	8759910	Jagulipara Masjid		Jagulipara، Galsi-I
+2339711	8730511	Hat Ashuria Jumma Masjid		Hatasuria Pakhanna Road، Barjora
+2343477	8790533	Bamshore Jame Masjid		Bamshore، Bhatar
+2343705	8774184	Noada Jama Masjid		Naoda، Guskara
+2346227	8799596	Belgram Jame Masjid 713143		Mangolkote
+2350404	8791949	Nowapara Majer Masjid		Nowapara، Mangolkote
+2351415	8795583	Sinut Matherpara Jame Masjid		Sinut، Mangolkote
+2352708	8731734	Subhas Pally Masjid		
 2353605	8771220	Ukta Boro Masjid		
+2356524	8731571	Chandidas Central Masjid		Durgapur
+2356625	8727750	Masjid Mahalla		MR-28، Durgapur
+2356877	8777339	Nabagram Jammi Masjid		Paligram، Mangolkote
+2357841	8726014	Amrai Masjid		Durgapur
+2357967	8735157	Bijra Jumma Masjid		Durgapur
+2361652	8713298	Ronai Bara Masjid		Raniganj
+2364488	8710017	Gousia Masjid		Ranisur More, Old Dobhani Raniganj Road, Bardhaman، Raniganj
+2365136	8729405	Tilaboni Jama Masjid		Tilaboni Forest, Laudoha، Faridpur Durgapur
+2365401	8724111	Jama Masjid		Pandabeswar
+2366446	8769553	Bolpur Masjid Road		Bolpur Sriniketan
+2369484	8705056	Sripur Jama Masjid		Asansol
+2369819	8786066	Agortore Masjid		Nanoor، Nanoor
+2378948	8737959	Islampur Sadar Masjid		Dubrajpur
 2379811	8738794			
+2386589	8794622	Kaitha Jama Masjid		Kaitha And Sundarpur 2 No Road, Kaitha، Burwan
+2387545	8794659	Panchthupi Anchhoya para Jame masjid		Panchthupi Anchhoya para jame masjid، Burwan
+2389333	8798698	Panchthupi Anchhoya para Jame masjid		Panchthupi Anchhoya para jame masjid، Burwan
+2390448	8753065	Nurani Masjid		Sonatorepara, Sonatore، Suri
+2393292	8759922	Junidpur Juma Masjid		Junidpur، Suri-I Sub-District
 2394831	8768032	NEHARIPATTY JAMA MASJID		Sainthia
+2395243	8767954	sainthia boro masjid		Sainthia
 2397258	8796320			
+2397983	8779581	Chhototuri Gram Boro Masjid		Chhota Turigram، Mayureswar-II Sub-District
+2398521	8794420	Haribati Jama Masjid		Haribati، Burwan

@@ -13,13 +13,20 @@
 553403	-42859			
 553728	-22266			
 554148	-40395			
+554270	-25507	Mabrouk Central Mosque Project		7th Adote Obour Steet، Accra
+554383	-20820	Cowlane Central Mosque		Accra
+554605	-20746	Larabanga Ancient Mosque		Accra
 554945	-70714			Agona Swedru
+555051	-20663	Tudu Central Mosque		e144 Kinbu Street، Accra
 555144	-21932			
 555308	-20573			
 555341	-22479			
 555402	-22496			
 555817	-23010	Accra Central Mosque		
+555866	-23081	National Mosque		Accra
+555945	-22784	New Fadama Central Mosque		Imam Abbas street Fadama، Accra
 556137	-17679	Wahab Mosque		Osu La Crescent، Accra
+556188	-15689	La Mother Mosque		La Dade-Kotopon
 556310	-21241	Adebraka Centra Mosque		Accra
 556505	-23895	Mataheko Central Mosque		
 557149	-21197			
@@ -51,12 +58,14 @@
 558210	-20168			Oshieye Street، Accra
 558211	-20698			Ajakroba Street، Accra
 558222	-20586			Accra
+558258	-19810	Kardo Mosque, Nima		Accra
 558259	-20065			Yahaya Seidu Street، Accra
 558263	-19908			Chief Ali Kabo Street، Accra
 558287	-20372	Alfirdaus Mosque		Chief Chamba Street، Accra
 558292	-19652			Mallam Suraqa Street، Accra
 558296	-20586	ICCA Islamic Centre for Community Affairs		Chief Chamba Street، Accra
 558325	-19544	Baabu Salaam		Accra
+558335	-25219	Darkuman Central Mosque		8 Dickson St، Accra
 558340	-23133			
 558361	-20645			Accra
 558383	-20707			Ajakroba Street، Accra
@@ -112,6 +121,7 @@
 558967	-19368			Baba Alhamdu Street، Accra
 559009	-20690	Alhaji Norgah Memorial Central Mosque		NewTown Road، Accra
 559010	-19180			Kanda Highway، Accra
+559024	-21595	Alajo Central mosque		AC37 Robert Menssah Aly، Accra
 559025	-20379			Briahema Gyemila Crescent، Accra
 559060	-18969	Ghana National Mosque		
 559110	-19095			Accra
@@ -122,21 +132,29 @@
 559426	-27711			
 559516	-27820			
 559529	-12276	Tebibiano Mosque		
+559650	-19503	Masjid Rasul Al-Akram		165 Nima Road، Accra
+559816	-25324	Masalachi Mosque		Accra
+559818	-22557	Adaman Community Mosque		Accra
 559834	-24839			
 559922	-9934			
 559924	-9865	Makaranta - School		
 559964	-26318			
+559974	-19985	Dallas Mosque		Mamobi، Accra
 559987	-17770			
+560026	-21335	North Alajo central mosque		Alajo High St.، Accra
 560090	-23867			
+560220	-22488	Tesano Central Mosque		BN270 Tesano Drive، Accra
 560298	-24813	Rahman Mosque		Nyormor Nm?? Avenue
 560324	-11264			
 560369	-25526			
+560470	-12926	Idris Mosque		13 Anang kaidabi link, Teshie، Accra
 560740	-24820			
 560854	-22099	Abelenkpe Central Mosque		
 560974	-25280			
 561106	-23979			Dzagble Avenue، Accra
 561110	-24205	Abubakar Saddiq Mosque		Ruvuma Street، Accra
 561124	-23846	Masjid Bilal - Akweteyman		Tshuapa Street، Accra
+561126	-19076	Asuma Banda Airport Mosque Complex		20-22 Kofi Annan St, Accra, Ghana، Accra
 561146	-20031			
 561162	-24274			Onyaa Kwashie Street، Accra
 561198	-23387			Accra
@@ -157,8 +175,9 @@
 561570	-23798	Masjid Rasuul		Tienyo Street، Accra
 561630	-24321			Tackie Yaoboi Street، Accra
 561658	-24129			Gonsee Ama Street، Accra
-561731	-13373			
-561763	-18075			
+561676	-13976	Alhaji Salia Abdulai Holy Mosque		Accra
+561731	-13373	Agblezaa Alhaji Mosque		
+561763	-18075	Alhaji Banda Mosque		
 561764	-24993			
 561768	-24572			Accra
 561838	-17962			
@@ -166,9 +185,10 @@
 561873	-24493			
 562066	-22944			Accra
 562085	-10748			
+562265	-15103	Masjid Ibrahim La - Near Kojo Sardine Station Ghana		KOJO SARDIN STREET، Accra
 562325	-29838			
 562491	-7437			
-562669	-15180			
+562669	-15180	Alhaji Salia Abdulai Holy Mosque		
 562760	-1365	Mosquee		
 562871	-23190			Accra
 562901	-23606			Accra
@@ -176,6 +196,7 @@
 563272	-5341			
 563974	-33128	Oduman Central Mosque		
 564040	-15684	Umar al Mukhtar Mosque		
+564089	-2642	Masjid Imaam Barbahaaree		Community 9، Tema
 564107	-15984	beyeden family mosque		Tsotsoo Agbon Street
 564199	-31150	Olebu Central Mosque		
 564200	-16424	East Legon Central Masjid		
@@ -184,6 +205,7 @@
 564349	-201			
 564520	-23529			Accra
 564549	-18646	Mensah Sarbah Hall Mosque		
+564729	-1407	Masjid Imaam Barbahaaree		Community 9، Tema
 564906	-22963			
 565078	-19338	Muslim Prayer Lounge		
 565606	-30234	Amamorley Central Mosque		
@@ -200,13 +222,15 @@
 567495	-18243			
 567513	-18431	Ibni Tayymiya Central Mosque and Quranic Memorization School		Poodle Street
 567549	-12215			
+567559	-2873	Rahmaniyya Mosque		Tema
 567586	-18585			
 567598	-17552			
 567623	-17675			
 567628	-17911			
-567628	-17404			
+567628	-17404	Central Mosque Madina Zongo No. 1		
 567647	-17476			
 567666	-17844			
+567675	-16509	Masalachi Mosque Madina Taxi Rank		La Nkwantanang Madina
 567727	-18816			
 567730	-17803	Al Wa’yul Islamie Mosque		Palace Street
 567732	-17523			
@@ -214,10 +238,11 @@
 567738	-17611			
 567753	-34422			
 567758	-18117			
+567772	-16671	Madina Old Mosque		La Nkwantanang Madina
 567786	-18197			
 567795	-18378			
 567815	-16399	Madina Mosque		
-567852	-17607			
+567852	-17607	Masjid Sheikh Abil Abbas Ahmed Tijani		
 567877	-18114	Masjid Nurul Mosque		
 567879	-33957			
 567905	-18672			
@@ -236,8 +261,10 @@
 568331	-14526			
 568568	-14522			
 568647	-14328			
+568689	-3544	Zongo Laka Central Mosque		Ashaiman-Tema Hwy، Ashaiman
 568792	-24703			
 568891	-2129			
+569930	-1418	Masjid Assabireen Channel		Ashaiman Appolonia Bameyi، Ashaiman
 570021	-20637			Agbogba
 570109	-1395	Tulaku Central Moque		
 570243	-17232			

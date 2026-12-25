@@ -6,8 +6,12 @@
 -48384	3965046	Aslayn		
 -48120	3965256	Saada mosque		
 -46486	3963521	Mororo Madrasa Mosque		
+-45869	3963941	Jamia Mosque Garissa		Garissa
+-45694	3965830	Jamia Masjid, Garissa, Kenya		Garissa Town، Garissa
 -45464	3964526	Jaamic Ibn-Ulqayyim		Kismayo Road، Garissa
+-45343	3964609	Quba Mosque Garissa		Garissa
 -45301	3965382			
+-45239	3964531	Jamia Masjid, Garissa, Kenya		Garissa Town، Garissa
 -45026	3964757	Towfiq Mosque		Garissa-Daadab Road، Garissa
 -44782	3966123	Garissa University Mosque		
 -44713	3963811	Masjid Noor rahma		

@@ -1,10 +1,34 @@
 2011542	7291745	Masjid Noor		
 2012699	7291650	Sunni Jama masjid		
+2016230	7278856	Gausiya Masjid		Umbergaon Station - Sanjan Rd، Umbergaon
+2019900	7280650	Sunnat Jamat Jamiya Masjid		Umbergaon
 2027417	7288508			
+2037478	7290624	Dawoodi Bohra Saifee Masjid		Dr Syedna Mohammed Burhanuddin Marg، Vapi
+2037749	7292799	Masjid-E-Hamza C'type Vapi		C-type, Koparli Road, Khodiyar Nagar, Housing Sector, GIDC، Vapi
+2039931	7283265	Chithiyawad Jama Masjid		Jawahar Lal Nehru Marg, Moti، Daman
+2040875	7285859	Varkund Masjid		Masjid St، Daman
+2041577	7283524	Morawali Masjid		Vadifaliya، Daman
 2041789	7283587	Shahi Masjid		Zapabar، Nani Daman
+2060135	7293833	Masjid-e-Asrafi		Valsad
+2060843	7293662	Motiwadi Masjid		Valsad Station Road, Suki Talavdi, Mograwadi، Valsad
+2061099	7293187	Masjid-E-Fatima		Valsad
+2061281	7292273	Aaminah Masjid		Valsad
+2061287	7292603	Nana Taiwad Mosque Valsad		Valsad
+2061946	7292711	Juma Masjid		Valsad
 2068904	7294946	Dundri Masjid.		
+2075778	7297206	Madina Masjid Desra		Desra، Bilimora
 2080990	7299946	Jamadarwad Masjid		Gandevi
 2081087	7299942	Pathanwad Masjid		Gandevi
+2081179	7295488	Station Masjid		Mora Rd، Gandevi
 2081255	7299921	Ghanchiwad Masjid		Gandevi
 2081335	7299790	Sahi Jumma Masjid		Gandevi
 2081364	7299489	Khatkiwad Masjid		Gandevi
+2089241	7280362	Maisaab Mosque		Jalalpore
+2094802	7293460	Makhdumpura Masjid		Charpul Main Rd, opposite Income Tax Office، Navsari
+2095437	7292602	Mothwad Masjid		Mothwad St، Navsari
+2095613	7292949	Zeenatul Masjid		Kureshi street, Tata High School Rd, near petrol pump، Navsari
+2095687	7293164	Masjid E Quba		ring road، Navsari
+2095775	7299206	Bhattai Mosque		Navsari - Bardoli Rd، Navsari Sub-District
+2095840	7292822	Darul Ullam Masjid		Navsari
+2095933	7292603	Kashiwadi Masjid		Navinnagar, Mangaliya Wad, Navsari، Navsari
+2098623	7298206	Telada Masjid		15، Navsari Taluka

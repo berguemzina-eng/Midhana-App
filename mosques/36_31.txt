@@ -1,16 +1,19 @@
+3653369	3199821	Şakirler Camii		Tophane, Esat Burcu Sk., 9/A_07400، Alanya
 3653495	3199316	Akşebe Sultan Mescidi		
 3653496	3199283	Süleymaniye Camii		
 3653507	3199726	Andızlı Camii		
 3653693	3199811			
-3653923	3199786			
+3653923	3199786	Alaaddinoğlu Camii		
 3654055	3199543	Yengelioğlu Cami		Sultan Alaaddin Caddesi، Alanya/Antalya
 3654164	3199814	Kuyularönü Cami		Alanya/Antalya
+3654272	3199220	Bademağacı Köyü Camii		Alanya Tours, Seral Sokak 10/B، Alanya
 3654459	3199717	Fevziye Cami		Alanya/Antalya
 3654513	3199842			
 3654587	3199290	Bostancilar Camii		
 3654591	3198773	Eski Hal Cami		Antalya
 3654937	3198938	Çelikler Süleymaniye Cami		Galatasaray Caddesi، Alanya/Antalya
 3654957	3199179	Kazım Bulut Cami		Antalya
+3654998	3199745	Kilic Ali Pasa Camii		Alanya
 3655073	3197870	Hasan Şenli Saray Cami		Belen Sk.، Alanya/Antalya
 3655265	3198362	Uluiş Camii		
 3655312	3198602	Emine Özmüftüoğlu Cami		Antalya
@@ -19,16 +22,19 @@
 3655702	3198275	Keykubat Camii		Antalya
 3655726	3197293	Asri Mezarlık Cami		
 3655741	3196748	Hacı Ramazan Sultan Kuş Camii		Alanya/Antalya
-3655925	3199468			
+3655925	3199468	Sugözü Camii		
 3656198	3198921	Kütürüp camii		
 3656305	3199988			
 3656429	3198885	Merhum Musa Çevik Cami		
-3657749	3199412			
+3657749	3199412	TEPE CAMİİ inşaatı		
 3657802	3195930			
 3658353	3190221	Camii		
+3658603	3187005	Alanya Konaklı Camii		Alanya
 3658661	3189049			
 3658811	3193557	elikesik öğrenci yurdu		
 3658863	3189759	Kızılaliler Cami		
+3658890	3185687	Cami, Mosque, Мечеть		Alanya
+3658919	3188340	Konaklı mahallesi Ali Şahin Camii		Alanya
 3658925	3186592	Camii		
 3659020	3193377	Camii		
 3659066	3186608	Camii		
@@ -38,16 +44,20 @@
 3659651	3186572			
 3659914	3183538			
 3659974	3188722	Camii		
+3660000	3186376	Bacoglu Camii		Konaklı Mahallesi Alaaddin Keykubat. Bulvarı No: 1، Alanya
 3660272	3181827	Camii		
+3660311	3181127	Manavgat Mosque		Alanya
 3660373	3186762	Camii		
 3660755	3184324			
+3660986	3177711	Kuzyaka Köyü Camii		Kuzyaka Mh.، Alanya
 3661269	3186723			
 3661390	3185473			
 3661666	3187101	Cami		
+3661802	3192565	Çaltıkesiği Camii		Antalya
 3661811	3187629			
 3661976	3186469			
 3661991	3177266	Camii		
-3662207	3189275			
+3662207	3189275	Emişbeleni Kale Camii		
 3662282	3194980			
 3662391	3184535	Camii		
 3662442	3190422			
@@ -59,9 +69,11 @@
 3663117	3177839	Camii		
 3663197	3194263			
 3663574	3178618			
+3663616	3177481	Hacilar CAMİİ		AVSALLAR، Alanya
+3664104	3172709	Manavgat Mosque		Alanya
 3664114	3180577			
 3664179	3172623	Camii		
-3664330	3170585			
+3664330	3170585	Tekecik camii		
 3664366	3192323			
 3664474	3173520			
 3664546	3179807			
@@ -70,6 +82,9 @@
 3665409	3192805			
 3665482	3187417	Aliefendi Camii		
 3665716	3167266	Camii		
+3666205	3165438	Manavgat Mosque		Alanya
+3666297	3165201	Manavgat Örenşehir Camii		Örenşehir، Manavgat
+3667195	3164350	Manavgat Örenşehir Camii		Örenşehir، Manavgat
 3667230	3167671			
 3667292	3164473	Camii		
 3667330	3167357			
@@ -78,30 +93,35 @@
 3668959	3173005			
 3669126	3173482	Camii		
 3669155	3194109			
+3669167	3166044	Manavgat Örenşehir Camii		Örenşehir، Manavgat
 3669472	3167396			
-3669846	3166154			
+3669846	3166154	Manavgat Örenşehir Camii		
 3669888	3186329			
 3670320	3186556			
 3670486	3182815			
 3670920	3175666	Camii		
 3671515	3160844			
-3671652	3156536			
+3671652	3156536	Kızılot Mosque		
+3672152	3157268	Kızılot Taşlıca Camii		Unnamed Road، Antalya
 3673034	3189679	Camii		
+3673080	3153845	Kızılağaç Yeni Camii		Kızılağaç Mah.، Manavgat
 3673122	3160773			
 3673131	3153297			
 3673346	3189681			
 3673358	3158050			
 3673398	3162095			
-3673522	3152625			
+3673522	3152625	Kızılagaç Osmanlı Camii		
 3674824	3155256			
 3675463	3155688			
 3675557	3173555	Camii		
+3675636	3163464	Taşkesiği Gazi Hüseyin Yüksel Camii		Taşkesiği، Manavgat
 3675739	3163555			
 3675977	3193587			
 3675984	3154965			
 3676184	3158018			
 3676336	3153815			
 3676381	3152637	Doğançam Cami		örnek sokak
+3676403	3153712	Seydiler Seydicemalettin Camii		Doğançam Köyü, Manavgat
 3676580	3138812	Selimiye Cami		
 3676711	3153788			
 3676738	3178500			
@@ -110,6 +130,7 @@
 3677552	3150125			
 3677753	3142867	Rukiye-Mustafa Avşaroğlu Cami		
 3677769	3145384	Manavgat Külliye Cami		Manavgat
+3677771	3141022	Manavgat Moskee		Manavgat
 3677930	3153250			
 3677950	3146302	Sanayi Cami		
 3678114	3152037			
@@ -120,9 +141,10 @@
 3678353	3143527	Bahçelievler Cami		Manavgat / Antalya
 3678436	3145390	Hocaoğlu Cami		
 3678466	3141052	Side Kemer Cami		
-3678468	3146045			
+3678468	3146045	Aydınlıkevler camii Manavgat		
 3678554	3146934	Emek Cami		
 3678575	3144563	Hisar Büyük Cami		
+3678670	3144310	Manavgat aşağı Sarılar camii		Sarılar، Manavgat
 3678696	3146422	Kuyumcu Yeri Cami		Manavgat
 3678718	3145534	Hacı Mehmet Turgay Cami		
 3678758	3144871	Selime Hatun Cami		İbrahim Sözen Cd.، Manavgat / Antalya
@@ -131,6 +153,7 @@
 3679079	3142384	Hasan Fehmi Boztepe Cami		
 3679136	3145241	Fatmahatun Cami		
 3679205	3150945			
+3679277	3142817	Kavaklı Camii		Kavaklı Mahallesi، Manavgat
 3679287	3144195	Çağlayan Cami		
 3679298	3146346	Biniciler Cami		Manavgat
 3679305	3143814	Yukarı Hisar Cami		
@@ -138,27 +161,31 @@
 3679381	3142761			
 3679403	3195160			
 3679536	3148383	Cami		
+3679613	3143204	Kavaklı Camii		Kavaklı Mahallesi، Manavgat
 3679814	3147649			
 3679877	3142278	Cami		
 3679891	3140033			
 3679901	3150102			
 3679920	3144296	Sürücüler Cami		
+3680087	3136158	Kumkoy Moschee		Manavgat
 3680198	3190708			
 3680230	3181914			
 3680238	3144962	Musulu Cami		
-3680303	3142503			
+3680303	3142503	Sarilar Mimar Ramazan Isik Camii		
+3680372	3135770	Ilıca Yeni Camii		Manavgat
 3680571	3145928			
 3680643	3139219	Cami		
 3680867	3136107	Cami		
 3680935	3199972			
-3681072	3143417			
+3681072	3143417	Manavgat aşağı Sarılar camii		
 3681127	3140907			
-3681199	3134134			
+3681131	3134537	Çolaklı Süleymanbey Camii		Manavgat
+3681199	3134134	Zekiye Oz Hatun Camii		
 3681263	3146307	Camii		
 3681279	3199929	Camii		
 3681287	3148855	Camii		
 3681341	3160994	Camii		
-3681346	3142482			
+3681346	3142482	Sarılar Yeni Camii		
 3681438	3199696			
 3681756	3154279			
 3681774	3148356	Sülek Camii		
@@ -167,11 +194,12 @@
 3682010	3147990			
 3682146	3140426			
 3682175	3136458	Camii		
+3682319	3128685	Hacı Ayşe Çetin Camii		Turizm Cd. Erkan Mumcu Bulvarı No.9، Manavgat
 3682361	3137228			
 3682455	3134340			
 3682530	3169656			
 3682613	3177774	Camii		
-3682797	3178577			
+3682797	3178577	Gölyazı Camii		
 3682877	3123345	Camii		
 3682919	3144951			
 3683271	3157774	Camii		
@@ -282,6 +310,7 @@
 3695808	3112477			
 3695865	3110378	Camii		
 3695956	3104369	Camii		
+3696092	3104410	Çandır Mahallesi Aşağı Camii		Çandır Mahallesi، Serik
 3696681	3104933	Camii		
 3696822	3173665			
 3697026	3129205			
@@ -301,4 +330,3 @@
 3699273	3102404			
 3699712	3119981	Camii		
 3699864	3176052	Cami		
-3700000	3177194			

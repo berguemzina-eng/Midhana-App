@@ -1,13 +1,24 @@
+900850	7745109	Anaikulam Mosque		Anaikulam، Veerakeralamputhur
+907869	7735065	Masjid Taqwah		Kalather Masrhan Street، Tenkasi
 907963	7735086	ஜாமிவுல் அன்வார் ஜூம்ஆ பள்ளி		
+907976	7735383	Bilal Masjid		Tenkasi
 908028	7734740	Naina Muhammad Periya Kuthba Pallivasal (Jumma Masjid)		
 908077	7734604	மக்கதூம் ஞானியார் ஜும்மா பள்ளிவாசல்		
 908163	7734392	Madina nagar pallivasal		
 908180	7734691	Ayyapuram Naina Muhammad Jumma Palli		
 908180	7735021	சிராஜும் முனீர் மதரஸா		
 908354	7715494			
+908452	7734430	Jalaliya Masjid		Tenkasi
 908538	7734201	Masjid Al Aqsa		
+908542	7734737	Masjid Kadaynallur		Kadaynallur Road، Tenkasi
 908771	7733827	Nallur Jumma Masjid		
+909135	7734302	Makka Nagar Masjid		Tenkasi
+913291	7742318	Jummah Women's Masjid		Sankarankoil
+914586	7798840	Parimala Sunnath Jamath Jumma Masjid		Otakkadi St، Ettayapuram
+917213	7787737	Town Mosque. Kovilpatti		Pallivasal Street، Kovilpatti
 918516	7787715			
+924145	7740987	Jumma Masjid Vasudevanallur		216, NH 744، Sivagiri
+941661	7797240	Pudupatti Jumma Masjid		Virudhunagar
 943485	7708193	Vavar Swami Temple		
 951251	7763135			
 955238	7709138	Aysha Masjid		Adoor - Vandiperiyar Highway، Vandiperiyar
@@ -18,9 +29,11 @@
 958725	7794925			
 958905	7795474	Chinna pallivasal		
 959990	7712913	Chottupara Jumamasjid		
+960817	7716850	Shamsul Islam Juma Masjid		18, Dindigul - Theni - Kottarakkara Hwy، Peerumade
 962087	7705307	MIFTHAHUL ULUM MADRASA		Vandiperiyar - Mlamala - Thengakal Road، VANDIPERIYAR
 966758	7705806	masjdul huda juma masjid		Pullumedu - Sulthaniya Road، Pullumedu
 967354	7718529			
+968177	7714618	Masjid Usalam		Kadasikkadavu، Udumbanchola
 970631	7704552	Thycavu Mosque		
 973185	7704849	Thaqu'a Masjid Swaraj		Swaraj
 975146	7714945	Sharful Islam juma masjid		puliyanmala
@@ -30,13 +43,20 @@
 976550	7717628			
 976836	7710657	Hidayathul Islam Juma Masjid		vellayamkudi
 979283	7719904	Thirdcamp Muslim Jama Ath		
+980878	7733461	Nainar Mohammed Big Mosque		nainar mohammed big mosque Street، Uthamapalayam
 981312	7719458	mosque		Thookupalam - Ramakkalmedu Road، Thookkupalam
+982165	7798594	KKLM Jummah Masjid		Jimma Pallivasal Street، Thirumangalam
+982348	7798143	Tirumangalam Nawab Masjid		Thirumangalam
+983226	7798270	Mohamadhusapuram Jumma Mosque		2nd street، Thirumangalam
 983686	7716036	Noor Muhammadiya Juma Masjid		
 984056	7715326	padinjarae Kavala Masjid		
 990387	7700179			murickessary
 996523	7703329	Konnathady Juma Masjid		Kaka Cirty، Konnathady
 996602	7721623	Thanveer Ul Islam juma masjid		Santhanpara
+997545	7719645	Jumua masjid murikumthoty		murikumthoty، Udumbanchola
 997698	7702735	Vellathooval Town Juma Masjid		Adimali-Rajakad Road، Vellathooval
 998065	7702094			
 998927	7701165	Muhiyidheen Juma Masjid		
+999147	7798738	Thiruvedagam Mosque		Nh 49/ Solavandhan Road, Thiruvedagam، Vadipatti
+999676	7746571	PC Patti Masjid		Mrr Nagar, Pc، Theni
 999791	7701833	Thajudheen Juma Masjid		

@@ -1,4 +1,8 @@
+403343	11382164	Masjid al-Muttaqin, Bekenu		
+405266	11383826	Masjid Besar Bekenu		Sibuti
 405508	11383869	Masjid Al-Muttaqin		
+405750	11384532	Masjid al-Muttaqin, Bekenu		
+405817	11384888	Surau Kampung Rambai Bekenu		Subis
 406026	11384896	Surau SK Bekanu		
 406477	11383226	Surau Darul Iman (est. 1981)		Jalan Coastal Miri-Bintulu، Bekenu
 407696	11383713	Surau Darul Reduan		Bekenu
@@ -6,29 +10,43 @@
 410300	11388593	Surau Al-Munawwarah		
 410304	11389847	Surau Al-Muhajirin		
 410797	11391964	Masjid Hamidiah		
+411952	11392138	Surau Darul Ridzuan Keluru Tengah		Miri
 418168	11388067	Surau Darul Taqwa		
+424511	11392488	Surau Darul Khairat Kg Bakam		Miri
 424536	11392355	Masjid Darul Khairat		Jalan Coastal Miri-Bintulu، Miri
+426428	11394972	Surau As Syafie		LRG 14, LOT 2160, PPR SUNGAI RAIT، Miri
+429803	11399467	Masjid Darussalam Long Lama		Miri
 430262	11398543	Masjid Jamal Addin		Jalan Jelita، Miri
+430402	11398692	Surau SMK Taman Tunku		Surau Ar-Rahman, SMK Taman Tunku, Lot 7039, Blok 5, Lambir Land District,، Miri
 430436	11399153	Surau		
 432444	11399494	Masjid Al-Firdaus		Jalan Kuching، Miri
+432504	11398371	Surau Airside by Departure Gates at Miri Airport		Transmile Aviation Sdn. Bhd., Transmile Air Services, Jalan Lapangan Terbang، Mi
 433391	11397060	Surau Darul Aman		
 433887	11398622	Surau Darul Mukmin		Jalan Sze Chuan 1، Miri
 434712	11398027	Surau		
 434832	11399069	Masjid Darul Ridzuan		Jalan Miri-Bintulu، Miri
 434969	11397430	Masjid Darul Istiqamah		Jalan Kampung Luak 2، Miri
-435838	11396469			
+435236	11398941	Masjid Army Camp		Jalan Riam، Miri
+435838	11396469	Surau Al-Imtiyaz		
 436036	11398919	Surau Darul Fatah		Miri
 436345	11398763	Surau Darul Taqwa		
 437133	11397680			
+437186	11398327	Masjid Al-Taqwa Miri		Miri
 437422	11397956	Surau Darul Ibadah		
 437609	11399806	Surau		
+437775	11398502	jalan bunga kertas mosque		Simpang 1A، Miri
 437958	11399757	Surau Darul Tassim		Jalan Katong Utama، Miri
 438264	11398180			
 438768	11398685	Bilik Solat		
 439758	11398790	Masjid Miri (1955)		Jalan Merbau، Miri
+439856	11398862	Masjid Negeri Miri		Miri
+439913	11399046	Masjid Al-Taqwa, Miri		Miri
+440056	11399105	Masjid Jamek At Taqwa Bandar Miri Sarawak		Miri
 440177	11399135	Masjid At-Taqwa		Jalan Merpati، Miri
 440476	11399833	Surau at-Taqwa		
 441442	11399339	Masjid Nur Hijrah		Jalan Pulau Melayu 2B، Miri
 442006	11399501	Surau Sinar Islam		Jalan Pulau Melayu 3B، Miri
 449409	11399741	Surau Darul Hidayat		
+457873	11398166	Masjid Nurul Ibadah		Miri
+458424	11398911	Kampung Masjid Kuala Baram		Miri
 458529	11399079	Masjid Nurul Iman		

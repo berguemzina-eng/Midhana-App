@@ -1,62 +1,114 @@
 -99709	11713708	Masjid Nurul Hidayah		
 -99604	11713209	Masjid Al-Ikhlas		
+-97963	11714907	Masjid Nurul Ihsan		Semboja
+-97434	11705499	Masjid Jamial Mustofa		Kutai Kartanegara
+-97381	11715115	Masjid Jami Al Muhajirin		Kutai Kartanegara
+-97380	11714823	Islamic centre samarinda		Samarinda، Kutai Kartanegara
 -96801	11700226	Masjid Al-Muhajirin		
 -96375	11700543	Masjid At-Taqwa		
+-96288	11716022	Masjid Baiturrahim		Kutai Kartanegara
 -93997	11704750	Masjid Jami Al-Ikhlas		
+-92545	11720550	Masjid Jami' Sirajuddin		Jl. Samboja-Muara Jawa, Sei Raden, Handil Baru, Samboja، Kutai Kartanegara
+-92011	11701267	Masjid Al Taqwa		Semboja
 -90247	11701640	Masjid Istiqlal		
+-88996	11720152	Masjid Jabal Aswad		Kutai Kartanegara
 -88283	11701395	Langgar Al-Muttaqien		
 -85809	11723412			
 -85623	11721582	Masjid Hidayatullah		
 -84886	11719441	Masjid Nurul Hidayah		
+-84732	11722031	Masjid Handil 5		Kutai Kartanegara
+-83448	11724878	Masjid Al-Wasilah		Kutai Kartanegara
 -82945	11723262	Masjid Besar Al Abrar		
--82642	11724537			
+-82706	11724999	Masjid Al-Qadar		JL A Yani، Kutai Kartanegara
+-82642	11724537	Masjid Besar Darussalam - Muara Jawa		
 -82409	11720605	Musholla An-Nur		
+-82365	11725106	Masjid Annur Handil II Base, Kaltim		Kutai Kartanegara
 -80507	11719182	Masjid Al-Falah		
+-78281	11723177	Masjid Besar Dondang		Kutai Kartanegara
 -76816	11724550	Masjid Bittaqwa		
 -76123	11704577	Langgar Al-Firdaus		
+-75561	11705589	dkat masjid cenghoo		Kutai Kartanegara
+-75230	11705318	Masjid KM 30 Desa Batuah		Jalan Cipto Mangulirujutio، Kutai Kartanegara
 -75166	11705252	Masjid Al-Munawwarah		
 -74050	11727639	Masjid Nur Sa'adah		
 -73929	11706645	Masjid Al-Ma'mur		
 -73020	11707759	Masjid Al-Amin		
 -72127	11708883	Masjid Jami Al-Hidayah		
+-71676	11709556	Masjid Imam Syafi'i Batuah		Jalan Cipto Mangulirujutio، Kutai Kartanegara
 -70278	11709636	Masjid Muhammad Cheng Hoo		
+-69966	11709398	Al. Cheng Hoo Mosque . Loa Janan		Jl. Soekarno - Hatta، Kutai Kartanegara
+-69286	11750301	Masjid Darussalam		SPU Total EP Indonesie، Samarinda
 -69187	11708822	Masjid Miftahuddin		
 -68043	11708596			
 -66280	11729073			
 -66275	11727782			
 -66160	11730007			
 -66118	11723259	Masjid Jami Al-Mukarromah		
+-66039	11723286	Masjid Jami Al Mukkaromah Sangasanga		Kutai Kartanegara
 -65934	11722939	Masjid Al-Ma'arif		
 -65798	11729442			
 -65349	11722629			
+-64587	11721400	Masjid Jami' Attayyibah		Jalan Raya، Bantuas
 -63931	11728243			
 -63616	11710123	Masjid Al-Hikmah		
+-63092	11729394	Masjid Al Purqan		Jl. Pudak Baru، Kutai Kartanegara
 -62695	11724743			
 -62660	11725064	Musholla Al-Basyar		
+-61745	11708411	Masjid al Hidayah		Kutai Kartanegara
 -60506	11728603	Masjid An-Nur		
 -60376	11728479			
 -60159	11728161	Musholla Al-Mujahidin		
+-59968	11707073	Masjid Jami Al-Huda		Kutai Kartanegara
 -59874	11727596	Masjid Nurul Haq		
+-59866	11706715	Masjid Ad-Da'wah		Jl. Awang Syahrum RT. 019 Dusun IV Desa Loa Duri Ilir، Kecamatan Loa Janan
 -59582	11709531	Masjid Sabilal Muttaqin		
 -59510	11707422	Masjid Al-Yaqin		
+-59467	11706948	Masjid Al Istiq0mah Loa Duri		Kutai Kartanegara
 -59414	11707683	Langgar Al-Khariah		
+-59338	11704679	Masjid Nurul Falah		Bakungan Loa Janan، Kutai Kartanegara
+-59257	11703251	Masjid Miftahul Jannah		Jl. Kemuning Bakungan، Kutai Kartanegara
+-58998	11705267	Masjid Babussalam		Kutai Kartanegara
+-58937	11709534	Masjid Al Jamil		Jalan Soekarno Hatta KM/1، Samarinda
+-58905	11719228	Masjid Sabilil Muttaqin		Jl. Kopi، Samarinda
+-58838	11705957	Masjid Jami Al Muhtadin - Loa Duri Ulu		Jl. Gerbang Dayaku، Kutai Kartanegara
+-58544	11709682	Masjid Ad Darul Aman		Jalan Soekarno Hatta KM/1، Samarinda
+-58372	11718045	Masjid Sabilillah		Jl. Wilis، Samarinda
+-58308	11721404	Masjid Hijraturrahim		Jl. P Antasari، Samarinda
+-58227	11713623	Masjid Syeikh Mahmuddin		Plaza Mulia Samarinda، Samarinda
 -58196	11756723			
+-57969	11721661	Masjid Barito		Samarinda
+-57827	11719286	Masjid Jami' Hidayatullah		Jl. Delima، Samarinda
 -57825	11708551	Nurul Jannah		
+-57767	11701505	Masjid Al-Khairat		Kutai Kartanegara
+-57750	11721135	Masjid Al-Magfirah		Samarinda
+-57679	11709306	Masjid Baitut Thaharah		Jl. Soekarno Hatta No.KM.1، Samarinda
 -57658	11708692	Baiturrahman		
--57439	11727271			
+-57646	11720183	Masjid Ar-Rahim		Samarinda
+-57563	11704385	Masjid Al-Istikharah		Sungai Pimping، Kutai Kartanegara
+-57439	11727271	Masjid Ar-Riyadhah - Anggana		
+-57422	11714058	Masjid Al-Musafirin		Samarinda
 -57330	11726334			
+-57204	11720030	Masjid Al Ma'bud		Jl. Kelapa، Samarinda
 -56941	11708740	Masjid Baiturrahim		
+-56868	11718542	Masjid Al Wusto Palaran		Jalan Kamboja 18، Samarinda
 -56827	11733825	Masjid Al-Amin		
+-56807	11715415	Musholla Al-Bukhori		Samarinda
+-56801	11717099	Musholla SMP Negeri 14 Samarinda		Jl. Irigasi No.166، Samarinda
 -56725	11731306	Masjid Al-Wahidah		
 -56672	11728356	Masjid Jami Ar-Rahim		
 -56603	11708873	Masjid Al-Falah		
+-56514	11731422	Musholla Makam Habib Hasyim		RT.01، Kutai Kartanegara
 -56484	11707756	Masjid Nurul Hadi		
 -56482	11710962	Masjid Sultan AM Sulaiman		
 -56469	11728719			
+-56403	11717397	Masjid Jami Nurul Huda		Rw، Samarinda
+-56354	11718278	Masjid Jami Nurul Islam		Samarinda
 -56255	11722048			
 -56214	11737677			
--56044	11711793			
+-56145	11708641	Masjid Al-Muhajirin		Jl. Cipto Mangunkusumo، Samarinda
+-56044	11711793	Masjid Al 'Urwah Al Wutsqo		
 -56043	11723248	Langgar		
+-56034	11722741	Masjid Al - Ikhlas ( Ldii )		Samping Bakso Empal Sapi 354, Jl. Poros Propinsi - Anggana No.RT 17، Samarinda
 -55966	11723605	Langgar Lion Jaya		
 -55955	11722187	"Mesjid ""Al Mumin"""		
 -55926	11738010			
@@ -65,33 +117,40 @@
 -55689	11716766	Masjid Nur As-Sunnah		
 -55667	11720865	Masjid AL-Barqah		
 -55655	11721861			
+-55622	11712227	Masjid Bhumi Jabal Nur		Jl. Dayung V No.26، Samarinda
 -55607	11723441	Masjid Al-Misbah		
 -55588	11722575	Musholla Al-Mujahiddin		
 -55514	11708026	Masjid Nurul Batuah		
 -55456	11708699	Masjid Asy-Syuhada		
 -55430	11707035	Masjid Baitul Musyarrofah		
+-55356	11707530	Masjid Ba'Alawi		Komplek Pondok Pesantren AT-Tanwir Jl Sendawar RT 02 Kota Samarinda, 75391، Sama
 -55346	11708066	Masjid Jami Batuah		
 -55301	11706801	masjid al karomah		Flamboyan
 -55298	11738365			
 -55168	11706573	Langgar Al-Muhajirin		
+-55166	11712029	Masjid Sirothol Mustaqim Samarinda Seberang		Samarinda
 -55105	11712122	Masjid Qiwamul Ummah		
 -55092	11719553	Musholah Al Fatih		
 -55072	11738573			
+-55066	11727647	Masjid Al Muhajirin		Jl. Pembangunan No.RT 04، Kutai Kartanegara
 -54972	11738376			
 -54959	11718988	Masjid Sabilal Muttaqin		
+-54628	11708873	Masjid Al-Islah		Jl. Cipto Mangunkusumo، Samarinda
 -54515	11710531	Masjid Jami As-Salam		
 -54428	11710516	Masjid At-Taqwa		
 -54393	11708992	Musholla Al-Muhajirin		
 -54312	11710661	Langgar Al-Hidayah		
 -54295	11728200			
 -54283	11710440	Langgar Nurul Huda		
+-54278	11709185	Masjid An-Nur		Jalan Cipto Mangunkusumo، Samarinda
 -54252	11710545	Masjid Al-Ikhlas		
 -54167	11710770	Langgar Nurul Islam		
--54157	11727594			
+-54157	11727594	Masjid Al-Istiqomah		
 -54138	11710520	Langgar Nurul Haq		
 -54086	11710149			
 -53982	11710874	Masjid Al-Muttaqin		
 -53963	11710642	Langgar Al-Ihsan		
+-53929	11712801	Small Mosque Al - Fajri		Jl. KH. Harun Nafsi، Samarinda
 -53902	11722719	"Mesjid ""Darunnajah"""		
 -53827	11708515	Masjid Al-Falah		
 -53808	11717291	Masjid Ash-Shiddiq		
@@ -103,6 +162,7 @@
 -53582	11722148	Masjid Al-Mujammil		
 -53580	11724228	"Mesjid 'Al Falah"""		
 -53554	11708564			
+-53502	11709192	Masjid Jami' Nurul Huda		Jl. KH. Mas Mansyur، Samarinda
 -53442	11713383	Masjid Al Hidayah		Jl. KH. Harun Nafsi، Samarinda Seberang
 -53407	11722164	"Musholla ""Al Ikhlas"""		
 -53373	11716582	Langgar Darut Taqwa		
@@ -113,108 +173,159 @@
 -53235	11709171	Langgar Sabilal Muhtadin		
 -53181	11722156	Masjid Silahturahmi		
 -53174	11716225	Langgar Al-Hasanah		
+-53155	11712406	Masjid Besar AL-Istiqomah		masjid Besar AL-Istiqomah Loa Duri، Samarinda
 -53143	11716821	Langgar Al Falah		
 -53069	11710384	Langgar Al-Ikhlas		
--53059	11709582			
+-53059	11709582	Raudatul janah Musalla		
+-53054	11709183	Masjid Istiqlal		Jalan Jakarta Bl I/13، Samarinda
 -53043	11716692	Masjid Darussalam		
 -53012	11716112	Masjid An-Nur		
 -52972	11711196	Masjid Al Anshar Samarinda		
 -52931	11716986	Mesjid As-Sajadah		
 -52928	11711129			
 -52887	11716332	"Musholah ""Al Maarij"" Sei Kapih"		
+-52873	11709515	Masjid Al-Amanah		Jl. Manunggal No.21، Samarinda
 -52835	11723175	Masjid Al-Iman		
--52718	11712881			
+-52828	11709190	Masjid Ar Rasyidin		Jalan Jakarta, Loa Bakung، Samarinda
+-52826	11715018	Masjid Jami al-badar		Jl. Pattimura No.33، Samarinda
+-52718	11712881	Masjid Baitul Muttaqin		
 -52699	11718366	Musholah Al Husin		
 -52694	11723138	Langgar Al-Hidayah		
 -52690	11702389			
+-52654	11708755	Nurul Husna Musalla		Jl. Jakarta Blk. BO، Samarinda
+-52625	11717265	Masjid Al Iman		Jalan Sejati, Perumahan Pondok Karya Lestari No.Kel، Samarinda
 -52606	11722908	Langgar Makroman		
 -52601	11716976	Musholla Al-Ikhlas		
+-52592	11709245	Masjid Jami' Ar-Rasyidin		Jl. Jakarta، Samarinda
 -52592	11710445	Masji Al Asrah Darussalam		Jalan Teuku Umar، Samarinda
+-52564	11711662	Mushola Big Mall		Samarinda
 -52559	11715960	Masjid Nurul Mubil		
 -52549	11718209	Langgar Al Idrus		
+-52512	11710372	Roudhotul Jannah (LDII) Mosque		Samarinda
+-52500	11710956	Masjid At-Taqwa		Jl. Latsitarda III، Samarinda
 -52485	11702450			
+-52428	11714735	Masjid Baitunnur - Samarinda Seberang		Jl. Komura، Samarinda
+-52394	11711396	Al Hijrah Mosque		Jl. Untung Surapati، Samarinda
+-52392	11708744	Masjid Al-Hijrah		Perum. KORPRI, Jl. Masjid Al Hijrah، Samarinda
+-52386	11713744	Masjid Al-Huda - Loa Janan Ilir		Jl. KH. Harun Nafsi، Samarinda
 -52288	11702297			
 -52131	11702251			
 -52120	11701663			
+-52112	11716388	Masjid Syifa'ul Qulub		Jl. Sejati No.46، Samarinda
 -52073	11719737	Musholla Baiturrahman		
 -52052	11720319	Masjid Al-Anshar		
 -52035	11716632	Musholla Al-Munawaroh		
+-52027	11715181	Masjid Al Ikhlas		Jalan Mangkupalas، Samarinda
 -51930	11702447			
 -51913	11702134			
+-51877	11714101	Masjid Nurul Jannah		Jl. KH. Harun Nafsi No.18، Samarinda
 -51807	11701719			
+-51806	11709033	Masjid Nuruz Zaman		Jl. K.H. Abdul Majid No.RT 79، Samarinda
+-51781	11712640	Masjid Besar Ash Shabirin Samarinda		Jl. Bung Tomo Sungai Keledang، Samarinda
 -51690	11712321	Langgar Al-Ikhlas		
 -51659	11723787	Langgar Baiturrahim		
 -51638	11700676			
 -51633	11702377			
 -51583	11712418			
+-51566	11719384	Majelis Habsyi Masjid Al-Kasyaf		JL. Sultan Sulaiman Sambutan، Samarinda
 -51563	11715213	Masjid Sirathal Mustaqiem		
 -51558	11715207	Masjid Shiratal Mustaqiem		Pangeran Bendahara، Samarinda
+-51554	11711660	Sekretariat Pedagang Islamic Center Samarinda		Jl. Slamet Riyadi No.1، Samarinda
+-51550	11714380	Musholla Al-Muchyar		Jl. KH. Harun Nafsi، Samarinda
 -51511	11712591	Masjid Ash-Shabirin		
 -51420	11711465	Masjid An Nihayah		
+-51402	11715833	Masjid Al Kamal		Jalan Lumba - Lumba, RT 7 RW 2، Samarinda
 -51357	11702461			
 -51344	11710994	Mushola Al-Firdaus		
 -51337	11717811	Masjid An-Nur		
 -51315	11714502	Mesjid Al - Firdau		
+-51289	11713466	Masjid Al-Mizaan Kejaksaan Tinggi Kalimantan Timur		Samarinda
 -51259	11718092	Masjid Miftahul Jannah		
 -51257	11716459	Masjid Agung		
 -51206	11714914			
 -51202	11711774	Masjid Darunni'mah		
 -51161	11713592	Musholla		
+-51140	11708240	Musholla At-Tasya		Perumahan Samalou, Jl. Jakarta 2 No.8 Blok.B, RW.9، Samarinda
 -51130	11720992	Masjid Al-Fatah		
+-51111	11714103	Masjid Al-Madinatul Dzikri		Jl. La Madu Keleng، Samarinda
 -51108	11716833	Masjid As-Shomad		Jalan Pelita 2 Sambutan، Kota Samarinda
+-51099	11714684	Masjid Al-Muhajirin		Jalan Bung Tomo 47، Samarinda
 -51076	11712758	Langgar Nurruddin		
+-51062	11710863	Masjid Jabal Husna		Sungai Kunjang Karang Asam Ilir Sungai Kunjang، Samarinda
 -51060	11720093	Masjid Baiturrahman		
 -51056	11700801			
+-50984	11714442	Langgar Musholla Alhasani		Jl. Bung Tomo No.30، Samarinda
 -50978	11712974	Masjid Al- Mansyur		
 -50926	11711638	Langgar Al Hikmah		
+-50901	11708036	Masjid Al Falah		No.A 21B, Jl. Jkt 2، Samarinda
 -50901	11714378	Mesjid Al Baqa		
 -50884	11708543	Musholla An-Nur		
 -50869	11716653	Langgar Al-Hidayah		
 -50850	11717009	Mushola		Gang Mulia Baru
+-50841	11709727	Masjid Subulana		Jl. H. Bakran، Samarinda
 -50836	11702003	Masjid Nurul Jannah		
 -50827	11711324	Masjid Ar Rahmah		
 -50801	11711539			
+-50781	11715813	Masjid Al-Ikhlas		Jl. Tongkol No.16، Samarinda
 -50774	11711737			
 -50695	11710685			
 -50693	11711813			
 -50685	11713978	Langgar Nurul Huda		
+-50680	11711928	IRMA Islamic Center (IIC) Kaltim		Jalan Slamet Riyadi 1، Samarinda
 -50663	11713671			
+-50598	11708069	Al Hidayah Mosque		Jl. Jakarta 2، Samarinda
 -50589	11711704	Masjid Ali Imron		
 -50579	11715838	Masjid Asy-Syifa		
 -50557	11717737	Masjid Al-Kahsyaf		
 -50543	11717200	Langgar Al-Ikhlas		
+-50517	11715665	Masjid Al Ikhlas		Jl. Pangeran Suriansyah No.4، Samarinda
 -50480	11716283	Masjid Asy-Syuhada		
+-50457	11709591	Masjid Babussalam		Jl. Rapak Indah No.3 Perumahan PLN، Samarinda
 -50426	11710838	Langgar Nurul Jannah		
 -50413	11715897	Langgar Ash-Shobar		
+-50370	11715826	An-Nuur Mosque		Jl. Pangeran Suriansyah، Samarinda
 -50355	11711678	Langgar An Nur		
 -50355	11716041	Langgar Al-Waqaf		
 -50328	11714751	Masjid Raya Darussalam		
 -50296	11714947	Musholla Citra Niaga		
 -50284	11718502	Masjid Sabiqul Amin		
 -50277	11716212	Langgar Darrussalam		
+-50255	11715314	Masjid Al Musyawarah		Jalan P.Suryanata, Air Putih، Samarinda
 -50243	11712055	Masjid Islamic Center Samarinda		
+-50242	11714392	Masjid Al-Falah		Kalimantan Timur، Samarinda
+-50209	11716135	Masjid Ar-Rasyid		Jl. Jelawat Gg. IV، Samarinda
+-50200	11710093	Masjid Al Mukarromah		Samarinda
 -50197	11712290	Langgar Al-Irsyad		
 -50182	11711585	Masjid Al-Falah		
+-50173	11711858	Islamic Center Kaltim		Jalan Slamet Riyadi 1، Samarinda
 -50165	11715973	Masjid Al-Wahab		
 -50143	11715645	Masjid Syamsul Huda		
+-50134	11715317	Musholla Syamsul Huda		Jalan Pangeran Hidayatullah، Samarinda
 -50127	11714231	Masjid Baitussalam		
+-50124	11711497	Masjid Baitul Muttaqien Islamic Center		Jl. Slamet Riyadi، Samarinda
+-50112	11710403	Musholla Miftahul Jannah		Jl. Rapak Indah Gg. Anugrah، Samarinda
 -50097	11714105	Masjid Al-Mu'min		
 -50071	11719084	Langgar Al-Hidayah		
 -50066	11712604	Masjid At-Taqwa		
 -50064	11714749	Mushalla Al-Fajri		
 -50058	11715091	Musholla At-Taqwa		Pengeran Diponegoro، Samarinda
 -50050	11718449	Langgar Wal-Asri		
+-50045	11715261	Musholla Al-Rahman		Samarinda
 -50030	11714559	Langgar Nurul Haq		
 -50023	11715749	Masjid Al-Fadhillah		
 -50010	11714070	Masjid Nurul Mu'minin Pemerintah Provinsi Kalimantan Timur		
+-50002	11711166	Raudhatul Jannah Mosque		Jl. Teuku Umar Gg. Masjid، Samarinda
 -49997	11711925	Langgar Cahaya Rimba		
 -49987	11712793	Masjid Miftahul Jannah		Gg. 1 / Karya، samarinda
 -49976	11715928	Musholla An-Nur		
+-49968	11710678	Masjid Asy Syuhada		Samarinda
+-49917	11709451	Samarinda Muhammad Nursittah Mosque		Jalan Muh Said 28، Samarinda
 -49911	11716829	Masjid Al-Firdaus		
 -49898	11712140	Masjid Adz-Dzikra		
 -49898	11713855	Masjid Al-Ma'un		
 -49891	11712718	Musholla Al-Ijabah		
 -49873	11713074	Masjid Jami' Ar-Raudah		
+-49867	11716028	Masjid Muizul Islam		Jalan Jelawat Sidomulyo Kec. Samarinda Ilir، Samarinda
 -49864	11718546	Langgar Fathul Amin		
 -49862	11713561	Masjid Baitul Jabbar		
 -49860	11715311	MASJID AR-RASYID		
@@ -222,34 +333,48 @@
 -49827	11714565	Musholla Khoirunnisa		
 -49825	11712272	Langgar SDN 001		
 -49818	11715795	Masjid An-Najahur Rahman		
+-49799	11712809	Musholla Tanwirul Afkar		Jl. Nusa Indah، Samarinda
+-49778	11712576	Masjid Az Zikra		Jalan Cendana, RT. 32، Samarinda
+-49763	11711664	Masjid Al Ikhlas Kelapa Gading		Jl. Klp. Gading، Samarinda
+-49758	11709126	Masjid al Aqabah		Jalan Pusaka 25، Samarinda
+-49745	11713874	Masjid Al Mustaqim		Jalan Bukit Barisan 5، Samarinda
 -49734	11719326	Langgar Al-Hijrah		
 -49733	11713407	Masjid Al-Hikmah		
 -49732	11713403	Masjid Al Hikmah		
+-49729	11710904	Al-Mujahidin Mosque		Jl. Revolusi، Samarinda
 -49724	11712409	Langgar Al-Hidayah		
 -49712	11715728	Langgar Nurul Yaqin		
+-49701	11710265	Masjid Hidayatul Muqorrobin		Jalan revolusi، Samarinda
 -49692	11716093	MASJID YAMP		
 -49672	11714649	Langgar Miftahul Huda		
+-49660	11715569	Musholla Nurul Yaqin		Jalan Arief Rahman Hakim، Samarinda
 -49615	11714467	Musholla An-Nur		
 -49615	11718568	"Langgar ""Darul Jihad"""		
 -49613	11715750	Langgar Nurul Aliyah		
 -49611	11714977	Masjid al-Khairiyah		Jalan KH Abul Hasan، Samarinda
 -49584	11712708	Langgar Al Istiqomah		
+-49575	11716352	Masjid Nurul Ilmi		Komp. Perumahan Unmul, Jl. Rumbia No.07، Samarinda
 -49570	11714091	Langgar Al-Islah		
 -49565	11720009	Masjid Baitul Mahdi		
 -49553	11710508	Masjid Al Ichsan		
 -49552	11713312	Masjid (Islam)1		
+-49551	11709904	MASJID Baitul Amin Karang Paci (LDII)		Jl. Pesantren، Samarinda
 -49541	11715909	Masjid Al-Misbah		
 -49539	11714142	Masjid An - Nur		
 -49533	11715989	Majelis Nurul Amin		
 -49518	11713488	Langgar Nurul Yaqin		
+-49513	11702180	Masjid Al Haqqul Manshur		Jl. S Parman Km 10، Kutai Kartanegara
 -49513	11714646	MASJID AL-MUSYAWARAH		
 -49512	11714646	Masjid Al-Musyawarah		
 -49507	11715205	MUSHALLA NURUL HUDA		
+-49489	11712721	Masjid Miftahul Jannah		Jalan Pangeran Antasari, RT. 2، Samarinda
 -49487	11715382	MUSHALLA AR-RAHMAN		
 -49480	11714800	Masjid Al-Ikhsan		
 -49479	11712459	Masjid As-Samadiyah		
+-49448	11713754	Masjid Al Mukarram		Jalan Pasundan Jawa Kec. Samarinda Ulu، Samarinda
 -49441	11715514	MUSHALLA DARUSSALAM		
 -49392	11715955	Masjid Al-Ihsan		
+-49388	11716473	Masjid Subulus Salam		Jalan Subulus Salam، Samarinda
 -49372	11715114	MUSHALLA AL-AMIN		
 -49301	11707412	Masjid Al Fajar		
 -49288	11711911	Mesjid Ibadurahman		Jl. MT Haryono، Samarinda
@@ -257,30 +382,41 @@
 -49269	11715739	Mushola Al Manar		
 -49267	11712287	Langgar DDI		
 -49262	11715327	"Masjid ""Maninjau"""		
+-49235	11710097	المسجد Islamic Centre Samarinda		Samarinda، Samarinda
 -49224	11716439	Masjid Sabulussalam		
+-49183	11713609	Musholla Al Huda		Gg. Nanas، Samarinda
 -49174	11715303	"Musholah ""AD DAWAH"""		
 -49171	11713078	Masjid Al Yusuf		
 -49169	11712738	Masjid Al-A'la		
 -49155	11712946	Langgar Al Jihad		
 -49144	11714734	Masjid Sofiatul Amin		
 -49142	11715594	Masjid Baiturrahim		
+-49122	11711166	Masjid Baitul Maghfiroh		Jalan M Said 6، Samarinda
+-49110	11714636	Masjid Syeikh Mahmuddin		Jl. Bhayangkara No.58، Samarinda
+-49104	11713523	Masjid Ad-Da'wah Center Muhammadiyah		Jl KH Siradj Salman، Samarinda
+-49044	11713719	Masjid Al-Isro		Gg. Al Isro I، Samarinda
 -49040	11717934	Langgar Al Du Hasan		
 -49033	11713226	Langgar Permata Hijau		
 -49020	11714051	Masjid al-Ikhlas		
 -49000	11714937	MASJID AL-JIHAD		
 -48962	11715816	Al-Qadar Mosque		
+-48912	11715999	Masjid Baiturrahim		Jalan Lambung Mangkurat، Samarinda
 -48871	11717348	Musholla Al-Barokah		
+-48855	11709965	Masjid Al Muhajirin		Jl. Moh. Said Gg. Karet، Samarinda
+-48844	11710746	Masjid Besar Nur Iman		Jalan Muh Said 25، Samarinda
 -48810	11713763	Masjid Nurul Falah		
 -48809	11713764	Masjid Nurul - Falah		
 -48786	11713186	Masjid Al-Qomar		
 -48771	11716196	Langgar Ar-Rahman		
--48756	11716691			
+-48756	11716691	Masjid Jami Baabul Jannah		
 -48730	11714287	Mushalla AL-MUHAJIRIN		
 -48719	11717129			
+-48715	11713532	Masjid Jabal Nur		Jl. Wiratama، Samarinda
 -48700	11715887	"Langgar ""Al Wahab"""		
 -48697	11714448	Masjid Jabal Nur		
 -48696	11715310	Masjid Jami An-Nur		
 -48696	11715890	Langgar Al - Wahab		
+-48685	11712148	Masjid Al-Husna		Samarinda
 -48668	11712778	Masjid		
 -48658	11714568	Masjid Nurul Islam LDII		
 -48653	11716013	Masjid An Noor		
@@ -290,59 +426,79 @@
 -48614	11717005			
 -48542	11714289	Masjid Nahdlatun Nur		
 -48540	11717186			
+-48537	11714912	Masjid Al Kautsar		Jl. Kulintang No.RT. 05، Samarinda
 -48474	11714522	Langgar Jabal Rahmah		
+-48473	11717612	Masjid Ibaadurrahmaan		Jl. Gerilya، Samarinda
 -48469	11715601	"Masjid ""Al Isra"""		
 -48458	11716739	Masjid Al-Khair		
 -48457	11713790	Langgar An-Nidhol		
 -48433	11712998	Langgar al-Muhajirin		
 -48430	11713371	Masjid Muhajirin		
 -48407	11717562			
--48399	11717101			
+-48399	11717101	Masjid Al Mujibah		
 -48396	11717173			
 -48383	11712646	Masjid Fathul Khair		
+-48376	11707986	Masjid Al Ichsan Samarinda		Jl.Gunung Tunggal,Kel.loa Bakung Kec.Sungai Kunjang، Samarinda
 -48367	11715293	Langgar At Taqwa		
 -48343	11713977	Langgar Al-Mahfudz Nurul Iman		
+-48271	11715028	Irma masjid alhikmah pasar segiri		Komplek pasar segiri، Samarinda
 -48243	11714539	Masjid Al-Muttaqin		
+-48236	11713380	Masjid Al Muhajirin		Jalan Pangeran Suriansyah 4، Samarinda
+-48181	11719527	mushola al ikhlas borneo skm blok j		Jl. Damanhuri No.2، Samarinda
 -48180	11717145	Langgar AL Muallimin		Blok O Dalam II
 -48178	11712374	Langgar Al-Hikmah		
 -48175	11716326	Masjid Agung Pelita		
+-48147	11715509	Masjid Dato Muhammad Aljufrie		Jl. Gatot Subroto، Samarinda
 -48142	11711639	Musholla Al-Jihad		
 -48087	11714798	Masjid Al-Khair		
 -48086	11715164	Masjid Nurul Iman		
 -48059	11713866	Masjid Bintang Sunnah		
+-48050	11719176	Masjid Al-Aziziah		Samarinda
 -48038	11711888	Masjid Nurul Hidayah		
+-47987	11714577	Musholla Al Maqbul		Jl. Trisari، Samarinda
 -47966	11713534	Masjid Ash-Shiddiq		
+-47964	11716571	Masjid As Sunnah		Komp. Perum. BPD KALTIM, Jl. Kemakmuran، Samarinda
 -47962	11720718	Masjid Al-Amin		
 -47932	11714964	"Masjid ""Ash Shobirin"""		
 -47902	11714996	Langgar Al-Mujahidin		
+-47894	11712466	Masjid Sabullus Salam		Jalan Pangeran Suryanata 99, RT.32، Samarinda
 -47894	11714350	Masjid Asy-Syifaulinnas		
+-47888	11716264	Masjid An Nikmatullah		Jl. Kemakmuran No.24، Samarinda
 -47887	11718900	Masjid Darul Muhajirin		
 -47886	11715166	Masjid At-Taubah		
--47853	11713043			
+-47854	11713918	Masjid Bintang Sunnah Samarinda		Anggur City, Jalan Anggur 13، Samarinda
+-47853	11713043	Masjid Darul Falihin		
 -47851	11715766	Masjid Ar Rahmat		
 -47817	11714185	Masjid Al-Hijrah		
+-47816	11712050	Masjid Al-Barokah		Gg. Al Barokah No.3، Samarinda
 -47816	11717054	Masjid Ihya Ulumuddin		
 -47723	11714112	Masjid Al-Hijrah		
+-47716	11717365	Masjid Al Muttaqin		Samarinda
 -47704	11712500	Masjid Subulussalam		
 -47690	11712327	Langgar Raudhatul Jannah		
 -47677	11715274	Masjid Babussalam		
+-47622	11716302	Masjid Al-Mukarromah		Unnamed Road، Samarinda
+-47613	11712737	Musholla Al Badruzzaman		Jl. Bukit Erlisa No.3، Samarinda
 -47591	11717733	Langgar Al-Mukminun		
 -47583	11714578	Masjid Jami Al-Ma'ruf		Ramania Dalam
 -47560	11716703	Masjid (Islam)		
 -47549	11718659	Masjid Nurul Hidayah		
+-47496	11714590	TelkomseL's Mosque		Jalan S. Parman Komp Mall Lembuswana، Samarinda
 -47478	11716919	Masjid Nurul Hidayah		
 -47477	11713546	Masjid Al-Husna		
 -47415	11712103	Masjid Al - Musyawarah		
 -47395	11718858	Masjid Al-Muhajirin		
 -47385	11716724	Masjid Al-Hodrie		
+-47375	11714861	Masjid Baitussya'ban		Gg. Amal No.31، Samarinda
 -47346	11720123	Musholla SMP Negeri 26 Samarinda		
 -47337	11714739			
 -47324	11718040	Masjid NURUL HUDA		
 -47298	11713857	Masjid Al-Akbar		
 -47298	11716414	Masjid Al-Muhajirin		
 -47284	11712259	Langgar Al- Husein		
+-47214	11714484	Masjid Nurussalam		Jalan Lai 32، Samarinda
 -47181	11714956	Masjid Cheng Hoo Samarinda		
--47152	11701208			
+-47152	11701208	Masjid Hidayatullah		
 -47131	11713274	Masjid Al Fattah		
 -47109	11715283	Mushola Al Fath		
 -47108	11715283	Mushola Al-Fath		
@@ -354,17 +510,24 @@
 -46983	11712990	Mushola At Taqarub		
 -46922	11715281	Musholla Al-Hikmah		
 -46909	11716602	Musholla At-thaha		
+-46898	11718746	Masjid Al Hijrah Baitullah		Samarinda
 -46866	11714840	Masjid Babussalam		
+-46839	11713921	Masjid Jami Al Falah Samarinda		Jl. AW sahrani، Samarinda
+-46809	11712096	Masjid AT-Taufiq PAL-5 Suryanata Samarinda		Jalan P. Suryanata 5، Samarinda
+-46779	11715850	Masjid Ar-Rasyid Fak. Teknik UNMUL		Universitas Mulawarman, Fakultas Teknik، Samarinda
 -46766	11718353	Masjid Al-Muhaimin		
 -46734	11715242	Musholla Al-Alla		
 -46688	11716920	Musholla Al Ilham		
 -46685	11719638	Langgar Gg. Mukhlis		
+-46667	11714069	Masjid Al-Ikhlas		Samarinda
 -46652	11712971	Masjid Ainul Yaqin SMA Negeri 1 Samarinda		
+-46641	11717202	Masjid Jami' At-Taubah		Jalan Sejahtera 2 37، Samarinda
 -46637	11719199	Masjid Al-Hikmah		
 -46593	11715534	Masjid Al-Fatihah		
 -46593	11715539	Masjid Al - Fatihah		Jalan Krayan، Samarinda
 -46587	11718581	Masjid Al-Aziziyah		
 -46583	11712008	Masjid At-Taufiq		
+-46581	11713181	Musholla Jabal Tsur		Jl. Drs. H. Anang Hasyim، Samarinda
 -46554	11714683	Masjid Sultan Sulaiman		
 -46493	11717923	Mushola Al Hidayah		
 -46449	11718973	Mushola Asy Syadid		
@@ -373,7 +536,9 @@
 -46401	11718787	EX.Langgar an-nur		
 -46358	11718764	Masjid An-Nuur		
 -46329	11715053	Mesjid Darul Hannan		Mohammad Yamin، Samarinda
--46288	11701923			
+-46319	11717287	Musholla Al Ilham		Jalan DI Panjaitan 1، Samarinda
+-46310	11713974	Masjid Jami Al Falah Samarinda		Jl. AW sahrani، Samarinda
+-46288	11701923	Masjid At Taqwa		
 -46271	11717892	Langar Al Ikhlas		
 -46192	11718536	Mushola Al-Hidayah		
 -46191	11713415			
@@ -385,6 +550,7 @@
 -46028	11717522	Langgar Al-Amin		
 -46016	11719350	Langar Al Iksan		
 -45946	11718292	Mushola Al-Ikhlas		
+-45932	11715514	Surau Mujibul Amin		Jl. Ery Suparjan، Samarinda
 -45930	11714821	Musholla Al-Iklas		
 -45928	11720043	Langgar Talang Sari		
 -45839	11711339			
@@ -400,16 +566,23 @@
 -45699	11714025	Masjid Fastabiqul Khairat		
 -45630	11718959	Masjid Al- Mubarok		
 -45610	11716005	Masjid AL-Iman		
+-45575	11715211	Masjid Nurul Taqwa		Jalan Wahid Hasyim, Sempaja Utara، Samarinda
 -45573	11701156			
+-45565	11700291	Masjid Al-Muttaqin Pal 5 Timbau		Jl. Robert Wolter Mongisidi، Kutai Kartanegara
 -45534	11714812	Masjid Al-Muhajirin		
 -45527	11714823	Langgar Al-Mujahidin		
--45480	11701470			
+-45480	11701470	Baiturrahman Mosque		
 -45418	11714440	Masjid Al-A'raaf		
 -45412	11717452	Langgar Asy Syuura		
 -45392	11715173	Masjid Al-Barokah		
+-45388	11714642	Masjid Al Asbath		Samarinda
 -45382	11719050	Masjid Al-Mujahidin		
 -45380	11716208	Masjid Al-Hamid		
 -45254	11719431	Langgar Darul Huda		
+-45252	11714349	Masjid Al Amin		Jl. A. Wahab Syahranie No.1780، Samarinda
+-45240	11714207	Musholla As-Sunnah		Jl. A.W Syahranie Samarinda، Samarinda
+-45205	11716177	Masjid An-Nur PSI		Jl. PM Noor Perumahan Pondok Surya Indah، Samarinda
+-45197	11715799	Masjid Al-Insar		Kompleks Stadion Madya Sempaja، Samarinda
 -45189	11717186	Masjid Baburrahmah		
 -45184	11716503	Masjid AS-Salam		
 -45124	11700060			
@@ -428,6 +601,7 @@
 -44811	11717751	Langgar Belum Ada Nama		
 -44792	11717125	Langgar Al-Masnur		
 -44789	11715643	Masjid Al-Anwar		
+-44760	11710201	Masjid As Syuhada		Jl. P. Suryanata، Samarinda
 -44677	11715767	Langgar Darul Muttaqin		
 -44659	11715956	Langgar Darul Jannah		
 -44564	11715635	Langgar Darul Muttaqin		
@@ -438,9 +612,10 @@
 -44288	11715576	Langgar Darul Yaqin		
 -44252	11720004	Masjid Al-Mubarokah		
 -44242	11717670	Masjid darul Ilmi		
+-44213	11719742	Musolla Alhidayah - Skb		Jalan Purwodadi 30، Samarinda
 -44176	11715131	Masjid Al-Alaq		
 -44070	11715091	Musholla Al-Azmi		
--43937	11700615			
+-43937	11700615	Masjid Al Qamar Tenggarong Seberang		
 -43927	11714429	Langgar Baiturrahman		
 -43923	11721972	Mushola Al Wali		
 -43922	11719311	Mesjid Baitul Magfiroh		
@@ -448,6 +623,7 @@
 -43826	11722327	Langgar Al-Muhajirin		
 -43818	11722513	Mushola Al-Amin		
 -43817	11721948	Langgar Miftahul Huda		
+-43803	11701328	Masjid Asy Syifa RSUD		Kutai Kartanegara
 -43790	11721189	Langgar Bhaitul Rahman		
 -43787	11721645	Langgar Bhaitul Rohim		
 -43743	11722348	Langgar Nurul Huda		
@@ -476,12 +652,14 @@
 -43209	11715972	Masjid Nurul Falah		
 -43184	11718329	Masjid Al-Ikhlas		
 -43148	11719508	Masjid Baitur Rahman		
+-43059	11714951	Masjid Cahaya Mutiara		Samarinda
 -43028	11713712	Langgar Darul Jannah		
 -42866	11718400	Masjid At-Taqwa Lempake		
 -42862	11716174	Masjid Al-Muhajirin		
 -42669	11716605	Langgar Darul Jannah		
 -42662	11719686	Noname		
 -42617	11717112	Langgar Hidayatul Mudtadi'in		
+-42551	11716192	Masjid Al Firdaus Bengkuring		Bengkuring, Jalan Padat Karya, Sempaja Utara، Samarinda
 -42442	11716589	Langgar Amin Al-Madani		
 -42434	11716926	Masjid Darussalam		
 -42401	11719725	Masjid Al-Hikmah		
@@ -497,6 +675,7 @@
 -41822	11719673	Masjid Baitul Muslim		
 -41800	11723493	Masjid Nurrus salam		
 -41713	11700168			
+-41709	11714690	Masjid Al Hambra		Jalan Batu Besaung Samarinda، Samarinda
 -41656	11716222	Masjid Al-Mu'minun		
 -41636	11718301	Langgar As-Sajadah		
 -41632	11718284	Masjid As-Sajadah		
@@ -506,12 +685,15 @@
 -40929	11719251			
 -40857	11705468	Masjid Miftahul Falah		
 -40779	11718771	Langgar Miftahul Jannah		
+-40672	11723698	Masjid Alam Semesta		Jl. Bukit Salam RT 020 No 1001, Sempaja Timur, Kec. Samarinda Utara, Kota Samari
+-40445	11716080	Masjid Jabal Hidayah		Jalan Air Terjun 13، Samarinda
 -40442	11718426	Masjid Nurussalam		
 -40418	11716783	Langgar Al- Ikhwan		
 -40275	11714994	MESJID NUR PADILLAH		
 -40252	11719282	Mushola As Syakuron		
 -40244	11723964	Langgar Al-Ikhlas		
 -40206	11724117	Masjid Darul Muslimin		
+-40179	11742460	Masjid Al-Falah		Kutai Kartanegara
 -40174	11741411	Langgar Nurul Huda		
 -40151	11725069			
 -39934	11716740	Langgar Nurul huda		
@@ -520,20 +702,27 @@
 -39641	11718516	Musholla Al-Mubarokah		
 -39588	11724861	MESJID SABILAL MUHTADIN		
 -39520	11725139	LANGGAR NURUL HUDA		
+-39396	11717156	Masjid Al Qubra		Samarinda
+-39396	11725738	Masjid Assalam		Jl. PM. Noor Perum Bumi Sempaja City Kel. Sempaja Selatan Kec. Samarinda Utara، 
 -39294	11717488	Masjid Nurul Fikri		
 -39185	11722654	Masjid Nurul Iman		
 -38873	11724634			
+-38167	11711181	Masjid Jami' Ulil Ijtihad		Jalan Raya Poros L2، Kutai Kartanegara
 -38113	11700611			
 -37906	11714874	Langgar Hidayahtullah		
+-37447	11711316	Masjid		Jl. Pahlawan، Kutai Kartanegara
 -37261	11726512	Baiturrahman Mosque		
+-37106	11725718	Masjid Nurul Iman Sungai Siring		Jalan Poros Samarinda Bontang، Samarinda
 -36549	11726635	Nurul Iman Mosque		
 -36382	11700355			
 -36322	11700248	Langgar At Taqwa		
 -35897	11711038	Masjid Jami At-Taqwa		
 -35595	11701372			
--35087	11701043			
+-35516	11743189	Masjid Raudhatul Jannah		Kutai Kartanegara
+-35087	11701043	Masjid Baiturrahman		
 -35007	11743746	Masjid Besar Ukhuwah		
 -35005	11742848			
+-34855	11743606	Masjid Abdurrozzaq		Kutai Kartanegara
 -33966	11744430	Nurul Iman		
 -33715	11708141	Masjid Al-Mujahidin		
 -33367	11738317			
@@ -544,34 +733,44 @@
 -32885	11740919			
 -32865	11742427			
 -32861	11743038	Al-Khifah		
+-32793	11742896	Masjid Al Muhajirin PHSS		Kutai Kartanegara
 -32782	11743304	Masjid Al-Istiqomah		
 -32724	11740106	mushola Al-Ikhsan		
 -32716	11741531	Al-Muttaqin		
--32642	11741783			
+-32668	11743522	Masjid Al-Ikhlas Badak 1		Jalan Cokroaminoto 9، Kutai Kartanegara
+-32642	11741783	Masjid (Tk/TPA baitul hikmah)		
 -32600	11731624			
 -32537	11742147			
 -32525	11742299			
 -32505	11736899	Masjid Nurul Yaqin		
+-32463	11728574	Masjid Darussalam		Jalan Cipto Mangulirujutio، Kutai Kartanegara
 -32436	11741938			
 -32335	11721144	Langgar Al-Amin		
 -32248	11742610	Jabal Nur		
 -31657	11710273	Mesjid Attahiriyah		
+-31214	11706732	Masjid Jami' Nurussalam Desa Separi Kecamatan Tenggarong Seberang		Desa Separi، Loa Tebo
 -29546	11743544			
 -27538	11700913	Langgar Jami'atusy-Syakirin		
 -27149	11700190	Masjid Al Azhar		
 -27049	11732365			
+-26903	11711822	Masjid Jami Nurul Hidayah		Kutai Kartanegara
+-25603	11725976	Masjid Jami' Al-Akbar		Jalan Cipto Mangulirujutio، Kutai Kartanegara
 -24045	11734589	Masjid Al-Muhajirin		
 -21977	11733576			
 -21138	11739524			
+-19978	11731072	Masjid An Nur Prangat baru		Jl. Poros samarinda - bontang
+-19101	11714217	Masjid Jami Nurul Muhajirin		Kutai Kartanegara
 -17765	11741883			
+-15895	11733118	Masjid Nurul Huda		Jl. Bontang Samarinda Desa Perangat Selatan، Kutai Kartanegara
 -15241	11732404			
 -14698	11733367			
 -14540	11740804			
 -14349	11733069			
 -12192	11746345			
+-11700	11742767	Masjid AR Rahmah Marangkayu		Jalan Batu Menetes Marangkayu، Kutai Kartanegara
 -11694	11733498	Musholla Al Huda in Makarti		
 -11679	11742449			
--11613	11743098			
+-11613	11743098	Musholla Nurul Yaqin		
 -11434	11733710			
 -11060	11743262			
 -10947	11742612			
@@ -582,9 +781,10 @@
 -9109	11746848			
 -8662	11745288			
 -8550	11745773			
+-8425	11736852	Masjid Abah Nanang, Jalan Poros Samarinda-Bontang		Jalan Samarinda Bontang، Kutai Kartanegara
 -8277	11736935			
 -7189	11747710	Masjid Raudlatul Muflihien		
--6013	11748695			
+-6013	11748695	Masjid At-Taqwa Kersik		
 -5317	11746400			
--3855	11747783			
+-3855	11747783	Masjid Jami' Asysyifa		
 -1041	11745994			

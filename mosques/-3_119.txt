@@ -4,13 +4,18 @@
 -296849	11989873	Masjid Besar		
 -296787	11957286	Masjid Nurul Taqwa		
 -296215	11936909			
--294965	11917448			
+-296023	11991306	Masjid Besar Rantepao		Toraja Utara
+-295828	11991405	Masjid Nurul Taqwa Bolu		Toraja Utara
+-294965	11917448	Masjid Raya mambi		
 -294528	11938304			
 -294176	11937498	Masjid Agung Nurul Yaqin		
 -294131	11909136			
 -294078	11937179			
 -290803	11914228			
+-290292	11994728	Masjid Husain Mu'minin To Karau		Jl. Poros Rantepao - Sa'dan KM 12، Toraja Utara
+-267367	11918769	Masjid Al-Amin Lakahang		Mamasa
 -266371	11905473			
+-264782	11914868	Masjid Babussalam		Mamuju
 -263097	11904614			
 -262010	11904210			
 -261442	11901147			
@@ -25,7 +30,7 @@
 -258970	11903262			
 -258792	11905254			
 -258489	11994036			
--258469	11903399			
+-258469	11903399	Masjid Tampa Padang		
 -258261	11996700			
 -258020	11991163			
 -257895	11904548	Masjid Baburrahmah		
@@ -36,8 +41,8 @@
 -257230	11990268			
 -257211	11991236			
 -257094	11905796			
--257091	11903738			
--256846	11905053			
+-257091	11903738	Masjid Darul Falah		
+-256846	11905053	Masjid Pure		
 -256536	11992218			
 -256408	11903792			
 -256403	11908779			
@@ -75,6 +80,7 @@
 -248607	11911645			
 -248489	11910577			
 -248385	11911889			
+-248159	11912845	Masjid Asshalihin		Jl. Poros Majene - Mamuju No.18، Mamuju
 -247782	11912661			
 -247690	11914527			
 -247195	11914943			
@@ -101,12 +107,16 @@
 -238768	11917360			
 -238257	11918270			
 -236799	11913861			
+-235827	11924569	Masjid Al-Muttaqin Kalonding		Mamuju
 -234273	11917066			
 -234132	11993441			
 -234122	11913261			
 -234096	11916781			
--233987	11917350			
+-233987	11917350	Masjid Raya Al-Quba		
+-233982	11917464	Masjid Besar Al-Quba Bunde		Jl. Ki Hajar Dewantara no. 1, Desa Bunde, Kecamatan Sampaga، Mamuju
+-233521	11922772	Masjid Nurul Amin		Mamuju
 -233491	11917401			
+-232839	11919606	Masjid Babul Ilmi		Mamuju
 -232515	11917426			
 -231724	11915307			
 -231247	11914420			
@@ -119,11 +129,13 @@
 -228314	11917918			
 -228128	11917946			
 -227849	11988673	Masjid Dakwah Turong		
+-227230	11922821	Masjid Darul Fallah		Kp Baru. Desa Kuo، Kaluku
 -227014	11989039	Masjid Raya Eno Seko		
 -226411	11918309			
 -226235	11914037			
 -225636	11914481			
 -223872	11917723			
+-223451	11919594	Masjid Nurul Hijra		Jalan Poros Mamuju-Palu
 -223432	11916929			
 -222958	11915337			
 -222646	11916658			
@@ -140,22 +152,25 @@
 -214353	11924637			
 -214212	11936717			
 -213956	11922399			
+-213559	11919080	Masjid Syahruhidayah Kire		Dusun Kire Selatan Desa Kire Kec Budong - Budong Mamuju Tengah، Kire
 -212569	11924940			
--211504	11936240			
+-211504	11936240	Masjid Markabul Jannah		
 -210856	11937583			
 -209384	11926796			
 -209264	11922120			
--209259	11923986			
+-209259	11923986	Masjid Al-Hidayah Astra		
 -209147	11927764			
--209016	11934687			
+-209016	11934687	Baitul Aminin Mosque		
 -208743	11923572			
 -208668	11928358			
--207890	11929136			
+-208230	11919650	Masjid Nur Hidayah		Unnamed Road، Mamuju Tengah
+-207890	11929136	Masjid Al-Ikhwan		
 -207207	11936748			
 -207098	11928611			
--206874	11928511			
+-206874	11928511	Masjid Raya Nurul Hidayah		
 -206645	11928288			
 -206566	11920351			
+-206553	11928078	Masjid Fhatur Al Mukarram Al Shiddiq		Jl. Sikoci, Lorong IV, Topoyo, Mamuju Tengah.، Mamuju Tengah
 -206183	11928718	Masjid Al Ikhlas		
 -205999	11928027			
 -205694	11920676			

@@ -11,6 +11,7 @@
 3922843	3738738			
 3923201	3737966			
 3923253	3738935			
+3923363	3739072	Kangal Berat Camii		Kangal
 3923541	3739142	Abdurrahman Paşa Camii		
 3923744	3740409			
 3923753	3738958			
@@ -50,9 +51,11 @@
 3968279	3730499			
 3969484	3742277			
 3969497	3716661			
-3970314	3701787			
+3970314	3701787	Ethem Sarılar Camii		
 3970360	3703049	İlahiyat Fakültesi Camii		
 3971157	3702813	Üniversite Cami		Sivas
+3972184	3700814	Eylül Sanayi Camii		Sivas
+3972326	3704375	Sivas Mahmud Esad Coşan Camii		Kardeşler، Sivas
 3972697	3705417			
 3972766	3785808			Korkut Köyü Camii
 3972804	3700647			
@@ -67,17 +70,19 @@
 3974143	3700055	Hayır Severler Cami		
 3974168	3703730	Asr-ı Saadet Cami		
 3974202	3702278	İmaret Cami		Sivas
-3974241	3703103			
+3974241	3703103	Ataman Camii		
 3974249	3700962	Atölye Camii		
 3974269	3703499	Hacı Mehmet Arslan Camii		
 3974316	3701625	Hafız Mehmet Altuntaş Cami		
 3974344	3700282	Rasathane Cami		
 3974369	3701508	Kale Ardı Kerim Çavuş Camii		
 3974375	3701810	Üçlerbeyserçeli Cami		
+3974385	3702235	Dikilitaş Camii		Sivas
 3974399	3701089	Selim Ağa Cami		Sivas
 3974426	3704138	Sancak Camii		
 3974480	3702601			
 3974515	3701960	Çukurpınar Camii		
+3974532	3702364	Seren Camii Halıları		PULUR MAHALLESİ KEMALEDDİN İBNİ HÜMAM CADDESİ GÜVENDİLER SİTESİ ALTI NO 1، Sivas
 3974579	3704408	H.Yusuf Yörükoğlu Camii		
 3974602	3700218			
 3974631	3701890	Örtmeli Camii		
@@ -88,7 +93,8 @@
 3974751	3700794			
 3974754	3703724			
 3974772	3702744	Şehitler Cami		
-3974826	3701035			
+3974826	3701035	Sofu Yusuf Camii		
+3974837	3701151	Mehmetpaşa Camii		Sivas
 3974839	3701914	Yeni Cami		
 3974868	3704228	Beyazıt Cami		Sivas
 3974876	3701805	Hoca İmam Camii		Sirer Caddesi، Sivas
@@ -107,6 +113,7 @@
 3975120	3703127	Bulut Camii		
 3975123	3726557			
 3975156	3701282	Sivas Merkez Camii		
+3975176	3700130	Karainci Camii		58-4. Sk. No:37، Sivas
 3975196	3704802	İhramcızade Hanımın Camii		
 3975197	3704348	Uhud Cami		
 3975223	3700295	Mustafa Kütükde Camii		39-21. Sokak، Sivas
@@ -120,7 +127,7 @@
 3975401	3701461	Yemenlioğlu Camii		
 3975417	3700962	Abadan Cami		
 3975421	3700559	Yıldırım Beyazıt Cami		
-3975458	3700169			
+3975458	3700169	Sivas Selimiye Camii		
 3975458	3702043	Çatalpınar Cami		
 3975478	3702356	Kazancılar Camii		
 3975479	3702613			
@@ -128,9 +135,9 @@
 3975536	3704048	Merhum Ahmet Emmioğlu Cami		
 3975537	3705435	Furkan Camii		
 3975549	3703507			
-3975565	3704362			
+3975565	3704362	Bilali Habeşi Camii		
 3975590	3705016	Azizoğulları Camii		
-3975693	3701254			
+3975693	3701254	Sivas Mevlana Camii		
 3975737	3703316	Yukarı Tekke Cami		
 3975751	3702433	Alibaba Camii		
 3975753	3701944			
@@ -145,11 +152,12 @@
 3976031	3705539	Regaip Camii		
 3976108	3702744			
 3976196	3701046			
-3976306	3705752			
+3976306	3705752	Hz. Omar Mosque		
 3976411	3701172			
 3976455	3704621			
 3976517	3702341	Çukur Tarla Camii		
 3976543	3703065	Selimbey Camii		
+3976556	3704195	Sivas Ayyıldız camii		Sivas
 3976567	3706242	Şemsi Sivasi Camii		
 3976705	3702618	Alibaba Seyran Camii		
 3976727	3704332	Ayyıldız Camii		
@@ -162,7 +170,7 @@
 3977571	3702864	Hacı Hasan Camii		
 3977895	3706694			
 3977912	3707100			
-3978617	3708685			OSB 4. Cadde، Sivas
+3978617	3708685	Organize Camii		OSB 4. Cadde، Sivas
 3979324	3705371			
 3980080	3799910			
 3980181	3721394			
@@ -184,10 +192,12 @@
 3986910	3756244			
 3987578	3715292			
 3987782	3741574			
+3988471	3772710	Zara Sanayi Camii		39°53'05. 37°43'37., Atatürk Blv. No:5، Zara
 3988788	3774162	140 Evler Cami		
 3989028	3774730			
 3989421	3775244			
-3989428	3775831			
+3989428	3775831	Mehmet Akif Ersoy camii		
+3989493	3776422	Karşıya Camii		Karşıyaka Mah، Zara
 3989782	3775681	Zaralızâde Mehmet Paşa Camii		
 3990011	3776005	Zara Merkez Yeni Cami		Zara/Sivas
 3990461	3743128			
@@ -202,7 +212,7 @@
 3995263	3760177			
 3995537	3753687			
 3996235	3754749			
-3997581	3768938			
+3997581	3768938	Kurucaabat Köyü Camii		
 3997657	3764097			
 3998141	3757833			
 3998148	3772694			

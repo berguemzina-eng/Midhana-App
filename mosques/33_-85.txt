@@ -1,12 +1,64 @@
+3325343	-8427362	Masjid Fataran-Nas		701 Randall St، Griffin
+3339801	-8473627	Islamic Center of Coweta County, ICCC.		80 Newnan Station Dr، Newnan
 3344254	-8454073	Ismaili Jamatkhana - Atlanta South		
+3351185	-8443136	DARUL HADITH MASJID Inc.		101 Kenwood Rd، Fayetteville
+3356368	-8423463	Henry County Islamic Center		625 E Atlanta Rd، Stockbridge
+3357354	-8436821	Masjid Bilal Ibn Rabaah		696 Mt Zion Rd، Jonesboro
+3359038	-8444132	Masjid Al Ihsaan		1585 E Fayetteville Rd، Riverdale
+3359793	-8446901	Masjid TAQWA Community Center		5780 Old National Hwy، Atlanta
+3360790	-8443367	Masjid Badrudeen Inc.		1350 Crystal Lake Rd، Atlanta
+3361583	-8445502	Masjid Ibn Abbas		2051 Godby Rd #20، College Park
+3365814	-8401018	Masjid As-Siddiq of Conyers		1116 Old Covington Hwy SE، Conyers
+3366669	-8444443	Masjid Al-Bayyinah		3270 E Main St، College Park
+3366978	-8437411	Masjid Ash-Shura		3095 Jonesboro Rd SE، Atlanta
+3367739	-8444379	Masjid Sidq wa-Ikhlas Atlanta		1677 Dorsey Ave، East Point
+3368983	-8450480	Muhammad's Mosque		3462 Campbellton Rd SW، Atlanta
+3369382	-8469798	Masjid As-Siddiq		4055 Anneewakee Rd، Douglasville
+3369461	-8440917	Muhammad Mosque #15		2175 Metropolitan Pkwy SW، Atlanta
+3369840	-8448207	Masjid Salam		2860 Campbellton Rd SW، Atlanta
 3371420	-8437179	Masjid Al-Quran		McDonough Boulevard Southeast، Atlanta
 3372368	-8438848	Masjid Al-Mu'minun		Hank Aaron Drive Southwest، Atlanta
+3373260	-8421365	Masjid Al Madinah		1964 Wesley Chapel Rd، Decatur
+3373286	-8444083	Ar-rahman Islamic Center		1631 Westhaven Dr SW، Atlanta
+3373694	-8431531	Masjid Muhammad No 15		735 Fayetteville Rd SE، Atlanta
 3373864	-8431075	Atlanta Masjid of Al Islam		
+3374026	-8442491	West End Community Masjid of Atlanta		547 W End Pl SW، Atlanta
+3374242	-8442691	West End Islamic Center		1193 Lucile Ave SW، Atlanta
+3374592	-8413285	Masjid An Nur		1996 S Stone Mountain Lithonia Rd، Lithonia
 3375180	-8439349	5 Points Islamic Center (Masjid Jami Islamic Center)		Broad Street Southwest، Atlanta
+3376393	-8445634	Masjid Ibaadullah		2079 Joseph E Boone Blvd NW، Atlanta
+3377588	-8415982	Mahdavia Islamic Center		5587 Southland Dr، Stone Mountain
+3377928	-8420289	Masjid Assunnah & Dawah Center		4565 Elam Rd، Stone Mountain
 3378583	-8440154	Al-Farooq Masjid of Atlanta		14th Street Northwest، Atlanta
 3379740	-8427836	Ismaili Jamat Khana		Carriage Place Court، Scottdale
+3380051	-8421994	Masjid Rahman Islamic Center		775 Rays Rd، Stone Mountain
+3380102	-8419947	Masjid At Tawheed Stone Mountain GA		5848 Memorial Dr، Stone Mountain
+3380135	-8423765	Masjid Al-Momineen		837 N Indian Creek Dr in the، Clarkston
+3380771	-8418768	Masjid Muad		Stone Mountain
+3381545	-8456529	Masjid Qubaa Mableton		373 Veterans Memorial Hwy SW، Mableton
+3382555	-8412241	Masjid Fatimah		1836 Rockbridge Rd، Stone Mountain
+3383466	-8403312	Darul Huda Masjid		2755 Centerville Hwy، Snellville
+3384225	-8432342	Masjid Abu Bakr		1775 Briarwood Rd NE، Brookhaven
+3384237	-8415104	Masjid An Nur		1996 Stone Mountain Lithonia Rd، Lithonia
+3384843	-8421749	Masjid Salman Al Farsi		2187 Fellowship Rd، Tucker
+3388310	-8450053	Al Iman Masjid		1820 Spring Rd SE، Smyrna
+3389514	-8414521	Al-Rasoul Masjid & Center		476 Hillcrest Rd NW، Lilburn
+3389864	-8416057	Masjid Abdullah		805 Dickens Rd NW، Lilburn
 3389909	-8417005	Masjid Omar Bin Abdul Aziz Mosque		Harbins Road، Lilburn
+3390257	-8412569	NASFAT Atlanta Masjid		432 Dogwood Dr NW، Lilburn
+3390319	-8480090	Islamic Center of Paulding County		481 Butler Industrial Dr، Dallas
 3390412	-8415513	Faizan-e-Madinah		
+3390961	-8412909	Masjid Imam Ali		675 Beaver Ruin Rd، Lilburn
+3391603	-8420541	Al-Madinah Masjid of North Atlanta		6014 Goshen Springs Rd، Norcross
+3391905	-8427804	Masjid Attaqwa		2674 Woodwin Rd، Atlanta
+3392370	-8449244	Al-Athar Mosque		1180 Franklin Gateway SE، Marietta
+3392482	-8431046	Masjid Uthman Dunwoody		11 Dunwoody Park Suite 165، Dunwoody
+3392719	-8406181	Masjid Nasrullah		2399 Lawrenceville Hwy Ste 4، Lawrenceville
+3392913	-8456789	Al-Hedaya Masjid		968 Powder Springs St SW، Marietta
 3393134	-8416700	Bait-ul-Ata Mosque		Willow Trail Parkway، Norcross
+3393267	-8409650	Darus Salam Masjid LLC		3122 Cruse Rd، Lawrenceville
+3393594	-8425993	Hassanyn Islamic Center		6991 Peachtree Industrial Blvd NW، Peachtree Corners
+3393623	-8462878	Masjid Al-Furqan WCIC		3861 Ernest W Barrett Pkwy SW، Marietta
 3394114	-8401575	IC-NUR		Lawrenceville Highway، Lawrenceville
+3397852	-8448696	East Cobb Islamic Center		1111 Braswell Rd، Marietta
 3398935	-8435053	Zainabia Islamic Center		Hope Road، Atlanta

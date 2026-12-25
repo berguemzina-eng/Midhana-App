@@ -10,8 +10,10 @@
 2501272	9000384	Hazrat Shahjalal (Rah.) Jame Mosque		
 2501346	9000720	Kasba Shahi Jame Masjid		
 2501360	9001644	"Lahiri Kachari Masjid, Mosque"		
+2501371	9001734	মসজিদে রাহমাতুল্লিল আলামীন		Murshidpur Dorbar Sharif، শ্রীপুর
 2501485	9001405	Kharampur Jame Mosque		
 2501604	9001736	S.R. Office Jame Masjid		
+2501609	9000922	মডেল মসজিদ, চাপাতলী, শেরপুর		Chapatoli (Kharampur-Chapatoli Road, Near Upazila Parishad)، শ্রীপুর
 2501610	9000542	Zilla Parishad Jame Mosque Eidgah Ground (Chapatali Eidgah Ground)		
 2501613	9001574	Terabazar Jame Masjid		
 2501771	9001469	"Noy Ani Bazar Jame Mosque, Mosque"		
@@ -20,6 +22,7 @@
 2501859	9002852	"Baggari Jame Masjid, Mosque"		
 2501878	9002630	"Babar Ali Jama Masjid, Mosque"		
 2501921	9003068	"Idrisia Kamil Madrasa Jame Masjid, Mosque"		
+2501949	9001492	Maishaheba Jame Mosque, Sherpur		শ্রীপুর
 2502023	9001294	"Mai Saheba Jame Masjid, Mosque"		
 2502098	9001296	"Sherpur Government College Mosque, Mosque"		
 2502130	9003429	"Shekhhati Bazar Jame Masjid, Mosque"		
@@ -29,6 +32,7 @@
 2502221	9003284	"Khandaker Bari Jame Masjid, Mosque"		
 2502222	9001542	"Subhania Shahi Jame Masjid, Mosque"		
 2502304	9000871	"Dhandhnia Nayabari Jame Masjid, Mosque"		
+2502306	9000540	মাইসাহেবা মসজিদ		শ্রীপুর
 2502324	9034783	"Nagla Bazar Mosjid, Mosque"		
 2502345	9017046	"Taltala Bazar Jame Masjid, Mosque"		
 2502432	9001761	"Truck Stand Jame Mosque, Mosque"		
@@ -45,6 +49,7 @@
 2502859	9005454	Ramkhila Haji Bari Jame Masjid		
 2502908	9003880	Kamaria Jame Masjid		
 2502924	9004424	"Ganai Momina Kanda Old Jame Masjid, Mosque"		
+2502938	9011351	পাঞ্জরভাঙ্গা মধ্যেপাড়া জামে মসজিদ		Sherpur، Sherpur
 2503009	9001535	"Sherpur Gonopurto Bivag Jame Mosjid, Mosque"		
 2503022	9001412	"Hafejia Jame Masjid, Mosque"		
 2503027	9004781	"Ganai Momina Kanda Purbapara Jame Masjid, Mosque"		
@@ -109,6 +114,7 @@
 2509661	9018843	"Ansar Mosque, Mosque"		
 2509828	9022575	"25.098310, 90.225783"		
 2509899	9025184	Baitus Salam Jame Mosque		
+2510224	9078821	নাজিরপুর বাজার বাইতুল মামুর জামে মসজিদ		নাজিরপুর، Chenni
 2510247	9026119	"Noor Jame Mosque & Adarsh ​​Forkaniya Madrasa, Mosque"		
 2510260	9016220	"Saifullah Jame Masjid Ranigaon, Mosque"		
 2510372	9045154	Munshirhat Hanafi mosque মুন্সীরহাট কেন্দ্রীয় জামে মসজিদ		
@@ -235,3 +241,6 @@
 2521281	9012074	"Gardkuna Bazaar Jame Masjid, Mosque"		
 2521555	9008386	"Rangtia Bazar Jame Mosque, Mosque"		
 2521564	9011843	"Baitul Jannat Jame Masjid, Mosque"		
+2586282	9008311	Chibinang Jame Masjid		Chibinang، Selsella
+2592218	9063279	Mendipathar Jama Masjid		Mendipathar-Mendi Krishnai Rd، Matia
+2592538	9063784	Nayapara Jama Masjid		Bherbari - Horinkata Rd، Matia

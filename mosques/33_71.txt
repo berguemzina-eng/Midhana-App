@@ -23,6 +23,7 @@
 3352151	7144638			
 3355542	7144837	Khatak colony masjid		
 3355619	7150190	MASJID		
+3355688	7145753	Masjid Quba		Noor Elahi Colony, Bannu Rd، تحصیل کوہاٹ
 3356357	7147339	Kohat Markaz		
 3356546	7189859			
 3357739	7144721			
@@ -34,14 +35,19 @@
 3359806	7145732			
 3359820	7128216	Masjid Ali ibne Abi Talib sherkot		Sherkot
 3360065	7128311	Masjid wa Imam Bargah		
+3360135	7146358	Jamia Madni Masjid		house no:51 G, Near house Street 3، تحصیل کوہاٹ
 3360165	7129492			
 3360167	7129121			Sherkot
 3360199	7127847	Masjid Gul Abad Ghari Allah Yar Khan Sherkot		
+3360244	7145910	Sector 4 Mosque Masjid Taqwa KDA Kohat		KDA، تحصیل کوہاٹ
 3360441	7124468			
 3360458	7129843			
 3360560	7129218	Mosque and Ziarat Sheikh Yousaf		
+3360639	7146633	Neela Gumbad Masjid		Sector 6, KDA 1, Kohat, Khyber Pakhtoonkhwa، تحصیل کوہاٹ
 3360755	7145571			
+3360813	7146810	Masjid Abuzar Ghafari		KDA، تحصیل کوہاٹ
 3361008	7124816	Al Asar Mosque		Usterzai Payan Kohat
+3361206	7146939	Jamia Masjid Usman Ghani		KDA، تحصیل کوہاٹ
 3361547	7129323			
 3361570	7128856	Syed Khan Malak Masjid		Khadizai
 3361622	7128967	Imam Zain ul Abiden Mosque		
@@ -65,6 +71,7 @@
 3380337	7162262			
 3383998	7183154	داور آباد مسجد		
 3387452	7156208	Akhund Momin MAsjid		
+3387700	7183836	Masjid Shaheed Gulab Rahman		Shahkot payan road
 3388116	7120601			
 3389628	7187582	bara jumat (Main masjig)		
 3389744	7187630	bara Jumat (old Masjid)		
@@ -86,6 +93,7 @@
 3395954	7143593	Masjid Nimra		
 3395984	7158363	Inqilab Rd Jumaat		
 3396147	7142590	Masjid Allahu Akbar		"Street 4, Sector E4 Phase 7 Hayatabad, Peshawar, Khyber Pakhtunkhwa, Pakistan"
+3396316	7143248	Abu Zar Ghaffari Masjid Phase 6		Sector F9 Phase 6 Hayat Abad
 3396405	7149983			
 3396454	7143187	Masjid Khulafa i Rashideen		
 3396533	7141120	Madrassa Farooqia Shah Kas		Shah Kas
@@ -142,7 +150,9 @@
 3399724	7142478	Madrassa Junaidayya Ghafoorayya		
 3399739	7148872	Spin Jumat		
 3399750	7148483	KTH Masjid		
+3399826	7156277	جامعه اسلاميه دارالعلوم سرحد Jamia Islamia Darul uloomi Sarhad		Beron Asia Gate Peshawar، Pakistan
 3399846	7190403	Qamar Khel Juma'at		
+3399864	7153404	Darwish Mosque		Darwesh Mosque، Peshawar Cantonment
 3399874	7157463	دتقوى		
 3399930	7156105	Mir Ahmad Shah		
 3399980	7156008	مسجد بلال		

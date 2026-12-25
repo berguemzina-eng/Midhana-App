@@ -1,27 +1,97 @@
+911633	7841811	Masjid Narippaiyur		Narippaiyur Road, Narippaiyur، Kadaladi
 914344	7850467	Oppilan Pallivasal Mosque		
+914624	7853161	Masjid T Mariyur		T Mariyur Road, T Mariyur، Kadaladi
+916424	7864505	Masjid Valinokkam		Valinokkam Road, Valinokkam، Kadaladi
 920781	7870977	Ervadi Jumah Masjid		
 920805	7871019	Nalla Ibrahim Bava Dargah		
 920844	7871002	Ervadi Dargah		
+921051	7856747	Masjid Keela Selvaur		Keelaselvaur Road, Keelaselvaur، Kadaladi
+922249	7870805	AR Rayyaan Masjid		Kadaladi
+922953	7878594	Old Jumma Masjid		Kilakarai، Ramanathapuram Sub-District
+923250	7878252	South Street Jumma Masjid		Ramanathapuram Sub-District
+923252	7813208	Al Amin Masjid		puthupallivasal street، Vilathikulam
+923292	7878434	Masjidul Manbaee		Ramanathapuram Sub-District
+923414	7878063	Masjid Al Aksa		Ramanathapuram Sub-District
 924079	7876058	MSEC Boys Mosque		
+924789	7864241	Masjid Sikkal		Sikkal Road, Sikkal، Kadaladi
+924916	7866814	Masjid Idambdal		Idambdal Road, Idambdal، Kadaladi
 925315	7881205	Kaanjirankudi Jumma Mosque		
+926881	7890321	Al Masjidul Falah		New Mosque Street، Ramanathapuram Sub-District
+927200	7891243	Masjid A Taqua		Ramanathapuram Sub-District
+927823	7899445	Jaami'aah Masjid		8/30, North St، Ramanathapuram Sub-District
+927824	7899535	Jamia Masjid, Pudumadam		Ramanathapuram Sub-District
+928450	7888373	Jamaithe Islami Masjid		Vannangundu Road, Vannangundu، Ramanathapuram Sub-District
+929230	7892199	Masjid Regunathapuram		Regunathapuram Road, Regunathapuram، Ramanathapuram Sub-District
+931463	7831395	Masjid Poolangal		Poolangal Road, Poolangal، Aruppukkottai Sub-District
+932770	7886201	Al Masjidul Hannan Mosque-Therkutharavai		Ramanathapuram
+933714	7891906	Valuthoor Jamia Masjid		Valuthoor Main Street, Valuthoor، Ramanathapuram Sub-District
+933754	7892491	Valuthoor Grand Jamiya Masjid		Ramanathapuram Sub-District
+933824	7888667	Vani Jamia Masjid		Sattakulam
+934378	7899227	Aattrankarai Jumma Mosque		Ramanathapuram
+935443	7884465	Sakkarakottai Mosque		Ramanathapuram
+935772	7896501	Alagankulam Jamiah Masjid		Ramanathapuram Sub-District
+935955	7883789	Central Masjid and Islamic Center		Ramanathapuram
+936339	7883946	Meenkara Street Mosque		Durai Raja Chattram Street، Ramanathapuram
+936582	7884160	Periya Muhallam Colombu Aalim Jumma Masjid		Pallivasal St، Ramanathapuram
+936748	7894922	Masjid Panaikulam		Panaikulam Road, Panaikulam، Ramanathapuram Sub-District
+936872	7894934	Jummah Masjid Panaikulam		Panaikulam، Ramanathapuram Sub-District
+937363	7884478	Deenagar Masjid		Ramanathapuram
+938370	7893852	Masjid Al Jaamia		Ramanathapuram Sub-District
 940837	7875844			
+940854	7870934	Bogalur Jumma Masjid		2/71, Kamankottai - Bogalur Road، Paramakudi
+942067	7863204	Masjid Kolundurai		Kolundurai Road, Kolundurai، Paramakudi
+942819	7890977	Al Masjidur Rayan Jumma Masjid		Rice Mill St، Ramanathapuram Sub-District
+942839	7889885	Jennathul Firthouse Jumma Masjid		Ramanathapuram Sub-District
 944166	7843910	Abiramam Periya Pallivasal		
 944300	7844213	Uppoorani Masjid		
 944642	7844427	Natham Oor Pallivasal		Natham
 944743	7844735	Kinamathu Islam (Thidal) Pallivasal		Natham
-947214	7889645			
+947214	7889645	Masjid Thaqwa		
+951478	7809602	Mosque		Aruppukkottai
 951536	7809446	Masjid		
+953327	7860271	Makka Masjid Tamkuhiraj		Paramakudi
+954397	7891853	Sahaer Masjid Thiruppalaikudi		Thiruppalaikudi Road, Thiruppalaikudi، Tiruvadanai
+954588	7891621	Mohammed Uloom Masjid		Thiruppalaikudi Road, Thiruppalaikudi، Tiruvadanai
+956307	7885992	Hijubule Darga Masjid Sholandur		Sholandur Road, Sholandur، Tiruvadanai
+958657	7845403	Parthibanur Jamia Masjid		PARTHINABUR MASJITH, SH 47، Paramakudi
+959239	7845447	Makka Masjid Muslim Paralai		Parthibanur
 962599	7862304	melapallivasal		melapallivasal street، Ilayangudi
 962834	7862722	INPT mosque		
+963096	7862857	Hanafi Jamaath Masjid		SH 28، Ilayangudi
+963409	7884409	RS Mangalam Masjid		Aligar Salai، Tiruvadanai
+973011	7877559	Anandur jumma masjid		Post Office St، Tiruvadanai
 973135	7877532			
+975787	7853957	Masjid Satharasankottai		Satharasankottai Road, Satharasankottai، Sivaganga Sub-District
+982050	7826815	Syed Ismail Avuliya Masjid, Thiruppuvanam Pudur		Pallivasal Street, 66, Madurai - Rameswaram Hwy، Manamadurai
+984624	7848662	Walaja Nawab Jummah Masjid		Sivaganga
+984746	7886338	Masjid Puliyal		Karaikudu To Rameshwaram Road, Puliyal، Devakottai
 985604	7811823			
+987440	7818889	Silaiman Mosque		Madurai South Sub-District
+989621	7805958	Vilachery Juma Masjid		Madurai
+989902	7811823	Jannathul Firdous Jumma Masjid		463, Vallalar Street، Madurai
 990269	7811219			
 991034	7813394	East Madurai Mosque		
+991220	7811972	South Gate Mosque		Chinnakkadai Street، Madurai
 991275	7811426	Kazimar Big Mosque		
 991593	7811299	கட்ரா பாளையும் அக்சா பள்ளி		
 991604	7810330	Masjid Al Ansar Markaz Mosque		
 991822	7811191	டவுண் ஹால் ரோடு பள்ளிவாசல்		
 992033	7809695	Masjid AL Bilal SS Colony Mosque		
+992064	7810408	Jamath Mosque		Ansari Nagar 5th Street، Madurai
+992141	7812666	Karimsha Mosque		Munichalai Main Road، Madurai
 992304	7815761			
+992380	7812503	Sungam Palli Mosque		Madurai
 992782	7815953			
-995733	7818764			
+992941	7809629	Etika mosque		NH-49، Madurai
+992986	7812896	Masjid Gorippalayam PMM Jamath Mosque		Pallivasal St، Madurai
+993181	7814327	Masjid Sulaiman K.K. Nagar Mosque		KK Nagar Main Rd، Madurai
+993587	7812140	Sellur New Mosque Muslim Jamaath		Ahimsapuram Mela Street Extension، Madurai
+993869	7894361	Masjid Kannangudi		Kannangudi To Devakottai Road, Kannangudi، Devakottai
+994641	7815659	Mattuthavani Masjid		Madurai
+994972	7813897	Masjid DRO Colony Mosque		DRO Colony Main Rd، Madurai
+995147	7814479	K Pudhur Masjid		35 4th Street، Madurai
+995442	7808746	Jamie ASR Masjid		Dindigul Road، Madurai
+995635	7815230	Masjid Munawwarah		Masjid Al Karim, Alagar Kovil Main Rd، Madurai
+995733	7818764	Otthakadai Mosque		
+997763	7813288	Thiruppalai Masjid		Pallivasal Street، Madurai
+997947	7814662	Poriyalar Nagar Masjid		8th Cross Street، Madurai

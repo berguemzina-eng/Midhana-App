@@ -1,12 +1,14 @@
 105486	12864669			
 107297	12858853			
+108773	12816146	Masjid Fastabiqul Khairat		Halmahera Timur
+108978	12812894	Masjid Cemara Jaya		Halmahera Timur
 109473	12818318			
-109785	12818863			
+109785	12818863	Masjid Nurul Fajri		
 110034	12819720			
 112033	12820244			
 112068	12820631			
 112123	12813735			
-112586	12820595			
+112586	12820595	Masjid Raya Nur Jannah		
 114768	12818964			
 114861	12821654			
 116071	12821581			
@@ -21,9 +23,14 @@
 138723	12872127			
 152059	12841355			
 153923	12850242			
-172031	12800738			
-172592	12800991			
+171874	12801205	Masjid Al-Muhajirin		Jl. Kampung Baru، Halmahera Utara
+172031	12800738	Masjid Nurul Yaqin		
+172460	12801269	Masjid At-Taqwa Dufa-Dufa Tobelo		Dufa-Dufa Pantai، Halmahera Utara
+172494	12800568	Masjid Alhikmah Karianga		Jalan Lapangan Karianga، Kecamatan Tobelo
+172592	12800991	Masjid Raya Tobelo		
+172603	12800842	Masjid Nurul Fajri		Halmahera Utara
 172821	12801001	Jami		
+173221	12800787	Masjid An Nur		Halmahera Utara
 174174	12800268			
 176896	12801332			
 177178	12800913			

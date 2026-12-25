@@ -1,5 +1,5 @@
 612505	8112238			
-613059	8112661			
+613059	8112661	New mosque		
 641614	8133533	Khizar Thakkiya		
 682956	8182653	Pasarichenai Bathriya mosqe		
 683234	8182409	Ishraq School Mosque		ISHRAQ SCHOOL ROAD، Ulla
@@ -23,5 +23,6 @@
 696914	8107139	Rockhill Mosque		
 698407	8106003	Zaviya Mosque		
 698936	8105990	Badulla Jumma Masjid		Badulla
+698972	8105404	Badulla Grand Mosque - Masjid		Hunukotuwa Rd, Badulla، Badulla
 699279	8105401			
 699307	8106359	Badulupitiya Mosque		Badulla

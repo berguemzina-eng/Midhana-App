@@ -2,7 +2,7 @@
 612643	121332			
 612647	122264	Mosquée Alhouda		
 613406	120606	Mosquée Boka		
-613420	122417			
+613420	122417	Mosquée centrale de Lomé		
 613481	122007			
 614066	124418			
 614227	120756	Mosquée Oluwa Sanum		
@@ -55,11 +55,12 @@
 619199	114648	Mosquée		
 619405	125688			
 619705	118884	Mosquée de Totsi		Avenue Pya، Lome
+619778	120287	Mosquee la Paix		Lomé
 619841	124812	Mosquée barana		
 619919	125195	Mosquée Habiboullah		
 620161	114617			
 620281	119312	Mosquée		
-620515	118905			
+620515	118905	Mosquée Bayor Moustapha		
 620697	123767			
 620716	117625	Mosquée Al Hamd		
 620829	147685	Mosqué d'Agbodrafo		

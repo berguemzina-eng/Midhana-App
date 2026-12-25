@@ -1,10 +1,15 @@
+635049	242319	Zango Mosquee, Cotonue,Benin Republic.		Cotonou
 635450	229625	Mosquée		
 635673	208239			
 635684	242649	Mosquée Zongo Cotonou		
+635692	239941	Cotonou À Cadjehoun Non Loin De La Mosquée		Cadjehoun، Cotonou
 635707	237660			
 635748	208301			
+635758	243008	Mosquee Centrale de Cotonou		Rue des Cheminots، Cotonou
+635780	242559	Zango Mosquee, Cotonue,Benin Republic.		Cotonou
 635805	207857			
 636005	243280	Mosqué centrale de Joncquet		
+636040	245636	Mosquée Oummi Wassilath Quartier Jak Apkapka Cotonou Benin		Apkapka Quartier Jak Cotonou، Cotonou
 636186	239793	MOSQUÉE CENTRALE DE CADJEHOUN		Avenue du Canada
 636220	247387			
 636226	245642	Mosquée Centrale		
@@ -14,7 +19,7 @@
 636473	252772			
 636503	241531	Mankandjoula		
 636514	241686			
-636656	248023			
+636656	248023	Mosquee Centrale Suru Lere		
 636732	243584			
 636743	252436			
 636792	248599			
@@ -28,6 +33,7 @@
 637240	241144	La Mosquée de l'Étoile		
 637293	245988	Mosqué Alahou latif		
 637430	248659			
+637511	245147	Mosquée Lom-Nava		Rue 1609، Cotonou
 637569	240904	Mosquée Centrale d'Agontikon		
 637657	244442			
 637674	247142	Mosquée centrale d'Avotrou		
@@ -50,6 +56,7 @@
 639093	254510	Ancien IDI EKPE		
 639105	229592	Petite Mosquée de Cocotomey-Fandji		
 639131	240040			
+639181	244244	Agbato Mosquee		Cotonou
 639193	235045	Mosquée centrale de Godomey		
 639204	254182			
 639319	254035	OHEIB Complexe islamique à Ekpe		
@@ -76,9 +83,11 @@
 646533	239237	Mosquée Guedevié		
 646691	268764	Mosquée Bokovi tokomey		
 646857	239951	Mosquée Ahmadya de Ganvié		
+647002	264697	Mosquée Chamsi-Deen Agbokou		Porto-Novo
 647174	262811	Grande Mosquée de Porto-Novo		
 647188	233848			
 647343	261328			
+647509	261814	Mosquée Oganla		Porto-Novo
 647564	263226			
 647807	268405	Mosquée		
 648232	241877			
@@ -126,9 +135,10 @@
 665121	261856			
 665815	262322			
 669632	298326			
-669822	298427			
+669822	298427	Ahmadhiya Mosque		
 680879	247431			
 682528	246965			
+689058	299965	Ahmadiyya Mosque		Ahmadiyya Mosque، Ilaro
 689242	262241	Mosquée centrale d'Ikpinlè		
 689309	261760			
 689722	262496			

@@ -1,4 +1,7 @@
+203128	10008376	Masjid Baiturrahman		Labuhanbatu Selatan
+205203	10062070	Masjid As-Saadah		Kabupaten Rokan HilirKubu Babussalam، Rokan Hilir
 205556	10014043	Masjid Agung		jl. tanjung medan، labuhanbatu selatan
+205716	10013895	Masjid Jamik Tanjung Medan		Jalan Tandan، Labuhanbatu Selatan
 206494	10008718	Masjid		
 207329	10007160	Masjid Nurul Ikhsan		
 207539	10006645	Masjid		
@@ -7,11 +10,32 @@
 208016	10009879	Masjid		
 208257	10007359	Masjid		
 208360	10009261	Masjid		
+208509	10007454	Masjid Shofwan		Dusun Lohsari 1
 208554	10008295	Masjid		
+209660	10083501	Masjid Muthmainnah		Jl. Lintas Bagansiapiapi - Ujung Tj.، Bangko
+210808	10082934	Masjid Khairunnas		Rokan Hilir
 212857	10081772			
+213728	10080977	Masjid Nurul Huda		Bangko
+214015	10081364	Musholla Al Muhajirin		Bagansiapiapi Jl. Lintas Bagansiapiapi - Ujung Tj.، Bangko
+214302	10081229	Masjid Al Kautsar		Jl. Kec.، Rokan Hilir
+214496	10080154	Masjid Al-Huda Bagansiapiapi		Jl. Satria Tangko، Rokan Hilir
 214499	10080887	Mesjid Muhammadiyah		
 214685	10080739	Mesjid Ar-Ridha		
 215628	10080951	Mesjid Raya Bagansiapiapi		
+215774	10081711	Musholla Al-Furqon		Jl. Bahagia Gang Al-Furqon، Rokan Hilir
+216013	10079099	Musholla Al-Barkah		Jl. Utama، Rokan Hilir
+216037	10080528	Masjid Muslimin		Rohil، Rokan Hilir
 216158	10080289	Mesjid Al Ikhlas Bagansiapiapi		
+217079	10081068	Taqwa Muhammadiyah Mosque		Jl. Pusara Hilir، Rokan Hilir
+221046	10021365	Masjid Nurul Huda		Purwo Sari, Labuhan Batu، Labuhanbatu
+232581	10005814	Masjid Tariqat Sidiqiyah		Jl. Kp. Baru No.II، Labuhanbatu
+235476	10011005	Masjid Jami Istiqomah		Labuhanbatu
+236002	10010326	Masjid Al-Hasanah		Jl. Sei Mambang No.Desa، Labuhanbatu
+242226	10008892	Masjid Nurus Solihin		Labuhanbatu
+243265	10015905	Masjid Al-Iman		Kompl Bukit Sawangan Indah 5, Babakan، Cinta Makmur
+245885	10033807	Masjid Baiturrahman Sei Sampai Niat Keph. Panipahan		Jalan Sei Sampai Niat، Rokan Hilir
 246656	10033843	Surau Taqwa		
+246909	10033984	Masjid raya		Rokan Hilir
 246919	10033596	Masjid An-Nur		
+256256	10014528	Masjid Jami Sungai Lumut		Jl. Besar Sungai Lumut, Dusun II Suka Damai, Desa، Labuhanbatu
+260499	10012654	Masjid Istiqamah		Labuhanbatu

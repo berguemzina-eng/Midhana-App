@@ -47,18 +47,22 @@
 950036	-1308632	Mosquée de Wondima		
 950211	-1310498	Mosquée de Kondekhouré		
 950549	-1370648			
+950664	-1371425	Mosquée Boulbinet		Rue Ka. 010، Conakry
+950883	-1371156	Mosquée Boulbinet		Rue Ka. 010، Conakry
 950898	-1370852	Mosquée Sénégalaise		
 950939	-1370533			
 951036	-1304261	Mosquée de Diforeyah		
 951137	-1371173			
 951150	-1370272			
+951198	-1370538	Mosquée Mohammed VI de Conakry		https://maps.app.goo.gl/3Ns6C56Bb3bwF6js7?g_st=ic، Conakry
 951229	-1369797			
-951693	-1370220			
+951693	-1370220	Grand Mosquée de Coronthie		
 951727	-1315827	Mosquée de Madina		
 951820	-1304257	Mosquée de Darakhouli		
 952014	-1313199	Mosquée de Souleymania		
 952286	-1369087	Internat Centre Islamique Tombo		
 952464	-1368441			
+952669	-1368214	Mosquée Coléah Rue Ma 002 178		Corniche Sud، Conakry
 952981	-1301818	Mosquée de Bassia centre		
 952987	-1368827			
 953027	-1314110	Mosquée de Sirakhataya		
@@ -77,6 +81,7 @@
 954460	-1328566			
 954574	-1312683	Mosquée de Salia		
 954630	-1366615			
+954688	-1365636	Mosquée de Touguiwondy		Rue Ma. 537، Conakry
 954730	-1367356			
 954745	-1366248	Mosquée de Boussoura		
 954771	-1367598			
@@ -92,6 +97,7 @@
 955115	-1303698	Mosquée de Salifouyah		
 955170	-1364722			
 955201	-1367205			
+955337	-1365143	Matam Mosquée		Rue Ma. 786، Conakry
 955540	-1364040			
 955640	-1363831			
 955651	-1365636			
@@ -103,8 +109,10 @@
 955943	-1365044			
 955993	-1364192			
 956031	-1364410	Heremakono		
+956046	-1365598	Hafia Mosquée		Conakry
 956071	-1364718			
 956291	-1366173			
+956371	-1366002	Hafia Mosquée		Conakry
 956441	-1362914	mosquée Général Lansana Conté		
 956480	-1365497			
 956485	-1364880			
@@ -117,6 +125,7 @@
 956753	-1361550			
 956763	-1363152			
 956807	-1365233			
+956852	-1363171	Mosquée Gbessia		Avenue Fidel Castro، Conakry
 956867	-1364133			
 956919	-1365568			
 956922	-1363808			
@@ -144,6 +153,7 @@
 958026	-1365788			
 958069	-1365505			
 958125	-1364614			
+958168	-1361776	Mosquée Behanzin		Conakry
 958172	-1363433			
 958185	-1360219			
 958187	-1365880			
@@ -175,6 +185,7 @@
 959147	-1360645			
 959268	-1364566			
 959398	-1362851			
+959645	-1363459	Grande Mosquée "Mohamed VI" d'Enta-Conakry		Enta-Sonfonia، Conakry
 959688	-1362826			
 959700	-1364257			
 959759	-1361910			
@@ -187,12 +198,14 @@
 960183	-1361398			
 960247	-1364631			
 960342	-1362665			
+960465	-1359751	Matoto Mosquée Fofana		Rue Ka. 086، Conakry
 960472	-1360880			
 960491	-1363297			
 960572	-1362955	Mosquée Diallo Samba		
 960586	-1359841	Mosquée Kondeboumyi		
 960595	-1363955			
 960815	-1359815			
+960815	-1359725	Matoto Mosquée Fofana		Rue Ka. 086، Conakry
 960857	-1359290			
 960868	-1360369			
 960906	-1364559			
@@ -238,7 +251,7 @@
 963269	-1362687			
 963290	-1357665	Mosquée Banque Mondiale		
 963418	-1359158			
-963420	-1360068			
+963420	-1360068	Mosquée Carrefour Canadien		
 963424	-1357095			
 963486	-1361902			
 963515	-1357852	Mosquée Maimounaya		
@@ -248,6 +261,7 @@
 963562	-1359737			
 963650	-1361377			
 963692	-1356128			
+963704	-1357713	Mosquée Imam Bobo de wanindara		Wanindara، Conakry
 963722	-1356405			
 963732	-1360671			
 963756	-1357535			
@@ -263,6 +277,7 @@
 964411	-1358520			
 964426	-1355494			
 964476	-1356550			
+964541	-1356368	Grande Mosquée "Mohamed VI" d'Enta-Conakry		Enta-Sonfonia، Conakry
 964579	-1355171			
 964619	-1354875			
 964626	-1360819			
@@ -353,6 +368,7 @@
 970730	-1349603			
 970786	-1349156			
 970854	-1350293			
+970924	-1344541	Mosquée de Kouroundou		Bentourayah-Maneah، Manéah
 970939	-1338362			
 970978	-1351196			
 971003	-1339459			
@@ -372,6 +388,7 @@
 972035	-1350312			
 972046	-1348027			
 972305	-1350224			
+972309	-1344824	Mosquée de Kouroundou		Bentourayah-Maneah، Manéah
 972313	-1347547			
 972383	-1344224			
 972442	-1345820			

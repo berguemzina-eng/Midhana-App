@@ -1,295 +1,584 @@
+600184	10203817	Masjid Padang Licin		Kampung Punggai
+600252	10218304	Masjid Mahmudi Mukim Kangkong Pasir Mas		kampung kangkong، Pasir Mas
+600280	10235433	Masjid Mukim Teratak Pulai		778, Jalan Teratak Pulai، Gunong
+600401	10201752	Masjid Gertak No 3		Rantau Panjang
+600405	10237019	Masjid Mukim Surau Bator		Kampung Surau Bator Jelawat Bachok Kelantan، Gunong
 600467	10230379	Masjid Asy-Syuhada		Melor
+600479	10201097	Masjid Al-Hidayah Wattaqwa		743, 3، Rantau Panjang
 600513	10200151	Masjid Al-Amin		
+600539	10217860	Masjid Mukim Kuala Kelar		
+600548	10200057	Masjid Al-Amin Taman Sri Rantau		TAMAN SRI RANTAU، Rantau Panjang
+600719	10217887	Masjid Tahfiz Al-Ayubi, Pulau Buih		Lot 684, Pulau Buih, Kangkong, Kelantan، Pasir Mas
+600727	10207948	Masjid Ihya' Ulumuddin		Persiaran Prima، Gual Periok
 600789	10227726			
 600836	10241295			
+600988	10210106	Masjid Mukim Lalang Pasir Mas		Kampung Kubang Dapat، Pasir Mas
 601049	10232982	Masjid Pauh Lima		
-601081	10236996			
+601081	10236996	Masjid Pekan Jelawat, Bachok		
 601124	10209578			
+601139	10237536	Masjid Gunong		Gunong، Gunong
 601200	10228832	Masjid Al-Muqarrabin		Jalan Kota Bharu – Kuala Terengganu، Kota Bharu
-601362	10210164			
-601387	10238523			
+601262	10211706	Surau Taman Megah Lagenda		Gual Periok
+601272	10211413	Masjid As-Safraa		Mukim Kepas, Apam, Daerah Gual Periok, 17000 Pasir Mas, Kelantan، Gual Periok
+601295	10220441	Masjid Mahmoodiah Dewan Beta		Jalan Dewan Beta، Beta
+601362	10210164	Masjid Lubok Jong		
+601387	10238523	Luqman Al-Hakim Mosque		
 601413	10231750	Masjid As-Salam Banggol		
-601477	10222780			
-601535	10216709			
+601454	10239789	Surau Kg Rekang Hulu		Kg Rekang، Bachok
+601477	10222780	Masjid Mukim Kor		
+601517	10215575	Masjid Kg Kelar,Pasir Mas		Kangkong
+601535	10216709	Masjid Kampung Kelar		
+601544	10237263	Masjid Mukim Kg Alor Ganu		PT853 Kg Alor Ganu Jelawat، Gunong
+601550	10223562	Masjid Al Mustaqim		Kampung Kor
+601550	10227794	Masjid Iktikaf ZB		Unnamed Road, 16450، Peringat
+601636	10238544	Masjid Kg Rusa		Kg Rusa، Banggu
 601662	10226469	Masjid Mukim Perol		
-601726	10240692			
+601726	10240692	Masjid Repek		
+601731	10228750	Masjid Baba & Mama Kg.Peringat		Jalan Pasir Puteh-Kota Bharu، Peringat
+601742	10224100	Masjid Mukim Batu 8		Jalan Kuala Krai، Kadok
 601748	10214350			
 601780	10200071			
 601783	10237238			
+601842	10230174	Masjid Mukim Padang Mokkan		Kampung Padang Mokkan، Peringat
 601843	10227850			
+601864	10214499	Masjid Lubok Tapah		Daerah Lemal
 601867	10217593	"Masjid Mukim Pengkalan Kubor, Salor"		
+602063	10241728	Masjid Mukim Kuala Melawi		Bachok
 602129	10225581	Masjid Jamek Ar-Rahman		Jalan Perol
-602142	10212194			
-602190	10228588			
-602225	10218638			
+602142	10212194	Masjid makmur lati		
+602162	10224310	Masjid Al-Junnah		Kampung Kukang، Kadok
+602178	10228881	Masjid Mukim Kampung Haji		Daerah Peringat, Kelantan، Peringat
+602190	10228588	Masjid Peringat		
+602201	10240208	Kompleks Masjid Al- Munawwarah		PT985 Lorong Pengkalan Che Senik Kampung Kemudi، Bachok
+602225	10218638	Masjid Mukim Padang Tengah		
 602233	10211837	Surau Al-Ikhlas		
+602241	10227126	Masjid Kg Tukul		Kg Tukul، Kota Bharu
+602291	10212081	Masjid Kampung Lati		Kuala Lemal
+602311	10233790	Masjid Mukim Chap		Masjid Mukim Chap,Bekelam Bachok Jalan Masjid، Beklam
 602345	10229183			
 602425	10240102			
+602487	10224115	Masjid Mukim Kamil Hassan		Masjid Mukim Kamil Hassan,Kampung Chabang Tiga Pendek، Pendek
+602523	10214366	Masjid Mukim Rong Chenok		Kuala Lemal
+602684	10239197	Masjid Ar Rahim Mukim Kuau		Kampung Kuau، Kampung Badak
 602692	10241160	Masjid Assaudatul Mughni		
 602731	10224113	Masjid Kampung Laut		
-602762	10214471			
+602762	10214471	Masjid Daudi		
+602769	10224580	Masjid Ibadus Solihin		Pendek
+602854	10224063	Masjid Nilam Puri		Kedai Mulong، Pendek
 602914	10240054	Masjid An-Nur Badak		
+602992	10214331	Masjid Lemal, Pasir Mas, Kelantan		Lemal، Kuala Lemal
 603020	10213091			
+603046	10217894	Masjid Salor		Salor pasir mas، Salor
 603052	10224050	Masjid Kedai Mulong		
 603090	10216844	Surau Caltex Sri Salor		
-603347	10225169			
-603402	10236561			
+603137	10226141	Masjid Aisyah Kg. Kubang Keranji		Lot 3600 Kg Kubang Keranji, Limbat، Limbat
+603142	10209415	Masjid Al Muttaqin Mukim Tasik Berangan		Tasek Berangan Repek, Gual Periok, Kelantan, Malaysia، Gual Periok
+603304	10234402	Masjid Safiah		Kg. Alor Pulai، Beklam
+603333	10213300	Masjid Tahfiz Ahmadiah At-taqwa(MATA)		Madrasah Tahfiz Ahmadiah At-Taqwa, Kg Rahmat Rantau Panjang، Rantau Panjang
+603347	10225169	Surau kedai Mulong		
+603354	10235113	Masjid Cherang Hangus		Beklam
+603402	10236561	Mosque Tualang Salak		
+603424	10221680	Masjid Beta Hilir		Pendek
+603458	10231424	Masjid Mukim Kelar		Banggu
 603467	10217415	"Masjid Kg. Gua, Salor"		
+603468	10223819	Masjid Ar-Rahman Kedai Mulong		Masjid Ar-Rahman، Pendek
 603478	10209223			
 603479	10230288	Masjid Seterpa		
 603539	10231683	Masjid Bukit Marak		
+603544	10213285	Masjid Kg. Kubang Panjang		Pasir Mas
+603595	10217957	Masjid Noor Aini Mukim Pasir Hor		Kampung Pasir Hor، Kota
 603610	10241261	Surau hijau		
 603650	10218123	Surau		
-603706	10228409			
-603750	10206891			
+603669	10209000	Masjid Mukim Tasek Berangan		6°02'12.0N 102°05'24., 3، Gual Periok
+603672	10231439	Masjid Al-I'ktisom, Panchor, Gunong.		Banggu
+603673	10233212	Masjid Nur Syafaat		Beklam
+603699	10223690	Masjid Ar Rahman Mukim Kor		Kampung Kor، Pendek
+603706	10228409	Masjid Al-Rahman		
+603750	10206891	Masjid Al Falah Kg To'Sangkut		
+603776	10234483	Masjid Kg Nangka Bekelam		Beklam
 603788	10240743	Surau Hijau Al Muttaqin		
-603791	10234266			
+603791	10234266	Masjid Jamek Kg Chap		
+603804	10219270	Masjid Nurul Huda		Bt 7 1/2 Kg Salor, Jalan Pasir Mas - Salor، Salor
 603851	10240828	Surau Purple Al Hidayah		
-603878	10223110			
+603860	10229088	Masjid Kg. Derdap		4138, Jalan Kampung Derdap، Limbat
+603878	10223110	Surau Kampung Binjai		
 603951	10219650	Surau		Jalan Pasir Mas - Salor، Kota Bharu
 603993	10215051	Masjid Seberang Pasir Mas		
+603998	10213207	Masjid Ismailiah Mukim Kubang Terap		Pasir Mas
+604027	10219698	Masjid Dhuyufur Rahman Mukim Padang Chenok		Kampung Gua Salor، Salor
 604028	10219349	Madrasah Jerulong		Lorong Madrasah Jerulong، "Kota Bharu, Kelantan"
 604100	10219806	Madrasah Pohon Sagu & Tahfiz (Lelaki) Salor		Jalan Pasir Mas - Salor، Kota Bharu
+604148	10222655	Masjid Keputeraan MTAQ		Pendek
+604186	10220087	Masjid Nurul Huda Salor		Salor
+604196	10213992	Surau At-Taqwa, Kubang Terap		Kamlung Kubang Terap, Lorong Kubur، Pasir Mas
 604220	10220705	Masjid Nurul Huda		
-604274	10220350			
+604274	10220350	Masjid Hamziyi		
+604311	10214195	Masjid Mukim Alor Buloh		Masjid Mukim Alor Buloh 17000 Pasir Mas Kelantan، Pasir Mas
 604315	10219944	Masjid Mukim Salor		
-604402	10222056			
+604320	10214481	Masjid Mukim Air Lanas		Pasir Mas
+604385	10213924	Masjid Mukim Kubang Rambutan		Daerah Rantau Panjang، Pasir Mas
+604402	10222056	Masjid Mukim Larak		
 604439	10240775	Masjid Hijau		
+604443	10220945	Masjid Mukim Kamil Hassan		Masjid Mukim Kamil Hassan,Kampung Chabang Tiga Pendek، Pendek
+604445	10235468	Masjid Lo'ak		Kampung Lo'ak، Bachok
+604490	10214101	Masjid al-Hassani Chabang 4 Chetok.		Masjid Al Hasani Chabang 4 Chetok.، Chetak
 604497	10232954	Masjid Mukim Temu Ranggas		
+604511	10230939	masjid mukim pulau belanga official		masjid mukim pulau belanga sering kota Bharu Kelantan، Sering
+604519	10235548	masjid kg chap		Kampong Beklam
+604555	10214050	Masjid Al Khairiah Ad Diniah		Jalan Hospital, Pondok Padang, 17000, Pasir Mas, Jalan Hospital، Pasir Mas
+604569	10233997	Masjid Mukim Chap		Masjid Mukim Chap,Bekelam Bachok Jalan Masjid، Beklam
+604621	10236037	Masjid Al Lu' lu' - Mukim Lo'ak		Kampung Lo'ak, Bekelam، Beklam
+604629	10213096	Masjid Kampung Pauh		Pasir Mas
+604695	10214249	Masjid Kubang Bemban		Jalan Meranti، Pasir Mas
+604705	10214491	Masjid At Taqwa Bukit Lata		Lot 1410 Kampung Bukit Lata، Pasir Mas
+604705	10214687	Masjid Lorong Wook		Pt.281, Lorong Wook، Pasir Mas
+604710	10228228	Masjid Haji Md Zain		Kubang Keranji، Limbat
+604769	10215863	Masjid Sri Jias		Pasir Mas
 604773	10214160	Masjid Daerah Pasir Mas		Jalan Meranti
+604783	10239739	Masjid Mukim Nipah		Bachok
+604788	10234930	Masjid Al Hasan		Kg Dusun Durian، Tanjong Pauh
+604805	10214072	Masjid Darul Qarar Mukim Perol Pasir Mas		Masjid Darul Qarar Mukim Perol, Jalan Meranti، Pasir Mas
+604806	10213516	Masjid Mukim Padang Pauh		Kampung Pauh، Pasir Mas
+604858	10234794	Masjid Pak Ngah Hj Leh, Dusun Durian		Kampong Beklam
 604934	10240286	Masjid Nipah		
+604945	10221296	Masjid Al-Rahman		Kampung Kor، Pendek
+604960	10221687	Masjid Mukim Pendek		Pendek
+604998	10210297	Masjid Al Husaini Mukim Banggol Ara Rasmi		Masjid Al Husaini Mukim Banggol Ara, Kampung Banggol Ara، Pasir Mas
+604998	10217006	Masjid Mukim Sakar		Kampung Tal Tujuh، Kubang Gadong
 605016	10216485	Masjid Kasar		
 605083	10221545	Masjid Kamil Hassan		Jalan Pasir Mas - Salor، Kota Bharu
+605099	10207159	Masjid Mukim Banggol Setol		
 605102	10228155			
+605135	10213876	Masjid Assolehin Kampung Jejuluk		560 Jalan Kampung، Pasir Mas
+605169	10211427	Masjid al-Hidayah		Pasir Mas
 605179	10208151	Masjid Mukim Banggol Setol		
-605204	10223838			
+605204	10223838	Masjid Mukim Tunjong		
+605205	10227723	Masjid Iktikaf Taman Desa Wangi		153, TAMAN DESA WANGI، Limbat
+605237	10218816	Masjid Muhammadiah Mukim Sakar Kg Tal Tujoh Pasir Mas Kelantan		Masjid Muhammadiah Mukim Sakar Kg Tal Tujoh، Kubang Sepat
 605306	10228536			
 605343	10219164			
+605366	10213960	Masjid AnNur Kbg Bemban,Pasir Mas		Kubang Gadong
+605380	10221803	Surau Tanpa Nama		Pendek
 605414	10211286	"Surau Babo, Lorong Haji Abdul Rashid, Kampung Banggol Chicha, 17000, Pasir Mas,		"Lorong Haji Abdul Rashid, Kampung Banggol Chicha"، Pasir Mas
 605428	10231807			
 605431	10228111	Masjid At-Taqwa Bandar Satelit Islam Pasir Tumboh		
-605490	10229007			
+605490	10229007	Masjid Pondok Terusan Limbat		
 605504	10228301			
 605506	10218720			
 605540	10210784			
+605585	10224293	Masjid Kg Tunjung		Pendek
+605599	10228334	Masjid Desa Darulnaim		Desa Darulnaim، Limbat
+605614	10239185	Masjid Kampung Sungai, Perupok Bachok		Kg Sungai، Bachok
+605626	10229948	Masjid Mukim Gong Dermin		Kampung Gong Dermin,، Banggu
 605640	10213878			
 605685	10239869	Masjid Ar Rahman		
+605716	10213403	Masjid Kampung Belukar		Kampung Belukar، Pasir Mas
 605733	10227496	Masjid Al-Qasim		
 605786	10222062	Masjid Mukim Pendek		Jalan Pasir Mas - Salor
+605790	10224726	Masjid Mukim Kamil Hassan		Masjid Mukim Kamil Hassan,Kampung Chabang Tiga Pendek، Pendek
 605793	10223717			
-605814	10219817			
+605803	10233680	Masjid Kampung Terap Banggu		LOT 4267، Kota Bharu
+605814	10219817	Masjid Ubudiah		
+606039	10240158	Masjid Muhammadiah Mukim Beris Panchor		Kampung Beris Panchor Tawang، Tawang
 606074	10238912	Masjid Al-Syakirin		
+606125	10222218	Masjid Mukim Pendek		Kampung Pendek، Pendek
 606155	10237370			
-606360	10239992			
+606360	10239992	Masjid Mahmudi Bandar Bachok		
+606381	10223820	Masjid Kg Tunjung		Pendek
 606384	10221419	Masjid Mukim Tendong		
+606412	10240096	Masjid Pengkalan Chengal		Bachok
+606430	10213319	Masjid Mukim Belukar		Kampung Belukar، Kubang Gadong
+606456	10220612	Masjid Tok Imam		Kubang Sepat
+606488	10237090	Masjid Mukim Beris Pak Pura		
+606612	10211180	Masjid Mukim Lalang Pasir Mas		Kampung Kubang Dapat، Pasir Mas
+606615	10219934	Surau Kampung Resak		Jalan Kg. Resak، Kubang Sepat
 606622	10225802	Masjid Mukim Tiong		Kota Bharu
 606673	10215436			
 606680	10234510	Masjid Tanjung Jering		
+606706	10228887	Masjid Mukim Wakaf Stan		Daerah Kubang Kerian، Lundang
+606757	10220484	Masjid Tendong		Kubang Sepat
 606765	10220377	Masjid Al-Hanan		Pasir Mas
+606776	10221667	Masjid Mukim Tendong		Kampung Tepi Sungai Tendong، Kubang Sepat
+606793	10222784	Masjid Purnama, Lorong Purnama, Kg Gaung		255, Lorong Haji Awang Lah، Kota
 606809	10206551			
 606832	10231881	Surau		
+606864	10220364	Masjid Ar Raudah Kg Kundor		Wakaf Baharu
+606898	10236193	Masjid At-Taqwa Mukim Beris Pak Pura		Beris Kubor Besar، Tanjong Pauh
+606899	10207237	Masjid Pohon Tanjong Alor Pasir, Pasir Mas		Masjid Pohon Tanjong, 17000 Pasir Mas, Kelantan، Alor Pasir
+606922	10225058	Masjid Hajah Wan Minah		D110، Pendek
+606937	10211125	Masjid Kampung Kubang Batang		Pasir Mas
+606950	10221146	Masjid Kampung Paloh		Kubang Sepat
+606965	10229698	Masjid Desa Permai Binjai		Binjai، Banggu
 606968	10238556	Surau Hijau		
+606984	10207756	Masjid Kg Pohon Tanjung		Alor Pasir
 607008	10216303			
+607083	10236379	Masjid Kg Beris Tengah		Tanjong Pauh
+607104	10215694	Masjid Kampung Slow Machang		Kampung Slow Machang، Kubang Gadong
 607166	10207757			
 607224	10235952			
+607227	10239507	MASJID TOK BAKAR, Kg Tok Burong, Bachok, Kelantan		Lot 1876 Kg Tok Burong, Jln Tok Bachok، Bachok
 607251	10229138			
+607253	10225465	Masjid Taman Tiong		Unnamed Road, Kelantan، Pendek
+607258	10210661	Masjid Kampung Bayu Lalang		Pasir Mas
+607266	10236256	Masjid Mukim Paya Teratai		Jalan Kubang Kerian-Perupok، Tanjong Pauh
+607267	10216395	Masjid Assolehin Kampung Jejuluk		KAMPUNG JEJULUK، Kubang Gadong
+607283	10231965	Masjid Lebai Hasan		Jalan، Banggu
+607291	10227662	Masjid chicha		Jalan pasir puteh kg chicha، Lundang
 607301	10212855			
 607366	10235547			
-607532	10226805			
+607384	10220999	Masjid Kampong Paloh		Kubang Sepat
+607423	10222614	Masjid AL-Husna , Kg. Wakaf Sena Kota, Kota Bharu, Kelantan		Lorong Masjid Al - Husna Wakaf Sena Kota، Kota
+607447	10219850	Masjid Haji Mohamad Zain		Kubang Sepat
+607457	10228085	Masjid Al-Makmuriah		Taman Makmur Kampung Chicha، Lundang
+607472	10223387	Masjid Al-ismaili,Bandar Baru Pasir Pekan,Wakaf Bharu,kelantan		Pasir Pekan, Wakaf Bharu، Wakaf Baharu
+607492	10229318	Masjid Mukim Wakaf Stan		Lundang
+607532	10226805	Masjid Mukim Jelatang Kaabah		
 607560	10230291			
 607567	10221375			
 607606	10233002	Masjid Jejulok		
+607612	10227801	Kompleks Masjid At-Taqwa		Jalan Pasir Puteh، Lundang
+607625	10219154	Masjid An Nur Mukim Hutan Chengal		Kubang Sepat
 607626	10238292	Surau Pengkalan Chengal		
 607631	10237468			
+607632	10229272	Masjid Ustaz Ahyad		Lot 559, Kampung Wakaf Stan,، Lundang
 607691	10216001			
 607696	10228980	Majid Ibadurrahman		
-607700	10224143			
-607719	10239240			
-607768	10229908			
+607700	10224143	Masjid Tuan Guru Haji Musa		
+607719	10239240	Masjid Al-Muhammadiah		
+607726	10208450	Masjid Mukim Alor Buloh		Masjid Mukim Alor Buloh 17000 Pasir Mas Kelantan، Pasir Mas
+607768	10229908	Masjid Mukim Binjai		
+607802	10231955	Masjid AlHasani		Mukim Lubok Pukol، Banggu
 607814	10234340			
+607866	10223841	Masjid Al-Ikhlas		Kota
+607868	10224332	Komuniti Masjid Mukim Padang Enggang		Kampung Padang Enggang، Kota
+607882	10213713	Masjid Tok Kadi Hj Yahya		Kg Kerasak
+607915	10225414	Masjid Kg Rupek		Kota
 607930	10228950			
-607982	10214244			
+607982	10214244	Masjid Kg Kubang Batang		
+607987	10229980	Masjid Mentuan, Binjai		Banggu
+608066	10227791	Masjid Besar Kubang Kerian		Lundang
 608127	10238067	Masjid Kampung Sungai		
 608164	10216087			
+608167	10227495	Surau Al Ahmadi		Taman Sri Mawar، Lundang
+608214	10222824	Masjid Kampung Kota		Kota
+608309	10210686	Masjid Mukim Kubang Hakim		Kampung Machang Gochoh، Pasir Mas
+608331	10223834	Masjid Al Tarbiyah Al Islamiah		Jalan Kuala Kerai, Kampung Wakaf Che Yeh، Kota
+608333	10223265	Masjid Darul Naim - Kg Lubok Gong Hilir		196, Kampung Che Da'ah, 17200 Pasir Mas, Kelantan، Kota
+608333	10228300	Masjid Ibadurrahman		Taman Permai Demit، Panji
+608334	10220693	Masjid Mukim Padang Embun		262, Jalan Padang Embun، Kubang Sepat
+608362	10225145	Masjid Padang Darat		Masjid Padang Darat, Jalan Pasir Hor، Kota
 608414	10237927	Masjid Cikgu Jaafar		
-608522	10222708			
-608558	10230079			
-608574	10228181			
+608502	10239124	Masjid Pantai Al-'Azeem		Masjid Pantai Al-'Azeem، Bachok
+608522	10222708	Masjid Mukim Kota		
+608548	10223845	Masjid Al Hijrah - Madrasah Ulek		kg.pauh,jalan tok sadang، Kota
+608558	10230079	Masjid al-Ihsan Mukim Mentuan		
+608574	10228181	Masjid Raja Perempuan Zainab II, Kubang Kerian		
 608627	10225796	Masjid Tok Guru Hj. Wan Ismail		
+608635	10228702	Masjid Mukim Pulau, Kubang Kerian		Lundang
 608656	10223771	Surau Musafir WCY		
-608661	10224410			
+608661	10224410	Masjid Mukim Padang Enggang		
+608680	10223231	Surau Ahlul Hadits		PT 1702, Lorong Kota Jelasin، Kota
+608690	10223859	Masjid Kg. Padang Enggang, Kota Bharu		Kota
 608722	10233019	Masjid Al Barakah Takang		
-608737	10228848			
+608737	10228848	Masjid Al-Taqwa Mukim Pulau		
 608778	10223539	Masjid Wakaf Che Yeh		
 608802	10235288	Masjid Pauh 9		
 608806	10238912	Masjid Perupok		
+608825	10225407	Masjid An-Nur Qariah Rini		Masjid An-Nur Qariah Tini، Kota Bharu
+608839	10224071	Surau Taman Damai Perdana		629, Jalan Damai Perdana 3/62، Kota
 608841	10227266	Masjid Al-Hadi		
-608848	10227751			
+608848	10227751	Surau Ar-Ridhuan		
 608851	10228167	Masjid Tok Kenali		
-608858	10218857			
-608886	10208096			
+608858	10218857	Masjid Mukim Bechah Durian		
+608886	10208096	Masjid mukim Bakong		
 608916	10226240			
-608922	10226639			
+608922	10226639	Masjid Noor Aini		
 608974	10232895	Masjid Ismaili Takang		
-608978	10222331			
+608978	10222331	Balaisah Surau Kota		
 609013	10227957			
-609131	10237012			
+609060	10224033	Masjid Mukim Bunut Payong		Jalan Kuala Krai, Kampung Bunut Payong، Kota
+609131	10237012	Masjid Al-Hamidi Tok Belian		
+609167	10217818	Masjid At-Taqwa Bunut Susu		Bunut Susu، Bunut Susu
 609178	10227524	Masjid Solihin		
 609244	10223890	مسجد القدسيه		
-609285	10225734			
+609275	10236032	Masjid Al-Falah Pauh Sembilan		Tawang
+609285	10225734	Masjid Al-Ikhlas		
 609367	10214206			
 609397	10227443	Masjid Sultan Ismail Petra		
+609420	10212189	Masjid Mukim Perol		Lot 1326, Kg Perol Jenerih، Pasir Mas
+609422	10227831	Surau Tok Ayah Harun		Lundang
+609423	10228354	Surau Paya Kenali		Lundang
 609429	10227999			
 609523	10213252			
+609578	10228404	Masjid HUSM		Jalan Mahasiswa، Lundang
 609592	10234980	Surau Kuning		
+609599	10223006	Masjid Darululum		Kota
 609662	10217712	Masjid At-Taqwa Bunut Susu		
 609682	10223492	Masjid Taman Guru		
+609712	10220898	Masjid Wakaf Jawa		Masjid Wakaf Jawa، Wakaf Baharu
 609713	10227789			
-609824	10210494			
-609841	10224140			
+609745	10226958	Kompleks Masjid Al Huda		Jalan Sultan Yahya Petra، Lundang
+609761	10238610	Kompleks Masjid Al- Munawwarah		PT985 Lorong Pengkalan Che Senik Kampung Kemudi، Bachok
+609792	10230064	Masjid Haji Wan Ismail II		Kampung Karang, Banggu، Sering
+609810	10221020	Masjid At-Tarbiah Kutan Sungai		No. 33, Kg. Kutan Sungai، Wakaf Baharu
+609824	10210494	Masjid Mukim Meranti		
+609841	10224140	Masjid Bunut Payong		
+609841	10238358	Masjid Mukim Kubang Golok		Daerah Telong، Perupok
+609902	10228400	Surau Orthopaedic Department		USM Kampus Kesihatan Kubang Kerian، Kubang Kerian
 609989	10238270	Masjid Kubang Golok		
+610015	10228043	Surau HUSM		Hospital Universiti Sains Malaysia، Lundang
+610026	10235619	Masjid Mokhtariy, Darul Ghiyath,		Lot 1660, Kg. pauh Sembilan، Tawang
+610054	10220999	Masjid Haji Wan Ali Mukim Kutan		DEPAN MASJID KUTAN، Wakaf Baharu
+610059	10228170	Surau Aras 1		Blok Pembelajaran dan Sumber Pelajar (BPSP), Kampus Kesihatan USM، Kubang Kerian
 610127	10225981	Masjid Mukim Lundang		
 610151	10230649			
 610158	10210503			
 610163	10226208			
+610170	10227152	Masjid Kg Huda		Lorong Masjid، Lundang
+610210	10223080	Masjid Muhammad Ahmadi		D111، Kota
+610214	10219846	Masjid Kg.alor Pasir Wakaf Bharu		Kg.Alor Pasir Wakaf Bharu، Wakaf Baharu
 610232	10219349			
 610282	10234584	Surau Putih Assolehin		
+610291	10225725	masjid kg.lundang		Lundang
 610305	10223065	Masjid Mukim Pintu Geng		
 610344	10226104	Masjid Ar-Raudhah		
-610367	10230842			
+610367	10230842	Masjid Al-Amin Kubang Badak		
+610415	10221269	Masjid Mukim Kampung Kutan		Kampung Kutan، Wakaf Baharu
 610481	10226083	Surau Lundang		
-610488	10215625			
+610488	10215625	Masjid At-Taqwa Bunut Susu		
 610508	10234371	Masjid Teluk Kemunting		
-610509	10228566			
+610509	10228566	Masjid Al Amin Mukim Demit		
 610523	10212636			
-610616	10215909			
+610536	10228253	Masjid Demit		Lundang
+610616	10215909	Masjid As Solihin		
 610616	10217625	Masjid Mukim Teliar		
-610671	10219732			
+610671	10219732	Masjid al-Taqwa Mukim Alor Pasir		
 610691	10221235	Masjid Madrasah Putih		
+610702	10224116	Masjid Kg Puteh		3901, Jalan Kuala Krai، Lundang
+610703	10231619	Masjid Quba		Jln Taman Mesira، Bachok
 610708	10225683	Masjid A-Taqwa		
-610780	10226643			
+610723	10228691	Masjid Umari		Masjid Umari Kampung Telaga Bata، Badang
+610780	10226643	Masjid Al-Muttaqin Lundang		
+610781	10224929	Surau Al-Irsyad		1970, Jalan Telipot، Kota Bharu
+610817	10231635	Masjid Al-Rahman Kg. Kedondong		Sering
+610833	10226155	Masjid Yaacobiah		Jalan Sultan Yahya Petra، Lundang
+610854	10227541	Masjid Demit		Kampung Demit، Lundang
 610858	10223634	Masjid Sultan Mansor		
 610886	10227340			
+610911	10223704	Masjid An-Najah مسجد النجاح		Kg . Paya Senang، Kota
 610938	10224390	Masjid Sultan Muhammad II		Kota Bharu
+610985	10223019	Surau ÆON Mall		ÆON Mall Kota Bharu، Kota Bharu
 611006	10228435			
+611019	10228032	Masjid Al-Mukhlisin, Perumahan PKINK		Perumahan PKINK, Jalan Guchil Bayam، Lundang
 611022	10225086	Masjid Al-Ridha		
+611038	10231985	Masjid Kg Budi		Pt 884, Jalan Tawang، Sering
+611048	10228728	Masjid Mukim Demit		Panji
+611071	10227199	Masjid Al-Muttaqin		Jalan Dato Lundang, Kampung Banggol، Lundang
+611088	10224998	Masjid Telipot K.Bharu		Kubang Kerian
+611107	10227556	Masjid At-Toyyibah		Jalan Guchil Bayam، Lundang
 611130	10224094			
+611135	10231463	Masjid Baitur Rahman		Kg Budi Tawang، Sering
+611171	10228876	Masjid Pusat Islam Usm		Lundang
+611181	10223541	Masjid Maulana Al-Khurasani		Kota Bharu
 611187	10222894	Surau Al-Musafir		
 611208	10225418	Masjid Al-Ihsan Taman Maju		
 611234	10228349			
+611236	10228462	Masjid Ibadurrahman		Taman Permai Demit، Panji
+611239	10223663	Masjid Tok Ayah		Lorong Kak Tinah، Kota Bharu
+611259	10231421	Masjid Mukim Budi		Tawang
 611270	10236986	Surau Kuning		
+611271	10231075	Masjid Umari		Masjid Umari Kampung Telaga Bata، Lundang
+611305	10222178	Masjid Mukim Jejulok, Masjid Ibn Abbas		Tanah LOT 3401 (Plot 1 Dan 2), Kg Julok, Mukim Simpangan, Daerah Pengkalan Kubor
+611311	10225124	Masjid Raja Perempuan Zainab II - Masjid Istana		kubang kerian، Kubang Kerian
+611318	10224947	Masjid Besar Kubang Kerian, Kota Bharu		Kota Bharu
 611341	10217702	Masjid A-Taqwa		
+611394	10220356	Surau Umar Abdul Aziz		Taman Kotaville Indah، Wakaf Baharu
 611395	10224413			
-611464	10226758			
+611403	10230652	Masjid Kota Jembal		Masjid Kota Jembal, Kampung Kedai Lalat.، Sering
+611422	10224906	Kompleks Masjid Ilmuan Islam Kelantan		Lot 1507 & 1508, Belakang Bank Islam Kubang Kerian, Bandar Baharu Kubang Kerian،
+611464	10226758	Masjid Hijau As Saadah		
+611464	10230431	Masjid Mukim Perol		Jalan Perol، Sering
 611465	10226081			
-611471	10221242			
+611471	10221242	Masjid Putra Pasir Pekan		
 611489	10236883	Masjid Kemasin		
-611563	10224139			
+611550	10235864	Masjid Al-Akhdar Mukim Pintu Gerbang		Kg Teluk Kemunting, Tawang، Tawang
+611563	10224139	Masjid Nik Hussin		
+611572	10228128	Masjid Desa Rahmat		Jalan Rahmat 18/51، Lundang
 611591	10224987	Masjid Diraja Long Yunus Langgar		
+611593	10230077	Masjid tok guru..pulau melaka		Kampong Pulau Melaka، Sering
 611647	10224380	Masjid Al-Falah		
+611649	10234785	Kompleks Masjid Daruttarbiyah		Jalan Tawang، Tawang
+611667	10220000	Masjid Kg Chenderong Batu		Wakaf Baharu
 611697	10227526	Masjid Al-Husna		Kampung Baung Bayam، Kota Bharu
 611700	10222096			
-611704	10228987			
+611704	10228987	Masjid Al-Aziz Mukim Pauh Panji		
+611704	10232363	Masjid An-Nur Kg. Chicha Menyabong		Sering
+611710	10224229	Masjid Ar Rahman		Kampung Pulau Gajah, Sabak, Kelantan.، Kota Bharu
 611735	10219937	Madrasah Hulu Stesen		
 611787	10225894	Masjid Paya Rambai		
 611798	10224816	Masjid Al-Ihsan Dusun Muda		
 611816	10232763	Masjid Telaga Bata		
+611856	10234283	Masjid Mukim Gajah Mati		Gajah Mati، Tawang
 611867	10222058			
+611878	10225362	Surau Sri Nakhoda		kampung khatib ali، Panji
 611880	10217646	Masjid Kampung Delima		
+611881	10219183	Masjid Ar Rahman, Mukim Kubang Batang,Tumpat Kelantan		Wakaf Bharu ke Pengkalan Kubor، Wakaf Baharu
+611903	10229196	Masjid Al-Raudah Mukim Banggol Judah		Panji
 611909	10235719	Masjid Mukim Tawang		
+611910	10221675	Masjid At-Taqwa Mukim Alor Pasir, Wakaf Bharu		Wakaf Baharu
 611950	10223306			
 611965	10228713	Surau Al-Hidayah		Kota Bharu
 611980	10222256	Masjid Pasir Pekan		
-612005	10215663			
+612005	10215663	Masjid Mukim Jal Kechil		
 612010	10219984	Masjid Wakaf Bharu		
 612018	10221577	Masjid Al-Ismaili		Jalan Kota Bharu - Wakaf Bharu
+612029	10225330	Masjid Iktikaf Ismaili		Lot 589-F, Jalan Bayan، Kota Bharu
+612041	10226180	Masjid Al-Hidayah		1302, Lorong Pak Dir، Lundang
+612100	10225198	Masjid Ishaqi		Lorong Chicha، Kota Bharu
 612102	10228863			
 612108	10224445	Masjid Asy-Shuhada'a		
+612108	10225879	Masjid Muhammadi Kota Bharu, Kelantan, Malaysia		Panji
 612145	10224736	Masjid Bahagia		
 612171	10220741	Masjid Taqwa		
-612186	10212135			
+612186	10212135	Masjid Gelang Mas		
+612201	10220258	Masjid Aman Wakaf Bharu		Jalan Puteri Saadong، Wakaf Baharu
+612201	10227795	Masjid Al-Mukmin		Pinggiran, Jalan Hospital، Panji
+612206	10220114	Masjid Mukim Chenderong Batu		Daerah Wakaf Bharu، Wakaf Baharu
+612230	10221306	Masjid Pasar Wakaf Bharu - Surau Al-Amal		Pasar Besar Wakaf Bharu، Wakaf Baharu
 612237	10221203	Masjid An-Nur		
 612278	10224395	Surau Stadium		
 612307	10220157			
-612345	10224457			
+612326	10221834	Masjid Assyakirin		1, Jalan Melati، Wakaf Baharu
+612345	10224457	Surau Ibnu Hanaf		
 612389	10223986	Masjid Al-Mukhlisin		
 612418	10233944	Masjid Gajah Mati		
 612419	10231973	Surau Hussah Mahmoud		
 612437	10225132	Masjid An-Naim Berek 12		
 612438	10223577	Masjid Pakistan		
+612457	10227419	Masjid Mukim Tapang		Panji
 612467	10220599	Masjid Al-Amin Wakaf Bharu		
+612485	10232384	Masjid Al-Mahmoodi		Lot 1708 Kg. Pasir Kasar, Sering,، Sering
 612493	10226271	Masjid Al-Taqwa		
-612509	10224662			
+612507	10224245	Masjid Tok Guru Haji Wan Ismail		Kg Belukar Tapang, Jalan Hospital، Kota Bharu
+612509	10224662	Surau HRPZ II		
+612544	10223811	Surau Bazar Tuan Padang		Bazar Tuan Padang، Kota Bharu
 612549	10227351	Masjid Al-Ahmadi		Jalan Abdul Kadir Adabi، Kota Bharu
 612563	10225848	Masjid Al-Quddus		Jalan Abdul Kadir Adabi، Kota Bharu
+612570	10220771	Masjid Al-Ismaili Pasir Pekan		Bandar Baru Pasir Pekan, Wakaf Baharu، Wakaf Baharu
 612570	10228917			
 612599	10224566			
+612599	10226351	Masjid Taqwa Kg.paya Bemban,15400 Kota Bharu Kelantan		kg.paya bemban، Panji
 612603	10224008	Musalla Mpkb		
 612614	10231342	Masjid Mukim Pulau Belanga		
 612617	10218146	Surau Al-Muttaqin		
 612639	10229760	Masjid Iktikaf Jamek Panji		
 612647	10225575	Masjid Saadullah		Jalan Abdul Kadir Adabi، Kota Bharu
 612649	10226645	Masjid Aman		
+612707	10223772	Surau Dewan Zulkifli Muhamad		Kota Bharu
+612742	10225966	Masjid Pauh Lima		Panji
 612764	10231437	Surau Pulau Belanga		
 612765	10224698	Masjid An-Naim		
+612797	10223984	Masjid Ibrahimi		Pasir Puteh، Kota Bharu
 612838	10223647	Jameiah Al-Asriah		
 612853	10224987	Masjid Nizamuddin Al-'A Lami		
-612898	10227840			
-612912	10228502			
+612898	10227840	Masjid Ismaili Mukim Tapang		
+612912	10228502	Masjid Al Mubin		
 612924	10217961	Surau		
 612980	10223971	Masjid Al-Baroah		
 612989	10223839			
 613000	10222765	Surau Ayah Man		
 613011	10234831	Masjid Beris Panchor		
 613015	10221625	Masjid Mukim Paloh		
-613059	10221816			
+613016	10229759	Masjid Al-Barakah		Kemumin
+613033	10213741	Surau Al-Mustaqim		Taman Sri Bayu, Jubakar Pantai، Tumpat
+613045	10223408	Surau Sri Nakhoda		kampung khatib ali، Panji
+613059	10221816	Masjid Mukim Paloh Palekbang Tumpat		
+613115	10215129	Masjid Sultan Muhammad V Pasir Pekan		Pasir Pekan
+613117	10226099	Masjid Mukim Padang Bongor		Jln Tok Guru، Panji
 613171	10223962			
 613183	10218623	Masjid Mukim Chenderong Batu		Jalan Masjid Kg Chenderong Batu، Wakaf Bharu
+613216	10230319	Surau		131، Kemumin
 613219	10229635	Masjid Mukim Panji		
 613224	10223628	Masjid Muhammadi		
-613245	10224758			
+613245	10224758	Masjid Al-Mukminin		
+613247	10225798	Masjid Al-Islah		Jalan Pengkalan Chepa, 15400, Kota Bharu، Kota Bharu
 613268	10217643	Masjid Kubang Batang		Jalan Kota Bharu - Pengkalan Kubor، Wakaf Bharu
 613283	10231171			
 613306	10224204			
-613366	10214241			
+613331	10217133	Masjid Kubang Batang, Wakaf bharu, Kelantan		Jalan Kota Bharu - Pengkalan Kubor، Wakaf Baharu
+613366	10214241	Masjid Mukim Tok Oh		
 613373	10223848			
+613443	10234299	Masjid Muhammadiah, Kampung Beris Panchor		Kampung Beris Panchor,Tawang,16020، Tawang
+613460	10220190	Masjid Kebakat		16210 Tumpat, Kelantan، Kebakat
 613472	10218255	Surau Kampung Chenderong Batu		
 613490	10223630	Masjid Zainab		
+613535	10223712	Masjid Kampung Laut		Nilam Puri, Jalan Kuala Krai، Kebakat
 613561	10232343	Masjid Sering		
 613564	10230572			
+613621	10227079	Masjid Mukim Chempaka		Panji
 613622	10221691			
-613644	10223757			
+613644	10223757	Masjid An-Nur, Kubang Pasu, Kota Bharu		
+613681	10224714	Surau Haji Awang Alim, Tareqah Ahmadiah Idrisiah		Kota Bharu
 613689	10225882	Masjid Raudhatul Sakinah		
+613697	10227527	Masjid Wakaf Tok Kassim		Kg. Wakaf Tok Kassim,، Panji
+613707	10226985	Masjid Rahmah		Daerah Panji, Kelantan، Panji
 613744	10229731			
+613777	10233967	Masjid Hj Yusof ArRowi		Tawang
 613783	10221214	Masjid Kg Morak		
-613793	10226503			
-613866	10230714			
+613793	10226503	Kompleks Masjid Al-Hikmah		
+613821	10230446	Masjid Assidiqin Mukim Panchor		Kemumin
+613828	10214719	Masjid Mukim Jal Besar		Kampung Jal Besar، Jal Besar
+613866	10230714	Masjid 9 Wali		
+613876	10227541	Masjid Haji Daud		Panji
 613878	10229917			
-613900	10224706			
+613897	10220718	Masjid Iktikaf Haji Wan Omar Kg Mesira		Kebakat
+613900	10224706	Surau Al aman, wakaf mek Zainab		
+613909	10230418	Masjid Mukim Belukar Batu 8		Masjid Mukim Batu 8، Kemumin
+613914	10225460	Masjid Man Aa-Mana		Jalan Tanjung 9، Kota Bharu
 613932	10225143	Masjid Al-Hakim		
-613984	10224287			
+613970	10223609	Surau Kg Raja		Kota Bharu
+613971	10220062	Masjid Muhammadiah		Kampung Pantai Damat، Kebakat
+613983	10227435	Masjid Kg Jambu, Panji, Kota Bharu		Panji
+613984	10224287	Masjid Kampong Baru Raja Udang		
+614112	10230874	Masjid Cikgu Hj. Daud		Jalan Pengkalan Chepa، Kemumin
 614154	10215718			
 614178	10224186	Surau PPR Kota Bharu		
 614210	10221809	Masjid Al-Amaniah		
+614222	10235101	Kompleks Masjid Daruttarbiyah Kg Wakaf Zin		Lot No 2657 Kg Wakaf Zin 16020 Tawang Bachok Kelantan، Tawang
+614265	10234123	Masjid Al-Hidayah		Kampung Wakaf Aik، Tawang
+614281	10226461	Al-Taqwa Mosque		Masjid Al-takwa، Panji
 614317	10225115			
+614319	10223437	Masjid Gok Kapur		Jalan Gok Kapur، Kota Bharu
+614328	10225792	Masjid al Hidayah Taman Uda		Panji
 614373	10227451	Masjid Ar-Rahman		
 614380	10216981	Masjid Bustanul Maarif		
-614398	10228685			
+614398	10228685	Masjid Mukim Chekok		
 614431	10222380	Masjid al-Rahman		
-614464	10218922			
+614464	10218922	Masjid Al-Farisi		
+614490	10226699	Masjid Tanjung Mas		Tanjung Mas، Pengkalan Chepa
 614584	10214394			
+614716	10226768	Masjid Al-Munib		Pasar Cabang Tiga، Panji
+614724	10218599	Masjid Saghiri Bunut Sarang Burung		lot 1869 Kampung Bunut Sarang Burung, 16200,، Kebakat
 614763	10221777	Surau Hajjah Che Mas		Lorong Surau Hajjah Che Mas
 614825	10223675	Masjid Saadatul Ikhwan		
+615007	10230264	Masjid Mukim Kemumin		Daerah Kemumin، Kemumin
+615087	10223860	Surau Darul As-Salam Panembang		235, Jalan Bunga Emas، Kota Bharu
+615152	10228440	Masjid Al-Jariah		291, D105، Panji
 615154	10215886	Masjid Khairiah Chabang Empat		
 615232	10228829			
+615290	10224020	Surau Kg Bunga Emas		Badang
 615300	10222670			
+615342	10234277	Masjid Al-Munir		Kampung Pantai Senok، Bachok
 615443	10223099	Masjid Warisan Seni Kampung Laut		Tumpat
-615461	10231872			
-615487	10212462			
+615461	10231872	Masjid Mukim Kemumin		
+615487	10212462	Masjid Nurul Iman		
+615493	10219600	Masjid AT-TOHIR Mukim Berangan Tumpat		Terbak
+615515	10224690	Masjid Mukim Tanjong Chat		Kg Tg. Chat، Badang
 615519	10227014	"Masjid Al-Karomah, Baung Besar"		
 615538	10222904	Surau Che Omar		
-615593	10229464			
+615593	10229464	Masjid Al-Amin BN 8 PGA		
 615618	10220220	Masjid Aziz Al-Hadi		
+615729	10222959	Surau Warisan Tok Ayah		Sungai Pinang
 615732	10231583	Masjid Al-Awwabbin		
 615749	10224588	Masjid Sultan Ismail Petra		
 615839	10234218	Masjid Al-Munir		
@@ -297,48 +586,104 @@
 615917	10224789			
 615920	10222996	Masjid Mukim Kampung Laut		
 615955	10233281	Masjid Ar Rahman		
+615991	10228214	Masjid Taman Mesra		pengkalan chea، Panji
 616015	10230764	Masjid Jamek Kurnia Jaya		
 616018	10230758	masjid kurnia jaya		
-616050	10227682			
+616050	10227682	Masjid Pengkala Chepa		
 616112	10218971	Masjid Ar-Rahman		
 616136	10228760	Masjid As-Salam Pengkalan Chepa		
-616141	10229548			
+616141	10229548	Masjid As-Solihin		
 616219	10221366			
+616243	10224763	Masjid Al-Munir Mukim Badang		Jalan Pantai Cahaya Bulan، Badang
+616263	10218322	Masjid As Salam		Tumpat
+616396	10220690	Masjid I'tikaf Hj. Mat, Kok Pasir		Sungai Pinang
 616486	10228113			
 616521	10220247	Masjid Iktikaf Pok Su Haji Adam		
+616547	10226226	Masjid Ibrahim Binjai Baru		
+616578	10219321	Kg Berangan Masjid, Tumpat, Kelantan		Terbak
+616612	10210889	Masjid As-Syakirin		Kg Kajang Sebidang
 616615	10222433	Masjid al-Falah		
+616650	10229215	Surau taman seri		Panji
 616659	10221282	Masjid Iktikaf Perumahan Kg. Belian		
 616762	10220471	Masjid Tok Selehor		Tumpat
+616810	10226544	Masjid Ibrahimy		Kg. Binjai Baru
+616827	10230717	Masjid Mukim Teluk Kitam		Daerah Kemumin، Kemumin
+616864	10230449	Masjid Al Karomah		Panji
+616902	10226530	Masjid Kg Kedai Buloh		Kota Bharu
 616912	10220241	Surau Yayasan Darul Hanan		
-616980	10225146			
+616980	10225146	Masjid Kg. Kijang		
+617000	10229252	Masjid Mukim Sabak		Kg Pantai Sabak، Kemumin
 617054	10228988			
 617115	10229280			
 617145	10222975	Surau Nurul Iman		
+617161	10229017	Masjid Mukim Teluk Kitang		Panji
+617239	10232465	Masjid Mukim Sabak		Kg Pantai Sabak، Kemumin
+617244	10231854	Masjid Mukim Tebing Tinggi		Kg. Tebing Tinggi، Kota Bharu
 617469	10223027	Masjid Nurul Hidayah		
 617499	10221381	Masjid Al-Muhsinin		Jalan Kok Keli، Kampung Kok Keli
-617573	10228516			
+617520	10223927	Masjid Sungai Pinang		Badang
+617573	10228516	Masjid Al-Fathul Mubin		
 617646	10225482	Masjid Abd Rahman Auf		
 617647	10217984	Masjid Ibrahim Kg. Sedar		
+617653	10228610	Masjid Tok Sadang		Kemumin
 617662	10226262			
 617669	10222300			
+617754	10227579	Masjid KG Tnjung Dal		Badang
 617783	10223359	Masjid Tuan Guru Hj. Umar		Kampung Sungai Pinang، Tumpat
+617823	10229357	Masjid Mukim Pulau Panjang		Kemumin
+617876	10224873	Masjid Tengku Mohani		Badang
+617877	10217567	Masjid Al-Ahmadi		Terbak
 617944	10230110			
 617997	10224971	Masjid Zairiz Al-Imab		
 618043	10208685			
+618094	10211821	Masjid Mukim Bunohan		Jalan Besar، Jal Besar
+618229	10224653	Masjid As-Syakirin Semut Api		Masjid As-Syakirin Mukim Semut Api, Jalan Pantai Cahaya Bulan, 15350 Kota Bharu,
 618286	10228875	Masjid Mukim Kuala Pak Amat		
+618290	10211256	Masjid Mukim Bunuhan		Jal Besar
 618474	10224479	Surau Tengku Ahmad Bab		
 618487	10226134	Masjid Mukim Badang		
+618554	10212399	Masjid As-Syakirin		Kg Kajang Sebidang
+618594	10228550	Masjid Nur Husain		Jalan Taman Buaya، Kota Bharu
+618598	10227596	Masjid Mukim Kuala Pak Amat		Kampung Tanjung Baru, Jalan PCB، Badang
 618629	10224684	Masjid Tengku Mohani		
-618870	10223995			
+618632	10226785	Masjid Mas Omar Abdullah		Jalan Pantai Cahaya Bulan، Badang
+618779	10223948	Masjid Kg Pulau Pisang, Kota Bharu Kelantan		Badang
+618868	10225783	Masjid Nahriah		lot 176 Kampung Pulau Pasir, Badang، Badang
+618870	10223995	Masjid Tok Guru Haji Ali		
+619050	10217625	Masjid Al-Ikhwan		Jalan Kg Kelong، Tumpat
+619068	10227341	Masjid Mukim Badang		Badang
 619108	10215685	Surau Hospital Tumpat		
 619154	10222222	Masjid Mukim Mak Neralang		
+619199	10215192	Masjid Mukim Kelaboran		Tumpat
+619277	10227219	Masjid Mukim Semut Api		Jalan Pantai Cahaya Bulan، Kota Bharu
 619336	10216702	Surau Bandar Bentara		
 619387	10227152	Masjid As-Syakirin		
+619418	10217278	Masjid Iktikaf		Tumpat
+619655	10222276	Masjid Teluk Renjuna		Pulau Teluk Renjuna، Tumpat
+619678	10227297	Masjid As-Syakirin Semut Api		Masjid As-Syakirin Mukim Semut Api, Jalan Pantai Cahaya Bulan, 15350 Kota Bharu,
 619735	10217201	Masjid Ismaili Bandar Tumpat		
+619739	10223572	Masjid Haji Jaafar		Lot 997 Kampung Telok Chekering, Jalan Kuala Besar، Kota Bharu
+619792	10215744	Surau Al-Mu'min		Tumpat
 619890	10224165			
-620211	10225689			
+619891	10216953	Kg Berangan Masjid, Tumpat, Kelantan		Terbak
+619908	10208230	Masjid Mukim Simpangan Hilir		Jln Kampung Simpangan، Pengkalan Kubor
+620075	10217618	Masjid At-Tawwabin		907, Jalan Tanjong Kuala، Tumpat
+620211	10225689	Jawatankuasa Masjid Mukim Pulau Kundor		
+620325	10211794	Masjid Pak Kerau		Tumpat
+620423	10215446	Masjid Al-Ehsan		Jln Kampung Baru Nelayan، Tumpat
+620431	10215544	Surau Kampung Baru Nelayan		Jln Kampung Baru Nelayan، Tumpat
 620493	10211821			
+620773	10213995	Masjid Jubakar Pantai Tumpat		Jln Kg Tujuh، Tumpat
 621039	10224528	Surau Pok Mat		
+621093	10213300	Surau Al-Mustaqim		Taman Sri Bayu, Jubakar Pantai، Tumpat
+621229	10211057	Surau Tok Guru Pulau Ubi		Kg Telaga Lanas، Pengkalan Kubor
+621396	10211951	Masjid Abdul Aziz Mukim 7 Tumpat		Tumpat
+621416	10212219	Masjid Iktikaf Arwah Tok Dor Soh Kg 7		Lot 34c Jalan Masjid, Kg Tujoh، Tumpat
+621692	10212638	Masjid Az-Zakirin		Jln Pantai Tujuh، Tumpat
+621710	10210993	Masjid As-Sofia		Tumpat
+622165	10210936	Masjid As-Somadi Mukim Geting		108, Jln Besar، Pengkalan Kubor
+622397	10210970	Surau Lama Geting		Pengkalan Kubor
+622895	10210153	Surau Tok Guru Pulau Ubi		Kg Telaga Lanas، Pengkalan Kubor
 623030	10209503	Masjid Al-Huda Pengkalan Kubor		
 623169	10209180	Surau Darussajidin KBC Peng. Kubor		
 624712	10204598	Nur Iman Mosque		

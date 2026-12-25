@@ -10,6 +10,7 @@
 23503	3255089			
 24570	3253771			
 24982	3239028	Wamatovu		
+25019	3262528	Mawanga Mosque		Cape, Wavamunno Rd، Kampala
 25255	3253629	MASJID JAMIA LUNYA		Eng. Hussein L. Road
 25324	3263208	Katongo Mosque		
 25454	3263594			Kampala
@@ -17,36 +18,65 @@
 25682	3259700	Answari Masjid		Makindye
 25789	3254245	Ibun Masood Mosque		Bunamwaya
 25898	3281499			
+27238	3260919	Masjid Rahman Konge.		Konge, Lukuli Rd، Kampala
+27454	3257069	Najjanankumbi mosque		Najjanankumbi، Kampala
 27486	3261585			
 27590	3256568			
 28149	3256401			
 28503	3245056			
+28505	3263536	Mubs Masjid Noor Nakawa		Kampala
+28547	3258038	Makindye Mosque		114b Mobutu Road، Kampala
 28988	3256295			
+29091	3260681	Gaddafi Juma'ah Mosque, Kampala Uganda.		Kampala
+29121	3262670	Dawoodi Bohra Masjid		Dawoodi Bohra Masjjid، Kampala
 29595	3257777			
 29709	3254881			
 29782	3260287	Kassam Mosque - Kabalagala Islamic Center		
 30397	3260126	Masjid Jamia Mosque		
+30596	3256263	Masjid Al muhajirin Nakulabye		Nakulabye mujomba Zone 6، Kampala
 30607	3257543	Swidiq Mosque		
 30625	3260132			
+30742	3256960	Tawihid Mosque		Tawihid Mosque، Kampala
 30755	3260795	Masjid Shuurah Mosque		
+30776	3258858	Kabalagala Mosque		Kibuli Road Mukwano Road، Kampala
+30791	3256648	Masjid Da’wa		8b1 Kisenyi Road، Kampala
 30800	3265159	Bbiina Mosque		
 30826	3259923	Ummu Abdu Latif Mosque		
 30922	3215083	Masjid Kakindu		
+31039	3262381	Nakasero Mosque		Kampala
 31088	3259544	Kibuli Mosque		
+31139	3258352	Masjid Mina		Moonlight Arcade, 17 Nkrumah Rd، Kampala
+31238	3257633	Park Enkadde Mall Masjid		Park Enkadde Mall M.20 Ground Floor، Kampala
 31389	3257107	Aga Khan Jamathkahna		
+31459	3257547	Masjid Noor William Street		Ben Kiwanuka Rd، Kampala
+31531	3256978	Ghadafi mosque .Old kampala		Kampala، Kampala
 31538	3256855	Uganda National Mosque		
+31571	3257611	King Fahd Mosque		Arua Park، Kampala
+31591	3257506	Twahirah Islamic Center		Gayaza، Kampala
+31671	3257757	Masjid Kooki Towers		buganda road، Kampala
+31863	3262347	Mutungo Mbuya Muslim Community Mosque		Kuunya Stage, Mbuya، Kampala
+31864	3257065	Alidinah Mosque		Old Kampala,Martin Road، Kampala
+32019	3259307	Masjid Africana		Wampewo avenue at Africana hotel، Kampala
+32032	3260414	Mukwano Mosque		Kampala
+32745	3255909	Masjid Al muhajirin Nakulabye		Nakulabye mujomba Zone 6، Kampala
 32795	3261875	MUBS Mosque		
+32823	3256991	Makerere University Mosque		MAKERERE UNIVERSITY، Kampala
+32826	3259763	Sayyidina Abubakar Mosque		12 York Terrace، Kampala
 32880	3255237			
 32958	3257384			
 32984	3257125	University Mosque		
 33079	3257262	Wandegeya Mosque		
+33200	3255234	Masjid TAQWA Munaku		Kasubi-munaku، Kampala
 33315	3255675	Kasubi Mosque		
+33436	3260596	Naguru Mosque		Nyonyintono Rd، Kampala
 34105	3259825	Kololo Jamia Mosque		
 34345	3263346	Nabisunsa Girls' School Mosque		
+34708	3259592	Naguru Mosque		Opposite Kampala Parents Primary School، Kampala
 35060	3266249	Masjid Shuurah - Bweyogerere		Namboole Road
 35232	3265672			
 35234	3262245			
 35237	3262669	Kyambogo University Mosque		
+35380	3260836	Bukoto Mosque		Mosque Close، Kampala
 35463	3257091			
 35497	3261438			
 35708	3275442			
@@ -78,6 +108,7 @@
 38369	3256793			
 38543	3296724			
 38974	3254689			
+39153	3253440	masjid taufiq Kisimu Katooke		Kampala
 39452	3266553	Janda.Mosque		
 39906	3262105	Buwate Mosque		
 40923	3259426	Masjid Taqua		

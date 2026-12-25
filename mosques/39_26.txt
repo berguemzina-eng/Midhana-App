@@ -2,23 +2,27 @@
 3902290	2691149			
 3902756	2682424			
 3906193	2688207			
+3906832	2689021	Kaptan Ismail Bey Camii		Salim، Dikili
 3907104	2688987	Merkez Cami		
 3908275	2689501	Bayburtlu Hasan Şentürk Cami		
 3912962	2689071			
 3916867	2687512			
 3916963	2685609			
+3918360	2676165	Eskisehir Sanayiciler Sahil Camii		Ayvalık
 3918390	2676290	Eskişehirliler Sitesi Sahil Cami		
 3918431	2685133			
+3920086	2679840	Altınova iskele camii		iskele، Ayvalık
 3921318	2674837	Altınova İskele Cami		
 3921972	2679484	Yeni Cami		
 3922003	2678665	Selimiye Orta Cami		
+3922124	2677985	Ayvalık Orta Camii		Altınova, Selimiye Mahallesi، Ayvalık
 3922355	2677584	Hacı Bayram Veli Cami		
 3923501	2695870			
 3924844	2683301			
 3925082	2696815			
 3925163	2685216			
-3925546	2682534			
-3925756	2683442			
+3925546	2682534	Ayvalık Çakmak Camii		
+3925756	2683442	Ayvalık Odaburnu Camii		
 3926691	2698144			
 3927228	2666657	Yunus Emre Cami		
 3927435	2663313	Badavut Cami		
@@ -28,19 +32,23 @@
 3928940	2668809	Küçükköy Merkez Cami		
 3928998	2684110	Cami		
 3929067	2687715			
+3929964	2685602	Ayvalık Yeniköy Camii		Yeniköy Mahallesi، Ayvalık
 3930222	2696464			
 3930413	2690171			
 3930616	2666653	Çamlık Cami		
 3931436	2669336	Hayreddin Paşa Cami		
 3931791	2669550	Çınarlı Cami		
 3931907	2669408	Saatli Cami		
+3932047	2669992	Bağlarbaşı Camii		Sakarya Mahallesi Muhtarlığı, Büyük Kömürcü Sokak 1، Karesi
 3932165	2670274	Fatih Cami		
 3932202	2694227			
 3932490	2671521	Sanayi Cami		
 3932679	2669764	Hamidiye Cami		
 3933049	2666256	Hamidiye Cami		
 3933074	2670525	Şehitler Cami		
+3933075	2669923	Ayvalık Yunus Emre Camii		Sarımsaklı Bulvarı، Ayvalık
 3933391	2687862			
+3933515	2665399	Ayvalık Çınarlı Camii		AYVALIK ÇINARLI CAMİİ، Ayvalık
 3933698	2670851	Armutçuk Cami		
 3934988	2697309			
 3935239	2673924	Sahilkent Cami		
@@ -53,7 +61,7 @@
 3939151	2684321	Yeni Cami		
 3940772	2693398	Ağacık Köyü Camii		
 3942779	2680714			
-3943913	2694854			
+3943913	2694854	Şahinler Köyü Camii		
 3946519	2693006			
 3947099	2620705			
 3947479	2689283	Ümmü Gülsüm Cami		
@@ -69,14 +77,15 @@
 3949424	2697236	Çifte Minareli Cami		
 3949812	2698040	Yeni Mahalle Cami		
 3949993	2698487	Hasanoğlu Cami		
-3950077	2693691			
+3950077	2693691	Balıkesir Ören Ören Camii		
 3950082	2698343	Hacı Ahmet Cami		Atatürk Caddesi، Balıkesir
 3950126	2623660			
+3950226	2613538	Kocaköy Camii		Kocaköy، Çanakkale
 3950359	2698178	Koca Cami		Aşağı Çarşı Caddesi، Balıkesir
 3950432	2697620			
-3950449	2698038			
+3950449	2698038	Hanay camii		
 3950460	2625445			
-3950524	2696311			
+3950524	2696311	Bahçelievler Merkez Camii		
 3950695	2608233	Akliman Camii		
 3950711	2697858	Memiş Cami		
 3950953	2697679	Geriş Cami		
@@ -90,6 +99,7 @@
 3953932	2696264	İmko Camii		
 3954029	2696323	İmko Cami		
 3954115	2695402	Orjan Cami		
+3954632	2660259	Süleyman Sakallı Camii		Ayvacık
 3954828	2660500	İbrahim Kurnaz Camii		
 3954898	2649441	Ahmetçe Camii		
 3954969	2661572	Cami		
@@ -102,31 +112,40 @@
 3956741	2617312	Murat Hüdavendigar Camii		
 3956748	2674522			
 3957006	2662072	Adatepe Köyü Camii		
-3957015	2682520			
+3957015	2682520	Mevlana Camii		
 3957138	2694544	Akçay Altınkum Cami		
 3957187	2695931	Hz. Ömer Cami		
-3957282	2677312			
-3957588	2695272			
+3957216	2695243	Kocaseyit Camii		Akçay Altınkum، Edremit
+3957282	2677312	Altinoluk Erenler Camii		
+3957588	2695272	Kocaseyit Camii		
 3957657	2693501	Saklışerif Cami		
 3957727	2667785	Narlı Mahallesi Camii		
 3957979	2673835	Altınoluk Merkez Camii		
-3958334	2694014			
+3958084	2686286	Güre İskele Camii		Edremit
+3958086	2686605	Güre Cumhuriyet Camii		Edremit
+3958218	2686744	Gure Merkez Camii		Edremit
+3958334	2694014	Hoca Ahmet Yesevi Camii		
 3958418	2692498	Merkez Karabaş Cami		
-3958442	2690678			
+3958442	2690678	Rahime Hatun Camii		
 3958458	2670179	Doyran Köyü Camii		
+3958592	2680865	Avcılar Köyü Camii		Avcılar Köyü Yolu، Edremit
 3958669	2692699	Zağnos Paşa Cami		
-3958691	2687908			
-3958869	2691176			
+3958691	2687908	Güre İskele Camii		
+3958869	2691176	Yunus Emre Camii Akcay		
 3959370	2685599	Tahtakuşlar Köyü Köy Konağı Cemevi		Tahtakuşlar Köyü Yolu
 3959481	2692921			
 3959849	2699127			
 3959893	2640472	Cami		
 3959916	2686482	Çamlıbel Camii		
+3960050	2640471	Ayvacık Yeni Camii		Ayvacık
 3960090	2640165	Cami		
-3960101	2698860			
+3960101	2698860	Kadıköy Hüseyin Uzun Camii		
 3960174	2699313			
+3960201	2639930	Ayvacık Yeni Camii		Ayvacık
+3960221	2699213	Edremit Kadıköy/ Fatih Camii		Edremit
 3960364	2635212	Keçikaya Camii		
 3960490	2639460	Cami		
+3960495	2640424	Fatih Camii		Fatih Mah.، Çanakkale
 3960642	2699478	Kadıköy Merkez Cami		
 3960726	2694807	Yeşilkent Cami		
 3960765	2697602	YolörenBilal-i Habeşi Camii		
@@ -190,12 +209,13 @@
 3980665	2673769			
 3980784	2661222	Taşköprü Camii		
 3980807	2670857			
-3980916	2661281			
+3980916	2661281	Bayramiç Çarşı Camii		
 3980917	2661645			
+3980935	2661953	Tepe Camii		Buyuk Camii Sok، Bayramiç
 3981022	2676466			
 3981132	2661996			
 3981204	2660217			
-3981271	2660899			
+3981271	2660899	Bayramiç Yeşil Camii		
 3981557	2650809			
 3982141	2661277			
 3982978	2654049			

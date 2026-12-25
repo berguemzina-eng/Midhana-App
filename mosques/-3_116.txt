@@ -7,6 +7,7 @@
 -284643	11619896			
 -282053	11619835			
 -281481	11607423			
+-280394	11607640	Masjid Annur		Kotabaru
 -273483	11635844			
 -266462	11607465	Masjid Al-Huda		
 -257998	11641398			
@@ -25,10 +26,12 @@
 -241106	11625193	Langgar Ar-Raudhah		
 -240787	11655314			
 -238662	11625685	Musholla Nurul Iman		
+-235316	11600672	Masjid Istiqomah		Bar.، Kotabaru
 -234289	11601333			
 -233719	11600783	Masjid Al-Muhajirin		
 -232855	11601646			
 -231781	11638410			
+-224061	11607869	Masjid Ribhatul Khail		Paser
 -205330	11612036	Masjid Al Muhajirin		Trans Kalimantan (Jalan Negara)، Paser
 -202345	11612115	Masjid Nurul Iman		
 -202029	11622404	Masjid Al-Muhajirin		

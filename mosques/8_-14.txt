@@ -112,6 +112,7 @@
 840592	-1313438	Soso Quiter Mosque		
 840904	-1317219			
 841070	-1313037	Central Mosque		
+841575	-1315707	Masjid An Noor		54b Didi Drive, Allen Town، Freetown
 842151	-1327444	Masjid Ahmed		
 843416	-1328243	Central Mosuqe		
 843471	-1317389	KAMARA TOWN MOSQUE		
@@ -122,6 +123,7 @@
 844900	-1324080	Maruf Mosque		
 844928	-1323217	Young Light of Islam Mosque		
 845034	-1324541			
+845250	-1327962	Masjid al aqsa		Agbata, Juba Hill، Freetown
 845280	-1317176	KULAFAO RASHIDI MOSQUE		
 846127	-1317951	SAVAGE STREET MOSQUE		
 846153	-1319714	LOOKING TOWN MOSQUE		
@@ -135,6 +137,7 @@
 847148	-1325360	Mutation Mosque		
 847165	-1325442	Masjid Tawihid Mosque		
 847272	-1319517			
+847292	-1326708	Masjid Rahman Muslim Jama'at		Gwent Height, Off Hill Cut, Wilberforce، Freetown
 847330	-1324990	Nasurulah Mosque		
 847330	-1319145			
 847377	-1325371	Ibadu Rahman Jamba Central Mosque		
@@ -146,24 +149,30 @@
 848167	-1322004	MOUNT AUREOL TERRACE MOSQUE		
 848240	-1321151	Iamuil Mosque		
 848380	-1324908	Ahmadiyya Muslim Jama'at		
+848397	-1322637	Jamiul Salaam Foulah Town Mosque		Freetown
+848440	-1323440	Muthareen Masjid, Kingtom Barracks		Muthareen Masjid, Kingtom Barracks، Freetown
 848515	-1324955			
 848557	-1324170			
 848566	-1323763	temporal mosque		Bathurst street، Freetown
 848596	-1322832	Hausa Mosque		
+848666	-1324453	Muthareen Masjid, Kingtom Barracks		Muthareen Masjid, Kingtom Barracks، Freetown
 848672	-1321388	JAMIUL BAITULLAH MOSQUE		
 848719	-1327290	Masjid Ansurula		
 848731	-1324155	JAMIRU AMIN MOSQUE		
 848731	-1323952			
 848736	-1322025	Temne Central Mosque		
 848742	-1322266	Bombay Street Temne Mosque		
+848746	-1321592	Masjid Haq Fourah Bay Freetown Sl		Fourah Bay Freetown SL، Freetown
 848777	-1324164	AMADIYYA MOSQUE		
 848777	-1324051	Mubarak Mosque		
+848795	-1322644	Masjid Haq Fourah Bay Freetown Sl		Fourah Bay Freetown SL، Freetown
 848804	-1322459			
 848893	-1321445	Jamiul Atique Fourah Bay Mosque		
 848916	-1322752	Basalia Mosque		
 849050	-1321978	KUDUS MOSQUE MOO WHALF		
 849138	-1327019			
 849194	-1323270			
+849254	-1328357	Kaabatullah Masjid Aberdeen		HERBERT STREET، Freetown
 849514	-1328685	To complete by Hajar		
 859593	-1319537			
 861102	-1318868	Masoila Mosque		

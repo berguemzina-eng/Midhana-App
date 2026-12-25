@@ -9,31 +9,42 @@
 3400962	7477873	"Jamia Masjid, Gogoo"		Gogoo
 3400991	7480285	Masjid Abu Bakr		"Nomani Lane, Rawalpora"، Srinagar
 3401138	7479979	Sheikh ul Alam Jamia Masjid Rawalpora		
+3401211	7459563	Jamia Masjid		Sadar Bazar، Beerwah
 3401212	7481182	Jamia Masjid Bait Al Noor		
 3401278	7480041	Eidgah Wanabal		Wanabal
 3401332	7480492			"Iqbal Colony, Rawalpora"، Srinagar
 3401333	7480113			"Wanabal, Rawalpora"
 3401339	7479945	Masjid Syed Jafar		
-3401366	7480901			"Iqbal Colony, Rawalpora"
+3401366	7480901	Masjid Arqum Rawalpora		"Iqbal Colony, Rawalpora"
 3401396	7481081	Masjid Jamia Ahlihadees		
 3401466	7483162	Masjid Umer		
 3401477	7477332	Masjid Umar		Bagander، Humhama
 3401477	7488327	Imam Bara		Rakh Shalina Taingan
 3401524	7482502	Masjid Ahl Hadith		"Aribagh Colony, Mochowa"
+3401539	7471989	Masjid Jamia Ibn Baaz RA Mohanpora-Alhadees		Mohanpora Ompora، Budgam
+3401548	7479827	Munawar Masjid		Rawalpora Bridge، Srinagar
 3401563	7481712	Masjid Ismail		"Allama Iqbal Sector, Bagh-i-Mehtab"، Srinagar
 3401659	7483036	Masjid Hafsa		
+3401753	7458248	Central Jamia Masjid Beerwah		Central jamia masjid beerwah، Srinagar
+3401777	7491484	Jamia Masjid Ahl-Hadith		Salfia Model School, Drangbal، Srinagar Sub-District
 3401784	7481590	Masjid Ameer-i-Kabeer		"Allama Iqbal Sector, Bagh-i-Mehtab"، Srinagar
 3401798	7491334	Masjid Sharief Drangbal Pampore		
 3401825	7479903	Masjid Ameer Kabeer		
+3401892	7499574	Masjid Syed Mantaqi Sahib		Srinagar Sub-District
 3401936	7480928	Al hadeeth Masjid		
+3401939	7481433	Masjid Gousia		Bagh-I-Mehtab, Pvt Colony، Srinagar
+3402016	7496465	Munpora Masjid E Sheriff		Srinagar Sub-District
 3402035	7482187	Jamia Masjid Hanafia		"Sector A, Shanker Pora, Nowgam"، Srinagar
 3402114	7481749	Masjid Shah-i-Hamdan		"Sector C, Gulshan Nagar"، Srinagar
 3402118	7482229	Jamia Masjid Salfia		"Sector A, Shanker Pora, Nowgam"، Srinagar
+3402148	7497271	Jamia Masjid Sharif Wuyan		Srinagar Sub-District
 3402183	7479840	Jamia Syed Jafar		"Chinar chowk, Rawalpora"
 3402328	7482493	Chinar Masjid		"Gulshan Nagar, Nowgam, 190015"
+3402334	7491686	Masjid Sidiqui Frestabal		Nh1A, Frestabal، Srinagar Sub-District
 3402402	7482679	Masjid Sharief Wanbal		
 3402440	7479959	Masjid Aisha		Rawalpora، Srinagar
 3402522	7481994	Jamia Masjid Gulshan Nagar		
+3402569	7491533	Jamia Masjid Salfia Frestabal		Srinagar Sub-District
 3402594	7482026	Masjid Bilal		
 3402631	7480451	Masjid Abu Bakr		Rawalpora Bye Pass
 3402769	7460356	SHAH-I-HAMADAN JAMIA MASJID CHEWDARA-B		CHEWDARA، BEERWAH.
@@ -44,21 +55,32 @@
 3403007	7436441			
 3403023	7479889	Masjid Sharief Hamdaan		
 3403099	7481163	Masjid Umar		"Rose Lane Colony, Chanapora"، Srinagar
+3403107	7478193	Peer Bagh Masjid		Srinagar
 3403138	7482153	Jamia Ahlihadees Masjid Nowgam		Nowgam
 3403166	7480846	Jamia Ahlihadees Chanpora		
 3403216	7478212	Ahlihadees Masjid Muhammad Peerbagh		
 3403279	7481589	مسجد نور		
+3403430	7482428	Hanfiya Jamia Masjid		Srinagar
+3403446	7479780	Masjid-e-Munawar Majid Bagh		Aerodrome Rd، Srinagar
+3403448	7493950	Jamia Masjid Balhama		Srinagar
 3403497	7481934	Jamia Masjid Ahlihadees		
 3403531	7481718	Shah-i-Hamdan Masjid		
 3403571	7480884	Masjid Abu Bakr Sidiq R.A		
+3403577	7479540	Masjid Al-Firdous		Srinagar
 3403598	7479105	Masjid Hasan		"NH-44, Hyderpora"، Srinagar
 3403619	7481839	Jamia Masjid Gousia		"Naik bagh, Natipora"
 3403715	7479246	Masjid i Ibrahim		
 3403807	7481824	Masjid Usmaan		
 3403857	7478661	Syed Haider Simnaani (RH) Hyderpora		
+3403877	7480724	Masjid Shah-e-Hamdan		Saffron Ln، Srinagar
 3403887	7488217	Masjid Dar Ul Huda Panthachoek		
 3403930	7488532	Hanfia Jamia Masjid		
+3403945	7472317	Masjid Reshipora Budgam		Reshipora، Budgam
+3403947	7481462	Masjid Abu Hanifa		Srinagar
+3404050	7486890	Ah Li Hadith Masjid		Lasjan Road، Srinagar
+3404117	7470602	Masjid Aisha		Punjabi Mohalla, Budgam-Srinagar Road, Nasrullahpora، Budgam
 3404142	7480956	Masjid Owais Qarni		
+3404173	7471795	Jamia Masjid NasrullahPora		Nasrullahpora budgam 191111، Budgam
 3404311	7481813	Masjid Jamia Abu Bakr Sideeq R.A		
 3404321	7479784	Masjid Abubakr		"Mandarbagh, Baghat Barzulla"
 3404340	7487261	Habba khatoon Masjid		
@@ -72,40 +94,56 @@
 3404762	7486749	Masjid Jamia Hanfia Pandrethan		
 3404766	7486978	Imam bargah		
 3404785	7481985	Masjid Huda		"Zafar colony, Harnambal`, Natipora"، Srinagar
+3404832	7492721	Al Noor Masjid Sharief		Zawoora، Srinagar
 3404849	7485798	Masjid Abu Bakar Bagander Lasjan		
 3404920	7486689	Masjid		
 3405085	7485072	Masjid e Mustafa		
 3405179	7460458	Hanief-u-din Reshi Shrine		
 3405200	7483205	Masjid Shareif Khalid-bin-Waleed		
+3405261	7480516	Masjid Jamia Mohammadia Hanfia		Ig Road، Srinagar
 3405339	7483576	Jamia Masjid Padshahi bagh		
 3405385	7485011	Jamia Masjid Soiteng		
 3405505	7440002			
 3405620	7459831	Jamia Masjid Rathsun		
+3405777	7479480	Jamia Mosque		Allochi Bagjh، Srinagar
+3405781	7477774	Jamia Masjid Gangbugh		Srinagar
+3405799	7480448	Solina Masjid		Srinagar
 3405803	7442345	Mosque		
+3405839	7494898	Jamia Masjid Khonmoh		Khanmo Road، Srinagar
 3405992	7457562	Jamia Masjid Aripanthan		
+3406019	7485044	Masjid Jamia Ahlihadees Batwara		Srinagar
+3406109	7475608	Masjid E Zehra		Khumani Chowk Road، Srinagar
 3406127	7457743	Masjid e Ibrahim		
 3406175	7479636	Masjid Kausar Hanafia		Shallapora Alochi Bagh، Srinagar
 3406294	7481922	Masjid Numan Hanifiyah		
 3406436	7481770	Masjid Ikhrajpora		
 3406537	7477988	Masjid Jami Ahli Hadees		
+3406622	7481147	Masjid Al Umer		Jawahar Nagar Road، Srinagar
 3406775	7480384	Masjid Iqra		
+3406818	7479054	Masjid Firdous		Firdous Abad Batamaloo، Srinagar
 3406819	7477360	Masjid Abu Bakr		"Abu Bakr Colony, NH-44, Bemina Bye Pass"
+3406855	7480120	Sharif Magarmal Bagh Masjid		Srinagar
 3406872	7477543	Masjid Salafia		"Abu Bakr Colony, NH1, Bemina"، Srinagar
 3406918	7480889	Masjid al-Noor		
 3406926	7480506	Dastgeer Sahab		
+3406934	7461375	Masjid Salfiya Peth-Kanihama		Peth-Kanihama، Tangmarg
 3406971	7466514	Jamia Masjid Naidgaam		
 3407015	7481362	Masjid Aisha		Abi Guzar Road
 3407057	7482087			
 3407103	7481635	Masjid Imam Zaman		
 3407202	7481935	Masjid Bilal		"The Bund, Poloview, Srinagar"
+3407250	7484379	Jama Masjid Sonwar Arsh		Srinagar
 3407311	7446795			
 3407327	7480990	Hanfia Haji Masjid		
 3407375	7483397	Masjid Syed Yaqoob		
 3407417	7482822	TRC Masjid		
+3407425	7479266	Masjid Tahiri Ahle Hadees		Batmaloo، Srinagar
 3407459	7477425	Masjid Bait ul Kareem		"Tawheed Abad, Bemina"، Srinagar
 3407462	7476819	Masjid		"Housing Colony, Bemina"، Srinagar
 3407470	7481492	Samandar Bagh Masjid		
 3407548	7477044	Masjid Shahi Hamdan		"Gousia Colony, Bemina"، Srinagar
+3407594	7480801	Adara Islamia Masjid Iqra Sarai Balla Iqbal Park Road Srinagar		Sarai Balla Iqbal Park Road، Srinagar
+3407606	7470610	Jamia Masjid Soibugh		Parimpora Soibugh Rd، Beerwah
 3407609	7483277	Sulaiman Masjid		
 3407623	7469497	Jamia Masjid PethDaharmuna		
 3407645	7448125			
@@ -118,18 +156,24 @@
 3407988	7479755	Noor Masjid		Balgarden، Srinagar
 3407989	7480746	Masjid Salfia		
 3408009	7476659	Hamza Masjid		
+3408010	7477299	Masjid Hyder Bemina		Srinagar
 3408013	7464171	Masjid Taqwa		Russu، Narbal
 3408014	7464034	Al-Athari Mosque		Russu، Narbal
 3408029	7483399	Jamia Masjid Buchwara		
 3408129	7480326	Masjid Hangia Chotta Bazar		
 3408183	7464472	"Masjid Tawheed, Russu"		Russu، Narbal
+3408188	7482708	Hazrath Baal Masjid		Hazarath Baal Masjid، Srinagar
+3408192	7457032	Hanfia Jama Masjid Goigam		Near Goigam, Gulmarg Road، Chichilora
 3408196	7478610	Masjid Munnawar		
 3408213	7464555	Old Jamia Russu		Russu، Narbal
 3408243	7476465	Bismillah Masjid		
+3408330	7458330	Idara Auqaf Jamia Masjid, Magam, Kashmir		Jamia Mohalla، Pattan
+3408330	7483545	Hazrath Baal Masjid		Hazarath Baal Masjid، Srinagar
 3408353	7476954	Tawheed Masjid		
 3408422	7479689	Gole Market Masjid		Karan Nagar
 3408468	7477065	Umer Masjid		Srinagar
 3408474	7478822	Chana Mohalla Masjid		
+3408480	7480779	Malapora Mosque		Srinagar
 3408527	7479034	Mughal Mohalla Masjid		
 3408534	7480275	Maidan Masjid		"Karfali Mohalla, Kani Kadal, Srinagar, 190002"
 3408550	7479846	Medical College Masjid		"Govt. Medical College, Karanagar, Srinagar"
@@ -137,29 +181,42 @@
 3408598	7479310	Masjid Shareef Hazrat Abdullah Arabi RA		
 3408605	7480455	Sona Masjid		"Karfali Mohalla, Kani Kadal, Srinagar"
 3408619	7479197	Darul Uloom Muhamadiya		
+3408649	7478674	Masjid Sajadia		Srinagar
 3408657	7480119	Masjid Sharief Zaldagar		"Zaldagar Fateh Kadal Rd, Srinagar"
+3408669	7479045	Wadar Masjid Sharief Bhagiyas		Srinagar
 3408700	7480295	Bayjaqi Masjid		Zaldagar، Srinagar
 3408707	7480479	Masjid Khairuz Zamaan		"Suo Masjid Road, Habba Kadal, Srinagar"
 3408716	7475979	College Jamia Masjid		
 3408722	7480202	Masjid Jamia Ahlihadees Zaldagar		
 3408725	7477505	Anjum Masjid		
 3408746	7476997	Masjid Zubair		
+3408758	7484115	Islamic Centre of Kashmir		Boulevard Road، Srinagar
 3408760	7480607	Astaan Syed Ashbab Saheb		
 3408763	7480278	Shokhi Masjid		Zaldagar، Srinagar
+3408801	7480787	Dukani Sangeen Masjid		Khan Kah Road، Srinagar
 3408868	7480073	Masjid Sharief Shah Mohalla		
 3408883	7476673	Masjid Rehmat		"MIG Colony, Bemina"، Srinagar
 3408918	7480972	Hanfiyah Masjid		
+3408921	7480412	Qalamdan Pora Masjid		Srinagar
+3408922	7478986	Masjid Hazrat Yaqoob Sahib		Srinagar
 3408969	7480113	Pathar Masjid Nawab Bazar		
+3408971	7458937	Masjid Zehra SA		yagipora، Pattan
 3408980	7482087	Masjid Shukar Baba Katrew breng		khanyar، srinagar
 3408997	7477182	Bait Ul Salaam Mosque		
+3409013	7472731	JaMia MasJid Haji BaGh		Haji Bagh، Srinagar
+3409059	7472559	Hajibagh Jama Masjid		Hajibagh, near Hokarsar، Srinagar
+3409065	7458754	Masjid Karbala Yagipora		Masjid Karbala , Yagi Pora، Pattan
 3409110	7480236	Syed Hamid Sahib Masjid		
 3409111	7480763	Shah-e-Hamdan Mosque		
 3409123	7479602	Masjid Mulla Aakhoon Tayib		
 3409129	7480785	Shah-i-Hamdan Masjid		
+3409155	7477391	Masjid I Mina		Srinagar
 3409193	7480578	Pathar masjid		
 3409219	7479201	Masjid Sharief Safakadal		
+3409252	7459127	Jamia Masjid		Pattan
 3409278	7479920	Kaka Sahib Masjid		
 3409282	7479703	Masjid Jamia Syed Kamal Din Madni		
+3409311	7454482	Dhobiwan Jamia Masjid		Lalpora - Dhobiwan Rd، Pattan
 3409318	7481729	Masjid Dastgeer Sahib		Nalamar - Khanyar Road، Khanyar
 3409322	7479167	Latter Masjid Sharief Safakadal		
 3409337	7480544	Masjid Aishan Sahab Sarfi		
@@ -177,15 +234,18 @@
 3409554	7480398			
 3409570	7479862	Masjid Abu Bakr		Nawa Kadal
 3409584	7481176	Jamia Ahlihadees Kundangar		Daribal Road، Nowhatta
+3409593	7482564	Al Mustafa Jamia Masjid Hassan Abad		Hassan Abad، Srinagar
 3409602	7480215	Masjid Hanfiya Jamia Awal Owaisi		
 3409606	7480261	Masjid Rintan Shah		
 3409609	7481274	Naqshband Sahib Masjid		
+3409645	7479168	Masjid Ali Saani		Eidgah Park، Srinagar
 3409660	7480305	Malchimar Masjid		
 3409698	7481985	Masjid Abu Hurairah (AS)		Hazari Bazar Kharmohalla link passage sway، Srinagar
 3409746	7479751	Mehboob Ul Alam Masjid (Tengpora Masjid)		"Tengpora, Nawakadal"، Srinagar
 3409756	7478151	Masjid Hanfi		"Baghwanpora, Noorbagh"
 3409796	7478162	Masjid Jamia Ahlihadees		
 3409812	7462798	Jamia Masjid BuchiPora		
+3409838	7473516	Masjid Khulfai Rashiddin		H.M.T Zainakote، Srinagar
 3409845	7480967	Jamia Masjid		
 3409850	7464339	مسجد طہ		Kawoosa Nowpora Road، Kawoosa Khalisa
 3409879	7480245	Masjid Sharief Kawdara Chowk		
@@ -219,18 +279,23 @@
 3410463	7481319	Masjid Umar		
 3410480	7463341	Masjid-e-Al-falah		Gulmarg Road، Kawoosa Khalisa
 3410490	7479414	Aali Masjid		Eidgah
+3410496	7482513	Masjid Shams		Khajayarbal Rd, Central Jail Rd، Srinagar
 3410522	7480792	Masjid Arkam(ra)		hawal، srinagar
+3410555	7480129	Masjid e Abu Turab أبو تراب Sanzipora		Sanzipora Bk pora، Srinagar
 3410562	7488224	Masjid Bulle		
 3410578	7464525	Masjid-e-Asraar		
 3410623	7488132	Masjid Al-Huda Jamiat Ahli Hadith		
 3410625	7481640			
 3410654	7480950			
+3410707	7474193	Masjid Al Furkan		Srinagar
 3410793	7488004	Jamia Masjid Brein		
 3410805	7481380	Alamgiri Masjid		
+3410810	7480723	مسجد کریم صاحب المعروف کرالہ مسجد۔		Hawal,Krala Pora، Srinagar
 3410832	7464276	Masjid-e-Iqra		Gulmarg Road، Kawoosa khalisa
 3410859	7481220	Hijrat Masjid		
 3410904	7480337			
 3410910	7488505	Masjid Vakeel Colony		
+3410914	7481901	Masjid Baba Dawood Khaki		Near Badamawari Park، Srinagar
 3410978	7465523	Jamia Masjid Checki-Kawoosa		Checki Kawoosa -Kawoosa khalisa Main Rd، Checki kawoosa
 3411010	7473978	Masjid Iqbal		
 3411010	7480705	Masjid Noor-ul-Huda		
@@ -247,10 +312,13 @@
 3411628	7467280	Jamia Masjid Narbal		Gulmarg Road، Narbal
 3411661	7481256	Masjid Zainab		
 3411690	7481005	Madin Sahib Mosque		Zadibal
+3411699	7469965	Salfia Masjid		Lawaypora, Lawaypora Mujgund Road، Srinagar
 3411715	7467428	Jamia Masjid Narbal		Gulmarg Road، Narbal
+3411798	7481813	Koker Masjid		Amda Kadal، Srinagar
 3411802	7480613	Masjid Hanfiya Sheri bhat		
 3411856	7481224	Masjid Abu Bakr		
 3411898	7482191	Masjid Darul Uloom Bilaliya		
+3411921	7469914	Masjid Mustafa		Lawaypora-Mujgund Road، Srinagar
 3411999	7479985	Masjid Ahli Hadith Gilli Kadal		"Gilli Kadal, Zunimar"
 3412026	7481013	Masjid Imam Ali (A.S)		Baghe Ali Mardan Khan
 3412061	7480050	Masjid Hanfia Gilli Kadal		"Gilli Kadal, Zunimar"
@@ -286,19 +354,29 @@
 3413003	7483545	University Masjid		
 3413024	7480006	Gole Masjid		
 3413058	7480837	Masjid Siddiqui		Lakhripora، Nowshera
+3413062	7445877	Masjid Sharief		Gundaripora، Kreeri
 3413139	7481467	Muhajir e Millat Masjid Sharif		Sikhbagh
 3413145	7480255	Astaan Sheikh-ul-Aalam		
+3413193	7482123	Salfia Masjid		near Post Office، Srinagar
+3413196	7418095	Markaz Jamia Masjid		Jnv Shahkote Boniyar, Kashmir, Gantmulla Payeen، Boniyar
+3413204	7487751	Shah-I-Hamdan Masjid		Gupt Ganga - Ishber Rd، Srinagar
 3413221	7462246	masjid shareef		Bonichakal road، pattan
 3413242	7462397	imambargah Bonichakal		Bonichakal road، pattan
+3413262	7455839	Masjide Taqwa		Yal Kuner Rd، Pattan
+3413270	7488216	Masjid Al Khulafaa		Gupt Ganga-Ishber Road, Taile Muhallah, Rainawari، Srinagar
 3413277	7483047	Syed Masjid		Sudribal
 3413281	7480897	Masjid Muaviyah		Tawheedabad Lane 2، Nowshera
 3413294	7480465			
 3413297	7462408	masjid jinabe zainab s.a		Bonichakal road، Dar Mohalla Bonichakal
 3413301	7480364	Jamia Ahle Hadees		
 3413307	7480848	Shahi Masjid		"Tawheedabad Road, Nowshera"، Srinagar
+3413309	7488310	Akhoon Masjid ISHBER		Nishat، Srinagar
 3413317	7481260	Tawheed Masjid		
 3413338	7480074	Masjid Muhammad		
+3413387	7456109	Jamia Mosque A		Yal Kuner Road, Shirpora، Pattan
+3413469	7417936	Qadeem Masjid Boniyar		Near Jk Bank, Boniyar، Boniyar
 3413483	7481196	Markazee Jamia Ahle-Hadees		Wontabhawan
+3413505	7457254	Baitul Huda Masjid		Khore - Zangam Rd، Pattan
 3413542	7482842	Masjid Ismail		"Kanitar, Sudribal"
 3413583	7481064	Masjid Hanafiyah		Awanta Bhawan Rd، Wontabhawan
 3413603	7480772	Masjid Ahli-Hadith Sofi Mohalla		Sofi Mohalla، Srinagar
@@ -316,19 +394,23 @@
 3413996	7481531	Masjid Taqwa		
 3414030	7480600	Bilal Masjid		
 3414057	7482987	Masjid Sharief Umer Colony A		
+3414074	7450486	Jamia Masjid Dangarpora		Dilshad Pora، Pattan
 3414077	7480357	Masjid Shah-i-Hamdan		
 3414149	7480796	Masjid Abu Bakr		
 3414181	7480023	Malik Sahib Masjid		Soura
 3414194	7481436	Masjid Habibullah		
 3414230	7479655	Jenab Sahib Anchar		Anchar، Soura
 3414234	7457917	Zahoor Khan Mosque		
+3414237	7443824	Markazi Jama Masjid Shareef Sheikhpora		Kakothal-Kreeri Road, Sheikhpora، Kreeri
 3414239	7480196	Masjid Abu Bakr		
 3414274	7480015	Masjid Usmania Shagi Mohalla Soura		
 3414277	7483115	Masjid Owais Karni (RA)		
 3414292	7459010	Jamia Masjid Muslim Ibn Aqeel		Hanjiwera Payeen
 3414366	7481133	Masjid Tawheed		"Shahi Mohalla, Awanta Bhawan Rd"
 3414479	7480125	Masjid Salman Farsi		
+3414501	7481554	Masjid-i-Bilal		Green Colony، Srinagar
 3414560	7487273	Dargah Kashaniya Sharief		
+3414606	7451993	Masjid Ameeri Muawiyah		Chinar Colony, Warpora
 3414858	7487916	SKUAST Mosque		
 3414962	7481220			
 3415005	7481471	Masjid Tawheed		"Grid Station, Illahi Bagh"
@@ -340,56 +422,138 @@
 3415271	7480170	Jamia Masjid Buchpora		
 3415280	7481407	Masjid Muhammadia		
 3415334	7481682	Masjid Owais Karni		"Rangpora, Ilahi Bagh"
+3415349	7480619	Al Noor Masjid		Alnoor-Colony, Buchpora Ellahibagh، Srinagar
+3415417	7456039	Jamia masjid noor ganiepora buran pattan		Pattan
 3415550	7481535	Masjid Alamdar		Illahi Bagh
+3415582	7457734	H Jamia Masjid		Hadipora Main Road, Hadipora Rafiabad، Rafiabad
+3415689	7489474	Masjid Usman		Nishat Harwan Road, Shalimar, Rainawari، Srinagar
+3415983	7455642	Jamia Masjid		Printing Press Road، Pattan
 3415990	7480804	Masjid Usmaan-E-Gani		
+3416039	7484665	Jamia Masjid		Syedpora Batapora Rd، Srinagar
+3416066	7455457	Bazaar Masjid		Main Bazar, National Highway 1A، Pattan
 3416172	7481774	Masjid Gousia Rangpora		
 3416176	7482052	Masjid Umar		
+3416410	7454744	Poshwani Masjid Shareef		National Highway 1A, Poshwani Rd، Pattan
+3416547	7473890	Jama Masjid Shallabugh		Shallabugh، Ganderbal
+3416626	7488969	Al Shamas Masjid		Dani Hama Link Road، Srinagar
+3416809	7450235	Jamia Masjid Shaeef		Khamosh Aabad Rd، Kreeri
 3417427	7480684	Masjid-e-Hamza		Srinagar
+3418222	7480711	Umar Masjid		Pandach Ahmed Nagar Road، Srinagar
+3418530	7474678	Jamia Masjid Hatbura		Chundina Road، Ganderbal
+3419874	7435497	Jamia Masjid		Baramula
+3419904	7483060	Masjid Zunnurain FVSc & AH Shuhama Alusteng		Boys Hostel, Faculty Of Veterinary Sciences and Animal Husbandry, Shuhama Aluste
+3420006	7434734	Masjid Bilal		Tumberhama Tangmarg, Baderkot Road, Tumbarhama، Baramula
+3420045	7480579	Masjid Nagbal		Ganderbal Rd، Ganderbal
+3420120	7472734	Jamia Masjid Sehpora		Sehpora-Korag Road، Lar
 3420149	7436516	مسجد شریف		
 3420291	7450997	Masjid Bilal - Pamposh Colony		Pamposh Colony Link Road، Tapper Pattan
+3420390	7436983	Hanfia Jamia Masjid		Baramula
 3420650	7475961	Jamia Masjid Saloora		
+3420690	7434502	Masjid Irshad		Baramula
+3420840	7432975	JAMIA MASJID khanpora		Baramula
+3420872	7434520	Masjid Noor Ul Huda		Gunj Rd، Baramula
 3421314	7476742	Jamia Masjid		Manasbal-Ganderbal road
+3421454	7437091	Masjid Noor		Noor Colony، Baramula
 3421460	7474468	Masjid		
+3421539	7467226	Masjid Bilal		Was Kora
 3421559	7477267	Markazi Qadeem Mirani jamia Masjid		Ganderbal road
+3421727	7478024	Masjid Umar R.A Beehama Ganderbal		Beehama Ganderbal، Ganderbal
 3421791	7477922	Jamia Masjid Beehama		"Ganderbal road, beehama"
+3421866	7454943	Baba Naseeb-u-Din Mosque		Goshbugh، Sopore
+3421900	7437847	Masjid Furqaan		Jetty, Khajabagh Baramulla، Baramula
 3422192	7476126	Masjid Shareif		Wahidpora-lar road
 3422457	7476129	Masjid Shareif		
 3422585	7476004	Jamia masjid		Wahidpora-lar road
+3423268	7463547	Masjid Sharif Chanmohalla		Chanmohalla، Sonawari
+3423826	7442029	Jamia Masjid Delina		Sopore
+3424206	7456768	Jamia Masjid		Sonawari
+3425536	7449687	Jama Masjid Panjipora		Lone mohallah، Sopore
+3425664	7437414	Masjid Sharief Syed Malik Bukhari		Rafiabad
+3426580	7450140	Masjid Sharief Amberpora		Baramulla، Sopore
+3427037	7446801	Masjid Baghi Islam		Krankshivan Colony، Sopore
+3427383	7435741	Jamia Masjid Rohama		Rohama Tragpora Road، Rafiabad
+3427417	7478481	Jama Masjid		Faculty Road, Skuast-k Faculty Of Forestry Benhama, Benhama
 3427643	7466710	Jamia Masjid Chewa		
+3427814	7441873	Masjid Sharief		Achbal - Dobagh Road, Alsafa Colony، Rafiabad
 3428125	7479970	Jamia Masjid Manigam		Manigam، Ganderbal
+3428213	7447547	NINGLI Masjid Shareef		Sopore Bridge، Sopore
 3428325	7447085	Markazi Jamia Masjid Sopore		Hatisha Bridge، Sopore
-3428964	7462142			
+3428545	7445787	Masjid Muzafar		Sopore
+3428564	7446763	Masjid Shareef Shalpora		Sopore
+3428836	7445805	Masjid-e-Ibrahim		Hadipora Main Rd، Sopore
+3428917	7447882	Masjid Wahaab Sahib		Sopore - Bandipora Rd، Sopore
+3428964	7462142	Jamia Masjid		
 3429105	7445891	Masjid Zakariya		
+3429589	7446755	Masjid Madina		Sopore
+3430000	7446670	Masjid Baitul Mukarram		Sopore
 3430245	7444608	Masjid Owaisia		
 3430389	7444865	Bait ul Muazam		
 3430506	7444544	Bait ul Muqarram		
 3430559	7444927	Masjid Qadriya		
 3430638	7444474	Masjid Usman		
 3430753	7445142	Masjid Umar		
+3431227	7434597	Masjid-e-Ibrahim		Baramulla، Rafiabad
+3434599	7450531	Hathlangoo Jamia Masjid		Sopore
+3437049	7452312	Baba Shakur Din Masjid		Botingoo
+3437941	7437281	Jamia Masjid Unisoo		Unisoo، Handwara
+3438327	7452067	Masjid Umer		Kehnoosa، Bandipore Sub-District
+3438475	7436716	Jamia Masjid Wahipora		Unisoo-Kuhroo Road, Wahipora، Handwara
+3438964	7429232	Masjid Shareif Chotipora		Baramulla - Handwara Hwy، Handwara
+3439571	7428762	Shaheen Bagh Mosque		Baramulla - Handwara Hwy، Handwara
 3439612	7427893	Jama Masjid SalmanAbad		
 3439814	7428183	Masjid Sharief		
 3439950	7428244	Handwara Central Mosque		
+3440730	7464208	Jamia Masjid Rehmat Nusso		Bandipore
+3441213	7436431	Noorabad Masjid Panipora Sagipora		Kupwara Sub-District
+3441576	7463767	Markazi Jamia Masjid		Jamia Jadeed Main chowk, Bandipora Sumbal Road, Qazipora Patushi، Bandipora
+3441819	7463899	Nishat Masjid		Nag Mohalla, Bandipora Sumbal Road, Plan Bandipora، Bandipore
+3441914	7463838	Peer Masjid		WARD NO. 2، Bandipore
 3441975	7460034	Masjid Umar	مسجد عمر	
+3442052	7463597	New Grand Jamia masjid Bandipora plan		Bandipore
+3442055	7461072	Jamia Masjid Watapora		Bandipora، Bandipore
+3442062	7463703	Markazi Jamia Masjid		Jamia Jadeed Main chowk, Bandipora Sumbal Road, Qazipora Patushi، Bandipora
 3442277	7459739	Jamia Masjid Patushay		
+3442284	7463618	Hashmee Masjid		Nowpora Bandipora, Wa Road No 2, Bandipora Sumbal Road, Plan Bandipora، Bandipor
+3442359	7463494	Noor Masjid		Nowpora, Bandipora Sumbal Rd، Bandipore
 3442360	7459235	Masjid Rehmat		
 3442429	7459737	Mosque		
 3442511	7459623	Malik Masjid		
+3443225	7461440	Old Jama Masjid		Hassan College Road, Onagam، Bandipore
+3443344	7460605	Gundpora Jamia Masjid		Onagam، Bandipore
+3443424	7460884	Masjid Rehmania		Pirbathoo, Wanagam، Bandipore
 3444437	7445006	"Masjid Shareef,Wani Mohalla"		
+3444665	7413034	Masjid Shareif		Handwara
+3444924	7406926	Masjid Hafthrada Bala		Hafthrada Bala, Hafthrada، Kupwara Sub-District
 3445468	7444445	Masjid Shareef Margi		
 3445622	7434601	Masjid Shareef Kandi		
 3445716	7444956	Masjid Shareef (Chopan Mohalla)		
+3446027	7444893	Markazi Jama Masjid		Dever Tekipora Road, Sever Thendi Pora، Kupwara Sub-District
+3446161	7412582	Masjid Sharief Hurdoona		Kupwara، HURDOONA
 3446604	7411425	Jamia masjid tarathpora		
+3446711	7428783	Masjid Suliman		Maidanpora Bramri، Kupwara Sub-District
+3446858	7466505	Jamia Masjid Bonakoot		Mantrigam Athwatoo Rd، Bandipore
+3446919	7410202	Masjid Sharkoot		Sharkoot، Kupwara Sub-District
+3447440	7414895	Jamia Masjid Dahama		Dahama، Kupwara Sub-District
+3449621	7437729	Jamia Masjid Sogam Lolab		Kupwara Sub-District
+3449898	7412000	Jamia Masjid Kralpora		Kupwara Tregam Rd، Kupwara Sub-District
 3450044	7410893	Masjid Shareef Kralpora		Kralpora - Chowkibal Highway، Kralpora
+3450328	7411315	Malik Masjid		Maliks, Double Park, Babra Mohalla، Kupwara Sub-District
 3451152	7416924	Jamia Masjid Trehgam		
+3451606	7417390	Jamia Masjid TREHGAM		Trehgam، Kupwara Sub-District
+3451925	7440848	Markazi Jamia Masjid Sideeqia Krusan Lolab		Krusan Lolab Kupwara، Kupwara Sub-District
 3452006	7425990	Masjid E Murshedeen		Sopore-Kupwara Highway، Kupwara
+3452375	7425608	Jamia Masjid Regipora		Regipora، Kupwara
 3452620	7419577	Jamia Masjid Hirri Bala		
 3452647	7418102	Masjid Shareef Shah Mohala Kababmarg		
+3452653	7440108	Markazi Jamia Masjid Sideeqia Krusan Lolab		Krusan Lolab Kupwara، Kupwara Sub-District
 3452665	7426103	Jamia Masjid Kupwara		
 3452671	7418894	Govt BHSS Mosque		
+3452684	7425747	جامعة شمس العلوم مرشدين کپوارہ		Near DC office kupwara، Kupwara
 3452709	7425276			
 3452793	7425249	Darasgah Mosque		
 3452953	7421779	Jamia Masjid Batergam		
 3452954	7418063	Jamia Masjid Kababmarg		Pir Mohala Road، Kababmarg
+3452981	7426071	Masjid Jamia Qadeem		Kupwara - Halmatpora Rd، Kupwara
 3452990	7423162			
 3453014	7417886	Masjid Shareef Najar Mohala Kababmarg		
 3454377	7417501	Jamia Masjid Laderwan		Laderwan Kawari Road
@@ -397,5 +561,6 @@
 3455568	7415767			
 3455689	7418866	Jamia Masjid Awoora		
 3455773	7418856	Jamia Masjid Pir Mohala Awoora		
+3464446	7471600	Jamia masjid kanzalwan		bindpora road، Kanzalwan
 3470340	7410660	مرکزی جامع مسجد فیضانِ مدینہ (دودھنیال نیلم)		
 3490843	7441229			

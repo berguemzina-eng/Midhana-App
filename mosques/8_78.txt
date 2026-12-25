@@ -1,3 +1,4 @@
+842738	7803140	Jummah Masjid		Tiruchendur
 855646	7812219	KMT Palli		Chinna Nesavu Street، Kayalpattinam
 855810	7812127	Hafil Amir Palli		Periya Nesavu Street، Kayalpattinam
 855810	7812127	Masji hafil ameer palli		Periya nesavu street، Kayalpattinam
@@ -27,14 +28,19 @@
 856615	7812123	Pudhupalli masjid		Thaikka street، Kayalpattinam
 856696	7812196	Sahib appa thaika		Thaika street، Kayalpattinam
 856706	7812628	1000 Pillar Mosque		
+856782	7812450	Masjid Mohideen Palli		Kuthukal St، Tiruchendur
 856823	7812262	Kaatu thaika aroosiya palli		Kaatu thaika street، Kayalpattinam
 856824	7812262	Kaatu thaika aroosiya palli masjid		Kaatu thaika street، Kayalpattinam
 856881	7812999	Karupudayar Masjid		Keela nainar street، Kayalpattinam
 856940	7812662	Masjid - Mikaeel (Irattai Kulathu) Palli		Sadukai street، Kayalpattinam
 857197	7812895	Masjid - Seyyidina Bilal Palli		Kayalpattinam
 857610	7812756	Masjid - Koman Mottaiyar Palli		Panchayat board road، Kayalpattinam
+861615	7806950	South Authoor Mosque		Chinna Nesavu St، Tiruchendur
+861741	7803185	Al-Masjidhul Jamia Jumma Masjid		North Street، Sethukkuvaithan
 875008	7812793			
 875401	7817088			
 879319	7813109	AL-Masjidul bilall mosque		briyant nagar 1st street، "milerpuram,thoothukudi"
+879957	7814505	Jamia Masjid Thoothukudi		156، Thoothukkudi
 880305	7812611			
+880469	7814952	Jamia Mosque		West Great Cotton Road، Thoothukkudi
 892188	7818293	Baidul Ashar Jumma Mosque		

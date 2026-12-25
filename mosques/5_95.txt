@@ -1,5 +1,11 @@
+501608	9591642	Masjid Besar Baitul Istiqamah Tangse		Pidie
+502276	9591420	Baitussalam Masjid		Pidie
+507003	9534886	Masjid Miftahul Firdaus		Jl. Banda Aceh - Calang، Indra Jaya
+508898	9536749	Masjid Baiturrahman Lamno		Pasar Lamno Jaya، Aceh Jaya
 513707	9588354			
+513755	9533793	Masjid Meudheun		Jalan Batas Banda Aceh-Aceh Barat، Calang
 520302	9589301			
+521382	9596710	Masjid Buket Thursina Truseb		Tiro
 522198	9590483	Masjid		
 522381	9588832			
 522954	9587979			
@@ -18,16 +24,20 @@
 524821	9596116	Masjid		
 524879	9590744			
 524890	9591038			
+525087	9525280	Masjid Nurul Falah		Blang Mee، Aceh Besar
 525120	9594167	Masjid		
+525275	9594297	Masjid Istiqamah Kota Bakti		Pasar Kota Bakti, Sakti، Pidie
 525313	9594420	"Meunasah, Gp. Mns Blang Sakti"		Jln. Meunasah، Kota Bakti
 525402	9591752	Masjid		
 525778	9598390			
+525854	9595367	Masjid Istiqamah Kota Bakti		Jalan Beureunuen - Tangse km 7، Sigli
 526126	9598228	Masjid		
 526130	9593490	Masjid		
 526358	9597395	Masjid		
 526507	9592332	Masjid		
 526729	9596705	Masjid		
 526836	9596319	Masjid		
+526838	9595557	Masjid Istiqamah Kota Bakti		Jalan Beureuneun KM/3، Pidie
 526868	9595458	Masjid Nurul Ishlah		
 526997	9591391	Masjid		
 527330	9593668	Masjid		
@@ -45,7 +55,8 @@
 528037	9589780	Menasah Lala		
 528170	9597723	Masjid Abu Daud Beureu'eh		
 528270	9599820			
-528365	9595622			
+528277	9594995	Masjid Po Teumeureuhom		Gampong Busu Reului، Pidie
+528365	9595622	Masjid Baiturrahim		
 528423	9595451	Tempat Umum		
 528662	9596168	Masjid		
 528716	9599029			
@@ -55,8 +66,11 @@
 529671	9596577	Masjid		
 529812	9598478	Masjid		
 530084	9560142	Masjid al-Munawarah		
+530145	9596783	Masjid Tuha, Dayah Bubue		Dayah Bubue, Lp. Saka, Pidie، Keumangan
 530251	9598658			
 530598	9598166			
+530776	9596329	Masjid Besar Taqwa Lampoih Saka		Lampoh Saka، Pidie
+531310	9592133	Masjid Jami'k Baitul Ma'Wa		Sigli
 531623	9595995	Mosque Caleu		
 531670	9595368			
 531873	9597116	Mosque Rumpong Abu Di Pasi		
@@ -66,6 +80,7 @@
 533543	9585993			
 533752	9591414			
 534079	9596729	Mesjid Darul Huda Bambi		
+534524	9589539	Jami Mosque Tgk Chik Di Reubee		Pidie
 534712	9596578			
 534716	9599055	Masjid		
 534757	9554057			
@@ -75,22 +90,36 @@
 535319	9597832	Gampong Lambideng Desa Cot Mesjit		
 535371	9592477			
 535391	9599102	Masjid		
+535397	9593102	Masjid Jami' Irsyadul Abidin		Jl. Sigli - Garot, Keulibeut Keude، Pidie
 535415	9597732	Masjid baiturahman		
 535447	9597644	Masjid Menasah Paleu		
+535570	9592852	Masjid Al-Istiqamah		Ulee tutue, Gandapura، Pidie
 535666	9557906			
-535842	9557853			
+535842	9557853	Al-Ittihadiyah Mosque		
 535872	9599535	Masjid Al-Jihad Peukan		
 535947	9584457			
 536401	9557799			
 536440	9595905	Masjid Muhammadiah		
 536615	9593083	menasah kp barat		jl.sigli-garot
+536908	9596188	Masjid Jami'k Baitul Ma'Wa		Sigli
+536930	9563245	Masjid Baitul Qudus		Seulimeum
 536994	9595707			
+537003	9590053	Masjid Al Muttaqin		Masjid Al-Muttaqin، Pidie
+537010	9568311	Masjid Babuttaqwa SPN Seulawah		Jalan Banda Aceh-Medan KM 57.5، Aceh Besar
+537385	9584630	Masjid Padang Tiji		Jln. Banda Aceh - Medan، Pidie
+537487	9585322	Masjid Padang Tiji		Jln. Banda Aceh - Medan، Pidie
 537698	9594505	menasah jl.baru pulo pisang		Jalan Raya Medan Banda Aceh
 537799	9593394	mesjid		Jalan Raya Medan-Banda Aceh
+537851	9596841	Masjid Istiqamah Blang Paseh		Blang Paseh، Pidie
+537879	9594392	Masjid Al Ikhlas		Jl. Banda Aceh-Medan, Perumnas Lhok Keutapang، Pidie
 538126	9595787	Masjid Al-Falah		
 538285	9587138			
 538314	9596128			
 538423	9595870			
+538489	9552158	Masjid Jami Al-Ichsan Kuta Cot Glie		Aceh Besar
+538628	9525917	Masjid Agung Al-Ikhlas		Leupung
+538835	9569435	Masjid Babuttaqwa SPN Seulawah		Jalan B. Aceh - Medan Km.61، Aceh Besar
+538900	9591962	Masjid baitulrahman utue		Ds Utue، Pidie
 539170	9545072			
 539367	9594975			
 539942	9545254			
@@ -102,20 +131,28 @@
 540958	9589468	Masjid Besar Syuhada		
 541120	9589308			
 541177	9524988			
-541197	9544503			
+541197	9544503	Masjid Indrapuri		
 541345	9547042			
+541535	9544666	Masjid Tua Indrapuri		Aceh Besar
 541541	9545945			
 542077	9592089			
 542422	9591230			
 542500	9583184			
 542630	9591512			
-544054	9540118			
+543377	9524232	Masjid Brunei Darussalam		Desa Dayah Mamplam, Leupung، Lhoknga
+544054	9540118	Masjid Samahani		
+544320	9572148	Masjid Mustaqim		Jalan Banda Aceh - Medan, Saree، Aceh Besar
 544946	9541822			
 545039	9547460			
 545049	9547291			
+545127	9544171	Masjid Nurussalam Piyeung		jln cot laba، Aceh Besar
 545595	9582558			
+545752	9539162	Masjid Tuhan Indrapuri (Bekas Candi Hindu)		Ingin Jaya، Banda Aceh
 545906	9542828			
-546020	9542288			
+546020	9542288	Masjid Cot Goh/mosgue		
+546432	9538268	Masjid Baitul Makmur Sibreh		Aceh Besar
+547103	9524309	Masjid Al-Mujiib		Aceh Besar
+547837	9524581	Masjid Al-Islah		Cut Nyak Dhien street، Aceh Besar
 548113	9534913			
 548239	9541947			Bak Dilip
 549015	9526059	Mesjid		
@@ -124,22 +161,26 @@
 549529	9530398			
 549643	9541057	Mesjid Baitul Makmur		
 549722	9535632			
+549774	9536619	Masjid Jamik Babussalam		Jl. Medan - Banda Aceh، Aceh Besar
 549954	9530150			
+550133	9537662	Masjid Al-Ikhlas Mukim Lubuk		Gampong Lubuk Sukon, Kecamatan Ingin Jaya، Aceh Besar
 550237	9530432			
 550409	9530574			
 550418	9526294			
 550553	9533632			
 550602	9530734			
 550796	9534300			
+550810	9541084	Masjid Nurul Huda		Jl. Bandara Sultan Iskandar Muda، Aceh Besar
 550883	9530026			
 550897	9535694	Mesjid Gampong Lambaro		
-550942	9539464			
+550933	9541882	Masjid Al-Muhajirin Lanud Sim-Blang Bintang		Bintang Jago, Jalan Khairil Anwar 53، Banda Aceh
+550942	9539464	Masjid Melayo		
 550964	9530399	Masjid TVRI		
 551074	9541363			
 551078	9530753			
 551154	9535679	MASJID JAMIK LAMBARO		
 551156	9532063			
-551160	9534889			
+551160	9534889	Masjid Jami' Lamsayuen		
 551207	9536642			
 551254	9531082			
 551281	9529809			
@@ -152,20 +193,23 @@
 551598	9532057	Musolah Darussa'adah		
 551633	9541702			
 551651	9531925	mushollah MPU Aceh		
-551760	9530527			
+551760	9530527	Masjid Babul Iman		
 551803	9533532			
 551805	9530090			
 551831	9531250	Meunasah Desa Lampeulot		
+551857	9541743	Masjid Al-Muhajirin Blang Bintang		Aceh Besar
 551981	9531286	Mesjid Mibo		Jalan Wedana
 551993	9529204			
 552046	9529538			
 552114	9532256	Musala Stadion Harapan Bangsa		
 552127	9530207	Mesjid Al-Fitrah		
+552145	9529844	Masjid Babul Jannah		Jl.hasan Saleh، Banda Aceh
 552206	9532127	Musala SMK 2 Banda Aceh		
 552211	9530824	Menasah Lam Ara		
 552218	9527610			
 552355	9531504	Menasah		
-552491	9535909			
+552439	9530547	Masjid Geuceu		Jl.Sudirman، Banda Aceh
+552491	9535909	Masjid Jami Pagar Air		
 552503	9529867			
 552515	9531298			
 552557	9530823			
@@ -176,10 +220,12 @@
 552793	9531878	Mesjid Lhong Raya		
 552812	9535993	Meunasah Krueng		
 552876	9528338	Mushollah al furqan		
+552890	9540587	Masjid Jami' Al-Ishlah		Gampong Seupeu, Mukim Bueng Cala، Aceh Besar
 552988	9529545	Mesjid Babuttaqwa		
 552995	9533692	masjid Al hidayah		
 553011	9532909	mushalla terminal batoh		
 553030	9529326			
+553064	9533782	Islamic Centre		JL. Prof AM Ibrahim No.I، Banda Aceh
 553077	9532521	Masjid Nurul Huda		
 553088	9535581	MEUNASAH SANTAN		
 553133	9538788			
@@ -190,19 +236,22 @@
 553245	9530663	Mesjid Geuceu Kayee Jato		
 553292	9528089	Masjid Sultan Suleyman Termasyur		
 553302	9533440			
+553321	9529658	Masjid Geuceu		Jl.Sudirman، Banda Aceh
 553348	9531357	Mesjid Lamlagang		
 553367	9529395	Masjid Liwaulhamdi		
 553377	9528079	Masjid Besar Baitul Maghfirah		
 553388	9582740			
 553410	9527319	meunasah darul aman lam lumpu		
+553411	9534403	Masjid Raya Baiturahman Banda Aceh		Banda Aceh
 553413	9528865	Bisnis Lampoh Daya		
 553455	9530093	Mesjid Baburrahmah		
-553461	9533902			
+553461	9533902	Masjid Al-A'la		
 553531	9532154	Masjid Baiturrim		
 553535	9530385	Musholla Dinas Perumahan Rakyat dan Kawasan Permukiman Aceh		
 553536	9533272			
 553580	9532809	masjid Babut taqwa		
 553644	9530728	Masjid Baitul Musyahadah		
+553649	9534878	Masjid Baitushsalihin Ukareng		Jalan Toll Iskandar,Ceurih,Syiah Kuala, BANDA ACEH, Indonesia، Banda Aceh
 553663	9528575	Dayah Mishrul Huda		
 553685	9533353			
 553718	9532449	Meunasah Ateuk Jawo		
@@ -215,15 +264,17 @@
 553817	9528744	Mesjid Meunasah Babul Maghfirah		
 553835	9530329	Musholla Nurul Iman		
 553854	9536933	MASJID MENASAH BARO		
+553877	9533837	Lhueng Bata Mosque		Lhueng Bata، Banda Aceh
 553885	9536046	MASJID MEUNARA BARO		
+553917	9536250	Masjid Baitul Azhar		Aceh Besar
 553945	9533635			
-553987	9531242			
+553987	9531242	Masjid Taqwa Gampong Seutui (Baru).		
 553987	9531704	Masjid Babhul Jannah		
 554024	9533096	mushalla Al mukhlisin		
 554032	9530057			
 554061	9530839	Mushalla Al-Hidayah		
 554079	9530506	Mushalla Al-Musafir		
-554082	9533577			
+554082	9533577	Masjid Jami Lueng Bata		
 554098	9530237	lapangan basket MTS N 3 Banda Aceh		
 554117	9532212	Masjid Al-Mukarramah		
 554160	9532822	Mushalla Al Darul Usrah		
@@ -231,36 +282,42 @@
 554178	9529455	Mesjid Babunnajah		
 554180	9530974			
 554216	9534971	MUSHALA DAYAH DARUL AMIN AL WALIYYAH		
+554218	9531689	Masjid Taqwa Muhammadiyah		Jalan KH Ahmad Dahlan، Banda Aceh
 554246	9534537	MUSHALA DAYAH RAUDHATUL HIKMAH AL WALIYYAH		
 554298	9531526	Masjid Al Falah		
 554338	9526746	Mesjid Meunasah Lam Manyang		
 554345	9530705	Musholla Tuan Di Pakeh		
-554366	9531067			
+554356	9531306	Masjid Cut Meutia Banda Aceh		Banda Aceh
+554366	9531067	Masjid Istiqomah Suka Ramai B. Aceh		
 554386	9534989	MASJID GAMPONG ILIE		
-554412	9532222			
+554392	9531401	Masjid Baitul Muqarrabien		Ling krueng doy، Banda Aceh
+554412	9532222	Masjid Al-Qadar		
 554419	9528832	Mesjid Meunasah Nurul Iman		
 554426	9532533	Mesjid Ateuk Deah Tanoeh		
 554432	9531828	Mesjid Al Fitrah		
 554465	9527494	Mesjid Lamteh		
 554516	9536514	MASJID BABUSSALAM LAM UJONG		
-554525	9524513			
+554525	9524513	Masjid Indra Purwa		
 554552	9533679	mesjid jamik		
 554568	9532847	meunasah gampong lampaloh		
 554580	9536407	MENASAH DESA MENASAH BAET		
 554582	9533229	menasah gampong blang cut		
-554584	9532512			
+554584	9532512	Masjid Baitussalam		
 554603	9530579	Mesjid Subulussalam		
 554610	9533864	nurul qamari		
+554619	9531906	Masjid Al-Jihat		Jl. Japakeh No.1، Banda Aceh
 554640	9532337	Masjid Besar Pahlawan		
+554646	9530711	Masjid Subulussalam		Banda Aceh
 554673	9529945	Mesjid Gampong Baru		
 554674	9529423	Musholla Lamjabat		
 554689	9531074	Mesjid Quba		
 554704	9530988	Mesjid Baitul Muqarrabien		
 554712	9529459	Mesjid Tgk. Chik Lamjabat		
 554749	9530878			
+554759	9532745	Masjid Al-Hayaat		Jl. Belibis, Dusun Labui & Teladan, Gp. Ateuk Pahlawan، Banda Aceh
 554769	9529364	Mesjid Meunasah Tgk chik lamjabat		
 554779	9528891	Mesjid meunasah gampong blang		
-554794	9532187			
+554794	9532187	Masjid Iskandar Muda		
 554801	9539448	Masjid Jamik Kemukiman Lamrabo		
 554813	9532939	meunasah al hidayah		
 554836	9530878	Musholla Asrama Polisi		
@@ -270,26 +327,33 @@
 554904	9532747	Masjid Al Hayat		
 554961	9533709	mesjid lamsepeung		
 554962	9532509	Musala AL Manar		
+554976	9531655	Masjid Jamik Siem		Jalan Tgk. Abdullah Ujung Rimba، Banda Aceh
 555004	9530559	Musholla Punge		
 555037	9532173	Mushalla Rawa Sakti		
 555039	9531120			
+555046	9532268	Masjid Baitul Kiram		Jl. Amaliah No.21، Banda Aceh
 555054	9532615	Masjid Kantor Keuangan		
+555056	9531857	Masjid Al-A'la		Cot Mesjid Lueng Bata، Banda Aceh
 555065	9534497	MUSHALA DAYAH BUSTANUL AULAD-FATA ABU H. ABDUL HAMID		
 555074	9531001	mushallah Al ikhlas		
 555083	9529133	Mesjid Meunasah Cot Lam Kuweuh		
+555090	9532999	Masjid Babussalam		Teuku Cik Ditiro, Sukadamai، Banda Aceh
 555094	9531295	Musala Blang Padang		
 555094	9535568	Masjid Baitussalihin Ulee Kareng		
 555104	9533427	mesjid lamsepeung		
 555116	9530297	Masjid Miftahul Jannah		
 555136	9532566	Masjid Cut Mutia		
 555145	9531540			
+555157	9531683	masjid_raya_baiturrahman_mrb		Banda Aceh
+555170	9535724	Masjid Baitus Shalihin		Jl. T. Iskandar, Ulee Kareng، Banda Aceh
 555175	9531190			
 555191	9532946			
 555192	9530828	Al Munawwarah		
-555202	9532136			
+555202	9532136	Masjid Raudhatul Jannah Pomdam IM		
 555205	9535163	Meunasah Lam Glumpang		
 555228	9530998	Meunasah Babul Silaturahmi		
 555274	9531187	Mesjid Al Mukarramah		
+555284	9529857	Masjid Baiturrahim Ulee Lheue		Sultan Iskandar Muda، Banda Aceh
 555314	9531012	Mushallah Al JABBARI		
 555318	9528784	meunasah asmaul husna		jalan ismail nyak syam، Gampong Pie
 555333	9531596			
@@ -297,22 +361,25 @@
 555363	9529731	Masjid Syeikh Abdurrauf		
 555363	9531720	Masjid Raya Baiturrahman		Jalan Mohammad Jam، Banda Aceh
 555406	9531372	Mushalla SD Muhammadiyah		
+555415	9534513	Masjid Al-Huda BPKP		Gp, Komplek Ktr BPKP Aceh، Banda Aceh
+555448	9532117	Islamic Center IKAT Aceh		Cipuga Perkasa PT, Jalan Sisingamangaraja 71، Banda Aceh
 555464	9533985	Masjid Al Ishlahiyah		Jalan Prof. DR. T. Syarief Thayeb، Banda Aceh
 555468	9532983	Masjid Babuttaqwa XII		
 555496	9535596	Meunasah Ie Masen Ulee Kareng		
 555515	9529259	Meunasah Gampong Lambung		
 555526	9532776	Masjid Al Khodir		
 555531	9532102	Masjid Iskandar Muda		
+555543	9540290	Masjid Darul Falah		Jalan Cot Keu-eung، Aceh Besar
 555573	9528918	Mushala Taman Meuraxa		
 555590	9528405	Mesjid Baiturrahim		
 555592	9532584	Masjid Al-Azhar		
 555595	9534817	Masjid Sabilil Jannah		
 555599	9533312	Masjid AL Furqan		
-555630	9532070			
+555630	9532070	Masjid Kesdam		
 555655	9532626	Musala DPRA		
-555678	9532809			
+555678	9532809	Masjid Baitul Allam		
 555704	9531612			
-555737	9531383			
+555737	9531383	Masjid Ar-Rahman Merduati		
 555745	9531072	Masjid BANI SALIM		
 555762	9531201	Masjid Tuha		
 555764	9532676	Musala Bulog		
@@ -327,17 +394,18 @@
 555972	9530574	Masjid Babussalam		
 555981	9532401	Masjid Al-Huda		
 556020	9533067			
-556048	9535046			
+556048	9535046	Masjid An-Nur		
 556049	9536270	Masjid Hidayatul Islam		
 556097	9532758	Musala SD Negeri 28		
 556124	9530855			
 556204	9529634	Mesjid Al Uswah		
-556209	9531739			
+556209	9531739	Masjid Keudah		
 556217	9531877	Masjid Al Muttaqin Peunayong		
 556230	9532248			
 556237	9531272	Meunasah Peulanggahan		
 556247	9532408	Masjid DPDA		
 556297	9532052	Masjid Babuzamzam		
+556302	9532699	Masjid Al- Ikhlas		Gampong Keuramat Kecamatan Kuta Alam، Banda Aceh
 556335	9530113	Mesjid Ayoedhya		
 556341	9532212	Masjid Al-Anshar		
 556342	9532299	Musala Lampaseh Jaya		
@@ -351,6 +419,8 @@
 556519	9534238			
 556531	9529388	Mushala Ulee Lheue		
 556608	9534847	Mesjid Darul Falah		
+556617	9535620	Masjid Besar Syuhada		Jalan Tgk. Lamgugob، Banda Aceh
+556701	9532716	Masjid Al-Furqan		Beurawae, Kuta Alam, Banda Aceh, Nanggroe Aceh Darussalam، Banda Aceh
 556706	9536896	mushalla fakultas Teknik		
 556737	9533852	Masjid Agung Al-Makmur		
 556747	9531870			
@@ -359,6 +429,7 @@
 556853	9538274	Masjid Jamik Kemukiman Tungkop		
 556879	9534256	Masjid Al Badar		
 556897	9531429	Mana Gp. Pande		
+556958	9535857	Masjid Kampung Pineung		Lampineung، Banda Aceh
 556968	9535526	mesjid besar Suhada		
 556969	9537381			
 557014	9534939			
@@ -369,50 +440,62 @@
 557084	9537147	Mesjid Jamik Unsyiah		
 557164	9534228			
 557210	9534526	Masjid Asrama Haji		
+557210	9534737	Masjid Tgk.Chik Dilamnyong		Jurong Barat، Banda Aceh
 557226	9532430	Masjid Al-Hidayah Lampulo		
 557287	9536205	Masjid Al-Hasyimah (Putih)		Jalan T.Nyak Arief، Banda Aceh
-557359	9536667			
+557359	9536667	Masjid Al-Mizan FEB Unsyiah		
 557372	9537064	Meunasah Fathun Mubin Dusun Utara Darussalam		
 557377	9534762	Masjid Peurada		
 557455	9536012			
+557458	9534233	Masjid Al Jihad Jeulingke		Jeulingke، Banda Aceh
 557470	9570813			
 557505	9537548	Masjid Babul Maghfirah Tanjung Selamat		
 557541	9536555	mushalla SMP negeri 8		
+557543	9534769	Masjid Babut Taqwa Polda Aceh		Jl. T. Nyak Arief، Banda Aceh
 557629	9534786	Masjid Polda Aceh		
 557638	9533007			
+557669	9532462	Masjid al-Maghfirah		Banda Aceh
 557746	9536932	mesjid Fathun Qarib UIN AR-RANIRY		
 557770	9532812	Musala Dusun Gino		
 557785	9532826	Masjid Al-Maghfirah		
 557813	9532153	Musala Polisi Perairan Lampulo		
 557842	9536339	Masjid Baitul Muttaqin		
+557908	9537074	Masjid Jamik Silang		Jalan Masjid 3,Laksana,Kuta Alam, Banda، Banda Aceh
+558073	9536276	Masjid Baitushsalihin Ukareng		Jalan Toll Iskandar,Ceurih,Syiah Kuala, BANDA ACEH, Indonesia، Banda Aceh
 558183	9536455	Meunasah Gampong Rukoh		
 558188	9535070	Masjid Al Wustha		
 558386	9536871	mesjid Jamik Silang Rukoh Blang Krueng		
 558479	9534359	Masjid Baitussalam		"Jalan Tgk Meurah, Gampong Tibang, Syiah Kuala"، Banda Aceh
 558484	9532000			
 558578	9539511			
+558646	9567185	Masjid Asy Syuhada Lampanah		Seulimeum
+558895	9539040	Masjid babul maghfirah		Desa tanjung selamat، Aceh Besar
 558925	9539790			
 559064	9536752			
 559225	9532774			
-559419	9533521			
+559241	9539645	Masjid Miruek Taman		Aceh Besar
+559249	9537038	Masjid		Komp. Cadek, Baitussalam، Banda Aceh
+559419	9533521	Gampong Deah Raya Mosque		
 559479	9538513			
 559485	9537497			
 559599	9537161			
 559755	9537598			
 559895	9538525			
+561403	9539891	Masjid Desa Labuy		Aceh Besar
 563912	9541412			
 564437	9542315	Masjid Nururrahman		
 564664	9542256			
-565300	9544334			
+565300	9544334	Masjid Nurul Yaqin		
 565382	9543777			
 567199	9512699			
 573758	9504186			
 577759	9531367			
 579694	9534000			
-583113	9534698			
+583113	9534698	Masjid Jamik Syuhada		
 583744	9537328			
 583866	9529017			
-585240	9526186			
+585035	9531628	Masjid Baburrahman		Sabang
+585240	9526186	Masjid Baitul Muna Rohingya		
 585445	9531809			
 585925	9534558			
 586866	9530458			

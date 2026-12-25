@@ -2,12 +2,14 @@
 2200573	9209106	লোহাগাড়া উপজেলা পরিষদ জামে মসজিদ		
 2200637	9209047	Upazila Jame Masjid উপজেলা জামে মসজিদ		
 2201399	9209462	"Muhuri Para, Moshjid"		
+2201511	9215620	Baitul khaleq masjid complex, majiderpara		Majiderpara, Charamba, Lohagara, Chittagong، Chittagong
 2202012	9210069	Jamee Mosque		
 2202674	9210284	Jamee Mosque		
 2203390	9210375	Masjid Salman Farshi		
 2203625	9210215	তালুকদার পাড়া জমে মসজিদ		
 2204926	9210672	Baitul Ekram Jame Mosque বায়তুল একরাম জামে মসজিদ		
 2205032	9204198	Majher Para Jame Masjid		
+2205036	9210867	ঐতিহ্যবাহী ছগিরাপাড়া শাহী জামে মসজিদ- SagiraPara Mosque,Padua,CTG		padua,lohagara، লোহাগারা
 2205099	9204010	Mirzakhil Darbar Sharif		
 2205241	9210827	Shikder Dighi Jame Mashjid সিকদারের দিঘি জামে মসজিদ		
 2205373	9202635	Boro Dargah Ebadat Khana		
@@ -33,16 +35,25 @@
 2207391	9201417	Mokkar Bari Jame Mosque		
 2207427	9201604	Babunagar Jame Masjid		
 2207454	9205668	Satkania Upazila Jame Masjid		
+2207506	9205132	ভোয়ালিয়া পাড়া মাঝের মসজিদ		ভোয়ালিয়া পাড়া، সাতকানিয়া
+2207560	9204820	চান্দগাজী জামে মসজিদ , সাতকানিয়া		Sonakania, Word 1, Satkania، Satkania
 2207593	9202928	Deodighi Jame Mosque		
 2207606	9203663	Baitus Salat Jame Masjid		
 2207698	9204949	Kachari Jame Masjid		
 2207777	9205247	Satkania Jumma Masjid		
+2208631	9208778	আফঝলনগর খাঁন জামে মসজিদ		সাতকানিয়া، চট্টগ্রাম জেলা
 2208882	9203741	মৌলভী পাড়া জামে মসজিদ		
+2209092	9204247	উত্তর রামপুর কেন্দ্রীয় জামে মসজিদ		সাতকানিয়া
 2209712	9207523	Shahi Jame Masjid শাহী জামে মসজিদ		
+2209748	9207787	পূর্ব আমিলাইশ জামে মসজিদ		East Amilaish, Satkania, Chittagong.পূর্ব আমিলাইশ, সাতকানিয়া, চট্টগ্রাম।، Satkan
 2210178	9207471	Masjide Baitus Sharaf মসজিদে বায়তুশ শরফ		
 2210268	9207629	Keranihat Ibadat Khana কেরানীহাট ইবাদত খনার		
 2210365	9207351	Keranihat Central Jame Mosjid কেরানীহাট কেন্দ্রীয় জামে মসজিদ		
+2210370	9207472	কেরানীহাট নিউ মার্কেট জামে মসজিদ		জে.এস টেলিকম ৭গ/৯শপ، চট্রগ্রাম
+2211319	9208004	পঞ্চায়েত বাড়ী হযরত বেলাল রাঃ জামে মসজিদ এবং আদর্শ ফোরকানিয়া মাদ্রাসা		joner keochia، Chittagong
+2212616	9209460	Maiz Para Jame Masjid		Keochia, Chittagong, Bangladesh، Satkania
 2213859	9209573	Dokkhin Para Jame Masjid		
+2214526	9204787	হযরত সফর আওলিয়া শাহি জামে মসজিদ		নলুয়া
 2216342	9205820	"Chagacor Jame mosjid, Dohazari. চাগাচর জামে মসজিদ"		
 2218280	9205105	Dakshin Hasimpur Barapara Central Jame' Masjid দক্ষিণ হাসিমপুর বড়পাড়া কেন্দ্রীয় 		
 2219160	9204525	Khan Jame' Masjid খান জামে মসজিদ		
@@ -52,6 +63,7 @@
 2220665	9203636	Mozaher Para Khalifa Bari Jame Mosque মোজাহের পাড়া খলিফা বারী জামে মসজিদ		
 2220762	9203801	Mozaher Para Muhammadiyya Jame Mosque		
 2221617	9202871	Khan's Hat Shahe Jame Masjid খানের হাট শাহে জামে মসজিদ		
+2222078	9201161	Mohammad Ali Shikder Jame Mosque		62H2+PR2, Fatehnagar, Joara, Chandanaish، Chittagong
 2222143	9202419	Bodumollo Shahe Jame Mosque		
 2222206	9202632	Al Amin Shahe Jame Masjid আল আমিন শাহে জামে মসজিদ		Chittagong - Cox's Bazar Hwy
 2222681	9202608	North Joara mojidia jame mosque উত্তর জোয়ারা মজিদিয়া জামে মসজিদ		Phakkadokan
@@ -60,10 +72,14 @@
 2223379	9201875	Talukdarbari Jame Masjid		Chandanaish
 2223379	9201885	Masjid E Kharar মসজিদ এ খরার		
 2223382	9201739	Hazarat Oni Khaja (Kazi Bari) Jame Masjid		
+2224179	9202148	ফতেনগর সিকদার বাড়ি জামে মসজিদ		Joara, Chandanaish, Chittagong، Chittagong
 2224258	9202189	Rawshan Hat Jame Masjid রৌশনহাট জামে মসজিদ		
 2225756	9200913			
 2225953	9200757	Azimpur Jame Masjid আজিমপুর জামে মসজিদ		Azimpur
+2226551	9200185	পাঠানপাড়া জামে মসজিদ		চট্টগ্রাম জেলা
 2227879	9200400	Gausul Azam Jame Masjid		
+2244750	9202203	Bacha Shah Jame Masjid		Bacha Babar Majar Road، চট্টগ্রাম জেলা
+2244912	9203799	মেহেরিয়া মাদ্রাসা মসজিদ		Mehria Moinul Islam Madrasha، চট্টগ্রাম জেলা
 2245428	9207378	গাজী রশিদিয়া পাড়া শাহী জামে মসজিদ		
 2245608	9202744	Fakirkhil Jame Mosque ফকিরখীল জামে মসজিদ Fakirkill Rd Rangunia		
 2245680	9208307	Nazarere Tila Jame Masjid		
@@ -76,6 +92,7 @@
 2246329	9204201	Muhammadpur Jame Mosque মুহাম্মদপূর জামে মসজিদ Chittagong - Rangunia Hwy Ranguni		
 2246415	9204802	Isakhali Mosque ইচাখালী জামে মসজিদ		"Chittagong - Rangunia Hwy, Rangunia"
 2246467	9204794	Isakhali Eidga Moidan		
+2246502	9212737	পুরাতন জামে মসজিদ কবরস্থান		Nabagram, East، রাঙ্গুনিয়া
 2246701	9205525	Baitus Sharaf Jameh Mosque বাইতুস্ শরফ় জামে মসজিদ Chittagong - Rangunia Hwy Ran		
 2246719	9205937	Roajarhat Mosque রোয়াজারহাট জামে মসজিদ		
 2246721	9212954	"Chandraghona, Ferry-ghat Jame Masjid. চন্দ্রঘোনা, ফেরি ঘাট জামে মসজিদ।"		
@@ -94,7 +111,9 @@
 2257704	9204486	Ranirhat Mosjid		Chittagong - Rangamati Rd
 2258250	9205385	Jamee Mosjid		
 2260907	9209712	ঘাগড়া জামে মসজিদ গাগড়া জামে মসজিদ		
+2263823	9217957	Assambosti Krishi Farm Jame Masjid		Road، রাঙ্গামাটি সদর উপজেলা
 2264815	9218440			
+2264816	9219577	কেপিএম কেন্দ্রীয় জামে মসজিদ		Chandraghona, Kaptai, Rangamati، Rangamati
 2264947	9213761	Manikchari Jame Mosjid		
 2265475	9217550	Bonorupa Jame Masjid		
 2266135	9216637	Baitul Aman Jamee Mosque		

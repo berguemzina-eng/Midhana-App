@@ -1,20 +1,26 @@
 4903133	1146475	Ditib		Max-Prinstner-Straße
 4919431	1133071	Fatih Moschee		Lindenweg، Freystadt
+4924970	1123677	DITIB Selimiye-Moschee		Gilardistraße 8، Allersberg
+4925028	1108969	Mehmet Akif Moschee		Roth
 4932763	1102855	Goldene Moschee		Bahnhofstraße، Schwabach
 4938304	1136232	Moschee der Seldschuken		Rascher Straße، Altdorf bei Nürnberg
 4941983	1108122	Bait-ur-Rehman Moschee		Conradtystraße، Nürnberg
 4943305	1107491	Eyüp Sultan Moschee		Kurfürstenstraße، Nürnberg
 4943541	1105296	Merkez Camii		Holbeinstraße، Nürnberg
+4943937	1107068	SultanAhmet Camii Nürnberg		Nürnberg
 4944131	1108929	Al-Rahama Moschee		Wölckernstraße
 4944191	1106949	Al Madinah Darussalam - deutsch Pakistanischer Freundschafts- & Kulturverein		Emmerlingsgasse، Nürnberg
 4944502	1105847	Islamische Gemeinde Nürnberg		Hessestraße، Nürnberg
 4944607	1106774	Bashkimi		Zufuhrstraße، Nürnberg
 4944613	1106677	Bilal Moschee		Zufuhrstraße، Nürnberg
 4945226	1106824	Ayasofya Camii		Spittlertorgraben، Nürnberg
+4948003	1123008	DITIB Imam-i Azam Moschee		Bahnhofpl. 6، Röthenbach an der Pegnitz
 4950046	1143464	Mescid-i Aksa Camii		Ostbahnstraße، Hersbruck
 4950698	1143428	Ulu Cami		Ostbahnstraße، Hersbruck
 4951059	1127791	Mevlana Moschee		Glockengießerstraße، Lauf an der Pegnitz
 4971960	1106804	Yunus Emre Moschee		Haidfeldstraße، Forchheim
+4971988	1106213	IGMG Fatih Camii		Wiesentstraße 34A، Forchheim
 4994919	1157356	Islamisches Kulturzentrum		Friedrich-Puchta-Straße، Bayreuth
 4995102	1157354	Al-Taqwa-Moschee		Gabelsbergerstraße، Bayreuth
+4995174	1158410	Islamisches Zentrum Bayreuth Taqwa-Mosachee		Markgrafenallee 11، Bayreuth
 4995237	1159011	Ertuğrul Gazi Moschee		Brandenburger Straße، Bayreuth

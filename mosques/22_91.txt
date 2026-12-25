@@ -6,6 +6,7 @@
 2207100	9103050	সিডিএসপি বাজার জামে মসজিদ		
 2207110	9193679	Nachir Mohammad para Jame Moshjid		
 2207229	9102009	বদুওয়ালা গ্রাম জামে মসজিদ		
+2208563	9189455	কাছিম আলী মহুরী জামে মসজিদ		মধ্যম চাঁপাছড়ি, বাঁশখালী , চট্টগ্রাম।، Banskhali
 2209894	9193011	Mokhamipada Zama mosque.		
 2209922	9192988	মোকামী পাড়া জামে মসজিদ		
 2210455	9108174	BirBiri Bazar Jame Mosque		
@@ -26,9 +27,12 @@
 2217141	9186096			
 2217529	9113107			
 2217546	9114048	Patari Mosque		
+2217913	9184138	হযরত ভোলা শাহ ''রহঃ'' জামে মসজিদ		anwara, chittagone، Chittagong
 2218698	9110984			
 2218728	9114739	Ahmudullah Trast Jame Mosque		
 2218817	9107130	Chowrasta Bazar jame Mosjid		
+2218899	9185836	বটতলী মাহবুবে খোদা ﷺ জামে মসজিদ ফ্যান পেইজ		Chittagong
+2218926	9184790	শাহী আকবরী জামে মসজিদ, বখতিয়ার পাড়া আনোয়ারা চট্রগ্রাম		Paschim Chal, Bakhtiar Para, Minnot Alir Hat, Anowara, Chittagong، Anowara
 2219610	9111692	Asakiya Mosque		
 2219786	9113536	Al Amin Ideal Academy Masjid		
 2219841	9113082	Goni Mia Jame Masjid		
@@ -43,8 +47,10 @@
 2220295	9111744			
 2220299	9112994	Jame Mosque		
 2220412	9182086			
+2220488	9184970	হযরত ভোলা শাহ ''রহঃ'' জামে মসজিদ		anwara, chittagone، Chittagong
 2220589	9115781	Hazi Arif Jame Moszid		
 2220615	9107542	Amin Mia Abdul Hakim Mia Jame Mosjid		
+2220822	9184415	শাহী আকবরী জামে মসজিদ,বখতিয়ার পাড়া		Battali
 2220894	9111205			
 2220924	9185202			
 2221031	9116821			
@@ -53,6 +59,7 @@
 2221596	9107144			
 2221721	9116859	Hazi Abdus Shahid Master Jame Masjid		
 2221883	9108859	বায়তুল ফালাহ মসজিদ		
+2222006	9184563	বৈরাগ-বন্দর সুন্নীয়া শাহী জামে মসজিদ কান্তিরহাট		আনোয়ারা
 2222132	9184448			
 2222244	9183718			
 2222703	9114022	Haji Shahajan Jame Mosque		
@@ -84,6 +91,7 @@
 2225127	9182644	Baitul Aman Jami Mosque		
 2225140	9180683	"Maijpara Gauchia Sultani Mosque, Unnamed Road, Chattogram"		
 2225210	9182181	"Airport Colony Jame Masjid, 14 No Colony Rd, Chattogram"		
+2225223	9179496	ডেইলপাড়া বায়তুর রহমান জামে মসজিদ		south patenga dailpara، Chittagong
 2225269	9179832	CHOWDHURYPARA BAITUR RAHAMOT JAME MOSHJID		
 2225292	9178543	"Begumganj Housing Jame Masjid, Unnamed Road, Chattogram"		
 2225415	9180718	"Maiz Para Jame Masjid, Unnamed Road, Chattogram"		
@@ -100,6 +108,7 @@
 2225947	9179004	"Muslimabad Khizir (AS) Jame Masjid, Muslimabad Rd, Chattogram"		
 2225962	9179897	"Sayed Ali Sareng Jame Mosque, E Katghar Rd, Chattogram"		
 2226019	9180731	"Morhum Alhaj Kalamia Sawdagor Natun Jame Masjid, East Katgar, North Patenga, Ch		
+2226031	9179277	দক্ষিণ পাড়া মসজিদ-ই-ছিদ্দিকে আকবর রাঃ		South para, Patenga، চট্রগ্রাম
 2226113	9179060	"Eastern Refinery Housing Estate Jame Mosque, M. A Aziz Road, Chattogram"		
 2226162	9186841	"Fazil Khan Hat Central Jame Masjid, Chittagong-Anwara-Banshkhali Rd, Daulatpur,		
 2226278	9182858	"CBC Mosque, Potenga Rd, Chattogram"		
@@ -148,11 +157,15 @@
 2228318	9186517	"Jafor Ali Jame Masjid , Chittagong - Anwara Rd, Daulatpur, Chattogram"		
 2228377	9178240			
 2228394	9114085	A.M. High School Mosque		
+2228410	9179324	খান সাহেব আব্দুল হাকিম মিয়া জামে মসজিদ		মনছুরাবাদ, দেওয়ানহাট, চট্টগ্রাম، চট্রগ্রাম
+2228466	9196899	Dhourdanga Ali Bin Hamed Jame Mosque		Dhourdanga Ali bin Hamed Jame Mosque, patiya، Chittagong
 2228479	9178215	"Asma Ali Forkania Madrasa & Moshjid, Modina Market Rd, Chittagong"		
 2228490	9178439	"Ali Shah Masjid, M. A Aziz Road, Chattogram"		
+2228533	9178311	হযরত আলী শাহ রঃ জামে মসজিদ, বন্দরটিলা, চট্টগ্রাম		Bondortila، চট্রগ্রাম
 2228742	9179092	"Hazrat Ali Shah (Nayahat) Jame Masjid, Ali Monshi Rd, Chattogram"		
 2228774	9178634	"Box Ali Munshi Mosque, Ali Monshi Rd, Chattogram"		
 2228823	9178342	"Darussalam Jame Masjid, Sayed corporation (1st floor) Bondartila, CEPZ Area, Ch		
+2228889	9198544	রহিম মাঝি জামে মসজিদ, কুসুমপুরা		কুসুমপুরা ১নং ওয়ার্ড، Patiya
 2228931	9177991	"Baitul Aman Jame Masjid, M.A Aziz Road, Bandar, Adjacent to EPZ, Chattogram"		
 2229068	9177448	"UP Apparels & Textiles Masjid, Unnamed Road, Chattogram"		
 2229090	9178585	"Baitun Noor Jame Mosjid, Labour Colony Rd, Chattogram"		
@@ -170,7 +183,9 @@
 2229460	9179044	"Hazi Fokir Muhammed Sowdagor Mosque, Unnamed Road, Chattogram"		
 2229469	9178085	"Baitur Redwan Jame Mosjid, Gazi barir kalshir dige road C.E.P.Z, Chattogram"		
 2229500	9198063	Thanar More Jame Masjid		
+2229630	9198569	দক্ষিণ গোবিন্দারখীল সুন্নি দোতলা জামে মসজিদ		পটিয়া
 2229684	9179113	"Khanka Sharif Mosque, Unnamed Road, Chattogram"		
+2229787	9186634	সাথিউল বাহার জামে মসজিদ		Patharghata, Bangladesh، চট্রগ্রাম
 2229820	9197381	শুকর আলী মুন্সেফ জামে মসজিদ		
 2229822	9196851	তেঁতুল তলা মসজিদ		
 2229823	9178190	"Washil Chowdhury Para Mosque, South Middle Halishahar, Kolshi Digir Par, Chatto		
@@ -185,6 +200,7 @@
 2230005	9196834	মসজিদে বায়তুশ শরফ কমপ্লেক্স		
 2230044	9178117	"Khanjahan Ali (RA) Jame Masjid, CEPZ Connecting Rd, Chattogram"		
 2230068	9178327	"Baitul Izzat Jame Masjid, Mailer matha, Kalu member er barir west side, Chattog		
+2230101	9182431	ইব্রাহিম মুন্সি শাহী জামে মসজিদ		Chittagong
 2230154	9196640	Indrapula Jama Masjid ইন্দ্রপুল জামে মসজিদ		
 2230170	9178818	"Hadu Sharang Jame Mosque, Hadu Sarang Bari, Chattogram"		
 2230172	9196091			
@@ -198,7 +214,9 @@
 2230585	9178829	"Loharpul Mosque, Niscintapara, Chattogram"		
 2230597	9179075	"Abdul Mabud Saudagar Jame Mosque, Bus Stop, Ishan Mistry Hut, Chattogram"		
 2230667	9177990	"Sachi Chawdhury Para Mosque, Alishahpara Rd, Chattogram"		
+2230672	9184325	মাইজ্জা ফকির জামে মসজিদ, চরলক্ষা,কর্ণফুলি,চট্টগ্রাম।।		চরলক্ষা,কর্ণফুলি,، Kalapul
 2230690	9178649	"Khwaja Gharib Nawaz Jame Masjid, Maizpara, Big Grave Road, Chattogram"		
+2230728	9185976	জ্বীনের মসজিদ		lakshmipur، Chittagong
 2230756	9182464	Baitul Mamur Jame Mosque		
 2230772	9178352	"Halishahar Islamia Complex & Mosque, Unnamed Road, Chattogram"		
 2230819	9177815	"Abdul Aziz Malum Jame Masjid, CEPZ Connecting Rd, Chattogram"		
@@ -207,6 +225,7 @@
 2230978	9178940	১ নং সাইট জামে মসজিদ		
 2230981	9181873	Sharalimunshe		
 2231065	9179713	"Port Training Institute Mosque, Port Link Rd, Chattogram"		
+2231119	9191373	Engineer Tareq Muhammad Moinuddin Jame Mosque		Kajir Bari, Mansha, Patiya, Chattogram.، Patiya
 2231172	9191623	East Monsha Juma Mosque পূর্ব মনসা জুমা মসজিদ		
 2231236	9178050	"Ashraful Ulum Madrasa Mosque, Ananda Bazar, Chattogram"		
 2231236	9192145	Mughal Para Jame Mosque মুগল পাড়া জামে মসজিদ		
@@ -224,12 +243,16 @@
 2231565	9179273	"Baittun Noor Mosque Graveyeard, Port Link Rd, Chattogram"		
 2231566	9179302	Adrshapara Baitun Nur Jame Masjid		
 2231613	9179527	"Haji Idris Saudagar Jame Masjid, Abdul Latif Road, Bondor, Chattogram"		
+2231621	9180464	শেখ আব্দুল লতিফ চৌধুরী জামে মসজিদ,ফকিরহাট কাচা বাজার		goshaildanga,bandar، চট্রগ্রাম
 2231652	9179739	"Baitul Falah Jam-E-Masjid, Port Connecting Rd, Chattogram"		
 2231715	9185251	Al Faruqui Jame mosque		
 2231729	9178406	"Vuiya Gazi Jame Masjid, Port Link Rd, Chattogram"		
 2231749	9185033	old Shah Mahmud bepani Jame mosque		
 2231759	9185036	Shah Mahmud bepani Jame mosque		
 2231778	9178227	"Safarnesha Jame Masjid, Munir Nagar, Jora pukur par, Chattogram"		
+2231790	9180323	বেচাশাহ্ মসজিদ কমপ্লেক্স		পশ্চিম গোসাইলডাঙ্গা, বন্দর، চট্রগ্রাম
+2231838	9180529	Sirajul Hoque Jame Masjid		Fakir Hat Road، চট্রগ্রাম
+2231849	9180418	ওয়ারিশ সওদাগর জামে মসজিদ, চট্টগ্রাম		পশ্চিম গোসাইলডাঙ্গা, বন্দর، চট্রগ্রাম
 2231873	9185523	"Taibiya Jame Masjid, Masterhat Bazar, Shikalbaha"		
 2231886	9183952	Noya Hat Jame Masjid		
 2231895	9179004	Port 12no. Masjid		
@@ -271,6 +294,8 @@
 2232611	9177336	"Asgar Ali Chowdhury Jame Moshjid, Chowdhury Para Road, Chattogram"		
 2232611	9179222	"Monsur Market Mosque, Halishahar Rd, Chattogram"		
 2232621	9180794	Agrabad Govt. CGS Colony Jame Masjid		আগ্রাবাদ
+2232634	9181945	মিছি পুকুরপাড় জামে মসজিদ		পশ্চিম মাদার বাড়ি, ২নং গলি,মিছি পুকুরপাড়, চট্টগ্রাম، চট্রগ্রাম
+2232681	9179499	বাইতুশ ছাফা জামে মসজিদ, ইসলাম মিয়া অা/এ, ছোটপুল		ইসলাম মিয়া আবাসিক এলাকা, ছোটপুল, আগ্রাবাদ, চট্রগ্রাম، চট্রগ্রাম
 2232696	9183208	"Bandar Manoharkhali Residential Area Jame Masjid, Raaz Hotel Ln, Chattogram"		
 2232702	9191393	Pachariya Bazar Jame Mosque		
 2232741	9183006	"Sadarghat Thana Masjid, Strand Road, Chattogram"		
@@ -288,10 +313,12 @@
 2232836	9179515	Dewan Ali Sowdagor Mosque		
 2232836	9183680	"Khanekayeh Naqshabandia Muzzadadiah, Hazi, Koloni, Bridgeghat, Firingi Bazar Rd		
 2232861	9182993	"Daroga Hat Jame Masjiid, Darogha Hat Road, Chattogram"		
+2232865	9182298	বাইতুস সালাত মসজিদ		পশ্চিম মাদারবাড়ী، চট্রগ্রাম
 2232882	9179973	"Masjid E Amir Mosque, Agrabad access Rd, Chattogram"		
 2232903	9181753	"Mogoltuli Matabbor Bari Jame Masjid, Commerce College Road, Chattogram"		"Mogoltooly, Agrabad"، Chittagong
 2232905	9182686	Maloom Masjid		
 2232906	9181990	"Michipukur Par Jame Masjid, Jugi Chand Mosjhid Lane,West Mother Bari Bazar, Cha		
+2232915	9181223	Badamtali Jame Mosque		চট্রগ্রাম
 2232922	9182153	"Pelika Church and Maktab Mosque, Dhaka Trunk Rd, Chattogram"		
 2232927	9180321	Osman Ghani Jame Mosjid		
 2232941	9180340	"Osmania Jame Masjid, Muhuri Para Road, Chattogram"		
@@ -300,6 +327,7 @@
 2232944	9179518	"Singapore Somobay Somiti Market Mosque, Agrabad Access Rd, Chattogram"		
 2232949	9178395	"Sundobi Para Jame masjid, Lane No. 9, Chattogram"		
 2233001	9182325	"Hazrat Moulana Mir Mohammad Akhtar Shaheb Masjid, Majhirghat Rooad, Chattogram"		
+2233009	9181477	দামুয়া পুকুর পাড় জামে মসজিদ		সালেহ আহমেদ চেয়ারম্যান লেইন, আগ্রাবাদ, চট্টগ্রাম।، চট্রগ্রাম
 2233017	9179661	"Police Line Masjid, District Police lines, Chattogram"		
 2233027	9111243	মসজিদ মোনাব্বরা		
 2233032	9185072	"Hamidkhan Wakffo Estate Jame Masjid, Chor Chaktai, Chattogram"		
@@ -312,14 +340,17 @@
 2233120	9181628	"Mog Pukur Par Jame Masjid, Agrabad, Chattogram"		
 2233121	9179071	"L Block Mosjidul Salam, L Block Jame Masjid, Port Connecting Rd, Chattogram"		
 2233152	9182895	"North Nalapara Jame Masjid, N Nalapara Rd, Chattogram"		
+2233165	9180101	বাইতুল আমান জামে মসজিদ মাদ্রাসা কমপ্লেক্স		শান্তিবাগ ৫ নং রোডে আগ্রাবাদ চট্টগ্রাম، চট্রগ্রাম
 2233165	9184139	Iqbal Rd Jame Masjid		
 2233166	9180867	Al-Masjidul Monir		
 2233176	9182729	"Sharif Masjid, N Nalapara Rd, Chattogram"		
 2233179	9182557	"Majheer Masjid, Kamal Gate Rd, Chattogram"		
+2233187	9178706	আনা বিবি জামে মসজিদ		পূর্ব সুন্দবী পাড়া,হালিশহর,চট্রগ্রাম، চট্রগ্রাম
 2233195	9177470	"Abbas Para Jame Mosque, Unnamed Road, Chattogram"		
 2233232	9114688	Hazi Bodiyur Rahman Zame Mosque		
 2233238	9181051	"Pir Bari Jame Masjid, Halishahar Rd, Chattogram"		
 2233259	9181466	"Pathantuli Chattswarai Ghaibi Mosque, Pathantuli Rd, Chattogram"		
+2233266	9182065	Baitul Jannat Jame Masjid (Pora Masjid)		Kadamtoly، চট্রগ্রাম
 2233277	9183661	"Abu Syed Dobash Jame Masjid, RM Bhabon,Amzad Ali Lane(Damma Pukur Par), Firingi		
 2233281	9179748	"Shantibag R/A Jame Masjid, Padda R/A Rd, Chattogram"		
 2233281	9181849	"Ear Ali Jame Masjid, Commerce College Road, Chattogram"		
@@ -328,9 +359,11 @@
 2233314	9183576	"Hajrat Habibur Rahman Shah (Ra.)Mosque, H.S. Showrawardy Road, Chattogram"		
 2233316	9183673	"Kotowali Jame Mosque, Kotwali Cir, Kobi Nazrul Islam Road, Chattogram"		
 2233333	9181675	"Ghaibi Masjid, Pathantuli Rd, Chaumuhani, Chattogram"		
+2233335	9184014	সাথিউল বাহার জামে মসজিদ		Patharghata, Bangladesh، চট্রগ্রাম
 2233343	9182456	"Collegiate School Masjid, Ice Factory Rd, Chattogram"		
 2233346	9183376	"Alkaran Jame Mosque, Huseyn Shaheed Suhrawardy Rd, Chattogram"		
 2233349	9181157	"Baitul Haque Jame Moshjid, 1st Floor, Kornofuli Market, Chowmuhony, Sheikh Muji		
+2233362	9184151	Al nur Jame Masjid		চট্রগ্রাম
 2233381	9179531	"Agrabad Housing Jame Mosque, Unnamed Road, Chattogram"		
 2233381	9184810	Asadganja Jama Masjid		
 2233391	9180480	"Yakub Bin Hajar Mosque, Muhuri Para Road, Chattogram"		
@@ -345,12 +378,14 @@
 2233449	9180612	"Purbo Muhuri Para Jame Masjid, Unnamed Road, Chattogram"		
 2233449	9180691			
 2233457	9183399	"Collectorate Jame Masjid, Court Building, Rd No 2, Chattogram"		
+2233457	9184969	আলহাজ্ব ছুফি আবদুচ সোবহান সওদাগর জামে মসজিদ		চট্রগ্রাম
 2233462	9181324	"Al Mustafa Jame Mosque, Sheikh Mujib Road, Shultan Coloni,Choumohoni, Agrabad, 		
 2233473	9183299	Baitul Ikram Jame Masjid		
 2233476	9189826			
 2233493	9181714	"Baitur Ridwan Jame Masjid, Dhaka Trunk Rd, Chattogram"		
 2233495	9180230	"Muhuri Para Choto Masjid, Rahaman bari, North Muhuri Para Road, Chattogram"		
 2233496	9181850	"Baitul Hamd Jame Masjid, MOTIAR POOL, Pathantuli Rd, Chattogram"		
+2233499	9178117	বায়তুল আকবর জামে মসজিদ ও মাদ্রাসা কমপ্লেক্স		৯ নং লেইন,আই-ব্লক,হালিশহর হাউজিং এষ্টেট চট্টগ্রাম ৪২১৬।، চট্রগ্রাম
 2233505	9179578	"Shyamoli Residential Area Jame Masjid Agrabad, Unnamed Road, Chattogram"		
 2233523	9183106	BAtul Sarf Jame Masjid		
 2233523	9192656			
@@ -365,12 +400,14 @@
 2233586	9183217	"Darul Fazal Market Mosque, Jubilee Rd, Chattogram"		
 2233599	9181434	"Baitun Noor Jame Masjid, Masjid Market, Dewanhat, Chattogram"		
 2233603	9181798	"Baitul Aman Masjid, D.T. Road, Choto Masjid Goli, Dhonialapara, Chattogram"		
+2233610	9182800	দামুয়া পুকুর পাড় জামে মসজিদ		সালেহ আহমেদ চেয়ারম্যান লেইন, আগ্রাবাদ, চট্টগ্রাম।، চট্রগ্রাম
 2233632	9179806	"Rongipara Choto Masjid, Unnamed Road, Chattogram"		
 2233633	9181474	"Baitur Rahmat Jame Masjid,1 No Supariwalapara, Supariwala Goli, Masjid Market, 		
 2233648	9181646	Baitush Sharah Mosque		
 2233656	9178630	"Halishahar H-Block Jame Mosjid, Halishahar,H-Block,Lane-02,Road-01,House-01, Ch		
 2233657	9184348	Madrassah Mosque		Asadgonj Road، Chittagong
 2233659	9178626	H-Block Jame Masjid		
+2233663	9183163	গাজী ফয়েজ শাহ মাজার ও মসজিদ		৩৬০, গাজী শাহ লেইন, চট্টশ্বরী রোড,চকবাজার,، চট্রগ্রাম
 2233686	9180956	"Lal Masjid (Baitun Nur Jame Masjid), Mistripara Road, Agrabad, Chattogram"		
 2233689	9180596	"Khan Shaheb Abdul Hakim Jame mosque, Mistripara Rd, Chattogram"		
 2233693	9185431	"Jilani Jame Masjid, Chittagong-Coxs Bazar Hwy, Chattogram"		
@@ -386,7 +423,9 @@
 2233770	9180779	"Askarabad Jame Masjid, Askarabad, Laboratory gali, Chattogram"		
 2233776	9179069	"Anondipur Jame Masjid, Anandipur Rd, Chattogram"		
 2233786	9183763	Laldighi Shahi Jame Masjid		
+2233803	9180647	খান সাহেব আব্দুল হাকিম মিয়া জামে মসজিদ		মনছুরাবাদ, দেওয়ানহাট, চট্টগ্রাম، চট্রগ্রাম
 2233804	9181372	"Masjid E Dewania, Dhaka Trunk Rd, Chattogram"		
+2233809	9183156	Bakshi Hamid Mosque Baharchra Banshkhali		চট্রগ্রাম
 2233812	9178634	"Khan Bari Baitush Sharaf Jame Masjid, Kalibari Mondirer pashe, Chattogram"		
 2233838	9181383	"Dewanhut Jame Masjid, Halishahar Rd, Chattogram"		
 2233844	9179608	"Ramna residential area Jame Masjid, Road No-1, Masjid Road, North Agrabad, Chat		
@@ -406,6 +445,7 @@
 2233966	9176376	সাগড় পাড় মসজিদ		
 2233968	9178549	Madrasha		
 2233970	9179975	"Hazardighi Jame Mosque, Eadgha, Chattogram"		
+2233983	9182481	Railway Hospital Colony Jame Masjid		Railway Hospital Colony CRB Colony Rd، চট্রগ্রাম
 2234001	9182772	Enayet Bazar Jame Mosque		
 2234011	9181372			
 2234012	9180410	"Imambari mosque, Alhaj Bajlul Karim Chowdhury Lane, Chattogram"		
@@ -418,8 +458,10 @@
 2234061	9177960	"Halishahar Housing Estate Central Jame Masjid, Somoy Rd, Chattogram"		
 2234075	9178527	"Anandadhara Abdus Sobhan Jame Mosque, SH Villa, Halishahar, Chattogram"		
 2234079	9180266	"Madajjapara Mosque, Unnamed Road, Chattogram"		
+2234102	9182101	পাঠানপুর জামে মসজিদ		পাঠানপুর জামে মসজিদ، চট্রগ্রাম
 2234103	9180680	"Latifjan Bibi Jame Masjid, Dhaka Trunk Rd, Chattogram"		
 2234107	9178595			
+2234117	9183672	Anderkilla Shahi Jame Mosque		J. M. Sen Ave، চট্রগ্রাম
 2234130	9177379	Baitul Moajjam Jame Mosque		
 2234153	9177731			
 2234159	9178948	"Chan jamadar mosjid, Chand Jomadar, Mosjid Lane, Middle, Bow Bazar, Chattogram"		
@@ -433,6 +475,7 @@
 2234214	9176642	"Baitul Mamur Jame Masjid, Unnamed Road, Chattogram"		
 2234216	9177116			
 2234236	9182815	"Love lane markaj mosque, Love Ln, Chattogram"		
+2234241	9182951	লাভলেইন তবলিগ মসজিদ		চট্রগ্রাম
 2234248	9180327	"Wapda Colony Jame Masjid, Eidgah, D T Road, Monsurabad, Chattogram"		
 2234263	9185285	Masjida Umar Ibn Abdul Aziz(R:)		
 2234274	9181493	Mama Bhagina Jame Masjid		
@@ -446,42 +489,61 @@
 2234453	9178287			
 2234458	9177922	"Hazrat Osman Jame Masjid, Bus Stand A block, Rd No. 1, Chattogram"		
 2234462	9179707	"Bow Bazar Jame Masjid, Bow Bazar, Chattogram"		
+2234477	9184271	আফগান মসজিদ, দেওয়ান বাজার, চট্টগ্রাম।		চট্রগ্রাম
 2234489	9177370	"Altaful Munir Jame Masjid, Madani Nagar Road, Chipapara,Chattogram"		
 2234504	9177063	"Mohammad Hossain Chowdhury Jame Mosque, Chanmia Road, South Kattali, Chattogram		
 2234570	9194404	হযরত ইউসুফ আহমেদ শাহ (ক:) মাজার শরীফ		
 2234573	9179752	"Fozu Mia Contractor Jame Masjid, Bow Bazar, Chattogram"		
+2234577	9179967	বায়তুল জান্নাত জামে মসজিদ বারইয়ারহাট		Baraiyarhat، মিরসরাই
+2234585	9183943	ফকির মোহাম্মদ মসজিদ,মাছুয়া ঝর্না, চট্টগ্রাম		Machua Jhorna، চট্রগ্রাম
 2234588	9178179	Shapla Abashik Jame Mosque		
-2234634	9182311			
+2234624	9182524	ভাদুঘর শাহী জামে মসজিদ		ctg، চট্রগ্রাম
+2234634	9182311	CJKS Jame Masjid		
 2234662	9183392	"Jamal Khan PDB Colony Jame Masjid, Jamal Khan Rd, Chattogram"		
 2234673	9183381	PDB Colony Jame Masjid		Chittagong
 2234679	9183939	Roomghata Mosque		Roomghata Road، Chittagong
+2234696	9178069	আব্দুরপারা জামে মসজিদ		আব্দুরপারা, দঃ কাট্টলী, পাহাড়তলি, চট্টগ্রাম، চট্রগ্রাম
+2234707	9185133	Moor Ali Baper Jame Masjid		Mia Khan Rd، চট্রগ্রাম
 2234713	9177089			
 2234716	9181866	"Govt. Officers Colony Jame Masjid, CDA Ave, Chattogram"		
 2234722	9181983	"Railway Colony Jame Masjid, Shahid Saifuddin Khaled Rd, Chattogram"		
 2234736	9182701	Kazi Bari Mosque		Kazi Bari Lane، Chittagong
 2234748	9176724			
 2234762	9178653	"Green View Residential Area Jame Masjid, R/A Port Connecting Rd, Chattogram"		
+2234820	9183820	Fakir Muhammad Jame Mosque		20 no Dewan Bazar machua jhorna lane، চট্রগ্রাম
 2234825	9183026	"Ashkar Dighir Purba Par Masjid, E Ashkar Dighi Ln, Chattogram"		
+2234873	9183961	C&B Colony Jaame Masjid		চট্রগ্রাম
+2234873	9185527	Baitul Mansur Complex Jame Masjid		চট্রগ্রাম
 2234887	9194139	Borhan Uddin Jam-E Masjid		
+2234907	9177801	Chodu Chowdhury Masjid		চট্রগ্রাম
+2234954	9178310	Chowdhury Jame Mosque.		Loharpool Rd، চট্রগ্রাম
 2234978	9183820	Chandanpura Mosjid		Sirajuddowla Road
 2234989	9182396	Jamiatul Falah Eidgah		
 2235011	9182247	Jamiatul Falahia Mosque		
+2235011	9183705	Masjid-e-Siraj ud-Daulah		চট্রগ্রাম
 2235012	9182336	"Jamiyatul Falah Masjid Open Field, Reboti Mohan Ln, Chattogram"		
 2235014	9110691	Molla Gram Jame Masjid		
 2235030	9109819	জনতা বাজার জামে মসজিদ		
 2235154	9183602	Miskin Shah Jame Masjid		
 2235177	9194122	Horarbag Masjid		
 2235187	9194325	হযরত এজহার শাহ রহ: জামে মসজিদ		
+2235210	9177703	বাইতুল মা'মূর জামে মসজিদ		দক্ষিণ হাশিমপুর, চন্দনাইশ, চট্রগ্রাম، চট্রগ্রাম
 2235224	9182255	"Dampara Aladi Jamadar Waqf State Jame Masjid, Paltan Road, Chattogram"		
 2235227	9184090	Mia'r Baaper Mosque		D C Road، Chittagong
 2235276	9178303			
+2235279	9178873	হাজী সুলতান বিন সিরাজ মিয়া জামে মসজিদ		পশ্চিম নাসিরাবাদ, বাঁচা মিয়া রোড, পাহাড়তলী চট্টগ্রাম، চট্রগ্রাম
 2235308	9194435	আলহাজ্ব দেলোয়ার হোসেন সও: জামে মসজিদ		
 2235326	9180195	"Railway Workshop Gate Jame Mosque, Ambagan Road, Chattogram"		
 2235332	9178432	Akbar munshi Mosque		
-2235398	9176682			
+2235398	9176682	দক্ষিণ কাট্টলী জামে মসজিদ		
+2235463	9183931	হযরত টাকশাহ্ মিয়া দরগাহ মসজিদ হেফজখানা ও এতিমখানা		252 Nawab Sirajuddaula Rd، চট্রগ্রাম
+2235468	9185150	Shah Amanot Housing Society Jame Masjid		Shah Amanat Housing Society Ln، চট্রগ্রাম
 2235551	9178161			
+2235583	9181100	South Khulshi Jamme Masjid		Road # 1، চট্রগ্রাম
+2235613	9180820	Jhautala Station Jame Mosque		Jhautala Station Road، চট্রগ্রাম
 2235628	9178333	"Baitul Moazzam Central Jame Masjid, Sagorika Rd, Chattogram"		
 2235629	9182478	"Mehedibag Shahid Mirza Lane Jame Mosjid, Mahedibag Rd, Chattogram"		
+2235642	9180280	ফায়জানে জমজম রেজা জামে মসজিদ।সেগুন বাগান।১৩ নং পাহাড়তলী চট্টগ্রাম।		১৩ নং ওয়াড পাহাড়তলী، চট্রগ্রাম
 2235649	9177807	"Goru Bazar Jame Masjid, Alankar more, Chattogram"		
 2235650	9184803	Baitun Nur Jame Masjid		
 2235651	9193778	Bengura Senior Madrasah Mosque		
@@ -492,18 +554,22 @@
 2235729	9185927	Iqra Jame Mosque		
 2235747	9178292	"Haji Abdul Ali Jame Mosque, Port Connecting Rd, Chattogram"		
 2235750	9178445	"Honeymoon Tower Masjid,Honeymoon Tower (1st Floor)D.T.Road Abdul Ali Hat, Chatt		
+2235755	9182253	বাইতুস সালাত মসজিদ		পশ্চিম মাদারবাড়ী، চট্রগ্রাম
 2235768	9111026	Al Amin Mosque		
 2235786	9178565	"Modina Market Jame Masjid, Dhaka Trunk Rd, Chattogram"		
 2235791	9184018	Chawkbazar City Corporation Shahi Jame Masjid		
 2235800	9184521	Boro Mia Jame Mosque		
 2235801	9184520	Boro Mia Masjid		
+2235806	9186164	Masjid Baitush Sharaf		Bakalia Mazar Gate، চট্রগ্রাম
 2235808	9185303	"Bakalia Jame Masjid, A G Road, Chattogram"		
+2235817	9183616	নওয়াব ওয়ালী বেগ খা জামে মসজিদ, চকবাজার, চট্টগ্রাম		চকবাজার, চট্টগ্রাম।، চট্রগ্রাম
 2235838	9185289	Bakalia Government College Jame Mosque		
 2235850	9183737	Oli Kha Mosque		
 2235868	9178101			
 2235892	9183697	Baitul Baseth Masjid		
 2235893	9182319	"Premier University Mosque, O.R. Nizam Rd, Chattogram"		
 2235907	9184872	Nur Begom Jame Masjid		
+2235917	9181024	Central Ahle Hadis Jame Masjid		S Khulshi Rd، চট্রগ্রাম
 2235923	9183882	"Ahamudura Rahman Jami Mosque, Urdu Ln, Chattogram"		
 2235952	9186040			
 2235965	9182226	O R Nizam Road Mosque		Chittagong
@@ -512,27 +578,35 @@
 2235999	9184100	Kapash Gola Jamtola Jame masjid		
 2236030	9184114	"Jamtola Masjid Koborstan, Arkan Rd, Chattogram"		
 2236031	9185180	"Rahattarpul Jame Masjid, A G Road, Chattogram"		
+2236046	9181099	Altaful Munir Jame Masjid		চট্রগ্রাম
 2236049	9185177	Rahattarpul Jame Maszid		
 2236057	9181666	"Omargani MES University College Jame Masjid, Zakir Hossain Rd, Chattogram"		
 2236060	9107554			
 2236080	9179256	"Akbar Shah (Rah:) Jame Masjid, Zakir Hossain Road, Pahartali, Chattogram"		
 2236080	9181987	Shantidhara R/A Jame Masjid		Bata Goli، Chittagong
+2236136	9181354	হাজী মিন্নত আলী মুন্সী জামে মসজিদ		চট্রগ্রাম
 2236137	9178230	Mahmud Khan Jame Masjid		
 2236141	9180578	"RNB Training Center Jame Masjid, Zakir Hossain Rd, Chattogram"		
 2236153	9183669	Moulvi Bashir Ullah Masjid		Chittagong
+2236194	9180482	ঝাউতলা টিপিপি কলোনী জামে মসজিদ		চট্রগ্রাম
 2236195	9182803	Mokki Mosjid		Chittagong
 2236204	9180320	"Jhautala Wireless Colony Old Jame Mosque, Zakir Hossain Rd, Chittagong"		
+2236207	9182565	গাউছিয়া আহমদিয়া জামে মসজিদ		hill view, road no 11, east nasirabad, chittagong، চট্রগ্রাম
 2236213	9181679	"Nasirabad Shahi Jame Masjid, Zakir Hossain By Ln, Chattogram"		
 2236216	9179810	"Foys Lake Jame Mosque, USTC, Zakir Hossain Rd, Chattogram"		
 2236229	9182087	Nasirabad Govt. High School Mosque		Chittagong
 2236276	9182002	"Almas Khatun Jame Masjid, Zakir Hossain By Ln, Chattogram"		
 2236284	9176117			
 2236313	9178350	"Rajjak Alishah Jame Masjid, Zakir Hossain Road, A.K. Khan Mor, Akbarshah, Pahar		
+2236322	9183833	শেখ বাহার উল্লাহ্ রঃ জামে মসজিদ		কাতালগন্জ্ঞ، চট্রগ্রাম
 2236329	9178543	"Khwaja Chishtia Jame Masjid, Kaivalyadham Malipara Road, Chattogram"		
 2236332	9183719	Shayesta Khan Mosque		Chittagong
 2236333	9178126	"PDB Jame Masjid, Chattogram"		
 2236336	9177391			
 2236339	9182600	"Hillview R/A Jame Masjid, Hill View Rd, Chattogram"		
+2236351	9184743	আবুল ফাতেমা জামে মসজিদ		abul fatema jame mosque، চট্রগ্রাম
+2236356	9183223	মক্কী মসজিদ,পাঁচলাইশ আবাসিক এলাকা,পাঁচলাইশ,চট্টগ্রাম।		পাঁচলাইশ আবাসিক এলাকা، চট্রগ্রাম
+2236360	9180331	Dar Al-Salam Ja'me Masjid & Madrasa Complex		Fatikchari، চট্রগ্রাম
 2236376	9185040	"Alhajj Ismail Sawdogor Jamee Mosque, A G Road, Chattogram"		
 2236394	9176979	"Baitur Rahmat Jamea Mosjid, Colonel Jones Road, Chattogram"		
 2236399	9176913	শাহ আছদ আলী বাড়ি এবাদতখানা		
@@ -544,20 +618,26 @@
 2236476	9182077	Baitul Falah Mosque		
 2236495	9178337	ফিরোজশাহ মসজিদ		
 2236498	9177114	Baitul Moqaddas Jame Masjid		
+2236505	9179982	রোজ ভ্যালী জামে মসজিদ		Rose Valley Residential Area، চট্রগ্রাম
 2236516	9181841	Baitush Salam Jame Mosque		
 2236520	9177650	"Ispahani Summit Alliance Mosque, Chattogram"		
 2236544	9176828	Bishwaspara Jaame Masjid		Chittagong
+2236557	9183716	শুলকবহর এম সিরাজ জামে মসজিদ		শুলকবহর হাজি এম সিরাজ মিয়া জামে মসজিদ সড়ক، চট্রগ্রাম
+2236565	9182632	ভাদুঘর শাহী জামে মসজিদ		ctg، চট্রগ্রাম
 2236597	9182330	East Nasirabad Mosque		Chittagong
 2236600	9183058	Shugandha R/A City Corporation Jame Masjid		Chittagong
 2236607	9177352	"Darogabari Furqania Madrasa and Mosque, Colonel Jones Road, Chattogram"		
 2236614	9185046	"Shah Waliullah Residential Jame Masjid, CDA Ave, Chattogram"		
 2236616	9182757	Nasirabad Mosque		Chittagong
+2236631	9183970	বহদ্দারহাট জামে মসজিদ		Bahaddathat، চট্রগ্রাম
+2236634	9178162	New Munsurabad Jame Masjid		চট্রগ্রাম
 2236651	9176975			
 2236651	9183346	"Abdul Qadir Jilani Jame Masjid, Mirzapul Rd, Chattogram"		
 2236684	9176890	"Zakerul Ulum Jame Masjid, Madrasa Rd, Chattogram"		
 2236717	9176631	"Kutub Jame Masjid, Chattogram"		
 2236717	9184757	"Yasin Hajjee (Rh.) Jame Masjid., CDA Ave, Chattogram"		
 2236744	9183941	"Sholokbahar Jame Masjid, Abdul Latif Road, Chattogram"		
+2236759	9185902	আল-আমিন মসজিদ, কুলগাঁও,জালালাবাদ, চট্টগ্রাম।		কুলগাঁও, খাজা রোড، চট্রগ্রাম
 2236798	9183018	Muradpur Jame Masjid		Chittagong
 2236812	9185426	Tayyabiya Sattar Mosque		
 2236824	9184239	Bahaddarhat Jame Masjid		
@@ -570,8 +650,11 @@
 2236914	9177879	Proshanti Jame Masjid প্রশান্তি জামে মসজিদ		
 2236919	9184643	Bahaddarbari Mosque		
 2237041	9177417			
+2237055	9183174	Pilkhana Jame Mosque		Nur manshion, Jame Mosque, Pilkhana Rd, Road no 2، চট্রগ্রাম
 2237075	9177649	Masjid E Gausul Azam		
 2237080	9184350	New Chandgoan R/A Jame Mosque		
+2237084	9184065	বহদ্দারহাট জামে মসজিদ		Bahaddathat، চট্রগ্রাম
+2237092	9184263	CDA New Chadga Jame Mosque		House No: 50, New Chandgaon R/A Bahaddarhat, 5، চট্রগ্রাম
 2237094	9182809	Forest Research Jame Mosjid		
 2237094	9183643	Mohammadpur Chowdhury Mosjid		
 2237124	9183898	Minjir Baag Gayebi Masjid		
@@ -583,37 +666,59 @@
 2237336	9177576	"Colonel Hat CDA Jame Mosque, Salimpur, Chattogram"		
 2237351	9185112	Bus Terminal Mosque		
 2237360	9183332	Tayebia Jame Mosjid		
+2237368	9191235	তাজন বিবি জামে মসজিদ		Arkan Rd، চট্টগ্রাম জেলা
+2237391	9197871	পূর্ব ধোরলা জামে মসজিদ		Chittagong
+2237418	9178339	পূর্ব ফিরোজশাহ জামে-মসজিদ		East Ferozshah Colony, Akbarsha, Chittagong.، চট্রগ্রাম
 2237423	9183397	"Hashemia Jame Masjid, Sunnia Madrasha Rd, Chattogram"		
 2237439	9178243	Al-Hera Mosque		
+2237458	9191869	বোয়ালখালী সেন্ট্রাল জামে মসজিদ		Mabud Master Rd، চট্টগ্রাম জেলা
 2237498	9180341	বাইতুল জান্নাহ জামে মসজিদ		
 2237503	9180321	Baitul Jannah Jame Masjid		
 2237517	9176084	"Ahmadullah Kazi Bari Jame Masjid, Salimpur, Salimpur Union, Chattogram"		
+2237529	9184293	আকবর মুন্সি জামে মসজিদ		পশ্চিম ফরিদের পাড়া, চান্দঁগাও, চট্টগ্রাম، চট্রগ্রাম
 2237550	9177052	"Makki Jame Masjid, Dhaka - Chittagong Hwy, Salimpur, Chattogram"		
+2237551	9183434	জামেয়া অাহমদিয়া দায়েম নাজির জামে মসজিদ		ষোলশহর,পাচঁলাইশ,সুন্নিয়া মাদরাসা,নাজির পাড়া,চট্টগ্রাম-৪২১২।، চট্রগ্রাম
 2237554	9177051	Makki Jame Masjid মক্কী জামে মসজিদ		
 2237557	9176835	"Siddiqe Akbor (RA) Jame Masjid, Nilambar Talukdar Road, Chattogram"		
 2237609	9183169	"Hazrat Hamza Khan (RA) Shahi Jame Masjid, Hamjarbag Rd, Chattogram"		
 2237632	9176060	"Kaderia Jame Masjid, Bohoddar Bari Rd, Salimpur, Salimpur Union, Chattogram"		
+2237640	9183372	হাসেমিয়া লায়লা জামে মসজিদ		বিবিরহাট، চট্রগ্রাম
 2237649	9185159	Haji Abdul Latif Jame Masjid		
 2237674	9185014	Sona Masjid		
+2237703	9178426	বায়তুল আকসা জামে মসজিদ		N Block, Plot 360 Sojib، চট্রগ্রাম
+2237703	9184206	হাদু মাঝি পাড়া, জামে মসজিদ, পাচঁলাইশ, চট্টগ্রাম।		Putijuri، চট্রগ্রাম
+2237722	9184675	Darul Ihasan Islamic Center Trust		kanchana, satkania، চট্রগ্রাম
 2237736	9176907	"Waisul Qarni (RA) Jame Masjid, Dhaka - Chittagong Hwy, Salimpur, Latifpur, Chat		
 2237772	9177525	"Siddik e Akber Jame Masjid, Unnamed Road, Salimpur, Chattogram"		
 2237828	9175800			
 2237863	9177832	"Nandon Housing Jame Masjid, Salimpur, Chattogram"		
+2237887	9181775	পশ্চিম নাছিরাবাদ জামে মসজিদ		পশ্চিম নাছিরাবাদ জামে মসজিদ।، চট্রগ্রাম
 2237902	9181131			
+2237903	9185722	মসজিদ-এ- খায়রুন মজিদ পেটুয়া মুন্সির বাড়ী জামে মসজিদ		Chandgaon، Chittagong
 2237933	9183070	"Oli Mia Khan Jame Masjid, Chittagong - Rangamati Hwy, Chattogram"		
 2237953	9176680	"Modni Mosjid, Salimpur, Salimpur Union, Chattogram"		
 2237954	9176669	Modni Mosque মদনি মসজিদ		
+2237971	9183384	হাজী মফজল আহমেদ সুন্নিয়া জামে মসজিদ		চট্রগ্রাম
+2237978	9184216	Hadu Maji Para Jame Mosque		Hadi Maji Para Jame Masque، চট্রগ্রাম
 2237982	9185274	Jalal Khan Chowdhury Jame Mosque		
 2238007	9175937			
+2238060	9180452	বাংলা বাজার জামে মসজিদ		22.954687, 91.681784، চট্রগ্রাম
 2238089	9182909	Taherabad Masjid তাহেরাবাদ মসজিদ		
-2238162	9181081			
+2238127	9175668	বাইতুল মা'মূর জামে মসজিদ		দক্ষিণ হাশিমপুর, চন্দনাইশ, চট্রগ্রাম، চট্রগ্রাম
+2238162	9181081	Fakirpara Jame Mosque ফকিরপাড়া জামে মসজিদ		
 2238165	9181366	Shershah Dighir Par jame Mosjid		
 2238172	9182859	ছৌদীয়া জামে মসজিদ পিয়াজুর রুট		"1900 Hathazari Rd, Chittagong 4211"
+2238173	9184901	হাজ্বী মিন্নত আলী মুন্সি জামে মসজিদ		হাজ্বী মিন্নত আলী মুন্সি জামে মসজিদ, শমসের পাড়া, চাঁদগাও, চট্টগ্রাম।، চট্রগ্রাম
 2238187	9177505	"Baitus Salam Jame Masjid, Salimpur, Chattogram"		
+2238208	9182384	আমিন জুট মিলস শাহী জামে মসজিদ।		আমিন জুট মিলস,থানা-বায়েজীদ বোস্তামী، চট্রগ্রাম
 2238232	9181271	Shersha Colony Baitul Mokkarram Shahi Jame Mosjid		
 2238253	9177007			
+2238262	9180846	বাংলা বাজার জামে মসজিদ		22.954687, 91.681784، চট্রগ্রাম
 2238303	9176280	"MP Bari Jame Masjid, Salimpur Union, Chattogram"		
+2238370	9184433	সাগরিকা মসজিদ		বিটেক, সাগরিকা, পাহাড়তলি، চট্রগ্রাম
+2238446	9183199	কামরাবাদ জামে মসজিদ		কামরাবাদ প্রধান সড়ক,কামরাবাদ,বায়েজিদ বোস্তামী, পাঁচলাইশ, চট্টগ্রাম-৪২১১، চট্রগ্র
 2238552	9179745	"Bayezid Bostami Rah. Jame Masjid, Bayezid Link Rd, Chattogram"		
+2238573	9181504	নাগরিক সোসাইটি জামে মসজিদ		The Nagorik Co-Operative Housing Society Ltd., Sher Shah, Bayezid Bostami، চট্রগ
 2238576	9178473	"Baitul Jannat Jam-e-mosque, Bayezid Link Rd, Chattogram"		
 2238624	9180703	"Baitur Rahman Jame Masjid and Noorani Madrasa, Bayezid Link Rd, Chattogram"		
 2238628	9176140	Mohsen Fakir Jame Masjid		"Dhaka - Chittagong Hwy, Salimpur 4317"
@@ -628,26 +733,39 @@
 2238894	9180960	Mosque of Emperor Aurangzeb		
 2238900	9182466	Fakirtila jame Mosque		"Fakirtila, Roufabad"، "চট্রগ্রাম হাটহাজারী মহাসড়ক, Chittagong"
 2238903	9175886	Kalu Shah Masjid		
+2238912	9182276	Roufabad Jame Masjid		চট্রগ্রাম
+2238957	9181949	পাঠানপুর জামে মসজিদ		পাঠানপুর জামে মসজিদ، চট্রগ্রাম
 2238980	9182586	Hazi Abdul Karim Prayer Mosque		hazi abdul karim road، "Chattogram, Toyobiya Housing Society"
 2239026	9182392	Gausia Toyabiya Jame Masjid		"চট্রগ্রাম হাটহাজারী মহাসড়ক, Chittagong"
+2239067	9187398	বায়তুল ইজ্জত জামে মসজিদ, চর-রাঙ্গামাটিয়া, চাঁন্দগাও, চট্টগ্রাম।		চট্রগ্রাম
 2239107	9181139	Daarul Huda Jame Masjid		
 2239118	9175548	"TB Hospital Jame Mosque, TB Hospital, Fouzderhat, Salimpur Union, Chattogram"		
 2239125	9176798	"Sat Auliya (RA) Jame Masjid, Bayezid Link Rd, Chattogram"		
 2239234	9176107	Land House Jame Masjid		
+2239268	9183345	শহীদ নগর গাউছিয়া জামে মসজিদ		চট্রগ্রাম
 2239289	9176434	"Azizia Mubidia Hakimiya Jame Masjid, Bayezid Link Rd, Salimpur, Chattogram"		
 2239312	9182263	Oxygen Jame Masjid অক্সিজেন জামে মসজিদ		
+2239355	9186533	উত্তর চান্দগাঁও মসজিদ-এ খাজা গরীবে নেওয়াজ - রাঃবাহির সিগনেল.চান্দগাঁও.		Abdul karim Road، চট্রগ্রাম
+2239359	9186766	আল আমিন বারীয়া,গাউছুৃল আজম জিলানী জামে মসজিদ, চান্দগাঁও, চট্টগ্রাম।		বাহির সিগন্যাল, আরাকান রোড়,চান্দগাঁও, চট্টগ্রাম।، চট্রগ্রাম
+2239373	9186073	উত্তর চান্দগাঁও মসজিদে খাজা গরীবে নেওয়াজ জামে মসজিদ		Abdul Karim Rd، চট্রগ্রাম
+2239379	9187737	Jinnat Ali Talukdar Jame Mosque		shop no 15, city centre، চট্রগ্রাম
 2239440	9182171	"Hazrat Abdur Rahman Shah(R.) Jame Mosjidr, Chattogram - Rangamati-Khagrachari H		
+2239463	9185460	বেপারী পাড়া আহমদ জামে মসজিদ		চট্টগ্রাম
 2239479	9175792	Banglabazar Jame Masjid		
+2239499	9183014	উত্তরা হাউজিং সোসাইটি জামে মসজিদ		Oxygen - Kuwaish Rd، চট্রগ্রাম
 2239523	9181520	DOHS Central Mosque		
 2239540	9175460			
+2239546	9182534	পাঠানপুর জামে মসজিদ		পাঠানপুর জামে মসজিদ، চট্রগ্রাম
 2239567	9186917	"Ejhar Chawdhury Jame Mosjid, Unnamed Road, Chattogram"		
 2239587	9182061	"Shah Altafur Rahman Jame Masjid ( Without Loudspeaker), Rangamati Khagrachhari 		
 2239595	9182385	"Baitus Salam Jamy Mosque, Masjid Road, Chattogram"		
 2239599	9176000	"Jamal Kazi Jame Masjid, Salimpur, Salimpur Union, Chattogram"		
+2239615	9187524	কাপাসগোলা জামতলা শাহী জামে মসজিদ		Arakan Rd . Kapasgola، চট্রগ্রাম
 2239685	9183314	"Bokshu Nagor Masjid, Nayar Hat, Oxygen, Baksu Nagar, Bayezid, Chattogram"		
 2239695	9181924	"Zilla Parishad Jame Masjid, Chittagong - Rangamati Hwy, Chattogram"		
 2239701	9188627	কালুরঘাট জামে মসজিদ		
 2239733	9182446	Imam Bukhari Jame Mosque		
+2239810	9185741	Chandgaon Mosque		চট্রগ্রাম
 2239811	9186797	"Siddiquia Nezamiya Jame Masjid, Unnamed Road, Chattogram"		
 2239887	9187036	"Manhur Ali Chowdhury Jame Masjid, Chittagong - Kaptai Rd, Chattogram"		
 2239915	9175695	Puraton Daiya Bari Jame Masjid		
@@ -663,21 +781,28 @@
 2240137	9181889	"Bayojid Mosque, Bayezid Link Road, Chittagong - Rangamati Hwy, Chattogram"		Chittagong - Rangamati Rd
 2240195	9186764	West Mohora Jame Masjid		
 2240236	9175586	"Foujdarhat Central Mosque, Salimpur, Salimpur Union, Chattogram"		
+2240242	9197128	বুডা মসজিদ		SRIPUR، Boalkhali
+2240283	9187160	বায়তুচ্ছালাম জামে মসজিদ		Chittagong
 2240323	9175622	Faujdarhat Jame Mosque ফৌজদার হাট জামে মসজিদ		
 2240437	9174645	"Hajmir shah masjid, Salimpur, Chattogram"		
 2240514	9181934	"Kulgaon Jame Masjid, Hathhazari Road, Kulgaon, Baluchara, Bayezid, Jalalabad, C		
 2240537	9175436			
+2240546	9181763	IIUC Central Mosque		Kumira، চট্রগ্রাম
 2240577	9188710	Purbo Mohra Jame Masjid		
 2240655	9174735	"Baitul Aman Jame Masjid, Salimpur, Chattogram"		
+2240745	9150018	Baitul Falah Jame Masjid		সন্দ্বীপ উপজেলা
 2240769	9175487	"Shaheed Samsuddin Chowdhury Jame Masjid, Fouzderhat Station, Jolil Bazar, Chatt		
+2240812	9174911	তুলাতলী লাল খাঁন জামে মসজিদ		Tulatoli Lal Khan Jame Mosjid, Tulatoli Rd, Bhatiari، চট্রগ্রাম
 2240915	9175306	"Abu Monsur Jame Masjid, Abu Monsur Jame Mosjid, Rd, Chattogram"		
 2240915	9181690	"Abdul Quader Jilani Jame Masjid, Tiger Rd, Chattogram"		
 2240923	9186204	Quaish Burischar Jame Masjid কোয়াইশ বুড়িশ্চর জামে মসজিদ		
 2240924	9186203	"Quaish Burischar Jame Masjid, Kaptai Rd, Chattogram"		
+2240927	9182296	হেদায়াতুল মোস্তাফা জামে মসজিদ		Kulgaon baluchara,jalalabad,chittagong,Bangladesh، চট্রগ্রাম
 2240955	9175554	Faujdarhat Station Fakira Jame Masjid ফৌজদারহাট স্টেশন ফকিরা জামে মসজিদ		
 2240963	9175444	"Badsha Jame Mosjid, Tulatoli Rd, Chattogram"		
 2240977	9177257	"Mukti Jodha Basti Nagar Jame Masjid, Salimpur, Chattogram"		
 2240995	9191139	চট্টগ্রাম দরবার শরীফ		চট্টগ্রাম দরবার শরীফ সড়ক، চট্টগ্রাম
+2241010	9186703	South Burischar Jame Masjid		south Burischar، Noapara
 2241073	9181835	"Baytun Nur Jame Mosjid, Chittagong - Rangamati-Khagrachhari Rd, Chattogram"		
 2241087	9181864	Baitun Noor Jamee Mosque		
 2241134	9175276	Manullah Showdagar Bari jame Moshjid		
@@ -686,6 +811,7 @@
 2241210	9182006	Hazarat Abu Bakar Siddique (R:) Jame Mosque হযরত আবু বকর সিদ্দিক (র:) জামে মসজিদ		
 2241273	9175562	"Boja Ghazi Shah Jame Masjid, Salimpur, Salimpur Union, Chattogram"		
 2241300	9186301	"Moulana Jalal Ahmed Shah(Rh.) Mosjid, Chittagong - Kaptai Rd, Chattogram"		
+2241304	9184189	KB Baytul Rahmat Jame Mosque		ইউনুছ নগর, রশিদ আশ্চর্য সড়ক, ভুলিয়া পাড়া, খন্দকিয়া، চট্টগ্রাম
 2241312	9175107			
 2241362	9175332	"Banur Bazar Jame Masjid, Dhaka - Chittagong Hwy, Salimpur, Chattogram"		
 2241382	9175130	"22.413841, 91.751300"		
@@ -693,10 +819,12 @@
 2241447	9176538	"Ijtema Maidan, Bhatiary, Chattogram"		
 2241449	9181905	"Baro Aulia Mukarram Jame Masjid, Chittagong - Rangamati Khagrachhari Rd, Chatto		
 2241450	9181901	Baro Aulia Mukarram Jame Masjid বার আউলিয়া মোকাররম জামে মসজিদ		
+2241460	9180458	Shenanibash Kendriyo Masjid | Chottogram		Chittagong Cantonment، হাটহাজারী
 2241496	9175186	"Baitush Sharaf Jame Masjid, Haji Faiz Road, Sitakund, Chattogram"		
 2241499	9175175	Baitussaraf Jame Masjid		
 2241607	9181621	"BCSIR Laboratory Jame Masjid, Imdadul Haque Rd, Chittagong"		
 2241610	9175488	"Port Link Jaame Masjid, Port link Rd, Chattogram"		
+2241618	9198749	বেতাগী আমিরপাড়া হোসাইনিয়া জামে মসজিদ		চট্টগ্রাম জেলা
 2241635	9174625	"Jane Ullah Munshi Bari Mosque, Jane Ullah Munshi Bari, Bhatiari Union, Bhatiari		
 2241644	9186456	"Haji Hamid Sharif Road Jame Masjid, Haji Hamid Sharif Road, Chattogram"		
 2241680	9181393			
@@ -707,9 +835,11 @@
 2241817	9181962	"Hafez Shaker Jame Masjid, Chittagong - Rangamati-Khagrachhari Rd, Chattogram"		
 2241897	9174888	Nasir Mohammad Chowdhury Bari Jaame Masjid		
 2241926	9174652	"Hazi Badsha Miya Jame Mosque, Bhatiari, Bhatiari Union, Chattogram"		
+2241975	9187982	নূরে মোহাম্মদীয়া শাহী জামে মসজিদ		চট্টগ্রাম
 2241985	9177606	"Baitul Noor Jame Masjid, Salimpur, Chattogram"		
 2242002	9186632	Masijada Market মসিজদ মার্কেট		
 2242065	9181978	Aman Bazar Jame Mosque		
+2242088	9181442	খোশাল শাহ মসজিদ		Chittagong, Aman Bazar، হাটহাজারী
 2242110	9181985	"Baitul Aman Jame Masjid, Hathazari Road, Chattogram"		
 2242113	9181980	Baitul Aman Jame Masjid বায়তুল আমান জামে মসজিদ		
 2242177	9175103	"Shamni Para Jaame Masjid, Bhatiari, Bhatiari Union, Chattogram"		
@@ -733,9 +863,12 @@
 2242851	9181914	Majhir Para Baitun Nur Jame Masjid মাঝির পাড়া বাইতুন নুর জামে মসজিদ		Chittagong - Rangamati Road
 2242851	9181920	"Majhir Para Baitun Nur Jame Masjid, Chittagong - Rangamati Road, Chattogram"		
 2242858	9174549	"Baba Magfirat Dewanbagh Sharif, Bhatiari, Chattogram"		
+2242883	9174181	হযরত শাহজাহান রহঃ মাওলানা জামে মসজিদ		মাদামবিবিরহাট,ভাটিয়ারী, সীতাকুণ্ড، চট্রগ্রাম
+2243023	9149375	হযরত আল্লামা তাহের শাহ্ ফকির শাহী জামে মসজিদ		Maitbhanga,World No-3, Shiber Hat,Sandwip, Chittagong، Sandwip
 2243074	9174076	Quaderia Taheria Sunniya Jame Masjid কাদেরীয়া তাহেরীয়া সুন্নিয়া জামে মসজিদ		
 2243181	9174572			
 2243195	9173751	"Murad Choudhury Jame Masjid, Bhatiari, Chattogram"		
+2243244	9182019	সুলতান নশরত শাহ জামে মসজিদ		বড় দিঘীর পাড়,১নং ওয়ার্ড ,দক্ষিণ পাহাড়তলী,ফতেয়াবাদ,হাটহাজারী ,চট্টগ্রাম।، হাটহাজা
 2243256	9174300	"Hashnabad Jame Masjid, 4 no word, Bhatiary, Chattogram"		
 2243373	9187171	Modunaghat Jame Masjid মদুনাঘাট জামে মসজিদ		
 2243379	9187172	"Modunaghat Jame Masjid, Chittagong - Kaptai Rd, Chattogram"		
@@ -744,8 +877,11 @@
 2243456	9174023	"Masjid, Bhatiari, Bhatiari, Bhatiari Union, Chattogram"		
 2243492	9187953	Enusia Madrahsa		
 2243537	9187918	Eunusia Mosque		
+2243734	9173826	মাদাম বিবির হাট শাহ্ জাহানি শাহ্ মৌলানী জামে মসজিদ		মাদাম বিবির হাট,ভাটিয়ারী,সীথাকুন্ড,চট্টগ্রাম، সিতাকুন্ড
 2243754	9174445	"Qutub Abbas Shah Jame Masjid, Bhatiari, Chattogram"		
+2243831	9148673	ফকিরিয়া শাহী জামে মসজিদ		মাইটভাঙ্গা
 2243836	9181904	"Syedna Hazrat Uthman bin Affan (ra) Al Ghani Zunnorain Jame Masjid, Hathajari H		
+2243836	9186037	আবদুল নবী চৌধুরী জামে মসজিদ		Abdul nabi chowdhury masjid، Chittagong
 2243877	9173744	Shahjani Shah Moulani Jame Masjid শাহজানীশাহ মউলানী জামে মসজিদ		"Dhaka - Chittagong Hwy, Bhatiari"
 2243888	9173828	Shahjahan Shah Eiddgah		
 2243933	9188522	Modunar Dighi Jame Mosque		
@@ -760,9 +896,12 @@
 2244336	9182153	Monir Rowshon Jame Moshjid		
 2244450	9185884	Akbar shah (R) Jame Masjid		
 2244644	9173118	"Kazem Ali Jame Masjid, Bhatiari, Chattogram"		
+2244717	9181165	হাজি সফর আলী চৌধুরী জামে মসজিদ		1 নং দক্ষিণ পাহাড়তলী ওয়ার্ড হাজী সফর আলী জামে মসজিদ ফতেয়াবাদ হাটহাজারী চট্টগ্
 2244729	9181830	"Fatehabad Central Jame Masjid, Chattogram - Rangamati-Khagrachari Highway, Chat		
+2244783	9182294	ফতেখাঁন জামে মসজিদ		হাটহাজারী
 2245029	9181771	"Hazrat Inayat Ullah Sah (R) Jamee Mosque, Chattogram - Rangamati-Khagrachari Hi		
 2245032	9181771	Hazrat Inayat Ullah Sah (R) Jamee Mosque		
+2245111	9186608	হাফেজ আনোয়ার আলী জামে মসজিদ		Urkirchar, Maishkaram Raod، চট্টগ্রাম জেলা
 2245121	9194627	Hachi Fakir Jame Mosque হাঁচি ফকির জামে মসজিদ চট্টগ্রাম-কাপ্তাই রোড		
 2245213	9180748	West Charakul Akbaria Jame Masjid		
 2245252	9173168	Bashir Mohammad Subedar Jam E Mosque বশির মোহাম্মদ সুবেদার জ্যাম ই মসজিদ		
@@ -790,6 +929,7 @@
 2246286	9197069	Central Mosque		CUET Main Road، "CUET, Chattogram"
 2246291	9172743	"Sonaichhari Jame Masjid, Sonaichhari, Chattogram"		
 2246442	9182007	"Al Karim Jame Mosque, Chittagong - Rangamati-Khagrachhari Rd, Chattogram"		
+2246448	9181647	মিয়ার বাপের বাড়ি জামে মসজিদ, সহয্যা পাড়া, ফতেপুর পশ্চিম পট্টি,হাটহাজারী।		Fathehpur، Chittagong
 2246529	9172675	Shitalpur Mohsen Ali Jame Masjid শীতলপুর মোহসেন আলী জামে মসজিদ		
 2246631	9181648	"Fatehpur Islamiahat Jame Mosjid, Hathazari, Chittagong - Rangamati-Khagrachhari		
 2246667	9173125	"Abul Khair Group Masjid, Sonaichhari, Chattogram"		
@@ -830,12 +970,14 @@
 2248618	9185209	mohoter masjid		
 2248625	9180794	Baitussalat Mosque		
 2248658	9180972			
+2248815	9181317	হযরত সৈয়দ হাফেজ জিন্নাহ (রহঃ) জামে মসজিদ		Hafez Jinnah Road, Ward 3, Dewan Nagar، Chattogram
 2248931	9184979	আনন্দ বাজার জামে মসজিদ		
 2248945	9171467	"Baitul Mamur Jame Masjid, Ambia Bari Rd, Kumira, Chattogram"		
 2248968	9171811	"Munshi Sadeq Ali Chowdhury Jame Masjid,Munshi Sadeq Ali Chowdhury Jame Masjid, 		
 2249077	9188299	"Jannatul Mawa Jame Mosjid, Kagatia"		
 2249236	9171639	"Doulla Fokir Jame Masjid, Dhaka - Chittagong Hwy, Sonaichhari, Chattogram"		
 2249250	9171751	"Dalas Filling Mosque, Sonaichhari, Chattogram"		
+2249276	9151359	শাহজাদী জামে মসজিদ		https://goo.gl/maps/TfP2NWymC6iCr4Dr6، Sandwip
 2249354	9170580	"Khandkar Jame Masjid, Kumira, Chattogram"		
 2249394	9150361	Baitul Aman Jame Mosque		
 2249479	9171719	"Peer Ponthi Shah (R) Jame Mosque, Sonaichhari, Chittagong"		
@@ -855,6 +997,7 @@
 2249904	9184700	East Mekhal Hazi Bari Jame Masque		
 2249964	9184902	Mekhal Hamor Ali Masque		
 2249981	9180774	"Hosen Market Jame Mosjid, Hathazari, Chittagong-Hathazari Raujan Highway, Chatt		
+2250019	9170361	আলেকদিয়া জামে মসজিদ		আলেকদিয়া, কুমিরা, সীতাকুণ্ড, চট্টগ্রাম، Chittagong
 2250044	9181612	Jamadar mosque জমাদার মসজিদ		
 2250167	9170056	"Alekdia Beach Mosque, Kumira, Chattogram"		
 2250211	9180629	"Fakir Mosque, Hathazari, Enayet Bazar Rd, Chattogram"		
@@ -886,14 +1029,17 @@
 2251068	9183962	"Foyzia Mosque, Chand Gazi Rd, Chittagong - Rangamati Hwy, Chattogram"		
 2251131	9180508			
 2251204	9180442	"Quader Mohammad Chowdhury Bari Jame Masjid, Chittagong - Khagrachhari Rd, Hatha		
+2251225	9195871	Hazrat Omar Faroque R: Jaame Mosque, Bepari Para, South East Raozan		Unnamed Road، চট্টগ্রাম জেলা
 2251289	9171182	"Bara Kumira Hatkhola Mosque, Bara Kumira Rd, Kumira, Chattogram"		
 2251299	9180473	Matiya Mosque		
 2251340	9180384	Kashem Ali Jame Mosque		
+2251436	9183189	Zaforabad Jame Masjid		হাটহাজারী উপজেলা
 2251624	9180210	Al Huda Madrasha Mosque আল হুদা মাদ্রাসা মসজিদ		
 2251625	9180213	"Al Huda Madrasha Mosque, Chittagong - Khagrachhari Rd, Hathazari, Chattogram"		
 2251632	9184931	"Hamdu Miya Jame Mosque, Chittagong-Hathazari Raujan Highway, Chattogram"		
 2251655	9184931	Hamdu Miya Mosque হামদু মিয়া মসজিদ		
 2251663	9186265	"Ali Chowdhury Bari Jame Masjid, Gohira, Chittagong - Rangamati Hwy, Chattogram"		
+2251667	9189814	সৈয়দ বাড়ী জামে মসজিদ - Syed Bari Jumma Mosque		সৈয়দ বাড়ী,(জানালীহাট-4342),\n বেরুলিয়া, সুলতানপুর, রাউজান, চট্টগ্রাম, বাংলাদেশ ।
 2251671	9180217	Kashem Ali Jame mosque		
 2251775	9169977	"Besto Limited LPG near by South Akilpur Mosque, Kumira, Chittagong"		
 2251819	9180174	"Kashem Ali Jame Mosque, Chittagong - Khagrachhari Rd, Hathazari, Chattogram"		
@@ -905,10 +1051,13 @@
 2252053	9186454	Gohira Madrasha Mosjid গহিরা মাদ্রাসা মসজিদ		"Chittagong - Rangamati Rd, Gohira 4343"
 2252069	9186271	"Rakim Uddin Munsi Bari Masjid, Chittagong - Rangamati Hwy, Gohira, Chattogram"		
 2252087	9186483	Gohira F K Jameul Ulum Kamil Madrasha গহিরা আলিয়া মাদ্রাসা		
+2252181	9146576	Baitul Ibrahim Jame Masjid		- North of Nazir hat, Bauria, Sandwip، Chittagong
+2252221	9187323	পূর্ব গহিরা জামে মসজিদ কমপ্লেক্স।		রাউজান,চট্রগ্রাম।، রাউজান
 2252224	9180381	"Amanat Ali Munshi Mosjid, Chittagong - Khagrachhari Rd, Hathazari, Chattogram"		
 2252229	9186746	Jamidar Kalachand Chowdhury Jame Mosque জমিদার কালাচাঁদ চৌধুরী জামে মসজিদ		
 2252258	9170941	"Rohomotpur Mosque, Bara Kumira Rd, Kumira, Chittagong"		
 2252395	9170301	Baitus Salam Jame Masjid		
+2252396	9188602	পূর্ব গহিরা জামে মসজিদ কমপ্লেক্স।		রাউজান,চট্রগ্রাম।، রাউজান
 2252400	9170303	Baitus Salam Jame Masjid বায়তুছ সালাম জামে মসজিদ		Kumira
 2252406	9187136	মসজিদ		
 2252576	9180428	"Fakir Md Choung Jame Masjid, Chittagong - Khagrachhari Rd, Hathazari, Chattogra		
@@ -930,7 +1079,7 @@
 2253533	9192199	S B Jamee Mosque		"Chittagong - Rangamati Rd, Dabua"
 2253564	9194094	"Kaikobad Ahmed Chowdhury Jame Masjid, Chittagong - Rangamati Hwy, Raozan, Chatt		
 2253606	9190190	"Deputy Bari Jamme Mosque, Berolia Amirhat Road, Chittagong-Rangamati Road, Raoz		
-2253655	9190865			
+2253655	9190865	নূর কাইয়ুম জামে মসজিদ, সুলতানপুর।		
 2253658	9191204	Madrasha Mosque		
 2253660	9170009	"Masque - GPH, Dhaka - Chittagong Hwy, Kumira, Chattogram"		
 2253767	9191513	Bazar Mosque বাজার মসজিদ		"Raozan Amir Hat Road, Raozan"
@@ -956,6 +1105,7 @@
 2254879	9168081	"Nunabil Haji Zahrul Haque Jame Masjid, Unnamed Road, Barabkunda, Chittagong"		
 2255086	9168863	"Haji Mansur Ali Jame Masjid, Dhaka - Chittagong Hwy, Banshbaria, Chittagong"		
 2255182	9167897	"Hamid Ali Mistri Jame Mosjid, Adjacent to Habib Road, North, Chittagong"		
+2255193	9186449	হাদা গাজী তালুকদার বাড়ি জামে মসজিদ পরিচালনা কমিটি		Dabua-Chikdair Ring Road، রাউজান
 2255201	9168272	Alam Fakir Bhuyan Jame Mosque		
 2255207	9168875	Baitun Nur Jame Masjid বায়তুন নুর জামে মসজিদ		Banshbaria
 2255250	9168346	"Jayapada Jame Masjid, Sitakund, Chittagong"		
@@ -974,11 +1124,13 @@
 2257459	9168195	Nurmar Dighir Par Jame Masjid		
 2257643	9179371	"Khan Mohammad Chowdhury Bari Jame Masjid, Chittagong - Khagrachhari Rd, Sarkar 		
 2257677	9168212	"Haji Para Mosque, Dhaka - Chittagong Hwy, Barabkunda, Chittagong"		
+2257995	9185714	Junir Baper Mosque		চট্টগ্রাম জেলা
 2258032	9167914	"Barabkunda Central Jaame Masjid, Dhaka - Chittagong Hwy, Barabkunda, Chittagong		
 2258086	9179492	"Hazi bari mosque, Chittagong - Khagrachhari Rd, Anayetpur, Chattogram"		
 2258271	9167737	Baitus Salam Jame Masjid in Talalia Para		
 2258714	9167770	Baitul Aman Jame Masjid		
 2258720	9167768	"Baitul Aman Jame Masjid, Amir Ali Bhuiyan Rd, Muradpur, Chittagong"		
+2258768	9185276	Buda Gazi Talukder Jame Mosque		Jahanpur Road، ফটিকছড়ি উপজেলা
 2258806	9179297	"Jafor Khan Chowdhury House Jame Masjid, Chittagong - Khagrachhari Rd, Chattogra		
 2258937	9167084	Hatilota Yusup Ali Sarang Jame Masjid		
 2259218	9167787	Ali Chowdhury para jame mosjid		
@@ -992,7 +1144,9 @@
 2259995	9166870	"Dhalipara Jame Masjid, Dhalipara, Dhaka - Chittagong Hwy, Muradpur, Chittagong"		"Dhalipara, Muradpur, Sitakunda, Chittagong, Dhaka - Chittagong Hwy, Muradpur"
 2260000	9179384	Katirhat Bazar Jame Mosque		Hathazari
 2260005	9179389	"Katirhat Bazar Jame Mosque, Chittagong - Khagrachhari Rd, Katirhat, Chattogram"		
+2260128	9179401	কাটিরহাট কেন্দ্রীয় জামে মসজিদ পুনঃনির্মাণ ২০২৪		Katirhat Bazar, Katirhat, Hathazari, Chattogram، হাটহাজারী
 2260206	9167752	Sitakunda Eco Park Mosque		
+2260480	9178713	গোলাফ শাহ রঃ মসজিদ কমপ্লেক্স		Poschim Dhalai، Chittagong
 2260496	9167114	নলুয়া পাড়া জামে মসজিদ		
 2260602	9166179	"Ukil Para Jame Masjid, Sitakund, Chittagong"		
 2260905	9165868	"Doazipara jame maszid, Sitakund, Chittagong"		
@@ -1044,6 +1198,7 @@
 2265006	9164355	"Baitus Salam Jame Masjid, Bariadyala, Chattogram"		
 2265260	9179197	"Kumbhar Para Kalu Pond Jame Masjid, Chittagong - Khagrachhari Rd, Nazirhat, Cha		
 2265376	9164397	"South Kalabaria Jame Masjid, Dhaka - Chittagong Hwy, Bariadyala, Chattogram"		
+2265895	9109422	হারিছ চৌধুরীর বাজার জামে মসজিদ,সুবর্নচর,নোয়াখালী।		Noakhali Sadar Upazila
 2265983	9179063	"Al Madina Mosque, Chittagong - Khagrachhari Rd, Nazirhat, Chattogram"		
 2266065	9163194	বায়তুল আকরাম জামে মসজিদ		
 2266183	9179078	"Syed-Syeda Memorial High School, Chittagong - Khagrachhari Rd, Chattogram"		
@@ -1054,8 +1209,9 @@
 2266914	9162992	"Haji Jinnat Ali Jame Masjid, Chattogram"		
 2267003	9162707	Fayjia Madani Nurani Jamme Mosjid		
 2267076	9179011	"Ten Dome Jame Masjid, Chittagong - Khagrachhari Rd, Chattogram"		
-2267245	9182261			
+2267245	9182261	বন্দেরাজা শাহি জামে মসজিদ		
 2267337	9179322			
+2267727	9115247	নূর নবী দরবেশের বাজার জামে মসজিদ		চর কাজী মোখলেছ، নোয়াখালী সদর উপজেলা
 2267825	9179130			
 2267923	9163688	"Sahebdinagar Mukbul Bhuyan Jame Masjid, Baraiyadhala, Chittagong"		
 2268069	9162795	"Darjipara Ashek Darji Jame Masjid, Chittagong"		
@@ -1073,13 +1229,16 @@
 2269147	9179131	"Fatikchhari Bus Station Mosque, Chittagong - Khagrachhari Rd, Bibir Hat, Chatto		
 2269152	9179125	Fatickchari Bus Station Mosque ফটিকছড়ি বাস স্ট্যাসন মসজীদ		
 2269325	9161883	ডাকঘর বুড়া হুজুর (রহ) শাহী জামে মসজিদ		
+2269357	9157697	হাজ্বী বশির উল্লাহ জামে মসজিদ		মীরসরাই উপজেলা
 2269371	9161868	Dakghor Bura Hujur Shahi Jame Masjid		
 2269413	9161851	Road-side MOSQUE		
 2269703	9179030	"North Dhurung KM Tech Jame Masjid, Chittagong - Khagrachhari Rd, Chattogram"		
 2270203	9177096	খোশাল উকিল জামে মসজিদ		
 2270445	9161290	"গ্রামীণ ব্যাংক, কমলদহ শাখা"		
 2270494	9161156	"Kamaldaha Jaame Masjid, Mirsharai, Chattogram"		
+2270675	9161523	বড়দারোগা হাট কেন্দ্রীয় জামে মসজিদ - Borodarogahat Central Jame Mosque		Borodarogahat, Sitakunda, Chittagong، Sitakund
 2270707	9178311	"Pela Gazi Jame Masjid, Chittagong - Khagrachhari Rd, Chattogram"		
+2270905	9176686	মসলকে আলা হযরত সুন্নী জামে মসজিদ		FATICKCHARI, CHITTAGONG، Fatikchari
 2271347	9177544	Paindong Kendrio Jamey Masjid		
 2271614	9177011	Alhaj Chand Meah Hafez Jam-E-Mosjid আলহাজ্ব চাঁদ মিঞা হাফেজ জামে মসজিদ		
 2271768	9178309	"Fajar Ali Sowdagor Jame Masjid, Chittagong - Khagrachhari Rd, Chattogram"		
@@ -1116,6 +1275,7 @@
 2275898	9158323	"Sayedali Uttor Para Zame Majid, Dhaka - Chittagong Hwy, Mirsharai, Chittagong"		
 2276158	9158065	"Fakirtola Jame Masjid, Dhaka - Chittagong Hwy, Mirsharai, Chittagong"		
 2276266	9158099	Masjid Baitus Sharaf		
+2276670	9156670	Dhan Meah Jamah Mosque		Mirsarai
 2276948	9157297	"Baitul Haque Jame Masjid (Fenapuni Mirsharai Chittagong), Mirsharai, Chittagong		
 2277077	9172922	Shingharia Nengta Fokir Jame Masjid		
 2277164	9157442	"Ismail Carpet Jame Musque, Mirsarai, Chittagong"		
@@ -1132,6 +1292,9 @@
 2279156	9110343	nstu moshjid		
 2279194	9109971			
 2279216	9156405	Baitus Sobhan Jame Masjid		
+2279221	9128761	Mozibal Haq Sareng Jame Masjid		Popular Area, Rastarmatha, Peshkarhat, Charkakra، Companiganj
+2279601	9106737	মান্নান নগর জামে মসজিদ কমপ্লেক্স		মান্নান নগর، নোয়াখালী সদর
+2279628	9151052	নুরবক্স মিঝি জামে মসজিদ		Bamon Sundor, Darogarhat, Mirsarai, Chittagong، Matbaria
 2279905	9156002	"Shrine of Mawlana Wali Ahmed (RH), Dhaka - Chittagong Hwy, Chittagong"		
 2279913	9156002	Shah Walia Jame Mosque		
 2280011	9171920	পাইন্দং ঈদগাহ জামে মসজিদ		Ramgarh Road
@@ -1150,15 +1313,18 @@
 2281862	9155469	"Thakur Dighi Jame Masjid, Dhaka - Chittagong Highway, Chittagong"		
 2281869	9155471	Thakur Dighi Jame Masjid		
 2281918	9155092	Goribulla Shah Jame Masjid		
+2282252	9126707	Mozibal Haq Sareng Jame Masjid		Popular Area, Rastarmatha, Peshkarhat, Charkakra، Companiganj
 2282367	9155247	Baitul Falah Jame Mosque		
 2282538	9154838	"Al-Sahaba Jame Masjid, Durgapur Naspada, Chittagong"		
 2283123	9170869	Ajlapara Jame Mosque আজলা পাড়া জামে মসজিদ		
 2283365	9155002	Mirsarai Markaj Masjid		
+2283636	9120293	চর-মন্ডলিয়া কেন্দ্রীয় জামে মসজিদ		Char khas Mondolia Bazar,dhanshalik,kobirhat,noakhali
 2283662	9154822	Baitur Rahman Jame Masjid		
 2283953	9138804	Hazrat Abu Bakr Siddique Mosque		
 2284149	9183767	Mohamuni Mosque মহামুনি জামে মসজিদ		"Manikchari - Laxmichari Rd, Manikchari"
 2284222	9138983	Fatima Muhammad Bin Bakhit Mosque		Master Para Road
 2284376	9142191	Aminul Islam Jame Mosque		
+2284387	9150637	Temuhoni Central Jame Mosque		Baraiyar Hat - Santir Hat-Abur Hat G.C Rd، মীরসরাই উপজেলা
 2284412	9154495	Hazi Nurul Haque Shahi Jame Mosque.		
 2284571	9139189			
 2284659	9138783	Ismail Jaame Mosque		
@@ -1167,19 +1333,27 @@
 2284738	9170852	Shantirhat Jame Mosque (শান্তিরহাট জামে মসজিদ)		
 2284750	9142177	East Sujapur Masjid-e-Noor Central Mosque		
 2284762	9140831	মদিনা মসজিদ		
+2284875	9138987	Sonagazi Central Jame Mosque		Z1434، সোনাগাজী
 2284938	9154215	"Miahjaan Chowdhury Jame Mosque., Dakshin, Chittagong"		
+2285071	9184118	মানিকছড়ি থানার মসজিদ		Thana Rd، মানিকছড়ি
 2285115	9141044	দারুত তাওহীদ ওয়াচ্ছুন্নাহ মাদ্রাসা ও মাসজিদ		
 2285236	9154615	"Al modina mosque, Dhaka - Chittagong Hwy, Zorargonj, Chittagong"		
 2285436	9169752	Rahmania Jame Mosjid রহমানিয়া জামে মসজিদ		
 2285499	9155059	"Mama Fakir Astana Jame Mosque, Unnamed Road, Zorargonj, Chittagong"		
 2286157	9154473	"Baytus Sharif Jame Mosque, Zorargonj, Chittagong"		
 2286491	9109867	Noakhali Zila Jama Masjid		
+2286574	9112965	Wali Raja Jame Mosque		A498، নোয়াখালী সদর উপজেলা
 2286643	9154331	"Biswaroad Nurani Jaame Masjid, Dhaka - Chittagong Hwy, Zorargonj, Chittagong"		
+2286910	9135733	পাটোয়ারী বাড়ি জামে মসজিদ		কাছারী পুকুর, সোনাগাজী, ফেনী، Daulatpur
+2286947	9120258	চর-মন্ডলিয়া কেন্দ্রীয় জামে মসজিদ		Char khas Mondolia Bazar,dhanshalik,kobirhat,noakhali
 2286964	9169701	Dantmara Central Mosque		
+2287088	9109741	সুধারাম মডেল থানা মসজিদ		Sudharam Police Station, N 104، নোয়াখালী সদর
+2287183	9127939	ক্বারী নূর মোহাম্মদ সাহেব জামে মসজিদ		উত্তর জগদানন্দ, ০৫ নং ওয়ার্ড, ধানসিঁড়ি ইউনিয়ন, কবিরহাট, নোয়াখালী।، কোম্পানীগঞ্জ
 2287305	9127528			Kabirhat Road، Basurhat
 2287350	9154220	"Siraj Garden Jame Masjid, Mirsharai, Chittagong"		
 2287352	9127821	Basurhat central mosque		Basurhat
 2287577	9168817	ঢালারমূখ জামে মসজিদ		
+2287714	9137995	পালগিরী হাজী সৈয়দ আহম্মদ তালীমুল কুরান মাদ্রাসা ও মসজিদ		পালগিরী, সোনাগাজী, ফেনি، Sonagazi
 2287765	9127791	Burir mosque		Basurhat Road، Basurhat
 2287959	9153932			
 2288227	9167998	ইসলামপুর রাবারবাগান মসজিদ		
@@ -1202,21 +1376,27 @@
 2289571	9153378	Moshjidul Abrar মসজিদুল আব্ রার		
 2289822	9153821	Kodomtola Central Jame Mosjid কদমতলা কেন্দ্রীয় জামে মসজিদ		
 2289937	9165031	ফুলছড়ি জামে মসজিদ		
+2290007	9153822	জান বিবি জামে মসজিদ		East Hinguli, Ward No-08, Jorarganj, Chittagong، মিরসরাই
+2290071	9122214	Hasan Ali Miazi Jame Masjid		সেনবাগ উপজেলা
 2290219	9163642	বালুটিলা জামে মসজিদ		
 2290398	9162894	কয়লা বাজার জামে মসজিদ		
 2290680	9153648	Shak Bahar Ullah Chowdhury Jame Moshjid		
 2291430	9154476	Taltola Fhokir Jame Moshjid তালতলা ফকির জামে মসজিদ		
+2291508	9137766	আড়কাইম খোন্দকার জামে মসজিদ		Arkaim، Feni
 2291553	9154043	Baitun Nur Jame Mosque/ বাইতুন নূর জামে মসজিদ		"Azamnagar, R151, Baraiyarhat 4326"
 2291600	9152485	Bscic Industrial Zone Jame Mosque বিসিক শিল্প জোন জামে মসজিদ		
 2291869	9154903	Purba Hinguli Mohammedia Jame Mosjid		
+2291897	9152151	ভূঁইয়া পাড়া জামে মসজিদ		Bhuiyan Para, Shomitti Bazar, Nizkunjara, Chhagalnaiya, Feni, Bangladesh.، Feni
 2291920	9152457	New Samity Bazar Jame Mosque নতুন সমিতি বাজার জামে মসজিদ		
 2291960	9154786	Badar Uddin Bhuiyan Bari Masjid বদর উদ্দিন ভূঁইয়া বারী মসজিদ		
 2292157	9152538	Bakshi Bhuiyan Para Jame Mosque বক্সি ভূঁইঞা পাড়া জামে মসজিদ		
 2292253	9152267	Nizkunjara Alim Madrasa Jame Mosque নিজকুঞ্জরা আলিম মাদ্রাসা জামে মসজিদ		
+2292643	9172420	হাতির খেদা জামে মসজিদ		Fatikchari
 2292718	9159186	Noi Tila Mazar নয় টিলা মাজার		
 2292908	9152115	Satani Para Jame Masjid সাতানী পাড়া জামে মসজিদ		
 2292935	9112765	Baitus Salam Jame Mosjid		
 2292965	9133515			
+2293068	9136346	চরলক্ষীগঞ্জ দশানী কেন্দ্রীয় জামেমসজিদ কমপ্লেক্স		Feni
 2293113	9135360	Saheb Bari Jame Mosque		
 2293320	9113749	Ujj Bibi Sahebani Mosjid		
 2293404	9113365	Kazi Bari Jame Mosjid		
@@ -1232,6 +1412,7 @@
 2293788	9114128	Taltola Jame Mosjid		
 2293817	9113329	Hazipur Jame Mosjid		
 2293843	9114920	Kabil Mia Jame Mosjid		
+2293928	9139724	কাবিল জমাদার বাড়ি জামে মসজিদ		Gash Fild Road, Balua Chowmuhoni Bazar, Feni.، Feni
 2293937	9112736			
 2293986	9135192	Samusl Haq Saheb Mosque		
 2294062	9112973	Baitussalat Jame Mosjid		
@@ -1239,6 +1420,7 @@
 2294124	9112346	Markas Mosjid		
 2294137	9113672	Mosjid		
 2294236	9112419	Bazar Mosjid		
+2294260	9146230	Nani Pukur Par Siddiquia Masjid & Chowdhury Bari		Siddiquia Jame Masjid Road, Kasba, Feni، ফেনী
 2294350	9151961	Noapara Jame Masjid		
 2294465	9112254	Chowmuhani Bazar Central Mosjid		
 2294573	9150781	শেখজি পাড়া জামে মসজিদ		
@@ -1249,6 +1431,7 @@
 2295934	9186756	Guimara Jam'e Masjid		Chittagong - Khagrachhari Rd
 2295938	9144799	Star Line Mosque		
 2296394	9144119	Tongirpara Jame Masjid টুঙ্গিপাড়া জামে মসজিদ		
+2296453	9117979	পূর্ব আব্দুল্লাপুর বায়তুল্লাহ জামে মসজিদ		Near Kismat Abdullahpur، Kutubpur
 2296457	9136453	Suzat Ali Mia Barir Jame Masjid		
 2296578	9143741	Bhanga Takia Jame Mosque		"Bhanga Takiya Bazar ,, Dhaka - Chittagong Hwy"
 2296639	9136191	Sadar Uddin Bhuiyan Barir Jame Masjid		
@@ -1256,13 +1439,18 @@
 2296907	9136939	Aftabbibi Jame Masjid		
 2296913	9136993	Aftabbibi Eid Gah Moydan		
 2297176	9187839	Islampur azizia forkania mosque		
+2297794	9119040	পূর্ব আব্দুল্লাপুর বায়তুল্লাহ জামে মসজিদ		Near Kismat Abdullahpur، Kutubpur
+2298273	9130723	বায়তুল মামুর জামে মসজিদ		uttar ali pur، দাগনভুইয়া
+2298381	9142500	বায়তুন নূর জামে মসজিদ		Kalidaha, Feni, Bangladesh، Feni
 2298615	9141068	Lalpol Central Mosque Mosque		
 2298657	9141207	Saiful Islam Jama Masjid সাইফুল ইসলাম জামে মসজিদ		
 2298835	9135952	Shah Fir Chishti Jame Masjid		
 2298937	9135948	Barahiguni Darbar Sharif		
 2299008	9135393	Barahiguni Eid Gah Moydan		
 2299064	9135881	Baytul Falah Jame Masjid		
+2299100	9114564	কাশিপুর উত্তরপাড়া জামে মসজিদ - Kashipur Uttar Para Jame Masjid		Kashipur, POST- Moheshganj, Thana, Sonaimuri, Noakhali، Sonaimuri
 2299777	9131566	মসজিদ		
 2299832	9173111	Eidga Math		
 2299863	9139212	Rampur Anukazi Jame Mosjid		
-2300000	9139803	Rampur Baitul Mukarrom Mosjid রামপুর বায়তুল মুকাররম মসজিদ		
+2299864	9123315	ইদিলপুর উত্তরপাড়া ভূঁইয়া বাড়ি জামে মসজিদ		ইদিলপুর উত্তরপাড়া ভূঁইয়া বাড়ী জামে মসজিদ، Senbag
+2299976	9123590	Miah Bari Jame Masjid, Nolua, Senbagh		Miah Bari, Village: Nolua, 3 No. Union، Senbag

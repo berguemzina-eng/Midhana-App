@@ -2,6 +2,7 @@
 5029761	273909	Mosquée El-Feth	مسجد الفتح	Rue Ampère، Arras
 5029781	274050	Mosquée Annour	مسجد النور	Rue Matisse، Arras
 5039773	283683	Mosquée Badr		Rue Paul Éluard، Avion
+5040392	281477	Mosquée Hassan 2 Casablanca		Avion
 5041618	288394	Mosquée Errahma		Rue du Chemin de Fer، Méricourt
 5042143	276685	Mosquée Omar	مسجد عمر	Rue Henri Martin، Liévin
 5042218	283846	Mosquée Al Fath	مسجد الفتح	Rue Victor Hugo، Avion
@@ -10,8 +11,10 @@
 5042763	290923	Mosquée Errahma	مسجد الرحمة	Fouquières-lès-Lens
 5043423	281737	Mosquée Abou Bakr	مسجد أبي بكر	Lens
 5043480	278192	Mosquée		Rue Jules Guesde، Liévin
+5044402	284024	Mosquée En Noor Maing		34 Rue des Bergeronnettes، Maing
 5044690	288694	Mosquée En-Nour	مسجد النور	Rue de Stalingrad، Harnes
 5047608	290310	Mosquée Er-Rahma	مسجد الرحمة	Rue Blanche Dupont، Estevelles
+5049081	297996	Mosquée de Carvin - مسجد الفردوس -		Rue du puits، Carvin
 5049539	284722	Mosquée de Wingles		Zal du Pronet، Wingles
 5051958	263898	Mosquée		
 5069108	287192	Mosquée El-Ansar		Rue des Résistants، Armentières

@@ -1,16 +1,20 @@
 800001	12434122			
+800032	12429473	Islamic Center Mosque		Marawi City
 800051	12433789			
 800053	12429323	Marawi Grand Mosque		Disalongan Street، Marawi City
 800062	12428704	Hadrat Umar Al Farooq Masjid		Tubacan Street، Marawi
 800072	12429616			
 800079	12427291	Masjid Abu Bak'r As-Siddiq		
 800118	12431619			
+800163	12427356	Markaz Masjid Abubakr Sidique		Basak Malut-Lut، Marawi City
+800205	12430881	Gadongan Mosque		Marawi City
 800284	12429227			
 800304	12430781			
+800334	12428136	Fail Khair Mosque		Marawi City
 800342	12433567			
 800374	12419129			
 800455	12431941			Marawi
-800464	12429932			
+800464	12429932	Masjid Disomangcop		
 800548	12432165			Marawi
 800565	12425469			Heaven Street
 800627	12431377			Kilala Street، Marawi
@@ -50,6 +54,7 @@
 803871	12426868			Iligan-Marawi Road
 803896	12422774			
 803940	12435463			Kapai
+803952	12426830	Masjid Al- Muhajireen Bakwit Village Phase-2		Bakwit Village Phase2 Pindolonan، Saguiaran
 804115	12427048			
 804565	12435782			
 805420	12435758			Kapai
@@ -57,7 +62,7 @@
 805598	12407360			
 805758	12408154	Masjid Nur ul Udha		Munai
 805906	12408734	Masjid Kapepeteda		
-805960	12426417			Iligan-Marawi Road
+805960	12426417	Masjid Pantar		Iligan-Marawi Road
 806226	12436107			Kapai
 806574	12426053			Iligan-Marawi Road
 806664	12406312	Masjid Tagaloan 1		
@@ -108,11 +113,18 @@
 825615	12426947	Taguluan Masjid		
 825625	12427084	Lower Cabaro Masjid		
 826655	12429043	Halal Masjid		
-826755	12425949			Butuan-Cagayan de Oro-Iligan Road
+826755	12425949	Taiba Masjid		Butuan-Cagayan de Oro-Iligan Road
 826921	12429076	Nor Masjid		
 842709	12428974	Mosque		
 844607	12463927			
+845108	12462779	Darul Muhsinien Mosque		Cagayan de Oro City
 846636	12463187			
+847059	12471276	Markaz Cdeo masjid inc.		apitong street balungis Balulang، Cagayan de Oro City
+847102	12466190	Masjid Haqq		Orakh Street، Cagayan de Oro City
+847244	12464919	Masjid Abubacar Al-Siddick		B-22 L, 9000 8th St، Cagayan de Oro City
 847935	12464887	Oro Jama'ah Masjid		President E. Aguinaldo Street، Cagayan de Oro City
 848070	12463595	Members Church of God International		Matilde Neri Street
 849417	12462601	Philippine Army 4th I.D. Masjid		Mayor P. N. Roa Street
+850361	12463033	THINK CENTER (Islamic Center)		Cagayan de Oro City
+853273	12431353	Green Hills Masjid		Initao
+854267	12453850	El Salvador Mosque		NATIONAL HWY، El Salvador

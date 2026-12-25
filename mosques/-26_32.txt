@@ -1,8 +1,10 @@
 -2599205	3255698			
 -2599205	3255970			
+-2597180	3256969	Masjid Muhammad S.A.W (polana)		Cidade de Maputo
 -2597179	3256795	Mesquita da Baixa		Rua da Mesquita، Maputo
 -2596938	3256575	Mesquita		
 -2596858	3258335	Masjid Taqwa		Av. Eduardo Mondlane، Maputo
+-2596764	3257637	Jaffri Islamic Center		1957, Avenida 24 de Julho، Cidade de Maputo
 -2596692	3258578	Masjid Muhammad SAW		Rua da Alegria، "Polana Cimento ""B"""
 -2596585	3256801	Mesquita		
 -2596440	3257784			
@@ -22,6 +24,7 @@
 -2592984	3247672	Mesquita Masjid Taiba		
 -2592418	3263548	Mesquita Triunfo		
 -2591540	3246778	Mesquita da Liberdade		
+-2591434	3249206	Comunidade Islamica da Machava - Masjid Al Hidayah -mz		rua do comercio Machava، Matola
 -2591219	3246983			
 -2591111	3253423	Mesquita		
 -2590593	3256935	Mesquita		

@@ -1,14 +1,19 @@
 2709479	7766283	Jama Masjid		
+2710747	7767178	Hazarat Shaikh Makhdum Kamal Chishti Masjid		NH21, makhdoom nagar، Fatehpur Sikri
 2715187	7799988	Gumbad Mosque		
+2717233	7796813	Akbari Masjid		Agra
 2717445	7798166	Masjid		
 2717659	7798606	masjid		
 2717801	7799062	Masjid		
 2718038	7796469			
+2719068	7799297	Shahi Masjid Lohamandi		Shahi masjid، Agra
+2719205	7795783	Lal Masjid		Lal Masjid, Sikandra-Bodla Rd، Agra
 2719387	7799586	Masjid Raja Mandi Station		
 2719824	7799170	Ahamad Sa Baba Ki Dargah		
 2721515	7749281	Jama Masjid		
 2750543	7766969	Shahi Mosque Eidgah		
-2757905	7769716			
+2750631	7767986	Jama Masjid		Chata Bazar, Chowk Bazar Sabji، Mathura
+2757905	7769716	Shahi Jama Masjid		
 2758159	7713555	Masjid Dondri		daudri
 2758434	7712861	Masjid Kheravas		Chhallawas-Kheravas Road، kaithwara
 2758707	7715296	Masjid		Kaithwara-Deeg Road، kaithwara
@@ -40,3 +45,10 @@
 2761191	7706387			
 2761376	7713460	Masjid		
 2763043	7707265	"Masjid, Piproli"		Piproli
+2767360	7704895	Badi Masjid		Pahari Tehsil
+2770573	7729653	Palri Chuti Mosque		Palri Road، Kaman Tehsil
+2787361	7719075	Jumma Masjid Sikrawa Mor		Punahana
+2789874	7710038	Imli Wali Masjid		Ferozepur Jhirka
+2791932	7717194	Masjid-e-Ali		Punahana Sub-District
+2798833	7718449	Masjid Mode Uttawar		MDR135، Hathin Sub-District
+2799758	7720061	Jama Masjid		Hathin Sub-District

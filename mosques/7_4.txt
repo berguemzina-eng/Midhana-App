@@ -1,12 +1,35 @@
+706059	484936	Ansar-Ud-Deen Mosque		Ondo
+709554	484282	Central Mosque		Ondo
 716469	472654	Central Mosque		Ita Are
+736000	418500	Ansar Ud Deen Central Mosque Ikire, Nigeria		No. 1, Ansar Ud Deen Close, Islamiyyah Area, low cost Road Express Way، Ikire
+737533	417836	Sunmoye Mosque		Sawmill، Ikirun
 744598	403055	Maje Mosque		
 744657	402763	Idi-Osan Mosque		
 745206	404313	Adeleye Central Mosque		Adeleye، "Adeleye, Lalupon Road"
+747321	436185	Oke Ola Mosque		Gbongan
+747821	453888	Ahmadiyya Muslim Jamaat Central Mosque		Ife North
+747927	435488	Ayepe Mosque		Gbongan
 748095	455673	Itakogun Mosque		Itakogun Street، Ife
 748361	456089	Ile Ife Central Mosque		Enuwa Square Street، Ifẹ̀
+760500	418987	Central Mosque Oluponna		Iwo
+762577	474295	Central Mosque Ilesa		Imo Rd، Ilesha
 764256	416706	Central Masjid		
+773849	443329	Oja Timi Mosque		Ede
+774853	488035	Center Of Sunnah Mosque		Off Bola Ige street, Off campus area, Ijebu-jesa road, Esa-oke, Osun State.، Esa
+775509	452522	Alhaji Salahudeen Oladejo Memorial Mosque		Gbongan - Ibadan Road، Oshogbo
+775552	457389	Fadilullah Mission Mosque		Oshogbo
+776556	455630	Central Mosque Osogbo		Oshogbo
+776607	456164	Kajola Mosque		Oshogbo
+776685	453331	Ede Central Mosque, Oja Timi.		Oshogbo
+776977	456652	Rahmatullah Central Mosque Mallam tope Osogbo		Oshogbo
+777733	456557	Ansar-ud-Deen Central Mosque		Oshogbo
+777751	458425	White Mosque, Iludun Osogbo		Testing Ground، Osogbo
+777952	457725	Ayatullah-fil-islam Mosque Fiwasaye		No 27 Alhaja Falilat Amoke Adepoju Street Fiwasaye, Osogbo، Oshogbo
+777963	456985	Ayatullah-fil-Islam Mosque		Olorun Osebi Street، Oshogbo
 778039	448194	Ido-Osun Central Mosque		
+778227	458271	White Mosque, Iludun Osogbo		Testing Ground، Osogbo
 778495	436411			
+780691	453234	Agunbelewo Community Central Mosque		Off Sule Hassan Opeloyeru Street، Oshogbo
 783007	412905	Central Mosque		
 783325	413031	Mini Mosque		
 784014	448470	Isale-Imole Mosque		Adio area، Ilobu
@@ -16,3 +39,7 @@
 788968	431720			
 789687	431680			
 790334	431340	Ejigbo Central Mosque		
+791179	431554	Ansaru-Deen Central Mosque,ejigbo		Royal Area، Ejigbo
+791207	465482	Mosque-Osogbo-Ikirun Road		Osogbo-Ikirun Rd، Ikirun
+791653	467177	Olonde Mosque		Ikirun
+793334	472492	Surulere Mosque		Ire

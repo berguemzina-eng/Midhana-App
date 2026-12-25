@@ -1,4 +1,13 @@
+-399953	10516875	Masjid Nurul Ikhlas Mesuji Sp5a		Wira Bangun، Mesuji
+-399863	10556417	Masjid Agung Attaqwa		Mesuji
+-399434	10505132	Masjid ARROHMAH Blok B		Jl. Lintas Sumatera، Ogan Komering Ilir
+-399324	10505978	Masjid Nurul Amal Blok A Surya Adi		Blok A، Ogan Komering Ilir
+-399020	10533791	Masjid Jami' Brabasan		Brabasan، Mesuji
+-398184	10501607	Masjid Al Hidayah Blok G Surya Adi		Jalan Lintas Timur، Ogan Komering Ilir
 -397465	10500286			
+-395438	10543519	Masjid Nurul Huda		Mesuji
+-395231	10508430	Masjid Nurul Iman		Mesuji
+-392576	10509732	Masjid Al-Ikhlas		Mesuji
 -392484	10530291	Masjid Nurul Iman		
 -392235	10527544	Masjid Baiturrohman		
 -392172	10527833	MASJID IHYA' U'LUMUDIN		
@@ -9,10 +18,18 @@
 -391698	10528615	Musholla Darul Hikmah		Fajar Baru
 -391310	10528847	Masjid Bahrul Ulum		Fajar Baru
 -391088	10529018	Musholla Sabilun Najah		
+-388000	10542403	Masjid An-Nur		Mesuji
 -382132	10542923			
+-378098	10500876	Masjid Baitul Muttaqin		Ogan Komering Ilir
+-356442	10507645	Masjid Al Muhajirin Sumber Hidup		Pedamaran Timur
 -354704	10542270			
 -353290	10542959			
+-346131	10547414	Masjid Nurul Huda Desa Pelimbangan		Cengal
 -325093	10531274	Masjid Baitut Taqwa		
+-324738	10530630	Masjid Al-Imron		Desa، Ogan Komering Ilir
+-320815	10501192	Masjid Nurul Iman		Pampangan, Pampangan, Ogan Komering Ilir، Ogan Komering Ilir
 -320035	10511484			
+-317431	10517914	Masjid Jami' Ar Rahman		Unnamed Road، Pangkalan Lampam
+-316493	10525198	Masjid Baiturrahman		Jalan Raya Desa، Tulung Selapan
 -316329	10528576	Masjid Al-Istiqomah		
 -315305	10511223			

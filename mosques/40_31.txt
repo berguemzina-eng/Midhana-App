@@ -16,6 +16,7 @@
 4010405	3169556			
 4010790	3107795			
 4011321	3163158			
+4014327	3120583	Tekke Köy Camii		Ankara
 4014689	3190992	Kooperatifler Camii		
 4014804	3187349			
 4015295	3191148	Fatih Camii		
@@ -47,17 +48,19 @@
 4017286	3193801			
 4017360	3192479	Kumsüren Camii		
 4017623	3133806	Akbaba Cami		
-4017646	3146958			
+4017646	3146958	Eymir Köyü Camii		
 4018413	3135269			
 4018449	3136188			
 4018491	3134905	Nasuhpaşa Camii		
 4018593	3135630	Kubbeli Camii		
 4018824	3135135	Nallıhan Merkez Yeni Camii		
 4019005	3130667			
+4019057	3134151	Yıl Merkez Camii		Hoşebe Cad، Nallıhan
 4019118	3136191	Emirtos Camii		
 4019161	3135100	Hacı Bey Mahallesi Camii		
 4019185	3135650			
 4019708	3196216			
+4024084	3102379	Çapar Köyü Camii		Çapar Köyü، Göynük
 4025809	3135386			
 4026906	3192346			
 4027803	3193487			
@@ -86,11 +89,13 @@
 4039918	3116480			
 4040490	3156692			
 4040647	3184789			
-4040899	3157115			
+4040650	3184905	Kıbrıscık Merkez Yeni Camii		Kıbrıscık
+4040899	3157115	Seben Merkez Camii		
 4040993	3184903			
 4041079	3157802	Merkez Akşemsettin Camii		
 4041181	3157392			Yeni Cami Sokak، Bolu
 4041365	3156923			
+4041427	3157486	Seben Merkez Camii		Seben
 4041536	3195075			
 4041539	3183568			
 4042738	3150154			
@@ -100,10 +105,11 @@
 4045053	3176842			
 4045434	3120603			
 4045860	3121446	Asilbey Camii		
+4045954	3121547	Hatice Hatun Mosque		Değirmen Sk. No:727، Mudurnu
 4046385	3121071	Kanuni Sultan Süleyman Camii		
 4046425	3121193	Yıldırım Beyazıt Camii		
 4046890	3120951	Ağaçlarbaşı Camii		
-4047337	3120608			
+4047337	3120608	Beşkavaklar Camii		
 4049123	3120162			
 4049817	3115663			
 4050801	3105495			
@@ -125,11 +131,13 @@
 4057529	3131354			
 4059036	3138988			
 4059465	3101412			
+4061299	3127872	Abant Tabiat Camii		Mudurnu
 4063628	3189244			
 4064980	3190715			
 4065299	3195229			
 4065341	3146878			
 4065537	3163123			
+4065617	3163026	Menekşe Camii		Bolu
 4065628	3198933			
 4066058	3141996			
 4066815	3189389			
@@ -155,17 +163,18 @@
 4071015	3131170			
 4071084	3157643			
 4071132	3172041			
-4071310	3150932			
+4071310	3150932	Aibü Canip Baysal Camii		
 4071509	3161062			
 4071520	3157288			
 4071552	3163139			
-4071658	3152601			
+4071658	3152601	Ali Ericek Ilahiyat Fakultesi Tatbikat Camii		
 4071662	3153913			
 4071708	3135887	Bıçkıyanı Köyü Cami		
 4071867	3127519	Çakırsayvan Camisi		
 4071918	3155791			
+4072012	3152577	Ali Ercek Uygulama Camii		Bolu
 4072027	3149739	Akşemseddin Cami		
-4072069	3158472			
+4072069	3158472	Akşemseddin camii		
 4072070	3163610			
 4072153	3157829			
 4072166	3144308			
@@ -174,15 +183,17 @@
 4072302	3144330			
 4072467	3173449			
 4072500	3161612	Aktaş Hamamcıoğlu Cami		Bolu
+4072522	3179479	Rüzgarlar köyü camii		Bolu
 4072569	3153468	Karaköy Ensar Camii		
 4072570	3172200			
 4072591	3160087			
-4072616	3159349			
+4072616	3159349	Bolu Sümer Mahalle Camii		
 4072621	3157168			
+4072633	3153727	Dağkent Camii		Bolu
 4072738	3163325	Kuba Camii		Bolu
 4072773	3168845			
 4072811	3160703	İzzet Baysal Camii		
-4072815	3159073			
+4072815	3159073	Bilal-i Habeşi Camii		
 4072925	3162283	Aşağı Çıkınlar Camii		Bolu
 4072939	3167810			
 4072944	3145234	Elmalık Köyü Camii		
@@ -203,7 +214,7 @@
 4073305	3133729			
 4073316	3161200	Aslahaddin CAmii		Bolu
 4073330	3160948	Yıldırım Bayezit Camii		Bolu
-4073338	3159296			
+4073338	3159296	Borazanlar Mahallesi Mosque		
 4073391	3119607	Uğur Köyü Çorak Camii		
 4073402	3163854	Aydın Şenol Camii		Bolu
 4073407	3178444			
@@ -211,14 +222,17 @@
 4073563	3131511			
 4073565	3160250	Yeşil Camii		
 4073569	3162414			
-4073618	3161212			
+4073618	3161212	Tavil Mehmet Paşa Gölyüzü Camii		
 4073671	3159717			
 4073674	3157849	Kılıçarslan Yeni Camii		
+4073678	3161541	Cayirpinar Mosque		İlhan Sk.، Bolu
+4073685	3160352	Medine-i Münevvere Camii		Bolu
 4073707	3170899	Bolu Organize Camii		Bolu
 4073737	3177336			
 4073755	3159298	Beşkavaklar Yeni Camii		Bolu
 4073767	3173904	Saraycık Köyü Aşağı Mahalle Camii		
 4073850	3162663	Sanayi Çarşı Camii		Bolu
+4073923	3169770	Yeni Akçakavak Köyü Merkez Camii		Bolu
 4073932	3163571	Kuruçay Mah. Yeni Cami		
 4073975	3156201	Kürkçüler TOKİ Camii		
 4074088	3137212			
@@ -232,7 +246,7 @@
 4074313	3162557	Aşağısoku Mah. Camii		Bolu
 4074382	3161220	Küplüce Camii		Bolu
 4074410	3155146	Kürkçüler Akşemsettin Cami		
-4074433	3159072			
+4074433	3159072	Özayan Camii		
 4074439	3114963			
 4074443	3158278			
 4074459	3175013			
@@ -242,7 +256,7 @@
 4074643	3158778			
 4074765	3112153	Kavakbıçkı Köyü Basılanyatak Cami		
 4074766	3103868			
-4074817	3161526			
+4074817	3161526	Saygili Mosque		
 4074941	3138420			
 4074994	3162370			
 4075077	3163192			
@@ -280,6 +294,7 @@
 4076845	3177314			
 4076954	3136482	Hidayet Camii		
 4076978	3132116	Merkez Mahallesi Camii		
+4077054	3127911	Eyüpsultan Camii		
 4077086	3129177			
 4077210	3132495	Kumluca Camii		
 4077214	3161955			
@@ -305,6 +320,7 @@
 4078129	3167841			
 4078159	3176543			
 4078214	3187179			
+4078373	3127360	Şimşir Camii		Kaynaşlı
 4078462	3131697	Orhan Gazi Cuma Camii		
 4078497	3183442			
 4078602	3199940			
@@ -313,6 +329,7 @@
 4078712	3165893			
 4078714	3178796			
 4078764	3199931			
+4078915	3126344	Üç Köprü Osman Camii		Düzce Üç Köprü Köyü، Kaynaşlı
 4079084	3119257			
 4079100	3100535	Esen Mahalle Camii		
 4079142	3187198			
@@ -320,6 +337,8 @@
 4079423	3125056	Merkez Cami		
 4079558	3196795			
 4079584	3113144			
+4079873	3124379	Üçköprü Yenidoğan Mah Hekimoğlu Camii		Yenidoğan Mah، Düzce
+4079879	3120485	Paşaormanı Köyü Camii		Düzce
 4079986	3124963			
 4080116	3197990			
 4080179	3119099	Pınarlar Köyü Camii		
@@ -335,7 +354,7 @@
 4081480	3117745	Karadeniz Camii		
 4081496	3197372			
 4081506	3120318	Gökçe Camii		
-4081507	3121408			
+4081507	3121408	Kirazlı Köyü Yeni Mahalle Camii		
 4081509	3122803			
 4081517	3107115			
 4081660	3125755			
@@ -356,6 +375,7 @@
 4082608	3119795	Akpınar Camii		
 4082665	3103633	Köprübaşı Köyü Cami		
 4082733	3118891	Huzur Camiİ		
+4082803	3113744	Ağa Mahallesi Merkez Camii		Düzce
 4082817	3110073	Çimen Camii		
 4082869	3113369			
 4082881	3124842			
@@ -378,19 +398,23 @@
 4083363	3117942	Cumhuriyet Cami		
 4083373	3105002			
 4083420	3122487			
+4083422	3112410	Aziziye Camii Düzce		Düzce
+4083558	3117134	Melenağzı Köyü Camii		melenağzı، Düzce
+4083611	3117875	Düzce Kervansaray Camii		Kervansaray CAMİİ، Düzce
 4083625	3116477	Hacı Davut Camii		
 4083645	3115469	Çay Camii		
 4083673	3112933			
 4083676	3116921	Şerefiye Camii		
 4083681	3122074	Gündolaması Köyü Camii		
-4083708	3117552			
+4083708	3117552	Düzce Kervan Camii		
 4083772	3119846	Dedeler Camii		
 4083801	3114514	Kiremit Ocağı Mahallesi Cami		
 4083803	3116285	Cedidiye Camii		Düzce
+4083835	3113001	Aziziye Bagdat Camii		Düzce
 4083859	3113760	Aziziye Merkez Camii		
 4083875	3115923	Düzce Merkez Büyük Camii		
 4083896	3114120	Hastane Camii		
-4083970	3118657			
+4083970	3118657	Akşemseddin Camii		
 4083981	3116565	Nusrettin Camii		
 4083994	3124406			
 4084007	3115149	Otopark Camii		
@@ -398,17 +422,20 @@
 4084090	3115253	Mescit		
 4084146	3100047			
 4084149	3104155			
+4084198	3115097	Üçköprü Yenidoğan Mah Hekimoğlu Camii		Yenidoğan Mah، Düzce
 4084247	3117184	Koçyazı Köyü Cami		
 4084275	3111175	Mamure Köyü Camii		
 4084276	3104962			
 4084304	3130988	Aksu Camii		
 4084340	3115438	Kültür Mahallesi Camii		
 4084348	3113470	Aziziye Günlü Camii		
+4084568	3116610	Karaca Camii		D100 Yanyolu No:294، Düzce
 4084579	3114657	Uzun Mustafa Merkez Cami		
 4084583	3120880	Yukarı Yahyalar Camii		
 4084639	3113914	Osmangazi Cami		
 4084660	3112110	Esen Köyü Camii		
-4084746	3107251			
+4084671	3118364	Metek Toki Merkez Camii		Metek Toki Konutları، Düzce
+4084746	3107251	İhsaniye Köyü Camii Kebir'i		
 4084753	3115897	Hamidiye Camii		
 4084795	3114127			
 4084798	3106315			
@@ -420,6 +447,7 @@
 4084943	3113849	Fatih Mahallesi Cami		
 4084999	3105065	Sapak Camii		
 4085007	3116499	60 Evler Cami		
+4085046	3123455	Sallar Camii		Düzce
 4085081	3114751	Yenimahalle Camii		
 4085176	3123533	Sallar Mahallesi Camii		
 4085249	3102784			
@@ -434,8 +462,9 @@
 4085587	3123502	Esentepe Camii		
 4085674	3113713	Akınlar Camii		
 4085682	3115217	Aşiyan Konakları Camii		
+4085693	3122748	Fetih Camii		Düzce
 4085694	3116415	Mehmet Akif Camii		
-4085710	3101551			
+4085710	3101551	Hacıkadirler Merkez Camii		
 4085751	3108276			
 4085788	3120130	Kuyumcuhacıali Camii		
 4085797	3116768	Beyciler Mahallesi Fatih Cami		
@@ -483,6 +512,7 @@
 4089006	3107514			
 4089018	3111508	Kaymakçı Köyü Çorak Mahallesi Cami		Düzce
 4089158	3195228			
+4089226	3117080	Orhangazi Mah. Darulkurra Camii		Orhangazi Mahallesi، Düzce
 4089338	3104740	Merkez Camii		
 4089381	3195945			
 4089549	3117298	Yörükler Cami		
@@ -495,11 +525,13 @@
 4090345	3110457	Yeniaynalı Köyü Affanoğlu Mahallesi Cami		Vakıf Köy Yolu، Düzce
 4090427	3105392			
 4090427	3125370	Hecinler Mahallesi Camii		
+4090485	3117780	beçi camii		Düzce
 4090511	3114777	Konuralp Camii		
 4090521	3117465	Düzce Üniversitesi İlahiyat Fakültesi Uygulama Cami		
 4090549	3117432	İlahiyat Fakültesi Cami		
 4090556	3115725	Konuralp Gölcükbaşı Cami		
 4090597	3114983	Çiftepınarlar Camii		
+4090615	3115858	Gölcükbaşı Camii		Düzce
 4090937	3114207			
 4091010	3108143			
 4091141	3112313	Aynalı Köyü Camii		
@@ -511,8 +543,10 @@
 4091649	3126734	Hasanlar Cami		
 4091680	3114362	Valide Cami		
 4091694	3100521			
+4091832	3112859	Yaka Köyü Camii		Düzce
 4092054	3117785	Ketenciler Camii		
 4092130	3105941			
+4092192	3115167	Düzköy Berat camii		Düzce
 4092255	3113921	Embiya Mahallesi Cami		
 4092312	3122590	Nasırlı Köyü Cami		
 4092425	3114660	Düzköy Berat Cami		
@@ -528,9 +562,11 @@
 4094044	3115173	Kurbantepe Camii		
 4094130	3138600			
 4094281	3116370			
+4094455	3115016	Sancakdere Köyü Camii		Düzce
 4094785	3114336			
 4095072	3138635			
 4095191	3123884			
+4095354	3116994	Şehit Yüzbaşı Beşir Bayraktar Camii		Kabalak Köyü İç Yolu، Düzce
 4095443	3153479			
 4095577	3152149			
 4095596	3139887			
@@ -554,6 +590,7 @@
 4097495	3146703			
 4097811	3158107			
 4097895	3125445			
+4098014	3125432	Kurtsuyu Köyü Camii		Kurtsuyu Eminaçma Mah.، Düzce
 4098283	3135839			
 4098557	3155340			
 4098592	3147582			

@@ -1,7 +1,10 @@
 5100215	413667	Moskee Al Hoedah		Konkelgoedstraat، Lebbeke
+5101752	410046	Masjid Al Ansaar		Van Langenhovestraat، Dendermonde
 5102995	447040	Mechelse Moskee		
 5103512	448200	Al Buraq		Generaal De Ceuninckstraat، Mechelen
+5105296	420531	Eyyub Sultan Moskee		Borgstraat 143، Sint-Amands
 5105573	420519	Osmangazi Diyanet Camii		Kerkhofdries
+5105948	434778	Intercultureel en Islamitisch Centrum - WiiC		Dendermondsesteenweg, 2830 Willebroek, België، Willebroek
 5105952	435366	Moskee Al-Islami		Dendermondsesteenweg
 5106569	435802	Moskee Yunus Emre		
 5106728	403809	Eyyub El-Ensari Moskee		Zwaanstraat
@@ -10,14 +13,20 @@
 5109989	414365	Yunus Emre moskee Hamme		Drapstraat، Hamme
 5112565	433976	Tawfieq		
 5112909	421978	Arrahim		
-5113883	455224			
+5113883	455224	Molla Gürani Camii		
+5115992	413249	Hicret Moskee		Hazewindstraat 47، Sint-Niklaas
 5117115	497187	Moskee Al Mohsinine		Koekoekstraat
 5117136	433770	Moskee van Hoboken		
 5117393	435176	Moskee El Ouahda		
 5117447	413388	El Houda		
 5118465	437613	Jisr Al Amana Instituut		
 5118518	437449	El Fath En Nassr		
+5118663	437790	Masjid Haci Bayram Camii		Waarlooshofstraat 58، Antwerpen
+5118668	438663	Moskee Amanah 🕌		Abdijstraat 237، Antwerpen
 5119304	438090	Hoboken Eyüp Sultan Camii		
+5119433	439871	Mehmet Akif Camii		Desguinlei 33، Antwerpen
+5119503	432056	Moskee Safa		Krijgsbaan 331، Beveren-Kruibeke-Zwijndrecht
+5119790	442073	Masjid El-Mouhsinine		Sint-Lambertusstraat 68، Antwerpen
 5120315	439036	Huzur		Ieperstraat
 5120423	439333	Mehmet Akif Camii		
 5120605	439854			
@@ -33,10 +42,14 @@
 5121422	443928	Moskee Alkafaalah		Turnhoutsebaan
 5121448	444445	De-Koepel moskee		Stenenbrug
 5121854	411340	Muradiye Camii		
+5121902	443752	Masjid Bilal		Van Montfortstraat 33، Antwerpen
 5121906	444052	Masjid El-Fath		
+5121971	437175	Mosque ICC Al Umma		Blancefloerlaan 179g، Antwerpen
+5122045	442343	Shajalal Baitul Amin Masjid(Bangladeshi)		Dambruggestraat 60، Antwerpen
 5122313	443121	El Mouslimine		
 5122518	442544	El Gazali		
 5122521	446059	Al Amal – ECC De Hoop		
+5122601	443002	Mosquée Quba		Stuivenbergplein 66، Antwerpen
 5122602	446439	Al-Ridaa		Mattheus Corvensstraat
 5122644	442638	Noor-Ul-Haram moskee		Van Kerckhovenstraat
 5122652	442578	"Romani džamija ""Es-Sabur"""		
@@ -45,15 +58,20 @@
 5122735	442284	Khatim-Ul-Anbia		
 5122749	444796	Ikc Gazi Husrev-beg Antwerpen		
 5122764	442720	Imami-Buhari Camii		
+5122775	442927	Cultureel Centrum Masjid Omar		Tulpstraat 49، Antwerpen
 5123160	444520	Moskee Attaqwa		Van Duyststraat
 5123921	444514	Moskee Essalam		Borrewaterstraat
 5124109	443873	Dar-ul-Tablige Aziz		Bredabaan، Antwerp
+5126163	442312	Moskee Attawhid		Vancouverstraat 1D، Antwerpen
+5132140	493689	Moskee Ittihad Turnhout		De Merodelei 101، Turnhout
 5132221	495387	Centrum Arrahmaan		Klinkstraat، Turnhout
 5141534	417990	Moskee Suleymaniye		
 5148628	430500	ULU		
 5149994	429982	El Feth		
 5152542	448236	Marokkaans Islamitisch Centrum Roosendaal		Burgemeester Schneiderlaan، Roosendaal
 5153830	448490	Groene Moskee Roosendaal		
+5157216	463540	Bilal-i Habesi Moskee		Lambertusstraat 1، Etten-Leur
+5158733	452618	Moskee ittihad		Ringstraat 5، Oudenbosch
 5158921	453483	Barbaros Moskee		
 5159136	492176	Imam-ı Azam Moskee		Burgemeester Sweensplein، Rijen
 5159944	478337	Rahman	عبد الرحمن	
@@ -65,23 +83,41 @@
 5178936	468265	Fazilet		Eddingtonweg، Dordrecht
 5179897	467218	Aksa Moskee		Willem de Zwijgerlaan، Dordrecht
 5181037	468070	Stichting Seda		Oranjelaan، Dordrecht
+5181177	463466	Moskee Nour Zwijndrecht		Zwijndrecht
 5181183	467278	Arrahman Moskee		
+5181301	467109	Mevlana Moskee Dordrecht		Vest 118، Dordrecht
 5181948	469270	Ayasofya Moskee		Merwedestraat، Dordrecht
+5181994	478030	Sliedrecht Ulu Camii		P.C. Hooftlaan 3، Sliedrecht
 5182143	463746	Yavuz Sultan Selim		
+5183255	431902	Masjid Al-Huda Spijkenisse		Lenteakker 97، Spijkenisse
+5184051	413070	Eyup Sultan Moskee		Hellevoetsluis
 5184551	496496	Moskee Anassr		
 5184775	496973	Suleyman Celebi Moskee		
 5186240	452198	Islamitisch Centrum Barendrecht		Bijdorpplein، Barendrecht
+5186527	434962	Moskee el Hilaal		Hoogvliet
+5186880	466206	HDV Yunus Emre mosque		Anjerstraat 2، Alblasserdam
+5188207	454524	Moskee Shanemoestafa		Heindijk 22، Rotterdam
 5188262	452206	Stichting Islamitisch Centrum Rotterdam-IJsselmonde		Aristotelesstraat، Rotterdam
 5188567	460427	Bait Al-Rahmaan		
+5188852	447421	Hdv Laleli Camii		Gruttostraat 9، Rotterdam
+5188983	448049	Islamitisch Cultureel Centrum Selam		Ebenhaëzerstraat 58B، Rotterdam
 5189139	447523	Al Wahda		
+5189263	453309	moskee dar us salaam		Maliebaan 1، Rotterdam
+5189417	454873	Mosque Kanz Ul Huda Holland		Kruisherenstraat 93، Rotterdam
+5189569	450914	Fatih Moskee		Polderstraat 75، Rotterdam
+5189720	449926	Masjid Ghausia Rotterdam		Boudewijnstraat 57، Rotterdam
 5189869	451366	Essalam		
 5189900	450227	Kocatepe Cami		Afrikaanderplein، Rotterdam
 5190103	425059	Suleymaniye		
 5190649	450878	Anadolu		
 5190678	434689	Eyüp Sultan Moskee		
+5191013	434975	Ummet Camii		Emmastraat 71، Vlaardingen
+5191018	445251	Merkez Moskee		Duyststraat 26، Rotterdam
+5191132	444006	Masjid Al-Mukaram		Kuipersstraat 21، Rotterdam
 5191369	434031	"Moskee Vereniging ""Alhijhra"""		dr. Abraham Kuyperstraat، Vlaardingen
 5191373	444476	Aya Sofia		
 5191580	438125	Islamitisch Centrum Schiedam		Dr Schaepmansingel، Schiedam
+5191757	446319	Pakistan Islamic Center		's-Gravendijkwal 46، Rotterdam
 5191812	444542	Anasr		
 5191886	439654	Muradiye		Raamsteeg، Schiedam
 5191926	425170	Moskee Arrahman		
@@ -89,13 +125,18 @@
 5192647	424656	Yeni Cami		
 5192972	450501	ULU Moskee Rotterdam		
 5193041	449816	Moskee Othman		Boezemdwarsstraat، Rotterdam
+5193050	447336	Masjid IWM / JTI Rotterdam		Banierstraat 33-A، Rotterdam
 5193115	448256	Gültepe Moskee		
 5193262	446958	Iskender Paşa		
 5193283	448531	Abou Bakr		
 5193328	446296	Centrum de Middenweg		
+5193369	442658	Stichting Masjid Al-Hoeda		Van Noortwijckstraat 30، Rotterdam
 5193711	423126	Moskee Ibrahim		
 5195138	484396	El Hoeda		
+5195702	446890	Masjid Al Noor		Wilgenlei 790، Rotterdam
+5195842	454680	Islamitisch Cultureel Centrum Alexander		Dwerggras 3، Rotterdam
 5196393	457053	Moskee & Multicultureel centrum Zevenkamp		Imkerstraat، Rotterdam
+5196398	461617	Stichting Islamitische Moskee Errahmane		Pr. Irenestraat 3، Nieuwerkerk aan den IJssel
 5198510	447889	Moskee el-Fath		
 5199617	436091	Al Ansaar-moskee		
 5199631	420573	Almouwahidin Naaldwijk		

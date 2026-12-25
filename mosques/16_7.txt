@@ -4,11 +4,13 @@
 1672761	744980			
 1688056	782819			
 1694959	797315	Mosquée Gadhafi		
+1695322	797068	Mosquée d'Agadez		Agadez
 1695607	796948	Grande Mosquée de vendredi	مسجد الجمعة العظيمة	
 1695828	796879			
 1696234	797678			
 1696290	796961			
 1696387	797766			
+1696588	798830	Mosque'e malan manmadou fada 4x4		Agadez
 1696662	798702	Masdjid Oumar ibn Alkhattab	مسجد عمر بن الخطاب	
 1696749	798382	Grande Mosquée	المسجد الكبير	
 1696985	799302	Mosquée Sardouna		

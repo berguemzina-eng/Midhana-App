@@ -1,37 +1,71 @@
 4535495	-7371858	Centre culturel musulman Châteauguay		
+4535982	-7372562	Mosque Of Chateauguay		215C Boulevard d'Anjou، Châteauguay
 4538158	-7355935	Centre musulman Al-Manara		
 4538555	-7359027	Centre culturel islamique de Roussillon		
 4542100	-7363127	Muslim community of Lasalle		Rue Airlie
+4542141	-7363013	Umar mosque		9023 Rue Airlie، LaSalle
+4542208	-7363664	Umar mosque		9023 Rue Airlie، Montréal
 4543384	-7364548	Centre Culture Islamique Cheikh Zayed	مركز الشيخ زايد الثقافي الإسلامي	Avenue Lafleur، Lasalle
+4545022	-7359831	Mosque Balkan Muslim Community		2836 Rue Allard، Montréal
 4545659	-7354691	Centre islamique Île-des-Soeurs Al Jazira		Rue Elgar، Verdun
 4545898	-7357140	Centre Islamique de Verdun		Rue de Verdun
 4545918	-7365488			
+4546167	-7386994	Central Mosque Of Montreal, The		17008 Rue Apple-Blossom، Montréal
+4546332	-7361856	Mosquée Ndg		6277 Rue Saint-Jacques، Montréal
 4546974	-7343658	Centre Communautaire Islamique		Grande Allée، Brossard
+4546996	-7343919	Mosquee Al Quba		5905 Boulevard Grande-Allée، Brossard
+4547876	-7381304	Islamic Centre of West Island		31 Rue Montrose، Dollard-des Ormeaux
+4547948	-7358255	Shah Jalal Mosque		3740 Rue Workman، Montréal
 4547998	-7356713	Centre Khadijah		
+4548493	-7362808	Mosquee Dhoun-Nourain		5180 Chemin Queen Mary، Montréal
+4549215	-7356490	Aisha Islamic Center		425 Rue de l'Aqueduc، Montreal
 4549262	-7383799	Al Jamieh		
+4549305	-7363431	Bilal Islamic Centre of Quebec Inc		5775 Avenue Victoria، Montréal
+4549531	-7363990	Muaz Bin Jabal Islamic Center		6484 Av. Victoria، Montréal
+4549723	-7357307	Masjid As-Salam Mosque		1177 Rue de la Montagne، Montréal
+4549874	-7357290	Masjid Alsalam		1232 Rue Stanley، Montreal
 4550062	-7364301	Mosquée Baitul Mukarram		Avenue de Courtrai، Montréal
 4550116	-7363167	Taiba Mosque		Avenue Van Horne، Montréal
 4550123	-7364614	Centre islamique Bilal et culturel du Québec		Rue Jean-Talon Ouest، Montréal
 4550136	-7364258	Ahlilbait Mosque		Avenue de Courtrai، Montréal
+4550396	-7377953	Masjid Al Huda		9540 Boul Gouin O، Montréal
 4550699	-7382501	Masjid Makkah-Al-Mukarramah		
 4550881	-7362948	Mosquée Al Falah		Avenue de Darlington، Montréal
-4551016	-7356227			
+4551016	-7356227	Mosquee Al-Omah Al-Islamiah		
+4551054	-7383166	Meccah Mosque		Montréal
 4551193	-7356698	Fatima-Zohra		Rue Saint-Dominique، Montréal
 4551366	-7367621	Al-Andalous Islamic Center	مركز الأندلس الإسلامي	Avenue Sainte-Croix، Saint-Laurent
 4552130	-7370470	Centre Islamique du Quebec	مركز الإسلامي بكيبيك	Chemin Laval، Saint-Laurent
+4552218	-7359589	Centre Soufi Naqshbandi/Masjid Al-Iman		138 FAIRMOUNT AVE O، Montréal
 4552686	-7371806	Madani Mosque	مسجد المدني	Boulevard Laurentien
 4552699	-7362403	Mosque Nour Al Medina	مسجد نور المدينة	
+4552855	-7361599	Masjid Salahouddine		6691 Av. du Parc، Montréal
 4552938	-7372226	Mosquée Al-Rawdah		Boulevard Laurentien، Montréal
+4552975	-7362322	Assuna Annabawiyah Mosque		7220 Rue Hutchison، Montréal
 4553112	-7355459	Mosquée Tawuba		Rue Ontario Est
 4553634	-7355050	Baitul Ma'moor Mosque		Rue Ontario Est
+4553772	-7375958	Masjid Noor e Jamia-e-Siddiquia Community Center		Laval
 4554309	-7372606	Centre Aljisr		
+4554510	-7354495	Centre islamique Oummou Houssaïnat		Rue Ontario E، Montréal
 4554736	-7365606	Centre Islamique Libanais		
 4554756	-7375428	Centre Culturel Islamique de Laval		Rue Antonio، Laval
+4554765	-7363067	Mosquée Bel Agir		8390 Rue St-Hubert، Montréal
+4554797	-7366275	Centre islamique de Québec et de Canada		10155 Boul. Saint-Laurent، Montréal
 4554998	-7366868	Fondation du Message de l’Islam		Boulevard Saint-Laurent، Montréal
 4555178	-7359917	Al Qods		Rue Bélanger
 4555718	-7366863	Centre Culturel Khadimou Rassoul - Keur Serigne Touba - Nourou Darayni - Sope Se		Avenue Millen، Montréal
+4556364	-7360593	Masjid Al Farouq		3333 Boulevard Crémazie E، Montréal
 4556576	-7358687	Centre Communautaire Islamique		
+4556606	-7368720	Mosquée Al Ansar		221 Boulevard des Laurentides، Laval
+4557120	-7362675	Mosquee et Centre Assalam		8988 Bd Saint-Michel، Montréal
 4557193	-7369424	Masjid Al Itissam		
+4557808	-7363825	مسجد الهدى		9935 Avenue Lausanne، Montréal
+4558281	-7363890	Mosque Fatima Azzahraa		3642 Rue Fleury E، Montréal
+4558319	-7365041	Mosquee Imam Warch		3210 Boulevard Henri-Bourassa E، Montréal
 4558636	-7357915			
+4558868	-7357753	Mosquee Centre Al-Tawheed		6130 Rue Jean-Talon E، Montréal
+4558922	-7362955	Noor Al Islam Masjid		10395 Avenue Pelletier، Montréal
 4559888	-7359095	Centre Islamique Badr		Boulevard Langelier
 4561158	-7379341	Al Aman		
+4564775	-7355870	Mosquée Elfath		11660 Bd Rivière-des-Prairies، Montréal
+4567781	-7343753	Mosquee al Manar		2023a Route Marie-Victorin، Varennes

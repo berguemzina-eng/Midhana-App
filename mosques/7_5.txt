@@ -1,4 +1,5 @@
 725362	519589	Akure Central Mosque		Along Oba Adeside Road
+725759	518534	Akure Central Mosque		Ijomu، Akure
 729057	514926	Little Tokyo Mosque		
 729194	514748	Daru Salam Mosque		
 729353	515384	Embassy Mosque		
@@ -7,4 +8,8 @@
 730641	513336	Religious Ground		
 746495	542307	Muslim Mosque		
 749068	524005			
+749346	523019	Ansarudeen Mosque		Ikere
+751484	575319	Asalatu Mosque		Ikare
+761902	522246	Ansar-ud-Deen Central Mosque		Ado Ekiti
+762036	522252	Ado Ekiti Central Mosque		Igbehin St، Ado Ekiti
 762178	522338	Ansarudeen Mosque		

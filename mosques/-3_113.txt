@@ -1,70 +1,132 @@
 -294302	11304550	Masjid Darul Yaqin		
 -233236	11301514			
 -232438	11301507			
--231966	11301065			
+-231966	11301065	Masjid Al-Muslimun C.M.B		
+-229595	11391995	Masjid AL MUSAFIRIN		Palangka Raya
 -229584	11390545	Musholah Nurul Jannah		
+-229582	11391103	Masjid Jami Syuhada		Jl. Mangku Raya No.30 RT.01/01، Palangka Raya
+-229151	11391781	Badan Pengelola Masjid Ar-Raudlah Bama Raya		It Samsat Kalteng, Jalan Rta Milono 5، Palangka Raya
 -228237	11390865	Masjid Darul Syifa		
+-227459	11392426	Kubah Hijau Al-Abrar Mosque		Jalan Mahir Mahar، Palangka Raya
+-227453	11391268	Masjid Mini Miftahul Jannah		Jl. Krakatau، Palangka Raya
+-226755	11391628	Masjid Darul Aman, Komplek Kalibata		Palangka Raya
+-226083	11393478	Masjid Al-Sayedah Maryam		Jl. Kecipir، Palangka Raya
+-226068	11395021	Masjid Rahmatan Lil Alamin		Kalimantan
+-225929	11391730	Masjid Raudhatul Amin Tampung Penyang		Jalan Garuda Permai، Palangka Raya
+-225366	11392935	Masjid Al Hijrah		6A No, Jl. Veteran No.12، Palangka Raya
 -225218	11391738	Masjid Al Huda		
 -224796	11391852	Masjid Agung Kubah Kecubung		
+-224580	11391634	Al-Fatah Mosque		Jl. RTA Milono Jl. Bangas Permai No.Komplek، Palangka Raya
+-224550	11386703	Masjid Raya Darussalam Kota Palangkaraya		Jl. G Obos Palangkaraya، Palangka Raya
+-224522	11396197	Jaami'ul Khair Mosque		Jl. Karanggan، Palangka Raya
+-224429	11387173	Masjid Al Karomah		Palangka Raya
 -224424	11393011	Masjid Al Makmur		
--223631	11391118			
+-224096	11392147	Masjid Bamaraya		Jl. Bama Raya، Palangka Raya
+-224095	11394041	Masjid Mini At Taqwa		Palangka Raya
+-224006	11394279	Baburrahmah Mosque		Jl. Jati Raya، Palangka Raya
+-223660	11392757	Musholla Al-Asri		Jl. Tmg. Kanyapi III No.1A، Palangka Raya
+-223631	11391118	Masjid At-Tarbiyah		
 -223555	11393401	Masjid Darussaadah		Jalan Pinus، Palangkaraya
 -223403	11391679			
 -223290	11393822	Masjid Al-Intisyar		
 -223259	11392412	Masjid Baiturrahman		
--223121	11392046			
+-223121	11392046	Masjid Fathul Iman		
 -223096	11389012	Masjid IAIN Palangka Raya		
 -223071	11393016	Masjid Al-Ukhuwah		
 -223006	11390722	Masjid Al Robbani		
+-222974	11393339	Masjid Al Hijrah		Jalan Akasia، Palangka Raya
 -222906	11391907			
 -222865	11392080			
--222747	11392508			
+-222819	11390501	Masjid Ukhwatul Muslimin		Palangka Raya
+-222747	11392508	Masjid Darut Taqwa		
 -222710	11393962	Masjid Al Liqa		Jalan Meranti، palangka raya
+-222648	11393634	Masjid Nurul Hidayah		Jalan Turi 42، Palangka Raya
+-222530	11393810	Masjid Darul Rahman		Jl. Ramin II No.21، Palangka Raya
 -222437	11391958	Al-Muhibbin Mosque		
--222344	11391748			
+-222344	11391748	Masjid Jamiatul Amaliyah		
+-222185	11391490	Masjid An Nahar		Jl. Raden Saleh III، Palangka Raya
 -222180	11394486	Mushola Raudhatul Jannah		
 -222157	11390064	Masjid Al-Azhar		
+-222082	11392934	Masjid Al Mumin		Jalan Ranying Suring 1,Langkai,Pahandut, Palangkaraya، Palangka Raya
+-222078	11393388	Masjid Al-Fitrah		Jalan Madang، Palangka Raya
+-222015	11392588	Masjid Jumratul Aqabah		Jl. Cempaka، Palangka Raya
 -221950	11392083	Masjid Darul Arqam PW Muhammadiyah		
 -221923	11391612			
 -221827	11391284	Masjid Al Husna		
 -221812	11391821	Masjid Al-Amanah		
+-221770	11393732	Masjid Mujahiddin		Jalan Rasak, Panarung، Palangka Raya
 -221701	11389791	Musholla Baitul Haq		
 -221613	11390756			
+-221529	11393367	Masjid Mujahiddin		Jalan Rasak, Panarung، Palangka Raya
 -221498	11390571			
 -221459	11390840			
 -221390	11391877	Masjid Al-Irfan		
 -221386	11392612	Masjid Baitul Ihsan		
+-221317	11391387	Masjid Raudhatul Jannah		Jalan MH Thamrin 19، Palangka Raya
 -221249	11390643	Masjid Shalahuddin UPR		
+-221165	11391726	Masjid Baitul Khaliq		Palangka Raya
+-221135	11393945	Masjid Nurul Ihsan		Jl. Dr. Murjani، Palangka Raya
 -221067	11392198	Masjid Al-Qona'ah RSUD dr. Doris Sylvanus		
 -221064	11391600	Masjid Ar-Rahman		
 -221019	11393444			
 -220999	11393572	Masjid Raya Nurul Islam		
+-220994	11394140	Masjid Sairuddawam		Gg. Hijrah، Palangka Raya
+-220966	11390937	Masjid Al-Hijrah		Jl. Lawu No.02، Palangka Raya
+-220941	11389820	Masjid Al Badar		Jl. Batu Suli VD No.2، Palangka Raya
 -220901	11392312	Masjid Aqidah		
--220799	11392869			
+-220865	11386821	Masjid Imam Syafi'i		Jl. Tingang، Palangka Raya
+-220833	11391165	Masjid Nurul Khilafat JAI		Jl. Krakatau، Palangka Raya
+-220799	11392869	Masjid Al-Muttaqin		
+-220791	11393818	Masjid Nurul Hikmah		Jl. Darmo Sugondo No.67، Palangka Raya
 -220779	11391669			
 -220755	11393298			
 -220705	11393206			
+-220666	11389123	Masjid Al Amanah		Jl. Bukit Raya XII No.2a، Palangka Raya
 -220633	11391457	Masjid Mini Al-Mubarak		
+-220627	11394176	Masjid Mini Uswatun Hasanah		Palangka Raya
 -220576	11391012	Masjid Darul Qudsi		
 -220560	11391884			
+-220559	11392324	Masjid Aqidah		Jl. Tambun Bungai، Palangka Raya
 -220430	11390627	Masjid Nurul Iman		
--220424	11394115			
+-220424	11394115	Masjid Luthfillah		
 -220383	11392564			
+-220373	11389796	Masjid Al Amanah		Jalan Bukit Raya XII 2، Palangka Raya
 -220364	11393362			
 -220361	11392106	Masjid Terapung Pasuk Kameluh		Jalan S. Parman
+-220336	11391383	Masjid Polda		Jl. Tjilik Riwut No.km. 1، Palangka Raya
 -220331	11393581			
--220189	11393204			
+-220225	11387512	Masjid Hidayaturrahman		Jl. Tingang No.88، Palangka Raya
+-220189	11393204	Masjid Daruth Thayyibah		
 -220167	11391547	Masjid Jami Annur		
 -220133	11394117			
 -220132	11393565	Musola		
+-220046	11383321	Masjid Mujahidin Palangka Raya		Jl. Rasak no. 19 Kel. Panarung Kec. Pahandut، Palangkaraya
 -220014	11393877			
+-219971	11390910	Masjid Al-Muhajirin. Km. 7 Palangkaraya		Jalan Cilik Riwut km.7، Palangka Raya
+-219970	11390796	Masjid Al Falah		JL Cilik Riwut No.KM 1، Palangka Raya
+-219809	11389732	Masjid Al Muhajirin		Jl. Rajawali، Palangka Raya
 -219698	11394326			
+-219417	11390308	Masjid Sabilal Muhtadin		Jalan Cilik Riwut KM 0.5، Palangka Raya
+-219287	11389773	Masjid Al Furqan		Jl. Murai No. 1-A, Palangka, Pahandut، Palangka Raya
 -219218	11391306	Masjid Shillahul Mu'minin		
+-219010	11389379	Masjid Nurul Jannah		Jl. Tingang، Palangka Raya
+-218814	11386073	Mushola Nurul Iman		Jl. Hiu Putih Raya No.10، Kalimantan
 -218751	11389745	Masjid Ittihad		
+-218564	11388036	Mushola al misbah		jl. badak XVIII palangka Raya Blok. C، Palangka Raya
+-218466	11388541	Masjid Baytul Jannah		Jl. Rajawali، Palangka Raya
+-218395	11386895	Masjid Nurul Musthofa		Palangka Raya
+-218320	11388016	Masjid Darul Muttaqin		Jl. Badak، Palangka Raya
+-218283	11389008	Masjid Al-Hikmah		KM.4, Jl. Jambrut. 04, Jl. Tjilik Riwut No.2، Palangka Raya
 -218223	11387646	Masjid Al-Hakam		
+-218179	11387904	Masjid Darun Najah paus raya		Palangka Raya
+-217982	11387748	Masjid Ar Raudah		Jl. Cumi-Cumi No.300، Palangka Raya
 -217799	11387169	Masjid Darul Istiqomah		Jalan Bapuyu، Palangka Raya
+-217674	11386380	Masjid Al-Iqra		Jl. Hiu Putih IV No.81، Palangka Raya
+-217620	11387959	Masjid Al Zaitun		Jalan Nila Putih، Palangka Raya
 -217135	11386876	Masjid Al Muhajirin		Komplek Transito، Palangka Raya
+-216816	11386655	Masjid Al-Anwar		Perumnas Bumi Palangka II Jl. Manyar III No.1/A، Palangka Raya
 -214926	11385326	Masjid Nurul Iman		
 -214204	11395454	Masjid Raudathun Nazirah		
 -212751	11387758			
 -207862	11395123			
+-200104	11375920	Masjid Al Amin		Palangka Raya

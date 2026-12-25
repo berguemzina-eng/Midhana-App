@@ -1,21 +1,31 @@
 4801324	272221			
+4801635	271861	Montargis Ulu Camii		Rue Gay Lussac، Châlette-sur-Loing
 4801679	271108	Mosquée Fatih		
 4801764	271565	Mosquée Ismaïl		
 4801905	271269			
+4817882	225644	Mosquee DITIB Suleyman Sah Camii		9 Rue de la Croix Falaise، Pithiviers
 4817941	225273	Mosquée		
+4827253	270479	Mosquée de Nemours - Centre Cultuel et culturel - ASSOCIATION AL ANWAR		50 Rue des Guichettes، Nemours
+4839324	295646	Mosquée El Mouhcinine		64 avenue de Surville، Montereau-Fault-Yonne
 4839838	295407	Mosquée Turque		
 4852438	264600	Mosquée al Salam		
 4853796	262820			
 4854019	262480			
 4854374	263529			
+4854470	265134	Ditip Melun camii		5 Rue de la Chasse، Melun
 4855081	267057	Mosquée El Nour		
 4857430	220319			
 4858300	223515	Mosquée d'Égly		Avenue d'Arpajon
 4860404	257595			
+4860739	230408	Mosquée De Bretigny		Rue Salvador Allende، Brétigny-sur-Orge
+4861258	246192	Mosquée de Corbeil-Essonnes		Corbeil-Essonnes
+4861927	246912	Mosquée de Corbeil-Essonnes		Corbeil-Essonnes
 4861943	246234	Mosquée de la Paix		
-4862295	231109			
+4861979	242520	Mosquée D'Evry- Courcouronnes		20 rue Georges Brassens, 91080 Évry-Courcouronnes, France، Courcouronnes
+4862295	231109	Grande Mosquee de Bretigny-sur-Orge		
 4862600	242178	mosquée d'Évry	مسجد إفري	
 4863182	255460	Mosquée de Lieusaint		
+4863235	240838	Mosquée Ehmedê Xanê		18 Rue du Plessis Briard، Évry-Courcouronnes
 4863265	259695	Mosquée Annour		
 4863435	234558	Mosquée		
 4864972	241133	Mosquée de la Miséricorde		
@@ -23,36 +33,55 @@
 4865100	239069	Mosquée de Grigny		Rue Avicenne، Grigny
 4867884	216689	Mosquée El Andalous		Rue de l'Armagnac
 4867954	216368	Mosquée des Ulis		
+4868001	236215	Mosquée Savigny sur Orge		Chemin de Juvisy، Viry-Châtillon
+4868640	260910	Mosquée de Brie-Comte-Robert		1 Imp. du Verger، Brie-Comte-Robert
+4868795	239945	Mosquee De Draveil		Draveil
+4869089	229399	Mosquée de Longjumeau		31 Rue Pasteur، Longjumeau
+4869114	244880	Mosquée de Montgeron		121 Av. Charles de Gaulle، Montgeron
+4869414	231599	Mosquee Chilly Mazarin Morangis		Chilly Mazarin, 5 Rue du Chemin de Fer، Chilly-Mazarin
 4869948	237380	مسجد التقوى		
 4870155	238676	Salle de prière ABPE		Avenue du 18 Avril 1944، Athis-Mons
 4870349	236941			
 4870557	240960	Mosquée de Vigneux sur Seine		Rue Galilée، Vigneux sur Seine
+4870732	251987	Mosquée de Brunoy - مسجد الصراط-		101 Rue de Cerçay، Brunoy
 4871139	226048	Mosquée de Palaiseau		Rue Salvador Allende، Palaiseau
 4871762	250029	Mosquée Annour		
 4872612	227205	Mosquée de Massy		
 4873132	230352	Mosquée Hal Houda		
-4873549	244980			
+4873549	244980	Mosquée Al-Hidaya		
 4873826	228769	El Asr		
+4875060	245434	Acye Valenton Yunus Emre Camii		22 Rue de la Sablonnière، Valenton
 4875097	241322	Mosquée d'Orly		Avenue Marcel Cachin، Orly
+4875107	246806	Mosquée de Valenton ACCMV		2 Rue du 11 Novembre 1918، Valenton
 4875870	249659	Mosquée El Nour	مسجد النور	Rue de la Fin de la Guerre d'Algérie، Boissy-Saint-Léger
 4876322	232982	Mosquée de Fresnes		
 4877122	268131	Association Culturelle Musulmane Ozoirienne		Avenue Berthelot، Ozoir-la-Ferrière
 4877228	240706	Mosquée de Choisy-le-Roi		Voie des Roses، Choisy-le-Roi
+4877448	236331	Mosquée de Chevilly-Larue		14 Rue de Bretagne، Chevilly-Larue
 4877763	261204	Association Culturelle et Cutuelle Franco Pakistanaise		Rue de l'Épinette
+4877878	234517	Mosquée de l'hay les roses		23 Rue Henri Thirard، L'Hay-les-Roses
 4878140	244605	Mosquée Sahaba		
 4878174	235720			
+4878314	242925	Mosquee Association Musulmane d'Alfortville		40 Rue de Nice، Alfortville
 4878434	240446	Mosquée Rahma	مسجد الرحمة	Rue Broussais
 4878572	225109	Mosquée de Clamart		
 4878575	204327			
+4878835	243297	Mosquée de Maisons-Alfort		138 Av. de la Liberté، Maisons-Alfort
 4879130	264551	Mosquée de Roissy-en-Brie		
+4879303	260958	Mosquée De Pontault-Combault		Pontault-Combault
+4879454	236390	Mosquée de Villejuif		26 Rue Roger Morinet، Villejuif
 4879479	233929	Mosquée Falah	مسجد الفلاح	
 4879590	231644	Mosquée Omar Ibn Khattab à Bagneux		
 4879591	213955	Centre socio-culturel des Musulmans de Versailles		
+4880722	235042	Mosque Kremlin Bicetre		35 Rue John Fitzgerald Kennedy، Le Kremlin-Bicêtre
 4880761	229618	Salle de prière de Châtillon		
 4880779	234125	Mosquée d'Arcueil		Avenue François Vincent Raspail
 4880801	254830	Mosquée Al Amine		
+4880961	203883	Mosquee de Fontenay-le-Fleury		5 Chem. du Lavoir، Fontenay-le-Fleury
 4881199	219472	Mosquée de Chaville		
 4881258	231315	Association mosquée de Montrouge		
+4881287	241397	Mosquée d’Alfortville adccma		48 Rue Véron، Alfortville
+4881590	230471	Mosque Chatillon		Malakoff
 4881646	229236			
 4881729	239361	Mosquée An Nour		
 4881975	225752			Avenue de Verdun
@@ -61,15 +90,21 @@
 4882950	223750	Centre Culturel et Cultuel Musulman		
 4883114	253592	Mosquée Al-Islah		
 4883411	254575	Mosquée Al-Ihsan		
+4883429	231278	Mosquee Foyer Gergovie		2-8 impasse de Gergovie، Paris
 4883512	265494	Mosquée de Lognes		Boulevard du Segrais، Lognes
 4883670	255948	Mosquée du Pavé Neuf		
 4883850	272898	Mosquée Tawba		
 4883935	238190	Mosquée Nour		Rue Corbineau، Paris
+4883939	261589	Mosquée de Noisiel		Gd Av. des Bois، Noisiel
+4884131	265379	Mosquée de Torcy - UMT77		16b Avenue de Lingenfeld، Torcy
+4884143	229891	La Mosquée de Paris		Place Hubert Monmarché، Paris
 4884164	257904	Mosquée du Champy		14 Rue de la Butte Verte، Noisy-Le-Grand
+4884176	212100	Mosquee ASMC La Celle Saint Cloud		10 All. de Montaigu، La Celle-Saint-Cloud
 4884207	235512	Grande Mosquée de Paris	المسجد الكبير بباريس	Place du Puits de l'Ermite، Paris
 4884543	228267	Mosquée de Paris 15ème		
 4884698	253936	Mosquée des Bas Heurts La Varenne		93 Rue Pierre Brossolette، Noisy-le-Grand
 4885174	257804	Mosquée de Champs-sur-Marne		
+4885464	238165	Mosquée Ayoub El-Ançari		12 Rue Godefroy Cavaignac، Paris
 4885467	248324	Mosquée de l'Association cultuelle musulmane fontenaysienne		
 4885553	247141	Mosquée Essalam		
 4885665	242276	Mosquée El-Forqane		
@@ -77,9 +112,13 @@
 4885950	238015	Association Islamique en France		Cité Industrielle
 4885955	244618	Association de la communauté musulmane de Montreuil		rue Gaston Lauriau
 4886404	219541	Mosquée de Rueil Malmaison	مسجد رويل مالميزون	Rue des Mazurières، Rueil-Malmaison
+4886488	250865	Mosquée Neuilly Plaisance		Neuilly-Plaisance
 4886530	251405	Mosquée Al-Amel		Rue Sir Alexander Fleming
+4886569	251568	Mosquée Al-Amel Neuilly Plaisance		5b Rue Alexander Fleming، Neuilly-Plaisance
 4886788	240551	Anwaar e Madina		
+4886795	246095	La grande Mosquée de Montreuil - Masjid Al Oumma		215 Rue de Rosny، Montreuil
 4886797	237728	Mosquée Omar bn El Khattab		
+4886834	252924	Mosquée de Neuilly Sur Marne		3 Rue Raymond Bilbor، Neuilly-sur-Marne
 4886915	246143	Mosquée Masjid al-Oumma		
 4887036	241410	Mosquée de Bagnolet	مسجد باينوليه	
 4887061	252726	Mosquée Aïcha		Rue Raymond Bilbor، Neuilly-sur-Marne
@@ -91,76 +130,119 @@
 4888044	248146	Mosquée de Rosny		Rue Conrad Adenauer
 4888168	224048	Mosquée de Puteaux		
 4888196	248667	Mosquée de Rosny-sous-Bois		Rue Philibert Hoffmann، Rosny sous Bois
+4888310	237528	La Grande Mosquee De Paris		Paris
 4888478	238384	Salle de Prière La Villette		
+4888486	240859	Grande Mosquée du Pré-Saint-Gervais		49 Rue Danton، Le Pré-Saint-Gervais
+4888531	246993	La Grande Mosquée de Noisy-le-Sec		38 Chemin de Montreuil-à-Claye، Rosny-sous-Bois
 4888633	221683	Institut Ibn Badis		Avenue Georges Clemenceau، Nanterre
+4888680	224237	Mosquée Essalame de Saint-Ouen		31 Rue Édouard Vaillant، Saint-Ouen-sur-Seine
 4888723	235408	Khalid Ibn Walid		
 4888744	236984	Mosquée A Daawa		Rue de Tanger، Paris
+4888748	234675	Mosquée El-Fath		53 Rue Polonceau، Paris
 4888762	236065	Abdoulmajid		
-4888796	246121			
+4888796	246121	Mosquée Noisy-le-Sec AMAN		
 4888844	235628	Salle de Prière		
 4889167	243370	Mosquée Niya		
+4889196	222986	Mosquée de la Défense		Rue des Coudraies، Nanterre
+4889457	206610	Mosquée Saint Germain en Laye		3 Rue Jean-Baptiste Lully، Saint-Germain-en-Laye
+4889480	242078	Pantin Camisi / Mosquee De Pantin		Avenue _Jean Lolive، Pantin
 4889495	229935	Mosquée des Abeilles		Rue Jules Verne، Levallois-Perret
 4889626	206679	Mosquée de Saint Germain en Laye		Rue Saint Léger، Saint-Germain-en-Laye
+4889795	255870	Mosquee As Salem Pavillon Avenue Jean Jaures 93370 Montfermeil		Montfermeil
 4889850	254787	Mosquée Selimiye		Avenue Jean Jaurès
 4889865	260185	Mosquée des Coudreaux		
+4889871	219979	Mosquée Emir Abdelkader		38 Avenue de la République، Nanterre
+4889898	254090	Mevlana Camii		198 Allée de Montfermeil، Gagny
 4889938	235211	Mosque - Sociocultural Institute of Muslims	مسجد - المعهد الاجتماعي والثقافي للمسلمين	Avenue de la Porte des Poissonniers، Paris
+4889950	238727	Mosquée de Porte de la Villette		15 Avenue de la Porte de la Villette، Paris
+4889960	238555	Grande Mosquée de la Villette		15 avenue de la Prte de la Villette، Paris
 4890027	239384	Mosquée du foyer		
 4890050	255340	Mosquée des louanges		
 4890111	223512	Association Cultuelle des Musulmans de Courbevoie		
+4890136	231194	Mosquée de Clichy		11 Rue Foucault، Clichy
 4890253	244621	Mosquée de Bobigny		
 4890324	239501	Ass Culturelle Fraternité De Pantin		Rue Honoré، Pantin
 4890397	239505	Assoc Ligue amicale des cultures et de recherche scientifique		Rue Gabrielle Josserand، Pantin
 4890466	220668	Mosquée Émir-Abdelkader		Avenue de la Commune de Paris، Nanterre
 4890521	255495	Mosquée Bilal		
 4890539	238190	Masjîd de la Fraternité		
+4890720	237959	Mosquée de la Fraternité		112 Bd Félix Faure، Aubervilliers
 4890729	232579	Grande Mosquée de Saint-Ouen Al Hashimi		Rue des Docks
-4890842	247276			
+4890842	247276	Mosquée De Bobigny		
 4890946	221666	Mosquée Okba		
 4891071	238586	Mosquée Jamé Bangladesh		
+4891096	241412	La Grande Mosquée de Pantin		Pantin
+4891142	231479	Mosquée de Clichy la garenne		17 Rue des 3 Pavillons، Clichy
 4891176	241500	Mosquée Islah		
 4891336	229711			
 4891379	238842	Mosquée Al Ansar		Ruelle de la Grande Cour
 4891758	230435	Safa		
+4891821	230140	Mosquée de Gennevilliers		35 rue Paul Vaillant Couturier، Gennevilliers
+4891871	250227	Mosquée des Pavillons Sous Bois		67 Allée Sainte-Anne، Les Pavillons-sous-Bois
 4891957	230331	Grande Mosquée de Gennevilliers		
 4891998	242530	Mosquée de Drancy		
-4892224	247346			
+4892224	247346	Mosquee At-Tawhid		
 4892332	223672	Mosquée Dignité		
 4892554	227929	Mosquée d'Asnières		
+4892786	218009	Mosquée de Houilles		14 Rue Condorcet، Houilles
+4892823	237576	Mosquée Ibrahim al khalil		4 Av. de Presov، La Courneuve
 4892943	240387	Union des Organisations Islamiques de France		
+4892962	250896	Mosquée de Chanteloup - Aulnay sud		1 Av. Antoine Bourdelle، Aulnay-sous-Bois
 4893036	233269	Grande Mosquée de Villeneuve-La-Garenne		Rue Arthur Guillemain، Villeneuve-la-Garenne
-4893038	226885			
+4893038	226885	Mosquée Mohamed V		
+4893155	255672	Mosquée de Livry Gargan		109 Bd Robert Schuman، Livry-Gargan
+4893264	243269	Mosquée Le Bourget		28 Rue du Commandant Rolland، Le Bourget
 4893370	223086	Mosquée Assalam		
 4893397	233155	Association d'Unification Islamique		
 4893665	251419	El Rahma		
 4893990	202958	Mosquée de l'Union des Musulmans de Carrières		
+4894331	235788	Mosquée Billal		140 Rue Gabriel Péri، Saint-Denis
+4894339	244773	Mosquée El Ihsan		160 rue Maxime Gorki، Le Blanc-Mesnil
+4894343	251852	Mosquée de Sevran, tous responsables.		Chemin de Savigny، Sevran
+4894473	202780	Mosquée Ayasofya de Carrières-sous-Poissy		1127 Rue de la Reine Blanche، Carrières-sous-Poissy
 4894506	245258			
 4894593	237155	Grande Mosquée Imam Malik		Rue Henri Barbusse، Saint-Denis
+4894706	252883	CIMG Sevran - Mosquée Salih		4 Rue Henri Poincaré، Sevran
+4894778	251942	Future mosquée de sevran (inchAllah)		Sevran
 4894804	237624	Salle de prière		Avenue de Stalingrad، Stains
+4894839	238657	Mosquée CCIBF		127 Bd Maxime Gorki، Stains
 4894911	241297	Mosquée Sidna Nuh		Rue Louise Michel، Dugny
 4894915	238524	Grande Mosquée de Stains		Avenue de Stalingrad، Stains
-4894956	289359			
+4894956	289359	Centre Islamique Al Badr Meaux		
 4894974	219759	Mosquée Ennour		Rue Jean Pierre Timbaud، Sartrouville
 4894991	219665	Mosquée Ennour		Rue Jean Pierre Timbaud، Sartrouville
 4894994	249669			
-4895060	239205			
-4895166	256450			
+4895060	239205	Mosquée Al Rawda		
+4895166	256450	Grande Mosquée de Tremblay-en-France		
 4895181	262242	Mosquée Othman Ibn Affan		
+4895204	249468	Mosquée d'Aulnay - ACMA - مسجد السلام		12 Rue des Oliviers، Aulnay-sous-Bois
 4895219	255037	Mosquée de Villepinte		Avenue Emile Dambel، Villepinte
 4895220	223481	Mosquée Al Ihsan d'Argenteuil		
 4895251	249365	Mosquée Masjid Assalam		
 4895437	250200	Mosquée		
+4895446	233118	Mosquée Assounna		26 Rue de l'Avenir، Épinay-sur-Seine
 4895469	291217	Centre Musulman de Meaux		
+4895628	241203	Grande Mosquée De Dugny		34 All. André Beroujon، Dugny
 4895714	241157			
+4895823	249539	Mosquée D Aulnay sous Bois		Rue Auguste Renoir، Aulnay-sous-Bois
+4895903	236167	Grande Mosquée de Pierrefitte - مسجد		45 Rue Jules Vallès، Saint-Denis
+4896067	249694	Grande Mosquee Al-Irchad		11 Rue Louison Bobet، Aulnay-sous-Bois
+4896361	227847	Mosquée de Saint-Gratien		24 Rue Pierre Curie، Saint-Gratien
+4896366	239663	DITIB Selimiye camii		12 Av. des Morillons، Garges-lès-Gonesse
 4896569	205717	Mosquée de la Paix	مسجد السلام	Rue des Bauches، Achères
+4896596	235995	Mosque Montfermeil		41 place Jean Jaurès، St-Denis
 4896597	239032	Mosquée El-Irshad		Avenue Paul-Vaillant Couturier
 4896639	233769			
+4896738	239319	Mosquée de Garges		Sarcelles
 4896777	234402	Mosquée de Villetaneuse		
-4897040	239472			
-4897077	202870			
+4896924	236349	Mosque 28 av General Gallieni Pierrefitte sur seine		Pierrefitte-sur-Seine
+4897040	239472	Mosquée As-Sabirin		
+4897077	202870	Grande Mosquee de Chanteloup les Vignes		
 4897173	239075			
 4897245	239334			
+4897341	238994	Mosquée de Garges		Sarcelles
 4897615	238370	Mosquée		
-4897740	241092			
+4897740	241092	Mosquée de la muette		
 4897930	239724	Mosquée Hamza		
 4897960	223819	Centre Culturel Musulman		
 4899346	224670	Mosquée Arrahma		Rue du 18 Juin، Ermont

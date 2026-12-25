@@ -1,149 +1,261 @@
-101283	10425422			
+100724	10401872	Masjid Baitul Makmur		Jl. Tj. Gundap، Batam
+100787	10407741	Masjid Nurul Hijrah		Perum Pesona Bukit Laguna RT.01/16 Tanjung Piayu Kota Batam، Batam
+101018	10407373	Masjid Miftahul Jannah		Batam
+101283	10425422	Masjid Nurul Iman		
+101374	10407700	Mushola Baitul Muttaqin		Batam
+101463	10401018	Musholla Al-Haq Pondok Indah Laguna		Jalan Gas Lintas Negara 2، Batam
+101534	10407310	Masjid Jabal Nur Bukit Barelang		Batam
+101854	10431886	Masjid Al Mujahidin		Busung Kel., Seri Kuala Lobam, Bintan, Indonesia، Tanjunguban
 101897	10406766	Musholla Al-Muslihun		Jl. S. Parman، Kota Batam
+101927	10406980	Mushola Al-Muslihun		Batam
+101956	10407270	Masjid An'Nur		Perum Jl. Rhabayu Asri، Batam
 102037	10407045	Masjid Baitul Mutaqin		Jl. S. Parman، Kota Batam
+102081	10400365	Masjid Darul Muttaqin		Perumahan Cipta Asri Tahap Dua, Jl. Taman Cipta Asri II No.116، Batam
+102119	10406793	Raudlatul Jannah Mosque		Jalan Masjid Raudlatul Jannah No.59 60, RW.9، Batam
 102122	10400751	Masjid Mukhtarul Arif		
+102397	10401277	Masjid Daarut Tauhiid		Jalan Trans Barelang, Tembesi، Batam
 102398	10416603			
 102434	10405860	Mushola SMK N 3 Batam		
 102505	10405596	Mushollah Abdulah Salam		
+102573	10406841	Musholla al-Barokah		Batam
 102612	10406469	Masjid At-Thoriq		Jalan S. Parman، Batam
+102639	10423571	Masjid Nurul Huda		Kampung Suka Damai, Desa Teluk Sasah، Tanjunguban
 102665	10406785	Masjid Az-Zaitun		
+102679	10434181	Surau Al - Ikhwan Tanjungpinang		Bintan
 102709	10405843	masjid mujahidin		Tg.Piayu، batam
 102737	10404927	Masjid Baitul Atiq		
 102754	10405529	Masjid Babussalam		
+102822	10405736	Masjid Al-Huda		Batam
+102828	10407079	Mushola darussalam		Jl. Kp. Sukadamai، Batam
 102853	10405231	Masjid Bukratawaasila		
 102898	10405469	Masjid Al Hikmah		
+102936	10407069	Masjid an nur villa pesona asri, belian - batam kota, batam - kepri		Batam
 102952	10409411	Masjid Attaubah Bagan		
 102971	10405004	Masjid Agung Lintas Mangsang		
+103030	10405485	Yayasan Masjid Miftachul Janna		Kompl Pancur Biru Lestari II Bl K/8، Batam
 103068	10405568	Masjid Al Muhajirin		
 103078	10405982	Masjid Griyatama		
+103115	10401122	Masjid Al Muttaqin		Perumahan, Jl. Medio Raya Jl. Trans Barelang, RW.024، Batam
 103175	10409319	Masjid Darul Aman Bgn		
 103190	10405474	Mushallah Nurul Ilmi		
+103221	10400114	Masjid Al Muntaha Brimob Polda Kepri		Batam
+103226	10404397	Masjid Nurul Huda		Kampung Mangsang, Kel. Mangsang، Batam
 103229	10405342	Masjid Baiturrahim		
 103244	10404830	Masjid Al Hijrah		
 103261	10412903	MASJID AS-SHOLIHIN PUNGGUR		
 103269	10405051	Masjid Darul Huda		Jl.S.Parman، Batam
+103276	10400846	Masjid Al-Fatah		Perum Citra Laguna Jalan Trans Balerang، Batam
+103373	10423897	Musholla Al Falah		Rumah Gg. Mawar No.66، Bintan
 103409	10413191			
 103411	10404975	Mushallah Al Muhajir		
 103445	10405330	Masjid At Taubah		Jl.S.Parman، Kota Batam
+103469	10400674	Masjid At-Tiin		Perumahan Buana Impian No.2، Batam
 103482	10405133	Masjid Al Ikhlas		
+103489	10412791	Masjid Fatimah Az Zahra		Batam
 103546	10400453	Masjid Bumi Sakinah		
+103567	10406963	Masjid Sabiludakwah		Jl. Buana Garden No.160، Batam
+103613	10405728	Masjid Jabal Nur - Bukit Sentosa Batam		Batam
+103613	10413322	Masjid Al Huda		Kelurahan Kabil، Batam
+103619	10412885	Masjid Besar Punggur		Batam
 103630	10405373	Masjid Al Amin S		
+103634	10424827	Masjid Al Hikmah		Bintan
 103653	10400057	Masjid Al Mukmin		
 103656	10405619	Masjid Nur Hidayah		
 103714	10400371	Mushallah Al Abrar		
 103759	10407800	Masjid Baitul Muttaqin		Batam
 103785	10407520	Masjid Fastabiqul Khairat		
+103804	10424348	Baiturrahman Mosque		Gg. Ambalat 2 No.5, RT.05/RW.03، Bintan
+103823	10407893	Masjid Nurul Huda		Batam
 103864	10405152	Masjid Al Muttaqien		
+103878	10413326	Masjid Nurul Hidayah Kampung Tua Teluk Nipah		Jl. Patimura، Batam
 103917	10408250	Mushallah Alfajar		
 103969	10437350	Masjid Al-Karim		
 103977	10405187	Masjid Al Kautsar		
 103995	10405525	Masjid Nur Huda		
+104011	10403745	Masjid Ashiroth		Batam
 104089	10404780	Masjid Al Baqa		
 104152	10405103	Masjid Roudhotul Qur'an		
 104227	10405440	Masjid Al Jatsiyah		Jl.S.Parman، Kota Batam
 104432	10404795	Masjid Ash Sirath		
 104460	10405328	Masjid Al Makruf Sei.Beduk		
 104525	10400450	Masjid Irsadul Ikhlas		
+104609	10400338	Masjid Irsyadul Ikhlas		Jalan Tembesi Bengkel, Kibing، Batam
+104634	10401808	Masjid At Taubah		Puri Agung II, Kelurahan Mangsang، Batam
+104733	10423973	Masjid Ar-Raudhah		Bintan
 104911	10404259	Masjid Jabal Nur		
+105029	10403069	Masjid Al-Muhajirin		kampung selayang belakang Dormitori blok R، Batam
+105456	10403134	Mushola Miftahul Jannah		Jl. Bungur No.295، Batam
 105649	10402982	Masjid Nurul Iman		
+105906	10422285	Masjid Al Manshuroh		Bintan
+106004	10412460	Masjid Saman Al Banjari		Jalan Pattimura، Batam
+106017	10412193	Masjid Al Ihsan		Jl. Kav. Senjulung، Batam
+106125	10411800	Masjid Darul Mukhlisin		Jl. Kav. Senjulung، Batam
 106329	10413404	Masjid Al-Iman		
+106333	10411505	Masjid Nurul Hikmah Kabil		Kavling Bukit Pelita Indah Punggur Kabil، Batam
+106422	10422130	Masjid At Taqwa		Tanjung Uban Kota North Bintan، Bintan
 106487	10401668	Masjid Nurul Huda		
+106523	10401874	Masjid jabal amni		Jl. Letjend Suprapto، Batam
 106524	10411714	Masjid Nuruddin		
+106571	10401704	Remaja Musholla Nurul Hidayah P32		Sektretariat Musholla Nurul Hidayah Blok P32، Batam
 106602	10402520	Masjid Nurul Islam		
 106706	10411511			
-106725	10411587			
+106711	10422700	Masjid Ar-Rahim		Jl.permaisuri,kp.kamboja، Bintan
+106725	10411587	Musholla Al-Affa		
 106778	10411752	Masjid Al Muhajirin		
 106783	10401822	Masjid Attawwabin		
+106891	10402058	Masjid Nurul Iman		BIP Dormitory، Batam
+106896	10422435	Masjid Al-Ikhsan		Kp. Raya, Tanjung Uban، Bintan
 106898	10412396	Mushallah		
+106919	10411739	Musholla Ibnu Sina		Jl. Kav. Senjulung، Batam
 107023	10411623			
+107048	10412572	Masjid Miftahhussudur Perumahan Armendo Raya		Perumahan Armendo Raya، Batam
 107050	10422816			
 107212	10402301	Mushallah Panbill		
+107334	10411894	Masjid Nurul Muhajirin		Blok Raflesia, Jl. Kav. Bida، Batam
 107351	10411690	Mushallah Al Imfag		
-107394	10402471			
+107394	10402471	Masjid Baitussalam Panbill		
 107490	10411685	Masjid Al Ikhlas		
+107634	10423103	Masjid Raya Tanjung Uban		Bintan
 107707	10411720	Mushallah Al Muttaqiin		
+107819	10402464	Mushola Al		Kampung Selayang, Muka Kuning, Kabil, Nongsa، Batam
+107846	10402686	Mushola Baitussalam		Komplek Panbil, Muka Kuning, Kabil، Batam
+107887	10425425	Masjid Al-hidayah Desa Lancang Kuning Dusun Jago		Bintan
 107977	10411797	Masjid Nurul Jihad		
 108089	10413132	Masjid Jamiatul Magfirah		
+108185	10412033	Masjid Nurul Jihad		Jl. Hasanuddin perumahan purna Yudha indah، Batam
+108205	10422918	Masjid Al-Amin		Bintan
 108299	10411460	Masjid Istiqomah		
+108333	10403300	Remaja Musholla Nurul Hidayah P32		Sektretariat Musholla Nurul Hidayah Blok P32، Batam
 108786	10413449	Masjid An Nur		
+108820	10448553	Masjid Baitul Mukmin		Kompl Kijang Kencana Bl F/48, Tanjungpinang، Bandar Seri Bentan
+108938	10403372	Masjid Al-Munawwaroh Anggrek Sari Batam		Batam, Indonesia، Batam
+109241	10403461	Musholla Baitul Muttaqin		Taman Niaga، Batam
+109522	10403632	Masjid Kampus - Politeknik Negeri Batam		Jl. Ahmad Yani Batam Center، Batam
 109732	10403609	Mushallah Spbu Duriangkang		
 109961	10405125	"Masjid Al Kaffah, Legenda"		
+110003	10406403	Masjid Darul Ishlah		Taman Mediterania, Jl. Jenderal Sudirman، Batam
+110048	10409373	Masjid Ar-RAFAH		Batam
+110111	10405843	Masjid Al Kaffah		Komp. Legenda Bali Batam Centre، Batam
 110241	10408834	Masjid At Taqwa		
+110252	10409132	Masjid Simpang Raya Indah		Simpang Raya، Batam
 110265	10408656	Masjid Jami'Atul Huda		
 110275	10405476	"Masjid Al Quba, Legenda"		
 110295	10407216	Majid Baitul Dakwah		
 110353	10406840	Masjid Al Muhajirin		Jalan Raja Isa، Batam
 110357	10409389			
+110364	10404340	Masjid Jabal Rahmah		Batam
+110389	10408536	Masjid Darussalam		Perum Cendana Jl. Raja Alikelana، Batam
+110398	10423466	Masjid Al-Mustaqim Kampung Bugis		Bintan
 110415	10408321	Majid An Nur		
+110419	10406768	Masjid Baitud Dakwah		Jalan Raja Isa 1، Batam
 110477	10404165	Masjid Al Ikhlas		
 110535	10408701			
 110538	10406565	Masjid Baitul Azhim Puri Legenda		Cluster Puri Legenda، Kota Batam
 110542	10407801	Masjid Darussalam		
 110544	10403067	Masjid Bukit Indah Sukajadi		
+110548	10408860	Masjid Al Hidayah		Perum Alam Raya Jl. Raja Alikelana، Batam
+110554	10405322	Masjid Baitul Ummah		Perum OMA Batam Centre Blok A1 RT. 02 RW. 12 Kelurahan، Batam
 110574	10413075	Masjid Rusun Kabil		
 110595	10409040			
 110701	10405905	Masjid Al-Ikhlas		
+110723	10435563	Masjid At-Taqwa		Jl. Wonosari, Kecamatan Teluk Sebung, Kabupaten، Bintan
 110760	10405527	Masjid Nurul Yakin		
+110762	10403896	Eden park mosque		Eden park، Batam
 110775	10404388	Masjid Duta Mas		
 110788	10405069	Taman Pendidikan al-Qur’an		
+110790	10405710	Masjid Baitul 'Azhim		Puri Legenda, Jalan Raja Isa, Baloi Permai، Batam
 110818	10409370	Masjid Bidayatul Hida		
 110831	10405244	Mushola Nurul Umi		
 110842	10407804	Masjid An Nur		
 110877	10413126	Masjid Citra Mas		
+110911	10408964	Masjid Al ikhlas		Perum. Masyeba Kirana Jalan Abulyatama، Batam
 110917	10403875	Masjid Nurul Jannah Eden Park		
-111066	10408749			
+111066	10408749	Masjid Nurul Ikhwan		
+111070	10409023	Masjid Baitussalam Arira Garden		Perumahan Arira Garden، Batam
 111092	10409557	Mushola Bida Garden		
 111108	10407649	"Masjid Al Hidayah, Pln"		
+111251	10409553	Masjid Baitussalam		Jl. Abulyatama kel. Belian, kec. Batam kota، Batam
 111291	10407903	Masjid An Namirah		
 111295	10413024	Masjid Fathun Nur		
 111339	10402868	Masjid Al Khoir		
 111355	10408926	Masjid Thoriqul Jannah		
 111372	10409368	Masjid Al Muhajirin		
 111546	10413323	Masjid Nurul Huda		
+111576	10403877	Masjid Darul Magfirah		Jalan Griya Permata, Blok. C, Tanjung Uncang، Batam
 111626	10403600	Masjid Baitul Amal		
 111661	10409023	Masjid Babussalam		
 111672	10413486	Masjid Al-Ikhlas		
 111697	10405946	Masjid At-Taubah		
+111746	10405199	Masjid Al Anshor		Batam
 111771	10409014			
 111778	10404087	Masjid Al Munawwarah		
-111779	10402008			
+111779	10402008	Masjid Polresta		
 111807	10409746	Masjid Al Furqon		
-111915	10403285			
+111813	10402512	Masjid Al Kahfi		Ruko The Capitol Imperium Block A No.45، Batam
+111818	10409342	Masjid Al-Ikhlas		Perum Taman Raya Jl. Tengku Sulung No.1، Batam
+111840	10405817	Batam Grand Mosque		Jalan Engku Putri، Batam
+111901	10409219	Masjid Roudhatul Jannah		Taman Raya 3 & 4، Batam
+111906	10408756	Masjid Baiturrahim		Buana regency, Jalan Perumahan، Batam
+111915	10403285	Masjid Riyadush Sholihin		
 111917	10404951			
 111947	10401761	Masjid Mishbah		
+111959	10405795	Masjid Raya,batam Center		masjid، Batam
+112071	10405668	Musholla Baitul Wahid Purimas		Purimas Residence Batam Center، Batam
+112116	10402872	Masjid Al Mawa		Jalan Palm Spring، Batam
 112142	10408884	Masjid Al-Hidayah		Batam
+112144	10401686	Masjid Raudhatul Falah		Puri Casablanca، Batam
 112149	10403807	Masjid Nurul Ilahi kampung Nenas		
 112159	10402378	Masjid Al Mujahiddin Orchid Park		
 112213	10404480	Masjid Nurul Abidin		
+112294	10406109	Masjid Al Azhar Beverly		Batam Center، Batam
+112307	10409180	Masjid Ruhul Jadid		Perumahan Jl. Taman Raya Tahap V، Batam
+112321	10403960	Masjid Thoriqul Jannah Mitra Raya		Batam
+112330	10409679	Masjid Al-Falah bunga raya batam center		Perum Bunga Raya، Batam
 112369	10409788	Masjid An Nur		
+112393	10411600	Masjid Darul Huda		Hang Nadim International Airport Complex، Batam
 112422	10411241	Masjid Tanwirun Naja		
 112426	10405614	Mushallah Asrama Haji batam center		
 112428	10410235	Masjid As-Salam		
-112503	10405046			
+112455	10404784	Masjid Asy Syakirin		Sei Tering, Bengkong Senyum, Batu Ampar, Tlk. Tering، Batam
+112474	10401373	Masjid Istiqomah		Batam
+112480	10402811	Masjid Al Istiqomah		Perumnas Griya Permata Blok A، Batam
+112503	10405046	Masjid Baitur Rahim		
+112609	10405228	Masjid Teluk Tering		Batam
 112623	10409652	Al mutmainah		
 112640	10405338	Masjid Agung Batam		Jl. Engku Puteri
+112643	10406308	Masjid Darussalam		Bengkong، Batam
+112649	10432246	Masjid Jamiatul Awal		Bintan
 112651	10404497	Masjid Sirat Al Mustakim		
+112655	10410311	Masjid Al-Amin		Bandara Mas Blok D3، Batam
+112687	10401849	Masjid RAHMATULLAH		Baloi Kolam RT 10 RW16, Samping ATB, Sei Panas، Batam
+112731	10400735	Musholla Hidayatul Ummah		Batam
 112739	10401228	Masjid Baitul Iman		
+112786	10409659	Masjid Botania Ash-Shaffat		Botania Garden, Perum A17 No.12, RT.03/RW.029, kel، Batam
 112816	10400566	Masjid Miftahul Jannah		
 112902	10403944	Masjid Nurul Halimah		
 112921	10410066	Masjid Al Falah		
 112938	10410645	Masjid Al Huda		
+112948	10406659	Masjid Nurul Iman		Kampung Tua Belian، Batam
 112965	10403665	Mushola Ar Rahman		
+112967	10409774	Masjid baitussalam		Batam
 113004	10401070	Masjid Al Ikhmah		
 113037	10401399	Masjid Radahtul Hikmah		
 113039	10414095	Mushallah Al Mujahidin		
 113052	10400356	Majlis Dzikir		
+113064	10403497	Masjid Al-Mustaqim		Komp. Pondok Asri، Batam
 113073	10400362	Musallah		
-113104	10410231			
+113104	10410231	Masjid SMA N 3 Batam		
 113114	10404081	Masjid Nurul Halimah		
 113118	10401402	Masjid Al Barkah		
 113119	10401547	Masjid Ar-Rahman		
 113141	10409453			
 113155	10409892	Masjid At Toyyibah		
+113158	10409998	Masjid al Jamaah		Batam
 113159	10401448	Masjid Albarkah		
 113175	10400486	Masjid Jami' Baloi Centre		
 113203	10402516	Musholla Dahrul Hidaya		
 113235	10402363	Musholla Al-Falah		
+113249	10409353	Masjid al Jamaah		Batam
 113260	10400816	Masjid Ar-Rahman Baloi Kusuma Indah		
 113266	10403270	Masjid Al Ikhlas		
 113290	10401842	Masjid Darul Hikmah		
@@ -152,16 +264,22 @@
 113324	10403131	Masjid Al Jihad		
 113368	10402394	Masjid Nurul Iman		
 113370	10403820	Masjid Nurul Hikmah		
+113377	10400211	Musholla Al-Muhajirin baloi centre		Batam
 113378	10400100	Mushallah Al Ikhlas		
 113417	10401390	Masjid Nurul Iman Blok 2		
+113429	10409466	Masjid Al-Hikmah		Batam
 113481	10400079	Masjid Al Muttaqin		
+113488	10409589	Masjid Baithul Maghfiroh		Perumahan Gardan raya, Jl. Hang Nadim، Batam
+113538	10400653	Masjid Al-Afdhol		Grand Batam Mall، Batam
 113562	10411095			
 113587	10403018	Mesjid Al Istiqomah		
 113590	10400055	Masjid Al Hidayah		
 113608	10400395	Masjid Al Anshor		
+113620	10409683	مسجد الحوض		Griya Panorama Permai، Batam
 113628	10411186	Masjid Al Barokah		
 113630	10402820			
 113653	10403179	Masjid Al Mustaqim		
+113743	10401200	Masjid An-Nur		Jl. Merpati Blk. IV No.4، Batam
 113781	10401439	Masjid Nurul-Huda		
 113821	10400974	Masjid Darul Hijrah		
 113839	10403068	Mushallah Baitul Muslim		
@@ -173,17 +291,26 @@
 113925	10401171	Masjid Nurul Fajar		
 113931	10414058	Mushola Al-Hikmah		
 113946	10403601	Masjid Nurul Ikwah		
+114068	10403230	Masjid Al- Isra		Jl. Bengkong Sadai No.4، Batam
 114085	10402064	Masjid al-Fajar		
+114101	10402757	Masjid Darul Mutaalimin		Jalan Sei Panas, Sungai Panas، Batam
 114131	10401901	Masjid Al Hidayah		
+114139	10402666	Masjid An'nimah Sei Panas		Batam
 114155	10402564	Masjid An Nikmah		
 114176	10401461	Masjid Al Istiqomah		
 114188	10413887	Musholla Miftahul Hasanah		"Kampung Melayu, Batu Besar"، Batam
-114231	10411846			
+114210	10403027	Masjid Al Ishlaah		Perumahan Cipta Permata, Blok H2. 10، Batam
+114231	10411846	Masjid Saidina Ali		
 114246	10414301	Mushola Al-Ikhlas		
+114291	10404122	Masjid Muhabbatul Washliyah		Jl. Bengkong Nusantara، Batam
 114313	10402996	Musala Jabal Nur Villa Mas Sei.Panas		
+114316	10411978	Mushola Nurul Huda Q17 Mukakuning, Batam		Mukakuning Paradise 17، Batam
+114326	10403344	Masjid Al Furqan		Bengkong telaga indah No.10 blok j3، Batam
+114326	10403574	Masjid Al Furqon Telaga Indah Bengkong Sadai		Bengkong Telaga Indah Sadai، Batam
 114342	10411514			
 114363	10404486	Masjid Munjiyatul Ikhwan		
 114365	10413833	Mushallah		
+114402	10401885	Masjid Baitul Jannah		fasos perum buana garden, Kabil، Batam
 114419	10411782			
 114425	10400236	Masjid Namirah		
 114453	10401602	Masjid Al-Hikmah		
@@ -195,7 +322,10 @@
 114550	10402223	masjid Al-ikhlas		
 114578	10403175	Mesjid babul khairat		
 114579	10401699	Masjid Al Falah Seraya		
-114585	10403040			
+114585	10403040	masjid almumawwarah bengkong		
+114589	10402853	Masjid Anni'mah		Jalan Laksamana Bintan، Batam
+114615	10400930	Masjid Al-Huda Baitul Jannah		Kompl Bumi Sarana Indah,Sungai Jodoh,Batu Ampar، Batam
+114635	10401500	Masjid Nurul Huda		Jalan Rusun Bida Kuning، Batam
 114642	10403695	MASJID AN-NAMIRAH		
 114650	10403100	Musala Al-Manar		
 114653	10402700	Masjid Darul Ikhwan		
@@ -203,33 +333,52 @@
 114674	10402384	Masjid At Taubah		
 114690	10400038	Mushallah Al Ikhlas		
 114712	10404204	Mushallah Bahrul Ulum		
+114723	10401721	Mushola Nurul Huda		Rusun Bida Kuning, Desa Bida Kuning, Muka Kuning, Kp. Pelita، Batam
 114756	10403089			
 114763	10412649	Masjid Darul Falah		
+114776	10403742	Masjid Al-Qodar Bengkong		Jalan Bengkong Kolam 8، Batam
 114778	10402867	Masjid Babussalam		
 114779	10402868	mesjid babussalam		
+114779	10403401	Masjid Jami Kelana Jaya		Kampung Tua Sadai, Sadai Bengkong، Batam
 114792	10403915	Masjid Al Qadr		
 114822	10401858	Masjid As-Syifa		
 114839	10413257			
+114840	10411047	Masjid al-Huda		Batam
+114853	10402660	Masjid Asy Syuhada		Muka Kuning Indah I Buliang, Bengkong Indah، Batam
 114871	10403650	Masjid Al-Madinah		
+114882	10402537	Musholla Nurul Ilham		Jalan Bengkong Al - Jabar، Batam
 114882	10403160	Masjid Al Ittihad		
 114889	10402973	Masjid Miftahul Huda		
 114936	10402789	Masjid Raudhatul Jannah		
 114941	10403357	Masjid Nurul Ikhlas		
-114957	10403990			
+114947	10433324	Masjid Al Muhajirin		Jl. Tlk. Lancang، Bintan
+114957	10403990	Masjid Sabilal Muttaqin		
+114958	10403568	Masjid Baitul Jannah		Bengkong indah swadebi Gg. Srikaya blok R 38، Batam
 114990	10402397	Masjid Al Jabar		
+114991	10401878	Masjid Al-Musytaq Batam		Buana Central park، Batam
 115020	10402867	Masjid Jami' Nurul Iman		
+115021	10400197	Masjid Al Ukuwah		Batam
 115036	10403128	Masjid Al Muttaqin Bengkong Harapan		
 115062	10401725	Masjid Nurul Ihsan		
+115069	10400740	Masjid Raya Baitusysyakur		Jl. Imam Bonjol No.1، Batam
+115081	10410909	Masjid Nurul Hasanah		Batam
 115138	10412844	Masjid Al Falah		
 115217	10413597	Masjid Nurul Hidayah		
+115230	10403580	Mushola Ar Raihan		Jalan Yos Sudarso, Komplek Putra Kelana Jaya Bengkong, Sadai، Batam
 115231	10402532	Masjid Mubarokatul		
+115250	10403229	Masjid Miftahul Jannah		Jl. Bengkong Harapan II، Batam
 115278	10402966	Masjid Al Munawaroh		
-115300	10413309			
+115293	10411047	Masjid Miftahul Janah		Batam
+115300	10413309	Musholla Baitul Makmur		
+115396	10400229	musollah An- Anur		Sei Duyung,jodoh، Batam
 115403	10403107	Mushallah Nuruddin		
-115416	10410125			
+115416	10410125	Masjid AT TAQWA Sambau		
 115430	10403769	Masjid Putra Kelana		Bengkong Sadai
 115432	10402630	Masjid Al Anshor		
+115432	10403474	Musholla Jami'atul Muslimin		Jl. Beringin، Batam
+115472	10402995	Musholla Al-Mumin		Jl. Bengkong Permai No.kel Blok F، Batam
 115491	10409779	"Masjid Al Anshar, Sambau"		
+115506	10411599	Masjid Darul Muttaqin		Perum Green Nongsa City، Batam
 115507	10400064	Mushallah Hotel Urbay		
 115509	10403144	Mushallah An Nur		
 115526	10413127	Masjid Al Munawaroh		
@@ -237,13 +386,17 @@
 115534	10411157	Masjid Jami Al Ikhlas Puri Sasmaya		
 115545	10403223	Masjid Al Fudhola		
 115548	10412569	Masjid Lembang Jaya		
+115556	10400390	Masjid Baitul Ulum		Jodoh River، Batam
 115597	10400167	Masjid Rusun Lancang Kuning		
 115632	10410221			
 115663	10412055	Masjid Nongsa Asri		
 115678	10402998	Masjid Al Muttaqin		
 115696	10403421	Mushallah Baitul Ulya		
 115733	10403543	Masjid Assyuhada		
+115741	10401090	Masjid Baitul Makmur		Jl. Prambanan No.134، Batam
+115761	10400585	Musholla Nurul Jannah - Mekar Wangi - Jodoh		Batam
 115762	10413078	Musholla Baitul Jannah		
+115776	10413634	Masjid Darussakinah		Jl. CLT، Batam
 115777	10402982	Mushallah Nurul Iman		
 115833	10400178	Masjid Mardhotillah		
 115896	10402740	Masjid Al Ikhsan		
@@ -254,18 +407,23 @@
 116047	10402336	Mushallah Batul IJtihad		
 116065	10411546	Masjid Taman Batu Besar		
 116075	10409488	Mushallah Smpn.08		
+116079	10401334	Masjid Miftahul jannah		Bengkong bengkel, Jl. Majapahit No.RT.01، Batam
 116112	10403160	Masjid Al Amin		
+116124	10400301	Masjid Ganteng		KPU Bea Cukai Tipe B Batam، Batam
 116213	10400257	Mushallah An Nur (Polsekta Batu Ampar)		
 116223	10402307	Masjid Anshorullah		
 116230	10402532	Masjid Nurul Qomar		
+116260	10403606	Masjid Bengkong Laut		Batam
 116270	10411939	Masjid Polda Kepri		
 116306	10403244	Masjid Mutmainah		
 116322	10401963	Masjid Nurul Hidayah		
 116327	10402924	masjid al mukmin		
 116349	10403469	Musala Al Hasanah		
+116359	10402646	Musholla Ar-Rohmah		Jalan Komp. Perum Jl. Pesona Mantang، Batam
 116463	10403845	Masjid Darul Ilmi		Batam
 116464	10401573	Masjid Rusun Bida Ampar		
 116464	10402796	Mushallah Al Maghfirah		
+116480	10403687	Masjid Ar-Rohman		Gg. Salak، Batam
 116492	10402386	Mushallah Darussalam		
 116492	10403098	Balai Parsakti		
 116493	10403098	balai parsakti		
@@ -274,48 +432,105 @@
 116590	10403891	Masjid Ceng Ho		
 116605	10402703	masjid baitul mustaqim		
 116655	10411941	Masjid Taman Yose		
+116692	10402510	Masjid An-Nur		Bengkong Pertiwi No.13، Batam
+116717	10402656	Musholla Nur Taqwa		Bengkong Pertiwi No.13، Batam
 116723	10402823	Mushallah Al Ikhlas		
 116733	10403350	Masjid AL Amin		
 116738	10403363	Masjid Al Amin		
 116803	10403034	Mushallah Al Hijrah		
-116916	10401483			
+116911	10401604	Masjid Nurul Jama'ah		Tanjung Sengkuang, Blok E، Batam
+116916	10401483	Masjid Nurul Falah		
 116938	10401199	Mesjid Al Muhlisin		
 117013	10403257	Mushallah		
 117088	10401898	Masjid Nurul Huda		
 117145	10402658	Masjid Auliya		
 117157	10407085	Masjid Bakau Srip		
 117160	10403145	Mushallah Darut Taubah		
-117201	10401700			
-117322	10401916			
-117371	10401787			
+117201	10401700	Masjid Asy Syuhadaa		
+117322	10401916	Masjid Al-Istiqomah		
+117371	10401787	Masjid Asy Syakirin		
 117421	10401703	Mushola		
 117654	10401839			
 117781	10407865	Masjid Miftahul Ulum		Nongsa Batam
-117921	10401982			
+117921	10401982	Masjid Darul Ikhlas		
 117929	10401444			
-117951	10401819			
+117951	10401819	Masjid Al-Maghfiroh		
+118034	10402139	Masjid Jabal Nur		Jl. Kapling Sei Tering 1 No.2، Batam
+118250	10401769	Musholla Nurul Hikmah		Blok E, RT.05/RW.XI، Batam
 118345	10401673	Masjid Al-Muhajirin		
+118355	10400629	Masjid Al Hidayah		Batam
+118384	10401993	Masjid Nurul Jamaah		Jl. Tj. Sengkuang Blok E، Batam
 118421	10402366	Masjid Sengkuang		
+118448	10401301	Masjid Nurul Ula		Jalan Batu Merah 12، Batam
 118533	10402130	Masjid As-Salam		
 118564	10411377	Masjid Mata Ikan		
 118577	10410708			
+118602	10401279	Musholla Al Harun		Batam
 118637	10400989	Masjid Batu Merah		
 118702	10401242	Masjid Batu Merah-2		
 118830	10409429			
 119363	10409256	Masjid At Taqwa Nongsa		
-119399	10408794			
+119399	10408794	Masjid At Taqwa		
+119577	10410158	Masjid An Naim		Hotel Turi, JL Hang Lekiu, Nongsa، Batam
 119931	10457848			
+135014	10422324	Masjid Jamek Sungai Rengit		Pengerang
+135045	10422010	Masjid Sg.rengit		Pengerang
 135092	10421533	Masjid Jamek Al-Jaharah		
+135101	10421780	Masjid Jamek Sungai Rengit		Pengerang
+135206	10421741	Surau Bukit Gelugur		Pengerang
 136086	10412381	The HIVE Surau Al-Muhajirin		
-136881	10409658			
+136229	10411378	Masjid Jamek Ar-Ridwan		Pengerang
+136881	10409658	Masjid Thoriq Ibnu Ziad		
 136901	10425276	Masjid Teluk Ramunia		
+136988	10422679	Masjid Bukit Rajat Darat		Bukit Raja Darat، Pantai Timur
+137011	10425287	Kg Masjid Teluk Ramunia		Kg Masjid، Kampung Teluk Ramunia
+137164	10424212	Surau Kampung Simon Teluk Ramunia		Pantai Timur
 137300	10412669	Masjid Al Falah Petronas RAPID		
+137565	10412560	Masjid al Falah PETRONAS Rapid		Pengerang
+137593	10411880	Masjid Al-Falah		Pengerang
 138304	10427490	Masjid Ar-Rahman Pengerang		
+138812	10426625	Masjid Al-Hijrah		jalan jawa 5، Pantai Timur
 138838	10415039			
 141993	10410295	Masjid Pasir Gogok		
+143408	10427457	Masjid Al-Huda Kampung Punggai		Pantai Timur
+146607	10404076	Masjid Jame' Tanjong Surat		Bandar Penawar
+146784	10400554	Masjid Kg Tanjung Langsat		Pasir Gudang
+146785	10400640	Masjid Jamek Kampung Tanjung Langsat		Jalan Pekeliling، Pasir Gudang
+146834	10417820	Surau Baitul Hadi		Pengerang
+147321	10417394	Surau Al Wahid Felda Tunggal		Pengerang
+147867	10418835	Surau Al-Hidayah		1080, Jalan Sena، Pengerang
 153878	10426188	Muslim Prayer Room		
+154256	10405813	Masjid Jamek Kg Sg Layau		Kg Sg Layau، Johor Lama
+154570	10406123	Masjid Jamek Kg Sg Layau		Kg Sg Layau، Johor Lama
 155174	10423600	Masjid As-S'yifa' Bandar Penawar		
+155657	10423121	Surau Ar-Rahman		Tanjung Surat
+155847	10403124	Masjid Al-Mustaqim		Jln Siakap، Teluk Sengat
+156216	10421818	Masjid Jamek Al-Falah		Batu 7, Jalan Renggam، Tanjung Surat
 157851	10422059	Surau Al-Muttaqin		
+158465	10401295	Masjid Jamek Johor Lama		Kampung Johor Lama
+159562	10423517	Surau Riyadhul Jannah		PTD 16046، Pantai Timur
+160948	10415455	Masjid Jamek Felda Sungai Mas		Tanjung Surat
+161227	10425819	Surau An-Nur Kampung Nelayan Tanjung Balau		Kampung Nelayan Tanjung Balau، Pantai Timur
+161338	10416188	Masjid Jamek Felda Papan Timur		Jalan Masjid، Bandar Mas
+161711	10413791	Masjid Al A’la Bandar Mas		Lorong Permata، Tanjung Surat
+162241	10404930	Masjid Felda Air Tawar 1		Masjid Felda Air Tawar 1، Johor Lama
+162287	10405329	Masjid Felda Air Tawar 1		Masjid Felda Air Tawar 1، Johor Lama
+162305	10404639	Masjid Jamek Felda Air Tawar 1		Johor Lama
+162948	10408711	Masjid Jamek Al-Jawaheer		Air Tawar 4، Tanjung Surat
+163452	10408489	Masjid Jamek Al-Jawaheer		Air Tawar 4، Tanjung Surat
+167694	10402037	Masjid AL-Hikmah Felda Air Tawar 5		Badan Masjid dan Agama Kampung Felda Air Tawar 5، Kota Tinggi
 167761	10402277	Masjid Jamek Al-Faizin		
+170112	10410913	Masjid Jamek Al-Firdaus		Sedili Kechil
+175446	10406877	Surau Felda Bukit Waha		Jalan Jati، Sedili Kechil
+175531	10406702	Surau Al-Falah Bkt Waha		Felda bukit waha، Sedili Kechil
+175764	10407651	Masjid Jamek Spg Waha		Sedili Kechil
+175831	10407535	Masjid Jamek Felda Gugusan Waha		Jalan Ketapang، Sedili Kechil
+176748	10407724	Masjid An-Nur		Sedili Kechil
+181472	10413317	Surau Kg Belukar Durian, Sedili Kecil		Kg Belukar Durian
+184128	10414448	Masjid Jamek Al-Kausar		Sedili Kechil
+184129	10414238	Masjid Tg Sedili Kecil		Kg Tg Sedili Kecil، Sedili Kechil
+187594	10410571	Masjid Tuan Seh, Tg. Sedili		Kampung Sungai Tuan Seh, Tanjung Sedili، Sedili Besar
 190087	10405988	Masjid Jamek Kampung Gembut		Jalan Tanjung Sedili، Kota Tinggi
 192583	10410645	Masjid Jamek Ar-Raudhah		
+192671	10412112	Masjid Tuan Sheikh		Sedili Besar
+198370	10408548	Masjid Jamek Felda Tenggaroh Selatan		Jln Ikhlas، Kambau

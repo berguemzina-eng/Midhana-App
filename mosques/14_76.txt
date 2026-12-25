@@ -4,11 +4,13 @@
 1420585	7642770	Masjid E Yaseen		
 1420991	7641755	Masjid E Ayesha		
 1422120	7638516	Madina Munawara Masjid		
+1422188	7640565	بارلین مسجد Barlane Masjid		Police Control Room، Chitradurga
 1422200	7639698	Bilal Masjid		
 1422214	7639951	Sultani Jama Masjid		
 1422340	7639196	Mecca Masjid		
 1422457	7638813	Masjid E Usmaniya		
 1422588	7638535	Fatima Masjid		
+1422661	7639092	Masjid-e-Mohammedia		1st Cross Rd، Chitradurga
 1422732	7639423	Masjid-e-noor		
 1422775	7637332	Masjid-e-rizwan(r)		
 1422905	7640229	Masjid E Ghous E Azam		
@@ -23,5 +25,6 @@
 1449472	7616529	Madina Masjid		
 1451809	7633551	Masjid-E-Bilal		"Jagalur, 577528, Davangere, Karnataka, India"، Jagalur
 1452223	7634038	Jamiya Masjid		"Donnehalli, 577528, Davangere, Karnataka, India"، Davanagere
+1471590	7674738	Mubarak Masjid		SH 65، Molakalmuru
 1472535	7628974	Jamiya Masjid Ujjini		
 1499061	7645252	Madina Masjid Bandri		

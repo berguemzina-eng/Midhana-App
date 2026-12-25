@@ -14,9 +14,10 @@
 1700423	5403804			
 1700426	5469070	قرات بن علي		
 1700456	5412761			
-1700489	5406201			
+1700489	5406201	Jamia masjid Shaikh Eesa		
 1700494	5412313	مسجد		
 1700528	5401756			
+1700532	5407060	Al Muntazah Mosque		، منطقة المعتزة, Al Muntazah St، صلالة
 1700579	5407437			
 1700592	5413259			
 1700600	5413057	Al Baleed Mosque		
@@ -41,8 +42,9 @@
 1701069	5416002	Mosque Abu Bakr Al-Siddiq		
 1701082	5411791	مسجد عفيف		
 1701089	5409961	جامع عقيل		
-1701171	5407906			
-1701183	5409118			
+1701169	5409641	Sultan Qaboos Masjid		صلالة
+1701171	5407906	Sultan Qaboos Masjid		
+1701183	5409118	Masjid Habbar		
 1701190	5405898	مسجد معاذ بن جبل		
 1701198	5416337	Mosque Al-Haddad		
 1701206	5407432			Samham Street
@@ -55,27 +57,33 @@
 1701392	5408340			
 1701393	5407636			Way 34
 1701408	5401791	جامع ذو النورين		
+1701419	5410114	Qaboos Mosque , Salalah, Oman		صلالة
 1701457	5417371			
 1701508	5410530	Mosque Sheikh Ahmed bin Issa Al-Maashani		
 1701574	5408858	مسجد عمر الرواس		
 1701648	5406064			
+1701664	5408401	Sultan Qaboos Grand Mosque, Salalah		صلالة
 1701676	5411450	Mosque Al-Rawda		
 1701701	5410083	مسجد المعشني		شارع 23 يوليو
 1701702	5408317			
 1701716	5409385	جامع السلطان قابوس صلالة		شارع 23 يوليو، صلالة
 1701755	5406634			
 1701798	5407721			Way 80
+1701869	5409528	Sultan Qaboos Mosque Salalah		Al Nahda St، صلالة
 1701887	5407062			صلالة
+1701901	5409657	Sultan Quboos Grand Masjid		صلالة
 1701903	5410607	Masjid Al Zawiyah	مسجد الزاوية	شارع الزاوية صلالة الشرقية، صلالة
 1701913	5411320	Masjid-Salman al-Farsi		
 1701927	5412481	Mosque Al-Mahrah		
 1701944	5410085	مسجد أحمد بن علي		
+1701947	5411478	Sahabia Salman Farish Grand Mosque. Salalah		شارع القوف 65، صلالة
 1701948	5408161	مسجد		A'Dawha Street
 1701952	5402773	نيجد عبدالله بن علي		
 1701969	5408501	مسجد الهدى صلالة الجديدة		An Najah Street
 1701993	5407685			Way 1
 1701994	5401690	مسجد الشيخ أحمد محمد		
 1702003	5416027	مسجد الهدد		
+1702019	5405194	Sultan Qaboos Mosque Salalah		Al Nahda St، صلالة
 1702046	5407915	مسجد الهدى		
 1702078	5402302	جامع خالد بن الوليد		
 1702078	5408756			
@@ -87,10 +95,14 @@
 1702286	5410046	Sultan Qaboos Mosque		
 1702341	5415760	Mosque Al-Firdaws		
 1702395	5402197	جامع عبدالقوي اليافعي		
+1702405	5409470	Masjid Sultan Qaboos Salalah		صلالة
+1702652	5405104	Al Rahman Masjid Mosque		Al Mehan Street، صلالة
 1702901	5415878	Mosque Maryam Bint Imran		
+1703139	5405050	Mosque / Masjid abi Ayub Jamie adda'wa		New Industrial Workshop Area Salalah، صلالة
 1703502	5403057			
 1703732	5440405	Rahma Mosque	مسجد الرحمة	
 1703826	5439545	Afif Mosque		
+1703930	5438973	Aqeel Mosque		Salalah، طاقة
 1703992	5415733	مسجد فاطمه الزهراء		
 1704009	5438810	Mosque Sheikha Salma Mashani	مسجد الشيخة سلمى المعشني	
 1704025	5415239	مسجد خديجه		Way 16

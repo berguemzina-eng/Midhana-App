@@ -1,6 +1,7 @@
 2500136	9123663	Jamalganj Jame Mosque		
 2500230	9123941	Sachnabazar mosque		
 2503066	9135906	Tuker Bazar Jame Masjid		
+2503194	9166669	পালপুর শাহী জামে মসজিদ		Palpur, Dularbazar, Chhatak, Sunamganj، ছাতক
 2503789	9117640	Ramjibonpur Jame Mosque		
 2503891	9134210	Gowrarang Jame Masjid		
 2504072	9114344	Shaher Nogor Jame Mosque		
@@ -18,7 +19,9 @@
 2509752	9124009	Patari Jami Mosque		
 2509761	9118268	Borodol Notun Hati Jami Mosque		
 2509871	9105613	Mahmud pur puran Jame Mosque		
+2509884	9117976	বীরেন্দ্রনগর দক্ষিণ পাড়া বাইতুন নূর জামে মসজিদ		বীরেন্দ্রনগর, শ্রীপুর উত্তর ৩০৩০, Tahirpur، Sunamganj
 2509948	9105826	Mahbub pur Jame Mosque		
+2510061	9142311	বেলাবরহাটি জামে মসজিদ		সুনামগঞ্জ সদর উপজেলা
 2510068	9122826	Hosenpur Jami Mosque		
 2510601	9121580	KashPara Jami Mosque		
 2510723	9125342	Balijuri Noyahati Mosque		
@@ -36,6 +39,7 @@
 2511605	9122243	Firijpur Jami Mosque		
 2511735	9117530	Borodol Notun Para Kola Hati Jami Mosque		
 2512123	9122201	Mahtabpur Eidgah Ground		
+2512163	9127047	সিরাজপুর নতুন পাড়া শামীমা আরা জামে মসজিদ		সিরাজপুর নতুন পাড়া শামীমারা মসজিদ، Sunamganj
 2512204	9157643			
 2512995	9117700			
 2513357	9120444	Pagol Pur Jami Mosque		
@@ -50,4 +54,9 @@
 2518010	9118645	Koukandi Eidgha Math		
 2518430	9117841	Chaturvuz Gram ar Jami Moszid		
 2518550	9118679	Koukandi Bazar Jami Mosque		
-2558093	9187327			
+2556551	9189870	Laitumkhrah Masjid		Near Fire Brigade Ground، Shillong
+2556670	9188329	Madina Masjid		LABAN AREA، Shillong
+2556707	9187792	Madina Masjid		Eid-Gah Complex, Pine Mount School Ground, 3, near Umshyrpi College، Shillong
+2558093	9187327	Garikhana Mosque		
+2568515	9190070	Umbang Mosque		Umbang، Umsning
+2590331	9187777	Nongpoh Mosque		Umling

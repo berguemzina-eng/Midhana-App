@@ -23,6 +23,7 @@
 4000296	3280157	Çeşmebaşı Camii		
 4000300	3290480	Öner Tokcan Cami		
 4000312	3252352	Yenikent Merkez Cami		Sincan/Ankara
+4000329	3283728	Hz Musab Bin Umeyr Camii		Atapark Mahallesi, 1386. Sokak &Çambaşı caddesi . Sokak No:4، Keçiören
 4000343	3280843	Alparslan Camii		1666. Cadde
 4000364	3287784	Mareşal Fevzi Çakmak Camii		Ankara
 4000383	3284060	Beytullah Camii		340. Cadde
@@ -42,8 +43,9 @@
 4000677	3288550	Hacı Sare Tarım Cami		Keçiören/Ankara
 4000681	3264631	Hacı Satılmış Efendi Camii		
 4000693	3277770			
+4000706	3264143	Hacı Satılmış Efendi Camii		Susuz Mah. Karayatak Mevkii 63375 Ada 1 Parsel، Yenimahalle
 4000716	3287975	Turgut Reis Cami		Keçiören/Ankara
-4000719	3288970			
+4000719	3288970	TOKİ Ferit Sayici Camii		
 4000727	3262282			
 4000740	3289199	Büyük Ankara Camii Ve Külliyesi		Seyhan Caddesi، Şenyuva Mahallesi
 4000748	3284711	Yıldırım Cami		
@@ -52,7 +54,7 @@
 4000798	3279258	Karşıyaka - Ahmet Efendi Camii		
 4000801	3251909	Akşemsettin Cami		Sincan/Ankara
 4000811	3254484			
-4000817	3285127			Ankara
+4000817	3285127	İkizler Camii		Ankara
 4000818	3285747	Yeşil Dilek Cami		Keçiören/Ankara
 4000853	3290572	Abdülhamit Han Camii		Derman
 4000875	3287415	Bademlik Esentepe Camii		Keçiören/Ankara
@@ -66,14 +68,17 @@
 4001058	3286174	Ortatepe Kızlar Pınarı Camii		Keçiören/Ankara
 4001066	3284223	Gaziler Cami		Keçiören/Ankara
 4001112	3283132			
+4001167	3286658	İbadullah Camii		1110. Sokak 4، Keçiören
 4001184	3284823	Ufuktepe Birlik Cami		
-4001189	3289432			
+4001189	3289432	Necip Fazıl Kısakürek Camii		
+4001201	3253377	Akşemsettin Camii		Sincan
 4001227	3279737			
 4001234	3287897			
 4001263	3251771	Bucuk Camii		Sincan/Ankara
 4001288	3286766	Turgut Altınok Cami		Keçiören/Ankara
 4001300	3285932	Kebir Cami		Keçiören/Ankara
 4001310	3287207	Ahmet Ziyauddin Gümüşhane Hazreti Cami Ve Külliyesi		Keçiören/Ankara
+4001310	3289684	Seyyid Abdurrahim Reyhan Camii		Keçiören
 4001351	3282756	Bayram Semiz Camii		
 4001362	3233341	Hacı Süleyman Camii		
 4001413	3285685	Ufuktepe Cami		Keçiören/Ankara
@@ -82,6 +87,7 @@
 4001458	3233317	Şeyh Muhyiddin Camii		
 4001468	3285346			
 4001471	3290637			
+4001479	3231968	Ayaş Toki Camii		Ayaş
 4001493	3276046	Mescidi Aksa Camii		
 4001512	3284500	Cami		
 4001534	3233261	Ayaş Ulu Cami		
@@ -115,14 +121,16 @@
 4002555	3286092	Makam İbrahim Cami		Keçiören/Ankara
 4002559	3275276			
 4002604	3285786	Bereket Cami		Keçiören/Ankara
-4002679	3289268			
+4002679	3289268	Hz. Fatıma Camii ve Kuran Kursu		
 4002689	3288999	Plevne Camii		
+4002777	3289684	Yeni Cenab-ı Ahmet Paşa Camii		Pursaklar
 4002829	3255966	Camii		
 4002831	3230779	Süleyman Sırrı Çiftçioğlu Camii		
+4002834	3286002	Hacı Mikdat Camii		258. Sokak No:2، Keçiören
 4002898	3278545			
 4002939	3288421	Mimar Sinan Camii		
-4002990	3289423			
-4003005	3263942			
+4002990	3289423	Şehitlik Camii		
+4003005	3263942	Dempa Prof.dr. Fehmi Coşkun Camii		
 4003012	3289079	İskilipli Mehmet Atıf Hoca Camii		
 4003088	3276643			
 4003090	3291005	İmamlar Camii		
@@ -146,22 +154,26 @@
 4004047	3288788	Camii		
 4004056	3289560	Miraç Camii		
 4004064	3290609	Kasrı Şirin Camii		
+4004304	3290786	Kahramankazan Süleymaniye Camii		Kahramankazan، Pursaklar
 4004407	3289989	Pursaklar Hicret Cami		
 4004428	3276612			
 4004465	3259673			
 4004528	3290596	Yavuz Sultan Selim Camii		
-4004544	3291335			
+4004544	3291335	Yıldırım Beyazit Camii Ve Kur'an Kursu inşaatı		
 4004597	3288070			
 4004643	3284200			
 4004691	3248604			
 4004750	3290120	Seyyid Sinan Hitay Camii		Belediye Caddesi
+4004782	3287967	Ankara Pursaklar Ulucamii		Pursaklar
 4004827	3283463	Camii		
 4004863	3264342	Şevketzade Camii		
 4005031	3289597	Tebessüm Cami		Helvacı Sokak
+4005074	3285085	Bağlum Uluharman Hayri Baba Camii		Cami sokak no:3، Keçiören
 4005110	3284308	Camii		
 4005113	3284307	Bağlum Merkez Camii		
 4005119	3269978			
 4005333	3295306			
+4005357	3263133	Eski Selçuklu Camii		Içi، Kahramankazan
 4005548	3263099			
 4005744	3237866	Başayaş Mah. Camii		Ankara
 4005808	3283995			
@@ -172,7 +184,7 @@
 4006560	3216195			
 4006587	3283711			
 4006635	3298177			
-4006650	3297311			
+4006650	3297311	Pursaklar Müftülüğü Altınova Mevlana Camii		
 4006701	3249190			
 4006741	3289398	Alacaören Yeni Camii		
 4006742	3291809			
@@ -193,9 +205,10 @@
 4008124	3248692			
 4008268	3296298	Otonomi Camii		
 4008411	3292752	Bilal-i Habeşi Camii		
+4008492	3258629	TUSAŞ Camii		Sincan
 4008593	3293077	Rahman Camii		
 4008610	3211725			
-4008706	3298103			
+4008706	3298103	Saracalar Mah. Hisar Camii		
 4009910	3299784			
 4009916	3292866			
 4009935	3259891			
@@ -208,8 +221,10 @@
 4011256	3234697			
 4011299	3225811			
 4011317	3205483			
+4011403	3299019	Ankara Koca Tepe Camii		ankara، Akyurt
 4011432	3291049			
 4011495	3297819			
+4011586	3299433	Ankara Koca Tepe Camii		ankara، Akyurt
 4011590	3286630			
 4011848	3297311			
 4012063	3265543	Orhaniye Mahallesi Bağlariçi Camii		
@@ -249,6 +264,7 @@
 4017392	3276847			
 4017470	3206782			
 4017950	3267432	Kumpınar Mahallesi Camii		
+4018066	3266016	Toki Camii		Kahramankazan
 4018331	3266247	Yazıbeyli Camii		
 4018353	3234212	Çukurören Fatih Camii		
 4018372	3224696			
@@ -273,19 +289,22 @@
 4020843	3288661			
 4020866	3224331	Emirler Mahallesi Cami		
 4020977	3224146	Aşağı Mahallesi Tevhid Cami		
-4021022	3224356			
+4021022	3224356	güdül Hacı Ali Tiryaki çarşı camii		
 4021085	3272344			
 4021334	3268199	Osmaniye Camii		
 4021394	3276844			
+4021591	3268329	Ucari Mahallesi Camii		ankara kazan ucarı mahallesi، Kahramankazan
 4021608	3271143			
 4021646	3267491	Gaziler Camii		
 4021653	3278207			
+4021679	3268577	Gaziler Camii		Kahramankazan
 4022252	3250756			
 4022371	3279648			
 4022599	3298265	Ağılcık Camii		
 4022689	3290982			
 4022740	3226263	Kamanlar Köyü Cami		
 4022786	3264606			
+4022954	3268617	Kahramankazan Fatih Mahallesi Camii		Kahramankazan
 4022969	3273819			
 4023009	3268512	Fatih Camii		
 4023095	3296024			
@@ -467,7 +486,7 @@
 4058242	3290880			
 4059066	3265983			
 4059081	3289702	Semer Merkez Camii		
-4059645	3298901			
+4059645	3298901	Dodurga Beldesi Yeni Camii		
 4059886	3289051	Ortaköy Camii		
 4059980	3264364			
 4060004	3245352			
@@ -513,6 +532,7 @@
 4069255	3225589			
 4069377	3205394	Yukarı Sayık Köyü Camii		Bolu
 4069400	3200282			
+4069463	3209506	Dörtdivan Süleler Köyü Camii		Süleler Köyü Camii، Dörtdivan
 4069627	3225280			
 4069644	3209479	Süleler Köyü Camii		Bolu
 4069802	3229768			
@@ -628,7 +648,7 @@
 4079756	3221249			
 4079820	3220659			
 4079851	3220017			
-4079896	3219694			
+4079896	3219694	Aşağı Tekke Camii Ve Şeyh Halil Efendi Türbesi		
 4079936	3221723			
 4079956	3218971	Fatih Cami		
 4080024	3207236			
@@ -637,14 +657,15 @@
 4080121	3219885	Yeni Cami		
 4080135	3206506			
 4080137	3247553			
-4080197	3219563			
+4080197	3219563	Cihangir Mosque		
+4080218	3220066	Yukarı Tekke Camii Gerede		Gerede
 4080300	3220296			
 4080307	3220747			
 4080321	3252314			
 4080603	3236202			
 4080661	3229378			
 4080662	3227290			
-4080668	3289305			
+4080668	3289305	Badali Camii		
 4080686	3287690			
 4080696	3281613			
 4080712	3238553			
@@ -655,11 +676,13 @@
 4080880	3239569			
 4080938	3233156			
 4080966	3232313			
-4081186	3289357			
+4080982	3289307	Burhaniye Camii		Abdulkadir Aydemir Cd. No:10، Çerkeş
+4081186	3289357	Çerkeş Çarşı Camii		
 4081224	3240094			
 4081270	3288492			
 4081302	3236560			
 4081304	3289584			
+4081312	3289097	Çerkeş Merkez Zeyneloğlu Camii		Çerkeş
 4081353	3225764			
 4081358	3203974			
 4081392	3289411	Pir-i Sanî Camii		
@@ -671,10 +694,12 @@
 4081848	3290319			
 4081947	3289388			
 4082038	3200362			
+4082138	3249278	Gerede Macarlar Köyü Merkez Camii		
 4082138	3249426			
 4082345	3284601	Aytaç Camii		
 4082464	3250362			
 4083465	3242575			
+4083648	3241530	Halil Ibrahim Camii		Bolu Samsun Yolu، Gerede
 4083755	3283707			
 4084796	3260281			
 4084957	3290224			
@@ -702,6 +727,7 @@
 4093595	3207196			
 4093877	3208217			
 4093890	3252426			
+4093894	3207197	Türkbeyli Divan Camii		Sadık Uğur Cad No:21، Mengen
 4093929	3251739	Bahçepınar Camii		
 4093946	3253332			
 4093954	3206671			

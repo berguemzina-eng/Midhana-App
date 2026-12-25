@@ -1,34 +1,128 @@
+1900325	7311643	Masjid Darul Aman		Sector 4, New، Panvel
+1900349	7394261	Sunni Jama Masjid		Peth، Ambegaon
+1901331	7303450	Shabazz gav masjid		84, Bacchumiya Dhuru Marg, Sector 19, Bacchumiya Dhuru Marg، Navi Mumbai
 1901430	7302312	Temporary Temple		
 1901491	7302190	Masjid		
+1901584	7303540	Sunni Jama Masjid		Herab Sadahn, Pambrij Road، Navi Mumbai
 1901614	7302222	Iqra the Truth Masjid		
 1901615	7302221	The Mosque		
 1902630	7301233	Seawood Dargah & Sunni Masjid		
 1903363	7310376	Masjid-E-Suffa		Sector 6E، Kalamboli
 1903468	7302050	Jama Masjid Nerul		
+1903685	7331053	Jamia Masjid		Karjat Sub-District
 1904625	7307646			
+1906799	7308945	Taloja Jama Masjid		Taloje Panchanand, Sector 40, Taloja، Navi Mumbai
+1907963	7301992	Masjid E Bilal		Turbhe Station (E, Thane - Belapur Rd، Navi Mumbai
+1909604	7301345	Sunni Shafai Jama Masjid		PLOT NO.- 88, 126, Khairane Village Rd، Navi Mumbai
+1909731	7301410	Fakkih Masjid		Navi Mumbai
+1911049	7306642	Dahisar Masjid		Panvel Sub-District
 1911060	7317022	2nd Dargah		
 1911231	7316918	Haji Bakhtawar Shah Baba		
 1911301	7317598	Meer Sultan Shah Baba		
+1911347	7300685	Ghansoli Sunni Masjid and Dargah Shareef		434, Santoshi Mata Mandir Marg, opposite Ghansoli Dargah Road، Navi Mumbai
 1911648	7317665	Haji Malang Baba Dargah		
 1912255	7320042	Paach Peer Sarkar		
+1912273	7305420	Sunni Subhani Raza Masjid		Gate No 1, Ghausiya Market, Vil Pimpri Dahisar Mori, Mumbra Panvel Road, Nationa
+1914093	7304935	Sunni Masjid		Daighar Gaon، Thane
+1914491	7304866	Jama Masjid Mumbra		Thane
+1914692	7300282	Faizane Raza Masjid		Navi Mumbai
+1915337	7303581	Masjid E Tawheed		Ruby C, Basement, Dosti Planet North, Shill Phata، Thane
+1915366	7303174	Masjid Al Ahad		Bholenath Nagar St، Thane
+1915485	7326670	Jama Masjid		Badlapur Gaon، Ambarnath Sub-District
+1915920	7302497	Masjid E Fatima		Thane
 1916200	7324085	Jamma Masjid		
+1916412	7302252	Al Jamiya Islamiya-Masjid		Thane
+1916414	7302446	Khwaja Fakruddin Shah Masjid		Thane
+1916491	7302881	Sunni Gausiya Masjid		Opp Kausa Talao، Thane
+1916520	7302968	Masjid Darussalam		Shimla Park, f b, Talaopali Rd, near me talab، Thane
+1916628	7302697	Kausa Jama Masjid		Shop No 1، Thane
+1916658	7303009	Masjid Ali Darul Aman Trust		Falah Complex، Thane
+1916710	7302329	Maqsood Nagar Masjid		Maqsood nagar, Almas colony, 21, Mumbai - Pune Rd، Thane
+1916714	7302848	Irani Masjid Dahisar		Irani Masjid Dahisar(New Mumbai)، Thane
+1916835	7302760	Umar Masjid		Thane
+1917006	7302558	Tanwar Nagar Masjid		Tanwar Nagar Rd، Thane
+1917051	7302676	Masjid wa Madarsa Faiz-e-Aam		CHAND NAGAR, DAULAT NAGAR OPP MMAR COMPLEX KALDHARI BUILDING، Thane
+1917257	7302301	Darul falah masjid		Accord Complex, opposite City Light Co-op Hsg Society Ltd Bld - 3، Thane
+1917289	7302676	Masjid E Tag Wallah		Thane
+1917341	7302565	Raza Masjid		Mufti Azam Hind Chowk, Sharifa Rd، Thane
+1917354	7302244	Rehmania Masjid		Thane
 1917403	7302019	Baba Fakhruddin Shah Dargah		Mumbra
+1917411	7302386	Masjid E Taiba		Shaheed Veer Abdul Hamid Marg، Thane
+1917528	7302401	Masjid e Arqam		15, Mumbai - Pune Rd، Thane
+1917619	7302229	Masjid Aziz-e-Haque		Shivaji Nagar New Gauripada Sonaji Nagar، Thane
+1917949	7302217	Masjid E Gausia		Indra Housing Society, Sanjay Nagar, Mumbra، Thane
+1918439	7302298	Mumbra Burhani Masjid		Thane
+1918457	7302046	Masjid Wa Madras-e-Suffa		Thane
+1918801	7302333	Rahmah Masjid Wa Madrasa		near St.John School، Thane
+1918886	7302195	Noorani Masjid		Shailesh Nagar, Mumbra، Thane
+1918982	7302254	Mumbra Jama Masjid		Thane
+1919250	7302207	Masjid E Ammar		B/101، Thane
 1920575	7353176	Jama Masjid		
 1920701	7387496	Shia Mosque		Sayyed Wada، Junnar
 1920762	7319656	Raza Jama Masjid		Kalyan Badlapur Road، Ambarnath
+1920937	7319920	Jaama Masjid		JAAMA MASJID, khuntovli road، Ambarnath
+1920938	7387732	Kagdiwada Mosque		Junnar
+1921335	7319059	Madina Masjid		Kailash Nagar، Ambarnath
+1922361	7312058	Sunni Nuri Jama Masjid		Dombivali، Dombivli
 1923375	7312251	Inaam masjid		Kalyan
 1923411	7311739	Madina Tabligi Masjid		
+1923875	7311768	Bismillah Sunni Masjid Madrasa		Kalyan Bypass، Kalyan
+1923970	7311767	Darul Falah Masjid		Reti Bunder, Kalyan Reti Bunder Rd، Kalyan
+1923982	7312272	Memon Masjid		Vithalwadi، Kalyan
+1924151	7314676	Sunni Jama Masjid		Kalyan Murbad Road, Kalyan West، Kalyan
+1924176	7312020	Kot Bahr Masjid		Laxman Narayan Jadhav Road، Kalyan
+1924206	7312545	Akbari Masjid		1, BazarPeth Rd, near Rajendra krupa bld، Kalyan
+1924344	7312079	Jama Masjid		Bunder Rd، Kalyan
+1924390	7311866	Namak Bunder Masjid		मीठ बंदर, Namak Bunder, Abdul Latif Moulvi Rd، Kalyan
 1924416	7313000	Kali Masjid		
+1924444	7315940	Ashrafi Masjid		Ambadai Road، Ulhasnagar
 1924651	7313290	Makbara Masjid		
+1925257	7339042	Masjid E Muhammad		Khadakban Wada، Murbad
+1928560	7307147	Nagina Masjid		Kalyan - Bhiwandi Rd، Bhiwandi
+1928601	7304936	Vithal Nagar Badi Masjid		Vithal Nagar Bhandari Compound Narpoli، Bhiwandi
+1928806	7306929	Madina Masjid		Kalyan Rd, Madina Masjid Rd، Bhiwandi
+1928824	7307105	Miskat Masjid		Gaibi، Bhiwandi
+1928886	7305358	Nasirabad Masjid		Shahnawaz Siddiqui، Bhiwandi
+1929029	7305101	Sunni Jama Masjid Roshan Baug		Roushan Baugh, near Mohammad Ali Johar Chowk، Bhiwandi
+1929296	7307950	Taiba Masjid		Bhiwandi
+1929303	7304508	Sunni Hanfi Shan-E-Auliya Masjid		HAFIZ NAGAR NR ALFALAH MEDICAL 421302، Bhiwandi
+1929334	7305076	Asma Masjid		Gouri Pada، Bhiwandi
 1929406	7304771	Divan Shah Dargah		
+1929429	7304494	Sunni Hanfi Masjid Gulshan-E-Taiba		Dargah Rd، Bhiwandi
+1929452	7304890	Fatra Wali Masjid		Bhiwandi
+1929491	7305397	Sunni Hanfi Murshad Masjid		Bhiwandi
+1929545	7305812	Huda Masjid		Bhiwandi
+1929606	7304778	Qadim Masjid		Hafiz Nagar Road، Bhiwandi
+1929612	7307154	Auliya Masjid		Maulana Abdul Kalam Azad Road، Bhiwandi
+1929755	7307075	Noorani Masjid		Bhiwandi
+1929960	7305726	Sunni Islamabad Masjid		Bangal Pura Rd، Bhiwandi
+1929966	7305323	Ahle Hadis Jama Masjid		1, Wani Ali Rd، Bhiwandi
+1929972	7305441	Hindustani Masjid		Wani Ali Road, Wani Ali، Bhiwandi
+1929980	7306120	Sunni Jama Masjid Koter Gate		Bhiwandi
+1930041	7305130	Nai Masjid		Tandel Mohalla, Nai Masjid، Bhiwandi
+1930110	7305534	Sunni Shafi Moti Masjid		Sunni Shafi, Moti Masjid، Bhiwandi
+1930117	7305175	Momin Masjid		Tandel Mohalla، Bhiwandi
+1930199	7305235	Dogarkar Masjid		Mandaar Mohalla، Bhiwandi
+1930303	7307386	Hasan Abad Masjid		Bhiwandi
+1930319	7306168	Mehboob E Subhaani Masjid		Bhiwandi
+1930454	7306513	Bagh E Firdau Masjid		Bhiwandi
+1930565	7307226	Tayyab Masjid		Tayyab Masjid Rd، Bhiwandi
+1930804	7307749	Momin Masjid		Bhiwandi
+1930820	7306474	Sunni Jama Masjid		Vanjar Pattinaka Road، Bhiwandi
+1930843	7306280	Sunni Raza Jama Masjid		Nashik Road، Bhiwandi
+1930901	7304995	Imdadiya Masjid		Imdadiya Masjid, Kranti Nagar, Ahmad Nagar Road, 637, Khadipar Rd, बगल में Imdad
+1931174	7306599	Moin Masjid		Barkiya Compound,Nadi Naka، Bhiwandi
+1933466	7320822	Jama Masjid		Raye، Kalyan
 1935141	7348145	Muslim Masjid		
 1953172	7334218	Peer Gaibansha Baba		
 1958512	7338523	Hajrat Peer Dawal sha Baba Dargah khardi		Khardi، Khardi
 1958606	7338690	Jamma suuni Mazzid khardi		Khardi market، khardi
 1958672	7338392			
 1958813	7338352	Khardi Jama Masjid		
+1969411	7357011	Jumma Masjid-Igatpuri		Igatpuri
 1969558	7355977	Kokni Masjid		
 1969712	7356112	"Arab Masjid, Igatpuri"		
+1971779	7363003	Muslim Masjid Ghoti		Igatpuri
 1990266	7382900	Sunni Jama Masjid		
 1990657	7383159			
 1993139	7352923			
@@ -36,4 +130,11 @@
 1994803	7384357	Hazrat Saiyyad Madarshah Wali Baba Dargah Sharif हजरत सैय्यद मदरशाह वाली बाबा दर		
 1994847	7384459	Imam Ahmad Raza Masjid		
 1994893	7384424	Shadwal Shah Baba Dargah		
+1997301	7376901	Firdous Masjid		Firdous Colony, Lekha Nagar, Bypass Road, Cidco Chowpatty، Nashik
+1997520	7379583	Masjid e Hasan		Nashik
+1998488	7379592	Imam Ahmad Raza Masjid امام احمد رضا مسجد		Aakangsha Apartment، Nashik
+1999453	7380093	Qutbi Masjid		Nashik
+1999624	7379191	Jahangir Masjid		Nashik
+1999823	7379541	Ajmeri Masjid		22، Nashik
+1999952	7378894	Khadkali Masjid		Bhadrakali, Doodh Bazar، Nashik
 1999981	7379163	Dargah Hazrat Peer Syed Sadiq Shah		

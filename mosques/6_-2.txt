@@ -1,20 +1,30 @@
 616593	-170986			
+617794	-164899	Obuasi Central Mosque		Obuasi
+620131	-166715	Obuasi Central Mosque		Obuasi
 620243	-166894			
 620390	-167052	Obuasi Central Mosque		
+662022	-121285	Konongo Central Zongo Mosque		Konongo
 662190	-122354			
-665406	-161352			
+665406	-161352	Kaase-Nhyiaeso Mosque		
+665794	-161757	Masjid An-Nasir		Masjid An-Nasir, Old Tafo.، Kumasi
 666062	-181711			
 666582	-151339			
 666686	-108364	Adomfe mosque		
 668241	-157124	KNUST Islamic Center		Chapel Link
 668442	-161144	Ahmadiyya Mosque		Akwawu Avenue
 668579	-159171			
+668784	-162246	Mempe Asem Central mosque -Jamiul Ikhlaas		Holy Sprit Church(Mama Asore)، Kumasi
+668919	-159314	Ahmadiyya Mosque		Asafo، Kumasi
 669484	-162814	4 Garrison Military Central Mosque		
+669595	-159436	Tofic Mosque Ablution Aboabo No 2		Kumasi
 669783	-168396	Opoku Ware Mosque		
 669833	-160956			
-669949	-161638			
+669949	-161638	Imaam Lamin Mosque		
 669972	-161055	Kumasi Central Mosque		Kumasi
+669996	-159680	Masjid Nurul Islam		Asokore Mampong
+669998	-159385	Akurem Central Mosque		Asokore Mampong
 670061	-159857	Alhaji Naira Mosque		
+670108	-160901	مسجدخلفاءالرّاشدين..Yusifiya Masjid		Asawasi Housing Estate, Asokore Mampong, Ghana، Kumasi
 670127	-159459			
 670135	-159977			
 670183	-161512	Naira Power		
@@ -23,6 +33,8 @@
 671319	-164163	Gmm Mosque		
 671428	-163981			
 672188	-164919			
+672674	-157610	Masjid al-Furqaan Sepe		Afoagya Street، Kumasi
+673370	-158361	Masjid-ul Abu Bakr - Ahlussunnah_Buokrom		Buokrom Zongo-Kumasi (Ghana)، Kumasi
 675789	-159693			
 679735	-164636			
 681296	-164869			

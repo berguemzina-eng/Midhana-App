@@ -1,6 +1,6 @@
 4000569	2699104			
 4001255	2687520			
-4001315	2633357			
+4001315	2633357	Erenköy İntepe Camii		
 4002109	2641822			
 4002392	2696211			
 4003241	2691474			
@@ -19,21 +19,21 @@
 4006500	2687392			
 4007458	2676090			
 4007929	2694441			
-4007948	2636952			
+4007948	2636952	Sehit Hasan Mevsuf Camii		
 4008425	2642013	Cami		
 4008585	2645388	Cami		
 4008871	2699142			
 4009003	2654159			
 4009006	2698420			
 4009369	2622584	Alçıtepe Köyü Cami		
-4009455	2639958			
+4009455	2639958	Bademlik Camii		
 4009464	2639511			
 4009489	2651220			
 4009743	2622639	Tarihe Saygı Camii		
 4010055	2639173	Cami		
 4010103	2639827	Cami		
 4010395	2640980	Cami		
-4010905	2640668			
+4010905	2640668	Necdet Terzioğlu Camii		
 4011011	2664393			
 4011020	2640952	Hatime Ana Ulu Camii		
 4011148	2641775	Turan Mildon Camii		Çanakkale
@@ -41,10 +41,13 @@
 4012488	2641475			
 4012531	2642098	Tacettin Aslan Camii		
 4012761	2629097	Behramlı Köyü Camii		
+4013354	2640872	Merkez Orta Camii		Çanakkale
 4013360	2647957			
+4013558	2641148	Barbaros Hayrettin Pasa Mosque		İsmail Hakkı Bey Sk. 1-1، Çanakkale
 4013795	2640512	Cami		
 4013984	2641814	dumlupınar camii		
 4014014	2649909			
+4014134	2637490	Kilitbahir Fatih Camii		Kilitbahir Köyü، Eceabat
 4014197	2641269	Anafartalar Cami		Çanakkale
 4014215	2648341			
 4014262	2640488			
@@ -57,14 +60,20 @@
 4014668	2639927	Fatih Camii		
 4014736	2642689	Hüseyin Özcan Cami		Çankkale
 4014742	2637670	Cahidi Sultan Türbesi		
+4014754	2637887	Kilitbahir Fatih Camii		Kilitbahir Köyü، Eceabat
 4014783	2642076	Mecidiye Cami		Çankkale
+4014858	2640448	Kilitbahir Cahidi Sultan Camii nde		Eceabat
 4014860	2641567	Orta Cami		Çanakkale
 4014862	2640057	Yalı Camii		
 4014904	2637956	Tabib Hasan Paşa Camii		
+4014906	2640234	Moscheea Selimiye Din Edirne		Çanakkale
+4014977	2637838	Kilitbahir Tabib Hasan Paşa Camii		Eceabat
 4015211	2641208	18 Mart Camii		Eczacı Rıfat Günvar Sokak، Çanakkale
 4015382	2641593	Kocatepe Cami		Çanakkale
 4015663	2641002	Necip Paşa Cami		Çanakkale
 4015985	2641575	Şehitler Cami		Çanakkale
+4016158	2642908	Kınalı Kuzular Camii		Ahmet Piriştina Cd.، Çanakkale
+4016319	2692202	Ahmetler köyü camii		Biga
 4016532	2641375	Seyit Onbaşı Cami		Çanakkale
 4016610	2642039	Yahya Çavuş Camii		
 4016882	2687499			
@@ -82,7 +91,7 @@
 4021303	2666269			
 4023106	2632618	Kocadere Köyü Camii		
 4023166	2697522			
-4023467	2660862			
+4023467	2660862	Umurbey Hüdavendigar Camii		
 4023609	2636030	Bigalı Köyü Camii		
 4023613	2687023			
 4024896	2678596	Karaömerler Köyü Camii		
@@ -92,13 +101,14 @@
 4028136	2660807			
 4028323	2684009	Çamyurt Köyü Camii		
 4028910	2639570	Kumköy Camii		Çanakkale
-4029225	2662208			
+4029225	2662208	Suluca Köyü Camii		
 4029721	2668224			
+4030175	2668025	Kocaveli Köyü Yeni Camii -Lapseki/Canakkale-		Kocaveli Köyü، Lâpseki
 4030674	2699331			
 4032537	2665948			
 4034039	2667816			
 4034153	2668747			
-4034396	2668565			
+4034396	2668565	Gazi Süleyman Paşa camii		
 4034423	2659990	Sütlüce Camii		Çanakkale
 4034430	2667955			
 4034649	2668247			
@@ -107,7 +117,7 @@
 4036062	2684496			
 4036175	2669528	Cami		
 4036912	2658327	Cevizli Camii		Çanakkale
-4037495	2671586			
+4037495	2671586	Gazi Yakup Bey Camii		
 4037890	2682173			
 4038106	2677814			
 4039450	2679155			
@@ -124,6 +134,7 @@
 4042108	2667669	Hamzaköy Camii		
 4043475	2654843	Fındıklı Camii		Çanakkale
 4049496	2668582	Güneyli Köyü Cami		
+4049625	2668830	Güneyli Köyü Camii		Gelibolu
 4050414	2669578	Camii		
 4051189	2678882	Demirtepe Camii		Çanakkale
 4051434	2675554	Gazi Süleyman Paşa Camii		Çanakkale
@@ -133,12 +144,13 @@
 4058754	2698368	Kızılcaterzi Mahallesi Emine - Metin Akkaş Mescidi		
 4060233	2688310	Kavakköy Camii		
 4060245	2688373	Kavakköy Belediyesi Yukarı Mahallesi Camii		
+4060543	2623423	Vakıf Köy Camii		Vakıf Köyü، Enez
 4060605	2688536	Kavakköy Belediyesi Aşağı Mahallesi Cami		
-4062173	2646537			
+4062173	2646537	Erikli Sahili Merkez Camii		
 4062268	2616802	Gülçavuş Köyü Camii		
 4062538	2615439	Sultaniçe Köyü Camii		
 4062747	2629736	Atatürk Camii		
-4064179	2653820			
+4064179	2653820	Mecidiye Fatma Hatun Camii		
 4064196	2625682			
 4064577	2699971			
 4064744	2618157			
@@ -167,7 +179,8 @@
 4071631	2630961			
 4071850	2640400	Akhoca Köy Camii		
 4071880	2657471	Dişbudak Köy Camii		
-4072521	2608261			
+4072364	2608159	Enez Hagia Sophia Mosque		Enez
+4072521	2608261	Enez Merkez camii		
 4073164	2643281	Orhaniye Köyü Camii		
 4074670	2660356			
 4075934	2674472	Mahmutköy Köy Camii		
@@ -192,6 +205,7 @@
 4081703	2684106	Deveci Mahallesi Camii		
 4082608	2691790	Gözsüz Mahallesi Camii		
 4083204	2629466	Yenikarpuzlu Köyü Camii		
+4084017	2664827	Edirne Selimiye Camii		Keşan
 4084058	2665132	Ensaray Camii		
 4084091	2644071	Aliçopehlivan Köy Camii		
 4084351	2662492	Saray Avluları Camii		
@@ -200,10 +214,12 @@
 4084823	2663348	Yukarı Zaferiye Camii		Cumhuriyet Caddesi، Edirne
 4084836	2663025			
 4084951	2649071	Akçeşme Köy Camii		
+4085186	2663214	İki şerefeli çarşı merkez camii		Keşan، Keşan
 4085346	2663718			
 4085444	2662843	Hersekzade Ahmed Paşa Camii		Keşan
 4085453	2665741			
 4085461	2664433	Hacı Mümine Özkaya Cami		Gökçe Sokak، Edirne
+4085491	2662963	Büyük Camii Mahallesi		buyuk cami mah.، Keşan
 4085555	2663290	İki Minareli Çarşı Cami		
 4085734	2669535			
 4085824	2683285	Kadıköy Mahallesi Camii		
@@ -217,6 +233,7 @@
 4087417	2668485	Yenimuhacir Beldesi Toki Cami		
 4087450	2674100	Danişment Mahallesi Camii		
 4087460	2696432	Çavuşköy Mahallesi Mezarlığı		
+4087462	2668210	Toki Camii		Keşan
 4088481	2692571	Aydın -Sanayi Camii		
 4088645	2689717	Kocaağlar Camii		
 4088707	2689106			
@@ -227,6 +244,7 @@
 4089173	2690174	Hacerzade İbrahim Bey Camii		
 4089272	2690380	Gazi Ömer Bey Camii		
 4089333	2689608	Zülfikarağa Camii		
+4089460	2690339	Malkara Çarşı Camii		Malkara
 4089538	2690969			
 4089560	2690205	Cumhuriyet Camii		
 4089695	2690627	Bademlik Camii		
@@ -236,15 +254,16 @@
 4090420	2682305	Ahmetpaşa Mahallesi Camii		
 4090784	2694529	İshakça Mahallesi Camii		
 4091001	2680457	Yaylaköy Mahallesi Camii		
-4091327	2637775			
+4091327	2637775	Rabia Kadıoğlu Camii		
 4091364	2638228	Gökçetepe Cami		
 4091374	2646097	Hıdırköy Camii		
 4091948	2637106			
 4092180	2638330	Alaca Mustafa Paşa Camii		
 4092222	2692811			
 4092327	2692536			
-4092782	2639191			
-4092959	2657222			
+4092571	2657583	Keşan Beğendik Toki Camii		Keşan Beğendik Toki Camii، Keşan
+4092782	2639191	Ipsala Abdiağa Camii		
+4092959	2657222	Beğendik Kemal Paşa Camii		
 4093178	2657469			
 4093500	2682144			
 4093912	2671312	Küçük Doğanca Köy Camii		
@@ -263,6 +282,7 @@
 4098068	2655015			
 4098481	2638184	Sarıcali Köyü Camii		
 4098566	2664088			
+4099540	2666617	Edirne Selimiye Camii		
 4099570	2684929	Pirinççeşme Mahallesi Camii		
 4099729	2679481	Hemit Köy Camii		
 4099789	2666268			

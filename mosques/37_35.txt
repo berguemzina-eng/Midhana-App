@@ -10,11 +10,15 @@
 3700212	3531675	Hacı Ahmet Özal Türkay Camii		Atatürk Caddesi، Adana
 3700225	3523277	Afetevleri Cami		Adana
 3700289	3537791	İhlas Camii		Adana
+3700324	3526285	Hacı Cumali Öztürk Camii		49047. Sk. 12-1، Seyhan
+3700340	3530470	Fevzi Cakmak Mosque		57118. Sk. 54-1، Seyhan
 3700397	3523765	Şehit Duran Keskin Camii		Adana
 3700400	3536687	Yüreğir Merkez Camii		Adana
 3700431	3528862	Hacı Ali Kalakoğlu Camii		Adana
 3700484	3537179	Aydınlar Camii		Adana
 3700491	3529377	Müminler Camii		Adana
+3700521	3535759	Esadiye Camii		Serinevler Mh.، Adana
+3700537	3535972	Serinevler Camii		Serinevler mah 3867 sok، Yüreğir
 3700596	3592611	Erenler Camii		
 3700673	3538222	Hz. Enes Camii		Adana
 3700710	3529863	Hilal Camii		Adana
@@ -41,6 +45,7 @@
 3701164	3538028	Aksa Camii		Adana
 3701167	3532287	Veysel Karani Camii		Adana
 3701209	3538681	Türkmenoğlu Camii		Adana
+3701243	3527493	Adana Eyüp Sultan Camii		Seyhan
 3701287	3529835	Doğrular Camii		Adana
 3701327	3531046	Sandıklı		Adana
 3701352	3536649	Erenler Camii		Adana
@@ -75,6 +80,7 @@
 3702225	3536531	Bilal-i Habeşi Camii		Adana
 3702227	3533530	Baraj Camii		
 3702235	3539734	Eyüp Ensari Cami		
+3702240	3536399	Serinevler Camii		Serinevler mah 3867 sok، Yüreğir
 3702415	3529022	Pınar Camii		74005. Sokak، Adana
 3702423	3527721	Kuba Camii		Adana
 3702436	3527757	Hacı Ali Hıradağı Camii		Adana
@@ -88,11 +94,13 @@
 3702613	3529946	Şahin Erdem Camii		Adana
 3702642	3583999	Hatice Bilici Cami		
 3702666	3524029	İhvan Camii		
+3702671	3581903	Selimiye Camii		Ceyhan
 3702696	3540055	Hacı Yusuf Palalı Camii		Adana
 3702714	3596478	Mahallesi Camii		Adana
 3702724	3540775	Yıldırım Beyazıt Camii		Adana
 3702755	3582986	Süleymaniye Camii		206. Sokak، Adana
 3702799	3529586	Yunus Emre Camii		Adana
+3702848	3539357	Uğurlu Acar Camii		Sarıçam
 3702850	3581298	Abdülkadir Ağa Camii		Elektrikçiler Caddesi
 3702879	3531327			
 3702893	3535740	DSİ TOKİ Cami		
@@ -172,6 +180,7 @@
 3704988	3542386	Beyceli Mahallesi Merkez Camii		Adana
 3705021	3556298	Cihadiye Mahallesi Camii		Adana
 3705036	3583871	Serintepe Camii		430. Sokak، Adana
+3705055	3526144	Merkez Camii		Çukurova
 3705093	3541711	Sofulu Camii		2748. Sokak، Adana
 3705104	3518402	Karahan Toki Camii		
 3705154	3520767	Kabasakal Mezarlığı Camii		Kabasakal Mezalığı، Adana
@@ -189,6 +198,7 @@
 3705887	3542110	Boynuyoğun Mahallesi Camii		Adana
 3705929	3529538	Karslılar Mahallesi Camii		Adana
 3705930	3505849	Tepeçaylak Mahallesi Camii		Mersin
+3705995	3536404	Balcalı Kampüs Camii		Sarıçam
 3705998	3548543	Toki Fatih Camii		4023. Sokak، Adana
 3706055	3536518	Çukurova Üniversitesi 57. Alay Şehitleri Camii		
 3706381	3539759	Toki Ahmet Yesevi Camii		Adana
@@ -236,6 +246,7 @@
 3713855	3526828	Örcün Mahallesi Camii		Adana
 3713914	3584612	Adapınar Mahallesi Cami		Adana
 3714357	3566524	Soysalı Mahallesi Camii		Adana
+3714525	3566295	Soysalı Köyü Camii-Ceyhan/Adana		Soysallı Köyü، Soysalı
 3714929	3570648	Tumluköy Cami		
 3714938	3555808	Gökbuket Mahallesi Camii		Adana
 3715389	3540973	Hocalı Mahallesi Camii		Adana
@@ -305,6 +316,7 @@
 3725681	3506345	Çiftlik Cami		
 3725727	3566226	Çarşı Camii		Atatürk Caddesi، Adana
 3725804	3505832	Karaisalı Merkez Cami		
+3725842	3566546	İmamoğlu Yeni Camii		İmamoğlu
 3725877	3539863	Tatık Mahallesi Camii		Adana
 3725929	3566957	Tuna Mahallesi Camii		260. Sokak، Mersin
 3725998	3506413	Fabrikalar Cami		
@@ -367,6 +379,7 @@
 3740965	3559621	Faydalı Mahallesi Aydınlar Camii		Adana
 3741060	3575045	Tufanlı Mahallesi Camii		Adana
 3741510	3523592	Karmış Mezrası Cami		
+3741541	3503781	Kızıldağ Merkez Camii		Karaisalı
 3741977	3521115	Tabanlı Mahallesi Cami		
 3742028	3507470	Çukur Mahallesi Kocaoluk Yayla Cami		Adana
 3742298	3544348	Eğner Mahallesi Camii		Adana
@@ -414,6 +427,7 @@
 3745875	3579072	Şehit Abdurrahman Bulut Cami		
 3746026	3581333	Hoca Ahmet Yesevi		Memur Sokak، Adana
 3746091	3582227	Yusuf Baysal Camii		Adana
+3746429	3583181	Feyyaz GÜRalp Camİİ		Şimşek Sk.، Kozan
 3746459	3573608	Çandık Mahallesi Camii		Çandık Sokak، Adana
 3746610	3582208	Zafer Cami		
 3746713	3581042	Emine Ali Okuducu Camii		Adana

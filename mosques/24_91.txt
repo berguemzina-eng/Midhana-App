@@ -2,7 +2,9 @@
 2400266	9110690	হরিনাদী পুর্বপাড়া বায়তুল ফালাহ জামে মসজিদ		Horinadi، Brahmanbaria
 2400386	9110587	হরিনাদি জামে মসজিদ		Horinadi، Brahmanbaria
 2401752	9100984	Jehadi Jame Masque		
+2402830	9100327	জামালপুর জামে মসজিদ		Jamalpur, Champaknagar, Bijoynagar، ব্রাহ্মনবাড়িয়া
 2403580	9100802	Jamia Islamia Madinatul Uloom Masjid		"Dhaka - Sylhet Hwy, Ashuganj"
+2403716	9100753	মাধুর পাড়া জামে মসজিদ		আড়াইসিধা، ব্রাহ্মনবাড়িয়া
 2403835	9100165	"রেলওয়ে জামে মসজিদ, আশুগঞ্জ"		"Ashuganj Toll Plaza, Ashuganj"
 2403947	9101258	আশুগঞ্জ বিদ্যুৎ কেন্দ্র মসজিদ		
 2403949	9101289	Apscl ঈদগাহ মাঠ		
@@ -10,14 +12,19 @@
 2404024	9103508	Baitul Mamur Jame Mosjid		Dhaka - Sylhet Hwy
 2404031	9103596	Shohagpur Mohila Madrasha		Dhaka - Sylhet Hwy
 2404160	9101148	Apscl মসজিদ		
+2404203	9100662	Kachari Shahi Jame Masjid		ব্রাহ্মনবাড়িয়া
 2404546	9107494	Bertola Jame Masjid		Dhaka-sylhet Hwy
 2404629	9101972			
+2404632	9110225	মালীহাতা আরামবাগ বায়তুল আমান জামে মসজিদ		বুধল,ব্রাহ্মণবাড়িয়া
+2404646	9171387	Masjid-Umar & Education Center		Mustafapur Road
 2404966	9117368	"জামে মসজিদ, শাহবাজপুর"		Shahbazpur Town
 2405047	9111399	Jame Masjid জামে মসজিদ		Dhaka - Sylhet Hwy
 2405108	9117178	Zamadar Para Mosque		Shahbazpur Town
 2405354	9114992	বারিউড়া দক্ষিণ পাড়া জামে মসজিদ		Dhaka-sylhet Hwy
 2405409	9111367	মাঠেরপাড় জামে মসজিদ		Dhaka - Sylhet Hwy
+2406391	9138145	রামনগর জামে মসজিদ		মাধবপুর উপজেলা
 2406994	9110742	Ariphail Masjid		
+2407280	9107185	বিটঘর শিমনা জামে মসজিদ		Bitghor Shimna Jame Mosjid، Brahmanbaria
 2407646	9126406	Jame Mosque		Dhaka-Sylhet Hwy
 2409533	9129045	Dak Bangla Jame Masjid		"Dhaka - Sylhet Hwy, Madhabpur"
 2409740	9128996	Upazila Parishad Jame Masjid		"Dhaka - Sylhet Hwy, Madhabpur"
@@ -25,6 +32,7 @@
 2411066	9130268	College Masjid		Dhaka - Sylhet Hwy
 2412783	9131985	High School Masjid		Dhaka - Sylhet Hwy
 2414066	9118909	Syed Para Jame Mosque		
+2417812	9135578	Noapara Bazar Mosque		Jagadishpur - Noapara Rd، মাধাবপুর
 2419072	9135000	Al-Belal Mosque		Dhaka - Sylhet Hwy
 2419962	9145427	বাইতুন নূর জামে মসজিদ		Habiganj
 2421177	9135706	Shahjibazar Power Company Limited Mosjid		Dhaka - Sylhet Hwy
@@ -33,15 +41,21 @@
 2423644	9152129	Murarband Dargah Jame Mosjid		Habiganj، Chunarughat
 2423673	9152061	Murarband Darbar Sharif		Syed Said Ahammad Chisti Road، Chunarughat
 2423685	9151947	Sipahsalar Syed Nasir Uddin (Rh) Shrine		Syed Said Ahammad Chisti Road، Chunarughat
+2423882	9171304	দক্ষিণ সাইটুলা আউলিয়াবাদ জামে মসজিদ		শ্রীমঙ্গল
+2424428	9177657	জঙ্গলবাড়ি চা বাগান জামে মসজিদ		কমলগঞ্জ উপজেলা
 2426655	9147679	শায়েস্তাগঞ্জ নতুন ব্রীজ মসজিদ		"Dhaka - Sylhet Hwy, Shaistaganj"
+2426985	9147533	মুড়ারবন্দ দরগাহ্ জামে মসজিদ		vill: Murarbond, P.O : Narapoti, P.S: Chunarughat, Dist: Habiganj، চুনারুঘাট
 2427723	9148137	Laskarpur Eidgah		Dhaka - Sylhet Hwy
 2427900	9111097	Kutub Shahi Mosque		
+2428078	9176354	Masjidul Awlia Khwaja Shah Mozammel Hoque		Zannatul Ferdaus Complex، কমলগঞ্জ উপজেলা
 2428437	9149298	Hafizpur Jame Masjid		sylhet
+2428930	9166547	Laharpur jame Masjid		Maulvi Bazar
 2428954	9156275	অমতলী মসজিদ		
 2429035	9166555	Satgaon Bazar Jame Masjid		Moulvibazar
 2429353	9174685	BTRI Jame Masjid		Sreemangal
 2429389	9150900	Shaheb bari panjegana Masjid		dhaka sylhet hwy
 2430018	9172750	Shahi Jame Masjid		S.K. Road، Sreemangal
+2430270	9135873	উচাইল শাহী মসজিদ		উচাইল( শংকরপাশা) শাহী মসজিদ 24°18'8.36"N, 91°21'31.83"E، Shaistaganj
 2430288	9167219	Lamagaon Jame Masjid		
 2430370	9173816			
 2430662	9173431	Railway Jame Moshjid		Sreemangal Station Road
@@ -56,16 +70,24 @@
 2432202	9152856	Doulatpur Dokkhinpara Jame Masjid		Sylhet
 2432290	9165137	chokgonj jame mosque		
 2432696	9178504	Lawachora Jame Mashjid		
+2433664	9139803	মোহাম্মদীয়া জামে মসজিদ, উত্তর কালনী,হবিগঞ্জ		Habiganj Sadar
 2433668	9199196	চাঁন পুর জামে মসজিদ		Chandpur، Moulvibazar
 2434323	9197466	GURAIPHAR MOSJID		SHARIFPUR، Mulvibazar
 2434353	9197462	GURAIPHAR EIDGAH		SHARIFPUR، Mulvibazar
 2434518	9197656	আমতলাবাজার জামে মসজিদ		"Sharifpur, Amtolabazar"، Mulvibazar
+2436059	9174925	পূর্ব লামুয়া জামে মসজিদ		Dhaka - Moulvibazar Hwy، শ্রীমঙ্গল
 2436459	9141777	Boro Bohula Keramot Mosjid		Eidgah Road، Habiganj
 2436536	9141884	হবিগঞ্জ কেন্দ্রীয় ঈদগাহ		Eidgah، Habiganj
 2436897	9141786	Shayestanagar Town Masjid		Habiganj
+2437019	9141886	Uchail Sankarpasha Shahi Masjid		হবিগঞ্জ
+2437064	9142036	গাউছিয়া জামে মসজিদ, শায়েস্তানগর, হবিগঞ্জ।		শায়েস্তানগর, হবিগঞ্জ।، হবিগঞ্জ
+2438244	9141592	Darul Huda Masjid And Islamic Center		হবিগঞ্জ
+2438503	9141330	সওদাগর জামে মসজিদ,হবিগঞ্জ		হবিগঞ্জ
 2438679	9141990	Islamnagar Jame Mosjid and Madrasa		
+2438843	9141266	প্রধান ডাকঘর জামে মসজিদ, হবিগঞ্জ		Post office road، হবিগঞ্জ
 2439013	9141386	Choudhury Bazar Jame Mosque		
 2439018	9141376	Chowdhury Bazar Jame mosjid		
+2439101	9141302	নুরুলহেরা জামে মসজিদ কমপ্লেক্স		হবিগঞ্জ
 2439267	9155858	Jame Masjid		Dhaka - Sylhet Hwy
 2439346	9141620			
 2439392	9141290	"কাজী আছিয়া জামে মসজিদ, উমেদনগর আলগাবাড়ি, ২ নং ওয়ার্ড"		
@@ -83,6 +105,7 @@
 2443400	9176031	Niteshwar Eidgah		
 2444038	9195417	Tilagaon Jame Masjid		"Tilagaon, Kulaura"، Moulvibazar
 2444759	9176204	Police lines Jame Masjid		Dhaka - Moulvibazar Highway، Moulvibazar
+2445262	9136929	Nowagaon Dokhinpara Baitussalam Jamey Masjid নোয়াগাঁও দক্ষিণপাড়া জামে মসজিদ		
 2446078	9166470	Udarai Jame Masjid		
 2446112	9174421	Khoja Masjid		Goyghar، Moulvibazar
 2446642	9155092	Khagaura Eidgah		Habiganj
@@ -95,35 +118,47 @@
 2447643	9176026	খানকাহ ই চিস্তিয়া		"Islambag Road, Mostafapur"، Moulvibazar
 2447756	9176516	Alhaz Alfata Jame Masjid		Shreemangal Road، Moulvibazar
 2447813	9175593	Mostafapur Puran Bari Mosque		
+2447984	9177784	আজাদাবাদ জামে মসজিদ, মৌলভীবাজার		কোর্ট রোড, কলেজ গেইট, মৌলভীবাজার، মৌলভীবাজার
 2448031	9176524	Masjid E Billal BTCL Jame Masjid		Shreemangal Road، Moulvibazar
+2448123	9177055	Moulvibazar Markaz Tablighi Mosque		Kazir Gawn، মৌলভীবাজার
+2448271	9176532	কালাপুরী পীর সাহেব বাড়ি জামে মসজিদ, মৌলভীবাজার		শ্রীমঙ্গল রোড, মৌলভীবাজার، মৌলভীবাজার
+2448315	9177502	Sultanpur Jame Masjid সুলতানপুর জামে মসজিদ		Sultanpur Road، মৌলভীবাজার
 2448417	9176550	Darjir Mahal Jame Masjid		Shreemangal Road، Moulvibazar
 2448451	9162911	Kagabala Mosque		Moulvibazar
+2448542	9175841	West Dhorkapon Jame Masjid		West Dhorkapon، মৌলভীবাজার
 2448547	9157878	Hazrat Shah Mushkil Hasan Mazar		"Dhaka - Sylhet Hwy, Gaznaipur"
+2448564	9176931	Sultanpur Jame Masjid		Sultanpur Jame Masjid Rd، মৌলভীবাজার
 2448587	9176843	Moulvibazar Central Eidgah		Moulvibazar
 2448668	9177606	Zila Parishad Jame Masjid		Moulvibazar
 2448802	9177553	Zila Parishad Masjid		Court Road، Moulvibazar
 2448867	9176273	Rashidbad Masjid		Sylhet Road، Moulvibazar
 2448906	9176589	Paschim Bazar Jame Masjid		Moulvibazar
+2448987	9175757	পশ্চিম ধরকাপন জামে মসজিদ		Dhorkapon-Mostofa pur road, West Dhorkapon، মৌলভীবাজার
 2449040	9177467	Town Dewani Jame Mashjid		
 2449310	9158015	Dinarpur Sataeihal Boro Jame Masjid		"Dhaka - Sylhet Hwy, Gaznaipur"
+2449598	9173679	Shahbondor Jame Masjid, Shahbondor		Maulvi Bazar
 2449778	9198050	Mohajon Bari Masjid		Hingazia
 2449867	9173540	Shahbandar Eidgah		Sylhet - Moulvibazar Highway، Moulvibazar
 2450404	9134595	Baniachong Shahi Eidgah		
+2450515	9136479	বানিয়াচং মারকাজ মসজিদ - Baniyachong Markaj Mosjid		Baniyachong
 2450884	9172868	Durlavpur Eidgah		Sylhet - Moulvibazar Highway، Moulvibazar
 2451040	9171925			Buddhimontopur Road، Moulovibazar
 2451070	9158631	High School Masjid		"Dhaka - Sylhet Hwy, Gaznaipur"
 2451145	9168979	Buddhimontopur Jame Masjid		Buddhimontopur Road، Moulovibazar
 2451694	9197596	Brahmanbazar Jame Mosque		
 2451832	9187373	দেফলউরা ঈদগা		
+2451993	9137016	বানিয়াচং মারকাজ মসজিদ - Baniyachong Markaj Mosjid		Baniyachong
 2452308	9109245	The GAYEBANA Masjid		
 2452382	9169849	Bhadgaon Eidgah		Bhadgaon Road، Moulovibazar
 2452481	9136833	Bibir Muqam Masjid		
 2452603	9136030	রাজবাড়ী জামে মসজিদ		
 2453955	9160367	Sadarghat Natun Bazar Jame Masjid		Sylhet
 2454025	9160634	Sadarghat Eidgah		Dhaka-Sylhet Highway، Habiganj
+2454368	9152831	Maijgaon Jame Masjid মাইজগাঁও জামে মসজিদ		Nabiganj
 2455286	9143376	কাগাপাশা জামে মসজিদ		
 2455354	9197832	Eidgah		
 2455787	9160343	Sharofrazpur Jame Masjid		Dhaka - Sylhet Hwy
+2455848	9151750	Ghuna Para Jamey Masjid ঘোনা পাড়া জামে মসজিদ		Ghuna Para Village - ঘোনা পাড়া গ্রাম، নবীগঞ্জ
 2457314	9123197	Sennagor jame mosque		
 2457437	9197643	Hazrat Shah Kala (RAH) Jame Masjid		
 2457472	9172232	Kazirbazar Eidgah		
@@ -131,20 +166,26 @@
 2457586	9171431			
 2457608	9171813	Jamunia Bitus-salam Jam-e Masjid & Eidgah		
 2457726	9171988	Jamunia Puraton Masjid		
+2458611	9157597	তাহিরপুর বাইতুল আমান জামে মসজিদ		TahirPur، Nabiganj
+2458720	9160466	উলুকান্দি জামে মসজিদ		উলুকান্দি জামে মসজিদ, Ulukandi, Aushkandi، Nabiganj
 2458730	9121417	Hosenpur boro noya hati jame mosque		
 2459137	9160311	Aushkandi Yakubia Hafizia Dakhil Madrasa Mosque		
 2459158	9160305	Aushkandi Eidgah		
 2459198	9121121	Srihile jame mosque		
 2459488	9163776	Farasathpur Jame Masjid		Habiganj
 2459493	9160614	Aushkandi Bazar Mosque		"Dhaka - Sylhet Hwy, Aushkandi"
+2460478	9166164	Rudrapur Jame Masjid		নবীগঞ্জ উপজেলা
 2461569	9198708	Tulapur Eidgah		
 2461744	9120474	Mannanpur jame mosque		
 2462728	9124878	Yearabad jame Mosque		
 2462739	9118980	Kartikpur jame mosque		
 2462873	9119705	Kartikpur bazar hati mosque		
+2463843	9165873	Paharpur Jame Masjid		Paharpur, Nabigonj,Hobigonj، Sylhet
 2464006	9169071	Sadipur Eidgah Shadipur		Sylhet
 2464560	9169448	Hajrat Shajalal Jame Mosque		Sylhet
 2464996	9127372	"Mirzapur jame mosque, length 120 feet, width 45 feet"		
+2465421	9146121	রাজ্জাক নগর জামে মসজিদ		বাল্লা চরগাঁও জামে মসজিদ রাজ্জাক নগর، নবীগঞ্জ উপজেলা
+2465606	9184039	তালতলা বশিরপুর জামে মসজিদ -Taltola Boshirpur Jame Mosque		Taltola-Boshirpur, Balaganj Sylhet، Sylhet
 2465947	9170940	Gousul Azam Jame Masjid		Sylhet
 2465957	9170905	Begumpur Jame Moshjid		Sylhet
 2466379	9171252	Kagoj Pur Jame Masjid		Sylhet
@@ -156,11 +197,14 @@
 2468138	9172070	Soshar Khandi Jame Masjid		Sylhet
 2468959	9172186	এওলাতৈল মসজিদ		Sylhet
 2469174	9193291			
+2469251	9151206	Alom Pur Jamme Masjid الله আলম পুর জামে মসজিদ		Alom Pur,Ranigonj Bazar، Jagannathpur
+2469606	9194786	Rajonpur Jame Masjid		Syed Mokbul Ali Rajpath Rd., Brahman Bazar - Fenchugonj Rd، ফেঞ্চুগঞ্জ উপজেলা
 2470513	9173289	Goala Bazar South Jame Masjid		Sylhet
 2470528	9168164	Masjeed At-Tawheed	المسجد التوحيد	"Masjeed At-Tawheed, Sharong Bari Road, Hamthonpur"، Sylhet
 2470640	9167875	হামতনপুর জামে মসজিদ	مسجد هامتنفور جامع	
 2470671	9173295	গোয়ালাবাজার উত্তর জামে মসজিদ		Sylhet
 2470752	9167783	হামতনপুর ঈদগাহ		
+2470794	9170367	ভেরুখলা জামে মসজিদ		Verukhala,GoalaBazar,OsmaniNagar، Sylhet
 2471193	9174192	Elashpur Jame Masjid		Sylhet
 2471846	9102880	Gobindasree Bajar Masjid		গোবিন্দশ্রী বাজার
 2472035	9103640	Shanti Para Jame Mosjid		গোবিন্দশ্রী শান্তি পাড়া রোড
@@ -212,9 +256,15 @@
 2480070	9159314	Female Mosque		
 2481603	9179571	Taj Mohrom pur Masjid		Sylhet
 2481901	9179651	Alinogar & Shabsen Mosque		Sylhet
+2482471	9174950	জানাইয়া পশ্চিম পাড়া জামে মসজিদ,বিশ্বনাথ,সিলেট।		এম পি রোড,বিশ্বনাথ، Kadipur
+2482886	9190140	উপজেলা মডেল মসজিদ		সিলেট সদর উপজেলা
 2482888	9181605	Bahapur Masjid		Sylhet
 2483093	9181776	Lalabazar Shahi Eidgah		Sylhet
+2483309	9179912	Darus Salam Mosque		Darus Salam Masjid, Salahuddin Rd، বিশ্বনাথ উপজেলা
+2483411	9198028	Kunachor Jame Masjid		Deawan Road Kunachor، Sylhet
 2483460	9181944	Lalabazar Masjid		Sylhet
+2483677	9172813	বায়তুল্লাহ মসজিদ & ইসলামিক সেন্টার		Bishwanath, Sylhet, Bangladesh، Lalabazar
+2483776	9170123	Jogodishpur Jame Masjid		বিশ্বনাথ উপজেলা
 2484789	9135117	Patna and Tegorhati jame mosque		
 2484984	9123780	Anwarpur Jame Masjid		
 2485135	9135823	Sharifpur jame mosque		
@@ -236,30 +286,41 @@
 2486881	9129459	Vastipara kazibari jame mosque		
 2486915	9129190	Alinagar North para jame mosque		
 2486946	9185856	Perosepure Mosque		"Perosepore, Sylhet"
+2486995	9187591	Masjid Al-Furqan		Fenchuganj, Sylhet, Bangladesh,، সিলেট
 2487083	9129306	Nurnagar jame mosque		
 2487093	9185875	Perosepure Mosque 2		"Perosepore, Sylhet"
 2487131	9129387	Pashanagar jame mosque		
 2487151	9129256	Nayanagar new para jame mosque		
 2487152	9190874	Kuchai Jame Masjid		
+2487191	9187697	পাঠানপাড়া জামে মসজিদ		সিলেট
 2487383	9185999	Piruzpur Baytul Mamur Jame Masjid		Sylhet
 2487529	9186084	EidGah		Sylhet
 2487553	9131807	"Hindo der deb sthan, Dottogram"		
 2487671	9185896	Lawaii Masjid		Sylhet
+2487672	9187580	মোহাম্মদীয়া জামে মসজিদ		সিলেট
+2487774	9186449	কানিশাইল জামেয়া মসজিদ - Kanishail Jame Mosque		Kanishail 1 No Road, Sylhet، সিলেট
+2487794	9187544	Kudrat Ullah Masjid Complex, Bandar Bazar, Sylhet.		Kudrat Ullah Market, Bandor, Sylhet، সিলেট
+2487806	9189235	সাদাটির জামে মসজিদ, সিলেট		সিলেট
 2488240	9131691	"Dholposhi jame mosque, south para"		
 2488244	9186488	Railway Jame Masjid		Sylhet
 2488435	9186390	Masjid		Sylhet
+2488520	9186160	KhujarKhola Markaj Jame Masjid		Sylhet - Kamal Bazar Rd، সিলেট
 2488588	9186469	Jinjir Sah Mazar		Sylhet
 2488624	9186706	Bhartokhola Jame Masjid		Sylhet
 2488648	9190140	Mirapara Jame Masjid		
+2488675	9188940	মুসলিম শাহ জামেয়া মসজিদ		Road-39, Block-C West Teroroton, Sylhet.، সিলেট
 2488685	9100513	বানিয়াজুড়া মসজিদ		
 2488876	9184001			
 2488878	9188882	বাইতুল মামুর জামে মসজিদ		Shahjalal Uposhahar Main Road
 2488894	9131883	Dholkotob jame mosque		
+2489032	9187146	Abu Turab Jame Masjid		সিলেট
 2489081	9186984	Kudrat Ullah Jame Mosque		Sylhet
 2489136	9187273	Bondor Bazar Jame Masjid		
 2489169	9185536	Haji Bhuru Mia Jame Masjid		
 2489194	9187003	Directions Collectorate Jame Mosque		Sylhet
+2489231	9188826	সোনারপাড়া কেন্দ্রীয় জামে মসজিদ		সোনারপাড়া, শিবগঞ্জ,، সিলেট
 2489237	9186970	Bai-Tul-Aman Jame Moshjid		Sylhet
+2489251	9187331	শাহ আবু তুরাব (রহ.) জামে মসজিদ		Jail Rd، সিলেট
 2489287	9186148	Sheikh Nasir Ali Jame Masjid		
 2489350	9186914	Panch Pirer Mazar		Sylhet
 2489373	9188947	"Baitunnur James Mosque, Mosque"		
@@ -271,46 +332,69 @@
 2489513	9189261	Baitul Jannat Jame Mosjid		
 2489514	9188372	Kharpar Jame Mosque		Sylhet
 2489588	9186204	Lamabazar Jame Masjid		Sylhet
+2489618	9184254	কানিশাইল জামে মসজিদ, ১০নং ওয়ার্ড, সিলেট সিটি কর্পোরেশন, সিলেট		Kanishail, R/A, Shador, Sylhet، সিলেট
+2489618	9189953	Tilagor Central Jame Masjid		Tilagor Point, Tamabil Rd، সিলেট
+2489630	9187843	At-Taqwa Masjid and Islamic Center		Rahim Palace, 24 Kumarpara Rd، সিলেট
 2489646	9187144	Hawapara Jame Mosque		
 2489649	9188482	"Khandakar Jame Mosque, Mosque"		
 2489698	9190559	Sylhet Government College Mosque		Sylhet
+2489704	9186762	Al-Hamra Jame Mosque, Sylhet.		Al Hamra Jame Mosque, Kazi Ilias Rd، সিলেট
 2489728	9186219	College Jame Masjid		
 2489751	9190857	Al-Aman Jame Mosque		
+2489783	9186425	Stadium Market Masjid		সিলেট
 2489785	9186641	Shah Gowhor Jame Mosque		
+2489802	9162543	Joti Mosque		Joti Kendio Mosque,Dular Bazar,Chatok Sunamgong، Sunamganj
 2489843	9191202	Islampur Colony Jame Masjid		
 2489853	9191061	Majortila Jame Masjid		Sylhet
 2489856	9191204	Islampur Koloni Jame Masjid		Sylhet
 2489867	9186151	Modhu Shohid Jame Mosque		Chowhatta Road، সিলেট
+2489891	9190786	মেজরটিলা,শ্যামলি আ/এ,জামে মসজিদ		সিলেট
+2489898	9187082	হাওলাদার পাড়া জামে মসজিদ		হাওলাদার পাড়া، সিলেট
 2489903	9187910	কুমারপাড়া জামে মসজিদ		
 2489948	9185982	Sylhet police Lines Mosque		
 2489965	9185065	PDB jame mosque		
 2489966	9187459			
 2489980	9185570	Kajal Shah jame Mosque		
+2489980	9186765	Alia Madrasha Masjid		Medical College Road، সিলেট
 2490113	9184872	Hazi Abbas Ali Jame Masjid		
 2490126	9185344			
 2490168	9191551	চামেলীবাগ জামে মসজিদ		Sylhet
 2490211	9186606	Hazrat Shahjalal (R:) Jame Masjid		Dorgah Mohollah Road
 2490219	9186637	Mazar of Hazrat Shahjalal		
+2490219	9186794	হযরত শাহজালাল রাদিয়াল্লাহু আনহু এর মাজার ও মসজিদ		Dargah Gate، সিলেট
 2490224	9185014	Nuriya Jame Masjid		
 2490230	9187576	Kazitola Jame Masjid		
 2490385	9187377			
+2490479	9186000	তালতলা জামে মসজিদ		সিলেট
 2490491	9185230	Bagbari Jame Masjid		
 2490500	9192322	Tobarok Ali Jame Mosque		Sylhet
 2490504	9194398	Kollogram Jame Mashjid		
 2490514	9188529	Jalalabad Gas Staff Quarter Mosque		
 2490516	9185771	বায়তুস সালাম জামে মসজিদ		
+2490520	9186971	আম্বরখানা জামে মসজিদ		Masjid Market، সিলেট
+2490550	9187745	উত্তর কাজীটুলা জামে মসজিদ Sylhet		সিলেট
 2490594	9188062	Shahi Eidgah		
+2490630	9189497	বায়তুল জান্নাত জামে মসজিদ, Uttar Baluchar.		Uttar baluchar، সিলেট
+2490630	9193509	Kudrat Ullah Masjid Complex, Bandar Bazar, Sylhet.		Kudrat Ullah Market, Bandor, Sylhet، সিলেট
 2490636	9188370	Shah Meer Mosque		
+2490671	9185133	বায়তুস্ সালাহ্ জামে মসজিদ,বাগবাড়ী Baitus Salah Jame Mosque Bagbari		Bagbari,Charkhi-3175,Banibazar, Sylhet، সিলেট
+2490775	9187785	রোকেয়া কলবাখানী জামে মসজিদ Sylhet		সিলেট
 2490795	9194742	Kollogram Markaj Mashjid		
 2490808	9185647	সাগরদিঘীর পার জামে মসজিদ		
+2490815	9188867	বায়তুল জান্নাত জামে মসজিদ, Uttar Baluchar.		Uttar baluchar، সিলেট
 2490991	9193034	Sylhet Sadar Upazila Mosque		Sylhet
 2491059	9190219	বিশ্ববিদ্যালয় মসজিদ		
 2491072	9185258	Patantula Nababi Mosque		
 2491101	9190329	সিলেট ইঞ্জিনিয়ারিং কলেজ জামে মসজিদ		
 2491110	9193501	Gudaura Moshjid		
 2491139	9185432	Pathantula Jame Masjid		
+2491294	9186817	East-Pirmoholla Central Jame Mosque, Sylhet.		East Pirmohollah, Lane 8 Housing Estate Road، সিলেট
+2491325	9184811	পনিটুলা জামে মসজিদ		pollobi road\n، সিলেট
+2491384	9186319	Dhopagul Central Mosque ধূপাগোল কেন্দ্রীয় জামে মসজিদ		সিলেট সদর
 2491578	9193934	Rustompur Kendrio Jame Mashjid		
-2491720	9183109			Sylhet
+2491712	9194553	Khidir Pur Jame Mosque, Sylhet		Khidirpu، সিলেট
+2491720	9183109	University Central Masjid		Sylhet
+2492126	9184180	হাওলাদার পাড়া জামে মসজিদ		হাওলাদার পাড়া، সিলেট
 2492178	9170546	kazi bari Jame Mosque		Sunamganj Sylhet Hwy
 2492467	9183574	Hall mosque		
 2492468	9183574	Shah Paran Hall Mosque		
@@ -325,10 +409,13 @@
 2493224	9167431	iliyas ali jame mosjid		Sunamganj Sylhet Hwy
 2493238	9197904	Chuwabohor Sonargaon Jame Mosjid		Sylhet
 2493243	9197552	Molaitila Goilapara Jame Mosque		সিলেট-তামাবিল মহাসড়ক، Sylhet
+2493392	9196619	An-Nur Masjid Complex		Atgaon, Pirerchak, Shahparan, Sylhet، Sylhet
+2493492	9157550	ইত্তেহাদুল কুররা বাংলাদেশ,শাখা কেন্দ্র বলাউরা কসকালিকা কেন্দ্রীয় জামে মসজিদ		Sylhet
 2493535	9198237	Masjid Al Kaium and Islamic Center		Sylhet
 2493648	9198030	সেনানিবাস মসজিদ		Sylhet
 2493885	9198929	Jalalabad Cantonment Board Jame Mosque		Sylhet
 2493914	9158276	Chechan Pashehem Para Jame Masjid		Sunamganj Sylhet Hwy
+2494002	9164484	জালালপুর জামে মসজিদ		সুনামগঞ্জ জেলা
 2494016	9162764	Dharon Mosque		Sunamganj Sylhet Hwy
 2494092	9163279	Dharon Bazar Jame Mosque		Sunamganj - Sylhet Hwy
 2494425	9158689	Chechan Masjid		Sunamganj Sylhet Hwy
@@ -341,6 +428,8 @@
 2495095	9186549	বর্শালা জামে মস্ক		
 2495439	9115884	শরিয়তপুর জামে মসজিদ		
 2496641	9187034	Dhopagul Jame Mosque		
+2497075	9178749	Shiber Bazar Jame Mashjid #শিবের বাজার জামে মসজিদ।		Shiber bazar، Sylhet
+2497077	9120197	সোনাপুর নুরে মদিনা জামে মসজিদ		
 2497236	9187998	Masjid Bilal of Abu Hurairah Madrasha		
 2497761	9120214	আবুর হাটি জামে মসজিদ		
 2499518	9122830	আবুর হাটি জামে মসজিদ		

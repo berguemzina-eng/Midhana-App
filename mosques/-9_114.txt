@@ -18,12 +18,15 @@
 -858798	11400181	Masjid At Taqwa		
 -858792	11411358	Masjid Baitul Amin		
 -858791	11401499	Masjid Baitul Rahman		
+-858747	11412424	Masjid manbaul abbror sumber suko kesilir		Desa Kesilir Kecamatan Siliragung، Banyuwangi
+-858636	11400455	Masjid Baiturrohman Pulau Merah		Jalan Dusun Pancer 57، Banyuwangi
 -858552	11408387	Masjid Al Barokah		
 -858388	11412497	MASJID BAITUL AMIN		
+-858379	11411068	Musholla Miftahul Huda		Ringinsari 02/03، Pasanggaran
 -858376	11407953	Majid Baitur Rohman		
 -858307	11410549	Masjid Shirojul Munir		
 -858128	11410440			
--857997	11405536			
+-857997	11405536	Masjid Baitul Makmur Silirbaru		
 -857879	11410746	Masjid Baitul Mu'min		
 -857868	11400426			
 -857797	11411068	MASJID BAITURROHIM		
@@ -69,7 +72,7 @@
 -856171	11409037			
 -856050	11408872			
 -855859	11405345			
--855725	11429066			
+-855725	11429066	Masjid Jami Darussalam		
 -855723	11405546			
 -855704	11410559	Masjid Ummu Hamidah		
 -855692	11434519	MUSHOLA BAITUL ZUYANAH		
@@ -78,8 +81,10 @@
 -855665	11413069			
 -855665	11434676	MASJID BAITUN NAIM		
 -855599	11410392			
+-855593	11412002	Masjid Baitul Makmur		Banyuwangi
 -855529	11428463			
 -855508	11433545	MUSHOLA BAITUROHMAN		
+-855490	11408005	Masjid Al-Huda		Jl. KH. Thoha Tembakur, Sumbermulyo، Pasanggaran
 -855484	11433363	MUSHOLA BAITUN NAJAH		
 -855469	11427008	MASJID NURUL KARIM		
 -855448	11410980			
@@ -96,6 +101,7 @@
 -855231	11426727	MASJID MIFTAHUL ULUM		
 -855230	11432845	MUSHOLA AN NUR		
 -855201	11434980	Mushola		
+-855088	11418793	Masjid Baitul Muslim		Jl. Sumberjambe No.rt 4، Banyuwangi
 -855076	11434745	Mushola		
 -855065	11432133			
 -855029	11411350			
@@ -125,6 +131,7 @@
 -854758	11433259	Mushola		
 -854753	11435042	Mushola		
 -854717	11406830	Masjid Sumberagung		
+-854694	11424602	Mushola Miftahul Huda		Jl. Curahjati، Banyuwangi
 -854687	11426002	MUSHOLA		
 -854634	11426103	MASJID		
 -854625	11433211	Mushola		
@@ -153,7 +160,7 @@
 -853669	11414181			
 -853635	11432532			
 -853620	11414369			
--853540	11411148			
+-853540	11411148	Masjid Jamik Baitul Mutaqin		
 -853536	11432492	Musholah Assobirin		
 -853527	11432675	Masjid Suhulul Huda		
 -853475	11411177			
@@ -166,6 +173,7 @@
 -852976	11410702			
 -852948	11432286	SDN 1 Kedungasri		
 -852948	11432502	Masjid Darussalam		
+-852945	11416976	Masjid Miftahul Falah		Jalan Pesanggrahan، Banyuwangi
 -852930	11432308	Mushola		
 -852918	11415461			
 -852850	11434528	Mushola		
@@ -182,29 +190,34 @@
 -852460	11412113			
 -852455	11413802			
 -852453	11411337			
--852385	11415973			
+-852385	11415973	Masjid jami' Nurul Huda		
 -852372	11434334	Masjid Baitussobirin		
 -852317	11418794			
 -852300	11401083	Masjid Al-Kautsar		"Dusun Sungailembu, Desa Sumberagung, Kecamatan Pesanggaran, Kabupaten Banyuwang
+-852287	11417084	Masjid Miftahus Salam		Jl. Seneporejo No.30، Banyuwangi
 -852240	11410885			
 -852178	11432312	Masjid Jami Bitul Karim		
--851964	11431709			
--851959	11425192			
+-851964	11431709	Masjid Baitussalam		
+-851959	11425192	Masjid AL Hikmah		
 -851932	11411464			
 -851912	11411052			
 -851888	11413221			
 -851805	11419479			
 -851803	11412916			
 -851671	11433729	Mushola		
--851659	11425637			
+-851659	11425637	Masjid An Nur Glagahagung		
 -851566	11415412			
--851516	11417196			
+-851516	11417196	Masjid Baiturahman, Kedung Rejo, Bangorejo Banyuwangi		
+-851513	11411123	Masjid Baitul Muhajirin Tpq Yanbu'a		Unnamed Road، Banyuwangi
 -851489	11429569			
+-851279	11428354	Masjid Jami' At-Taqwa Tegaldlimo		Jl. Bung Karno Damlimo، Banyuwangi
 -851237	11415333			
 -851187	11429787			
 -851177	11411536			
--851153	11414674			
+-851153	11414674	Masjid ROUDLOTUSSALAM		
 -851121	11427520			
+-851115	11418716	Masjid Jami Baitul Abror		Banyuwangi
+-851114	11425675	Masjid Al Mutaqin		Banyuwangi
 -851048	11412473			
 -850944	11425986			
 -850943	11416683			
@@ -216,6 +229,7 @@
 -850539	11414908			
 -850415	11411508			
 -850389	11416810			
+-850366	11419373	Masjid Jami' Al-Amin Ngadimulyo		Banyuwangi
 -850331	11411438			
 -850321	11416433			
 -850283	11428401			
@@ -229,7 +243,7 @@
 -850001	11415612			
 -849894	11413753			
 -849880	11414651			
--849853	11411521			
+-849853	11411521	Masjid Ringin Telu		
 -849769	11416229			
 -849740	11418071	Mushola		
 -849690	11414979			
@@ -253,8 +267,11 @@
 -849141	11413546			
 -849133	11432330			
 -849086	11427350			
+-849084	11419592	Masjid Baitur Rohman		Dusun Bulurejo, Bulurejo، Banyuwangi
 -849057	11428091			
 -848891	11411845			
+-848862	11411726	Masjid Annur		Banyuwangi
+-848844	11424693	Masjid At Taqwa		Banyuwangi
 -848822	11428894			
 -848805	11427276			
 -848805	11428537			
@@ -270,6 +287,7 @@
 -848482	11433456			
 -848478	11429602			
 -848419	11434923	Masjid Nurul Iman		
+-848400	11426670	Masjid Baiturrahman DAM		Banyuwangi
 -848396	11428127			
 -848282	11434840			
 -848243	11429984			
@@ -297,6 +315,7 @@
 -847584	11428193			
 -847575	11432261			
 -847565	11428108			
+-847523	11426874	Masjid Nurul Palah		Kradenan
 -847516	11427981			
 -847416	11430877			
 -847396	11433076			
@@ -304,10 +323,14 @@
 -847379	11434419			
 -847374	11433517	Masjid Nururohman		
 -847266	11427450			
+-847265	11422839	Mushola Dian Fahala		Banyuwangi
+-847255	11422588	Masjid Almannar Kradenan-Purwoharjo,BWI		Banyuwangi
 -847220	11432875			
 -847210	11427209			
 -847200	11434705	Masjid Bustanul Arifin		
+-847185	11420686	Masjid Pon Pes Syamirit Thullab		Jl. Purwodadi، Banyuwangi
 -847110	11422648	Masjid Al-Manaar		
+-847081	11422536	Masjid al Azhar		Jalan Raya Cluring، Banyuwangi
 -847047	11427992			
 -847032	11431066			
 -847030	11433232			
@@ -320,8 +343,10 @@
 -846874	11426946			
 -846863	11426848			
 -846796	11433066	Masjid Baiturahman		
+-846788	11420351	Masjid Darur Hikmah		Unnamed Road، Banyuwangi
 -846784	11432965			
 -846745	11421842	Masjid Nurul Huda		
+-846697	11431701	Masjid Al-Huda, Sumberayu, Muncar Banyuwangi		Sumberayu، Banyuwangi
 -846680	11428470			
 -846575	11426415			
 -846572	11426150			
@@ -335,12 +360,15 @@
 -846412	11432365			
 -846395	11412860			
 -846393	11431691			
+-846352	11423447	Masjid Miftahul Ulum		Jalan Plampangrejo Kaliboyo، Banyuwangi
 -846335	11426221			
+-846296	11424408	Masjid Darussalam		Dusun Kaliboyo، Banyuwangi
 -846257	11433431	Masjid Miftahul Huda		
 -846209	11427746			
 -846181	11427319			
 -846177	11427214			
 -846106	11431658			
+-846064	11426170	Masjid Baitul Hikmah		Banyuwangi
 -846059	11421634	Masjid Babussalam		
 -846039	11411212			
 -846039	11423412	Masjid Kradenan		
@@ -354,6 +382,8 @@
 -845808	11421145	Masjid Al-Hikmah		
 -845770	11429527			
 -845767	11413988			
+-845758	11417007	Masjid Sunan Kalijogo		Banyuwangi
+-845750	11433412	Masjid Kawangsari		Banyuwangi
 -845636	11410291			
 -845627	11426169			
 -845622	11428309			
@@ -378,11 +408,15 @@
 -845265	11426382			
 -845261	11411717			
 -845229	11425902			
+-845224	11420863	Masjid Darul Falah		Banyuwangi
 -845182	11432949	MUSHOLA PAK MUNJIN		
+-845168	11413235	Masjid Padangbulan Selatan		Jl. KH. Abdul Wahid Hasyim No.19، Banyuwangi
 -845119	11434314	MUSHOLA DAN TPQ		
 -845087	11432927	MASJID PAK MUNJIN		
 -845066	11432199	MASJID		
--844993	11419911			
+-845036	11409538	Masjid Jami' Al		Jalan Sumber Urip Jalan Kaligesing، Banyuwangi
+-844993	11419911	Masjid Baitus Salam . Dukuh Talunrejo		
+-844987	11423604	Masjid Baitul Jabbar		Cluring
 -844965	11434366			
 -844873	11409759			
 -844856	11434661	MUSHOLA DUSUN TRATAS PELELANGAN IKAN		
@@ -390,6 +424,7 @@
 -844812	11419354			
 -844806	11433123			
 -844793	11409159			
+-844764	11419997	musholla Al Mujahidin talunrejo		Banyuwangi
 -844747	11418336			
 -844742	11419823			
 -844721	11419230			
@@ -404,7 +439,7 @@
 -844353	11418467			
 -844337	11418708			
 -844301	11419320			
--844276	11416611			
+-844276	11416611	Masjid Zainul Abidin		
 -844230	11418038			
 -844219	11417330	Masjid Al- Hidayah		
 -844184	11409620			
@@ -413,6 +448,9 @@
 -844090	11431847	Masjid Baiturohman		
 -844030	11417139			
 -844008	11431530			
+-844004	11411272	Masjid Nurul Ikhlas		Banyuwangi
+-844002	11433870	Musholla Nurul Iman		Banyuwangi
+-843998	11418575	Masjid Besar Al-Hidayah Jajag		Banyuwangi
 -843974	11434176	Masjid An Nur		
 -843961	11417685	Al-Ikhlas		
 -843926	11423121			
@@ -429,19 +467,20 @@
 -843687	11433929	Masjid Al Falah		
 -843666	11415032			
 -843663	11419244			
--843641	11433370			
+-843641	11433370	Masjid Baitul Ghoffar		
 -843632	11432679	Masjid Miftahul Jannah		
 -843604	11417100			
 -843548	11433038	SD N 1 Pabrik Panggung		
 -843463	11413105			
--843463	11431996			
+-843463	11431996	Masjid Besar At Taqwa		
 -843443	11419962			
 -843430	11417875			
 -843417	11418048			
--843408	11422619			
+-843408	11422619	Masjid Jami Al-Falah		
 -843398	11418258			
 -843382	11433031	Masjid Al Huda		
--843293	11422066			
+-843299	11418612	Masjid Luhur LDII Jajag 5		Banyuwangi
+-843293	11422066	Masjid At-Taqwa		
 -843269	11432309	Masjid RT 12 RW 04		
 -843266	11433748	Masjid Al Ikhlas		
 -843177	11431976			
@@ -456,16 +495,21 @@
 -842866	11432972			
 -842839	11433156			
 -842814	11424423	Masjid Baiturrohim		
--842797	11432754			
+-842802	11432117	Masjid Baitul Muslimin Tembokrejo Muncar		Jl. Sultan Agung, Dusun Krajan, Tembokrejo, Muncar، Banyuwangi
+-842797	11432754	Masjid Baitul Muslimin		
 -842756	11418730	Darul Huda Mosque		
 -842755	11423277	Masjid Al Hikmah		
 -842712	11424861			
+-842682	11423160	Mushola Al Abror		Jl. Lestari Kebonsari، Banyuwangi
+-842676	11424733	Mushola Darul Falah		Banyuwangi
 -842670	11433802	Masjid Al Hidayah		
 -842656	11432168			
 -842640	11432804			
+-842625	11430220	Masjid At-Taqwa Blambangan		Banyuwangi
 -842582	11423805	Masjid Nurul Adhar		
 -842494	11432293			
--842361	11423648			
+-842361	11423648	Masjid Al-Falah Tapansari		
+-842308	11414703	Masjid Al Badi'iyah		Jl. Sunanampel، Banyuwangi
 -842281	11419222			
 -842241	11415886			
 -842230	11415595			
@@ -474,21 +518,24 @@
 -841977	11481224	Masjid Nurul Huda		
 -841961	11426946			
 -841942	11414341			
--841942	11433682			
+-841942	11433682	Masjid Nurul Huda		
 -841781	11418473			
 -841759	11425970			
 -841635	11420031			
 -841601	11421208			
 -841599	11416633			
 -841564	11424443			
--841561	11480587			
--841558	11419814			
+-841561	11480587	Jami Masjid Al-Akmal		
+-841558	11419814	Masjid Baitul Mimbar		
+-841557	11432717	Masjid baitul huda		Banyuwangi
+-841414	11425011	Masjid Al Mi'roj		Jalan Raya Srono، Banyuwangi
 -841408	11433571	Masjid Baitul Makmur		
 -841230	11433608	Masjid Al Hidayah		
 -841095	11432581	Masjid Al Hikmah		
 -841077	11415762			
 -841062	11413815			
--840911	11422851			
+-840995	11429574	Masjid Al - Khoiriyah		Sukopuro Wetan Rt 01 Rw 03 Sukonatar، Banyuwangi
+-840911	11422851	Masjid Jami Baitul Mannan		
 -840880	11421373			
 -840785	11428460			
 -840768	11479862	Masjid Baitul Amilin		
@@ -497,18 +544,31 @@
 -840669	11427502			
 -840593	11430148			
 -840494	11412903			
+-840478	11479488	Masjid Nuruddin Yeh Sumbul		yeh sumbul، Jembrana
 -840435	11426184			
 -840338	11425994			
+-840333	11427993	Musholla Sunan Giri		Sukopuro Wetan Rt 1/2 Sukonatar، Banyuwangi
 -840324	11432644	Masjid Baitul Muttaqim		
+-840290	11411224	Masjid Baiturrahman		Sumberjati Rt. 03 Rw. 02 Desa Dasri, Kec. Tegalsari, Dasri, Tegalsari، Banyuwang
+-840259	11464637	Masjid Pahlawan Air Kuning Negaroa		Jalan Air Kuning، Jembrana
 -840254	11464777			
--840197	11426233			
+-840245	11430744	Masjid Ldii Bagorejo 2		Banyuwangi
+-840197	11426233	Masjid Besar Al Muttaqin		
+-840166	11479018	Masjid Nurut Taqwa Yehsumbul		Jl. Raya Denpasar - Gilimanuk، Jembrana
 -840105	11429887			
 -840092	11416069	Masjid Ar-Rohman		
+-840049	11464879	Masjid Pahlawan Air Kuning Negaroa		Jalan Air Kuning، Jembrana
+-840000	11414999	Masjid Baitul Aziz		Jl KH Moh Tohir Sidotentrem Yosomulyo، Banyuwangi
 -839989	11414175			
+-839949	11459431	Masjid Nurul huda		Muara Ketapang, Pengambengan، Jembrana
 -839907	11427419			
+-839892	11429547	Musholla Al Hidayah Gemawang		Banyuwangi
 -839873	11412889			
 -839810	11432738	Masjid Al Ikhsan		
+-839711	11429610	Masjid Ar Roudhoh Bagorejo		Banyuwangi
+-839661	11459669	Masjid Baiturrahman		Pengambengan, Negara, Kecamatan Jembrana, Indonesia، Jembrana
 -839616	11432653	Masjid At Taqwa		
+-839585	11459849	Musholla Darul Ulum		Kombading, Pengambengan Negara Jembrana, Denpasar, Indonesia، Jembrana
 -839582	11414309			
 -839566	11425505			
 -839488	11430383			
@@ -519,25 +579,32 @@
 -839263	11425988			
 -839253	11431262			
 -839239	11432568	Masjid Al Amal		
--839238	11414596			
+-839238	11414596	Masjid Al Muttaqien		
 -839212	11458332	Tempat Peribadatan		
 -839206	11415722	Masjid Madani		
 -839153	11433943	Masjid Fathusalam		
 -839050	11421174	Masjid Baitus Salam sagat		
+-839026	11419125	Masjid Darussalam		Jl. Diponegoro، Banyuwangi
 -838980	11414042			
 -838954	11433206			
+-838951	11414220	Masjid Besar Al-Hidayah Jajag		Banyuwangi
 -838931	11429117			
 -838907	11410215			
+-838874	11416837	Masjid LDII Ngampel		Jl. Kyai Abu Sujak، Banyuwangi
+-838865	11411642	Masjid Jami' Nurul Iman		Balokan Dasri، Banyuwangi
 -838859	11427513			
 -838839	11414467			
 -838825	11426029			
+-838797	11428757	Musholla Al-Amin		Jl. Pattimura، Banyuwangi
 -838717	11400858			
 -838643	11419997			
+-838610	11410611	masjid jami' Tamansari, Tegalsari		Glenmore
 -838508	11433197	Masjid Nur Hidayah		
--838440	11457707			
+-838440	11457707	Masjid Baiturrahman		
 -838414	11432754			
 -838413	11423192			
 -838394	11433648			
+-838329	11420560	Masjid Al-HIDAYAH Ringinsari		Kembiritan, Genteng، Banyuwangi
 -838274	11432593	Masjid Baitul Mukminin		
 -838247	11432030	Masjid Baitur Rahman		
 -838199	11424502			
@@ -554,9 +621,12 @@
 -837885	11405729			
 -837842	11433327	Masjid Darul Mutaqin		
 -837820	11434536	Musholah Baiturrohman		
+-837794	11421610	Masjid Attaqwa Suwaluh		Banyuwangi
 -837739	11434240			
+-837702	11458113	Masjid Al Ikhrom		West Tegal Badeng Negara، Tegal Badeng Timur
 -837661	11400366			
 -837625	11414718	Musholla		
+-837610	11416041	Masjid Kholilulloh		Jl. Canga'an, RT/ RW: 02/ 01, Genteng Wetan, Genteng، Banyuwangi
 -837567	11429663			
 -837493	11432683			
 -837453	11428376			
@@ -564,15 +634,20 @@
 -837426	11406471			
 -837424	11433621			
 -837311	11414510			
--837298	11417652			
+-837302	11468163	Masjid Al-Hikmah		Pohsanten Mendoyo، Jembrana
+-837298	11417652	Masjid Jami ' Al-Hadi		
 -837297	11412670			
 -837286	11433275	Masjid An Nur		
 -837257	11419454			
 -837222	11428864			
--837202	11420227			
+-837213	11428439	Takmir Masjid Ar-Royyan SMAN 1 Srono		Bertempat di SMAN 1 Srono، Banyuwangi
+-837202	11420227	Masjid Baitus Salam		
 -837194	11412953			
--837132	11414125			
+-837132	11414125	Masjid Al-Ikhlas		
 -837107	11420597			
+-837107	11428311	Masjid Miftahul Jannah		Banyuwangi
+-837062	11428539	Masjid BESAR Al Muttaqin		Jalan Raya Srono Banyuwangi، Banyuwangi
+-836975	11412546	Masjid Al Huda		Banyuwangi
 -836966	11411347			
 -836956	11434731	Musholah Al Fajar		
 -836948	11414545			
@@ -580,34 +655,48 @@
 -836911	11419265			
 -836892	11416342			
 -836879	11415810			
+-836860	11456950	Masjid Baitussalam		Jl. Raya Pantai Cupel، Jembrana
+-836858	11462312	Masjid Agung Baitul Qodim		Loloan Timur JEMBRANA، Jembrana
 -836826	11417053			
--836801	11416062			
+-836801	11416062	Masjid Asy-Syarief		
 -836787	11413432			
+-836777	11421661	Masjid Baitus Salam		Banyuwangi
 -836776	11434558	Masjid Baitul Mutaqien		
--836723	11414747			
+-836733	11461940	Masjid Besar Mujahidin		Jembrana
+-836723	11414747	Masjid Rahmat Genteng Banyuwangi		
 -836718	11415386			
--836700	11414134			
+-836700	11414134	Pemuda Masjid Al-Ghufron - Setail		
 -836670	11434402	Musholah		
 -836664	11423145			
 -836633	11422277			
--836629	11414515			
+-836629	11414515	Masjid Ar-Rohman		
 -836623	11415771			
+-836613	11416560	Masjid Al Amin		Jalan Raya Papar Pare, Papar، Banyuwangi
 -836597	11416988			
+-836588	11462104	Musholla Nurul Fatah		Loloan Barat, Negara Jembrana, Denpasar, Indonesia، Jembrana
 -836574	11433411			
 -836571	11416083			
 -836546	11406681			
 -836524	11422944	Masjid Al Hikmah		
 -836523	11402381			
 -836515	11414116			
+-836514	11462245	Masjid Ustman Bin Affan Negara Bali		Jembrana
+-836499	11461806	Masjid Darussalam		Jalan Danau Beratan 37، Jembrana
 -836494	11414676	Masjid Rahmat		
+-836487	11462576	Musholla al-Karomah		Jembrana
 -836477	11434117	Masjid Sunan Ampel		
 -836437	11414880			
+-836416	11462687	Masjid Ad-Dawwah		Jl. Gn. Semeru No.37، Jembrana
+-836408	11461719	Masjid An'nur		Jalan Raya Gilimanuk - Negara, Desa Banyubiru، Jembrana
+-836395	11415347	Musholla AlFalah		Cangaan Genteng Banyuwangi، Banyuwangi
 -836389	11415594	Masjid Jami' Genteng		
 -836356	11419371			
 -836302	11434573	Musholah Sunan Murya		
 -836286	11427048			
--836264	11430794			
--836253	11431164			
+-836264	11430794	Masjid Pekiwen		
+-836256	11415117	Masjid Al-Hikmah		Jl. Makmur Gg. 2، Banyuwangi
+-836253	11431164	Masjid Miftahul Fattah		
+-836252	11461726	Musholla Bidayatutta'lim		Jl. Danau Ranau، Jembrana
 -836239	11413045			
 -836232	11413321			
 -836232	11419649			
@@ -617,19 +706,23 @@
 -836188	11422621			
 -836185	11414330			
 -836179	11413594	Masjid Al Hidayah		
+-836175	11464548	Masjid Baitussholihin		Jl. Raya Denpasar - Gilimanuk، Jembrana
 -836173	11414973			
+-836164	11463168	Masjid Raya Negara		Jl. pulau Natuna No.1، Jembrana
 -836138	11424937			
 -836062	11430206			
 -836050	11402835			
 -836031	11425911			
 -836027	11416580			
 -836021	11409703			
--835990	11413976			
+-835990	11413976	Masjid LDII Baitul Akbar		
+-835976	11415961	masjid_al_madania		Perumahan Madania Residence، Banyuwangi
 -835924	11424698			
 -835917	11401572			
 -835914	11418434			
 -835910	11414337			
 -835898	11406157			
+-835896	11462516	Masjid muhtarifin polres Jembrana		Jalan Pahlawan Pendem Kec. Jembrana، Jembrana
 -835872	11433026			
 -835868	11420778			
 -835839	11434382	Musholah Al Taqwa		
@@ -638,6 +731,7 @@
 -835653	11416037			
 -835607	11412779	Musholla		
 -835583	11416209	Masjid Al-Hasyimi (Ibrahimy)		
+-835564	11414191	Masjid Alfalah		Jl. Kyai Jukri No.2، Banyuwangi
 -835529	11424828			
 -835520	11431614			
 -835497	11415788	Mushola Thursina		
@@ -647,6 +741,7 @@
 -835429	11431658			
 -835424	11415915	Mushola Baitussalam		
 -835422	11423900			
+-835404	11460938	Masjid STIT		Jembrana
 -835402	11401253			
 -835400	11431326			
 -835388	11434319	Masjid Al Huda		
@@ -658,20 +753,23 @@
 -835318	11414571			
 -835306	11423709			
 -835300	11418729			
+-835300	11461636	Masjid Nurul Huda		Jembrana
 -835265	11431401			
 -835228	11415801	Masjid SMEA MUH1		
 -835204	11402508			
 -835190	11423899			
 -835109	11433480			
+-835105	11459590	Masjid Nurul Amin		Banyubiru Negara، Jembrana
 -835101	11433826			
 -835086	11414335			
 -834940	11433782			
 -834932	11429167			
 -834929	11414745	Masjid Maron		
 -834922	11422373			
--834917	11433444			
+-834917	11433444	Musholla Darul Falah		
 -834915	11415328	Musholla		
--834863	11424045			
+-834863	11424045	Masjid Baitul Quddus		
+-834846	11458026	Masjid Annur		Jl. Raya Denpasar - Gilimanuk، Jembrana
 -834836	11412229	Masjid Darul Islah		
 -834823	11432849			
 -834811	11412272	Masjid Ar-Rohman		
@@ -680,18 +778,21 @@
 -834770	11412508			
 -834768	11415354			
 -834752	11416493			
--834749	11432878			
+-834749	11432878	Masjid Baitur Rohman		
 -834620	11414338			
 -834580	11416749			
 -834497	11412686			
+-834478	11414127	Masjid LDII Jalen		dusun Jalen، Banyuwangi
 -834461	11431224			
 -834402	11433496			
+-834395	11462029	Masjid Al Hijrah		Jembrana
 -834389	11411984	Musholla		
 -834371	11432980			
 -834343	11413393			
 -834343	11413818			
 -834271	11429097			
 -834248	11433709			
+-834233	11416862	Musholla marga ayu BUSTANUL ARIFIN		Jl. Temuguruh، Banyuwangi
 -834227	11431044			
 -834226	11410938			
 -834166	11411769	Masjid As-Sidiq		Jalan Jember، Banyuwangi
@@ -699,7 +800,8 @@
 -834131	11408073			
 -834110	11410087			
 -834079	11428141			
--834013	11434216			
+-834013	11434216	Masjid Baiturrohman Glondong		
+-833995	11421987	Masjid Nurul Islam		Jalan Raya Sempu، Banyuwangi
 -833985	11430522			
 -833970	11434066			
 -833966	11433167			
@@ -709,30 +811,39 @@
 -833820	11411445	Musholla An-Nur		
 -833809	11411553	Musholla		
 -833772	11424365			
+-833762	11415739	Masjid Al Ikhlas Ranggon		Usaha Bmbu Maju eKo@com، Banyuwangi
 -833689	11421783			
 -833686	11426570			
 -833659	11420668			
 -833639	11411469			
+-833630	11429806	Masjid At-Taubah		Banyuwangi
 -833629	11420585			
 -833568	11412170	Masjid Baiturrohim		
+-833536	11455476	Masjid Jami' Al Ikhlas		Banyu Biru، Jembrana
 -833527	11429856			
 -833479	11411989	Musholla		
--833410	11428636			
+-833410	11428636	Masjid Baiturrohim Gladag		
+-833407	11428484	Mushola Balai Desa Gladag		Jalan Desa Gladag، Banyuwangi
+-833377	11429897	Mushola Dusun Susukan Kidul		Banyuwangi
 -833338	11414339			
 -833318	11428025			
 -833286	11434074			
 -833244	11414664			
+-833148	11454779	Masjid Al Muhajirin		Jembrana
 -833139	11434380			
 -833138	11434315			
 -833109	11435133	Masjid Al Inayah		
 -833078	11410951			
 -833070	11405429			
+-833053	11429906	Masjid Baiturohman		Banyuwangi
 -833041	11409764			
 -833036	11431733			
 -832985	11414780			
+-832981	11409412	Masjid Baitul Muttaqien Glenmore		Jalan Jember 47، Banyuwangi
 -832971	11414071			
 -832938	11426775			
 -832923	11433413			
+-832916	11409838	Masjid Jami' Sabilul Muttaqin		Banyuwangi
 -832916	11426467			
 -832886	11412162	Musholaa		
 -832882	11432386			
@@ -754,15 +865,16 @@
 -832710	11428736			
 -832688	11418277			
 -832652	11418179			
--832630	11420149			
+-832630	11420149	Masjid Baitul Izzah		
 -832602	11432107			
 -832599	11414753			
 -832548	11420941			
+-832507	11424367	Masjid Besar Baiturrohman Singojuruh		Jalan Aruji Karta Winata، Banyuwangi
 -832487	11434968	Masjid Baitul Makmur		
 -832460	11431943			
 -832418	11419791			
 -832402	11453809	Masjid Nurul Ibaad		Jalan Raya Denpasar-Gilimanuk
--832304	11431623			
+-832304	11431623	Masjid Baitur Ridlo		
 -832281	11411619			
 -832273	11425182			
 -832175	11433705			
@@ -773,13 +885,20 @@
 -832082	11434764	Masjid At Taqwa		
 -832009	11435661	Mushola Roudlotun Ni'mah		
 -832002	11415438			
+-831967	11425536	Masjid Baitur Rohman		Banyuwangi
 -831966	11425151			
 -831965	11415024			
 -831963	11428619			
 -831948	11428275			
+-831946	11453316	Masjid Tuwed Negara		Jl. Leci No.1، Tuwed
+-831925	11430639	Masjid Jami Baiturrahim Kaotan		Banyuwangi
 -831903	11416111			
 -831902	11435578	Mushola Bahrul		
+-831881	11427980	Masjid Darussalam		Unnamed Road، Banyuwangi
+-831857	11424174	Masjid Nurul Mu'min		Banyuwangi
 -831843	11428717			
+-831826	11417278	Masjid Darun Najah Sempu		Jl. Tlogosari RT. 02 RW. 01 Dusun Krajan Desa Sempu Kec. Sempu Jabuoaten Banyuwa
+-831786	11419571	Masjid Ahmad Dahlan		Jl. Sultan Agung، Banyuwangi
 -831785	11428944			
 -831773	11432143	Mushola Babussalam		
 -831766	11414822			
@@ -799,6 +918,7 @@
 -831593	11435093	Mushola Nyai Halimah		
 -831583	11434697	Masjid Babussalam		
 -831570	11435027	Mushola Al Ikhlas		
+-831560	11404912	Masjid Al Mubarok		Banyuwangi
 -831553	11422191			
 -831551	11423121			
 -831548	11434409	Mushola H. Taufik Ismail		
@@ -812,6 +932,7 @@
 -831479	11412823			
 -831475	11434895	Mushola H. Tamyis		
 -831446	11433730	Mushola Nurkholis		
+-831436	11423650	Masjid Al-Hidayah		Banyuwangi
 -831434	11408884			
 -831416	11435984	Masjid Baiturrohman		
 -831402	11411969			
@@ -819,19 +940,22 @@
 -831345	11409907			
 -831336	11435350	Mushola Miftahul Jannah		
 -831315	11414768	Masjid Al-Amin		
--831313	11422921			
+-831313	11422921	Masjid Jami' baiturrahman Gumirih		
 -831291	11414662			
 -831290	11425334			
 -831266	11415321			
 -831233	11416753			
--831182	11429060			
+-831183	11419896	Musholla Baiturrohman Cermean		Jl. Sultan Agung، Banyuwangi
+-831182	11429060	Masjid Jami Rohmat Lugonto		
 -831152	11434393	Masjid API		
 -831117	11427261			
 -831116	11414601			
 -831112	11420082	Musholla AL-Hikmah		Jl. Sultan Agung Temuguruh، BANYUWANGI
 -831095	11405052	Masjid Nurul Iman		Banyuwangi
 -831092	11429791			
+-831089	11429385	Mushola Salafiyah		Jl. Kh. Zainuddin، Banyuwangi
 -831041	11429100			
+-831030	11452275	Masjid Nurul Yaqin		Jl. Raya Denpasar - Gilimanuk No.822، Jembrana
 -831016	11427462			
 -831004	11419823	Masjid Besar Baiturrohman		
 -830971	11405278	Masjid Sidrotul Muntaha (Masjid Bawah Tanah)		Jalan Pasar Glenmore، Banyuwangi
@@ -844,32 +968,36 @@
 -830788	11435679	MASJID BAITURRAHIM		
 -830780	11404071			
 -830778	11415390			
--830751	11424083			
--830742	11429341			
--830726	11429809			
+-830753	11426318	Mushola Nurul Islam		Rth Sukorejo, Jalan Tawang Alun 77، Banyuwangi
+-830751	11424083	Masjid Besar Baiturrohman Singojuruh		
+-830744	11429980	Mushollah KH Ahmad Dahlan		Jl. K.H. Hasyim Asy'ari kp No.38، Banyuwangi
+-830742	11429341	Masjid Besar Baiturrohman Kedaleman Rogojampi		
+-830726	11429809	Masjid At Taqwa		
 -830697	11402136			
 -830695	11405523			
 -830621	11412708			
 -830592	11432354			
 -830572	11419127			
 -830549	11428473			
--830506	11414156			
+-830506	11414156	Masjid Al Ghufron		
+-830490	11429620	Masjid Baiturrohiem Rogojampi		Jalan Raya Rogojampi 35، Banyuwangi
 -830480	11415188			
 -830461	11426040			
 -830427	11433599	MASJID AT TAQWA BADEAN		
 -830399	11409997			
 -830382	11404894			
--830360	11417003			
+-830360	11417003	Masjid Jami Baiturrohman Temuasri		
 -830313	11411580			
 -830305	11428590			
 -830285	11420328			
 -830279	11406018	Masjid Nursalim		Sepanjang
 -830278	11429475			
+-830274	11430324	Masjid Agung Rogojampi		Rogojampi، Banyuwangi
 -830237	11420046			
 -830228	11410347	Masjid An Nur		
 -830223	11410765	Masjid Imammudin		
 -830223	11416273			
--830185	11414238			
+-830185	11414238	Musholla Al Muttaqiin		
 -830160	11405033			
 -830159	11405918			
 -830158	11429273			
@@ -881,7 +1009,7 @@
 -829999	11405770			
 -829982	11416812			
 -829976	11427382			
--829951	11405257			
+-829951	11405257	Masjid Raya Glenmore		
 -829947	11426202			
 -829944	11401033	TPQ Nurul Huda		
 -829925	11415420			
@@ -889,18 +1017,19 @@
 -829896	11431511			
 -829889	11410231	Masjid Nurul Huda		
 -829882	11414943			
--829875	11401272			
+-829875	11401272	Masjid Darussalam		
 -829850	11405238			
 -829812	11414048			
 -829803	11410598	Masjid Miftahul Ullum		
 -829803	11435195	MASJID MAMBA'UL HIKMAH		
 -829787	11412921			
 -829771	11405250			
--829761	11421384			
+-829761	11421384	Masjid Ar Raya		
 -829760	11414280			
+-829742	11425592	Musholla Nurul Thollib Cermean		Unnamed Road، Banyuwangi
 -829735	11435029			
 -829706	11428356			
--829693	11422728			
+-829693	11422728	Masjid Jami Baitul Abror		
 -829673	11425494			
 -829664	11419481			
 -829621	11429354			
@@ -914,10 +1043,10 @@
 -829483	11401570			
 -829463	11406163			
 -829452	11405339			
--829450	11424656			
+-829450	11424656	Masjid Al Mujahidin Padang - Singojuruh		
 -829417	11413066	Masjid Bustanus Shibyan		
 -829398	11425744			
--829346	11420844			
+-829346	11420844	Masjid Jami' Baitun Na'im		
 -829335	11424826			
 -829301	11405480			
 -829265	11431048			
@@ -930,6 +1059,7 @@
 -829189	11401220			
 -829184	11426704			
 -829173	11413983			
+-829173	11415087	Masjid Al-Mustofa		MASJID ALMUSTOFA ,rt02.rw04Tlogosari، Banyuwangi
 -829124	11417098			
 -829122	11413743			
 -829121	11423560			
@@ -944,7 +1074,7 @@
 -828892	11435582	MAsjid Al Faizin		
 -828869	11435519	Mushola Putri Dusun Sengon		
 -828818	11425217			
--828804	11431593			
+-828804	11431593	Masjid jami' Ta'sisuttuqo pakistaji		
 -828802	11413670			
 -828788	11404891			
 -828764	11435083	Mushola Pak Ali Krajan		
@@ -953,7 +1083,7 @@
 -828714	11408016			
 -828697	11403595			
 -828689	11408647			
--828685	11419031			
+-828685	11419031	Masjid Baitul Muqorrobin		
 -828649	11412923			
 -828645	11424098			
 -828627	11427679			
@@ -974,7 +1104,7 @@
 -828251	11410241			
 -828242	11435123	Musholla H. Juari		
 -828228	11435274	Musholla Darul Falah		
--828218	11409976			
+-828218	11409976	Masjid Jami Darussalam		
 -828215	11402521			
 -828212	11400881			
 -828164	11400534			
@@ -987,6 +1117,7 @@
 -828024	11431592			
 -828005	11403742			
 -827969	11409382			
+-827948	11431693	Masjid Baitul Huda		Dsn. Krajan Ds. Kabat kec. Kabat، Banyuwangi
 -827941	11428984			
 -827932	11435252	Mushola Al Azhar		
 -827910	11435202	Masjid Baitur Rohim		
@@ -1007,6 +1138,7 @@
 -827644	11412377			
 -827620	11412768			
 -827555	11430604			
+-827520	11421634	Masjid Baitut Taqwa		Bedewang, Songgon، Banyuwangi
 -827471	11424681			
 -827462	11410586			
 -827402	11417590			
@@ -1014,15 +1146,20 @@
 -827335	11406984	Mushola		
 -827289	11411757			
 -827247	11408769			
+-827207	11431987	Masjid Besar Baiturrohmah		Jl. Raya Jember No.256، Banyuwangi
+-827146	11449633	Masjid Nurul Huda		Jl. Sukoto No.51، Jembrana
 -827121	11410005			
 -827110	11405874			
 -827104	11406904	Mushola		
--827051	11428804			
+-827051	11428804	Masjid		
 -827048	11430896			
+-827045	11449081	Masjid Baiturrahim		Jembrana
+-827040	11432143	Mushollah Darul Huda		Mushollah Darul Huda Dusun Mantren، Banyuwangi
 -826993	11406738	Mushola		
+-826897	11417502	Musholla Sunan Kalijogo Tojo Lor		Jalan Tojo، Singojuruh
 -826857	11430970			
 -826853	11405328			
--826849	11432646			
+-826849	11432646	Masjid Baiturrohman Kedayunan		
 -826817	11406781	Masjid		
 -826762	11423868			
 -826754	11413136			
@@ -1033,7 +1170,7 @@
 -826655	11406400			
 -826571	11435480			
 -826555	11405262			
--826475	11419300			
+-826475	11419300	Masjid Baitul Muttaqin		
 -826453	11426312			
 -826407	11423468			
 -826400	11404136			
@@ -1045,7 +1182,7 @@
 -826183	11420301			
 -826073	11405760			
 -826064	11423220			
--826038	11417828			
+-826038	11417828	Masjid Al Fadlilah		
 -826036	11430962			
 -826030	11405539			
 -826018	11435298	Masjid Baiturrohmah		
@@ -1058,19 +1195,24 @@
 -825788	11434595			
 -825771	11415387			
 -825720	11402006			
+-825587	11433884	masjid jami' Baiturrohman Dadapan		Banyuwangi
+-825585	11430227	Masjid Asassuttaqwa		Banyuwangi
 -825494	11418822			
 -825483	11418360			
+-825480	11434212	Masjid Roudlotul Jannah		Jl. Kemuning No.23، Banyuwangi
 -825467	11405105			
 -825435	11436398	BAITUL MUTTAQIN		
+-825422	11430104	Masjid Al-Muttaqiin		Dusun Kejoyo, Desa Tambong، Banyuwangi
 -825355	11405087			
 -825343	11403146			
 -825330	11417451			
 -825297	11420571			
 -825288	11400416			
 -825288	11447962			
+-825230	11454651	Masjid Baitul Muslimin Palarejo		Jembrana
 -825107	11435867	MASJID AL JIHAD		
 -824999	11414256			
--824965	11434382			
+-824965	11434382	Masjid Baitussalam		
 -824910	11409978			
 -824886	11418242			
 -824885	11420845			
@@ -1099,52 +1241,85 @@
 -824279	11434433			
 -824117	11425756			
 -824085	11434991			
+-824005	11435408	Musholla At Taufiq		Banyuwangi
 -823985	11418973			
+-823915	11434950	Masjid Muhammad Cheng Hoo Banyuwangi		Banyuwangi
 -823870	11426479			
+-823858	11435643	Masjid Agung Baiturrohiem		Jalan Raya Rogojampi، Banyuwangi
 -823853	11432538			
 -823812	11418303			
 -823801	11435983	Masjid Al Ikhlas		
+-823785	11437003	Masjid Al Hafidz		Perumahan Sobo Indah Permai، Banyuwangi
 -823757	11427830			
 -823672	11438261	Masjid Nurul Huda		
+-823519	11435253	Masjid Baitullah		Jl. Trenggono، Banyuwangi
 -823483	11431425			
 -823375	11436103	Masjid Krajen		
+-823362	11435207	Masjid Miftahul Jannah		Jl. Brawijaya، Banyuwangi
 -823297	11431022			
+-823199	11434911	Masjid Roudlatul Jannah		Kebalenan، Banyuwangi
 -823173	11435742			
 -823124	11435212			
 -823070	11430874			
+-823045	11437418	Yayasan Komunikasi Pemuda Remaja Masjid Indonesia		RT 02 RW 02 Lingk Krajan Kelurahan Kertosari Banyuwangi، Banyuwangi
+-823015	11435680	Masjid Al Furqon		Jl. Ken Arok، Banyuwangi
 -822992	11437969	Masjid Darul Gufron		
 -822990	11426602			
 -822933	11436948	Masjid Al Mukaromah		
+-822918	11413409	Masjid Darussalam Lider		Banyuwangi
+-822913	11435030	Masjid Baitur Rahim		Jalan Brawijaya, Perumahan Kebalen Baru I, Kebalenan, Kec. Banyuwangi، Banyuwang
 -822898	11437083	Mushola		
+-822897	11436011	Masjid Al Hilal		Jalan Trunojoyo 46، Banyuwangi
+-822879	11436320	Masjid At Taawuun		Jl. Majapahit، Banyuwangi
+-822810	11436479	Masjid KH Ahmad Dahlan		Jalan Adi Sucipto 54، Banyuwangi
+-822790	11430734	Masjid Buyanur Rohim		Pereng, Paspan، Banyuwangi
 -822740	11425945			
 -822729	11437195	Mushola		
+-822696	11435172	Masjid Al-Ikhlas		Jl. Perumahan Kebalenan Baru 2 No.Kel، Banyuwangi
 -822639	11416723			
 -822629	11437789			
 -822583	11437305	Masjid Baitussalam		
 -822574	11435151			
 -822558	11434785			
 -822522	11438242	Masjid Nurul Fallah		
+-822508	11435783	Masjid Jami Nurullah		Jalan Karang Asem 3، Banyuwangi
 -822500	11433655			
+-822492	11437766	Masjid Darul Falah Karangrejo		Banyuwangi
+-822422	11436260	Masjid Imanulloh		Jl. Mendut Gg. 14، Banyuwangi
 -822301	11436287			
 -822273	11415911			
+-822246	11436612	Masjid Babus Salam		Jl. Borobudur، Banyuwangi
 -822227	11428100			
--822159	11438280			
+-822205	11437263	Masjid Baitul Mustaqim		Jl. Kolonel Sugiono No.57، Banyuwangi
+-822175	11430263	Masjid Bunyanur Rohman		Desa Paspan، Banyuwangi
+-822159	11438280	Masjid Ar-Raihan		
 -822094	11436311			
 -822044	11436787			
--821993	11436492			
--821865	11431209			
+-822032	11430789	Masjid Darussalam		Jl. Mas Wagio، Banyuwangi
+-822029	11436633	Masjid Darul Arqom		Jl. Penataran، Banyuwangi
+-821993	11436492	Masjid Nurul Amal		
+-821986	11438133	Musholla Baitul Makmur		Banyuwangi
+-821970	11434303	Mushola Nurul Jannah		Unnamed Road، Banyuwangi
+-821903	11430914	Musholla Nurul Islam		Sukorejo, Lemahbangkulon, Singojuruh، Banyuwangi
+-821867	11436697	Masjid Baitun Nur		Purwosari, Tegaldlimo، Banyuwangi
+-821865	11431209	Masjid Besar al-Ikhlas		
+-821853	11434654	Masjid Jami Baiturrohim Bakungan		Jl. Kuntulan No.298، Banyuwangi
 -821848	11416805			
+-821845	11438000	Masjid Al-Mujahidin		Dsn Karangrejo Desa Cluring، Banyuwangi
 -821835	11436267			
+-821835	11436839	Masjid Darul Qoror		Krajan, Pasanggrahan، Banyuwangi
 -821768	11437798	Masjid Al Ikhlas		
 -821707	11415790			
 -821690	11415178			
 -821680	11437362			
 -821647	11414442			
+-821593	11433749	Masjid Al Hikmah		Banjarsari, Glagah، Banyuwangi
 -821495	11435062			
 -821486	11415651			
+-821447	11435448	Masjid Mujahidin		Mojopanggung, Giri, Lingkungan Cuking Rw., Mojopanggung, Kec. Banyuwangi، Banyuw
 -821389	11437901	Mushola Ar Rohmah		
 -821379	11437458	Mushola Darul Muttaqin		
--821376	11427987			
+-821376	11427987	Masjid Baituttamam		
 -821358	11414412			
 -821344	11437470	GEREJA GPIB		
 -821325	11426304			
@@ -1159,17 +1334,22 @@
 -821156	11437335	Mushola Carang Urip		
 -821109	11437806	MASJID A.YANI		
 -821069	11437675	Mushola		
+-820984	11434870	Masjid Al-Hurriyah		Jalan Melati 1، Banyuwangi
 -820961	11437927	Mushola Nurul Jama'ah		
+-820951	11434150	Masjid Baitul Makmur		Jl. Kemuning، Banyuwangi
 -820937	11437291	Masjid Agung Banyuwangi		jl. panglima besar sudirman، Banyuwangi
+-820901	11437415	Masjid Jami' Banyuwangi		Jalan Sritanjung 2، Banyuwangi
 -820836	11415661			
 -820829	11438000	Mushola Fadila Mutadin		
 -820822	11437213	Mushola Al Masduliyah		
 -820773	11426335			
 -820750	11437925	Masjid Nurul Huda		
 -820748	11420161			
+-820661	11436258	Masjid Salman Al Farisi		Jl. Letkol Istiqlah No.84، Banyuwangi
 -820653	11425803			
 -820644	11432602	Mushola Nurul Huda		
 -820617	11432239	Mushola		
+-820604	11427323	Masjid Darul Falah		Banjarsari, Glagah, Gunungsari، Banyuwangi
 -820598	11425738			
 -820577	11432166	Masjid Nur Huda		
 -820569	11437959	Mushola Al Ikhlas		
@@ -1185,8 +1365,9 @@
 -820463	11413219			
 -820459	11434631			
 -820435	11437921	Mushola Nurul Iman		
--820418	11436898			
--820332	11435681			
+-820418	11436898	Masjid Al Iman Amin		
+-820344	11437347	Masjid Ahmad bin Agil Baabud		Banyuwangi
+-820332	11435681	Masjid Uswatun Hasanah		
 -820273	11432112	Musholla Al-Ikhlas		
 -820248	11431834	Musholla Miftahul Jannah		
 -820242	11433711			
@@ -1195,9 +1376,10 @@
 -820164	11437348	Masjid		
 -820147	11427168			
 -820102	11437355	Masjid		
--820061	11485683			
+-820061	11485683	Masjid Jami Nurul Akmal Celukan Bawang		
 -820055	11425205			
--819968	11484498			
+-820021	11437821	Masjid FATHTHUM Lateng Banyuwangi		Banyuwangi
+-819968	11484498	Masjid Darussalam		
 -819961	11437444	Masjid Al Hadi		
 -819960	11415308			
 -819942	11435334			
@@ -1207,51 +1389,61 @@
 -819797	11426828			
 -819792	11437671	Musholah Hiyatullah		
 -819780	11417984			
--819731	11435754			
+-819731	11435754	Masjid Baitul Mawa		
 -819601	11433307			
 -819599	11435345	Al-Amien		
 -819595	11414069			
 -819534	11426279			
 -819532	11417649			
+-819528	11481335	Masjid Nurul Falah		Desa Patas Kecamatan Gerokgak Kabupaten Buleleng، Buleleng
 -819485	11437688	Musholah Nurul Hasanah		
 -819444	11417852			
 -819421	11483856	Masjid Jami' An-Nur		
 -819393	11427072			
 -819353	11415892			
--819259	11426703			
+-819274	11493263	Masjid Nurul Islam		Seririt Seririt Buleleng Seririt Denpasar، Buleleng
+-819259	11426703	Masjid Hidayatur Rohman		
+-819228	11493367	Taufiq Minallah Mosque		Seririt Singaraja، Buleleng
 -819159	11427638			
 -819140	11417744			
 -819136	11423211			
 -819107	11437361	Masjid Kurnia Ilahi		
--819056	11493151			
+-819056	11493151	Masjid Raya Seririt		
 -819044	11437654	Masjid Al Furqon		
 -819044	11437969	Mushola Baitul Ma'rifah		
 -819034	11433527			
 -818956	11433571			
+-818903	11434008	Masjid Babussalam		Banyuwangi
 -818881	11437579	Masjid Al Maghfiroh		Perum Villa Sukowidi II
+-818872	11490223	Masjid ar-rahman rajatama		RT Rajatama Bd Yehanakan Ds Banjarasem Kec Seririt Kab Buleleng Bali، Buleleng
 -818756	11434551			
 -818726	11429105			
 -818724	11428194			
+-818654	11480293	Musholla Baiturahman		Kp. Kedungu, BD. Mekarsari, Desa Patas, Kec. Gerokgak، Buleleng
 -818627	11437850			
 -818518	11424024			
+-818449	11478799	Masjid Besar Taufiq Hidayah		Jl. Singaraja-Gilimanuk، Buleleng
 -818421	11431808			
 -818403	11437873			
 -818389	11425500			
+-818368	11492910	Masjid Jami' As-Shalihin		BD Kauman Desa Pengastulan Kec. Seririt Kab Buleleng، Buleleng
 -818345	11424682			
--818295	11435128			
+-818295	11435128	Masjid AL INAYAH		
+-818271	11492987	Taufiqurrahman Mosque		Buleleng
 -818260	11435615			
 -818258	11423856			
 -818128	11421985			
 -818113	11426185			
 -818108	11424253			
 -818078	11443707	Musala		
--818075	11426891			
+-818075	11426891	Masjid Nuzulul Huda		
 -817943	11424162			
 -817934	11433003			
 -817852	11438754	Masjid Tanjung		
 -817829	11438108	Masjid Al Mutaqien		
 -817775	11427120			
 -817729	11437774			
+-817691	11438312	Masjid Al-Ma'ruf		Jl. Yos Sudarso No.145، Banyuwangi
 -817676	11424034			
 -817605	11443436	Musala		
 -817509	11435283			
@@ -1264,22 +1456,23 @@
 -817228	11426008			
 -817228	11428390			
 -817206	11424509			
--817198	11443565			
+-817198	11443565	Masjid Besar Al Mubarok		
 -817190	11443239	Musala		
--817109	11435838			
+-817109	11435838	Masjid Raudlatus Salam		
 -817074	11423969			
--817034	11425186			
+-817034	11425186	Masjid Al-Amien Jambu		
 -817033	11424898			
 -816990	11443432	Musala		
+-816921	11428755	Masjid Dusun Kopencungking		Banyuwangi
 -816899	11432667			
--816870	11431818			
+-816870	11431818	Masjid Baitul Muttaqien Pesucen		
 -816811	11438546	Masjid Al Fatah		
 -816749	11425535			
 -816686	11443804			
 -816626	11433122			
 -816621	11424726			
 -816616	11437273			
--816580	11435940			
+-816580	11435940	Masjid Jami' Mifathul Huda		
 -816440	11423805			
 -816363	11426123			
 -816326	11425573			
@@ -1287,11 +1480,13 @@
 -816162	11437913			
 -816114	11425651			
 -815958	11425742			
+-815844	11471824	Masjid Jami Nurul iman Gondol		Buleleng
 -815840	11439195	Masjid Al Huda		
 -815771	11421328			
 -815504	11433748			
 -815192	11437918			
 -815012	11432379			
+-814957	11469584	Masjid Nurul Amin		Jl. Singaraja-Gilimanuk، Buleleng
 -814803	11440009			
 -814783	11429667			
 -814776	11436073			
@@ -1301,31 +1496,38 @@
 -814630	11428883			
 -814462	11428727			
 -814439	11428944			
--814350	11439933			
+-814350	11439933	Masjid Abnais Sabil		
+-814266	11460507	Masjid Jami' Mujahidin		Buleleng
+-814253	11433157	Masjid Kacangan Asri Gombengsari		Kacangan Asri Gombengsari، Banyuwangi
 -814191	11428941			
 -814171	11436725			
+-814171	11458856	Masjid Al Amin		Pejarakan, Gerokgak Buleleng، Buleleng
 -814051	11434952	MASJID BAITUL MUBAROK		Lingk. Secang Mangir، Banyuwangi
+-814041	11460168	Yayasan-Masjid Darussalam Sumberkima		Sumberkima, RT. 02 / RW. 03, Gerokgak, Sumberkima, Kec. Gerokgak, Kabupaten Bule
 -813931	11429775			
 -813855	11438103			
 -813846	11428875			
 -813819	11439729			
+-813811	11439857	Masjid Abna'us Sabil		Jalan Gatot Subroto 171، Banyuwangi
+-813791	11432002	Masjid Baitul Abidin Suko barat		Banyuwangi
 -813642	11430004			
--813638	11461398			
+-813638	11461398	Masjid Nurul Huda Gerokgak		
 -813622	11437262			
--813551	11436607			
+-813551	11436607	Masjid Nurul Hasan		
 -813050	11431834			
 -813036	11438445			
 -812890	11435572			
 -812864	11438904			
 -812850	11439474			
--812339	11439702			
+-812339	11439702	Masjid Uswatun Hasanah		
+-812097	11435777	Masjid Khusnul Khotimah		Selogiri Utara, Kalipuro، Banyuwangi
 -811471	11440076	Musholla		
 -811411	11435326			
 -811319	11440286			
 -811293	11440427			
 -811139	11440327			
 -810492	11430648			
--810306	11440922			
+-810306	11440922	Masjid Nurul Hidayah		
 -810124	11431809			
 -809282	11435468			
 -808666	11434995			
@@ -1349,6 +1551,7 @@
 -804516	11442564			
 -804353	11441968	MASJID LDII		
 -804189	11441978	MASJID MISBAHUL HUDA		
+-804143	11416835	Masjid Nurul Huda Panjen Jambewangi		
 -803981	11442438	MASJID AN NUR		
 -803967	11440372			
 -803754	11441878			
@@ -1369,6 +1572,7 @@
 -802161	11436401			
 -802132	11441887	Musholah Dusun Krajan		
 -802096	11436524			
+-802051	11440865	Masjid Alasbuluh		Banyuwangi
 -801905	11440433	Masjid Nurul Islam		
 -801898	11435433			
 -801860	11438249			

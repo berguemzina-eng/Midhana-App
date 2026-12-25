@@ -1,8 +1,10 @@
 -99970	11994275	Mushola		
 -99730	11992235	Mushola		
+-99611	11987296	Masjid Al-Amin		Desa Kotapulu، Sigi
 -99558	11993250	Mushola		
 -99511	11993579	Mushola Al-Azhar		
 -99469	11992891	Mushola		
+-99459	11986118	Masjid Salman Al-Farisi		Dusun Tiga, Beka, Palu، Beka
 -99231	11992121	Masjid At Tartib		
 -99066	11989637	Mushola		
 -98996	11986236			
@@ -14,53 +16,85 @@
 -98108	11989976	Mushola Al Ikhsan		
 -98102	11986117			
 -97969	11991674	Masjid Al Muhajirin		Sigi
--97967	11987716			
+-97967	11987716	Masjid Alkhairaat		
 -97636	11988002			
 -97527	11991724	Masjid Daeng Lando		Sigi
 -97453	11991618	Mushola Al Manah		Sigi
--97091	11988145			
+-97091	11988145	Masjid Al-Hidayah		
+-97037	11991554	Masjid Al Hidayah Lolu Biromaru		Lorong seger، Dusun 4
+-96968	11994574	Masjid Jami Al Itihad Pombewe		Sulawesi
+-96929	11989606	Masjid Nurul Falah		Dusun delapan, RT.01، Sulawesi
 -96625	11992388	Masjid Nurul Ilmi		
 -96504	11991653			
 -96451	11991101			
 -96362	11992755			
+-96002	11993763	Masjid Hayatul Bilad, Loru		Jl Pramuka Dusun I، Sigi
 -95891	11991634	Masjid Al Falah		
+-95760	11988541	Masjid Al-Ukhuwah		Jl. Ahmad Lapalaka، Sigi
+-95726	11993436	Masjid Nidaur Rahman		Sigi
+-95658	11983538	Masjid Desa Porame		Jalan Tandulako
+-95455	11988074	Masjid Nurul Iman Kalukubula		Jl. Guru Tua، Sigi
 -95392	11983930			
+-95212	11987342	Masjid Almukarram Desa Sunju		Desa Sunju Kec. Marawola، Sigi
+-95183	11985484	Masjid Al Awwabin Binangga		Sigi
 -95159	11992026	Masjid Al Mujahidin		
 -95143	11991732	Masjid An-Nur		
+-95060	11991704	Masjid Darussalam Parigi		Sigi
 -94742	11991134	Masjid Al Fat		
 -94706	11991611	Masjid Al Ikhlas		
 -94701	11991194			
 -94482	11992411			
 -94334	11986192			
 -94327	11988341			
+-94301	11991170	Masjid Al Muttaqin		Palu
 -94276	11989340			
 -94130	11986810			
 -94078	11987130			
+-94004	11985568	Masjid At-Takdir		Jalan Palu Bangga، Sigi
 -93990	11990147	Mesjid Al Ikhsan		Jalan Dewi Sartika
+-93591	11990589	Musholla Al-Munadji		Palu
+-93429	11992394	Masjid Al-Qawiyy		Griya Petobo Permai No.Kel، Palu
 -93351	11985931	Mesjid Nurul Iman		Jalan Arsitektur
+-93320	11989098	Masjid Darut Taqwa		Jln.banteng II، Palu
 -93238	11989469	Masjid An-Nur		
+-93231	11990096	Masjid Al-Ikhlas		Jl. Adam Malik، Palu
 -93223	11989768	Mesjid An-Nas		Jalan Dewi Sartika
+-93152	11984029	Masjid Al-Hijrah		Jl. Keramik، Palu
 -93081	11989299	Masjid Mizabur Rahmah		Jalan Banteng
+-93068	11987069	Masjid Al-Abraar		Jl. Lasaganti، Palu
 -93063	11985434	Masjid Al Amin Palupi Mandiri		Jalan Kompleks BTN Palupi، Palu
 -93054	11989755	Mesjid At-Ta'lim		Jalan Dewi Sartika
+-92927	11986074	Masjid annamirah		Btn palupi، Palu
 -92896	11989523	Masjid Al Ikhwan		Jalan Banteng Lorong، Palu
 -92843	11985957	Mesjid BTN Palupi		Jalan Virgo
 -92841	11985585	Mesjid Al Hidayah		Jalan Kue Bongo
--92832	11987333			
+-92832	11987333	Masjid Nurul Haq		
 -92822	11989692	Masjid Nur Alim		
 -92781	11989286			
+-92781	11990086	Masjid An Nur		jaln ramba kompleks btn kehutanan، Palu
 -92715	11990784	Masjid Al-Ikhlas JM Kaleb		Jalan Tanggul Selatan، Palu
 -92675	11986809	Masjid Ar Rahmah Tinggede		Jalan Kramat Jaya
 -92674	11986809	Mesjid Ar Rahmah		Jalan Kramat Jaya
 -92672	11986809	Masjid Ar Rahmah		Jalan Kramat Jaya
+-92641	11989758	Masjid Nurul Iman		Jl. Ramba No.11، Palu
 -92636	11984829	Mesjid As Syakirin		Jalan Komplexs Pengawu Indah
 -92616	11984301	Mesjid Al Ahsar		Jalan Padanjakaya
+-92616	11987303	Masjid Nur Dahlan Basaua		Tinggede Indah V، Palu
 -92509	11989225	Masjid Nurul Amin		Jalan Zebra IV
+-92452	11988114	Masjid Nurul Khairaat		Jl. Towua II، Palu
+-92451	11986367	Masjid Al Muhajirin Tawanjuka		Jl. I Gusti Ngurah Rai، Palu
+-92439	11984549	Masjid Al-Azhar		Jl. Lokampovatu، Palu
+-92419	11988431	Masjid Shirothol Mustaqim		Jl. Zebra No.46، Palu
+-92367	11988726	Masjid Al Abrar		Jl. Zebra II No.15، Palu
 -92261	11984485			
 -92251	11985554	Masjid Quba		Jalan Padanjakaya
+-92237	11989721	Masjid Al Ikhlas		Jl. Mutiara V، Palu
+-92213	11984958	Masjid Besar Nurul Hasanah		Jl. Padanjakaya، Palu
 -92212	11987851	Mesjid Al Falah		Jalan Towua
 -92145	11986862	Mesjid Al Jihad		Jalan Lekatu Lorong 1
 -92108	11984213			
+-92075	11985806	Masjid Baitussalam		Jl. Baitussalam، Palu
+-92027	11990147	Masjid Al Mukminin		Palu
 -91996	11989253	Mesjid Jami Al Amin		Jalan Dewi Sartika
 -91982	11988624	Mesjid Al Ikhlas		Jalan Zebra Star
 -91970	11989813	Mesjid Salman		Jalan Tanggul Selatan
@@ -69,17 +103,25 @@
 -91841	11989477			Jalan Abdul Rahman Saleh
 -91814	11990448	Masjid Al-Muqarrabin		
 -91806	11988096	Mesjid Miftahul Jannah		Jalan Cendana I
+-91760	11990282	Masjid Besar Al Muqarrabin Bandara Mutiara Sis Al Jufri		Jln. Abd. Rahman Saleh، Palu
 -91757	11990600	Mesjid Bandara		Jalan Abdul Rahman Saleh
 -91731	11985678	Mesjid Penginapan Alam Raya		Jalan Agatis
+-91705	11989031	Masjid Al Istiqomah		Jl. Batu Bata Indah I No.18b، Palu
 -91679	11989258	Mesjid Uswatun Khasah		Jalan Gagak
 -91646	11985471			
+-91644	11988429	Masjid Al-Mutakabbir		Palu
 -91604	11989447	Mesjid Al Marwah		Jalan Merak
 -91565	11985813			
+-91559	11990222	Masjid Kapal Munzalan		Jl. Palapa 2، Palu
 -91411	11987751	Mesjid Al Mu'minin		Jalan Manunggal Lorong
+-91405	11987323	Masjid Nursittah		Palu
 -91401	11986345	Mesjid Al Ikhlas		Jalan Sungai Gumbasa
 -91301	11988557	Mesjid Al-mustaqim		Jalan Anoa 1
+-91237	11985098	Masjid Al-Kahfi		jalan umar syarif - cemangi، Palu
 -91224	11988805	Mesjid Nurul Hidayah		Jalan Anoa Lorong Sehati
+-91216	11989427	Masjid Al Mubaraq		Jl. Kasuari، Palu
 -91201	11987827			Jalan Anoa Lorong Sensasi
+-91174	11985302	Masjid Nurul Abrar		Jl. Jamur، Palu
 -91174	11987199	Mesjid Al Jariah		Jalan Anoa 2
 -91063	11985907			Jalan Agatis
 -91054	11985494			Jalan Cendana
@@ -88,13 +130,18 @@
 -91006	11984167			
 -91000	11987625	Mesjid Darussalam		Jalan Emy Saelan
 -90983	11984286	Masjid Imam Muslim		Jalan Sungai Manonda
+-90982	11987837	Masjid Jami' Darussalam Palu		Palu
 -90970	11986665			
+-90931	11989083	Masjid At Taubah BPKP Sulteng		BPKP, JL. Profesor Mohammad Yamin, Palu, Central Sulawesi, 94117، Palu
 -90892	11988020	Mesjid Umar bin Khattab		Jalan Tanjung Manimbaya
 -90879	11984732			
--90876	11985112			
+-90876	11985112	Masjid An Naira		
+-90857	11987048	Masjid Raudathul Jannah		Jalan Miangas VI, Palu, Indonesia، Palu
+-90853	11989709	Masjid Al Musyawarah		Jl. Elang IV No.1، Palu
 -90838	11986216	Mesjid Babul Rahman		
 -90827	11985246			
 -90795	11985659	Mesjid Nur As Syahadah		
+-90759	11987681	Masjid Rusdy Wal Hidayah		Jl. Tj. Pangimpuan No.135، Palu
 -90745	11988680	Mesjid Al Muhajirin		Jalan Keroya
 -90738	11983903	Mesjid Ar Rahman		Palu
 -90731	11983542			
@@ -102,6 +149,11 @@
 -90703	11989408	Mesjid Rodhatul Jannah		Jalan Maleo 2
 -90627	11986045	Mesjid Al Qalbu		Jalan Ogotion
 -90601	11983489			
+-90599	11987039	Al Misbah Mosque		Jl. Miangas، Palu
+-90588	11989819	Masjid Ar Rahman		Jl. Garuda No.21، Palu
+-90476	11986575	Masjid Raudhatul Jannah		Jl. Sungai Balantak، Palu
+-90475	11984988	Masjid Al-Musyafirin		Jl. Bayam، Palu
+-90471	11991800	Masjid Al-Furqaan Kawatuna		Jl. Bulu Masomba، Palu
 -90429	11985782	Mesjid Nurul Khairat		
 -90428	11985774	Masjid Nurul Khairat		
 -90409	11988013	Mesjid KPPN		Jalan Tanjung Dako
@@ -110,8 +162,11 @@
 -90368	11986150	Mesjid Al Ikhsan		Jalan Beringin
 -90337	11985405	Mesjid Ar Rahman		Jalan Sarikaya II
 -90329	11984024	Mesjid An-Naim Balaroa		Jalan Gawalise
+-90325	11990862	Masjid Baiturrahman Kel. Lasoani		Jl. Tekukur Kel. Lasoani، Palu
+-90311	11989412	Masjid Nur Ilahi		Jl. Cendrawasih No.17، Palu
 -90309	11985560	Masjid		
 -90309	11991144	Mesjid Baitul Haq		Jalan Sengon Raya
+-90293	11985064	Masjid Nuruttijarah Palu		Jalan Kunduri 1، Palu
 -90250	11988710	Masjid Al Istiqamah		Jalan Tanjung Tada II، Palu
 -90242	11983558			
 -90242	11985969			
@@ -121,99 +176,180 @@
 -90203	11986975	Masjid Ar-Rahman		Jalan Patimura
 -90202	11984216			
 -90182	11982809			
--90152	11983762			
+-90152	11983762	Masjid Jabal Nur, Btn Palu Permai, Donggala Kodi		
 -90150	11987459	Mesjid Raya Baiturrahim Palu		Jalan Masjid Raya
+-90140	11988141	Masjid Al Amanah ATR/BPN Kota Palu		Jl. R.A. Kartini، Palu
+-90130	11983167	Masjid Al-Anshar		Jl. Uve Yuga، Palu
 -90128	11985108	Masjid Al-Muhajirin		Jalan W.R. Supratman
+-90117	11986546	Masjid Al-Istiqomah		Jl. Sungai Wera، Palu
+-90115	11985908	Masjid Nurul Khairat		Jalan Sis Al Jufrie, Siranindi، Palu
 -90102	11991164	Mesjid Al-Muttaqin		Jalan Veteran
+-90097	11989893	Masjid Nurul Amin		Jl. Veteran I، Palu
 -90096	11986365	Masjid Al Tihhat		Jalan Sungai Lariang
+-90095	11988853	Dewan Masjid Sulawesi Tengah		Jalan Balai Kota Utara 1، Palu
+-90091	11988491	Masjid Al Munawwarah		Jalan Kartini 80، Palu
 -90066	11985660	Mesjid Al Kautsar		Jalan Mangga
 -90035	11984623	Mesjid Al Ikhlas		Jalan Cemara
+-90021	11987469	Masjid Agung Baiturahim Lolu Palu		Jalan Masjid Raya، Palu
 -90006	11984044	Mesjid Nurul Ikhlas		Jalan Cemara
 -90006	11989702	Mesjid Nurul Muqarrabin		Jalan Nuri
 -90000	11989148			
 -89987	11985242	Mesjid Jamaah Tablig		Jalan Mangga
+-89979	11985133	Masjid Al Ihsan		Wembo Induk, Towaeli، Palu
+-89962	11985053	Masjid Siti Fatimah		Sigibi Romaru, Lolu، Palu
 -89951	11985879	Mesjid Al-khairaat		
 -89900	11988112	Masjid Al Khairiyah		Jalan Gunung Loli، Palu
 -89894	11986671	Masjid Al Ukhuwah		Jalan Patimura VI
 -89872	11984007	Mesjid Al Hidayah		
 -89870	11990246	Mesjid Al Istiqamah		Jalan Veteran
 -89861	11984871	Mesjid Babus Salam		Jalan Langsat
+-89829	11986467	Masjid Babussalam Muhammadiyah Pantoloan		Jln. H. Patila Kelurahan Pantoloan, Kec. Tawaeli, Kota Palu, Sulawesi Tengah، Pa
+-89820	11983555	Masjid Jabal Nur, Btn Palu Permai, Donggala Kodi		BTN Palu Permai, Kel.Donggala Kodi _ Kota Palu، Palu
 -89811	11989279	Mesjid Al Ikhlas Tanamodindi		Jalan Veteran
 -89808	11988904	Mesjid Al Khalwad		Jalan Veteran
 -89773	11986940	Mesjid Al-Maarif		Jalan Una-una
 -89765	11988608	Mesjid Istiqlal		Jalan Insinyur Haji Juanda
+-89756	11985104	Masjid Darul Mutaqin		Palu
 -89755	11987770	Mesjid An-Ni'mah		Jalan Insinyur Haji Juanda
+-89746	11986300	Masjid Al Munawarah Ujuna		Palu
+-89717	11987853	Masjid Al Istiqlal		Palu
 -89716	11985763	Masjid Al Ikhsan		Jalan Nangka
 -89707	11986015	Masjid An-Nur		
 -89674	11985066	Mesjid Al Aisyah		Jalan Tolambu
+-89673	11987653	Masjid Al Hurriyah		Jalan Mohamad Hatta، Palu
 -89668	11987116	Mesjid Kompleks DPRD		Jalan Dr. Wahidin
 -89661	11987995	Mesjid Jannatul Firdaus		Jalan Mohamad Hatta
+-89660	11988236	Masjid Jannatul Firdaus		Jl. Juanda، Palu Timur
 -89649	11984764	Mesjid An Nur Pogego		Jalan Palolo
--89620	11986670			Jalan Dr. Wahidin
+-89647	11986189	Masjid At-Taqwa		Jl. Sungai Lewara، Palu
+-89620	11986670	Masjid Darul Arqam		Jalan Dr. Wahidin
 -89562	11988884	Mesjid Al Irsyad		Jalan Sisingamangaraja Lorong
--89551	11983851			
+-89551	11983851	Masjid Nuurul Haq		
+-89544	11985197	Masjid Agung Darussalam		Jalan WR Supratman، Palu
+-89539	11990361	Masjid Al-Imamul Khoir		Jl. Mantikulore، Palu
+-89510	11987405	Masjid At-Tauhid SMP Negeri 1 Palu		Palu
 -89507	11988170	Mesjid Al Ikhlas		Jalan Mohammad Husni Thamrin
+-89468	11987187	Masjid Polres Palu		jln pemuda palu، Palu
 -89450	11984315	Masjid Al Mubarak		
+-89428	11987672	Masjid At Tuhuriyah		Jalan Setia Budi، Palu
+-89416	11984222	Masjid Nuruttijarah Palu		Jalan Kunduri 1، Palu
+-89406	11989980	Masjid Imam At Thobari		Jl. Suralele، Palu
 -89390	11985252	Mesjid Agung Darussalam Palu		
 -89381	11985850	Mesjid Jami		
+-89370	11987145	Masjid Al Furqan		Jl. KH Ahmad Dahlan No.12، Palu
+-89365	11985577	Masjid Baiturrahman-Palu		Palu
+-89339	11984404	Masjid Nurul hasanah		Jalan Asam 1 Lr. 1، Palu
+-89262	11984914	Masjid Nurul Hasanah		no tengah 94111, Jl. Asam I No.55، Palu
 -89241	11987593	Mesjid Babussalam		Jalan Tadulako
+-89204	11986013	Masjid Al-Muqorrobin		Jalan Wahid Hasyim، Palu
+-89200	11988767	Masjid Nur Hidayah		Palu
 -89167	11984391	Masjid Iqra		
+-89143	11987180	Masjid Al-Mujahidin Kantor Gubernur		Jalan Ahmad Yani، Palu
 -89128	11987977	Mesjid Baitul Khidmat		Jalan Onuta Pura
+-89126	11987048	Masjid Al Mujahiddin		Jl. Sam Ratulangi، Palu
+-89125	11986309	Masjid Nur Hasannah Besusu Barat		Palu
 -89121	11986546	Mesjid		Jalan Hayam Wuruk I
+-89112	11988585	Masjid Al Firdaus		Jl. Sisingamangaraja، Palu
 -89079	11987820	Mesjid At Thuhuriyah		Jalan Setiabudi
+-89060	11989107	Masjid An Namira		Jl. Lagarutu، Palu
+-89053	11989201	Masjid Nurul Iman		Jln Lagarutu، Palu
+-89015	11988175	Al Amanah Mosque		Jl Ki Hajar Dewantara، Palu
 -89011	11984088	Masjid Nuuruttaubah		
 -89008	11984728	Mesjid Al Abrar		
 -89002	11987525	Masjid Al Haq		Jalan Latjen Soeprapto
+-88979	11987209	Masjid Al Mizan		Jln. Ahmad Yani، Palu
+-88940	11983451	Masjid Jami Nurul Huda Kabonena		Jl. Munif Rahman، Palu
+-88854	11988058	Masjid Nurul Ikhlas		Jl. S. Parman، Palu
 -88849	11986272			Jalan Hayam Wuruk
+-88844	11985280	Masjid Al-Yahya		Jl. Tembang No.50، Palu
 -88838	11984188	Masjid Al Amin Bumi Bahari		
+-88832	11987012	Masjid Al-Ikhlas		Jl. Sam Ratulangi، Palu
 -88742	11986661	Mesjid Undata		
--88556	11989162			
--88549	11987179			Jalan Samratulangi
+-88722	11983980	Masjid Al Amin		Jalan Lasoso، Palu
+-88691	11988822	Masjid Nur Ikhlas		Jl. Dayodara، Palu
+-88648	11988373	Masjid Ar-Rahman		Jl. Tombolotutu، Palu
+-88634	11984650	Masjid Al-Abrar UIN Datokarama		Jl. Diponegoro، Palu
+-88626	11983224	Masjid Baitul Hasanah		Palu
+-88575	11987809	Masjid Baitul Akbar		Jl. Setiabudi III، Palu
+-88556	11989162	Masjid Jabal Nur		
+-88549	11987179	Masjid Sabilul Muhtadin		Jalan Samratulangi
+-88536	11990810	Masjid Kelurahan Poboya		Jln.pue Salangga Poboya، Palu
+-88501	11987559	Masjid Al-haq		jln. Soeprapto no. 69، Palu
 -88423	11984356			
 -88421	11987521	Masjid Al Tarbiyah		Jalan Latjen Soeprapto
 -88399	11985393	Masjid Argam Bab Al Rahman		Jalan Taman Ria، Palu
+-88341	11988632	Masjid Al-Amin Solo Indah		Jl. Bukit Marwah، Palu
 -88330	11988094	Masjid Ar Rahman		Jalan Jaba
+-88283	11984069	Masjid Baiturrahman		Jln Diponegoro، Palu
+-88253	11983054	Masjid Nurul Alif		BTN Taman Ria Estate، Palu
+-88241	11987725	Jami Mosque		Jl. Tombolotutu No.72، Palu
+-88226	11989322	Masjid Al-Hijrah		Valangguni، Palu
+-88125	11987250	Masjid Al Ikhlas		Jl. Samratulangi، Palu
 -88054	11983687	Masjid Al-Mujahidin		Jalan Diponegoro، Palu
 -87814	11987343	Masjid Uswatun Khasanah		Jalan Yos Sudarso
+-87753	11983197	Masjid Al-Amin		Jln. Tentena، Palu
 -87734	11982738	Masjid Husnayain		
 -87483	11987648	Mesjid Nur Hasanah		Jalan Onta
+-87395	11987410	Masjid Uswatun hasanah		Jalan Yos Sudarso، Palu
 -87337	11990310	Mesjid Al-Faruq Bukit Dadavi		Palu
 -87331	11990302	Mesjid Al Faruq Bukit Dadavi		Jl Bukit Dadavi، Palu
 -87107	11987804	Mesjid Ulil Albab UNISMUH		Jalan Hang Tuah
+-87096	11987932	Masjid Ulil Albab		Jalan Hang Tuah، Palu
 -86920	11988838	Mesjid Jabal Nur		Jalan Soekarno-Hatta
+-86738	11987700	Babut Taubah Mosque		Jl. Kaombona No.8، Palu
 -86702	11983005	Mesjid Sublul Khairat		Lrg. Sublul Khairat، Palu
 -86049	11982232	Masjid Al Mubarakah		
+-85957	11982765	Masjid Jami Al Hidayah		Palu
 -85891	11988021	Masjid Al-Ikhlas		Palu
 -85730	11981586	Masjid Al Huriyyah		
 -85648	11981969	Masjid Norazli		
 -85359	11989089	Masjid Al Muhajirin		
 -85218	11981913			Palu
 -85083	11982431	Masjid Al-Abraar		Palu
+-84968	11988274	Masjid Sirajul Khairat		Jl. RE Martadinata، Palu
 -84941	11989037	Masjid Babul Awwabin		
+-84838	11989596	Masjid Babul Ulum		Komp. Perdos، Palu
 -84780	11981709	Masjid Jabal Nur		Palu
 -84684	11988067			
 -84645	11990333	Masjid Al-Aqsa		
+-84588	11990937	Masjid Kemanusiaan Fajar		Palu
 -84587	11989920	Baitul Makmur Mosque		
+-84525	11988903	Masjid Arrahman		belakang asrama Pinrang, Jl. Soekarno Hatta، Palu
 -84505	11988035			
 -84480	11981877	Mesjid Nurul Hidayah		Palu
 -84468	11988502	Mesjid Dewan Dakwah		Jalan Padat Karya
 -84399	11989463	Mesjid Darul Hikmah		Jalan Untad I
+-84388	11989549	Islamic Center Universitas Tadulako		Jl. Untad I، Palu
 -84374	11990316	Mesjid Al Aqsa		Jalan Untad I
 -84293	11988272	Mesjid Al Istigfar		Jalan Kebonsari Tawaeli
 -84153	11989328	FATEK Musholla		
 -83830	11988308	Masjid Raodha		Palu
 -83589	11988123			
 -83424	11981197			Palu
+-83393	11989313	Masjid Al Ikhlas Fisip Untad		Jl Soekarno Hatta، Kecamatan Mantikulore
+-82636	11962025	Masjid Al Muhajirin Tanah Mea		Jl. Poros Majene - Mamuju، Donggala
 -81773	11988269	Mesjid Al Ahsar		Jalan Kebonsari Tawaeli
+-81433	11981025	Masjid Nurul Iman Watusampu		Jl. Malonda، Palu
+-81405	11988561	Surau Bahrul Amin		Palu
 -80934	11989642	Mesjid Al Hijrah		Jalan Kebonsari Tawaeli
+-80524	11980685	Masjid Nurul Hasanah Watusampu		Palu
+-80091	11980354	Masjid Nurul Ilahi		Donggala
+-79458	11987436	Masjid Al-Khairaat		Jalan Trans Sulawesi، Palu
+-78861	11987249	Masjid Al Araf Mamboro Barat Palu Utara		Palu
+-78823	11986930	Masjid Syuhada Mamboro		Jl. Thalua Konchi، Palu
 -78161	11979348	Masjid Loli Saluran		Donggala
 -77301	11977391	Musala Al-Khabir		Donggala
 -77211	11978891	Masjid Al-Mubarak		Donggala
--76813	11968229			
+-77125	11985970	Masjid Baitul Jannah		Palu
+-76813	11968229	Masjid Jaami Desa Tosale		
 -76717	11978767	Masjid Al-Furqon		Donggala
 -76118	11971047			Donggala
+-76089	11978917	Masjid Al Hidayah		Jalan Poros Palu Donggala
 -75914	11972481	Mushalla Al-Muhajirin		
+-75756	11978541	Masjid Nurul Iman Loli Tasiburi		Jl. Trans Palu-Donggala No.Km. 20، Donggala
 -75698	11971678	Masjid Al-Fatah		
+-75331	11978545	Masjid Al-Kautsar Loli Tasiburi		Donggala
+-75205	11978284	Masjid At Taubah Loli Dondo		Donggala
 -74375	11968628			
 -74074	11985768	Masjid Al Qadar		
 -74074	11986327	Masjid Al-Mustakim		Palu
@@ -221,24 +357,61 @@
 -73897	11971495			
 -73516	11986258	Masjid Jami Tawaeli		
 -73389	11971030			
+-73314	11987302	Masjid Al-Hidayah Lambara		Jl. Parigi - Palu، Palu
 -73219	11986098	Masjid At-Taubah		Palu
 -73205	11986377	Masjid PLN		
 -73176	11985820	Mushalla LDII		Palu
+-73119	11977656	Masjid Ar-Rahman		Desa Loli Dondo Kec. Banawa Kab. Donggala Sulawesi Tengag، Dondo
+-73078	11971651	Masjid Nurul Yaqin		Kola - Kola, Banawa Tengah، Kolakola
+-72956	11989313	Masjid Al-Istighfar Liku		Jl. Sampaga Biru, Liku, Lambara، Palu
 -72873	11985656	Masjid Al-Ijtihad		Palu
 -72863	11998737	Musholla Nur Hidayatullah		
+-72733	11986294	Masjid Ilham Minallah		Palu
+-72669	11967940	Masjid Desa Towale		Donggala
+-72519	11969071	Masjid Ar-Rahman		Donggala
 -72405	11969651	Masjid Al Munawarah		
+-72257	11999501	Masjid Al Musafir		Jl. Parigi - Palu، Donggala
+-72082	11986421	Masjid An-Nur Kintabaru Baiya		Jl.Baiya Raya Kelurahan, RT.009/RW.005، Palu
+-70957	11986016	Masjid Al Ikhlas Pantoloan		Palu
 -70732	11969258	Masjid Ampompai		
+-70181	11975201	Masjid At-Taubah		Donggala
+-69960	11972529	Masjid Nurul Haq		Ganti، Donggala
 -69783	11985592			
+-69391	11983903	Masjid Jami Al-Mujahidin Wani II		Jl. Alifa Amilie، Donggala
+-68740	11973677	Masjid Nurul Falah		Donggala
+-68689	11984116	Masjid Nurul Iman Wani Lumbumpetigo		JL. Latsitarda، Donggala
+-68687	11976100	Masjid Jabal Nur Polres Donggala		Jl.Ebony، Donggala
+-68361	11973690	Masjid Nurul Yaqin		Maleni، Donggala
+-68122	11983683	Masjid Babussalam		Unnamed Road، Donggala
+-67934	11982820	Masjid Besar AL HUDA		Donggala
+-67698	11982512	Masjid Al-Islah Labuan		Donggala
+-67655	11973689	Masjid Nurul Iman		Jl Banawa Kelurahan Malaeni DONGGALA، Donggala
+-67529	11974921	Masjid Al-Haq		Jl. Jati، Donggala
+-67206	11975050	Masjid Al-Ikhsan		Jl. Lamarauna، Donggala
+-67106	11974044	Masjid Al-Amin		Jalan Pettalolo, Boya، Donggala
+-67032	11982915	Masjid Istiqlal		Jl. Rapaundja، Donggala
+-66898	11974511	Masjid Raudhatul Jannah		Tanjung Batu, Banawa، Donggala
 -66774	11981922	Masjid Babul-Jannah		Donggala
+-66765	11983142	Masjid At - Taufiq Labuan Panimba		Labuan Panimba Sulawesi Tengah، Lalombi
+-66741	11974202	Masjid Raya - Banawa		Jl. Pelabuhan Jl. Ahmad Yani No.78، Donggala
 -66252	11972368			
 -66226	11981812	Masjid Ar-Rahman		Donggala
+-65974	11982076	Masjid Babul Jannah		Labuan Salumbone، Labuan
 -65972	11981555	Musala Al-Hairat		Donggala
 -65609	11981413			
 -65151	11987214			
 -64607	11973855	Masjid Haqqul Yaqin		
 -62665	11981166			
+-60794	11980032	Masjid Al Musyawarah Toaya Vunta		Donggala
+-59985	11979749	Masjid JAMI Toaya		Jalan Lasadindi، Donggala
 -59638	11983552			
+-58219	11979253	Masjid Al-Furqan Masaingi		Jalan Lasadindi
 -58210	11984806			
 -50997	11982658			
--41385	11976153			
+-41385	11976153	Masjid Batusuya		
+-36091	11975629	Masjid Darunnaim		Jalan Poros Palu-Sabang، Donggala
+-35407	11976421	Masjid Al Ikhwan		Donggala
 -26346	11978734			
+-23173	11980361	Masjid Al Munawarah		Jl. Tolitoli - Palu No.28، Donggala
+-4815	11988026	Masjid Al Amin		Donggala
+-3905	11988453	Masjid Nurul Huda		Jalan Poros Palu-Sabang

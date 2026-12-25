@@ -1,141 +1,367 @@
+300190	10239964	Masjid Felda Lui Selatan		Serting Ilir
+300519	10210894	Surau Sg Rotan 2		Surau Sungai Rotan 2، Titi
+301503	10229813	Masjid Kariah Felda Pasoh 4		Pertang
+302141	10226543	Masjid Ubudiah Felda Pasoh		Pertang
+305083	10225488	Masjid Qariah Kampung Lakai		Simpang Durian
+306739	10240464	Masjid Kariah FELDA Lui Timur		Jalan Bunga Teratai، Serting Ilir
 307636	10210671	Masjid Kariah Kampung Puom		
 308656	10209865	Surau Kampung Telekong		
 309149	10207323	Masjid Kariah Chennah		
-310059	10222077			
-310801	10224419			
-312628	10224663			
+309842	10221906	Masjid Jamek Simpang Durian		Simpang Durian، Triang Hilir
+310059	10222077	Masjid Jamek Simpang Durian		
+310801	10224419	Masjid Kariah Kampung Sungai Buloh		
+312564	10263049	Masjid Ladang Bera Selatan		
+312613	10240154	Masjid Jamek Silaturrahim Kampung Tan Sri Hamzah		Triang
+312628	10224663	Masjid Kampung Jerang		
 313723	10237014	Masjid Ubudiyah Kemayan		
-320444	10230573			
+316325	10297305	Masjid Al-Nardhah		Bukit Ibam، Keratong
+316777	10238918	Surau al-hijrah taman koperasi simpang bukit mendi		Triang
+317009	10297028	Masjid An nahdhah Bukit Ibam, Muadzam Shah		bukit ibam، Keratong
+317601	10220316	Masjid Kg Simpang Pelangai		Karak، Manchis
+317716	10227395	Masjid Syaidina Ali		Felda Sungai Kemahal، Pelangai
+318750	10221124	Surau Al-Amin		Simpang Pelangai
+320336	10248119	Surau Huwannur, Kem Bera		Kem Bera، Bandar 34
+320444	10230573	Masjid Al Makmur Felda Bukit Mendi		
 320693	10215591	Masjid Qariah Kampung Shafie		
+322225	10241978	Surau Kampung Paya Tateh		Teriang
+322774	10232732	Masjid Bukit Puchong		Teriang
+323143	10232690	Masjid Bukit Puchong		Teriang
 323201	10232477			
-325408	10259782			
-326227	10245500			
+323448	10241383	Surau Taman Triang Maju		Triang
+324420	10241495	Masjid Jame' Bandar Triang		Bandar Triang، Triang
+324625	10224666	Masjid Ubudiah FELDA Chemomoi		Masjid Ubudiah، Pelangai
+324807	10241227	Masjid Jame'		Triang
+325295	10221693	Surau Kampung Chemomoi.		Jalan Surau، Bentong
+325408	10259782	Masjid Al Falah Felda Sebertak		
+325699	10258701	Masjid Felda Mayam		Mosque، Bera
+326227	10245500	Masjid Lama Kerayong, Bera		
+326378	10245164	Masjid Bera Selatan 2		Triang
+326484	10244797	Masjid Daerah Bera		Felda Chemomoi، Bandar Bera
+326597	10262263	Masjid An-Najah, Felda Rentam, Pahang.		
 326697	10245198			
+326816	10243358	Surau Al Hidayah		Jln Merbau Indah 13، Triang
 326945	10245368	Masjid Daerah Bera		Bandar Bera
+327004	10260952	Masjid Ubudiah Felda Tementi		Bera
+327012	10262324	Masjid Annajah		Bera
+328944	10222540	Masjid Besar Felda Kemasul, Triang Pahang		Pelangai
+328946	10246210	Surau Darul Falah		Jalan Jati 9، Triang
+331166	10264900	Masjid Permata Ummah, Bandar Bera		Bera
+331169	10246321	Masjid Kampung Mengkarak		Triang
 331901	10245573			
+332496	10247801	Masjid Bukit Keledang		Triang
+332530	10251488	Masjid Tengku Abdullah		Kuala
+333440	10260722	Masjid Kepayang Height		Bera
+333560	10261101	Masjid FELDA Bkt Kepayang		Bera، Gugusan Bera
+335222	10243954	Masjid Saiyyidina Hamzah		Kampung Jelam
+336695	10266171	Masjid Felda Mayam		Jalan Mayam, Felda Mayam، Kertau
+336778	10295018	Masjid Felda Chini 5		Penyur
 337048	10293896	Masjid Chini 4		
-337532	10263021			
+337223	10295493	Masjid al-Makmuriah		Jalan Bandar Chini، Penyur
+337532	10263021	Masjid Ubuddiah Felda Purun		
+337553	10293630	Masjid Felda Chini 1		Penyur
+338552	10294418	Masjid Khairiyah		Penyur
 338945	10243488			
+339068	10243206	Masjid Lebak		Lebak
+339197	10266071	Masjid Jamek Kampung Kuala Bera		Kampung Kuala Bera، Bera
+339461	10253445	Masjid Jamek Kampung Kuala Bera		Kampung Kuala Bera
+339667	10258418	Masjid Jame' Kampung Bohor Baru, Bera Pahang		Masjid Jame' Kampung Bohor Baru Bera، Temerloh
+339769	10242343	Surau Pengkalan Jaya		Kg. Pengkalan Jaya
 341260	10203541	Masjid Jamek Bandar Karak		
 341677	10203150	Masjid Baru Bandar Karak		
 341804	10244207			
 342037	10204700	Surau An-Nawawi		
-342275	10242608			
+342275	10242608	Masjid Ikhsaniah		
 343190	10205492	Masjid Kg Karak Setia		
+343274	10200941	Surau Al Hidayah SK Sungai Dua, Karak		Sekolah Kebangsaan Sungai Dua، Sabai
 343323	10244273			
+343355	10245375	Masjid Kampung Paya Jauh		Jalan Maran، Perak
+343617	10239574	Masjid Kampung Bukit Kelulut		Kampung Bukit Kelulut, Pahang، Temerloh
+343757	10242416	Surau Taman Perindu		Jalan Perindu 1، Perak
+343777	10206464	Surau Batu 3		Sabai
+343932	10261187	Masjid Mahmudiah		Kertau
+343952	10241611	Surau Al-Muttaqin, Damai Court Temerloh		Damai Court، Perak
 343953	10241436	Surau		
 344220	10241467	Surau Al-Firdaus		
 344266	10242438	Surau Bukit Angin		
 344267	10242241	Masjid Sultan Haji Ahmad Shah		
+344413	10244163	Surau Al-Khairiah, Seberang Temerloh		Perak
+344472	10236127	Masjid Al-Falah Taman Keladan		10 Jalan Tualang Indah، Mentakab
+344563	10236033	Masjid Taman Tualang Indah		Mentakab
 344570	10201703	Surau Kampung Cinta Manis		
 344570	10242986	Masjid Kampung Tebal		
+344613	10242306	Masjid Kubang Gajah		Perak
 344642	10239046	Surau Al-Mukhlisin		
 344676	10243064	Surau		
+344683	10238847	Masjid Kampung Kuala Tekal		Perak
+344704	10245844	Masjid Ubudiyah Kampung Paya Luas		Jalan Utama, Kampung Paya Luas, 28000 Temerloh, Pahang, Malaysia، Perak
+344781	10239774	Surau Al-Makmur Aman		28000 Temerloh, Pahang، Perak
+344845	10244462	Surau Ar Rahman		Jalan Maran، Perak
+344858	10241848	Masjid Kampung Seberang Temerloh		28000 Temerloh, Pahang، Perak
+344895	10239711	Masjid Termeloh jaya		Perak
 344937	10245795	Masjid Paya Luas		
+344964	10239454	Usrah Masjid Temerloh Jaya Pahang		Taman Temerloh Jaya، Perak
+344989	10241296	Masjid Kg. Teris, Lanchang.		Perak
+344996	10239224	Masjid Kampung Desa Baru Purun		Perak
+345000	10241701	Masjid Nurul Huda Felda Siantan Jengka 19		Perak
 345097	10242186	Masjid Abu Bakar		Jalan Ibrahim، Temerloh
-345303	10240319			
+345142	10239589	Masjid Kampung Kuala Tekal		Perak
+345174	10240024	Surau Temerloh Makmur		Perak
+345202	10239308	Masjid Temerloh Jaya		Taman Temerloh Jaya، Perak
+345259	10245181	Surau Taman Seri Kerinau		Paya Pulai، Perak
+345266	10261230	Masjid Kg. Sekara		Sekara
+345303	10240319	Masjid Al Muthmainah		
+345343	10258536	Masjid At Taqwa Bukit Kening Chenor		Chenor
+345422	10247363	Masjid Ar-Rahman		Kampung Batu 4, Jalan Maran، Perak
+345425	10239835	Masjid Lama Taman Temerloh Jaya [An - Najah]		5 Jalan TJ 4، Perak
 345483	10242814	Surau		
-345587	10240766			
+345527	10239606	Usrah Masjid Temerloh Jaya Pahang		Taman Temerloh Jaya، Perak
+345587	10240766	Masjid Ubudiah		
+345654	10288939	Masjid Jamek Tok Wan		Kampung Belimbing، Maran
+345657	10248044	Surau Cermin		Kampung Batu 4, Jalan Kuala Lumpur - Kuantan، Perak
+345768	10246328	Surau Taman Seri Kerinau		Paya Pulai، Perak
 345851	10245816	"Masjid Al-Mukhlisin, Taman Jaya 6 (MAMTJ6)"		
-346207	10239812			
-346434	10243669			
-346467	10209529			
+345922	10246044	Surau Taman Seri Kerinau		Paya Pulai، Perak
+345971	10246394	Surau al-Falah Kampung Paya Pulai		Perak
+346063	10245374	Surau As-Syakirin		Bangau
+346066	10247447	Masjid Tanjung Besar		Paya Pulai، Bangau
+346166	10245490	Surau Raudhatul Falah Taman Jaya 4		Surau Raudhatul Falah، Bangau
+346207	10239812	Masjid Kampung Bukit Kepayang		
+346268	10247097	Masjid Al Wosto		Persimpangan، Perak
+346434	10243669	Masjid Tok Pentara Raja Kampung Bangau Tanjung		
+346455	10248438	Surau As-Solihin, Taman Awah Permai		Temerloh
+346467	10209529	Masjid Al-Ehsan Jambu Rias, Karak		
+346497	10239075	Surau At Taqwa SK Bukit Cermin		SK Bukit Cermin، Mentekab
 346662	10239249			
+346786	10238853	Masjid Nurul Huda Felda Siantan Jengka 19		Perak
 346862	10248885	Masjid Nurul Iman		
+346896	10244199	Masjid Baru Kg.Teluk Ira		Kampung Teluk Ira، Temerluh
 346949	10211748	Masjid As-Shobirin		
 347095	10212550			
+347107	10248869	Masjid kg gau baru. Temerloh pahang		Bangau
 347300	10233940	Masjid Bukit Bendera		
 347384	10236152	Masjid Chatin		
 347400	10238410	Masjid Taman Sri Semantan		Jalan Sri Semantan 17، Temerloh
 347490	10232572	Surau Al-Ikhwan		
-347725	10249881			
+347548	10260126	Masjid Baru Seberang Chenor		No.3, Pusat Pertumbuhan Desa Seberang، Chenor
+347588	10235088	Surau Taman Pasir Rawa		Tmn KsM، Mentakab
+347660	10236643	Surau Kampung Penak		Mentakab
+347674	10235542	Masjid Chatin		Kampung Chatin، Mentakab
+347704	10296738	Masjid Nurul Hilal		Kampung Baru, Mukim 1,، Penyur
+347725	10249881	Masjid Ar Raudhah		
 347859	10232377	Surau Al-Muqarrabin		
 347903	10214032	Masjid Kampung Kuala Kaung		
 347971	10208842	Surau		
+348053	10233929	Surau Rumah Pangsa		Mentakab
 348132	10239509	Masjid Kampung Raja		Temerloh
+348205	10259729	Masjid Kampung Pantai (Masjid Lama)		Pahang، Chenor
+348333	10260001	Surau Raudhatul Jannah, Smktaac		SMK Tengku Ampuan Afzan, Chenor، Chenor
 348376	10232513	Masjid Nurul Ittifaq		
+348467	10234586	Masjid Mentakab		87, Taman Bendera، Mentakab
+348540	10243025	Masjid Al Hassan		Kg Berhala Gantang، Sanggang
 348637	10278862	Masjid Al-Aiman		
-348777	10241486			
+348662	10253369	Surau Kampung Kabut		83 Bandar Jengka Jerantut، Bukit Segumpal
+348777	10241486	Masjid Al-Muhajirin		
+348803	10235351	Surau kg tanjung kerayong		Kg tanjung kerayong، Mentakab
+348987	10243233	Masjid Al-Hasan, Kg Berhala Gantang - Temerloh		Kg. Berhala Gantang، Sanggang
 349080	10223323			
 349199	10221050			
+349226	10235410	Surau Al-Mukmin		Mentakab
 349394	10215912	Masjid Al-Ikhsan		
-349551	10224604			
-349637	10219103			
+349551	10224604	Masjid Al-Azam		
+349588	10243968	Masjid Kg Bintang		Sanggang
+349637	10219103	Masjid Pekan Lanchang		
 349750	10257849	Masjid Jamek		
-349874	10227003			
+349811	10226938	Masjid Desa Bakti		Batu 7, Jalan Karak، Mentakab
+349819	10232641	Masjid Ar-Ridhuan		Kampung Gajah Mati
+349854	10229330	Surau Al Hidayah Mentakab Pahang		Surau Al Hidayah Taman Mentakab Indah، Mentakab
+349874	10227003	Masjid Kg. Desa Bakti		
+349959	10203093	Masjid Felda Kampung Sertik		Masjid, 28610, 28610, Jalan Felda Kampung Sertik، Sabai
+350123	10218919	Surau Taman Lanchang Indah		Semantan
+350139	10242992	Surau Kampung Paya Jejawi		Jalan Kampung Lubok Kawah-Kg Baru Simpang، Sanggang
 350210	10254198	Masjid Kampung Awah		
+350516	10243652	Masjid Kampung Bintang		KM 8، Temerluh
 350626	10256999	Surau An Nur		Taman Jaya Diri، Chenor
 351082	10244138	Surau		
 351683	10257663	Masjid Kariah		
-351977	10217184			
+351738	10243237	Masjid Kg. Sanggang Seberang		Kampung Sanggang Seberang، Temerluh
+351962	10239386	Masjid As-Solihin		Kampung Desa Murni، Songsang
+351977	10217184	Masjid Saidina Abu Bakar As Siddiq		
+352199	10258816	Masjid Lama Kampung Jengka Batu 13		Kampung Jengka Batu 13، Maran
+352244	10263581	Masjid Abu Bakar		Jalan Kampung Nyak - Kampung Temiang، Chenor
 352710	10242996	Surau		
 352769	10242343	Masjid Saidina Abu Bakar As-Siddiq		
-352772	10216699			
+352772	10216699	Masjid Kampung Chempaka		
+352787	10242513	Masjid Sanggang		
+353002	10239585	Masjid Al Taqwa Kampung Desa Murni Temerloh		Songsang
 353047	10291913			
+353077	10207775	Masjid Felda Lakum		Semantan
 353277	10214418	Surau		
+353302	10207834	Masjid Al-Huda Felda Lakum		Felda Lakum, Lanchang\n، Semantan
+353363	10239467	Surau Kampung Desa Murni		Songsang
+353370	10214362	Masjid Felda Bukit Damar		Felda Bukit Damar، Lanchang
+353584	10264803	Masjid Ar-Rusydan (مسجد الرشدان)		Kampung Paya Pasir، Maran
+353816	10212104	Masjid Felda Bukit Damar		Temerloh
+353929	10261797	Masjid Ar Rusydan Paya Pasir		maran، Pahang Tua
+353935	10215625	Masjid Kampong Bolok		Kampong Bolok
+353976	10243822	Masjid Kg Badok		Kampung Bangau Tanjung
+354071	10215598	Masjid Kg. Bolok		Lanchang، Lanchang
 354093	10211997	Masjid FELDA Bukit Damar		
-355458	10239239			
-355898	10268903			
+354663	10237775	Surau Kampung Ketam		
+355417	10243497	Masjid Ar-Rahman		Kampung Telok Sentang، Sanggang
+355458	10239239	Masjid Sultan Haji Ahmad Shah, Kampung Ketam		
+355898	10268903	Masjid Pekan Tajau		
 356054	10239002	Surau		
+356541	10267933	Surau kampung pertanian		Unnamed Road، Pekan Tajau
 356706	10272365	Masjid Al Ehsan		
 356861	10238464	Masjid		
 356874	10250873			
+358092	10278855	Surau An Nur IPD Maran		Luit
+358103	10268763	Masjid Kg Seri Kekwa Jengka 5		
+358333	10276701	Masjid Sultan Ahmad Shah Jengka		Luit
 358369	10278114	Masjid		
-358604	10238146			
+358604	10238146	Masjid Kg Guntong / Kelibang, Kerdau, Temerloh, Pahang.		
+358705	10279285	Surau Al Taqwa, Taman Maran Jaya		Luit
 358780	10219580	Surau Kampung Jergoh		
+358892	10279008	Surau Taman Maran Impian		Lorong Impian 4، Luit
+358973	10278178	Surau Taman Maran Damai		Jalan Taman Maran Damai، Luit
+359054	10255890	Surau Kilang Sawit Seroja		Kilang Sawit Jengka 18، Chenor
+360276	10241003	Masjid Pulau Pasir Mandi		Pulau Pasir Mandi, Pahang، Kampung Bangau Tanjung
 360415	10239506	Masjid Kampung Bukit Lada		
-360763	10282506			
+360519	10276830	Masjid arrahmah jengka 22		Luit
+360763	10282506	Masjid Kampung Luit		
 361744	10283419			
+362001	10237698	Masjid Kg Gajah Mati		Kuala Krau، Temerluh
+362050	10240212	Masjid Kampung Tekal		
 362962	10238044			
 363442	10255486	Masjid Ar-Rahmaniah		"Felda Jengka 17, Bandar Tun Razak, Pahang"
+363457	10231068	Masjid Al-Amin Felda Jenderak Selatan		Masjid Al-Amin Felda Jenderak Selatan، Jenderak
+363464	10247914	Masjid Al Furqan		Kampung awah، Jenderak
+363542	10247665	Masjid Felda Jengka 23		Felda Jengka 23, Pahang، Jenderak
+363570	10255406	Masjid Felda Jengka 17		Chenor
+364021	10262489	Masjid Al-Wifak		Jalan Masjid، FELDA Keembung Jengka 6
+364141	10243993	Masjid Batu Sawar		Kg Batu Sawar، Kampong Jenderak
 364552	10285177	Masjid Jamek Felda Kg New Zealand		
-364859	10238107			
+364859	10238107	Masjid Kg. Dato' Sharif Ahmad		
+364935	10251556	Masjid Felda Jengka		Jalan Jengka 20، Bandar Tun Razak
+365112	10281940	Masjid Al-Muhajirin Kg.Ulu Luit		Batu 42, Kampung Ulu Luit، Maran
+365278	10237984	Masjid Kampung Tekal		
 365365	10238037			
 365755	10269102	Masjid As-Sa'adah Kuala Sentul		Jalan Maran - Jerantut - Benta
+366346	10298769	Masjid Ubbudiah Felda Lepar Hilir		felda Lepar Hilir, 3، Hulu Lepar
+366435	10264550	Masjid Jamek Jengka 4		Jalan Jengka 4, Jengka 4
+367002	10287708	Surau Nurul Musthofa		Maran
 367415	10237755	Surau		
+368035	10260737	Masjid Jengka 3		Felda Dahlia Jengka 3، Bandar Pusat Jengka
+368263	10231133	Masjid Felda Jenderak Utara		Jenderak
 368686	10266093	Masjid Jamek Kampung Jara		
+368814	10200410	Masjid Rahmat Felda Lembah Klau		Masjid Rahmat Lembah Klau، Gali
 368905	10200450	Masjid Rahmat Kampung (F) Lembah Klau		Jalan Besar Lembah Klau، Raub
+369216	10253648	Masjid Jamek Jengka 16		Felda Sena Jengka 16, Felda Sena Jengka 16، FELDA Jengka 16
 369265	10293091	Masjid Kampung Paya Bungor		
 369784	10297775	Masjid Al-Hilal Kg. Gelugor		
+370092	10237362	Surau Tanjung Kubu		Jenderak
 370448	10240130	Surau Kampung Gunung Senyum		
+371157	10236859	Masjid An Nur		18, 98، Jenderak
+371245	10247580	Masjid Jengka 22		Jenderak
+371268	10254580	Masjid As Siddiqin Jengka 15		Chenor
+371320	10236210	Surau Tg Kubu, Kuala Krau		Kampung Tanjung Kubu, Kuala Krau، Jenderak
+371368	10247705	Masjid Al-Rahmah		Jalan Jengka 22، Jenderak
 371473	10290839	Masjid Al-Jannah		
+371784	10261164	Masjid Felda Jengka 2		Mukim، Chenor
 372281	10233110	Masjid Al-Musta'in Billah		
+372285	10239133	Masjid Kg Gunung Senyum		Kg Gunung Senyum، Temerluh
 372320	10292181			
+372420	10236597	Surau Kg.masjid, Kuala Krau		Kuala Krau
 372483	10252127	Masjid Al-Amin		
-372510	10292280			
+372507	10294145	Surau R&R Gambang Arah Timur		Lebuhraya Pantai Timur
+372510	10292280	Surau R&R Gambang		
 372559	10234934	Masjid Ar-Rahman		
+372707	10246519	Masjid Felda Jengka 21		Chenor
+372785	10236589	Masjid Besar Kuala Krau		
 372907	10238119	Masjid Rumpun Makmur		
 372914	10230019	Surau Darul Tarbiah		
-375554	10256357			
-375680	10254631			
+372925	10247031	Masjid Felda Jengka 21		Chenor
+372973	10238040	Masjid As-syakirin		Rumpun makmur، Jenderak
+374279	10256450	Masjid Kolej Matrikulasi Teknikal Jengka Pahang		Chenor
+375554	10256357	Masjid Uwais Al-Qarni		
+375680	10254631	Masjid Lama Rantau Perintis		
+375715	10262979	Masjid Al-Muhajirin Felda Ulu Jempol		FELDA Ulu Jempol
+375724	10256405	Masjid Maahad Tahfiz Sultan Haji Ahmad Shah, Jengka Pahang		Chenor
+376204	10246790	Masjid Jengka 13		Masjid Ubudiah، Chenor
+376319	10255299	Masjid Sultan Haji Ahmad Shah		Chenor
 376604	10254498	Masjid Sultan Ahmad Shah Bandar Jengka		
 377021	10256045	Masjid Bandar Jengka (Al-Sultan Abdullah Ri'ayatuddin Al-Mustafa Billah Shah)		
+377169	10254757	Surau Taman Desa Jaya. Jengka		Chenor
 377459	10254453	Surau Asrama SMK Jengka Pusat		Jalan Bandar Pusat Jengka
+377789	10254980	Masjid Felda Jengka 2		2 Lorong Jengka Mahkota، Chenor
+377804	10254730	Surau Nur Firdaus		Chenor
+377905	10254877	Masjid Al Falah Jengka 7		7 Lorong Jengka Mahkota، Chenor
 377914	10248667			
-379074	10252712			
+377916	10254569	Masjid Felda Jengka 2		2 Lorong Jengka Mahkota، Chenor
+379074	10252712	Masjid Muhajirin Felda Melati Jengka 11		
+379136	10223515	Surau Al Muhajirin Koa Pian		Kampong Orang Asli Pian، Kampong Ulu Cheka
 381385	10237275	Masjid Kg Bukit Dinding		
-383034	10254729			
+382752	10254562	Masjid Felda Mawar Jengka 10		Chenor
+383034	10254729	Masjid Sri Mawar, Jengka 10		
+383182	10258989	Masjid Jengka 1		Chenor
+383437	10254625	Masjid Sri Mawar, Jengka 10		Maran
+384065	10277324	Masjid Ar Rahman Lepar Utara		Bandar Tun Razak
+384455	10237817	Masjid At-Taqwa, Kampung Simpang Tebing Tinggi		Kuala Krau
+385599	10249166	Masjid Ubudiah Felda Jengka 8		Chenor
 385867	10238129	Surau Kg. Sri Kool		
 386333	10221611	Masjid Kampung Perlok		
 387593	10219780	Surau Kampung Jelai		
 387688	10239035	Masjid ADTEC		
 388239	10252122			
-388494	10252958			
+388494	10252958	Masjid PPPTR		
+389244	10259700	Masjid Al Hidayah		Felda Sungai Tekam Utara، Pulau Tawar
 389262	10238637	Masjid Talhah Ubaidillah		
 389267	10220696	Masjid Baharu Kariah Mukim Ulu Cheka		
+389459	10259367	masjid al hidayah sutera		sungai tekam utara، Pulau Tawar
+390080	10243005	Masjid Kg Perian		Masjid Kampung Perian, Pulau Tawar, 27050 Jerantut, Pahang Darul Makmur، Pulau T
+390468	10280173	Masjid Sayyidina Abu Bakar As Siddiq		Felda Lepar Utara 2/4، Bandar Pusat Jengka
+390493	10279981	Masjid Al Huda		Felda Lepar Utara، Bandar Pusat Jengka
 390573	10278274	Surau Al-Hidayah		
-390886	10244694			
+390848	10279102	Masjid Sayyidina Abu Bakar As-Siddiq, Lepar Utara 2/4		Hulu Lepar
+390886	10244694	Masjid Bukit Rang		
 390935	10238843	Surau Al-Hidayah		
+390994	10245158	Surau Mujahiddin,Simpang Pulau Tawar		Pulau Tawar
 391052	10279116	Masjid Al-Huda		
 391353	10269321			
+392239	10228207	Masjid Kampung Baharu		
+392639	10250572	Masjid Al-Taqwa Felda Kota Gelanggi 1 & 3		Pulau Tawar
+392844	10227431	Masjid Tengku Ahmad Jerantut		Jerantut
+392849	10242753	Masjid Kampung Pedah		Mukim، Kampung Jerantut Peri
+393019	10220570	Masjid Kampung Koi Ulu Cheka		Kampung Koi, Mukim Ulu Cheka، Jerantut
 393219	10238004	Masjid Tengku Mahkota Abdullah		
 393237	10235725	Masjid Tengku Ahmad		
+393265	10235804	Masjid Lama Jerantut		Jalan Besar, Bandar Lama، Jerantut
+393333	10236700	Masjid Tengku AHMAD Jerantut		Jalan Indera Mahkota، Jerantut
+393403	10237285	Surau Al Huda		Jalan Inderapura 2، Jerantut
+393419	10236826	Masjid Al-Uthmani Kg Baharu		Kg baharu، Jerantut
+393435	10237196	Masjid Tengku AHMAD Jerantut		Jalan Indera Mahkota، Jerantut
+393601	10236974	Masjid AsSyakirin		Jln Jerantut Benta، Jerantut
+393868	10236050	Surau An Nur Bandar Jerantut		Surau An Nur Bandar Jerantut، Jerantut
+394077	10235329	Surau Kampung Mat Kilau		Jerantut
+394091	10201642	Masjid Ubudiah Ulu Dong		Kampung Pamah Rawas, Ulu Dong، Hulu Dong
+394381	10202306	Surau An Nur		Chemerkaw Resort، Raub
+394415	10235329	Surau Taman Wira		Jalan Mat Kilau 1، Jerantut
+394462	10236758	Surau As Syahadah Sg Jan		Jerantut
+394514	10236037	Surau Muflihin		Jerantut
 394728	10236687	Surau Alhadiyah		
+394813	10223443	Masjid Kg.Som		
+394834	10240839	Masjid Kg Pedah		Jerantut
 394892	10221363			
+394910	10221452	Masjid Kg Damak, Jerantut Pahang		kg koi damak، Hulu Cheka
 394984	10223478	Masjid Kampung Som		
-395970	10242373			
-396653	10239354			
-396860	10235091			
+395409	10235882	Surau Taman Sri Embun		Lorong Seri Embun 5، Jerantut
+395666	10235983	Masjid As- Syahadah		Sungai Jan، Jerantut
+395767	10241980	Masjid Kg Perian		Masjid Kampung Perian, Pulau Tawar, 27050 Jerantut, Pahang Darul Makmur، Pulau T
+395970	10242373	Masjid Jerantut Feri		
+396653	10239354	Masjid Kampung Lada		
+396860	10235091	Masjid Qariah Kuala Teh		
 397170	10237600			
-397445	10215892			
+397417	10214677	Surau Maahad Tahfiz Batu 35 Batu Balai Jerantut		Jalan Benta، Kampong Ulu Cheka
+397445	10215892	Masjid Kampung Batu Balai		
+397531	10237740	Masjid Qariah Pulau Mansok		
 399782	10212156	Surau Kampung Sempadan		

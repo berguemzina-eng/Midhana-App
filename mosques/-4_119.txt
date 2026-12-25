@@ -1,10 +1,13 @@
 -399975	11963530			
 -399972	11965127			
 -399970	11966344	Masjid Hj. Arifin Dade		
--399952	11993292			
+-399952	11993292	Masjid Ta'mirul Qulub Muhammadiyah		
+-399923	11982886	Masjid Darul Abrar		Sidenreng Rappang
 -399908	11966889	Masjid Al Mubarak H. Andi Welo		
+-399883	11966373	Masjid Ashabul Kahfi		Parepare
 -399870	11963492	Masjid Nurul Yaqin		
 -399847	11993149			
+-399829	11983150	Masjid Fajar Teteaji		Sidenreng Rappang
 -399768	11963818	Masjid Babul Khaer		
 -399672	11993713			
 -399603	11965029	Masjid Baiturrahman		
@@ -17,14 +20,18 @@
 -399409	11963312	Masjid At Tauhid		
 -399409	11965309	Masjid Nur Amaliah		
 -399374	11964483	Masjid Darul Mubarakah		
+-399348	11981184	Masjid Nurul Huda Toddang Pulu		Toddang Pulu, Amparita، Sidenreng Rappang
 -399328	11967912	Masjid Al Muhajirin		
 -399325	11963700	Masjid Nurul Mutathahhirin		
 -399299	11981489	mesjid amparita		
+-399283	11965073	Masjid Amanah		Jl. Jend. Ahmad Yani، Parepare
+-399246	11981770	Masjid Nurul Hidayah		Sidenreng Rappang
 -399242	11965483	Miftahul Jannah		
+-399175	11981058	Masjid Ar Raudah		Sidenreng Rappang
 -399160	11963780	Masjid Al Massa		
 -399146	11964599	Masjid Asy Syakirin		
 -399146	11964765			
--399121	11981919			
+-399121	11981919	Masjid Al Manar Arateng		
 -399119	11963701	Masjid Ash-Shalihin		
 -399117	11963323			
 -399101	11963491	Masjid Nurul Iman		
@@ -38,12 +45,12 @@
 -398789	11964720			
 -398779	11964026	Masjid Al Munawir		
 -398601	11963585	Masjid Nurul Asiah`		
--398576	11965464			
+-398576	11965464	Masjid Nurul Mujahidin		
 -398572	11964440			
 -398538	11996391	Masjid Nurul Mu'minin		Tokadde
 -398526	11963924	Masjid Al Wasilah		
 -398440	11963710	Masjid Al Barkah		
--398437	11965201			
+-398437	11965201	Masjid Darul Ilmi		
 -398409	11963482			
 -398361	11965421	Masjid K.H.M. Sanusi Maggu		
 -398243	11961235			
@@ -53,209 +60,322 @@
 -397630	11964944			
 -397548	11965644	Masjid Babul Jannah		
 -397517	11979146			
+-397427	11961047	Masjid H.M. Ja'far YAJI Pinrang		Jln.bau massepe.kelurahan watang suppa.kecematan suppa.kabupaten pinrang provins
 -397337	11965032			
 -397326	11961708			
 -397288	11978719			
+-397263	11979718	Masjid Tua Jara'e		Allakuang, Maritengngae، Sidenreng Rappang
 -397220	11979558			
 -397216	11960831			
 -397182	11976973			
 -397125	11979974			
+-397117	11963681	Masjid At-Taufiq Labili-Bili		Pinrang
+-397020	11980079	Masjid Ar-Rahmah Pesantren Ddi as-Salman Allakuang		Sidenreng Rappang
 -396788	11995735	mesjid		
--396449	11979503			
+-396619	11979746	Masjid Babussalam		Sidenreng Rappang
+-396529	11957511	Masjid Nurul Yaqin sabbamparu		Sabamparu Kecamatan Suppa، Pinrang
+-396449	11979503	Masjid Nur Muhammad		
 -396219	11979423			
 -396143	11980227			
--396132	11979774			
+-396132	11979774	Masjid Jami HIKMAT Desa Tanete		
 -396060	11995641	mesjid		
 -396042	11967244	Masjid Nurul Yasin		
--395960	11959550			
+-395980	11993887	Masjid Nuruttaobah		Wajo
+-395960	11959550	Masjid Babussalam		
 -395936	11967976			
+-395929	11962737	Masjid Ar Rahman Lappa Lappae		Lappa-lappae، Pinrang
 -395643	11968068			
 -395494	11996603	mesjid		
+-394629	11971960	Masjid Al-Hidayah Uluale		Ulu Ale، Uluale
+-394624	11959295	Nurul Hikmah Mosque		Pinrang
 -394509	11956896			
+-394447	11971940	Masjid Husnul Iman		Batu Lappa، Uluale
 -394236	11976300			
 -394201	11999665	Masjid Babulkhaer		
 -394174	11968828			
+-393794	11961677	Masjid Al Mustafa		Pinrang
 -393724	11977563	Masjid Nur Rahmah		
+-393576	11979919	Masjid Ar Rahman		JL Wala Tedong, No. 32, Wala Sidrap Pangkajene Sidrap، Sidenreng Rappang
 -393538	11979492	Masjid Salsabila		
 -393515	11981076			
+-393447	11979741	Masjid Nurul Jannah		Sidenreng Rappang
 -393436	11977269			
 -393332	11980393	Mesjid		
--393297	11977158			
+-393297	11977158	Masjid Darul Ridho		
+-393292	11980076	Masjid Taqwa		JL. Jendral Jl. Jenderal Ahmad Yani، Sidenreng Rappang
 -393196	11979695			
 -393140	11961564			
 -393128	11978733	Masjid Ainun Khumairah		
+-393119	11980070	Masjid Al Manar Muhammadiyah Pangkajene		JL. Jendral Jl. Jenderal Ahmad Yani، Sidenreng Rappang
+-393035	11979698	Masjid Nurul Zarqi		Kanie, Sidenreng Rappang، Sidenreng Rappang
 -392992	11976774	Masjid Nurul Juma'at		
+-392984	11980104	Masjid Taqdir		Jl. Jenderal Ahmad Yani No.53، Sidenreng Rappang
+-392976	11980258	Masjid Ar-Rahmat		Jl. Banteng No.31، Sidenreng Rappang
+-392957	11978848	Masjid Ainun Khumairah Markas Tabligh Sidrap		Jalan Syuro Alami no 77، Sidenreng Rappang
+-392920	11979427	Masjid Utsman Bin Affan (MUBINA)		Jl. Andi Mangkau No.49، Sidenreng Rappang
 -392847	11979693	Mesjid		
+-392839	11978927	Masjid Nurul Hayati		Sidenreng Rappang
 -392829	11978224	Masjid Nur Aisy		
+-392822	11979856	Masjid Al Hidayah Bampue, Kel Rijang Pittu, Kec Maritenggae, Kab Sidrap		Jalan Haseng 2، Sidenreng Rappang
 -392795	11979219	Mesjid Bubul Janna		
 -392790	11980587	Mesjid		
+-392785	11985596	Masjid Jami' Nurul Huda'a		Jl. Sultan Hasanuddin، Sidenreng Rappang
+-392771	11986349	Nurul Islam Mosque		Jl. Poros Palopo - Makassar، Sidenreng Rappang
 -392741	11980177	Mesjid		
 -392668	11986007	Masjid Raya Empagae		
+-392612	11984486	Masjid Al-Anshar Rappang		Rappang
 -392584	11980953	Mesjid		
 -392566	11979962	Masjid Raya Pangkajene		Jend. Sudirman، Pangkajene
 -392545	11980472	Mesjid		
 -392515	11980359	Masjid Fastabiqul Khaerat		Jalan Garuda
 -392503	11978340	Majid Al HIdayah Galser		
+-392487	11979427	Mushollah Nurut Tarbiyah		Sidenreng Rappang
 -392448	11979066	Masjid Baiturrahman		Jalan Andi Pakkanna
+-392434	11979788	Masjid Kabupaten Sidenreng Rappang		Sidenreng Rappang
+-392422	11980216	Masjid Nurul Falah		Sidenreng Rappang
+-392284	11979126	Masjid Al Islamiyah		JL Andi Pakanna No.12، Sidenreng Rappang
+-392279	11989845	Masjid Hj.Mayyang		Jalan Usman Jafar، Pangkajene-Sidenreng
+-392260	11979854	Masjid Bani Utsmani Majjelling		Jl Ganggawa، Sidenreng Rappang
 -392243	11979578	Mesjid		
--392206	11979347			
+-392206	11979347	Masjid Abrar		
+-392162	11980059	Masjid Birrul Walidain		Jalan Pasar، Sidenreng Rappang
 -392148	11978643	Masjid Agung		
 -392113	11979455	Mesjid		
 -391967	11978984	Masjid Al Amin Majjelling		Jalan Veteran، Pangkejene
 -391901	11978539	Mesjid Majjelling Wattang		
 -391851	11977434	msjid Al Ikhlas		
+-391845	11977955	Masjid Nurul Iman		Sidenreng Rappang
 -391799	11976344	Masjid Al Munawwar		
--391650	11993916			
+-391749	11993143	Masjid Fastabiqul Khaerat Muhammadiyah Pitu Riawa		Jl. Poros Pangkajene - Anabanua، Sidenreng Rappang
+-391738	11957233	Masjid Nurul Yaqin Garessi		Pinrang
+-391650	11993916	Masjid Annur Lancirang		
+-391447	11975871	Masjid Al Faiz Malikal		Unnamed Road، Sidenreng Rappang
 -391386	11976850	Masjid Husnul Iman		Jl. BTN Wesabbe، Pangkajene
 -391272	11977292	Masjid Nurul Hasanah		
+-391234	11976200	Masjid Hidayatullah		Jl. Poros Palopo - Makassar، Sidenreng Rappang
 -391219	11999654			
 -391200	11975516	mushallah al ihlasbojoE		
+-391151	11962296	Masjid Darussaadah Dolangan		Desa Makkawaru. Kecamatan Mattiro Bulu. Kabupaten Pinrang، Pinrang
+-391124	11994180	Masjid Babul Fitri		Sidenreng Rappang
+-391117	11971658	Masjid Qubaa Datae		Sidenreng Rappang
 -391067	11960823	mesjid		
 -391045	11975726	MESJID TAQWA BOJOE UTARA		
+-390839	11954251	Masjid Tua Attaqwa Lama		Pinrang
 -390833	11973854	Mesjid At'Tauba 077.W		
--390769	11997788			
+-390804	11995631	Masjid At-Taufiq Padangloang		Sidenreng Rappang
+-390769	11997788	Masjid Babussalam		
 -390597	11974394	mesjid uluale		
 -390506	11980403			
+-390436	11974029	Mushola SPBU Jenderal Sudirman		Sidenreng Rappang
 -390419	11999127			
 -390354	11976213	mesjid btn pepabri		
+-390338	11973586	Masjid An-Nur Jumail		Sidenreng Rappang
 -390253	11973293			
 -389997	11974263			
--389896	11980703			
+-389896	11980703	Masjid Nurul Ulum desa kanie		
 -389826	11999430			
--389523	11962999			
+-389523	11962999	Masjid Raudhatul Jannah		
 -389463	11999568	mesjid tanru tedong		
+-389357	11999049	Masjid As-Sunnah Salobukkang		Tanrutedong
 -389357	11999966	mesjid tanru tedong		
 -389349	11999714			
--388408	11981157			
--388262	11963100			
+-389276	11957336	Masjid At-Taufiq Ulo		Pinrang
+-388435	11981786	Masjid Maluku I		Kanie، Kadidi
+-388408	11981157	Masjid Nurul Jamaah		
+-388391	11980566	Masjid As Sunnah		Sidenreng Rappang
+-388302	11961530	Masjid Jami Nurul Yaqin		Pinrang
+-388262	11963100	Masjid Darul Ikhlas		
 -387792	11963034			
 -387599	11973555			
 -387498	11976922	Mesjid		
+-387356	11980922	Masjid Mujahidin		Kadidi، Sidenreng Rappang
 -387208	11980357			
 -387096	11977546	Mesjid Babul Jannah Desa Carawali		
 -387073	11977967	Mesjid Al Ihklas Carawali		
 -386953	11981420			
 -386652	11979967			
 -386648	11980959			
--386626	11963348			
+-386633	11978434	Masjid Nurul Yaqin Kel. Manisa		Jl. Poros Pare-Pare - Rappang، Sidenreng Rappang
+-386626	11963348	Masjid Darunnajah Karangang		
 -386507	11962415			
 -386472	11961928			
 -386338	11978582	masjid		
 -386086	11979097	mesjid		
 -385930	11981336	Masjid Babul Jannah		
+-385867	11979174	Masjid Nurul Ilmi		Sidenreng Rappang
+-385820	11980310	Masjid Nurul Ganggawa Panreng		Jln.a.nohong، Sidenreng Rappang
 -385717	11960394			
+-385549	11963673	Masjid Besar Darussalam Lapalopo Kec. Mattirobulu		Jalan Poros Pare-Pinrang، Pinrang
 -385510	11954692			
 -385419	11977861	mesjid		
+-385300	11980093	Masjid Ashabul Jannah Panreng		Sidenreng Rappang
+-385218	11963417	Masjid Fastabiqul Khairat		Pinrang
 -385191	11982446			
+-385186	11979180	Masjid Nurul Ilmi		Benteng، Benteng Utama
 -385116	11980593	Masjid Baiturrahim		
 -384978	11978617	mesjid		
 -384966	11952423	Baitul Amanah		
+-384953	11981139	Masjid Haqqul Yaqin		JL Poros Pare Rappang, Maccorowalie, Sidrap، Sidenreng Rappang
+-384952	11963873	Masjid Nurul Ikhlas		Jalan Poros Pinrang، Pinrang
+-384943	11997128	Masjid Besar Al Hidayah Dongi		Andi Nohong، Sidenreng Rappang
+-384898	11981602	Masjid Modern Sarang Lebah		Sidenreng Rappang
 -384685	11952330	Mesjid Jami		Jl. Poros Langnga
 -384678	11981933	Mesjid Raya Rappang		Rappang
 -384671	11981935	Masjid Raya Rappang		
 -384650	11951980	Mesjid Turungan		
 -384520	11982698			
 -384488	11969978	MESJID		
+-384469	11982028	Masjid Annur		Sidenreng Rappang
 -384437	11993200	mesjid		
+-384429	11981825	Masjid Ashabul Jannah Panreng		Sidenreng Rappang
 -384410	11982154	Masjid Al- Anshar		
 -384314	11981932	Masjid Taqwa		
 -384305	11981453	Mesjid Muhammadiyah Bambu Runcing		
 -384292	11981455	Masjid Angkatan Muda Muhammadiah		
+-384285	11976558	Masjid Nurussalam		Sidenreng Rappang
+-384244	11952048	Masjid Annur Pallameang Pasar		Jl. Hati Suci Kel. Pallameang، Pinrang
 -384166	11952082	Masjid Annur		
 -384162	11981492			
 -384150	11981065			
+-384126	11978271	Masjid Al-Khaerat Baranti		Sidenreng Rappang
 -384124	11982434	Masjid An-Nur		
+-384050	11982507	Masjid Al Fitriah		Sidenreng Rappang
+-384049	11981860	Masjid Al Lathiif As Sunnah		Sidenreng Rappang
 -384039	11980886			
+-383955	11982092	Masjid Nurul Muttaqin		Sidenreng Rappang
 -383934	11983047			
 -383857	11988622			
--383831	11980040			
+-383831	11980040	Masjid Nurul Yaqin		
+-383816	11985275	Masjid Jami An Nur		Lale Bata، Sidenreng Rappang
+-383807	11984448	Masjid Nurul Hudha Bulo Wattang		Sidenreng Rappang
 -383799	11982419	Masjid Muhajirin		
 -383750	11963967			
 -383747	11978515	mesjid		
+-383721	11951692	Masjid Nurul Amin Pallameang		Pinrang
 -383707	11981926	Masjid Al-Ikhlas		
+-383699	11979445	Masjid Darussalam		Sidenreng Rappang
+-383690	11978242	Masjid Dzulhijrah Baranti		Sidenreng Rappang
 -383681	11978793	mesjid		
--383576	11964550			
+-383576	11964550	Masjid Daarul Aqsha		
 -383476	11978463	mesjid		
 -383454	11953328	Masjid Lisse		Pinrang
 -383398	11994144	mesjid		
+-383357	11977443	Masjid Nurul Quraa Simpo		Jl. Poros Pinrang Rappang، Sidenreng Rappang
+-383275	11976956	Masjid Al-Jamiah		MTs Negeri No. 1A, Duampanua. Rappang,, Jl. Poros Pinrang Rappang (Pahlawan)، Si
 -383239	11951484	Mesjid		Pinrang
 -383102	11963383			
 -383043	11954916			
 -382920	11974213	Masjid Nurul Quba'a		
 -382865	11977110			
 -382579	11990762			
+-382571	11955021	Masjid Nurul Yaqin Patobong		Jl. Poros Patobong - Pinrang، Pinrang
 -382532	11964959			
 -382522	11973469	Masjid Taqwa		
--382391	11963669			
+-382391	11963669	Masjid Nurul Iman		
 -382153	11973113	Masjid Al Fattah		
--382126	11965121			
+-382126	11965121	Masjid Nurul Huda		
 -382119	11964864			
+-382056	11957574	Masjid Nurul Muttaqien		Pinrang
 -382005	11955560	mesjid		
 -381993	11996887			
 -381969	11983068			
 -381918	11965240			
+-381714	11972470	Masjid Atta'awun		Jalan Poros Pinrang Rappang، Pinrang
 -381507	11972082			
 -381497	11990197	Masjid Nurul Falah		
+-381494	11965455	Masjid An Nur		Pinrang
 -381390	11965195			
+-381296	11966306	Masjid Darul Abrar Perumnas Carawali Pinrang		Unnamed Road No.91215، Pinrang
+-381256	11964099	Masjid As Sunnah		Jln. Ir. Juanda (ex Jln Jampu)، Pinrang
+-381190	11971593	Masjid Nurul Yaqin		Pinrang
+-381057	11965169	Masjid Agung Al-Munawwir Pinrang		Jalan Jenderal Sudirman، Pinrang
 -381006	11965090	Masjid Al-Munawir		Pinrang
 -381002	11965307			
+-380999	11981229	Masjid Mujahidin Tellang		Sidenreng Rappang
 -380976	11965241			
 -380815	11989282	Mushallah Al Mujtahidah		
+-380774	11971087	Masjid Taqwa		Pinrang
 -380696	11970243			
 -380692	11965346			
--380492	11964864			
--380305	11965169			
--380255	11962486			
+-380600	11997297	Masjid Loka-Lokae		Sidenreng Rappang
+-380492	11964864	Masjid Taqwa Al-Munawarah		
+-380305	11965169	Masjid Jami' Nurul Yaqin		
+-380291	11965574	Masjid Munirah Pinrang		Pinrang
+-380255	11962486	Masjid Nuruttaubah Awang-Awang		
 -380235	11965083			
--380072	11972206			
+-380072	11972206	Masjid Al-Falah		
+-379968	11964945	Masjid Nurul Iman Polres Pinrang		Jl. Basuki Rahmat، Pinrang
 -379963	11965160			
 -379934	11956233			
+-379825	11964840	Masjid Nurul Yaqin		Jl. Dr. Wahidin Sudiro Husodo No.27، Pinrang
+-379767	11965797	Masjid Nurul Falah		lerang-lerang، Pinrang
+-379735	11965193	Masjid Nurulsamad		Pinrang
+-379715	11963903	Masjid Ikhlas		Sarempo, Watang Sawito, Macorawalie، Pinrang
 -379711	11967564			
 -379670	11972404			
--379645	11968540			
+-379649	11962672	Masjid Darul Hadist Tassokkoe Pinrang (Kajian Sunnah)		Jl. Sawitto, Tassokkoe, Salo, Kec. Watang Sawitto, Pinrang, Sulawesi Selatan 912
+-379645	11968540	Masjid Mustaqim Alecalimpo Barat, Pinrang		
+-379605	11965240	Masjid Taqwa Jaya Timur		Jalan.Gajah Jaya Timur، Pinrang
+-379542	11965022	Masjid Jihad		Jln Lamini، Pinrang
 -379494	11963824	Masjid Maqdis		
+-379465	11964700	Masjid Babul Jannah		Unnamed Road، Pinrang
 -379411	11971513	mesjid		
+-379333	11965273	Masjid Syuhada		Pinrang
 -379314	11965379	Masjid Al Falah		
+-379290	11966225	Masjid Istiqomah Manggabarani, Pinrang		Pinrang
+-379277	11965111	Masjid Nurul Ikhlas		Pinrang
+-379243	11964755	Masjid Nurul Amin		Pinrang
 -379198	11995438	Masjid Nurul Amin		
+-379027	11964338	Masjid Miftahul Khaer		Pinrang
 -379002	11964855	Masjid Rahmah		
--378954	11964602			
+-378954	11964602	Masjid Mujahidin Muhammadiyah		
 -378906	11992419			
--378862	11965229			
+-378862	11965229	Masjid Besar Raya Pinrang		
 -378839	11964332	masjid nurul walimatullah		
 -378823	11997204			
+-378820	11975997	Masjid Babussalam		Abokongang, Kulo، Sidenreng Rappang
 -378755	11987582	Masjid Al Muhajirin		
--378676	11964926			
+-378676	11964926	Masjid Muhajirin		
 -378639	11965344			
 -378603	11963242			
--378478	11998692			
+-378521	11965194	Masjid Raya Pinrang		Jalan Sultan Hasanuddin Sawito Watang Sawitto، Pinrang
+-378478	11998692	Masjid Baiturrahman		
+-378470	11964634	Masjid Al Ikhlas		Jl. Seroja Ex Emmisaelan، Pinrang
 -378445	11965127	mesjid		
 -378424	11999839			
--378381	11965526			
+-378381	11965526	Masjid Babul Jannah		
+-378350	11964625	Masjid Azzuhail		Jl. Seroja، Pinrang
 -378322	11965293			
 -378307	11964932	mesjid		
+-378262	11965140	Masjid Nurul Istiqamah		Jl. Poros Pinrang - Polman No.139، Pinrang
 -378237	11965051	mesjid		
 -378165	11984883	Masjid Saihah Ahmad Al Bathiri		
 -378155	11970827			
 -378041	11953728			
--378028	11964930			
+-378028	11964930	Masjid Jami' Pacongang		
 -377825	11986867	Masjid Al Anshar		
 -377798	11992526			
 -377788	11985144	Masjid Nurul Huda		
+-377780	11964886	Masjid Nurut Taqwa Pumalilling Lautang		Pumalilling Jalan Poros Pinrang Enrekang Desa Malimpung Patampanua، Pinrang
 -377652	11957102			
--377629	11965371			
+-377629	11965371	Masjid Mustaqim		
 -377608	11961549			
 -377364	11986601	Masjid Al Mubarokah		
+-377331	11980045	Masjid Syuhada 45		Doka, Kulo، Sidenreng Rappang
 -377272	11985718	Masjid Nurul Iman		
 -377204	11964887	masjid almukarramah		paleteang
 -377153	11979768	mesjid		
+-377030	11966388	Masjid Nurul Jannah		Pinrang
 -376684	11967852			
--376629	11964561			
+-376629	11964561	Masjid Jazirah		
 -376456	11968875	Masjid Baburrahim		
 -376425	11990079			
+-376343	11968575	Masjid Babul Jannah Kampung Duri Madimeng		Pinrang
 -376342	11969976	Masjid Nurul Huda		
--375874	11963548			
+-375892	11968504	Masjid Tarbiyah		Kampung Baru, Paleteang, Mamminasae
+-375874	11963548	Masjid Nurul Huda kanni		
 -375842	11957050			
--375818	11948886			
+-375818	11948886	Masjid Nurut Taqwa		
 -375586	11986104	Masjid Khalifah At-Tamimi		
 -375523	11977127			
 -375444	11971022			
@@ -263,13 +383,17 @@
 -375108	11986501	Masjid Ilmalyaqin		
 -374968	11971568			
 -374908	11986648	Masjid Nurul Iman		
+-374857	11948579	Masjid Bugis Wakka		Wakka، Sulawesi
 -374535	11986991	Masjid Al Manar		
 -374386	11965289			
 -374286	11986206			
 -374188	11987036	Masjid Jami Lama		
+-374136	11962626	Masjid Nurul Quba		Jl. Poros Majene - Mamuju، Pinrang
 -374064	11986957	Masjid Baburrahim		
 -373736	11986917	Masjid Nurul Ilmi		
 -373616	11962386			
+-373503	11986893	Masjid Ilmal Yaqin Cakke Maroangin Maiwa Enrekang		Enrekang
+-373490	11966692	Masjid Nurul Yaqin Kerabat Talabangi		Pinrang
 -373483	11965744	Mesjid		
 -373403	11986657	Masjid Ilmal Yaqin		
 -373389	11949944			
@@ -285,6 +409,7 @@
 -372776	11973099			
 -372753	11974504	Masjid Nurul Iman		
 -372668	11987726	Masjid Al Hijrah		
+-372606	11973933	Masjid Jabal Assalama		Desa Malimpung, Dusun Pajalele، Pinrang
 -372256	11962898			
 -371995	11982702	Mesjid Nurul Islam Malino		
 -371973	11982397	Masjid Al Munawwarah		
@@ -296,15 +421,26 @@
 -371175	11947822			
 -370880	11991300	Masjid Babul Jannah		
 -370632	11978482			
+-370550	11962750	Masjid Taqwa Pincara		Pinrang
 -370522	11951285	mesjd		
+-370506	11967096	Masjid Nurul Jihad Teppo		Jln Bendungan Benteng. Kel. Teppo. Kab. Pinrang، Pinrang
+-370445	11966099	Masjid Nurul Amin Masolo		Pinrang
 -370354	11965346	mosquw		
 -370330	11991691	Masjid Nurul Iman		
+-370247	11970802	Masjid Nurul hijrah		Mattiro Ade, Patampanua، Pinrang
+-370169	11962491	Miftahul Jannah Mosque		Pinrang
 -369815	11961556			
+-369758	11960741	Masjid Al-Irsyad		Pinrang
+-369735	11961416	Masjid Alauddin Pakoro		Pinrang
 -369616	11988753	Masjid Ar Rahman		
 -369515	11978986	Masjid Ar Rahman		
+-369413	11967353	Masjid Babul Huda Benteng Galung		Pinrang
+-369111	11967728	Masjid Raya Muhajirin Benteng		Pinrang
 -369056	11988380	Masjid Al Azhar		
+-369040	11987712	Masjid Al-Azhar Botto Maiwang		Desa Puncak Harapan، Enrekang
 -368643	11972395			
 -368617	11978852	Masjid Nurul Hijrah		
+-368398	11955929	Masjid Muhajirin		Jl. Poros Pinrang - Polman، Pinrang
 -368292	11986716	Masjid Nurul Qalbi		
 -368234	11987517			
 -368026	11991565	Masjid Al Munawwarah		
@@ -313,18 +449,22 @@
 -367172	11983051			
 -367152	11978565			
 -367077	11994227			
+-367054	11948476	Masjid Jami Darussalam		Pinrang
 -367052	11979046	Masjid Nurul Amin		
 -366964	11974490			
 -366813	11978126	Masjid Jirana		
 -366772	11948121			
 -366419	11978655	Masjid Besar Darussalam		
 -366402	11985472	Masjid Nurul Khairat		
+-366380	11953336	Masjid Baiturrahman Pekkabata		Pinrang
 -366363	11975397	Masjid Al Furqon		
 -366319	11953599	mesjid		
 -366301	11953172	mesjid		
 -366195	11977713			
+-366109	11953326	Masjid Miftahul Khaer		Kel. Lampa, Kab. Pinrang، Pinrang
 -366105	11978756	Masjid Al Muhajirin		
 -366096	11997537			
+-366006	11953364	Masjid Baiturrahman Pekkabata		Pinrang
 -365988	11988947	Masjid Nikmatullah		
 -365971	11978249	Mushollah Al Qadar		
 -365591	11991827			
@@ -349,7 +489,7 @@
 -363170	11985824	Masjid Nurul Amal		
 -363169	11980815	Masjid Nurul Hidayah		
 -363136	11977189			
--362966	11953662			
+-362966	11953662	Masjid Bittoeng		
 -362929	11982550	Masjid Nurul Falah		
 -362859	11975755			
 -362824	11977952	Masjid Nurul Hidayah		
@@ -380,6 +520,7 @@
 -359924	11969331			
 -359858	11976711	Masjid Nurul Yaqin		
 -359784	11983265			
+-359735	11976708	Masjid Al Istaqmah		Padang Malua, Pinang, Enrekang Selatan Cendana, Pinang, Kec. Enrekang
 -359677	11976138	Masjid Ar Rahman		
 -359648	11979306	Masjid Nurul Hikmah I		
 -359581	11979151	Masjid Nurul Hikmah II		
@@ -423,12 +564,15 @@
 -356506	11979237	Masjid Baitul Atiq		
 -356501	11997133			
 -356495	11958654			
+-356486	11953021	Masjid Bani Abdul Latief		Desa Bungi، Malang
 -356455	11981624	Masjid Nurul Iman		
 -356425	11977591	Masjid Nurul Huda		
+-356404	11976997	Masjid Riyadhus Shalihin Enrekang		Jl. Swiss, Kabupaten Enrekang, Kecamatan Enrekang، Enrekang
 -356379	11955217			
 -356349	11953552	Masjid Nurul Iman		
 -356348	11976601	Masjid Al Kautsar		
 -356319	11991102	Masjid Nurul Falah		
+-356314	11976891	Masjid Al Irsyad		JL. Masjid Jami No.03، Enrekang
 -356287	11977350	Masjid Agung Enrekang		
 -356257	11991275			
 -356239	11976820	Masjid Agung Ramadhan		
@@ -482,16 +626,20 @@
 -352970	11969075			
 -352940	11952304	Masjid Nurul Jannah		
 -352867	11979960	Masjid Tomatua		
+-352830	11977251	Masjid Nurul Amin To'kaluku		Enrekang
 -352802	11900069			
 -352740	11998656			
 -352385	11995682	Masjid An Nur		
 -352282	11974418	Masjid Al Misbahuddin		
+-352109	11949757	Masjid Nurul Jannah		Jl. Poros Pinrang - Polman، Pinrang
 -351982	11969437			
 -351862	11974286	Masjid Nurul Ihsan		
+-351691	11901076	Masjid Nurut Taqwa		Jl. Poros Polewali - Majene، Polewali Mandar
 -351640	11993108			
 -351524	11977363	Masjid Ridha Allah		
 -351515	11980589	Masjid Babussalam		
 -351512	11972759	Masjid Syuhada		
+-351487	11903843	Masjid Darussaadah Karama		Polewali Mandar
 -351450	11902320	"Mesjid Nurul Iman Ga'de, Tangnga-Tangnga"		Jalan Poros Tinambung-Karama، Polewali Mandar
 -351431	11977785	Masjid Hudha		
 -351419	11967078			
@@ -512,15 +660,22 @@
 -350640	11902247	"Mesjid AL-Hurriyah, Kelurahan Tinambung"		Tinambung
 -350541	11948316			
 -350535	11908336	Masjid Bustanul Arifin		
--350525	11948621			
+-350525	11948621	Masjid Jami' Baiturrahman		
 -350437	11982691	Masjid Sullami		
 -350401	11907907	Masjid At-Taqwa Pambusuang		
 -350376	11908307	Masjid Ar Raihan		
+-350355	11902204	Masjid Nurul Amin Tinggas-Tinggas		Kecamatan Tinambung Kelurahan Tinambung, Lingkungan Tinggas-tinggas.، Polewali M
 -350339	11978507	Masjid Babul Jannah		
+-350226	11904124	Masjid Nurul Iman Lamasariang		Lamasariang، Polewali Mandar
 -350225	11907998	Masjid Ammana Sikki		
+-350222	11902757	Masjid Jami Nurul Amin Kandemeng		Polewali Mandar
+-350176	11901794	Masjid Miftahul Anwar		Kandeapi, Kec. Tinambung، Polewali Mandar
 -350162	11908075	Masjid As Salilihi		
 -350157	11907856	Masjid K.H Muh. Saleh		
+-350155	11905996	Masjid Jami' Al-Falah Tammangalle		Kilometer Tiga, Amurang, Jl. Trans Sulawesi No.289، Polewali Mandar
+-350149	11901511	Masjid Raudhatul Muttaqin Lekopadis		Desa Lekopadis، Polewali Mandar
 -350087	11972304	Masjid Ijtihad		
+-350079	11953792	Masjid Taqwa Karawa		Pinrang
 -350045	11986202	Masjid Nurul Iman		
 -350016	11972861	Masjid Nurul Iman		
 -349984	11911922			
@@ -529,17 +684,19 @@
 -349792	11912082			
 -349621	11947095			
 -349615	11981152	Masjid Nurul Yaqin		
+-349561	11902257	Masjid Al Furqan Talolo		Polewali Mandar
 -349484	11989940	Masjid Nurul Iman		
 -349462	11978823			
 -349411	11982410	Masjid Nur Rahman		
 -349333	11901352	Masjid Lemosusu		
+-349268	11948900	Masjid Nurul Huda		Binanga Karaeng
 -349237	11975195	Masjid Al Barkah		
 -349190	11978562	Masjid Taqwa		
 -349189	11989796			
 -349169	11974451	Masjid Al Hidayah		
 -349065	11913466			
 -349048	11972401	Masjid Nurul Hikma		
--349045	11912904			
+-349045	11912904	Masjid Baiturrahim Parabaya		
 -349044	11965198			
 -349009	11975511	Masjid Al Ikhwan		
 -348967	11901202	Masjid Camba-camba		
@@ -555,10 +712,12 @@
 -348551	11918430			
 -348542	11914540			
 -348506	11913678	mesjid darussalam		
+-348479	11913580	Masjid Jami' Al-Falah Waitawar Tammangalle Kec. Balanipa		Jalan Raya Majene - Polewali، Polewali Mandar
 -348409	11979381	Masjid Jabal Nur		
 -348318	11911851			
 -348303	11911292			
 -348236	11913836	Pappang		
+-348189	11900775	Masjid Nurul Amin Tinggas-Tinggas		Kecamatan Tinambung Kelurahan Tinambung, Lingkungan Tinggas-tinggas.، Polewali M
 -348174	11910246			
 -348173	11917531			
 -348163	11972074			
@@ -570,8 +729,9 @@
 -347997	11915198			
 -347957	11972075	Masjid Nurul Huda		
 -347948	11914886			
--347929	11916639			
--347870	11914681			
+-347929	11916639	Masjid Jami Desa Panyampa		
+-347877	11946175	Masjid Nurul Yakin		Polewali Mandar
+-347870	11914681	Masjid Raya Campalagian		
 -347847	11965592			
 -347835	11913967			
 -347827	11910447			
@@ -588,6 +748,7 @@
 -347504	11914408			
 -347494	11990797	Masjid Al-Ikhlas		
 -347492	11990331			
+-347489	11905806	Masjid Daeul Falah Ratte		Ratte Dusun Pangalloang، Polewali Mandar
 -347447	11977555	Masjid Nurul Hidayah		
 -347442	11944857	Masjid Nurul Amin		
 -347436	11921245			
@@ -610,6 +771,7 @@
 -347015	11918496			
 -346975	11969534			
 -346962	11965608			
+-346904	11900138	Masjid Babussalam Banubanua		Polewali Mandar
 -346843	11964494			
 -346816	11988244			
 -346809	11919555			
@@ -660,6 +822,7 @@
 -345733	11902043			
 -345727	11918236			
 -345679	11989892			
+-345630	11942715	Masjid Miftahul Khair Tappina		Polewali Mandar
 -345626	11994975			
 -345603	11902307			
 -345533	11988182			
@@ -669,10 +832,11 @@
 -345371	11909883			
 -345289	11984124	Masjid Al Amin		
 -345264	11986133			
--345246	11914495			
+-345246	11914495	Masjid Nurussajadah		
 -345246	11985770	Masjid Nurul Hikmah		
 -345235	11912528			
 -345065	11901094			
+-345044	11914602	Masjid Al-Hijrah		Polewali Mandar
 -344981	11904845			
 -344939	11947651			
 -344931	11918267			
@@ -694,6 +858,7 @@
 -344347	11936071	Mesjid		
 -344343	11993850	Masjid Shirotol Mustaqim		
 -344313	11921506			
+-344286	11937109	Masjid Jami' Nurul Hidayah		Polewali Mandar
 -344282	11991012			
 -344249	11991281	Masjid Darussalam		
 -344222	11993778	Masjid Nurul Huda		
@@ -710,6 +875,7 @@
 -344040	11923257			
 -344009	11991958			
 -344008	11922806			
+-343987	11935186	Masjid Darul Falah		Polewali Mandar
 -343974	11947001			
 -343929	11995682	Masjid Nurul Iman		
 -343910	11982737	Masjid Al Amin		
@@ -725,11 +891,13 @@
 -343672	11984100			
 -343667	11984254	Masjid Al-Hidayah		
 -343646	11956146			
+-343631	11940623	Masjid Nurul Huda		Polewali Mandar
 -343609	11977009	Masjid Al Muhajirin		
 -343600	11989412	Masjid Al Muslimin		
 -343582	11997157			
 -343579	11994950			
 -343578	11977279	Masjid Nurul Iman		
+-343560	11934765	Masjid Abdullah bin Abbas Polewali		Jl. Kemakmuran، Polewali Mandar
 -343559	11997050			
 -343558	11988950			
 -343555	11913221			
@@ -738,9 +906,10 @@
 -343483	11920577			
 -343392	11989265	Masjid Al Ansar		
 -343388	11915301			
--343357	11934406			
+-343357	11934406	Masjid Al-Muttaqin		
 -343346	11989357			
--343337	11934967			
+-343337	11934967	Masjid Jami Polewali		
+-343307	11941529	Masjid Nurut Taqwa Passembarang		Polewali Mandar
 -343284	11934548			
 -343271	11993014	Masjid Baitul Haq		
 -343215	11933103			
@@ -749,8 +918,8 @@
 -343188	11989182	Masjid Maryam		
 -343180	11934121			
 -343167	11933672			
--343165	11934473			
--343124	11933864			
+-343165	11934473	Masjid Usman Bin Affan		
+-343124	11933864	Masjid Taufiq kalawa		
 -343124	11983959	Masjid Al Muhajirin		
 -343109	11902061			
 -343078	11979304	Masjid Jabal Nur		
@@ -759,8 +928,9 @@
 -343008	11934891			
 -342989	11987157	Masjid Istigfar		
 -342984	11918853			
--342971	11934383			
--342966	11915516			
+-342971	11934383	Masjid Nurul Iman Mambulilling		
+-342966	11915516	Masjid Jami Nurul Hidayah		
+-342930	11933724	Masjid Babul Akram		Polewali Mandar
 -342927	11919455			
 -342878	11985820			
 -342866	11990369	Masjid Babul Jihad		
@@ -769,13 +939,16 @@
 -342800	11990720	Masjid Nurul Jihad		
 -342799	11921990			
 -342793	11933687			
+-342779	11979392	Masjid Nurul Aqsha Lamba Doko		Jl. Poros Enrekang-Makale، Enrekang
 -342770	11917946			
+-342751	11935362	Masjid Taqwa		Polewali Mandar
 -342750	11913335			
 -342741	11922264			
 -342697	11976682	Masjid Jabal Rahmah		
 -342668	11921317			
+-342665	11935385	Masjid Babul Jannah		Polewali Mandar
 -342623	11979467	Masjid Nurul Aqsha		
--342600	11933476			
+-342600	11933476	Masjid Baiturrahim		
 -342596	11920844			
 -342577	11996635			
 -342575	11934401			
@@ -787,13 +960,16 @@
 -342400	11934308	Masjid Muhammad Shaleh Shafar		
 -342269	11980403	Masjid Nurul Huda		
 -342250	11920356			
+-342212	11935696	Masjid Darul Iman Mammi		Polewali Mandar
 -342205	11920593			
 -342188	11918224			
+-342175	11979527	Masjid Nurul muttahida		Bunu, Anggeraja، Enrekang
 -342153	11920965			
 -342088	11987584	Masjid Nurul Huda		
 -342052	11998769			
 -342006	11979599	Masjid Al Hafidz		
 -341954	11980883	Masjid Babul Khair		
+-341947	11934419	Masjid Babul Khair		Jl. Patoke، Polewali Mandar
 -341940	11916330			
 -341921	11920732			
 -341912	11987230	Masjid Babul Jannah		
@@ -812,6 +988,7 @@
 -341520	11931683	TPA		
 -341487	11981647	Masjid Baitul Rabba		
 -341482	11916449			
+-341427	11932503	Masjid Imam Malik Koppe		Polewali, Polewali Mandar, Indonesia، Polewali Mandar
 -341396	11931698	Mesjid agung syuhada		
 -341392	11920394			
 -341347	11917489			
@@ -826,15 +1003,16 @@
 -341120	11913608			
 -341120	11980040	Masjid Al Hamrah		
 -341112	11980269	Masjid Arrahman		
--341101	11930956			
--341078	11931249			
+-341108	11979922	Masjid Agung Enrekang		Enrekang
+-341101	11930956	Masjid Taufiq		
+-341078	11931249	Masjid Ar - Rahman		
 -341068	11985790			
 -341024	11917342			
 -341016	11966985			
 -340991	11983209			
 -340967	11917593			
--340956	11921079			
--340947	11930654			
+-340956	11921079	Masjid Taqwa Kediri		
+-340947	11930654	Masjid Taqwa		
 -340944	11988577	Masjid Nurul Taqwa		
 -340900	11979854	Masjid Al Hadist		
 -340847	11931074	masjid kantor bupati polman		
@@ -844,9 +1022,11 @@
 -340805	11916539			
 -340785	11985710	Masjid Nurul Haq		
 -340785	11988148			
+-340762	11929269	Masjid Nurul Falah		Polewali Mandar
 -340677	11985453	Masjid Al Furqan		
 -340654	11983359	Masjid Darusalam		
 -340645	11916833			
+-340622	11929972	Masjid Nurul Muqarrabin Manding		ling. belawa kel. madatte kec. provinsi sul-bar، Polewali Mandar
 -340608	11963138			
 -340601	11930326			
 -340556	11985742	Masjid Al Muhajirin		
@@ -859,19 +1039,23 @@
 -340467	11917666			
 -340463	11921287			
 -340460	11917376			
--340458	11921113			
+-340458	11921113	Masjid Nurussaadah		
 -340445	11930579	Masjid Pancasila		
--340444	11917914			
+-340444	11917914	Masjid Jami Ilham Lampa		
 -340411	11931593	Masjid Al-Jihad		
--340394	11932297			
+-340394	11932297	Masjid Al Aqsha		
 -340386	11921405			
 -340360	11979969	Masjid Nurul Ahkam		Jl. Poros Enrekang-Toraja، Enrekang
 -340356	11914762			
--340345	11918229			
+-340345	11918229	Masjid Al-Anwar		
+-340331	11980197	Masjid Hanura Belalang		Belalang, Mataran, Anggeraja, Mataran، Enrekang
 -340313	11920715			
 -340304	11986721	Mushallah Darul Arqam		
+-340301	11930495	Masjid As Shalihin		Jl. Pembangunan Berlanjut، Polewali Mandar
 -340286	11976324	Masjid Ummul Mu'minin Khadijah		
 -340272	11931092	Mesjid raudatul abidin		
+-340271	11931807	Masjid Imam Malik		Jl. Gatot Subroto No.17، Polewali Mandar
+-340265	11922827	Masjid Ainul Yaqin		Polewali Mandar
 -340254	11985345	Masjid Ilham		
 -340249	11916379			
 -340237	11920457			
@@ -884,28 +1068,32 @@
 -340161	11920184			
 -340161	11930934	Mesjid akbar		
 -340160	11919892			
--340153	11923239			
+-340153	11923239	Masjid Raudatul Mutaqqin		
 -340151	11918494			
 -340131	11918658			
--340124	11921108			
+-340126	11920888	Masjid Ta'mir		Polewali Mandar
+-340124	11921108	Masjid Aswaja Wonomulyo		
 -340104	11914919			
 -340071	11920328			
 -340069	11921837			
 -340062	11984770	Masjid Babul Rezky		
 -340061	11920651			
--340049	11919043			
+-340049	11919043	Masjid Nurul Muttahida Bonne-Bonne		
 -340020	11919330			
--339984	11920557			
+-340006	11919588	Masjid Baiturrahim		Jl. Poros Polewali - Majene, Wonomulyo، Polewali Mandar
+-339984	11920557	Masjid Baiturrahim		
+-339931	11932886	Masjid Al-Muhajirin Batu-Batu		Polewali Mandar
 -339926	11920367			
 -339925	11979919	Masjid Hanura		
 -339921	11984621			
 -339920	11979822	Masjid Babul Jihad		
 -339904	11980741			
--339871	11920904			
+-339871	11920904	Masjid Besar Merdeka Wonomulyo		
 -339867	11916043			
+-339822	11929215	Masjid Jami Baiturrahman		Polewali Mandar
 -339819	11989021			
 -339755	11920973			
--339683	11920662			
+-339683	11920662	Masjid Al Manar		
 -339653	11980896			
 -339649	11984048	Masjid Quba		
 -339644	11985605	Masjid Syuhada		
@@ -925,11 +1113,12 @@
 -339324	11994293	Masjid Nurul Huda		
 -339304	11921388			
 -339301	11979702	Masjid As Syuhada 45		Jl. Sossok، Enrekang
--339292	11915701			
+-339292	11915701	Masjid Nurul Mutathohhirin		
 -339240	11916859			
 -339240	11922143			
 -339218	11986215			
 -339147	11922026			
+-339119	11921130	Masjid Ldii Baiturrohmah Wonomulyo		Polewali Mandar
 -339103	11989068	Masjid Jabal Nur		
 -339103	11990162			
 -339085	11991040	Masjid Nurul Yaqin		
@@ -941,12 +1130,14 @@
 -338912	11990254	Masjid Nurul Amin		
 -338904	11915303			
 -338903	11921739			
+-338822	11930386	Masjid Nurul Hudha		Polewali Mandar
 -338820	11921240			
+-338797	11922383	Masjid Nurul Iman		Sumberjo, Sumberjo, Wonomulyo، Polewali Mandar
 -338757	11988014	Masjid Hikmah		
 -338756	11985724			
 -338745	11991010			
 -338735	11986538			
--338732	11922179			
+-338732	11922179	Masjid Miftahul Huda		
 -338729	11979786	Majid Babul Qhaer		Jl. Poros Enrekang-Toraja، Enrekang
 -338708	11987596	Masjid Istiqomah		
 -338670	11988578	Masjid Taqwa		
@@ -986,19 +1177,21 @@
 -337591	11980122			
 -337560	11920952			
 -337524	11979290	MUSHOLAH SMK N 2 ENREKANG		Jl. Bunu، Enrekang
--337468	11917610			
+-337468	11917610	Masjid Khairul Bariyah		
 -337369	11984632			
 -337360	11980411	Masjid Darul Huda		
 -337325	11975690	Masjid Babul Rahman		
 -337321	11988732	Masjid Al Qadar		
+-337320	11928146	Masjid Nurut Taubah Katumbangan Desa Barumbung Kec. Matakali Kab. Polman		Polewali Mandar
 -337295	11970571			
 -337182	11919823			
 -337179	11978416	Masjid Nurul Amin		Jl.Malimongan، Enrekang
 -337167	11987895	Mesjid Nurul Huda		
 -337164	11987896	Masjid Nurul Huda		
+-337132	11986864	Masjid Alauddin Dante Mararih		Baraka
 -337074	11912003			
 -337027	11917347			
--337007	11921218			
+-337007	11921218	Masjid Nurul Hasanah		
 -336997	11906277			
 -336984	11913463			
 -336980	11953127			
@@ -1012,7 +1205,7 @@
 -336655	11988432	masjid bassaran		
 -336538	11903592			
 -336497	11986236	Masjid Baburrahman		
--336448	11913303			
+-336448	11913303	masjid Darussalam Lena		
 -336338	11920277			
 -336335	11987947			
 -336330	11916829			
@@ -1022,6 +1215,7 @@
 -336195	11975483	Masjid Zariah		
 -336192	11915319			
 -336187	11977798	Masjid Nurul Huda		
+-336148	11923318	Masjid NURUL Hamsar		Pelitakan، Polewali
 -336125	11914018			
 -336097	11974220			
 -336051	11979535			
@@ -1054,7 +1248,8 @@
 -335102	11982028	Masjid Nurul Hidayah		
 -335019	11982277	Masjid Al Ikhlas		
 -335006	11982529	Masjid Nurul Tarbiyah		
--334991	11918045			
+-334991	11918045	Masjid Nurul Muafiq		
+-334978	11925826	Remaja Masjid Nurul Amin Cappego		Dusun Cappego, Desa Indomakkombong, Kec. Matakali، Polewali Mandar
 -334967	11920383			
 -334958	11982110	Masjid Nurul Amin		
 -334930	11916891			
@@ -1103,6 +1298,7 @@
 -332942	11993145	Masjid At Taqwa		
 -332939	11981397			
 -332909	11990523	MASJID NURUL HUDA		
+-332888	11936041	Masjid al Ikhlas		Polewali
 -332888	11974677	Masjid Salman		
 -332858	11982894			
 -332823	11975245			
@@ -1250,7 +1446,7 @@
 -327201	11977864	Masjid Al Bayaan		
 -326803	11979297	Masjid Al Kahfi		
 -326763	11980664	Masjid Suhada		
--326692	11987508			
+-326692	11987508	Masjid Nurul Hidayah		
 -326599	11978379	Masjid Al Mubaraq		
 -326599	11992975			
 -326492	11907382			
@@ -1291,21 +1487,29 @@
 -321682	11917439			
 -321169	11913995			
 -320941	11921769			
+-318316	11988501	Masjid Nurul Falah		Unnamed Road، Tana Toraja
 -317792	11933136			
+-316914	11988494	Masjid At Taqwa Minanga		Jl. Poros Makale Makassar No.KM. 11، Tana Toraja
 -316740	11905823			
 -315770	11915241			
 -315260	11914210			
 -314666	11999869			
 -314285	11931084	Masjid Besar Annur		
+-313929	11988268	Masjid Al Madinah		Jalan Raya Gentengan
 -311373	11999455	Masjid As-Siddiq Orongan		
+-311191	11984330	Masjid Nurul Hidayah		Tana Toraja
 -310650	11985270	Masjid Raya Makale		Mamullu
--310382	11985701			
+-310382	11985701	Masjid Sanawi Nurul Hidayah		
 -309794	11985250	Masjid Baiturrahman		
+-308840	11984699	Masjid Baiturrahman		Jl. Tritura No.197, Milan، Tana Toraja
 -308814	11980583			
+-308520	11991361	Masjid Jabal Nur Buntu Kalando		Sulawesi
 -308510	11985838			
+-308412	11984141	Masjid Nurul Falah		Tana Toraja
 -308133	11986286	MASJID		
 -307689	11976037	Mesjid Baitul Rahman Pasang		
 -305420	11998976	Masjid Nurul Iman Bokin		
+-304122	11982019	Masjid Nurul Yaqin Rantetayo		Madandan
 -302346	11930480	Masjid Nurul Huda		
 -301777	11900960			
 -301400	11983643			

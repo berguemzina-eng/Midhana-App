@@ -1,16 +1,44 @@
+47359	12200104	Masjid Maleo		Jalan Trans Sulawesi، Paguat
+48179	12221268	Masjid Jami Al Ikhlas Desa Tapadaa		jln Trans Sulawesi Desa Tapadaa، Boalemo
+48358	12205473	Masjid Besar Baiturrahman Kecamatan Paguat		Pohuwato
+48520	12205894	Masjid Babussalam		Pohuwato
+48689	12207483	Masjid Baiturahman Kecamatan Paguat		Pohuwato
+48776	12206760	Surau Baitul Amir		Jl. Trans Sulawesi، Pohuwato
+49006	12206980	Masjid Baiturahman		Jalan Trans Sulawesi، Pohuwato
 49252	12296296			
+49517	12299900	Masjid Besar Nurul Amien		Gorontalo
+49589	12228569	Masjid Asy Syafaat		Jl. Trans Sulawesi، Boalemo
 49600	12282634			
+49891	12207162	Masjid An Nida		Pohuwato
+49918	12227332	Masjid Al-Muhajirin		Boalemo
+50165	12229955	Masjid Darul Jihad		Jalan Trans Sulawesi، Tilamuta
 50334	12234736			
 50404	12234681			
 50634	12234926			
 50745	12235080			
+50843	12213545	masjid nurul huda		Jl. Trans Sulawesi، Boalemo
+50953	12230117	Masjid Al-Fath		Boalemo
 50979	12235380			
 51513	12234818			
-52565	12232941			
+51850	12234050	Masjid An Nur		Boalemo
+52167	12234534	Masjid Jami Baiturrahman		Desa Modelomo, Tilamuta، Boalemo
+52176	12245223	Masjid Arroihan		Unnamed Road، Boalemo
+52421	12234385	Masjid Al Ma'ruf		Unnamed Road، Boalemo
+52549	12235065	Masjid Al-Kautsar		Jl Trans Desa Mohungo Kec. Tilamuta Kab. Boalemo، Boalemo
+52565	12232941	Masjid Nurun Ala Nurin		
 52615	12233146			
+52685	12209016	Masjid al-Muttaqin		Paguat
+52787	12233894	Masjid Al Munawarah Hungayonaa		Jl. Trans Sulawesi, Dusun Bihe، Boalemo
+52842	12234393	Masjid Agung Baiturrahmah		Jalan Trans Sulawesi، Boalemo
+52880	12234721	Masjid Keramat		Boalemo
+52994	12234344	Masjid Darul Arqam		Boalemo
+53572	12254115	Taqmirul Masjid Ar Rahman Desa Limbatihu		Dusun Limba Desa Limbatihu، Boalemo
+54045	12234645	Masjid At Taqwa		Boalemo
+54810	12294368	Masjid Al-Ikhlas Dunggala		Gorontalo
 54963	12299855	Masjid		
 55038	12298088	Masjid		
 55090	12298978	Masjid		
+55122	12299731	Masjid Kuba Makam Aulia Jupanggola Raja Ilato		Gorontalo
 55178	12299560	Masjid		
 55230	12298473	Masjid		
 55243	12298843	Masjid		
@@ -18,97 +46,198 @@
 55647	12298135	Masjid		
 55845	12296344			
 56207	12295088	Masjid		
+56359	12295098	Masjid Al-Abdar		Gorontalo
+56875	12263865	Masjid An-Nur Totopo		Totopo، Gorontalo
 56988	12294697	Masjid		
+57051	12293853	Masjid Serambi Mekah		Desa Limehe Timur، Gorontalo Kabupaten
+57215	12293435	Masjid al Mujahiddin		Gorontalo
+57426	12292835	Masjid Mutiara Ramadhan		Gorontalo
 57446	12287906			
 57890	12293780	Masjid		
 57895	12293443	Masjid		
 57976	12293612	Masjid		
 58329	12292601	Masjid		
+58917	12291817	Masjid Serambi Madinah		Desa Moahudu. Kec. Tabongo. Kab. Gorontalo، Pone
 59353	12288920			
 59653	12293033	Masjid		
 59656	12292849	Masjid		
+59806	12289273	Masjid Nurul Hidayah		Desa Barakati, Kecamatan Batudaa، Gorontalo
+59814	12288525	Masjid Nurul Hijrah		Gorontalo
+59935	12288222	Masjid Al-Huda		Desa Pilolalenga Kec.dungaliyo، Gorontalo
 60082	12290511			
 60190	12290833			
+60334	12289045	Masjid al-Ikhlas		Gorontalo
 60414	12292862	Masjid		
 60418	12297892	Masjid		
+60431	12288637	Masjid Jami Nurul Huda		Gorontalo
 60455	12293164	Masjid		
 60489	12288408			
-60621	12288473			
+60525	12240833	Masjid Al-Magfirah		Boalemo
+60621	12288473	Masjid Al Jauhar		
 60657	12297973	Masjid		
 60660	12297857	Masjid		
 60857	12291525			
 60926	12298281	Masjid		
 60964	12292803	Masjid		
+61075	12249279	Masjid Al-Hikmah Jatimulya		Boalemo
+61099	12288208	Masjid Al Munawar		Gorontalo
 61114	12297677	Masjid		
 61278	12297958	Masjid		
+61340	12295528	Masjid Ar-Rahman Bolihuangga		Limboto
 61469	12297245	Masjid		
 61672	12298500	Masjid		
 61733	12299082	Masjid		
+61762	12296633	Masjid Al Fajri		Kecamatan Bolihuangga, Kelurahan Tayango، Limboto
 61834	12297101	Masjid		
 61971	12297902	Masjid		
 61977	12297623			
 61990	12297287	Masjid		
 61998	12296440	Masjid		
 62009	12260577			
+62106	12295956	Masjid Nurul Asmi		Jl. Kasmat Lahay Kel.Bolihuangga، Limboto
 62217	12299686	Masjid		
 62261	12260245			
 62281	12299884	Masjid		
 62294	12299422			
 62297	12299326	Musholla		
+62331	12299503	Masjid Nur Ilahi		Gorontalo
+62335	12297799	Masjid Nurul Kalam Hunggaluwa		Gorontalo
 62381	12294582	Masjid		
+62419	12296672	Nurul Islam Mosque		Gorontalo
 62427	12294184	Masjid		
+62443	12297043	Masjid Darussalam		Gorontalo
+62451	12297314	Masjid Iaanatutthalibina		Jl. Raja Polamolo، Gorontalo
 62481	12257872			
-62764	12259098			
+62512	12297598	Masjid Nurul Iman		Jalan A. M. Asi Asri، Gorontalo Kabupaten
+62593	12290533	Masjid Al-Hidayatullah		Gorontalo
+62597	12299818	Raudlatul Jannah Mosque		Jl. Ahmad A. Wahab، Gorontalo
+62630	12299622	Masjid Muhammadiyah Nurul Falah		Jl. Ahmad A. Wahab، Gorontalo
+62648	12299923	Masjid An-Nur Hutuo Limboto		Gorontalo
+62649	12299001	Masjid At-Thaharah Kel.dutulanaa		Kel.Dutulanaa Kec.Limboto، Gorontalo
+62661	12298837	Masjid Sirajul Munir Hepuhulawa		Hepuhulawa، Gorontalo
+62690	12299236	Masjid Al Muhajirin		Desa، Gorontalo
+62692	12298045	Masjid Agung Baiturrahman Limboto		Gorontalo Kabupaten
+62752	12297130	Masjid Fastabiqul Khairat		Hunggaluwa JLN SAMAUN PULUBUHU، Gorontalo Kabupaten
+62764	12259098	Masjid Al-Hidayah Paguyaman		
 62836	12293587	masjid		
 62850	12258598			
 62854	12256933			
 62917	12258425			
+62998	12295267	Masjid Atta'awun		Mesjid atta,awun desa tabongo barat، Gorontalo
+63093	12293092	Masjid Darunnikmat		Gorontalo
+63093	12299353	Masjid Baitul Izza		Baiti Jamak Islami، Gorontalo
+63125	12298600	Masjid Al-Mawadah		Gorontalo
+63153	12297955	Masjid Al Marhamah		Gorontalo
 63190	12257388	Masjid Besar An-Nur Paguyaman		
-63344	12256579			
+63239	12299071	Masjid At-Thaharah Kel.dutulanaa		Kel.Dutulanaa Kec.Limboto، Gorontalo Kabupaten
+63313	12292363	Masjid Al-Mubarak		Limboto
+63344	12256579	Masjid Istiqlal,Jakarta Pusat		
+63396	12256175	Masjid Baitul Ikhlas		Jl. Trans Sulawesi، Boalemo
 63409	12256982			
+63426	12298903	Masjid Quran Center - Rumah Quran PPA LC Gorontalo		komplek belakang Gedung Dinar, Jl siswa 2، Gorontalo
+63450	12297937	Masjid At Taqwa		Gorontalo
+63531	12277136	Masjid Al Munawir		Gorontalo
+63763	12295181	Masjid Nurul Huda		Unnamed Road، Gorontalo
+63836	12288322	Masjid Jami Balahu		Gorontalo
+63880	12293409	Masjid Hidayatullah Ombulo		Jalan Raya Limboto، Gorontalo
+63951	12285407	Masjid Al-Muhajirin		Jalan Djalaluddin Tantu، Gorontalo
+64099	12285641	Masjid Al-Istiqamah		Jalan Djalaludin Tantu، Gorontalo
+64242	12281660	Masjid Al-Ikhlas Pulubala		Isimu
 64287	12289432	Masjid An-Nuryaqin		
 64402	12288714	Masjid At-Taubah		
+64423	12292951	Masjid Jabal Nur		JL Desa Pone, Limboto Barat، Gorontalo
+64430	12283167	Masjid Al-Istiqamah		Gorontalo
+64457	12288335	Masjid Jami Al-Magfirah		Gorontalo
+64515	12283483	Masjid Al-Husnul Muniir		Dusun Bongo
+64631	12261353	Masjid Fastabiqul Kahirat		Desa، Gorontalo
+64751	12286524	Masjid Arrahmah Isimu		Gorontalo
+64828	12284478	Masjid Baiturrasyidin		Desa Tolotio، Gorontalo
+64903	12280667	Masjid Ar Rahman		Jalan Trans Sulawesi
 64928	12288950	Masjid Al-Fazri		
 64996	12285746	Mesjid Isimu		Trans Sulawesi، Gorontalo
+65074	12279236	masjid Al Muhsinin		Jl. Trans Sulawesi، Gorontalo
+65101	12284818	Masjid An-Nur		Gorontalo
+65124	12285065	Masjid Baiturrahman isimu		Desa Datahu، Isimu
 65323	12289039	Masjid Al-Ikhlas		
+65543	12285250	Masjid Al-Mubarokah		Gorontalo
+65921	12277007	Masjid Nurul Iman		Jl. Telkom، Gorontalo
 65985	12253292			
+66169	12298096	Masjid Al Ikhlas		Gorontalo
+66208	12272862	Masjid Nurul Iman Tumba		Jl. Telkom Dusun Tumba Desa Pongongaila، Pulubaala
 66472	12259146			
+66571	12285287	Masjid Jami Al-Istiqlal		Jl. Isimu - Gorontalo، Gorontalo
 66592	12255351			
 66602	12255504			
+66624	12298864	Masjid Allah Muhamad		Gorontalo
 66762	12255474			
 66774	12255378			
 66848	12252975			
+67062	12260529	Masjid Besar Ar-Rahman Kec. Boliyohuto		Desa Diloniyohu Boliyohuto، Sidomulyo
 67155	12260331			
 67326	12263132			
+67425	12265337	Masjid Almunawwir		Gorontalo
+67490	12263486	Masjid Bandung Rejo		Unnamed Road No.96127، Gorontalo
 67515	12253009			
-67551	12260128			
+67551	12260128	Masjid Darussalam		
 67587	12253182			
 67909	12254733	Masjid Al-Munawarah		
 68043	12254405			
+68209	12263948	Masjid Al-Ikhlash		Desa Bandung Rejo Boliyohuto Gorontalo، Sukatani
 68238	12253961	Masjid Al-Ikhlas		
+68453	12297272	Masjid Az Zikra		Gorontalo Kabupaten
 68462	12264120			
 68496	12256369			
 68755	12259093			
-69046	12252982			
+69046	12252982	Masjid Nurul Haq		
 69065	12258616			
 69144	12259098	Masjid Jami' Al-Ikhlas		
 69193	12259428			
 69357	12255560			
+69359	12251924	Masjid Al Mubin Diloato Bongotua		Boalemo
 69364	12258861			
 69649	12262486			
 69650	12260570			
 69659	12240333	Masjid An-Nur		Boalemo
 69863	12256390			
 69873	12256647			
-69912	12263800			
+69912	12263800	Masjid Al-Anshor		
 69917	12252846			
 69963	12261233			
 69979	12251963	Masjid Ar-Nur Diloato		
-70019	12264330			
+70019	12264330	Masjid An-Nur		
 70020	12255891	Masjid Al-Muhajirin		
+70082	12251565	Masjid Waliyullah Diloato		Boalemo
+70106	12299220	Masjid Allah Muhammad		Biyonga, Limboto، Talumelito
 70108	12256328			
 70290	12256033			
+70422	12255955	masjid fatkhul khoirot		Gorontalo
+70785	12245058	Masjid Almubarokah		Boalemo
+71508	12285459	Masjid Al-Jihad		Desa buhu Dusun sentral، Kwandang
+72435	12253809	Masjid Jami Al-Muhajirin		Gorontalo Regency
+74113	12284520	Masjid Istiqamah		Gorontalo
+74872	12239468	Masjid AL BAYYINAH (LDII)		Boalemo
+75051	12285163	Masjid Darut Taqwa		Gorontalo
+77342	12243993	Masjid Jami Mohiyolo		
 77709	12228946			
+78265	12286398	Masjid Jami' An Nuur Molingkapoto Selatan		Jl. Kusnodanupodjo، Gorontalo Utara
 79168	12236461			
 79749	12232797			
+80005	12288124	Masjid Al-Furqan Desa Mootinelo		Mootinelo، Gorontalo Utara
+80144	12286563	Masjid Nurul Mubin 2		Botungobungo، Gorontalo Utara
+80395	12288155	Masjid Al-Furqan Desa Mootinelo		Mootinelo، Gorontalo Utara
+80519	12288785	Masjid Miftahul Jannah		Jalan A A Wahab، Gorontalo Utara
+80812	12289405	Masjid Baiturrahman		Jalan A A Wahab، Kwandang
+81148	12289629	Masjid Jami Al-Fath		Jalan A A Wahab، Kwandang
+83587	12291583	Masjid Agung Baiturrahim - Kwandang		Gorontalo Utara
+84057	12291478	Masjid Nurul Haq		Gorontalo Utara
+84290	12276328	Masjid Al-Hidayah		anggrek، Kecamatan Anggrek
+84566	12291652	Masjid Ar-Rahman		Jalan A A. Wahab، Gorontalo Utara
+86177	12293153	Masjid Jabal Makmur		Gorontalo Utara
+86388	12293465	Masjid Jami Baiturrahman Desa Leboto		JALAN KUSNO DANUPOJO DUSUN BOLONGGA DESA LEBOTO KEC. KWANDANG، Kwandang
+94614	12259438	Masjid Jami Deme		Jalan Buol - Gorontalo, Deme I, Sumalata Timur، Gorontalo Utara
+94789	12258475	Masjid Jami Dulukapa		Gorontalo Utara
+97797	12242199	Masjid Bulontio Timur		East Bulontio Sumalata، Gorontalo
+98203	12250886	Masjid FIRDAUS buladu		Gorontalo Utara
+98404	12241940	Masjid Al Muhajirin		Gorontalo Utara
+98692	12249176	Masjid Al-Ikhlas Wubudu		Desa Wubudu Dusun Hulapa، Sumalata
 99519	12212287			

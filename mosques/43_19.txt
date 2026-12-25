@@ -1,14 +1,17 @@
 4300431	1986999	Džamija Ivanje		
 4300718	1996751	Džamija Korita		
 4303339	1974290	Gradska džamija		Šukrije Međedovića، Bijelo Polje
+4303541	1974577	Džamija Kanje - Zvanična stranica		Kanje bb، Bijelo Polje
 4303717	1974910	Gasulhana		
 4304596	1977797	Rasovska džamija		
 4305490	1976580	Džamija Nedakusi		
 4307008	1984532	Džamija Bistrica		
 4307340	1977936	Džamija Potkrajci		
+4308369	1971840	Džamija Kukulje - Zvanična stranica		Kukulje bb,، Bijelo Polje
 4308678	1976946	Džamija Sutivan		
 4308928	1974274	Džamija u Kukuljama		
 4310152	1978497	Džamija Gubavač		
+4312124	1977209	Džamija Metanjac		Metanjac، Bijelo Polje
 4312758	1977188	Džamija Metanjac		
 4313882	1975590	Džamija u Kanjama		
 4314472	1977399	Džamija Dobrakovo		
@@ -17,7 +20,7 @@
 4327094	1934599	Džamija Odžak		
 4327189	1999808	Џамија Султаније Валиде		
 4327662	1998486	Musafir		
-4327898	1999999			
+4327898	1999999	C̋atovska Mustaj Pasina Dzamija		
 4328433	1999301			Мухаџерска
 4331453	1984098			Јадовничка
 4335294	1964937			Ивањски пут
@@ -59,9 +62,10 @@
 4373946	1929440			
 4374915	1940486			
 4376702	1924383			
-4378217	1929089			Kralja Petra Prvog، Višegrad
+4378217	1929089	Džamija		Kralja Petra Prvog، Višegrad
 4378320	1929350	Careva džamija		Kralja Petra Prvog، Višegrad
 4379870	1900220	Dzamija Rogatica		
+4380000	1900000	Sudžaudinova Džamija		Rogatica
 4386527	1929779	Džamija		
 4388699	1927629			
 4395356	1913310			
@@ -69,3 +73,4 @@
 4396525	1920734	Džamija Krušev do		
 4397288	1922605			
 4399443	1909888			
+4399927	1909639	Džamija Godjenje		Ulica Gođenje 4، Han Pijesak

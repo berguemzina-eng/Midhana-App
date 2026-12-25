@@ -1,48 +1,96 @@
+117147	12503116	Masjid Al-Muhajirin		Minahasa
+135953	12507526	Masjid Nuur Hidayah Baru		Kema 3 Batu Nona Resort، Minahasa Utara
+136427	12507593	Masjid Riyadhusshalihin		Minahasa Utara
+137215	12507268	Masjid Al-Muhajirin		Minahasa Utara
+138683	12506011	Masjid Al-Hijrah Tontalete		Tontalete kec.kema، Kauditan
+139293	12505047	Masjid Nurul Huda Kauditan 2		Jln. F. S. Pangkerego، Minahasa Utara
+139376	12504456	Masjid Al-Istiqomah		Jalan Raya Manado Bitung، Minahasa Utara
 140015	12501465	Masjid Al-Ikhlas		
 140870	12502703			
+141181	12508175	Masjid Al Muhajirin Watudambo"2.		WATUDAMBO، Minahasa Utara
+141450	12509187	Masjid Nurul Hikmah Watudambo		Jl. Raya Manado - Bitung، Minahasa Utara
+141455	12500043	Masjid Al-Hidayah		Perum Agape Griya Tumaluntung، Minahasa Utara
+141523	12500182	Masjid Alhidayah Perum Agape Griya		Tumaluntung، Minahasa Utara
 141585	12518048	Masjid Al Hidayah Paunden	مسجد الهداية	
+142972	12510792	Masjid Babul Jannah Sagerat		Unnamed Road، Bitung
 143062	12519867	Masjid An Nashr Batulubang	مسجد النشر	
 143177	12520422	Masjid Al Hijrah Papusungan Batulubang	مسجد الهجرة	
+143236	12512065	Masjid Nurul Huda Manembo-Nembo		Jl. Raya Manado - Bitung، Bitung
+143325	12513419	Mushollah Annur III Kampung Buton		Girian Bawah، Bitung
 143339	12513016	Masjid Al Khairaat Girian Bawah		
+143389	12512742	Mushola al-Muhaimin		Bitung
+143401	12510823	Masjid Al-Ittihad		Bitung
+143457	12511314	Masjid At Taubah		Manembo Nembo، Bitung
 143466	12512032	Masjid Baitil Ala		
 143471	12512976	Masjid Jami An Annur		
+143792	12513007	Mushollah Al-ikhlas		Bitung
+143872	12514677	Masjid Al-Amanah		Kelurahan Wangurer Timur Kota Bitung، Bitung
+143903	12513061	Kompleks Mushollah Darul Hikam		Girian Bawah Lingkungan 05 Rt 01، Bitung
 144023	12511006	Masjid Jami' Nurul Hidayah		
 144031	12513815	Masjid Al-Falah Secata Rindam XIII/Merdeka		
-144080	12509958			
+144055	12518860	Masjid At-Taqwa Pasar Tua		Kompleks Pasar Tua، Bitung
+144065	12518980	Masjid Al-Jauhar		Gang Combos 71، Bitung
+144080	12509958	Masjid Jami Nurul Haq		
+144097	12510205	Masjid Ulil Albab		Perumahan Meita 1، Bitung
+144231	12518282	Masjid Fastabiqulkhaerat Candi		Bitung
+144237	12517907	Masjid Al-Amin Kadoodan Bitung		Bitung
 144250	12513122	Masjid Al Muhajirin		
 144290	12519285	Masjid Ribaathul Quluub		
 144298	12519207	Masjid Alhuda		
+144449	12520293	Masjid Ar-Rasyid		Komplek TNI AL, Jl. Samuel Languju، Bitung
+144451	12512834	Masjid As-syakirin		Kelurahan Girian Atas، Bitung
 144482	12519814	Masjid At Taqwa Pateten II	مسجد التقوى	
+144505	12514714	Masjid Al-Marhamah		Bitung
+144532	12518330	Mushollah Annur III Kampung Buton		Girian Bawah، Bitung
 144571	12519583			
+144573	12517854	Masjid Miftahusshuduur Kadoodan		Bitung
+144575	12519166	Masjid Al Amin Sarikalapa		Sarikalapa Bitung, Maesa, Kota Bitung, Sulawesi Utara، Bitung
+144606	12518432	Masjid Al-Ikhlas Bitung Barat Satu		Jalan Martadinata No.5, Kompleks Belakang Kantor Walikota، Bitung
 144607	12516866	Mushollah Rohis		
+144643	12512261	Masjid As-Salam Aspol		Jl. Likupang - Bitung، Bitung
 144705	12516393	Masjid Darussalam Madidir Unet	مسجد دار السلام	
 144705	12519744	Masjid Al Gufron		
 144745	12518361	Masjid Al-Ikhlas Kusu-Kusu	مسجد الإخلاص	
+144797	12515005	Masjid As-Salam		Jl. 46، Bitung
 144802	12519276	Masjid Agung Nurul Huda		
+144835	12513377	Masjid Al Ikhwan		Bitung
 144848	12517832	Masjid Miftahul Jannah	مسجد مفتاح الجنة	
 144864	12519713	Masjid Baitul Makmur		
 144965	12517277	Masjid Syuhada Pakadoodan		
 145064	12519536	Masjid Al Azhar Jalan Unyil	مسجد الأزهر	
+145084	12514115	Masjid Jami Al Hidayah		Jalan Lingkungan 6، Bekasi Kota
+145093	12514465	Masjid Al Wathan		Bitung
 145095	12519392	Masjid Alfalah Empang	مسجد الفلاح	
 145095	12519903	Masjid Al-Manshurin Tinumbala		
+145098	12513834	Masjid Al-Maghfirah		Bitung
 145143	12513215	Musolah Raudhatul Jannah		
 145158	12519745	Masjid Jami Al Ihsan Tinombala		
 145199	12514409	Musholla Mardatilla		
+145214	12512765	Masjid Al-Iklas		Bitung
+145226	12513018	Masjid jabal nur candi madani		Bitung
 145427	12519377	Musolah Darul Arqam		
 145487	12518679	Masjid Al Hikmah	مسجد الحكمة	
+145488	12514003	Masjid Nurul Ula		Girian Indah، Bitung
 145542	12519478	Masjid Jami Al Muhajirin Kakenturan 2		
+145564	12520454	Masjid Agung Nurul Huda		Bitung Timur، Bitung
+145588	12514396	Masjid Baiturrahman Eks Kusu-Kusu		Wangurer Barat, Kec Madidir، Bitung
+145631	12514160	Masjid Ibadurrahman		Unnamed Road، Bitung
 145657	12519945	Masjid Nurul Iman	مسجد نور الإيمان	
 145683	12519320	Musolah Jabal Nur		
 145952	12521856	Masjid Al Fajar Tandurusa	مسجد الفجر	
 146131	12520094	Masjid Al-Fathir Winenet Satu		
 146287	12522492	Masjid At Taqwa Polair Tandurusa	مسجد التقوى	
+146389	12508443	Masjid alfalah rindam XIII merdeka.bitung		jln raya manado bitung wolter monginsidi.، Bitung
 148326	12507704	Masjid Fastabiqul Khairaat Kumersot	مسجد فاستبقوا الخيرات	
 149539	12526457	Masjid Ar Rahman Kareko		
 149593	12506515	Masjid Besar At Taqwa Karondoran		
 149818	12506170	Masjid Al Ihsan	مسجد الإحسان	
 158154	12515255	Masjid Al Bayaan Batu Putih	مسجد البيان	
+165658	12511003	Masjid Ar-Ridwan		Tim.، Minahasa Utara
+166036	12510506	Masjid Al-Jihad Wineru		Wineru، Minahasa Utara
 166168	12511244	Masjid Nurul Iman Tamba Permai	مسجد نور الإيمان	
 166995	12503389			
 167284	12506245	Masjid Babussalam	مسجد باب السلام	
 167337	12505851	Masjid Nurul Bilad	مسجد نور البلاد	
 169320	12501101			
+170534	12501545	Masjid Al-Mubiin Bulutui		BuLutui، Minahasa Utara

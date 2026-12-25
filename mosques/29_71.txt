@@ -1,14 +1,18 @@
-2912674	7175110			
+2912674	7175110	Dubai Masjid		
+2913011	7113052	Masjid Ali Anwar-e-Madina		Kot Sipra, Kulab Ahmadpur East، تحصیل احمد پور شرقیہ
 2914366	7125973			
 2914891	7126198	Abbasia Masjid		
 2921673	7117606			
+2931275	7154555	جامعہ مہریہ قادریہ و دربار پیر سید عبدالقادر شاہ بخاری خانقاہ شریف بہاولپور		street no 4، Bahawalpur
 2937267	7166236	Tablighi Markaz Bahawalpur		
 2937349	7161814	جامع مسجد سبحان اللہ		
 2937701	7169944	Jama Masjid Aisha		Green Town، Bahawalpur
 2937754	7175543	Central Masjid		
 2937902	7170193	Masjid al-Rahman		Green Town، Bahawalpur
 2939046	7167677	Mosque Shuda e Punjnud		Circular Rd، BAHAWALPUR
+2939095	7167218	Nawab Sadiq Abbasi Mosque		Bahawalpur
 2939096	7171287	Jamia Masjid Satellitetown		BAHAWALPUR
+2939222	7171344	Markazi Jamia Masjid		markazi jamia masjid، تحصیل بہاولپور شہر
 2939274	7168128	Masjid Molvi Akhtar Ali		Board Rd، Bahawalpur
 2939306	7171171	Alkausar Mosque		BAHAWALPUR
 2939386	7166742	Eid Gah		Giri Ganj Bazar، BAHAWALPUR
@@ -33,9 +37,12 @@
 2942058	7166638	Madni Masjid		Multan Road، Bahawalpur
 2956961	7167329	masjid gulzar e madina		
 2957946	7175022			
+2957988	7174548	مسجد اقصی دھنوٹ		Railway Station، تحصیل لودھراں
 2963562	7190430			
 2976569	7198824	Jamia Masjid Samdiya Salamiya		IslamNagar، Manjha
 2981483	7167828			
+2983725	7135556	بزم کاظمی جامعہ انوار مصطفی ظریف شہید راجہ رام		ظریف شہید راجہ رام، Shujabad
+2988046	7130000	Noori Jamia Masjid		Railway Road، تحصیل شجاع آباد
 2988151	7129290	Shahi Mosque		
 2999465	7138537			
 2999679	7138871			

@@ -5,6 +5,7 @@
 -370648	11602064			
 -368362	11630356			
 -366004	11628334			
+-364767	11616665	Masjid Husnul Khatimah		Jalan Suryagandamana، Kotabaru
 -362587	11628300			
 -353152	11637867			
 -352440	11604384			
@@ -15,16 +16,27 @@
 -343106	11622078	Masjid Al-Mujahidin		
 -343061	11623923	Masjid Nurul Huda		
 -342337	11600528	Mesjid Baiturrahim		
+-342199	11600021	Masjid jln pesantren		Jalan Raya Batu Licin 4، Tanah Bumbu
+-342141	11600863	Masjid Al Hijrah Muhammadiyah		Sejahtera Simpang Empat، Tanah Bumbu
+-342011	11601045	Masjid Al Madani		jln.Borneo، Tanah Bumbu
 -341995	11600730	Musholla At-Taqwa		
+-341940	11600385	Masjid Baitul Khair		Tanah Bumbu
+-341484	11601268	Masjid Al-Mujahidin		Tanah Bumbu
 -341419	11600296	Masjid Darul Azhar		
+-341379	11601431	Masjid Sabilal Muttaqin		Tanah Bumbu
 -341227	11622491	Masjid Fathurrahman		
+-341021	11600595	Masjid Baitul Makmur		Tanah Bumbu
 -340554	11622465	Langgar Nurul Hidayah		
 -339682	11602844			
 -338124	11623812			
 -333500	11626078	Masjid Nurul Huda		
 -331476	11626419	Langgar Nurul Falah		
 -330285	11626605	Masjid Sirajul Munir		
+-330066	11616750	Masjid Al-Anshor		Kalimantan Selatan، Kotabaru
 -329868	11616804	Masjid Al-Anshar		
+-329785	11621571	Masjid Agung Khusnul Khotimah		Jalan Suryagandamana، Kotabaru
+-329200	11621852	Masjid Miftahul Jannah		Jalan Veteran، Kotabaru
+-329127	11600560	Masjid Jami Nurul Yaqin		Jl. Jenderal Ahmad Yani، Tanah Bumbu
 -328970	11620239	Masjid Addinul Qoyyimah		
 -328651	11617856	Masjid Al-Musyahadah		
 -328185	11620326			
@@ -32,9 +44,11 @@
 -326751	11619705	Masjid Baiturrahman		
 -326636	11621141	masjid jabal rahmah.madin		
 -326424	11619928	Masjid Addinul Qoyyimah		
+-326071	11610658	Masjid Karyawan ITP P12 As Shobirin		Komplek Perumahah PT. Indocement Tunggal Perkasa، Kotabaru
 -325677	11621468			
 -325668	11620483	Langgar Al-Kautsar		
 -325484	11621145			
+-325449	11621481	Masjid Al Istiqomah		Jalan Pattimura، Kotabaru
 -325234	11626902	Langgar Al-Ijtihad		
 -325037	11621421			
 -325032	11621500	Masjid At-Taubah		
@@ -43,5 +57,7 @@
 -324167	11622643	Masjid Agung Husnul Khatimah		
 -324128	11622910	Langgar Al-Mujahidin		
 -323948	11623083	Masjid Jami Baitul Abrar		
+-323923	11622272	Masjid Ar Rahman		Kotabaru
 -323821	11622867	Islamic Center Kotabaru		
 -323745	11622712	Masjid Al-Istiqomah		
+-323288	11623080	Masjid Annur		Jl P Kesumanegara، Kotabaru

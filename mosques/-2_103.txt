@@ -1,5 +1,12 @@
 -198322	10326874	Mushalla		
+-198019	10368662	Masjid Darut-Taqwa		Jalan Raya Palembang-Jambi
+-197506	10343375	Masjid Jami Baitul Makmur		Rt 07. jalur 02 B Desa، Muaro Jambi
+-196744	10343092	Masjid Agung Fathul Qorib		Muaro Jambi
+-196698	10368489	Masjid Nurul Iman		Bayung Lencir
+-196492	10367988	Masjid Fathul Iman		Jalan Raya Palembang-Jambi
 -195969	10300217	Masjid Al-Muhajirin		
+-194777	10365553	Masjid Jami Nurul Iman		Jl. Raya Palembang - Jambi، Bayung Lencir
+-194307	10364626	Masjid Al Hasanah		Jalan Tempino-Batas Sumsel
 -188409	10359451	Masjid Al-Istiqomah		
 -187657	10300133	Musholla Arahmad		
 -186899	10358312			
@@ -7,10 +14,14 @@
 -184884	10302293	Al Mukarromah		
 -184749	10302562	Masjid Nurul Ihsan		
 -182962	10302294	Masjid Nurrohmah		
+-182803	10302324	Masjid Nurrohmahrt07tangkit Muara Jangga		Tangkit,muarajangga، Batang Hari
 -182247	10302024	Masjid Nurul Huda		
+-182001	10353674	Masjid AT TAQWA		Mestong
 -181308	10305928	Masjid Nurul Islam		Desa Simpang Karmeo
 -181009	10305134	Masjid Taqwa		
 -179479	10342983	Masjid Jauharul Ikhsan		
+-179400	10351396	Masjid Nurul Iman		Talang Belido, Mestong, Jambi Jambi، Jambi
+-179344	10382974	Masjid Darul Mubarok Tsm 1		Dusun Trymulyo Jaya Tsm 1، Palmerah
 -179129	10309147	Masjid Nurul Hidayah		
 -178930	10333085	Masjid Pertamina		
 -178865	10383704	Pondok Pesantren Rosmiatul Qulub		
@@ -30,11 +41,14 @@
 -176316	10355714	Masjid Miftahurrahman		
 -175052	10312285	Masjid Jamiyyatul Ikhlasa		
 -174050	10327720	Masjid Muhammadiyah		
+-173883	10380640	Masjid baitul khasanah		Dusun pompa air. Desa sungai gelam kec. Sungai gelam Kab. Muaro jambi prov.jambi
 -173702	10335877	At-Taqwa		
 -173587	10371239	Masjid Istiqomah		
 -173585	10319258	Masjid Al-Hilal		
+-173445	10313554	Masjid Miftahul Jannah		Batang Hari
 -173196	10321915	Musholla Nurul Salam		
 -173115	10322270	Masjid Akbar		
+-172781	10323016	Masjid Assa Iddin		Batang Hari
 -172757	10327080	Masjid Miftahul Huda		Jalan Jenderal Sudirman، Muara Bulian
 -172735	10313621	Mikhrojul Falah		
 -172614	10324003	Mushalla Al-Ikhlas		
@@ -43,9 +57,11 @@
 -172433	10316628	Masjid Nurul Jannah		
 -172334	10315523	Masjid Al-Mukhlisah		
 -172240	10313447	Masjid Al Kautsar		
+-172229	10326939	masjid nurul fallah citra palem		Batang Hari
 -172157	10326531	Masjid Tsamaratul Iman		Lorong Mulia، Muara Bulian
 -172150	10313002	Masjid Nurul Ihsan		
 -171936	10341454	Masjid Al-Faizin		
+-171913	10357394	Masjid Raya Nurul Huda		Muaro Jambi
 -171912	10326599	Masjid Al-Muttahidin		Jalan Jenderal Sudirman، Muara Bulian
 -171909	10333065	Masjid Al-Aufa		
 -171849	10324755	Masjid Baitussalam		
@@ -54,6 +70,7 @@
 -171723	10341558	Musholla Al-Ikhlas		
 -171647	10386835	Nurul Huda		
 -171610	10326793	Rahmatullah		
+-171582	10311935	Masjid Nurul Qomar		Jalan Lintas Jambi Muara Bungo، Muaratembesi
 -171495	10326181	Mushalla		
 -171479	10325139	Musholla Babul Jannah		
 -171395	10325952	Masjid Fastabiqul Khairat		
@@ -70,109 +87,204 @@
 -170443	10328438	Masjid Ibadurrahman		Muara Bulian
 -170370	10311434	Langgar Nurul Hikmah		
 -170301	10326716	Mushalla		
+-170184	10333392	Masjid MIFTAHUL JANNAH		Muara Bulian
+-170184	10346571	Masjid Nurul Huda		Jl. Ness No.10a، Jambi Luar Kota
 -170060	10326479	Mushalla		
 -169940	10326514	Masjid Al-Muadzaffin		
 -169859	10326816	Musholla An Nur		
 -169852	10311167	Masjid Nurul Iman		
 -169585	10327141	Masjid Al Muttaqin		Muara Bulian
+-169464	10358508	Masjid Ubay Bin Kaab Sebapo		Jalan Lintas Jambi Palembang 3، Muaro Jambi
 -169356	10371656	Masjid Nurul Hikmah		
 -169225	10309904	Masjid Baiturrahman		
 -169194	10327582	Masjid Al-Barokah		Muara Bulian
 -169077	10327992	Mushalla		
 -169032	10327169	Masjid Akbar Jamiatul Islamiyah		
+-168985	10327080	Masjid Jamiyyatul Islamiyah		Jalan Batas Muara Bulian-Batanghari
 -168792	10327011	Mushalla Nurul Yaqin		
+-168366	10358594	Masjid Patdaz Al-Azhar		Jalan Batas Jambi-Pal Sepuluh، Muaro Jambi
 -168208	10372703	Masjid Nurul Istiqoma		
 -168182	10329396	Masjid Miftahul Jannah		
+-168120	10309688	Masjid Al - Muhajirin		Jl. Muara Bungo - Jambi، Muara Tembesi
 -167891	10304086	Masjid Raudatul Jannah		
 -167876	10309046	Masjid Pelayangan		
--167258	10301331			
+-167258	10301331	Masjid Rahmatullah Mersam		
+-167258	10305815	Masjid Nurul Yaqin		Bungo Makmur، Muara Bungo
 -166845	10308515	Masjid Baitu Ma'la		
 -166677	10306378	Masjid Daarossalam		
 -166654	10362042			
+-166456	10359799	Masjid Babul Jannah		Jambi
 -166400	10300712	Mushalla An-Nur		
 -166324	10325542	Musholla Baitul Ihsan		
+-166305	10331434	Masjid Jami' Al Jihad		Muara Bulian
 -166185	10364466	Masjid Nurul Islam		
+-166124	10359615	Masjid Al-Kirom		Kenali Asam Bawah, Baru City، Jambi
 -166076	10332254			
 -165995	10314900	Masjid At-Taqwa		
+-165990	10363419	Masjid Nurul Huda		Masjid Nurul Huda، Muaro Jambi
 -165699	10364319	Mushalla Attaqwa		
+-165635	10358295	Masjid Al Muhajirin		Perumahan Modicha 11، Jambi
 -165553	10364718	Langgar Nurul Hidayah		
 -165426	10361777	Mesjid Nurrusaadah		
 -165388	10332283	Masjid Al-Kautsar		
 -165379	10326248	Masjid Baitul Haq		
 -165371	10360086	Masjid At Taqwa		
+-165366	10357538	Masjid Thoriqul Jannah		Jalan Kapten H Ismail Malik، Jambi
+-165334	10366357	Masjid Jamiatus Sholihin		Jl. Dharmapala، Muaro Jambi
 -165228	10359110	Masjid Al-Islamiyah		
+-165167	10355113	Masjid Ramadhan Pinang Merah		Jambi
 -165102	10364907	Masjid Jami' Nurul Amal		
+-165078	10361980	Masjid Assalam		Jambi
 -165014	10355379	Masjid Jami'ussalam		
+-165005	10359442	Masjid Fastabiqul Khoirot		Jambi
 -164879	10364496	Masjid Darussalam		
+-164818	10364276	Masjid Attin		Jambi
 -164814	10332963	Musholla		
+-164792	10354790	Masjid Hidayatullah		Jl. Penerangan، Jambi
+-164771	10358862	Masjid Jamiatul Ummat rt.14		Unnamed Road، Jambi
+-164754	10359471	Masjid Laksamana Cheng Ho		Jl. Ibrahim Ripin، Jambi
 -164743	10327120	Masjid Jamiyyatul Mu'minin		
 -164738	10328643	Masjid Sungai Baung		
 -164705	10356569	Masjid Al-Hikmah		
+-164634	10357103	Masjid Al Mubarokah		komp.garuda III، Jambi
+-164610	10358553	Masjid Al-Ikhlas		Jl. RD. Bakaruddin No.18, RW.18، Jambi
 -164575	10355636	Masjid Fathul Iman		
+-164562	10360117	Masjid Nurul Huda		Jambi
 -164551	10364177	Masjid Al-Jannah		
+-164492	10363166	Masjid Nurussaadah		Jl. Lingkar Selatan I RT. 30 Kel. Paal Merah., Kec، Jambi
+-164474	10359653	Masjid Darussalam		Jl. Ibrahim Ripin، Jambi
+-164447	10363630	Masjid baitul muslimin		Jl. Abdul Muis، Jambi
 -164405	10368481	Baiturrahman		
 -164391	10360678			
+-164251	10357189	Musholla Al Amin Kebun Daging		Jl. Kb. Daging، Jambi
+-164239	10359093	Masjid Sabilill Huda		Jambi
 -164203	10364097	Masjid Baitul Mukminin		
+-164202	10357787	Masjid Al Muhajirin		Puri Mayang، Jambi
 -164174	10361395	Masjid Jami' Al Hidayah		
 -164138	10361578	Masjid Al-Husain		
+-164114	10364378	masjid attawabin		Jl. Lkr. Sel. II، Jambi
 -164106	10360175	Masjid Munajatur Rahman		Jl. Gado-Gado، Jambi City
+-164057	10362569	Masjid Syaiful Karim		Lorong Kopi Utama، Jambi
 -164008	10360860	Masjid Nurul Huda		Jl. Kol. M.Kukuh، Jambi
+-163996	10366875	Masjid Al-Ikhlas		Jl. Teratai No.RT. 37 Kel، Muaro Jambi
+-163985	10362057	Masjid As syukur		Jambi
 -163866	10360358	Masjid Silaturrahmi		
 -163853	10365200	Nurul Huda		
+-163817	10366218	Masjid Almaghfiroh		Komplek Perumdan & Puri Masurai، Jambi
+-163810	10358585	Masjid Nurul Hidayah		Jl. Multatuli No.Kel, RT.02، Jambi
+-163633	10364857	Masjid Nurul Iman Srikayangan		Jl. Kapt. UD Sunaryo No.63. Kel. Talang Bakung، Jambi
+-163624	10360086	Masjid Nurul Falah		Jl. Purnama، Jambi
 -163600	10362368	Masjid At-Taufiq		
+-163596	10363046	Masjid Fathun Najjah AZQ		Lrg. H. Mandak، Jambi
+-163596	10363920	Masjid Baitul Mukhlisin		Jalan Marsda Abdurahman Saleh, Paal Merah, Jambi Sel، Jambi
+-163585	10366615	Masjid Nurul Muttaqin		Jambi
+-163575	10359378	Masjid Darul Muslim		Jl. Sunan Drajat No.207، Jambi
+-163563	10358425	Masjid agung al-falah		Broni، Jambi
 -163534	10354924	Masjid Asy-Syuhada		
 -163519	10333691	Masjid Nurul Iman		
 -163500	10360622	Masjid An-Nawawi		
+-163474	10360853	Masjid Al Muttaqin		Jalan Kol. M. Kukuh 36، Jambi
+-163416	10358195	Masjid Baitul Mu'min		Jl. Serma Ishak Ahmad No.48، Jambi
 -163370	10361771	Masjid Al-Mabrur		
+-163320	10359323	Masjid Makmur Halimah		Jl. Platur Purnama No.RT 35، Jambi
 -163300	10354680	Musholla Zumratul Ikhwan		
+-163297	10363486	Masjid Baitul Mukhlisin		JL Pal Merah Lama Lorong Abdi Utama No.53، Jambi
+-163280	10362383	Masjid Thehok		Jambi
 -163257	10359073	Masjid Baitus Sa'adah		Jalan Sunan Kalijaga
+-163250	10361751	Masjid Hidayatul Karim		RT.30, Handil Jaya، Jambi
+-163244	10366907	Masjid NURUS SA'ADAH		Jl. Berbah Dalam No.RT.36 Kel، Jambi
 -163239	10357351	Masjid Salamah		
+-163216	10360458	Masjid Nuruttaqwaa Kotabaru Jambi		Jambi
 -163198	10357822	Masjid Al-Ikhlas		
 -163194	10356610	Masjid Al-Musafirin		
+-163191	10357433	Masjid An Nur		Jambi
 -163189	10358716	Masjid Baitul Mushalli		
+-163169	10354436	Masjid Muhammad Fabiansyah Putra		Blk. CA-CB، Jambi
 -163153	10355365	Mesjid		Lorong Merak I، Kota Jambi
+-163126	10358502	Masjid agung al-falah		Broni، Jambi
 -163125	10354566	Musolla At-Taqwa		
 -163125	10364254	Al-Munawarah		
+-163115	10365830	Masjid DARUL HIKMAH		Jambi
+-163076	10365256	Masjid Jami'atul Islamiyah		Jalan Lingkar Selatan III No.71، Jambi
+-163045	10362925	Masjid Baitul Makmur		Jalan Dr a Rachman Saleh، Jambi
+-163016	10364159	Musholla Bandara Sultan Thaha		Jambi
 -162939	10354581	Masjid Sabilil Huda		
 -162911	10364612	Masjid Raya Tsamaratul Insan Jambi		Jambi
 -162907	10354414	Mushollah Al-Furqon		
+-162904	10361894	Masjid Baitul Mukhlisin		Lorong Masindah No.Rt 22، Jambi
+-162903	10362566	Masjid Saadatutdarain		Jl. H. Adam Malik Kota No.RT 37، Jambi
+-162858	10366776	Masjid Rahmatullah		Unnamed Road, Sel، Jambi
+-162830	10363293	Masjid Al-Anshar		Jl. Marsda Abdurahman Saleh No.19، Jambi
 -162801	10364224			
+-162784	10362122	Masjid Al Huda		Jl. Yunus Sanis، Jambi
 -162759	10359351			
+-162752	10362502	Masjid Al-Manar MAN 2 Model		Jl. Adityawarman No.68، Jambi
+-162744	10358796	Masjid Nur At Taqwa		Jambi
+-162741	10358157	Majlis Pengajian Masjid Kurnia		Jl.Asparagus IV، Jambi
 -162737	10360077	Masjid Nurul Ikhlas		
+-162720	10359258	Masjid Al-Hilal		Jl. Sunan Kalijaga No.37، Jambi
 -162710	10356234	Masjid Al-Muhajirin		
 -162710	10364006			
+-162703	10361166	Masjid At-Taqwa Muhammadiyah Handil		Jalan Enggano Perumnas Kota Baru، Jambi
 -162702	10354618	Masjid Al-Muawanah		
+-162696	10354208	Masjid AL-IKHLAS		Jambi
+-162642	10361343	Jauharul Iman Mosque		Jln halmahera، Jambi
+-162641	10357366	Masjid Nurul Yaqin		Jambi
+-162640	10360713	Musholla Sapura		Jl. Kapten A. Zaidi Saleh، Jambi
 -162629	10363634			
+-162628	10362616	Masjid Rahmatullah		Gampong Lampuuk، Jambi
+-162617	10362753	Masjid Nurul Ikhwaiyah		Jambi
+-162582	10359167	Masjid Baitul Fa’izin		Lorong Sukasari No.99، Jambi
 -162573	10334460	Masjid Nurul Jannah		
+-162554	10358376	Masjid Al Muttaqin		Jl. Tulip III، Jambi
+-162550	10367420	Masjid Nurur Rohimah		Jalan Berebah 2، Jambi
+-162539	10360928	Masjid Al Muhajirin		Jl. Blekok Raya، Jambi
 -162484	10357629			
--162449	10363721			
+-162459	10365884	Masjid Jami'Atul Babussalam		Jl. Babussalam، Jambi
+-162449	10363721	Masjid Nurul Amanah		
 -162448	10359304	Langgar Nur Islam		
 -162391	10355127	Masjid Nurul Iman		
 -162354	10356558	Masjid Al-Hasanah		
 -162322	10358785	Langgar Al-Hasanah		
 -162286	10354384	Masjid Al Ikhlas		
+-162286	10355307	Mosque Al Muslim		Jl. Kapten Pattimura Perumahan Lotus No.RT. 15، Jambi
+-162252	10362669	Masjid Shobahul Khairiyah		Jl. Adityawarman، Jambi
 -162223	10364442	Masjid Al Iman		
 -162217	10359772	Masjid Al-Hilal		
+-162215	10366537	Raudhatul Munawwarah Mosque		Jl. Tri Jaya، Jambi
+-162182	10356343	Masjid BAITURRAHMAN		Jalan K H Ibrahim 15، Jambi
 -162159	10356120	Masjid Nur Ikhlas		
+-162148	10365928	Masjid MIFTAHUL KHAIR Kel. Eka Iaya		Jambi
+-162139	10365615	Musholla NURUTH-THOYIBAH		Jl. Ahmad Hasyim No.30، Jambi
 -162108	10358890	Masjid Al-Ghafur		
 -162092	10359210	Masjid Baitul Ihsan		
 -162085	10360337	Masjid Al-Minnah		
--162074	10362973			
+-162074	10362973	Masjid Jami' As-Sa'adah		
 -162039	10358389	Al-Ikhlas		
 -162024	10363324	Masjid Nurul Yaqin		
--162023	10358148			
+-162023	10358148	Masjid Raya Miftahul Jannah		
 -162001	10358620	Masjid Amaliyah Telanaipura		
+-161987	10355092	Masjid Darul Iman		Lorong Patimura No.184، Jambi
 -161977	10357168	Masjid Hidayatullah		Jalan Kapten Pattimura
+-161971	10362218	Al Insanuttaqwa Mosque		Jl. Dr. Mawardi، Jambi
 -161965	10355751			
+-161940	10353992	Masjid Al Kautsar		Perumahan Puri Masurai II، Jambi
+-161916	10363801	Masjid At Taubah		Jl. Abdul Chatab Jl. Angkasa Puri، Jambi
 -161905	10352849	Masjid Addin		
 -161894	10360599			
 -161882	10354235	Masjid Nurul Hilal		Jalan Lintas Timur Riau-Jambi
+-161876	10366105	Masjid NURUSSALAM, Eka Jaya		Jl. Sersan Derpin No.38، Jambi
 -161870	10364485	Musholla Raudhatul Jannah		
 -161803	10359827	Masjid Baitul Haq		Jalan Haji Oemar Said Cokroaminoto
+-161792	10356898	Masjid Hidayatul Islam		Lorong Hidayat، Jambi
 -161789	10362161	Masjid Al-Munawwarah		
+-161784	10361211	Masjid Al-Mustaqim		Jl. Untung Suropati، Jambi
+-161769	10365122	Musholla Al-Hijrah		jl Sherly، Jambi
 -161738	10354340	Al Shagir		
 -161727	10364489	Masjid Al-Kautsar		
 -161723	10357441	Masjid Al-Multazam		
+-161722	10357841	Masjid Darussalam		Jl. KS. Tubun No.22، Jambi
+-161721	10361581	Masjid Miftahul Huda		Jambi
 -161714	10359166	Masjid Nurdin Hasanah		
 -161667	10360051			
 -161660	10358605			
@@ -181,100 +293,167 @@
 -161609	10358451	Masjid Misbahul Jannah Simpang Empat Sipin		
 -161608	10355453	masjid sabilal muhtadin		
 -161586	10362860	Masjid Muthmainnah Tambak Sari		
+-161548	10359035	Masjid Ad Din Gotong Royong		Jl. Parluhutan Lubis، Jambi
 -161524	10361942	Masjid Miftahurrahman		
 -161489	10362537	Masjid Saadatul Hikmah		
 -161485	10356265	Al-Ikhlas		
+-161451	10366838	Masjid Mahabatulah		Jambi
 -161444	10361328	Masjid Al-Amin		
 -161403	10361618	Masjid AL Azhar Jelutung		
 -161395	10362396			
+-161392	10359880	Masjid nurul jannah		Jl. Masjid Nurul Jannah Jalan، Jambi
 -161344	10360165			
+-161320	10364036	Masjid Al-Muhibbah		Jl. Abdul Chatab No.17a، Jambi
+-161305	10354867	Masjid Miftahul Jannah		Jambi
+-161285	10362369	Masjid Nurul Mujtahidin Muhammadiyah		Jl. Jend. Sudirman Lorong Ranjang No.57, RT.08، Jambi
 -161283	10359636	Masjid Baiturrahim		
--161282	10358536			
+-161282	10358536	Masjid Dakwatul Islamiyah		
 -161254	10360870	Masjid Nurul Hikmah		Jalan Gajah Mada
+-161245	10358182	Masjid Al-Badar		Jl. RE. Marta Dinata No.RT.05، Jambi
 -161245	10363224	Masjid Tawakkal LDII Jambi Selatan		
 -161239	10361979	Masjid Darussalam		
 -161230	10362535	Masjid Baitun Nur Darlis		
 -161191	10361691	Masjid Miftahul Huda		
 -161156	10356018	Masjid Al-Mauizhah		
+-161138	10359993	Masjid Nurul Isalam		Payo Lebar, Jelutung, Payo Lebar, Jeluntung، Jambi
+-161096	10362324	Masjid Islamiyah		Jalan Bangau I, Tambak Sari, Jambi Sel، Jambi
 -161067	10356274	Musholla Al-Istiqomah		
 -161048	10362168	Masjid Jami' Islamiyah		
 -161008	10357706	Masjid Darussabil		
 -161008	10357933	Masjid Ar-Raudhoh		
 -161007	10335274	Masjid At-Taqwa		
+-160953	10364394	Masjid Al-Ishlah		Jambi
 -160926	10352280	Masjid Jami' At-Taqwa		Jalan Jambi—Muara Bulian
 -160924	10365963			
 -160905	10361535	Yayasan Masjid Al Azhar Cempaka Putih		
+-160902	10359902	Masjid Al Munawarah		Lorong Tirtayasa، Jambi
 -160890	10362040	Masjid Syuhada Tambak Sari		
+-160864	10360924	Masjid Nurus Sholihin		Jalan Sei Rengas, Mara Sebo Ulu, Lb. Bandung، Jambi
+-160862	10359721	Masjid Nurul Huda		Lorong H. Rais، Jambi
+-160842	10360686	Mushola Fastabiqul Khairat		Jl. Penyengat 2، Jambi
+-160786	10366259	Masjid Sabilul Muhtadin		Jambi
 -160775	10356384	Masjid Nida Ar-Rahman		
+-160769	10358651	Masjid Nuru Nikmatillah		Jl. Mayjen H M.J. Singedekane No.36، Jambi
+-160726	10365208	Masjid Nurul Iman Al-As'ad		Jalan Jenderal A. Thalib، Jambi
+-160719	10366717	Masjid Nurul Hidayah RT 31 Eka Jaya		RT 50 Kelurahan Eka Jaya، Jambi
 -160715	10356769	Masjid Ubay bin Kaab		
+-160703	10365592	Masjid Miftahul Jannah		Jl. Raya Kasang Pudak، Jambi
 -160682	10358260	Mushalla Dinas Pendidikan		
 -160664	10360445	Masjid Al Jihad		
+-160633	10360876	Masjid Al Hikmah		Lebak Bandung، Jambi
 -160623	10360692	Masjid Raudhatul Jannah		
+-160601	10362447	Masjid Darussalam		Jl. Kol. Tarmizi Kodir No.01، Jambi
 -160596	10362035	Masjid Al Asa'diyah		
+-160591	10356895	Masjid Imam Syafi'i		Jambi
 -160496	10336147	Masjid Baitussalam		
 -160463	10362270	Masjid Nurul Azhar		
+-160451	10363295	Masjid Darul Hikmah		Jalan Pangeran Antasari 75، Jambi
 -160417	10360208	Masjid Azizi		
 -160386	10354852	Masjid Al-Munawwarah		
 -160380	10350519	Miftahul Huda		
 -160374	10361393	Masjid As Sa'adatain Cempaka Putih		
 -160371	10360633	Masjid Al-Hikmah		
+-160367	10359718	Masjid Baitul Muslim		Jambi
+-160365	10362955	Mosque Taqwa		Jl. Bhayangkara No.15، Jambi
+-160316	10359854	Masjid Baiturrahman		Jl. Mpu Gandring No.29، Jambi
+-160231	10350294	Masjid At-Taqwa		Jalan Raden Mataher، Muaro Jambi
 -160209	10364607			
+-160203	10360455	Masjid Silaturrahim		Jl. Sultan Agung No.184، Jambi
 -160197	10359568	Masjid Taqwa		
+-160161	10356836	Masjid Al Husen		Jl. Yulius Usman No.RT. 13، Jambi
 -160140	10360309	Masjid Al-Ittihad		
 -160059	10338005	Masjid Assa'adah		
+-160031	10357208	Masjid Baitul Haq		Lr. Harapan Ke Buluran Kenali، Jambi
 -159961	10355613	Masjid Al-Muhajirin		
+-159960	10362976	Masjid Nurussalam		Jambi
 -159948	10361645	Masjid Gatot Subroto Jelutung		
 -159944	10356499	Masjid Fastabiqul Khairat		
 -159937	10359663	Masjid Raudhatul Mujahidin		
 -159906	10349987	Masjid Jami' Miftahur Rahman		
 -159878	10360752	Masjid Rahmatullah		
+-159809	10360475	Masjid Al-Ittihad		Murni, Telanaipura، Jambi
 -159748	10359236	Masjid Nuruddin		
+-159715	10357590	Masjid Al-Ulya		Lrg. Masjid Al-Ulya، Jambi
+-159706	10361451	Masjid Aqsho		Sungai Asam, Pasar، Jambi
+-159692	10360833	Masjid Nurul Jannah		Jambi
+-159675	10361546	Masjid Nurul Hikmah		Talang Bakung, South، Jambi
 -159665	10361719	Masjid Al Aqsha		
+-159633	10362387	Masjid Darul Muttaqin		Jl. Orang Kayo Hitam، Jambi
+-159619	10361404	Masjid Ilham Sei Asam		Jl. H. Moh. Bafadhal No.19، Jambi
 -159613	10362211			
+-159577	10364889	Masjid Nurul Jannah		Jalan Gunung Semeru، Jambi
+-159541	10362253	Masjid Taqwa		Jalan Talang Banjar, Jambi Timur, Sulanjana, Jambi Tim، Jambi
 -159502	10356641	Masjid Al-Muhajirin		
+-159496	10361567	Masjid Al-Muharram		Jalan KH A. Dahlan, RT. 02، Jambi
+-159420	10360915	Masjid Agung 1000 Tiang Jambi		Jambi
 -159418	10360828	Masjid Agung Al-Falah		
 -159394	10356142	Masjid Al-Aqsha		
 -159299	10361134			
+-159298	10367522	Masjid Ilal Jannah		Muaro Jambi
+-159228	10362899	Masjid Al Muhajirin		Tanjung Pinang, East، Jambi
 -159219	10361283			
 -159137	10357213	Masjid Abubakar Sari		
+-159061	10363475	Masjid Nurul Hidayah		Jl. Taruma Negara، Jambi
 -159057	10361473	Masjid Raya Magatsari		
+-159006	10362653	Masjid Al Amin Rajawali Kota Jambi		Jl. Panglima Polim RT14، Jambi
+-158973	10361954	Masjid At Taqwa		Jl. Dokter Setia Budi No.55، Jambi
 -158964	10346019			
+-158946	10363699	Masjid Baitunur		Tanjung Sari, East، Jambi
 -158895	10361812	Masjid Azzikra		
+-158734	10362633	Masjid Istiqamah Kasang		Jambi
+-158695	10362912	Masjid Al-Ikhlash		Jl. Brigjend Katamso, rt:03, Kasang Jaya, Jambi Timur, 36141، Jambi
 -158681	10368568	Masjid Darussalam		
+-158620	10359316	Masjid Nurul Islam		Jl. KH. M. Saleh No.122, RT.04/RW.rt 04، Jambi
+-158521	10360250	Masjid Ihsaniyah Seberang Kota Jambi		Jalan Kh. Ibrahim، Jambi
 -158474	10361245	Masjid Jami' Ba'alawi		
--158447	10356989			
+-158447	10356989	Masjid Baitul Ihsan		
+-158438	10367454	mushola Nurul iman		Muaro Jambi
 -158392	10310348	Masjid Zainul Khoiriyah		
 -158389	10345932	Masjid Besar Nurussa'adah		
 -158344	10309794	Masjid Al-Muhajirin		
 -158272	10309134	Masjid Al-Muwahiddin		
 -158271	10361699	Masjid Nurul Hidayah		
 -158072	10369521	Masjid Hidayatunnur		
+-157831	10360658	Masjid Al Aqsho		Tlk، Jambi
 -157447	10312043	Masjid Uswatun Khasanah		
 -157285	10312891	Masjid At-Taqwa		
+-157217	10364423	Masjid Ar Rahmah		Jl. Yos Sudarso No.28b، Jambi
 -157124	10369926	Masjid Jami' Innur		
 -157120	10356218	Masjid Istiqomah		
+-156761	10365296	Masjid Ar-Rafah Ma. Kumpeh		Jl. Pelabuhan Talang Duku No.51، Jambi
 -156742	10345214	Masjid An Nuur		
 -156708	10356280	Masjid Darussalam		
 -156489	10366810	Masjid At-Taqwa		
 -155664	10343422	Masjid Jauharussa'adah		
 -154475	10391519	Mushallah An-Nur		
+-154420	10366028	Masjid Nurul Hidayah Talang Duku		Djambi
 -153908	10391492	Masjid Baiturrahim Desa Betung		jl.jambi suakkandis km.48
 -153773	10391816	Masjid Baitul Mukmin Desa Betung		
+-151975	10353924	Masjid Raudhatussholihin		Sekernan
+-149362	10354472	Masjid Riyadhus Shalohin		Jalan Anang Salim
+-148993	10350524	Masjid Jami'atul Arifin		Muaro Jambi
 -148439	10350322	Istiqomah		
 -148128	10351656			
+-148121	10366995	Masjid Mimhajussalam		Muaro Jambi
 -148101	10349944	Langgar Nurul Falah		
 -147331	10350569	Masjid Nurul Wathon Al-Mukhtar		
 -145432	10350952			
+-145429	10351073	Masjid Agung Al Abror		Unnamed Road، Muaro Jambi
 -144833	10344180	Khoiruttaqwa		
 -141583	10355474	Masjid Raudatul Mu'minin		
 -139479	10398450	Masjid Nurul Huda		
 -138275	10349253	Masjid Baitul Makmur		
 -126152	10300073	Masjid Aula		
+-126102	10305170	Masjid Besar Suryah Khairuddin		Kuala Tungkal
 -125872	10309875	Masjid Al-Akmal		
 -125505	10307751	Masjid Nurul Huda		
 -121075	10306123	Miftahul Wathan		
 -120318	10378785	Masjid Agung		
 -116169	10308202	Masjid Jami' Unnas		
+-114590	10308009	Masjid Nurul Islam		Jalan Batas Riau-Merlung
 -111770	10396771	Masjid Nurul Hidayah		
+-102232	10308776	Masjid Al Muhajirin		Tebing Tinggi
+-101946	10314299	Masjid Jami Nurul Iman Adijaya		Tebing Tinggi
 -101620	10359330	Masjid At-Taqwa		
 -101570	10359197	Masjid Nurul Hidayah		
+-101137	10307754	Masjid Al-Jihad		Tanjung Jabung Barat

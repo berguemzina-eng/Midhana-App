@@ -1,4 +1,8 @@
+-2599538	2810518	Nizamiye Mosque		1 Le Roux Ave، Midrand
+-2598229	2801487	Masjid Al Kawthar		Osprey Road & William Nicol Drive، Randburg
+-2595451	2811605	Noordwyk Musallah		Karee St، Johannesburg
 -2588003	2811498	Heuweloord Muslim Community Centre		
+-2585732	2820223	Lyttleton Masjid		186 Leonie St، Centurion
 -2585604	2810884	Raslouw Jamaat Khana		
 -2585258	2812741	Rasooli Mosque		
 -2584773	2814392	Madressah Owaisa Jamaat Khana		
@@ -11,7 +15,10 @@
 -2580772	2809650	Masjid Hamza		Barbara Coetzer Street، Erasmia
 -2580742	2808953	Masjid Abubakr Siddique		
 -2580353	2874706	Masjid Al Noor		Lanham Street، Bronkhorstspruit
+-2579619	2809655	Masjidus Salaam		Corundum St، Tshwane
+-2579605	2810586	Faizan-e-Medina Masjid		338 5th Ave، Tshwane
 -2579567	2811367	Masjid Al-Asr		
+-2579017	2810014	Masjid An-Noor		349 Jade St، Tshwane
 -2578907	2810025	Masjid-al-Noor		
 -2578853	2810654	PMT Jummah Masjid		
 -2578559	2811000	Masjid Al Haqq		
@@ -21,11 +28,18 @@
 -2577183	2808213	Atteridgeville Mosque		
 -2577003	2825415	Monade Plane		Mackenzie Street، Brooklyn
 -2576695	2825228			8th Street West، Menlo Park
+-2576615	2807758	Atteridgeville Mosque		Saulsville
+-2576122	2824803	Arab Islamic Center المركز العربي الإسلامي		311 Lynnwood Rd، Tshwane
 -2575218	2820397	Masjid Rahmaani Sunnyside		Robert Sobukwe Street، Pretoria
 -2575038	2809032	Lotus Gardens Masjid		
 -2574792	2816195	Masjid Uthman		
+-2574697	2816750	Pretoria Islamic Centre		President Burgers St، Tshwane
+-2574562	2816944	Masjid Imam Bukhari		306 Retief St، Tshwane
 -2574556	2819123	Jumma		Pretoria
--2574376	2819794			Du Toit Street، Pretoria
+-2574376	2819794	Metro Masjid		Du Toit Street، Pretoria
 -2573981	2817559			Pretoria
 -2571449	2832213	Eersterust Mosque		
 -2570931	2837469	Mamelodi Musjid		Tsomo Street، Mamelodi
+-2567805	2823675	Metro Lifestyle Mosque		&nbsp، Tshwane
+-2547523	2806255	Umveliqangi Winterveldt Jum'a Masjid		Mabopane
+-2545867	2809899	Masjid Al-Malik		1843Redibong St، Soshanguve

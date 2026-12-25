@@ -1,3 +1,4 @@
+3600086	3616658	Yoncakaya Camii		Yayladağı
 3600347	3678309	جامع الرحمن		
 3600467	3666922			
 3600555	3608593	Sürütme Mahallesi Camii		Hatay
@@ -67,10 +68,13 @@
 3614321	3682875			
 3614764	3609309	Tavla Mahallesi Camii		Hatay
 3615213	3647563			
+3615240	3625244	Belen Esad CoŞAn Camİİ		Altınözü
 3615455	3632417	Vahdet Camii		Hatay
 3615455	3634633	Suad Ana Camii		Hatay
 3615491	3662738			
+3615536	3612820	Cardakli Camii		Defne
 3615549	3619866	Enek Mahallesi Yeni Camii		Hatay
+3615637	3619920	Enek Yenİ Camİİ		Enek mahallesi، Altınözü
 3615756	3631901	Toprakhisar Mahallesi Yeni Camii		Hatay
 3615764	3664254			
 3615770	3626079	Altınkaya Hicret Camii		Hatay
@@ -93,25 +97,34 @@
 3618468	3684183			
 3618638	3697532			
 3618756	3614941	Şevki Budak Camii		Hatay
+3619087	3616544	Yunus Emre Mosque		16. Sk. No:2، Antakya
 3619431	3616626	Bekir Karabay Camii		Hatay
 3619539	3615877	Durmuş Debboğlu Camii		Hatay
 3619596	3618927			
 3619685	3603970	Çubuklu Mahallesi Fatih Camii		Hatay
+3619734	3616171	Sermaye Camii		kurtuluş caddesi، Antakya
 3619818	3616434			
+3619860	3617153	İsmail Kimyeci Camii		Antakya
 3619892	3616825	Ağca Camii		
+3619975	3616013	Konya,mevlana Camii		Antakya
 3619975	3616370	Saramih Camii		
 3619976	3627971	Tanışma Mahallesi Camii		Hatay
 3620155	3616553	Habib-i Neccar Camii		
 3620191	3616200	Antakya Ulu Camii		
 3620234	3628434			
 3620244	3628940	Şeyh Şeylan Camii		Hatay
+3620263	3615669	Müftülük Sitesi Camii		Antakya
+3620298	3615131	Sermaye Camii		kurtuluş caddesi، Antakya
 3620343	3616349	"Ahmediye Camii, Antakya"		
 3620353	3672834	جامع الصحابة		
 3620378	3614091	Rıfat Altaş Camii		Hatay
+3620438	3616487	Selvili Mosque		İnne İplik Cd. No:12، Antakya
 3620544	3615456	Hacı Tevfik Sabuncu Cami		Cumhuriyet Caddesi
 3620576	3625248	Akcurun Mahallesi Camii		Hatay
 3620689	3613132	Çekmece Camiİ		
 3620733	3616262	Fahri Öksüz Camii		Hatay
+3620746	3636178	Bohşin Mahallesi Yeni Camii		Antakya
+3620771	3616599	Antakya eski Sanayi camii		Antakya
 3620780	3615306	Hatice Ana Camii		Hatay
 3620787	3677155			
 3620802	3614281	Mehmet İpek Camii		Hatay
@@ -119,6 +132,7 @@
 3620923	3623535	Gökçegöz Mahallesi Yeni Camii		Hatay
 3621023	3632160	Hz. Ömer Camii		Hatay
 3621030	3613819	Hz. Ömer Camii		Hatay
+3621228	3615240	Kemal Çipe Camii		Antakya
 3621279	3615711	Fatih Camii		Hatay
 3621345	3613193	Hacı Bostan Alkan Camii		Hatay
 3621369	3614195	Mustafa Türkeş Camii		Hatay
@@ -129,6 +143,9 @@
 3622120	3613360	500 Konutlar Cami		Hatay
 3622296	3614406	Mevlana Camii		Mardin
 3622385	3614311	Nalbanoğlu Camii		Hatay
+3622421	3615941	Hacı Suat yılmaz camii		Şht. Uzm. Çvş. Osman Nuri Taşkıran Sk. No:20، Antakya
+3622427	3614936	Antakya MİRAÇ CAMİİ		Antakya
+3622453	3612558	Gazze Şehidleri Camii		3/1 172. Sk.، Hatay Merkez
 3622675	3681192			
 3622718	3670954			
 3622777	3620001	Kardeşler Camii		Hatay
@@ -148,8 +165,11 @@
 3624007	3624612	Resmiye Sakaoğulları Camii		Hatay
 3624009	3616798	Odabaşı Camii		
 3624101	3621648	İhlas Camii		Hatay
+3624134	3627869	Üzümdalı Camii		Antakya
+3624147	3622223	Narlıca Gençoğlu Camii		Antakya Narlıca Mahallesi Gençoğlu camisi، Antakya
 3624174	3656652	Yenişehir Camii		
 3624254	3631864	Madenboyu Mahallesi Camii		Hatay
+3624405	3623657	Narlıca Ilıca Camii		Antakya Cilvegözü Yolu، Antakya
 3624532	3623627	Narlıca Deprem Şehitleri Camii		Hatay
 3624580	3657173	Çifteminareli Camii		Hatay
 3624713	3616423	Hz. Yusuf Camii		
@@ -183,10 +203,12 @@
 3626842	3656438	Mustafa Şevki Paşa Külliyesi		
 3626971	3655139	ŞEhit Metin Keklik Camii		Hatay
 3627028	3611192	Yavuz Sultan Selim Camii		Hatay
+3627061	3654582	Şehit Metin Keklik Camii		Yesil، Reyhanlı
 3627316	3656475	Kubbetül Sahra Camii		Hatay
 3627528	3685415			
 3627643	3656302	Abuzer Camii		Hatay
 3627705	3610781	Karlısu Merkez Camii		Hatay
+3627746	3624841	Yeşilova MH CAMİİ		Antakya
 3627790	3655636	Hz. Yunus Camii		Hatay
 3628156	3660810	Kumsat Hz. Muhammed Camii		Hatay
 3628316	3667656	Kuşaklı Mahallesi Camii		Hatay
@@ -208,6 +230,7 @@
 3631363	3658333	Hz. Ömer Camii		Hatay
 3631777	3620182	Hacı Fatma Savran Camii		Hatay
 3632166	3619446	Alahan Mahallesi Kampüs Camii		Hatay
+3633412	3619656	Mkü Hacı Mehmet Alkan Camii		MKÜ، Antakya
 3635488	3669838	جامع سعد بن معاذ		
 3635893	3644965	Fatih Camii		Hatay
 3635956	3620911	Abdülhay Camii		Hatay
@@ -230,6 +253,7 @@
 3639715	3668933	مسجد عبد الرحمن بن عوف		زقاق 99، جنديرس
 3639963	3666800	جامع بافللور		شيخ الحديد، بافللور
 3640230	3668546	جامع الفرقان		شارع يلانقوز زقاق 173
+3640231	3624642	Bağlama Camii		Antakya
 3640348	3668956	مسجد طلحة بن عبيد		زقاق 182
 3640495	3671228			
 3643059	3614195	Kömürçukuru Mahallesi Camii		Hatay
@@ -255,6 +279,7 @@
 3648836	3619424	Gazi Osman Paşa Camii		Hatay
 3648856	3619600	Tepebaşı Camii		Hatay
 3648895	3619997	Yeni Camii		Hatay
+3648910	3635947	Aziziye Camii		Kırıkhan
 3648953	3622390	Fatih Camii		
 3648968	3619128	Firdevs Camii		Hatay
 3648985	3600856	Hacı Fatma Çam Camii		Hatay
@@ -267,6 +292,7 @@
 3649467	3636955	Marangozlar Camii		Hatay
 3649509	3688008			
 3649539	3643408	Çiloğlan Mahallesi Camii		Hatay
+3649575	3634283	Selimiye Camii		Kırıkhan
 3649633	3634943	Hicret Camii		
 3649700	3636478	Mevlana Cami		
 3649808	3635480	Kırıkhan Merkez Camii		Hatay
@@ -275,6 +301,7 @@
 3649987	3637519	Şeyh Ali Camii		Hatay
 3650054	3636183	Zeytintepe Camii		Hatay
 3650127	3635145	Suphi Ve Münire Işıklı Camii		
+3650132	3634005	Bahçelievler Camii		Bahçelievler, 509. Sk. Bahçelievler Cami No:26، Kırıkhan
 3650213	3636827	Falaylar Camii		Hatay
 3650322	3608307	Harlısu Mahallesi Camii		Hatay
 3650362	3629699	Arkıtca Mahallesi Merkez Camii		Hatay
@@ -296,12 +323,14 @@
 3650987	3686406	مسجد		عفرين
 3651034	3687206			
 3651098	3687742	مسجد		عفرين
+3651197	3685851	مسجد مصعب بن عمير - عفرين		عفرين، Aleppo
 3651281	3636586	Fatih Mahallesi Camii		Hatay
 3651372	3617101	Sarayburnu Camii		Hatay
 3651478	3637246	Menderes Mahallesi Camii		Hatay
 3651500	3648757	Kanbelikaya		Hatay
 3651542	3684893			
 3651593	3686094			
+3651626	3617983	Atıksuyu M.fevzi Çakmak Camii		Cırtıman Mahallesi Atıksuyu Sokak، Belen
 3651661	3695477			
 3651686	3684574	مسجد		Afrin
 3651702	3687660	مسجد		عفرين
@@ -309,6 +338,7 @@
 3651928	3607721	Arpaderesi Mahallesi Cam		Hatay
 3652000	3637585	Meryem İçcan Camii		Kırıkhan Mezarlığı، Hatay
 3652399	3615657	Fatih Camii		Hatay
+3652412	3637586	Kırıkhan Yeni Sanayi Camii		Kırıkhan
 3652487	3691101			
 3652494	3618086	Çırtıman Mahallesi Camii		Hatay
 3652604	3637648	Sanayi Camii		Kırıkhan Oto Sanayi، Hatay
@@ -343,6 +373,7 @@
 3657312	3619218	Sakarya Mahallesi Yeni Camii		Hatay
 3657355	3615402	Gürsel Camii		
 3657420	3618153	Mehmet Akif Camii		
+3657496	3619108	Haci Serif. Tosyali Camii		Sakarya Mahallesi Haci Serif Tosyali 6 Nolu Aile Sagligi Merkezi، İskenderun
 3657581	3616439	Numune Camii		Hatay
 3657606	3616036	Hacı Ahmet Karatoyuk Camii		İbrahim Karaoğlanoğlu Caddesi، Pınarbaşı Mah.
 3657620	3619761	Yeşil Camii		Hatay
@@ -352,12 +383,14 @@
 3657891	3619237	Ferahevler Camii		Mersin
 3657937	3617100	Dumlupınar Camii		Hatay
 3658150	3618759	Hacı Sabahat Karatoyuk Camii		
+3658170	3616500	Meydan Mahallesi Camii		İskenderun
 3658171	3617970	Sanayi Camii		Hatay
 3658235	3615711	Haznavi Camii		516. Sokak، Hatay
 3658303	3619573	Modern Evler Camiİ		Hatay
 3658340	3643820	Yusuflu Camii		Hatay
 3658485	3620241	Birlik Camii		
 3658514	3616770	Hamidiye Cami		
+3658613	3616713	Iskenderun Sanayi Camii		İskenderun
 3658632	3617206	Fatih Camii		
 3658638	3641219	Güzelce Mahallesi Camii		Hatay
 3658671	3617459	Çay Mahallesi Camii		Hatay
@@ -367,6 +400,7 @@
 3659283	3615725	Nihal Atakaş Camii		Atatürk Bulvarı، Hatay
 3660179	3638503	Karaelmaslı Mahallesi Camii		Hatay
 3660468	3638321	Alibeyçağılı Mahallesi Camii		Hatay
+3660876	3621427	Akçay Camii		İskenderun
 3660887	3643820	Söğütlüöz Camii		Hatay
 3660943	3638847	Alibeyçağılı Mahallesi Sofular Camii		Hatay
 3661078	3620907	Güzelçay Camii		Hatay
@@ -389,7 +423,9 @@
 3663025	3641516	Dedeçınar Mahallesi Camii		Hatay
 3663393	3622450	Kocadere Camii		47. Sokak
 3663574	3621329	Gedik Saray Camii		Hatay
+3663749	3622052	Denizciler Fatih Camii		Denizciler، İskenderun
 3663834	3621886	Fatih Camii		
+3663838	3621250	Kınalıada Camii		İskenderun
 3664261	3621355	İskan Evler Camii		
 3664322	3623621	Kavaklıoluk Mahallesi Camii		Hatay
 3664353	3641025	Balarmudu Mahallesi İskan Camii		Hatay
@@ -431,8 +467,10 @@
 3675273	3623028	Kürtül Camii		
 3675394	3620319	II. Selim Camii - Payas		İnönü Caddesi، Hatay
 3675514	3648406	Hacılar Mahallesi Merkez Camii		Hatay
+3675522	3620391	Payas Şehitlik Camii		Payas Asri Mezarlık، Payas
 3675554	3621946	Mescid-i Aksa camii		
 3675618	3621426	Kara Camii		
+3675664	3620692	Payas Şehitlik Camii		Payas Asri Mezarlık، Payas
 3675744	3646490	Gülpınar Mahallesi Camii		Hatay
 3675828	3644994	Bademli Mahallesi Camii		Hatay
 3676110	3623648	Karbeyaz Camii		
@@ -463,6 +501,7 @@
 3681131	3647710	Dedemli Mahallesi Camii		Hatay
 3681436	3623109	Yeni Camii		Hatay
 3681495	3681538	Bulamaçlı Köyü Camii		Kilis
+3681620	3622344	Kasrı Arifan Camii		Kar Sk. No:22، Dörtyol
 3682009	3620479	Fatih Camiİ		Hatay
 3682015	3623489	Musa Çavuş Camii		Atatürk Caddesi، Hatay
 3682366	3623160	Yavuz Sultan Camii		
@@ -473,6 +512,7 @@
 3682940	3621035	Hacı Hanifi İlhan Camii		
 3683239	3679509	Gülbaba Köyü Camii		Kilis
 3683319	3653331	Ashab-ı Kehf Camii		Hatay
+3683350	3624595	Çökek Huzur Camii		Dörtyol
 3683391	3628024	Çökek Huzur Camii		Hatay
 3683397	3623546	Kuba Camii		
 3683493	3621285	Çerkez Hoca Camii		Hatay
@@ -486,7 +526,9 @@
 3684161	3620620	Çaylı Camii		Hatay
 3684209	3622827	Abdulkadir Geylani Camii		Hatay
 3684340	3620026	Çaylı Eski Camii		Hatay
+3684530	3622280	Hz. Ömer Camii		Dörtyol Devlet Hastanesı Altı، Dörtyol
 3684617	3618578	Güneysu Camii		Hatay
+3684645	3622223	Ocaklı Eski Camii		Dörtyol
 3684679	3623038	Yeşil Tepe Camii		100. Yıl Caddesi، Hatay
 3684773	3622245	Çarşamba Öğülbek Huzur Camii		Hatay
 3684920	3656009	Halil İbrahim Camii		Hatay
@@ -555,6 +597,7 @@
 3694998	3635524	Bilalı Habeş Camii		Hatay
 3694999	3635794	Üçkoz Yaylası Yukarı Camii		Hatay
 3695285	3621597	Bahçelievler Mahallesi Camii		Hatay
+3695297	3652051	Tandır Köyü Mıstezar Obası Camii		Cevizledere Mahallesi، İslahiye
 3695362	3620569	Telli Mescit Camii		
 3695451	3635127	Büyük Bağrıaçık Yayla Camii		Hatay
 3695502	3695821	Yukarıbademli Mahallesi Camii		Kilis
@@ -582,7 +625,7 @@
 3698974	3683129			
 3699003	3693607			
 3699153	3699054	Çınar Mahallesi Camii		Kilis
-3699375	3661988			
+3699375	3661988	Kırıkçalı Camii		
 3699459	3655635			
 3699639	3620012	Gökdere Mahallesi Camii		Hatay
 3699782	3674759			

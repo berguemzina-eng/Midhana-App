@@ -1,15 +1,30 @@
 2109911	8103984	Ismaili Jamatkhana		
 2109921	8102910	Dargah		
 2110543	8107822	Dargaah		
+2119400	8130779	HUDCO Masjid		Bhilai
 2120139	8135009	Jama Masjid Bhilai		
-2121350	8134229			
+2120549	8164488	Quadriya Masjid		Raipur
+2120582	8142651	Hazrat Sayyad Baba Rahmatullah Masjid		Raipur-Bhilai-Durg Expressway Road (NH6)، Bhilai
+2121135	8139700	Ashrafi Masjid		Khursipar، Bhilai
+2121190	8137468	Raza Jamia Masjid		Link Road camp-2، Bhilai
+2121350	8134229	Faridiya Masjid		
+2121369	8137640	Markazi Masjid		Bhilai
+2121566	8136477	Ghausiya Masjid		Camp 1، Bhilai
+2121642	8163636	Masjid Faijane Madina		Raipur
 2121783	8133424	jama masjid		bhilai
+2123391	8162850	Sunni Hanafi Purani Basti Masjid		Kankali Talab Road، Raipur
+2123403	8161498	Masjid-e-Auliya		Raipur
 2123761	8163292	najmi masjid		budhara para، Raipur
 2123796	8163923	Chottapara Baijnatpara Mazjid		"Janta Colony,Stadium Road"، Raipur
 2123848	8163529	Jama Masjid		"Halwai ln,Sandar bazar,"، Raipur
 2123880	8163363	noor masjid		Raipur
 2123905	8163875	Madarsa Islahul Muslimeen		Bajinath Para، Raipur
 2124921	8164984	Noorani Masjid		Govind Nagar، Raipur
+2124985	8163505	Ashraful Auliya Masjid		Ashraful Aulia Masjid، Raipur
+2125041	8165222	Noor-e-Nabi Masjid		Rajatalab، Raipur
 2125631	8160039	Kota Masjid		"kokeshwer nagar, Kota"، Raipur
 2126022	8166453	Anupam Nagar Masjid		Anupam Nagar، Raipur
+2126730	8166673	Sunni Hanafi Jama Masjid Mowa		Dubey Colony Rd، Raipur
+2129360	8164156	Noori Masjid		Bhanpuri، Raipur
 2139735	8167197	Jama Maszid Charoda		
+2155303	8179340	Madeena Masjid		Tilda Railway Station, Tilda Newra, Chhattisgarh، Tilda

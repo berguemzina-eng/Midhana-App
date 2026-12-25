@@ -3,24 +3,34 @@
 2301212	9016172	মোল্লা জামে মসজিদ		
 2301562	9021538	Mosque কটকস্থল কেন্দ্রীয় জামে মসজিদ		
 2301614	9016457	Bashail Eidgah		"Bara Bashail, Valukshi Basail Rd, Rajiher"
+2302134	9093407	বায়তুন নূর জামে মসজিদ		chatkhil, Ramnarayonpur, Dhormopur, Ruper Bari، চাটখিল উপজেলা
 2302323	9016359	Sikderbari jame Mosjid		Rajiher
+2303265	9083458	শ্যামগঞ্জ কেন্দ্রীয় ঈদগাহ্ জামে মসজিদ		Shamgonj، Lakshmipur
+2303566	9084100	শ্যামগঞ্জ কেন্দ্রীয় ঈদগাহ্ জামে মসজিদ		Shamgonj، Lakshmipur
 2303885	9078677	শাহাদাতপুর বায়তুল আমান জামে মসজিদ		Keroa
 2303938	9078999	পশ্চিম কেরোয়া দারুশ সালাম জামে মসজিদ		Saliabakpur Union
 2304034	9017309	দঃ ভালুকসী বাইতুন নূর জামে মসজিদ		"Barthi-Valukshi Road, Valukshi"
 2304062	9018284	ভালুকসী বাজার জামে মসজিদ		"Barthi-Valukshi Road, Valukshi"
 2304238	9094098			
 2304660	9022803	Kamalapur Mosque		
+2304710	9022554	কয়ারিয়া ঈদগাহ্ কেন্দ্রীয় জামে মসজিদ।		কয়ারিয়া ঈদগাহ্ কেন্দ্রীয় জামে মসজিদ রোড، Kalkini
+2304941	9086792	Shonali Jame Masjid		Stadium Road، Chandpur
 2305127	9019849	Umadali Jame Masjid		
 2305617	9076117	mufti Ahmed jame masjid		Mufti Ahmed Ullah Road 1، "charapata, raipur"
+2305927	9098596	Halima Dighirpar Central Jame Mosque		চাটখিল
 2307099	9043131			
 2307248	9068825	Bashi Patwary Bari Mosque		
+2307410	9023431	উত্তর রমজানপুর রাড়ি বাড়ি জামে মসজিদ		Uttar Ramjanpur، কালকিনী
 2308184	9016883	Renditola Mosjid		
 2308471	9017037	Boro Bari Mosjid		
+2309356	9076794	হাছান মওদুদ জৈনপুরী ঈদগাহ জামে মসজিদ		Hasan Modud Jaunpuri Eidgah Jama Masjid، Chandpur
 2309918	9048077			
 2310128	9087404	West Bhadur Jame Mosjid		Ershad Hossen Road، Ramganj
+2310272	9018781	পাথুরিয়ার পাড় জামে মসজিদ		পাথুরিয়ার পাড় জামে মসজিদ، Madaripur
 2310634	9090721	Nagmud Bazar EID Gah Math		Nagmud Bazar، "Ramgonj, Luxmipur"
 2310651	9090825	Nagmud Bazar Mosque		Nagmud Bazar، "Ramgonj, Luxmipur"
 2310738	9085943	Sonapur Courasdha Jame Moszidh		Haziganj-Ramganj Road، Ramgonj
+2311155	9026965	Fasiatala Bazaar Central Jame Mosque		Fasiatala Bazaar, Kalkini, Madaripur، Panshir Char
 2311381	9090764			"Nagmud Bazar K,I Fazil Madrasah"
 2311852	9091640			Dudrajpur Road
 2311924	9081851	সোন্দড়া মুন্সী বাড়ী জামে মসজিদ		sondora munshi bari road
@@ -29,24 +39,32 @@
 2312021	9091901			
 2312523	9090995			
 2312623	9090740			
+2313823	9051223	দারোগা বাড়ী জামে মসজিদ		Arshinagar, Tarabunia Balarhat, Bhedorgonj, Shariatpur، Dhaka
 2314341	9095840			
 2314662	9068656	হযরত শাহজালাল (র.) জামে মসজিদ		
+2314947	9095415	আল্লাহ কারিম জামে মসজিদ		Noringpur, Shahrasti، Chandpur
 2314983	9045045	"খান বাড়ি জামে মসজিদ, উত্তর ডামুড্যা"		
 2315315	9013707	"Howladerbari Jame Mosque, Mostafapur, Madaripur"		
+2315417	9097058	ছিমাইল জামে মসজিদ		শাহরাস্তি উপজেলা
 2315432	9013881	"Mostafapur Bus Stand Jame Masjid, Madaripur"		
 2315475	9014905	"Chokderbari Jame Masjid, Dhaka Highway, Madaripur"		
+2315703	9096865	উঘারিয়া অষ্টগ্রাম কেন্দ্রীয় জামে মসজিদ		Ugharia Bazaar, Shahrasti, Chandpur, Bangladesh
 2315799	9044345			
 2315912	9066213	Al Noor Jame Mashjeed		Gabtoli bazar Road، Chandpur
 2315957	9016895	"Khagdi Bus stand jame Mosque), Khagdi Bus stand, Madaripur"		
 2316255	9020473	Al Amin Jame masjid		
 2316255	9020474	Al Amin Jame Masjid		
 2316261	9010464			
+2316272	9065379	Horina Bazar Jame Masjid		Chandpur
 2316306	9018359	"Madaripur District Markaz Masjid, Madaripur - Dhaka Highway, Madaripur"		
+2316446	9020940	চৌধুরী বাড়ি বায়তুল আমান মারকাজ জামে মসজিদ		মাদারীপুর
 2316569	9049424			
 2316620	9019052	"Jute Mills Jame Mosque, Madaripur"		
 2316641	9047776			
 2316642	9019508	"Wapda Jame Mosjid, Madaripur"		
 2316642	9024075	"Pokhira kazi bari jame mosque Pokhira kazi bari jame mosque, Shariatpur Hwy, Ma		
+2316733	9020113	Chandmari Jame Masjid		মাদারীপুর - ঢাকা মহাসড়ক، মাদারীপুর
+2316800	9020936	At-Taqwa Masjid and Islamic Center		Public Library Road، মাদারীপুর
 2316905	9012775	"Purbo Ghatakchar Jame mosque, Bhanga - Barisal Hwy, Madaripur"		
 2316984	9019777	"Pathokkandi Zame Masque, Madaripur"		
 2316994	9012558	"Molla Bari Jame Mosque, Madaripur"		
@@ -66,8 +84,10 @@
 2317656	9045984	"Baitul Aman Jame Masjid, Hasan Khan Sahib Masjid, Vasudev Pur, Shariatpur-Bheda		
 2317674	9056262	"Rari Bari Panjegana, Masjid, Shakhipur"		
 2317757	9028081	"Sardar Bari Jame Masjid, Vedorgonj - Shariatpur Rd, Madaripur"		
+2317838	9020280	পুরান বাজার ,বড় মসজিদ,মাদারীপুর		পুরান বাজার,বড় মসজিদ ,মাদারীপুর، মাদারীপুর
 2317860	9057954	"Rahmania Didar Bari Jame Masjid, Shariatpur - Bhedarganj Hwy"		
 2317864	9051518	"Akhan Bari Jame Masjid, Shakhipur"		
+2317887	9038472	বুড়ির হাট জামে মসজিদ,রুদ্রকর ইউনিয়ন,শরীয়তপুর		রুদ্রকর ইউনিয়ন, পালংথানা,শরীয়তপুর، Deobhog
 2317933	9034919	"Rudrokor Bazar Jame Mosque, Vedorgonj - Shariatpur Rd"		
 2318042	9034577	"Rudrakar High School Jame Masjid, Vedorgonj - Shariatpur Rd"		
 2318054	9035547			
@@ -104,6 +124,7 @@
 2319761	9006000	"Haji bari jame mosque, Dhaka - Barisal Hwy"		
 2319798	9040699	বায়তুস শরিফ জামে মসজিদ		
 2319811	9050487	"DM Khali Bazar Makki Jame Masjid, Shakhipur"		
+2320042	9069080	বাগাদী দরবার শরিফ জামে মসজিদ কমপ্লেক্স		R140، চাঁদপুর সদর উপজেলা
 2320075	9006781	"Narar Kandi North Par Jame Masjid, Dhaka - Barisal Highway"		
 2320158	9005332	"Sanerpar Baitul Mamur Jame Masjid, Bhanga - Barisal Hwy"		
 2320202	9004336	"Alamdastar Dakhin Para Jame Masjid, Bhanga - Barisal Hwy, Rajoir"		
@@ -132,32 +153,39 @@
 2321525	9030618	"Sordar Bari jama mosque, Zajira"		
 2321530	9065079	Patwari Bari Masjid		
 2321562	9065166	Mizi Bari Masjid		
+2321584	9019952	মাতুব্বর বাড়ি জামে মসজিদ,জাজিরা		বাংলাবাজার,জাজিরা,পাঁচখোলা,মাদারীপুর، Husnabad
 2321586	9064956	Chowdhury Bari Mosjid		
 2321667	9064831	Baitul Hafiz Jame Masjid		
+2321670	9035001	লাকার্তা জমিদারী মসজিদ, শরীয়তপুর।		লাকার্তা জমিদারী মসজিদ, শরীয়তপুর।، Palang
 2321683	9064837	Chowdhury Bari Maktab		
 2321777	9024079	"Saeem Matobbor Bari Jame Mosjid, Matobbor Bari Jame Mosque."		
 2321804	9021641	"Nautana Sharif Bari Jame Masjid, Gourabordi"		
 2321991	9002520	"Bagha Bari Jame Mosjid, Bhanga - Barisal Hwy, Tekerhat"		
 2322106	9023340	"Talukdar Bari jamee masjid Madaripur Road, Madaripur Road"		
-2322146	9034909			
+2322146	9034909	Uttor Bazar Mosque		
 2322237	9001932	"Al Salam Jame Masjid, Dhaka-Barisal Highway, Tekerhat"		
 2322345	9002223	"East Swarmangal Bepari Bari Jame Masjid, Bhanga - Barisal Hwy, Tekerhat"		
 2322405	9001825	"Ghoshalkandi Fakirbari Jame Masjid, Bhanga - Barisal Hwy, Tekerhat"		
 2322426	9065796	Begum Mosjid		
-2322590	9065442			
+2322590	9065442	রেলওয়ে জীলানি মসজিদ,বকুলতলা,চাঁদপুর		
 2322612	9001981	"Tekerhat Bus Stand Shahi Jame Mosque, Dhaka - Barisal Highway, Tekerhat"		
 2322652	9001944	"Takerhat Bus Stand Jame Masjid, Dhaka - Barisal Highway, Takerhat"		
 2322652	9065969	Rail Way Jame Mosjid		Chandpur
+2322683	9082583	রামচন্দ্রপুর জামে মসজিদ		Balakhal - Ramchandrapur، হাজীগঞ্জ উপজেলা
 2322696	9064045	Boro Masjid		
 2322719	9001759	"Takerhat Ghoshalkandi masjid, Tekerhat - Gopalganj Rd, Tekerhat"		
 2322729	9029025	"Madbor bari jamak masjid, Moulovi kandi"		
 2322729	9045805	Mosque (probably)		
 2322984	9066072	Chandpur Govt College Jame Masjid		
+2323089	9067719	Chandpur Musaab Bin Umaer RA. Masjid & Madrasah Complex		মিশন রোড ও ফরিদগঞ্জ রোড বাইপাস সড়ক، Chandpur
+2323210	9053120	সখিপুর বাজার জামে মসজিদ।		সখিপুর, ভেদরগঞ্জ, শরীয়তপুর، Dhaka
 2323240	9074979	পোলের গোড়া মসজিদ ও ঈদগাহ		
+2323263	9066047	Miyaji Bari Jame Masjid		Miaji Bari, Professor Para, Chandpur، চাঁদপুর
 2323553	9074895			
 2323602	9074691	মিজি বাড়ী মসজিদ		
 2323643	9035441	"Premtola Jame Masjid, Shariatpur - Naria Rd, Shariatpur"		
 2323656	9035437	Premtola Jame Masjid		
+2323683	9083565	ফজলুল হক বাইতুন নূর জামে মসজিদ		Village: Rajapur, post: khilpara, upazila : Hajiganj, district : Chandpur، Hajig
 2323741	9028342	"Basarkandi, Dighir Par Jame Masjid, Basarkandi, Zajira"		
 2323751	9021333	"Al Amin Jame Mosjid, Madaripur Road"		
 2323918	9025299	"Baitul Al-Aqsa (Baitul Al-Aqsa Mosque), Unnamed Road, Chandrapur"		
@@ -178,11 +206,13 @@
 2325397	9039202			
 2325409	9034175	"Domsar Bazar Jame Mosjid, bajer jame moshjid dokkhin pas, Shariatpur"		
 2325492	9013611	"Mridha Bari Jame Masjid, Shibchar"		
+2325500	9096877	বানিয়াচোঁ হযরত বুতাশাহ্ রা: মাজার মসজিদ		বানিয়াচোঁ বুতা শাহ্(রা:) মাজার মসজিদ، Kathalia
 2325647	9038891			
 2325688	9016473	"Molla Kandi Jame Mosque, Itkhola Bajitpur"		
 2325803	9027574	"West Bagadi Khan Bari Jame Mosque, Shibchar"		
 2325804	9035618	"Nashasan Madrasah Mosque, Naria"		
 2325814	9036903	"Boyatykandi Jame Mosjid, Naria"		
+2325848	9086954	হাজিগন্জ বড় মসজিদ		হাজীগন্জ চাঁদপুর، Barkul
 2325876	9038619	Bhojeswar Bazar Jame Mosque		
 2325963	9023467	"Khan Bari Jame Masjid, Santoshpur"		
 2325967	9082213	Sorder Bari Jame Mosjid		
@@ -219,6 +249,7 @@
 2328751	9037971			
 2328760	9033348	"Mollabari Jame Masjid, Unnamed Road"		
 2329030	9034120	"Chowkidar Kandi Jame Masjid, Shariatpur"		
+2329053	9006475	মুজরাইকান্দি মাদ্রাসা মসজিদ		রাজৈর উপজেলা
 2329135	9038019			
 2329180	9028194	Uttar Kebal Nagar Akabboria Kendriya Jame Mosjid Koborsthan		
 2329227	9021780	"Sikdarkandi Baitul Aman Jame Masjid, Shibchar"		
@@ -247,6 +278,8 @@
 2330661	9037625			
 2330708	9040495			
 2330817	9020644	"Alipur Mia Bari Jame Mosjid, Shibchar"		
+2330865	9083768	মাড়কী প্রধানীয়া বাড়ী শাহী জামে মসজিদ		হাজীগঞ্জ
+2330893	9007707	Pathrail Mosque		
 2330898	9009619	"Sardar Mamud Char Jame Masjid, Unnamed Road, Shiruail"		
 2330955	9020695	"Alepur Bepari Bari Jame Mosjid, Shibchar"		
 2330956	9039232	"Dhali Bari Jame Masjid, Dogree"		
@@ -258,6 +291,7 @@
 2331704	9030418	"Rayer Kandi Shikder Bari Jame Mosque, Unnamed Road"		
 2331725	9027834	"Madbor bari Jame mosque, Shibchar"		
 2331738	9023142	Riyazuddin mollah jame mosjid		
+2331779	9087489	দারুস সালাম জামে মসজিদ		kadla, kachua, chandpur, chittagong، কচুয়া
 2331975	9035098			
 2332194	9039575	"Ishwarkathi Khalasi Bari Jame E Mosjid, Naria"		
 2332207	9039160	"Howlader Bari Jame Masjid, Issorkhathe, Naria"		
@@ -271,12 +305,14 @@
 2332613	9032802	"Khan Bari Jame Masjid, Zajira"		
 2332651	9031401			
 2332814	9030665			
+2332928	9069196	Noor e Habib Jame Mosque		Hawlader Bari, Bardia، মতলব দক্ষিণ উপজেলা
 2332992	9031985			
 2333040	9032838	"Chowkidars House Jame Masjid, Zajira"		
 2333111	9069587	Dhakirgaow Baitullah Jame Masjid		Matlab-Dhaka Highway، Dhakirgaow
 2333180	9033805			
 2333250	9028510	"Baliyakandi Purbo para Jame Moshjid, Shibchar"		
 2333317	9069813	Matlab Balur Math Jame Masjid		Matlab - Chandpur Road، Dhakirgaow
+2333330	9071671	নাটশাল বায়তুল হাবীব জামে মসজিদ		নাটশাল, পয়ালী বাজার، Matlab Bazar
 2333353	9011323	"Utrail howlader bari jame mosjid, Noyabazar"		
 2333354	9069844	Matlab Kawmi Madrashah		Matlab - Chandpur Road، Dhakirgaow
 2333458	9031510	"Fakir Kandi Jame Masjid, Unnamed Road, Zajira"		
@@ -284,6 +320,7 @@
 2333721	9025275	"Sen Char Jame Masjid, Shibchar"		
 2333737	9016155	"AL - COBA James mosque, Islampur, Zaduyarchor, Shibchar"		
 2333839	9030858	"Mridha bari jame mosque, Zajira"		
+2333942	9071206	হাপানিয়া কেন্দ্রীয় জামে মসজিদ		Hapania, Baganbari, Matlab North، Chandpur
 2334162	9008902	দিঘিরপাড় আউলিয়া মসজিদ		দিঘিরপাড়
 2334179	9013010	"Char Shamailkendrio jame Mosjid, Char Shamil, Shibchar"		
 2334211	9016320	"Baitul Aman Jame Masjid, Shibchar Road, Shibchar"		
@@ -305,9 +342,11 @@
 2335367	9000230	"Word no. 3, Jame Masjid"		
 2335394	9032300	"South Mal Kandi Jame Masjid, Zajira"		
 2335419	9009097	"Dhuati Matubbar Bari Mosque, Dhuati, Daopara, Chandra"		
+2335614	9022527	আব্দুল কাদির জিলানী - রঃ জামে মসজিদ		হাজী ছিটু মোড়লের কান্দি, কাদিরপুর, শিবচর, মাদারীপুর ।، Madaripur
 2335633	9013751	"Howladar Bari Masjid, Shibchar"		
 2335729	9035208	"Abdul Bepari Kandi Jame Masjid, Unnamed Road, Zajira"		
 2335746	9000215	Bhuiyan Bari Jame Masjid		
+2335837	9063878	ফরাজীকান্দি শিকদার বাড়ি জামে মসজিদ		মতলব উত্তর উপজেলা
 2335973	9033758	"Moral Kandi Baitun Noor Jame Masjid, Zajira"		
 2336011	9024957			
 2336050	9008161	"South Brakshanpara Jame, Chandra"		
@@ -393,12 +432,14 @@
 2341607	9027562	"Majhi Kandi Jame Masjid, Unnamed Road, Mawa, Zazira"		
 2341694	9021912	শিবচর জামে মসজিদ		
 2341789	9022208	"Osman Bepari Jame Masjid, Kathalbari"		
+2342362	9062396	উত্তর কলাকান্দা বাইতুস সালাম জামে মসজিদ		মতলব উত্তর উপজেলা
 2342721	9008801	"Shikdar bari jame mosque shikdar bari jame mosjid, Shibchar"		
 2342858	9009341	"Beparibari Baitun Nur Jame Masjid, Shibchar"		
 2342865	9009704	"Morhum Dengur Beparir Barir Jamer Mosjid, Unnamed Road, Shibchar"		
 2342945	9052556	sardarbari jame masjid		munshiganj، dhaka
 2343922	9080298			
 2345648	9002497	আটরশি দরবার শরীফ		
+2346325	9062348	Choto Maradhon Baitul Mamur Jame Masjid		Choto Maradhon Baitul Mamur Jame Masjid, Village: Choto Maradhon, Sengar char, M
 2346583	9028938	Raniganj Jame Masjid		
 2346643	9033218	Lohajang Thana Jame Masjid		
 2346835	9032044	Paikara Jame Masjid		
@@ -417,8 +458,10 @@
 2347382	9026050	মাওয়া বাজার মসজিদ		
 2347447	9029498	East Shimulia Jannatul Aman Jame Masjid		
 2347510	9030770			
+2347534	9002998	নয়াচর জামে মসজিদ		West Shampur, Sadarpur، Faridpur
 2347542	9025370	"Dokkhinbari Ferry Ghat Jame Masjid, Mawa Kandipara Road, Mawa"		
 2347592	9029085			
+2347644	9051791	Ashuran Jame Mosque		Ashuran، Munshiganj
 2347683	9025635	"South Medinimandal Central Jame Masjid, Dhaka - Barisal Highway, Mawa"		
 2347683	9042534	Fazu Shah Mazar Jame Masjid		
 2347688	9028553	Mowcha Minar Mosque		
@@ -427,10 +470,14 @@
 2347801	9029713	Satgharia Graveyard Mosque		
 2347902	9035733	Kolikata Minar Jame Masjid		
 2347943	9026627	"North Medini Mandal Baitur Rayan Jame Masjid, Padma Brg Rd, Mawa"		
+2348057	9052146	বাইতুল মামুর জামে মসজিদ,পূর্বমাকহাটি,মুন্সিগঞ্জ সদর।		East Makhati,Mollahkandi Union,Munshiganj، Munshiganj
 2348121	9038010	Jorpool Bazar Jame Mosque		
 2348340	9038992	East Burdia Bus Stand Jame Masjid		
 2348502	9026391	Medini Mondol Quaraniya Madrasa		
 2348565	9040045	Bepari Bari Jame Masjid		
+2348695	9047699	পূর্ব শিমুলিয়া শিমুলিয়া বাইতুল আমান জামে মসজিদ		Mamasar
+2348907	9027774	Kajir Pagla Mosque		Collage Road,Boria، Mawa
+2348973	9026920	Kajir Pagla Mosque		Collage Road,Boria، Mawa
 2349029	9099408	পল্লী বিদ্যুৎ জামে মসজিদ		
 2349343	9026920	Uttar medeni Mondal Minar Masjid		
 2349354	9026926	"North Medini Mandal Minar Mosque, Dhaka - Mawa Hwy, Mawa, Dhaka"		
@@ -458,6 +505,7 @@
 2351178	9047514	Borolia Jame Masjid		Tongibari
 2351202	9027815	"East Quetchira Jame Masjid, Dhaka - Mawa Hwy, Mawa"		
 2351335	9087996	লাজৈর মুন্সীবাড়ী মসজিদ		
+2351359	9044688	মান্দ্রা পূর্ব পাড়া জামে মসজিদ, মান্দ্রা, টংগিবাড়ী, মুন্সীগঞ্জ।		Mandra 2nd Road، টঙ্গীবাড়ী
 2351859	9048148	Suapara Jame Masjid		
 2351919	9048699			
 2351982	9049072	Bajrojogoni High School Jame Masjid		
@@ -467,6 +515,7 @@
 2352266	9046387	Sonarang School Jame Masjid		Sunarong Road، Sunarong
 2352359	9046699	Purba Sonarang Jame Masjid		Sunarong
 2352622	9029392	"Basailvog Baitun Nur Adi Jame Masjid, Basailvog Chairman House, Patavog, Sreena		
+2352702	9045947	الجامعة العربية للبنات سونارنغ - সোনারং আদর্শ মহিলা মাদরাসা		sonarang، টঙ্গীবাড়ী
 2352706	9081716	Dhitpur Bhuiyan Bari Jame Mosjeed		
 2352738	9045290	Dakshin Betka Eidgah		Khilpara-Natun Bazar Road، Natun Bazar
 2352738	9045303	দক্ষিণ বেতকা ঈদগাহ		
@@ -501,6 +550,7 @@
 2353401	9072358	Daudkandi Highway Thana Jame Masjid		Daudkandi
 2353408	9083119	রায়পুর স্টেশন মসজিদ		
 2353421	9072480	Daudkandi Biswa Road Masjid দাউদকান্দি বিশ্ব রোড মসজিদ		
+2353459	9028355	খাহ্রা ঈদগাহ জামে মসজিদ		KHARRAH, BAROIKHALI-1544, SREENAGAR, MUNSHIGANJ,، Dhaka
 2353459	9081543	Baniapara Masjid বানিয়াপাড়া মসজিদ		
 2353472	9028898	"West Bezgaon Noorani Jame Masjid, Sreenagar, Mawa"		
 2353478	9029233	"Baitun Nur Jame Masjid, Bejgaon - Baroigaon Rd, Sreenagar"		
@@ -512,12 +562,15 @@
 2353790	9029035	"Laskar Bari Jame Masjid, Dhaka - Mawa Hwy, Sreenagar"		
 2353818	9028829	"Srinagar Markaz Jame Masjid, Sreenagar - Dohar Hwy, Sreenagar"		
 2353851	9029726	"Baitul Aman Jame Masjid & Mabia Khatun Hafizia Madrasa, Sreenagar"		
+2354131	9049998	Rampal Shikder Bari Jame Mosque		কালনচি পাড়া রাস্তা، মুন্সীগঞ্জ সদর উপজেলা
 2354144	9045981	বেতকা চৌরাস্তা জামে মসজিদ		
 2354266	9029484	খাহ্রা মধ্য পাড়া জামে মসজিদ		
 2354270	9049604	Rampal Jame Masjid		
 2354277	9029308	"Harpara Jame Masjid, Sreenagar - Dohar Hwy, Sreenagar"		
 2354358	9047233	Abdullahpur Chowrasta Jame Masjid		Abdullahpur - Mirkadim Road، Abdullahpur
 2354366	9029840	"Chanbari Baitul Aqsa Jame Masjid, Chanbari, Sreenagar - Dohar Hwy, Sreenagar"		
+2354410	9030714	বায়তুল মা’মুর জামে মসজিদ, নন্দিপাড়া		গ্রাম : নন্দিপাড়া, পোঃ : আটপাড়া, ইউনিয়ন : আটপাড়া, থানা : শ্রীনগড়, জেলা : মুন্সিগ
+2354440	9016061	Madhbor Bari Jame Mosque		Poschim Narisa, P/P: Narisa, P/S: Dohar، Dhaka
 2354476	9028202	সবুজহাটি মুহাম্মাদিয়া জামে মসজিদ		"sobujhati, dewalbhoj, sreenagar upojila, sreenagar, munshiganj"، "Sreenagar, Mu
 2354540	9029694	"Al-Madina Jame Masjid, Dhaka - Mawa Hwy, Sreenagar"		
 2354561	9015984			
@@ -542,12 +595,14 @@
 2355116	9065099	Lakkhipur Uttarpara Rupali Market Jame Masjid		Lakkhipur
 2355117	9037307			
 2355172	9039949	মোস্তফাগঞ্জ মাদরাসা মসজিদ		
+2355204	9064935	Bhaberchar Bazar Jame Mosque		Bhaberchar Bazar Jam-e Mosjid, Bhaberchar Bazar Rd، গাজীপুর
 2355229	9047175	Shalimabad Jame Masjid		
 2355327	9038753	Lohar Pukurpar Mosque		
 2355387	9030028	"Bus Stand Jame Masjid, Dhaka - Mawa Hwy, Sreenagar"		
 2355395	9030023	Bus Stand Jame Masjid বাসস্ট্যান্ড জামে মসজিদ		
 2355410	9029692	"Sholghar Kazipara Jame Masjid, Dhaka - Mawa Hwy, Sreenagar"		
 2355479	9039374			
+2355639	9049641	Baba Adam Masjid		Kaskir Dorza Rd، মুন্সীগঞ্জ সদর উপজেলা
 2355648	9053282			
 2355728	9048614	Murma Jame Masjid		Murma، Murma
 2355756	9039664			
@@ -562,16 +617,21 @@
 2356136	9065347	Bhaberchar Eid-Gah Moydan ভবেরচর ঈদগাহ ময়দান		
 2356169	9052730	Professor Iajuddin Residential Model College Jame Masjid		
 2356196	9030116	"South Umpara Baitul Aman Jame Masjid, Dhaka - Mawa Hwy, Mawa"		
+2356244	9049090	Uttor Kagojipara Baitun Nur Jame Masjid		মুন্সীগঞ্জ
+2356348	9000489	চরভদ্রাসন বাজার কেন্দ্রীয় জামে মসজিদ		High School Road، চর ভদ্রাসন
+2356480	9049708	Mirapara Jame Masjid Complex		Mirapara Rd، মুন্সীগঞ্জ
 2356745	9038309			
 2356904	9030284	umpara Mosjid		
 2356908	9030322	"Umpara Masjid, Dhaka - Mawa Hwy, Mawa"		
 2357166	9038900			
 2357188	9038300			
 2357414	9038022	পাচ পীর মসজিদ		
+2357511	9045137	চর প্রসন্ন নগর উত্তর পাড়া মসজিদ সংলগ্ন		বক্তাবলী নারায়ণগঞ্জ، Dhaka
 2357677	9030172	"Keutkhali Dewan Bari Jame Masjid, Dhaka - Mawa Hwy, Keutkhali"		
 2357719	9030519	Keatkhali Baitus Shorof Jame Masjid		
 2357722	9030516	"Kewatkhalii Baitus Shorif Jame Masjid, Dhaka - Mawa Hwy, Solepur"		
 2357898	9063988	Bishdron Bhater Char Jame Mosjid		"Bhater chor, Gazaria"
+2357956	9037415	লতব্দী শেখ বাড়ি জামে মসজিদ		Latabdi, Sirajdikhan, Munsiganj، Munshiganj
 2358027	9050480	চর সৈয়দপুর কেন্দ্রীয় বাইতুসসালাত জামে মসজিদ		
 2358063	9050658	Char Syedpur Boro Masjid চর সৈয়দপুর বড় মসজিদ		
 2358124	9063971	Bhaterchor Bus Stop Mosjid		
@@ -593,16 +653,21 @@
 2359117	9050453	Sayedpur Central Eidgah & Grave সৈয়দপুর কেন্দ্রীয় ঈদগাহ এবং কবরস্থান		
 2359400	9031148	"At Taqwa Jame Mosque - At Taqwa Jame Mosque, Dhaka - Barisal Highway"		
 2359528	9049290	গোগনগর বড় জামে মসিজদ		"নারায়নগঞ্জ - মুন্সীগঞ্জ মহাসড়ক, R812"
+2359531	9051348	Baitul Aziz Jame Masjid		Modongonj to Modonpur Mohasarak, Mahmud Nagor Kadamrasul, Bondor Thana، বন্দর
 2359614	9049546	Gausul Azam Jame Mosque		Gognagar Road
 2359624	9049823	Sukum Potti Masjid		
 2359642	9051301	Mahamud Nagor Eidgah		
+2359650	9045621	Laxminagar Madhyapara Mosque		Taru Market Road، নারায়ণগঞ্জ সদর উপজেলা
+2359651	9074374	ভূঁইয়ার বাজার জামে মসজিদ		Titas, ComillaComilla، Balukandi
 2359680	9013548	Dohar Bazar Khandakar Bari Moaque		
 2359739	9049662	বায়তুন নূর-উল্লাহ জামে মসজিদ		"Gopchor Road,Diara, Diara ডিয়ারা ব্যাংক কলোনি, নারায়ণগঞ্জ 1400"
+2359777	9052045	Farazikanda Madrasha Mosque		Farazikanda, Madrasha Rd، বন্দর উপজেলা
 2359810	9049208	Uttar Mosinabanth Mosque		
 2359822	9031743	"Baitul Hasan Jame Masjid, Keraniganj - Hashara - Birtara - Singpara - Kajalpur 		
 2360066	9013102	Ghata Koborsthaan Eidgah Field		
 2360128	9049093	Hatkhola Kashipur Masjid		
 2360175	9048681	Kashipur Boro Masjid		
+2360214	9093216	Paramtala Central Mosque & Eidgah		Paramtala، Paramtala
 2360231	9050231	দক্ষিণ নলুয়া জামে মসজিদ		
 2360270	9010987	mosjid		
 2360331	9010309			
@@ -619,19 +684,26 @@
 2360654	9048807	Kashipur Kendrio Mosque কাশীপুর কেন্দ্রীয় মসজিদ		Narayanganj
 2360676	9049169	Al hossainy nogor jame mosque		Narayanganj
 2360721	9048918	Kashipur Eidghah Mosjid		Narayanganj
+2360732	9098853	Debidwar Central Mosque		Comilla-Sylhet Road، দেবিদ্বার উপজেলা
 2360751	9048688	"Baitul Mamur Jame Mosque,North Goalboand বাইতুল মামুর জামি মসজিদ,উত্তর গোয়ালবন		Narayanganj
 2360811	9050230	Jame Mosjid জামে মসজিদ		বঙ্গবন্ধু সড়ক، Narayanganj
 2360877	9060437	Islampur Jame Masjid ইসলামপুরে জামে মসজিদ		
 2360904	9050046	Aamhatta Jaam'e Masjid		Jallarpar Road، Narayanganj
+2360938	9072763	ব্রাহ্মণচর নোয়াগাঁও কেন্দ্রীয় জামে মসজিদ		Brahman Char
 2360951	9048270	দেওয়ানবাড়ী জামে মসজিদ		
 2360969	9048746	বাইতুল আকসা জামে মসজিদ		Narayanganj
+2360976	9049211	মুন্সি বাড়ি জামে মসজিদ		Hasina Mansion, 98 Shahid Khokhon Biswas Baburail Rd، নারায়ণগঞ্জ
+2360993	9049654	১ নং বাবুরাইল তারা মসজিদ		খানকায় কাদেরিয়া শরীফ,১ নং বাবুরাইল তারা মসজিদ، নারায়ণগঞ্জ
 2360997	9048818	Bangla Bazar Mosjid বাংলা বাজার মসজিদ		Narayanganj
 2361002	9048542	বাইতুস সালাত জামে মসিজদ		Narayanganj
+2361086	9049152	Munshi Bari Mosque		1 No. Baburail، নারায়ণগঞ্জ
 2361109	9050159	মন্ডলপাড়া জামে মসজিদ		Narayanganj
+2361225	9051840	বন্দর, শাহী মসজিদ		K. Z, Engineer Zobayer Hashan Commercial Road، বন্দর
 2361260	9047849	SANTINAGOR BAITUR NOOR JAME MOSJID		
 2361282	9050155	ডি. আই. টি রেল কলোনী কেন্দ্রীয় জামে মসজিদ		Narayanganj
 2361283	9047641	Alipara Jame Mosjid		
 2361293	9052066	Kalabagan Jam e Mosque		পুরান বন্দর সড়ক، Narayanganj
+2361310	9045226	Uttar Gopalnagor Baitul Nur Jame Mosque		সড়ক، নারায়ণগঞ্জ সদর উপজেলা
 2361458	9011926	থানা মসজিদ		
 2361470	9051875			Kotpara Road، "narayanganj, bandar"
 2361494	9050406	Thana Pukurpar Jame Masjid		Narayanganj
@@ -653,15 +725,23 @@
 2361897	9050230	Narayanganj Central Jame Masjid নারায়নগঞ্জ কেন্দ্রীয় জামে মসজিদ		Narayanganj
 2361949	9093041	নহল চৌমহনী বাজার মসজিদ		
 2361992	9050273	Narayanganj Sadar Markaj Masjid নারায়নগঞ্জ সদর মার্কাজ মসজিদ		Narayanganj
+2362053	9049226	Baitul Aman Jame Masjid		Shahid Sbbir Alam Khandakar Rd، নারায়ণগঞ্জ
 2362129	9049804	College Road Mosque		College Road، Narayanganj
 2362139	9053462	Siraj Shah'r Masjid		
+2362141	9050080	Noor Masjid		145 বঙ্গবন্ধু সড়ক، নারায়ণগঞ্জ
+2362168	9012127	চরজয়পাড়া কবরস্থান মসজিদ		Char Joypara, Obokash Hall Road,Dohar Dhaka.، Joypara
+2362176	9050318	Abu Bakr Radiallahu Tayala Anhu Jame Masjid		K B Shaha Rd، নারায়ণগঞ্জ
+2362224	9049771	Allama Iqbal Road Jame Masjid		Allama Iqbal Rd، নারায়ণগঞ্জ
+2362244	9049070	Al-Amin Jame Mosque		নারায়ণগঞ্জ
 2362260	9047688	Shashongaon Shahi Mosjid		
 2362304	9060930	Ashariar Char Jame Mosjid		
+2362340	9080943	Kalaigobindopur Mosque		Machhimpur Road، দাউদকান্দি উপজেলা
 2362350	9050077	Somobay Market Masjid সমবায় মার্কেট মসজিদ		
 2362439	9050080	Bage Jannat Jame Mosjid বাগে জান্নাত জামে মসজিদ		Narayanganj
 2362442	9050265	খায়রুন নূর মাদ্রাসা		Narayanganj
 2362446	9062107	Meghna Group Jame E Masjid		Sonargaon
 2362522	9081303			
+2362571	9049445	Jamtola Baitul Mosharrof Jame Masjid		Haji Hayder Ali Rd، নারায়ণগঞ্জ
 2362604	9050724	Hospital Jame Masjid		
 2362606	9081538	ঐচারচর বায়তুন নূর জামে মসজিদ		
 2362645	9061925	Jhawchar Central Mosque		Eidgah Road
@@ -669,11 +749,14 @@
 2362754	9065821	Abdul Mottaleb Mosque		Sonakanda، Comilla
 2362849	9049669	Baitul Hafez Jame Masjid বাইতুল হাফেয জামে মসজিদ Dhaka - Narayanganj Rd		
 2362883	9047670	Truck Terminal Mosjid ট্রাক টার্মিনাল মসজিদ		
+2362897	9048383	নারায়ণগঞ্জ পুলিশ লাইন মসজিদ		নারায়ণগঞ্জ জেলা পুলিশ লাইন স্কুল।, Narayanganj Hwy، নারায়ণগঞ্জ
 2362925	9034444	"Kuchiamora Mostofa khan mosque, Dhaka - Barisal Highway, Kalakandi, Kuchiamora"		
 2362985	9051086	Riajul Jannah Jame Masjid		
+2363072	9046407	Pakapul Mosque		নারায়ণগঞ্জ
 2363109	9049634	Baytur Rahman Jame Masjid		
 2363137	9007454	Kartikpur Puratan Jame Masjid		
 2363142	9062228	ঝাউচর দারুল উলূম মাদ্রাসা জামে মসজিদ		
+2363145	9049097	Isdair Shahe Jamey Masjid		Isdair Shahe Jamey Masjid، ঢাকা
 2363167	9052311	Nabiganj Central Eid-Gah		NOBIGANJ ROAD، Narayanganj
 2363173	9052421	Baag a Jannat Nabigonj Graveyard Mosque		
 2363179	9034213	"Kuchiamora Cemetery Jame Masjid, Dhaka - Mawa Hwy"		
@@ -682,8 +765,10 @@
 2363252	9047605	Ponchoboti Baitol Ekram Jame Mosjid		
 2363267	9034654	"Kuchiamora Baitun Noor Jame Masjid, Dhaka - Mawa Hwy, Mawa"		
 2363271	9047269	Baitul Falah Jame Mosque বায়তুল ফালাহ জামে মসজিদ		
+2363301	9009909	আউলিয়াবাদ জামে মসজিদ		Auliabad, Dohar, Dhaka.، দোহার
 2363343	9006977	Sundoripara Kartikpur Jame Masjid		"Sundoripara, Kusumhati, Dohar"، Dhaka
 2363427	9047409	Fazelpur Jamae Masjid		
+2363439	9059692	মোজাদ্দেদ আল ফেসানী জামে মসজিদ / সোনারগাঁও পাক দরবার শরীফ		Gazi Hossain Villa, Vill: Habibpur, P.O: Baranagar-1441, P.S: Sonargaon، Narayan
 2363524	9051426	Haziganj Shahi Masjid হাজীগঞ্জ শাহী মসজিদ		
 2363524	9058099	Daldar Jame Mosjid		
 2363525	9059640	Mograpara Kacha Bazar Jame Mosque মোগরাপাড়া কাঁচাবাজার জামে মসজিদ		
@@ -704,6 +789,7 @@
 2363838	9094349	রহিমপুর মধ্যপাড়া বাইতুল্লাহ জামে মসজিদ		
 2363889	9093065	বাজার জামে মসজিদ		Muradnagar-Homna Road، Muradnagar
 2363895	9047327	Fatulla Central Jame Masjid ফতুল্লা কেন্দ্রিয় জামে মসজিদ		
+2363927	9051234	Pathantuli Mosque		নারায়ণগঞ্জ
 2363929	9094882	নবীপুর বাজার জামে মসজিদ		Muradnagar - Companiganj Road، Nabipur
 2363930	9093376	Upazila Jame Masjid		Muradnagar
 2363959	9034784	"Munshi Bari Jame Masjid, Dhaka - Barisal High"		
@@ -716,6 +802,7 @@
 2364164	9096537	নগরপাড় কেন্দ্রীয় জামে মসজিদ		Nagarpar
 2364183	9051007	Baitul Falah Jame Mosque বায়তুল ফালাহ জামে মসজিদ		
 2364191	9094101	Munshi Hajji's Jame Masjid		Rahimpur3
+2364242	9049229	Sostapur Moddhyopara Jame Mosque		নারায়ণগঞ্জ
 2364283	9034477	"Char Kundolia Baitul Aman Jame Mosque, Dhaka - Barisal Highway, Mawa"		
 2364434	9091228	Dilalpur Central Jame Masjid		Dilalpur
 2364467	9061014	Sonargaon Police Station Jame Mosque		
@@ -723,6 +810,7 @@
 2364583	9087909	Baitus Salam Jame Masjid		Shunapur
 2364603	9061392	Sonargaon Upazila Jame Mosque		
 2364628	9061359	Sonargaon Upazila Central Eidgah		
+2364719	9037790	চরের গাও পূর্বপাড়া বায়তুল নূর জামে মসজিদ		1নং ওয়ার্ড বালুচর ইউনিয়ন সিরাজদিখান، Dhaka
 2364756	9058942	Puran Tipordi Jame Mosjid		Sonargaon
 2364762	9046872	Dapa Balurghat Jame Masjid		
 2364771	9051333	Chowdhery Bari Masjid চৌধুরী বাড়ী মসিজদ		
@@ -730,18 +818,26 @@
 2364804	9048788	Ramarbag Shahi Jame Mosque		
 2364836	9092829	মধ্যনগর দক্ষিণপাড়া জামে মসজিদ		Muradnagar-Ramchandrapur Road، মধ্যনগর
 2364906	9059758	Ichapara Baitul Aksa Jame Masjid		
+2364914	9049265	Jalkuri Taltola Central Jame Mosque		Block D, Word 9, Beside Jalkuri Dhakhil Madrasa, NCC، নারায়ণগঞ্জ
+2365000	9061671	আলহাজ্ব আবুল বাশার জামে মসজিদ ও মাদ্রাসা		41 Giribordi Mollik Para، Sonargaon
 2365015	9061163	Baitun Nur Jame Mosque		
+2365083	9047382	বায়তুল মামুর জামে মসজিদ		Dapa Idraqpur,Fatullah، নারায়ণগঞ্জ
 2365090	9058314	Mollikpara Jame Mosjid		
 2365110	9048977	Roujatus Salehin Madrasha		
+2365118	9058149	আলহাজ্ব আবুল বাশার জামে মসজিদ ও মাদ্রাসা		41 Giribordi Mollik Para، Sonargaon
 2365169	9051203	Bhuia Para Mosjid		
 2365253	9092758	মধ্যনগর কেন্দ্রীয় জামে মসজিদ		Muradnagar-Ramchandrapur Road، Muradnagar
 2365311	9013189	Majhirkanda Mosque		
+2365316	9013047	Bandura Al-Amin Yatimkhana Madrasa & Mosque Complex		Nawabganj
 2365337	9057745	Sonakhaki Jame Mosjid		
+2365390	9050928	গোদনাইল বাগপাড়া জামে মসজিদ		bakpara street، নারায়ণগঞ্জ
 2365410	9093864	শোলাপুকুরিয়া জামে মসজিদ		Maddonagar-Muchagora Road، Shulapokuriya
 2365471	9046357	Aligonj Jame Masjid		
 2365507	9057257	ইলিয়াসদী জামে মসজিদ		
 2365530	9045021	North Pangaon Baitul Mamur Jame Masjid		
 2365589	9092693	করিমপুর মহিউস সুন্নাহ মাদ্রাসা মসজিদ		Muradnagar-Ramchandrapur Road، Karim Pur
+2365661	9086420	ঘনিয়ারচর পশ্চিমপাড়া নুরে মদিনা শাহী জামে মসজিদ		Ghaniarchar, Homna.، Comilla
+2365695	9086545	রঘুনাথপুর বায়তুল মুজিব কেন্দ্রীয় জামেমসজিদ		রঘুনাথপুর দাঃসুঃনেছারিয়া ফাজিল মাদ্রাসা।، Satmora
 2365698	9062608	"Hariya Central Jame Masque, Mosqu"		
 2365703	9036932	"Kadampur Purbapara Jame Mosque, Kadompur Bridge, Dhaka - Khulna Hwy, Kalakandi"		
 2365811	9035397	"আল্ আকছা জামে মসজিদ, ভাওয়াভিটি পর্বপাড়া"		
@@ -750,6 +846,7 @@
 2365869	9035262	ভাওয়ার ভিটি বাসস্ট্যান্ড জামে মসজিদ		
 2365871	9036260	"Kalakandi East Ward Jame Masjid, Abdullahpur, Kalakandi"		
 2365880	9035261	"Vaowar Viti Bus Stand Jame Masjid, Dhaka - Mawa Hwy, keranihanj"		
+2365950	9050323	Jalkuri Poshchimpara Jame Mosque		Block A, Word 9, Jalkuri, NCC، নারায়ণগঞ্জ
 2365961	9051192	Dhonkonda Mosjid		Narayanganj
 2365992	9048841	Abu Bakar (R) Mosque আবু বকর (রাঃ) মসজিদ		
 2366015	9035958	Baitul Jannat Jame Masjid		
@@ -761,6 +858,8 @@
 2366170	9045659	Pagla Bazar Jame Mosjid		
 2366179	9094594	মোচাগড়া মিঞাবাড়ি মসজিদ		Muchagora
 2366214	9036130	বড়বাড়ি শাহী মসজিদ বড়বাড়ি শাহী মসজিদ		
+2366216	9049380	Young Society Jame Mosque.		Ward 09, Block B, Jalkuri YS Square, NCC، নারায়ণগঞ্জ
+2366249	9015558	সমসাবাদ জামে মসজিদ		পশ্চিম সমসাবাদ، নওয়াবগঞ্জ
 2366343	9043825	Ainta Ahle Hadith Jame Masjid		
 2366370	9045488	Baitul Afia Jame Masjid বায়তুল আফিয়া জামে মসজিদ		
 2366377	9092093	করিমপুর পশ্চিম পাড়া জামে মসজিদ		Karim Pur
@@ -769,23 +868,32 @@
 2366456	9038648	"Baghair Chowdhury Para Jame Mosjid, Dhaka - Mawa Hwy, Kalakandi"		
 2366527	9092148	নেয়ামতপুর দক্ষিণপাড়া জামে মসজিদ		Muradnagar-Ramchandrapur Road، নেয়ামতপুর
 2366552	9015645	Nawabganj Model Mosque		
+2366554	9014793	জালালচর পূর্ব পাড়া জামে মসজিদ		নবাবগঞ্জ উপজেলা
 2366635	9039098	"Baitul Noor Jame Masjid, Baghair, Dhaka - Mawa Hwy"		
 2366641	9092230	কাশিপুর কেন্দ্রীয় জামে মসজিদ		Muradnagar-Ramchandrapur Road، Kashipur
 2366647	9037580	South Town Jameh Masjid সাউথ টাউন জামে মসজিদ		
+2366781	9046830	West Delpara-Khalpar Jame Masjid		Delpara Road,Khalpar, Pagla Link Rd، নারায়ণগঞ্জ
+2366805	9047094	Qutub Shah Jame Masjid		Pagla Link Rd، নারায়ণগঞ্জ
 2366925	9048452	Bisho road jame mosjid		
 2366936	9041967	Beyara jame mosque		
+2366946	9047931	Sardar Bari Family Mosque		Delpara Sardar Bari Family Mosque، নারায়ণগঞ্জ
 2367012	9092179	নেয়ামতপুর মধ্যপাড়া জামে মসজিদ		Muradnagar-Ramchandrapur Road، নেয়ামতপুর
+2367087	9051548	ছোট মসজিদ,নয়াপাড়া,কদমতলি,নারায়ণগঞ্জ		Navanacity,Siddirgonj,narayangonj، নারায়ণগঞ্জ
 2367174	9044047	Doleshwar Purbo Para Ahle Hadis Masjid		
 2367194	9043972	Doleshwar Hanafia Jame Masjid		
 2367196	9051698	Koborstan Jame Masjid		
 2367243	9051835	Abadilla Pora Bari Jamy Mosque		
+2367248	9047639	আল-আরাফা জামে মসজিদ		ভূঁইয়া নগর، নারায়ণগঞ্জ
+2367281	9044002	দোলেশ্বর হানাফিয়া জামে মসজিদ		ঢাকা
 2367313	9051902	বাইতুন নূর জামে মসজিদ		
 2367345	9044758	Dhaka Match Jame Masjid		
 2367423	9051655	College Para Jame Masjid		Narayanganj
+2367437	9052402	বাইতুল হাসান জামে মসজিদ৷		সুমিলপাড়া,আদমজীনগর,সিদ্ধিরগঞ্জ,নারায়ণগঞ্জ৷، নারায়ণগঞ্জ
 2367481	9034652			
 2367490	9092067	নেয়ামতপুর বড় জামে মসজিদ		Muradnagar-Ramchandrapur Road، নেয়ামতপুর
 2367496	9044744	হাফেজ শরীফ জামে মসজিদ		
 2367556	9055766	Highway Mosque		
+2367607	9092043	পাচঁপুকুরিয়া বাজার কেন্দ্রীয় জামে মসজিদ		পাঁচপুকুরিয়া বাজার কেন্দ্রীয় জামে মসজিদ, পাচঁপুকুরিয়া বাজার,মুরাদনগর,কুমিল্লা।، 
 2367612	9051773	Adamjee Bus Stand Jame Masjid		
 2367787	9051655	Kadamtoli Uttarpara Jame Masjid		Narayanganj
 2367845	9041009	Tegharia Stand Jame Masjid		
@@ -796,6 +904,7 @@
 2368065	9042252	Mahmuda Khatun Jame Mosjid মাহমুদা খাতুন জামে মসজিদ		
 2368094	9043935	Shyampur Lal Mosjid		"Shyampur Lal Mosjid Road,"، Dhaka
 2368119	9041702	Madhya Para Jame Masjid		
+2368131	9051157	বাইতুল হাসান জামে মসজিদ,আদমজীনগর,সিদ্ধিরগঞ্জ,নারায়ণগঞ্জ৷		সুমিলপাড়া,আদমজীনগর,সিদ্ধিরগঞ্জ,নারায়ণগঞ্জ৷، নারায়ণগঞ্জ
 2368137	9041563	Tahad Bepari Jame Mosjid		
 2368149	9049904	Mizmizi Dokkhin Para Baitul Mamur Jame Mosjid		Prodhan Bari Road، Narayanganj
 2368197	9051954	Shiddhirganj Power Station Mosque		Narayanganj
@@ -805,6 +914,7 @@
 2368246	9042008	Ekuria Bazar Bokultola Jame Mosjid ইকুরিয়া বাজার বকুলতলা জামে মসজিদ		
 2368266	9006865			
 2368370	9041561	Baitul Noor Jame Masjid (Bepari House)		
+2368374	9049905	বায়তুল মামুর জামে মসজিদ		Dapa Idraqpur,Fatullah، নারায়ণগঞ্জ
 2368393	9041976	Ekuria Beparipara Jame Masjid		
 2368414	9091307	নোয়াগাঁও উত্তরপাড়া জামে মসজিদ		Muradnagar-Ramchandrapur Road، নোয়াগাঁও
 2368432	9042190	Abdul Majeed Bepari and Kamal Hussain Jame Masjid		
@@ -815,15 +925,20 @@
 2368572	9042381	"Masjid-e Madina, Mosque"		
 2368715	9040064	"Najirabag madrasha golli Mosque ,Shuvadda, Keraniganj"		
 2368734	9051856	পশ্চিম ওমরপুর মসজিদ		
+2368770	9032632	Goalkhali salma jame mosque		Keranigonj, Goalkhali, Dhaka، Barua
+2368782	9050636	Mizmizi Taltala Jame Masjid		Painadi Notun Rd، নারায়ণগঞ্জ
 2368807	9052074	পূর্ব ওমরপুর মসজিদ		
+2368810	9050947	Sumilpara Jame Mosque		নারায়ণগঞ্জ
 2368860	9042890	Postogola Cantonment Jame Masjid		১ম বুড়িগঙ্গা সেতু (পোস্তাগোলা সেতু)، Dhaka
 2368870	9047529	Umar Ibn Khattab Masjid		"Giridhara, Signboard"، Dhaka
 2368888	9043214	Baitul Azad Jam-E Mosque		ঢাকা-নারায়ণগঞ্জ লিংক রোড، Dhaka
+2368908	9045062	রসূলবাগ কেন্দ্রীয় জামে মসজিদ		১৯৪৮, রসূলবাগ, দনিয়া، ঢাকা
 2368918	9051817	Sordarpara Jame Masjid		
 2368920	9048093	ফাহদুল মুকাদ্দাস(প্রীয়ম কাচপুরী)জামে মসজিদ।		
 2368931	9051299	সিদ্ধিরগঞ্জ কবরস্থান মসজিদ		
 2368940	9040302	"Baitul Aziz Jame Masjid, Keraniganj"		
 2368943	9040062	"Kazibari Jame Mosjid, Mahtab Soap Factory Road, Keraniganj"		
+2369011	9050672	Baitus Salam Jame Masjid		Painadi Notun Moholla.، নারায়ণগঞ্জ
 2369045	9051822	Iqbal Group Jame Mosque		
 2369077	9048073	শান্তিধারা হকার্স মার্কেট জামে মসজিদ।		
 2369098	9053942	Sonali Bandar Jame Masjid সোনালী বন্দর জামে মসজিদ		
@@ -833,22 +948,29 @@
 2369183	9042521	ঢাকা কটন মিল জামে মসজিদ		Dhaka
 2369243	9042480	আত তাহজিব লিল বানাত		
 2369248	9052016	Ajibpur Mosque		
+2369298	9043327	Jurain Jame Masjid		ঢাকা
 2369298	9045203	স্মৃতিধারা কেন্দ্রীয় জামে মসজিদ		
 2369307	9047918	মসজিদ ই কোবা		
+2369315	9045029	Muktodhara Baitul Mamur Jame Masjid		Zia Sarani Rd، ঢাকা
 2369341	9039902	"Dewan Bari Jame Masjid, Keraniganj"		
 2369348	9042653	Choto Molla Bari Jame Mosjid		Haricharan Ray Road، Dhaka
+2369408	9044315	Muradpur Outer Circular Jame Mosque		ঢাকা
 2369432	9052000	Ati Central Jame Masjid		
 2369437	9047582	Anwara Khatun Jame Masjid		Hazi Badsha Miah Road، Dhaka
+2369472	9050690	Giasuddin Education Complex Jame Masjid		Giashuddin Islamic Model College Rd، নারায়ণগঞ্জ
 2369505	9043410	Chistia Mazar Mosque		Gendaria Notun Rasta، Dhaka
 2369622	9042983	Poschim Jurain Jame Mosque		West Jurain Koborosthan Road
 2369623	9042444			
 2369629	9042114	Gosaybare Mosque		Faridabad Lane، Dhaka
 2369640	9045877	Mujahid Nagar Ahsania Jame Masjid		"South Rayerbag, Mujahid Nagar, Habib Nagar, Kadamtoli"، Dhaka
 2369645	9042847	Jurain Grave Yard Mosque		Jurain kobor stan road
+2369647	9054196	Dewanbag Kazibari Jame Mosque		Madanpur, Bandar, Narayanganj, Dhaka, Bangladesh، বন্দর
 2369655	9034375	Upazilla Council Mosque		
 2369685	9051227	ভূমি পল্লী জামে মসজিদ		
 2369719	9042007	Motalebsha Majar		Alamgong Road، Dhaka
+2369719	9095969	পুষ্করিনীর পাড় সাহেব বাড়ি বায়তুল আকসা জামে মসজিদ		জামে মসজিদ، মুরাদনগর উপজেলা
 2369731	9042563	Bangladesh Bank Kormochari Nibas Jame Mosjid		Bank Colony Road، Dhaka
+2369734	9045972	বায়তুল ফালাহ জামে মসজিদ মুজাহিদনগর, রায়েরবাগ, ঢাকা ১৩৬২		ঢাকা
 2369735	9042703	Dhaka Necharia Jam-E Mosjid		Dhalka Nagar Lane، Dhaka
 2369758	9044758	আহলে হাদিস জামে		
 2369767	9044827	মসজিদ আল-আকসা		Al-aksa Mosjid Road، Dhaka
@@ -856,13 +978,16 @@
 2369797	9053283	Nayabari Jame Mosque		Dhaka- chittagong Highway.
 2369832	9042383	Baitun-noor Jame Mosjid		Glass Factory Road، Dhaka
 2369845	9043720	"Jalalabad Iron, Steel & Machinery Market Masjid, Steel & Machinery Market, Mura		
+2369872	9045232	Tikatuly Jame Masjid - টিকাটুলি জামে মসজিদ		39-40 Hatkhola Road,، ঢাকা
 2369875	9044987	Nurpur Central Jame Mosque		Central Road، Dhaka
 2369901	9037987	kalindi playground jame mosjid		Zinzira - Ramerkanda Road، dhaka
 2369904	9042570	গাউছিয়া মাইজভাণ্ডারী দায়রা শরিফ		Dhalka Nagor Lane
 2369910	9042553	Mazar		
 2369911	9035649	"AbuBakar (Razi) Keraniganj Shabguzari Markaz Mosque,South Brahmonkitta"		
+2369928	9039025	Charail Haji Bari Jame Masjid		Haji Bari, Charail، কেরানীগঞ্জ
 2369928	9058690	Joardi Pashchim Para Jame Masjid.		
 2369930	9051618	DnD Project Jame Mosque		
+2369938	9040720	kaliganj boro masjid ,keraniganj		Kaliganj Boro Majid,shuvadda,south keraniganj,dhaka,bangladesh، ঢাকা
 2369950	9044789	বায়তুস সালাম জামে মসজিদ		Baitus Salam Jame Masjid Road، Dhaka
 2369971	9042362	জামিআ হাকিমুল উম্মত		
 2369974	9042380	খানকাহ এমদাদিয়া আশরাফিয়া আখতারিয়া Khanqah Emdadiya Ashrafiya Akhtariya		"Dhalkanagar, Gendaria, Chapra Mosjidar Golli"، Dhaka
@@ -876,14 +1001,17 @@
 2370029	9044643	দক্ষিণ দনিয়া শাহী জামে মসজিদ		Shahi Masjid Road، Dhaka
 2370032	9059156	বাগবাড়ী মসজিদ		
 2370033	9036344	"দ্বীন মোহাম্মদ মসজিদ কমপ্লেক্স,পশ্চিম ব্রাহ্মণকিত্তা"		
+2370035	9038889	Khalpar Charail Jame Masjid		কেরানীগঞ্জ
 2370039	9044888	বায়তুল নূর জামে মসজিদ		Dhaka
 2370043	9042207	Dhalkanagar Golap Jame Masjid		Dhalkanagar Lane، Dhaka
 2370046	9039731	"Purbo Bondo Dakpara Jame Masjid, Keraniganj Highway Rd, Keraniganj"		
 2370061	9043375	Baitul Mamur Jame Mosque		dolaipar high school road، Dhaka
 2370071	9043617	"Mohammadia Jame Masjid, Dhaka - Mawa Hwy, Dhaka"		
+2370074	9040792	আঞ্জুমানে হাক্কানী মসজিদ আজানগাছি রঃ, ওলিগঞ্জ, কেরানিগঞ্জ, ঢাকা।		চর ওলিগঞ্জ, কালীগঞ্জ, কেরানিগঞ্জ, ঢাকা।، ঢাকা
 2370088	9043160	Baitul Noor Jame Masjid		juktibadi road، Dhaka
 2370090	9042855	Panzegana Masjid		
 2370095	9042104	Mazar		
+2370097	9044071	সরাই মসজিদ		সরাই জামে মসজিদ، ঢাকা
 2370109	9042622	Madrasha		
 2370115	9042280	Boroitola Mazar Jame Moshjid		Dhaka
 2370119	9038628			
@@ -899,17 +1027,23 @@
 2370219	9044328	Dania Jame Masjid		Dania Bazar Road، Dhaka
 2370222	9042544	Mosjidul Hossain		Satish Sarker Road، Dhaka
 2370258	9037799			
+2370261	9044164	Dania Boro Jame Masjid		ঢাকা
 2370269	9042084	Baba shoyod Road		Rajani Chowdhury Road، Dhaka
+2370271	9042346	Masjid-e-Baitul Chhalaam		৪৯, ১ দীন নাথ সেন রোড، ঢাকা
 2370280	9043570	"Baitush Sharaf Jame Masjid, Jatrabari Madrasa Rd, Dhaka"		
 2370287	9040009	ambagicha jame mosjid		Kaligong Bazar Road، dhaka
 2370298	9042075	সরাফতগঞ্জ ফ্রি ফোরকানিয়া মাদ্রাসা		Rajani Chowdhury Road، Dhaka
+2370323	9041349	Shyambazar Kacha Market Mosque		Ahsanullah Rd، ঢাকা
 2370331	9037043	Nekrajbag playground Mosjid		
 2370339	9037333	Muslimabad Jame Masjid		
 2370358	9043489	Darul Quran jame Mosjid		
 2370371	9039849	"Hazrat Shah Sufi Abdul Naeem Chishti (RA), Shrine, Babubazar Bridge, Keraniganj		
 2370374	9038977	chatgaun jame mosjid		Zinzira - Ramerkanda Road، dhaka
 2370375	9051905	কাঁচপুর সেনপাড়া জামে মসজিদ		Kanchpur Circular Rd
+2370379	9038696	নজরগঞ্জ জামে মসজিদ		কেরানীগঞ্জ
 2370399	9039590	model jame mosjid		
+2370410	9040242	আগানগর ছোট মসজিদ, কেরানীগন্জ, ঢাকা।		কেরানীগঞ্জ
+2370429	9038783	Zinzira Najargonj Mosque		Keranijong Model، ঢাকা
 2370429	9042344	Gandaria Jame Mosque		Rajani Chowhury Road، Dhaka
 2370448	9036890	East Brahmonkitta Jame Masjid		
 2370449	9063311	Baradi Jame Mosjid		
@@ -919,10 +1053,15 @@
 2370487	9043249	"Abu Hazi Jame Masjid, Mir Hajir Bag Rd, Dhaka"		
 2370490	9039751	"Islamabad ImamBari Jame Mosjid, Keraniganj, Dhaka"		
 2370498	9044168	Rasulpur Shahi Masjid		Dhaka
+2370522	9041523	বাইতুল মামুর জামে মসজিদ, রুপচান লেন, বাংলাবাজার, ঢাকা ১১০০		ঢাকা
+2370529	9045335	Gobindapur Jame Masjid		Gobindopur، ঢাকা
 2370590	9039992	"Aganagar Boro Jame Masjid, PC42+928, Keraniganj"		aganogor، dhaka
+2370591	9041847	Masjid E Mufti E Azam		ঢাকা
 2370591	9042194	Shahedia Jame Masjid		Distilary Road، "Gandaria, Dhaka"
 2370592	9052294	Kachpur Jame Masjid		
+2370603	9039516	Zinzira Boro Masjid		Hokka Potti، ঢাকা
 2370606	9041462			
+2370612	9044415	Bishwa Road Jame Masjid.		ঢাকা
 2370618	9041555	Singtola Mosque		
 2370622	9043683	"Wapda Colony Central Jame Mosjid, South Jatrabari, Dhaka"		
 2370649	9042505			Distilari Road، Dhaka
@@ -930,14 +1069,22 @@
 2370653	9042131	Riyazul Janna Jame Mosque		Distilary road، Dhaka
 2370675	9039200	guljarbag jame mosjid		dhaka
 2370685	9038739	rosulpur jame mosjid		
+2370697	9046167	মাতুয়াইল কেরানীয়াড়া পুরাতন জামে মসজিদ		27/18, keranipara puraton jame mosjid road، ঢাকা
 2370699	9038855	Rosulpur Paka Mosjid		
 2370701	9043498	"BGB Market Jame Masjid, BGB Bazar-Jatrabari, Dhaka"		
+2370722	9041862	বায়তুল ফালাহ জামে মসজিদ		ঢাকা
+2370727	9039906	আগানগর কাঠপট্টি জামে মসজিদ		আগানগর কাঠপট্টি জামে মসজিদ।، ঢাকা
 2370729	9042121	West Gandaria Mosque		Distilary Road، Dhaka
+2370735	9066519	পাইকপাড়া জামে মসজিদ		সোনারগাঁও উপজেলা
 2370749	9040026			
 2370751	9039489	zinzira pam mosjid		
 2370758	9042414	Namapara Mosjid		Distilary road، Dhaka
+2370767	9041697	Shah Saheb Bari Jame Masjid		Shah Saheb BarI Jame Masjid, 57 Municipal Rd، ঢাকা
+2370788	9045509	Baitul Mamur Jame Mosque		West Matuail, Swapan Mirdha Road، ঢাকা
 2370819	9042074	Habibiya Jame Masjid		Distilary Road، Dhaka
+2370821	9041953	কেন্দ্রীয় জামে মসজিদ,জগন্নাথ বিশ্ববিদ্যালয়		ঢাকা
 2370825	9042084	"Habibiya Jame Mosjid, Distilary Road, Dhaka"		
+2370838	9040520	আহসান মঞ্জিল সংলগ্ন মসজিদ		ঢাকা
 2370840	9037191	বায়তুল হোসেন জামে মসজিদ		
 2370852	9037517	Baitunnur Jame Masjid		
 2370860	9037962	Baitul Rahman Mosque		
@@ -956,6 +1103,7 @@
 2370960	9043515	"Baitus Salah Suruj Mia Jame Mosque, Dhaka - Mawa Hwy, Dhaka"		
 2370964	9043416	"Jatrabari Chowrasta Mosque, Dhaka - Mawa Hwy, Jatrabari Rd, Dhaka"		
 2370965	9038012	Nizambagh Jame Mosque		
+2370974	9042815	Baitun Nur Masjid Jatrabari		ঢাকা
 2370975	9038733	Baitus Salam Jame Mosque		
 2370976	9040269	"Daroga Aminuddin Jame Masjid, Babubazar Bridge, Dhaka"		
 2370981	9037768	আব্বাস জামে মসজিদ		
@@ -969,14 +1117,16 @@
 2371056	9041630	Panch Bhai Ghat Lane Jame Masjid		
 2371060	9038363	Karimabad Jame Masjid		
 2371062	9043358	"Masjid-E-Munir Mosque, Shahid Faroque Rd, Dhaka"		
-2371067	9040476			
+2371067	9040476	বায়তুল আমান জামে মসজিদ		
 2371073	9036500			
+2371075	9042143	Dhonu Bepari Holud Jame Mosque		Sharat Gupta Rd، ঢাকা
 2371082	9036361	হুজুরপাড়া মসজিদ		
 2371083	9044670			
 2371090	9038232	এসি মসজিদ		
 2371090	9038536	বায়তুল হালিম জামে মসজিদ		
 2371090	9042378			Doyagonj Road، Dhaka
 2371090	9045252	Mollah Bari Masjid		Mridhabari-Shonirakhra Road، Dhaka
+2371090	9046051	Junglebari Central Jame Masjid		Junglebari، ঢাকা
 2371092	9037224	Ahasan Bag Jame Masjid		
 2371092	9042805	"Baitul Falah jame Masjid, Jatrabari Gulistan Flyover, Dhaka"		
 2371103	9043058	"Baitur Rahmat Jame Masjid, North Jatrabari, Dhaka - Sylhet Hwy, Dhaka"		
@@ -984,8 +1134,11 @@
 2371105	9041825	"Binat Bibi Masjid, Narinda Rd, Dhaka"		
 2371106	9045034	Kazir Gaon Central Jame Masjid		
 2371110	9041815	বিনত বিবি মসজিদ		Narinda Road
+2371119	9040614	Rukan Uddin Jame Masjid, Bangshal		Kazi Alauddin Road, Bangshal، ঢাকা
 2371130	9037941	জাহান মসজিদ		
+2371137	9043824	Salafi Jame Masjid		Road No 3، ঢাকা
 2371143	9038407	সুরুজবাগ জামে মসজিদ		
+2371144	9042941	ওয়াসা রোড জামে মসজিদ উত্তর পশ্চিম যাত্রাবাড়ী, ঢাকা।		13/D-1 North-West Jatrabari, Wosha Road,، ঢাকা
 2371150	9041340	Koltabazar Boro Masjid		
 2371155	9036324	Huzorpara Jame Mosque		
 2371156	9040386	"Babu Bazar Jame Masjid, Islampur Rd, Dhaka"		
@@ -993,6 +1146,9 @@
 2371172	9041774	"Chini Thikra Jame Masjid ~ South Moushundi, Dakkhin Moushundi Rd, Dhaka"		
 2371175	9039468	Sowari Ghat Jame Masjid		
 2371179	9038340	নূর-মদিনা জামে মসজিদ		
+2371203	9040682	Zindabahar Jame Masjid		ঢাকা
+2371206	9041489	বিনত বিবির মসজিদ		Narinda، ঢাকা
+2371219	9041216	Karkun Bari Masjid		10 No Karkun Bari Ln، ঢাকা
 2371238	9036487	বায়তুল আমান জামে মসজিদ		
 2371238	9043205	Madina Jaame Masjid		
 2371241	9039658	Baitullah Mosleuddin Jame Masjid		
@@ -1009,13 +1165,16 @@
 2371330	9037930	রহমতবাগ মসজিদ		
 2371330	9042886	Abrar Jame Masjid		
 2371347	9043106	Mohammadia Jaame Masjid		
+2371350	9050510	Sandira Balurghat Jame Mosque		Balughat, রানীমহল- সান্দিরা বালুর ঘাট রোড، ঢাকা
 2371352	9040998	"Chinir Dana jame masjid, 26,27 k.p ghosh street, Dhaka"		
 2371356	9040619	"Zindabahar Jaame Masjid, Nowab Yousuf Road, Dhaka"		
-2371358	9042322			
+2371358	9042322	স্বামীবাগ পুরাতন জামে মসজিদ		
 2371359	9042074	মশুরীখোলা দরবার শরীফ		
+2371367	9039814	Imamganj Shahi Jame Masjid		35 Isshar Chandra Shil Bahadur Street، ঢাকা
 2371369	9042072	মশুরীখোলা শাহ সাহেব বাড়ী মসজিদ		
 2371373	9041370	"Dholaikhal Jame Masjid, Dholaikhal, Dhaka"		
 2371375	9042582	"Koratitola Jame masjid, Dhaka - Sylhet Hwy, Dhaka"		
+2371377	9038769	ইসলামবাগ এসি মসজিদ		Islambagh, Chawkbazar, Dhaka، ঢাকা
 2371379	9041364	Dholaikhal Jame Masjid		ধোলাইখাল সড়ক، Dhaka
 2371387	9041151	"Ray Saheb Bazar Boro Masjid, Nawabpur Rd, Dhaka"		
 2371390	9037833	আল মক্কা মসজিদ		
@@ -1024,9 +1183,13 @@
 2371405	9040696	"Basabari Lane Jame Masjid, Tanti, Nawab Eusuf Rd, Dhaka"		
 2371411	9036444	Jamia-tul-Abra Mosque		
 2371426	9041678	Shaheed Jame Masjid ~ Narinda		
+2371430	9056030	সিংরাব বাইতুল ইবাদ জামে মসজিদ, সাদিপুর সোনারাগাঁ		Singrabo, Sadipur, Sonargaon, Narayanganj.، নারায়ণগঞ্জ
 2371434	9051849	Noab Spinning Mills Ltd. Jame Mosque		
 2371439	9040526	"Begum Shahzadi Masjid, Bagdasa Lane, Dhaka"		
+2371439	9048257	রিয়াজুল জান্নাত জামে মসজিদ		5/3, Bamoil West Para, Bank Colony, Sarulia, Dhaka، ঢাকা
 2371447	9038239	Jannatul Mawa Jame Masjid		
+2371451	9037571	Baitul Iqram Jame Masjid boro mosjid		Baragram-Battery Ghat Rd، ঢাকা
+2371453	9043646	দারুল ইসলাম জামে মসজিদ এন্ড মাদ্রাসা		Darul Islam Jame Masjid & Madrasha، ঢাকা
 2371455	9038094	Noor-E Modina Jame moshjid		
 2371463	9040949	"Haji Moinuddin Jama Mashjid, Dholaikhal Rd, Dhaka"		
 2371469	9040676	"Nayabazar Jame Masjid, Kazi Alauddin Road, Dhaka"		
@@ -1035,6 +1198,7 @@
 2371505	9036924	Chan Sardar Jame Mosjid		
 2371516	9036456	বায়তুল মামুর জামে মসজিদ		
 2371530	9035376	Puratan Bharalia Baitun Nur Jame Masjid		
+2371550	9040868	পুরানা মোঘলটুলি মালিটোলা আহলে হাদিস জামে মসজিদ		34 no malitola rood dhaka، ঢাকা
 2371554	9042535	Swamibag Moshjid		
 2371557	9036188	আল-ইমাম মসজিদ		
 2371561	9040167	Tara Mosjid		
@@ -1045,7 +1209,12 @@
 2371588	9036323	দারুস সালাম মসজিদ		
 2371593	9036771	নবী নগর জামে মসজিদ		
 2371598	9039569	চকবাজার শাহী মসজিদ		
+2371601	9043233	ধলপুর, নারিকেল বাগান জামে মসজিদ_		ধলপুর، ঢাকা
+2371602	9041689	Wari Nur Mosque		Nur Mosjid ,wri، ঢাকা
 2371604	9040512	Kassabtuly Mosque		Kosaituli Lane
+2371606	9038325	Madani Jaame Masjid		আর অন ডি রোড، ঢাকা
+2371610	9041799	Noor Masjid		Wari, Dhaka-1203، ঢাকা
+2371613	9044680	বায়তুল মামুর কেন্দ্রীয় জামে মসজিদ		ঢাকা
 2371630	9037312	Borogram Shahi Jame Mosque		
 2371641	9042127			
 2371654	9039430	চুড়িহাট্টা জামে মসজিদ		
@@ -1054,15 +1223,21 @@
 2371679	9042008	"Baitul Aman Jame Masjid - Wari, Salauddin Bhaban , Dhaka - Chittagong Highway, 		
 2371680	9040343			
 2371682	9039984	Golam Mostafa Lane Jame Mosque		
+2371684	9040706	Bangshal Boro Jame Masjid- বংশাল বড় জামে মাসজিদ		27 no Bangshal Raod، ঢাকা
+2371701	9040943	Purana Mogholtuli Malitola Ahle Hadeeth Jame Mosque		Purana Mogholtuli Malitola Ahle Hadis Jame Mosjid، ঢাকা
 2371720	9039858	Begum Bazar Shahi Masjid		
 2371726	9043080	Kazir Dargaah Jaame Masjid		
 2371727	9037229	মসজিদ আল ঈমান		
 2371730	9037005	জান্নাতবাগ জামে মসজিদ		
 2371733	9042210	"Nur E Shefa Jame Masjid, K.M. Das Lane Hatkhola Rd, Dhaka"		
 2371735	9036441	বায়তুল ইসলাম জামে মসজিদ		
+2371735	9040596	Peyalawala Masjid, Bangshal Road		ঢাকা
 2371748	9037006	Nuria Jame Mosque		
+2371756	9040401	মকিম বাজার জামে মসজিদ		Masjid Market, 147 Bangshal Rd، ঢাকা
 2371765	9042432	Baitul Khayer Jame Moshjid		K.M. Das Lane، Dhaka
 2371766	9036814	Baitul Aman Jame Mosjid		
+2371767	9039946	কে এম আজম লেন জামে মসজিদ		KM Azam Ln، ঢাকা
+2371769	9032329	সেহাবীয়া দরবার শরীফ মসজিদ ও মাদ্রাসা কমপ্লেক্স		চন্ডিপুর,তারানগর, কেরানীগঞ্জ، ঢাকা
 2371769	9038944	Lalbagh Shahi Masjid		
 2371772	9040067	Satrowza Khaze Nehal Jame Mosque		
 2371791	9038065	Baitul Aman Jame Masjid		
@@ -1085,6 +1260,7 @@
 2371927	9038408	Hazi Tajmohol jame mosjid		
 2371933	9041629	যুগিনগর জামে মসজিদ		Juginagar Rd
 2371937	9037076	বায়তুল মেহরান জামে মসজিদ		
+2371937	9079701	Hajji Muksed Ali jame Mosque		Dulalpur Road، হোমনা উপজেলা
 2371938	9034931	Eidgah		
 2371940	9039098	Talgach Mosjid		
 2371947	9042054	Tikatuli Mosque and Madrasa( Arabic Educational Institute)		Hatkhola road، Dhaka
@@ -1100,12 +1276,14 @@
 2372010	9040550	Chan Kha Jame Masque		
 2372015	9036920	Al Madina Jama Mosjid		
 2372017	9039815	Nazimuddin Shahi Masjid		
-2372023	9040091			
+2372023	9040091	Chan Mosque		
 2372025	9042595	বিসমিল্লাহ জামে মসজিদ		Dhaka
 2372029	9039837	Najimuddin Road		
+2372032	9041651	Wari Jame Masjid - ওয়ারী জামে মসজিদ		32/A, Rankin Street، ঢাকা
 2372035	9098686	Bangora Shahi Eidgah		
 2372037	9037127	Baital Jannat Jame Mosjid		
 2372039	9049144	Staff Quater Jame Mosque		"Dhaka - Demra Hwy, Dhaka"
+2372042	9040806	Alu Bazar Boro Masjid		সড়ক، ঢাকা
 2372046	9039689	বাগানবাড়ী মসজিদ		
 2372052	9043196	Baitur Rahmat Jame Masjid		
 2372053	9040260			
@@ -1115,6 +1293,7 @@
 2372074	9043086	Baitul Mojid Jame Masjid		
 2372078	9038929	Lalbagh Chhatawala Masjid		Dhakeswari Road، Dhaka
 2372084	9048329			
+2372085	9041249	BCC Road Jame Masjid		4 BCC Rd، ঢাকা
 2372088	9038419	খান মোহাম্মদ মৃধা মসজিদ		
 2372090	9039181			
 2372093	9040593	Siddik Bazar Masjid		
@@ -1158,8 +1337,11 @@
 2372269	9042933	মানিকনগর জামে মসজিদ		Maniknagar Road
 2372282	9043148	Manik Nagar Pukurpar Jame Masjid		"Maniknagar Road,Dhaka"
 2372285	9040544	Central Vetenary Hospital Jame Mosque		
+2372289	9038889	Azad Staff Quarter Mosque, BUET		Azad Staff Quarter Dhakeshwari Rd، ঢাকা
 2372292	9039303			Dhaka
 2372295	9042261	Bangladesh Bank Colony Masjid		
+2372299	9037737	Baitussalam Mosque		রোড، ঢাকা
+2372316	9038206	আজিমপুর ছাপড়া মসজিদ, আজিমপুর, ঢাকা		Azimpur,Dhaka، ঢাকা
 2372323	9040148	"Nobab Katara (Nimtoli) Chata Masjid, Nimtoli Mosque, Nazimuddin Rd, Dhaka"		
 2372327	9040759	"Syed FulShah Bogdadi (Ra:) Jame Masjid ~ Gulistan, A H M Kamruzzaman Sharani, D		
 2372329	9041243	Gulisthan Central Bus Terminal Mosjid		S. Kamruzzaman Sharani
@@ -1174,6 +1356,7 @@
 2372359	9040316	"Anando Bazar Jame Masjid, A H M Kamruzzaman Sharani, Dhaka"		
 2372374	9036536	Shahi Jame mosjid		
 2372378	9037663	Telipara Jame Mashjid		Nababganj Road
+2372387	9038913	Hazibeg Jame Masjid		22 Dhakeshwari Rd، ঢাকা
 2372388	9037946	Boro Vat Mosjid		
 2372388	9044108	বাইতুল মোজাম্মেল জামে মসজিদ		
 2372397	9039218	বুয়েট কেন্দ্রীয় জামে‌ মসজিদ		
@@ -1191,6 +1374,7 @@
 2372492	9038272	Boro Dayera Sharif		
 2372510	9043188	Maniknagar Graveyard Mosque		
 2372511	9038201	"Azimpur Saha Saheba Bari ,Khanka Sharif"		
+2372512	9037431	তেলিপাড়া জামে মসজিদ		নবাবগঞ্জ রোড,লালবাগ، ঢাকা
 2372512	9059661	Nanabo Jame Mosque		
 2372516	9041029	গোলাপ শাহ মসজিদ		
 2372517	9032396			
@@ -1201,13 +1385,16 @@
 2372555	9042395	"কেন্দ্রীয় দরবার শরীফ, বাবে মদিনা, দেওয়ানবাগ শরীফ"		দক্ষিণ কমলাপুর، ঢাকা
 2372558	9031835	Kuwaiti Mosque		
 2372577	9099133	Madrasha Mosque		
+2372590	9041840	দিলখুশা জামে মসজিদ		Dilkuha، ঢাকা
 2372593	9043372	Madina Munawara Mosque		
 2372595	9039074	Sher-e-Bangla Hall Mosque		
 2372627	9037177	Saha Mastan Jame Moshjid		
+2372634	9043993	Baitul Jannat Jame Mosjid : বাইতুল জান্নাত জামে মসজিদ। দক্ষিণ মান্ডা,মুগদা,ঢাকা-		ঢাকা
 2372640	9038662	Azimpur road side Palashi Jame Masque		
 2372654	9032381			
 2372671	9038594	Baitul Karim Jame Mosque		
 2372675	9043010	Modinabag mosjid		
+2372679	9040076	The Great Musa Khan Mosque		Curzon Hall، ঢাকা
 2372679	9043333	Chand-Khan Baitul Haq Mosque		
 2372681	9048014	পাইটি কেন্দ্রীয় ঈদগাহ		পাইটি রোড، ডেমরা
 2372694	9041552	Dilkusha Masjid		
@@ -1218,6 +1405,7 @@
 2372737	9039516	Baitus Salam Jame Masjid | BUET		
 2372750	9037182	Kulal Mohal Mashjid		
 2372757	9042599	Kamalapur ICD Masjid		
+2372794	9041218	Baitul Mukarram National Mosque (South Gate)		ঢাকা
 2372805	9048017	পাইটি কেন্দ্রীয় জামে মসজিদ		molla bari road، Paity
 2372806	9040524	Sochibaloy Choto Jame Masjid		
 2372834	9035835	Darus Salam Masjid		
@@ -1226,10 +1414,12 @@
 2372893	9040077	Bangladesh Shishu Academy Masjid		
 2372900	9041050			
 2372901	9042437	Kamalapur Boro Masjid		
+2372918	9036973	Borhanpur Jame Masjid		167 Hazaribagh Rd، ঢাকা
 2372925	9042060	Arambagh Jame Mosque		
 2372928	9037960	E-Ali Mosque		"Newpaltan Line, Azimpur, Dhaka"
 2372930	9040032	Hazrat Hazi Khaja Shahbaz Khan Mosque		
 2372932	9043084	Mugda Central Jame Mosque (Boro Mosjid)		
+2372932	9051209	বিসিক জামদানী শিল্প নগরী জামে মসজিদ		BICIC JAMDANI، রুপগঞ্জ
 2372933	9036481	Molla Bari Sobhania Shahi Jame Mosque		
 2372948	9033673	Ati Pachdona Jame Masjid		
 2372949	9041262	বায়তুল মোকাররম জাতীয় মসজিদ		Baitul Mukarram National Mosque Area، Dhaka
@@ -1239,32 +1429,40 @@
 2372975	9040292	হযরত শাহ খাজা শরফুদ্দিন চিশতী (রহ.) মাজার		Dhaka
 2372976	9038826	South Nilkhet Staff Quarter Jame Masjid		
 2372992	9039071	Salimullah Hall Mosque		
+2372992	9041851	Jheelpar NSC Jame Masjid -Development committee		PCH9+PFJ, Culvert Road, ঢাকা، ঢাকা
 2372999	9040397	জাতীয় ঈদগাহ		Dhaka
 2373000	9039816	Bachelor Staff Quarter Masjid		
 2373002	9036888	Hazrat Bahadur Shah		
 2373003	9033350	AtiBazar Madrasa & Mosjid		
 2373004	9042024	Notre Dame College Masjid		
 2373004	9042924	Mugda Baitul Miraj Jame Mosque		
+2373005	9043878	Manda Chata Masjid		ঢাকা
 2373015	9032624	Sharkar Bari Jame Mosjid		
 2373016	9036836	Hazaribag Bottol Shah Mosjid		
+2373016	9041504	চুড়িহাট্টা শাহী মসজিদ, ঢাকা।		চুড়িহাট্টা, ঢাকা।، ঢাকা
 2373022	9033478			
+2373036	9049788	আল মদিনা মসজিদ ও মাদ্রাসা		Choto Paiti, Demra، ঢাকা
 2373048	9036224	Voiya State Jame Mosjid		
 2373060	9033047	Joynagar Eidgah Jame Mosque		
-2373061	9039221			
+2373061	9039221	Isha Khan Mosque		
 2373066	9035842	Jhau Chor Bazar Boro Moshjid		
 2373074	9036670	Kalonagur Jame Mosque		
 2373075	9031391			
+2373084	9040183	মসজিদ-আল্লাহর কাছে আসার একমাত্র জায়গা		Dhaka, Bangladesh، ঢাকা
 2373097	9036821	Hazaribag Boro Mosjid		
 2373100	9048889	মীর পাড়া জামে মসজিদ		
 2373104	9036324	Dayra Sharif		
 2373105	9049135	ঈদগাহ শাহী জামে মসজিদ		
+2373108	9080285	সাফলেজী উত্তর পাড়া জামে মসজিদ		saflzi، Algir Char
 2373113	9032496			
+2373118	9041178	মাঝি বাড়ি জামে মসজিদ		Burichang - Brahmanpara Road، ঢাকা
 2373120	9038309	Azimpur Party House Mosque		"Azimpur Colony, Dhaka"
 2373126	9042586	রেলওয়ে কেন্দ্রীয় জামে মসজিদ		
 2373150	9038859	"Shaheed Sergeant Zahurul Haq Hall Mosque, Zahir Raihan Rd, Dhaka"		
 2373151	9035874	Al Baytun Nure Hadi Jhame Moshjid		
 2373154	9040507	পূর্ত ভবন মসজিদ		
 2373159	9033996	Tebargram Mosque		
+2373159	9041074	Paltan Jame Masjid		Masjid Market Complex، ঢাকা
 2373172	9031971	Boro Monohoria Baitul Aman Jame Mosque		
 2373174	9031339			
 2373183	9038843	Baitus Salam Jame Masjid		
@@ -1274,11 +1472,15 @@
 2373197	9042521	হযরত শেখ ফরিদ (রহঃ) আস্তানা ও মসজিদ		
 2373199	9036992	Leather Technology Moshid		
 2373202	9047711	আমুলিয়া মডেল টাউন মসজিদ		
+2373205	9041416	Baitus Salah Jame Masjid		Baitus Salah Masjid Rd، ঢাকা
 2373214	9037667			
 2373218	9042526	Sheikh Foridiya Jame Masjid		
 2373232	9036266	Samsulhuda Jame Mosque		
+2373232	9043470	Baitul Wadud Jame Mosque		Wasa Rd، ঢাকা
 2373233	9038997	"North Fuller Road Masjid, Fuller Road, Dhaka"		
+2373235	9038268	New Market Mosque		New Market، ঢাকা
 2373243	9036628	Ambia Mosque		
+2373244	9043180	North Mugda Jheelpar Jame Masjid		ঢাকা
 2373254	9042609	Kamlapur Railway Station Waqtiah Masjid		
 2373255	9041699	Fakirapul Jame Masjid		
 2373269	9036455	Madrasa-E-Umor		
@@ -1294,19 +1496,23 @@
 2373362	9035631	Baitul Mamur Jame Mosjid		
 2373369	9038599	Zilani Market Mosque		
 2373370	9035933	Al Jamia Ajizia		
+2373379	9038212	মদিনা জামে মসজিদ		1205 New Market Backside Road، ঢাকা
 2373380	9040179	কোর্ট মসজিদ		
 2373383	9032273	Khan Bari Jame Mosque		
 2373428	9036509	Gozmohol Choto mosjid		
 2373429	9036504	Gojmohal Choto Masjid		
 2373430	9036507	Choto Mosjid Mosque		
+2373435	9043685	মদিনাবাগ কেন্দ্রীয় শাহী জামে মসজিদ		North-East Mugdapara, Madinabag,، ঢাকা
 2373437	9040869	CGA Masjid		
 2373460	9039482	ঢাকা বিশ্ববিদ্যালয় কেন্দ্রীয় মসজিদ		
 2373467	9038876	হল মসজিদ		
 2373478	9036737	Bangladesh Tannery Mosque		
+2373480	9065015	কান্দাইল পূর্ব পাড়া আহলে হাদিস জামে মসজিদ		Kandail، Madhabdi
 2373483	9038126	ঢাকা কলেজ মসজিদ		Dhaka College campus، Dhaka city
 2373487	9036182	Alamin		
 2373488	9041820	T & T colony jame mosjid		
 2373499	9038764	"ICMAB Masjid, Katabon Rd, Dhaka"		
+2373526	9060512	Mahajampur Ahmad Shah Mosque		Mahajampur Bazar, Jampur Union, Sonargaon, Narayanganj، সোনারগাঁও
 2373531	9036331	Sikaritola Jomser Ali Jame Mosque & Madrasa		
 2373535	9038473	"Dhanmondi Hawkers Market Masjid, Hawkers Market, Elephant Rd, Dhaka"		
 2373546	9038551	Aeroplane Mosque		Shahid Janani Jahanara Imam Sarani، Dhaka
@@ -1323,13 +1529,16 @@
 2373620	9042319	Hajrat Pir Jangi Shah Mazar Mosque		
 2373621	9042343	Motijheel Colony Jame Masjid		
 2373634	9031826	Choto vawal jame mosque		
+2373635	9038902	মসজিদে মুনওঅর		Elephant Road, Dhaka-1205، ঢাকা
 2373636	9039578	Thana Mosque		
 2373637	9043332	Kadamtala Masjid & Madrasah		Kadamtala School Road
 2373638	9037999			NAEM Road، Dhaka City
 2373639	9039000	Hall Mosque		
+2373646	9036811	শেকৃবি কেন্দ্রীয় জামে মসজিদ		Sherebangla Nagar، ঢাকা
 2373649	9036500	Royal Tannery Mosque		
 2373650	9039939	Shishu Park Mosque		
 2373660	9036520	Tannerybuge Jame Mosque		
+2373666	9051376	Kazi Para Baitun Nur Jame Masjid		রূপগঞ্জ উপজেলা
 2373688	9038223	TT College Mosque		Dhaka
 2373696	9039268	KJ Hall Masjid		
 2373699	9040366	কাকরাইল মসজিদ		
@@ -1358,6 +1567,7 @@
 2373794	9039262	Hall Mosque		
 2373799	9036797	Tiw Mazar Mosque		Teenmajar road
 2373807	9037084	Colony Mosque		
+2373813	9092866	কুড়াখাল কেন্দ্রীয় জামে মসজিদ		Kurakhal High School Rd، Uttar Kalaujan
 2373819	9037733	"Shimanto square Jame Mosque Roof top, Shimanto Square, Dhanmondi, Dhaka"		
 2373822	9036308	Baitul Falah Jame Masjid		
 2373824	9043703	আবু জর গিফারি মসজিদ		
@@ -1366,9 +1576,12 @@
 2373844	9036128	Berci Bath Baythow Jame Mosjid		
 2373849	9038650			
 2373856	9037448	Baitun Nur Mosjid		
+2373857	9041409	Masjid As Siddique Complex, Shantinagar		38, As Siddique (RA) Complex, 6 Masjid St، ঢাকা
 2373858	9036570	Sowatowgor Shahi Mosque		
 2373866	9038377	Baitul Mamur Jame Mosque		
+2373867	9042155	South Shahjahanpur Jame Masjid		ঢাকা
 2373874	9039100	Katabon Mor		Shahbagh Rd، Dhaka city
+2373875	9039246	বাংলাদেশ মসজিদ মিশন, কাটাবন		ঢাকা
 2373884	9037149	B Type Mosque		
 2373886	9039419	"P.G. Hospital Mosque, Shahbagh Rd, Dhaka"		
 2373892	9040578	Circuit House Jame Mosque		
@@ -1378,6 +1591,8 @@
 2373920	9039656	"BIRDEM Mosque, Main Building"		
 2373921	9036753	Tennary Mor Shahi Masjid		
 2373921	9038608	"Gulbag Jame Masjid, New Elephant Rd, Dhaka"		
+2373922	9040915	সার্কিট হাউস মসজিদ কাকরাইল, ঢাকা		ঢাকা
+2373935	9036609	Shahi Masjid, Tannery Mor, Zigatala		ঢাকা
 2373946	9043265	মসজিদুল আকসা		
 2373947	9039811			
 2373949	9042542	Shahjahanpur Thana Mosque		
@@ -1398,6 +1613,7 @@
 2374050	9042310	রেলওয়ে কলোনি কেন্দ্রীয় জামে মসজিদ		
 2374055	9036542	Masjide Baitul Mamur		
 2374058	9037282	Baitus-salam Zome Mosque		
+2374059	9041339	Rajarbag Sunnah Masjid Dhaka		5, Outer circular road rajarbag Dhaka Bangladesh.، ঢাকা
 2374072	9037272	Baitus Salam Mosque		
 2374075	9042761	Darbar-E-Chisti us Saberi		"Sobujbag Thana Road, Dhaka"
 2374077	9036386	Tara Mosque		
@@ -1411,6 +1627,7 @@
 2374139	9039204	Power House Staff Quarter Jame Mosjid		
 2374158	9039540	"Shahbagh Chand Masjid, Kazi Nazrul Islam Ave, Dhaka"		
 2374159	9041272	Chamelibagh Baitul Jannah jame Masjid		
+2374159	9041408	Baitul Jannah Jame Masjid,chamelibagh,shantinagar		20 Chamelibagh 1st Lane,Shantinagar,Dhaka-1000، ঢাকা
 2374169	9041275	Aminbag Mosque		Chamilibagh، Dhaka
 2374182	9040444	Deona Sarkar Bari Jame Masjid		
 2374184	9037181	Baitut-lalele Zome Mosque		
@@ -1429,16 +1646,20 @@
 2374246	9039124	Baitul Mumin Jame Mosqueবাইতুম মুমিন জামে মসজিদ		BUCR Datta road (Old Sonargon Road)
 2374250	9041543	রাজারবাগ পুলিশ লাইন জামে মসজিদ		
 2374275	9099626	Khalil miah mosjid		
+2374294	9049516	পশ্চিমগোয়ান সেন্ট্রাল জামে মসজিদ		রূপগঞ্জ উপজেলা
 2374301	9036914	Baitul Afsar Jame Mosjid		
 2374309	9035537	Khaja Baba Forid Pura Mosque		
 2374312	9042324	গাউছুল আজম জামে মসজিদ		
 2374313	9037455	Dhanmondi Eidgah Mosque		
 2374315	9038624	Haqqani		4th west & street، "Dhanmondi, Dhaka"
+2374329	9038413	সেন্ট্রাল হাসপাতাল মসজিদ		6 House, 2 Rd Number 5، ঢাকা
 2374331	9037109	Masjid E Jabal-E-Nur		
 2374342	9036446	Mshid-e-Baytul Noor		
 2374348	9036789	Hatembag Jame Mosque		"Hatembag Road, East Rayer Bazar"، Dhaka
 2374352	9037101	Maszid-e-Ixbak-Noor		
 2374353	9036029	Baitul Baki Jame Masjid		
+2374354	9041821	Shah Shaheb Bari Jame Mosque		17/2 Shantibag Bazar Rd، ঢাকা
+2374356	9042519	ফায়জানে ইমাম হোসাইন-রাঃ রেলওয়ে শাপলা জামে মসজিদ		shahjahanpur railway colony، ঢাকা
 2374361	9043871	মাদারটেক বাইতুর মামুর জামে মসজিদ		
 2374362	9053479	Baitul Mamur Mosque		Dhaka - Sylhet Hwy
 2374364	9043998	খানকায়ে চিশতিয়া সুলতানিয়া নকশবন্দিয়া মেজাদ্দেদিয়া		
@@ -1448,27 +1669,36 @@
 2374377	9043400	Moshjidul Karim		
 2374385	9044042	আব্দুল আজিজ স্কুল মসজিদ		
 2374391	9041338	Baitur Rahman Jame Mosque		
+2374392	9078639	উজানচর মধ্যপাড়া জামে মসজিদ		বাঞ্ছারামপুর উপজেলা
 2374395	9042683	খিলাগাও গভঃ স্টাফ কোয়ার্টার মসজিদ		
 2374400	9042402	আমতলা মসজিদ		
+2374404	9043685	Goran Chapra Masjid		500 S Goran Rd، ঢাকা
 2374406	9040014	সবজিবাগান জামে মসজিদ		পুরাতন এলিফ্যান্ট রোড، Dhaka
 2374414	9039652	Eskaton Garden Masjid		
+2374417	9022382	চর বাঘুলী আফাজ উদ্দীন জামে মসজিদ		Jagannathpur
 2374417	9040472			
+2374423	9022227	Char Baghuli Afaz Uddin Jame Mosque		Unnamed Road، সিংগাইর উপজেলা
 2374424	9038617	"Green Corner Jame Mosque, Momotaz Mention, Green Corner, Dhaka"		
 2374427	9041442	বাইতুল আমান জামে মসজিদ		আউটার সার্কুলার রোড، Dhaka
 2374428	9037883	Baitul Aman Jame Mosque		Dhanmondi Lake Road;Road 7، "Dhaka;Dhanmondi, Dhaka"
 2374428	9044229	মাদারটেক আহলে হাদিস জামে মসজিদ		
 2374430	9035945	Rayer Bazar Baitul Jannat Jame Masjid		
+2374442	9038235	সরকারি স্টাফ কোয়ার্টার জামে মসজিদ মিরপুর ঢাকা		সরকারি স্টাফ কোয়ার্টার জামে মসজিদ মিরপুর ১ ঢাকা، ঢাকা
 2374448	9044779	মসজিদ ই নুর জামে মসজিদ		
 2374452	9040807			
 2374484	9046277	মুন্সি বাড়ী মসজিদ		
+2374496	9041759	Masjid An-Nur		ঢাকা
 2374511	9043229	Bisho Oli khajabab Faridpur Jamia Mosjid		
 2374514	9045239			
 2374517	9038536	"Baitul Jannat Jaame Masjid, Green Rd, Dhaka"		
+2374531	9035832	Al-Sadek Jam-A Masjid		10ka Hashem Khan Rd، ঢাকা
 2374533	9043118	শান্তিপুর জামে মসজিদ		
 2374537	9041188	Siddeshwari Mosque		
 2374537	9043917	উত্তর মাদারটেক বাইতুল্লাহ জামে মসজিদ		
 2374545	9038776	Al Hera Mosque		Crescent Road، Dhaka
 2374546	9041419	মালিবাগ শাহি মসজিদ		
+2374551	9039080	পুকুরপাড় জামে মসজিদ হাতিরপুল		হাতিরপুল কলাবাগান، ঢাকা
+2374558	9041911	হাজি আব্দুল কাদির জামে মসজিদ কমপ্লেক্স,শান্তিবাগ,ঢাকা		শান্তিবাগ,মসজিদ রোড,ঢাকা-১২১৭، ঢাকা
 2374563	9040571	Ramna Thana Jame Masjid		
 2374566	9036349	Moshjidul Arafah		
 2374576	9036691	Donbash Jama Mosque		
@@ -1476,30 +1706,41 @@
 2374581	9039243	Baitul Mubarak Jaame Mosque		
 2374586	9045002	Baitul Mamur Mosque		
 2374589	9036058	Baitul Asad Jhame Moshjid		
+2374590	9041731	পশ্চিম শান্তিবাগ জামে মসজিদ		253 W Shantibagh Rd، ঢাকা
+2374597	9040189	Jame Masjid, Holy Family Red Crescent Medical College Hospital		ঢাকা
 2374598	9042830	তিলপাড়া মসজিদ		তিলপাপাড়া রোড، Khilgaon
 2374599	9039788			
 2374604	9049148	Poschimgaon Madrasha E Islamia Jameul Ulum		"Poschimgaon, Demra"، "Rupgonj, Narayangonj, Dhaka"
 2374606	9046193	শেখের জায়গা কেন্দ্রীয় জামে মসজিদ		
+2374617	9037673	Dhanmondi Eidga Mosque		Road No.: 6A, Dhanmondi، Dhaka
 2374623	9036846	Modhu Bazar Jama Mosque		
 2374634	9039208	"Masjid Saleha Jame Masjid, Sonargaon Road, Dhaka"		
 2374634	9041088	Siddheswari High School Jame Masjid		
 2374635	9042107	ঝিল মসজিদ		
 2374637	9043399	Bagan Bari Masjid		
 2374652	9038392	Kalabagan Staff Quarter Mosque		
+2374659	9053981	Baitullah Jame Masjid		রূপগঞ্জ উপজেলা
 2374665	9043932	উত্তর মাদারটেক মোল্লাপাড়া জামে মসজিদ		
+2374673	9040878	Circuit House Jame Masjid, Kakrail		ঢাকা
+2374683	9039536	জামে ইস্কাটন মসজিদ		113 Kazi Nazrul Islam Ave، ঢাকা
 2374687	9040191	Eskaton Garden Jame Masjid		Eskaton Garden Road، Dhaka
+2374690	9042179	উত্তর শাহজাহানপুর ঝিলমসজিদ		Don't No، ঢাকা
 2374698	9041956	Gulbag Baitul Jannat Jaam-e Mosjid (Club Mosjid)		
 2374714	9038617	"Dulara Shahi Jame Masjid, Green Rd, Dhaka"		
 2374716	9036321	Kabaar Mar Majar		Boishakhi Road
+2374716	9039022	বাইতুল মাওলা জামে মসজিদ		251/a kathal bagan free school street, Dhaka-1205، ঢাকা
 2374718	9042423	বাগিচা মসজিদ		
 2374727	9038825	Al-Amin Mosque		
 2374742	9042625	Shati-Elma Jame Masjid		
+2374746	9042976	Khilgaon ahle hadith jame masjid-খিলগাঁও আহলে হাদীস জামে মসজিদ		1142/A,road-16,goran bajar road,khilgaon,Dhaka، ঢাকা
 2374756	9038057	Kalabagan East Bus Stop		
 2374756	9043119	Sultan Bhuiya Jame Mosque		
 2374775	9036616	Al-Madina Jama Mosque		
 2374778	9042754			
 2374781	9038056	Baitus Salah Mosque		
 2374791	9042438	Khilgaon Govt Staff Quarter Mosque		
+2374794	9043550	হাজি মসজিদ,গোড়ান,খিলগাও		ঢাকা
+2374796	9041050	গোমাতলী বায়তুল আমান জামে মসজিদ		Gomatoli. chatkhil. noakhali، ঢাকা
 2374796	9044594			
 2374803	9036188	Allah's Pagol Jhame Mosjid		
 2374805	9041320	Baitul Mamur Jame Masjid		
@@ -1509,19 +1750,26 @@
 2374840	9040077	Dilu Road Chata Masjid		
 2374847	9036340	Jafarabad Jame Masjid		
 2374848	9040508	Ad-Din Hospital Jame Masjid ~ MogBazar		
+2374851	9038504	গ্রীনরোড স্টাফ কোয়াটার্স জামে মসজিদ কমপ্লেক্স		Kolabagan Staff Quarter، ঢাকা
 2374851	9043960	South Banasree Jame Masjid(3)		
 2374855	9035350			
 2374859	9043635	Madina Masjid		Dhaka
 2374894	9038592	Dormitory Jame Mashjid		Dhaka
+2374897	9038892	Baitul Falah Jame Masjid		Free School St، ঢাকা
 2374897	9042114	খিলগাও শাহী মসজিদ		
 2374903	9041620	Darus Salam Jame Masjid		
 2374905	9041056	Baitul Mamun Jame Masjid		
 2374908	9040367	Mogbazar Chourasta Jaame Masjid		
+2374909	9040813	Moghbazar Wireless Jam E Masjid		ঢাকা
 2374920	9041427	Malibagh railway gate moshjid		
+2374926	9038169	Masjid-E-Bakkatil Mubarakah		Lake Circus Rd، ঢাকা
+2374955	9042999	Khilgaon Eidgah Mosque		14 Road No. 22، ঢাকা
+2374963	9038027	Lake Circus Jame Masjid		ঢাকা
 2374978	9036550			
 2374982	9035948	Babri Jame Masjid		
 2375002	9035968	Babri Mosjid		
 2375002	9041720	Khilgaon Govt. Residential Jame Masjid		Dhaka
+2375009	9036212	বায়তুন নূর জামে মসজিদ		পাবনা হাউজ গলি সাদেক খান সড়ক মোহাম্মদপুর-১২০৭، ঢাকা
 2375019	9039068	"Panthapath Jaame Masjid, Panthapath, Dhaka"		
 2375023	9041477	Malibagh Jame Masjid		
 2375023	9042441	পুরাতন পাকা জামে মসজিদ		
@@ -1529,16 +1777,23 @@
 2375035	9040864	Chand Jame Mosque		"Wireless Railgate Road, Moghbazar"
 2375037	9041906	আনসার হেডকোয়ার্টার জামে মসজিদ		
 2375044	9037479	Taqwa Mosque		
+2375045	9038619	Green Road Jaame Masjid		152/2M, 152/2-C Green Rd، ঢাকা
 2375063	9041829	Baitut Taqwa Jame Mosque		
+2375064	9027179	ফিরিঙ্গিকান্দা পুর্ব পাড়া বাইতুল আকসা জামে মসজিদ		Firingikanda , musorikhola , savar,dhaka-1340، Dhaka
 2375064	9036101	Darul Jannat Jame Mosque		
 2375066	9035835	Buddhijibi Jame Masjid		
+2375066	9040071	Circuit House Jame Masjid, Kakrail		ঢাকা
+2375068	9039943	মসজিদ-ই-নূর		Dilu Rd, Mazar Goli, New Eskaton، ঢাকা
+2375068	9043165	পাকা মসজিদ, উত্তর গোড়ান, খিলগাঁও, ঢাকা		North Goran, Khilgaon، ঢাকা
 2375078	9037885	Lake View Jame Mosque		
 2375079	9036689	West Dhanmondi Jame Mosque		West Dhanmondi Jame Mosque Road، "Dhanmondi,Dhaka"
 2375082	9036853	Ahmed Medical Center Mosque		
 2375083	9036681	West Dhanmondi Jaame Masjid		
+2375094	9041000	Siddheswari Jame Masjid		Outer Circular Road، ঢাকা
 2375102	9039014	Basundhara City Jame Masjid		
 2375112	9041258	Bagan Bari Jame Mosjid		
 2375113	9047199			
+2375132	9042579	Khilgaon Jheelpar Imanbag Jame Masjid		Jheelpar Imanbag, Masjid Rd، ঢাকা
 2375138	9040171	Sheikh Dilu Bepari Wakf Estate Jame Mosque		
 2375140	9041165	Baganbari Jame Masjid		
 2375142	9042105	Khilgaon Masjidul Aman Jame Mosque		শহীদ বাকি সড়ক، ঢাকা
@@ -1546,12 +1801,16 @@
 2375150	9040665	Peyerabagh Jame Masjid		"Peyarabagh , Bara Maghbazar"
 2375153	9040744	Green way Darul Umul Hafezia Madrasha & Atim Khana		
 2375164	9040673	Fakir mohammed hafizia madrasa and atimkhana		"Peyarabagh , Bara Maghbazar"، "Bara Maghbazar,Dhaka"
+2375166	9036745	ইটাখুর জামে মসজিদ		House- 78, Satmasjid Road، ঢাকা
 2375167	9036314	Pul Par Mosque		
+2375181	9039976	Nobibnogar Jame Masjid Jessore		NobibNogar, Godkhali, Jhikargacha, Jessore، ঢাকা
 2375201	9040791	Green way Jame mosjid		
+2375204	9039115	Ambar Shah 2nd Shahi Jame Masjid		3, 5/A Garden Road، ঢাকা
+2375208	9039299	Amber Shah Jama Masjid		Kazi Nazrul Islam Ave، ঢাকা
 2375213	9041376	Baitul Azim Shahidi Jame Mosque		DIT Road
 2375226	9038317	North Dhanmondi Jame Masjid		
 2375231	9043224	North Goran Sipahibagh Bazar Jame Masjid		
-2375248	9044056			
+2375248	9044056	South Banasree Central Jame Masjid		
 2375249	9042919	Baiting Huda Jame Masjid Complex		
 2375254	9038802	Water Development Board Jame Masjid		
 2375269	9038307	Paschim Pantha Path jame Masjid		
@@ -1562,41 +1821,53 @@
 2375308	9037997	Shuckrabad Mosque		
 2375316	9042400	Emam Bari Majar		
 2375318	9034268	Bosila Garden City Jame Masjid		Dhaka
+2375328	9042135	Chan Jame Masjid		B-268 Taltola Rd، ঢাকা
 2375333	9042483	Riaz Bag Jame Mosque		
 2375341	9042476	রিয়াজবাগ জামে মসজিদ		Khilgaon، Dhaka
 2375359	9038597	পূর্ব রাজাবাজার জামে মসজিদ		Dhaka
 2375360	9038603	East Raja Bazar Jame Masjid		
+2375360	9040643	Jahabox Lane Jame Mosque		653 Nayatola Rd، ঢাকা
 2375364	9041051	Mogbazar T&T Colony Jame Mosque		Mogbazar T&T Colony
 2375368	9040441	BDRCS Mosque		Bangladesh Red Cross &Red Crescent Society، "Bara Maghbazar,Dhaka"
 2375376	9035839	Kaderabad Housing Estate Jaame Masjid		
 2375387	9035750	Hazi Lat Mia Ghat Jaame Masjid		
 2375391	9041867	Khilgaon Matir Masjid		
+2375410	9039640	Tejgaon CSD Jame Mosque		Truck Stand، নারায়ণগঞ্জ
 2375421	9037628	Sobhanbagh Mosque		Dhaka
+2375422	9037753	মসজিদ-আল্লাহর কাছে আসার একমাত্র জায়গা		Dhaka, Bangladesh، ঢাকা
 2375423	9037627	Sobhanbagh Mosque সোবহানবাগ জামে মসজিদ		Mirpur Road، Dhaka
+2375426	9034707	Hanjala RadiAllahu Anhu Mosque and Madrasa Complex		House 14, Future Town, Block B, Road 4، ঢাকা
 2375449	9036245	Katasur Shahi Mosjid		
 2375450	9035788	Jannatul Ferdous Jaame Masjid		
 2375464	9043171	Bhuiyapara Minar Mosque		
 2375472	9041358	East Noyatola Jame Mosjid		
 2375472	9041358	Purbo Noyatola Zame Maszid		"Purbo Noyatola,Maghbazar"
 2375493	9039950	Baitul Aman Jame Masjid		Dhaka
+2375496	9038144	West Rajabazar Jame Masjid		Road، ঢাকা
 2375498	9040756	Hazrat shahnoori (R.) Jame Masjid		shahnoori lane Nayatola
 2375515	9040496	Baitul Falah Jame Mosjid		Gabtola Jahan Box Lane
 2375533	9037074	Minar Mosque/Lalamatia C Block Jame Masjid		
 2375541	9039074	Tejturi Bazar Central Jame Masjid		
 2375542	9040905	Chairmangoli Jame masjid		Chairman Goli
+2375551	9043172	ভুয়াপাড়া মিনারা মসজিদ		খিলগাও ঢাকা বাংলাদেশ، ঢাকা
 2375553	9036146	Al Maksud Jame Mosque		
 2375553	9036575	Lalmatia Jame Mosque (Bibir Masjid)		Lalmatia Block E، Dhaka
 2375559	9039060	Tejturi Bazaar Jame Masjid Complex		
+2375562	9038655	বায়তুস সাকিনা জামে মসজিদ বয়ান তাফসীর ও অন্যান্য		153/JA, EAST RAJA BAZAR (AMTOLA), FARMGATE، ঢাকা
 2375565	9041591	মসজিদ-ই-নূর		
 2375569	9039813	Baitun Nur Jame Masjid - DLR Mosque		
+2375569	9045149	Taheria Jame Masjid		উত্তরগাঁও (পশ্চিম ত্রিমোহনী، ঢাকা মহানগর
 2375575	9042924	Baitul Mamur Jame Mosque		
 2375583	9040019	সেটেলমেন্ট প্রেস জামে মসজিদ		
 2375586	9042336	Natunbag Jame Masjid		Natunbag، Dhaka
 2375592	9040575	Pagla Mazar Islamia hafijia Norani Madrasa & Yeatim khana.		Pagla Mazar
+2375593	9041702	জামি'আ ইকরা বাংলাদেশ ও ঝিল মসজিদ কমপ্লেক্স।		খিলগাঁও চৌধুরী পাড়া,ঢাকা-১২১৯।، ঢাকা
+2375596	9043884	Meradia Noyapara Jame Masjid		982, Noapara dotala masjid, 983 Meradia Rd، ঢাকা
 2375603	9036252	confidance toweeer jame masjid		
 2375609	9040905	Pagla Majar Islamia Hafezi Nurani Madrasha&Baitul Mamur Jame Mosjid		
 2375611	9036254	Confidence Tower Jaame Mosque		
 2375630	9048248	নলসটা জামে মসজিদ		
+2375631	9035842	Nur-E Mohammadia Jaame Masjid		Bosila Rd، ঢাকা
 2375643	9033912	Chandrima C block Mosque		
 2375643	9042966	Nabinbag Jame Mosque		
 2375669	9038940	Market Mosque		
@@ -1627,6 +1898,7 @@
 2375791	9036255	Baitus Sujud Jame Moshjid		
 2375795	9036878	Lalmatia Masjid		"Block-B, Lalmatia"، Dhaka
 2375795	9041135	Modhu Bag Bazar Jame Mosjid		
+2375803	9046297	লায়নহাটি জামে মসজিদ		লায়নহাটি জামে মসজিদ، ঢাকা
 2375804	9042877	Kusumbag Jame Mosque		
 2375830	9038679	Anowara Uddayn Masjid		
 2375831	9036104	Baitul Muazzem Jame Masjid		
@@ -1640,19 +1912,24 @@
 2375918	9035197	Bhanga Masjid		
 2375921	9035836	বাশ বাড়ি মসজিদ		
 2375923	9048173	নলসটা ইটখলা ডেমরা বাইতুল আহমেদ জামে মসজিদ		
+2375924	9036420	Baitur Rahman Jame Mosque		Sir Salimullah Road, Mohammadpur، Dhaka
 2375929	9036665	Al Mukhtar Jame Mosque		
 2375960	9041223	Mashjid-e Baitul Azim and Madrasa		Old Elephant road
 2375965	9036541	Town Hall Mosque		
 2375988	9041788	Baitul Huda Jame Mashjid		
+2375989	9039075	Baitul Karim Jame Masjid		17,bank goli ,beside of al_razi hospital goli,، ঢাকা
 2375993	9041389	Mirbagh Jame Mashjid		
+2376000	9042673	পুষ্পশ্রী জামে মসজিদ		সালামবাগ জামে মসজিদ، ঢাকা
 2376011	9038388	খেজুর বাগান জামে মসজিদ		Begum Rokeya Sarani
 2376011	9038393	Khejur Bagan Jame Mosque		
 2376014	9035378	"Mohammadia Baitut Taqwa Jaame Masjid, Mosque"		
 2376017	9036814	Asad Avenue Masjid		Asad Avenue، "Mohammadpur, Dhaka"
 2376017	9047247			
 2376018	9038625	Khejur Bagan Jame Mosque		
+2376024	9042461	Salambagh Jame Masjid		Purba Rampura Road، ঢাকা
 2376028	9041092	Uttar Modhubag chowrasta Jame Masjid		Modhubag Road
 2376035	9040194	Dhaka Polytechnic Institute Jame Mosque		
+2376036	9043304	বাইতুল ফালাহ জামে মসজিদ		Meradia Rd، ঢাকা
 2376049	9035981	বায়তুল ফজল জামে মসজিদ		
 2376053	9035978	বাইতুল ফজল জামে মসজিদ		
 2376060	9035718	কুবা মসজিদ		Road No. 4، "Mohammadpur, Dhaka"
@@ -1660,14 +1937,20 @@
 2376063	9038890	Baitus-Saraf Jame Mosque		Airport Road
 2376066	9037862	Sangsad Bhaban South Plaza Jame Masjid		
 2376068	9040423	Baitul Azim Jame Masjid		
+2376070	9042953	আল হেরা জামে মসজিদ, বনশ্রী, রামপুরা, ঢাকা।		রোড# ৮, ব্লক#ডি, বনশ্রী, রামপুরা, ঢাকা، ঢাকা
 2376087	9041760	Baitul Takwa Jame Mashjid		
 2376089	9046847	গৌড়নগর কেন্দ্রীয় জামে মসজিদ		
 2376108	9035883			Bash Bari road، "Mohammadpur, Dhaka"
 2376120	9044635	আঙ্গারজোড়া আহলেহাদীছ জামে মসজিদ		
+2376122	9042072	রামপুর জামে মসজিদ		ঢাকা
+2376126	9043669	Baitul Kuddus Jame Mosque		Baitul Quddus, 7 Rd 3، ঢাকা
+2376133	9038509	উওর মনিপুরী পাড়া জামে মসজিদ কমপ্লেক্স, ঢাকা		মনিপুরীপাড়া, ঢাকা، ঢাকা
 2376144	9035587			
 2376155	9044370			
 2376164	9035527	ঈদগাহ		Mohammadi Road، "Mohammadpur, Dhaka"
 2376171	9047024	দাসের কান্দি মাদ্রাসা মসজিদ		
+2376175	9036465	Kathpotti Baitul Falah Jaame Masjid		Sher Shah Suri Rd، ঢাকা
+2376189	9043289	আব্দুল কুদ্দুস জামে মসজিদ		house-4, Block-F, Road No. 3، ঢাকা
 2376210	9041888	Rampura Paka Jame Mashjid		
 2376212	9035912	শিয়া জামে মসজিদ		Tajmahal Road، "Mohammadpur, Dhaka"
 2376212	9036650	আল-আমিন মসজিদ		
@@ -1678,24 +1961,32 @@
 2376255	9034703	"Nabinagor Central Jame Masjid, Mosque"		
 2376265	9044497	23 Baitul Mamur Jame Mosque		Avenue No. 10، Jahurul Islam City
 2376276	9036309	Mohammadpur Jame Mosjid		Salimullah Road، "Mohammadpur, Dhaka"
+2376284	9041747	রামপুরা পাকা মসজিদ করিমিয়া ফোরকানিয়া লিল্লাহ বোডিং ও মাদ্রাসা		ঢাকা
 2376302	9038889	Tejgaon Central Jame Masjid		
 2376319	9034291	Dhaka Uddyan Jame Masjid		Haji Dil Mohammad Avenue، Dhaka
+2376337	9027887	Baitul Jannat Khaguria Paka Jame Masjid		খাগুরিয়া দরবার শরীফ, খাগুরিয়া, ভাকুর্তা, সাভার، Dhaka
+2376348	9043145	Banasree Central Jame Masjid		প্রধান সড়ক، ঢাকা
 2376363	9039952	BSO Quarter Mosque		
 2376371	9042565	Masjid Bilal		Titash Road، "Rampura, Dhaka"
 2376374	9048114	বালুরপাড় কেন্দ্রীয় জামে মসজিদ		
 2376389	9035955	Taj Jame Mosjed		Tajmahal Road، "Mohammadpur, Dhaka"
 2376403	9034667	"Baitus salam Zame Masjid, Mosque"		
+2376414	9038409	উওর মনিপুরী পাড়া জামে মসজিদ কমপ্লেক্স, ঢাকা		মনিপুরীপাড়া, ঢাকা، ঢাকা
 2376419	9039891	B.R.I Jame Masjid		
 2376422	9040044	PWD Jame Mosjid		
 2376451	9041312	Mohanagar Baitun Noor Jame Masjid		Mohanagar Project Rampura
 2376456	9039190	Khanka Masjid		
 2376462	9036482	Mohammodia Madrasha and Jame Mosjid		Tajmahal Road، "Mohammadpur, Dhaka"
+2376474	9030219	Baitun Nazat Zame Mosque বাইতুন নাজাত জামে মসজিদ		Uttar Baherchar, Taranagar, Keranigong, Dhaka
 2376477	9046562	দাসের কান্দি জামে মসজিদ		
 2376478	9034652	"Baitul Aman Masjid, Mosque"		
+2376480	9035359	Nobodoy A Block Jaame Masjid		ঢাকা
 2376483	9035002	"Navodaya Central Jame Masjid, Mosque"		
 2376490	9039395	Baitul Falah Jame Masjid		
 2376491	9042092	Mokki Mashjid		
 2376501	9039012	Pir Ma Jame Mosjid		
+2376517	9040253	কলোনী বাজার জামে মসজিদ		তেজগাঁও শিল্প এলাকা।، ঢাকা
+2376519	9036213	Jamia Baitul Aman Minar Masjid		Tajmahal Rd، ঢাকা
 2376524	9042450	Baitul Atiq Jame Mosque		TV Road، "Rampura, Dhaka"
 2376541	9040473	Tejgaon Registration Complex Jaame Mosque		
 2376551	9038934	Public Works Jame Mosjid		
@@ -1703,8 +1994,10 @@
 2376589	9035885			
 2376624	9051563	বায়তুল মামুর জামে মসজিদ		"Ganganagar, Murapara, Rupgonj"، Narayangonj
 2376634	9041570	Mahanagar Jame Masjid		
+2376638	9037179	Gono Bhaban Jame Masjid		ঢাকা
 2376657	9039287	Nakhalpara Sapra Mosjid		
 2376660	9041754	Ulon Bazar Jame Mosjid		
+2376670	9039999	আল-আমান বাহেলা খাতুন জামে মসজিদ		Sheenbugh، ঢাকা
 2376672	9048287	নয়ামাটি বাইতুল ফালাহ জামে মসজিদ		
 2376674	9039700	Baytul Falah Jaam E Masjid		
 2376676	9042284			
@@ -1713,16 +2006,21 @@
 2376704	9035913	সূচনা কমিউনিটি সেন্টার মসজিদ		
 2376712	9041996	Ulon Jame Masjid		
 2376720	9034768	"Baitun Nur Zame Mosque, Mosque"		
+2376729	9039886	বায়তুল গাফফার জামে মসজিদ		৩৮ নং জাস্টিস লাল মোহন দাস লেন, কুলুটোলা, সূত্রাপুর dhaka-১১০০، ঢাকা
 2376745	9039582	Mohammad (S) Jame Moshjid		
 2376758	9041708	Nurani Madrasa o Mosque		West ulan
 2376783	9050660	পাড়াগাঁও জামে মসজিদ		
 2376799	9037802	জিয়া উদ্যান মসজিদ		
+2376799	9044863	Baitus Salah Jame Masjid		Plot-45, Road-08, Block-H، ঢাকা মহানগর
 2376802	9036237	Masjid e Tayyibiya		
 2376810	9039649	Allahwala Jame Masjid		
 2376837	9037158	"Suhrawardy Medical College Hostel Jame Masjid, Mosque"		
+2376865	9040388	Rahim Metal Jame Masjid		তেজগাঁও শিল্প এলাকা، ঢাকা
 2376874	9040019	Channel i Jame Masjid		
 2376882	9039503	Mosjid Belal (Ra)		
+2376903	9040742	Babli Jame Masjid		18/A Kunipara (Babli Jame Masjid) Tejgaon, Dhaka، ঢাকা
 2376926	9040122	Nabisco Jame Masjid		
+2376929	9099167	Pir Kashimpur Boro Jame Masjid		মুরাদনগর
 2376938	9035564	Pisciculture Housing Society Jam-e Masjid		Road 10، Dhaka
 2376939	9034688	"Abeda Noor Jame Masjid, Mosque"		
 2376940	9036833	College Gate Jame Mosque		
@@ -1730,19 +2028,27 @@
 2376973	9039622	Nakhalpara Jame Mosque		
 2376983	9035911	Baitus Salah Jaame Masjid		"Tikka Para, Ring Road"، Dhaka
 2377001	9041107			
+2377036	9036054	Darul Jannat Jame Masjid		Bizlymoholla Road، ঢাকা
+2377045	9043009	Anandanagar Jame Mosque		Ananda Nagar Rd، ঢাকা
 2377066	9038879	BAF Base Bashar Central Mosque		
 2377068	9037080	এটিআই মসজিদ		
 2377069	9039360	কুয়েত মসজিদ		
 2377076	9040596	Al Falah Jaame Mosque		
 2377093	9035649	Baitul Aman Housing Society Co-operative Jame Masjid		Adabor Road 7، Dhaka
+2377114	9039943	Baitun Nur Jame Masjid		East Nakhalpara، ঢাকা
 2377121	9039759	Haji Abdul Mia Jame Masjid		
-2377168	9036318			
+2377158	9080147	উপজেলা কেন্দ্রীয় জামে মসজিদ বাঞ্ছারামপুর		Bancharampur Brahmanbaria، বাঞ্ছারামপুর
+2377168	9036318	Mosques of Bangladesh		
+2377168	9042767	পূর্ব মেরুল জামে মসজিদ		ঢাকা
 2377176	9040291	Baitur Rahman jame Masjid		
 2377179	9034457	"Islami Mission Masjid And Madrasah Complex, Mosque"		
 2377180	9035065	জান্নাতুল ফেরদাউস জামে মসজিদ		১৩، Dhaka
 2377181	9039548	Baitul Jannat Jam-E Mosque		"West Nakhalpara, Road 12"، Dhaka
 2377211	9034561	Shunibir Housing Society Jame Masjid		
 2377225	9039764	Nakhalpara Noorani Jame Masjid		
+2377240	9039429	আল-আমান বাহেলা খাতুন জামে মসজিদ		Sheenbugh، ঢাকা
+2377263	9039314	Shaheenbag Central Jame Masjid		Shahinbag Masjid and Madrasa Rd، ঢাকা
+2377263	9039962	Nakhalpara Koborsthan Jame Masjid		Koborsthan Road، ঢাকা
 2377295	9037113	"NITOR Jame Masjid, Mosque"		
 2377296	9039801	Litchi Bagan Jame Masjid		
 2377300	9036106	Baitus Salam Jame Masjid		"Ring Road, Shyamoly"، Dhaka
@@ -1754,6 +2060,7 @@
 2377378	9040167	Mohakhali Bus Terminal Masjid		
 2377381	9040527	Sonkramok Badhi Hospital Jame Mosque		
 2377383	9036710	এসওএস শিশু পল্লী জামে মসজিদ		মিরপুর রোড، Dhaka
+2377398	9039700	নাখালপাড়া বড় মসজিদ		West Nakhalpara, Tejgaon، ঢাকা
 2377408	9042777	D.I.T. Project Jame Mosque		
 2377424	9039463	Staff Quarter Mosque		
 2377433	9042244	Badda Central Jame Mosque		South Badda Bazar Road، Dhaka
@@ -1761,6 +2068,7 @@
 2377470	9042304	Baridhara Nazmul Ulum Dakhil Madrasa		
 2377478	9039250	Civil Aviation Jame Masjid		
 2377486	9042571	Baitun Noor Jaame Mosque		
+2377490	9041151	Niketan Central Masjid		4 Road No. 3 Block A، ঢাকা
 2377503	9039941	City Muktijoddha Mosque		
 2377506	9039757	RASULBAGH JAME MASJID		
 2377507	9037229	বাংলাদেশ বেতার মসজিদ		Agargaon Road، Dhaka
@@ -1770,18 +2078,23 @@
 2377532	9039567	Baitul Jannat Jame Masjid		
 2377552	9035920	ঢাকা হাউজিং সোসাইটি জামে মসজিদ		Dhaka Housing Main Road، Dhaka
 2377555	9040166	mohakhali south para mosque		
+2377562	9038073	বিশ্বওলী খাজাবাবা ফরিদপুরী মসজিদ, আগারগাঁও, ঢাকা।		আগারগাঁও، ঢাকা
 2377565	9040405	chowdhury para jame mosjid		
 2377573	9042714	Masjidul Falah		
 2377593	9036373	"Baitur Rahman Jame Masjid (RAndH), Mosque"		
+2377598	9035717	সাত গম্বুজ জামে মসজিদ		ঢাকা
 2377608	9042102	Bans Tola Jam-e- Mosque		
+2377640	9041663	Gulsan Jame Mosque		6 Rd No 143، ঢাকা
 2377644	9036281	"Bangladesh Specialized Hospital Masjid, Mosque"		
 2377648	9040658	মোহাম্মদীয়া জামে মসজিদ		Koborsthan Road
+2377666	9036806	Shyamoli Noor Masjid		Road No.2، ঢাকা
 2377681	9035478	দারুস সালাম জামে মসজিদ		
 2377710	9042831	Al Baki Mosque		
 2377724	9042899	Baitul Hamd Jame Mosjid		
 2377729	9039719	Arjotpara Jame Masjid		
 2377737	9035989	Baitul Zannat jame Mosjid		
 2377747	9039810	Baitul Mahfuz Jame Masjid		
+2377750	9040297	IPH Jame Masjid		Iph Jame Masjid، ঢাকা
 2377753	9042476	Middle Badda Jame Masjid		
 2377773	9033811	"Dip Nagar Jame Masjid, Mosque"		
 2377794	9036010	"Hariharpur Ahle Hadith Jame Masjid, Mosque"		
@@ -1806,10 +2119,12 @@
 2377929	9035980	Krisnochura Jame Mosjid		
 2377932	9040914	Mohakhali TB Gate Mosque		
 2377934	9036604	Amena Malek Jame Masjid		
+2377953	9042183	বাড্ডা হাই স্কুল জামে মসজিদ		Badda High School، ঢাকা
 2377964	9035503	Darussalam Boro Bari Shahi Jame Masjid		
 2377983	9036843	West Agargaon Jame Masjid		
 2378003	9043100	Sekandarbag Jame Mosque		
 2378019	9036042	কল্যাণপুর কেন্দ্রীয় জামে মসজিদ		
+2378042	9040167	Mohakhali Nurani Jame Masjid		Mohakhali School Rd، ঢাকা
 2378044	9051822	Murapara Govt. Pilot Model High Schhol Jame Masjid		Rupganj
 2378046	9042382	Baitus Salah Mosque		
 2378048	9042900	Adarshanagar Jame Mosque		
@@ -1818,8 +2133,10 @@
 2378127	9040904	Gausul Azam Masjid		Mohakhali، Dhaka
 2378138	9040146	BSTI Quarters Jame Masjid		
 2378143	9035111	BKTTC Jame Mosjid		
+2378147	9042274	মসজিদে গাউছুল আজম আবদুল কাদের জিলানি রহ. মহাখালী		মহাখালী, টিবি গেইট، ঢাকা
 2378148	9036291	Kallyanpur Shahi Mosque		
 2378158	9035967	মসজিদুল বাকী		
+2378191	9040794	Baitul Aman Jame Mosque		Road No. 2، ঢাকা
 2378199	9037892	mojque		Taltala Colony Road، Dhaka
 2378203	9037852	Poschim Kafrul (Wakf) Jame Mosque		
 2378234	9041065	Baitun Nur Jame Mosjid		Boro Nouka Ghat Road، dhaka
@@ -1828,10 +2145,15 @@
 2378269	9036838	মিজান জামে মসজিদ		
 2378280	9039624	Mohakhali D.O.H.S. Mosque		DOHS Central Road، Dhaka
 2378283	9041174	বাইতুল মামুর জামে মসজিদ		koborsthan road Block Ka، dhaka
+2378285	9040042	Baitun Noor Jummah Mosque		ঢাকা
 2378304	9041027	বাইতুল আমান জামে মসজিদ		Bou Bazaar Road، dhaka
 2378309	9035724			
+2378312	9037508	আগারগাঁও তালতলা সরকারি কলোনি জামে মসজিদ		Taltola Govt. Colony Rd، ঢাকা
+2378320	9042484	Baitul Mokaddam Jame Masjid		Opposite Of Hossain Market, North Badda، ঢাকা
 2378326	9040707	Gaznabi Jame Masjid		Vanga Deyal Road، dhaka
 2378337	9033878	Coat Bari-Gabtoli Main Road Masjid		
+2378340	9042764	Moynar Bagh Jame Masjid		366 Moinarbagh, Hossain Market, North، ঢাকা
+2378342	9036091	Kallyanpur Central Mosque		ঢাকা
 2378348	9037643	Baitul Mamur Jame Masjid		
 2378351	9035511	Muktijoddha Barrack Jame Masjid		
 2378356	9035521	Beltola Jame Masjid		
@@ -1852,6 +2174,9 @@
 2378480	9035438	Kallyanpur Housing Jame Mosjid		Dar-Us-Salam Road، Dhaka
 2378482	9040583			Beltola Road، dhaka
 2378486	9035127	"Govt. Bangla College Mosque, Mosque"		
+2378486	9036626	Noorul Ulum Madrasa and Nurani Jame Mosque Complex		225/5, S Paikpara - Pirerbag Amtola Rd، ঢাকা
+2378488	9042258	খান বাগ জামে মসজিদ উত্তর বাড্ডা গুলশান-১ঢাকা-১২১২		উত্তর বাড্ডা গুলশান -১ঢাকা-১২১২، ঢাকা
+2378490	9057221	আধুরিয়া দক্ষিণপাড়া জামে মসজিদ		Adhuria Dakshinpara Jame Masjid، রুপগঞ্জ
 2378506	9037661	Taltola Jame Masjid		
 2378510	9085656	রূপসদী জালালী বাড়ির জামে মসজিদ		"Jalali Rd, Rupasdi"
 2378516	9033052	"Baitul Mokaddas Jame Mosque, Mosque"		
@@ -1859,6 +2184,7 @@
 2378537	9041293	নূরানি মসজিদ মাদ্রাসা		dhaka
 2378538	9041293	নূরানি মসজিদ		Jamai Bazaar Road، dhaka
 2378549	9034033	"Bagbari Club Masjid, Mosque"		
+2378557	9036051	Suruj Khan Masjid		Ahmednagar, Mirpur-1، ঢাকা
 2378570	9047037	ফকিরখালি উত্তরপাড়া মসজিদ		
 2378571	9034553	"Baitul Aman Jame (Koborstan) Mosjid., Mosque"		
 2378576	9032932	Diptir Tek Jame Masjid		
@@ -1880,31 +2206,40 @@
 2378674	9032935	আমিন বাজার কেন্দ্রীয় মসজিদ		
 2378675	9033346	Hizbullah Sikdar Para Jame Masjid		
 2378678	9035251	"BADC Jame Masjid, Mosque"		
+2378690	9036133	South Paikpara Baitun Noor Jame Masjid		South, পাইকপাড়া - মটুকপুর সড়ক، ঢাকা
+2378697	9038602	East Kafrul Central Mosque		ঢাকা
+2378717	9036892	Baitun Nur Jame Masjid		134/1, A South Friends Rd، ঢাকা
 2378724	9035995	আল-মসজিদুল আকবার জামে মসজিদ		
 2378740	9034485	Baitur Rahman Jame Masjid		
 2378748	9035342	"Paikpara C Type Sarkari Staff Quarter Mosjid, Mosque"		
 2378758	9035334	c type qtr.msq.		Dar-Us-Salam Rd، Dhaka
 2378771	9033904	"Mirpur Boro Bazar Jame Masjid, Mosque"		
+2378775	9038634	পূর্ব কাফরুল কেন্দ্রীয় জামে মসজিদ		ঢাকা
 2378788	9085986	রূপসদী উত্তরপাড়া জামে মসজিদ		"Rupasdi Rd, Rupasdi"
 2378801	9079294	দশদোনা দক্ষিণ পাড়া ঈদগা মাঠ		
 2378854	9035328	"National Heart Foundation Mosjid, Mosque"		
 2378857	9034652	"Lalkuthi Durbar Mosque, Mosque"		
 2378858	9040057	Hamidia Mashjid (Orphanage)		Road No 4، banani
 2378859	9031024	Turag Somity Masjid		
+2378876	9040559	Banani BTCL Jame Mosque		5 Banani Bridge، ঢাকা
 2378889	9085652	রূপসদী উত্তর বাজার জামে মসজিদ		"Rupsdi Market Rd, Rupasdi"
+2378900	9037476	Torab Ali Jame Masjid		Taltola to Shewrapara Rd، ঢাকা
 2378902	9036497	শিমুলতলা মসজিদ		
 2378912	9036658	পীরেরবাগ পাকা মসজিদ		
 2378919	9032371	Salehpur Central Jame masjid		
 2378950	9033683	Malertake Jame Mosjid		
+2378953	9036112	শশীদল ঈদগাঁহ ও জামে মসজিদ		Shashidal, Comilla, Bangladesh، ঢাকা
 2378962	9034759	লালকুঠি বড় জামে মসজিদ		
 2378965	9034753	"Lalkuthi Boro Mosjid, Mosque"		
 2378978	9035663	শাহ সাহেব নগর জামে মসজিদ		
+2378984	9035097	সরকারি স্টাফ কোয়ার্টার জামে মসজিদ মিরপুর ঢাকা		সরকারি স্টাফ কোয়ার্টার জামে মসজিদ মিরপুর ১ ঢাকা، ঢাকা
 2378985	9032683	"Maniknagar Mirjabari Masjid, Mosque"		
 2378989	9040951	BWDB Jame Moshjid		
 2378990	9035977	"Paikpara Central Jame Masjid, Mosque"		
 2378990	9035987	পাইকপাড়া কেন্দ্রীয় মসজিদ		
 2378992	9039038	"MES Masjid, Mosque"		
 2378999	9032877	Amin Bazar Edgah Masjid		
+2379012	9041459	Gulshan Central Azad Masjid		111 Gulshan Ave، ঢাকা
 2379053	9031682	"Rivera Parkcity, Mosque"		
 2379054	9035433	"C-Type Quarter Masjid, Mosque"		
 2379059	9042566	Nazar Mahmud Eidgah Jame Mosque		gulshan، Dhaka
@@ -1915,39 +2250,51 @@
 2379147	9037506	Shewrapara Central Jame Masjid		
 2379155	9040038	Old Masjid (mosque)		
 2379157	9034736	"Jannatul Baki Jame Masjid Complex, Mosque"		
+2379191	9038371	Uttar Kafrul Jame Masjid		ঢাকা
 2379195	9035083	"Dhaka Education Board Jame Masjid, Mosque"		
 2379196	9036533	ছাপড়া মসজিদ		
 2379197	9033735	Goalbari Road Jame Mosque		
+2379198	9035376	সরকারি স্টাফ কোয়ার্টার জামে মসজিদ মিরপুর ঢাকা		সরকারি স্টাফ কোয়ার্টার জামে মসজিদ মিরপুর ১ ঢাকা، ঢাকা
 2379210	9033807	"Sodurbari Uttarpara Ac Masjid, Mosque"		
 2379215	9038728	"Muhammadia Jame Mosjid, Mosque"		
 2379220	9034484	"Baitul Jannat Jame Masjid, Mosque"		
+2379235	9039992	Chawkbazar Shahi Mosque		ঢাকা
 2379241	9035082	Dhaka Education Board Jame Masjid		
+2379241	9042436	শাহজাদপুর জামে মসজিদ (উত্তর)		Kha 52/2, শহীদ ফেলানি সড়ক, Bir Uttam Rafiqul Islam Ave، ঢাকা
 2379245	9042713			
+2379255	9033152	Bagichartek Jame Masjid		সাভার
 2379269	9040586	বনানী জামে মসজিদ		
 2379271	9034884	"Madina Masjid and Madrasa, Mosque"		
 2379275	9035341	"Paikpara Jame Masjid, Mosque"		
 2379276	9036040	Habuler Pukurpar Mosque		
+2379280	9037175	Beltola Jame Masjid, West Shewrapara, Mirpur, Dhaka | বেলতলা জামে মসজিদ(বায়তুল আ		ঢাকা
 2379285	9035336	Paikpara Government Staff Quarter Jame Masjid		
 2379287	9039246	"Shaheed Sharani Jaame Masjid, Mosque"		
 2379293	9035324	Ansar Camp (Kuwait) Mosque		
 2379294	9035634	"Kuwaiti Masjid, Mosque"		
+2379295	9037354	Masjid Abu Bakr as-Siddique		Bamni (ফজু পাটোয়ারী বাড়ির দক্ষিণ পাশে)، ঢাকা
 2379298	9029795	"Rashidnagar Al-Aqsa Jam-e Mosque, Mosque"		
 2379319	9033845	"Mainkartek Masjid, Mosque"		
 2379344	9027092	Potho Jatri Jame Masjid		
 2379346	9038976	"Kachukhet Old Bazar Mosque, Mosque;Kachukhet Old Market Jame Masjid"		
 2379348	9042537			Wapda Road، Dhaka
+2379354	9038223	Ibrahimpur Bazar Jame Mosque		Ibrahimpur Bazar Jame Masjid، ঢাকা
 2379363	9028212	Baitul Aman Jame Mosjid বাইতুল আমান জামে মসজিদ		
 2379373	9037613	হাজী মসজিদ-এ-বাইতুল হারাম		
 2379391	9030860	"Arif billah bin sahidullah, Mosque"		
+2379393	9036190	Baitul Akram Jame Masjid		Jonaki Rd، ঢাকা
 2379394	9027767	"Baitul Kamal Jame Masjid, Mosque"		
 2379397	9038607	Rangibibi Baitus Salam Jame Moshjid		
+2379397	9040555	Bonani jama Masjid		Road 10 Banani، ঢাকা
 2379408	9035120	জামিউল ফাত্তাহ সাদা মাজার জামে মসজিদ		Dhaka
 2379412	9035647	"Baitul Monir Jame Masjid, Mosque"		
 2379420	9027584	Masjide Baitul Habib মসজিদে বায়তুল হাবিব		
+2379431	9040024	Old Dohs Mosque		Old dohs، ঢাকা
 2379439	9034123	"Jahurabad Baitun Noor Jameh Masjid, Mosque"		
 2379448	9026434	"Baytul Jannat Jame Mosjid, Mosque"		
 2379458	9091940	Ratanpur Central Jame Mosjid		
 2379463	9042671	"Nurer Chala, Nurani Jam e Mosjid"		
+2379466	9092197	Ratanpur Central Mosque		Khagatua
 2379470	9034226	Ayesha Mosharof Market Masjid		
 2379470	9044787	Satarkul Merul Rahmate Noor Jame Mosque		
 2379471	9027853	"Jalalabad Metal Jame Masjid, Mosque"		
@@ -1956,6 +2303,7 @@
 2379526	9034626	"Quba Jame Mosjid (Buddhijibi Kabar Jame Masjid), Mosque"		
 2379559	9035230	Baitul Mamur Jame Masjid		
 2379566	9034979	"Madbar Bari Baitur Rahman Mosque, Mosque"		
+2379570	9033249	Beltoli Shahi Jame Masjid		মেলারটেক
 2379571	9034986	মাদবর বাড়ী বাইতুর রহমান মসজিদ		Dhaka
 2379582	9028077	Alam Nagor Jame Masjid		
 2379583	9028078	Alam Nagar Central Jame Mosque আলম নগর কেন্দ্রীয় জামে মসজিদ থেকে		
@@ -1963,6 +2311,7 @@
 2379600	9028903	"Dakshin Para Jame Masjid, Mosque"		
 2379608	9026616	"Nur Jame Mosjid O Hafizia Madrasha, Mosque"		
 2379609	9035482	"Masjid-E-Gausul Azam, Mosque"		
+2379656	9041908	Masjid Al Mustafa-SAW		United City, 100 feet, Madani Avenue, Dhaka، ঢাকা
 2379660	9034545	"Kabarsthan City Colony Masjid, Mosque"		
 2379670	9026523	Joinabari Poshcimpara Shahi Jame Moshjid.		
 2379673	9026520	Joinabari Poshcimpara Shahi Jame Moshjid		
@@ -1981,7 +2330,11 @@
 2379726	9034014	Choto Diabari Masjid		
 2379733	9034682	"Mirpur Mazar Road Masjid, Mosque"		
 2379734	9034880	"Shah Ali Mazar Jame Mashjid, Mosque"		
+2379737	9039483	Allau Masjid		ঢাকা
+2379742	9037550	দড়িনাশেরা জামে মসজিদ		Nasra، ঢাকা
 2379747	9041429			
+2379748	9035296	Jibsara Baitul Mamun Jame Mosque		3,Darus Salam Road,Mirpur-1,Dhaka-1216 1 No. Road Majidpur Doyhata، ঢাকা
+2379760	9036855	বায়তুল ফালাহ জামে মসজিদ ও বয়স্ক মাদ্রাসা		ঢাকা
 2379763	9038710			
 2379766	9038531	"Baitul Ma-bud Jame Masjid, Mosque"		
 2379789	9027808	Baitur Razzak Jame Masjid		
@@ -1990,6 +2343,7 @@
 2379817	9047866	চিনাদি পাড়া জামে মসজিদ		
 2379825	9025654	"Miftahul Janna Jame Mosque, Mosque"		
 2379827	9034723	"Kazi Bari Mosjid, Mosque"		
+2379832	9042712	বাইতুল মামুর জামে মসজিদ (Baitul Mamur Jame Masjid)		Noyanogor Road، ঢাকা
 2379835	9035257	"Muktobangla Shopping Complex Jame Masjid, Mosque"		
 2379840	9042370	জামিয়া মাদানিয়া মসজিদ		
 2379864	9038755	ডিসিসি মসজিদ		Mirpur 14
@@ -2000,7 +2354,10 @@
 2379916	9023517	Dakkhin Dhalla Bazar		
 2379919	9026471	"Baitul Mamur Jame Masjid, Mosque"		
 2379920	9037391	Masjidul Aksa		
+2379930	9039365	Cantonment Central Jame Masjid | Allahu Masjid		Dhaka Cantonment، ঢাকা
 2379934	9038234	Colony Centrel Mosque		Mirpur road-14، "Mirpur-14,Kafrul,Dhaka"
+2379952	9042931	ভাটারা আল রুহাইলি জামে মসজিদ		ভাটারা মোড়, নতুন বাজার, ঢাকা-১২১২، ঢাকা
+2379958	9034844	উত্তর বিশিল জামে মসজিদ ও বিশিল ফোরকানিয়া মাদ্রাসা		67/ka, North bishil, Road no-10، ঢাকা
 2379959	9035622	"East Kalwalapara Baitul Aman Jame Mosque, Mosque"		
 2379959	9044819	UIU Mosque		
 2379962	9038275	জামিউল উলুম মাদ্রাসা		Mirpur road-14، "Mirpur-14,Kafrul,Dhaka"
@@ -2009,26 +2366,33 @@
 2379978	9035787	"City Colony Jame Masjid, Mosque"		
 2379983	9033745	"Shahnaz Jame Masjid, Mosque"		
 2379990	9034724	"Hazrat Shah Candrapuri R Jame Masjid, Mosque"		
+2379992	9036644	Amtola Jame Masjid		Darul Jannat Jaame Masjid، ঢাকা
 2380018	9040258	খানকাহ সিরাজিয়া		Bir Uttam Ziaur Rahman Road، Dhaka
 2380023	9040256	Baitul Monyem Jamya Masjid		
 2380051	9035446	"Meghna Bhaban Jame Masjid, Mosque"		
+2380058	9043195	Vatara Mor Shahi Jame Masjid | ভাটারা মোড় শাহী জামে মসজিদ		ভাটারা মোড় শাহী জামে মসজিদ، ঢাকা
+2380060	9036952	Baitur Rahim Jaame Masjid		1210 E Monipur Rd، ঢাকা
 2380068	9034155	"Abdul Motaleb Jame Masjid, Mosque"		
 2380073	9037962	"Baitul Ehteram James Masjid, Mosque"		
 2380078	9040782	গুলশান সমিতি মসজিদ		Road 63، Dhaka
 2380086	9034646	"Kusumbagh Jame Masjid, Mosque"		
+2380100	9041903	Baridhara Masjid, Dutabash Road, Baridhara Diplomatic Zone		ঢাকা
 2380118	9026209	Lalon CNG And Filling Station Mosque		
 2380120	9035339	মনিকানন জামে মসজিদ		
 2380123	9047891	পূর্ব পাড়া জামে মসজিদ		
 2380130	9035940	"BIBM MOSQUE, Mosque"		
-2380132	9038374			Mirpur road-14، Dhaka
+2380132	9038374	Police Complex Jame Masjid		Mirpur road-14، Dhaka
+2380146	9029546	কোন্ডা দরগা পাড়া নিউ জামে মসজিদ		Chandulia
 2380159	9034596	"Surjo Vila Jame Masjid, Mosque"		
 2380164	9036066	"GOC Jame Masjid, Mosque"		
 2380171	9035467	Kathalbagan Jame Masjid		
 2380185	9037792	"Baitul Fazal Jame Masjid, Mosque"		
 2380189	9035348	Masjidul Akbar Eidgah		Zoo Road، Dhaka
 2380197	9034481	"Turag City Jame Mosjid, Mosque"		
+2380201	9043234	ভাটারা আল রুহাইলি জামে মসজিদ		ভাটারা মোড়, নতুন বাজার, ঢাকা-১২১২، ঢাকা
 2380211	9035031	Masjidul Akbar		
 2380213	9029216	Modho Para Jame Masjid		
+2380232	9042972	Khandaker Bari Masjid		Wazuddin Road، ঢাকা
 2380234	9040482	নৌবাহিনী সদর দপ্তর মসজিদ		
 2380242	9034792	"Garib E Newaz Jam E Mashjid, Mosque"		
 2380250	9035837			"Mirpur, Dhaka"
@@ -2041,6 +2405,7 @@
 2380289	9037720	"Masjidul Aqsa Jame Mosque, Mosque"		
 2380308	9026066	Shapla Housing New Mosque		
 2380316	9034673	"Shahali Nagar Baitul Jannat Jame Masjid, Mosque"		
+2380379	9036892	সাত তারা জামে মসজিদ		মিরপুর,ঢাকা، ঢাকা
 2380394	9025910	Shapla Housing Jame Masjid শাপলা হাউজিং জামে মসজিদ		
 2380397	9025324	Bharari Jame Masjid ( ভরারী জামে মসজিদ )		
 2380399	9037690	"Nam Garden Mosjid, Mosque"		
@@ -2051,6 +2416,7 @@
 2380433	9022794	"Baitul Falah Jame Mosjid, Mosque"		
 2380437	9035843	আহমদীয়া মুসলিম জামাত মসজিদ মাহমুদ		Nasim Bag، "Mirpur, Dhaka"
 2380440	9036330	Mirpur Model Thana Jame Mosjid		Main Road -1، Dhaka
+2380454	9036446	আমাদের মসজিদ		Keranigong، ঢাকা
 2380456	9034447	"Lalmath Shahi Jame Mosjid, Mosque"		
 2380456	9035603	মসজিদুল ফেরদৌস কমপ্লেক্স		
 2380466	9048196	শমশের নগর মসজিদ		
@@ -2059,8 +2425,10 @@
 2380521	9022389	"Basta - Gazinda Jame Masjid, Mosque"		
 2380533	9036594	"Baitul Atik Jame Masjid, Mosque"		
 2380542	9026022	"Shahi Jame Masjid And Dargah Sharif, Mosque"		
-2380547	9039648			
+2380543	9039293	দক্ষিণ শিলমান্দী জামে মসজিদ,নরসিংদী		দক্ষিণ শিলমান্দী জামে মসজিদ, দক্ষিণ শিলমান্দী، ঢাকা
+2380547	9039648	Army Central Mosque		
 2380549	9041985	Baridhara Park Mosque		
+2380550	9034750	কাজীফুরী জামে মসজিদ		ঢাকা
 2380550	9037757	Jamia Arabia Khademul Islam Jame Mosjid		মিরপুর রোড-১৩
 2380554	9013697	"Baitul Falah Jame Mosque, Mosque"		
 2380556	9036868	Mazzar		
@@ -2098,13 +2466,18 @@
 2380856	9011645	"Hazrat Osman (RA) Hafizia Madrasha Masjid, Mosque"		
 2380864	9035848	P.W.D Quarter Mosque		Hazi Road، Mirpur
 2380876	9034114	"Dokhinpara Jame Masjid, Mosque"		
+2380876	9036406	Baitul Mosharof Jame Masjid		Mirpur 6، ঢাকা
 2380885	9036104	Nurani Jame Masjid		"Section 2,Mirpur"، Dhaka
 2380890	9017379	"Dewly Graveyard Jame Mosque, Mosque"		
+2380900	9041802	Kha Para Baitul Aman Central Jame Masjid		Kalachandpur High School Adjacent, Kalachandpur, North Baridhara, Gulshan, Dhaka
 2380912	9035512	Al Madina Jame Mashjid		Rupnagar Road، Mirpur
 2380948	9036931	Baitul Hamd Jame Mosjid		
 2380965	9042384			
+2380974	9042012	Nadda Central Jaame Masjid		Shahid Fazlul Haq Rd، ঢাকা
+2380983	9036600	গরীবে নেওয়াজ জামে মসজিদ		Dhaka، ঢাকা
 2380998	9042217	Baitul Atik Moaque		
 2381000	9025148	Bepari Para Jame Masjid বেপারী পাড়া জামে মসজিদ		
+2381003	9041672	কালাচাঁদপুর পচ্শিমপাড়া পাকা মসজিদ		ঢাকা
 2381004	9024978	Rajfulbaria Jame Moshjd.		
 2381008	9041471	Kalachadpur Paschimpara Jame Masjid		
 2381014	9011540	"Kashim Nogar Dewan Para Jummah Masjid, Mosque"		
@@ -2116,6 +2489,7 @@
 2381048	9040629	Engineers Brigade Jame Masjid		
 2381059	9005835	Aurangabad Molla Bari Jame Masjid		
 2381075	9035773			Rupnagar Road، Mirpur
+2381076	9036417	৬ নম্বর কেন্দ্রীয় জামে মসজিদ		ঢাকা
 2381078	9037301	Darbare Shah Mokbulia		
 2381085	9037369	Baitul Sujud		
 2381096	9037666	মিরপুর প্যাকেজিং জামে মসজিদ		Mirpur-10، Dhaka
@@ -2125,10 +2499,13 @@
 2381130	9044304			
 2381131	9048940	Jholshiri Mosque 17 Sector		
 2381133	9011786	Kashimnogor Bus Stand Mosque		
+2381167	9035664	মির জামে মসজিদ		Rupnagar Rd، ঢাকা
 2381172	9012398	"Binodpur Nayapara Dakshin Jame Masjid, Mosque"		
 2381173	9036826	বাইতুল শারফ জামে মসজিদ		
 2381180	9037181	Staranded Pakistanis General Repratition Committee		
 2381202	9034968	Muktijuddha Complex Jame Mosque		
+2381208	9039404	ভাষানটেক আহলে হাদীস জামে মসজিদ		ভাষানটেক,মিরপুর-১৪، ঢাকা
+2381212	9041900	Nadda Sarker Bari Jame Masjid		Nada، ঢাকা
 2381212	9042416	Matbar Bari Jame Masjid		
 2381214	9025724	Rajfulbaria Bus Station Jame Moshjid		
 2381229	9042479	Munshi bari jame Masjid		
@@ -2137,6 +2514,7 @@
 2381260	9034325	"Bangladesh National Zoo Jame Masjid, Mosque"		
 2381269	9025549	"Saudia Jame Masjid, Mosque"		
 2381272	9010940	"Khulapara Bus Stand Mosque, Mosque"		
+2381274	9041737	Olipara Jame Mosque		Olipara Rd، ঢাকা
 2381279	9025781	Al Jamiatul Madania Madrasa		
 2381287	9037530	বাইতুল আজম জামে মসজিদ		
 2381301	9025576	"Factory Masjid, Mosque"		
@@ -2159,6 +2537,10 @@
 2381471	9037494	বায়তুল রহমত জামে মসজিদ		"Avenue 5/19-20, Section 11"، "Mirpur 11, Dhaka"
 2381478	9037483	ভাইজান		
 2381478	9041661	Masjid Al-Aqsa		Joar Shahara Bazar Road، Dhaka
+2381511	9042307	Kuril Member Bari Jame Masjid		Sayed Ali Memberbari Rd، ঢাকা
+2381516	9042064	কুড়িল কেন্দ্রীয় মসজিদ		ঢাকা
+2381517	9036328	রাহমানিয়া জামে মসজিদ		পালপুর কাজিরবাজার মৌলভীবাজার، ঢাকা
+2381518	9059408	Banti Central Jame Mosque		Banti Central Jame Mosque - বান্টি (দঃ) কেন্দ্রীয় জামে মসজিদ، Narayanganj
 2381523	9035879	Baitul Aman Jame Mosjid		
 2381534	9036240	Baitun Nur Jame Masjid		
 2381555	9040502	MES Masjid		
@@ -2171,6 +2553,7 @@
 2381649	9036570	Mirpur Kendriyo Mosjid		
 2381669	9004802	"MItura Mosque, Mosque"		
 2381671	9038243	Baitul Qurban Jame Mosjid and Madrasah		Beribandh Road، "Bauniabadh, Mirpur"
+2381685	9043251	Bashundhara Boro Masjid		F/22 Road No. 1، ঢাকা
 2381710	9041603	বিপিসি মসজিদ		Dhaka
 2381719	9039166	Baitul Hamd Ahle Hadith Jame Mosque		
 2381742	9036995	Imam Barat		
@@ -2182,17 +2565,20 @@
 2381822	9037893	Hazrat Abu Bakar Siddique (R) Jame Mosjid		Line-12، "Bauniabadh, Pallabi, Dhaka"
 2381841	9039283	Matikata Central Masjid		
 2381883	9034075	"Baitul Aman Hamidia Jame Masjid, Mosque"		
+2381902	9036695	Baitul Ehteram Jameh Masjid		Lane Number 21، ঢাকা
 2381908	9034162	Hajrat Khaja Moinuddin Cishti Nure Jame Mosjid		
 2381913	9036908	Imam Bara for Muharram Program		
 2381954	9037492	Journalist Residential Area Jame Mosjid		
 2381963	9036879	Foyjane Modina Mosjid		
 2381979	9037881	Bauniabadh B block Baitul Aman Jame Mosque		
+2381983	9035826	Baitul Mamur Jame Mosque		Arifabad Housing society, আরামবাগ লেক সাইড রোড، ঢাকা
 2381999	9037937	Baitul Aman Jam-E Mashjid		
 2382000	9033936	"Baitul Mamun Jame Mosjid, Mosque"		
 2382033	9037504	Adorshonagar Baitun Nur Jame Mosjid		
 2382063	9025906	Banktown Jame Masjid		
 2382065	9039192	Khan Polli Jame Masjid		
 2382066	9034152	"Baitun Noor Jame Masjid, Mosque"		
+2382083	9040160	Baitul Fazal Jame Masjid		Haji Nannu Mia Street, North Manikdi , Dhaka Cantonment, Dhaka 1206، ঢাকা
 2382088	9060080	Pachrukhi Poschim Para Boro Jame Mosque		Dhaka-Sylhet Hwy
 2382100	9025941	ব্যাংক টাউন জামে মসজিদ		
 2382102	9037467	EidGah		
@@ -2200,23 +2586,28 @@
 2382120	9039369	North Matikata Jame Mosque		
 2382127	9038050	Khankaye Chishtia Nijamia Darbar Sharif		"Bazaar Road, Pokor Par"، "Bauniabadh, Pallabi, Mirpur 11, Dhaka"
 2382127	9041935	Kuril Biswa Road Railgate Jame Masjid		
+2382145	9035703	বায়তুল হুদা জামে মসজিদ কমপ্লেক্স		২ নং ডাইভারশন، ঢাকা
 2382195	9038221	Baitul Jannat Madani Jame Mosjid		
 2382214	9037860	Baitul Mumin Jame Mosque		
 2382214	9039348	ECB Chottor Mosque		
 2382229	9038468	Sona Mia Jame Masjid		
 2382230	9039174	Baytul Aman Mosjid		
 2382237	9036738	বাইতুন নূর জামে মসজিদ কমপ্লেক্স		
+2382243	9035912	Aftabuddin Madrasah Jame Masjid		Extension Pallabi، ঢাকা
 2382289	9034811	বোটানিক্যাল গার্ডেন জামে মসজিদ		
 2382294	9036294	Baitul Aman Mosque		
 2382326	9035431	কেন্দ্রীয় মসজিদ		Road 16، Mirpur
 2382343	9037395	Husaini Imam Bara		
 2382358	9038714	Al Amin Jame Masjid		
 2382370	9036978	Baitul Mamur Jame Mosjid		
+2382411	9043343	বায়তুল জান্নাত জামে মসজিদ		প্লট ৪৯৫, রোড ১৫, ব্লক - জি, বসুন্ধরা আ/এ, ঢাকা।، ঢাকা
 2382438	9047248	দুমনি নুরপাড়া বাইতুল মামুর জামে মসজিদ		
 2382446	9034407	"Haji Bari Jame Masjid, Mosque"		
+2382446	9079579	বাইতুন নুর জামে মসজিদ কদমতলী		কদমতলী، Dularampur
 2382450	9037691			
 2382461	9039349			
 2382469	9037217	Baitul Azmat Jame Mosjid		10/1، Dhaka
+2382473	9035540	Att Taoheed Islamic Center		House-31, Road-03, Block-Ka, Rupnagar Housing(Extended), Section-08, Pallabi، ঢা
 2382475	9037787	Imam Hasan (Ra) Majar		
 2382476	9036967	Mazar		
 2382482	9036973	Baitul Aksa Moshjid and Madrasa		
@@ -2224,8 +2615,11 @@
 2382524	9002939	"Autpara Jame mosque, Mosque"		
 2382552	9037876	Kurmitola Purbo Camp Jame Mosjid		
 2382570	9037703	Rahmat Jame Mosjid		
+2382590	9035583	ঢাকা ক্যান্টনমেন্ট সেন্ট্রাল জামে মসজিদ		ঢাকা
+2382604	9041558	Jamtola Jam E Maszid, Nikunja 02.জামতলা জামে মসজিদ,		Jamtola Road.Nikunja-02، ঢাকা
 2382633	9034776			
 2382634	9038130	Imam bara		
+2382645	9037067	Masjidul Juma'a Complex		Near Muslim Bazar, Mirpur-12، ঢাকা
 2382669	9041795	Nikunja-1 Jame Mosjid		
 2382699	9037851	Khanka Sharif		
 2382701	9038089	Baitul Hamd Jame Mosjid		
@@ -2237,7 +2631,10 @@
 2382766	9025390	"Karnapara Nurani Jame Masjid, Mosque"		
 2382771	9003466	Betila Jame Masjid		
 2382779	9037826	Darul Aman Jame Mosjid		
+2382800	9042155	Baitus Salam Jame Masjid		Link Rd، ঢাকা
+2382804	9049170	বাড়িয়ার টেক জামে মসজিদ, পার্শি বাজার, পুর্বাচল ২ নং সেক্টর		রূপগঞ্জ, নারায়ণগঞ্জ، Narayanganj
 2382829	9037808	Baitissalat Muktijoddha Masjid complex		
+2382849	9036320	Baitul Jannat Mollah Central Jame Masjid		16/8 Begum Rokeya Ave، ঢাকা
 2382853	9047217	দুমনি পশ্চিম হাজিপাড়া মসজিদ		
 2382855	9037928	Beguntila Nur-e Madina Masjid.		
 2382894	9047507	দুমনি ব্যাপারী পাড়া জামে মসজিদ		
@@ -2245,30 +2642,43 @@
 2382897	9036053	Wabda side mosque		
 2382899	9001967	Kewarjani Jame Mosque		
 2382905	9037568	Shahidbag Mosque		Road-3، mirpur 12
+2382911	9043247	বায়তুল মামুর জামে মসজিদ, খিলক্ষেত, পূর্ব নামাপাড়া, ঢাকা - পুননির্মান		Koborsthan Road, Khilkhet Purbo Namapara، ঢাকা
 2382922	9034326	"Baitul Islam Jame Masjid, Mosque"		
+2382965	9048125	পাতিরা পশ্চিমপাড়া জামে মসজিদ		Patira Paschimpara، Dhaka
 2382985	9038856	An-Noor Jame Masjid		
 2382992	9002899	"Bethuyajani Jame Masjid, Mosque"		
 2383001	9037331	Masjide Gaichul Azam Complex		
+2383002	9072286	সরকার বাড়ি জামে মসজিদ		Village: Kolapara, Union: Bishnandi, Upazilla: Araihazar، Araihazar
 2383008	9039085	Balughat Mosque		Balughat Road، Dhaka
 2383031	9047834			
 2383036	9041784	Khilkhet Nikunja 2 Masjid		
 2383079	9036162	Al Madina Jame Mosque		
 2383086	9025843	Aftabia Jame Masjid		
 2383122	9041881	REB mosque		
+2383145	9042463	Bot Tola Jame Masjid		K-168 Bottola، ঢাকা
 2383155	9002494	"Bangora Jame Masjid, Mosque"		
+2383158	9038180	Sagufta Central Masjid		Shagufta New Rd، ঢাকা
 2383197	9061153	Sonpara Bus Stand Jame Masjid		Dhaka - Sylhet Hwy
 2383231	9036190	DSCSC Mosque		
 2383241	9025749	"Baladil Amin Jame Masjid, Mosque"		
+2383258	9042964	খিলক্ষেত নামাপাড়া দর্জীবাড়ী উম্মেহানি জামে মসজিদ ও মাদ্রাসা		ক-২০৩,খিলক্ষেত নামাপাড়া দর্জী বাড়ী، ঢাকা
 2383299	9039146	BAF Central Mosque		MI Room Road، Dhaka
 2383333	9038676	Ajizia Jame Masjid		Aziz Market Taltola Road، Dhaka
+2383333	9042255	নয়ানগর জামে মসজিদ		Nayanagar, Khilkhet.، ঢাকা
 2383375	9002018	"Baitus Salam Mosque., Mosque"		
 2383386	9025832	Upozila Jame Masjid উপজেলা জামে মসজিদ		
+2383438	9044530	বরুয়া বাইতুল জালাল জামে মসজিদ		ঢাকা
 2383504	9038797	Baitul Aksa Jame Mosque		Balughat Road، Dhaka
+2383523	9054018	পাইস্কা বাসুন্দা কেন্দ্রীয় জামে মসজিদ		Paiska, Rupganj، রুপগঞ্জ
+2383547	9042041	Kha Para Jame Masjid		Kha Para Rd، ঢাকা
+2383569	9025183	তারাপুর মসজিদ,সাভার,ঢাকা		Savar,Dhaka,Bangladesh، সাভার
 2383608	9026227	Anandapur Jame Masjid আনন্দপুর জামে মসজিদ		
 2383628	9036746	Mirpur DOHS Central Mosque		
 2383698	9037247	মিরপুর ডিওএইচএস মসজিদ নং: ২		Dhaka
+2383714	9025301	Enam Medical College Jame Masjid		Enam Medical College & Hospital، সাভার
 2383754	9025798	Baitun Najaat Jame Mosjid বাইতুন নাজাত জামে মসজিদ		
 2383760	9041976	Uttar Khilkhet Jame Masjid		Dhaka
+2383883	9098118	জাফরপুর বড়বাড়ি শাহী মসজিদ		Village: Jafarpur, Upazila: Nabinagar، Brahmanbaria
 2383957	9026134	Baytur Rohman Jame Mosque		
 2383984	9024744	Savar Thana jame Mosjid		Madrasa Road، Dhaka
 2383989	9025741	Savar Thana Stand Jame Mashjid		
@@ -2282,29 +2692,35 @@
 2384285	9025714	Pakiza Jame Masjid		
 2384336	9042234	Al-Madina Jame Masjid		Dhaka
 2384350	9062362	Purinda P.Para Ahlehadith Jame Mosjid.		Dhaka - Sylhet Hwy
+2384458	9042524	Baitus Salat Jame Masjid		Baitus Salat Jame Masjid, Moddhopara Rd، ঢাকা
 2384460	9042380	Noor Modina Jame Mosque		
 2384480	9025215	Madrasa Masjid		
 2384481	9025610	Savar Model Mosque Complex		
 2384518	9041875	Masjid Al Magfirah		Dhaka
 2384521	9025639	বাটাজোর মানিকদ্বারা সালেহা মফিজ জামে মসজিদ		
 2384564	9024325	Nama Bazar Masjid		
+2384607	9038542	Bawnia Bohumukhi Jame Mosque		Pabnartek Rd، ঢাকা মহানগর
 2384637	9025653	Savar Upazila Model Mosque		
 2384684	9033469	"Birulia Jame Mosque, Mosque"		
 2384687	9033989	"Birulia Bus Stand Mosque, Mosque"		
 2384714	9041440	Civil aviation mosque		Kaola، Dhaka
 2384734	9025218	Baitul Nur Jame Masjid বায়তুল নূর জামে মসজিদ		
 2384777	9000362	Baitul Mamur Jame Masjid		
+2384778	9040483	Uttara Central Mosque		Uttara Model Town, Sector 6، ঢাকা
 2384792	9027178	Rahmat Ullah Jame Mosjid		
 2384794	9025690	Savar Bus Stand Bazar Central Jame Masjid		
 2384798	9025705	Savar Bazer Jame Masjid		
 2384820	9041089	Biman Bandar Railway Masjid		
 2384824	9043365	Holan Namapara Jame Masjid		Dhaka
+2384859	9062478	আশোহাট আহলে হাদীস ঈদগাঁহ ও জামে মসজিদ		Saat Gaon Union Rd، আড়াইহাজার উপজেলা
 2384876	9025751	Savar Bazar Jame Mosque		
 2384880	9025718	"Razzak plaza Jame Mosjid, Mosque"		
 2384887	9043823	Masjid E Mahmud		Dhaka
 2384888	9042406	Ashiyan City Jame Masjid		Dhaka
 2384894	9001005	"Baitul Mamur Jame Masjid, Mosque"		
+2384899	9025516	Bonpukur Jame Mosque		Bonpukur، সাভার
 2384947	9063128	নাজাতুল উম্মাহ জামে মসজিদ		Dhaka - Sylhet Hwy
+2385000	9041669	আল-মদিনা জামে মসজিদ, মৌশাইর, হাজী মমিন উদ্দিন রোড, দক্ষিণখান-ঢাকা।		Moushair,Dakshinkhan-Dhaka.، ঢাকা
 2385029	9026139	Matribagan Jame Mosjid		Chapain Road
 2385030	9040576	বিমানবন্দর মসজিদ		
 2385049	9025723	"Sobahanbag Jaame Masjid, Mosque"		
@@ -2315,8 +2731,11 @@
 2385084	9041742	Riazul Jannah Jame Masjid		Dhaka
 2385097	9041792	Ashkona Boro Jame Mosjid		
 2385122	9042320	Rupali Garden Jame Masjid		Dhaka
+2385122	9067331	আসুন আমরা সবাই মিলে আমাদের প্রিয় মাধবদী বড় মসজিদ টাকে সম্পূর্ণ করি		boro mosjid Madhabdi، নরসিংদি সদর
 2385128	9029043	Islampur Mosque		
+2385132	9067879	বাইতুল রহমান জামে মসজিদ		Fair Service, Road، নরসিংদি সদর
 2385141	9043385	Holan Central Mosque		Dhaka
+2385150	9042031	Al- Basir Jame Mosque		908 Airport - Dakshinkhan Rd، ঢাকা
 2385159	9025807	"Baitus salam jame mosjid, Mosque"		
 2385181	9041450	Bhuiyan Jame Masjid		Dhaka
 2385186	9041937	Ashkona Dilarbari Jame Masjid		Dhaka
@@ -2333,6 +2752,7 @@
 2385282	9024354	Siddiqea Jame Masjid		
 2385283	9067147	Madhabdi Ahlehadith Jame Mosque.		Dhaka - Sylhet Hwy
 2385284	9067031	পুরাতন বাসস্ট্যান্ড মসজিদ		Dhaka - Sylhet Hwy
+2385303	9024944	Baitul Mamur Jame Masjid		Arapara Rd، সাভার
 2385319	9028189	Purbo Rajason Mosjid		
 2385339	9041253	Baitul Arash Jame Masjid		Dhaka
 2385360	9042445	Taltola Baitun Nur Jame Masjid		Dhaka
@@ -2340,12 +2760,14 @@
 2385366	9027387			
 2385379	9027713	Dewgaon Baitul Mamur Jame Moshjid		
 2385383	9026045	"Shimultola Al-Amin Jame Masjid, Mosque"		
+2385389	9042123	মসজিদে হাসান হোসাইন রা.		Ashkona City Complex Road, Airport، ঢাকা
 2385396	9041662	Uchartek Jame Masjid		Dhaka
 2385443	9066520	Jame Mosque		Dhaka - Sylhet Hwy
 2385447	9041877	Chadbag Jame Masjid		Dhaka
 2385468	9033019	"Kheyaghat Jame Mosque, Mosque"		
 2385468	9041422	Al Huda Mosque		Dhaka
 2385471	9000110	LGED Mosque		
+2385475	9083298	জয়কালীপুর পুকুরপাড় বায়তুল ফালাহ্ জামে মসজিদ।		Paharia Kandi، Joykalipur
 2385482	9040457	Sector 1 Jam E Masjid		Dhaka
 2385484	9025986	সাভার তিতাস গ্যাস অফিস জামে মসজিদ		
 2385485	9029358	Khaniznagar Central Mosque		
@@ -2388,9 +2810,11 @@
 2385856	9041699	Gawair Jam E Masjid		Dhaka
 2385887	9042768	Bidurpara Jam E Masjid		Dhaka
 2385888	9031981	"Shiraly Bari Jame Mosjid, Mosque"		
+2385923	9041928	Gawair East Para Masjid		Prem Bagan، ঢাকা
 2385934	9025702	Jahangirnagar Housing Society Jame Mosque		
 2385949	9031242	"Akran Jame Masjid, Mosque"		
 2385951	9024991	বাড্ডা ভাটপাড়া বাইতুল হাবিব জামে মসজিদ		
+2385965	9041071	Mollartek Kendriyo Jame Mosque		ঢাকা
 2385980	9031464	"Samair Poshchim Para Jame Masjid, Mosque"		
 2385985	9000347	MGHS Mosque		
 2385995	9042598	Dakshin Khan Central Eidgah Jam E Masjid		Dhaka
@@ -2401,6 +2825,7 @@
 2386059	9042733	Dakshinkhan Bazar Jame Masjid		Dhaka
 2386060	9026197	Abdur Rahman Waktia Masjid		
 2386064	9041779	Nawapara Jam E Masjid		Dhaka
+2386072	9060434	Al Noor Islamic Centre		Bagpara Road, Palash، Narsingdi
 2386083	9042456	Chairman Bari Jam E Masjid		Dhaka
 2386094	9026088	বাইতুল আমান জামে মাসজিদ		
 2386097	9041362	Tara Masjid		Dhaka
@@ -2411,6 +2836,7 @@
 2386170	9043239	Khaja Khijir Jam E Masjid		Dhaka
 2386179	9041512	Gawair Madrasa Jam E Masjid		Dhaka
 2386183	9040649	Baitul Mamur Jam E Masjid		Dhaka
+2386198	9040324	Uttara Central Masjid & Eidgah		Uttara، ঢাকা
 2386205	9041290	Hizbul Bahar Jam E Masjid		Dhaka
 2386209	9042153	Nawapara Jam E Masjid		Dhaka
 2386215	9093569	Bepari Bari Jame Mosque		"Gopalpur, Nabinagar"، Brahmanbaria
@@ -2421,13 +2847,16 @@
 2386266	9025741	ভাটপাড়া বায়তুল মা'মুর জামে মসজিদ		
 2386267	9043802	Dobadia Bazar Jam E Masjid		Dhaka
 2386304	9041235	Baitul Mamur Jam E Masjid		Dhaka
+2386306	9040021	Uttara Central Masjid & Eidgah		Uttara، ঢাকা
+2386309	9042989	Hazi Bari Mohammadiya Jame Masjid		ঢাকা
 2386328	9041739	Chalaban Baitun Nur Jam E Masjid		Dhaka
 2386331	9093595	Sultan Mahmud Bari Jame Mosque		"Gopalpur, Nabinagar"، Brahmanbaria
 2386358	9042291	Mollabari Masjid		Dhaka
 2386377	9000645	Bonogram Mosque		manikganj
 2386385	9038543	Sector 14 Koborsthan Masjid		সড়ক ২১، "Uttara, Dhaka"
 2386387	9042692	Hatim Bag Central Jam E Masjid		Dhaka
-2386431	9039360			
+2386403	9032459	Kakabo Northpara Mollabari Mosque		kakabo, birolia, savar, dhaka، Khagan
+2386431	9039360	Masjid Al Magfirah		
 2386445	9025990	Baitul Jannat Jame Mosque		
 2386450	9041449	Hajipara Jame Masjid		Dhaka
 2386484	9042354	Mollabari Madrasa Mosque		
@@ -2438,27 +2867,41 @@
 2386539	9038932			
 2386539	9041263	Jamtola Munshibari Jam E Masjid		Dhaka
 2386557	9031256	"Naeem Khan Bari Mosque, Mosque"		
+2386569	9038559	Baitul Mamur Jame Masjid		Rd -21، ঢাকা
 2386591	9051860			
 2386633	9031340	"An Noor Jame Masjid, Mosque"		
+2386634	9039140	মসজিদ অাল মাগফিরাহ		Uttora, #Sector 3, Main Road.، ঢাকা
+2386704	9038270	বাইতুল আজিজ জামে মসজিদ		jatrabari، ঢাকা
 2386713	9040980	Tara Jam E Masjid		Dhaka
-2386721	9040273			
+2386721	9040273	Uttara Central Jame Masjid & Eid Gaah		
 2386746	9031065	"Brac CDM Prayer Room, Mosque"		
 2386763	9028634	Aruna Polli Jame Masjid		
+2386837	9042423	Hazrat Abu Hurairah Jame Masjid		Uttar Khan Mazar Rd، ঢাকা
 2386843	9026859	BPATC Masjid বিপিএটিসি মসজিদ		
 2386843	9042067	Shahid Yakub Ali Masjid		Dhaka
 2386847	9038856	বাইতুল আমান জামে মসজিদ		
 2386859	9031962	Dattapara Baytul Atik Jame Mosque		
+2386867	9039185	Masjid Al Magfirah		ঢাকা
+2386884	9041691	বায়তুল মোকাদ্দাস জামে মসজিদ		ঢাকা
+2386889	9038228	Baitul Falah Jame Mosque		Plot 25, Road 3، ঢাকা
 2386913	9041518	Baitun Najat Jam E Masjid		Dhaka
+2386931	9040090	Uttara Central Jame Mosque and Eidgah		Sector 6، ঢাকা
 2386934	9041108	Baitul Haque Jam E Masjid		Dhaka
 2386968	9039403	MADRASA		Lake drive Road، Uttara Dhaka
+2386975	9042051	আল-মদিনা জামে মসজিদ, মৌশাইর, হাজী মমিন উদ্দিন রোড, দক্ষিণখান-ঢাকা।		Moushair,Dakshinkhan-Dhaka.، ঢাকা
 2386977	9039752	উত্তরা সেক্টর ৭ মসজিদ		
 2386982	9045204	Chamurkhan Modorjan Jam E Masjid		Dhaka
+2386983	9043095	কাজীবাড়ী বাইতুন নূর মা জামে মসজিদ		ঢাকা
 2387039	9000750	Baitur Rahman Jame Mosque		
 2387061	9001532	"Noukhonda Jame Mashjid, Mosque"		
 2387106	9066733	Shekerchor Bus Stand Jame Masjid		Dhaka - Sylhet Hwy
+2387114	9042186	হযরত শাহ কবির মাজাররহঃ ওয়াক্'ফ এস্টেট কেন্দ্রীয় জামে মসজিদ		ঢাকা
+2387128	9040018	Uttara 7sector jame masjid & madrasaউত্তরা ৭নং সেক্টর জামে মসজিদ ও মাদরাসা		রোড নং ০১, সেক্টর ০৭, উত্তরা, ঢাকা، ঢাকা
 2387134	9040328	Baitul Noor Jame Masjid		
+2387161	9041833	Baitul Majid Jame Masjid		ঢাকা
 2387163	9000395	"Khaja Moinuddin Chishti (RA) Jame Masjid, Mosque"		
 2387172	9000260	"Darus Salam Jame Masjid, Mosque"		
+2387173	9040646	আমির উদ্দিন দেওয়ান জামে মসজিদ		ঢাকা
 2387179	9038806	"Gausul Azam Jame Masjid, Sector 13."		"Sector 13, Road 09, Uttara, Dhaka."
 2387183	9038825	There is also a Yatim Khana Adjacent To This Mosque.		"Sector 13, Road 09, Uttara, Dhaka."
 2387193	9028445	Adorsho Nagar Masjid		
@@ -2468,6 +2911,8 @@
 2387246	9044114	Baitur Redwan Jam E Masjid		Dhaka
 2387261	9043183	Imania Afazia Jam E Masjid		Dhaka
 2387269	9031986	Dottopara Central Jame Mosjid		
+2387276	9040328	Baitun Nur Jame Masjid		Road-9، ঢাকা
+2387279	9040490	Uttara Central Mosque		Uttara Model Town, Sector 6، ঢাকা
 2387286	9045338	Chamurkhan Jam E Masjid		Dhaka
 2387297	9000822	Manikganj Zela karagar Jame Masjid		
 2387334	9037910	বায়তুল নূর জামে মসজিদ		
@@ -2478,15 +2923,26 @@
 2387400	9027346	"C And B Masjid, Mosque"		
 2387401	9039289			
 2387465	9044746	Chamurkhan Paschim Para Jam E Masjid		Dhaka
+2387497	9042224	উত্তরখান আদর্শপাড়া জামে মসজিদ - Uttarkhan Adarshapara Jame Masjid		Uttarkhan Adarsha Para, Uttarkhan، ঢাকা
+2387525	9030957	খাগান কেন্দ্রীয় মসজিদ ও মারকাজুল উলূম মাদ্রাসা কমপ্লেক্স		Khagan, Birulia, Savar، Dhaka
 2387551	9031171	"Khagan Bazar Jame Mosque, Mosque"		
+2387575	9039059	Uttara Sector 11 Mosque		1 Garib-E-Newaz Ave، ঢাকা
+2387586	9038538	Sec 11 Mosque , UTTARA		Sctor # 11, Uttara، ঢাকা
+2387648	9032132	DIU Central Jame Mosque		Daffodil International University Permanent Campus Ashulia Model Town، সাভার উপজ
 2387652	9041878	Baitul Aksa Jam E Masjid		Dhaka
+2387659	9037412	Taratek Baitul Mamur Jame Masjid		Tarartek Main Road، ঢাকা
+2387676	9038718	G Block Masjid		Road-15، ঢাকা
 2387680	9039731	Baitul Aman Jame Mashjid		
 2387698	9042768	Masterbari Shahi Jam E Masjid		Dhaka
+2387704	9024789	মিরেরটেক জামে মসজিদ		Mirertek, Savar، Paschim Sadarpur
 2387712	9042154	Baitul Ehsanl Jam E Masjid		Dhaka
 2387760	9040184	Mollaji Masjid		
+2387771	9040337	উত্তরা সরকারি অফিসার কোয়াটার জামে মসজিদ		টঙ্গী
 2387813	9040116	Bano Bithi Complex Jam-e Mosque		
+2387814	9036871	Milestone College Mosque		ঢাকা মহানগর
 2387815	9042506	Kuripara Jam E Masjid		Dhaka
 2387898	9042037	Atipara Central Jam E Masjid		Dhaka
+2387915	9041798	বাইতুল মামুর জামে মসজিদ রোড		পৃর্ব ফায়দাবাদ আটিপাড়া,দক্ষিনখান,ঢাকা,১২৩০، ঢাকা
 2387920	9031305	"Kumkumari Sada Jame Masjid, Mosque"		
 2387936	9039502	Abdullahpur Jame Mosjid		
 2387941	9039870	Jamiatus Sahaba Baitur Rohim Jame Masjid And Madrasha Complex		
@@ -2498,6 +2954,7 @@
 2388001	9040054	Baitus Samad Mosque		
 2388008	9031039	Kumkumari Moddho Bazar Baitul Mamur Panjegana Masjid		
 2388012	9027660	"Savar Dairy Farm Mosque, Mosque"		
+2388023	9041005	বনানী বি টি সি এল জামে মসজিদ		ঢাকা
 2388026	9026166	শহীদ রফিক-জব্বার হল মসজিদ		
 2388030	9026388	ভাসানী হল মসজিদ		
 2388039	9027234	"Central Mosque, Jahangirnagar University"		Dhaka - Aricha Highway، "Savar, Dhaka"
@@ -2505,13 +2962,16 @@
 2388054	9039141	Central Jame Mosque Sector 10		
 2388097	9040066	Abdullahpur Sarak O Janapad Jame Masjid		
 2388105	9041454	Bait Ur Rouf Mosque		Dhaka
+2388154	9038718	Masjid Khaled Bin Walid (R.A.)		ঢাকা
 2388215	9027374	"Bangladesh National Youth Center, Jame Mosque"		
 2388219	9026557	Salam Barkat Hall Mosque		Kabir Soroni، "Savar, Dhaka"
 2388241	9037675	Dhorangertek Jame Mosque		
+2388256	9024298	মোহাম্মদ মোল্লা জামে মসজিদ		ডিগ্রীটেক, নয়ারহাট, আশুলিয়া، Savar
 2388259	9040099	Tongi Bazar Central Mosjid		
 2388312	9041634			
 2388325	9066669	Choytabo Bus Stand Jame Masjid		"Dhaka - Sylhet Hwy, Madhabdi"
 2388347	9041427	Shahi Nurani Jame Masjid		
+2388412	9047467	Gayenbari Jame Masjid		গাজীপুর জেলা
 2388457	9040794			
 2388467	9026797			
 2388487	9039155	Zouardar para Jame Mosjid		
@@ -2528,12 +2988,14 @@
 2388699	9040809			
 2388700	9040722			
 2388717	9027882	"BLRI Jame Masjid, Mosque"		
+2388725	9037870	Bamnartek Baitul Jame Masjid		Bamnartek Rd، ঢাকা
 2388748	9003347	Max Max Industries Jame Masjid		
 2388757	9039120	Ahsania Mission Cancer Hospital Mosque		
 2388787	9041257			
 2388788	9032229	"Baytun Najat Jame Masjid, Mosque"		
 2388823	9040778	Shahi Mashjid		
 2388835	9041011	Angurertec Mashjid		
+2388862	9038595	বাইতুন নূর জামে মসজিদ		পশ্চিম কালিয়ার টেক,তুরাগ, ঢাকা,১৭১১।، ঢাকা
 2388887	9040835	Rupbaner Math Mashjid		
 2388927	9032761	"Shooting Bari Yasinbag Jame Masjid, Mosque"		
 2388932	9038969	"Tin shed Mashjid, Beribad-2 wasa pump"		
@@ -2543,6 +3005,7 @@
 2388955	9031713	"Baitul Aman Jame Masjid, B-Bangla, Mosque"		
 2388972	9041149			
 2388988	9026105			Kathalbagan Road، "Kathalbagan,Jahangirnagar University, Savar, Dhaka"
+2389009	9024329	Uttar Boaliapara Jame Masjid - উত্তর বোয়ালিয়াপাড়া জামে মসজিদ		Uttar Boaliapara Jame Masjid - উত্তর বোয়ালিয়াপাড়া জামে মসজিদ، Paschim Sadarpur
 2389013	9032807	"Shooting Bari Yasinbag Jame Masjid, Mosque"		
 2389024	9040321	Paschim Arichpur Jame Mosjid		Tongi
 2389026	9040054	TSS Masjid		
@@ -2553,6 +3016,7 @@
 2389114	9040642	Shahi Darbar Masjid		Tongi
 2389127	9031353	"Gouripur Munsibari Jame Masjid, Mosque"		
 2389154	9032672	"Khejur Bagan Jame Masjid, Mosque"		
+2389178	9056599	চাইরপাড়া মসজিদুল আমান জামে মসজিদ		রূপগঞ্জ উপজেলা
 2389200	9036290	"Nur Mosque, Mosque"		
 2389206	9040100	Markaz Mosque		
 2389259	9003490	"BSCIC Masjid, Mosque"		
@@ -2562,10 +3026,12 @@
 2389355	9066428	পাঁচদোনা মোড় জামে মসজিদ।		Dhaka-Sylhet Hwy
 2389456	9040260	Tongi Thana Complex Jame Mosque		
 2389467	9038634	Abdullahpur Bus Station Mosque		
+2389514	9039491	Olympia Textile Mill Moti Masjid		ঢাকা
 2389549	9039943	Monnu Shahi Jame Masjid মন্নু শাহী জামে মসজিদ		Tongi
 2389551	9037002	Khaleda Habib Jame Masjid		
 2389561	9003626	"Akij Textile Jame Masjid, Mosque"		
 2389588	9026886	Bishmile mosque		
+2389616	9041718	নূর আমেনা জামে মসজিদ, টঙ্গী গাজীপুর		pagar, Tongi Gazipur، টঙ্গী
 2389629	9037929	Noyanichala Jame Masjid		
 2389686	9003676	"Khankaye Sultania, Mosque"		
 2389690	9040696	ব্যাংকমাঠ মসজিদ		Tongi
@@ -2587,6 +3053,7 @@
 2390244	9020554	"Khatra Jame Masjid, Mosque"		
 2390260	9032633	"Chairman Bari Jame Mosque, Mosque"		
 2390263	9041799	Morkun Kazibari Jame Masjid		
+2390299	9039238	নেদায়ে ইসলাম মসজিদ ও মাদ্রাসা কমপ্লেক্স		Squib road، টঙ্গী
 2390302	9042598	Morkun Gudara Ghat Jame Mosjid		
 2390314	9026822	Dacca Automatic Bricks LTD Mosque		
 2390319	9042167	Morkun Purbapara Jame Masjid		
@@ -2596,13 +3063,17 @@
 2390388	9044635	Harbaid Sarkar para		
 2390410	9041843	Baitul Nur Zaynal Zam-e Maszid		
 2390460	9039937	Sangshor Uddin Market Jame Masjid		
+2390462	9025526	কুরগাও কাঠালতলা, বাইতুর রহমান জামে মসজিদ		KURGAON KATHALTOLA, NOBINAGAR, ASHULIA, SAVAR, DHAKA, BANGLADESH \n\nhttps://g.c
 2390482	9043288	Maruka Paschim Para Baitun Nur Jame Masjid		
 2390496	9028230	Osman Gani Jame Masjid		
 2390542	9040073	Madrasa Mosjid		
+2390548	9038758	Baitul Mahfuz Jame Masjid		Hazrat Shahjalal Rd، টঙ্গী
 2390560	9004615	"Bodor Uddin Jame Masjid, Mosque"		
+2390587	9039378	Sheikh Dilu Bepari Wakf Estate Jame Mosque		Tongi Divrsion Road, Moghbazar, Railgate، টঙ্গী
 2390593	9021358	"Chhota Chandrail - Dhulivita Baitul Falah Jame Masjid, Mosque"		
 2390632	9028347	Kuturia mosque		
 2390675	9005372	Nayadingi Bus stop Mosque		
+2390688	9038959	Hazi Azgar Ali Jame Masjid		টঙ্গী
 2390695	9025229	Baitun Nur Jame Mosjid		amtola Koborostan Road، "Savar, Dhaka"
 2390711	9043844	Jannatul Mawa Jame Masque		
 2390716	9039808	Municipality Mosque		
@@ -2613,6 +3084,7 @@
 2390779	9043588	Maruka Kendrio Jame Masjid		
 2390804	9018295	"Gawail Kabarsthan Para Jame Masjid, Mosque"		
 2390823	9039334	Talimul Quran Jame Masjid		
+2390830	9037790	Baitul-Jannat Jame Masjid		Singh Bari Rd، টঙ্গী
 2390863	9039737	Tongi Government College Masjid		
 2390864	9019233	"Kulla Kelia Emdadul Madrasah, Mosque"		
 2390887	9026386	"Savar Golf Club Jame Mosque, Mosque"		
@@ -2622,10 +3094,12 @@
 2390957	9043866	Maruka Jannatul Baqi Jame Mosjid		
 2390962	9068810	Saheprotab Baitun Nur Jame Masjid		Dhaka-Sylhet Hwy
 2390973	9031964	Baitul Falah Somir Uddin Dewan Jame Mosque		
+2390993	9046226	চঙ্গেরবাইদ জামে মসজিদ গাজীপুর		গাজীপুর জেলা
 2390996	9020405	Bandimara Baitus Salam Jame Masjid		
 2390999	9022725	Islampur Stand Masjid		
 2391018	9030203	Durgapur Jame Mosque		
 2391047	9029273	Kathgora Baytun Nur Jame Masque.		
+2391064	9039819	Al-Masjidul Falah Jame Masjid		টঙ্গী
 2391071	9023195	Nayarhat Bazar Central Jame Masjid		
 2391098	9068773	Madrasah Jame Mosque		Dhaka-Sylhet Hwy
 2391100	9008125			
@@ -2647,10 +3121,12 @@
 2391285	9043987	Laldara Jame Masjid		
 2391299	9021723			
 2391311	9044272	Pod Harbaid Old Central Jame Masjid		
+2391312	9019314	Kelia Central Jame Mosque		Kelia Dhamrai-dhaka، Jaypura
 2391328	9018946	"Kelia Al-Aqsa Jame Masjid, Mosque"		
 2391343	9023279	"Bagdhania Baitul Aman Jame Masjid, Mosque"		
 2391346	9031829	Zirabo Darus Salam Jame Masjid		
 2391352	9016564	"Bade Gawail Jame Mosque, Mosque"		
+2391358	9030833	Pukurpar Central Baitul Ahad Jame Mosque		সাভার
 2391358	9039768	"Dattapara Khabari Jame Mosque, Mosque"		
 2391376	9019686	Kelia Madhyapara Baitun Noor Jame Masjid		
 2391387	9068992	সাহেপ্রতাব উত্তরপাড়া আল আকসা জামে মসজিদ		Dhaka - Sylhet Hwy
@@ -2659,8 +3135,11 @@
 2391420	9039570	"Gajipir, Mosque"		
 2391422	9026188	"Garrison Mosque-3, Mosque"		
 2391433	9017133	"MAH Spinning Mill Mosque, Mosque"		
+2391446	9021503	বরাতনগর জামে মসজিদ, বরাতনগর,ধামরাই		বরাতনগর,ধামরাই,ঢাকা।، ধামরাই
 2391447	9025612	জাতীয় স্মৃতিসৌধ জামে মসজিদ		
 2391470	9006533	"Barobaria Jame Mosque, Mosque"		
+2391475	9038015	Hazrat Abu Bakkar Siddique (R) Jame Masjid		টঙ্গী
+2391476	9038280	খাদিজা জামে মসজিদ, খাঁ পাড়া, টঙ্গী, গাজীপুর		Kha Para Road, Gazipura, Tongi, Gazipur، টঙ্গী
 2391502	9009656	Baitul Mosharrof Jame Masjid		
 2391512	9025687	"Jalalabad Model Town Jame Masjid, Mosque"		
 2391524	9031275	"Talbag Jame Mosque, Mosque"		
@@ -2672,6 +3151,7 @@
 2391590	9009664	"Bathuli Bus Station Highway Mosque, Mosque"		
 2391596	9039532	Boro Bazar Jame Masjid		
 2391611	9069083	Police Lines Jame Masjid		"Narshinghi Police Lines, Dhaka - Sylhet Hwy"
+2391679	9038036	Nayabari Jame Masjid		Nayabari Rd، টঙ্গী
 2391686	9022305	"Kumrail Cemetery Jame Masjid, Mosque"		
 2391692	9025279	"Bayatush Salat Jame Mosjid, Mosque"		
 2391703	9021574	Hardinge High School Masjid		Dhamrai
@@ -2694,15 +3174,19 @@
 2391978	9027770	Baitul Mamur Jame Masjid		
 2391982	9056652	Kaligonj Kendrio Masjid		
 2391997	9042211	হায়দারাবাদ গজারীর টেক নূরে মদিনা জামে মসজিদ		
+2392050	9070681	আল আকসা জামে মসজিদ		GP Tower, 265, East Bagdi, Road، নরসিংদি
 2392059	9039230	Madrasa Mosjid মাদ্রাসা মসজিদ		
 2392082	9026210	সাভার ক্যান্টনমেন্ট বোর্ড জামে মসজিদ		
 2392089	9061183	Baitun Noor Jame Masjid		
 2392099	9056882	Police Station Mosque থানার মসজিদ		
 2392100	9028036	Sher Ali Market Baitul Qadim Jame Masjid		
 2392104	9012787	"Madrasa Jame Masjid, Mosque"		
+2392107	9036805	ধরপাড়া আলিমাবাদ জামে মসজিদ		টঙ্গী
 2392113	9031450	Baitul mamur bhuiya bari zamey mosque		
 2392116	9027944	Abu Bakr (Ra.) Jame Mosque		
+2392117	9070464	করিমপুর সেন্ট্রাল মসজিদ		Karimpur,narsingdi Sadar,narsingdi، নরসিংদি
 2392125	9040110	AL Nurani Jame Masjid & Madrasa		
+2392127	9040226	Isha Bin Salamah Jame Mosque		3/a, 8no Blok Mosque Road, Ershadnagar, Tongi، টঙ্গী
 2392144	9056856	Bagerpara Jame Mosque		
 2392162	9016448	Dautiya Paschimpara Jame Masjid		
 2392178	9041852			
@@ -2739,6 +3223,7 @@
 2392757	9030900	Ashiqur Rahman Gazi Jame Masjid		
 2392758	9026416	Baitur Nur Jame Mosque Nabinagar - Chandra Rd		
 2392772	9061853	Kamartek Jame Masjid কামারটেক জামে মাসজিদ		
+2392773	9038460	বায়তুল মাহফুজ জামে মসজিদ কুনিয়া তারগাছ গাজীপুর		Kunia Targash، গাজীপুর সদর
 2392809	9039050	"Baitul Jamila Jame Masjid, Mosque"		
 2392823	9026760	Officer's Housing Jame Mosjid		
 2392844	9060319	RIP Jama Masjid		
@@ -2749,6 +3234,8 @@
 2392977	9070316	Hospital Masjid		Dhaka - Sylhet Hwy
 2393013	9062038	বাংলাদেশ জুট মিলস জামে মাসজিদ		
 2393016	9029256	Kathaltola Jame Masjid		
+2393042	9028772	বাইতুল্লাহ দোহা চিত্রশাইল জামে মসজিদ		চিত্রশাইল,আশুলিয়া,ঢাকা، Palasbari
+2393115	9073208	Birpur Baitun Nur Jame Mosque		Road، নরসিংদি
 2393151	9038934	Kunia Fortuna Jame Masjid		
 2393166	9061929	টেকপারা চেয়ারম্যান বারী জামে মসজিদ		
 2393245	9038438	Kunia Moddhopara Jame Masjid		
@@ -2763,6 +3250,7 @@
 2393530	9073124	Jamia Qasemia Eidgah		
 2393546	9061736	Ghorashal Bazar Jami Mosjid ঘোড়াশাল বাজার জামে মসজিদ		
 2393571	9030063	Al Amin Baria Complex Masjid		
+2393584	9071532	আটকান্দি নীলকুঠি মসজিদ		narsingdi، নরসিংদি
 2393591	9027742	Baitul Nur Jame Mosjid		
 2393591	9029230	Fantasy Kingdom Jame Mosque		
 2393595	9038386	Baytul Razzak Jame Moszid		
@@ -2770,6 +3258,7 @@
 2393601	9027736	"Khandokar Mosque,Mosque"		
 2393605	9027324	Mukher Bazar Jame Masjid		
 2393613	9029277	North Jamgora Jame Masjid		
+2393616	9039027	আল আরাফা জামে মসজিদ		গাজীপুর সদর
 2393685	9026963	Baipayl Central Jame Masjid		
 2393726	9062593	মিয়া পারা জামে মসজিদ		
 2393727	9028574	Jamgora Mridha Bari Noria Jame Mosjid		
@@ -2782,8 +3271,11 @@
 2393992	9061907	ঘোড়াশাল স্টেশন মসজিদ		
 2393999	9027219	Mandalbari Bansbagan Jame Masjid		
 2394021	9038458	Darus Salam Jame Masjid		
+2394032	9028592	জামগড়া ভুঁইয়া পাড়া কেন্দ্রিয় মসজিদ		Jamgor Baitul Roman Jame Mosque، ঢাকা
+2394045	9027413	আমবাগান জামে মসজিদ		Bogabari Bazar, Ambag, Ashulia, Dhaka، সাভার
 2394108	9070988	Mill Gaite Jame Masjid		Dhaka-Sylhet Hwy
 2394110	9038620	Hazi Ali Hossain Bepari Masjid		
+2394305	9026976	বাইপাইল কেন্দ্রীয় মসজিদ		সাভার
 2394327	9027176	Baipyal Central Mosque		
 2394384	9070455	Khashmohol Purbopara Jame Masjid		Dhaka-Sylhet Hwy
 2394405	9027412	Baitul Aqsa Omar Jame Jame Masjid		
@@ -2797,12 +3289,15 @@
 2394750	9070962	BSCIC Jame Masjid বিসিক জামে মসজিদ		Dhaka-Sylhet Hwy
 2394833	9038264	Baitun Nur Siddikia Jame Masjid		
 2394880	9039184	Bot Tola Jame Masjid		
+2394899	9030854	গোরাট উত্তরপাড়া আদু মন্ডল জামে মসজিদ		Gorat, Zirabo, Ashulia, Dhaka.، Purba Bagbari
 2395012	9037881			
 2395081	9037939	"BOU Masjid, Mosque"		
 2395151	9027277	DEPZ Mosque		
 2395236	9028902	Baitush Shakur Jame Mosjid		
+2395310	9096481	নজর দৌলত জামে মসজিদ		Mosjid Road,Nazar Doulat، নবীনগর উপজেলা
 2395384	9079892			
 2395407	9027258	"Bolivodro bus stand Mosque, Mosque"		
+2395417	9037103	কামারজুরী সালাফিয়্যাহ মসজিদ ও মাদরাসা কমপ্লেক্স		X93C+MCM, মাষ্টার বাড়ী রোড, Kamarjuri، Gazipur
 2395458	9038150	Sign Board Baitul Aman Jame Mosque		
 2395466	9037981	Baitullah Noor Jame Masjid		
 2395543	9031306	Baghbari Masjid		
@@ -2817,14 +3312,17 @@
 2395969	9026224	Notun Nogor Mosque		
 2395996	9038287	Baitul Noor Jame Masjid		
 2396050	9038040	Moddho Para Jame Masjid		
+2396052	9038155	বাইতুল আতীক জামে মসজিদ ও ইসলামিক কমপ্লেক্স		ভোগড়া, মালেকের বাড়ি সংলগ্ন, ১৫নং ওয়ার্ড, গাজীপুর মহানগর، গাজীপুর সদর
 2396083	9027668	Sreepur South Para Jame Masjid		
 2396212	9031648	Sarupaitali Uttar Para Jame Masjid		
 2396300	9038219	Baitur Rahman Siddiquiya Shahi Mosque		
 2396385	9038073	"Abdus Sobhan Jame Masjid, Mosque"		
 2396541	9027516	"Khan colony maszid, Mosque"		
+2396639	9037795	শরীফপুর আলহাজ্ব রবিউল্লাহ বাইতুল আমান জামে মসজিদ		Sharifpur Road, Maleker Bari، গাজীপুর সদর
 2396656	9026936	Mid-Gachihata Baitul Mamur Jame Masjid		
 2396838	9038235	"Baitul Atiq Jame Mosque and Islamic Complex, Mosque"		
 2397004	9083213	Sahapur Baitul Hasor Jame Masjid		Shahapur Road، Narsingdi
+2397039	9062798	কুটির পাড়া জামে মসজিদ		পলাশ উপজেলা
 2397128	9038150	"Munshi Bari Baitun Noor Jame Masjid, Mosque"		
 2397342	9017579	বৈষ্টবদিয়া জামে মসজিদ		
 2397471	9026375			
@@ -2834,7 +3332,9 @@
 2397623	9020068	শান্তিপাড়া জামে মসজিদ		
 2397648	9017069	মরারচর ঈদগাহ		
 2397703	9037187	"Haji Ibrahim Jame Masjid, Mosque"		
+2397705	9038241	মসজিদ এ অাহ্সানিয়া চৌরাস্তা গাজীপুর		বাইপাস বিশ্বরোড ভোগরা চৌরাস্তা গাজীপুর، গাজীপুর সদর
 2397765	9037283	Naib Ali Jame Masjid		
+2397821	9028096	লতিফ পুর কেন্দ্রীয় মসজিদ		Latifpur, Gazipur, Bangladesh، Bhikanpur
 2397824	9039036	Nag Bari Jam E Masjid		
 2397834	9026708	"Matir Masjid, Mosque"		
 2397877	9016433	বোচার বাড়ী জামে মসজিদ		
@@ -2847,6 +3347,7 @@
 2398427	9026038	"Noor-e-Alam Siddique Mosque, Mosque"		
 2398523	9025546	"Muslimtech, Masjid"		
 2398556	9036587	Kerani Bari Jame Mosque		
+2398631	9037624	মরহুম জৈনউদ্দিন সরকার জামে মসজিদ		ভোগড়া জৈনউদ্দিন সরকার বাড়ী মোড় ১৫নং ওয়ার্ড، গাজীপুর সদর
 2398727	9022414	Gohail Bari Central Eidgah		
 2398739	9022550	Gohail Bari Bazar Mosque		
 2398817	9026357	"MADRASHA E ABU BAKKAR(R.), Mosque"		
@@ -2855,6 +3356,8 @@
 2398934	9023883	Uttar Kalatasuti Marichkata Jame Mashjid		
 2398941	9035990	Nowod Chairman House Jame Masjid		
 2398957	9036995	Nazim Uddin Baitun Noor Jame Masjid		
+2399018	9038750	সফিপুর কেন্দ্রীয় জামে মসজিদ		সফিপুর বাজার কালিয়াকৈর গাজীপুর، গাজীপুর সদর
+2399051	9043655	বায়তুল ফজল জামে মসজিদ		North Bhurulia، গাজীপুর
 2399066	9025217	"BKSP Central Mosque, Mosque"		
 2399078	9038259	"Abu Bakr Siddiq (ra) Jame Mosque, Mosque"		
 2399089	9027848	ভবানীপুর কেন্দ্রীয় মসজিদ		ভবানীপুর-লতিফপুর রোড
@@ -2869,8 +3372,11 @@
 2399467	9038401	Swarup Uddin Sarkar Jame Masjid		
 2399652	9007229	"বায়তুর রহমান জামে মসজিদ, মাদারপুর"		
 2399687	9021957	গাজীবাড়ী পূর্বপাড়া দেওয়ান বাড়ী বাইতুন নূর জামে মসজিদ		
+2399730	9041690	পাজুলিয়া কেন্দ্রীয় জামে মসজিদ		পাজুলিয়া، গাজীপুর
 2399769	9076736	Kundarpara Bus Stand Jame Masjid		Dhaka - Sylhet Hwy
+2399791	9042191	ভাওরাইদ দ: পাড়া নুরে মদিনা জামে মসজিদ		Word 23 Gazipur city corporation، গাজীপুর
 2399792	9038307	Matbor Bari Baitul Najat Jame Mosque		
 2399834	9025371	"Radial International Masjid, Mosque"		
+2399923	9041970	Gazipur Central Jame Mosque		R310، গাজীপুর
 2399927	9022438	বাইদগাঁও দক্ষিনপাড়া বাইতুল ইসলাম জামে মসজিদ		
 2399945	9042561	গাজীপুর ঈদগাহ মাঠ		

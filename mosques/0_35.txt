@@ -2,8 +2,16 @@
 4984	3573338	Al Aqsa Mosque		
 5017	3572481	Eldama Ravine Mosque		
 5027	3572454	Eldama Ravine mosque		
+7112	3507032	Kaptumo Mosque		Nandi
+20017	3509944	Jamia Mosque Kapsabet		Nandi
 47200	3598784	Marigat Mosque		
+48104	3533791	Kipkorgot Islamic Center		902، Uasin Gishu
+48181	3534260	Kipkorgot Islamic Center		902، Eldoret
 48683	3525506	Langas Mosque		
+48789	3532955	Kipkorgot Islamic Center		902، Eldoret
 49525	3574502	Kabarnet Mosque		
+51590	3525905	Masjid Nur		Uasin Gishu
+51918	3526692	Jamia Mosque Eldoret		Cargo Street، Uasin Gishu
 52046	3527747	A.P Mosque		
 56419	3523406	Masjid Ansar		
+87680	3511995	Jamia Mosque matunda		Eldoret kitale road، Uasin Gishu

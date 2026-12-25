@@ -1,5 +1,9 @@
+1300277	7848652	Chowk Masjid		219, National Highway، Venkatagirikota
+1300500	7849287	Masjid E Ibrahim		219, National Highway، Venkatagirikota
 1301126	7832386	Masjid E Bilal		
 1301822	7805843	Mecca Masjid		
+1307377	7816938	Vattigunta Noorani Mosque		Hudukula Road، Vatrakunte
+1312303	7810476	Kondarajanahalli Masjid		Nh 4, By Pass Road, Kondaranahalli، Kolar
 1312788	7810873	Ghousiya Masjid		
 1313049	7812086	Madeena Masjid		
 1313166	7816312	Noorani Masjid		
@@ -8,10 +12,27 @@
 1313229	7812572	Tomb of Haidarali father		
 1313303	7812600			
 1313543	7813361	Masjid E Latifa Banu		
+1313692	7813112	Khansab Masjid		Kolar
+1313737	7813348	Masjid E Azam مسجدِ اعظم		Darvesh Mohala، Kolar
+1313782	7812712	Masjid E Niyamat Bi		Kolar
 1313882	7800185	Noorani Masjid		
 1314638	7812754	Aqsa Masjid		
 1314917	7812919	Masjid E Inaam		
+1315168	7812509	Rahmath Nagar Masjid		Kolar
+1316621	7839141	Masjid E Aala		Mulbagal
+1317174	7839283	Mecca Masjid		Madanapalle - Ramasamudram Rd، Mulbagal
 1318440	7810820	Dargah Hazrat Peer Syed Ameer Shah Qadri		
+1333793	7821166	Charminar Masjid		Iqbal Mohalla، Srinivaspur
+1335118	7854500	Masjid Ul Manhaj		Magandlapalle Road, NS PET, Magandlapalle، Punganur Sub-District
+1335668	7855664	Masjid e Habibia		Punganur
+1336142	7856990	Chowk Masjid		Subedar Street, near chowk masjid، Punganur
+1336233	7856907	Stone_mosque		20-28/1, stone mosque St، Punganur
+1336663	7857474	Abubakker Masjid		Punganur
+1339760	7806029	Madina Masjid-E-Azam		MG Road Chowdareddy Palya Chintamani, SH5، Chintamani
+1340446	7804869	Masjid E Umar		Kgn Colony، Chintamani
+1354487	7851145	Masjid-e-Usman Gani		Madanapalle
+1354783	7850014	Masjid e Umar Farooq		Momin Nagar, near eswaramma، Madanapalle
+1363533	7862914	Vayalpad Makkah Masjid		Pattepuram Road, Vayalpadu، Valmikipuram
 1365171	7894410	Masjid-e-Fathima		
 1365251	7894051	Masjid-e-Bilal		
 1365258	7893795	Madina Masjid		
@@ -21,3 +42,4 @@
 1365724	7894180	Masjid-e-Aqsa		
 1366250	7894312	Masjid-e-Elahi		
 1371851	7886785	Sorakayalapeta Dargah		
+1378245	7858823	Jamia Masjid Gurramkonda		Gurram Konda - Galiveedu Rd، Gurramkonda

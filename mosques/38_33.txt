@@ -47,6 +47,7 @@
 3817611	3338989			
 3817772	3328592	Yenice Camii		Konya
 3818378	3317787	Obruk Mahallesi Camii		Konya
+3818476	3331872	Eğrikuyu Camii		Eskil
 3818709	3325460	Sürüç Mahallesi Acıkuyu Camii		Konya
 3819033	3301408	Hacınuman Mahallesi Camii		Konya
 3819330	3389477	Merkez Cami		
@@ -72,7 +73,7 @@
 3824166	3355754			
 3824179	3355022			
 3824300	3335121			
-3824584	3344686			
+3824584	3344686	Eşmekaya Kayacık Uhud Camii		
 3824596	3355112	Koyuncu Camii		
 3824695	3354712	Bekirağa Camii		
 3824717	3354544	Sağıroğlu Camii		
@@ -117,7 +118,7 @@
 3832259	3345488			
 3832622	3335995			
 3832679	3399159	ASÜ Cami		
-3832732	3388185			
+3832732	3388185	Yapılcan Camii		
 3832814	3306341	Oğuzeli Mahallesi Gezkuyu Camii		
 3832921	3302631	Mantar Mahallesi İkizler Camii		Konya
 3833326	3375134			
@@ -137,6 +138,7 @@
 3835054	3384008	Darıhüyüğü Cami		
 3835210	3318163	Oğuzeli Mahallesi Kemer Camii		Konya
 3835268	3398294	Galericiler Sitesi Camisi		
+3835295	3397834	Ahmet Yesevi Camii		Aksaray
 3835322	3397056			
 3835388	3399693			
 3835509	3305813	Oğuzeli Mahallesi Azapağıl Camii		Konya
@@ -148,11 +150,12 @@
 3836617	3301865	Oğuzeli Mahallesi Nasuhkuyu Camii		Konya
 3836699	3320915			
 3836705	3399785			
+3837068	3398802	HZ. ALI ŞİFA CAMİİ		13 Tacin Cd.، Aksaray Merkez
 3837072	3392918			
 3837144	3389126			
 3837309	3399764	Merkez Yeni Sanayi Cami		Fatih Caddesi، Aksaray
 3837405	3399101			
-3837929	3399659			
+3837929	3399659	Sanayi Mahallesi Camii		
 3838007	3340588			
 3838024	3398707			
 3838110	3393813			
@@ -184,7 +187,7 @@
 3840960	3383535			
 3841014	3393394			
 3841313	3306185	Taşpınar Mahallesi Esentepe Camii		Konya
-3841328	3399071			
+3841328	3399071	Akbel Camii		
 3841869	3399058	Eras Camii		
 3841947	3397402			
 3842030	3383133			
@@ -196,6 +199,7 @@
 3843303	3307834	Taşpınar Mahallesi Yeniyayla Camii		Konya
 3843537	3306413	Polatoğlu Cami		Konya
 3845194	3306201	Taşğınar Mahallesi Kavaklı Camii		Konya
+3845376	3393008	Medeni Berk Camii		Aksaray
 3845810	3376436			
 3846319	3376595			
 3846651	3375893			
@@ -203,8 +207,9 @@
 3848688	3390731			
 3849808	3304155	Günyüzü Mahallesi Sivri Camii		Konya
 3849874	3375822			
-3849898	3393305			
+3849898	3393305	Fatih Sultan Mehmet Han Camiisi		
 3850024	3394488			
+3850093	3394547	Bağlıkaya Kasabası Merkez Ulu Camii		Aksaray
 3850175	3389232			
 3850661	3386235			
 3850963	3301237	Günyüzü Mahallesi Yeşil Camii		Konya
@@ -300,12 +305,13 @@
 3893079	3395771			
 3893258	3300748	Sultan Selim Camii		Konya
 3893353	3394877			
-3893463	3354185			
+3893463	3354185	Şerefiye Camii		
 3893671	3301026	Osmanlı Camii		Konya
 3893728	3300450	Ömeranlı Mahallesi Merkez Camii		Konya
 3893815	3354696	Sultan Alaeddin Camii		
 3893825	3353778			
 3893859	3354155			
+3894440	3353809	Hürriyet camii		Ankara Cd. No:42، Şereflikoçhisar
 3894823	3326893	Tuzyaka Mahallesi Kışla Camii		Konya
 3894982	3353488			
 3895088	3316719	Zincirlikuyu Mahallesi Yunak Cami		Konya
@@ -324,6 +330,7 @@
 3896713	3369972			
 3897224	3374283			
 3897893	3384237			
+3898191	3384379	Çarşı Camii		Sarıyahşi
 3898365	3384394			
 3898524	3384656			
 3899777	3362497			

@@ -1,57 +1,161 @@
+37856	12404555	Masjid kubah merah		Komp.Perkantoran Panango Bolaang UKI، Molibagu
+37892	12401732	Masjid Tolondadu		Bolaang Mongondow Selatan
 46371	12437949			
+48997	12440578	Masjid Dayow		Tim.، Dusun Dua Translok Onggunoi
+49910	12440379	Masjid Pidung		Pinolosian
 53861	12400508	MASJID KOSIO		
 54259	12401187	Masjid besar Al Farida		
 55490	12402560			
 55579	12402376	Masjid Nurul Yaqin Ibolian	مسجد نور اليقين	
-57765	12406722			
+57765	12406722	Masjid jannatul ma. Wah		
 58232	12425985			
+58493	12407274	Masjid Modomang		Jalan Trans Sulawesi، Dumoga
+58967	12402803	Masjid Al-Karim		Bolaang Mongondow
+59732	12452110	Masjid Nuangan		Bolaang Mongondow Timur
+60076	12428499	Masjid Ar-Rahman Bakan		Tanoyan
+60086	12451466	Masjid Idumun		Bolaang Mongondow Timur
+60109	12427003	Masjid An-Nisa		Bolaang Mongondow
 60351	12408160	Masjid Madomang		
 61998	12408163	Masjid Al Musafir		
+64832	12421315	Masjid Istiqomah		Bolaang Mongondow
+65065	12446973	Masjid Miftahuljanah Desa Lanut		Modayag
+65288	12417346	Masjid Nurul Iman I Toruakat		Jl. Trans Sulawesi، Bolaang Mongondow
+65296	12409784	Islamic Center Bolsel		Bolsel، Molibagu
+66501	12426239	Masjid Ar Rahman Tungoi		Jl. Trans Sulawesi، Bolaang Mongondow
+66784	12427839	Masjid Al-Mubassyirin		Bolaang Mongondow
+67283	12427168	Masjid Nurul Huda Tungoi 1		Bolaang Mongondow
+68034	12456441	Masjid Al-Ikhlas Motongkad		Bolaang Mongondow Timur
+68644	12427564	Masjid Al-Ikhlas		Lorong mesjid Al-Ikhlas، Bolaang Mongondow
+70302	12428180	Masjid Adz Dzikra		Jl. Labot Dugian، Bolaang Mongondow
+70355	12430080	Masjid Jami' Al-Hikmah		Jl. Pangeran Limboro، Kotamobagu
+70413	12429295	Kompleks Masjid Al-Fajri, Kopandakan 1		Kopandakan 1، Kotamobagu
+70521	12431395	Masjid Al Ikhlas Desa Tabang, Sulawesi Utara, Indonesia		Kotamobagu
+70761	12428860	Masjid Nurul Haq		Kotamobagu
+70777	12438560	Masjid Istiqlal		Bolaang Mongondow Timur
+70789	12430571	Masjid RSUD Kotamobagu		Kotamobagu
+70891	12428799	Masjid Raya Al-Huda Kopandakan		Jalan raya، Kotamobagu
 70945	12432578	Musholla Poyowa Besar 1		
+71407	12429169	Masjid Al-Mustaqim		Poyowa Kecil، Kotamobagu
+71451	12437486	Masjid Al-Ikhlas Bongkudai		Bar.، Bolaang Mongondow Timur
+71519	12437032	Masjid Al-Mujahidin		Bolaang Mongondow Timur
+71525	12430450	Masjid Ainul Yaqin		Kotamobagu
+71704	12437559	Masjid Babul Husna		Jl. Wiratama، Bolaang Mongondow Timur
 71738	12432526	Masjid Mubarak		Jalan Baru، Kotamobagu
 71739	12432164	Masjid Al-Huda		Jalan Teuku Umar، Kotamobagu
+71904	12429302	Masjid Nurul Iman		Kotamobagu
+72009	12430457	Masjid As-Salam		Kotamobagu
+72298	12430981	Masjid Ar-Rahman		Jl.Teuku Umar Link2 Kel.Matali، Kotamobagu
+72493	12430603	Masjid Asyaqirin		Kel. Matali، Kotamobagu
+72545	12431857	Masjid Jabal Rahman		Kotamobagu
+72564	12431481	Masjid Firdaus		Kotamobagu
 72582	12430309	Masjid Istiqlal		
+72691	12429493	Masjid Al Kautsar		Jl. Darussalam، Kotamobagu
 73103	12429755	Masjid Jami Al-Munawar		
 73107	12429753	Mesjid Jami' Al-Munawar		kotamobagu
+73115	12431390	Masjid Al-Mukaromah		Kotamobagu
+73129	12429548	Mushola Al-Ikhlas		Kotamobagu
 73177	12430287	Masjid Al Ma'wa		
+73236	12430809	Masjid At-Tira		Mogolaing Belakang Polsek Urban Kotamobagu، Kotamobagu
+73265	12430673	Masjid Al-Ikhlas		Kotamobagu
+73322	12428963	Masjid Al-Hidayah		Kel. Mongkonai، Kotamobagu
+73365	12430112	Masjid Sofa Marwah		RT.12/RW.05، Kotamobagu
 73452	12431532	Masjid Syuhada		
+73485	12431982	Masjid As-Salsabil		Jl. Ibata Lrg. Gapensi Kotobangon، Kotamobagu
+73507	12430563	Masjid At-Taqwa Mogolaing		Mogolaing، Kotamobagu
+73561	12430836	Masjid Sitti Rahmah		Jl. Perwira، Kotamobagu
+73602	12428284	Masjid Al-Fajri		Jln AKD Mongkonai Barat، Kotamobagu
+73722	12433118	Masjid An Namirah Kotobangon		Kotamobagu
+73767	12431652	Masjid Asy Syuhada II		Kotamobagu
+73774	12434361	Masjid Al Iksan Moyag Induk		Kotamobagu
+73785	12431839	Masjid At Taqwa Kotobangon		Jl. Jhoni Suhodo، Kotamobagu
 73789	12431416	Masjid Ar Rayyaan		
+73804	12432462	Mushollah		Lorong Siti Rohma, Jl. Kolonel Soegiono، Kotamobagu
+73876	12432239	Masjid Baiturrohim		Jl. Yusuf Hasiru، Kotamobagu
+73917	12430698	Masjid Al Mukminun		Jl. Kembang No.127، Kotamobagu
+73974	12431927	Masjid Al Ikhlas		Jl. Mayor Jend. Sutoyo، Kotamobagu
+74096	12430383	Masjid Al Hidayah		Gogagoman_Lorong Telaga، Kotamobagu
+74153	12434264	Masjid Al-Muhajirin		Kotamobagu
+74188	12432060	Masjid Nurul Iman		Kotamobagu
 74189	12431143	Masjid Baitul Makmur		
+74240	12430923	Masjid At-Tira		Mogolaing Belakang Polsek Urban Kotamobagu، Kotamobagu
+74420	12430181	Masjid Al-Mukhlasin		Pandebulan, Bar.، Kotamobagu
+74589	12430393	Masjid Jaball Nur Gogagoman		Jln. Soeprapto، Kotamobagu
+74631	12431420	Masjid Raya Baitul Rahman		Kotamobagu
+74697	12431252	Masjid Al-Ikhlas Sampana		Sampana، Kotamobagu
+74732	12460939	Masjid Al Firdaus Togid		Jln. Trans Sulawesi Lingkar Selatan، Bolaang Mongondow Timur
+74744	12430717	masjid Asobirin		AKD Monkonai، Kotamobagu
+74912	12444830	Masjid Al-Ikhlas		Bolaang Mongondow Timur
 75099	12431862	masjid al-munawarrah		jl.diponegoro، kotamobagu Utara
+75335	12431954	Masjid Al Anshar Biga		Jln. Diponegoro, Ponakodan، Kotamobagu
+75553	12461570	Masjid Babul Jannah Tutuyan III		Bolaang Mongondow Timur
+75924	12429697	Masjid Nurul Yaqin		Bolaang Mongondow
+76023	12432034	Masjid An-Nur Pontodon		Kotamobagu
+76032	12461318	Masjid Agung Nurjanah Tutuyan		Tututyan، Bolaang Mongondow Timur
+76073	12431251	Masjid Amanah Bilalang 1		Kotamobagu
 76179	12431360	Mesjid Nurul-Iman		
+76483	12461419	Masjid Darul Jannah		Tutuyan III Tutuyan، Bolaang Mongondow Timur
 76495	12431295	Maesjid Al-Hidayah Bilalang III		
 76773	12430201	Masjid Ar Rahman		
 77513	12431221	Masjid At-Takwa 1 Bilalang Baru		
+77596	12461855	Masjid Babussalam		Bolaang Mongondow Timur
 77673	12429076	Masjid Al Mukarramah Otam Barat		
+77804	12429345	Masjid Al Ikhlas		Bolaang Mongondow
+77913	12424681	Masjid Poyuyanan		Bar.، Bolaang Mongondow
+78672	12462360	Masjid Al_mukarramah Desa Kayumoyondi		kayumoyondi,sulawesi utara,indonesia، Kotabunan
 80308	12432252	Mesjid Tudu Aog		
+81066	12465830	Masjid An-Nur Bulawan Satu		Laut، Bolaang Mongondow Timur
+81478	12465594	Masjid Al-Muhajirin Bulawan Dua		Bolaang Mongondow Timur
 81909	12419062	Masjid Al Ikhlas		
 83440	12416963	Masjid Al-Iklas Somalindungan Baru		
 83484	12417093	Masjid Al-hanum solimandungan baru		
 83729	12416812	Masjid JAMI' AN-NUR		
 84188	12415654	MESJID AL-MUNAWAROH		
+85226	12468977	Masjid Miftahul Jannah Buyat Induk		Bolaang Mongondow Timur
+85465	12469255	Masjid Jami' Al-Mujtahid		Jl.trans Sulawesi Lingk.selatan، Bolaang Mongondow Timur
+85622	12469156	Masjid Al-Muzdalifah Buyat Barat		Bolaang Mongondow Timur
 85865	12413801	Masjid Al-Ikhlas		
+86468	12470746	Masjid Arafah Ratatotok		Ratatotok Timur، Minahasa Tenggara
 86765	12400648	Masjid Raudhatul Jannah	مسجد روضة الجنة	
-86887	12400207			
+86869	12470078	Masjid Arafah Ratatotok		Ratatotok Timur، Minahasa Tenggara
+86887	12400207	Masjid Babussalam		
+87014	12470487	Masjid Al Ikhwan		Jln.trans Ratatotok Dua-Ratatotok Timur، Minahasa Tenggara
+87216	12400537	Motabang Pante, Masjid At-Taqwa		Dusun Dua 8E، Bolaang Mongondow
+87251	12470169	Masjid Baitussalam		Minahasa Tenggara
 87256	12400305	Masjid Ar Rayan	مسجد الريان	
+87277	12403070	Masjid at-Taubah Desa Padang Lolak Bol-Mong		Bolaang Mongondow
+87296	12470005	Masjid Nurul Huda		Jl. H. Hasan، Minahasa Tenggara
+87584	12405330	Masjid Qabil		Bolaang Mongondow
 87706	12411982			
-87925	12411873			
+87876	12402867	Masjid at-Taubah Desa Padang Lolak Bol-Mong		Bolaang Mongondow
+87925	12411873	Masjid Al Muttaqin		
+88039	12409526	Masjid Al-Furqon		Jl. Trans Sulawesi، Bolaang Mongondow
+88428	12400004	Masjid Al-Hikmah		Bolaang Mongondow
 88739	12411365	Masjid Al Muhajirin Jalan Inobonto - Kotamobagu	مسجد المهاجرين	
 91385	12410141			
 91739	12409846			
-91774	12410365			
+91774	12410365	Masjid Al-Mukarramah Desa Inobonto		
 91967	12409573			
-91979	12412850			
+91979	12412850	Masjid Alfalah		
 92129	12409133			
 92870	12414772	Masjid		
 93001	12414818			
 93278	12415291	Masjid Jannatul Firdaus Tadoy		
 93897	12415892	Masjid Ar-Rahman Bolaang		
+93898	12478502	Masjid Ar Rahman Borgo		Borgo Jaga، Minahasa Tenggara
 93982	12416209			
 94011	12416317	Masjid Al Muqqrrabien Bantik		
 94299	12415913	Masjid Nurul Iman		
+94481	12478731	Masjid Al-Amin Belang		Minahasa Tenggara
+94600	12478994	Mushola Al-Hidayah		Desa Buku، Minahasa Tenggara
+94719	12478714	Masjid Agung Al-Ikhlas		Desa Buku Kecamatan Belang، Minahasa Tenggara
 94760	12417224	Masjid		
 94779	12416946	Masjid Khusnul Khatimah		
 94928	12417020	Taman Pengajian Tiara Fitra		
+95678	12481702	Masjid Nurul Bahri		Masjid Nurul-Bahri Desa Molompar، Minahasa Tenggara
+95892	12481469	Masjid Ar Rahman Belang		Desa Molompar Kec. Belang، Belang
+96712	12479900	Masjid At-Taqwa Tababo		Tababo Induk، Belang
 97225	12488452			
+98804	12426165	Masjid Al-Mukarromah		Bolaang Mongondow
+99867	12428764	Masjid Darul Arqam		Poigar 2، Bolaang Mongondow
 99960	12429676	Masjid Fastabiqul Khairat Poigar	مسجد فاستبقوا الخيرات	
 99990	12429272	Masjid Nurul Amal Poigar I	مسجد نور الأمل	

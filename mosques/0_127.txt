@@ -9,25 +9,41 @@
 12403	12744729			
 13392	12742971			
 13580	12721133			
+33510	12787917	Masjid Agung Darussalam Weda		Jalan Ir. Soekarno، Halmahera Tengah
 33810	12772912			
+33964	12786961	Masjid Baitu Rahman		Halmahera Tengah
 46236	12743108			
 46444	12738569			
+46769	12792959	Masjid Almuhajirin Woekob		Woekob Weda Tengah، Halmahera Tengah
 47393	12756887			
 53889	12753803	Masjid Nurul Iman		
 55613	12756139			
+62277	12740407	Masjid Agung Nurul Bahar		Kelurahan Tomalou، Tidore Kepulauan
+62320	12740757	Masjid Darussalam		Rw 01, Sel.، Tidore Kepulauan
+62644	12741038	Masjid Nurul Bahar Tomalou Tidore		Tidore Kepulauan
 63052	12737944			
 63343	12737804			
 63468	12737602			
+63742	12743260	Masjid Besar Seli		Tidore Kepulauan
 63971	12737314			
 64291	12737088			
 64296	12743897			
+64950	12736771	Masjid Besar Baitul Makmur		Tidore Kepulauan
 65169	12744493	Royal Mosque		
+65171	12742834	Masjid Al-Awaliyah		Tidore
+65229	12744571	Musholla Soa Kapita		Soasio، Tidore
+65882	12744813	Masjid Induk Nyili Gamtufkange		Tidore Kepulauan
 66270	12744890			
+66609	12742811	Masjid Nurul Jihad		Tidore Kepulauan City
+66667	12743301	Masjid Agung Nurul Bahar		Kelurahan Tomalou، Tidore Kepulauan
+66755	12744947	Masjid Arrahman		Tidore Kepulauan
 66887	12745300	Masjid Ba'abul Jannah		
 66966	12744864	Masjid Nurul Taqwa		Pattimura، Tidore
 67233	12745434	Masjid al Islah		
-67507	12745648			
+67507	12745648	Masjid Miftahul Jannah Terminal		
+68408	12745213	Masjid Asshalihin		Jl. Raya Goto, RT.006/RW.002، Tidore Kepulauan
 69959	12737469			
+70392	12755854	Masjid Raudatulhidayah Desa Garojou		Desa Garojou، Sofifi
 70656	12739464			
 70825	12738163			
 70873	12738100			
@@ -40,35 +56,61 @@
 73706	12738637			
 73718	12737665			
 73975	12757050	MASJID RAYA		
-74905	12757112			
+74022	12755832	Masjid At-Taqwa		Kelurahan Sofifi.، Sofifi
+74400	12756452	Masjid Al Muhajirin		Sofifi
+74905	12757112	Masjid Balisosa		
 75038	12757652			
 75248	12757544			
 75296	12758212			
 75471	12758620			
 75472	12760997			
 75490	12759314			
+75551	12732674	Masjid Raudatul Muflihin		Jalan Pertamina، Ternate
+75560	12759447	Masjid Murul Falah Guraping		Guraping، Tidore Kepulauan
 75650	12759298			
+75680	12733266	Masjid Nurul Huda		Ternate
 75731	12759373			
-75803	12734493			
+75764	12760994	Masjid Nurul Hasan		Jl. Trans Halmahera، Tidore Kepulauan
+75803	12734493	Masjid Raudhatul Murtasyidin		
 76019	12731467			
+76086	12736635	Masjid Hubuddin Kalumata Ternate		Kelurahan Kalumata Kota Ternate Selatan، Ternate
 76112	12731235			
-76257	12736999			
-76959	12737747			
+76227	12733595	Masjid Muh. Syamil Djahir		Ternate
+76257	12736999	Masjid Khairil Jamaah		
+76309	12735135	Masjid Quba Asrama Haji Transit		Ternate
+76384	12735373	Masjid Al-Maliki		Ternate
+76415	12735847	Masjid Hibatullah		Ternate
+76448	12737201	Masjid Al-Amin Kampung Falajawa 2, Kota Ternate		Ternate
+76548	12736504	Masjid Raudatul Hidayah		Jln Tugu Makugawene Kalumata Puncak، Ternate
+76699	12735568	Masjid Nurul Ikhlas		Jalan Kampus Unkhair, RT. 19، Ternate
+76859	12736953	Masjid Alauddin		Ternate
+76915	12737139	Musholah tanamisi		Ternate
+76959	12737747	Masjid Mina Maritim		
+77056	12737550	Masjid Al Huda		Jl. Raya Bastiong، Ternate
+77268	12737759	Masjid Al Fitrah		Ternate
+77274	12737325	Al Quds Mosque		Ternate
+77278	12737511	Masjid Nurul Yaqin Mangga Dua		Mangga Dua، Ternate
 77466	12738204			
+77483	12736926	Masjid Al Ansar Falajawa Puncak		Ternate
 77532	12737728	Masjid At'Taubah		
 77777	12738193	MASJID AL'FAJRI		
 77790	12738502	Masjid Al Bahri		
-77820	12737811			
+77820	12737811	Masjid Nurul Ihsan		
 77832	12738568	Masjid Darurrahman Kota Baru		
-77891	12738056			
+77891	12738056	Masjid Istiqomah		
 77984	12737853			
+78031	12737526	Masjid Al-Ikhlas		Ternate
 78084	12738314	Masjid Annaafi		
 78186	12738816			
-78305	12738300			
+78305	12738300	Masjid Bahara Polres Ternate		
 78326	12738167	Masjid Raudatul Jannah		
+78361	12737571	Masjid Arrahman Maliaro Jaya		Ternate
 78393	12738803	Masjid Muhajirin		
+78432	12764282	Masjid Nurul Hijrah		Jalan Lintas Halmahera
+78458	12737952	masjid_al_mutathahhiriin		Jalan Yos Sudarso RT.07 RW.03 Ternate، Ternate
 78466	12738640	Masjid Langgar Ijo		
 78491	12738411			
+78526	12737266	Masjid Fisabilil Mujtahidin, Kel Maliaro RT10		Kel. Maliaro RT10/RW03، Ternate
 78544	12737989	Masjid Al Mutathahirin		
 78686	12737393			
 78688	12738310	Masjid Al Amiien		
@@ -76,25 +118,36 @@
 78915	12739067	Masjid Al-Munawwar		
 78924	12737877			
 78928	12738233	Masjid Al Khairaat		
-78952	12738428			
+78947	12738141	Masjid Al-Islah		Kalumpang، Ternate
+78952	12738428	Masjid Sabillul Hidayah		
 79013	12738319			
-79084	12737995			
+79084	12737995	Masjid At-Taqwa		
 79096	12737531	Mushola		
 79111	12737634			
-79117	12738770			
+79117	12738770	Masjid Al-Muttaqien		
 79120	12738341	masjid Nurul Iman		
 79121	12737869			
 79187	12738547			
-79236	12737445			
+79236	12737445	Masjid Ikhtimaul Ikhwan		
 79310	12737800	Masjid Al Islah		
+79322	12738881	Masjid Nurul Bazar Gamalama		Jl. Sultan M. Djabir Sjah، Ternate
 79478	12736748			
 79489	12737155			
-79821	12736857			
+79539	12738100	Masjid Nurul Mubin		Ternate
+79603	12737643	Masjid Al-Fatah		Jl. Gamayou Blok A، Ternate
+79686	12738478	Masjid Darul Arqam		Jl. Sultan Khairun No.76، Ternate
+79709	12738155	Masjid Ikhwanul Muslimin		Jl. Soa Puncak No.281، Ternate
+79721	12738792	Masjid Ar-Rahman Lelong Kananga		Jl. Yasin Gamsungi، Ternate
+79789	12737359	Masjid Miftahul Huda		Jl. Gamayou، Ternate
+79821	12736857	Masjid Ikhwanul Muslimin		
 79847	12738535	Sultan Mosque		
 79877	12738155			
 79991	12738288			
+80089	12738609	Masjid Al Muflihin		Salero، Ternate
+80168	12738480	Masjid Imam Bonjol		Ternate
 80247	12784246			
 80265	12737697			
+80393	12738576	Masjid Al Anshar		JL. Kasturian, Ternate Utara، Ternate
 80533	12737642			
 80549	12738680			
 80622	12738594			
@@ -104,12 +157,19 @@
 81055	12738423	Masjid At Taubah		
 81078	12738619	Masjid Al Awwabin		
 81193	12738522			
+81400	12738638	Masjid Toloko		Kel. Dufa-dufa، Ternate
 81633	12729419			
 81867	12737905			
 82815	12729908			
+82817	12738580	Masjid Nurul Hidayah Tafure		Jalan Batu Angus، Ternate
+83042	12738689	Masjid Raya Ternate		Ternate
 83172	12737721			
+83399	12738361	Masjid Nurul Huda		Tabam Ternate، Ternate
+83653	12738004	Musholla Darul Iman		Ternate
+83911	12737763	Masjid Inayatul Rabbania		Ternate
 85978	12764776			
 86434	12766657			
+86587	12761871	Masjid Wihdatul Ummah - Domato		Jalan Trans Halmahera، Sidangoli
 86754	12766621			
 88150	12756003			
 88582	12750200	Masjid Pelabuhan Spit		

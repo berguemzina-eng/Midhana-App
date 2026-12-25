@@ -1,15 +1,16 @@
 -799815	11415330			
 -799788	11415167			
--799742	11440321			
+-799742	11440321	Masjid Jami'Baitur Rohim		
 -799620	11436169			
 -799465	11420361			
 -799440	11437260			
+-799386	11440115	Masjid An-Nisa		Banyuwangi
 -799133	11435686			
 -799128	11419176			
 -799097	11400004			
 -798946	11436594			
 -798882	11419231			
--798814	11417241			
+-798814	11417241	Masjid Nurul Huda		
 -798729	11441008			
 -798499	11437415			
 -798374	11439704			
@@ -21,6 +22,7 @@
 -797255	11442422	Masjid Baiturohim		
 -797205	11441784			
 -797107	11441405	Masjid Baitul Hikmah		
+-797056	11439407	masjid baiturrahman alasrejo		Banyuwangi
 -796951	11431840			
 -796875	11431967			
 -796545	11435277			
@@ -36,6 +38,7 @@
 -795864	11442092			
 -795837	11439672	Masjid Baitur Rohman		
 -795693	11400100			
+-795363	11437573	Masjid Baitul Muttaqin		Sidowangi, Wongsorejo, Pinggirpapas, Sidowangi، Banyuwangi
 -795341	11439328			
 -795257	11437552			
 -795208	11434876			
@@ -67,8 +70,10 @@
 -793225	11437259			
 -793094	11436606			
 -793063	11438574			
--792727	11438560			
--792210	11438975			
+-792948	11441787	Masjid Al-muttaqin		Situbondo
+-792727	11438560	Masjid Jami' Nurul Huda Bajulmati		
+-792377	11439852	Masjid Al Ikhwan		Situbondo
+-792210	11438975	Masjid Nurul Hikmah		
 -792104	11439109			
 -789901	11414486			
 -788687	11408589			
@@ -81,16 +86,20 @@
 -779536	11427981			
 -779386	11418695	Belikeran		
 -779266	11414621			
+-779089	11428776	Masjid Ar-Ruhama		Situbondo
 -779073	11413775			
 -779045	11423964			
 -779015	11414956			
 -778878	11422874			
+-778707	11403788	Masjid Darur Rahman		Bondowoso
 -778562	11406231			
 -778466	11404526			
+-778188	11429793	Masjid Jami' Ibrahimy		Kp Sukorejo, Banyuputih، Situbondo
 -778185	11430054			
 -777977	11424284			
 -777920	11428807	Masjid Nur Muttakin		
 -777882	11407717			
+-777826	11400534	Masjid Al-Ikhlas		Ds. Grujugan Cermee، Bondowoso
 -777806	11406678			
 -777599	11440702			
 -777519	11413985	Masjid fathor Rahman		
@@ -98,9 +107,12 @@
 -777264	11429513	Musholla		
 -776969	11414771			
 -776891	11428325			
+-776795	11413782	Masjid Nurul Iman Rahayu		Situbondo
 -776690	11414314	Masjid Nurul Muttaqin		
 -776648	11429968	Masjid Miftahul Arifin		
+-776502	11427586	Mushollah Jabal Rohmah		Situbondo
 -776417	11400283	Masjid Nurul Huda		
+-776143	11419505	Masjid Jami Baitut Taibin		Situbondo
 -776043	11431387			
 -776039	11429272	Masjid Ar Rahman		
 -776009	11421926	Masjid Shiarul Islam		
@@ -108,8 +120,10 @@
 -775858	11422417	masjid LDII		
 -775857	11422771	MUSHOLLAH		
 -775768	11414684	Mushollah		
+-775762	11425001	Masjid nurul mukarromah		Jl. Raya Asembagus، Situbondo
 -775676	11421598	Mushollah		
 -775670	11422004	Masjid Mujahidin		
+-775641	11430912	Masjid Baiturrahman		Situbondo
 -775630	11415352	Masjid Mahwarul Yaqin		
 -775619	11415446	Mushollah		
 -775526	11421607	Mushollah Al Muchtar		
@@ -125,8 +139,9 @@
 -775231	11420984			
 -775227	11414908			
 -775216	11414987			
--775142	11423852			
--775108	11427341			
+-775142	11423852	Masjid Miftahul Jannah		
+-775137	11419248	Masjid Al-Hidayah		Situbondo
+-775108	11427341	Masjid Jami' Ibrahimy		
 -775081	11400818	Masjid Baitul Amin		
 -774996	11421757	masjid jami' asembagus		
 -774985	11429147	Masjid Nurul Huda		
@@ -140,16 +155,18 @@
 -774846	11423544	Mushollah		
 -774839	11418601	Masjid Nurul Iman		
 -774822	11423321	Masjid Al Amin		
+-774805	11421055	Masjid Baitul Mukhlisin		Situbondo
 -774773	11400630	Masjid Annur Kotakan		
 -774735	11405052			
--774730	11422878			
+-774730	11422878	Masjid Syuhada		
 -774587	11414767	Mushollah		
 -774566	11423767	Masjid Miftahul Ulum		
 -774522	11418616			
--774229	11418678			
+-774357	11418619	Musholla Jamiyatul Muslimin		Curahkalak, Jangkar, Situbondo، Situbondo
+-774229	11418678	Masjid Al-Ikhlas		
 -774219	11418538			
 -774196	11401312	Masjid Baitul Rahman		
--774170	11416035			
+-774170	11416035	Masjid Misbahul Islam		
 -774141	11424288	Masjid Al Ikhlas		
 -774094	11423590	Masjid Taqwa		
 -773972	11423124			
@@ -158,6 +175,7 @@
 -773799	11419444			
 -773781	11406954	Masjid Nurul Islam		
 -773708	11403328			
+-773705	11415018	Masjid Darussalam Lamongan Arjasa		Situbondo
 -773644	11423125			
 -773591	11422416	Masjid Al Hidayah		
 -773519	11422258	Masjid Nurul Iman		
@@ -169,11 +187,13 @@
 -773014	11423006	Masjid Al Hidayah		
 -772978	11418270			
 -772788	11413479			
+-772640	11414117	Masjid Nurul Hidayah		Situbondo
 -772566	11421469			
 -772563	11418414			
 -772538	11423056	Mushollah Nurul Mukti		
 -772537	11414295			
 -772527	11401729	Mesjid Bukit Sema		
+-772484	11401213	Masjid As Salam Kotakan Situbondo		Kotakan Tengah, Situbondo، Situbondo
 -772420	11416657			
 -772287	11400333	Masjid Attaubah		Jalan Baluran
 -772275	11411797			
@@ -222,15 +242,20 @@
 -770890	11405698	Masjid Uh-Ulum		
 -770792	11404045	Musollah		
 -770783	11401524	Pondok Pesantren Raudathul Mustofa		
+-770746	11402103	Masjid Baitul Makmur		Situbondo
 -770706	11401318	Mesjid Nurul Anshor		
 -770700	11400433	Masjid Al Abror		
+-770698	11401141	Masjid musyarrofah an-nur		Jln KH Arsyad، Situbondo
 -770682	11402051			
 -770439	11400044	Masjid An Nur		
 -770412	11408480	Mesjid		
 -770408	11402606	Mesjid Nurul Huda		
 -770378	11401146	Masjid Muhammadiyah		
+-770328	11400322	Masjid Ar Rahmah Situbondo		Jl.Wijaya Kusuma Gg.04، Situbondo
 -770300	11409918			
 -770238	11401558			
+-770094	11400594	Masjid An Nur		Jl. Wijaya Kusuma No.Kelurahan، Situbondo
+-769960	11401482	Masjid Al-Jihad Situbondo		Jalan Basuki Rahmat 221، Situbondo
 -769877	11402895	Masjid Al-Muchtar		
 -769805	11406003	Masjid Nurul Huda		
 -769735	11404041	Mushollah Nurul Ridhoh		
@@ -269,13 +294,15 @@
 -766289	11401107	Masjid Karomatul Mukaromah		
 -766286	11404838	Masjid Baiturrrahman		
 -766221	11407867			
+-766200	11403214	Masjid Nuru Huda		Buduan, Suboh، Situbondo
+-765981	11404248	Masjid Az-Zubair		Mangaran Situbondo، Situbondo
 -765765	11405395			
 -765622	11404943			
 -765530	11402735			
 -765509	11402152	Masjid Trebungan		
 -765336	11401799	Masjid Ma'wal Mukminin		
 -765289	11403252			
--765187	11406192			
+-765187	11406192	Masjid Miftahul Jannah		
 -765025	11404535	Masjid Nurul Hasan		
 -764900	11402710	Masjid Al-Falah		
 -764773	11404631	Masjid Jami' Nurul Hidayah		
@@ -295,7 +322,12 @@
 -762554	11404383	Masjid Baiturrrahman		
 -762554	11405476			
 -762363	11401660	Masjid Baiturrahman		
+-716750	11435475	Masjid al Muttaqin		Gayam
+-716473	11433021	Masjid Jamik Pancor Sapudi		Sumenep
+-716222	11435256	Masjid Nurul Falah		Gayam
+-716070	11432673	Masjid Syuhada' Tonjung		Sumenep
 -715264	11450074			
+-715114	11458965	Masjid Tayybatul Jannah		Sumenep
 -714977	11449735			
 -714343	11449594			
 -714056	11449674			

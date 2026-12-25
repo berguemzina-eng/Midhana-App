@@ -5,19 +5,24 @@
 781047	9833703	Masjid Nudeddee Neeyah		
 781540	9896840			
 781636	9840090			
-782892	9840152			
+782892	9840152	Masjid Izzatul Islam Mosque, (Ao Makham) | มัสยิดอิซซาตุลอิสลาม (อ่าวมะขาม) | مس		
 784397	9838190	Masjid Keeyamudine		
 784914	9897348			
 787914	9839046	มัสญิดยาเมี๊ยะ		
 788218	9840755	มัสยิดอัลมาดีนะห์ดารุสสลาม		
+788806	9829558	Phuket Mosque		กะทู้
 790421	9830310	Masjid Nurul Islam		
+790492	9829940	Masjid Nurul Al Huda | مسجد		Thanon Phrabarami، กะทู้
+790771	9829803	Masjid Nurul Islam Patong มัสยิดนูรุ้ลอิสลาม บ้านป่าตอง		Prabaramee\n، กะทู้
 792370	9839953	มัสยิด ลิวาอุ้ลอิสลาม		
 793210	9837910			
 793328	9839932	Kamala Mosque (lembin)		
 794464	9828666	Kamala Mosque		
-794765	9829413			
+794765	9829413	Masjid Phadungsat | مسجد		
 795553	9828388	Masjid Al Bushra		
 795978	9837589			
+797872	9829453	Mukarram Masjid Banbangtao Phuket		ถลาง
+798168	9829759	Masjid Darul Ihsan | مسجد		ถลาง
 798849	9833336			
 799040	9894469	มัสยิดมูศ็อลลี		
 799117	9837614	Masjid Rawdortussoleheen		

@@ -36,11 +36,13 @@
 3807185	3136484			
 3807224	3147251			
 3807336	3138586			
+3807747	3137027	Merkez Yenİ Kula Camİİ		1422 1. Kula Sk. No:2، Şarkikaraağaç
 3807940	3135207	Hacı Ahmet Ateş Camii		
 3807950	3136165			
 3808031	3140270			
 3808048	3137230	Haci Hasan Aga Camii		
 3808063	3136569	Şarkikaraağaç Ulu Cami		
+3808091	3136728	Merkez Alaca MescİD (KÜT MİNarelİ) Camİİ		Şarkikaraağaç
 3809162	3161293	Güvendik Mahallesi Camii		Konya
 3809486	3147518			
 3810085	3103885			
@@ -52,7 +54,7 @@
 3810952	3146003			
 3811445	3142216			
 3811476	3173154	Ayaslar Mahallesi Yukarı Camii		Konya
-3811552	3101993			
+3811552	3101993	Gelendost Mirac Camii		
 3811560	3101410			
 3811611	3173090	Ayaslar Mahallesi Hacı Meryem Mescidi		Konya
 3811718	3141385			
@@ -60,9 +62,10 @@
 3811810	3141739			
 3811880	3173252	Ayaslar Mahallesi Aşağı Camii		Konya
 3812005	3141851			
+3812028	3101031	Gelendost Merkez Camii Abdulgaffar Camii		Gelendost
 3812133	3101218			
 3812182	3161168	Furunlu Mahallesi Camii		Konya
-3812187	3101500			
+3812187	3101500	Gelendost Merkez Yeni Camii		
 3812360	3166645	Tekke Mahalle Camii		Konya
 3812442	3100368	Imamoglu Camii		
 3812964	3115428			
@@ -200,11 +203,13 @@
 3828140	3193161	Veysel Karani Camii		Konya
 3828162	3191801	Çukur Camii		
 3828173	3188105	Esentepe Camii		Konya
+3828208	3191893	Şıhbedrettin Camii		Şıhbedrettin Mahallesi، Konya
 3828242	3192794	Şıhbedrettin Camii		Konya
 3828306	3186569	Toki Şehitler Camii		Konya
 3828307	3192089	Ucarı Cami		Konya
 3828375	3190633	Türkmen Camii		Konya
 3828413	3193935	Mevlana Camii		Konya
+3828455	3191247	Türkmen Camii		milli egemenlik mah، Ilgın
 3828515	3192531	Çavuşoğlu Camii		Konya
 3828599	3191440	Fatih Camii		Konya
 3828615	3191963	Otogar Camii		Konya
@@ -237,6 +242,7 @@
 3829563	3117995	Devlethan Cami		
 3829629	3170428	Yeni Cami		
 3829649	3117902			
+3829658	3118474	Tabaklar camii		Bahçe Sk.، Yalvaç
 3829732	3144629	Engili Mahallesi Harlak Camii		Konya
 3829904	3117359			
 3830008	3117013			
@@ -245,7 +251,7 @@
 3830119	3117526	Müftülük Cami		
 3830215	3109479			
 3830723	3116902			
-3830793	3121142			
+3830793	3121142	Hisarardı Köyü Camii		
 3830956	3146385	Engili Mahallesi Merkez Camii		Konya
 3831274	3160386	Yeşilköy Mahallesi Alemdar Camii		Konya
 3831432	3145513	Engili Mahallesi İkinci Camii		Konya
@@ -263,6 +269,7 @@
 3834083	3185119	Çavuşçugöl Mahallesi Açık Ilıca Cami		
 3834132	3178039	Boğazkent Mahallesi Camii		Konya
 3834400	3153416	Altuntaş Mahallesi Fatih Camii		Konya
+3834413	3142628	Turanlar Camii		Yükselen، Akşehir
 3834514	3151148	Karahüyük Mahallesi Musalla Camii		Konya
 3834533	3142057	Saraç Kemal Camii		Konya
 3834546	3142733	Ensar Camii		Konya
@@ -324,7 +331,9 @@
 3836402	3142808	Seyyid Mahmut Hayrani Camii		Konya
 3836438	3142419	Subaşı Camii		Konya
 3836451	3141287	Yenidoğan Camii		Konya
+3836473	3142163	Aziziye Camii Akşehir		Yarenler Mahallesi، Akşehir
 3836638	3110341			
+3836736	3140528	A.Vahap Gazi Camii		Akşehir
 3836764	3141357	Aziziye Cami		Akşehir / Konya
 3836771	3142907	Nimetullah Nahcivani Camii		Konya
 3836772	3141836	Fatih Sultan Mehmet Cami		Akşehir / Konya
@@ -443,11 +452,11 @@
 3859174	3101828			
 3859225	3100864			
 3859236	3102189			
-3859252	3103887			
+3859252	3103887	Toki Bilal-i Habeshi Camii		
 3859257	3104492			
 3859301	3102253	Sultan Alaaddin Camii		
 3859354	3109311			
-3859468	3102753			
+3859468	3102753	Dörtyol Camii		
 3859481	3103251			
 3859720	3106316			
 3859792	3101131			
@@ -464,12 +473,13 @@
 3863576	3143605			
 3866037	3104804			
 3866566	3105155			
+3866655	3105042	Yeni Sanayi Camii		Bolvadin
 3866787	3164984	Ayrıtepe Mahallesi Camii		Konya
 3868455	3179161	Turgut Mahallesi Eskikışla Camii		Konya
 3868848	3123850			
 3869109	3105039			
 3869152	3175303	Kuzören Mahallesi Merkez Cami		Kuzuören، Konya
-3869202	3104646			
+3869202	3104646	Akcan Parkı Camii		
 3869235	3198358	Yığar Mahallesi Yeni Camii		Konya
 3869380	3198294	Yığar Mahallesi Toplum Camii		Konya
 3869427	3161399	Cebrail Mahallesi Camii		Konya
@@ -479,23 +489,25 @@
 3870076	3105407			
 3870219	3104714			
 3870380	3143370			
-3870408	3104779			
+3870408	3104779	Yenimahalle Camii		
 3870539	3104114			
 3870556	3137461			
 3870656	3193870	Eğrikuyu Mahallesi Camii		Konya
 3870716	3105146			
-3870738	3104371			
+3870738	3104371	kaymaz camii		
 3870805	3106282	Abdülkadir Geylani K. S. camii		
 3870899	3119167			
 3870908	3104770	Alaca Cami		
 3870933	3104273			
 3870976	3103863			
+3871034	3104633	Tarihi hacı mahmut camii		Sazi Cilkoğlu Sk. No:34، Bolvadin
 3871083	3104799	Bolvadin Çarşı Cami		
 3871089	3105149			
 3871121	3104636	İmaret Camii (Lala Sinan Paşa)		
 3871296	3104844			
 3871321	3104578	Rüştiye Camii		
 3871326	3106120			
+3871381	3104155	Alaca camii		Bolvadin
 3871390	3105683			
 3871403	3103974			
 3871505	3104403	İhsaniye Camii		
@@ -505,8 +517,9 @@
 3871985	3103888			
 3871991	3101210			
 3872123	3105875			
+3872147	3104698	Gemiciler Camii		Cirit Mah.، Bolvadin
 3872185	3105384			
-3872298	3104895			
+3872298	3104895	bademli camii		
 3872593	3104981			
 3872693	3105645			
 3872821	3105250			
@@ -581,6 +594,7 @@
 3894846	3109144			
 3894968	3182401	Küçükhasan Mahallesi Camii		Konya
 3895332	3182887	Küçükhasan Mahallesi Merkez Camii		Konya
+3895352	3114423	Tez Köyü Torunlar Camii		
 3895516	3189183	Adakasım Mahallesi Ada Camii		Konya
 3896337	3118304			
 3897071	3118901			

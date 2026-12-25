@@ -1,46 +1,137 @@
+1805171	7327665	Mhapral Mohalla Masjid		Lokarvan، Mandangad
+1807680	7334509	Jui Jama Masjid		Jui Bk، Mahad
+1808034	7341376	Jama Masjid Mahad		Sarekar Ali، Mahad
 1809289	7337691	Jama Masjid Vahoor		
+1812566	7328563	Purar Mosque		Nandavi Kestuli Road, Purar، Mangaon
 1815525	7328893	Jama Masjid		
+1815803	7306383	Kharsai Mosque		Karsai، Mhasla
+1816169	7309857	Pabhare Masjid		Near Pabhare Road, Pabhare, Mhasala، Mhasla
+1820958	7324765	Jama Masjid		Jama Masjid, Morba، Mangaon
+1833969	7384848	Kamar Ali Durwesh Masjid {khed shiwapur}		Dargaah Rd، Haveli
+1841444	7321741	Jama Masjid Kolad Mohalla		Roha - Kolad Rd، Roha
 1845318	7391181	Hazrat Ayesha masjid(حضرت عائشہ مسجد)		"Bellagio, Undri"، Pune
+1845464	7388419	Jama Masjid		Pune
 1845760	7376982	Jilani Masjid		Pune
 1846290	7391456	"Suffa Tul Ulam Masjid, Education centre & Orphanage ( صفة العما"		"chowk, Kad Nagar, Mohammed Wadi"، Pune
 1846316	7389050	Maulana Yonus Masjid		
+1846390	7388705	Bismillah Masjid		6/1/16, Kondhwa Khurd، Pune
 1846404	7390407	Masjid Abubakar Siddique (Isharat Baug)		"Mohammadwadi, Palace Orchard, Mohammed Wadi"، Pune
+1846412	7388553	Masjid E Namra		Pune
+1846470	7388679	Anjuman E Sautal Quran Trust Masjid		Pune
+1846635	7388373	Abu Huraira Masjid		Shalam Apartment, 46, Unity Park Road، Pune
+1846678	7381644	Juma Masjid, Delhi		Juma Masjid، Khed
+1846745	7388375	Faizahe Madina Masjid		Gali No 11, Noor Park، Pune
+1846842	7388419	Masjid Jamiya Hazrat Abubakar Siddique		Pune
 1846890	7389023	Noor E Aqsa		
+1847020	7393232	Usman Bin Affan Masjid		3388, Handewadi Rd، Pune
 1847042	7388710	Masjid E Umar		
+1847097	7388581	Jamia Quadria Masjid		Pune
+1847152	7388464	Alfala Masjid Kondwa Pune		Pune
+1847235	7388760	Mahommad Masjid		Bhagyodaya Nagar, Kondhwa Khu Road، Pune
+1847304	7389286	Kausar Baug Mosque		Near Hameed Garden، Pune
+1847350	7388158	Masjid-A-Fatima-Tu-Zohara		Shivneri Nagar Lane No-1، Pune
+1847740	7394152	Masjid As Sahaba		FWGR+XJ7, Shiv Nagar, Santoshi Mata Nagar، Pune
+1848077	7387281	Masjid Noor-E-Hira		Pune
+1848094	7392943	Masjid E Yusufiya		Gulam Ali، Pune
+1848487	7392868	Masjid-E-Noor		A25، Pune
+1848644	7393074	Jama Masjid, Sayyed Nagar		Pune
+1848776	7392891	Masjide Amir Hamja Raji Masjid		Pune
+1849962	7393444	Masjid Muhammad		Mantri Market Road, Sasane Nagar Rd، Pune
+1850385	7389703	🇲🇷AFMC Masjid		2, Prince of Wales Dr، Pune
 1850462	7385336	Adambag Masjid		
 1850508	7386383	Mominpura Kabrastan Masjid		
+1850520	7387588	Azam Campus Masjid		2390, K.B. Hidayatullah Road, Azam Campus, Camp، Pune
 1850530	7386247	Makkah Masjid		
+1850594	7387672	New Modikhana Masjid		Pune
+1850624	7379957	Kabristan Masjid Kothrud		Paud Rd، Pune
 1850639	7386262	Farog E Nabavi Masjid		Maharana Pratapsinh Marg، Pune
+1850663	7385919	Bara Imam Masjid		Shukrawar Peth، Pune
+1850737	7386127	Mirza Masjid		Mirza masjid, 310, near Usman Shah Mastan baba dargah، Pune
+1850753	7387859	Khidmat E Masjid		174, MG Road، Pune
+1850772	7392834	Garib Nawaz Masjid		Pune
+1850877	7387799	Masjid Jamiatul Quraish		471, Quraish Nagar, Centre St، Pune
+1850997	7387747	Masjid Jamiat-ul-Quraish, Pune		453 Center Street، Pune
+1851108	7387099	Roshan Masjid		1039 New Nanapeth, Waghmare Guruji Path، Pune
 1851144	7387633	Hazrat Babajaan Dargah		
 1851295	7387902	Burhani Masjid		
 1851310	7386121	Bagbban Masjid		
 1851310	7386122	Bagban Masjid		
-1851416	7384228			
+1851381	7387667	Munshiyan Masjid		Pune
+1851397	7386055	Saifee Masjid (Mosque)		Pune
+1851416	7384228	Haji Makkesha Masjid		
 1851514	7386170	Madar Chala Masjid		
 1851617	7385983	Tamboli Masjid		
+1851666	7386474	Chand Tara Masjid, pune		Vednath S Marg، Pune
+1851670	7386876	Mannu Shah Masjid		Jawaharlal Nehru Road, New Nana Peth, Ganesh Peth، Pune
+1851732	7386951	Pension wala Masjid(پنشن والا مسجد)		Pensionwala Complex, Swami Bodhraj Rd, next to Pension-wala masjid، Pune
+1851733	7387485	Tandel Masjid		932 Synagogue Street, Gawaliwada, Modi Colony، Pune
 1851821	7377826	Masjid Hazarat Bilal		Pashan-Bavdhan Road، Pune
+1851922	7386217	Daruwala Pool Masjid		500, Ganesh Peth Rd، Pune
+1852153	7387205	Gargir Masjid		Pune
+1852239	7386411	Moti Masjid		Aggarwal Marg، Pune
+1852342	7385269	Shahi Masjid		Shivaji، Pune
 1852376	7361440	Sunehri Masjid		
+1852494	7386736	Ummul Momenin Ayesha Bee Masjid		Habib Salauddin Siddique Marg، Pune
+1852586	7385661	Topkhana Masjid		54, Chhatrapati Shahu Setu، Pune
 1852724	7387206	Station Masjid		
 1852865	7387404			
 1852939	7382464	Janwaadi Masjid		
+1853178	7385109	Mohammedi Masjid		Railway Station Road، Pune
 1853656	7378758	Ahele-Sunnat-wal-Jamat Masjid		
 1853948	7390413	Zakariya Masjid		
 1854370	7387824	Sadal Baba		
+1854498	7300362	Ramraj Jama Masjid		Ramraj، Borghar
+1854691	7394794	Nuri Jama Masjid		New Nuri, Jama Masjid، Pune
+1854716	7388507	Yerwada Jama Masjid		Pune
+1854945	7388515	Hazrat Yusuf Shah Dargah Masjid		Kamraj Nagar Rd، Pune
+1854950	7388346	Masjid E Attar		Sr.No. 12, near, Kranti Chowk، Pune
 1854999	7394848			
+1855071	7385457	Masjid Aadarshnagar		Pune
 1855076	7382958	Masjid		
 1855137	7388367	Noorani Masjid		Laxminagar Yerwada، Pune
+1855280	7313491	Mira Nagar Masjid		Roha
+1855524	7392836	Masjid Quba		Old Mundhwa Road، Pune
 1856237	7376652	Balewadi Masjid		
-1856422	7381250			
+1856422	7381250	Aundh Masjid		
 1856721	7388320			
+1857187	7383592	Muhammadiya Jama Masjid		Bopodi Gaon، Pune
+1857474	7395279	Masjid Anjuman E Islam Talimul Quran		Shaikh Villa Road، Pune
 1857598	7389357	Anjuman Faizul Islam Masjid		Tingre Nagar، Pune
+1857861	7387616	Vishrantwadi Anjuman Juma Masjid		Kalas Road، Pune
+1858438	7398192	Husainiya Jama Masjid, Wagholi		Haveli
 1859016	7376103	Alamgheer Masjid		"Hinjawadi Flyover, Wakad, Pune"
+1859185	7375739	Wakad Mosque		Pimpri-Chinchwad
+1860325	7382318	Masjid E Bilal		Late Babashree Lande Patil Chowk، Pimpri-Chinchwad
+1860702	7377195	Rehmania Masjid		Pimpri-Chinchwad
+1860807	7375570	Ghousia Jama Masjid		Imm Road، Pimpri-Chinchwad
+1861092	7377550	Rehmania Masjid		Pimpri-Chinchwad
+1861399	7379256	Jama Masjid		Pimpri-Chinchwad
+1862018	7379898	Jama Masjid		Malind، Pimpri-Chinchwad
 1862799	7378065			
+1863000	7382446	Tavkalla Jama Masjid Nehru Nagar Entrance-1		Pimpri Penicillin Factory Road، Pimpri-Chinchwad
+1863274	7380320	Masjid e Umar bin Khattab Ahlehadees Ahlesunnat Waljamah		Pimpri-Chikhali Rd, Opp Gharondha hotel، Pimpri-Chinchwad
+1863507	7383235	Hamidia Masjid		220، Pimpri-Chinchwad
+1864912	7378231	Madina Masjid		Marahum Jamalbai, 170, Sidhiki Path، Pimpri-Chinchwad
+1865083	7377740	Masjid Aksa		Dattawadi Akurdi، Pimpri-Chinchwad
+1867936	7381443	Masjid E Bilal		near rahmaniya vajan kata، Pimpri-Chinchwad
+1868012	7381893	Kudalwadi Masjid		Pimpri-Chinchwad
+1868263	7381926	Jama Masjid Moshi Chikhali Road		Dehu Alandi Road، Pimpri-Chinchwad
+1868467	7381666	Shahi Jama Masjid		Pimpri-Chinchwad
 1872171	7399984	Jama Masjid		
+1873711	7309537	Dawodi Bohara Masjid		Near, Jama Masjid, Mohammed Ali Road, Koliwada, Kalbadevi، Pen
+1874581	7340691	Minara Masjid		Lonavala
+1875874	7342163	Valvan Masjid		house no 295, plot no 9B Valvan، Lonavala
+1878438	7334149	Masjid Anwar-E-Madina		Sri Swami Samarth Nagar، Khalapur
+1880933	7331825	Husainniya Masjid		Millat، Khalapur
+1881368	7331293	Al-Safa Jama Masjid		Hal Kh، महाड
+1897170	7313162	Masjid Fatima		Panvel Sub-District
 1898234	7311524	Sunni Masjid		
 1898353	7311200	Sunni Masjid		
 1898387	7311177	Momin Pada Masjid		
+1898419	7310468	Vadghar Jama Masjid		Panvel
 1898450	7310965	Bohra Mosque		
 1898501	7311013	Hazrat Ali Dargah		
 1898740	7327058	Mathran Juma Masjid		
+1898785	7310602	Masjid E Suffa Anjuman Falahul Muslemeen		Kachchi Mohalla، Panvel
 1898993	7310717			
 1899079	7311958			

@@ -1,10 +1,13 @@
 4715623	1134737	ATIB Moschee - Türkisch Islamischer Verein		
-4725624	1138809			Egger-Lienz-Straße
+4725624	1138809	Diyanet Camii Innsbruck		Egger-Lienz-Straße
+4725754	1139692	Altaqwa Moschee Innsbruck - مسجد التقوى بانسبروك		Leopoldstraße 40، Innsbruck
 4726127	1141748	Islam Kültür Merkezleri Birligi		
 4726259	1139899			Sterzinger Straße
+4727021	1140576	Saidi Nursi Camii / Innsbruck		Jahnstraße 28، Innsbruck
 4727226	1124577	AIF Zirl		Meilstraße، Zirl
 4727823	1149900			
 4727834	1143707	Freizeit- und Kulturzentrum der anatolischen Aleviten in Tirol	مركز الترفيه والثقافة الثقافي العلويين الأناضول في تيرول	Dörrstraße، Innsbruck
+4727853	1147347	Moschee ATIB Hall in Tirol		Heiligkreuzer Feld 36c، Hall in Tirol
 4730633	1107740	Eyüp-Sultan-Moschee		Giessenweg، Telfs
 4734347	1169242			
 4734867	1170820	ATIB Schwaz		
@@ -18,5 +21,7 @@
 4779158	1105811	Selehattin Eyyubi Cami Peißenberg IGMG		Bergwerkstraße، Peißenberg
 4779829	1183022	Meydan Camii - Türkisch-Islamisches Kulturzentrum		Carl-Feichtner-Ring، Miesbach
 4783915	1114614	Fatih Camii		Am Meisteranger، Weilheim in Oberbayern
+4788103	1171665	Islamisches Kulturzentrum Holzkirchen e.V. | Moschee in Holzkirchen		Gewerbering 14B، Holzkirchen
 4788804	1143938	DITIB Türkisch Islamische Gemeinde zu Geretsried e.V.		Brunnenfeldweg، Geretsried
 4788948	1191669	Bruckmühler Moschee		Dr.-Wilhelm-Glasser Weg، Bruckmühl
+4799228	1133357	Starnberg camii - مسجد		Weilheimer Str. 13A، Starnberg

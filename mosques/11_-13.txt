@@ -68,6 +68,7 @@
 1131561	-1230662			
 1131614	-1229250	Mosquée de pounthioun		
 1131624	-1232693			
+1131726	-1227743	Clinique Grande Mosquée		MOSQUEE، Labé-Centre
 1131768	-1227302	Mosque		
 1131774	-1258116	Mosquée de Doghi		
 1131849	-1227737	Grande Mosquée Karamoko Alfa de Labé		Rue de la Grande Mosquée، Labé
@@ -80,6 +81,7 @@
 1134016	-1236215			
 1134271	-1251292			
 1134294	-1225617	Mosquée de Fadi		
+1134345	-1231379	Mosquée De Poreko		Poreko، Labé-Centre
 1134648	-1260305			
 1134750	-1238789			
 1134781	-1234346			

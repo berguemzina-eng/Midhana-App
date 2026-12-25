@@ -12,17 +12,24 @@
 4817121	1641201	Eyüp-Sultan-Moschee		Grillgasse، Wien
 4817415	1638318	Dzemat Ebu hanife		Buchengasse، Wien
 4817419	1638674	Süleymaniya Camii		Quellenstraße، Wien
+4817539	1639168	Xhamia El Kalem		Hofherrgasse 1، Wien
+4817595	1641207	Bende Camii		Sedlitzkygasse 22، Wien
 4817621	1633624	Verein Tewhid		Murlingengasse، Wien
 4817640	1637842	At-Taysir		Pernerstorfergasse، Wien
 4817657	1636548	Islamisches Kulturzentrum in Neilreichgasse		Neilreichgasse، Wien
 4817754	1634365	Albanischer Hilfs- und Kulturverein El Buhari		Eichenstraße
 4817754	1638209	Anadolu Camii Moschee		Gudrunstraße، Wien
 4817886	1637189	Baitul Muhtadin		Götzgasse، Wien
+4817892	1636241	ATIB Central Mosque		Sonnleithnergasse 20، Wien
+4817900	1634293	Assalaam Moschee		Wien
 4817952	1637275	Hubyar Avrupa Birligi	هوبيار الإتحاد الأوربي	Hasengasse، Wien
+4818019	1637865	Baitul Mamur Masjid		Scheugasse 9، Wien
 4818035	1633023	Kardeşlik-Mescidi		Reschgasse، Wien
+4818292	1635513	Orta Verein Ebu Hanife Moschee		Storkgasse 9، Wien
 4818375	1640706	En-Nuur Mescid		Rinnböckstraße، Wien
 4818406	1635460	Al Mohajerin Moschee		Leitgebgasse، Wien
 4818409	1632754	Idara tul Mustafa Moschee		Linke Wienzeile، Wien
+4818459	1634705	Nizam-i Alem Camii		Arbeitergasse 48، Wien
 4818485	1635574	Aisha As Siddiqa Moschee		Stöbergasse، Wien
 4818492	1633979	Džemat Gazi Husrev-beg		Arndtstraße، Wien
 4818574	1633752	BIZ Bildungs- & Integrations Zentrum		Schönbrunner Straße، Wien
@@ -30,14 +37,18 @@
 4818727	1633422	Pakistanischer Islamischer Kulturverin Masjid-E-Bilal		Diefenbachgasse، Wien
 4818783	1633169	Madani Quran Schule		Sechshauser Straße، Wien
 4818910	1633570	Türkische Moschee		Sechshauser Straße، Wien
+4818984	1634608	Islamisches Zentrum Mollardgasse		Mollardgasse 50، Wien
 4819315	1634393	Masjid As-Sunnah		Garbergasse، Wien
+4819335	1639386	Mitte Mosque		Steingasse 26، Wien
 4819524	1631442	Offene Türe - International Islamischer Kulturverein		Goldschlagstraße، Wien
 4819640	1631747	MJÖ Muslimische Jugend in Österreich		Märzstraße، Wien
+4819669	1636090	Schura Mousque مسجد الشورى		Wien
 4819704	1639804	Haci Bayram Camii		Keinergasse، Wien
 4819755	1632846	Bangladesh Islamic Center Baitul Mukarram - Bangladesch Islamischer Kulturverein		Schweglerstraße، Wien
 4819767	1633066	Mazedonisch-islamischer Kultur- und Sozialverein - Al Nur		Goldschlagstraße، Wien
 4819779	1631204	Bayezid Camii Moschee		Reinlgasse، Wien
 4819813	1630872	Kultur- und Solidaritätsverein türkischer Arbeiter in Österreich		Sebastian-Kelch-Gasse، Wien
+4819839	1633732	Masjid-E-Ibrahim		Wien
 4819850	1632608	Al-Fath Moschee		Preysinggasse، Wien
 4819881	1633569	UIKZ		Pelzgasse، Wien
 4819901	1632473	Aziziye-Moschee		Plunkergasse، Wien
@@ -55,7 +66,9 @@
 4821397	1631561	Islamisches Kulturzentrum in Ottakring		Speckbachergasse
 4821469	1633871	Sultanahmet-Moschee		Veronikagasse، Wien
 4821589	1638702	Al Hidaya		Praterstraße، Wien
+4821672	1632683	Selcuklu Moschee		Taubergasse 21، Wien
 4821711	1634425	Dar Al-Arkam Moschee		Zimmermannplatz، Wien
+4821863	1632592	Viyana Osmanli Camii		Mariengasse 8، Wien
 4821922	1640780	Kuba-Moschee		Sebastian-Kneipp-Gasse، Wien
 4822042	1634741	AKH Islamischer Gebetsraum		Währinger Gürtel، Wien
 4822064	1633013	Ahl-al Bayt Moschee	مسجد أهل البيت	Pezzlgasse، Wien
@@ -73,14 +86,23 @@
 4823515	1637263	Baitul Aman		Hartlgasse، Wien
 4823656	1638030	Rıdvan-Moschee		Dresdner Straße، Wien
 4823929	1638500	Veysel Karani Camii		
+4824320	1639911	Vienna Islamic Centre		Am Bruckhaufen، Wien
+4824356	1637759	Baitul Mamur Masjid مسجد البيت المعمور		Leystraße 33، Wien
+4824494	1639548	Tek Minareli Camii		Wien
 4824515	1639775	Islamisches Zentrum Wien		Am Bruckhaufen، Wien
 4825051	1643833	Selam-Moschee		Donaufelder Straße، Wien
+4825970	1640239	Masjid Al-Madina		Weisselgasse 28، Wien
+4826855	1639417	ATIB Kocatepe Moschee		Koloniestraße 31، Wien
 4827015	1643212	Islamisches Zentrum Imam Ali (a.s.) Wien	مركز الإسلامي الإمام علي فيينا	Richard-Neutra-Gasse، Wien
 4827404	1643760	Kulturverein der Aleviten von Wien	جمعية العلاهيون الثقافية فيينا	Schererstraße، Wien
 4828861	1644813	Ahmadiyya Muslim Jamaat Österreich		Lindenweg، Gerasdorf bei Wien
+4830465	1632470	Moschee Klosterneuburg		Markgasse 1، Klosterneuburg
 4831164	1661203	EŠ-ŠUKR		Hauptstraße، Strasshof an der Nordbahn
 4832804	1607439	KEVSER Moschee		Porschestraße، Tulln an der Donau
-4833475	1671807			Hafergrubenweg، Gänserndorf
+4833046	1610572	Fetih Camii		Tullner Straße 87، Tulln an der Donau
+4833475	1671807	Yunus Emre Camii Ganserndorf		Hafergrubenweg، Gänserndorf
 4833869	1672188	Afrim Zhitia		Eichamtstraße، Gänserndorf
 4833926	1671659	Mevlana		Hauptstraße، Gänserndorf
+4838067	1650640	ATIB Wolkersdorf Camii - Moschee - مسجد		Industriestraße 12، Wolkersdorf im Weinviertel
 4838358	1682743	El-Bejt		Bahnstraße، Angern an der March
+4856793	1607836	XHAMIA HILAL•Hollabrunn		Znaimerstraße 28، Hollabrunn

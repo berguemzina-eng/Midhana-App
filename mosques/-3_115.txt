@@ -49,10 +49,12 @@
 -296104	11512722	Langgar		
 -296084	11511002	masjid		
 -296042	11527600	Masjid		
+-296024	11515023	Masjid An-Nuur Bungur		Tapin
 -295883	11513060	Langgar Darul Muttaqin		
 -295755	11513818	Masjid		
 -295681	11509725	Masjid		
 -295584	11512448	Langgar		
+-295423	11514832	Masjid Al Hikmah		24WX+882, Jl. Ahmad Yani, Bungur Baru, Kec. Bungur, Kabupaten Tapin, Kalimantan 
 -295159	11510106	Langgar		
 -295155	11511887	Masjid Istiqamah		
 -295127	11509827	Langgar		
@@ -62,13 +64,17 @@
 -294903	11508891	Masjid		
 -294778	11526964	Masjid		
 -294715	11512099	masjid		
+-294677	11515514	Masjid Jami' Ar-Raudhah		Jl. Datu Aling, Rangda Malingkung, Kec. Tapin Utara, Kabupaten Tapin, Kalimantan
 -294584	11530260	Masjid		
 -294567	11508640	Mushola		
 -294453	11508360	Mushola		
+-294443	11515810	Masjid as Shidiq		Rantau
+-294402	11515705	Masjid Raya Rantau		Rantau، Rantau
 -294193	11510988	Langgar		
 -294179	11508186	Mushola		
 -293962	11508063	Mushola		
 -293895	11511142	Masjid		
+-293802	11514928	Masjid Mujahidin		Jl. A. Yani، Tapin
 -293761	11509630	Musholla Ar-Raudhah		
 -293730	11517986	Masjid Nahdhatussyifa'		
 -293668	11509488	Masjid		
@@ -77,8 +83,10 @@
 -293557	11508957	langgar		
 -293532	11507776	Masjid		
 -293485	11515044	Masjid		
+-293287	11514308	Masjid Darussalam		Jl Darussalam، Rantau
 -293260	11507057	Mushola		
 -293066	11507573	Masjid		
+-293031	11515815	Masjid Agung Humasa		Jl. Brigjen H. Hasan Basri، Rantau
 -292977	11510967	Masjid		
 -292941	11507344			
 -292802	11507193	Mushola		
@@ -91,18 +99,21 @@
 -292378	11510626	Masjid		
 -292208	11512111			
 -292160	11506612	Masjid		
+-292110	11517920	Masjid Al Amanah		Jl. Ahmad Yani، Rantau
 -292021	11512508	Langgar		
 -291616	11506446	Masjid		
 -291328	11515330	Masjid Al-Mukarramah		
 -291209	11512138	Langgar		
 -290869	11531171	Masjid Nahdatul Muttaqin		
 -290696	11512077			
+-290696	11520615	Masjid Ansharuddin Binderang		Km No.6، Tapin
 -290430	11512970			
 -290251	11512053	Masjid		
 -290167	11511991	Makam Syekh Salman Al-Farisi		
 -290085	11505924	Masjid		
 -289500	11512197	langgar		
 -288842	11504788	Masjid		
+-287726	11522696	Masjid Nurul Ihsan		Parandakan, Lokpaikat، Tapin
 -286767	11503155	Mushola		
 -286146	11502811	Masjid		
 -286118	11502334	Mushola		
@@ -113,11 +124,15 @@
 -285242	11500277	Mushola		
 -285177	11500429	Mushola		
 -285139	11500127	Masjid		
+-284943	11524435	Masjid Al-Ahdal		Sungai Raya Selatan Sungai Raya
+-284451	11528645	Masjid Istiqomah Malutu		Jalan Tambak، Hulu Sungai Selatan
 -284284	11500036	Mushola		
 -284040	11520289	Langgar Al-Muhajirin		
 -283858	11522036	Langgar Darul Huda		
 -283700	11524967	Langgar Al-Amin		
 -283350	11525119	Masjid Besar As-Salam		
+-283110	11512106	Masjid Darus Sa'adah Balimau		Hulu Sungai Selatan
+-282723	11530742	Masjid Nurul Ihsan Tumpahan		Hulu Sungai Selatan
 -281931	11529939	Masjid Mujahidin		
 -281912	11540128			
 -281837	11537243			
@@ -129,19 +144,28 @@
 -280993	11521816	Masjid Ba'angkat		
 -280831	11527774	Langgar Baburrahman		
 -280825	11541563			
+-280422	11526891	Masjid Nurul Ubudiyyah		Jl. Ganda، Hulu Sungai Selatan
+-280254	11522469	Masjid Baangkat		Jalan Bukhari Desa Wasah Hilir، Hulu Sungai Selatan
 -280105	11544865			
 -280079	11522618	Masjid Miftahul Jannah		
 -279873	11545125	Masjid Muara Tanuhi		
 -279380	11549577	Masjid Daarussholihin Loksado		
 -279350	11522923	Masjid Al-Abrar		
+-279160	11526460	Masjid Darul Khaliq		Jl. Darul Khaliq، Hulu Sungai Selatan
 -279103	11543048			
 -278856	11525436	Masjid Qoba		
 -278771	11523627			
+-278740	11528509	Masjid Al Baitul Makmur		Jl. Brig Jend. H. Hasan Basry، Hulu Sungai Selatan
 -278718	11527559	Langgar Darussalam		
 -278715	11523481	Langgar Nuruttaqwa		
 -278640	11526832	Masjid Agung At-Taqwa		
 -278508	11524029	Masjid Khusnul Khatimah		
 -278388	11525865	Langgar Nurul Huda		
+-278322	11526962	Mosque Nurul Ihsan		Jalan Letjen. Suparman، Hulu Sungai Selatan
+-278275	11527370	Masjid Ar Raudhah		Jl. Al Falah، Hulu Sungai Selatan
+-278220	11526594	Masjid Istiqamah		Jl. Panglima Batur، Hulu Sungai Selatan
+-278115	11526091	Masjid Al-Minnah		Hulu Sungai Selatan
+-277765	11520028	Masjid Raudhatul Jannah		Simpur
 -276613	11526744	Langgar Al-Ikhlas		
 -276361	11526910	Langgar Nurul Amin		
 -276240	11537432	Masjid Al-Ubudiyah		
@@ -149,10 +173,13 @@
 -275968	11539185			
 -275955	11527511	Langgar Manba'ussalam		
 -274949	11524570			
+-274464	11528145	Masjid Al-Husaini Bustani Mursinah		Hulu Sungai Selatan
 -273926	11538410	Masjid Jami Tumarin		
+-273919	11522868	Masjid Jamiatul Faizin		Kandangan
 -273701	11527636	Masjid As-Sa'adah		
 -273556	11527867	Langgar Nida'ussa'adah		
 -273384	11529030	Langgar Al-Kautsar		
+-273179	11529067	Masjid Al-Aman		Jalan A. Yani، Hulu Sungai Selatan
 -272294	11529559	Langgar Nurul Hikmah		
 -271532	11528629	Masjid Al-Aqabah		
 -271131	11535044			
@@ -169,6 +196,7 @@
 -265841	11533227			
 -265832	11536915	Langgar Dalilul Falihin		
 -265714	11546052			
+-265278	11532910	Masjid Karamatul Muhsinin		Jalan Ambawang-Amuntai 11، Hulu Sungai Tengah
 -265097	11536174			
 -264814	11536010	Langgar Darusshalihin		
 -264692	11533035	Masjid At-Taubah		
@@ -177,6 +205,7 @@
 -264542	11532721			
 -264499	11546072			
 -264471	11532532			
+-264282	11545309	Masjid Asy Syafaah		Hulu Sungai Tengah
 -264211	11533987	Langgar Pusaka		
 -264148	11533465			
 -264095	11532241	Langgar Baiturrahman		
@@ -198,7 +227,9 @@
 -262592	11536132	Langgar Darul Mustagfarah		
 -262372	11510365	Masjid Istiqamah		
 -261760	11534780	Langgar Al Jihad		
+-261609	11527837	Masjid Pamangkih		Hulu Sungai Tengah
 -261507	11535043	Masjid At Taubah		
+-261383	11552238	Masjid Dalilul Falihin		JL. Muallimin, Barabai، Hulu Sungai Tengah
 -261279	11537521	Masjid Baiturrahman		
 -261102	11539014	Masjid Ash-Shalihin		
 -261086	11542657	Masjid Jami Su'ada		
@@ -212,6 +243,8 @@
 -260329	11544546	Masjid Al-A'la		
 -260140	11538205	Masjid Asy-Syuhada		
 -259981	11526320	Langgar Darul Muttaqin		
+-259954	11534702	Masjid Al Hidayah Pajukungan		Desa Jaranih، Hulu Sungai Tengah
+-259922	11535410	Masjid Al-Munawwarah		Pajukungan Barabai، Hulu Sungai Tengah
 -259653	11535770	Langgar Al Ibadah		
 -259573	11539492	Langgar Darul Falah		
 -259533	11539816	Masjid Batalion 621		
@@ -223,7 +256,7 @@
 -259226	11538515			
 -259181	11538697	Masjid Dalilul Falihin		
 -259057	11531168	Langgar Rahmatullah		
--259047	11538419			
+-259047	11538419	Masjid Mujahidin Barabai		
 -258923	11537977	Langgar Kampung Arab		
 -258897	11538665	Langgar Gang Vetran		
 -258897	11538737	Langgar Baiturruhama		
@@ -238,6 +271,7 @@
 -258539	11538861	Langgar		
 -258509	11538419	Musholla Pemda		
 -258506	11537983	Langgar		
+-258393	11537701	Masjid Agung Riadhusshalihin		Hulu Sungai Tengah
 -258353	11538459	Musholla		
 -258316	11538571			
 -258281	11538674	Langgar Kampung Melayu		
@@ -247,18 +281,22 @@
 -258073	11543156	Langgar Da'watul Hasanah		
 -257995	11554221	Masjid Al-Mubarak		
 -257971	11531329	Masjid Al-Mukarram		
+-257940	11535560	Masjid Keramat Pelajau		Pelajau, Jalan Mesjid Keramat, RT.06/RW.03، Hulu Sungai Tengah
 -257882	11539017			
 -257877	11538542			
+-257871	11535960	Masjid Keramat Pelajau		Pelajau Palajau Pandawan، Hulu Rasau
 -257838	11539124			
+-257830	11538232	Masjid Agung Riyadus Shalihin Barabai		Hulu Sungai Tengah
 -257808	11538885			
 -257798	11532777			
 -257789	11538973			
 -257781	11545420			
+-257768	11538297	Masjid Agung Riadhusshalihin		Hulu Sungai Tengah
 -257750	11531044	Langgar Darul Muhibbah		
 -257708	11538887	Musala Al Ikhlas		
 -257702	11539061			
 -257653	11538454	Langgar Shahibul Iman		
--257632	11532939			
+-257632	11532939	Masjid Al Ashfia		
 -257558	11538819			
 -257449	11530536	Masjid Da'watus Sa'adah		
 -257416	11539485	Masjid Al Mukhlisin		
@@ -269,7 +307,8 @@
 -257224	11529780			
 -257126	11536453	Masjid Darunnafis		
 -256884	11535086	Langgar Nurul Iman		
--256755	11538649			
+-256755	11538649	Masjid Taqwa		
+-256673	11540018	Masjid Al-Ishlah		Hulu Sungai Tengah
 -256585	11534970	Langgar Darul Mizan		
 -256373	11533179			
 -256355	11534101			
@@ -293,6 +332,7 @@
 -254566	11545314			
 -254497	11535520	Masjid Al-A'la		
 -254491	11545964			
+-254463	11543990	Masjid Al Mujahid		Desa، Hulu Sungai Tengah
 -254184	11534209			
 -254120	11530529	Masjid At-Taqwa		
 -253960	11534223			
@@ -307,6 +347,7 @@
 -252982	11531957	Langgar Darul Aman		
 -252850	11545931	Masjid Syuhada		
 -252762	11537545			
+-252740	11599091	Masjid Al Isra		Desa Sungai Durian, SLE Divisi 3, Sungai Durian، Kotabaru
 -252708	11545370	Langgar Darul Ibadah		
 -252703	11537287	Masjid Darud Da'wah		
 -252649	11552877	Langgar Sahibul Iman		
@@ -314,6 +355,7 @@
 -252307	11555993	Masjid Asshalihin		
 -252273	11517155	Masjid Jami Agung Al-Badar		
 -252080	11541454	Langgar Al-Hijrah		
+-251966	11522526	Masjid Baiturrahman		Hulu Sungai Utara
 -251669	11595746			
 -251646	11538617	Masjid Darul Faizina		
 -251564	11545019	Masjid Nurul Huda		
@@ -324,14 +366,21 @@
 -250408	11536764	Masjid Al-Mukarram		
 -250394	11517228	Langgar Nurul Fajri		
 -249882	11538328	Masjid Darul Muttaqin		
+-249766	11517693	Masjid Nurul Iman Hambuku Tengah		Jl. Kali negara، Hulu Sungai Utara
 -249753	11540286	Langgar Darul Falah		
 -249122	11594284	Masjid Mujahidin		
 -247840	11523154	Masjid Shiratal Mustaqim		
 -247782	11519755	Langgar Darussuada		
 -247089	11510610	Langgar Darul Insan		
 -247047	11546946	Masjid Al-Mukarramah		
+-247011	11522446	Badan Pengelola Masjid Mujahidin Muara Tapus		Jalan Raya Haji Hasan Basri، Hulu Sungai Utara
+-246882	11521225	Masjid Nurus Shabirin		Hulu Sungai Utara
+-246861	11521054	Masjid Al-Istiqamah		Hulu Sungai Utara
 -246830	11522412	Masjid Al-Mujahidin		
 -246816	11549934	Langgar Raudhatul Jannah		
+-246703	11521267	Masjid AL AMIN Alabio		Hulu Sungai Utara
+-246469	11522311	Masjid At Taqwa Muara Tapus		Hulu Sungai Utara
+-245781	11520967	Masjid Mualimin		Hulu Sungai Utara
 -245626	11541181	Langgar Darul Muttaqin		
 -245532	11520881	Masjid Jami Pandulangan		
 -245182	11566987	Musholla Al-Ikhlas		
@@ -340,19 +389,24 @@
 -244402	11514998	Masjid Jami Al-Falah		
 -244358	11515969	Masjid Jami At-Taqwa		
 -244294	11517332	Masjid Al-Khairat		
+-244287	11524335	Masjid Jami' Nor Thaibah		Desa 71415, Jl. Brigjen H. Hasan Baseri، Hulu Sungai Utara
 -244264	11523913	Langgar Nurul Ikhlas		
 -244099	11562396	Langgar At-Tainah		
 -243958	11524127	Masjid Jami Sungai Banar		
 -243768	11522975	Masjid Baiturrahman		
 -243619	11524176	Masjid Al-Furqan		
+-243444	11518484	Masjid Al-Murtadha		Hulu Sungai Utara
 -243341	11518489	Masjid As-Sa'adah		
 -243145	11524231	Masjid Fardatul Jannah		
+-242889	11542262	Masjid Jami Batu Mandi		Balangan
 -242777	11520791	Masjid Nurul Huda		
 -242663	11524361	Masjid Riyadush Shalihin		
+-242561	11526731	Masjid Sungai Banar		Amuntai
 -242478	11523894	Langgar Nurul Huda		
 -242462	11522362	Langgar At-Taqwa		
 -242421	11524809	Langgar Nurul Hikmah		Jl. Gerilya
 -242420	11551075	Masjid Darul Mubarak		
+-242383	11527753	Masjid Baiturrahman Rantau Bujur		Unnamed Rd، Hulu Sungai Utara
 -242358	11521821	Masjid Al-Irsyad		
 -242328	11524833	Langgar Nurul Falah		
 -242179	11523374	Masjid Al-Manshur		
@@ -368,6 +422,7 @@
 -241817	11526664	Masjid Nurul Ibadah		
 -241612	11524708	Masjid Sabilal Muttaqin		
 -241611	11522024	Masjid At-Taqwa		
+-241526	11528188	Masjid Al-Annur		Jalan Arjuna 2، Banjarmasin
 -241383	11520449	Langgar Nurul Huda		
 -241379	11553144	Masjid Nurul Huda		
 -241318	11521278	Masjid Jami Ar-Rasyidah		
@@ -401,6 +456,7 @@
 -234138	11527649	Langgar Daruttaqwa		
 -234075	11528861	Langgar Darul Aman		
 -234037	11529050			
+-233993	11545894	Masjid Agung As Sa'adah		Jalan A. Yani، Balangan
 -233984	11537620	Langgar Nurul Yaqin		
 -233846	11529058	Langgar Da'watul Khair		
 -233651	11527577	Masjid Faishal Ma'dhahul 'Ajmi		
@@ -421,8 +477,10 @@
 -232806	11537048	Masjid Nurunnajmi		
 -232724	11546377	Masjid Baitul Ikhsan		
 -232596	11526288	Masjid Sabilal Muttaqin		
+-232456	11539790	Masjid An Noor		Tanah Abang Kiri, Lampihong، Kusambi Hulu
 -232390	11529186	Langgar Al-Misbahul Ihsan		
 -232359	11537537	Langgar Al-Mukarramah		
+-232325	11548660	Masjid Siratur Rahman		Muara Pitap Paringin Paringin Tim. Paringin، Balangan
 -232207	11527766			
 -231934	11527519	Langgar An-Nur		
 -231762	11527548	Masjid Pusaka Banua Lawas		
@@ -437,6 +495,7 @@
 -229298	11529434			
 -228993	11539422	Masjid Al-Mujahidin		
 -228526	11566942	Masjid Al-Muhajirin		
+-228278	11550858	Masjid Nurul Huda		Iman Paringin Paran Paringin، Balangan
 -228194	11529645	Masjid Besar Ar-Ridha		
 -227960	11529685	Langgar Raudhatul Fitrah		
 -227779	11529858	Langgar Raudhatul Jannah		
@@ -446,8 +505,10 @@
 -226381	11542681			
 -226125	11526740	Masjid Baitul Makmur		
 -226027	11565438	Masjid Nurul Jannah		
+-225819	11528211	Masjid Jami Al-Muttaqin		Jl. Kelua - Ps. Panas، Tabalong
 -225460	11560578	Masjid Raya Ar-Raudhah		
 -225215	11531783	Masjid Darussajidin		
+-224758	11545081	Masjid At Thohir		Jalan A. Yani
 -224717	11542486	Masjid Jami Nur		
 -224518	11567273			
 -224243	11527554			
@@ -459,6 +520,7 @@
 -222614	11529167	Masjid Nurul Yaqin		
 -222577	11526486	Masjid Al-Irsyad		
 -222320	11529012	Langgar Nurul Iman		
+-221582	11517757	Masjid An-Nur		Kalimantan
 -221076	11537020	Masjid Darul Huda		
 -219891	11524137	Masjid Fadhilatul Ikhwan		
 -219783	11534173	Masjid Mujahidin		
@@ -466,6 +528,7 @@
 -219274	11566062			
 -219247	11562817	Langgar Nurul Hidayah		
 -218975	11562823	Masjid Misbahul Munir		
+-218868	11539823	Masjid Jannatul Huda		Tabalong
 -218851	11522718			
 -218842	11536392	Masjid Pusaka Nurul Iman		
 -218693	11540170	Masjid Ashabul Kahfi		
@@ -476,9 +539,12 @@
 -217411	11525528	Masjid Nurul Mu'minin		
 -217194	11539782	Masjid Wardatusshalihin		
 -217170	11540983	Mesjid Muhajirin		
+-217084	11538445	Masjid Al-Abrar		Jl. Ir. P. H. Moch Noor، Tabalong
 -216886	11538201			
+-216717	11542818	Masjid Guru Danau Tabalong		Komp Guru Danau، Tabalong
 -216621	11538758	Langgar Nurul Ihsan		
 -216455	11538415	Masjid Shiratal Mustaqim		
+-215988	11540080	Masjid Hidayatullah		Tabalong
 -215775	11539138	Langgar Nurusshalihin		
 -215685	11540083	Langgar Nurul Kiram		
 -215508	11525260	Masjid Jami Nurul Yaqin		
@@ -489,13 +555,18 @@
 -214388	11539412			
 -214331	11539772	Masjid At-Taqwa		
 -214180	11519392	Masjid Alamatul Khair		
--213879	11539696			
+-213879	11539696	Masjid Al Qadr		
 -213226	11515035	Masjid Hasyim Al-Husna		
+-213223	11535487	Masjid Baitul Munir		Pangkalan, Tanjung, Jangkung، Tabalong
 -213151	11519185	Masjid Jami Utsman bin Affan		
 -212101	11515977	Musholla Syuhada		
 -211686	11517185	Masjid Agung Ar-Rahman		
+-211674	11517415	Masjid Muhammadiyah At-Taqwa Tamiang Layang		Barito Timur
 -211666	11546341	Masjid Dia'ul Abidin		
 -211310	11554830	Masjid Al-Mujahidin		
+-211112	11515335	Masjid Raodatul Jannah		JL Wapoga Komplek Wapoga، Kalimantan
+-210928	11516482	Masjid Miftahul Jannah		JL. Negara No.RT. 03، Barito Timur
+-210854	11537502	Masjid Darur Rahman		Jl. Jend Basuki Rahmat, Desa Kambitin، Kecamatan Tanjung
 -210452	11555643			
 -209904	11554761	Masjid Al-Mujahadah		
 -209746	11515195	Langgar Darussalam		
@@ -514,6 +585,7 @@
 -205571	11545271			
 -204017	11555380	Masjid At-Taubah		
 -203847	11548055	Masjid Nurul Huda		
+-202772	11556762	Masjid Darurrahman		Bongkang RT 07، Tabalong
 -202729	11544704	Langgar Darul Hasanah		
 -202697	11530985			
 -202579	11544537	Masjid At-Taqwa		
@@ -521,4 +593,5 @@
 -201636	11551008	Miftahul Khair		
 -201597	11593357			
 -200988	11551216	Babul Ilmi		
+-200454	11558855	Masjid Darul Muta'akhirin		Tabalong
 -200314	11557146	Masjid As-Sa'adah		

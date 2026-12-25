@@ -1,13 +1,14 @@
 802669	-618224	Mosquée Toniguilouma		
 802793	-618153	Mosquée_lamogolouma		Oussougoula_mankono
 802841	-618227	mosquée_dougoula		Oussougoula
+804999	-618878	Grande Mosquée Mankono		Mankono
 805380	-655775	GRANDE MOSQUÉE DE SIANA		
 805555	-618580	Mosqué Karamoko		
 805667	-618709	Grande Mosquée de Mouela		
 805759	-619026			
 805775	-619099			
 806723	-619246			
-806774	-619341			
+806774	-619341	La Mosquée De Cisséla Mankono		
 807266	-620721	Mosquée de Gbangana		
 831780	-609727			
 832719	-657485			
@@ -18,3 +19,5 @@
 848807	-682993			
 880659	-681371			
 883891	-685932			
+895430	-626041	Grande Mosquée De Dianra		Dyana
+895502	-625259	Grande Mosquée De Dianra		Dyana

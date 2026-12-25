@@ -16,9 +16,11 @@
 -27105	11576590	Musholla Al-Falah		
 -25475	11577213	Masjid Al-Ikhlas		
 -24534	11582916	Musholla Al-Amin		
+-24456	11571383	Masjid Nurul Iman		Kutai Barat
 -23944	11582113	Langgar Al-Fatihah		
 -23673	11579479	Musholla Al-Ikhlas		
 -23614	11581810	masjid al hidayah		
+-23503	11581194	Musholla Baiturrahim		Jl. KH Dewantara، Kutai Barat
 -23454	11581419	Langgar Al-Muharram		
 -23386	11582700	Langgar Nurul Akbar		
 -23385	11582315	Langgar Ramadhan		
@@ -32,8 +34,11 @@
 -23138	11580418	Islamic Centre		
 -23129	11568834	Masjid Agung Baiturrahim		
 -23121	11582234	Langgar Nurul Iman		
+-23096	11582450	Musholla Al-Fattah		Pasar OLAH BEBAYA، Kutai Barat
+-23047	11579438	Masjid Baitul Makmur		Kutai Barat
 -22715	11579302	Masjid Al-Amanah		
 -22407	11570232	Langgar Al-Fattah		
+-21486	11570097	Mushola At-Tawwabu,pasar Jaras		Pasar Jaras Blok H، Kutai Barat
 -21235	11578479	Masjid Al-Iman		
 -20039	11585518	Masjid Baitul Ma'mur		
 -16957	11588902	Masjid Al-Muhajirin		
@@ -42,6 +47,7 @@
 -13257	11570145	Mesjid Muara Asa		
 -9089	11564974	Masjid Al-Ikhlas		
 -8721	11564098	Masjid Al-Huda		
+-7708	11564520	Masjid Agung At-Taqwa Tering		Tering
 -7480	11564408			
 -2736	11561618	Langgar Al-Huda		
 -2180	11562179	Masjid Besar Ar-Raudah		

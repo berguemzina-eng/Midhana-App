@@ -1,8 +1,11 @@
+-397512	11492590	Masjid Besar Al-Abror		RT.1، Tanah Laut
+-397416	11491649	Masjid Miftahul Ulum		Jorong
 -397351	11463001	Mushola Nurul Huda		
 -397320	11463176	Mushola Nurul Azhar		
 -397224	11497067	Masjid An-Noor		
 -396985	11462971	Masjid Sirajul Munir		
 -396719	11463042	Mushola Nurul Iman		
+-392406	11485884	Masjid at'taqwa jilatan		Pelaihari
 -391852	11466881			
 -390796	11489145	Langgar Al Hudari		
 -390644	11480685	Masjid Jami At-Taqwa		
@@ -36,6 +39,7 @@
 -388882	11491600	Langgar RT 24 Desa Damit		
 -388729	11464178			
 -388676	11491063	Langgar RT 22 Desa Damit		
+-388615	11463111	Masjid Al Jihad		Jl. Jendral Sudirman No.RT. 02، Tanah Laut
 -388545	11490690	Masjid Al Abror		
 -388502	11464640			
 -388375	11465209			
@@ -52,6 +56,7 @@
 -386288	11461161			
 -385783	11474414	Masjid Syiar Muslimin		
 -385483	11461035			
+-385225	11481303	Masjid Attaubah		Tanah Laut
 -384727	11461002	Masjid Dusun 4 Takisung		
 -384426	11479700	Langgar Nurul Iman		
 -384078	11479282	Langgar Nurul Hikmah		
@@ -87,6 +92,7 @@
 -381594	11460559	Langgar Al Mubaroq		
 -381533	11478452	MASJID LANGGAR DARUL HIDAYAH		
 -381491	11476771	Mushola Darulfallah		
+-381473	11474300	Masjid Jami Noor Hasyim		Jl. Raya Takisung، Tanah Laut
 -381453	11476302	Langgar Babussalam		
 -381379	11469590	Masjid Misbahul Jannah		
 -381219	11486416	Langgar Arraudah		
@@ -96,6 +102,7 @@
 -380983	11476333	Masjid Mutawakilin		
 -380956	11481652	Mushola Babussalam		
 -380929	11475713			
+-380853	11478791	Masjid Al-Azhar Pelaihari		Tanah Laut
 -380796	11475397	Langggar RT 7A		
 -380794	11475919	Langgar Darull Mukminin		
 -380754	11476160	Musala Al Ikhlas		
@@ -115,6 +122,7 @@
 -380232	11476656	Musala Miftahul Jannah		
 -380199	11476985	Masjid Nurruddin		
 -380119	11482435	Mushola Darulhuda		
+-380072	11476389	Masjid Jami Suhada		Jalan Taqwa, Pleihari Pelaihari، Tanah Laut
 -380054	11477192	Masjid Agung Syuhada Pelaihari		
 -380041	11476126	Mushola Darul Muttakin		
 -380016	11476306	Mushola Nurul Huda		
@@ -128,6 +136,7 @@
 -379828	11476091	Mushola Darul Fallah		
 -379808	11478535	Masjid An Nur		
 -379728	11479064	Mushala Komplek Cip		
+-379658	11477347	Masjid Al Manar		Jl. Al Manar، Tanah Laut
 -379631	11462829	Masjid Nurul Yaqin		
 -379629	11477844	Musholla		
 -379546	11471561	Mushola Babul Jannah		
@@ -148,6 +157,7 @@
 -378046	11469690	Langgar Nurul Huda		
 -377831	11481997	Masjid Darul Istiqomah		
 -377786	11469340	Langgar Raudatusaniah		
+-377782	11477565	Masjid Nurul Hikmah		Pelaihari, Tanah Laut, Indonesia، Tanah Laut
 -377749	11482280	Langgar Nurul Huda		
 -377703	11469213	Masjid Jami Ar-Raudhah		
 -377647	11469301	Langgar Al Falah		
@@ -220,6 +230,7 @@
 -363629	11477366	Masjid Jamiatul Muhajirin		
 -362927	11477763	Langgar dan Yayasan Jamiatul Muhajirin		
 -362486	11462373	Masjid Raudhatur Ridwan		Swadaya، Kurau
+-361655	11480620	Masjid Miftakhul Jannah		Tanah Laut
 -361613	11462158	Langgar Nurul Huda		
 -361569	11470150	Langgar Darul Aman		
 -361161	11470110	Langgar Darussalam		
@@ -233,10 +244,11 @@
 -359861	11470317	Masjid Husnul Khatimah		
 -359840	11470203	Langgar Al Fajar		
 -359810	11461827	Musholla Nurussaadah		
--359117	11462095			
+-359117	11462095	Masjid Nurul Azhar		
 -358804	11462145	Mesjid shiratul jannah		
 -358686	11461918			
 -358422	11458570			
+-358420	11471916	Masjid Jami Nurul Hidayah		dekat، Tanah Laut
 -358335	11459216	Mushalla		
 -358294	11458884	Kios		
 -358276	11458450	Mushalla		
@@ -252,6 +264,7 @@
 -355480	11455830	Musholla		
 -355447	11461575	Langgar		
 -355393	11456100			
+-355221	11475331	Masjid Al-Ihsan II, Marqaz Tabligh Kalimantan Selatan		Bentok, Bati-Bati, Tanah Laut, Kalimantan Selatan, Indonesia، Buntok
 -355195	11463804			
 -354885	11462294			
 -354846	11489724	Masjid Bambu		
@@ -264,6 +277,7 @@
 -353690	11479871			
 -353543	11463630			
 -353406	11458026			
+-353324	11489217	Masjid Bambu, Kiram Park, Kalimantan Selatan		@Hbo_27 : Masjid KH. Abdul Qodir Hasan, Desa Kiram, Kabupaten Banjar, Kalimantan
 -353293	11472231			
 -353164	11462216			
 -353082	11462994			
@@ -277,25 +291,31 @@
 -351829	11464816			
 -351550	11457045			
 -351538	11459477			
+-351531	11481302	Nurul Aman Mosque		Jl. H.Mr. Tjokrokusumo، Banjarbaru
 -351234	11499878	Masjid Mathlaul Anwar		
 -350773	11460579			
 -350590	11451935			
 -350442	11485540			
 -350337	11478603			
+-350219	11483521	Masjid Nurul Hidayah		Desa luka'as, Jl. H. Mistar Cokrokusumo، Banjar
 -349834	11479390			
 -349719	11483073			
+-349543	11485089	Masjid Jami Nurul Hasanah		Jl. H. Mistar Cokrokusumo، Banjarbaru
 -349356	11452223			
 -349300	11482829	Masjid Raudhatus Sholihin PTA Banjarmasin		
 -349034	11483009			
 -349034	11493439			
+-349021	11485210	Masjid Jami Darul Falah		Banjarbaru
 -348988	11483258	Masjid Riyadus Shalihin Polda Kalsel		
+-348986	11479993	Masjid Darul Aman		Komplek Lambung Mangkurat Regency، Banjarbaru
 -348915	11488171			
 -348903	11481911	Masjid Raya Syekh Muhammad Arsyad Al-Banjari		
+-348823	11462134	Masjid Al-Kamal		Banjar
 -348706	11497633			
 -348624	11497502			
 -348566	11461158	Masjid As-Salam		
 -348516	11485263			
--348484	11458972			
+-348484	11458972	Masjid Al Karamah		
 -348305	11481113	Masjid Hidayatullah		
 -348010	11485185	Langgar Nurul Yaqin		
 -347906	11485429	Mushalla		
@@ -304,36 +324,46 @@
 -347229	11460348	Masjid Sirajul Munir		
 -347139	11470650			
 -347119	11484945	Mushalla Miftahul Jannah		
--346990	11479283			
+-346990	11479283	Masjid Ummi Masdjam		
 -346911	11478925	Langgar Uswatun Hasanah		Guntung Manggis، Banjarbaru
 -346843	11460749	Langgar Darul Aman		
 -346798	11480377			
 -346709	11495616			
 -346586	11481167	Masjid LDII		
--346387	11484743			
+-346407	11481728	Masjid Hilal Alkatiri		Jalan Trikora Banjarbaru، Banjarbaru
+-346387	11484743	Masjid Darul Amanah		
 -346372	11484410	Langgar Da`watul Haq		
 -346212	11485177			
 -346201	11484752			
 -346188	11485003			
 -346172	11460721	Masjid At-Taqwa		
 -346134	11482431	Masjid Agung Al Munawwarah		
+-346026	11477724	Masjid Al Muhajir Griya Pesona Bhayangkara		Jl. Bhayangkara Utama No.73، Banjarbaru
+-345971	11475655	Masjid Ldii Ulin		Banjarbaru
 -345942	11484561	Masjid Al Ikhlas		
 -345810	11485101	Musholla Antero Kelapa Gading		
+-345750	11478349	Masjid Baburrahmah		Komplek Mekatama Raya Guntung Manggis، Banjarbaru
 -345737	11484904			
 -345716	11461469			
 -345705	11484989	Musholla Al-Badii' Pesona Gading Indah		
 -345661	11484617	Musholla		
 -345566	11492728			
+-345558	11482975	Masjid Agung Al-Munawarah, Banjarbaru		Jl. Trikora No.9 @Hbo_27, Kemuning, Kec. Banjarbaru Selatan، Kecamatan Banjarbar
 -345556	11436758			
 -345531	11482685			
 -345520	11484411	Masjid Hajjah Ratna Asy-syuhada		
--345510	11483061			
+-345512	11470116	Masjid As Salam Muhammadiyah		Jl. Golf Swargaloka Kelurahan Syamsudin Noor kecamatan Landasan Ulin Banjarbaru 
+-345510	11483061	Masjid Al Jafri		
 -345487	11474165	mesjid An Noor		
--345409	11470210			
+-345409	11470210	Masjid Ar-Rahman		
+-345362	11494180	Masjid Jami Al-Munawwarah		Banjar
 -345241	11483918	Masjid Baiturrahman		
 -345217	11481867			
 -345210	11484649			
+-345200	11475450	Masjid Darul Huda		JL. Sudimulyo, Landasan Ulin، Banjarbaru
+-345084	11486358	Masjid Riyadlul Jannah Jl.		Banjarbaru
 -344985	11479877	Masjid Nurul Jariyah		
+-344983	11481126	Masjid Miftahul Khairiyah		Jl. Bengkulu No.56, RW.5، Banjarbaru
 -344956	11483931			
 -344885	11479449	Masjid Nurul Muhajirin		
 -344848	11478642	Langgar Darul Falah		
@@ -346,17 +376,18 @@
 -344695	11483664			
 -344689	11483513			
 -344687	11483906	Langgar Al-Mujahiddin		Jalan Unlam I Sumbersari، Banjarbaru
--344662	11480626			
+-344662	11480626	Masjid Ar-Raudah		
 -344605	11484151			
 -344601	11483138	Masjid Jami' Hidayatul Muhajirin Banjarbaru		
 -344594	11484439	Masjid Al-Baythar		
+-344580	11480817	Masjid Hajjah Nuriyah		Jl. A. Yani No.KM 32، Banjarbaru
 -344558	11473107			
 -344556	11486148			
 -344543	11498795	Langgar Darul Falihin		
 -344538	11472929			
 -344538	11483927	Langgar Abna Ath-Tholibin		Jalan Unlam II، Banjarbaru
 -344519	11482783			
--344496	11470759			
+-344496	11470759	Masjid Jami Sulaiman		
 -344492	11472995			
 -344476	11484082	Musholla Nur Ilma Mandiri FT ULM		
 -344474	11484850			
@@ -364,16 +395,20 @@
 -344458	11483221	Musala		
 -344436	11473444			
 -344429	11480653			
--344414	11485050			
+-344423	11478639	Masjid Darul Muhajirin		Jalan BIna Putra, Kel Gunung Payung - Kec. Landasan Ulin، Banjarbaru
+-344414	11485050	Masjid Baitul Azhim		
 -344411	11484174			
+-344408	11469921	Masjid Darul Yaqin		Jl. Pintas Sambangan، Banjarbaru
 -344404	11481620			
 -344398	11473799			
 -344386	11483590			
--344352	11482498			
--344326	11474854			
+-344373	11471152	Masjid Hidayatullah		ulin Barat Jl. A. Yani Km.22، Banjarbaru
+-344352	11482498	Masjid Nurul Amanah		
+-344326	11474854	Masjid Jami Al-Mukarramah		
 -344317	11482339	Masjid Al-Istiqomah Banjarbaru		
 -344311	11482856			
 -344302	11482340	Masjid Istiqomah		Jalan Jenderal Achmad Yani، Banjarbaru
+-344287	11472578	Sabilal Mosque Muttaqin		Jalan A Yani Km. 22,6, Kel Landasan Ulin Tengah - Kec Landasan Ulin Kota، Banjar
 -344260	11481965			
 -344242	11473198			
 -344198	11483572			
@@ -381,35 +416,44 @@
 -344178	11486408			
 -344169	11484949			
 -344167	11471796			
--344135	11473649			
+-344135	11473649	Masjid Al-Muhtadien		
 -344046	11485553			
 -344044	11459323	Musala H.O.L Malang Desa Tambak Sirang Baru Gambut		
--344041	11482787			
--344016	11484776			
--343992	11483410			
+-344041	11482787	Masjid At Taqwa		
+-344016	11484776	Masjid Nurul Falah		
+-343992	11483410	Masjid Darul Mutaqien		
 -343935	11485007	Masjid Nurul Jannah Qmall Banjarbaru		
 -343881	11483861	Kanzul khairat		
--343851	11482668			
+-343851	11482668	Masjid Al-Ikhlas		
 -343837	11483166			
 -343812	11485184			
 -343807	11485653	Masjid Bani Al-Ahdal		
 -343804	11481238			
 -343804	11485018			
--343775	11482298			
+-343798	11476061	Masjid Al Ikhlas		Syamsuddin Noor Airport، Banjarbaru
+-343783	11474622	Masjid Noor Ihsan		gang di dekat Jl. Manggis، Banjarbaru
+-343782	11475372	Masjid Al Ikhlas		Syamsuddin Noor Airport، Banjar
+-343775	11482298	Masjid Sabilal Amin		
 -343774	11485920	Langgar Al Hidayah		
 -343750	11480595			
 -343708	11485306			
+-343689	11475470	Masjid Nurul Iman		Jl. Angkasa No.20، Banjar
 -343635	11476611	Masjid Nur Rahman		Banjarbaru
--343634	11484434			
+-343634	11484434	Masjid Qardhan Hasana		
+-343606	11481047	Musholla Sanagi		Gg. Al-Manar، Banjarbaru
 -343605	11484107	Langgar Kanzul 'Arsy		Jl. Komplek Pinus Indah، Banjarbaru
+-343580	11482938	Masjid Da'watul Khair		Jl. Gotong Royong No.48، Banjar
 -343540	11485015			
+-343494	11486232	Musholla Baitul Rahmah		Gg. Al-Idrus Jl. Sekumpul Ujung، Banjar
 -343492	11482416			
 -343487	11480057	LDII		
 -343462	11459362			
 -343457	11479779			
 -343447	11480692	Langgar		
--343398	11480101			
+-343432	11475136	Masjid Nurul Iman		Komp. Pangkalan Udara Syamsudin Noor، Banjarbaru
+-343398	11480101	Masjid Jami` Miftahul Falah		
 -343310	11484575	Masjid Syarifah Shalihah		
+-343279	11492542	Masjid Arrahim		Jl. Melati No.001، Banjar
 -343218	11483406			
 -343209	11482004	Masjid Nurul Kahroba		
 -343199	11485451			
@@ -420,35 +464,47 @@
 -343014	11449557	Langgar Musyarawatul Aman		
 -343008	11470876			
 -343003	11484849	Musholla		
+-342976	11487015	Masjid Nurul Iman		Banjar
+-342910	11485488	مسجد الكرامة مرتافورا		Jalan A Yani KM 37.5، Banjar
+-342890	11474295	Masjid Muhammadiyah As Salaam		Komplek perguruan KH Ahmad Dahlan Jl. Golf, swargaloka Syamsudin Noor، Banjarbar
 -342788	11485534	Musholla Ar-Raudhah Sekumpul		
+-342738	11481862	Masjid At Taqwa		Banjarbaru
 -342724	11469042			
 -342719	11469917	Masjid Harun Aliyah Kota Citra		
--342713	11484970			
+-342713	11484970	Gedung Islamic Center Mufti Tuan Guru Besar H M Djazouly		
 -342668	11484909	Langgar Al-Istiqomah		
 -342596	11481762			
 -342579	11470020			
+-342494	11483259	Masjid Sabilus Sa'adah		Jl. Veteran, RT.10/RW.05، Banjar
 -342360	11472718	Baitul Ma'mur		
 -342356	11441715			
 -342351	11485053	Masjid Syi'arusshalihin		
+-342256	11471137	Musholla Al-Furqon		Banjarbaru
 -342211	11443019			
 -342074	11439965	Mesjid		
 -342003	11471358			
 -341942	11472365			
 -341906	11428472			
--341619	11484884			
+-341721	11473634	MASJID URIANSYAH		HPMP+4G8, Landasan Ulin Bar., Kec. Liang Anggang, Kota Banjar Baru، Kecamatan Li
+-341619	11484884	Masjid Al-Furqon Martapura		
 -341516	11459491			
 -341471	11427663			
--341283	11465828			
+-341283	11465828	Nurul Huda Mosque		
 -341210	11459453			
 -341184	11485330	Langgar Al-Muhajirin		
 -341005	11461308			
 -340687	11466925	masjid mujahidin		
 -340586	11459551			
+-340578	11484427	Musholla As Sa'adah		Banjar
 -340495	11484855	Masjid Agung Al-Karomah		Ahmad Yani، Martapura
 -340479	11485001	Musholla Darul Faizin		
 -340470	11459597			
+-340469	11482009	Mushola Ar Raudah		komp. GRAHA, JL. KERAMAT, Jl. Permata Indah 2، Banjar
+-340439	11486450	Masjid Al Barokah Bincau Muara		Jl. Bina Karya No.Desa، Banjar
 -340340	11449133	Masjid Ilmul Yaqin		
+-340339	11486070	Masjid Jami Ar Riyadh		Masjid Jami Ar Riyadh, Jl. A. Yani، Banjar
 -340086	11466650			
+-340034	11484592	Masjid At-Taqwa		Jl. Mesjid No.7 RT. 01، Banjar
 -339909	11462840	Langgar Darul Falihin		
 -339908	11466440			
 -339882	11497640			
@@ -460,6 +516,7 @@
 -339514	11466067	Masjid At Taqwa		
 -339348	11459786			
 -339278	11466039			
+-339198	11487557	Masjid Jami Nidaul Khairat		Jl. A. Yani، Banjar
 -339048	11459838			
 -338977	11426059			
 -338756	11488220	Masjid Jami Ash-Shalihin		
@@ -481,12 +538,15 @@
 -337624	11442003			
 -337602	11458158			
 -337572	11466495	MASJID NURUL IMAN		
+-337505	11483361	Masjid Tuhfaturraghibin		Banjar
 -337478	11464667			
 -337477	11458593			
+-337409	11478076	Masjid Islahul Ummah		Banjar
 -337369	11460767			
 -337338	11456632			
 -337262	11486484	Masjid Jami Darul Istiqamah		
 -337247	11464416			
+-337239	11488019	Masjid Jami Sabilar Rasyad		Banjar
 -337226	11464591			
 -337193	11454385			
 -337150	11462533			
@@ -496,11 +556,11 @@
 -336736	11460811			
 -336682	11462455			
 -336589	11463833	Langgar		
--336543	11463692			
+-336543	11463692	Masjid Muhammadiyah Ami Abdullah		
 -336429	11462357			
 -336355	11456840			
 -336273	11458095			
--336273	11463685			
+-336273	11463685	Masjid Al-Qomar		
 -336233	11462250			
 -336225	11428213			
 -336148	11482415	Masjid Jami Al-Husna		
@@ -511,26 +571,32 @@
 -335973	11486525	Langgar Nurul Hidayah		
 -335972	11446737			
 -335971	11461064			
+-335969	11462956	Al Faruq Mosque		Komplek Permata Bunda Raya, Jalan Jend. A.Yani Km 7.400, Jl. Nilam Blk. D No.12 
 -335925	11462876			
 -335921	11464015			
 -335889	11463313	Musala Nurul Iman		
--335884	11462167			
+-335884	11462167	Masjid Jami Pemurus Dalam		
 -335874	11459610			
 -335785	11460024			
 -335766	11462458	Musholla Al Muhajirin		
+-335744	11462046	Musholla Darul Abidin		Jalan Setia، Banjarmasin
 -335736	11462803			
 -335736	11487124	Masjid Jami Al-Karomah		
--335717	11463623			
+-335717	11463623	Masjid Bunyamin Residence		
 -335692	11432262			
 -335691	11459845			
--335670	11462173			
+-335689	11461563	Masjid Imam Syafi'i		Jl. Sepakat Jalan AMD No.Raya، Banjarmasin
+-335670	11462173	Masjid Al Muflihun		
 -335667	11462602			
--335633	11462079			
+-335633	11462079	Masjid Atsaraddin		
 -335628	11461130			
 -335627	11463203	Masjid Al Munawwarah		
 -335626	11461792			
+-335573	11461589	Masjid Baiturrahman		Jl. Nakula XVI No.22، Banjarmasin
 -335543	11463038	Langgar Darul Muhibbah		
+-335539	11460037	Masjid Al Kautsar		Komplek Tata Banua Indah / Graha Mahatama, Jl. Gerilya Blok Mangga Besar، Banjar
 -335534	11462254			
+-335476	11461806	Masjid Al-Ummah		Jl. Arjuna VI، Banjarmasin
 -335472	11453571			
 -335452	11461566			
 -335439	11456191			
@@ -550,10 +616,12 @@
 -335275	11454391			
 -335271	11461229			
 -335262	11488555	Masjid Ar-Rasyidin		
+-335224	11456176	Masjid Al-Ghufron		Banjarmasin
 -335223	11454192			
 -335200	11454045			
 -335171	11481361	Masjid Jami Syekh Abdul Hamid Abulung		
 -335143	11487813	Masjid Sabilal Jannah		
+-335136	11462090	Masjid Al Faizun		Jalan Garuda, RT. 28، Banjarmasin
 -335130	11460799			
 -335121	11453944			
 -335072	11463083			
@@ -567,30 +635,36 @@
 -334832	11456347			
 -334814	11462597	Masjid Nurul Huda		
 -334798	11456610			
+-334796	11498724	Masjid Jami Al Amin		Jalan Banua Anyar, RT. 04، Banjar
 -334746	11458696			
 -334739	11458494	Langgar Almubarakah		
 -334709	11462256			
 -334702	11455496			
+-334702	11494386	Masjid Darul Hasanah		Banjar
 -334694	11459581	Langgar Tarbiyatul Islamiyah		
 -334670	11462601			
 -334631	11460534	Musholla Al-Fath		
 -334617	11462467			
 -334602	11457547			
+-334600	11462357	Masjid As Salam Kantor Samsat Banjarmasin		Banjarmasin
 -334577	11458215	Masjid Thoriqatul Hasanah		
 -334543	11459633			
--334535	11463018			
--334522	11456586			
+-334535	11463018	Masjid Madani Bina Banua		
+-334522	11456586	Masjid Jami Habib Habib Hamid bin Abbas Bahasyim		
 -334484	11457092			
 -334463	11454832			
 -334463	11459631	Langgar Mustaqfirin		
 -334455	11459424			
 -334454	11462336			
+-334452	11464449	Mushola Al Hidayah		Jl. Mahligai ujung Tim., Provinsi Kalimantan Sel.، Banjar
+-334448	11457992	Masjid Noor Hidayaturrahim		Jalan Tembus Mantuil، Banjarmasin
 -334447	11461768	Masjid Nurul Jannah		
 -334397	11459242	Masjid Jami' Nurul Amilin		
 -334394	11462165	Langgar Darunnasihin		
 -334370	11459551			
--334369	11460559			
+-334369	11460559	Masjid Nurul Iman		
 -334357	11492181	Masjid Ibadallah		
+-334347	11459316	Masjid Istiqomah		Jalan Kelayan A 82، Banjarmasin
 -334337	11458594	Langgar Nurul Iman		
 -334335	11459927			
 -334323	11438048			
@@ -607,7 +681,7 @@
 -334148	11460648	Langgar Darush Sholihin		
 -334141	11458403			
 -334139	11460740			
--334127	11458144			
+-334127	11458144	Masjid AL Misbah		
 -334119	11460581			
 -334108	11459569	Langgar Darunnajah		
 -334087	11462830			
@@ -621,14 +695,15 @@
 -333989	11493438	Masjid Jami At-Taqwa		
 -333988	11462005			
 -333983	11460990	Masjid Jami Qamaruddin		
--333981	11457955			
+-333981	11457955	Masjid Fathul Jannah		
 -333968	11460276			
 -333962	11447486			
 -333958	11458238			
 -333955	11460843			
 -333947	11466684			
--333939	11461449			
+-333939	11461449	Masjid Al-Furqan		
 -333922	11460585	Langgar Al-Ikhlas		
+-333916	11459516	Masjid Muhammadiyah Al Amin		Jalan Kelayan A 20، Banjarmasin
 -333898	11459192			
 -333880	11459402			
 -333874	11460742			
@@ -692,15 +767,16 @@
 -333412	11461007	Langgar Sirotol Mustaqim		
 -333410	11456587			
 -333406	11459310			
--333403	11462725			
+-333403	11462725	Masjid Asabirin		
 -333400	11459470			
 -333391	11460176			
 -333388	11458090			
 -333374	11462423	Mushola Al-Azhar		Jalan Mahat Kasan، Banjarmasin
 -333364	11458562			
--333362	11459538			
+-333362	11459538	Masjid Miftahul Ma'arif		
 -333355	11456681			
 -333347	11456081			
+-333341	11458925	Masjid Miftahul Khoiriyah		Jln Sidodadi 1، Banjarmasin
 -333329	11457394			
 -333325	11458708	Langgar Al-Amanah		
 -333321	11459615	Langgar Darussalam		
@@ -709,7 +785,7 @@
 -333309	11460051			
 -333307	11469381	Musala Darussalam		
 -333298	11457721			
--333296	11460381			
+-333296	11460381	Masjid Muhammadiyah Darul Arqam		
 -333289	11456802			
 -333288	11459142			
 -333284	11456287			
@@ -724,6 +800,7 @@
 -333182	11461807	Masjid Abdurahman		
 -333177	11460548	Langgar Al-Muhajirin		
 -333173	11457533			
+-333169	11458850	Masjid Al-Muttaqin Pekauman		Jl Rantaun Darat، Banjarmasin
 -333162	11460234	Langgar Mi'rajussaidin		
 -333162	11463062	Masjid El Rusydi		
 -333148	11463510			
@@ -739,7 +816,7 @@
 -333094	11460840	Langgar Daarul Jama'ah		
 -333091	11461208	Masjid Baiturrahim		
 -333083	11457389			
--333079	11456266			
+-333079	11456266	Masjid Al-Muqabis		
 -333069	11459597	Mesjid Gairul Jami Darul Falah		
 -333067	11461009	Langgar Ittihadu Nuril Huda		
 -333062	11458271	Langgar Tajuddar		
@@ -757,10 +834,10 @@
 -332985	11458030			
 -332982	11463217			
 -332968	11459603	Masjid Muhammadiyah Kelayan		
--332952	11460301			
+-332952	11460301	Masjid Nurul Fata		
 -332947	11456501			
 -332943	11460516	Langgar Al Mutawakkilin		
--332941	11461913			
+-332941	11461913	Masjid Nurul Ibadah Mahat Kasan		
 -332921	11460685	Langgar Darul Muhsinin		
 -332892	11458352	Langgar Miftahul Jannah		
 -332880	11460115			
@@ -778,6 +855,7 @@
 -332798	11459792	Masjid Agung Miftahul Ihsan		
 -332794	11460082			
 -332792	11455967			
+-332788	11458872	Masjid An-Noor		Jalan Vetran Gg Merpati Prum Pengambangan Indah، Banjarmasin
 -332787	11456730			
 -332787	11470607			
 -332786	11457374	Musala Darul Falah		Jalan Wildan Sari III، <different>
@@ -801,11 +879,12 @@
 -332682	11457199			
 -332670	11469488	Masjid Al Munir		
 -332661	11450782			
--332653	11456103			
+-332653	11456103	Masjid Nurul Hidayah		
 -332637	11459269			
 -332629	11458775			
 -332629	11460474			
 -332607	11464415			
+-332605	11462830	Masjid Al Zikra		Banjarmasin
 -332597	11460895			
 -332590	11458408			
 -332585	11461180			
@@ -828,6 +907,7 @@
 -332499	11459936			
 -332497	11457455			
 -332495	11459553	Musala Darussalam		
+-332493	11463642	Masjid Baiturrahman Pembina IV		Pembina 4, Kelurahan, Jl. Pramuka No.Ujung، Banjar
 -332475	11457675			
 -332469	11458284	Masjid Al Anshor		
 -332467	11460933	Langgar Al Istiqomah		
@@ -850,14 +930,17 @@
 -332335	11457496			
 -332335	11460517	Langgar Baitul Muqarrabin		
 -332334	11468751			
--332330	11460167			
--332321	11460245			
+-332330	11460167	Masjid Ami Abdullah		
+-332321	11460245	Masjid Al Falah		
+-332313	11459885	Masjid Noor		Jalan Sudimampir، Banjarmasin
 -332310	11458128	Langgar Cahaya Iman		
 -332310	11460812	Masjid Nurul Yaqin		jalan cempaka putih، BANJARMASIN
 -332297	11468483			
 -332279	11460999	Masjid Hudaibiyah		
+-332278	11459427	Masjid Sabilal Muhtadin		Jalan Jenderal Sudirman، Banjarmasin
 -332269	11458574	Masjid Al Jihad Banjarmasin		Jalan Cempaka Besar
 -332263	11458938	Musala		
+-332259	11458366	Masjid Al-Hidayah		Jalan Manggis، Banjarmasin
 -332258	11457145	Musala		
 -332256	11462566			
 -332251	11468135			
@@ -866,7 +949,7 @@
 -332233	11447845			
 -332231	11456719			
 -332229	11461978			
--332210	11461721			
+-332210	11461721	Masjid Baiturrahman		
 -332209	11456994			
 -332209	11457708	Langgar Darul Ibadah		
 -332202	11457376	Masjid Jami Teluk Dalam		
@@ -907,7 +990,7 @@
 -332016	11466304			
 -332008	11462405	Masjid Baburrahman		
 -331996	11463370			
--331979	11462965			
+-331979	11462965	Raudhatul Jannah Mosque		
 -331976	11457451			
 -331972	11461069	Masjid Al Ikhwan		
 -331971	11458838	Langgar Al Islamiyah		
@@ -944,6 +1027,7 @@
 -331834	11464987			
 -331824	11460754	Masjid Maj'maussholihin		
 -331823	11458360	Langgar At Taubah		
+-331816	11460130	Masjid Raudatul Jannah		Jalan Kampung Melayu Darat Gg Kenari Raya، Banjarmasin
 -331807	11461811	Langgar Al-Ihsan		
 -331801	11461711	Masjid Al Rufada Ul Husna		
 -331796	11458713			
@@ -983,6 +1067,7 @@
 -331664	11464921			
 -331663	11458242	Musala		
 -331662	11465074			
+-331648	11458768	Masjid Hasanudin Madjedie		Jln.Brigjen Hasan Basry (Bundaran Kayutangi)، Banjarmasin
 -331638	11460989	Masjid Misbahul Mu'minin		
 -331629	11463447			
 -331625	11459681			
@@ -996,7 +1081,7 @@
 -331585	11459137	Masjid Miftahul Jannah		
 -331584	11459777			
 -331577	11460569			
--331568	11460691			
+-331568	11460691	Masjid Al Yaqin		
 -331568	11461602			
 -331562	11464641			
 -331536	11458442	Langgar Darussaadah		Jalan Batu Piring
@@ -1006,7 +1091,7 @@
 -331529	11460072			
 -331523	11464994			
 -331516	11464825			
--331511	11458314			
+-331511	11458314	Masjid Al-Khair		
 -331509	11454519			
 -331508	11444905			
 -331505	11457195			
@@ -1015,7 +1100,7 @@
 -331494	11463159	Masjid Al-Kautsar		
 -331478	11460201	Langgar At Takwa		
 -331473	11461612	Masjid Jami Al-Karamah		
--331472	11464006			
+-331472	11464006	Masjid Baitussalam		
 -331464	11457816	Langgar Darul Amin		
 -331462	11461117			
 -331457	11457915			
@@ -1036,7 +1121,7 @@
 -331357	11463883			
 -331351	11461179	Langgar Riyadussholihin		
 -331349	11461013			
--331347	11460010			
+-331347	11460010	Masjid Al Yakin		
 -331346	11457239			
 -331345	11463193			
 -331341	11461795			
@@ -1051,6 +1136,7 @@
 -331290	11461893			
 -331286	11461617	Musala Ar Raudah		
 -331277	11459783			
+-331275	11459599	Masjid Jami Al Ba'alawi GTP Gambut		Jln. Pahlawan Desa Guntung Papuyu Kec. Gambut Kab. Banjar، Banjarmasin
 -331270	11456950			
 -331266	11459096	Masjid Al Muhtadin		
 -331264	11458333			
@@ -1083,13 +1169,14 @@
 -331020	11459796			
 -331010	11459521	Langgar Al Falah Seberang Mesjid		
 -331002	11459103			
+-330996	11459376	Mushola Ar Rahman		Jl. Pasar Lama Laut, RT.02/RW.1، Barito Kuala
 -330993	11458722	Langgar Khairul Mabad		
 -330984	11461576	Masjid Al Ikhlas		Jalan Pangeran Hidayatullah، Banjarmasin
--330973	11458170			
+-330973	11458170	Masjid Ihya Ulumuddin		
 -330965	11459731			
 -330946	11459923			
 -330941	11456933			
--330925	11460463			
+-330925	11460463	Masjid As Sajadah		
 -330916	11457366			
 -330912	11461393			
 -330909	11459419			
@@ -1108,7 +1195,8 @@
 -330757	11460125			
 -330747	11460212	Musholla Al Ikhlas		Komplek Perkasa Indah، Banjarmasin
 -330746	11457606	Musala Az-Zahar		
--330736	11460812			
+-330736	11460812	Masjid Jami Al-Amin		
+-330729	11458868	Masjid Abu Hanifah		Jalan S. Parman، Banjarmasin
 -330680	11460071			
 -330679	11458574			
 -330677	11457811	Musala Nurul Iman		
@@ -1116,8 +1204,8 @@
 -330675	11459563	Masjid Jami Banjarmasin		
 -330668	11459108			
 -330668	11463441			
--330666	11459260			
--330665	11456832			
+-330666	11459260	Masjid An-Nur		
+-330665	11456832	Masjid Baitus Shidiqiyah		
 -330652	11460170	Masjid Noor Khamis		
 -330633	11458069	Langgar Darul Musholla		Jalan Belitung Darat
 -330611	11457137			
@@ -1129,12 +1217,13 @@
 -330551	11457447	Masjid Jami Al-Muthmainnah		
 -330541	11457792			
 -330538	11458468			
--330526	11461182			
+-330526	11461182	Masjid Al-Haq		
 -330503	11460984			
--330494	11460703			
+-330494	11460703	Masjid Nurrahman Nurrahim		
 -330477	11460262	Langgar al raudhah		
 -330467	11458291			
 -330466	11459191			
+-330453	11457327	Masjid Baiturrahman Anhas		Jalan Belitung Darat Kuin Cerucuk، Banjarmasin
 -330453	11458790			
 -330447	11457051			
 -330446	11457735			
@@ -1166,12 +1255,14 @@
 -330253	11458082	Masjid Al Huda		
 -330245	11459197	Darul Ibadah		
 -330236	11457260			
+-330175	11459241	Masjid Muhammadiyah Sungai Miai		Jalan Antasan Kecil Timur 7، Banjarmasin
 -330167	11460541			
 -330163	11443707			
 -330160	11458879	Mushalla Nurul Hidayah		
 -330152	11459986	Masjid Kamel Humeyra Al Husaini		
 -330144	11467958			
 -330138	11456822			
+-330134	11458969	Masjid Iqro		Jalan Brigjen Haji Jl. Brigjend H. Hasan Basri، Barito Kuala
 -330119	11458702	Masjid Baiturrahman		
 -330108	11460379			
 -330102	11459284			
@@ -1183,6 +1274,7 @@
 -330039	11458480			
 -330039	11460584			
 -330026	11461355			
+-330020	11458155	Musholla Annida		Gg. Keluarga، Banjarmasin
 -330017	11460889	Masjid Jami Muhammad Saleh		
 -330005	11457721	Langgar Jannatul Khair		
 -330004	11443577			
@@ -1200,21 +1292,23 @@
 -329848	11459687			
 -329835	11461355			
 -329832	11443574			
+-329827	11458027	Masjid Baiturrahman		Jalan Pangeran، Banjarmasin
 -329820	11460377			
 -329819	11458631	Masjid Baitul Hikmah		
--329813	11457802			
+-329813	11457802	Masjid Cahaya Al Ashri		
 -329802	11457456			
 -329802	11460992			
 -329801	11459083	Musala		
 -329796	11457334			
 -329773	11461722			
+-329732	11457907	Masjid Al Huda		Jalan Kuin Selatan، Banjarmasin
 -329710	11457702	Ukhuwah Islamiah		
 -329708	11459081	Masjid Sirajul Huda		
 -329705	11459644	Nur Ibadah		
 -329705	11459876	Langgar Annuur		
 -329703	11461518			
 -329693	11458308			
--329690	11457175			
+-329690	11457175	Musholla Ar Raudhah		
 -329681	11461102			
 -329669	11460716	Masjid As-Syifa		
 -329664	11458455			
@@ -1232,8 +1326,10 @@
 -329533	11457576	Langgar Sirothol Mustaqiem		
 -329524	11459034	Musala SMKN 4		
 -329521	11459702			
+-329505	11459897	Musholla Al-Mutsiroh		Barito Kuala
 -329492	11455674			
 -329486	11459100			
+-329463	11460371	Masjid Nurul Ishlah		Jl. Sultan Adam No.5a، Barito Kuala
 -329461	11461414			
 -329437	11457504			
 -329436	11457619	Masjid Sultan Suriansyah		Jalan Kuin Utara، Banjarmasin
@@ -1250,21 +1346,23 @@
 -329274	11454258			
 -329270	11459374			
 -329270	11461631			
--329261	11459107			
+-329261	11459107	Masjid Darul Hikmah		
 -329244	11461432			
 -329204	11466064			
 -329178	11461021			
 -329177	11468879	Langgar Darussyafaah		
--329174	11456997			
+-329174	11456997	Masjid Al Busyro		
+-329166	11461163	Masjid Al-Hijrah, Mutiara 3&4 Sungai Andai		Jalan Melati 3، Banjarmasin
 -329161	11460793			
 -329152	11456864			
 -329150	11460496			
+-329142	11473573	Mushollal Huda		Pembantanan، Banjarmasin
 -329126	11459532			
 -329122	11466200			
 -329109	11460101			
 -329097	11447942			
 -329093	11459092	Musala Ar-Rahman		
--329075	11461045			
+-329075	11461045	Masjid ar raudhah		
 -329069	11457222			
 -329068	11459747	Masjid Ar-Rahim		
 -329038	11455616			
@@ -1280,16 +1378,16 @@
 -328945	11460950			
 -328936	11457548			
 -328914	11466750			
--328907	11459758			
+-328907	11459758	Masjid Darul Hikmah		
 -328902	11458894	Masjid Hasanuddin Majedi		Jalan Brigjen Hasan Basri، Banjarmasin
 -328864	11460395			
 -328857	11465003			
 -328853	11459912			
--328779	11456830			
+-328779	11456830	Masjid Imaduddin		
 -328777	11461537			
 -328770	11457308	Masjid Nurul Islam		
 -328757	11459767			
--328751	11460693			
+-328751	11460693	Masjid Baitul Aqobah		
 -328710	11458845			
 -328702	11458328	Musholla Syahfitri		
 -328690	11461776			
@@ -1297,6 +1395,7 @@
 -328619	11459232			
 -328582	11461216	Masjid Ar-Raudah		
 -328575	11458698			
+-328563	11459148	Surau Burhanul Amin II		Jl. Simpang Tangga No.42، Barito Kuala
 -328504	11460861			
 -328478	11458815			
 -328476	11456870	Masjid Su'ada Uddarain		
@@ -1305,11 +1404,13 @@
 -328407	11449862			
 -328404	11458729			
 -328363	11458547			
+-328362	11459251	Masjid Jami Al-Munawarah		Jalan Raga Buana 45، Barito Kuala
 -328353	11460793			
 -328344	11455258			
 -328317	11457237	Langgar Miftahul Jannah		
 -328283	11460958			
 -328280	11456844			
+-328264	11431139	Masjid Nor Asy-Syifa Lupak Dalam		Kalimantan
 -328197	11457918	Masjid Qariyyah Thayyibah		
 -328191	11460770			
 -328162	11457283	Langgar Al-Ihsan		
@@ -1320,6 +1421,7 @@
 -327966	11457095	Langgar As-Sajidin		
 -327955	11459032			
 -327917	11459725			
+-327891	11442302	Masjid Jamiatuttaqwa		Jalan Mekarasri، Barito Kuala
 -327867	11459927			
 -327846	11456823			
 -327836	11461199			
@@ -1332,22 +1434,23 @@
 -327714	11460949			
 -327690	11459055			
 -327673	11460277			
+-327652	11456795	Masjid Raudhaturrahim		Jl. Alalak Tengah No.53، Barito Kuala
 -327638	11461034			
 -327592	11456532			
 -327561	11459445			
 -327532	11457321	Masjid Hijratul Hidayah		
 -327523	11457786	Mushalla Al Badawi		
 -327496	11460895			
--327464	11460060			
+-327464	11460060	Masjid Ash Shabirin		
 -327461	11452142			
 -327448	11460690			
--327445	11457617			
+-327445	11457617	Masjid Sairul Muhtadin		
 -327416	11459814	Mushalla		
 -327413	11460474			
 -327365	11461264			
 -327346	11452016			
 -327336	11461137			
--327315	11460212			
+-327315	11460212	Masjid Nurul Iman		
 -327293	11459326	Masjid Al Muhibbiin		
 -327262	11458386	Mushalla Darul Muna		
 -327248	11457729			
@@ -1363,7 +1466,7 @@
 -326927	11460913			
 -326925	11454595			
 -326911	11457348			
--326905	11458607			
+-326905	11458607	Masjid Bustanul Muhibbin		
 -326899	11458138	Langgar At Taqwa		
 -326866	11457010	Masjid Jami Tuhfaturroghibin		
 -326846	11457773	Langgar Nurul Yaqin		
@@ -1377,6 +1480,7 @@
 -326557	11454577			
 -326551	11447359			
 -326512	11454364			
+-326512	11456705	Masjid Nurul Amin		Pulau Sewangi، Barito Kuala
 -326495	11451724			
 -326415	11454617			
 -326392	11455029			
@@ -1384,18 +1488,21 @@
 -326353	11456873			
 -326348	11458308	Masjid Arrohmanirrohim		
 -326347	11454802			
--326341	11462186			
+-326341	11462186	Masjid Aljihad		
 -326336	11461085			
 -326316	11454040			
 -326297	11460787			
 -326268	11455079			
 -326261	11461339			
 -326191	11457297			
--326052	11456878			
+-326052	11456878	Masjid Rahmat		
+-326037	11460958	masjid almusholun		Barito Kuala
 -326022	11461513			
+-325993	11461031	Masjid Rizhla		Barito Kuala
 -325811	11445621			
+-325801	11456567	Masjid al-Manar		Barito Kuala
 -325742	11456994			
--325690	11460741			
+-325690	11460741	Masjid Arrahman Komp. Grand Purnama II		
 -325531	11454832			
 -325262	11456569			
 -325171	11454661			
@@ -1405,8 +1512,13 @@
 -324257	11472924			
 -324047	11457746	Langgar Sirajul Huda		
 -324033	11461373			
+-323926	11459363	Masjid Nurul Ulum		Jalan Pulau Alalak، Sungai Lumbah
+-323828	11459547	Masjid Jami Miftahul Huda		Jalan Ray 17 RT. 07، Barito Kuala
+-323691	11464869	Masjid Umar Bin Khattab Pesantren Intan Ilmu		jalan gubernur syarkawi, sungai bua permai, desa lok rawa, kecamatan mandastana,
 -323369	11453910			
 -323163	11457205			
+-323057	11454716	Masjid Darul Aman		Ujung Panti
+-322765	11466795	Masjid Darul Aman		Barito Kuala
 -322531	11457466			
 -322400	11462438			
 -322299	11468224			
@@ -1418,42 +1530,61 @@
 -319906	11454552	Masjid Nurudzakirin		
 -319808	11438412			
 -319589	11438032			
+-319525	11454157	Masjid Al-Mukarram		Barito Kuala
 -319216	11462021			
 -319034	11459259			
 -317868	11469720	Langgar H. Saiduddin		
 -317432	11456737			
+-317033	11452013	Masjid Baiturrahmah Anjir Km 21		Anjir Muara Lama، Sungai Seluang
 -315452	11450545	Masjid Besar Baiturrahman		
+-315014	11450003	Masjid Darul Ihsan		Barito Kuala
+-315000	11456699	Masjid Baiturrahmah Anjir Km 21		Anjir Muara Lama، Sungai Seluang
 -312959	11458858			
 -312928	11458956			
 -312827	11459101			
 -311571	11459972			
 -311487	11460203			
+-311424	11461361	Masjid Al Mujahidin		Barito Kuala
 -310811	11456934			
 -310650	11466945			
 -310537	11470022	Masjid Miftahussalam		
 -310390	11466570			
 -309989	11465924			
 -309847	11465626			
+-309117	11420198	Masjid Nurul Huda		Kalimantan
 -308224	11435706	Masjid Al-Mubarak		
 -308042	11465910			
 -307410	11471773			
+-307391	11470872	Masjid Miftahussalam		Barito Kuala
+-307367	11466801	Masjid Nurul Mukminin		Desa Purwosari Baru, Barito Kuala، Barito Kuala
 -306978	11472314			
 -305906	11478516			
 -305640	11472963	Masjid Sabilul Jannah		
 -304242	11471120			
 -303869	11470022			
+-303811	11420050	Masjid Fathul Huda		Maliku
+-303525	11440147	Masjid Jami Al Muhajirin Anjir Mambulau Barat Km 2		Kapuas
+-303192	11439565	Masjid		Kapuas
 -302653	11438518	Masjid Hikmatul Kiram		
 -302576	11468719			
 -302518	11468843			
+-302475	11439005	Masjid Riyadhul Jannah		Jalan K.S. Tubun، Kapuas
 -302426	11468726			
+-302383	11439700	Masjid Mambulau		Kapuas
 -302321	11477308			
 -302097	11439828	Langgar Al-Amin		
+-301987	11439295	Masjid Al-Ikhlas		Jl. Melati، Kapuas
 -301948	11438884	Masjid Darul Muttaqin		
--301809	11438971			
+-301873	11438684	Masjid Nurul Iman		Jalan Kapten Pierre Tendean Gg. VIII، Kuala Kapuas
+-301809	11438971	Masjid Al Ihsan		
 -301730	11437980	Langgar Al-Inayah		
+-301635	11439616	Masjid Jami At Taqwa		Jl. Kapuas، Kapuas
 -301610	11476965	Masjid Nuruddin		
+-300979	11439529	Masjid Ar Rahman		Kapuas
 -300841	11475298			
 -300778	11477989			
 -300584	11438839	Masjid Agung Al-Mukarram Amanah		
+-300287	11437685	Masjid An Nuur Kuala Kapuas		Kapuas
 -300178	11441721	Masjid Al-Amin		
 -300133	11439123	Masjid At-Taqwa		
+-300128	11474928	Masjid al-Anwaril Mujahidin		Marabahan

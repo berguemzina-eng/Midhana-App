@@ -1,12 +1,23 @@
+-699981	11390408	Remaja Masjid Nurul Qoryah		Jalan Gapura 50، Sumenep
 -699934	11328054	Masjid Baittur Rahman		
 -699888	11338465	MASJID TUWE' RAMPAK		
+-699843	11387325	Masjid Nurul Islam		Jalan Raya Gapura، Sumenep
+-699833	11387039	Masjid Al-Kautsar		Sumenep
+-699724	11395724	Masjid al-Anwar		Sumenep
+-699590	11379275	Masjid Jamik Baitul Karim		Jl. Balangkondang Gang Masjid Balang Dusun Pakondang Tengah Desa Pakondang، Keca
+-699464	11386686	Masjid Fatimah		Jl. Raya Manding No.33، Sumenep
 -699066	11340428	MASJID POREH		
+-698833	11354183	Masjid An Nur		jl raya tamberu, Tlangi 1 desa waru barat kec waru kab Pamekasan 69353، Pamekasa
 -698779	11315692			
 -698778	11312664			
--698651	11300880			
+-698734	11363244	Musholla Daruutauhid		Delima، Sumenep
+-698651	11300880	Masjid Agung Siradjul Muttaqin Bukkol Katol Timur Kokop Bangkalan		
 -698472	11338402	MASJID NURUL IMAN		
+-698459	11306830	Masjid Al-Munawwaroh		Jl. KH. Fakhri, Tagrinih Timur، Bangkalan
+-698235	11385983	Masjid Babul Jannah		Jalan Raya، Sumenep
 -697667	11331897			
 -697594	11329282	Masjid Darul Khoirot		
+-697417	11337614	Masjid Nurul Iman		Sampang
 -697387	11322627	MASJID DARUL MUTTAQIN		Lar Lar
 -697304	11353770			
 -697246	11338472	MASJID JUWER		
@@ -17,45 +28,98 @@
 -696389	11305631			
 -696198	11321218	TPQ RAUDHATUL ATFAL		Jl. Raya Pemuda Longsor، Lar Lar
 -696159	11353702			
+-695809	11339874	Masjid Sumber Bulangan		Jl. Karang Penang - Sokobanah No.66، Sampang
 -695573	11306359			
--695547	11302214			
+-695547	11302214	Masjid Baitul Makmur		
+-695474	11386748	Masjid Babbul Jannah		Kokon, Manding Laok، Sumenep
+-695368	11373051	Masjid Darussalam Sumber Bungur Duko Rubaru		Sumber Bungur Duko Rubaru Sumenep، Sumenep
 -695365	11308311			
 -695295	11301749			
+-695184	11361858	Masjid Nurul Huda Alastua		Jl. Sumber Alastua، Kecamatan Pasean
 -695067	11306452			
+-694432	11364913	Masjid Nasional Al Muhajirin Lebeng Barat		Unnamed Road، Sumenep
+-694414	11365701	Masjid Arrasyid		Lebeng Barat، Pasongsongan
 -694380	11305490			
+-694292	11327993	Masjid Bunten Barat		Jalan Raya Ketapang Barat، Sampang
 -694274	11307005			
+-694202	11355212	Masjid Waru Barat		Pamekasan
+-694188	11355099	Masjid Jami Waru		Pamekasan
+-694116	11386203	Masjid Fathimah Binti Said Ghauzan		Jl. Raya Manding - Dasuk، Sumenep
 -693989	11354559			
+-693779	11378757	Masjid Nurul Ummah		Unnamed Road، Sumenep
+-693724	11377222	Masjid Al Anshor Kalebengan		Daya 02/01 Kalebengan، Sumenep
 -693658	11305112			
 -693579	11303711			
+-693211	11301906	Masjid Baitul Mukmin		Korogan Barat Batokorogan، Tanjungbumi
 -693186	11313036			
 -693154	11303358			
--692679	11308631			
+-693082	11321637	Masjid arrahmah		Pasar Nyato Tlagah Banyuates Sampang، Sampang
+-693052	11350240	Masjid Baitur Ridwan Karang Anom		Jalan Pontren Karang anom، Pamekasan
+-692999	11352183	Masjid At-Tablighiyah		Pamekasan
+-692748	11382962	Masjid As-Sofa		Sumenep
+-692679	11308631	Masjid Sirojul Aliyah		
 -692565	11315554			
 -692487	11309549			
 -692370	11313746			
+-692348	11398822	Masjid Zainul Hasan		Dusun tritinggi desa kolpo batang-batang sumenep، Kecamatan Batang Batang
 -692323	11312812			
+-692205	11368587	Masjid Baiturrahman		Jalan Raya Nambakor, Cemara, Nambakor، Sumenep
+-691922	11316985	Masjid Baiturrohim Morbatoh		Morbatoh, Banyuates، Sampang
 -691869	11356391			
 -691828	11303795			
+-691793	11312288	Masjid Jami' Samai		Samai Asemjaran، Sampang
+-691732	11361704	Masjid Al Ihsan Sana Daja		Pamekasan
 -691708	11356759			
 -691509	11313953			
+-691471	11303816	Masjid Alfaizin -مسجدالفاءزين-Pacenan Tagungguh Tanjung Bumi Bangkalan		jalan pacenan desa tagungguh tanjung bumi، Bangkalan
 -691448	11314394			
+-691432	11313924	Masjid Jamiik Nanggher		Banyuates
+-691390	11313372	Masjid Al-Falah Duwek Caplek		Jl. Kh. Azhary Duwek Caplek، Sampang
 -691201	11309532			
+-691190	11374828	Masjid Zainul Muttaqin		Sumenep
+-691176	11327713	Masjid Ketapang Laok		Sampang
 -691078	11369131	Masjid Baiturrahman		
--690842	11315539			
+-690842	11315539	Masjid Mandeman Laok		
+-690822	11339760	Masjid Padukoan		Padukoan، Sampang
+-690747	11315009	Masjid baiturrohman		Dusun Tobatoh Desa Kembang Jeruk Banyuates Sampang، Sampang
+-690716	11374348	masjid al jauhari		Sumenep
+-690709	11310532	Masjid Kp Tajjenan		Jl Tajjenan Kab No.03، Bangkalan
 -690514	11304822			
 -690512	11313624			
+-690501	11320151	Masjid Bani Sulton Bringkoneng		Jl. Raya Bringkoneng No. 1, Desa Tlagah، Kecamatan Banyuates
+-690498	11301953	Masjid Al-Barokah Nurul Iman Poreh		Bangkalan
 -690358	11315741			
+-690240	11321367	Masjid Nurul Falah		Jalan Raya Ketapang، Sampang
 -690081	11368760	Masjid Nurul Islam		
+-690007	11321184	Masjid Sulthoniyyah Al Islamiyyah		Jl. Raden Segoro، Sampang
+-689938	11316743	Masjid Al-Musahalah		Sampang
+-689914	11328101	Masjid Besar Ketapang		Jalan Raya، Sampang
+-689868	11319675	Masjid Nurul Jannah		Sampang
+-689784	11327874	Masjid BAITUL HAQ		Sampang
+-689740	11347462	Masjid jamie' Darul Banna		Talon Asem Ds. Tamberu Timur، Sampang
 -689677	11335794			
--689658	11314910			
+-689658	11314910	Masjid Nurul Muttaqin		
+-689440	11357417	Masjid Nurul Huda		Pamekasan
+-689388	11329018	Masjid Al Mubarokah		Jalan Raya Ketapang، Sampang
+-689366	11328474	Masjid Al-Karomah		Ketapang Daya، Sampang
 -689359	11315426			
 -689355	11357767			
--689296	11314853			
+-689296	11314853	Masjid Alfalah		
 -689281	11368369	Masjid ZAINUL JANNAH		Sumenep
 -689281	11368370	masjid Zainul Jannah		
 -689251	11357952			
+-689073	11302081	Masjid Waleed Aqeeli Al Hasan		Unnamed Road، Bangkalan
+-688994	11308829	Masjid Roudhotul Karomah		Bangkalan
 -688989	11305983			
--688855	11308102			
+-688884	11338776	Masjid an-nur		Jln raya batu lengir desa bira tengah kec sokobanah kab sampang jatim، Sampang
+-688855	11308102	Masjid Desa Telaga Biru		
 -688825	11306830			
+-688824	11341207	Masjid an-nur		Jln raya batu lengir desa bira tengah kec sokobanah kab sampang jatim، Sampang
+-688808	11373716	Masjid Al Istiqomah Ambunten		JL RAYA AMBUNTEN TENGAH، Sumenep
+-688713	11365437	Masjid Al-Ihsan		sekolah، Sumenep
+-688609	11375571	Masjid Nurul Husna		Campor Barat، Sumenep
+-688597	11373725	Masjid Al-Alawy		Ambunten، Sumenep
 -688540	11302795			
+-688525	11378438	Masjid Al Jihad Belukraja		Jl. Raya Ambunten Sebelah Timur Pantai Toneros، Sumenep
+-688470	11377687	Masjid Riyadul Jannah		Sumenep
 -688407	11368492	Masjid Raudlatul Mukhlisin		

@@ -9,20 +9,27 @@
 4001588	2712931			
 4001911	2785617			
 4001937	2786320	Sinan Dede Cami		
+4002046	2706189	Erenler camii		Mustafa Tunç Alp Sk.، Çan
+4002050	2705103	Hacı Fatma Bodur Camii		Çan
 4002199	2705555			
 4002491	2705819			
 4002525	2780892			
 4002553	2704298	75. Yıl Yunus Emre Camii		
 4002734	2704663	Adnan Cahit Demirci Camii		Çanakkale
+4002839	2704945	Şuayb Camii		Çan
+4002846	2704241	Hacı Ibrahim Bodur Camii		Çanakkale Seramik Fabrikaları، Çan
+4002858	2704749	Hacı Ibrahim Bodur Camii		Çanakkale Seramik Fabrikaları، Çan
 4002940	2756082	Dağılıcası Cami		
 4003003	2709550			
 4003085	2705092			
 4003107	2705494			
 4003437	2729929			
 4003482	2705346			
+4003508	2706006	Mevlana Camİİ		Celal Yılmaz Cd.، Çan
 4003528	2790393	Kubaş Cami		
 4003558	2704774			
 4003667	2725049			
+4003873	2707436	Şehitler Camii		Güngören Mevkii، Çan
 4003909	2739184			
 4004122	2794871			
 4004265	2784270			
@@ -75,6 +82,7 @@
 4009817	2765378	Plevne Yeni Camii		
 4009829	2766166	Esentepe Camii		
 4009862	2767110	Sanayi Cami		
+4009896	2767001	Gönen Sanayi Camii		Gönen
 4009927	2765661	Reşadiye Cami		
 4010028	2764909	Tırnova Camii		
 4010132	2764548	Şerefoğlu Camii		
@@ -163,7 +171,7 @@
 4020559	2759446	Sarıköy Şumnu Camii		
 4020654	2759902	Sarıköy Çınarlı Cami		
 4020722	2759711	Sarıköy Fındıklı Camii		
-4021307	2723724			
+4021307	2723724	Halisiye Camii		
 4021444	2769132			
 4021582	2732459			
 4021626	2737985			
@@ -173,6 +181,7 @@
 4021917	2714049			
 4021983	2776854			
 4022022	2739357			
+4022148	2723519	BİGa Ulu Camİİ		17200, Biga, Çanakkale, Türkiye، Biga
 4022149	2716356			
 4022278	2725515			
 4022523	2728022			
@@ -196,7 +205,7 @@
 4023679	2733323			
 4023706	2726855			
 4023711	2767778			
-4023748	2774356			
+4023748	2774356	Paşaçiftlik Camii		
 4023768	2722592	İsmail Biryıldıran Cami		
 4023769	2710080			
 4023999	2726193	Siteler Camii		
@@ -233,6 +242,7 @@
 4027239	2752567			
 4027370	2715035			
 4027375	2750359	Kepekli Köyü Camii		
+4027449	2715005	Biga Ağa Köy Yeni Mahalle Camii		Biga
 4027574	2733344			
 4027914	2715207	Ağaköy Üniversite Camii		
 4028083	2728178			
@@ -270,6 +280,7 @@
 4034133	2799062	Yeni Cami		2004 Sokak، Balıkesir
 4034167	2795666	Paşakonak Müftülük Camii		18018 Sokak، Balıkesir
 4034213	2797079	Hz. Ebubekir Camii		Hasan Kaya Sokağı، Balıkesir
+4034313	2793225	Kartalçeşme Camii Yaptirma Ve Yaşatma Derneği		Bandırma
 4034339	2794130	Suat Çiftliği Camii		Kıbrıs Caddesi، Balıkesir
 4034344	2792753	Hz. Muhammed Camii		21085 Sokak، Balıkesir
 4034367	2785990	Edincik Çarşı Camii		
@@ -284,11 +295,13 @@
 4034689	2785597	Edincik Ulu Cami		
 4034692	2786615			
 4034716	2796961	Dersadet Cami		20024 Sokak، Balıkesir
+4034728	2796093	Tekke Camii		Bandırma
 4034766	2796736	Tünel Cami		16010 Sokak، Balıkesir
 4034833	2798324	Şehitlik Camii		Servet Çırpan Caddesi، Balıkesir
 4034839	2790786	Çalışkanlar TOKİ Camii		Balıkesir
-4034894	2786092			
+4034894	2786092	Edincik Duzcali Camii		
 4034904	2797553	Eski Garaj Cami		Hacı İsa Mescit Sokağı، Balıkesir
+4034920	2798728	Muradiye Camii Bandırma		Bandırma
 4034973	2797044	Sunullah Camii		Sunullah Caddesi، Balıkesir
 4035004	2795899	Aşağı İstasyon Cami		Faik Candemir Sokağı، Balıkesir
 4035014	2796803	Paşabayır Gürkan Kanarlıoğlu Cami		16002 Sokak، Balıkesir
@@ -296,6 +309,7 @@
 4035040	2786404			
 4035067	2797137	Bent Başı Cami		General Ali Hikmet Paşa Caddesi، Balıkesir
 4035082	2793902	Marmara Evleri Cami		4065 Sokak، Balıkesir
+4035139	2786471	Edincik Toki Camii		Bandırma
 4035169	2797083	Tekke Haci Ali Rıza El-Bezzaz Camii		Hacı Ali Sokağı، Balıkesir
 4035190	2797238	Ulu Camii		Cabi Sokağı، Balıkesir
 4035196	2796907	Habibullah Cami		General Halit Caddesi، Balıkesir
@@ -307,6 +321,7 @@
 4035505	2797718	Çınarlı Şevkiye Camii		Şükrü Naili Caddesi، Balıkesir
 4035543	2718434			
 4035565	2794413	Ayyıldıztepe Fatih Cami		4031 Sokak، Balıkesir
+4035578	2799501	bandırma levent camii		Bandırma
 4035619	2793132	Çalışkanlar Camii		Çalışkanlar Caddesi، Balıkesir
 4035640	2797432	Hacı Yusuf Cami		İsmet İnönü Caddesi، Balıkesir
 4035827	2799412	Levent Camii		Küçük Pazar Caddesi، Balıkesir
@@ -321,6 +336,7 @@
 4039287	2789925	Aşağı Yapıcı Camii		
 4039696	2779735			
 4039708	2779310	Yalı Camii		
+4039829	2779724	Piri Reis Camii Özel Yaz Kreşi		Erdek
 4039909	2779079	Hacı Ömer Camii		Balıkesir
 4039979	2786280			
 4040138	2787757			
@@ -359,6 +375,7 @@
 4061257	2712042	Sahil Camii		
 4061411	2710842	Gazi Süleyman Paşa Camii		
 4061492	2711584	Çarşı Camii		
+4061515	2710283	Hacı Ahmet Tevfik Parlakyıldız Camii		Samanyolu Cd. No:21، Şarköy
 4061635	2770542	Asmalı Camii		
 4061658	2753604	Çınarlı Köyü Camii		
 4063717	2718244	Eriklice Mahallesi Cami		Eriklice
@@ -400,13 +417,13 @@
 4084506	2729110			
 4084893	2734147	Işıklar Camii		
 4084937	2717846			
-4085122	2713308			
+4085122	2713308	Deliller Köy Camii		
 4085185	2702766	Kavakçeşme Mahallesi Camii		
 4086880	2714290			
 4086902	2722785	Oğuzlu Camii		
 4086918	2731859	Oruçbeyli Camii		
 4087621	2720672			
-4087631	2742065			
+4087631	2742065	Naip Camii		
 4087985	2700740	Camii		
 4088260	2702707	Kuyucu Mahallesi Camii		
 4088268	2707108	Ahievren Mahallesi Camii		
@@ -451,20 +468,27 @@
 4097054	2718795			
 4097138	2748616	Yeni Sanayi Cami		
 4097154	2792316	Eseler Hacı Ahmet Camii		
-4097277	2787749			
+4097246	2749433	Süleymanpaşa Tepe Camii		Süleymanpaşa
+4097277	2787749	Fatih Sultan Mehmet Camii		
 4097375	2749460	Tepe Camii		
+4097379	2750559	Kamilağa Camii		Süleymanpaşa
 4097394	2794721	Durak Camii		
 4097552	2750911	Özdoyuran Camii		Tintinpınar Caddesi، Tekirdağ
+4097591	2788766	Şehit Dudayev Camii		Marmaraereğlisi
 4097643	2793468			
 4097668	2750696	Kamil Ağa Camii		Çeşme Sokak، Tekirdağ
+4097692	2751033	Hatice Özdoyran Camii		Süleymanpaşa
 4097708	2749990	Hacıoğlu Camii		
+4097737	2795358	Ayşe UYAN Camii		Dereağzı Mahallesi، Tekirdağ
 4097767	2749305	Kapaklı Cami		
 4097780	2749716	Hacı Hüseyin Karaküçük Camii		
 4097781	2751627	Rüstem Paşa Camii		
 4097787	2751327	Eski Camii		
 4097822	2751471	Orta Camii		
 4097825	2750100	Yeni Kamil Ağa Camii		
-4098002	2786389			
+4097964	2750476	Aydogdu Mosque		Uluağaç Sk. No:13، Süleymanpaşa
+4097984	2751134	yusufağa camii		M، Tekirdağ
+4098002	2786389	HZ. Hamza Camii		
 4098041	2787081			
 4098070	2749552	Hacı Osman Cami		
 4098079	2752216			

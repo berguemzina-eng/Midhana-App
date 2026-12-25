@@ -1,16 +1,21 @@
 -3698913	17486621	Masjid At-Taqwa		Grayson Avenue، Auckland
+-3698210	17478841	Al Maktoum South Pacific Islamic Centre		911 West Rd، Te Kopuru
 -3698202	17478720	Al Maktoum Mosque		Westney Road، Auckland
+-3698087	17478938	Airport Masjid		91 Westney Rd، Auckland
 -3697855	17483672	Papatoetoe Islamic Centre		Park Avenue، Auckland
 -3697195	17479443	Maunatul Islamic Centre		Thomas Road، Auckland
 -3696165	17489561	Al-Falaah Mosque - Masjid		Laidlaw Way
 -3695206	17484446	Al-Mustafa Jamia Masjid		Mangere Road، Auckland
 -3693585	17484033	Otahuhu Mosque - Masjid		Portage Road، Auckland
+-3693048	17473819	Hillsborough Masjid		429 Hillsborough Rd، Auckland
 -3692235	17478959	Onehunga Islamic Centre		Church Street، Auckland
+-3692116	17476449	Masjid Utsman bin Affan		75 Hendry Ave، Auckland
 -3691530	17487224	Masjid Abu Bakr Al Saddiq		Cortina Place، Auckland
 -3691471	17489903	Islamic Ahlulbayt Foundation of New Zealand		Ben Lomond Crescent، Auckland
 -3691281	17474959	Al Rahman Masjid - Al Manar Islamic Trust		Carr Road، Auckland
 -3691278	17468740	Imam Reza Mosque		Astley Avenue
 -3690812	17468899	New Lynn Islamic Centre		Ward Street، Auckland
+-3690767	17463736	Masjid e Bilal		7 Waikaukau Rd، Auckland
 -3690452	17466100	Masjid e Abu Hurairah (Kelston Islamic Centre NZMA)	مسجد أبي هريرة	Cartwright Road، Auckland
 -3690301	17468861	Al Mustafa Charity Centre		Drury Street
 -3690213	17468669	Ulul Albab Islamic Institute NZ		Stock Street
@@ -23,9 +28,14 @@
 -3688249	17463966	Vajihi Markaz		
 -3688228	17486486	Glen Innes Islamic Centre		Elstree Avenue، Auckland
 -3687940	17472479	Mount Albert Islamic Centre		Wairere Avenue، Auckland
+-3687914	17477605	Darul Eiman - Epsom Islamic Centre		123 Manukau Rd، Auckland
 -3686251	17460171	West Auckland Islamic Centre		Armada Drive، Auckland
 -3685383	17476544	AUT Masjid - Muslim Prayer Hall		Saint Paul Street
 -3685260	17474374	Al-Masjid Al-Jamie		Vermont Street، Auckland
+-3684828	17476532	Auckland City Islamic Centre (ACIC)		187 Queen St، Auckland
+-3684730	17476569	Masjid Al Maktoum Mosque Auckland		Auckland
 -3683775	17461793			Triangle Road
+-3676691	17473682	North Shore Islamic Centre & Mosque		9b Kaimahi Rd، Auckland
 -3673355	17470292	Muslim Prayer Room		
 -3662244	17466851	Hibiscus Coast Islamic Centre		Hibiscus Coast Highway، Auckland
+-3629417	17452455	Wellsford Islamic Centre Trust		11 Station Rd، Wellsford

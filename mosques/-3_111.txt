@@ -1,47 +1,86 @@
 -299075	11158507	Masjid Al-Ghofur		
 -287550	11144922			Kotawaringin Barat
+-279884	11173158	Masjid Baiturrahman		Kumai Hilir، Kotawaringin Barat
+-278642	11157242	Masjid Jami Baiturrahman		Kotawaringin Barat
+-275794	11117079	Masjid Babussalam Natai Sedawak Sukamara		Natai Sedawak، Sukamara
+-275067	11169696	Masjid Nurul Hikmah		Jl. Pasir Putih, Rt 10 , Desa Sungai Kapitan، Kotawaringin Barat
+-274575	11171593	Masjid Nurul Aqobah		Teluk Pulai، Kotawaringin Barat
+-274473	11172379	Masjid Al-Baidho		Kumai Hilir، Kotawaringin Barat
+-274445	11171568	Masjid At Taqwa		Karang Mulya, Sungai Kapitan، Kotawaringin Barat
 -273867	11172799			
+-273674	11172523	Masjid Babul Jannah		Jl. Gerilya No.101، Kotawaringin Barat
 -273180	11163752	Masjid Baabussalam		
 -272345	11116498	Masjid Agung Sukamara		Jl. Tjilik Riwut
+-272114	11164481	Masjid as-Salam		Pangkalan Bun
 -271869	11116497	Baitul Ma'mur		
+-271850	11164076	Masjid DARUL FAIDZIN		Perumahan BAMBU KUNING، Pangkalan Bun
+-271834	11117098	Masjid Al-Fajr		Jl. Ali Ahmad، Sukamara
+-271667	11118301	Masjid Babussalam Natai Sedawak Sukamara		Natai Sedawak، Sukamara
 -271541	11116472	Surau Al Bahrain		
 -271233	11163388	Masjid Baiturrahim		Jl. Samari 2
 -271128	11116708	Surau Nurul Falah		Jl. Cakra Adiwijaya
+-271019	11117583	Babul Jannah Mosque		Jl. Iskandar، Sukamara
+-270979	11163797	Masjid Imam Syafi'i		Jl. Ahmad Wongso RT. 25, Kel، Kotawaringin Barat
+-270883	11164998	Islamic Center Pangkalan Bun Kalteng		Jln.Iskandar Km5 Pangkalan Bun، Pangkalan Bun
 -270701	11117098	Masjid Al-Aqsha		
+-270504	11164466	Masjid al Mukarrom		Jalan Iskandar، Pangkalan Bun
 -270306	11117271	Masjid Nurul Arafah		
+-270198	11164252	Masjid al Mukarrom		Jalan Iskandar، Pangkalan Bun
+-269836	11164175	Mushollah Al-Utsman		Jalan Malijo 42، Kotawaringin Barat
 -269781	11162138	Masjid Nurul Hidayah		
+-269544	11163897	Masjid Al Istiqomah		Iskandar Street، Kotawaringin Barat
+-269500	11164175	Masjid AN-NUR		Jalan Moestalim، Kotawaringin Barat
+-269495	11162447	Masjid DARUL FAIDZIN		Perumahan BAMBU KUNING، Pangkalan Bun
 -268698	11162758	Masjid Agung Riyadlus Salihin		
 -268693	11162877	MASJID NURUL ISLAM		
--268686	11165111			
+-268686	11165111	Masjid Baitul Hidayah		
+-268500	11163141	Masjid Al Amin		Jalan Pangeran Diponegoro, Pangkalan Bun, Sidorejo, Arut Sel، Pangkalan Bun
 -268336	11164390			
--268178	11162333			
+-268333	11161700	Masjid NURUL HUDA Sungai Melawen		Ds.Sungai melawen RT.12 RW.04 Kec.Pangkalan lada، Pangkalan Bun
+-268294	11162086	Mosque Nurusy Syajaroh		Jl. Abdul Ancis، Pangkalan Bun
+-268178	11162333	Masjid Al-Kautsar		
 -268133	11163113	Masjid Al Amin		
+-268116	11164889	Masjid Nurul Ikhsan		Jl. Natai Arahan No.16، Kotawaringin Barat
 -267989	11162602	Masjid Mujahidin		
 -267899	11162474	Musholla Mujahidin		
 -267674	11162760	Masjid Nurul Huda		
+-267643	11163530	Masjid Baburrahmah		Gg. Beringin، Kotawaringin Barat
 -267521	11162967			
 -267334	11163376	Mesjid		
 -267328	11171371	Musholla		
 -267111	11163661	Masjid Sirajul Muhtadin		
 -267079	11171015	Musholla		
--266931	11166172			
+-267076	11164022	Musholla Al Amin		Jl. GM. Arsad، Kotawaringin Barat
+-266931	11166172	Masjid al-Fajar		
 -266915	11170862	Musholla		
 -266792	11171287	Masjid		
+-266782	11166029	Masjid Khairullah Mukti		Jalan Ahmad Yani km.11، Pangkalan Bun
 -266779	11165650			
 -266766	11170877	Musholla		
 -266763	11164463	Masjid Al Jihad		
 -266594	11164860	Masjid Al Hikmah		Jalan Ahmad Yani
 -266589	11171127	Musholla		
--262182	11173948			
+-262182	11173948	Masjid Miftahul Hidayah		
 -256757	11186455			
+-254564	11161837	Masjid Mujahidin		Mendawai, RT. 16, Arut Selatan, Raja Seberang, Arut Sel، Kotawaringin Barat
+-248589	11144429	Masjid Kiai Gede Djamie Koetaringin		Kotawaringin Barat
 -247300	11102298	Masjid Nurul Huda		
+-245219	11102991	Masjid Jami' Baiturrahim		Ketapang
 -243812	11109578			
 -243745	11109757			
 -242321	11109917			
 -241666	11110078			
+-240214	11101963	Surau Nurul Janah		Unnamed Road، Manis Mata
 -234122	11118708			
 -229916	11118475			
 -226343	11121940			
+-224155	11157198	Masjid LDII Baitul Muttaqin		Jl. Rimba Sahabat Wonorejo، Kalimantan
+-223162	11151269	Masjid Jami Darussalam		kab. Lamandau - Kalimantan Tengah، Lamandau
 -222567	11151469			
+-220292	11146339	Masjid Nurul Huda		Nangabulik
 -219420	11155685	Masjid Darul Istiqomah		
+-218561	11145032	Masjid Nurul Muroqobah		Jl Batubatanggui Rt 04، Lamandau
+-218517	11146776	Masjid Awwaliyah		Jl. Tjilik Riwut، Kalimantan
+-218208	11145564	Masjid Jami Baiturrahman		Jl. Batu Batanggui Nangabulik. Kab. Lamandau، Lamandau
 -217871	11146588	Masjid Raudhatul Jannah		
+-210890	11179688	Masjid Darul Makmur, Serian, Sarawak		

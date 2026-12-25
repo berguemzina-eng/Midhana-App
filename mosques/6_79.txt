@@ -1,30 +1,55 @@
 645957	7997686	Yaseer Arafath Jumma Masjid		Maradana Road
+646016	7998424	Masjidur Rahman		38, Zavia Lane, Mahagoda، Hettimulla
+646189	7997484	Masjidul Furkhan		151 Maradana Beruwela، Maradana
 646325	7997607	Masjid ul Abrar		
+646358	7998405	Ash-Sheikh Musthafa Jumuah Masjid		செய்கு முஸ்தபா நாயகம் ஜும்ஆ வாசல்، Hettimulla
 646926	7997849	Hilriya Mosque Molliyamala		
 647287	7997645	Ketchimale Mosque		
 647633	7998535	fassiya jummah masjid Mosque		
+647866	7999557	Jalaliya Dharga Zaviya Jummah Masjid		Dharga Road، Beruwala
+648071	7998567	Riyalus Saliheen Jumma Masjidh		17, 3 Perera Rd، Marakkalawatta
+649736	7998266	Dharul Hikma Jumma Masjid		#50 A, Indiriligoda, Maggona\n، Beruwala
 649909	7998026			
 656853	7996497	Darul Furqan Masjid		
 657031	7996747	Nakshabandiya masjid		
 657044	7996520	Kalutara Mosque		
-669588	7999722			
+669588	7999722	Atulugama Grand Jummah Masjid		
+670873	7992721	Wekada Jummah Masjid		Eluwila، Oluvila
+670881	7992496	Eluvila Jumma Mosque		A8، Wekada West
+670936	7993093	Alaviya Masjid		Oluvila
+674277	7991279	Rawlathul Athkiya Jumma Masjid		Road، Miriyawatta
+674295	7989978	Pallimulla Jumma Masjid		28 Karunarathna Ln، Pallimulla
 674504	7991361	Asjidul Ibraheem Zaviya		
 674988	7989879	Dheeniya masjid مسجد		
 675092	7990481	gcjhdgh		
 675264	7990552	Naleemiya Jumma Masjid		
 675659	7990219	Nakshabandiya Jummah Mosque		
+676742	7989482	Horethuduwa jumma Masjid		15, Madakissa Road، Horetuduwa
+681894	7987516	Jumu'ah Mosque		5، Dehiwala-Mount Lavinia
+681937	7989318	Thalayan Bawa Shrine and Jummah Masjid		94 & 96 Kandawala Road، Dehiwala-Mount Lavinia
 683725	7986951	Jumma Mosque		
+684000	7987518	Bilal Masjid		118/A Abeysekara Rd، Dehiwala-Mount Lavinia
 684145	7990267	Masjid-Ul Jannah		Lake Road، Boralesgamuwa
 684495	7986964	Zeyneb Jumma Mosque		
+684940	7993364	Masjidul Azhariya Maharagama Jummah Masjid		105/5 Azhar Pl، Maharagama South
 685288	7986614	Dehiwala Town Jumma Mosque		Dehiwala
+685573	7986974	Al Masjidul Azhar | Jummah Masjid		Dehiwala-Mount Lavinia
+685599	7986821	Waidya Road Mosque		Waidya Rd, Dehiwala-Mount Lavinia، Dehiwala-Mount Lavinia
+686142	7986349	Masjid AR-Rahman		Colombo
 686363	7986549	Dehiwala Jumma Masjid		
-686828	7985905			
+686828	7985905	Faizan e Kanzul Eiman Masjid		
 687595	7988079	Jumma Masjid		Kirulapana Masjid Road، Kirulapone
+687705	7986773	W.A.Silva Mw. Mosque		W.A.Silva Mawatha، Colombo
 687709	7986014	Wellawatte Jumma Masjid		
+688175	7986798	Muhiyadeen Jummah Masjid (Mayura Place)		45, Havelock Town Mayura Place، Colombo
+688678	7994235	Jayawadanagama Jummah Masjid		Jayawadanagama Jumma Mosque, 16th Ln، Jayawadanagama
 688681	7985488	Jumma Masjid		
 689459	7985317	Borah Mosque		
 689597	7985610	Jumma Mosque		Bauddhaloka Mawatha، Bambalapitiya
 689875	7986859	Jawatte Jumma Masjid		
+690085	7985134	Lower Bagathale Mosque		Colombo Main Rd، Colombo
+690424	7987029	Mallikarama Mosque		Dematagoda، Colombo
+690481	7991935	Battaramulla Jumma Masjid		Kanaththa Road، Battaramulla
 690514	7987528	Noor Jumma Mosque		
 690530	7990016	Nooraniya Jummah Masjid		N.J.V Cooray Road، Rajagiriya
 690675	7989548	Nawala Jumma Mosque		Nawala Road، Rajagiriya
@@ -32,33 +57,67 @@
 691325	7985078	Jumma Mosque Kollupitiya		
 691621	7986454	Dawatagaha Mosque		Alexandra Place، Colombo 07
 691675	7987713	Jumma Mosque		Borella
-692042	7985247			
+692042	7985247	Masjidhul badhriya jumma masjidh		
 692060	7984953	Shahul Hameedhiya Jumma Musjidh		
 692173	7985850	Dawson Street Mosque		
 692243	7985161	Wekanfa Jumma Mosque		
 692347	7985054	Tholappu Garden Mosque		
 692452	7985308	Masjidul Akbar Jumma Mosque Slave Island		Kew Lane، Colombo02
+692455	7985103	Zaviyyathul Fassiyya Masjid		24 Sir Henry de Mel Mawatha، Colombo
+692498	7986726	Smart Mosque		544/3, Maradana Road, Colombo10، Colombo
+692504	7986415	masjidul al falaha		129 Devanampiyatissa Mawatha، Colombo
 692600	7984940	Java Lane Mosque		
+692645	7987531	Kupiyawatte Masjid		Colombo
+692696	7986505	Maradana Small Jumma Masjid		16 Ven Baddegama Wimalawansa Mawatha، Colombo
+692734	7986805	Clifton Lane Mosque		Colombo
 692765	7986400	Maradana Jummah Mosque		
+692942	7987093	Minan Mosque (dematagoda)		331 Dematagoda Road Colombo 09، Colombo
+693037	7989948	Nooraniyyah Jummah Masjid		haritha uyana, megoda kolonnawa، Dahampura
 693059	7987619	Jumma mosque		
+693112	7987429	Tawheed Mosque Dematagoda		Colombo
+693119	7987224	Masjidul Taqwa		Colombo
 693172	7986537	Panchikawatte Masjid		
+693200	7990734	Gothatuwa Jumma Mosque		Batalandahena
+693210	7986990	Islamic Centre		Colombo
+693318	7989331	Kolonnawa Masjid		Kolonnawa Road، Dahampura
 693474	7984385	Fort Jumma Mosque		Chatham Street
+693516	7985689	Al Masjid Un Najmi Jummah Mosque - Kesalwatta Jummah Mosque		9, 36 Muhandiram's Rd، Colombo
+693648	7986525	Meeraniya Jumma Masjid		251, 9 Meeraniya St، Colombo
+693694	7985286	Memon Hanafi Masjid		47 3rd Cross St، Colombo
 693737	7987230	Jumma mosque		
+693754	7986308	Muhiyideen Jumma Masjid		No:113 Abdul Hameed St، Colombo
 693809	7987770	Ahmadiyya Community Centre		Colombo
+693833	7985949	Peer Saibo Jummah Masjid		64,peer Saibo street Colombo 12، Colombo
 693843	7985189	Jami Ul Alfar Mosque		2nd Cross Street، Colombo
+693920	7990203	Omar Masjid		Brandiyawattha wellampitia، Colombo
 693943	7987314	Masjidhul Salam		
+694014	7987635	Masjid Salam jumma Masjid		Colombo
 694044	7986087	Masjid Muhiadeen Khadiriya Thakiya		
 694045	7985896	Grand Mosque		
+694079	7990314	Masjid Omer Jumma Masjid		Brandiawatta, Wellampitiya
+694259	7986205	Mohideen Mosque		Maha Vidyalaya Mawatha، Colombo
+694482	7986796	Layards Broadway Jum'ah Masjid		178 Layard's Broadway، Colombo
+694554	7985661	kochikade Jumma Masjid		Colombo
+694621	7987716	Masjidul umar jumma mosque nawagampura		Colombo
+694784	7987224	Muhiyaddeen Jumma Masjid		Muhiyaddeen Jumma Masjid, No. 61 St. Joseph's St، Colombo
 694854	7991074	Kohilawatte Jumma Mosque		Wellampitiya
+695161	7987237	Masjidul FALAH JUMMA Masjid stadium gama, sirimuthu uyana		Masjidhul falah jumma mosque، Colombo
+695303	7992903	Masjidul Salam Jummah Mosque Gonawala Kelaniya		No. 414, Ranawiru Maldeniya\nMawatha، Kelaniya
 696031	7986844	Masjidur Rahumaniya Mosque		
+696062	7988002	kirulapone Jummah Masjid		No 06, Jummah Masjid Road, Kirulapone، Peliyagoda Gangabada
 696082	7987256	Jumma Mosque		
 696111	7987004	Al Masidua Islahiya Mosque		
+696219	7986681	Mutwal Mosque		Colombo
 696253	7986405	Mutwal Jumma Mosque		
 696405	7986392			
+696611	7986786	Mutwal Mosque		Colombo
+697017	7987271	Muhiyadeen Jumma Masjid Modara		170 Vystwyke Rd، Colombo
 697280	7987563	Zavia Mosque		St.Mary's Road، Colombo
 697323	7987608	Zaviyathul Khairiya Jumma Masjid		Colombo
+697341	7987820	Mosque		Colombo
 697376	7987139	Noor Mosque		7th Lane، Colombo
 697549	7987955	MASJID UL BADRIYA		Colombo
 697690	7987451	Al Masjidhul Ilahiya Mosque		Colombo
+697837	7994176	Masjidun Noor		Makola Rd، Makola South Pahala
 698571	7990900	Bangala Watta Mosque		
 699061	7990925	Akbar Town Jumma Masjid		Wattala

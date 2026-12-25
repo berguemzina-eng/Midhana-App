@@ -1,12 +1,22 @@
+-99775	11418504	Masjid Nur Al-Iman		Ds.Wonosari - kec. Megang Sakti kab.Musi Rawas. Prov.Sumsel kode pos 31657
 -99617	11495647	Masjid Nurul Islam		
 -98269	11499456			
+-97972	11489249	Masjid Addarunnafis SMU-2 Mtw		Jalan Negara Muara Teweh - Banjarmasin Km. 7 Kelurahan Jingah, Kecamatan Teweh B
+-96666	11488985	Masjid Ghairu Jami Nurul Hidayah		Jl. Akasia، Barito Utara
+-96601	11489272	Masjid Al-Arafah		Jalan Langsat, Muara Teweh, Kalimantan Tengah, Indonesia، Muara Teweh
 -96375	11490615	Islamic Center Muara Teweh		
 -96315	11488542	Masjid Al-Muthmainnah		
+-95993	11489920	Masjid At-Taqwa		Jl. Tumenggung Surapati، Barito Utara
 -95973	11490382	Langgar Darul Khair		
+-95940	11489391	Masjid Al-Amin		Jl Padat Karya، Barito Utara
+-95719	11489189	Masjid Al-Huda		Barito Utara
 -95598	11489626	Masjid Al-Hikmah		
+-95433	11490868	Masjid Agung Al-Hidayah		Jalan Kapten Piere Tendean، Barito Utara
 -95367	11490262	Masjid Shiratal Mustaqim		Jl. Imam Bonjol
+-95256	11490945	Miftahul Jannah Mosque		Jl. Kenanga، Barito Utara
 -95230	11489251	Masjid Darul Aman		
 -94843	11490301	Langgar Al-Muwafiqah		
+-94488	11490046	Masjid Baitul Ghafur		Jl. Ronggolawe، Barito Utara
 -93242	11401856			
 -90829	11488798	Masjid Al-Huda		
 -87187	11492963	Masjid Al-Malik		
@@ -23,9 +33,14 @@
 -65503	11460846	Masjid Al-Hikmah		
 -65419	11455973	Masjid Al-Mubarokah		
 -64003	11450194	langgar		
+-62673	11456076	Mushola Al Ashri Kel. Beriwit		Jln.Kol.Untung Surapati، Purukcahu
 -62643	11451660	mesjid		
 -62635	11455167	Masjid Jami Baitul Amin		
+-62498	11456915	Masjid Al Jihad		Jl. Ahmad Yani، Murung Raya
+-61800	11457162	Masjid Nurul Syuhada		Murung Raya
 -61636	11450999			
+-61622	11457241	Masjid Attaqwa		Jalan Merdeka Puruk Cahu، Murung Raya
+-61367	11457500	Surau Nurul A'in		RT.04.RW.02.KELURAHAN PURUK CAHU، Murung Raya
 -56707	11448860	Masjid Al-Izzah		
 -52968	11451014	Masjid Al-Amin		
 -46124	11469426			

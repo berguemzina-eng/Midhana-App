@@ -1,13 +1,24 @@
-1101072	7980275			
+1100839	7980564	Ayappadi Masjid		Tharangambadi
+1100935	7980461	Thirukkalachery Mosque		Tharangambadi
+1101072	7980275	Mohaideen Andavar Mosque		
+1101399	7948540	Avaniyapuran Big Mosque		Thiruvidaimarudur
+1101658	7983213	Jumma Masjid		Tharangambadi
+1102852	7972902	Velampudhukudi masjid		Bus Stop, Velampudukkudi, Thirukkalachery Rd، Tharangambadi
 1102869	7985274	Tranquebar Mosque		
-1104260	7967958			
+1103083	7950884	Jamiya Masjid		Pallivasal St، Thiruvidaimarudur
+1104173	7952887	T. Pandaravaadai Jummah Masjid		T.Pandaravadai, Therazhandur, Main Road، Kuthalam
+1104260	7967958	Kiliyanur Masjid		
 1107578	7970049	Mosque		
 1107717	7970197			
 1108127	7943704			
-1108709	7944982			
+1108709	7944982	مسجد سيد محي الدين		
 1110294	7965067	Masjid e Khadariya		
 1112180	7945427			
+1113340	7964313	Jamiah Misbahul Hutha Masjid		Mayiladuthurai Sub-District
+1124289	7973273	Sirkazhi Big Mosque		Old NH، Sirkazhi
+1125451	7917447	Mosque sendurai		Sendurai
 1127442	7954642	MASJID-E-MAHMOOD MOSQUE		
+1128145	7955223	Mettu Thaikkal Mosque		Kattumannarkoil Main Road، Kattumannarkoil
 1128806	7971644	Jamia Masjid Puthur		
 1129008	7955151	Ramzan thaikkal majid		
 1129905	7955500	Mubarak Masjid		
@@ -16,9 +27,11 @@
 1130099	7956251			
 1130143	7955154	Main Road Masjid		
 1130297	7955264	Eid Prayer Ground		
+1130398	7955484	Jamia Masjid		Kattumannarkoil
 1130487	7955492	Jamiya Masjid		
 1131612	7971371			
-1139268	7902243			
+1139268	7902243	East Jumma Masjid		
+1139857	7969001	Lal Khan Mosque		Ilamaiyakkinar Koil Street، Chidambaram
 1140982	7900757			
 1149415	7975950	Meerapalli Mosque		
 1149442	7976149	Marqus		
@@ -26,21 +39,30 @@
 1149741	7975801	Gummathu Palli		
 1150013	7975778	Appa Palli		
 1150174	7976034	Vathiya Palli		
+1151462	7932196	Town Masjid		Manimuthar River Bridge، Virudhachalam
+1153188	7912344	Veppur Jumma Masjid		Virudhachalam
 1153996	7948344			
+1156049	7972321	Thenkai Pattanam Mosque		Chidambaram
+1160626	7933415	Ahle Hadees Masjid Mathur		No : 61, East Street، Virudhachalam
 1161072	7949007			
 1161462	7948522			
+1163726	7927845	Masjid Mangalampettai		Mangalampettai Road, Mangalampettai، Virudhachalam
+1171094	7977126	AS Siddheeq Masjid		Cuddalore
 1171563	7917712	Jamiah Masjid - Mettu Street		"Karnam St, Elavanasur, Tamil Nadu 607202"
 1174710	7976461	Mosque		Mosque Street، Puduppalayam
 1175483	7977098	Anakuppam Mosque		
 1176345	7976430	Masjid		"Nethaji Rd, Allpettai"، Cuddalore
+1177110	7967897	Maruthi Nagar Masjid		Panruti
 1177338	7967402	Masjid Al-Aqsa		Moulavi Abdul Rahman Street، "Nellikuppam,"
 1177425	7967219	Kathib Noor Mohammed Mosque		Big Street، Nellikkuppam
 1177476	7967352	Ar Rahman Masjid Ahle Hadees		State Highway 9، Nellikkuppam
 1177521	7967094			
 1179499	7940546			
+1186856	7967696	Masjid Ul Noor		Main Rd، Viluppuram Sub-District
 1192201	7955972	Masjid E		Koliyanur
 1192685	7982949	École Qoutb		
 1192791	7982959	Mosquée de Meera Palli		
+1193000	7913000	مسجد خطبة		Tirukkovilur
 1193140	7981473			Thottakal Road، Pondicherry
 1193265	7981109	Sultaniyya Masjid		
 1193274	7981172			
@@ -48,5 +70,8 @@
 1193770	7949613			
 1193870	7949937	Masjid-un-noor		
 1195757	7983319			
+1196105	7919181	Sandapet Masjid		Pallvasal Street، Thirukkovilur
+1196210	7983750	Kottakuppam Mosque		Vanur
 1196570	7920184			"palli vasal street,"، thirukovilur
+1197632	7922192	Rahmaniya Masjid		Villupuram Mambalapattu Tirukkovilur Road، Thirukkovilur
 1199802	7951347	Masjid Abdul Hai		

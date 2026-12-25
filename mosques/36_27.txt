@@ -2,8 +2,11 @@
 3668878	2755527			
 3669779	2749111	Cami		
 3669801	2745836			
+3672302	2768736	Merkez camii		Atatürk Cd. No:65، Datça
 3672605	2768400			
 3673886	2764974			
+3673941	2766578	Eski Datça Mahallesi Camii		Çeşme Sk. no:7، Datça
+3674393	2765497	Hızırşah Mahallesi Hızırşah Camii		Datça
 3675521	2766402	Reşadiye Camii		
 3676372	2779640	Cami		
 3677415	2769196	Cami		
@@ -11,3 +14,4 @@
 3689333	2728881	Τζαμί Ντεφτερντάρ		Πλατεία Ελευθερίας، Κως
 3689456	2729079	Τζαμί της Λότζιας		Κως
 3696782	2729091	Akyarlar Camii		
+3697368	2726198	Turgutreis Karabağ Camii		Bodrum

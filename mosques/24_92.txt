@@ -1,3 +1,14 @@
+2435507	9219035	Sabajpur Jama Masjid		Sabajpur, Missiontilla Bazar، Panisagar
+2438607	9202856	মুরইছড়া বস্তী জামে মসজিদ। Muroichara Bosti Jame Mosque		কুলাউড়া উপজেলা
+2443748	9224980	Fulbari Bada Masjid		Kadamtala
+2447599	9220168	Lal Masjid Kalaganger par		Kalagangerpar Lal Mosjid، Kadamtala
+2452382	9256419	Bilpar Jame Masjid		Rongpur pt VII، Lala
+2452595	9203579	Uttar Bazar Jame Mosque		Uttar Bazar Rd، কুলাউড়া
+2452707	9282123	Rajghat O Channighat Jame Masjid		Sonai
+2453330	9205000	Uttar Bazar Jame Masjid		Kulaura
+2454128	9259501	Bilpar Jame Masjid		Rongpur pt VII، Lala
+2454131	9283348	Jama Masjid		Sonai
+2456674	9241141	Kazirbazar Jame Masjid কাজিরবাজার জামে মসজিদ		Near, Masjid Ln، Ramkrishna Nagar
 2459343	9210773	গরের গাঁও জামে মসজিদ		
 2459418	9210925	"Kontinala Jame Mosjid, Mosque"		
 2459635	9211051	"Mujib Nagar Jame Mosjid, Mosque"		
@@ -12,11 +23,13 @@
 2461891	9213447	"Masjid-Ut-Taqwa Amtail Jame Masjid, Mosque"		
 2461892	9214127	"West Hatlia South Jame Masjid, Mosque"		
 2462035	9214828	"Hatlia Rail Masjid, Mosque"		
+2462090	9200954	কালেশার পূর্ব জামেমসজিদ		Master Baari, Kaleshar, kulaura Sylhet، Maulvi Bazar
 2462642	9215417	"Khanpara Mosque, Mosque"		
 2462809	9215693	"Hafiz yasin khan bari, Mosque"		
 2462912	9215184	"Soforpur Jame Masjid, Mosque"		
 2463141	9215528	"Owabda Mosque, Mosque"		
 2463545	9215801	"Arengabad Jame Masjid, Mosque"		
+2464058	9232462	Asimganj Masjid		Patharkandi Road, Asimganj, NH44، Nilambazar
 2464199	9216646	"East South Jame Masjid, Mosque"		
 2464260	9216315	Dakshinbhag Mommadia Darul Hadis Title Madrasha Masjid		
 2464301	9216080	ওমর ইবনে খাত্তাব রা. জামে মসজিদ পশ্চিম দক্ষিন ভাগ		
@@ -28,10 +41,12 @@
 2465383	9216243	"Paschim Gangkul Islamia Jame Mosque, Mosque"		
 2465478	9217171	"Gangkul Puraton Jame Masjid, Mosque"		
 2465925	9217476	Uttar Gangkul Panjegana Masjid		
+2466189	9286501	Kabuganj Jame Masjid		118, Kabuganj - Sonai Rd، Sonai
 2466511	9217219	"Uthman Bin Affan (R.A) Jame Masjid, Mosque"		
 2466767	9217910	"Masjid Abu-Hurayra (R.A) Rukonpur, Mosque"		
 2466768	9217295	"Baitul Aman Jame Mosque, Mosque"		
 2467058	9217518	"Kathaltali Prachin Jame Mashjid, Mosque"		
+2467318	9256470	Katlicherra Bus Stand Masjid		Hailakandi Main Road، Hailakandi
 2467319	9217646	"Kataltali Central Jame Masjid, Mosque"		
 2467400	9217057	"Kathaltali Saiding Jame Mosjid, Mosque"		
 2467686	9218038	"Kathal Tali Uttor Jame Mosque, Mosque"		
@@ -39,20 +54,24 @@
 2468594	9257516	Lakshmirbond Jamme Masjid		Near Rangauti Girls High School، "Hailakandi, Assam"
 2468652	9218123	"Panidhar Kendriya Masjid, Mosque"		
 2469799	9218687	"Pakhiala Chaumahoni Mosque, Mosque"		
+2470272	9293819	Swadhin Bazaar Jama Masjid		Kabuganj-Amjur Road, Dakshin Mohanpur Pt Vii، Sonai
 2470276	9218927	"Dakshinbazar Jame Masjid, Mosque"		
 2470392	9219111	"Hajiganj Bazar Jame Masjid, Mosque"		
 2470405	9219101	BAZAR MOSQUE		
 2470417	9219134	"Barlekha boro moszid, Mosque"		
+2470481	9240094	Dubai Jame Masjid		Nilambazar
 2470530	9219150	"Train Station Masjid, Masjid"		
 2470541	9219264	"Dakbangla Mosque, Mosque"		
 2471356	9218353	"Bahastola Mosque, Mosque"		
 2471358	9218898	Phorbo Gaziteka Jame Mosque পূর্ব গাজীটেকা জামে মসজিদ		Aditter MHOHAL، Barlekha
 2472026	9219638	গ্রামতলা জামে মসজিদ		
+2472112	9287605	Zame Masjid		Tulargram Pt Ii، Sonai
 2472190	9217472	"East talim pur mosque, Mosque"		
 2472552	9216736	"Talimpur Jame Mosque, Mosque"		
 2472760	9216440	"Talimpur Uortila Jame Mosque, Mosque"		
 2472987	9216106	"South Suri Kandi jama masjid, Mosque"		
 2473010	9216147	"South Surikandi Jame Mosque, Mosque"		
+2473099	9216047	Itauri Kendrio Jame Masjid - ইটাউরী কেন্দ্রীয় জামে মসজিদ		Itauri, Barlekha, Moulvibazar، Sylhet
 2473478	9217135	"Purbapar Jame Masjid, Mosque"		
 2473663	9216473	"Central Surikandi Jame Mosque, Mosque"		
 2474255	9215657	"Purba Shankarpur Jame Masjid, Mosque"		
@@ -60,18 +79,29 @@
 2474681	9214997	"Baitun Noor Panjegana Masjid(Laghati), Mosque"		
 2474914	9215603	"East Loghati & shankorpur Mosque, Mosque"		
 2475008	9214890	"Laghati Shah Khawaja Jame Masjid, Mosque"		
+2476150	9282970	Dakhin Krishnapur Tilla Masjid		Sonai
+2476184	9205759	Bagla Dakshin Para Jame Masjid		গোলাপগঞ্জ উপজেলা
+2476542	9282850	Dakhin Krishnapur Namargram Masjid		Dakshin Krishnapur Dhamalia Ring Band، Sonai
+2476698	9202145	Purbobagh NowaPara Jame Mosque, Bhadeshwar		Bhadeshwar, Golapgonj, Sylhet، Bhadeswar
+2477144	9202495	পূর্বভাগ ভাটাটিকি জামে মসজিদ Purbovhag Vatatiki Jame Mosque		Bhadeswar
 2477198	9215727	"Baroigram Bazar Jame Mosque, Mosque"		
 2477368	9216660	"Jaldhup Kamala Bari Jame Masjid, Mosque"		
 2477410	9217645	"Dakshin Pariyabahar Central Jame Masjid, Mosque"		
 2477420	9217327	"ThanaBazar Jame Masjid, Mosque"		
 2477512	9215565	"Baraigram West Jame Masjid, Mosque"		
+2477606	9292474	Hatimala Jama masjid		C.R High School, Rupaibali Rd، Lakhipur
 2478047	9217997	"Jaldhup Hafizia Madrasa, Mosque"		
 2478206	9217339	"Jaldhup Jame Mosjid, Mosque"		
+2478267	9280511	Kajur Wala Jama Masjid		Silchar Rd، Silchar
 2478285	9214676	Baurbagh Jame Mashjid		
 2478447	9217985	Paria Bohor Jame Masjid		
+2478566	9279793	Kabiwora Masjid		Meherpur Beltala، Silchar
+2478682	9289948	Gobindapur Bazar Masjid		Lakhipur
 2479258	9297561	Papal Masjid		Old Silchar Road، Tolengram
 2479308	9297279	Tolengram Masjid		Tolengram Masjid، Tolengram
+2479604	9279485	Meherpur Purbokandi Jama Masjid		MHC Lane, Meherpur (Hailakandi) Road, Meherpur, Silchar, Assam, Pin. 788015، Sil
 2479617	9216175	"Mosjid Al Magfirah Mullapur, Mosque"		
+2479782	9280446	Rahmania Masjid		Silchar
 2479933	9217444	"Astoshangon Jame Masjid, Mosque"		
 2479986	9216148	"Mollapur East Panjegana Mosque, Mosque"		
 2480062	9279203	Meherpur Puraton Jama Masjid		
@@ -80,54 +110,74 @@
 2480496	9215579	"Nidonpur Central Jame Mosque, Mosque"		
 2480707	9215616	"Nidonpur Supatola Jame Mosjid, Mosque"		
 2481161	9215191	"Supatola Tablighi Markaz Mosque, Mosque"		
+2481223	9279288	Tarani Road Masjid		Panchayat Road, Tarapur، Silchar
 2481325	9215421	"Moddo Supatola Jame Mosque, Mosque"		
 2481375	9215902	"Purba Supatla Jame Masjid, Mosque"		
+2481436	9278986	Jame Masjid		Panchayat Road, Tarapur، Silchar
 2481464	9290332	Lambabasti Kontha Masjid		Niz Baskandi Part II، Lambabasti
 2481546	9215350	"Baitul Al Mamur Jame Mosque, Mosque"		
 2481589	9215729	"Quraish Jame Masjid, Mosque"		
 2481641	9215566	"Mahmud CNG Filling Station Mosque, Mosque"		
 2481703	9216127	"Baitul Jannat Masjid, Mosque"		
+2481864	9280999	Madhurband Boro Masjid		Madhubond Road، Silchar
 2481938	9215561	"Baitun Nur Jame Masjid, Mosque"		
 2482000	9215927	"Mukam Masjid, Mosque"		
 2482060	9216169	"Baitul Mamur Jame Masjid, Mosque"		
+2482081	9281400	Madhurbond Mukam Masjid		Silchar
 2482165	9215634	"Beanibazar Government College Jame Masjid, Mosque"		
 2482287	9215907	"Beanibazar Central Jame Mosque, Mosque"		
+2482372	9280116	Silchar Boro Masjid		T Rd، Silchar
 2482448	9216002	Ramdha Trimohani Kendriya Jame Masjid		
 2482532	9216012	"Upazila Vumi Office Jame Masjid, Mosque"		
 2482552	9215738	"Beanibazar Upazila Masjid, Mosque"		
 2482661	9216107	"Senior Madrasa Jame Masjid, Mosque"		
 2482796	9216273	Beani Bazar Hospital Jame Mosque		
 2483010	9211829	Dudbokshi Old Masjid		
+2483025	9280402	Kachari Masjid		Janiganj Rd، Silchar
 2483079	9216003	"Pondith Para Mosque, Mosque"		
 2483234	9211938	Dudbokshi East Masjid		
 2483244	9216082	"Kasha Digir Par Jame Mosjid, Mosque"		
+2483257	9263065	Katakhal Bazar Masjid		Katakhal, Silchar, Cachar، Algapur
 2483268	9216500	"Purbo Khasa Husainiya Jame Mosjid - Khasa Borodesh Hafizia Madrasa, Mosque"		
+2483361	9281852	Rongpur Masjid		NH 53، Silchar Sub-District
 2483510	9216548	"Muhammadiya Panjegana Masjid (Poorkhasa), Mosque"		
 2483693	9215811	"Hazrat Shahjalal RM Jame Mosque, Mosque"		
 2483746	9216454	"Abdul Kalik Panjagana Masjid, Mosque"		
 2483752	9216793	"Tajbari Panjegana Mosque, Mosque"		
 2484223	9215990	"Baitul Jannat Jame Masjid, Mosque"		
+2484234	9236664	Puamara Mosque		Karimganj
+2484243	9240231	جامعۃ الرشید		Karimganj
 2484353	9215820	"Jummar Bari, Mosque"		
 2484504	9215182	"Imam Bari Masjid, Mosque"		
 2484599	9216445	"Baitul Hamd Jame Masjid, Mosque"		
 2484608	9215721	"Punna Gau Jame Masjid, Mosque"		
+2484722	9216074	Bokth Jame Masjid		Ramdha Bazar, Beani Bazar، বিয়ানী বাজার
 2484744	9215828	"Khoshirbond Joynogor Notun Jame Masjid, Mosque"		
 2484843	9216723	"Baitur Rahman Jame Masjid, Mosque"		
 2484912	9216215	"Baitun Najat Central Masque, Mosque"		
+2485321	9236900	District Markaj Masjid		Patharkandi Road، Karimganj
 2485516	9218136	"Kakardia Bazar Mosque, Mosque"		
 2485570	9216913	"Angarjur D. Jame Masjid, Mosque"		
 2485719	9218743	"Kakardia Maizbagh Bangladesh, Mosque"		
 2485742	9201383			
 2485742	9244984	East Lamajuar Jame Masjid		
+2485898	9237341	Karimganj Railway Masjid		Railway Colony, Karimganj، Karimganj
+2486108	9260412	Panchgram Boro Masjid		Panchgram, Hailakandi District، Algapur
 2486157	9244971	Purba Lamajuar-Sheralipur Al-ittehad Jame Masjid		
+2486204	9234945	Longai Mosque		Longai Rd، Karimganj
+2486230	9236908	Bonomali Rail Gate Jame Masjid		Karimganj - Agartala - Sabroom Rd، Karimganj
+2486267	9260463	Chowdhury Para Madina Masjid		Chowdhury Para Rd، Algapur
 2486432	9240563	Al Habib Foundation Mosque		Zakiganj
 2486460	9240450	Mumin Pur Jame Mosjid		Thana Bazar، Zakiganj
 2486648	9235122	Karimganj District Town Eidgah Mosque		
+2486707	9286618	Masjid of Durganagar		located in, the village of Durganagar، Silchar Sub-District
 2486714	9218246	"Teradol Uttar Jame Masjid, Mosque"		
 2486902	9218857	"NUR E MADINA, Mosque"		
 2486957	9241870	বদল শাহ (রাহ:)মাজার জামে মসজিদ		Zakiganj-Sylhet Rd
 2487163	9256098	College Sanglagna Masjid		
 2487308	9224507	"Konagram Baitus Salam Jame Masjid, Mosque"		
+2487328	9256343	Khadiman Jame Masjid		Khadiman Way، Katigora
+2487491	9220035	Hazarichalk Jameh Masjid		Jakiganj، Sylhet
 2487528	9219330	"Dakshinbag Jame Mosque, Mosque"		
 2487554	9223058	"Sylheti Para mosque, Mosque"		
 2487772	9219217	"Dakshinbag Central Jame Mosque, Mosque"		
@@ -143,11 +193,14 @@
 2488251	9219747	"Baitus Salam Jame Mosque, Mosque"		
 2488372	9203127			
 2488724	9243034	ছয়ঘরী দক্ষিণ জামে মসজিদ		
+2489347	9270172	Barjatrapur Khalapar Masjid		Pratapi، Katigora
 2490517	9242801	খারিজা কেন্দীয় জামে মসজিদ		Zakiganj، Sylhet
 2490746	9242655	Tilargram Jame Masjid		Zakiganj، Sylhet
+2491621	9271436	Durgapur Boro Jama Masjid		Village, Durgapur. P.O: Borjatrapur، Silchar Sub-District
 2491841	9248919	মুন্সী পাড়া আটমহল্লা শাহী ইদগাহ ছালেহপুর		
 2492124	9245365	সাজাপুর ইদগাহ		kashkanakpur، zakiganj
 2492164	9245369	সাজাপুর মোকাম জামে মসজিদ		Kashkanakpur، zakiganj
+2492886	9246314	Baitur Rahman Jame Masjid ۞ বায়তুর রাহমান জামে মসজিদ		
 2493276	9214560	নয়াগ্রাম পশ্চিম মসজিদ		
 2493649	9214685	Dorjimati West Jame Mosque		
 2494260	9222259	শাহগলি বাজার কেন্দ্রীয় মসজিদ		
@@ -163,6 +216,7 @@
 2496252	9238786	উত্তর গোটারগ্রাম ও মঙ্গলশাহ জামে মসজিদ		Zakiganj-Sylhet Rd، Zakiganj
 2496329	9202246	Panichora notun Jame Mosque		Sylhet
 2496683	9202538	Nur-Jahan Jame Mosque		Sylhet
+2496803	9254768	kandigram jame masjid		Katigora
 2497028	9203083	Umonpur Jame Masjid		Sylhet
 2497177	9214057	বাখাইরপার পশ্চিম জামে মসজিদ		
 2497745	9214698	আগতালুক উত্তর জামে মসজিদ		

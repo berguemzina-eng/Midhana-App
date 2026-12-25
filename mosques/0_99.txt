@@ -1,37 +1,95 @@
+3250	9981156	Masjid Baitul Makmur		Jalan Raya Kampung Jambak 1، Padang
+4121	9981430	Masjid An-Naajiya		Pasaman Barat
+4478	9981611	Masjid Nurul Huda		Jambak، Pasaman Barat
+5834	9981723	Masjid Raya Al Falah		Pasaman Barat
 7819	9979633	Masjid Jabal Rahmah		
+8872	9982456	Masjid Al-Istiqamah		Jl. Jend. Sudirman، Pasaman Barat
+8977	9981403	Masjid Al-Muthmainnah		Pasaman Barat
+9415	9982272	Musholla Baitul Mal		Pasaman Barat
+9956	9983387	Surau Baitul Ibadah Simpang Empat		Jl. Tuangku Imam Bonjol Kp. Cubadak No.607، Pasaman Barat
+10214	9982812	Masjid Umar bin Khattab		Jalan lingkar tamiang, simpang empat pasaman barat، Pasaman Barat
+10608	9988673	Surau Lubuk Landua		Lubuak Landua Pasaman Barat، Pasaman Barat
+10732	9982332	Masjid Agung Pasaman Barat		Jalan Soekarno Hatta 16، Pariaman
+10786	9983352	Masjid AL MUHAJIRIN		Jln M, Natsir Jati Dua.pasaman Baru، Pasaman Barat
 10823	9982728			
+11498	9983548	Masjid Al-Munawwarah		Jl. Soekarno Hatta، Pasaman Barat
 19227	9931258			
+19755	9937725	Masjid Nurul Iman		Jl. Kampung Jawa، Pasaman Barat
 20328	9938139			
-20479	9938770			
+20479	9938770	Masjid istiqomah		
 20699	9937798			
+21518	9999255	Masjid Gadang Nagari Talu		Pasaman Barat
+21873	9963068	Masjid Nurul Iman		JL. Iman Bonjol, Alang Laweh, Pasaman Barat، Pasaman Barat
+22136	9977116	Masjid Raya Muaro Kiawai		Pasaman Barat
+22302	9951600	Masjid AL MUHAJIRIN Kampung Joring		Pasaman Barat
+22451	9975268	Masjid At Taqwa		Kampung Alang
+23986	9947831	Masjid Ahmad Bakrie		Jorong PT BPP Unit II، Pasaman Barat
+24023	9996685	Masjid Raya Sinuruik		Pasaman Barat
+26286	9946065	Masjid Taqwa Air Balam		Jl. Bandes، Pasaman Barat
+26987	9955783	Masjid Darussalam		Jl. Irian No.71، Pasaman Barat
+27372	9955571	Masjid Raya Ujung Gading		Jl. Nusantara Barat، Pasaman Barat
+28618	9952003	Masjid Al-Ikhlas		Jl. Setia bakti، Pasaman Barat
+28691	9952616	Masjid Raya Parik		Jl. Masjid Raya، Pasaman Barat
 31150	9968051	masjid raya al manaar paraman ampalu		
+32612	9951510	Masjid Istiqomah		Pasaman Barat
 37530	9946359	Mesjid NUrul Hidayah Air Talang		
 38526	9946967	Mesjid Nurul Amal		
 38737	9935913	Mesjid Karang Rejo		
 38769	9936296	Mesjid Taqwa Sukorejo		
 38934	9938127	Mesjid Raya Desa Baru		
 39355	9946931	Mesjid Raya Silaping		
+39487	9938422	Masjid Sidomulyo		Pasaman Barat
 39489	9946949	Mesjid Al-Barkah		
 39557	9945204	Mesjid Raya Muara Mais		
 39689	9943926	Mesjid Taqwa Silayang		
 39996	9941881	Mesjid/Musholla		
 40113	9941156	Mesjid Nurut Taqwa		
+40144	9913893	Masjid Nurul Iman		Jl. KH. Hasyis Asyari، Mandailing Natal
 40344	9944096	Mesjid Raya Lubuk Gobing		
 40361	9940534	Mesjid An-Nur Gunung Tua		
-44226	9938049			
+44226	9938049	Masjid Al-Jihad Taming Batahan		
+45403	9925637	Masjid Raya Sinunukan IV		Mandailing Natal
 45438	9938536			
+45787	9925172	Musholah Al-Falah		Mandailing Natal
+46891	9926453	Masjid Raya Al-Ma'ruf Sinunukan		Jln Lintas، Mandailing Natal
 55003	9936158			
+55532	9911356	Masjid Raya Al-Huda		Jl. Lintas Medan No.43، Mandailing Natal
+55626	9911491	masjid taqwa		Mandailing Natal
+55922	9919020	Masjid Al-Barokah		Mandailing Natal
+57824	9910980	Masjid al-Mujahidin Panggautan Natal		Mandailing Natal
 62322	9984840	Masjid Nurul Iman		
 66723	9970571	Masjid Raya Kotanopan		
 67608	9969872			
 71715	9963209			
 74701	9956112			
-80558	9956872			
+76623	9957624	Masjid Raya Baitul Makmur		Bts. Tapanuli Sel. 1-JEMBATAN Merah، Mandailing Natal
+80159	9957177	Masjid Al-muhajirin		Jl. Trans Sumatera Bukittinggi - Padang Sidempuan، Mandailing Natal
+80558	9956872	Masjid Parbangunan Aek Godang		
 80634	9957167	Masjid Nur Al-Annur Panyabungan		
+80857	9957702	Masjid Madinatul Mukhlisin		Unnamed Road، Mandailing Natal
 81788	9956707	Masjid thariqul Jinan - Dalan Lidang		
 82811	9956097	Masjid Al-Absor Aek Galoga		
+83266	9956670	Masjid Al Istiqomah		Jalan Masjid Al Istiqomah Lk. C Panyabungan II، Mandailing Natal
+84388	9956104	Masjid Baiturrahman		Jl. Keluarga Willem Iskandar، Mandailing Natal
+84773	9956220	Masjid Hj Zulyani Lubis		no 297 AB aek lapan, Jl. Willem Iskandar، Mandailing Natal
+85224	9956362	Masjid Al-Falah Sipolu-polu		Sipolu-polu Panyabungan، Mandailing Natal
+85888	9956249	Masjid AL-FALAH @Sipolu-polu		Sipolu-polu Panyabungan، Panyambungan
+86094	9956988	Masjid Jamik Darussalam		Jl. Syekh Abdul Kadir Mandili، Panyabungan
 86121	9956274	Masjid Raya Panyabungan		
+86217	9956319	Masjid Al Qurro wal huffaz		Jl. Willem Iskandar، Mandailing Natal
+86218	9956739	Masjid Jami' Darussalam Kelurahan Kotasiantar		Mandailing Natal
 86369	9956252	Masjid Muhammadiyah		
+86695	9956286	Masjid Baburrohmah Madina		Jl. Mesjid Raya No.06، Mandailing Natal
+87366	9956158	Masjid Al Muttaqin		Mandailing Natal
 87406	9951724			
+87729	9956155	Masjid Anas Al-Muhajirin		Mandailing Natal
 87960	9953342			
+88523	9956194	Masjid An-Nur Gunung Tua Julu		Mandailing Natal
 90350	9952674			
+90625	9953968	Masjid Riyadush Sholihin		Mompang Julu North Panyabungan، Mandailing Natal
+95863	9952354	Masjid Taqwa Muhammadiyah		Bts. Tapanuli Sel. 1-JEMBATAN Merah، Mandailing Natal
+96348	9952145	Masjid As Shafaa		Mandailing Natal
+97197	9952086	Masjid Raya Al-Hidayah		Sinonoan
+97738	9952150	Masjid Taqwa Muhammadiyah		Hutabangun، Siabu
+98486	9976760	Masjid Nurul Huda		Padang Lawas
+99282	9951202	Masjid Nurul Yaqin		Mandailing Natal

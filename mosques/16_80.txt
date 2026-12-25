@@ -2,60 +2,107 @@
 1601785	8082536	mosque		
 1602267	8083357	Madina Masjid		Azad Vari Street، Repalle
 1602316	8083783	Big Masjid		Municipal Office Road، Repalle
+1606844	8054436	Noor Masjid		Ponnur
 1607645	8073139			
+1608718	8016957	Macca Masjid		Guntur Road, Chilakaluripet، Chilakaluripet
 1619756	8027702			
+1622960	8005595	Islampet Markaz Masjid		D-359، Narasaraopet
 1623428	8064007	Mosque		
+1623437	8064479	Masjid-E-Nabawi		14-25-5، Tenali
+1623542	8005012	Jamiyah Masjid		SH 45، Narasaraopet
 1624085	8057760	Macca Masjid		
 1627820	8043817			
+1628360	8047117	Masjid-E-Abu LubaBa		Sudhapalli Donka Rd، Guntur
 1628368	8044086			
+1628657	8045923	Masjid-e-Farooq		Guntur
+1628785	8045297	Al Azeem Masjid		Anandapat 1st, line, road، Guntur
+1629069	8045327	Lal Talab Masjid		Guntur
 1629103	8044130			
 1629168	8044041			
 1629198	8042884			
 1629457	8045833	Habibiya Masjid		
 1629475	8045969	Masjid e-Akbari		
-1629752	8046625			
+1629649	8047107	Masjide Muhammadi - Ahlehadees, Guntur.		Rahul Gandhi Nagar, 5th Line, Near, Nandivelugu Rd, Reddys Colony, Gandhi Nagar،
+1629657	8030118	Masjid Aminabad		Ameenabaad، Phirangipuram
+1629752	8046625	Gandhinagar Masjid		
 1629790	8045675			
-1629797	8046818			
+1629797	8046818	Masjid-e-Muhammadi Ahle Hadees		
+1629818	8040767	APHB Colony Mosque		Guntur
 1630054	8045875			
 1630523	8051319			
 1630623	8042085	Masjid		
 1630636	8042413	masjith		
+1631655	8042456	Masjid-e-Subhan		Road، Guntur
 1635761	8053149	Chinna masjid		
+1636108	8085492	Masjid e Khuba		Thotlavalluru
 1636305	8084286	Masjid -a -dayara		
 1636323	8084481	"Mosque, Masjid-a-jamia"		
+1637148	8002676	Mosque Chagallu		Chagallu Uppalapadu Road، Nekarikallu
+1638999	8080840	Jamia Masjid Pedaogirla		masjid street, opp. panchayat office، Thotlavalluru
+1639625	8015039	Sattenapalle Chinna Masjid		Sattenapalle
 1639792	8062600	Masjid		masjid centre
 1640269	8080129	Nepalli Masjid		
 1640925	8062136			
 1643104	8056645	Jamia Masjid		Massed Road، Mangalagiri
 1645883	8071651			
 1646343	8071859	Mosque		
+1646994	8025953	Pedakurapadu Markaz Masjid		Sattenapalle Amaravathi Road، Pedakurapadu
 1647694	8057192			
 1648457	8062074	Maszid E Usman		
+1648643	8067919	Farooq Masjid		Vijayawada
+1648971	8067244	Masjid-E-Siddhiqui		Old Checkpost, Tadigadapa Donka Rd، Vijayawada
 1649174	8067701	Madarsa Fathima Niswan Training Center		sanath nagar
 1649283	8067501	Mohammadia Masjid		
+1649344	8067737	Masjid-E-Aqsa		17, New Sanath Nagar Ln، Vijayawada
+1649939	8064894	Madina Masjid		40-1-140, 1, MG Rd، Vijayawada
+1650115	8064127	Markaz masjid		39-7-8A, Mosque St، Vijayawada
 1650229	8063845			
 1650321	8067613	Masjid-e-raheemiya		
 1650337	8067700	Masjid-e-raheemiya		
 1650942	8072255	Masjide-tayyaiba		
+1651231	8061212	Jumma masjid		1st floor, 11-35-15a, kotamrajuvari street، Vijayawada
 1651260	8060624			
 1651341	8070704	Masjid-E-Mohamadia		
+1651444	8062919	Masjid-E-Bilal		Museum Rd, Masjid Street , Eluru Road, Near 1st Cross، Vijayawada
 1651463	8071308	MASJID-E-YOUSUF		Ramanagar، vijayawada
 1651484	8063134	Masjid E Mehroon r		Rahman Street
 1651601	8070728	Maside		
 1651657	8066430	Noorani Masjid		
 1651792	8064581			
 1651899	8061534	Masjid		
+1652298	8060023	Madina Masjid Eidgah Ground		RTC Workshop Rd، Vijayawada
+1652309	8061780	Hajia Masjid		Opp Govt Urdu Junior college، Vijayawada
+1652361	8061594	Masjid-Ul-Qureshi		Vijayawada
+1652373	8059645	Masjid E Sumaiyya Ahle Hadees		76-10-10, Church St، Vijayawada
 1652424	8065841	Masjid (mosque)		
+1652454	8068107	Masjid A Abubakar		Eluru Road، Vijayawada
+1652535	8062659	Masjid-e-Gousia		Kadareswarpet Road، Vijayawada
 1652548	8063952	Baitunnoor Masjid		
 1652602	8059420	Masid		Swathi Road، Bhavanipuram
+1652986	8061164	Mothi Masjid Shadi Khana		KT Road، Vijayawada
 1653022	8059007	Dargha Hazrat Galib Shaheed Rahmatullah ALei & Masjid E Galib Shaheed		
 1653033	8062296			
+1653182	8060576	Madina Masjid		Rd Number 1، Vijayawada
+1653448	8063593	Singh Nagar Masjid		Singh Nagar Flyover, PNT Colony، Vijayawada
 1653675	8064162	Noor-e-Islam Mohalla Masjid		Azith Singh Nagar، Vijayawada
+1653686	8065245	Masjid-E-Jannat-Ul-Firdous		H/No:E64-65-66, Ajith Singh Nagar, 15, Vambay Colony، Vijayawada
 1653716	8063668			
+1653739	8059292	Masjid-E-Noor-E-Asan Masjid		Vijayawada
 1653812	8064038	Rizwan Masjid		
+1653857	8063961	Madina Masjid		20, 43-1-20, Daba Kottu Rd، Vijayawada
+1654159	8081224	Davajigudem Masjid		Davajigudem, Gudivada Road, Gannavaram، Gannavaram
+1654250	8064149	Makka Masjid		20, Shadanaroad, 43-119, near Krishna Hotel Centre، Vijayawada
 1654291	8063908	Masjid		
+1654489	8064919	Masjid-E-Amina		77-46-3، Vijayawada
+1655039	8064767	Masjid E Milad		Vijayawada
+1659889	8051078	Masjid E Ibraheem Sunni Masjid		Hyderabad - Vijayawada Hwy، Ibrahimpatnam
+1660756	8054148	Dargah Hazrat Syed Shah Bukhari and Masjid		Khilla (fort) Ghat Road، Ibrahimpatnam
 1661346	8039849	Mohammadia Masjid		
 1661352	8039644	Jumma Masjid		
+1663577	8097439	Madeena Haneef Masjid		Gudivada Road, Appanaveedu، Nuzvid
+1665937	8040770	Masjid A Raza		Gani Atkuru Rd، Kanchikacherla
+1672775	8075130	Masjid Salafiah		Post، Agiripalle
+1675550	8084167	Borwancha Masjid		Nuzvid to Agiripalli Via Ravicherl --- Loop Rd، Nuzvid
 1677316	8063943	Hazarath Shabukari Baba Darga		
 1677583	8028916			
 1686879	8073087			

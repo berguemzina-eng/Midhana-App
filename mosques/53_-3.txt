@@ -1,10 +1,18 @@
 5300531	-227224	Keele University Islamic Centre		
+5301183	-218061	Makki Masjid		59-61 Beresford St، Stoke-on-Trent
 5301250	-223183	Bright Education and Cultural Association		Castle Hill Road، Newcastle-under-Lyme
+5301614	-218058	Islamic Center		Stoke-on-Trent
 5301695	-218380	Stoke Osmaniye Camii		
 5301760	-218662	Stoke-on-Trent Muslim Welfare and Community Centre		
 5301835	-217697	City Central Mosque		
 5301882	-218626	Markaz At-Tawheed (Stoke on Trent City Centre Mosque)		Rectory Road، Stoke-on-Trent
+5302891	-218015	Islamic Cultural Centre and Mosque		16 York St، Stoke-on-Trent
+5303566	-218806	Medina mosque (Masjid)		273 Waterloo Rd، Stoke-on-Trent
+5303892	-219007	Ghausia Mosque		191 Waterloo Rd، Stoke-on-Trent
+5304139	-218742	Masjid Abi Hurairah		North Rd، Stoke-on-Trent
+5304158	-219325	Hazrat Belal (RA) Masjid		100 Waterloo Rd، Stoke-on-Trent
 5304816	-299730	Wrexham Islamic Cultural Centre		Grosvenor Road، Wrexham
+5305711	-220970	Jamia Masjid Noor Tunstall		Capper St، Stoke-on-Trent
 5305973	-221154	Masjid al Furqan		
 5309394	-244309	Shahjalal Mosque		Electricity Street، Crewe
 5319258	-252326	Winsford Community Centre and Masjid		High Street، Winsford
@@ -13,42 +21,57 @@
 5328432	-289529	Ellesmere Port Masjid & Islamic Centre		Station Road، Ellesmere Port
 5335839	-222000	Stanley House		
 5335933	-221951	Cheadle Masjid		
+5338665	-291969	Liverpool Islamic Foundation & Jamia Mosque		48 Penny Lane، Liverpool
+5338897	-291874	Liverpool Mosque and Islamic Institute		8 Cramond Ave، Liverpool
+5339343	-294633	Masjid Tehseer		63 Aspen Grove، Liverpool
 5339430	-296065	Al-Rahma Mosque		
 5339570	-295793	Masjid Omar Mukhtar		
 5339780	-261267	Warrington Islamic Association		Lockton Lane، Warrington
+5339922	-261300	Warrington islamic Centre		Lockton Ln، Warrington
 5340100	-292256	Felicity House		
 5340121	-215738	Stockport Islamic Centre		Longshut Lane West، Stockport
 5340259	-296383	Prayer Room		
+5340302	-217101	Al-Tawbah Mosque		114 Grenville St، Stockport
 5340494	-218375	Elaf Masjid		Stockport Rd، Stockport
+5341070	-295953	Abdullah Quilliam Mosque		8-10 Brougham Terrace، Liverpool
 5341429	-296051	Abdullah Quilliam Mosque		Brougham Terrace، Liverpool
 5342121	-278557	Jummah Salah in Sanctuary		Warrington Road
 5342280	-224667	Manchester Islamic Centre & Didsbury Mosque		Burton Road، Manchester
 5342462	-295543	Baitul Lateef Mosque		Breck Road، Liverpool
 5342689	-273129	St Helens Mosque		Elton Head Road
 5343296	-220882	Khanqah Naqshbandia		Mauldeth Road
+5343430	-218223	Quba Masjid Official - Manchester		Weybrook Road، Stockport
 5343575	-226512	Hough End Hall Academy		
 5343888	-221360	Masjid Salahhadīn Al-Ayubi		
+5344437	-242517	Cadishead & Irlam Islamic Centre		Manchester
 5344600	-219031	Madina Masjid & Community Centre		Barlow Road، Manchester
 5344736	-226290	Shair-e-Rabbani Mosque		Bedford Avenue
 5344780	-219252	Al-Masjid al-Nur		Belvoir Avenue
 5344810	-225892	Zakaria Mosque		Clarendon Road
 5344866	-219302	Al Raza Foundation		Park Grove، Manchester
 5344866	-219240	Nimrah Masjid		
+5345021	-208066	Masjid At-Tawheed		Corporation St، Hyde
 5345033	-220160	Makki Masjid		
+5345079	-227163	Jamia Rasoolia Islamic Centre		Jamia Rasoolia Islamic Centre, 250 Upper Chorlton Rd، Manchester
 5345088	-220185	Shahporan Masjid		
 5345108	-222620	Shahjalal Mosque and Islamic Centre		
 5345194	-219654	Darus-salam		
 5345239	-225801	Minhaj-ul-Qur'an Central Mosque		
 5345325	-220341	Nasirulahi Walifathu		
 5345437	-224851	Arrahman ManchesterIslamic Cultural Association		
-5345441	-220143			
+5345437	-220859	Masjid Omar Ibn Khattab		272 Dickenson Rd، Manchester
+5345441	-220143	Longsight Mosque		
+5345469	-223218	Al-Furqan Islamic Centre		42 Great Southern St، Manchester
 5345571	-221898	Manchester Central Mosque & Islamic Cultural Centre		
 5345592	-228354	Faizan E Islam Centre		
-5345685	-219070			
+5345634	-223726	Al-Rahma Mosque		87a Monton Street، Manchester
+5345685	-219070	Iqra Mosque		
 5345697	-220297	Qadria Jilania Islamic (S+E) Centre		
 5345708	-220545	Manchester Jame Masjid		Birch Lane، Manchester
+5345752	-223128	Al-Rahma Mosque		87a Monton Street، Manchester
 5345769	-225174	Salaam Community Centre and Masjid		Raby Street
 5345781	-223369	Jaffria Islamic Centre		
+5346027	-219434	Iqra Masjid		Manchester
 5346075	-226313	Masjid-e-Noor		Stamford Street، Manchester
 5346087	-225182	Mawlawi Kurdish Cultural Centre		Parsonage Street، Manchester
 5346097	-226649	Masjid Imdadia		Blackburn Street، Manchester
@@ -56,24 +79,37 @@
 5346132	-221360	Markaz Al-Takwa		
 5346192	-220775	City Jamia Masjid		Stockport Road، Manchester
 5346216	-223942	Darul Amaan Mosque	مسجد دارألامان	Greenheys Lane، Manchester
+5346368	-223885	Mosque McDougall Prayer Hall		Burlington St، Manchester
 5346957	-223944	Cavendish Prayer Rooms		Cavendish Street، Manchester
+5346994	-222860	Selimiye Mosque		4 Helmshore Walk، Manchester
 5347086	-222169	Dar Al-Islam Foundation		Higher Ardwick، Manchester
 5347115	-223712	Manchester Islamic Centre		Sidney Street، Manchester
 5347151	-222262	Abu Bakar Mosque		Ardwick Green North، Manchester
+5347523	-216034	Najashi Mosque		131 Fairfield Rd، Manchester
+5348112	-223269	Shair-e-Rabbani Islamic Centre and Mosque		4 Tariff St، Manchester
 5348303	-234525	The Eccles and Salford Islamic Society		Liverpool Road، Manchester
 5348398	-223744	Muslim Youth Foundation (MYF)		Turner Street، Manchester
+5348602	-210746	Masjid E Hamzah Ashton		321 Katherine Street، Ashton-under-Lyne
 5348612	-210608			
+5348625	-227452	University of Salford Mosque		Salford
+5348943	-210100	Ashton Jame Mosque		243 Cavendish St، Ashton-under-Lyne
+5349042	-209033	Markazi Jamia Mosque		5 Newton St، Ashton under Lyne
 5349252	-208664	Ashton Central Mosque		Hillgate Street
 5349297	-223597	Al Murtaza Trust		Honey Street، Manchester
 5349348	-207995	Masjid Ar-Raheem		Stanhope Street، Ashton-Under-Lyne
+5349364	-225236	Masjid E Iqbal		19 Edward St، Manchester
 5349595	-224142	Markaz Dar-ul-ehsan Manchester		Broughton Street، Manchester
 5349805	-251406	Masjid al-Furqan (Leigh Mosque)		Vernon Street، Leigh
 5349881	-224224	Jamia-Tul-Muntazir Manchester		Sherborne Street، Manchester
 5349932	-217314	Manchester Islamic Centre		
 5350205	-223931	Al-Falah Islamic Centre		Heywood Street، Manchester
+5350491	-223882	Al Hussain Masjid		54 Bellott St، Manchester
 5350542	-223724	Khizra mosque		
 5350556	-223762	Khizra Mosque		
+5350657	-224463	Al-Sunnah Mosque		13 Winterford Rd، Manchester
+5350794	-224749	lkhlass Masjid		Halliwell Ln، Manchester
 5351055	-224320	Jamia Mosque		
+5352113	-226087	Masjid-e-Bilal		52 Bury Old Rd، Manchester
 5352826	-213483	European Islamic Centre & Mosque		Manchester Road، Oldham
 5352883	-264565	Masjid Tooba		Clifton Street، Wigan
 5352919	-211705	Medina Mosque & Islamic Centre		Clydesdale Street، Oldham
@@ -87,6 +123,7 @@
 5353400	-212776	Masjid Hayat Un Nabi		Werneth Hall Road، Oldham
 5353424	-212128	Shahjalal Mosque & Islamic Centre		Stuart Street، Oldham
 5353441	-213217	Jamia Mosque Noor-E-Islam		Manchester Road، Oldham
+5353524	-211221	Al karimia Masjid		5 Webster St، Oldham
 5353565	-212389	Nagina Jamia Masjid		Werneth Hall Road، Oldham
 5353593	-210072	Al-Madina Islamic Educational and Cultural Centre		Waterloo Street، Oldham
 5353596	-209511	"Jamia Mosque, Dar-ul-Aloom Naqshbandia and Community Welfare Centre"		Pitt Street East، Oldham
@@ -94,14 +131,18 @@
 5353610	-210052	Al-Madina Jamia Masjid		Waterloo Street، Oldham
 5353644	-209824	Nusratul Islam Masjid		Pitt Street، Oldham
 5353697	-210302	Jalalabad Jamay Masjid		Sickle Street، Oldham
+5353702	-213868	Madina Mosque & Islamic Centre		27 Stansfield Street، Oldham
 5353743	-209672	Jamia Masjid Azmat E Islam		Retford Street، Oldham
 5353744	-210418	Jamay Masjid Muhammadia Saifia		Waterloo Street، Oldham
 5353870	-209655	Madinatul Ilm		Nugget Street، Oldham
 5353908	-210188	Greengate Jamia Mosque		Greengate Street، Oldham
+5354113	-210706	Green Gate Mosque		Oldham
 5354159	-209126	Madressa Taleem-ul-Quran and Qurtaba Masjid		Lees Road، Oldham
+5354205	-209259	Madina Institute and Masjid Community Hub		Carlson House, Mount Pleasant Business Centre, Jackson Pit، Oldham
 5354209	-208839	Bilal Jamia Mosque		Ronald Street، Oldham
 5354268	-212630	Oldham Mosque & Islamic Centre		Middleton Road، Oldham
 5354398	-213309	Westwood Mosque		Neville Street، Oldham
+5354489	-238972	Masjid e Ibrahim		Carter street، Bolton
 5354504	-212785	Oldham Central Masjid and Islamic Centre		Featherstall Road North، Oldham
 5354608	-212198	Al-Khasra Masjid		Chadderton Way، Oldham
 5354632	-212263	Noorani Masjid		Chadderton Way، Oldham
@@ -109,73 +150,139 @@
 5354960	-212182	Madina Masjid & Islamic Centre		Stansfield Street، Oldham
 5355009	-213325	Shahparan Chadderton Central Mosque		Garforth Street، Oldham
 5355487	-240115	Sughra Mosque		Granville Street، Bolton
+5355788	-244228	Masjid-e-Taqwa		60 Holmeswood Rd، Bolton
+5356168	-245441	Masjid E Quba Bolton		25 Deane Church Lane، Bolton
+5356188	-232318	Masjid E Noor		48 Bridgefield St، Manchester
+5356340	-241847	Masjid-e-Ibrahim		Carter St، Bolton
 5356514	-244383	Masjid E Ghosia		
 5356581	-244728	Al-Rahman Mosque		Randal Street، Bolton
 5356583	-244063	Masjid Al-Jamia Darul Quran		Bridgeman Street، Bolton
 5356612	-242865	Makkah Masjid		Grecian Crescent، Bolton
+5356669	-244894	Al-Rahman Masjid		56 Randal Street، Bolton
 5356818	-242921	Markaz e Ahlebait		Fletcher Street، Bolton
+5356841	-243447	Imaan Masjid Bolton		270 Bridgeman St، Bolton
+5356846	-244353	Islamic Cultural Centre and Zakaria Mosque (Bolton Lancashire)		22 Peace Street، Bolton
 5356855	-244170	Zakariyya Jaam'e Masjid		
+5356905	-244465	Masjid Al		130 Gibbon St، Bolton
 5357029	-247639	Masjid Adam Mosque		Broadgate، Bolton
+5357032	-244200	The Bolton Council of Mosques		1 Vicarage St، Bolton
+5357314	-244079	Attowfiiqmasjid		24 Punch Street، Bolton
 5357396	-244327	Ashrafia Mosque		
 5357405	-244173	Masjid Al Falah		Salisbury Street، Bolton
 5357510	-241606	Jamia Alavia Bolton		Bromwich Street، Bolton
 5357580	-245130	Masjid Al Aqsa		Gilnow Road، Bolton
+5357686	-241877	Masjid Abu Bakr		126 Dorset St، Bolton
 5358149	-243492	Madinah Masjid		
 5358305	-244518	Jamia Madina Masjid		Gower Street، Bolton
 5358975	-243143	Masjid-e-Noorul Islam		
 5359118	-244336	Makki Masjid		
 5359208	-243141	Taiyabah Masjid		
-5359226	-228700			
+5359226	-228700	Jamia Khizra Mosque, Bury		
 5359291	-242916	Madrasatul Imam Muhammad Zakariya		
+5359376	-228806	Noor Ul Islam Mosque		2-4 Yarwood St، Bury
 5359378	-244254	Masjid Ahl Al-Sunnah		
 5359393	-243610	Masjid-e-Usman		Astley Street، Bolton
+5359682	-228558	Bury Islamic Centre		Church St، Bury
+5359930	-229010	Khizra Mosque		85 Walmersley Rd، Bury
 5360164	-254934	Ahmadiyya Muslim Community Centre		Jones Street، Bolton
 5360329	-243353	Masjid-e-Salaam		Ramsay Street، Bolton
+5360597	-215522	Jamia Haroonia Islamic Centre		57-59 Deeplish Rd، Rochdale
+5360642	-215318	Masjid Al-Furqan		17 Philip St، Rochdale
 5360866	-215245	Neeli Mosque		
-5361005	-215982			
+5361005	-215982	Central Mosque Rochdale		
+5361033	-215688	Jamia Masjid Chashtiah		49 Milkstone Rd، Rochdale
+5361074	-214774	Mustafa Islamic Centre		59 Fishwick St، Rochdale
+5361187	-214247	Madina Masjid		20 Church Rd، Rochdale
+5361189	-216897	Ghausia Masjid Rochdale		Albion Road، Rochdale
 5361828	-216579	Golden Mosque		Lower Sheriff Street، Rochdale
-5361916	-214726			
+5361879	-216821	Jamia Heddaria Mosque		73 Mitchell St، Rochdale
+5361916	-214726	Jalalia Jaame Mosque		
+5362065	-214398	Al-Amin Jame Mosque		40 Corbett St، Rochdale
 5362092	-214537	Bilal Masjid		Bulwer Street، Rochdale
+5362205	-214831	Rochdale Community Mosque		213 Yorkshire St، Rochdale
+5362464	-215593	Jamia Masjid Ayesha		Baileys Arms, 79 Whitworth Rd، Rochdale
 5362605	-215066	Faizan-e-Madina		Foxholes Road، Rochdale
+5362923	-218618	Spotland Islamic Centre		Rooley Moor Road، Rochdale
+5363203	-213756	جامعہ مسجد بلال رچڈیل مانچسٹر انگلینڈ		Rochdale
+5364530	-298759	Southport Mosque		102a Sussex Road، Southport
 5364957	-262255	Da'watul Islam Mosque		Charnock Street، Chorley
+5369730	-268965	Al-Ikhlas Leyland Islamic Centre		25 Chapel Brow، Leyland
+5370100	-231798	Masjid Bilal		Rossendale
+5370283	-228293	Shah Jalal Masjid and Islamic Centre		1 Grange St، Rossendale
+5370411	-232454	Masjid Bilal		Rossendale
 5370706	-232606	Baitul Mukarram Mosque & Islamic Center		
 5371759	-209478	Majid-e-Hamza Mosque		Eagle Street، Todmorden
+5374128	-248027	Madina Masjid Blackburn		Blackburn
+5374313	-247189	Jamia Al Hashmi Mosque		Copperfield St، Blackburn
 5374416	-250438	Baitul Rasheed		Pleasington Street، Blackburn
 5374431	-246697	Masjide Noorul Islam		Audley Range، Blackburn
-5374956	-249850			
-5375024	-245509			
+5374490	-247690	Madina Masjid Blackburn		Blackburn
+5374557	-246518	Jaame Masjid		Cumberland St، Blackburn
+5374647	-247087	Jamia Ghosia Mosque		98 Chester St، Blackburn
+5374766	-249260	Madina Masjid Blackburn		Blackburn
+5374810	-246283	Masjid E Rizwan		6 Newton St، Blackburn
+5374862	-237294	Ghausia Rizvia Jamia Masjid and Islamic Centre		44A Higher Antley St، Accrington
+5374926	-250198	Masjid E Noor		71 Saunders Rd، Blackburn
+5374956	-249850	Al-Buraq Masjid		
+5375024	-245509	Masjid E Saliheen		
+5375031	-250328	Madni Masjid		19 Lancaster Pl، Blackburn
+5375031	-249760	Shia Islamic Centre		143 Preston New Rd، Blackburn
 5375067	-250161	Leamington Road Mosque		Leamington Road
+5375144	-250255	Masjid-e-Anwaar		41 Granville Rd، Blackburn
 5375168	-251013	Masjid E Vali		Preston New Road، Blackburn
 5375177	-248813	Kurdish Community Blackburn		Preston New Road، Blackburn
 5375180	-237948	Raza Jamia Masjid		Lower Antley Street، Accrington
+5375282	-237894	Masjid As Sunnah		1 Park Rd، Accrington
+5375297	-248149	Masjid-e-Raza		33A Randal St, Oak St، Blackburn
 5375330	-248547	Masjid Tauheedul Islam		Bicknell Street، Blackburn
+5375493	-271222	Masjid E Saliheen		Grafton St، Preston
 5375499	-246342			
 5375511	-248069	Masjid Al-Hidayah		Whalley Street، Blackburn
 5375512	-248399	Makki Masjid		Wimberley Street، Blackburn
 5375519	-269180	Jamea Masjid		Clarendon Street، Preston
 5375568	-269760	Al-Huda		
+5375676	-246757	Blackburn Mosque		Blackburn
 5375732	-246905	Masjid-al-Momineen		
-5375785	-247488			
+5375785	-247488	Lancashire Council Of Mosques		
+5375818	-251220	Beardwood Musallah		55 Beardwood Brow، Blackburn
 5375838	-246387	Khanqah		
 5375841	-246770	Masjid e Sajedeen		Plane Tree Road، Blackburn
+5375951	-247399	Jamia Madina Masjid		Oak St، Blackburn
 5376002	-248716	Musalla Maryam		Shear Brow
-5376131	-267905			Lex Street
+5376069	-247349	Masjid E Zainabia and Imambargah		1-81 Logwood St، Blackburn
+5376131	-267905	Madina Mosque		Lex Street
 5376285	-247398	Masjid e Bilaal		Cedar Street، Blackburn
 5376298	-267679	Masjid e Quba		New Hall Lane، Preston
 5376316	-269841	City Mosque Preston		North Road، Preston
 5376548	-269460	Masjid-e-Noor		Noor Street، Preston
 5376586	-269598	Raza Masjid		St Paul's Road، Preston
+5376730	-268665	Quwwat ul Islam Mosque		Peel Hall St، Preston
+5376870	-269968	Masjid-e-Falah		135-139 Kent St، Preston
+5376958	-267353	Zakariyya Masjid		59 Ribbleton Ave، Preston
 5377732	-271075	Noorani Masjid		Preston
 5377793	-270187	Masjid e Salaam		Watling Street Road، Preston
 5378390	-240665	Madressa Islamia Mosque		
 5378569	-239863	Ghousia Masjid mosque		
-5380016	-223934			
-5382319	-223530			
+5379615	-224646	Shah Jalal Masjid and Burnley Islamic Cultural Centre		Burleigh St، Burnley
+5379855	-224162	Masjid Ibrahim Burnley Official		4 Clegg Street، Burnley
+5380016	-223934	Jamia masjid Ghausia Burnley		
+5380031	-224081	Hussainia Mosque & Imambargah Burnley UK		37 Grey Street، Burnley
+5380065	-223778	The Central Mosque		North St، Burnley
+5380242	-223550	Queensgate Islamic Centre		Colne Road, Burnley, BB10 1, United Kingdom، Burnley
+5380783	-223374	Queensgate Islamic Centre		259 Colne Rd، Burnley
+5382319	-223530	Jamia Mosque Sultania & Education Centre		
+5383120	-221731	Nelson Community Masjid		Bradshaw St، Nelson
 5383249	-220893	Labbayak Ya RasoolAllah Masjid		
-5383361	-221140			
+5383312	-222154	Madina Masjid		144 Manchester Rd، Nelson
+5383361	-221140	Jamia Masjid Minhaj-ul-Quran		
+5383453	-221170	Masjid Sunnah Nelson		Brunswick Street، Burnley
 5383561	-220674	Masjid Al-Mustafa		Smith Street، Nelson
 5383651	-220774	Muhammadi Masjid		Netherfield Road، Nelson
 5383736	-220568	Gausia Madrassah		
+5383899	-220797	Alhira Mosque		Seldon St، Nelson
 5383905	-221597	Markazi Jamia Ghausia Masjid		Pendle Street، Nelson
+5383937	-221411	New Madina Mosque		4 Forest St، Nelson
 5384084	-220648	Masjid Nimra		BankHouse Road، Nelson
+5385589	-217188	Jamia Masjid Madina		3-5 Chapel St، Colne
+5387018	-239144	Clitheroe Mosque		97 Lowergate، Clitheroe
 5395921	-203173	Jame Masjid & Madrassa Salafia		Midland Street، Skipton

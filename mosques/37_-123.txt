@@ -1,20 +1,50 @@
+3729320	-12202078	Saratoga Mosque		San Jose
 3739083	-12207368	Peninsula Muslim Association		Villa Street
+3741648	-12209685	Mountain View-palo Alto Musalla - Mvpa Mosque		849 Independence Ave Ste C، Mountain View
+3742524	-12210069	Hatemi Mosque		998 San Antonio Rd، Palo Alto
+3747424	-12222120	Diyanet Mosque		111 Hazel Ave، Redwood City
 3752267	-12227450	Yaseen Foundation		Masonic Way، Belmont
+3753834	-12202869	Al-medina Education Center (mec Masjid)		5880 Thornton Ave، Newark
+3755320	-12201855	Taqwa Islamic Center		4673 Thornton Ave، Fremont
 3756272	-12201048	Centerville Islamic Center		Thornton Avenue
+3757111	-12232899	Masjid UL HAQQ-San Mateo		288 N Ellsworth Ave، San Mateo
 3758081	-12205474	Al Masjid Al Jamea		Peace Terrace، Fremont
+3759612	-12207872	Masjid Al-Huda		3880 Smith St، Union City
+3762819	-12205870	Masjid Muhajireen		185 Folsom Ave، Hayward
 3763213	-12204854	Masjid Abu Bakr Al-Siddiq		Mission Boulevard، Hayward
+3763919	-12213561	Virgin Mary Islamic Center		23575 Cabot Blvd، Hayward
+3763991	-12243513	Fiji Jamaat-ul-Islam Mosque of America		373 Alta Vista Dr، South San Francisco
+3764364	-12208040	Gading Jame Masjid		26320 Gading Rd، Hayward
+3765753	-12207126	Fatimiyya Islamic Center		25176 Mission Blvd، Hayward
+3766846	-12209116	Masjid Furqaan Hayward مسجد		492 C St، Hayward
+3767110	-12211562	Fatimiyya Islamic Center		573 Bartlett Ave، Hayward
+3769098	-12246577	DC Islamic Center		7330 Mission St، Daly City
+3769243	-12211053	Masjid Al-Farooq		16635 E 14th St، San Leandro
 3773473	-12241668	Islamic Center of San Francisco		Crescent Avenue، San Francisco
+3776252	-12216465	Masjid Al-Islam		8210 MacArthur Blvd، Oakland
+3776412	-12216557	Masjid Al-Islam Community Education Center		8006 MacArthur Blvd، Oakland
+3776992	-12220911	Masjid International Wahadah		4820 International Blvd، Oakland
+3777251	-12220113	Muhammad Mosque No 26		5277 Foothill Blvd، Oakland
+3777255	-12220905	Masjidul Waritheen		1652 47th Ave، Oakland
 3777338	-12227021	Islamic Center of Alameda		Santa Clara Avenue، Alameda
+3777435	-12227631	Quba Masjid		707 Haight Ave، Alameda
 3778144	-12241181	Islamic Society of San Francisco		Jones Street
 3778244	-12241207	Alsabeel Masjid Noor Al Islam		
 3778743	-12242061	Al Tawheed Mosque		Sutter Street
 3780234	-12226408	Islamic Cultural Center of Northern California		Madison Street
 3780300	-12228520	As-Salam Mosque		
+3781352	-12226154	Q'albu Maryam Mosque		2501 Harrison St، Oakland
 3781980	-12226776	Oakland Islamic Center		31st Street، Oakland
 3783162	-12226767	Lighthouse Mosque		42nd Street، Oakland
+3783438	-12226703	Masjid Al Iman		4606 Martin Luther King Jr Way، Oakland
+3784162	-12226491	Masjid Al-iman (naqshbandi Sufi Center)		5625 Shattuck Ave، Oakland
 3784633	-12227715	Masjid Abu Bakar		62nd Street
 3786193	-12225269	Berkeley Masjid		Derby Street
+3786672	-12225826	Islamic Center Of Berkeley		2510 Channing Way، Berkeley
 3790648	-12252214	Islamic Center of Mill Valley		Shell Road، Mill Valley
+3791368	-12207291	Islamic Center of Walnut Creek		2449 Buena Vista Ave، Walnut Creek
+3792456	-12235638	Masjid Al-Noor		1330 Cutting Blvd، Richmond
 3793268	-12232105	Bay Area Islamic Center		Carlston Street، Richmond
 3793548	-12236525	Muhammad Mosque 72		
 3794955	-12233263	Masjid Al-Rahman		36th Street، Richmond
+3797429	-12202544	Islamic Center of Contra Costa		2836 Clayton Rd، Concord

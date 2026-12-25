@@ -1,11 +1,26 @@
+200179	9899287	Masjid Baitul Rahman		Jl. Tarutung - Padang Sidempuan No.35, RW No.km 6، Siatas Barita
+200746	9843195	Masjid Al Fattah		Kecamatan Barus
+200832	9841093	Masjid Al-Ihsan Kedai Gedang		Jl. Sibolga - Barus No.100-14، Kecamatan Barus
 200884	9839827			
+201120	9839552	Masjid Ar-Rahman		Jl. HM Yamin No.72، Tapanuli Tengah
 201398	9898032	Masjid Raya Al Jihad		
-201607	9898091			
+201607	9898091	Masjid Agung Hati Nurani		
 202191	9896789			
-226123	9874745			
+215670	9848011	Masjid Pulo Bali Sinamo Pakkat Humbang Hasundutan		Humbang Hasundutan
+221649	9897703	Masjid Taqwa Siborong-borong		Jl. Siborongborong - Parapat No.10، Tapanuli Utara
+224943	9873161	Masjid Barangan Sihite		Desa Sihite. II، Humbang Hasundutan
+226123	9874745	Masjid Raya Al Amin		
+226300	9898712	Masjid Sabilul Huda		Bandara Silangit، Muara
+232288	9810906	Masjid Jundullah Biskang		Unnamed Road، Danau Paris
+245141	9802940	Masjid Baiturrahman		Lae Riman, Simpang Kanan، Simpang Kanan
+246578	9899248	Masjid Nurul Islam		Desa. Tambun Sukkean, Kec. Onan Runggu.، Samosir
 251921	9835895			
+254258	9832435	Masjid Attawabin		Sosor، Pakpak Barat
 254527	9829986			
+255290	9832465	Masjid Nurul Islam Salak		Salak II Salak، Pakpak Barat
 255449	9829832			
+256867	9833156	Masjid Attawabin Sosor		Jl. Mesjid Sosor، Pakpak Barat
+260659	9869524	Masjid Raya Samosir		Jalan Danau Toba 1، Samosir
 261231	9802012	Mushalla Al-Ilhlas Dasan Raja		
 261785	9805145			
 261898	9804621			
@@ -27,6 +42,7 @@
 264146	9802754	Musholla Lapangan		
 264316	9800163	Mesjid Al-Munawarah		
 264318	9800600	Mesid Al-Ikhsan MTsn		
+264325	9801015	Masjid Baitul Ikhsan Subulussalam		Jalan Cut Nyak Dien، Subulussalam
 264636	9800894	Mesjid Al-Kautsar		
 264689	9800577			
 264718	9800297	Mesjid Taqwa		
@@ -37,11 +53,33 @@
 266535	9800229			
 266637	9832501			
 266730	9893825	Masjid Taqwa		
-272999	9838362			
+267144	9886094	Masjid Pariwisata Al-Ikhlas		Jl. Lkr. Tuktuk No.26، Samosir
+272999	9838362	Masjid Taman Wisata Iman		
+274024	9832390	Masjid Ar-Rahman Parongil		Parongi/Dairi/Sumut، Dairi
+274102	9832021	Masjid Ar-Rahman Parongil		Parongi/Dairi/Sumut، Dairi
 274111	9832302	Masjid Telaga Zam-Zam		
+274571	9832830	Masjid Al Muhajirin		Jln. Bambu Kuning Perumnas Simbara Permai، Dairi
+274576	9831445	Masjid Raya Sidikalang		Jalan Dr Fl Tobing، Dairi
+274704	9831433	Masjid Agung Sidikalang Kab. Dairi		Sidikalang City Sidikalang، Dairi
 275238	9831117	Masjid Islamiyah (Masjid Lama Sidikalang)		
+275992	9831211	Masjid Jami Besar Bintang		Gg. Sejahtera، Dairi
+276375	9824114	Masjid Al Huda		Jl. Parongil، Dairi
+278264	9829826	Masjid Nurul Muslimin Lae Meang		Jalan Tiga Lingga، Dairi
+279828	9878455	Masjid Al Hikmah Tigaras		Pulau Sumatera، Dolok Pardamean
+283620	9885963	Masjid Assalam		Jl. Pematang Purba - Parapat، Simalungun
+283840	9891971	Masjid Baitur Rahman		Sidamanik
+283876	9886282	Masjid Al-Ikhlas		Jalan masjid saitbuttu، Sidamanik
 284544	9890953			
-285964	9891625			
-286336	9892372			
+285964	9891625	Masjid Raya Nurul Islam		
+286214	9891928	Masjid Al Ikhlas		Jl. Mangga، Simalungun
+286336	9892372	Masjid At Taqwa Sidamanik		
+286358	9891651	Masjid Jami' Manik Maraja		Simalungun
+289697	9872521	Masjid Wahyu Tigarunggu ᯕᯙ᯳ᯐᯑᯫ᯳ ᯌᯱᯜᯮ ᯖᯫᯏᯓᯮᯰᯏᯮ.		Jl. Saribu Dolok، Simalungun
+289709	9892743	Masjid Al Iman Tanjung Selamat		Panei
+291577	9852138	Masjid Agung Kabanjahe		Kabanjahe، Karo
+291748	9821464	Masjid Al ridho		Jl. Mesjid، Dairi
 293769	9860920	Masjid Raya Saribu Dolok		
 294429	9852377	Masjid Manbanta Assalam		
+294906	9888608	Masjid Awal Dame Raya		Jln. Bsr, Jl. Saribu Dolok No.Km. 27، Simalungun
+296688	9886239	Masjid Ilham Sigundaba		Simalungun
+296863	9884970	Masjid Ar-Rahman		Jl. Kartini Pematang Raya، Simalungun

@@ -1,9 +1,13 @@
 5101962	765960	Zentralmoschee Bergneustadt		Wiesenstraße، Bergneustadt
+5102046	737591	DITIB Lindlar Halil Ibrahim Camii		Eichenhofstraße 13، Lindlar
+5103548	786789	Eyup Sultan Moschee		Siegener Str. 2، Olpe
 5105002	700245	Mimar Sinan Moschee		Kiesweg، Leverkusen
+5106591	700544	Zentralmoschee Opladen		Humboldt straße، Leverkusen
 5108641	709930	DiTiB		
 5111206	765392	Islamisches Zentrum		Siepener Weg، Meinerzhagen
 5111510	739616	Fatih Camii		Klosterstraße، Wipperfürth
-5111993	790059			Kölner Straße، Attendorn
+5111993	790059	DITIB Attendorn Moschee und Kulturzentrum		Kölner Straße، Attendorn
+5112575	790683	Attendorner Moschee Verein		Ostwall 103، Attendorn
 5114196	721659	DITIB Türkisch Islamische Gemeinde zu Wermelskirchen e.V.		Thomas-Mann-Straße، Wermelskirchen
 5115889	700911	Ohligs Süleymaniye Moschee		Querstraße، Solingen
 5116689	796922	Nizam-i Alem Türkischer-Islamischer Verein Finnentrop e.V.		Werksweg، Finnentrop
@@ -17,13 +21,17 @@
 5117643	796669	Ayasofya-Moschee		
 5117688	719186	DITIB Merkez Moschee Remscheid		Stachelhauser Straße، Remscheid
 5117938	708371	Islamische Gemeinde Milli Görüs		Van-Meenen-Straße، Solingen
+5117978	773464	Ditib Reutlingen Yunus Emre Camii		Lüdenscheider Straße، Herscheid
 5118468	704219	Moschee Erkekler Camii Girisi		
 5118589	718412			Waldstraße، Remscheid
 5118893	725149	Moschee Ezan		Karlstraße، Remscheid
+5118941	750511	DITIB Moschee Halver		Schützenstraße 1-3، Halver
+5120086	736712	Radevormwald Mevlana Camii		Kaiserstraße، Radevormwald
 5120234	736244	Türkisch-Islamische-Gemeinde e.V.		Kaiserstraße، Radevormwald
 5120274	735862	Irfan Radevormwald Familienbegegnungsstätte		Kaiserstraße، Radevormwald
 5120575	735233			Mühlenstraße، Radevormwald
 5120600	703660	Süleyman Şah Camii		Rheinische Straße، Haan
+5121640	787286	D.I.T.I.B Eyüp Sultan Camii Plettenberg		Bahnhofstraße، Plettenberg
 5122120	764193	Türkische Moschee Süleymanli		Worthstraße، Lüdenscheid
 5122133	763269	Marokkanische Moschee für Moslems im Märkischen Kreis		Sedanstraße، Lüdenscheid
 5122283	762298	Alevitisches Gemeinde- und Kulturzentrum Lüdenscheid MK e.V		Am Grünewald، Lüdenscheid
@@ -32,19 +40,26 @@
 5122963	706681	Mimar Sinan Moschee	مسجد معمار سنان	Spitzwegstraße، Wuppertal
 5123556	706835	Moschee Al-Baraka	مسجد البركة	Bahnstraße، Wuppertal
 5124852	712315	Wuppertaler Integrations-und Bildungsverein e.V.	اتحاد فوبرتال للتكامل والتعليم	Friedrich-Ebert-Straße، Wuppertal
+5125600	776319	DITIB Werdohl Eyüp Sultan Moschee		Freiheitstraße 30، Werdohl
 5126203	714618	Moschee asch-Schami	مسجد الشامي	Friedrichstraße، Wuppertal
 5126346	714798	Merkez Camii Moschee		Gathe، Wuppertal
 5126364	718307	Islamische Gemeinde Wuppertal e.V.	المركز الإسلامي فوبرتال	Wittensteinstraße، Wuppertal
+5126506	714747	Islamisches Kulturzentrum Gazija Wuppertal		Uellendahler Str. 6A، Wuppertal
 5126645	715241	Masjid al-Rahma	مسجد الرحمة	Opphofer Straße، Wuppertal
+5126921	719935	Ditib Fatih Barmen Camii		Am Clef 28، Wuppertal
 5127200	722244	Kurdischer Kulturverein e.V.	جمعية الثقافية الكردية	Werléstraße، Wuppertal
-5127620	702690			Lindenstraße، Wülfrath
+5127597	703527	Fatih Camii Wülfrath		Wülfrath
+5127620	702690	Fatih Moschee		Lindenstraße، Wülfrath
 5127932	721871	Osmanische Moschee	المسجد العثماني	Wichlinghauser Straße، Wuppertal
 5128299	778949	Amgt Ayasofya Moschee		Bahnhofstraße، Neuenrade
 5128401	717053	Libanesischer Mutter und Kind Verein e.V.	نادي الأم والطفل اللبناني	Konrad-Adenauer-Straße، Wuppertal
 5128461	722970	IGMG - Islamische Gemeinschaft Wuppertal-Oberbarmen e.V.	الجماعة الإسلامية فوبرتال أوبربارمن	Schwarzbach، Wuppertal
 5128517	722362	Moschee Assalam	مسجد السلام	Am Diek، Wuppertal
+5128549	723233	Islamisches Zentrum Ar-Raschad Bildungsverein Wuppertal e.V.		Hilgershöhe 83، Wuppertal
+5128604	780060	Mevlana Moschee		Industriestraße 4، Neuenrade
 5129271	728823	Mescidi Aksa		
 5129742	767185	Moschee		Lüdenscheider Straße، Altena
+5132401	734926	Selimiye-Moschee		Hagener Str. 71، Gevelsberg
 5133352	705335	Masjed Assalam		
 5133488	764106	Eyüp Sultan Camii		
 5133508	705411	Ashab'i Suffa Camii		
@@ -59,10 +74,13 @@
 5135806	746161	Nafthat-al-Iman-Moschee	مسجد نفحات الإيمان	Bergischer Ring، Hagen
 5135975	746306	Milli-Görüsch-Ulu-Moschee Hagen	مسجد الرؤية الوطنية هاغن الكبير	Elberfelder Straße، Hagen
 5136052	747686	Moscheeverein Ahl-al-Bayt-Dschami	جمعية مسجد الجامع أهل البيت	Märkischer Ring، Hagen
+5136210	761143	DITIB Letmathe Ulu Camii Genclik Kollari		Gennaer Straße 74، Iserlohn
 5136269	746439	Moschee Hagen	جامع هاغن	Körnerstraße، Hagen
 5136310	746521	Islamische Kurdische Gemeinde	مسجد الشيخ محمد الأمين	Körnerstraße، Hagen
 5136456	746495	DITIB-Zentralmoschee Hagen	مسجد هاغن التركي المركزي	Märkischer Ring، Hagen
 5136844	746265	As-Siddiq-Moschee	مسجد الصديق	Fehrbelliner Straße، Hagen
+5137227	769622	Masjid Omar ibn khatab		Wiemer 2، Iserlohn
+5137596	770899	DITIB Camii Iserlohn		Bergwerkstraße 1، Iserlohn
 5138037	776766	Türkisch-Islamischer Verein e.V. - Hemer Merkez Camii		
 5138154	739076	Türkisch Islamische Gemeinde zu Wetter e.V.		
 5138174	745221	Mevlana Moschee	مسجد مولانا	Eckeseyer Straße، Hagen
@@ -71,7 +89,7 @@
 5139929	717669	Fatih Moschee		
 5140730	769253	Salam Moschee		Barendorfer Bruch، Iserlohn
 5142554	728674	Fatih Camii		Ruhrtal، Witten
-5142590	780188			An der Fingerhutsmühle، Menden (Sauerland)
+5142590	780188	Islamisches Zentrum Imam Mahdi IZIM e.V		An der Fingerhutsmühle، Menden (Sauerland)
 5143750	732626	Islamisches Kulturzentrum Witten	المركز الثقافي الإسلامي في فيتن	
 5143787	756238	Süleymaniye Moschee		Beckenkamp، Schwerte
 5143807	732817	Bosniakisches Kulturzentrum Witten		Breite Straße، Witten
@@ -80,13 +98,14 @@
 5144390	708958	Ibn Aafan Moschee		Bochumer Landstraße، Essen
 5144465	736775	Ayasofya Cami		Annenstraße، Witten
 5144483	796479	Yeni Camii		
-5146364	701393			Altenessener Straße، Essen
+5146364	701393	Moschee Al Taqua		Altenessener Straße، Essen
 5146371	723352	Islamischer Kulturverein Bochum e.V.		Querenburger Straße، Bochum
 5146937	708115	Yavuz-Sultan-Selil-cami-i		
 5146953	701247	"El-Moahidin, Marokkanischer Verein e.V"		Overbergstraße، Essen
 5147028	700176	Alfaruq Moschee		Bersonstraße، Essen
 5147105	721102	Islamische Gemeinde Bochum		
 5147223	743224	Mescid-i Kuba		Kieferstraße، Dortmund
+5147809	721033	Ehli Beyt Moschee Bochum		Maximilian-Kolbe-Straße 40، Bochum
 5147811	730110	DİTİB-Moschee Bochum-Langendreer		Ümminger Straße، Bochum
 5147815	720203	Alevitische Gemeinde		Helenenstraße، Bochum
 5147860	721475	Fatih-Camii		Humboldtstraße، Bochum
@@ -100,14 +119,17 @@
 5149277	754452	Marokkanisch-Islamische Begegnungsstätte		Schüruferstraße، Dortmund
 5149374	704855	IGZ		Meybuschhof، Essen
 5149639	701871	Kulturzentrum Dzemat e.V.		Rahmstraße، Essen
+5150175	762235	Al Quds Moschee- Treff für Marokkaner und Freunde e.V.		Goethestr. 12، Holzwickede
+5150289	710039	Licht des Islam Moschee		Wiehagen 31، Gelsenkirchen
 5150528	704866	Fatih Moschee		
 5150552	700718	Abu Bakr - Islamischer Bund e.V.		Altenessener Straße، Essen
 5150709	700655	Jamia Masjid e.V.		Thiesstraße، Essen
+5150817	710287	Ehlibeyt Camii		Ringstraße 33A، Gelsenkirchen
 5150912	701974	Yeni Cami		Heßlerstraße، Essen
 5151010	738050	Veysel Karani Camii		
 5151257	711396	Tugra Kultur Zentrum		
 5151302	743870	Sultan Ahmet Camii - Islamischer Verein Dortmund e.V.		Ofenstraße، Dortmund
-5151308	709353			Mulvanystraße، Gelsenkirchen
+5151308	709353	Ditib Gelsenkirchen Zentralmoschee		Mulvanystraße، Gelsenkirchen
 5152001	709683	Al-Noor Moschee		Münchener Straße، Gelsenkirchen
 5152082	747958	Tadschikische Gesellschaft NUR e. V.		Oesterholzstraße، Dortmund
 5152138	746628	Dortmund Merkez Büyük Cami		Kielstraße، Dortmund
@@ -130,19 +152,21 @@
 5153486	710045	Arrahman Moschee		
 5153516	740983	Süleyman Camii		Parsevalstraße، Dortmund
 5153555	702299	VIKZ Moscheegemeinde Horst		Industriestraße، Gelsenkirchen
+5153642	711016	Mimar Sinan Mosque		Bismarckstraße 313، Gelsenkirchen
 5153818	715603			
 5153843	726306	Kultur und Bildungsbrücke e. V.		Ringstraße، Herne
 5153846	722745	Herne Merkez Camii		Mont-Cenis-Straße، Herne
-5153850	731878			Wittener Straße، Castrop-Rauxel
+5153850	731878	Castrop-Rauxel Central Mosque		Wittener Straße، Castrop-Rauxel
 5154030	769887	Moschee Unna		Höingstraße، Unna
 5154059	751870	DITIB Ayasofya Moschee Scharnhorst		Wambeler Holz، Dortmund
 5154341	747844	Ulu Cami		Gründlingsweg، Dortmund
-5154517	733305			Bodelschwingher Straße، Castrop-Rauxel
+5154517	733305	DITIB-Moschee Castrop-Rauxel		Bodelschwingher Straße، Castrop-Rauxel
 5154536	748424	Bosnische Moschee - Islamisches Kulturzentrum e.V.		Derner Straße، Dortmund
 5154889	728037	Holthausener Bildung und Kulturverein e.V.		Castroper Straße، Herne
 5154900	790889	Zentralmoschee Werl		Steinerbrücke، Werl
 5154943	746942	Eving Selimiye Camii		
 5155012	745847	Verein zur Förderung der Intergration und Bildung in Dortmund Eving e.V.		Bergstraße، Dortmund
+5155156	709067	Ulu Camii Erle		Gelsenkirchen
 5155722	738269	Yunus-Emre-Camii-Moschee		
 5156285	737732	Mevlana Camii		
 5156549	700463	Moschee Wielandstraße		Wielandstraße، Gladbeck
@@ -153,16 +177,21 @@
 5156922	752070	Ibadullah Camii - Türkisch Islamischer Kulturverein		Altenderner Straße، Dortmund
 5157140	729661			Victorstraße، Castrop-Rauxel
 5157523	721172	Islamische Kulturunion		Bochumer Straße، Recklinghausen
+5157628	730398	IGBD Bosnische Moschee		Wartburgstraße 29، Castrop-Rauxel
+5157632	720014	Al Rahman Mosque		Hochstraße 62، Recklinghausen
 5157848	721370	Fatih Camii		Bochumer Straße، Recklinghausen
 5157862	721482	Merkez Camii		König-Ludwig-Straße، Recklinghausen
+5158048	711070	Yunus-Emre-Moschee		Arminiusstraße 16، Gelsenkirchen
 5158160	714673	Haci Bayram Cami		Herten
 5158706	751116	VIKZ Gahmen Camii		
+5159269	734308	Ayasofya Camii Castrop-Rauxel		Vinckestraße 114، Castrop-Rauxel
 5159644	774822	DITIB Moschee Bönen		
 5159738	765494	Kamen Eyüp Sultan Camii		Grimmstraße، Kamen
 5159816	765854	Kamen Islam Birliği Küba Mescidi		
 5159842	777491	IGMG Ayasofya Camii Bönen		Bahnhofstraße، Bönen
 5159848	743033			
 5159936	777699	Mevlana Moschee Bönen		Bahnhofstraße، Bönen
+5160016	713559	مسجد النور		Feldstraße 41، Herten
 5160029	705359	Al-Aksa-Moschee		Am Freistuhl، Gelsenkirchen
 5160064	743734	Ulu Cami - Ulu Moschee		
 5160074	743737	Ulu Camii - Ulu Moschee		
@@ -173,20 +202,23 @@
 5160675	708951	Westerholt Camii (VIKZ)		Arenbergstraße، Herten
 5160753	711964			Glückauf-Ring، Herten
 5160872	751387	Selimiye Moschee		Roonstraße، Lünen
-5161820	763149			
+5161041	712143	Sultan Ahmet Camii Herten		Feldstraße 206، Herten
+5161820	763149	DITIB Bergkamen Neue Zentral Moschee		
 5161861	741769	Mimar Sinan Camii DiYanet Türkisch-Islamischer Kultur Verein e.V. Waltrop		
+5161866	752769	Islamischer Kulturverein Lünen e.V. (AL-Huda Moschee)مسجد الهدى		Fichtestraße 7-9، Lünen
 5161922	722346			Dortmunder Straße، Recklinghausen
 5161981	762853	Moschee		
 5162147	759410	Oberaden Moschee		Rotherbachstraße، Bergkamen
 5162152	752909			
 5162294	764061	Bildungszentrum Bergkamen		Präsidentenstraße، Bergkamen
-5162358	751294			Alstedder Straße، Lünen
+5162358	751294	IGMG Fatih Moschee Lünen		Alstedder Straße، Lünen
 5162613	742630	Valide-Sultan-Moschee		Am Schwarzbach، Waltrop
 5164376	775851	Eyyup Sultan Moschee		Große Werlstraße، Hamm
 5164492	727659	Fatih Sultan Mehmed Moschee		
 5164654	775776	Arrahman Moschee		
 5164686	776163	Fatih Camii		Hamm
 5164798	726911	D.i.t.i.b Abdulhamit Han Camii		Klein-Erkenschwicker-Straße، Oer-Erkenschwick
+5164862	724946	Abdulhamithan Camii Oer-Erkenschwick		klein erkenschwicker str.، Oer-Erkenschwick
 5164898	733794	Orhan Gazi Camii		Südring، Datteln
 5166221	775048	DITIB - Ulu Camii		Zechenweg، Hamm
 5166271	775014	Ulu Camii		
@@ -212,6 +244,7 @@
 5189381	763019	Al-Mo'min Moschee		Hansestraße، Münster
 5191975	796596	Hicretmoschee Freckenhorst		Hoetmarer Straße، Warendorf
 5192617	762856	Assalam Moschee		Hammer Straße، Münster
+5193971	716747	Mevlana Camii		Fabrikgasse 13، Coesfeld
 5194859	764787	At-Tawba-Moschee		Lütkenbecker Weg
 5195252	763761	Sultan Ahmet Camii		
 5195769	763719	Ditib Merkez Camii		Bremer Platz، Münster

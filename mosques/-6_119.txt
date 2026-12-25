@@ -3,13 +3,17 @@
 -569333	11978593	Masjid Buntulu		
 -569093	11979518			
 -568809	11967804	Mesjid		
+-568780	11973207	Masjid Nurul Hikmah Kassi-Kassi		Jeneponto
 -568749	11974293			
+-568739	11979749	Masjid Jami An-Nur		Jeneponto
 -568420	11967452	mesjid		
 -568355	11975157			
 -568237	11973480	Mesjid		
 -568158	11979537	musollah Fatahillah		
 -568114	11967684	Mesjid		
+-567985	11973905	Masjid Al Awal Din Hj Kuri Labbuaya		Jeneponto
 -567952	11964756	Mesjid Bungung-Bungung		
+-567943	11973087	Masjid Nurul Iman		Unnamed Road، Jeneponto
 -567882	11974396			
 -567737	11974757	Masjid Besar Nurul Iman		
 -567691	11975148	Masjid Nur Asy Syurthi		
@@ -21,19 +25,23 @@
 -567297	11982097			
 -567278	11976098	Masjid Raodah Al Nabacu		
 -567188	11979170			
+-567176	11973553	Masjid Ridhah Allah		Gandi، Jeneponto
+-567137	11976841	Masjid H Dandi		Jeneponto
 -567135	11982669			
 -567096	11976681			
 -567069	11967951	Mesjid		
+-567060	11980759	Masjid As-Samsu Dusun Bontoloe		Jeneponto
 -567045	11976495			
 -566968	11973231	Mesjid		
 -566873	11977089			
 -566847	11976922			
 -566690	11982989			
--566680	11978226			
+-566680	11978226	Masjid H. Syamsuddin DL		
 -566669	11978341			
 -566539	11978666	Mushollah Nur Rahman		
 -566522	11964031	Mesjid Kampoa		
 -566519	11982680	Masjid Nurul Muhammad		
+-566517	11975760	Masjid Nurul Ikhlas		Unnamed Road، Jeneponto
 -566283	11973327			
 -566184	11969338			
 -566167	11972747	Al-Hikmah		
@@ -49,18 +57,24 @@
 -565171	11968055			
 -565053	11978352	masjid bonto manai 1		
 -565001	11969019			
+-565000	11983299	Masjid Baitul Jannah Kola-Kolasa		Boronglamu, Alla-Alla Dusun Kola-Kolasa، Jeneponto
 -564939	11980612			
--564901	11958175			
+-564901	11958175	Masjid Nurul Hidayah		
 -564766	11959783			
 -564714	11974266	Mesjid		
 -564713	11957877	Masjid Nurul Iman		
+-564652	11971523	Masjid Balangloe		Jeneponto
 -564510	11978694	Masjid Taqwa Panrang		
+-564400	11957491	Masjid Babus Salam Mallasoro II		II، Jeneponto
 -564354	11957897	Masjid Raya Nurul Taqwa		
 -564264	11978696	masjid junggea		
+-564160	11968230	Masjid Nurul Yaqin		Jeneponto
+-564049	11968862	Masjid Nurul Muhammad		Jeneponto
 -563991	11957801	Masjid Nurul Shadiq		
 -563967	11976287	Rahmatullah		
 -563941	11978762	Masjid An Nuriah		
 -563788	11983750	Masjid Nurul Hidayah		
+-563671	11981493	Masjid Nurul Falah		Pa'ra Desa Balang Baru، Jeneponto
 -563626	11976750	Ar-Rahman		
 -563610	11976388	Jami' Babul Jannah		
 -563506	11979057	mushollah		
@@ -74,15 +88,20 @@
 -562908	11968098			
 -562802	11966239			
 -562772	11967856	Masjid Besar Nurul Jihad		
--562691	11982754			
+-562691	11982754	Masjid Hidayatullah Togo Togo		
 -562688	11968144			
 -562596	11969792	Mesjid		
+-562509	11984725	Masjid Nurul Yaqin		Bungeng، Arungkeke
+-562464	11974509	Masjid Tanetea SMP		Tanetea, Tamalatea، Jeneponto
 -562430	11980347	Mesjid Balangloe		
+-562429	11966203	Masjid Nurul Amin		boyong، Jeneponto
+-562407	11965987	Masjid Hj. ST Saenab		Jeneponto
 -562389	11982778			
 -562366	11974166			
 -562343	11976809			
 -562335	11981772	Mesjid Nurul Al-Ikhsan		
 -562253	11969399	masjid layu		
+-562236	11957169	Masjid Nurul Qalam		Jeneponto
 -562231	11962996	Masjid Kassi		
 -562218	11963295	Mushalla		
 -562154	11982702			
@@ -100,13 +119,16 @@
 -561268	11979766	Mesjid Bontosua		
 -561265	11959165	Masjid H. Jamaluddin Gonca		
 -561225	11959742			
--561179	11974139			
+-561179	11974139	Masjid Nurul Iman		
+-561122	11978618	Masjid Nurul Yaqin		Jeneponto
+-560884	11984814	Masjid Baitul Jannah		Jl. Poros Jeneponto Bantaeng، Jeneponto
 -560853	11984443			
+-560829	11977972	Masjid As-Salam Bulloe		Jeneponto
 -560822	11985186	Masjid Nurul Taqwa		
 -560797	11987461			
 -560776	11986577			
 -560748	11986844			
--560715	11958746			
+-560715	11958746	Masjid Jabal Tsur		
 -560693	11947210	Mesjid Nurul Jihad		
 -560633	11969070			
 -560627	11975611			
@@ -128,10 +150,12 @@
 -559750	11968663			
 -559727	11986911	Masjid Jami Nurul Hidayah		
 -559698	11982513	Masjid Balombong		
+-559579	11987483	Ikatan Remaja Masjid Nurul Muttaqin Tarowang		Dusun Gaddea Desa Tarowang Kecamatan Tarowang، Jeneponto
 -559557	11957300	Masjid Babul Hidayah		
 -559556	11958766			
 -559518	11988379	Masjid Ar Rahman		
 -559393	11988863	Masjid Nurul Hidayat		
+-559320	11977931	Masjid Jabal Nur		Jl. Mattoanging، Jeneponto
 -559318	11955838			
 -559315	11989074	Masjid Jami At Taqwa		
 -559301	11972597	mushollah		
@@ -151,9 +175,11 @@
 -558785	11943811			
 -558750	11989817	Masjid Nurul Iman		
 -558708	11977940			
+-558681	11979433	Masjid Nurul Falah		Jeneponto
 -558544	11981458			
 -558408	11956959			
 -558398	11968629			
+-558385	11978923	Masjid Nurul Iman Paitana		Jeneponto
 -558346	11978830	Masjid Besar Nurul Iman		
 -558322	11957274			
 -558317	11965246	Masjid Nurul Amin Tappalalo		
@@ -166,8 +192,10 @@
 -558130	11990419	Masjid Nurut Taqwa		
 -558124	11954111			
 -557999	11965290	Masjid Nurul Rahman Bulo - bulo		
+-557987	11956726	Masjid Raya Bangkala		Jalan Poros Makassar Jeneponto، Jeneponto
 -557901	11956540	Masjid Nurul Ilmi		
--557846	11972967			
+-557846	11972967	Masjid Nurul Iman Buttale'leng		
+-557823	11980100	Masjid Nurul Hidayah Bungung Kanunang		Bungung kaunang، Jeneponto
 -557790	11968977			
 -557695	11942628			
 -557651	11957933			
@@ -175,6 +203,7 @@
 -557543	11981266			
 -557524	11965306	Masjid Ballarompo I		
 -557483	11990663			
+-557371	11960650	Masjid Nurul Huda		Jeneponto
 -557363	11965268	Masjid Ballarompo II		
 -557353	11966610	Masjid Bungungbangkala		
 -557333	11945004	Mesjid Nurul Hikma		
@@ -225,6 +254,7 @@
 -555764	11999489	Masjid Babussaadah		
 -555760	11998265			
 -555755	11980850			
+-555633	11998101	Masjid Nurul Karim Kampung Gusung		Bantaeng
 -555622	11968363			
 -555571	11997242	Masjid Nurul Aziz		Banteng
 -555539	11997142			
@@ -233,9 +263,10 @@
 -555465	11976138			
 -555462	11976574			
 -555444	11999052	MESJID NURUT SDIMAR		
--555439	11996647			
--555400	11968216			
+-555439	11996647	Masjid Nurul Falah		
+-555400	11968216	Masjid Nurul Jihad		
 -555384	11979999			
+-555370	11996432	Masjid Ar-Rahman Arakeke		Jalan Arakeke Permai, Perumahan Arakeke Permai, Kelurahan Lembang, Kecamatan Ban
 -555368	11990963			
 -555318	11968810	Mesjid		
 -555254	11976776			
@@ -246,40 +277,54 @@
 -555134	11960045	Mesjid Karessapa		
 -555073	11981234			
 -555062	11998963	Mesjid Cedo'		
+-555058	11995357	Masjid Ar Rafiq		Jl. Bolu No.1، Bantaeng
+-554997	11953448	Masjid Nurul Muhammad Topa		Unnamed Road، Jeneponto
 -554995	11944074			
 -554991	11973559			
 -554988	11971332			
 -554971	11978184			
 -554958	11991091	Masjid Besar Jami'		
+-554940	11995631	Masjid Kurnia Ilahi		Jl. S. Calendu No.5، Bantaeng
 -554937	11995217	Masjid Roudhotul Jannah		
 -554921	11970526			
 -554902	11994996	MESJID NURUL JIHAD		
 -554871	11977630			
+-554835	11995184	Masjid Jabal Rahmat		Jalan Pemuda، Bantaeng
+-554824	11994535	Masjid An-Nur Islamic Sport Center		Jl. Seruni، Bantaeng
 -554797	11991454	Masjid Lailatul Qadri		
+-554699	11990952	Masjid Miftahul Jannah Panaikang Kel.Bonto Manai Kecamatan Bissappu Kab. Bantaen		Bantaeng
 -554684	11995630	Mesjid Rahmatullah		Jl. Sungai Calendu، Bantaeng
 -554672	11974744			
 -554628	11959506			
 -554628	11991725	Masjid Besar Khaeriyah		
 -554606	11963018	MESJID AL-MUTAQWIN		
 -554578	11994601	Mesjid Raya Bantaeng		
+-554569	11994978	Masjid Jannatul Musafirin		Jln Kakaktua، Bantaeng
 -554556	11981377			
 -554543	11992108			
+-554534	11985552	Masjid Nurul Jihad		Dusun Bontonompo, Desa Gantarang، Jeneponto
 -554524	11994210	Masjid Tappanjeng		
 -554490	11999962	Mesjid Nurul Fajri		
+-554474	11994751	Musholla Ar-Rochani Rujab Kapolres Bantaeng		Jl. Kartini No.1، Bantaeng
+-554443	11994879	Masjid Nurul Yaqin		Jl. Bangau No.21، Bantaeng
 -554443	11995197	Masjid Nurul Tarbiyah		
 -554443	11995406	Masjid Ruhul Amin		
 -554433	11992442	Masjid Nurul Amin		
 -554410	11994036	MASJID JAMIATUL KHAERIYAH		
+-554386	11996371	Masjid Nurul Khaerat Garegea		Garegea، Bantaeng
 -554376	11993397	Masjid Nurul Hilal		
 -554366	11994171	Mushollah Nurul Fajri Aisyiyah		
 -554354	11992781			
 -554348	11994228	Mushalla		
+-554347	11994689	Masjid Nurul Askari		Jl. Manggis No.184، Bantaeng
+-554346	11995150	Masjid Raya Bantaeng		Jalan Elang، Bantaeng
 -554333	11995388	Masjid Syekh Abdul Gani		
 -554308	11993803	Masjid Miftahul Khaerat		
 -554288	11963730	Mesjid Al-Muraqabah		
 -554284	11963052	mesjid Nurul Hidayah Kapita		
 -554241	11994969			
 -554240	11992991	Masjid Nurul Falah		
+-554225	11986401	Masjid Jami Nurul Yaqin Campagaloe		Campagaloe, Bonto Jaya, Bissappu، Bantaeng
 -554224	11994311	Masjid Nurul Huda		
 -554133	11995612			
 -554130	11973779			
@@ -293,6 +338,7 @@
 -553953	11994278	Masjid Raudhatul Mukarramah		
 -553886	11957164			
 -553855	11972789			
+-553829	11995269	Masjid Baitul Izza		Jl. Merpati Baru، Bantaeng
 -553823	11973616			
 -553811	11964009	Mesjid Al-Muraqabah		
 -553793	11952042			
@@ -305,6 +351,7 @@
 -553526	11945876			
 -553491	11971189			
 -553478	11979164			
+-553422	11996696	Masjid Babul Jannah Cappa 'bori		Jl.poros dapoko, dusun cappa 'bori، Bantaeng
 -553407	11969269			
 -553327	11972223			
 -553316	11963252	MESJID AR-RAHMAN		
@@ -314,6 +361,7 @@
 -553077	11948564			
 -553070	11949368	Masjid Nurul Jihad		
 -553013	11961132	Mesjid Bira-bira		
+-552942	11956286	Masjid Al Ghuroba		Jeneponto
 -552938	11970843			
 -552734	11955513			
 -552699	11978703			
@@ -326,20 +374,25 @@
 -552400	11980043			
 -552393	11950490			
 -552386	11974177			
--552375	11950640			
+-552375	11950640	Masjid Nurul Iman Buludoang		
 -552357	11999360	Mesjid Hj.Nuraeni Abdullah		
+-552338	11971938	Masjid Nurul Islam Desa Pencong		Desa Pencong Kec. Biring Bulu Kab. Gowa، Pencong
 -552283	11976185			
 -552163	11973806			
 -552153	11980100			
 -552008	11986388			
+-551910	11989727	Masjid Nurul Amin		Bantaeng
 -551908	11975123			
 -551900	11975835			
+-551878	11997939	Masjid Raya Nurul Qalam		Jl. Al Muhajirin Pullauweng، Bantaeng
 -551837	11949930	Masjid Nurul Jihad 453		
 -551790	11991928	Musallah Paranglabbua		
 -551591	11986325			
 -551587	11990980	Mesjid Bissappu		
+-551564	11998829	Masjid Nurul Jamaah		Bantaeng
 -551499	11976045			
 -551477	11975654			
+-551394	11995358	Masjid Nurul Muminin		Jalan Giring-Giring, Karatuang, Bantaeng, Karatuang, Kec. Bantaeng، Bantaeng
 -551360	11986022			
 -551302	11977663			
 -551214	11948892	Masjid Ar Restu		
@@ -360,35 +413,44 @@
 -550384	11976312			
 -550381	11973865			
 -550378	11980082			
+-550311	11999842	Musholla Nurul Marhamah		Dongkokang، Bantaeng
 -550294	11976052			
 -550228	11978425			
 -550090	11957808			
+-549900	11946873	Masjid Nurul falah		Mangarabombang
 -549876	11988653			
 -549847	11985403	Mesjid		
 -549808	11992474	Masjid Besar Nurul Amin		
 -549799	11989056			
+-549783	11942574	Masjid Nurul Rahman Topejawa		Takalar
 -549779	11944653			
 -549760	11978560			
 -549652	11957955	MESJID BABUSALAM BT REA		
 -549529	11978653			
+-549462	11988950	Masjid Nurul Fajri		Jalan Bata-batayya, Bonto Tallasa, Uluere, Bonto Tallasa، Bantaeng
 -549255	11978883			
 -549251	11945001			
 -549181	11953539	Masjid Besar Babul Hidayah		
+-549004	11952250	Masjid Nurul Iman		Mattiro Baji، Jeneponto
 -548971	11965403			
 -548932	11942886			
 -548919	11942498			
 -548731	11941526			
 -548706	11978784			
 -548572	11958869	MASJID NURUL HIDAYAH		
+-548551	11996956	Masjid Baitur Rahmat		Jalan Gamaccayya, Onto, Bantaeng, Onto, Kec. Bantaeng، Pa'bumbungan
 -548484	11943164	Masjid Nurul Jihad		
 -548434	11978731			
 -548416	11945020			
+-548382	11996985	Masjid Al-Mubarakah		Jalan Pamotokang, Onto, Kec. Bantaeng، Pa'bumbungan
 -548359	11942174	Masjid Nurul Huda		
--548341	11945111			
+-548341	11945111	Masjid Baitul Karim Lengkese		
 -548251	11942587	Mesjid		
 -548056	11943318	Masjid Syeh Yusuf		
 -548027	11944967			
+-547931	11944267	Masjid Besar Nurul Hidayah		Jalan Poros Takalar - Jeneponto، Takalar
 -547785	11943112			
+-547581	11943626	Masjid Al Mukmin		Jl. Poros Takalar - Jeneponto، Takalar
 -547562	11985314			
 -547553	11955591			
 -547488	11987135			
@@ -397,6 +459,8 @@
 -547335	11978270			
 -547291	11944116			
 -547265	11941180	Masjid Biring Je'ne		
+-547165	11948571	Masjid Baba		Takalar
+-547143	11985461	Masjid Nurul Jihad		Jeneponto
 -547070	11949209			
 -547067	11941268	Masji Nurul Ansar Biri Je'ne		
 -547033	11954603			
@@ -404,6 +468,7 @@
 -546773	11940967	Mesjid Agung Mappakasunggu		
 -546663	11954246			
 -546634	11941665	Mesjid Nurul Iman Cilallang		
+-546619	11969267	Masjid Nurul Taqwa		Baturappe
 -546529	11978105			
 -546330	11953926			
 -546326	11969604			
@@ -411,9 +476,12 @@
 -546081	11975608			
 -545898	11944645			
 -545790	11940523			
+-545754	11944592	Masjid Nurul Jami'ah		Jl. Poros Takalar - Jeneponto، Takalar
 -545704	11940840			
+-545704	11983457	Masjid Nurul Iman		Bontoloe1، Bontobuddung
 -545607	11941359	Masjid Nurul Iman		
 -545570	11975594			
+-545541	11943099	Masjid Syekh Yusuf		Takalar
 -545449	11939223	Mesjid Maccini Baji		
 -545404	11988692			
 -545366	11940214			
@@ -423,6 +491,8 @@
 -545201	11989451			
 -545164	11938887	Mesjid Makkio Baji		
 -544960	11942124			
+-544954	11949070	Masjid Nurul Jihad		Polombangkeng Selatan
+-544902	11984885	Masjid Jabal Taqwa Tanete		Tanete
 -544873	11938545	Mesjid Galumbaya		
 -544730	11942006			
 -544727	11991403	Masjid Besar Nurul Huda		
@@ -433,17 +503,19 @@
 -544346	11938839	Mesjid Taifatul Khaerat		
 -544246	11940795			
 -544200	11942519			
+-544195	11943188	Masjid Nurul Falah Pari'risi Takalar		Jl. Jend. S. Soekawati، Takalar
 -544116	11942942			
 -544112	11941880			
 -544098	11950440			
 -544086	11938293	Mesjid Nurul Amanah		
 -544084	11941271			
--544037	11943135			
+-544037	11943135	Masjid Hayatil Iman		
 -543859	11941834			
 -543821	11941031			
 -543812	11941645	Masjid Babul Jannah		
 -543769	11942142			
 -543748	11941272			
+-543703	11942685	Mushollah Al-Qadirul Mukminin		Soreang Jipang Desa Jipang Kec. Bontonompo Selatan Kab. Gowa، Takalar
 -543661	11944062			
 -543584	11942956			
 -543534	11984021	Masjid Raya		
@@ -459,6 +531,7 @@
 -543080	11941191			
 -542935	11977268			
 -542934	11938894	Masjid H. Bachtiar Dg. Ngajang		
+-542933	11943107	Masjid Nurul Sabil		Takalar
 -542914	11984359			
 -542861	11943575	Mesjid Nurul Jihad		
 -542769	11944020	mesjid		
@@ -475,22 +548,37 @@
 -542130	11944130	Gedung Islamic Centre		
 -542060	11944150	Masjid Agung Takalar		
 -541861	11943504			
+-541854	11944028	Masjid Muhammad Yusuf		PASAR SENTRAL KAB. TAKALAR، Kecamatan Pattallassang
+-541797	11942622	Masjid Ainul Yaqin		Jl. Syech Jalaluddin Kr Tojeng، Takalar
+-541762	11948318	Masjid Baitul Muqaddis		Sanrobone, Mappa Kasunggu، Takalar
+-541753	11942455	Masjid Imam Muslim Tala Sompu		Jalan Abdul Daeng Sirua Lorong 2، Makassar
+-541752	11938130	Masjid Nurul Huda		Parasangan Beru Desa Tonasa، Takalar
+-541741	11948676	Masjid Laelatul Qadar		Tabaringan, Bontolebang، Takalar
+-541725	11944492	Masjid Istana Permai		Takalar
 -541602	11939750	Masjid Nurul Iman		
+-541585	11989361	Masjid Borongnangka		Cikoro
 -541557	11963882			
+-541541	11944493	Masjid Ar-Rahmah		Jalan Poros Takalar Makassar، Takalar
 -541479	11938647			
 -541469	11939168			
+-541264	11978726	Masjid Jambukaccia		Jambukaccia، Gowa
 -541233	11939388			
 -541176	11944511	Mesjid Kalampa		
+-541152	11937848	Masjid Nurul Iman		Masjid Nurul Iman (Salajangki)، Gowa
 -541016	11943443			
 -540985	11936282			
 -540941	11948517	Masjid Nurul Taqwa Bontolebang 1		
 -540890	11944840	Mesjid		
+-540831	11944560	Masjid Umar Bin Makka		KALAMPA، Pattallassang
+-540800	11947596	Masjid Nurul Yakin Campagaya		campagaya، Polombangkeng Selatan
 -540777	11939368			
 -540656	11948818			
+-540642	11943059	Masjid Nurul Badar Salaka		Salaka، Takalar
 -540629	11938765			
--540587	11944804			
+-540587	11944804	Masjid Nurul Jamaah		
 -540530	11938393			
--540393	11944822			
+-540393	11944822	Masjid Babul Jannah Graha Ananda		
+-540366	11950391	Masjid Toddosila Babul Yaqin		Unnamed Road، Polombangkeng Selatan
 -540203	11941629			
 -540094	11948833			
 -540039	11945053	Masjid Nururrahman		
@@ -501,7 +589,8 @@
 -539646	11941687	MESJID		
 -539629	11945208			
 -539618	11981475			
--539594	11936200			
+-539594	11936200	Masjid Nurul Hasanah		
+-539497	11942755	Masjid Nurul Yaqin		Gowa
 -539294	11945281			
 -539253	11936175			
 -539231	11941567	Mesjid		
@@ -511,6 +600,7 @@
 -538844	11982584	Masjid Jabal		
 -538789	11978112			
 -538778	11979687			
+-538672	11945621	Masjid Nurul Qalbi		Jalan Poros Takalar-Makassar، Takalar
 -538588	11983447			
 -538413	11936527	Masjid Nurul Huda Balang		
 -538330	11983125			
@@ -525,23 +615,32 @@
 -537635	11940495	Mesjid Likubo'dong		
 -537602	11940829			
 -537587	11967951	Masjid Babussalam		
+-537516	11938153	Masjid Al-Kabir Borong Tala		Jl. Poros Bontokassi، Takalar
 -537483	11941107			
 -537452	11975388			
 -537315	11940827	Mesjid Biringbalang		
 -537276	11981853	MASJID LIKUNOANG		
+-537271	11938824	Masjid Nurul Rahmat Sawakung Beba		Sawakung Desa Tamasaju، Takalar
+-537196	11938910	Masjid Nurut Taqwa		Dusun Sawakung Lolo Desa Sawakung، Takalar
 -537183	11941177			
 -537146	11968330			
 -537112	11942762	Mesjid Baiturrahman		
+-537091	11937751	Masjid Nurul Hidayah		Biring Mamase, Galesong Selatan, Bontokassi, Galesong Sel، Takalar
+-537030	11940103	Masjid Nurul Insyafi Sawakung		Gowa
 -536879	11973917			
+-536744	11944514	Masjid Nurussalam		Gowa
 -536708	11951503			
 -536516	11938005			
 -536452	11968658	Masjid Mujahidin		
 -536381	11973457	Masjid Syuhada 45		
+-536369	11938600	Masjid Nurul Rahmat		Sawakung, Tamasaju، Desa Kadatong
+-536333	11937514	Masjid Noor Abadi		kadatong desa kadatong، Takalar
 -536316	11945880			
 -536190	11937124			
 -536146	11973131			
 -536084	11949646	Mesjid Pabrik Gula Takalar		
 -536042	11946196	Mesjid Raya Palleko		
+-536036	11937831	Masjid Syuhada 45		Galesong
 -535951	11969519			
 -535797	11945992			
 -535786	11949012	Mesjid Nurul Hasanah Massalongko Tinggi		
@@ -549,7 +648,9 @@
 -535688	11969187	Masjid Babul Firdaus		
 -535658	11972096			
 -535646	11974072			
--535552	11946279			
+-535636	11942234	Masjid Nurul Jihad		Gowa
+-535552	11946279	Masjid At Taubah Takalar Palleko		
+-535328	11939466	Masjid Nurul Muttahidah Bontoreya		Unnamed Road، Takalar
 -535304	11968587			
 -535254	11962601	Masjid Nurul Taqwa		
 -535185	11941949	Masjid Al-Ikhsan Barembeng		
@@ -576,13 +677,17 @@
 -534358	11940491	MASJID NURUL MAPPAKARANNU		
 -534149	11944523			
 -534109	11938758	mushola		
+-534051	11941660	Masjid Al-Hidayah		Gowa
+-534022	11946889	Masjid Uwais Nurul Hidayah		Manuju utara، Takalar
 -533969	11948129			
 -533906	11976477	Masjid Jami AL Abrar		
 -533878	11942465	MASJID BONTOBADDO		
 -533872	11968486	Masjid Nurhidayatul		
 -533850	11949711			
 -533838	11968712			
+-533803	11936816	Masjid Al-Qadar		Tama dampeng 1, Jl. Poros Galesong Utara، Takalar
 -533764	11944320	Masjiid Tamallaeng		
+-533664	11944122	Masjid SPBU Bontonompo		Jalan Mesjid Raya، Gowa
 -533660	11951936			
 -533650	11945989	MASJID NURUL ASKAR BALABURU		
 -533573	11941901	MASJID ANASSAPPU		
@@ -592,13 +697,16 @@
 -533427	11952084			
 -533237	11936938			
 -533136	11942381			
+-533132	11935699	Masjid Baitul Arham		Desa Mandalle، Takalar
+-533072	11936617	Masjid Rahmad Hidayatullah		Takalar
 -533045	11940555	MASJID		
 -533035	11936412	Masjid Btn Niaga		
 -533020	11967150	Masjid Nurul Yaqin		
 -532875	11962158	Masjid Babussalam		
 -532825	11977702			
+-532816	11937742	Masjid Nurul Huda		Takalar
 -532721	11937981	Masjid Parangmata		
--532709	11943730			
+-532709	11943730	Masjid Besar Raudhatusshalihin		
 -532667	11936520	Mesjid Nurul Mubaraq		
 -532635	11936284	MESJID SMK NEGERI GALESONG		
 -532627	11966484	Masjid Kampung Beru		
@@ -610,21 +718,28 @@
 -532481	11965225	Masjid Nurul Iman		
 -532432	11936360	Masjid Bura'ne		
 -532413	11949557			
+-532399	11940695	Masjid Jami Nurul Hidayah Gentungang		Bar.، Gowa
 -532385	11945017	Masjid Alharamain		
 -532378	11936503			
+-532291	11943664	Masjid Al-Fattah		Unnamed Road، Gowa
 -532222	11944138	Masjid Cinaya		
 -532100	11943494			
+-532080	11937981	Masjid Nurul Ibadah Tamalalang		Takalar
 -532028	11936577	Masjid Nurul Yaqien Galesong Kota		
 -532015	11978462			
+-531921	11943684	Masjid Abdullah.Abdurrahman		Pannyangkalang, Bajeng، Gowa
 -531877	11936189	Babussalam Bayowa		
 -531792	11979759			
 -531774	11956422	Masjid Jasim Kalaf		
 -531761	11942930			
+-531746	11938970	Masjid Nurul Wahyu Mario		Jalan Poros، Takalar
 -531645	11939340			
+-531591	11940491	Masjid Muhammdiyah Nurul Haq Romang Lompoa		Unnamed Road، Gowa
 -531445	11943642			
 -531438	11942881			
 -531367	11956986			
 -531343	11984642	"Masjid Bangken Ta""bing"		
+-531229	11941659	Masjid Al-Ikhlas Bonto Makio		Gowa
 -531221	11960961	Masjid Uwal Iman		
 -531218	11960290	Mesjid Al-Iman		
 -531190	11985056			
@@ -632,32 +747,38 @@
 -531154	11954994	Masjid Nurul Marifa		
 -531087	11961476	Mesjid Nurul Taqwa		
 -531078	11958616	Mesjid Maaraf		
--531058	11942657			
+-531058	11942657	Masjid Jami' Idaaratul Auqaf Pammase		
 -530964	11984053	Masjid Nurulsalam		
 -530913	11985089			
+-530755	11941555	Masjid Besar Desa Tanabangka		Gowa
 -530730	11942716			
 -530699	11943680			
 -530596	11947832	Mesjid		
 -530588	11952967			
 -530566	11943500			
 -530550	11980659	Masjid Nurul Yaqin		
+-530536	11948516	Masjid Nurul Yaqin		Pa'bentengan, Bajeng، Gowa
 -530505	11947789	Mesjid Mauwiyah		
 -530465	11986927	Masjid Nurul Jihad		
 -530424	11970683			
 -530383	11981459	Masjid Nurul Taqwa		
 -530331	11943665	Mushollah SMA 1 Bajeng		
+-530324	11940961	Masjid Nurul Falaq - Romangbone		Dusun Romangbone, Desa Borimatangkasa, Kecamatan Bajeng Barat, Kabupaten Gowa, S
 -530306	11978316	Mesjid		
 -530293	11963087			
 -530214	11942913			
 -530188	11988601			
 -530140	11981692			
+-530123	11943616	Masjid Besar Limbung		Kecamatan Bajeng, Kabupaten Gowa، Gowa
 -530032	11938672	Mesjid Nurul Jihad		Passimbungan Desa Bontomanai
 -530015	11958142	Mesjid Nur Tauhid		
+-530004	11969804	Masjid Darussalam Manuju		Jl. Poros Tassese Kompleks Yayasan Pendidikan Gurutaseng، Parangloe
 -529997	11979971			
 -529932	11943655	Mushollah		
 -529833	11943634	Masjid baitul Makmur		
 -529821	11969391	Mesjid Nurul Hudayah		
 -529739	11942384			
+-529731	11941132	Masjid Nurul Iman Bontosunggu		Bontosunggu، Borimatangkasa
 -529688	11969123	Mesjid Nurul Imam		
 -529651	11943560			
 -529631	11942332			
@@ -669,14 +790,18 @@
 -529444	11943202			
 -529444	11984549			
 -529426	11986212			
+-529367	11948760	Masjid Nurul Abrar		Gowa
 -529347	11943933			
+-529344	11937217	Masjid Nurul Yaqin		Jalan Pendidikan No.1، Takalar
 -529335	11943671	Mesjid Besar Limbung		
 -529321	11944040	Masjid Aisyah		
+-529295	11937920	Masjid Nurul Huda		Bar.، Mandalle
 -529292	11945254	Mesjid Baitul Ma nur		
 -529260	11943799	Musala SMK 1 Limbang		
 -529240	11944788	Mesjid Nurul		
 -529220	11985472	Masjid Nurul Jihad		
--529195	11943457			
+-529195	11943457	Masjid Al-Maryam		
+-529168	11939367	Masjid Al-Ikhwan		Bar.، Gowa
 -529162	11942524	Masjid Anas Bin Malik		
 -529142	11980652	Masjid Nurul Taufiq		
 -529139	11968241	Mesjid Nurul Jamal		
@@ -703,11 +828,14 @@
 -528860	11984086	Masjid Mujahidin		
 -528754	11948124	Mesjid dusun		
 -528693	11984727	Masjid Nurul Jihad		
+-528649	11939211	Masjid Taqwa Ballatabbua		Kalemandalle
+-528632	11949751	Masjid Nurul Iman Santumpang		Santumpang Dusun Watu-Watu Desa Julu Pa'Mai، Julupa'mai
 -528626	11981161	Masjid Nurul Taqwa		
 -528560	11950083	Mesjid		
 -528534	11948528	Mesjid		
 -528517	11983956	Masjid Nurussalam		
--528496	11938608			
+-528496	11938608	Masjid Nurur Rahma		
+-528490	11937876	Masjid Nurul Muslimin		Takalar
 -528490	11984713	Masjid Jabal Nur		
 -528485	11957104	Masjid Amru Ulama		
 -528478	11981690	Masjid Nurul Taqwa		
@@ -721,6 +849,7 @@
 -528369	11983279			
 -528340	11950550			
 -528331	11955751			
+-528316	11943504	Masjid Nurul Yasin Jatia		Gowa
 -528302	11945027	Mesjid Daeng Tamacinna		
 -528232	11957758	Masjid Al-Anhar		
 -528199	11972351			
@@ -733,8 +862,10 @@
 -528005	11977323			
 -527979	11974773			
 -527974	11955239	Masjid Nurul Quba		
+-527869	11944716	Masjid I Daeng Ri Tamacinna		Gowa
 -527846	11977648			
 -527842	11971859			
+-527795	11943034	Masjid Babulhaq		bontotangnga, Bajeng, Kab. Gowa, Sulawesi Sel.، Gowa
 -527779	11979256			
 -527765	11944430	Mesjid nurul imron		
 -527708	11979410	Mushollah An Nur		
@@ -749,6 +880,7 @@
 -527454	11980370	Masjid Jami Sulaiman		
 -527449	11942282	masjid nurul Haq		
 -527449	11968113	Masjid Nurul Islamiyah		
+-527445	11937810	Masjid Syekh Muhammad Sulaiman Tuan Beba		Unnamed Road، Takalar
 -527421	11949652	Mesjid Nurul Yaqin		
 -527421	11968376	Masjid Nur Hasriani		
 -527412	11966445			
@@ -756,10 +888,13 @@
 -527395	11985899			
 -527388	11975591	Masjid Nurul Imam		
 -527385	11984223	Masjid Nurul Jannah		
+-527377	11938972	Masjid Nurul Fajri		Pabbineang desa biringala، Biringala
+-527335	11943098	Masjid Babul Jannah		Jl. Poros Limbung، Gowa
 -527323	11969179	Masjid Nurul Jabal Rahmah		
 -527317	11941409	Mesjid Nurul Yagin		
 -527255	11939388	Mesjid Babul Jamal		
 -527232	11954539	Masjid Aksyah		
+-527219	11943061	Pembangunan masjid taraikul jannah		Dusun kampung Beru desa pannyangkalang kecamatan bajeng kabupaten gowa، Gowa
 -527217	11941860	masjid babutte'ne		
 -527197	11985657			
 -527188	11946573			
@@ -801,10 +936,12 @@
 -526190	11946603			
 -526187	11944140	Mesjid Nurul Iman		
 -526174	11941426	mesjid		
--526154	11948158			
+-526154	11948158	Masjid Nurul Yusuf		
+-526144	11938380	Masjid Besar Nurul Amin Syuhada		Jl. Poros Galesong Utara، Takalar
 -526113	11946607	Mesjid Al-Ikhlas Borjambu		
 -526093	11970055	Masjid Nurul Hidayah		
 -526088	11982582	Masjid Al Ikhlas		
+-526034	11947563	Masjid Al Aziz		Desa Toddotoa Gowa، Gowa
 -526006	11947968	Mesjid Nurul Yusuf		
 -525983	11951220	Masjid Nurul Hikmah		
 -525962	11947840	Mesjid Nurul Rahim		
@@ -820,7 +957,9 @@
 -525773	11947514	Mesjid Abd Abbas		
 -525756	11943377	Mesjid Nurul Fatah		
 -525752	11967722			
+-525728	11940668	Masjid Nur Abdullah		Kampung daeng، Gowa
 -525722	11952969	Masjid Nurul Haq		
+-525714	11944073	Masjid al-Hikma Kunjungmange		Gowa
 -525703	11946790			
 -525681	11964917			
 -525637	11958300			
@@ -841,7 +980,7 @@
 -525296	11942055	Mesjid SMPN 1 Barombong		
 -525266	11965622	Masjid Nurul Iman		
 -525214	11985709	Masjid Malino		
--525173	11991988			
+-525173	11991988	Masjid Ruhul Falah		
 -525162	11967122			
 -525149	11984909	Masjid Nuruttarbiyah		
 -525136	11959165	Mushollah Baroanging		
@@ -852,18 +991,24 @@
 -525038	11952712			
 -525033	11999747			
 -524979	11993679	Masjid Subulus Salaya		
+-524972	11998620	Masjid Haqqul Yaqin		Sinjai
 -524953	11983885			
 -524945	11948582	Mesjid Nurul Jihad		
+-524884	11938571	Masjid Al Mughnny		Jl. Poros Galesong Utara، Takalar
 -524869	11991109			
 -524841	11942830	Mesjid Nuruh Muhammad		
 -524837	11945571	Mesjid Al Khair		
--524814	11986020			
+-524828	11950965	Masjid Al Hidayah Timbuseng		Jl. Timbuseng، Gowa
+-524814	11986020	Masjid Syahrul Mubarak		
 -524810	11993234	Masjid Ridha		
+-524721	11938081	Masjid Nurul Jihad Sampulungan		Dusun Sampulungan, Desa Sampulungan، Takalar
 -524674	11987770	Masjid Fathul Hair		
+-524667	11952512	Masjid Al Muzaini		Jl. Malino، Gowa
 -524663	11965378	Masjid Besar Baitul Rahim		
 -524629	11993527	Masjid Jabal Nur		
+-524628	11947367	Masjid H.Arsuni		Unnamed Road، Toddotoa
 -524578	11942545			
--524568	11938709			
+-524568	11938709	Masjid Husaini Abu Bakar		
 -524565	11993793	Masjid Nurul Jihad		
 -524529	11945361	Mesjid Baitulrahman		
 -524489	11986127	Masjid Jami Sulaiman		
@@ -872,10 +1017,12 @@
 -524439	11986407			
 -524408	11950593	Masjid Baitul Hamzah		
 -524396	11990180	Masjid Nurul Taqwa		
+-524383	11939301	Masjid Al Hijrah		Takalar
 -524362	11965340	Masjid Nurul Tauhid		
 -524359	11947718	Mesjid Nurul Amin		
 -524356	11963095			
 -524336	11987021	Masjid Al Ichsan		
+-524327	11945048	Masjid Subulussalam Tompo Gammang		Gowa
 -524325	11942810			
 -524312	11995392	Masjid Nurul Iman		
 -524273	11943181			
@@ -889,13 +1036,14 @@
 -524058	11999390			
 -524057	11939894	Mesjid Nurul Akbar pakkato		
 -524043	11963814			
--524016	11951599			
+-524016	11951599	Masjid Nurul Muminin		
 -524008	11943022			
+-523985	11949319	Masjid H. Bani Alam Amalia Residence		Borongloe
 -523961	11954364	Masjid Nurul Yaqin		
 -523955	11942678			
 -523950	11961741	Masjid Bonto Parang		
 -523947	11961379	Masjid An Ni'mah		
--523946	11942946			
+-523946	11942946	Masjid Al Muwahhidin		
 -523910	11943230	Mesjid Barombong Raya		
 -523896	11942378			
 -523887	11961984	Masjid Jabal Nur		
@@ -904,14 +1052,17 @@
 -523847	11960130	Masjid Ukhwatul Islamiyah		
 -523840	11950381			
 -523819	11993936	Masjid Jabal Rahmah		
+-523814	11943356	Masjid H. Abdurrahman Anis		Belakang SPBU، Gowa
 -523794	11998619			
 -523712	11942982			
 -523694	11953148			
 -523670	11943602	Mesjid Babul Iman Parang ma'lengu		
+-523660	11942406	Masjid Syuhada 45		Masjid Syuhada 45 (Lembangparang), Jalan Poros Barombong Bonto Pajja, Lembangpar
 -523657	11952418	masjid Nurul Iman		
 -523631	11943000			
--523613	11942006			
+-523613	11942006	Masjid Nurul Muawanah		
 -523575	11954912	Masjid Aisyah Abd. Razak		
+-523551	11938529	Masjid Nurul Iman		Jalan Poros، Takalar
 -523490	11987404			
 -523475	11949706			
 -523472	11960338	Masjid Nurul Khawatiah		
@@ -920,11 +1071,13 @@
 -523430	11951855			
 -523410	11982785			
 -523328	11950782			
+-523304	11938462	Masjid Nurul Taqwa		Jalan Poros Galesong, Aeng Batu-Batu، Takalar
 -523293	11955022	Masjid Nurul Tauhid		
+-523291	11949548	Masjid Nurjaya Borong		Gowa
 -523259	11951228	Masjid Miftahussadah		
 -523257	11951183	Masjid Miftausaha'adah		
 -523210	11943833	Mesjid		
--523158	11943361			
+-523158	11943361	Masjid Al Markaz Ukhuwatul Islamiyah		
 -523143	11945662	Mesjid Al Gaffar		
 -523134	11950846	Masjid Nur Fatimah		
 -523127	11950047	Masjid Al Ilmi IKA Alumni Teknik Unhas		
@@ -941,21 +1094,27 @@
 -522903	11944922	Mesjid At tahiria		
 -522890	11950257			
 -522882	11962245	Masjid Al Badar		
+-522831	11940054	Masjid Ummu Abdil Aziz Sumanna		Sumanna RT. 003 RW. 008 Kel. Barombong Kec. Tamalate، Makassar
 -522801	11944931			
+-522792	11948006	Masjid Hj. Hadrah Akib		Jln. Poros Malino Sungguminasa, Lingkungan Bontobaddo No.KM 04، Gowa
 -522741	11941631			
+-522734	11944012	Mushollah SPBU Pallangga		SPBU، Gowa
 -522719	11944562	Mesjid Babul Sada		
 -522698	11994614	Masjid Jabal Nur		
 -522667	11984804	Masjid Nurul Takwa		
+-522664	11943830	Masjid As-Sokra VII		Puri Pallangga mas، Gowa
 -522654	11945125			
+-522639	11944736	Masjid Haji Nurdin		Jl. Dirgantara, Kec. Pallangga, Kab. Gowa، Gowa
 -522621	11949759	Masjid Al-amin		
 -522609	11944559			
+-522586	11948048	Masjid Al-Mujahidin Bontobaddo		Bontobaddo، Gowa
 -522578	11938933	mesjid sg bongga		
 -522575	11944142	Mesjid Nuruk Iksa		
 -522554	11950042	Mesjid As-Sokra 2		
 -522525	11944767			
 -522468	11941066	Mesjid Nuh Asyim		
 -522451	11975942			
--522446	11944443			
+-522446	11944443	Masjid BAITUL AMALIAH		
 -522431	11983412			
 -522423	11984560			
 -522368	11982681			
@@ -965,11 +1124,14 @@
 -522293	11944059			
 -522243	11940761	Mesjid Nurul Huda		
 -522228	11962060	Masjid Karaengta		
--522154	11998774			
--522119	11940882			
+-522154	11998774	Masjid Babul Janna Bongki		
+-522137	11954774	Masjid Al-Ma'arif		Sumbarrang, Borongpa'la'la, Jl. Poros Bollangi، Gowa
+-522119	11940882	Masjid Salman Alfauzan		
 -522112	11941977			
 -522105	11949288	masjid sdit wahdah islamiyah		
+-522095	11959328	Masjid Nurul Iman		Gowa
 -522076	11943575	Mesjid Nurul Yaqin		
+-522071	11948169	Masjid Baitul Rani		Jl. Malino No.59، Gowa
 -522067	11947856	Masjid Nurul Iman Yabani		
 -522065	11943950			
 -522056	11949139	Mesjid Al - Asary		
@@ -977,29 +1139,36 @@
 -522036	11943818			
 -522033	11944253			
 -521993	11946896			
+-521988	11947700	Masjid Baitul Quddus		Jl. Malino No.212، Gowa
+-521973	11946362	Masjid Nur Al-Ikhlas Haria		Gowa
 -521955	11945085			
 -521945	11939019	mesjid nurul muhajirin		
 -521899	11947239			
 -521887	11944257			
--521881	11944003			
--521872	11941760			
+-521881	11944003	Masjid Rapi Nurul Jannah		
+-521872	11941760	Masjid Syuhada		
 -521866	11945609	Mesjid Syuhada		
 -521853	11943805			
 -521840	11944744	Masjid Muhammadiyah		
--521827	11999725			
+-521827	11999725	Masjid Syuhada 45		
 -521802	11947043			
+-521782	11940588	Masjid Nurul Iman Bilaya		Jl. Andi Mappainga، Makassar
 -521775	11946836	Masjid AS-SUHRAH JABAL NUR		
 -521771	11984939			
+-521769	11944302	Masjid Al Muhajirin		BTN Pelita Asri، Gowa
+-521766	11945904	Masjid Al-Ma'arif		Jl. Alternatif 7، Gowa
 -521742	11958547	Masjid Rahmah Mahmud Al Ghamidi		
+-521738	11940791	Masjid Nur Riski		Desa Kanjilo Kab - Gowa، Makassar
 -521708	11944184	Masjid Nurul Muhajirin		
 -521698	11941826			
 -521694	11970374			
 -521692	11998788			
 -521685	11946632	Masjid Al-Jabbar Perumahan Sukma Bumi		
 -521679	11944490			Jalan Poros Komp. Bumi Pallangga Mas 1، Kab. Gowa
+-521663	11947268	Masjid Al Mutsyar Al Jibra		Jl. Al-Jibra، Gowa
 -521659	11942091	Mesjid Abdurrahman		
 -521631	11938785			
--521626	11945960			
+-521626	11945960	Masjid Nurul Putri		
 -521591	11941826			
 -521591	11950609			
 -521587	11947402	Nurul Mukminin		
@@ -1008,14 +1177,20 @@
 -521558	11941379	MASJID		
 -521523	11995657			
 -521513	11948592			
+-521492	11943435	Masjid Lurusjaya		jl. Rahimi Tombol perumahan LJ land 2, desa je'netallasa kec. pallangga Kab. gow
 -521488	11996596			
 -521433	11994416			
 -521423	11945166	Nurul Yaqin		
+-521410	11946191	Masjid Nurul Tauhid Tompobalang		MASJID NURUL TAUHID، Gowa
 -521403	11939245	Masjid Al Muttahida		
+-521389	11944540	Masjid Nur Situru		Gowa
 -521388	11943019	Mesjid Nurul Hidayah		
+-521382	11955902	Masjid Zainuddin Dg Mabello		Gowa
+-521379	11941610	Masjid Darul Muqamah		Gowa
 -521353	11938565			
 -521325	11943157			
--521308	11945868			
+-521312	11940784	Masjid Nurul Amin		Makassar
+-521308	11945868	Masjid Baiatul Jihad		
 -521293	11948512			
 -521276	11946440			
 -521231	11942449	Mesjid Nurul Muhtadin		
@@ -1023,11 +1198,19 @@
 -521210	11955703	Masjid Nurul Ikhlas		
 -521208	11945652	Masjid Baitul Azis Pasar Induk Minasa Maupa	مسجد بيت العزيز	
 -521180	11945731	Majid Al-Hidayah Aspol Batangkaluku	مسجد الهداية	
+-521165	11945448	Masjid Al Hidayah Gowa		jl mesjid raya perumahan villa discovery، Gowa
+-521149	11941557	Masjid Nurul Fikri		Unnamed Rd، Gowa
 -521145	11939717	Mesjid Nurul Taqwa Carangor		
 -521132	11944781	Mesjid Nurul Iman		
 -521118	11946870			
+-521114	11946484	Masjid Karaengta Kallong Tala		BTN Graha Ananda، Gowa
 -521112	11948576	Masjid Al Insan		
 -521099	11947296			
+-521093	11946234	Masjid Al-Ikhlas		Jln.Dr.Wahidin Sudirohusodo، Gowa
+-521087	11944950	Masjid Phinisi		Jl. Tanggul T. Bunga، Gowa
+-521077	11947080	Masjid Babul Jannah BTN Gowa Asri		Gowa
+-521071	11941372	Masjid Husain Al-Abrar		Gowa
+-521066	11998801	Masjid Baiturrahman		Tombolopao
 -521027	11965149	Masjid Nurul Iman		
 -521006	11945624	Masjid Nurul Iman		
 -520998	11946790	Masjid Nur Yaasiin		Jalan Yusuf Bauti، Sungguminasa
@@ -1035,29 +1218,31 @@
 -520990	11938709			
 -520989	11946354	Masjid Darul Muttaqin		
 -520966	11944307			
--520966	11947350			
+-520966	11947350	Masjid Jabal Taqwa		
 -520961	11948668			
 -520928	11945266	Masjid Karyawan Baiturrahman		
 -520925	11947774			
 -520901	11950864	Masjid Baiturrahman		
 -520898	11994738			
 -520869	11945068	MASJID BABUL KHAER AL UTSAIMIN SUNGGUMINASA		
--520864	11948042			
--520849	11947589			
+-520864	11943047	Masjid Suraenny Ramlan SMANSA 93		Residence 2، Gowa
+-520864	11948042	Masjid Hayat Kamal		
+-520849	11947589	Masjid Nurul Istiqomah		
 -520832	11941934	Mesjid Nurul Iman		
 -520827	11946710			
 -520825	11944554	Mesjid Al-Nur		
--520800	11945797			
+-520800	11945797	Masjid Baiturrahman Bontokamase Baru		
 -520794	11946013	Masjid Faturrahman		
 -520792	11955736	Masjid Istiqlal		
 -520778	11947196			
+-520770	11941544	Masjid Ar Rasyid		Gowa
 -520761	11945543	Masjid Ridha		
 -520753	11948205	Masjid Nur Khalifah BTN Cita Alam Lestari		
 -520747	11944006			
 -520746	11964510	Masjid Babul Jannah		
 -520744	11943641			
 -520744	11999955	Masjid Al Anshar		
--520721	11949867			
+-520721	11949867	Masjid Kampus II UIN Alauddin - Amir Saud bin Fahd		
 -520709	11939981	Masjid		
 -520702	11946769	Mesjid Nurut Tarbiyah		Jalan Yusuf Bauti، Sungguminasa
 -520684	11946499			
@@ -1065,30 +1250,42 @@
 -520638	11947253	Masjid Citra Garden Gowa		
 -520629	11943446			
 -520628	11947821			
+-520625	11946003	Masjid Darul Muttaqin		Puri Taman Sari، Gowa
 -520621	11946584	Masjid Dinas PU Gowa		
 -520568	11998596			
 -520565	11946848	Mesjid Al-Khaerat		Jalan Yusuf Bauti، Sungguminasa
--520543	11947362			
+-520544	11953143	Masjid Syachrir Fatimah		Jl. Poros Pattallassang، Gowa
+-520543	11947362	Ikatan Remaja Masjid Al Ikhlas		
 -520514	11944866	Masjid Djami Al Istiqamah Gowa		
+-520512	11946113	Masjid Al-Azhar		Btn Gowa Mas Indah No.Blok A، Gowa
+-520509	11954351	Masjid Babussalam Bonto Lebang		Bonto Lebang، Gowa
 -520503	11946968	Masjid Griya Persada		
 -520497	11945305	Masjid An-Nuur Sungguminasa	مسجد النور	
+-520493	11952266	Masjid Baitul Makmur Sailong		Gowa
 -520489	11997859			
--520480	11945458			
+-520480	11943089	Masjid Lurusjaya		jl. Rahimi Tombol perumahan LJ land 2, desa je'netallasa kec. pallangga Kab. gow
+-520480	11945458	Masjid Baiturahim Bonto Bontoa		
+-520462	11953542	Masjid Al-Muhajirin Lamuru		Jl. Japing، Gowa
 -520454	11944244	Mesjid Nurul Askari		
 -520450	11961219			
 -520437	11947517	مسجد نور التقوى		
 -520425	11945897	Masjid Baiturahman		
 -520422	11938858	Masjid At Taubah		
+-520417	11945062	Masjid Nurul Muhammad		JL Masjid Raya No. 77, Kel. Sungguminasa Kec. Somba Opu Kab. Gowa, 92111، Gowa
+-520395	11943987	Masjid Nurul Hijrah		Gowa
+-520379	11940879	Masjid Ilyas		Jl. Mallombasi، Makassar
 -520378	11945777			
 -520351	11944751	Mushallah SMPN 2 Sungguminasa		
 -520340	11941083			
 -520340	11944902	Masjid Nurul Rahim Lambaselo	مسجد نور الرحيم	
 -520325	11998384			
+-520309	11946139	Masjid Nur Sejahterah		BTN Sejahtera Permai، Gowa
 -520305	11945958	Mesjid Al-Muawanah (Komp. Dean Florinda)		
--520296	11944316			
+-520296	11944316	Masjid Fatimah Muhammad Salamah		
 -520286	11948358	N Yaqien		
 -520284	11946798	Masjid Jihad Manggarupi		
 -520282	11944712	Mushallah SMAN 1 Gowa		
+-520258	11950366	Masjid Aisyah Arridha Villa Samata		Jl. Villa Samata Jl. Sejahtera، Gowa
 -520244	11943956			
 -520239	11999468			
 -520230	11945074	MESJID SYEKH YUSUF		
@@ -1097,29 +1294,37 @@
 -520199	11947539	مسجد نور النعمة		
 -520191	11938779	Masjid Babul Firdaus		
 -520186	11939846			
+-520182	11943208	Masjid Al-Ikhlas Belaka		Jl. Belaka، Gowa
 -520160	11948131	مسجد الحفيظ		
 -520136	11995221			
 -520114	11948758			
 -520107	11949189			
 -520105	11947601	مسجد أبو مكه		
 -520076	11998901			
+-520067	11953842	Masjid Ar Rahman		Perumahan Bumi Zarindah, Jl. Japing No.1 Blok N، Gowa
 -520055	11945414	Masjid Dinas Pertanian Gowa		
--520028	11944687			
+-520028	11944687	Masjid Istiqamah Pandang Pandang		
+-520023	11946553	Masjid Utsman Bin Affan		Jl. Manggarupi، Gowa
 -520017	11946950			
+-520006	11945939	Masjid Nurul Yusuf		Jl. Andi Tonro، Gowa
+-519997	11943372	Masjid Nur Hidayat - Taeng		Green Cakra Residence، Gowa
 -519994	11944148	Mesjid Fatima		
+-519989	11953682	Masjid Al Insan		Perumahan Bumi Zarindah Blok A، Gowa
 -519987	11939044	Masjid Perumahan Marigold Residence		
--519964	11946370			
+-519987	11947934	Masjid Mujahidin		Jl. Mustafa Dg. Bunga، Gowa
+-519964	11946370	Masjid Nurul Ishlah		
 -519935	11947420	مسجد هجرة الأمه		
 -519928	11944510			
--519923	11944597			
+-519923	11944597	Masjid Muhammadiyah Rahmatul Ummah		
 -519904	11998273			
 -519890	11945270	Masjid Dinas Kependudukan		
--519890	11947091			
+-519890	11947091	Masjid Nurul Iman Paccinongan		
 -519828	11940956	Mesjid Nurul Iman		
 -519814	11945358	Masjid An Nur		
 -519809	11946695			
 -519803	11949107			
 -519800	11942475	Mesjid Nurul Amanah		
+-519792	11939464	Masjid Hj. Nurhany		Perumahan Tanjung Alya Regency، Makassar
 -519786	11994587			
 -519770	11946213	Masjid Nurul Khaer		
 -519761	11999695			
@@ -1131,18 +1336,21 @@
 -519699	11943859	Mesjid Alaudin Taeng		
 -519682	11944592	Mesjid Al-Ghaniyyun		
 -519676	11938616	Masjid Nurul Insyaf		
+-519675	11949647	Masjid Rayyam Al Harby		Jl. Veteran Bakung Samata، Gowa
 -519651	11997798			
 -519647	11942903	mesjid		
 -519646	11940223			
 -519643	11964187			
--519616	11946046			
+-519640	11944355	Masjid Annur		Gowa
+-519616	11946046	Masjid Nurul Habibah		
 -519609	11942668			
--519590	11946322			
+-519598	11949948	Masjid Baldah Sakinah		Gowa
+-519590	11946322	Masjid Gowa Hira		
 -519540	11943228	Mesjid Nurul Haq		
 -519540	11946968	Mesjid jami nurul muhsinin		
 -519536	11998394			
 -519534	11949649			
--519509	11963751			
+-519509	11963751	Masjid Nurul Nubuwah		
 -519497	11945748	Nur Muhammad		
 -519480	11995047			
 -519474	11944646	Mesjid Al-Hamrah		
@@ -1152,48 +1360,59 @@
 -519446	11945920			
 -519445	11946510			
 -519444	11946767	Mesjid imamul muttaqin		
--519444	11949227			
+-519444	11949227	Masjid Nurun Nur Samata		
 -519413	11947957			
 -519409	11995225	Masjid Babul Firdaus		
 -519389	11949789	Masjid Nurul Khalifah		
 -519370	11945280	Masjid Al-Ziyad Risky		
+-519342	11943471	Masjid Dade Makkuseng		Perumahan Distrik, Jl. Gusung Raya Taeng، Gowa
 -519327	11944357	Masjid Silaturrahum		
 -519327	11944854	Masjid Babuttaibin Katangka		
+-519323	11949503	Masjid Nurul Abrar Borong Raukang		BORONG RAUKANG، Makassar
 -519305	11944348	Mesjid Silaturahmi		
 -519304	11994787			
 -519301	11993953			
+-519297	11948212	Masjid Nurul Muttaqin		Jl. Krg Makkawari, RT.001/RW.001، Gowa
 -519277	11945447	Masjid Baitul Muslihin Katangka		
+-519273	11947011	Masjid Gowa Hira		BTN Gowa Sarana Indah، Gowa
 -519270	11946560			
 -519230	11943336			
 -519179	11994605			
+-519166	11944015	Masjid Shiraatal Mustaqiim		Perumahan river residan side، Gowa
 -519161	11944154			
 -519152	11938921	مسجد الرحمة		
 -519140	11961874	Masjid Jami Taqwa		
 -519135	11946750	Masjid Nurul Qamar Paccinongang	مسجد نور القمر	
 -519108	11944573			
+-519103	11946497	Masjid Nur Islamiyah		Gowa
 -519101	11947033			
+-519079	11942207	Masjid Al Hijrah		Perumahan D'Tata Tri Residence, Jl. Muslim DG. Tutu No.7، Makassar
 -519071	11944875	Masjid Ba'bur Resky		
 -519069	11945128	Masjid Tua Katangka		
 -519065	11944122	Masjid Roudhotul Jannah		
--519060	11949259			
+-519060	11949259	Masjid Babussalam		
 -519055	11940490	Masjid Ussisa Alattaqwa Mangngallekana		
 -519048	11945434	Masjid Nur Sakinah		
 -519045	11998400			
 -519038	11999856			
--518989	11945781			
+-519011	11949486	Masjid Baburroyyan Griya Antang Harapan		Lorong 1، Gowa
+-518989	11945781	Masjid Al-Irshan		
 -518988	11994536			
 -518983	11943922			
 -518978	11939098	Mesjid Baitur Rahman Bayang		
 -518977	11939098	مسجد بيت الرحمن		
 -518968	11994108	Masjid Ballang Bara		
+-518966	11949400	Masjid H. Muhammad Chenhoo		Jalan Tun Abdul Razak, Romangpolong, Somba Opu, Romangpolong، Makassar
 -518965	11962247			
--518963	11944384			
+-518963	11944384	Masjid Al-Ikhlas		
 -518958	11942577	Masjid H.M. Takdir Hasan Saleh		
 -518937	11943069			
 -518918	11947124	Masjid Nurul Ikhsan		
 -518904	11945253	Masjid Al Hajrah	مسجد الهجرة	
 -518904	11947620			
+-518901	11957639	Masjid Nurul Huda		Jl. Poros، Panaikang
 -518891	11945990			
+-518890	11941870	Masjid Al-Ikhlas Villa Hartaco Indah		Jalan Hartaco Indah 2، Makassar
 -518889	11942461	Masjid Baitul Hikmah	مسجد بيت الحكمة	
 -518888	11946580			
 -518874	11994556	Masjid Besar Baiturrahman		
@@ -1201,6 +1420,8 @@
 -518854	11943324			
 -518853	11945854			
 -518852	11944498	Masjid Syekh Yusuf Lakiung		
+-518844	11941537	Masjid Ahlul Badi		Jl. Dg. Ngadde 2، Makassar
+-518843	11945196	Masjid Baitul A'la		Jl. Salekowa Raya No.1، Makassar
 -518833	11945607			
 -518829	11944923			
 -518811	11994252			
@@ -1211,20 +1432,25 @@
 -518772	11943634	Mesjid Jamiatul Khaer		
 -518752	11996343			
 -518750	11947122	Masjid Al Ikhwah Hj. Banca		
--518723	11946155			
+-518723	11946155	Masjid Al-Munajah		
 -518719	11939203	مسجد نور العائشة		
+-518719	11944147	Masjid Addaraen		Jl. Sultan Alauddin، Makassar
+-518717	11945378	Masjid Al-Anshar		Jilc Minasa Upa, blok e3، Makassar
 -518714	11946619	Masjid An-Nur Ismail		
 -518711	11939871			
 -518701	11941373	Masjid Al Munawwaroh	مسجد المنورة	Jalan Abdul Kadir 3، Makassar
+-518683	11944353	Masjid Al Ikhlas		Komp. Griya Fajar Mas, Jl. Teduh Bersinar، Makassar
 -518664	11946830	Mesjid Nurul MUjaddid		
 -518659	11945129			
 -518638	11942104	Al Maratus Sholihah		
 -518637	11942103	Masjid Al Maratus Sholihah		
 -518627	11945825	Masjid Darul Falah		
 -518626	11942823	Ulil Albab		
--518625	11948221			
--518625	11949153			
+-518625	11948221	Masjid Al-Hidayah Royal Spring		
+-518625	11949153	Jami Masjid Nurul Ilham		
+-518621	11942551	Masjid Al Ikhlas		Makassar
 -518607	11941672	Masjid Babul Hidayah	مسجد باب الهداية	
+-518586	11945194	Masjid Al Muhajirin		Minasa Upa - Minasa Sari، Makassar
 -518584	11943582	Masjid Nur Alyakin		
 -518584	11948860	masjid SMA 10 MAKASSAR		
 -518582	11940051	Baiturrahim		Kelurahan Tanjung Merdeka، Makassar
@@ -1232,6 +1458,7 @@
 -518567	11940754	Masjid Almukarramah		Jalan Gontang Raya، Makassar
 -518562	11949566	Tamangapa		
 -518553	11940542	Nurur Rahman Apalang		Jalan Gontang Raya، Makassar
+-518534	11942523	Masjid Babul Muttaqien		Jalan Daeng Tata 17,Maccini Sombala,Tamalate، Makassar
 -518498	11949013			
 -518496	11942307	Masjid Babul Muttaqin		
 -518494	11995536			
@@ -1241,22 +1468,29 @@
 -518482	11945069	Masjid ULUL ILMI Kompleks Jipang Permai		
 -518481	11941297	Masjid UIT Makassar		
 -518474	11947067	Masjid Haji Jamaluddin Muhammad		
+-518473	11941972	Masjid Baitun Nur Ramadhan		Jl. Hartaco Indah Blk. 3 H، Makassar
 -518454	11941294	Masjid Darussalam	مسجد دار السلام	Jalan Abdul Kadir II، Makassar
+-518436	11945554	Masjid Al-Ikhlas		Unnamed Road، Makassar
 -518406	11941716	Mesjid Baitul Khair		
 -518403	11946099			
 -518397	11948485			
 -518381	11949188	Mesjid Rahmatulla		
 -518362	11961621	Masjid Al Fatah		
--518349	11943108			
+-518349	11943108	Masjid Mushab bin Umair FT UNM		
+-518346	11944546	Masjid Roudhatul Jannah		Jalan Bumi 22، Makassar
 -518335	11947228			
 -518332	11938886	Masjid Baiturrahman Tanjung Bayang		
 -518331	11938886	مسجد بيت الرحيم		
 -518327	11941814	Mesjid Baitul Khair		
+-518309	11994897	Masjid Baiturrahim Pao		Tombolopao
+-518306	11943454	Masjid Darul Mukhlisin		Jalan Pinus I 59، Makassar
+-518304	11948573	Masjid Nurul Anshar		Jl. Parinring No.77، Makassar
 -518300	11941214	Masjid Baitul Yaqin Balang Baru	مسجد بيت اليقين	
+-518295	11941901	Masjid Nur Akhlak		Makassar
 -518286	11941545	Masjid Amirul Mu'Minin		Jalan Abdul Kadir
 -518280	11943210	Masjid Al Ikhlas		
 -518267	11943731	Masjid Babul Ikhtiar Mangasa		
--518267	11946058			
+-518267	11946058	Masjid Al-Husna		
 -518261	11944680	Al-Amin		
 -518235	11939675	مسجد نور الهداية		
 -518210	11942693	Masjid Al Ikhlas		
@@ -1264,36 +1498,48 @@
 -518206	11944102	Masjid Subulusallam Al khoory UNISMUH		
 -518200	11961773			
 -518192	11948752			
--518186	11943758			
+-518186	11943758	Masjid Al Kautsar Komp. Residence Alauddin Mas		
 -518183	11946652			
--518174	11945002			
+-518182	11940870	Masjid Tauhid Al Mahdi		Jl. Tanggul Patompo No.dalam، Makassar
+-518174	11945002	Masjid Babuttarbiyah		
+-518163	11943318	Masjid An-Nur Geraldin		Kompleks Gerhana Alauddin، Makassar
 -518161	11945680	Masjid Darussalam Kompleks Perumahan Bosowa Permai		
 -518156	11943170	Masjid Nurul Ismi		
 -518148	11952994	MASJID BANGKALA		
--518141	11946339			
+-518141	11946339	Masjid Al Istiqomah		
 -518140	11945503	Masjid Al-Hidayah		Jalan Hertasning Baru، "Karunrung, Kecamatan Rappocini, Makassar"
 -518130	11994505			
+-518109	11941071	Masjid Nur Hannisa Al Harisa		Jl. Tanggul Patompo No.14، Makassar
 -518107	11945286	Masjid Fathimah Az Zahra	مسجد فاطمة الزهراء	
 -518103	11944482	Masjid Al-Ikhlas		
--518093	11947375			
+-518093	11944785	Masjid Babussalam		Jl. Karaeng Bonto Tangnga II No.37، Makassar
+-518093	11947375	Markaz Masjid Jami' Al-Hidayah Makassar		
 -518088	11940296			
 -518085	11943498	Masjid Nurul Ukhuwah		
 -518070	11942434	Masjid Nurul Huda		
+-518066	11943741	Masjid Babuttaubah		Jl Sultan Alauddin 2، Makassar
 -518064	11940878			
--518043	11946025			
+-518054	11941737	Masjid al Hamiid		Makassar
+-518043	11946025	Masjid Al Furqan		
 -518040	11938801			
 -518039	11942757	Mesjid Ar-Rahmah		
+-518028	11942274	Masjid Bilal Bonto Kappong		Jalan Baso Dg Tappa، Makassar
+-518027	11941006	Masjid Assunnah		Jl. Baji Rupa، Makassar
 -518026	11943298	Masjid Darul Istiqamah		
 -518008	11941088	Masjid Al Manaar Balang Baru	مسجد المنار	
 -517989	11942600	Masjid Nurul Isnaeni		Jalan Dg Tata 1، Makassar
 -517989	11945267			
 -517973	11943664	Masjid Babuttaubah Mangasa		
 -517973	11945087			
+-517970	11945840	Masjid Sitti Rochani		graha mandiri 2 Minasa Upa، Kecamatan Rappocini
 -517962	11940691	Masjid Nurul Ahmad		
+-517962	11943382	masjid Nurul Ittihad mannuruki		Jalan Mannuruki 2، Makassar
 -517959	11942053	Masjid Baiturrahim		
 -517945	11941819	Mesjid Sa'ad Bin Muadz		
 -517938	11940781	Mesjid Anugrah Hidayah		
+-517937	11944621	Masjid Baldatun Thoyyiba		Jl. Bend. Bili-Bili II No.8، Makassar
 -517934	11943129	Masjid Nurul Ittihad		
+-517932	11948779	Masjid Nurul Jannah		Komp. Grahajanna Land III Jl. Tamangapa Raya، Makassar
 -517918	11944409	Masjid Gunung Sari		
 -517915	11943789	Masjid Daarul Intiqlal Alauddin		
 -517903	11942963	Masjid Darul Istiqamah BTN Tabaria		
@@ -1304,42 +1550,50 @@
 -517833	11942504	Masjid Al - Muhsinin		Jalan Bonto Duri 6
 -517832	11943421	Masjid Babussa'adah		
 -517827	11940648	Masjid Nurul Hakim		
+-517809	11941154	Masjid Nurul Iman		Jl. Baji Dakka II No.18، Makassar
 -517792	11945233	Masjid Baburrahmah		
 -517780	11942746	Masjid Al-Arqam		
 -517776	11942905	Masjid Ar-Rahman Ronting		
--517754	11940397			
+-517763	11948318	Masjid Rihlah Mubarak		Jl. Tamangapa Raya Komplek BTN Ranggong Permai، Makassar
+-517754	11940397	Masjid Shiratal Mustaqim		
 -517751	11940850	Mesjid Nurul Iman		
 -517745	11942123	Masjid Nur Ikhlas Andi Tonro		Jl.Bontoduri 10
--517745	11946403			
+-517745	11946403	Markas Da'wah Masjid Nurul Ilmi Hertasning		
+-517733	11940540	Masjid Nur Haqqi		Jl. Manunggal 31 No.90224، Makassar
 -517707	11943090	Masjid Babul Jannah Mannuruki		
 -517703	11941859	Masjid Hj.Ibrahim		
+-517698	11941403	Masjid Baitul Izzah		Jalan Mappaodang 115، Kota Makassar
 -517696	11940641	Masjid Al Ade Agung		
 -517689	11961295			
 -517683	11947598			
--517670	11947239			
+-517670	11947239	Masjid Darul Hadenah Thoyyibah		
 -517658	11949485			
 -517657	11944755	Masjid al Huda		
 -517657	11945514			
 -517644	11944476	Masjid Sultan Hasanuddin (Skarda N 4)		
 -517639	11944309	Masjid Nur Al-Rauf		
--517603	11947863			
+-517631	11943541	Al-Amin Mosque		Komp. Bank Indonesia, Jl. Sultan Alauddin No.1، Makassar
+-517603	11947863	Masjid Al-Kautsar		
 -517596	11942694	Masjid Nurul Huda (LDII)		
--517580	11945077			
+-517580	11945077	Masjid Nuruzzaman		
 -517574	11943316	Masjid UIN Alauddin		
 -517569	11941623	Masjid Babul Firdaus		
 -517566	11996499			
 -517565	11944004	Masjid Nurul Istiqamah		
 -517561	11948551	Masjid Nurul Hidayah		
+-517557	11945979	Masjid Nur Annisa		Jl. Taman Gosyen Raya No.7، Makassar
 -517540	11946215	Masjid Al Ikhlas BTN Minasa Upa		
--517539	11946694			
+-517539	11946694	Masjid Al Jaffar		
 -517531	11944478	Masjid Nurul Mujtahidah		
 -517527	11944945	Mesjid Al Ikhlas		
 -517526	11940556	Masjid Babussalam		
--517524	11943466			
+-517524	11943466	Masjid Nurul Jauhara		
 -517522	11944221	Masjid Nurul Islah Muhammadiyah		
 -517520	11946960			
 -517518	11941586	Masjid Raudhatuljannah RS Bhayangkara		
 -517518	11944535	Masjid Nurul Tarbiyah		
+-517512	11946351	Masjid Al Multazam		Jl. Aroeppala، Makassar
+-517510	11941975	Masjid Al-Urwah		Al-urwah, Jl. Kumala II No.15A، Makassar
 -517508	11948036	Masjid Jami' Nurul Amin		
 -517497	11942238	Masjid Nurul Muhammad		
 -517494	11947755			
@@ -1347,85 +1601,112 @@
 -517488	11948285	Masjid Jami' Nurul Amin		
 -517482	11941775	Masjid Yasin Jongaya	مسحد يس	
 -517448	11948099	Masjid Al-Muhahiri		
+-517445	11939169	Masjid 99 Kubah Makassar		Tanjung، Makassar
 -517444	11948100	masjid Al-Muhajiri		
 -517441	11940484			
 -517434	11941287	Masjid Armed		
 -517431	11940749	Mesjid Rahmat Mangasseng	مسجد الرحمة	
 -517429	11945284			
 -517429	11948474			
+-517428	11947497	Masjid Nurul Iman		Jl. Tamangapa Raya 3 No.85، Makassar
 -517427	11947941			
+-517414	11943228	Masjid Al Abrar		Jalan Sultan Alauddin، Makassar
 -517413	11944734	Masjid Al - Ikhlas Tidung VII		
 -517412	11939338	Masjid Nurul Baraqah		
--517412	11945009			
--517402	11944137			
+-517412	11945009	Masjid Baburrahmah		
+-517402	11944137	Masjid Nurul Hayat		
 -517398	11940948	Masjid Al Fatah		
+-517393	11944437	Masjid Fastabiqul Khaerat		Jl. Mon. Emmy Saelan III C No.20، Makassar
 -517384	11996089			
+-517362	11948724	Masjid Wakaf Haji Masting		Jl. Borong Jambu Raya No.21، Makassar
 -517356	11943116	Masjid Nurul Ilmi MAN 2 Makassar		
 -517347	11960970			
+-517323	11941084	Masjid Misbah Shalihin		Jl. Baji Nyawa No.8، Makassar
 -517320	11944536	Mesjd		
--517315	11948648			
+-517315	11947659	Masjid Nur Kayla		Jl. Tamangapa Raya No.3، Makassar
+-517315	11948648	Masjid Al-Ikhlas		
 -517311	11944491	Masjid Babur Rahman		
+-517281	11941389	Masjid Nurul Quddus		Jl. Baji Gau No.54، Makassar
 -517277	11945313	Masjid Al Jauharatul Khadra		
 -517274	11940138			
 -517273	11941805	Masjid Muallim Jongaya		Jalan Kumala
 -517273	11942814	Masjid Jamin Al Abrar		
--517262	11940309			
+-517262	11940309	Masjid Wakaf Nurul Hasan		
 -517247	11945638			
 -517238	11943128	Musholla Al-Amin		
 -517231	11941187	Masjid Nurul Arafah Mappakasunggu		
+-517229	11946428	Masjid Nur Ummi		Makassar
 -517222	11947452			
--517213	11944006			
--517207	11940020			
--517196	11940557			
--517186	11941036			
+-517221	11942235	Masjid Nikmatullah		Jalan Andi Tonro, Tamalate, Pa'baeng-Baeng، Makassar
+-517214	11952924	Masjid Babul Jannah		Macinna، Gowa
+-517213	11944006	Masjid Inayatullah		
+-517207	11940020	Masjid Raudhatun Na’im		
+-517207	11950739	Masjid Makkah Al Mukarramah		Blok 10, Jalan Perumnas Antang No.Raya، Makassar
+-517196	11940557	Masjid Al Habibu		
+-517186	11941036	Masjid Baitur Rahim		
 -517185	11948541			
 -517182	11944320	Masjid Nurul Hasanah Kota Makassar		
+-517182	11948323	musholla az dzahrah		Jl. Pertanian No.B/165, RT.001/RW.10، Makassar
 -517179	11940890	Masjid Nurul Qur'an Tamparang Keke	مسجد نور القرآن	
 -517170	11943333	Masjid Nurul Iman		
 -517166	11950231			
 -517164	11942435	Masjid A. Tonro		
 -517147	11947540	Imaduddin		
+-517129	11948016	Masjid Nurul Amin		Jalan Kapasa Raya, Tamalanrea, Bira، Makassar
+-517126	11951089	Masjid Al Muhajirin		Jl. Biola XX، Makassar
 -517123	11945242	Masjid Al Jauharatul Hudra		
 -517123	11946132	Mesjid Darul Muttaqin		jl. toddopuli 6
 -517111	11944909	Masjid Nurul Hijrah		
 -517110	11950943	Mesjid Jabal Nur		
+-517106	11950694	Masjid Darunna'im		Jalan Perumnas Antang 3، Makassar
 -517092	11944566	Masjid Ridha Muhammadiyah Kota Makassar		
--517087	11941012			
+-517087	11941012	Masjid Nurul Qadar		
+-517087	11949071	Masjid Darussalam Muhammadiyah		Jl. AMD، Makassar
+-517077	11944658	Masjid Ridha Tamalate I No. 66 Perumnas		Makassar
+-517073	11941367	Masjid Khadijah		Jl. Baji Gau No.33، Makassar
 -517052	11940722	Masjid Nurul Iman Tamarunang	مسجد نور الإيمان	
 -517051	11940616			
 -517046	11948589	Masjid Al Rahhman		
 -517039	11944973			
 -517039	11945480	Mesjid Darussalam		
+-517036	11944146	Masjid Nurul Ikhlas		Jl. Pendidikan III No.6، Makassar
 -517027	11950017	Mesjid Al Muttaqim		
 -517005	11947814	Masjid Fatimah Umar		
+-517002	11941199	Masjid Al Ikhlas		Jalan Baji Gao, Tamalate, Baji Mappakasunggu، Makassar
 -517000	11941018			
 -516997	11943162	Masjid Babussalam Kota Makassar		
+-516995	11950912	Masjid Al-Muhajirin Perumnas Antang Blok 10 Kota Makassar		Jalan Perumnas Antang 10، Makassar
+-516994	11947295	Masjid Muhajirin		Makassar
 -516986	11943733	masjid nurul ilmi unm		
--516980	11945293			
+-516980	11945293	Masjid Nurul Muhajirin		
 -516971	11941766	Masjid Nurul Taibyn Jongaya		
 -516970	11949921	Masjid Darul Jihat		
 -516958	11948826	Mesjid Al Amin		
 -516953	11939602	Masjid Muhammad Cheng Hoo		
 -516937	11945721	Masjid Jannatul Iman Kassi-Kassi	مسجد جنة الإيمان	
 -516927	11945062	MASJID AL FATAH		
--516902	11940507			
+-516902	11940507	Masjid Nurul Syaban		
 -516902	11946431			
 -516894	11944458			
 -516880	11941275	Masjid Syuhada Baju Ampe		
 -516875	11940744	Masjid Al Azhar Tamarunang	مسجد الأزهر	
+-516865	11945393	Masjid An Nur		Jl. Beringin Raya، Makassar
 -516864	11949443			
 -516860	11948189	Mesjid Amirul Mukminin		
 -516858	11941119	Mesjid Darul Ikhlas		Jl. Cendrawasih
 -516858	11941995	Masjid Nurul Badar Pa baeng Baeng		
+-516853	11947906	Masjid Ar Rahman Griya Artha Kencana Antang		Perumahan Griya Artha Kencana، Makassar
 -516852	11942204	Masjid Nurul Yaqien		
--516848	11941530			
+-516848	11941530	Masjid Nurul Kautsar		
 -516835	11948450	Masjid Al Falah	مسجد الفلاح	
 -516820	11950651	Masjid AR RAID		
--516810	11942502			
--516804	11940937			
+-516810	11942502	Masjid Nurul Qalbi		
+-516804	11940937	Masjid Nurul Muthmainnah		
+-516799	11942628	Masjid Al Rahmat Ness Syam		Perumahan Metropolitan Residence، Makassar
 -516778	11944170			
 -516777	11947669	Masjid Nurul Hijrah		
 -516771	11940482	Al Nindya Praja Rindra Sujiwa Syahrul Putra 2		
+-516771	11944319	Masjid Nurul Haq Tidung		mesjid nurul Haq, Jl. Monumen Emmy Saelan، Makassar
 -516756	11944679	Masjid Nurul Ilmi		
 -516741	11945002	Masjid Toddopuli Kota Makassar		
 -516740	11950952	Masjid Ulil Amri		
@@ -1433,104 +1714,144 @@
 -516728	11943532	MASJID NUR IKHSAN		
 -516712	11949120			
 -516707	11943336			
+-516706	11945567	Masjid Al-Mubarak		Jl. Borong Indah III No.40، Makassar
 -516704	11944452	Masjid Nurul Ilham		
+-516692	11940733	Masjid Nurul Islam		Jalan Nuri Baru, Lr. 312، Makassar
 -516688	11949753	Masjid Al-Hidayah		Jl. Romang Tangngayya 6، Makassar
 -516678	11943840	Masjid Baitul Mukminin		
 -516673	11943055	Masjid Al-Mubarak Bandes		
 -516668	11945159	Mesjid Syurtiah		
 -516665	11947006	Masjid Nurul Huda Bitoa	مسجد نور الهدى	
+-516645	11942043	Masjid Nurul Rahman		JL Veteran, RW 14, Biring Kanaya، Makassar
 -516636	11960050			
 -516632	11941318			
--516632	11949279			
+-516632	11949279	Masjid Darun Naim		
+-516631	11941840	Masjid As Sholihin Mappaoddang		Jl. Mappaodang، Makassar
+-516629	11946004	Masjid Al Ikhlas		Jalan Al Ikhlas, Borong، Makassar
+-516625	11942406	Masjid Amamah		Jl. Bontolanra III No.15A، Makassar
 -516620	11945674	Masjid At-Taubah		
 -516619	11945870	Masjid Jamiul Khaer		
 -516616	11944821			
--516609	11946162			
+-516609	11946162	Masjid Nahdhatul Ummah		
 -516607	11942122			
 -516607	11947408	Masjid Luqmanul Hakim Antang		"Jl. Waduk Tunggu Pampang, Antang, Kec. Manggala"، Makassar
--516576	11942519			
+-516576	11942519	Masjid Baitur Razzaq		
+-516566	11942799	Masjid Al Jannatun Naim		Jalan Landak Baru, Lorong 1 RW. 3، Makassar
 -516565	11944904	Masjid Darurrahmah		
 -516561	11941416			
 -516559	11944507	Masjid Babul Iman		
 -516555	11945427	Masjid Al-Ittihad		Toddopuli 7، Makassar
+-516551	11940956	Masjid Al-Ashar		Jalan Baji Minasa II Dalam، Makassar
 -516543	11945101	Mesjid Al-Ikhlas Toddopuli V		
--516535	11947774			
--516531	11945285			
+-516535	11947774	Masjid Nur Taqwa Antang		
+-516531	11945285	Masjid Nurul Jihad Toddopuli		
 -516526	11944046	Masjid Nurul Ilmi		
 -516508	11944727			
 -516499	11940696	مسجد نور السلام		
 -516489	11945960	Masjid Al Muhajirin	مسجد المهاجرين	
--516482	11941924			
+-516482	11941924	Masjid Mujahidin		
 -516468	11942275	Masjid Jannatunnaim Bontolanra		
+-516453	11943745	Masjid Al-Mu'Awanah Dinsos Pemprov Sulsel		Jl. Pengayoman، Makassar
+-516453	11948079	Masjid Lailatul Qadri		Jl. Moha Lasuloro No.33، Makassar
 -516449	11951162	Masjid Al- Rasyid		
--516444	11942931			
--516439	11943857			
+-516444	11942931	Masjid Abdullah		
+-516439	11943857	Masjid dan Rumah Quran Al Ikhlas Hertasning		
+-516435	11943090	Masjid Babussalam		Jl. Bonto Mene، Makassar
 -516433	11950275			
 -516430	11940883			
--516417	11944511			
--516414	11944326			
+-516427	11941006	Masjid Ainal Yaqin		Jl. Hati Murni No.21، Makassar
+-516417	11944511	Masjid Nurul Qalbi		
+-516414	11944326	Masjid Ar-Raudhah		
 -516411	11946757	Masjid Babussalam Borong Raya		
 -516411	11947447	Masjid Nurul Badar Ujung Bori		
 -516407	11943269	Masjid Al Mushawwir		
--516371	11941592			
+-516371	11941592	Masjid Nurul Falah		
 -516368	11943500	Mesjid Lappo Ase		
 -516360	11942678	Masjid Landak Baru Lorong 6		
--516351	11941077			
--516349	11944669			
+-516351	11941077	Masjid Nurul Muhammad		
+-516349	11944669	Masjid Al Furqon		
 -516344	11946340	Masjid Nurul Haq Borong		Jl. Borong raya 1، Makassar
 -516342	11941356	Masjid Nurul Askar Mattoangin		
 -516338	11940750	مسجد خير الناس		
--516332	11945163			
+-516333	11950803	Masjid Anas bin Malik		Jl. Inspeksi PAM Timur، Makassar
+-516332	11945163	Mosque Al Gazali		
 -516316	11945557	Masjid Nurul Iman		Toddopuli 22، Makassar
 -516314	11947070	Masjid Graha Jannah Land 1		
+-516310	11941721	Masjid Al-Muntaha		Makassar
+-516304	11946615	Masjid Nur Attauhid		Jalan Borong, RW. 01، Makassar
 -516296	11940519	مسجد باب التقوى		
 -516295	11940520	Masjid Babut Taqwa Bontorannu	مسجد باب التقوى	
--516281	11941577			
--516279	11942410			
--516274	11950447			
--516272	11944544			
--516269	11943240			
--516242	11946461			
+-516281	11941577	Masjid Kampus UMI		
+-516279	11942410	Masjid Fajar Shadiq		
+-516274	11950447	Masjid Al Jihad Manggala		
+-516272	11944544	Masjid Nurul Qira'ah		
+-516269	11943240	Masjid Al Fadli		
+-516262	11942978	Masjid Nurul Hikma		Jl. RSI Faisal XIV No.14، Makassar
+-516242	11943682	Masjid Al Musyawarah DPRD Makassar		Jl. Hertasning I، Makassar
+-516242	11946461	Masjid Nahdatul Ummah		
 -516233	11944910	Masjid Babul Jannah Toddopuli		
 -516215	11949864	Mesjid Nipa-nipa		
 -516208	11950900			
--516185	11941044			
+-516206	11948001	Masjid Ar-Rahman		Jalan Muh Paleo Raya Lr. 3A، Makassar
+-516205	11953001	Masjid Nurul Iman		Maros
+-516185	11941044	Masjid Umar Bin Khatab Asrama Brimob		
 -516182	11940087			
+-516182	11942411	Masjid Jannatun Naim		Jl. Landak Baru Lr. 1، Makassar
 -516182	11944417	Mosque		
+-516166	11944498	Masjid Nurul Mu'jizat Makassar		Griya Adhyaksa 8، Makassar
 -516161	11945916	Masjid Umar Gazali		Jalan Toddopuli Raya Timur، Makassar
 -516158	11945606	Masjid Ar Rahman		
+-516157	11951123	Masjid Lathifah Abu Mu'thi Manggala		Unnamed Road، Maros
 -516150	11942641	Masjid Muhajirin Banta Bantaeng		
 -516145	11943283	Masjid Baitul Iman		
 -516133	11945280	Mesjid Jamiatul Insan		
--516123	11944074			
+-516127	11940897	Masjid Al Ikhlas		Jalan Nuri 51، Makassar
+-516123	11944074	Masjid Al Inayah		
 -516120	11943504	Masjid Baitul Hasib Kompl. BPK		
--516081	11941567			
+-516115	11950610	Masjid Al-ihsan Baruga II		Jl. Kenari, Moncongloe Lappara, Maros، Maros
+-516107	11943595	Masjid Al-Mushawwir		Jalan RSI Faisal, Banta-Bantaeng، Makassar
+-516097	11949436	Masjid Al Maghfirah		Jalan Nipa-Nipa 2، Makassar
+-516096	11940991	Yayasan Masjid Jami' Mariso		Jalan Nuri 12، Makassar
+-516081	11941567	Masjid Nurul Jamiel LPP TVRI		
 -516074	11940745	Masjid Mattoangin		
 -516063	11942136	Masjid Babussa'adah		
+-516057	11950497	Masjid Umar Bin Khattab		Moncongloe Lappara Kel., Moncongloe, Maros, Indonesia، Makassar
 -516054	11944716	Masjid Nurul Mujizat		
 -516042	11946439	Masjid Quba Borong		jl. Borong raya Baru 2، Makassar
--516039	11944306			
+-516039	11944306	Masjid Fatimah Al-Zahra		
 -516032	11943750	Masjid Jabal Nur Bonto Cinde		
+-516019	11946158	Masjid Ar Rahman		Makassar
+-516014	11948177	Masjid Umarayn		Kelurahan Antang Kecamatan Manggala، Makassar
 -516013	11945890	Masjid baru Batuaraya		
 -516004	11944440	Mesjid Nurul Amirullah		
+-515983	11941105	Masjid Baiturahim		Jalan Gagak 25-A,Mariso,Mariso، Makassar
 -515981	11941823	Masjid Nurudda'wah		Jalan Badak
 -515976	11942584			
+-515975	11949778	Masjid Al Ukhuwah Kayu Agung		Jl. Kayu Agung II No.24، Makassar
 -515966	11943352	Masjid Nurul Aziz Cilallang		
 -515962	11946653			
+-515940	11944646	Masjid An-Nur GKN Makassar		Jl Urip Sumoharjo KM. 4, Gedung Keuangan Negara Makassar، Makassar
+-515930	11941262	Masjid Baiturrahman		Lrg. 7، Makassar
+-515922	11947758	Masjid Darul Hikmah		Jalan Antang Raya,, RW. 3، Makassar
+-515917	11949170	Masjid Nur Hasanah BMP		Jl. Nipa-nipa Bukit Manggala Permai، Makassar
 -515915	11941789	Masjid H. Hamarung		
 -515915	11943581	Masjid HM Asyik		
--515911	11942363			
+-515911	11942363	Masjid Nurul Qalbi		
 -515911	11943303	Masjid Nami'rraj Buakana		
 -515909	11945996	masjid Batuaraya		
 -515902	11948494	Masjid Shiratal Mustaqim Antang	مسجد الصراط المستقيم	
 -515877	11945228	Masjid Darul Muttaqin Paropo		
 -515864	11940988	Masjid Jami		
 -515850	11949049			
+-515848	11942962	Masjid Nurul Ikhlas UNM		Jl. Wijaya Kusuma No.48، Makassar
 -515846	11946562			
 -515835	11944822	Mushalla PS		
 -515811	11943225			
+-515808	11941205	Masjid Mattiro Baji		Jl. Cendrawasih V No.40، Makassar
+-515803	11945184	Masjid Darul Muttaqin		Jalan Pandang I 3، Makassar
 -515787	11946674	Masjid Jannatul Firdaus		
 -515784	11951125			
+-515780	11944746	Masjid Nurul Hikmah		Jalan Adhiyaksa, Panakkukang, Pandang, Kec. Makassar، Makassar
 -515779	11940986			
 -515766	11944047	Masjid Radhiyatul Ma'arief		
 -515766	11948561	Masjid Raya Baruga		
@@ -1538,51 +1859,77 @@
 -515762	11940664	Masjid Nurul Bahari Mariso		
 -515761	11944662	Mushola Panakukang Mall		Jalan Adiyaksa، "Masale, Kecamatan Panakukang, Makassar"
 -515755	11942071	Masjid Nurul Jihad		
--515751	11942737			
+-515751	11942737	Masjid Ali Imran		
 -515739	11956489			
--515717	11944941			
+-515717	11944941	Masjid Hubbul Wathan		
+-515716	11946165	Masjid Jami Al Makkah		Jl. Batua Raya lrg. 5 No.9, RT.001/RW.15، Makassar
 -515715	11945377	Masjid Nur Al-Fatih		
+-515714	11944572	Masjid Berkah Subuh		Komplek IDI Pettarani Makassar، Makassar
+-515709	11949292	Masjid Andalas		Jl. Kutacane Selatan، Makassar
 -515708	11941586			
 -515689	11943925	Masjid Jannatul Firdaus		
 -515682	11940698	Masjid Nurul Ilham Lette		
+-515673	11941817	Masjid Syuhada		Jl. Badak VI، Makassar
+-515667	11950864	Masjid Al Muttaqin		Makassar
 -515663	11942630			
 -515662	11946837			
 -515658	11945839	Masjid Nurul Iman Batua		
--515651	11943757			
+-515651	11943757	Masjid Al Mu'awanah Sosial		
+-515651	11948114	Masjid An-Nur		Jalan Raya Baruga، Makassar
+-515649	11944123	Masjid Nahdatul Qurra' Wal-Huffaadz		Makassar
 -515647	11942756	Masjid Babul Afiah		
--515646	11942449			
+-515646	11942449	Masjid Babussalam		
 -515634	11942359	Masjid Mamajang Raya		
+-515632	11941296	Masjid Nahdhatussaadah		Jalan Cendrawasih III 38، Makassar
 -515628	11943111	MASJID DAKWATUL KHAER		
 -515618	11940883	Masjid Manaratul Musyafir		
 -515615	11941085	Masjid Nahdattusahada		
+-515608	11941733	Masjid As Saidah		Jl. Onta Lama No.13 -15 Kel، Makassar
 -515598	11949032	Masjid Athirah Baruga		
+-515588	11946012	Masjid Baburroyan		Jl. Batua Raya 7، Makassar
 -515575	11940746	Masjid Nurdin Al-Yaqin Rajawali		
 -515568	11941986	Masjid Azhar		
--515565	11946636			
--515557	11943401			
+-515565	11946636	Masjid Al-Kautsar		
+-515564	11944241	Masjid Berkah Subuh		Komplek IDI Pettarani Makassar، Makassar
+-515558	11948450	TPQ Masjid Babul Khair		Jl. Pannara Kampung، Makassar
+-515557	11943401	Masjid Al-Ikhlas		
 -515554	11947861	Masjid Nurul Iman Pannara Antang		
+-515538	11942932	Masjid Nurul Hidayah		Jl. Rappocini Raya No.96, RT.001/RW.03، Makassar
+-515530	11940932	Masjid Al-Ikram		Lrg. 13A No.16، Makassar
+-515520	11941802	Masjid Nurul Muhammad		Jalan Andi Tonro IV, Pa'baeng-Baeng, Tamalate، Makassar
 -515515	11940811	Masjid Baiturrahman Panambungan	مسجد بيت الرحمن	
 -515513	11940558	Masjid Nur Ilham Smansa 81 Panambungan		
 -515507	11946043			
--515492	11945300			
+-515497	11950066	Masjid Jabal Rahmah Bukit Baruga		Jl. Cisadane V No.8، Maros
+-515492	11945300	Masjid Quba Azalea		
 -515480	11944107	Masjid Barkatul Ilham		
 -515469	11944806	Masjid Nurul Hikmah		
+-515450	11948579	Masjid Bin Baz		Jalan Batu Jajar 10، Makassar
+-515433	11942927	Masjid Amaliyah		Masjid Hm Asyik، Makassar
+-515432	11950815	Masjid Nurul Dinul Islam		Maros
 -515423	11942669	Masjid Siti Aminah Rappocini		
+-515408	11941613	Mushola Al Haudh Ratulangi		Jl. DR. Ratulangi، Makassar
 -515403	11946424	Masjid Babul Rezky		
 -515399	11941973	Masjid Nur Al Aqsh		
--515383	11941110			
+-515384	11947897	Masjid Nurul Iman De Capitol		Jalan Dr J Leimena 10، Makassar
+-515383	11941110	Masjid Nurul Muttahidah		
 -515360	11945844	Masjid Ar Razzaq		
+-515340	11942899	Masjid Baruga Haji Abu Bakar Dg. Bombong		Jalan Rappocini Raya 23، Makassar
+-515336	11943492	masjid al muqarramah		Makassar
 -515323	11953093	Masjid Jami Baiturrahman		
--515313	11942820			
+-515313	11942820	Masjid Bani Adam Taba		
 -515303	11953205	Masjid Al Badri`		
+-515302	11941785	Masjid Babussalam MARI		Jalan Lanto Daeng Pasewang, Mangkura, Mamajang، Makassar
 -515300	11945147			
 -515299	11940784	Masjid Al Bilal Panambungan		Jalan Rajawali Lorong 4، Makassar
--515299	11942122			
--515288	11946592			
+-515299	11942122	Masjid Nurul Afiah		
+-515290	11942379	Masjid Baitul Aman		Jl. Harimau No.88A، Makassar
+-515288	11946592	Masjid Nurul Muttahid		
 -515286	11943262	Masjid Al Muslimun Buakana		
 -515282	11942644	Masjid Nurul Jannah Rappocini		
 -515274	11944298			
--515262	11947881			
+-515272	11945979	Masjid Nurul Hikmah		Jl. Batua Raya No.29 B، Makassar
+-515262	11947881	Masjid Darul Abrar		
 -515243	11944083	Masjid Nurul Jihad		Jl. Komp. IDI G7/G8، Makassar
 -515235	11943021			
 -515233	11947247	Masjid Nurul Iman Tello		Jalan Inspeksi PAM Lorong 1
@@ -1590,24 +1937,30 @@
 -515210	11945765	mesjid Nurul Bani		
 -515206	11943544			
 -515205	11946827	Masjid At-Thoyyibah		
+-515196	11943851	Masjid Berkah Subuh		Kompleks IDI, Jl. AP. Pettarani No.5 blok G8، Makassar
 -515189	11944513	Masjid Nur Alam Nur Perumahan Lili	مسجد نور على نور	
+-515144	11946243	Masjid Nurul Muslimin		Jl. Bonto Bila Raya No.9، Makassar
 -515140	11941368	Masjid Nurul Qalbi		
 -515127	11947016			
--515123	11942968			
+-515123	11942968	Masjid Babul Amin		
 -515121	11947621			
 -515120	11945951	Mesjid		
 -515098	11947393			
+-515086	11945351	Masjid Al-Ikhlas		Jl. Abdullah Daeng Sirua No.210، Makassar
 -515083	11943858			
--515077	11944120			
+-515077	11944120	Masjid Wihdatul Ummah		
 -515076	11945616	Mesjid Paropo Indah		
 -515075	11978916			
 -515069	11941047	Masjid Nurul Huda		Jalan Rajawali
 -515068	11948195	Masjid Nur Rahmat		
 -515067	11945965	Masjid Babussalam		
+-515065	11941721	Masjid Zam Zam		Jl. DR. Ratulangi No.3b، Makassar
 -515064	11944503	Al Mukhlisin		
 -515058	11943362	Masjid Nurul Amir Mu'min Ballaparang		
+-515053	11943175	Masjid Hayya Alal Falaah		Jl. Pelita Raya Tengah I، Makassar
 -515053	11973262			
 -515048	11947871			
+-515040	11942281	Masjid Dawatul Haq		Jl. Domba No.59، Makassar
 -514998	11941011	Masjid Nurul Jihad		Kampung Kakalojia
 -514997	11947193	Mesjid		
 -514991	11942686	Masjid At Taubah Rappocini		
@@ -1615,24 +1968,27 @@
 -514989	11945766	Mesjid Nurul Bani		
 -514982	11946374	Mesjid Hajjah Siti Saerah		
 -514978	11941526	Masjid Jenderal Sudirman		
--514971	11941084			
--514970	11946828			
+-514971	11941084	Masjid Muthmainnul Qulub		
+-514970	11946828	Masjid Almunawarah Tello		
 -514968	11942153	Masjid Nurul Amin		
 -514964	11943648	Masjid Baitul Amaliyah Pelita Raya		
 -514952	11946550	Masjid Jami' Islahuddin		
 -514950	11944426			
--514950	11953065			
+-514950	11953065	Masjid Al Fattah MCV		
 -514949	11956040	Masjid Al Aqsa		jl poros daya sipur، maros
 -514942	11944000	Mesjid Hidayatullah Nurul Ilahi		
 -514941	11960213			
 -514936	11942988	Masjid Al - Azhaar Karuwisi		
+-514934	11943809	Masjid Lantja Abduh Massi		Jl. Swadaya، Makassar
 -514933	11941859	Masjid Al Ikhwan		
--514929	11942563			
+-514929	11942563	Masjid Al-Hamzah		
 -514926	11945295			
+-514923	11941442	Masjid Tiga Utama		Jl. A. Mappanyukki No.14، Makassar
 -514917	11926458			
--514916	11945987			
+-514916	11945987	Masjid Darut Taubah		
+-514903	11945743	Masjid Al Mukhlisin		Jalan Abdullah Dg Sirua V 1، Makassar
 -514901	11948809	Al Muhajirin		
--514889	11943506			
+-514889	11943506	Masjid An Najmi Jl. Sungai Sadang		
 -514878	11944770	Masjid Al Adewiyah		
 -514849	11943260	Masjid Mu'min		Jalan Sungai Saddang Baru، Makassar
 -514844	11946129	Masjid Nurut Tarbiyah		
@@ -1640,66 +1996,84 @@
 -514837	11946933	Masjid Alfatih Al Anshar Kota Makassar		
 -514817	11945103	Masjid At-Thirah		
 -514810	11942358	Masjid Miftahul Khayr		
--514804	11942883			
+-514804	11942883	Masjid H. M. Ali		
 -514798	11947407	Masjid Nurul Wahidah	مسجد نور الوحدة	
 -514794	11944284	Masjid Nurul Iman Tamamaung		
+-514777	11943851	Masjid Wartawan PWI Sulawesi Selatan		Jl. A. P. Pettarani No.10، Makassar
 -514775	11944889	Masjid Sultan Alauddin		Jalan Profesor Abdurrahman Basalamah
--514724	11944609			
+-514724	11944609	Masjid Al Ikhlas		
 -514721	11943453			
+-514720	11941692	Masjid Arfan Akbar		Jl. Batu Putih Bundar No.3، Makassar
+-514712	11942078	Masjid Nurut Tarbiyah		Jalan Gunung Batu Putih, Ujung Pandang, Maricaya Baru, Kec. Makassar، Makassar
+-514704	11945174	Masjid Athirah		Jalan Baiturrahman 71، Makassar
+-514691	11942735	Masjid Idaaratul Auqaaf		Lorong 5a، Makassar
 -514687	11946108			
 -514684	11940797	Masjid Amirul Mukminin Losari		
--514673	11943728			
+-514673	11943728	Masjid Nadzar		
 -514663	11952905			
 -514659	11942973	Masjid Babul Jihad		
 -514653	11941609	Masjid Nurut Tarbiyah Mangkura		
+-514649	11942294	Masjid 99 Kubah Makassar		Tanjung، Makassar
 -514647	11964448	Masjid Ar-Rahman		
 -514643	11951796	Babul Jannah		
 -514637	11977948			
+-514615	11944692	Masjid Nur Miyazaki		Jl. Racing Centre ll No.4، Makassar
 -514604	11944869			
--514598	11941380			
+-514598	11941380	Masjid Baitul Karim		
 -514596	11946960	Masjid Ridha Allah		
+-514587	11940450	99 Domes Mosque		Kawasan Center Point Indonesia، Makassar
 -514581	11948786	Masjid Baitul Hikmah		
 -514565	11944469	Masjid Al Mulk		
 -514561	11945488			
 -514556	11944170	Masjid Al - Amin		
+-514554	11964808	Wakaf Masjid Pesantren Annur		Jln Raya Pucak, Desa Benteng Gajah Kecamatan Tompobulu، Maros
 -514535	11949973	Masjid At-Taubah Tambasa		
 -514528	11942164	Gereja Kibaid		
 -514526	11948978	Masjid Jihadul Awwalin		
 -514525	11942763	Masjid Mir'aatul Khaerat		
 -514524	11940959	Masjid Al Aqsha Ujung Pandang		
+-514522	11954460	Masjid Nurul Raodah		Dr. Ir, Sutami، Maros
 -514511	11943349	Masjid Nur Islam		
--514495	11944376			
+-514502	11951872	Masjid An-Nur RT.01 NHP		Jl. Nusa Harapan Permai Blok B7A، Makassar
+-514495	11944376	Masjid Shautul Balaagh Muhammadiyah		
 -514491	11944940			
+-514487	11943757	Masjid Shautul Balagh		Makassar
+-514480	11949437	Masjid Al-Ikhlas		Jl. Mesjid Al Ikhlas، Makassar
 -514476	11944635	Masjid Syuhada		
--514467	11943612			
+-514467	11943612	Masjid Istiqamah		
 -514462	11946968	Masjid Citra Tello Nurul Iman		
 -514461	11965283	Masjid Jabal Aqsha		
 -514452	11945096	Masjid Btn Gardenia		
--514445	11941633			
+-514445	11941633	Masjid Aisyah		
 -514439	11950191	Masjid Al-Haq		
 -514439	11950191	Mesjid Al-Haq		
 -514421	11946545			
 -514415	11942910	Masjid Nurul Ittihad		
 -514415	11944799	Masjid Raudatul Jannah Kanal		
 -514406	11946760			
--514393	11943180			
+-514396	11942366	Masjid Al-Furqan		Lorong 40، Makassar
+-514393	11943180	Masjid Nurul Yaqin		
+-514392	11940815	Masjid Amirul Mukminin (Masjid Terapung)		Jl. Penghibur، Makassar
 -514377	11940404	Masjid 99 Kubah Asmaul-Husna		
 -514367	11947334	Masjid Al Aqsa		
+-514362	11947643	Masjid Hubbuddin		Jl. Perintis Kemerdekaan, RT.Kilometer 8/RW.No 1، Makassar
 -514353	11972262			
 -514351	11944694	Masjid Al Ikhlas Sukaria		
--514347	11950988			
--514327	11951848			
+-514347	11950988	Masjid Taqwa		
+-514327	11951848	Masjid Nurul Jannah		
 -514317	11943258	Masjid Hikmah II Bara Baraya Timur		
 -514305	11945585			
 -514300	11945808	Nurul Ittihad		Jalan Urip Sumaharjo، Makassar
 -514299	11946770			
 -514292	11948423	Masjid H Sulemana		
 -514276	11942517			
--514275	11944388			
+-514275	11944388	Nurul Amin Mosque		
 -514239	11941515	Masjid Nurul Muttahidah		
+-514239	11943287	Masjid Babul Jihad		Jalan Abubakar Lambogo I/62، Makassar
 -514234	11948088	Masjid Al-Ihsan Tamalanrea Jaya		
 -514225	11946346			
 -514222	11949829	Ikhtiar		
+-514222	11964635	Masjid JABAL AQSA		Desa Pucak - Kec. Tompobulu، Tanralili
 -514219	11943576			
 -514219	11944641	Masjid Nurul Taufiq		Jalan Sukamaju Raya
 -514207	11947658	Masjid Al Wahidah		
@@ -1709,166 +2083,210 @@
 -514184	11948676	Masjid Al Furqan - Bung		
 -514182	11945381	Masjid Baiturrahman		
 -514181	11950668			
+-514178	11944907	Masjid Baitussahid		Jl. Racing Centre، Makassar
 -514172	11950991			
 -514169	11948861			
--514167	11943989			
+-514168	11945061	Masjid At Thohiriyah		1 Blok C., Jl. Racing Centre No.3، Makassar
+-514167	11943989	Masjid Nur Aqsha		
 -514166	11949500	Mesjid nur ikhlas		
+-514164	11949270	Masjid Nurul Amin		Makassar
 -514146	11942984	Masjid Ilham		
 -514138	11952104	Babul Khair		
 -514137	11943139			
+-514129	11945723	Masjid Fatimah Azzahra		Jl. H. Kalla 2 No.7، Makassar
+-514128	11948534	Masjid H. Supriadi Al Mudassir		Jl. Poros Makassar - Maros، Makassar
 -514127	11949613	Masjid Awwalul		
+-514127	11951752	Masjid Nurul Islam Buntusu		Jl. Poros، Makassar
 -514114	11944165	Masjid Attaubah		
 -514109	11941667	Masjid Ta'mirul Mukminin		
 -514105	11943457	Masjid Muhajirin Karuwisi		
--514105	11951203			
+-514105	11951203	Masjid Az-Zumar		
 -514103	11948041	Masjid UIM		
+-514100	11943066	Masjid Haqqul Yaqin		Jalan Muhammad Yamin، Makassar
 -514080	11942672	Masjid Jami Kerung-Kerung		
 -514068	11940705	Masjid Anshar Somba Opu Kota Makassar		
--514048	11942322			
+-514048	11942322	Masjid Maradekaya		
 -514047	11950695	Masjid Blok J		
 -514027	11946044	Masjid Nurul - Anshar Campagayya		
 -514024	11941884			
--514012	11943109			
+-514024	11952888	Masjid Al-Hakim		Perumahan Pesona Pelangi Residence Moncongloe، Maros
+-514012	11943109	Masjid Nurullah		
 -514010	11968590	Masjid Babul Khaerat		
 -514002	11946878			
--513996	11951115			
+-513996	11951115	Masjid Nurul Hijrah		
 -513990	11944676	Musallah		
 -513986	11948291	mesjid		
--513973	11943720			
+-513982	11944840	Masjid Nurul Ikhtiar		Jl. Urip Sumoharjo No.25 D، Makassar
+-513973	11943720	Masjid Al-Ikhlas		
 -513971	11951431			
 -513965	11947628	Masjid Nurul Rahmat		
+-513964	11942789	Masjid nurul hidayah		Jl. Maccini Kidul No.34-24، Makassar
 -513942	11948435	Masjid Nurul Ilmi HPMM		
--513941	11943189			
+-513941	11941521	Masjid An-Nur		Jalan Gunung Tinggi Mae 68، Makassar
+-513941	11943189	Masjid Jabal Nur Maccini Parang		
+-513931	11944979	Masjid Nipah Mall Top Floor		Makassar
+-513930	11950977	Masjid Jannatul Firdaus Btp		BTP Blok H Makassar، Makassar
+-513921	11941933	Masjid Baitul Makmur		Jalan Sungai Pareman, Ujung Pandang, Lariang Bangi, Kec. Makassar، Makassar
 -513920	11944499	Masjid Agung 45		
+-513920	11951770	Masjid Izzatul Islam		Jl. Bumi Tamalanrea Permai No.452، Makassar
 -513893	11943630			
 -513892	11942843			
 -513890	11949812	Mesjid Al Falah		
 -513889	11965166	Masjid Nurul Yaqin		
 -513884	11942515	Masjid Al'Haq		Jalan Balana 1، "Barana, Kecamatan Makassar, Makassar"
 -513869	11951044	Masjid Bilal Bin Rabah		BTP Blok G
--513868	11950813			
+-513868	11950813	Masjid Dakwatul Khaer		
 -513867	11950611	Masjid Bukit		
 -513866	11948220	mesjid		
 -513864	11943429	Masjid Nurus Shalah		
 -513862	11943345	Masjid Siti AISYAH		
--513859	11946569			
+-513859	11946569	Masjid Sitti Khadijah		
 -513840	11948973	Mesjid Kampus Universitas Hasanuddin		
 -513838	11947887	Masjid Nurul Hasan		
 -513837	11947655	Masjid Amal Ma'ruf		
 -513834	11944844	Masjid Umi		Jl. Universitas Muslim Indonesia
 -513834	11947575	Masjid Baitul Rahman		
+-513830	11943142	Masjid Al Azhar Maccini		Jalan Maccini Tengah 4، Makassar
 -513826	11951453			
 -513825	11941682	Masjid Nurul Majid Lajangiru		
 -513821	11942679			
--513819	11945897			
+-513819	11945897	Masjid Nurul Hasanah		
 -513796	11949453	Masjid Al Aqsha		
 -513789	11940665			
+-513789	11943568	Masjid Al Mukhlis		Jl. Maccini Raya، Makassar
 -513781	11952196	Masjid Nurul Minallah		
 -513771	11948391			
--513768	11941154			
+-513768	11941154	Masjid Nurul Ilmi Amanagappa		
 -513756	11942953	mesjid		
 -513745	11939234			
 -513743	11945148			
 -513739	11949286	Mesjid ATtalabah IMMIM		
--513735	11943687			
+-513735	11943687	Masjid Nurus Shalah		
 -513717	11950603	Al Muamalah		
--513703	11941250			
+-513716	11943870	Masjid Ali Bin Thalib Pasca UMI		Umi, Jl. Urip Sumoharjo No.6، Makassar
+-513703	11941250	Masjid An-Nur Bank Mandiri		
 -513703	11947318			
 -513691	11943225	Masjid Nurut Taufiq		
 -513679	11941384	Masjid Imamul Hakimin		
+-513664	11943004	Masjid Mujahidin		Jl. Maccini Sawah No.8/24، Makassar
 -513646	11943566			
--513643	11952451			
+-513643	11952451	Masjid Maryam Binti Imran		
 -513642	11951843	Masjid Nurul Jamil		
 -513640	11942403			
 -513640	11942848			
 -513640	11951508			
 -513636	11950949	Masjid Nurah Alhamad		
 -513631	11944232	Nurul Islam Mosque		
--513624	11942094			
+-513624	11942094	Masjid Al Hijrah		
 -513612	11942506	mesjid		
 -513609	11946581			
--513601	11951158			
+-513601	11951158	Masjid At-Taqwa		
 -513599	11949337			
+-513593	11943419	Masjid Al Baasithu		Jl. Perkebunan، Makassar
 -513587	11950572	Masjid Al Anshar		Jalan Kejayaan utara 9
 -513576	11951327			
 -513563	11949741	Masjid Salman Al Farizi		
 -513554	11943649	Masjid Jami Nurul Muminim Karuwisi Utara		
+-513547	11943787	Masjid Nurul Ittihad		Beskem Jalan Urip Sumoharjo depan kantor DPRD، Makassar
 -513540	11961797			
--513520	11952331			
--513511	11943180			
+-513527	11941795	Masjid SMAN 1 Makassar		Jl. G. Bawakaraeng No.51، Makassar
+-513520	11952331	Masjid At Taubah		
+-513511	11943180	Masjid Babul Jannah		
 -513510	11940996	Mesjid Athirah		
 -513508	11940658	Masjid		
 -513505	11950772	Masjid Khairullah		
--513477	11950161			
--513467	11950945			
+-513489	11945006	Masjid Babut Taqwa Pampang 5		Jl. Pampang، Makassar
+-513477	11950161	Masjid Nurul Istiqamah		
+-513467	11950945	Masjid Fastabiqul Khairat		
 -513467	11951128			
 -513460	11948292	Mesjid Al- Hizam		
--513435	11941625			
+-513459	11945351	Masjid Dar Al Falah		Jl. Pampang 4 No.150، Makassar
+-513453	11943954	Masjid An Nur GKN Makassar		Smp Negeri 4 Makassar, Jl. Urip Sumoharjo، Makassar
+-513435	11941625	Masjid Wal-Ashri		
+-513431	11940961	Masjid Nurur Rahman		Jl. Balaikota، Makassar
+-513429	11942200	Masjid Al Muzzammil		Jl. Veteran Utara، Makassar
 -513416	11944666	Mesjid		
 -513416	11946967	Masjid Hj. Andi Nurhadi		
 -513416	11971432			
 -513405	11950384	masjid nurul ikhlas		
 -513395	11940800			
+-513354	11941367	Masjid Wahidah Immim		Jalan Jenderal Sudirman، Makassar
 -513354	11947966	Masjid Amar Ma'ruf		
--513329	11951172			
+-513335	11941679	Masjid Nurul Hasanah		Bone، Makassar
+-513329	11951172	Masjid Al Khair		
 -513328	11942423	Masjid Raudhatul Muflihien		
 -513320	11942987	Masjid Lailatul Qadri Pongtiku		
 -513318	11943211	Masjid Da'watul Khaer Tama'jene		
+-513313	11942330	Masjid Nurul Iman		Jalan Mentimun, Lr. 1 No. 5، Makassar
 -513306	11950696	Nurul Sabil		
 -513302	11948979			
 -513281	11952126			
+-513277	11941618	Masjid Babul Muhlisin		Lempangan, Bajeng، Makassar
 -513277	11949676	Mesjid Baitul Afiah		
+-513275	11942101	Masjid Al-Husna		Kompleks BTN Minasa Upa Jalan Minasa Upa Raya Blok K، Makassar
+-513264	11941919	Masjid Darul MA'arif		Makassar
 -513253	11952526			
 -513252	11960242			
 -513250	11960484			
 -513247	11950381			
 -513238	11951947	Masjid At-Tauhid		
--513228	11940564			
+-513235	11941508	Masjid Nurul Islam		Gunung Bulusaraung 256/11، Makassar
+-513228	11940564	Masjid Al Muawanah RRI		
+-513223	11950748	Masjid Berkah Subuh		Komplek IDI Pettarani Makassar، Makassar
 -513218	11950507			
--513210	11949028			
--513175	11943675			
+-513210	11949028	Masjid Darul 'Ilmi		
+-513201	11948563	Masjid An-Nahl Fapet UH		Masjid An-Nahl Peternakan Unhas، Makassar
+-513179	11941768	Masjid Al Mubarak		Jl. Jend. M. Jusuf No.131، Makassar
+-513175	11943675	Masjid Nuruttaubah Karuwisi Utara		
+-513170	11941682	Masjid Allah		Jalan S. Cerekeng، Makassar
 -513167	11951691			
--513139	11950703			
+-513139	11950703	Masjid Nurul Shabri Btp		
 -513135	11943180			
 -513130	11949147			
 -513122	11947797	Masjid Umar Al Faruq		
 -513121	11949998	Mesjid BPKP		
+-513112	11942982	Masjid Lailatul Qadri		Jalan Pongtiku, Indonesia، Makassar
 -513107	11949421	Masjid Al-Mubaroqah		
 -513106	11945243	Masjid Griya Harapan Pampang		Ko. Griya Harapan Pampang
 -513096	11950842	Masjid Nurul Iman 2 Telkomas		
 -513088	11941527	Masjid Nurut Taqwa		
+-513064	11948026	Masjid Raudhatul Jannah Perintis		Jl. Statistik No.21، Makassar
 -513064	11952190	Masjid Nurul Hijrah		
 -513057	11941970	Masjid Raya Makassar		
 -513047	11949546	Masjid Hj. Sitti Mang		
 -513044	11950362	Masjid Babussalam		
+-513038	11944595	Masjid Darul Ahsan		Makassar
 -513035	11948451			
 -513000	11942634	Masjid Al-Markaz Al Islami		
 -512992	11943682	Masjid Babussalam		
 -512979	11943142			
 -512974	11952633			
 -512970	11948616			
--512955	11943778			
+-512959	11945238	Masjid Modern Kurir Langit Maros		Makassar
+-512955	11943778	Masjid Nurul Amir		
+-512954	11942747	Masjid Raya Makassar Sulawesi Selatan		Makassar
 -512951	11949388	Masjid Baitul Karim Hidayatullah		
 -512948	11941188	Mesjid Ende		Jl. Timor
 -512946	11951939			
 -512941	11951641			
--512931	11943049			
+-512931	11943049	Masjid Fathul Jihad		
 -512927	11949662			
+-512920	11941437	Masjid Nurul Istiqamah		Jl. K. H. Ramli No.22، Makassar
 -512899	11941724	Masjid Nurul Insan Bontoala Parang	مسجد نور الإنسان	
 -512899	11951478	Masjied Nurul Iman 2 Telkomas		
 -512896	11948871	Masjid Al-Aqso		
--512892	11942385			
--512891	11950004			
+-512892	11942385	Masjid Rahmatullah		
+-512891	11950004	Masjid Badan Perpustakaan dan Arsip Daerah Makassar		
 -512883	11952348	Masjid Ar Rahman		
 -512883	11978395			
 -512861	11945599			
--512858	11943865			
+-512858	11943865	Darul Ma'arif Mosque		
 -512856	11952427			
 -512842	11942086	Masjid Nurul Jamaah		
 -512841	11948335	Mesjid Ulil Albab		
 -512840	11950170	Masjid Nurul Hidayah		Jalan Bontoramba Lr.04، Makassar
 -512825	11941059			
--512817	11943295			
+-512817	11943295	Masjid Muhammadiyah Syuhada		
 -512814	11944064			
 -512812	11943480	Masjid Babut Taubah		
 -512812	11944238	Masjid Rabiah Al-Adawiah	مسجد رابعة العدوية	
@@ -1876,43 +2294,60 @@
 -512796	11951077	Masjid Jami Telkomas		
 -512794	11949785			
 -512777	11969455	Masjid Baitul Rahman		
--512775	11952782			
--512745	11949191			
+-512775	11952782	Masjid Nurul Hikmah		
+-512745	11949191	Masjid Nurul Jihad Tamalanrea Indah		
+-512744	11941276	Masjid Taqwa Makassar		Jalan Dr Wahidin Sudirohusodo 151، Makassar
+-512742	11944373	Masjid Al Jihad Tammua		Rappokalling Tammua، Makassar
+-512739	11951957	Masjid Mawaddah Warahmah		BTP Blok AD, Jl. Keberkahan No.247، Makassar
+-512733	11941835	Masjid Nurul Hidayah Muhammadiyah Cabang Bontoala		Jl. Kapoposang، Makassar
 -512732	11950220			
--512728	11943687			
+-512728	11943687	Masjid Darul Ikhlas		
 -512713	11952490			
+-512707	11952219	Masjid Imam Muslim		Jalan Paccerakkang 224، Makassar
 -512706	11951706			
 -512677	11942945			
+-512677	11952094	Masjid Imam Muslim Makassar		Jl Paccerakkang، Kecamatan Biringkanaya
 -512669	11943099			
 -512644	11953358	Masjid Salsabil		Jalan BTN Mangga III، Makassar
+-512639	11944170	مسجد الجهاد		JL. Rappokalling Timur، Makassar
 -512636	11948820			
--512607	11943695			
+-512629	11943438	Masjid Babul Khaer		40.000 Jiwa No.77 Sulsel, Jalan Korban, Tallo، Makassar
+-512620	11944356	Masjid H.Agus Salim Bin H.Baringan		Jl. Naja Dg. Nai No.43، Makassar
+-512607	11943695	Masjid Nur As Syifah Amri		
+-512596	11949975	Masjid Jannatul Firdaus		Blok H، Makassar
 -512595	11943094			
 -512585	11942168	Masjid Miftahunnur		
 -512585	11942338			
+-512579	11952899	Masjid Nurul Fitrah		JL Komplek Jl. Poros Mangga Tiga No.Komplek Blok D، Makassar
 -512571	11940946	Makmur Melayu		
--512568	11943617			
+-512568	11943617	Masjid Goa Hira		
 -512559	11944099	Masjid Jami Rappokalling		Jalan Daeng Regge، "Rappokalling, Kecamatan Tallo, Makassar"
 -512558	11952587	Masjid Jami Quba Al Ishlah		
--512536	11941204			
+-512536	11941204	Masjid Tamirul Masajid Muhammadiyah Cabang Makassar		
 -512529	11943540			
 -512523	11953203	Mushollah		
 -512521	11944320	Masjid Siti Hawa Rappokalling		
+-512519	11941501	Masjid Ridwanussalam		JL Buru, Lr. 226, Wajo، Makassar
 -512485	11949952	Masjid Darul Muflihin		
 -512483	11942754			
--512482	11943814			
--512461	11943404			
+-512482	11943814	Masjid Darussaadah		
+-512461	11943404	Masjid Al Furqan Ranting Muhammadiyah		
 -512455	11949339	Masjid Nurul Hijrah		
+-512454	11942566	Masjid Al Ikhlas Az-Zubair		Jl. Al Markaz II، Makassar
 -512430	11950682	Masjid Isti Wan LINUD		
--512423	11944419			
+-512423	11944419	Masjid MUHAJIIN		
 -512422	11941741	Masjid Nurul Bahari		
--512419	11943952			
--512411	11953247			
+-512420	11942075	Masjid Nurul Khaerat		Lrg. 132 Jl. Tinumbu No.45، Makassar
+-512419	11943952	Masjid Raodhatul jannah		
+-512411	11953247	Masjid Al Ikhtiar		
+-512403	11942999	Masjid Ikhtiar Unhas		Jalan Sunu Kampus Unhas,Baraya,Bontoala, MAKASSAR, Indonesia، Makassar
 -512400	11951776			
 -512382	11943554	Masjid Babbusalam Tallo		Jalan Arief Rahman Hakim Lorong 31D، "Rappojawa, Kecamatan Tallo, Makassar"
 -512375	11943183	Masjid Khalwatiah Nurul Masajid Kalukuang		
 -512366	11951464	Masjid Nurul Iman Lanraki	مسجد نور الإيمان	
--512357	11942270			
+-512365	11940947	Masjid Baiturrazzaq		Makassar
+-512357	11941880	Masjid Raya Makassar		jalan Masjid Raya, Gaddong, Bontoala,، Makassar
+-512357	11942270	Masjid Babul Mutaqin		
 -512348	11943094	Masjid Bidayatul Falah SMK Negeri 5 Makassar		Makassar
 -512340	11942394	Masjid nurul ikhlas		
 -512332	11942392	Tarbiyatul Aulad		
@@ -1923,81 +2358,106 @@
 -512276	11975548			
 -512270	11950997	Abdul Naser Hasan		Jln. Lanraki، Makassar
 -512266	11950292	Masjid Nur Ikhlas Kapasa	مسجد نور الإخلاص	
+-512265	11953334	Masjid Raqayya Abdulllah Al Hamid		Makassar
 -512263	11942143	Masjid QUBA		
 -512248	11944293	Masjid Darul Mubarokah Rappokalling		
 -512221	11943879	Masjid Darul Falah		Jalan Daeng Regge
--512214	11944167			
+-512214	11944167	Masjid Al-Ikhlas		
 -512213	11949576	Masjid Baiturrahmah		
 -512210	11942519			
 -512205	11940842	Masjid Babussalam		
+-512200	11941355	Masjid Al-Hikmah PIP Makassar		Jalan Tentara Pelajar 173، Makassar
 -512200	11943625			
 -512189	11942890	Masjid Ikhtiar - Sunu Kompleks Unhas		Jalan Sunu Kompleks Unhas، "Kecamatan Tallo, Makassar"
 -512187	11960410			
 -512176	11952988			
--512151	11942242			
--512150	11941563			
--512134	11943406			
+-512162	11941707	Masjid Al-Hikmah PIP Makassar		Jl. Tentara Pelajar No.173، makassar
+-512153	11942030	Masjid Al-Azhar		Jl. Tinumbu No.154 F، Makassar
+-512151	11942242	Masjid Nurul Rahman		
+-512150	11941563	Masjid Wahyu		
+-512134	11943406	Masjid Syurah		
+-512123	11941121	Mushola Al-Husna		Jl. Kalimantan No.67، Makassar
 -512113	11941861			
+-512103	11943034	Masjid Haqqul-Yaqien		Jl. Sunu No.45، Makassar
 -512096	11941289	Masjid Taqwa Malimongan		
 -512096	11950655	Masjid Nurul Taqwa		
 -512091	11952243	Masjid Al Mubarak		
+-512084	11963963	Masjid Al Asri		Unnamed Road، Tompobulu
+-512083	11941780	Masjid Arrahman		Jalan Yos Sudarso, Bontoala, Parang Layang، Makassar
 -512079	11943944	Masjid Al'Kautsar		
 -512063	11946564	Masjid Nurul Anshor		
 -512055	11943696			
+-512045	11942016	Masjid Ju'rana		Jalan Tinumbu Dalam, Bontoala, Tabaringan، Makassar
 -512044	11942245	Masjid Halimatussadiyah		
--512039	11951426			
+-512039	11951426	Masjid Hidayatul Mukminin		
 -512010	11941019	Masjid Darussalam		
+-511999	11952573	Masjid Nurul Ittihad		Jl. Paccerakkang، Makassar
 -511955	11943778			
 -511954	11943659			
--511929	11941828			
+-511953	11941668	Masjid Darun Naim		Komplek Pu Tarakan, Jl. Tarakan Blok D No.5، Makassar
+-511932	11943012	Masjid Nurwahyu Syamsy		Jalan Sunu Komp. Unhas 7، Makassar
+-511929	11941828	Masjid Darussalam		
 -511928	11942104	Masjid Nurul Ihsan		
 -511910	11942883	Masjid Al Umar		
 -511907	11952960	Masjid Baiturrahman		
 -511888	11942861	Masjid Nahdlatul Quraa' Wal Huffadz		
--511876	11941429			
+-511876	11941429	Masjid Al-Muttaqien		
 -511875	11944091	Masjid Sirajuddyin Kaluku Bodoa		
 -511867	11943743	Masjid Ijabah Kaluku Bodoa		
 -511857	11951558	Masjid Nugraha Massafwan		
 -511841	11941998			
 -511818	11950682	Masjid At Tiin		
 -511805	11941084	Masjid Nurul Mustaqim		
+-511799	11943501	Masjid Al Muhajirin		JL. Gatot Subroto, Tanete Riattang, Bone، Makassar
 -511798	11943955	Masjid Al-Samad Kaluku	مسجد الصمد	
 -511785	11951754			
 -511781	11942268	Masjid Da'watul Haq		Jalan Lembo
 -511775	11943221	Masjid Nurul Mu'Minin		Jalan Teuku Umar Raya
 -511769	11943612	Kantor kelurahan Ujung Pandang Baru		
 -511761	11941507	Masjid Darud Da'wah		Jl. Da'wah، Makassar
+-511761	11941930	Masjid SMU 7		Jl. Cakalang، Makassar
 -511744	11942371	Masjid Hiyatul Jamaah		
--511738	11952934			
+-511738	11952934	Masjid Lailatul Qadar		
 -511733	11941818	Masjid IKA SMP Negeri 7		
 -511732	11950859	Masjid Baabut Taubah		
+-511726	11943347	Masjid Darussalam		Jalan Gatot Subroto 4، Makassar
 -511713	11952616	Masjid Roudhotul Jannah		
 -511712	11974302			
 -511700	11941413	Masjid Al Ihsan		
+-511698	11952421	Masjid Nur Intan Lestari		Perum, Jl. Berua Raya Jl. Griya Intan Lestari No.Perumahan، Makassar
 -511665	11976845			
 -511636	11951975	Masjid Al Bustan		
 -511633	11941391	Masjid Hizbul Wathan Malimongan		
--511633	11943795			
+-511633	11943795	Masjid Azizut Taqwa		
 -511631	11941145	Masjid Baiturrozak		Jl. Kalimantan
 -511623	11942962			
 -511604	11942337	Masjid Darul Aman Panampu		Jalan Barukang Raya
 -511595	11942052	Masjid Nurul Iman		
+-511574	11953104	Masjid Nurul Jihad Mannuruki		Jl. Mannuruki Raya، Makassar
+-511560	11942513	Masjid Al-Ikhlas Pannampu		Jalan Tinambu Lorong 10 11، Makassar
 -511539	11957489	Masjid Dusun Salu		
+-511531	11950832	Masjid Babuttaubah		Jl. Parumpa Daya، Makassar
 -511527	11941905			
+-511522	11952559	Masjid Jabal Thariq		Makassar
 -511505	11942789	Masjid Babut Taubah Pannampu		
+-511495	11942177	Masjid Nurul Al-Islamiah		Jl. Barukang IV، Makassar
 -511478	11942064	Masjid Ittifaqul Istigfar		
 -511476	11942298	Masjid Da'watul Khaer		
+-511463	11951703	Masjid Al Bustam		Jalan Paccerakkang 121، Makassar
+-511462	11951358	Masjid Muhajirin ORW 08		Jl. Balang Turungan، Makassar
 -511451	11942454			
 -511444	11941281	Masjid Nurul Amal		
--511437	11943923			
+-511437	11943923	Masjid Babul Falah		
 -511435	11943063	Masjid Nurul Bahri		Jalan Galangan Kapal
 -511416	11952234	Masjid Nur Nabawi		Jalan Perum KMPI
 -511412	11941395	Masjid Al Hadii		
+-511405	11953437	Masjid Al Qadri		Makassar
 -511396	11942546			
 -511373	11942626			
 -511365	11942332	Masjid H.M. Bakri		
--511365	11960380			
--511359	11943425			
+-511365	11960380	Masjid Darul Faizin		
+-511359	11943425	Masjid Nurul Islam Tallo		
+-511347	11951556	Masjid Nurul Ikhlas		Jl. Paccerakkang، Makassar
 -511346	11942147			
 -511345	11943219			
 -511342	11949889	Masjid Al Hijrah		
@@ -2006,14 +2466,16 @@
 -511304	11956039	Masjid Al-Mutakin		
 -511296	11950738	Masjid Baabur Rizqi		
 -511289	11942288	Masjid Nurul Huda Gusung		Jalan Bolu، "Pattingaloang, Kecamatan Ujung Tanah, Makassar"
+-511283	11956422	Masjid Latifah		MA Swasta Darul Istiqamah, Jalan Poros Makassar Maros 25، Maros
+-511281	11951368	Masjid Al Munawwarah		JL Pacerakkang, RW. 007, Biring Kanaya، Makassar
 -511278	11951930	Masjid Nur Aqsha	مسجد نور الأقصى	
 -511275	11942567	Masjid Baitul Mukminin		
 -511275	11948709	Masjid Al Kautsar		
 -511259	11942447	Masjid Nurun Nubuwah		
 -511240	11952766			
--511232	11942827			
+-511232	11942827	Masjid Nurul Akbar		
 -511232	11952630	Masjid Ridha		
--511217	11943286			
+-511217	11943286	Masjid Nidaul Haq Muhammadiyah		
 -511215	11944149			
 -511214	11951114	Masjid Jami Nurul Hidayat		
 -511204	11942578	Mushollah Manshurin		
@@ -2021,58 +2483,70 @@
 -511163	11943450			
 -511160	11951604			
 -511158	11942092	Masjid Babul Jannah		
--511153	11942499			
+-511153	11942499	Masjid Babussalam		
+-511145	11954206	Masjid Rahmatullah Perumnas Sudiang		Jl. Selayar Raya No.Blok M، Makassar
 -511141	11942014	Masjid Jama'atul Huda		
 -511137	11942990	Masjid Nurul Jihad		
+-511128	11953920	Masjid Nurul Amin		Jl. Jeneponto lll، Makassar
 -511089	11955141	Masjid Al Ikhlas		
 -511071	11952313			
 -511063	11942681	Masjid Nurul Iman		
 -511046	11951505	Masjid Al Kautsar		
--511004	11943520			
+-511004	11943520	Masjid Nurul Qur’an		
+-510984	11951279	Masjid Al Ikhlas		Kompleks AURI، Makassar
 -510965	11951999			
 -510940	11952143			
 -510939	11958208			
+-510906	11953821	Masjid Al Hijrah		Makassar
 -510873	11950814			
 -510845	11955947	Masjid Ibadurrahman		
+-510820	11953314	Masjid Nurul Haq Perumnas Sudiang		Jalan Poros Sidrap Enrekang Jl. Tator Raya، Makassar
 -510807	11953896			
--510790	11944042			
+-510790	11944042	Masjid Awaluddin		
 -510786	11943318			
 -510737	11960510			
--510712	11952256			
+-510714	11951749	Masjid Babul Hidayah		Makassar
+-510712	11952256	Masjid Nurul Wahid		
 -510699	11953737	Masjid Baiturrahman Perumnas Sudiang		
 -510675	11943851			
 -510668	11954029			
+-510644	11951071	Masjid Nurul Muminin		Jl. Perintis Kemerdekaan، Makassar
 -510637	11959884			
 -510628	11951968	Masjid Nurul Qalbi		
--510623	11943284			
+-510623	11943284	Masjid An-Nur		
 -510599	11954141	Masjid Masyita		
 -510586	11943673	Masjid Syuhada		
--510574	11943926			
--510551	11944180			
+-510574	11943926	Masjid Babussalam Al-Hamjah		
+-510551	11944180	Nurul Qamar Mosque		
 -510548	11953738	Masjid Al-Kautsar Pabongkayya Laikang		
--510510	11951632			
+-510537	11949208	Masjid Al Muhajirin Kapasa		Makassar
+-510510	11951632	Masjid Nurul Yasin Miftahul Khair		
 -510492	11952461	Masjid Nurul Huda		
 -510491	11953531	Masjid Nurul Iman		
--510455	11944661			
+-510455	11944661	Masjid Terapung Ar Rahmah		
 -510449	11949760	Masjid Nur Syahrul KIMA		
 -510446	11953099	Masjid Nurusya ba'ab		
 -510437	11952177	Masjid Taufiqurrahman		
 -510409	11960335			
--510358	11949073			
+-510358	11949073	Masjid Nurul Amin		
+-510355	11952710	Masjid Al-Mukminin		Makassar
 -510330	11953196	Masjid Al-Ikhlas Al-Islami		
 -510316	11944616			
 -510313	11952338	Masjid Al Mukminin		
 -510306	11951877	Masjid Nurul Qadri		
 -510297	11954000	Masjid Az-Ziqra Perumahan Graha Ria Asri		
 -510293	11944162			
--510287	11952105			
+-510287	11952105	Masjid Abdullah		
 -510286	11951268			
 -510264	11953317	Masjid Ukhuwah Islamiyah BSP		
 -510253	11952534	Masjid Nurul Azizah		
 -510250	11952688			
 -510231	11944582			
+-510221	11951361	Masjid Al Khabiir		Makassar
+-510194	11945970	Masjid Barakallah		Jl. Ir. Sutami No.11، Makassar
+-510179	11952243	Masjid Nur Dewi		Masjid nur dewi، Makassar
 -510165	11952948	Masjid Fii Sabilillah		
--510130	11945818			
+-510130	11945818	Masjid Hajrah Jawaruddin		
 -510093	11953497	Masjd Al'Malik Ar'Razaq		
 -510074	11951606			
 -510052	11952893	Masjid Al Malikul Haq		
@@ -2082,36 +2556,56 @@
 -509905	11956588	Masjid Baburrahman		
 -509804	11951957			
 -509756	11953859			
+-509742	11953120	Masjid An-Nahl BPS 2		Perumahan Bumi Permata, Sudiang Raya, Biring Kanaya، Makassar
 -509736	11958517			
 -509735	11953390	Masjid Nurul Anshar		
 -509685	11947158	Masjid Jabal Nur		
 -509674	11951838	Masjid Babul Hijrah		
+-509590	11948882	Masjid Nuruttauhid Bontojai		jalan. kapasa raya (bontojai)، Makassar
+-509559	11958714	Masjid jami al-falah kostrad kariango		Kostrad kariango، Maros
 -509556	11952720	Masjid Al-Musabbihin		
 -509547	11951655	Masjid Raudhotul Jannah		
 -509528	11951421			
+-509521	11951517	Masjid Nurul Irsyadi		Ruko Jl. Dg. Ramang No.samping، Makassar
+-509486	11952446	Masjid Al Ikhlas		Makassar
 -509485	11950897	Masjid Abdul Muthalib		
+-509460	11959570	Masjid jami al-falah kostrad kariango		Kostrad kariango، Maros
 -509408	11953799			Jl. Poros Asrama Haji
+-509395	11951189	Masjid Isti'wan		Jalan Perintis Kemerdekaan، Makassar
+-509357	11951939	Masjid Al Ihsan		Jl. Komp. Mangasa Permai، Makassar
 -509251	11972424			
+-509247	11953143	Masjid Muhajirin Taman Bunga Sudiang		Jl. Taman Bunga Sudiang، Makassar
 -509245	11951098	Masjid Nurul Falah		
+-509237	11950867	Masjid Baiturrahman PU Baddoka		Jl.batara Bira Baddoka No.118/14, RT.001/RW.01، Makassar
 -509230	11951614			
 -509206	11947041	Masjid Miftahul Khaer		
 -509197	11952443	Masjid Al Hasan		
+-509194	11952732	Masjid Ukhuwah Islamiyah Bumi Sudiang Permai Makassar		Jalan Maros Raya Blok B Bumi Sudiang Permai، Makassar
 -509121	11950363			
+-509102	11952242	Masjid Al-Mubarak		Goaria, Pesantren Al-Mubarak, Biring Kanaya, Pai، Makassar
 -509074	11946744			
 -509071	11952479	Masjid Multazam		
+-509062	11948009	Masjid Nurul Da'wah Islamiyah		Makassar
+-509050	11952022	Masjid Alfi Syahr		Griya Bulurokeng Asri، Makassar
 -509031	11952738			
+-508989	11953175	Masjid Al Muhajirin		Masjid al muhajirin, Jl. Pd. Asri 1 No.2، Makassar
+-508949	11953672	Masjid Nurul Jihad Kodam 3		Makassar
 -508920	11952705	Masjid Dinul Karim		
 -508911	11952974			
 -508828	11950547	Masjid An Nur PU Baddoka		
--508701	11953083			
+-508820	11951921	Masjid Hidayatullah		Jl. Batu Tambung, RW.05، Makassar
+-508719	11948049	Masjid Nurul Iman		Jl. Lantebung Mattoanging Kel. Bira Kec. Tamalanrea، Makassar
+-508701	11953083	Masjid Nurul Yaqin		
 -508693	11961107			
 -508685	11948336	Masjid Nurul Yaqin		
 -508592	11952418	Masjid Al Hijrah		
 -508586	11951685			
+-508582	11953429	Masjid Fastabiqul Khairat Alidrus		Jl. Asrama H. Sudiang، Makassar
 -508552	11953737	Masjid Nurul Tauhid		
 -508547	11962518	Masjid Babu Salam		
 -508545	11949006	Masjid Nurul Yaqin		
--508509	11951923			
+-508513	11953851	Masjid Miftahul Jannah Tamarampu		Griya Maros Indah Tamarampu RT 5، Makassar
+-508509	11951923	Masjid Haji Fajar Rahmah		
 -508441	11952829	Masjid Pondok Madinah		
 -508434	11953035	Masjid Khadijah		
 -508431	11951451	Masjid Nurul Ihsan		
@@ -2119,6 +2613,7 @@
 -508409	11953830	Masjid Quba Asrama Haji Sudiang		
 -508406	11949213	Masjid Nurul Ilahi		
 -508358	11951362	Masjid Al Haq		
+-508348	11952699	TPA Masjid Al-Ikhlas Ponpes Ulumul Qur'an DDI Ambo Dalle Yamipqi Maros		Manrimisi Lompo Desa Mattiro Tasi Kecamatan Maros Baru، Maros
 -508347	11952556	Masjid Nurul Amin		
 -508344	11953338	Masjid Ni'matullah		
 -508293	11953590	Masjid Jami Munirah As Shuwaiyyan		
@@ -2126,31 +2621,45 @@
 -508170	11954226	Masjid Babul Jannah		
 -508140	11952463	Masjid Jabal Nur Goa Ria	مسجد جبل النور	
 -508127	11957038	Masjid Jami Baiturrahman		
+-508126	11950419	Masjid Hayatul Iman		Jl. Batara Bira No.18-25، Makassar
 -508125	11932032			
 -508081	11950216			
 -508067	11953244	Masjid Al Fattah		
--507977	11951169			
--507895	11952837			
+-508032	11950036	Masjid Babul Muttaqin		Jl. Botolempangan Raya، Makassar
+-507977	11951169	Masjid Jami Terapung Darul Aman		
+-507959	11949073	Masjid Babussalam		Jl. Salodong، Makassar
+-507895	11952837	Masjid Babussalam BPS		
 -507879	11962202	Masjid Syuhada		
 -507874	11952397	Masjid Nurul Islam		Jalan Gua Ria
+-507866	11953017	Masjid Ridha Makassar		Jl. Manuruki No. 2 (Poros Hartako), Kelurahan Sudiang Raya, Kecamatan Biringkana
 -507853	11951040			
 -507845	11956537	Masjid An Nur		
+-507767	11949952	Masjid Atika		Jl. Ir. Sutami، Makassar
 -507675	11948498			
 -507674	11970152	Masjid Parangtembo		
 -507605	11951322	Masjid Habibullah		
 -507592	11956309	Masjid Babussalam		
+-507568	11954741	Musholla Al-Marwah		Inside Hassanudin Airport، Maros
 -507556	11961237			
+-507517	11952464	Masjid Al-Ikhlas Kompleks PAI 1		Makassar
 -507487	11954214	Masjid Al-Mukhlishin		
+-507479	11949352	Masjid Jawahiruzzarqa Vila Mutiara Biru		Jl. Mutiara Biru XVIII، Makassar
 -507476	11948266	Masjid H. Sampara Cubung		
+-507384	11949678	Masjid Al-Muhajirin		Perumahan Villa Mutiara Jl. Asri No.2، Makassar
 -507336	11952307	Masjid Annur 237 Sudiang		
+-507329	11952863	Masjid Al-Mukhlisin		Jl. Arung Teko No.53 Sudiang Biring Kanaya Kota Makassar, Sulawesi Selatan 90242
 -507294	11960692			
 -507240	11949346	Masjid Baabul Razak		Jl. Mutiara Boulevard، makassar
+-507236	11953922	Masjid Burj Al Istidlal MATSC		Bandara Baru، Maros
 -507215	11952103	Masjid Athirah Tiga		
+-507158	11953529	masjid al-badri		Jalan Poros Bandara Baru 1، Maros
 -507108	11962453			
 -507062	11952011	Masjid Darussa'adah		
+-507062	11952635	Masjid Babussalam BPS		Bumi Permata Sudiang، Makassar
 -506990	11947468			
 -506960	11952753	Masjid Al Ikhlas		
 -506910	11952438	Masjid Nurul Yaqin		
+-506909	11961882	Masjid Istiqlal Bu'rung - Bu'rung		Maros
 -506852	11952334	Masjid H. Usman		
 -506850	11947266	Masjid Nurul Hijrah		
 -506847	11956909	Masjid Nurul Jamal		
@@ -2158,10 +2667,11 @@
 -506807	11959377			
 -506777	11947431			
 -506674	11952441	Masjid Nursubaedah		
--506616	11951499			
+-506616	11951499	Masjid Khadijah		
 -506607	11961931	Masjid Babu Taubah		
 -506603	11958270	MASJID NURUL HUDA		
 -506518	11956896	Masjid Nurul Iman		
+-506367	11952709	Masjid Nurul Hudaya Busra		Poros Makassar Maros Griya Batas Kota، Maros
 -506185	11951226	Masjid Nurul Amin		
 -506130	11952811	Masjid Nurul Muhaihin		
 -506056	11953375	Masjid Nurul Iman Bulu-Bulu		
@@ -2169,29 +2679,39 @@
 -505968	11959550	Masjid Nurul Yaqin		
 -505898	11946618			
 -505868	11954028	Masjid Lanud Sultan Hasanuddin		
+-505862	11953162	Masjid Jirana		Jl. Poros Makassar - Maros No.118، Maros
+-505857	11952744	Masjid Nurhudaya		Makassar
 -505820	11955998			
 -505816	11955346	Masjid Miftahul Khair		
+-505812	11954964	Masjid Miftahul Khair		Jalan Kompleks Perhubungan Udara، Maros
 -505808	11954552	Masjid Bandara Lama		
 -505749	11958964	Masjid Abu Bakar		
+-505716	11958778	Masjid Daar Almuhsiniin Parang Boce		Parang Boce، Dusun Bentengnge
 -505708	11951507	Masjid Kuba		
+-505701	11955856	Masjid Raya Maros		Maros
 -505606	11968270	Masjid Darul Akbar		
 -505591	11961399	Masjid Nurul Rahma		
--505581	11954074			
+-505581	11954074	Masjid An Nur		
 -505527	11961998	Masjid Babul Salam		
 -505526	11954272	Masjid Sabila		
+-505502	11955932	Masjid Lailatul Qadri		BTN Griya Maros Indah، Maros
 -505485	11958350	Masjid Nurul Anshar		
 -505483	11961824	Masjid Nurul Afiat		
 -505466	11958049	Masjid Nurul Taqwa		
 -505441	11950077			
 -505439	11950160			
+-505426	11953795	Masjid NUR Rahman		Jl. Damai Ongkoe، Maros
 -505411	11955647			
 -505307	11950276			
 -505261	11966577	Masjid Darussalama		
 -505138	11957989	Masjid Nurul Arham		
+-505132	11954678	Masjid Al-Aminah		Jalan Poros Makassar Maros، Maros
 -505095	11971841			
+-505022	11956037	Mosque Jannatul Firdaus		Jl. Jemb. Lama، Maros
 -504992	11961189	Madjis Nurul Falaq		
 -504980	11954929			
--504891	11932870			
+-504891	11932870	Masjid Nurul Mustaqim		
+-504885	11949425	Masjid Nurul Amin Kaemba 1		Jalan Poros Pattene 2، Maros
 -504859	11955957			
 -504827	11955473	Masjid Graha Cemerlang		
 -504822	11954786	Masjid Asma Binti Abu Bakar		
@@ -2200,12 +2720,13 @@
 -504735	11957566	Masjid An Nur		
 -504711	11954339	Musholla Batangase		
 -504619	11956852			
--504605	11949494			
+-504605	11949494	Masjid Jami' Nurul Istiqlal Kaemba Jaya		
 -504564	11952329	Masjid Al - Khairat		
--504531	11956550			
+-504531	11956550	Masjid Raodathul Janna Maccopa MAROS		
 -504493	11957633			
 -504434	11957536	Masjid Ma'rifatullah		
 -504421	11960484	Masjid Al Amin		
+-504420	11957121	Masjid Latifah		MA Swasta Darul Istiqamah, Jalan Poros Makassar Maros 25، Maros
 -504338	11956682			
 -504315	11966987	Mushola Al Ikhlas		
 -504301	11961370	Masjid Raodahtul Muflihin		
@@ -2213,6 +2734,7 @@
 -504259	11954741			
 -504248	11956509	Majid Miftahul Khaer		
 -504236	11951906	Masjid Sossoe		
+-504225	11949536	Masjid Nurul Hidayah		Maros
 -504225	11957253			
 -504187	11957723			
 -504114	11957404	Masjid Babut Taubah		
@@ -2226,7 +2748,9 @@
 -503961	11965722	Masjid Darul Amin		
 -503941	11967261	Masjid Darussaadah		
 -503822	11957293	Masjid Nurul Yaqin		
+-503812	11969287	Masjid Syuhada 45 Samangki		Maros
 -503748	11965144	Masjid Nurul Iman		
+-503736	11956279	Masjid Nurul Anshari		BTN Bumi Taniaga Permai, Taroada, Turikale, Taroada، Maros
 -503673	11927790			
 -503667	11962808			
 -503665	11966795	Masjid Al Aqsa		
@@ -2246,6 +2770,7 @@
 -503176	11963436	Masjid An Nur		
 -503146	11956978	NURUL MUBARAK		BTN NUSA IDAMAN، Maros
 -503121	11968106			
+-503093	11978471	Masjid Nurul Hamid		Cenrana
 -503081	11909254			
 -503032	11956392			
 -502943	11978316			
@@ -2258,6 +2783,7 @@
 -502691	11951771	MASJID AL IKHLAS		
 -502655	11993855			
 -502633	11957522			
+-502608	11957021	Masjid Nurussalam		Adatongeng, Blok D/01/02, Maros, Perumnas Tumalia, Adatongeng، Maros
 -502598	11960212	Masjid AL Ansar		
 -502502	11957284	LOKASI EVAKUASI\MASJID NURUL IHSAN		
 -502450	11952624	MASJID NURUSSAADA		
@@ -2287,6 +2813,7 @@
 -501826	11965858	Mesjid Nurul Hidayah Pakalu		
 -501787	11967277	Mesjid Habibullah		
 -501786	11961469	MASJID LOMPOE DUSUN TANETEA		
+-501726	11968270	Masjid Ar-Rahman, Bantimurung		Maros
 -501712	11959721	Masjid Al Ikhlas		
 -501702	11957853	Masjid Al Ikhas Panri Tabola		
 -501618	11960422	Masjid Nurul Huda		
@@ -2299,21 +2826,28 @@
 -501457	11947718			
 -501428	11963101	MASJID NURUL HUDA		
 -501425	11958755	Masjid Nurul Taufik		
+-501392	11957466	Masjid Terminal Maros		Maros
 -501388	11953135	MUSHOLA DUSUN BONTO LANGKASA		
 -501384	11955220	Masjid Al Falah (Rawan Banjir)		
 -501359	11952519	MASJID DUSUN KAMPALA		
 -501356	11957126	Masjid Arribat		
 -501324	11960454	MASJID TANATAKKO		
+-501312	11957498	Masjid Khaerul Ummah		Jl. Bougenville Blok B، Maros
 -501298	11965125	Mesjid Nurul Muttaqin		
+-501278	11955650	Masjid Data Pallantikang		Maros
 -501250	11961991	MASJID TANETEA		
+-501223	11957428	Masjid Ar Rahman		Jl. Azalea No.1، Maros
+-501215	11957669	Masjid Miftahul Dalle		Jl. Tulip، Maros
 -501202	11977961			
 -501179	11964634	MASJID BAITULRAHMAN		
 -501161	11957950	Masjid Babul Raodal Jannah		
 -501145	11958301	Masjid Pacelle		
 -501012	11959736	MASJID BONTOLEKO		
+-501002	11957375	Masjid Nur Ahmad		Jl. Pemuda، Maros
 -500995	11957608	Masjid Al Manar Kassi		
 -500926	11959558	Masjid Al Azhar		
--500912	11954565			
+-500916	11953580	Masjid Kampala		Maros
+-500912	11954565	Masjid Nurul Aeni		
 -500907	11954849	Masjid Nurul Ittihad		
 -500907	11964194	MASJID NURUL IMAN		
 -500879	11964455	Mesjid Babunnahri		
@@ -2321,28 +2855,35 @@
 -500866	11962102	MASJID NURUL SALAM		
 -500861	11957033	Masjid Nurul Hidayah		
 -500859	11958458			
--500856	11952761			Jl. Veteran، Maros
+-500856	11952761	Masjid Baburrahman Dusun Tebbange		Jl. Veteran، Maros
 -500821	11965645	Mesjid Nurul Mu'minin		
 -500815	11954859	Masjid Ainusyamsi		
 -500778	11963514	MASJID MIFTAHUL FADILLAH		
 -500740	11961349	MASJID BONTO BUA		
 -500732	11958039	Masjid Ta'mirul Masajid		
 -500728	11958159			
+-500694	11957201	RMA Maros - Remaja Masjid Agung		Jalan Lanto Dg. Pasewang، Maros
+-500687	11957810	Masjid al-Ikhlas Panrita Bola		Maros
 -500678	11955156	Masjid Nurul Iman		
 -500668	11957935	Masjid Urwatul Wutsqa		
 -500645	11957356	Masjid Agung Maros		
+-500624	11953674	Masjid Nurul Iman		Maros
 -500624	11957536	Masjid Rojab		
 -500618	11963984	MASJID JABAL NUR		
 -500615	11961552	MASJID RIYADUL JANNAH		
 -500603	11958332	Masjid Babut Taqwa		
 -500597	11959597	Masjid Nurussalam		
+-500590	11956523	Masjid Nurul Huda		Marusu, Pallantikan, Maros Baru، Maros
+-500527	11951148	Masjid Jami' Nurul Islam Tekolabbua		Tekolabbua, Borimasunggu، Maros
 -500522	11978969	Mesjid Kampala		
 -500517	11956803	Masjid Besar Nurul Falah Kassikebo		
 -500468	11961374	MASJID JAMI BABUL JANNAH		
 -500453	11956972	Masjid An Nur		
 -500447	11958951	Masjid Nurul Huda		
+-500402	11950607	Masjid Nurul Halwatiyah Leppakkomai Maros		Maros
 -500399	11959914	Masjid Nurul Ittihad		
 -500395	11978183			
+-500357	11955115	Masjid Al-Hajra Mangallekana		Maros
 -500350	11956111	Masjid Nurul Rahmah		
 -500341	11957074	Masjid Nurul Ilham		
 -500336	11957535			

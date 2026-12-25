@@ -1,23 +1,55 @@
+103712	11190558	Masjid Besar Nurul Hudud Badau		Badau
+104580	11183530	Masjid Nurul Huda		Jalan Mohamad Undan، Lubok Antu
 111321	11155957			
+112925	11166445	Masjid Darul Naim		Engkilili
 116148	11146538	Surau Al-Musafirin		
 116870	11147001	Mosque PGA		
 119322	11146512	Surau Darul Hassanah		
 120974	11147826	Masjid Al-Amin		
 121421	11146363	Surau An Nur		
 121914	11146201	Masjid Darul Syakirin		
+123231	11145931	Surau Darul Solihin		Sri Aman
 123560	11147030	Surau Hayatul Islam		
+123568	11146602	Masjid Lama Kampung Tengah Sri Aman		Jalan Kampung Hulu.kampung Tengah Sri Amam، Sri Aman
+123630	11145914	Masjid Bandar Sri Aman		Jalan astana، Sri Aman
+123704	11146207	Masjid Hayatul Islam		Sri Aman
 124090	11145945	Masjid Besar Sri Aman		
+124445	11145898	Surau Kebahagiaan Kampung Hilir		Jln Kampung Hilir، Sri Aman
 125015	11144144	Surau Wahdah Al Ummah		
 130052	11138696	Masjid Salatur Rahman		
+134543	11138862	Masjid Nahdatul Islam Kpg Melayu Tg. Bijat		Kampung Melayu Tanjung Bijat، Sri Aman
 135453	11117112	Masjid Al-Hana		
+141451	11152779	Masjid Jamek Betong		Jalan Datuk Patinggi Udin, Kampung Gerakan Daya Wawasan، Betong
 143235	11146319	Surau Darul Iman		Spaoh
+145496	11147803	Kampung Masjid Lama, Spaoh		Masjid Lama Spaoh، Betong
+146113	11147998	Masjid Darul Syifa Spaoh		Spaoh
+146174	11145523	Masjid Kampung Bungin		
 146242	11147928	Masjid Darul Syifa'		Jalan Tengah، Spaoh
 146372	11156593	Surau RRCC Mid Layar		
+152627	11125807	Masjid Darul Ibadah Kampung Medang		Betong
+154567	11142030	Masjid Darul Iman Debak Kaut		Kampung Debak Laut، Betong
 154792	11142256	"Masjid Darul Iman, Debak Laut"		
+155348	11137704	Masjid At Taqwa		Debak
 156578	11143075	Masjid Darul Solihin		
+157119	11143211	Surau Kpg Lalang Debak		kpg lalang debak، Debak
 161044	11129022	Surau Al Taqwa Kpg Hilir Pusa		Kampung Hilir Pusa، Pusa
 161062	11129443	Masjid Rahmaniah Kampung Pusa		Pusa
 161744	11129066	Masjid Darul U'lum Kalok		Pusa
+161747	11129179	Masjid Kampung Kalok, Pusa		Pusa
 163151	11120367			
+165660	11103531	Surau Darul Islah, Maludam		Maludam
+165874	11104057	Masjid Darul Muallimin Maludam		Kampung Hilir Maludam، Maludam
+165919	11103696	Masjid Kg. Maludam		Maludam
+173636	11134395	Surau darul taqwa		3447, Jalan Abang Hj Puteh Elias، Saratok
 173889	11133776	Masjid Saratok		
+173894	11133297	Masjid Al-Muhtadin		Jalan Bunga Raya، Saratok
+173913	11134459	Masjid Al-Muhtadin Saratok, Sarawak		Jalan Bunga Raya، Saratok
+174092	11134020	Masjid Al Muhtadin Saratok		Jalan Bunga Raya، Saratok
+174571	11132952	Masjid Besar Saratok.		Saratok
+174845	11133726	Masjid Besar Saratok.		Saratok
+180126	11112178	Surau Darul Ehsan		Jalan Abang Bujang، Kabong
+180498	11112057	Masjid Assabirin......Kampung Kabong		Kabong
 188742	11130123			
+189183	11118826	Masjid Ar-Rahman		Kabong
+193605	11119074	Masjid Ar-Rahman, Kg. Sessang, Kabong		Kabong
+194088	11118913	Masjid Besar Kpg Nyabor		

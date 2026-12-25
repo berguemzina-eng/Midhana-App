@@ -1,15 +1,45 @@
+3309372	7586719	Jama Masjid Kahara		Thathri-Badanoo Road, Sichal، Thathri
+3312460	7577854	Bughrana Masjid		Cheera Road، Thathri
+3313764	7577203	Jangalwar Masjid		Thathri-Jangalwar Rd، Thathri
 3313921	7595271	Markazi Jamia Masjid Patnazi		Chilli 2 Gan، patnazi
+3314445	7557565	Jamia Masjid Furqanabad Ghat, Doda		Unnamed Road، Doda
 3314463	7596649	Eid Gah		Chilli 2 Gan، Patnazi
 3314497	7579207	Jamia Masjid Thathri		Main Bazar، Thathri
+3314543	7578569	Nai Basti Masjid		Thathri-Upper Thathri Rd، Thathri
 3314572	7578787	Masjid Abu Bakar		Arif Mohallah، Thathri
+3314607	7554972	Masjid An Noor		Thalanga، Doda
 3318899	7570961			
 3320346	7529022	Jamia Masjid Chanderkote		
 3322374	7524065	Jamia Masjid Salfia Upper Maitra		Govindpura Upper Maitra، Ramban
+3324177	7508968	Masjid Sharif Shah Farid-Ud-Din Bagdadi Tattapani		Tatapani, Sangaldan Gool، Gool Gulab Garh
+3324644	7519384	Jamia Masjid Salfia Baad Upper Maitra		Salfia Mohalla Upper Maitra، Ramban
+3324769	7506589	Makhdomi Masjid, Mir Mohallah		Ramban
 3328556	7537845	Mosque		
+3330337	7577090	Malipath Masjid		Kishtwar
+3331215	7576778	Jamia masjid kishtwar		NH-1B، Kishtwar
+3339907	7565882	Markazi Jamia Masjid Tehsil Mughal maidan District Kishtwar		Mughalmiadan، Chhatroo
+3340308	7572166	Rakna Masjid Sharief		Rakna Palmar 182205، Chhatroo
+3343592	7519558	Jamia Masjid		Banihal
+3353967	7524408	Malikpora Masjid		Lower Mundah-Verinag Road, Verinag، Duru
 3354023	7524801	Jamia mosque		
 3354294	7526066	مسجد شریف		
+3354982	7522097	Jamia Masjid Sadiwara		Duru Verinag، Duru
 3355003	7533644	مسجد نور		سندبراری
+3356803	7519602	Jamia Masjid Hiller		Hillar Shah Abad، Duru
 3357262	7533589	جامع مسجد شریف		
+3357714	7531583	Jama Masjid Zalangam		Bindoo Zalan Gam، Kokernag
+3360523	7528637	Masjid Shareif Nagam Kokernag		Shangus
+3361635	7515892	Jamai Masjid Panzat		Main Market, Panzat Wan Pora، Shankerpora
+3362083	7512299	Jamia Masjid Chowgam		Nawah، Devsar
+3362597	7523379	Jamia Masjid Hiller kokernag		HILLER Jamia masjid road، Anantnag Sub-District
+3364172	7506355	Mominabad Masjid Shareef		Kelam Road، Devsar
+3364510	7501770	Khankah Jamia Masjid Shareef Bogund		Sadak Mohalla Bogund، Kulgam
+3364687	7516321	Jamia Masjid Kabamarg		Kabamarg,Fatehpora، Anantnag Sub-District
+3364785	7570458	Jama Masjid		Nowpachi، Astan
+3364845	7523460	Jamia Masjid Pethgam Akingam		Hakura Badas Gam ,J&K، Anantnag Sub-District
+3365047	7501615	Jamia Masjid Ashmuji		Kulgam
+3365289	7515904	Noorani Masjid		Larkipora - Fatehpora Rd، Dooru tehsil
+3366408	7519628	Masjid Sharief Bonpora(Graveyard)		Bonpora Damhal khoshipora، Anantnag Sub-District
 3366632	7528351			
 3366888	7503826			
 3367607	7502486	Masjid Abu Bakr		Nai Basti، Kulgam
@@ -17,24 +47,61 @@
 3367674	7502179	Jamia Masjid Paniwah		Jamia Lane، Kulgam
 3367698	7502163	Syed Afzal Saebni		Kulgam
 3367726	7502347	Khose Masjid		Addas Manz، Kulgam
+3368089	7520514	Masjid Shelipora		Achabal - Dialgam Rd، Anantnag Sub-District
 3368285	7521950	Shrine		Shah Mohalla، Achabal
 3368296	7521888	Jamia Masjid Achabal		Shah Mohalla، Achabal
 3368301	7521953	Khankah Mosque		Shah Mohalla، Achabal
+3368997	7519450	Jama Masjid Imoh		Imoh-Wanihama Road، Anantnag Sub-District
+3369103	7502621	Masjid Noor		Balsoo Kulgam Road، Kulgam
 3370787	7529887	EiDgah Uttersoo		
 3370816	7530172	Jamia Masjid Qadeem Uttersoo		Uttarsu
 3370839	7530568	Majid Sharief Moomin Abad Uttersoo		
 3370963	7530089	Jamia Masjid Shareef (Ahl-e-Hadees)		
+3371015	7516274	Utrusoo Naji Gund Village Mosque		Dabruna Rd، Anantnag
 3371064	7518217	jamia masjid		Achabal-Brakpora Bye-pass، Bubbul Nogam
+3371473	7515121	Illahi Masjid Sharief		New Illahi Colony, Imi School Road, Ashajipora، Anantnag
+3371872	7508028	Markazi Jammia Masjid Sharif Qaimoh		Kaimoh، Kulgam
+3372215	7529660	Hanfia Jama Masjid Krad		Uttersoo-Ranipora Road
+3372278	7516163	Masjid Sharef Hanfia		Teeli, Teli Mohalla، Anantnag
 3372284	7501587			Yaripora
 3372566	7515246	Masjid Abu Bakr		
+3372873	7525078	Masjid E Humza		Devipora Rd، Anantnag Sub-District
+3372919	7514786	Dawah Islamic Center		Anantnag
 3373062	7501084			
+3373090	7515212	Jamia Masjid Anantnag		Reshi Bazar، Anantnag
+3373131	7514711	Sheikh Ul Aalam Masjid Sharief		Graveyard Rd، Anantnag
+3373140	7515092	Rehat Dedi Masjid		Anantnag
+3373276	7515263	Pather Masjid		Mattan، Anantnag
 3373441	7514675	Hanfia Masjid Shareef		پرانا کے ایم ڈی اڈا، Anantnag
+3373532	7513135	Markazi Hanfia Masjid Sharif Pushwara		Bonpora, road، Anantnag
+3373683	7514481	Masjid Bait-ul-Mukaram,General Bus Stand Islamabad Kashmir		General Bus Stand Islamabad (anantnag) Jammu and Kashmir، Anantnag
+3373728	7511906	Chinar Masjid Sharif		Harnag، Anantnag
 3373789	7514810	Masjid Usman--i-Gani		"New Qazi Bagh, KP Road, Anantnag"
 3373790	7516360	Masjid Qasim		"New Colony, Gulshanabad"، Anantnag
+3373842	7515958	Masjid Illahi Pather Masjid		Chee-Anchidora Road، Anantnag
+3373876	7513938	Masjid Noor		Kp Road، Anantnag
+3373896	7515101	Shahi Masjid Qazi Bagh		Anantnag
+3376355	7520849	Markazi Jamia Masjid		Anantnag Sub-District
+3376418	7502594	Lolwagay Masjid Awaneera		Awaneera Kralchuk Rd، Shupiyan
+3377156	7517706	Jama Masjid Nanil		Jk House, Bank Road, Bapod, Baranpura، Bijbehara
+3377846	7512402	Jamia Masjid Gadiseer		Bijbehara
+3378134	7506765	Jamia Masjid Arwani		Arwani Bridge، Kulgam
+3379420	7510736	Jamia Masjid Bijbehara		Zirpara - Baba Mohalla Rd، Bijbehara
+3379587	7510729	Baba-Naseeb-Ud-Din Gazi Mosque		NH1A، Bijbehara
+3380055	7510404	Masjid Bilal New Colony		Bijbehara
+3380728	7528911	Markazi Jamia Masjid Brar Ani Gandan		Pahalgam
+3381655	7531253	Jamia Masjid Khayar		Kayar، Pahalgam Sub-District
+3381844	7524325	Masjid Sharief Fohar		KP Rd، Pahalgam
+3382909	7508192	Jamia Masjid Marhama		Baghpora، Awantipora
+3383165	7507558	Masjid KV Pora		Khiram - Marhama Road, Kv Pora، Bijbehara
+3384495	7507317	Jamia Masjid Punchpora		Bonpora Punchpora، Awantipora
+3384624	7502784	Jamia Masjid		Awantipora
+3384627	7525920	Masjid Shareef Karshangam		Silligoam Sallar Road، Ashmuqam
 3386953	7505443	Hanfia Masjid		"Charebagh Mohalla, Kaigam"، Awantipora
 3387047	7505194	مرکزی جامع مسجد کیگام		Kaigam، Awantipora
 3387358	7506777			
 3387622	7506913	"Markazi Jamia Masjid, Hari Parigam"		Hari Parigam، Tral
+3389390	7510798	Jamia Masjid Kuchmullah Tral		Sheikh Mohalla، Tral
 3389854	7506807	Markazi Jamia Masjid		"Chandrigam, Tral"
 3390036	7504218	Dangarpora Masjid		
 3390151	7503845	Masjid		"Noorpora, Awantipora"
@@ -127,6 +194,7 @@
 3395605	7511948			Nahir road
 3395913	7530339	Eid Gaah veersiran عید گاہ ویرسرن		markazi jamia masjid veersiran، pahalgam
 3396235	7514882	Jamia Masjid Lalpora Kahlil		Kahlil، Lalpora (Kahlil)
+3396302	7516376	Jamia Masjid Machama		Machama، Tral
 3397098	7508118	Masjid Ahle Hadith Seer Jagir		"New Colony, Seer Jagir"، Tral
 3397143	7508005	Jamia Masjid Seer Jagir		Seer Jagir، Tral
 3397577	7508929	Masjid		Lurow Jagir

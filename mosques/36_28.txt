@@ -1,3 +1,4 @@
+3643333	2821667	Murat Reis Camii		Ρόδος
 3644163	2822654	Ρετζέπ Πασά Τζαμί		Ρόδος
 3644282	2822799	Ιμπραήμ Πασά Τζαμί		Σοφοκλέους، Ρόδος
 3644285	2822513	Σουλτάνου Μουσταφά Τζαμί		Ρόδος
@@ -7,6 +8,7 @@
 3644402	2822417	Σουλεϊμανιγιέ Τζαμί		Ιάσονος، Ρόδος
 3645237	2822414	Τέμενος Μουράτ Ρεϊς		Γ. Παπανικολάου، Ρόδος
 3664015	2888892			
+3666125	2810398	Söğüt Camii // Marmaris		Söğüt mahallesi / Marmaris Muğla\n، Marmaris
 3669177	2804372	Cami		
 3670494	2809684	Cami		
 3670635	2882250	Cami		
@@ -37,6 +39,7 @@
 3677802	2880324	Cami		
 3677908	2865559	Cami		
 3678021	2881530	Cami		
+3678116	2880600	Dalaman Hürriyet Mahallesi Camii		Hürriyet Mahallesi Camii، Dalaman
 3678340	2867864			
 3678668	2876524	Akıncı Camii		
 3678676	2880582	Cami		
@@ -45,6 +48,7 @@
 3679398	2822654	İçmeler Camii		Ismet Inönü Caddesi
 3679437	2881171	Cami		
 3679573	2882064	Cami		
+3679593	2815097	Hisarönü Mahallesi Camii		Marmaris
 3679777	2881130	Cami		
 3679832	2874321	Yeşil Yurt Cami		
 3680211	2878619			
@@ -67,8 +71,10 @@
 3683824	2874931			
 3683911	2877092	Merkez Akşemsettin Cami		
 3684002	2824523	Cami		
+3684198	2875661	Karaburun Camii		Ortaca
 3684360	2875081	Karaburun Mah. Camii		
 3684537	2862902			
+3684974	2872201	Ankara Hacibayram Camii		Ortaca-dalyan Yolu، Ortaca
 3685041	2873554			
 3685054	2876813	Merkez Çaylı Cami		
 3685149	2875863	Cami		
@@ -85,7 +91,7 @@
 3686147	2880198	Cami		
 3686273	2824262	Cami		
 3686856	2826771			
-3687429	2826587			
+3687429	2826587	Marmaris Beldibi Merkez Camii		
 3687436	2870263	Cami		
 3688338	2897465			
 3688576	2822299			
@@ -93,28 +99,33 @@
 3689784	2872079	Kavakarası Mah. Cami		
 3690464	2877416	Cami		
 3690828	2877250	Cami		
+3690855	2818021	Cumhurbaşkanlığı Okluk Millet Camii		K. Buzağıotu Küme Evler 48، Marmaris
 3692136	2883045	Cami		
 3692807	2824293			
 3693030	2819705	Cami		
 3693220	2881415			
 3693365	2875452			
 3693923	2874697			
+3694529	2818099	Cumhurbaşkanlığı Okluk Millet Camii		K. Buzağıotu Küme Evler 48، Marmaris
 3694943	2862973	Cami		
 3695611	2892585			
 3695663	2868825	Hacıbey Camii		
 3695910	2872939	Zeytinalanı Mah. Cami		
+3696069	2872951	Zeytinalanı merkez camii Köyceğiz		Zeytinalanı köyceğiz، Köyceğiz
 3696369	2862210			
 3696482	2871587	Yangı Mah. Cami		
 3696922	2890391			
 3697390	2859622			
 3697414	2868072	Çayiçi Fatih Camii		
-3697606	2826738			
+3697606	2826738	Turgut Özal Camii		
 3697817	2869097	Cami		
 3697905	2888640			
 3698278	2885438			
 3698332	2867727	Mescid-i Kebir Camii		
 3698544	2866902	Toparlar Mahallesi Camii		
+3699047	2867481	Akköprü Böğrüdelik Camii		Köyceğiz
 3699077	2866616	Toparlar Gayasarlıoğlu Camii		
 3699249	2868371	Adımbaşı Camii		
 3699301	2870925	Cami		
 3699614	2830127			
+3699861	2830838	Çetibeli Mahallesi Camii		ÇETİBELİ MAHALLESİ، marmaris

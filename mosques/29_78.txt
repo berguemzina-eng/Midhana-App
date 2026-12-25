@@ -1,7 +1,45 @@
+2900474	7840416	Masjid Qudrat Ali		Panjatani Rd، Dhanaura
 2903576	7856612	Khanqah Masjid		Umri Kalan
 2903806	7856539	Masjid Qureshiyan		Umri Kalan
 2903906	7856509	Diwan Masjid		Mohalla Nagliyan، Umri Kalan
 2903943	7856622	Masjid Pachhayyan		Umri Kalan
 2903971	7856709	Mullano Wali Masjid		Umri Kalan
+2911994	7861843	Masjid Hakeempura		Dhampur
+2912513	7827460	Shahjhani Masjid		DHANORA ROAD NEAR DHAANDA MOADH، Chandpur
+2913503	7826756	Jama Masjid		Mohalla - Bazaar، Chandpur
+2920117	7859438	Lal Masjid		Peer Ka Bazar، Dhampur
+2920970	7858741	Jama Masjid Seohara		Dhampur
+2921605	7895918	Kazibagh Masjid		Katoratal Road، Kashipur
+2921901	7896029	Masjid Bhullan Shah		Kashipur
+2922697	7819246	Jama Masjid Rehra		Vill Rehra Vill Rehra, Siau Chhachhari Link Road، Chandpur Sub-District
+2927121	7827845	Masjid E Chajupura Sadat		Chhajupura Said، Noorpur
+2928267	7882536	Noori Masjid		Nh74, Afzalgarh Road، Jaspur
+2928500	7882589	Chand Masjid		Jaspur
+2929482	7867211	Jama Masjid Suawala		Dhampur
 2932408	7838482	Jama Masjid		
-2961396	7834508			
+2932596	7857234	Ali Masjid		Dhampur
+2933980	7843567	Masjid Rsheed		Mitq, Sedha، Dhampur
+2935119	7866974	Jama Masjid		Aasfabad chaman، Dhampur
+2936666	7813453	Mirdagan Jama Masjid مردگان جامع مسجد		Bijnor
+2937051	7813709	Jama Masjid Chahshirin		Chahshirin، Bijnor
+2937162	7813027	Imli Wali Masjid		Bijnor
+2937658	7845703	Jama Masjid Kalyanpur		Nagina Dhampur Road, Kalyanpur، Dhampur
+2938283	7836943	Masjid Ansariyan Phulsanda		Kotwali - Nehtaur Road, Phulsanda، Dhampur
+2938527	7834962	Jama Masjid Alinagar		Dhampur
+2939370	7867757	Masjid Qureshiyan		Miyaji Mokha، Dhampur
+2939384	7867277	Markaz Masjid		Afzalgarh
+2941795	7818656	Jhalri Masjid		Jhalri، Bijnor
+2944361	7875241	Masjid Tanda		Manauwarpur Chak، Dhampur
+2944678	7843138	Mullah Noor Wali Masjid		Begampur Mali، Nagina
+2950596	7820449	Kiratpur Jama Masjid		Najibabad Sub-District
+2950993	7820459	Kiratpur Jama Masjid		Najibabad Sub-District
+2951056	7820624	Kallar Wali Masjid		Najibabad Sub-District
+2955156	7820763	Jamma Masjid Bhojpur		Najibabad Sub-District
+2961396	7834508	Jama Masjid		
+2975286	7802156	Jama Masjid		Main Market، Laksar
+2975768	7801574	Laksari Masjid		Ward No 5, Mohalla Laksari، Laksar
+2984633	7810441	Jama Masjid		Ghissupura, Padartha Urf Dhanpura، Haridwar Sub-District
+2992175	7810804	Kharidiyo Ki Masjid		Kotwali Road، Haridwar
+2992543	7810872	Jama Masjid		Haridwar
+2992603	7811003	Masjid Kotrawan		Haridwar
+2997363	7802088	Masjid Noor Elaahi Anneki		Anneki، Hardwar

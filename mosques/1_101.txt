@@ -1,17 +1,40 @@
+100666	10127528	Masjid Fii Sabilillah		Jl. Raya Kandis - Duri, Km. 88، Kandis
 107827	10196940			
+110471	10126028	Masjid Babul Hidayah		Desa Tengganau jln Bunta\n، Pinggir
+113734	10127926	Masjid At Taqwa		Jl. Lintas Duri - Pekanbaru, Simpang Lima، Pinggir
+118058	10126431	Masjid Al Munawwarah Pinggir		Bengkalis
+118402	10126376	Masjid Raya al-Munawarah		Jalan Raya Lintas Sumatera، Bengkalis
+118444	10125652	Masjid Nurul Iman		Pinggir
 122007	10122173			
+123888	10126954	Masjid Al Hamdi		Mandau
 123929	10122719	MUSHOLLA AL IKHLAS		
 123989	10118929	Musholla Al-Ma'shum		Jalan Pandega
 124036	10120596	Masjid Agung Ushuluddin		
+124155	10125414	Masjid Istiqomah Duri		Talang Mandi Kel., Mandau, Bengkalis, Indonesia، Pinggir
 124204	10119016	Masjid Miftahul Jannah		Jalan Pandega
 124736	10124428	Mesjid Al - Hidayah		Jalan Gajah Mada، Duri
+124837	10119370	Masjid Al Muhajirin		Jl. Aman Gg. Cendana، Bengkalis
+125021	10122243	Masjid Al-Muawanah		Jl. Suriname Jl. Sebanga، Bengkalis
+125270	10118112	Mushola Al-Aqsha		Bengkalis
 125321	10121606			
 125376	10122198	Masjid Istiqlal		
 125461	10119315	MESJID AL AMIN		
 125579	10121769	Masjid Raya		
 125745	10118986	Masjid Baitul Amal		
+125916	10118449	Masjid Al-Muflihin		Bengkalis
+125954	10121278	Masjid Raya Cpi		Komp. Sebanga، Bengkalis
+126201	10118992	Masjid Abu Ayyub Al Anshori		Jl. Kayu Mahoni, Kangen, Sebelum Gate 3 Pertamina Hulu Rokan, Kel، Bengkalis
+126415	10118568	Masjid An Naba		Duri Barat, Mandau، Bengkalis
+126493	10119209	Masjid Muttaqin		Kel، Bengkalis
+126825	10118916	Masjid Nur Iman		Jl. Melati، Bengkalis
+126902	10119507	Masjid At Taqwa Muhammadiyah		Jl. KH. Ahmad Dahlan، Bengkalis
 126948	10116592	Mushalla Baiturrahman		
+126992	10121429	Masjid Nurul Ikhlas		Jl. Jawa، Bengkalis
+127169	10118171	Masjid Darul Amin, Gg Palapa Duri Barat		Jl. Tribrata Gg. Palapa, Duri، Bengkalis
+127186	10119415	Masjid Al-Manar		Jl. Obor II، Bengkalis
 127205	10116516	Masjid Nurul Amal		
+127210	10120082	Mushola Ikhwan		Jl. Jenderal Sudirman No.63، Bengkalis
+127220	10116877	Masjid Ubay Bin Ka,ab Duri		Bengkalis
 127240	10118912	Mesjid Shiratul Jannah		
 127296	10118698	Mesjid An-Nur		
 127351	10119835	Masjid Ihsan		
@@ -19,97 +42,213 @@
 127406	10117547	Masjid Nur Hakim		
 127422	10117827			
 127452	10118099	Masjid Baburrahmah		Jalan Purnama، Bengkalis
+127469	10119360	Masjid Al-Hidayah		Bengkalis
 127476	10118394	Masjid Assalam		Jalan Hang Tuah، Bengkalis
 127480	10117892	Masjid Alkautsar		
 127615	10117028	Masjid LDII Sabilul Jannah		
 127692	10116821	Masjid Baiturahmah		
+127702	10120715	Mushola Almukarramah		Bengkalis
+127733	10120830	Musolla ibadurrahman		Gg. Rapi، Bengkalis
+127737	10118101	Masjid Al-Hidayah		Jl. Kawista، Bengkalis
 127770	10119272	Masjid Babulhuda		
 127786	10120488			
 127807	10119611	Masjid Jami'		Jalan Jenderal Sudirman، Bengkalis
+127831	10118723	Masjid Muslimin		Jalan Cendrawasih، Bengkalis
+127893	10119717	Mushola Nurul Iman		Bengkalis
+127906	10118534	Masjid Al Jama'ah		Jl. Anggur Merah، Bengkalis
 127906	10120169	Masjid Baitul Rahman		
 127932	10116866	Masjid Al-Hijrah		Jalan Stadion، Bengkalis
-128349	10118242			
+127939	10119992	Musholla Istiqomah		Jln Alhamra Gang Istiqomah، Bengkalis
+127973	10120700	Musholla Darul Ullumuddin		Bengkalis
+128035	10119025	Masjid Babul Khairat		Unnamed Road، Bengkalis
+128084	10119987	Masjid Babussalam		Jl. Imam Bonjol، Bengkalis
+128146	10119761	Musholla Al Wustha		Jl. Kesehatan، Bengkalis
+128169	10119453	Masjid Jamiun Nurul Islam		Jalan Jenderal Sudirman 34، Bengkalis
+128247	10117648	Masjid Abul Fayyad		Jalan، Bengkalis
+128271	10119326	Masjid Muthmainnah		Jl. Nusantara 2، Bengkalis
+128349	10118242	Masjid Nurul Haq		
+128426	10120202	Masjid Bustanul Ibadah		Tim.، Bengkalis
 128557	10119250	Masjid Al-Furqan		
+128652	10117002	Masjid Nurul Huda		Jl. Masjid، Bengkalis
+128713	10118591	Masjid Amirur Rasyidin		Bengkalis
 128714	10117889	Masjid Raya Arafah		
 128795	10119345			
+128824	10120144	Masjid At Taqwa Karang Anyar		Jl. Karang Anyer No.100، Bengkalis
 128915	10119353			
 128954	10118303	Masjid Al Badar		
+129028	10119346	Masjid Al-Bayan		Jl. Abdullatif، Bengkalis
+129066	10117096	Masjid Al-Mizan		Jl. Tegal Sari I، Bengkalis
 129202	10118738	Masjid Ahlusunnah		
+129576	10117088	Masjid Nurul Hidayah		Unnamed Road، Bengkalis
+129597	10117960	Masjid Nurul Huda		Bengkalis
+129619	10116658	Al - Amanah Mosque		Bengkalis
+129698	10117615	Masjid Baiturrahim		Jalan Sultan Syarief Khasim، Bengkalis
+129940	10117346	Mosque Nurul Islamic		Bengkalis
+130142	10121133	Masjid al Muawwanah		Duri
 130293	10117797	Masjid Baitul Karim		
+130312	10120580	Masjid Al-Hidayah		Harapan Baru، Duri
+130335	10117437	Masjid Al-Akbar		Bengkalis
+130590	10120854	Masjid Al Irsyad		Gajah Sakti, Mandau, Gajah Sakti، Duri
 130809	10118892	Masjid Al-Hidayah		
+132516	10109798	Masjid Agung Baitul Maqdis Simpang Lima Duri		
+134290	10114431	Masjid Miftahul Huda		Jl. Bhakti، Bengkalis
+137524	10100882	Masjid Raya		Rantau Kopar
+138994	10116406	Masjid Al Mujahiddin Kulim		Jl. Pucak Kulim KM.18 (Jl. Gorontalo), RT.02/RW.06 Desa Sebangar، Bathin Solapan
+139325	10114986	Masjid Nurussalamah		Bengkalis
+142907	10126100	Masjid Jami'atul muslimin		Jl. Duri - Dumai No.312، Bengkalis
+143123	10117706	Masjid Al-Ikhlas,Simpang Bangko		Bengkalis
 144586	10149265	Masjid Baiturrahman		
+148106	10134964	Masjid An Nur (LDII)		Jl. Simpang Panam، Bukit Kapur
+150774	10134730	Masjid Al Muqorrobin Bukit Kapur		Dumai
+153266	10139529	Masjid Darussalam Simpang Murini		Dumai
+153454	10190878	Masjid Al Mukminin		Bandar Laksamana
+153717	10190495	Musholla Bustanul Jannah		Bandar Laksamana
+155286	10138487	Masjid Al Mubarok		btn di dekat، Dumai
+155514	10137120	Masjid Babul Chair		Jl. Perkebunan, Simpang Jepang RT. 4 RW. 4, Desa Tengganau, Kecamatan Pinggir، K
+155581	10138113	Masjid Jami Baitur Rahman		Jl. Duri - Dumai، Bukit Kapur
+155858	10138712	Mushola Roudlotussolihin		Dumai
+156737	10111701	Masjid Pemda Rantau Bais		Tanah Putih
+156796	10138420	Masjid Al-Hilal		Bukit Kapur
+158103	10138609	Masjid Agung Al Mannan		Jalan Soekarno Hatta، Dumai
+158127	10138958	Masjid Al Hakim		Dumai
+158835	10139818	Masjid Al-Ikhsan		Dumai
 159778	10140770	masjid assalam		
+161293	10131821	Masjid Al-Barkah		Jl. Raya Bukit Timah, Km. 20، Dumai
 161439	10138033			
+161918	10141691	Masjid Jirona		Bukit Timah Bukit Datuk Dumai Bar، Kota Dumai
+162025	10138102	Mushola Al-Ilham		Jalan Tuanku Tambusai، Dumai
 162420	10103557	Masjid Raya Al-Munawaroh		jalan lintas bagan siapi-api
+162422	10158585	Masjid Raya Baiturrahim		Jalan Raya Dumai-Sei Pakning، Dumai
 162470	10103248	Masjid Darussalam		jalan lintas bagan siapi-api
 162898	10140360	Masjid Syifaus Sudur		
 162964	10100447	Masjid Raya Ujung Tanjung		
 162988	10138258	masjjid		
+163213	10139831	Masjid Ji'rona		Bukit Timah، Dumai
+163312	10158305	Masjid Nurul Iman		Jl. Pembangunan، Dumai
+164164	10138420	Masjid Nurul Falah		Dumai
+164294	10143336	Surau Induk MAJELIS DZIKIR AL-HIDAYAH KOTA DUMAI		Tim, Bumi Ayu, Dumai Timur، Dumai
+164414	10145431	Masjid Al-Muhajirin		Dumai
 164745	10145843			
 164779	10140861	Masjid Al-Muhajirin		
+164915	10145518	Masjid Nurul Haq		Dumai
+164940	10143046	Musholla Mustaghfirin		Dumai
+165107	10152045	Masjid Darul Amal		Medang Kampai
 165209	10143425	Al Hikmah II		
+165301	10143010	Masjid At-taubah		Jl. Bukit Datuk Lama، Dumai
 165444	10145920	masjid annur		
+165445	10144647	Masjid Al-Jihad		Jl. Panca Karya، Dumai
+165469	10143869	Masjid Al-Hijriah		Jalan Gunung Merapi,Bumiayu، Dumai
+165520	10139619	Masjid al Anshor		Dumai
 165647	10145060	Masjid Hasan Basri		
 165705	10145313	masjid al amin		
+165709	10144202	Musholla An-Nur		Dumai
 165724	10143574			
 165748	10145964	Masjid Al Mukminin		Jalan Akasia، Dumai
 165817	10145722	masjid nurul iman		
-165880	10144278			
+165828	10143217	Musholla Al-Musthawa		Jalan Tunas Muda 13، Dumai
+165880	10144278	Masjid Al Mutahidah		
 165961	10145410	komplek masjid al hidayah		
+166005	10143647	Masjid Al Barkah		JL Tega Lega, Dumai Barat، Dumai
+166025	10143369	Masjid Raya Baiturrahman		Jl. Bukit Datuk Jl. Marlan Jaya No.Simpang، Dumai
 166109	10146059	mesjid alhuda		
 166184	10144391	mushalla		
 166192	10144307			
+166273	10143318	Masjid Abdullah		Jalan Tega Lega Gg Perkasa, Dumai Barat, Bukit Datuk, Dumai Sel، Dumai
+166322	10148315	Masjid As-Sakinah		BTN.Griya Pulai Sakinah-Tj.PALAS، Dumai
+166327	10148421	Masjid Assakinah Jl Wan Zen Mundam		Jl Wan Zen Btn Assakinah Mundam، Dumai
 166341	10144827	Masjid Hbiburrahman		Jalan Soebrantas
-166375	10145823			
+166375	10145823	Masjid Nurul Ikhlas		
+166378	10142895	Masjid Baiturrahim		Jl. Sukosari Gg. Satria، Dumai
+166380	10147034	Musholla Nurul Jannah		Dumai
 166468	10142747			
+166471	10144164	Masjid Nurul Islam		Jl. Pangeran Diponegoro، Dumai
 166580	10146249	masjid baiturrahman		
+166607	10142392	Masjid Raudatushsholihin		Jl. Sidorejo، Dumai
+166625	10145943	Masjid Hidayatul Muslimin		Gg. Sentul No.Kelurahan، Dumai
 166643	10147581	mushalla		
+166657	10146294	Masjid Al Hidayah		Jalan Teladan, Dumai Timur, Jaya Mukti، Dumai
 166661	10147412			
+166674	10143964	Masjid Muhajirin		Dumai
+166679	10145116	Masjid Jamiatul Hijrah		Dumai
+166705	10143166	Masjid Raudatul Muttaqin		JL Siderejo Ujung, Dumai Barat، Dumai
+166744	10145965	Masjid Al Mubin		Jalan Air Bersih, Tlk. Binjai, Dumai Tim، Dumai
+166777	10144328	Masjid Jami Muhammadiyah		Tim.، Dumai
 166784	10146501	masjid jamiatul awam		
+166798	10141145	Masjid Haqqul Yaqin		Jl. Melati، Dumai
 166801	10147842	Istiqomah		
-166814	10144803			
+166814	10144803	Masjid Al Jihad		
+166827	10145295	Masjid As-Salam		Jalan Daeng Taugik Purnama Dumai Bar، Dumai
 166906	10142824			
 166930	10145609	masjid al mubin		
 166947	10144400	mushalla		
 166985	10146940	Al-Qiam		
+166996	10143452	Masjid Nurul Ikhsan		Jl. Anggur Bar.، Dumai
 167054	10143299			
 167082	10144570	Masjid al ikhsan		
 167083	10144375	mushalla al muttaqin		
+167102	10144905	Masjid Muslimi		Jalan Terikat 27، Dumai
+167102	10145106	Masjid Al Mukminin		Jl. Terikat Jl. Jend. Sudirman، Dumai
+167117	10142811	Masjid DARUL IKHLAS		Unnamed Road، Dumai
+167146	10140884	Masjid Al Hidayah		Dumai
+167215	10144198	Masjid Hidayatul Awam		Gg. Hidayat No.7g، Dumai
+167237	10140606	IBIC Al Imam Al Bukhari Islamic Center		Ratu Sima, Dumai Selatan, Riau, Indonesia، Dumai
 167305	10144992			
+167313	10143748	Masjid Al-Mukhlisin		Jl. Rambutan، Dumai
 167322	10144449			
 167356	10142380	Masjid Al-Azhar		Jalan Nelayan Darat
 167356	10144760	mushalla al munawarah		
-167365	10143125			Dumai
-167502	10141779			
+167365	10143125	Masjid Baitul Muttaqin		Dumai
+167418	10142811	Masjid Al-Istiqomah		Jl. Siak، Dumai
+167502	10141779	Masjid Nurul Islam		
 167526	10144730	masjid fi sabilillah		
-167548	10142514			
-167581	10144275			
+167548	10142514	Musholla Baitul Jannah		
+167565	10143457	Masjid Baiturrahim		Jl. Nangka No.87، Dumai
+167581	10144275	Masjid Bustanul Abidin		
 167586	10146247			
 167588	10145237	mushalla		
 167603	10145394			
-167695	10141676			
-167701	10144191			
+167621	10104362	Masjid Syekh Zainuddin		Jl. Lintas Bagansiapiapi - Ujung Tj.، Tanah Putih Tanjung Melawan
+167636	10144991	Masjid Muslimin		Jalan Sudirman، Dumai
+167695	10141676	Masjid Nurul Huda (LDII)		
+167701	10144191	Masjid Al-Firman		
 167726	10142693	Masjid Al-Arafah		
 167727	10144727	masjid aj jadid		
 167730	10145668			
-167756	10145019			
-167769	10143121			
+167753	10144477	Masjid al Bahri		Dumai
+167756	10145019	Masjid Mujahidin Muhammadiyah		
+167767	10143892	Masjid Al falah		Jalan Budi Kamulian, Dumai Barat, Simpang Tiga، Dumai
+167769	10143121	Masjid Baiturrahman		
+167918	10143750	Imam Bukhari Islamic Centre DUMAI		Jl.Kenari II Kelakap Tujuh، Dumai
 167927	10144810	Masjid At-Taqwa		
 167963	10142850			Jl. Pemuda Laut
 167989	10142410	Masjid Nurul Bahri		
 168022	10143713			
+168043	10143848	Masjid Al-Misak		Jalan Cinderawasih Ujung، Dumai
+168094	10145182	TPA Masjid Al-Ihsan BK		Jl. Gajah Mada Gg. Penghulu No.RT.08، Dumai
 168112	10145639			
+168151	10144524	Masjid Al-Ilham		Jalan Teratai، Dumai
 168181	10143067			
+168187	10144071	Masjid Baitut Thoyyibin		Pattimura St No.30، Dumai
 168204	10144973	masjid muawwanah		
 168241	10145046	masjid al hda		
 168242	10137320	mushalla		
 168466	10138002	masjid suhada		
 168546	10105833	Masjid An-Nur		Jalan Jenderal Sudirman، Melayu Besar
+169081	10140663	Masjid Al-Mujthahidin		Dumai
+169189	10138443	Masjid Nurul Iklas		Dumai
+169378	10140279	Masjid Al-Hikmah		Gg. Sri Mulyo، Dumai
 169482	10139886	masjid as salam		
 169862	10140069	masjid al makmur		
+169915	10138068	Masjid Al Quba		Dumai
 170557	10152300			
+171976	10138032	Masjid Nurul-Islam		Jl. Sidodadi، Dumai
+172598	10137431	Masjid Nurul Jannah		Jalan Cut Nyak Dien 4، Langsa
 173331	10100607	Masjid Darussalam		
 174177	10101143	Masjid Raya Rimba Melintang		
 174352	10169609	Musholla Babussalam		
+174636	10136523	Masjid al-Amin		Dumai
 183029	10141975	Masjid Baiturrahim		Jl. Syech Ahmad Daud RT. 01 RW. 01 Desa Darul Aman
+184116	10174175	Masjid Al Mujahidin Dusun Sialang Baru Desa Sri Tanjung		Jl. Jend. Sudirman No.13، Rupat
 187027	10174393	Masjid Jami' Nurul Falah		
+188765	10174609	Masjid Nurulhuda TELUK SETOPONG		Rupat
+195642	10170350	Masjid Nurul Yaqin Pangkalan Pinang		Bengkalis

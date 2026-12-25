@@ -1,8 +1,13 @@
-5581708	-399169			Bellshill
+5506933	-358387	Islamic Society Mosque Dumfries		243 Annan Road، Dumfries
+5578009	-395853	Zakariyya Masjid Motherwell Wishaw		2 Donnelly Way، Wishaw
+5581708	-399169	Central Mosque Lanarkshire		Bellshill
+5586579	-398493	FACIC - Friends Of Airdrie & Coatbridge Islamic Centre		41 Bell Street، Airdrie
 5586666	-398493	Airdrie & Coatbridge Islamic Centre		Bell Street، Airdrie
 5587531	-310501	Madinah Masjid & Community Centre		Lothian Street، Bonnyrigg
+5589787	-349825	Livingston Mosque Community Centre		Craigshill Road، Livingston
 5590067	-364220	Sarajia Islamic Center		Whitburn Road، Bathgate
 5590128	-356758	Livingston Masjid & Islamic Centre		Main Street، Livingston
+5590160	-364330	Bathgate Mosque		St David House, 20 South Bridge St، Bathgate
 5590181	-349864	Anware Madina Mosque		Craigshill Road، Livingston
 5591072	-332234	Muslim Prayer Room		
 5592841	-327709	Broomhouse Mosque		Broomhouse Crescent، Edinburgh
@@ -11,6 +16,7 @@
 5593842	-321823	Idara Taleem Ul Quran Trust		Temple Park Crescent
 5594449	-320015	Dar Al-Arqam		
 5594501	-318584	Edinburgh Central Mosque		Potterrow، Edinburgh
+5594743	-318337	Mosque And Islamic Community Centre (Edinburgh Lothian)		12 Roxburgh Street، Edinburgh
 5595524	-311919	Portobello Masjid		Fishwives Causeway، Edinburgh
 5596031	-318332	Shahjalal Mosque		Annandale Street Lane
 5596056	-318527	Anwar-E-Madina Mosque and Community Centre		

@@ -1,6 +1,9 @@
+-843553	11265570	Masjid Muhammad Cheng Ho		Kabupaten Malang
 -843296	11268182	masjid amin		
+-843200	11268116	Masjid Al Falah		Jl. Raya Sendang Biru Ringin، Malang Kabupaten
 -841796	11260825	Musholla Azzawiyah		
 -841339	11270969			
+-840332	11253858	Masjid Kalimatullah Balekambang		Jl. Balekambang، Malang Kabupaten
 -837985	11265540	Mushola		
 -837549	11265238	Mushola Al-Mukhlisun		
 -835474	11268107			
@@ -17,12 +20,15 @@
 -833660	11268274			
 -833551	11253690	Musholla Al-Ikhlas		
 -833394	11253164	Musholla Miftahul Ulum		
+-833326	11269692	Masjid Darul Husna		Kabupaten Malang
 -833197	11254084	Masjid Jami' Miftahul Huda		
 -832980	11267563			malang
 -832749	11294743	Masjid Al Ikhlas		
+-832727	11265755	Masjid Rohmatullah		Malang Kabupaten
 -832698	11247912	Masjid Al-Ikhlas		
 -832427	11254261	Masjid Al-Khoirot		
 -832327	11296792			
+-832237	11296329	Masjid Baitul Arqom		Lumajang
 -831968	11253354	Musholla Al-Hidayah		
 -831772	11254018	Masjid Darussalam		
 -831723	11294475			
@@ -32,45 +38,75 @@
 -831288	11257159			
 -831222	11295058			
 -831205	11266844	MASJID		
+-830786	11248309	Masjid Al Muqorrobin		Malang Kabupaten
 -830767	11295107	Masjid Sabilal Muttaqin LTM.NU		Jalan Propinsi
 -830757	11289598			
 -830717	11294785			
 -830585	11290450			
 -830583	11290054			
 -830406	11290294			
+-830280	11244319	Masjid Jenderal Ahmad Yani		Jl. Jend. A Yani، Kabupaten Malang
+-830271	11244103	Masjid Umar Al-Faruq		RT.01/RW.01، Kabupaten Malang
+-830216	11264323	Masjid Jami'atul Muslimin		Jalan Raya Gedangan 103، Malang Kabupaten
+-830168	11249504	Masjid As'salam Sumbermanjing Kulon		Malang Kabupaten
 -829850	11289327			
 -829829	11295182	Masjid Baitus Salam		
 -829618	11211066	Mushola Al Jannatun Na'im		Blitar
 -829218	11210896	Masjid Nurul Huda		Blitar
 -829196	11297198	Masjid Besar At Taqwa		
 -829140	11258795			
+-829014	11297720	Masjid Aiman Fakihani (Persyarikatan Muhammadiyah Lumajang)		Lumajang
+-828945	11242522	Masjid raya Donomulyo		Malang Kabupaten
+-828791	11268828	Masjid Sabilul Muhtadin		Malang Kabupaten
 -828757	11258520			
+-828731	11233269	Masjid Sabilillah		Blitar
+-828324	11297907	Masjid Hidayatulah Langkapan		Lumajang
 -827823	11261544			
 -827603	11261540			
 -827308	11296057	masjid		
 -827247	11298933	Masjid At Taqwa		
+-826974	11234943	Masjid Al Falah		Blitar
+-826872	11225041	Masjid Al Mustaqim		Jl. Raya Desa، Blitar
+-826721	11267626	Musholla Bukit Ketawa (Maulal Arsyi)		Dsn. SUMBER NANAS GUNUNG KEMPUL RT.49/RW.09، Sumbermanjing Wetan
 -826517	11236386	Masjid Nurul Islam		
+-826477	11269159	Masjid Nurul Huda		Jl. Kauman No.182، Malang Kabupaten
+-826437	11270223	Masjid Baiturrohim Harjokuncaran		Malang Kabupaten
 -826374	11258593			
+-826260	11206432	Masjid Al Iman		Blitar
+-826225	11221516	Masjid Al-Hidayah Jorongan		Blitar
+-826170	11235294	Masjid An Nur Mojorejo		Blitar
+-825999	11212798	Masjid Baitul Muttaqin		Blitar
+-825998	11263970	Masjid Al-Mubarok		Malang Kabupaten
+-825978	11245467	Masjid Kalimosodo		Kabupaten Malang
+-825793	11207374	Masjid Jami' Baiturrauf		Blitar
 -825670	11258083			
 -824859	11295622	Masjid Tamanayu		
 -824808	11281954	Masjid Nurul Iman		
 -824695	11268017	Masjid Manbaul Huda		
 -824521	11294648			
+-824150	11263605	Musholla Nurul Hidayah		Malang Kabupaten
 -824137	11283650			
 -824136	11294372			
 -824103	11267133	Masjid Nurohman		"Jl. Raya Wonorejo, Druju"، Sumbermanjing Wetan
 -824001	11275586			
+-823994	11265244	Masjid Al Munawwaroh		Jl. Raya Wonorejo, RT.:34 RW:07، Malang Kabupaten
 -823990	11280211			
 -823987	11280074			
+-823960	11260195	Masjid Safinatun Najjah		Jalan Raya Tlekung 23، Batu
 -823755	11264987	Masjid Nur Rokhim		
 -823598	11283880			
+-823589	11287637	Masjid Besar Baiturahman Tirtomarto Ampelgading		Malang Kabupaten
 -823446	11281695	Masjid At Taqwa		
+-823398	11260666	Masjid Al Hikmah		Jl. Raya Sumberrejo، Malang Kabupaten
+-823365	11263111	Masjid Baiturrohman Clumprit		Malang Kabupaten
 -823331	11261826			
 -823331	11272248			
+-823230	11266932	Masjid Al-Huda		Lowokwaru Tawangrejeni Turen، Malang Kabupaten
 -823169	11261744			
 -823159	11259114	Masjid Hidayatullah		Wonokerto
 -823147	11258955	Musholla Nurul Amin		
 -823137	11280746			
+-823136	11206851	Masjid Tarbiyatul Mujahidin		Dusun Krisik, RT 02, RW.04، Blitar
 -823045	11262496			
 -823024	11279139			
 -823013	11259221	Musholla RT. 35		
@@ -78,78 +114,144 @@
 -822947	11261707			
 -822946	11262891			
 -822919	11259880	Mushola Al Hikmah		
+-822889	11258359	Masjid Babuttaqwa- Karangsuko, Rejoyoso		Jl. Dsn. Karangsuko, Karangsuko, Rejoyoso، Kecamatan Bantur
 -822793	11212651	Masjid Jami' Nurul Iman		
 -822662	11259343	Masjid Wali Songo		Wonokerto
 -822582	11259695	Masjid Jamik Nur Mutaqien		
+-822490	11275534	Masjid Jami Sirojul Munir		desa sumbersuko dusun :sumbertangkep RT/RW :022/003 provinsi، Kabupaten Malang
+-822420	11259712	Masjid Jami' Nur Muttaqien Wonokerto		Barat Pasar Wonokerto، Malang Kabupaten
 -822333	11252781	Masjid Besar Darul Muttaqin Pagak		
 -822313	11265899	Masjid Anur Rachman		
+-822008	11288809	Musholla At Toyyibin		Jl. Semeru، Malang Kabupaten
+-821976	11236202	Masjid Darul Huda		Blitar
+-821894	11222235	Masjid Telaga Dzikir		Kalidahu، Blitar
 -821883	11287319			
+-821843	11296876	Masjid Baitul Muhtadin		Lumajang
+-821835	11293741	Masjid Al Huda Pronojiwo		Jl. Utara Puskesmas Pronojiwo، Lumajang
+-821819	11258173	Mushola Syifaul Qulub		Malang Kabupaten
 -821810	11297626	Masjid Roudlotul Muttaqin		
+-821716	11275491	Masjid Besar Baiturrahman Dampit		Malang Kabupaten
+-821545	11210817	Masjid Jami Rauyah		Jl. Raya Trisula، Blitar
+-821468	11267651	Masjid Al-Huda		Kabupaten Malang
 -821396	11298312	Masjid Ar Rahman		
+-821381	11275394	Masjid Baiturrohim		Jalan Semeru Selatan 15، Malang Kabupaten
+-821377	11294329	Masjid Miftahul Jannah Pronojiwo		Lumajang
+-821326	11275298	Masjid Agung Baiturrohim		Jalan Letjen MT Haryono 25 RT. 002/01، Malang
+-821262	11245738	Masjid Badarussalam		Kalipare
 -821227	11294629	Masjid Baitur Rohman		
 -821211	11294035	Masjid Misftahul Jannah		
 -821135	11274528			
+-821104	11266119	Masjid Al Ikhlas Sawahan		Malang Kabupaten
+-821027	11265831	Masjid Jami Al Jamhuri		Jl. Raya Sawahan No.351، Malang Kabupaten
 -820984	11274773			
+-820962	11248547	Masjid Jami' At-Ta'awun		Malang Kabupaten
 -820954	11275047			
 -820803	11274285			
 -820782	11297982			
+-820730	11246637	Masjid Besar Baitur Rohim Kalipare		Malang Kabupaten
+-820697	11201986	Masjid Al- Fattah		Dsn. Puser, Ds. Sumberdadap, Kec. Pucanglaban, Kab. Tulungagung، Tulungagung
 -820668	11295008			
--820573	11271961			
+-820601	11297746	Masjid al-Hoirot		Jalan Mos Cokroaminoto, Indonesia، Pronojiwo
+-820573	11271961	Masjid Annur KK		
+-820559	11297896	Masjid an Nur		Lumajang
 -820542	11275426			
+-820522	11246606	Masjid Jami' BAITUROHMAN Kalipare		Jl. Jendral Suedirman، Malang Kabupaten
+-820463	11200275	Masjid Baitul Mushollin		Dusun Tirtosinawang RT 002 RW 001، Tulungagung
 -820459	11293522	Masjid Nur Hasan		
 -820432	11273803			
 -820389	11275410			
 -820116	11273568			
 -820023	11295388	Masjid Rowobaung		
+-819987	11223988	Masjid Nurul Iman Bacem		Jl Sri Rahayu Bacem Kebon، Blitar
+-819974	11262504	Mosque Azharul A'wan		Desa Sipring kec Pagelaran، Malang Kabupaten
 -819941	11278104	Masjid Ibrahim		
 -819917	11226550	Masjid Baitul Mustaqim		
 -819912	11278401			
+-819832	11254947	Masjid Ushulus Salam		Jl. Raya Gampingan، Malang Kabupaten
 -819798	11276392			
 -819796	11293296			
+-819773	11261415	Masjid Jami' Al-Amin		Jl. MT Adi Dharma, RW.03، Malang Kabupaten
+-819767	11272353	Masjid Al Hidayah Majangtengah		Dsn. Larangan، Kecamatan Dampit
 -819697	11288989			
+-819672	11203593	Mushola Hidayatut Ta'ibin		Krajan PANGGUNG DUWET KADEMANGAN BLITAR
+-819658	11261848	Masjid Al-Hidayah		Jl. Diponegoro، Malang Kabupaten
 -819624	11297509			
+-819470	11269843	Masjid Raden Bagus		Jl . Baru Pabrik Lumba lumba , Talok، Malang Kabupaten
+-819416	11202130	Masjid Baitussalam		Jl. Raya Puser، Tulungagung
 -819323	11271212			
 -819285	11298941	Mushola Ar-Rohmah		
 -819177	11270196			
+-819172	11265543	Masjid Jami' Baitussalam Jogosalam		Jogosalam Sepanjang، Malang Kabupaten
 -819131	11270314			
 -819085	11266184			
 -819083	11297940	Masjid Baitur Rohman		
 -818972	11266371	Masjid Jami' Sonokembang		
 -818962	11298120	Musholla		
+-818887	11221627	Masjid An-Nuur Gondanglegi		Blitar
+-818881	11254691	Masjid Jami Al Hidayah		Jalan Raya، Malang Kabupaten
+-818878	11258603	Masjid Sullamul Ulum		Ngipek، Malang Kabupaten
 -818852	11298165	Mushola RT 1 RW 3		
+-818830	11270422	Masjid At-Tulus		Jl. Raya Gatot Subroto No.11A، Malang Kabupaten
+-818828	11235652	Mushola Thoriqul Huda		Blitar
+-818803	11210670	Mushola AT - Tawwab		Jln. Mboton RW. 006 Dsn Sumbertuk Desa Sumberjo Kec. Kademangan Kab. Blitar، Sur
 -818763	11299095	Masjid Nurul Jadid		
 -818667	11266523			
 -818575	11255891	Mushola Al-Ikhlas		
 -818541	11249825	Mushola Al-Hidayah		
+-818537	11262762	Masjid Jami' Banjarejo		Malang Kabupaten
+-818484	11272771	Masjid Al Mutaqqin		Malang Kabupaten
 -818404	11270390			
 -818400	11269134			
 -818387	11255774	Mushola Waqof Nur Hidayah		
--818381	11269614			
+-818381	11269614	Al-Anwar Mosque		
+-818378	11264100	Masjid Sabilul Muttaqin		Sono Kembung، Malang Kabupaten
 -818377	11256047	Masjid Baitul Taubah		
 -818335	11299280	masjid kamar a		
 -818330	11233683	Masjid Al Ma'ruf		
 -818328	11268905			
--818274	11270403			
+-818322	11245315	Masjid Al Fattah		Malang Kabupaten
+-818274	11270403	Masjid Baitus Said		
 -818252	11269879			
+-818239	11244636	Masjid Kp Baru		Unnamed Road، Malang Kabupaten
 -818222	11269294			
+-818187	11259331	Masjid Besar Al Azhar		Jl. K.H Wahid Hasyim، Malang Kabupaten
+-818184	11260152	Masjid Daruttauhid Aljendrami		Malang Pagelaran Brongkal، Malang
+-818135	11262179	Masjid Al Muttaqin		Gondanglegi، Malang Kabupaten
 -818112	11266932			
 -818109	11254832			
 -818105	11269604			
 -818065	11268924			
 -818029	11269526			
+-818004	11259904	Masjid KH. Kholil Utsman		Jl. Hasyim Asyari، Malang Kabupaten
 -817959	11268820			
+-817932	11263991	Masjid Jami Al Kautsar		Jl. Panglima Sudirman No.20، Malang Kabupaten
 -817897	11268927			
 -817865	11270851			
+-817795	11242519	Masjid Al-Huda		Jl. Bengkok، Kabupaten Malang
 -817791	11299880			
+-817764	11254817	Masjid Baitussalam Jenggolo		Jalan Raya، Malang Kabupaten
 -817724	11298582	Masjid Nurul Huda		
+-817645	11263730	Masjid Besar Gondanglegi		Jalan Hayam Wuruk 5، Malang Kabupaten
+-817636	11268417	Masjid Raden Bagus		Jl . Baru Pabrik Lumba lumba , Talok، Malang Kabupaten
+-817588	11220933	Masjid Baiturrohim		desa babal sumberjo، Blitar
 -817579	11269963			
 -817564	11254857	Musholla Fajar Terang		
+-817541	11268359	Nur Iman Mosque		Turen، Malang Kabupaten
 -817415	11233636	Masjid Al Falaq		
+-817390	11267831	Masjid Tanggung		Jl. Raya Sepanjang No.58، Malang Kabupaten
 -817339	11255764	Masjid Jami' Al-Ikhlas		
+-817336	11233259	Masjid An Nur		Ngembul Binangun Blitar Selatan، Blitar
 -817287	11236614	Masjid Baiturrahmah		
+-817266	11263621	Masjid Rihabul Ihsan		Malang Kabupaten
 -817262	11255834	Mushola Al-Fattah		
+-817242	11265601	Masjid Al Utsman		Jalan Raya 7، Malang
+-817180	11266698	Masjid AL KHAIRAT PRM Sepanjang		Malang Kabupaten
 -817166	11234541	Masjid Al Falah		
 -817166	11255653	Langgar Waqof At-Taubat		
+-817161	11262540	Masjid Besar Gondanglegi		Jl. Kauman No. 01، Gondanglegi - Malang
+-817140	11262305	Masjid Jami' Al-Baidlowi		Jl. Trunojoyo No.185، Malang Kabupaten
+-817139	11253039	Masjid Baiturrahim		Sumberpucung
+-817137	11236225	Masjid Atthowimu Arsyl Muawaddah		Ds. Jugo، Blitar
 -817129	11235576	Masjid Nurul Huda		
 -817124	11255743	Mushola Baitul Hikmah		
 -817063	11220684			
@@ -157,70 +259,118 @@
 -817017	11256316	Mushola		
 -816999	11254947			
 -816998	11255253	Masjid Jami' Nurul Islam		
+-816995	11221467	Masjid Besar Nurul Huda		Jl. Raya Barat No.52، Blitar
+-816926	11221018	Masjid Baitul Muttaqiin		Jl. Diponegoro، Blitar
+-816902	11269710	Masjid Al-azhar Turen-malang		Jl. Ahmad Yani، Malang Kabupaten
 -816900	11257493	Mushola		
 -816870	11257441	Langgar Waqof Darussalam		
+-816819	11221751	Masjid Lodoyo		Jl. Raya Utara Lodoyo No.94، Blitar Kabupaten
+-816810	11200111	Masjid Sabilul Ghofur (LDII)		Ngubalan، Tulungagung
+-816791	11213172	Masjid Jami' Al-Mubarok		Dusun / Desa Dawuhan Kec Kademangan Blitar، Blitar
 -816791	11257292	Masjid Ussyafi'iyah		
 -816787	11256464	Mushola Baitul Liqo'illah		
 -816740	11257623	Musholla		
+-816735	11222425	mushola nur iman		Blitar
 -816718	11257551	Mushola		
+-816714	11259927	Masjid Imamussalam		Jl. Kyai H. Zuhud Jayadi، Malang Kabupaten
 -816709	11256117	Musholla Baitul Ghufron		
 -816697	11257532	Musholla		
 -816669	11256610	Musholla Baitur-Ridho		
 -816667	11257463	Langgar Waqaf Al-Mukorrobin		
 -816634	11257830	Mushola Darul Muttaqin		
 -816599	11256173	Masjid Narjul Huda		
+-816593	11221748	Masjid Al-Badar		Blitar
 -816588	11257739	Langgar		
+-816520	11200292	Masjid Jami Baitul Ubbad		Tulungagung
+-816518	11231021	Masjid Al Mahbub		Blitar
 -816517	11257520			
 -816500	11255975	Mushola Baitul Izzah		
+-816439	11269273	Masjid Az-Zam Zam Turen		Jl. Panglima Sudirman No.56، Malang Kabupaten
 -816390	11265761			
 -816383	11257781	Mushola Nur Qaimah		
+-816360	11222820	Masjid Al Mubarok Jingglong		Blitar
 -816359	11236796	masjid Baiturrahim		
+-816358	11269795	Masjid		Malang Kabupaten
+-816298	11267511	Masjid Baitul Muhsinin		Jl. Al-Ihsan, RT.09/RW.3، Malang Kabupaten
 -816292	11254407	Musholla Darussalam		
 -816244	11254471	Masjid Baitul Munawarroh		
 -816237	11265554	Masjid Al-Atqo		
 -816230	11257613	Masjid Nur Aimah		
 -816224	11255203	Masjid Teduh		
+-816203	11247297	Baitunnur Mosque		Malang Kabupaten
+-816123	11274071	Masjid Al-Hidayah		Jl. Jambangan No.3، Malang Kabupaten
 -816119	11265502			
+-816100	11269399	Masjid Tiban Turen - Pondok Bihaaru Bahri 'Asali Fadlaailir Rahmah'		Ds Sanan Turen، Malang Kabupaten
 -816092	11265769			
 -816090	11265670			
 -816082	11265842			
+-816063	11273212	Masjid Al-Maulani		Jalan Jambangan 28، Malang
 -816059	11265295			
 -816023	11212668	Masjid Anharul Ulum		
 -815984	11265136			
+-815963	11250018	Masjid Baitul Karim		Malang Kabupaten
 -815897	11271530			
+-815896	11247729	Masjid Baitul Ihsan Pesantren Rakyat		Pesantren Rakyat، Malang Kabupaten
+-815883	11267753	Mushola DARUSSALAM bersinar		Malang Kabupaten
+-815879	11269366	Masjid Baitul Muttaqin		Jalan Raya، Malang Kabupaten
 -815871	11216702	Masjid Darus Sholihin		
+-815861	11245892	Masjid Jami Imam Syafi'i		Jl. Jend. Sudirman، Malang Kabupaten
+-815854	11229520	Al-Ittihad Mosque		Blitar
 -815793	11259683			
+-815773	11249244	Masjid Jami' Nurul Akbar		Jalan، Malang Kabupaten
+-815752	11202113	Masjid Baitul Amin		. Dsn. Troboyo RT 002/RW004، Tulungagung
+-815740	11230347	Masjid Al Munajad Jajar		Jl. Madyapura، Blitar
+-815729	11270550	Masjid Baiturrochim		Malang Kabupaten
+-815727	11229053	Masjid Usman Ali Jombor		Blitar
+-815720	11247914	Masjid Taqwa		Jl. KH. Ahmad Dahlan، Malang Kabupaten
 -815691	11278580	Masjid Baitullmutaqin		Kabupaten Malang
 -815673	11279082	Mushala Al Mukhlisin		Kabupaten Malang
+-815632	11247221	Masjid At-Taqwa		Jl.K.H.A. Dahlan، Malang
+-815625	11247752	Masjid Al Islah		Jl. Jenderal Sudirman No.256، Malang Kabupaten
 -815594	11255566	Mushola Miftahul Jannah		
+-815593	11221702	Masjid Jami' Baitul Mutaqien		Jl. Raya Utara Lodoyo، Blitar
 -815569	11258290	Mushola Al-Hidayah Perum GCU		Griya Chandra Utama Blok D
 -815568	11214287	Masjid Baitul Atiq		Jl. Raya Trisula
 -815537	11254883	Mushola Al-Ikhlas		
 -815516	11257991			
 -815512	11216355			
+-815508	11244711	Masjid Al-Ikhlas Karangkates		Jalan Raya، Malang Kabupaten
 -815481	11255224	Masjid Al-Muttaqin		
+-815427	11259066	Masjid Pesantren Rihabul Ihsan		Jl. Trunojoyo، Malang Kabupaten
 -815425	11254890	Mushola Nurul Yaqien		
+-815363	11200562	Masjid Baitul Muttaqin		Tulungagung
 -815352	11258093			
 -815350	11258248			
 -815313	11255643	Masjid Al-Amin		
+-815297	11236552	Masjid Al Ikhlas		Blitar
 -815290	11255821	Masjid Baiturrohim		
 -815288	11256854	Mushola		
 -815279	11218172	Galipat-Mbahman-Darungan		
+-815257	11250768	Mushola Al-Istiqomah		Jl. Jokromo Mbodo, RT.36/RW.06، Malang Kabupaten
 -815236	11213478	Masjid Baitul Mujahiddin		
+-815217	11218003	Masjid Baitus Safa'ah		Blitar
 -815217	11258123	Mushola Nailul Falach		
 -815208	11256717	Masjid Fastabiqul Khoirot		
--815202	11221729			
+-815202	11221729	Masjid Jami Darul Ikhsan		
 -815191	11276523			
 -815163	11258081	Masjid Salafiyah Babussalam		
+-815159	11230596	Masjid Syamsuddin, Gading, Selopuro		Blitar
 -815122	11280394	Masjid Jami' Baitul Amin		Kabupaten Malang
 -815117	11255879			
+-815111	11230444	Masjid Jabon Selopuro		Jabon Selopuro Blitar، Blitar
+-815084	11271313	Masjid Tiban		Jl. KH. Wachid Hasyim Jl. Anggur No.17، Malang Kabupaten
+-815058	11251612	Masjid Al Ibriez		Jl. Raya Ngebruk, RT.20/RW.03، Malang Kabupaten
 -814995	11257201	Musholla Std. Kanjuruhan		
 -814987	11255875	Masjid At-Taqwa		
 -814984	11258085	Masjid Nurul Iman		Jl. Raden Prayitno Kedungpedaringan، Kepanjen
+-814960	11270551	Masjid Babussalam		Malang Kabupaten
+-814924	11272092	Masjid At Taqwa		Jl. KH. Ahmad Dahlan، Malang Kabupaten
 -814877	11258223	Mushola Al-Amin		
 -814857	11236549	Masjid Jamik Kesamben		
+-814849	11269462	Masjid Jami Nurul Khasanah		Jl. Raya Kedok، Malang Kabupaten
 -814832	11255881	Masjid Jami' Nurul Anwar		
 -814828	11213319	Masjid Baitus Sholikhin		
+-814823	11257459	Masjid Islamic Center Kepanjen Malang		Jl. Trunojoyo No.50، Malang Kabupaten
 -814753	11281279			
 -814742	11257527	Mushola Amirul Mu'minin		
 -814725	11258225	Langgar Waqof Nurul Huda		Jl. Raden Prayitno Dsn. Ngadiluwih Kedungpedaringan، Kepanjen
@@ -228,42 +378,64 @@
 -814705	11258370	Mushola Nurul Islam		
 -814699	11214278	Masjid Jami At-Taqwa		Jl. Raya Trisula
 -814696	11255628	Musholla		
+-814695	11227345	Masjid Jami' Baitul Muhtadiin		Blitar
+-814684	11228877	Masjid Abu Dardak		Blitar
+-814680	11272289	Masjid Darussalam		Malang Kabupaten
 -814665	11258283			
+-814642	11272073	Masjid Nur Fadhilah		Jl. Soekarno Hatta No.35، Malang Kabupaten
 -814630	11256335	Musholla At Taqwa		
+-814627	11255973	Musholla Al-Awwabiin		Jl. Sumber Sari، Malang Kabupaten
 -814625	11281918			
+-814624	11250880	Masjid Al Mutaqin Mbodo Ngebruk		Mbodo Ngebruk Sumberpucung، Malang Kabupaten
 -814611	11256939	Mushola STIKES Kepanjen		
 -814610	11259091	Musholla Waqaf Al-Amin		
 -814572	11258139	Masjid Al-Murtaqoh		
 -814540	11256822	Masjid Al-Ikhlas Yon ZIPUR 5		
 -814527	11277738			
 -814497	11256098	Musholla Asyafi'iyah		
+-814491	11228699	Masjid Jami Baitul Maqdis		Blitar
 -814461	11256959	Masjid Ar-Raudlah		
 -814428	11256224	Musholla		
 -814410	11212807	Msjid Baitul Muttagin		
 -814381	11256852	Masjid Kodim 0818		
 -814379	11258221			
+-814361	11252586	Masjid Nurul Hidayah		jl raya، slorok
+-814340	11266250	Musholla Nurul Maunah		Malang Kabupaten
 -814324	11258092			
+-814319	11214474	Masjid Jami Al Akbar		Jalan Trisula، Blitar
 -814315	11255991	Mushola Sabilun Najah		
+-814311	11233626	Masjid Besar Darussalam		Jl. Hasan Ahmad، Blitar
+-814304	11260936	Masjid Zainal Alim		Jl. Sumber Agung، Malang Kabupaten
+-814275	11201318	Masjid Baitul Huda		Tulungagung
 -814245	11256300	musholla kejaksaan		
+-814240	11216329	Masjid Al-Huda		Blitar
 -814233	11258377			
+-814227	11233024	Masjid Baitul Makmur		Blitar
 -814188	11256280	Masjid Jami' Al-Falah		
+-814171	11261173	Musholla Assanamiyah RU II		Jl. Sumber Ilmu No.107، Malang
 -814167	11258500	Langgar Waqof Sabilillah		
 -814161	11256196			
 -814159	11259364	Masjid Baitul Mukhlisin		Jalan Pahlawan
 -814154	11258342			
+-814149	11222034	Masjid Al-Muttaqin Sawahan		Jl. Sumatra No.25، Blitar
 -814145	11255752			
 -814141	11258259			
 -814138	11257020	Mushola Koramil 0808 Kepanjen		
 -814104	11257124	Masjid Pendopo Kabupaten Malang		
 -814096	11259380			
+-814083	11228767	Masjid Baitul Muttaqin		Blitar
+-814071	11242606	Masjid Al-Qosimiyah		Jl. Raya Selorejo No.18، Blitar
 -814061	11258003	Mushola Waqof Baitul Amin		
 -814051	11238458	Galipat-Mbahman-Kesamben		Jalan Malang-Kepanjen، Blitar
 -814011	11257880	Mushola Minhajul Abidin		
+-814009	11235076	Masjid Brongkos		Blitar
 -814009	11258487	Mushola Kausar		
 -814003	11256178	Mushola Fatchul Huda		
 -814003	11258419	Musholla Waqof Wahyu Illahi		
 -813967	11256341	Mushola Waqof An-Nur		
 -813960	11258295	Langgar Waqof Baitussalim		
+-813944	11201794	Masjid Baitul Mu'minin		Desa Panjerejo Kecamatan Rejotangan، Tulungagung
+-813928	11232691	Masjid Darul Falah Ploso		Blitar
 -813921	11256268	Musala Darul Wafi		
 -813910	11261507	Masjid Asy- Syafi'iyah		
 -813907	11255042	Masjid Darun Najah		
@@ -271,10 +443,14 @@
 -813886	11258458	Mushola Anshor		
 -813884	11258661			
 -813883	11256350	Mushola Al-Ikhlas		
+-813853	11200135	Masjid Misbakhul Khoirot		Tulungagung
+-813849	11238453	Masjid Darul Aman		Jl. Raya Wlingi-Karangkates No.16، Blitar
 -813843	11256172			
+-813832	11233118	Masjid Jami Nurul Ikhlas		Blitar
 -813814	11213028	Masjid Darussalam		
 -813807	11257318			
 -813796	11257982	Mushola Al-Hidayah		
+-813783	11219749	Masjid Baitut Tawwaabiin		Blitar
 -813762	11261950	Langgar Al- Mutaqorribin		
 -813753	11258475	Langgar Waqof Miftahul Jannah		
 -813729	11256232	Masjid Darur Rahmaan		
@@ -284,8 +460,11 @@
 -813676	11258019	Masjid Jami' Baitussalam		Jl. Sultan Hasanuddin، Kepanjen
 -813674	11258469	Mushola Hasanudin		
 -813671	11256347	Mushola Al-Mubarok		
+-813647	11209282	Masjid Al Huda		Unnamed Road، Tulungagung
 -813639	11259723	Masjid Jami' Al-Azhar		
+-813633	11208079	Masjid Al-Ikhlash Pakisrejo		Unnamed Rd,، Tulungagung
 -813629	11257783			
+-813620	11228143	Masjid Baitul Huda		Blitar
 -813620	11256467	Mushola Al-Abror		
 -813603	11212987	Masjid Baiturrahman		
 -813602	11257618	Mushola Miftakhul Jannah		
@@ -295,17 +474,23 @@
 -813571	11260121	TPQ Al-Makiniyah		
 -813568	11257752	Mushola Nurussholah		
 -813538	11257327	Langgar Darussalam		
+-813527	11221793	Masjid Al Mubarok		Blitar
 -813521	11256437	Mushola Sunan Kalijaga		
+-813510	11204437	Masjid Al Ikhlas		Tenggur, Rejotangan، Tulungagung
 -813509	11258274	Langgar		
 -813506	11257784	Mushola Nurul Islam		
 -813498	11258025	Mushola Awwalul Muslimin		
 -813495	11284660			
+-813478	11241660	Mushola		Jl Raya Selorejo، Blitar
+-813473	11268251	Masjid Baiturrohman		Jalan Raya Padi، Malang Kabupaten
 -813445	11257501			
 -813441	11258394	Masjid As-Salafi Al-fitrah		
 -813433	11260304	Masjid Jami Nurusshabah		
 -813432	11257631	Langgar Waqof Al-Mujahidin		
+-813407	11221363	Mushola Bahrul Uluum		Blitar
 -813405	11256540			
 -813401	11257906	Masjid Al-Muttaqin		
+-813392	11231765	Masjid Jami' AL IHLAS Kasim		Blitar Kabupaten
 -813385	11256424	Masjid Baitul Malik		
 -813375	11257691	Mushola Al-Huda		
 -813370	11257511			
@@ -315,81 +500,226 @@
 -813331	11258174	Masjid Umar bin Khattab		
 -813329	11258467	Mushola Al Ikhlas		
 -813319	11257642	Mushola Al-Ikhlas		
+-813318	11215077	Masjid Baitul Karim		Jalan Blitar-Tulungagung، Blitar
+-813308	11254303	Masjid Jami Darussalam		Rocket Cell, Jl. Raya Jatikerto No.172، Malang Kabupaten
 -813306	11278019			
 -813305	11257517	Langgar Waqof Manarul Abidin		
 -813302	11257305	Masjid Besar Salafiyah		Jalan Raya Penarukan
+-813292	11273819	Masjid Al Munawaroh		Malang Kabupaten
 -813257	11257058	Masjid Baiturrahman		
+-813238	11215150	Masjid Mujahidin		Plosoarang RT.01, RT.01/RW.04، Blitar
+-813191	11232641	Masjid Al Mubarok Darungan		Jl. Masjid Al Mubarok, Rt.03 Rw.05 Dukuh Darungan Dsn. Bukur، Blitar
 -813185	11256633			
+-813176	11230043	Mushola Al Anwar		Blitar
 -813153	11279355			
 -813137	11256475	Mushola Al Hidayah		
 -813128	11279612	Masjid Al-Muttaqin		
+-813104	11231866	Masjid Al-Iflah Kasim		Kasim، Blitar Kabupaten
 -813100	11258065	Masjid Baiturrohim		
 -813085	11200481	Masjid Al Muttaqin		
--813036	11216427			
+-813071	11258347	Mushola and Madrasah Sabilul Huda		Jl. Raya Penarukan، Malang Kabupaten
+-813068	11224683	Masjid Jami' Baitul Ma'mur		Jl. Masjid Baitul Ma'mur Tritihrejo 01/07 Desa Tumpang Kecamatan Talun Kabupaten
+-813050	11228745	Masjid Al-Fata		Jl. Raya Selopuro No.21، Blitar Kabupaten
+-813036	11216427	Masjid Jami' Moch. Fadlol		
 -813033	11256817			
+-812996	11206638	Masjid Agung Tegalrejo		Jl. Raya Panjerejo - Rejotangan No.16، Tulungagung
+-812991	11222319	Masjid Muhammadiyah Nurul Iman Kanigoro		Jl. Irian No.13، Blitar
+-812989	11221788	Masjid Besar Darussalam		Jl. Raya Tlogo، Blitar
+-812972	11234056	Masjid Baitul Amin Binangun Popoh		Jl. Raya Wlingi-Karangkates No.138، Blitar
 -812964	11212237	Masjid Nurul Muhtadin		
+-812890	11256586	Masjid Kyai Tamjiz Sukun Kepanjen		Malang Kabupaten
+-812886	11223492	Masjid Baitussalam		Blitar
 -812869	11225605			
+-812863	11201287	Masjid Sunan Kalijogo		Tulungagung
+-812845	11208696	Masjid Rohmatullah		Tulungagung
 -812838	11255589	Mushola		
+-812825	11255215	Masjid Darussalam Jatikerto		Raya Jatikerto، Malang
 -812823	11258090	Mushala Nurul Hidayah		
 -812759	11258630			
 -812756	11225561			
+-812755	11255458	Masjid Baitul Muhajirin		Jalan Raya Slorok، Malang
+-812677	11257393	Musholla Al Bad'R		Jl. Adimulyo No.100، Malang Kabupaten
+-812670	11242137	Masjid Baitul Adhim		Jl. Raya Sumberagung No.45، Blitar
 -812668	11201760	Galipat-Mbahman-Kalangan		Tulungagung
 -812643	11257837	Langgar Waqof Waliyurrohman Assyafiiyah		
+-812634	11227525	Masjid At Taqwa Kalongan Bendosewu		Unnamed Road، Blitar
 -812605	11256486			
+-812555	11269427	Masjid Jami' Baiturrohman		Malang Kabupaten
+-812550	11221472	Masjid Al Ihsan		Unnamed Road، Blitar
 -812531	11259186	LANGGAR WAQOF AL-MUNAWWAROH		
+-812529	11231317	Masjid Jami' Al-Ali		Blitar
+-812503	11232358	Masjid Babussalam Jatikeplek		jalan manggar 83 klemunan jatikeplek، Blitar Kabupaten
+-812489	11230069	Masjid Baiturrahim		Blitar
 -812484	11257504	Mushala Al-Hikmah		
 -812462	11257206	Masjid Al Munawaroh		
+-812417	11228895	Masjid Darul Muttaqin		Blitar
+-812416	11218559	Mushola Darussalam		RT. 03 RW.02، Blitar
+-812362	11208083	Masjid Besar Al Khoir		Tulungagung
+-812342	11207536	Keluarga Besar Mushola Al-Mubaarok		Punden Sari, Jl. Kandung Gg. I No.4، Tulungagung
 -812320	11257322			
+-812265	11217539	Masjid Al-Mubarok		Jl. Maluku، Blitar
+-812257	11267176	Masjid Jami Al Muttaqin		Jl. Raya Bakalan، Malang Kabupaten
 -812249	11260168			
 -812233	11260023	Nurul Irsyad		
 -812209	11257264			
+-812185	11215958	Masjid Al Aqsho		Jalan Kenari 175، Blitar Kota
+-812100	11232072	Masjid Al Mathlab, Jepun, Tegalrejo, Selopuro		Blitar
+-812073	11228256	Masjid Al Hidayah		Jl. Dureng Tengah, RT.4/RW.2، Blitar
+-812062	11227211	masjid al umron		Jl. Raya Bendosewu No.16، Blitar
+-812052	11272726	Masjid As Shobirin Patuk		Jl. Masjid، Malang Kabupaten
 -812033	11208196			
+-812032	11233522	Masjid Al-ikhlas		Blitar
 -812017	11259209	Masjid Nurul Yaqin		
+-811985	11226230	Masjid Al Mujahidin		Jalan Singajaya 3، Blitar
+-811964	11215452	Masjid Jami Mugi Barokah		Jl. Cemara، Blitar
+-811885	11216488	Masjid Jami Mujahidin		Jl. Sulawesi، Blitar
+-811835	11219114	Masjid Baitul Muttaqin		Jl. Masgapur، Blitar
+-811821	11215496	Masjid An-Nuur		Jl. Ketapang، Blitar
 -811782	11257401			
 -811686	11257417			
 -811678	11251261	Mushola		
+-811662	11230560	Masjid Miftaqul Ulum		Blitar
+-811660	11222170	Masjid Baitul Hanan		Jalan masjid, RT.02/RW.02، Blitar
 -811604	11251005	Masjid Al-Hidayah		Jl. Desa Kluwut، Malang
+-811568	11227955	Masjid al-mujahidin		Kec.talun، Blitar
 -811568	11260258			
+-811559	11204056	Masjid Al-Muslimun Buntaran		Tulungagung
+-811550	11209386	Masjid Sabilillah		JL، Tulungagung
 -811479	11279300			
--811474	11257608			
+-811474	11257608	Masjid Syuhada'		
+-811417	11261900	Masjid Rihabul Ihsan		Malang Kabupaten
+-811409	11214822	Masjid Jami Al-Amin		Jl. Widuri No.102، Blitar
 -811352	11201333	Masjid Al Huda		Jalan Demuk، Tulungagung
+-811297	11218330	Masjid Al Falah		Jl. Buton No.48، Blitar Kabupaten
+-811296	11259879	Masjid AN-NUR		Jalan Raya، Malang Kabupaten
 -811284	11216327			
+-811258	11231185	Masjid Baitul Muhlisin		Blitar
+-811230	11217580	Masjid Al Hidayah		Jalan Selayar 8، Blitar Kota
+-811215	11273821	Masjid Al Hasyim Blayu		Malang Kabupaten
+-811208	11227488	Masjid Riyadlul Muttaqin		Jl. Raya Bendosewu No.21، Blitar
+-811187	11266208	Musholla Al Ikhlas		Jl. Raya Bakalan No.16 01، Malang Kabupaten
+-811184	11222697	Mushola Al-Iklas Centong Sawentar		Centong، Blitar
+-811111	11217911	Masjid Hidayatullah		Jalan Kalimantan Sananwetan Blitar، Blitar
+-811100	11200880	Masjid Al Aqso		Tulungagung
+-811065	11221114	Masjid At-Taqwa		Jalan Raya، Blitar
+-811026	11203000	Masjid Baiturrahim Gilang		Jln. Luntas Ds Gilang Kec.Ngunut، Tulungagung
+-811022	11260078	Masjid Jami Baiturrahim Curungrejo		jalan raya boro utura curungrejo، Malang Kabupaten
+-811006	11216895	Masjid Jami’ Darussalam		Jalan Bali 227، Blitar
+-810983	11257445	Masjid Al-Hidayah		Jalan Sidotopo 1، Malang Kabupaten
 -810920	11215773	Masjid jami diponegoro		
 -810920	11216642			
 -810897	11251296	Masjid Ar-Rahman		Malang
+-810851	11215211	Masjid Baitul Anwar		Jl. Turi Selatan، Blitar
+-810822	11223035	Masjid Sawentar		Blitar Kabupaten
+-810819	11211959	Masjid Jami Baitul Huda Bendosari Sanankulon		Blitar
+-810819	11223182	Masjid Miftahul Qulub		Centong Sawentar، Blitar Kabupaten
+-810747	11232260	Masjid At-Tasyakur Ngandengan		Dsn. Ngandengan, RT.04/RW.02، Blitar
 -810745	11260303			
+-810733	11201520	Masjid An-Nur		Unnamed Road، Tulungagung
+-810704	11214803	Masjid Blitar Darussalam		Blitar
+-810702	11273383	Masjid Hasan.arobi		Jl. Cokroaminoto No.98، Malang Kabupaten
+-810633	11268269	Masjid Baiturrohman		Masjid Baiturrohman, Jalan، Malang Kabupaten
 -810623	11217994	Masjid Hidayatullah		
+-810611	11257155	Masjid Al Husain		Jl. Sidomulyo No.36، Malang Kabupaten
+-810609	11200600	Masjid Ngunut		Jl. Stasiun Ngunut، Tulungagung
+-810607	11216830	Masjid Assalam		Jl. Timor No.2a، Blitar Kota
+-810570	11232558	Masjid Al-Irsyad Tumpuk		Jl. Anggur Tumpuk, karang kendal، Blitar
+-810566	11219352	Masjid Al Huda		RT.02/RW.6، Blitar
+-810558	11221881	Masjid Baiturrohiim		Blitar
+-810486	11257504	Masjid Jami Nurul Huda		Jalan Raya Kelampok, Krajan, Klampok، Malang Kabupaten
+-810479	11215604	Masjid Pancasila		Jl. Sukun Gg. V، Blitar
 -810463	11218612	Masjid Baiturrahman		
+-810454	11224745	Masjid Mustajabu Da'waat, Bendelonje, Kendalrejo		Dusun Bendelonje, Kendalrejo, Talun, Blitar، Blitar
 -810424	11216439	Masjid Agung Kepanjen Kidul		Jalan Melati، Blitar
 -810410	11257657			
+-810401	11200863	Masjid Baiturrahim Gilang		Jln. Luntas Ds Gilang Kec.Ngunut، Tulungagung
 -810394	11201139	Masjid Besar Al Falah		
+-810342	11221023	Mushola An-Nur Kampoeng Ledok		Pakel, Jl. Nasional 1, RW.6، Blitar
+-810332	11216640	Masjid Baitun Nur		Ngadirejo، Blitar
+-810309	11211048	Masjid Jami' TANBIHUL GHOFILIN		Dusun Ngaglik Desa Ngaglik Kecamatan Srengat Kabupaten Blitar، Blitar Kabupaten
+-810301	11214449	Masjid Al-Basmalah		Jalan Aryo Blitar 51، Blitar
 -810287	11217396	Masjid Baitul Mu'min		
+-810206	11273410	Masjid Sudirman Wajak		Jl. Semeru، Malang Kabupaten
+-810195	11214837	Masjid Mi'anul Khoirot		Jl. Pamungkur No.20، Blitar
 -810181	11216811	Masjid Al-Idris		
+-810170	11273746	Masjid Besar Al-Mukhlishin Wajak		JL.SUROPATI، Malang Kabupaten
 -810147	11216497	Musholla Al Fattaah		Jalan Mastrip، Blitar
+-810115	11214400	Masjid Jami' Baitul Mukmin Blitar		Blitar
 -810111	11272677	Nailil Falah		
+-810105	11260687	Masjid Baiturrohim Curungrejo		Masjid Baiturrohim Curungrejo, RT.01/RW.02، Malang Kabupaten
+-810094	11264955	Masjid Baitul Maqbul		Jl. Raya Sentulan، Malang Kabupaten
 -810060	11208300			
+-810051	11215605	Masjid Sukomulyo		Jl. Manggar No.24، Blitar
 -810028	11215961	Musholla Fatkhur Rohman		
+-810000	11214999	Masjid Baitul Ma'mur		Desa Pojok RT 1 RW 2، Blitar
+-809988	11228111	Masjid An-Nuur Wonorejo		Jl. Brantas No.8، Blitar
 -809984	11257447			
+-809980	11217767	Masjid Al-Huda		Jl. Ahmad Yani No.99، Blitar Kota
+-809966	11232426	Masjid Al Ikhlas		Jl. Raya Tumpuk، Blitar
+-809957	11217468	Masjid Ar-Rohmah		Jl. Ahmad Yani No.61، Blitar
 -809948	11272503			
 -809894	11257821			
 -809888	11258186			
+-809820	11271587	Mosque Manarul Huda		Masjid Jami Manarul Huda, Jl. Raya Sukoanyar, RT.16/RW.06، Malang Kabupaten
 -809816	11216416	Masjid Agung Kota Blitar		
 -809776	11216993	Masjid At-Taqwa		
+-809735	11216161	Masjid Agung Blitar		Jalan Merdeka 72، Blitar Kota
+-809699	11254047	Masjid Besar Sabilillah		Malang Kabupaten
+-809651	11216116	Musholla At-Taubah		Jl. Semeru، Blitar
 -809607	11218460	Masjit Baitul Makmur		Nyi ageng serang 2
+-809590	11215308	Masjid AL HUDA		Blitar
 -809546	11217385	Masjid Syuhada Haji		
+-809524	11270457	Masjid Sabilul Huda		Jl. Raya Kidangbang، Malang Kabupaten
 -809496	11218519	Galipat-Mbahman-Bendil 2		
--809488	11258504			
+-809488	11258504	Masjid Tujuh Darussalam		
+-809420	11246211	Masjid Baitul Makmur		Jl. Masjid، Malang Kabupaten
+-809403	11213644	Masjid Nurul Iman Patihan		Jl. Tanjung - Blitar No.236، Blitar
+-809376	11266844	Masjid Jami Al-Maqbul		Malang Kabupaten
 -809348	11218376	Galipat-Mbahman-Bendil		
+-809327	11207352	Masjid al-Mu'min		Blitar
+-809319	11271068	Mushola Ar Rozaq		Malang Kabupaten
 -809314	11217060	Masjid Miftakhul Huda		
 -809300	11232740	Galipat-Mbahman-Wlingi		
+-809292	11225233	Masjid Sunan Kalijogo		Blitar
+-809264	11217868	Masjid FiSabilillah		Kepuh Jl. Sudanco Supriadi Gg. V، Blitar
 -809215	11207994			
+-809208	11231992	Masjid Al Badru		Jl. Jend. Ahmad Yani No.66، Blitar
 -809194	11256400	Masjid Baitur Rohman		
+-809180	11215664	Mushola Kuburan Dimoro		Jalan Musi، Blitar
+-809179	11213503	Mushola Nurul Huda		Blitar
 -809165	11216768	Masjid Ar-Rahman		
+-809133	11226881	Masjid Nurussalam Sempol Talun		Sempol Talun Blitar، Blitar
+-809123	11229873	Masjid BaitunNur		Blitar
+-809099	11217801	Masjid Hasanudin		Blitar
+-809087	11235969	Mushola Al Mubarok		Jl. Raya Genengan, RT.04 RW01/RW.Ngriwuk، Blitar
+-809003	11232728	Masjid Mujahidin		Jalan Raya، Blitar
+-808988	11212800	Masjid Ar-Rohman Bendowulung Blitar		Jl. Brotoseno, RT.04/RW.01, Cepoko, Bendowulung, Kec. Sanankulon, Kabupaten Blit
 -808951	11217556	Masjid Darussalam		
+-808928	11218090	Masjid Nur Prawiro		Jl. Pamenang No.33، Blitar
+-808906	11205689	Masjid Jami Al Asror		Blitar
+-808903	11232025	Masjid Al-Kautsar Muhammadiyah		Jl. KH.Samanhudi No.32، Blitar
+-808897	11213394	Masjid Al Ikhlas Patihan		Jalan Kali Tepus 29، Blitar Kota
+-808871	11236172	Masjid Al-Falah Desa Genengan		Dsn. Genengan RT 1 RW 1 Desa Genengan Kec. Doko، Kecamatan Doko
+-808869	11263676	Masjid Baiturrahim Krebet Senggrong		Malang
+-808866	11258696	Masjid Nurul Huda		Jl. Raya Pepen No.56، Malang Kabupaten
+-808864	11216001	Mushola Perum Dimoro Asri		Kapuas، Blitar
+-808834	11214508	Masjid Atap Langit Baitul A'la		Perumnas Jl. Griya Pakunden Permai، Blitar
+-808829	11219072	Masjid Jami Nurul Huda Ngegong		Jalan Kolonel Sugiono 2، Blitar
+-808778	11217517	Masjid LDII		Jalan Brau، Blitar
+-808745	11218726	Masjid Baitul Fatah		Jalan Piere Tendean, Gedog، Blitar
+-808732	11203536	Masjid Jami' Al-Akbar		Jl. Raya Karanggayam، Blitar
+-808674	11212431	Masjid Jami Al-A'laa		Blitar
+-808637	11213737	Masjid Alhuda		Jl. Kalimas No.40، Blitar
+-808603	11201697	Masjid Jami Al-Jabbar		Jl. Raya Kunir، Blitar
 -808536	11261803			
 -808526	11261112			
+-808498	11232677	Masjid Glugu Rokhimatulloh		Jl. Pepaya، Blitar
+-808462	11231368	Masjid Agung Miftahul Jannah		Jalan Panglima Sudirman، Blitar
 -808454	11261140			
+-808454	11263814	Masjid baiturrohim krebet		Kec.bululawang، Malang
 -808452	11231162	Masjid Raya Miftahul Jannah		
+-808382	11207990	Masjid Baitul Hasanah		Jalan Cisadane, Bendo، Kauman
+-808368	11216895	Masjid Baitul Hakim		Blitar
 -808313	11261296			
 -808289	11217856	Galipat-Mbahman-Blitar Kota		
 -808234	11261069			
@@ -397,72 +727,160 @@
 -808194	11261206	Musholla Al Falah		
 -808187	11260964	Musholla Daarunnajah		
 -808156	11261290			
+-808155	11230379	Masjid Al-Mubarok		Jl. Raya Blitar-Wlingi No.10، Blitar
 -808116	11261171			
 -808108	11260917	Mushola Wakaf Kuswo		
+-808073	11259750	masjid al huda		Jalan، Malang Kabupaten
 -808027	11261654	Musholla Waqof Sabilillah		
 -808018	11261394	Mushola Tijanul Qoryah		
 -808011	11261480	Langgar Al-Hidayah		
 -808004	11259147	Masjid Ar-Robiah		
 -808003	11261004			
+-807957	11231744	Al Mufarriduun Mosque		Jl. Tembus No.38، Blitar
 -807953	11261276	Masjid Sunan Kalijaga		
 -807923	11257402			
+-807828	11232721	Masjid An Nur Kauman Wlingi		Jl. Bromo، Blitar
 -807828	11261074	Musholla Roudho Tholibin		
+-807825	11218842	Masjid Al WAHYU Blitar		Brigjen Katamso 181، Blitar
+-807813	11217867	Masjid Baitul Mannaan		Jl. Paku Buwono Lingkungan No.27، Blitar
+-807778	11270745	Masjid Pondok Mambaul Karaamah		Unnamed Road، Malang Kabupaten
 -807754	11264083	Masjid Sabilit Taqwa		
 -807731	11261183	Langgar Waqof Nurul Huda		
 -807721	11261095	Musholla Salafiyah		
+-807720	11218292	Masjid Al Istiqomah		Jalan Ir Soekarno، Blitar
+-807701	11262573	Masjid Baitus Salam		Jl. Raya Segenggeng، Malang Kabupaten
+-807692	11228262	Masjid Jami Nurul Huda		Blitar
 -807689	11260973	Musholla Ababil		
+-807631	11230230	Mosque Baiturrohman Gogolatar, Kaweron Talun Blitar		jl. cipunegara No.33، Blitar
+-807563	11217019	Masjid Muhammadiyah Blitar		Jalan Cokroaminoto, Blitar، Blitar
+-807519	11220089	MASJID BUSTANUT - TAQWA Muhammadiyah		Koordinat 8° 4′ 29″ S, 112°, 12′ 4″ E، Blitar Kabupaten
+-807385	11259371	Masjid Darus Salam Bendo		Malang
+-807363	11277755	Masjid Baiturrohman		Jalan Raya، Kabupaten Malang
+-807322	11221188	Masjid Darussalam Garum Blitar		Blitar
+-807311	11215250	Masjid Jami Baitul Hakim		Jl. Masjid، Blitar
+-807280	11265208	Masjid Zaadut Taqwa		Jl. Raya Bendo Tajinan No.5، Malang Kabupaten
+-807270	11225455	Masjid Darunnajah, Pantimulyo, Kendalrejo		Masjid Darunnajah, Pantimulyo, Kendalrejo, Talun، Blitar
 -807228	11259449	Masjid Nurul Muttaqien		
+-807174	11221853	Masjid Besar Al Ishlah Kec. Garum		Blitar
+-807157	11215623	Mushola Nurul Huda		Ngadipuro، Blitar
 -807141	11207562	Galipat-Mbahman-Dandong		
+-807118	11217424	Masjid Baitur Rofi		Jl. Ciliwung، Blitar
+-807070	11232153	Masjid Jami' At-Taqwa		Jalan Arjuno 69، Blitar
+-807063	11225753	Masjid Hasanul Amin		Tegalrejo Rt2 Rw5 Kendalrejo Talun، Blitar Kabupaten
+-807007	11229538	Masjid Baiturrohman		RT.2/RW.03، Blitar
+-806898	11280666	Masjid Almubarok Pandansari Poncokusumo Malang		Poncokusumo
 -806820	11207775			
 -806778	11256841			
--806492	11259876			
+-806594	11219206	Masjid Jami Baitul Mukarromah		Cut Nyak Din، Blitar
+-806577	11275730	Masjid Jami Al-Falah		Jalan Raya Pagelaran, Indonesia، Malang Kabupaten
+-806533	11263688	Masjid AT-Ta'wir		Jl. Sidomukti No.130، Malang Kabupaten
+-806492	11259876	Masjid Besar Al-Ihsan Pakisaji		
+-806484	11257996	Masjid Nur Hidayah Permanu Pakisaji Malang		Malang Kabupaten
+-806460	11263295	Mushola Ar-Rahman		Perum Lokatama Regency، Malang Kabupaten
+-806430	11209132	Masjid Syi'arul Islam		Blitar
 -806425	11261096			
 -806422	11207001	Masjid Jami Srengat		
+-806383	11263806	Masjid Jami' Bululawang		Malang
+-806346	11213956	Masjid Baitul Muttaqin		Blitar
 -806344	11262638	Masjid Darul Muttaqin		
 -806310	11256835	Masjid Jami' Baiturrohman		
+-806259	11205671	Masjid Yamp		Jalan Raya Kediri - Blitar 192، Blitar
+-806194	11252057	Masjid Baitul Alam		Malang Kabupaten
 -806186	11257693			
--805801	11263154			
+-806182	11265901	Musholla Baiturrohman		Malang Kabupaten
+-806166	11217837	Masjid Al-Muttaqiin		Jl. Ciliwung No.274، Blitar
+-806042	11233059	Masjid At-Tauhid Muhammadiyah Babadan		Masjid At-Tauhid Muhammadiyah Babadan Wlingi، Blitar Kabupaten
+-805968	11207973	Musholla Al-Mujahidin		Blitar
+-805947	11208581	Masjid Jami' Bagelenan		Unnamed Rd No.66152، Blitar
+-805920	11205437	Masjid Yayasan Amal Bhakti Muslim Pancasila Srengat Blitar		Togogan، Blitar
+-805918	11262699	Masjid jami kendal payak		Jalan raya kendal payak، Malang Kabupaten
+-805816	11223265	Masjid Baitul Hakim		Blitar
+-805801	11263154	Masjid Jami' Bululawang		
+-805792	11259909	Masjid Riyadlul Jannah		Jl. Pesantren No.67، Malang Kabupaten
+-805791	11220205	Masjid Muhammadiyah Al-Muhajir		Jl. Raya Penataran، Blitar
+-805694	11204652	Masjid AL FITHRAH Blitar		Jl. Raya Kolomayan Wonodadi، Blitar
+-805690	11207333	Masjid Jabal Rohmah		Jl. Ki Ageng Coleksono، Blitar
+-805619	11262680	Masjid Jami Baitul Azis		Jalan Adi Mulyo، Malang Kabupaten
+-805513	11230089	Masjid Jami al-Ikhlas		Blitar
+-805510	11250083	Masjid Al Fajar		Jl. Raya Bumirejo Jl. Nusa Indah، Malang Kabupaten
+-805466	11215034	Masjid Jami' Darul Huda		Blitar
+-805451	11272567	Masjid Baiturrahim		Jl. Saiful Sulun Ketitang، Malang Kabupaten
+-805442	11217114	Masjid Baitul Amin		Banjarjo, Bangsri, Nglegok, Blitar, Jawa Timur, Indonesia، Blitar
+-805396	11268936	Masjid Al Hidayah		Jl. Masjid، Malang Kabupaten
+-805267	11280888	Masjid Jami' Baiturrahim		Malang
 -805199	11256045	"Masjid Blau Selatan, Ds. Permanu Kec. Pakisaji, Malang"		
+-805189	11220827	Masjid al-Ishlah		Blitar
+-805155	11253896	Masjid Baiturrohman Dusun Umbulrejo		RT 001 RW 014 DESA BALESARI، Kecamatan Ngajum
+-805146	11233582	Masjid Baitul Mutaqin Tejo Babadan Wlingi		Tejo Babadan، Blitar
+-805134	11268482	Masjid Besar Nur Ismail		Jalan Raya، Malang Kabupaten
+-805109	11235955	Masjid Al Falah Jatisari		Jl. Balerejo No.17، Blitar
+-805000	11280000	Masjid Al-Fallah pajaran		PAJARAN، Malang Kabupaten
+-804988	11235577	Masjid Al-Huda Jatisari Wlingi		Blitar
+-804798	11276227	Masjid Jami' Babussalam		Jalan Raya، Malang Kabupaten
 -804756	11256158	Masjin P' Syukur Ibrahim		
 -804664	11255865	"Masjid Dsn. Blau, Ds. Permanu Kec. Pakisaji, Malang"		
+-804646	11208244	Masjid Baiturrohman		Blitar
+-804640	11232285	Masjid Jami' Ar - Ridhwan		Blitar
 -804469	11229322	Galipat-Mbahman-Sukosewu		
 -804430	11264031			
 -804425	11210123	Musholla		
 -804330	11264215	Masjid Sabilit Taqwa		
+-804263	11253981	Masjid Sayyidah Khadijah		Jalan Raya، Malang Kabupaten
+-804192	11241253	Masjid Baitul Amin Tulung Rejo		Blitar
+-804179	11272105	Masjid Assalam Poncokusumo, Kab. Malang		Jl. Kh. Ahmad Dahlan، Poncokusumo
 -804178	11262694			
+-804167	11266796	Masjid Baitul Muttaqin		Jalan Raya Randugading 11، Malang Kabupaten
 -804157	11210183	Musholla		Jendral Sudirman، Blitar
+-804129	11277094	Masjid Besar Sabilal Muhtadin		Jl. Raya Subandi، Malang Kabupaten
 -804125	11265331	Musholla Wakaf Sabiililmuhtadin		
 -804115	11210264	Masjid Sunan Kalijaga		Jendral Sudirman، Ponggok
+-803975	11204802	Masjid Baitul Muttaqiin		Jl. Anjasmoro، Blitar
+-803960	11262711	Masjid Watudakon		Malang Kabupaten
+-803959	11217604	Masjid Baitul Ijtima		Jl. Bogenvil No.50، Blitar Kabupaten
+-803954	11266573	Masjid Miftahul Jannah		Malang Kabupaten
 -803932	11266010	Musholla Ainul.Yaqin		
 -803905	11263005	Masjid Al-Amin		
+-803877	11261515	Masjid Kh. Moch. Said		Jl. Soneta، Malang Kabupaten
+-803859	11264278	Masjid Al-Fadhilah Arjowinangun		Jalan Istiqomah 005، Malang
+-803847	11224516	Masjid Jami' Baitul Izza		Blitar
 -803793	11262776	Musholla Sabililah		
+-803790	11265730	Masjid Syekh Abdul Aziz Bin Baz		Masjid Syekh Abdul Aziz Bin Baz Jalan Sawahan, Tlogowaru, Kedungkandang، Malang
+-803764	11234082	Masjid Maguan		Blitar
 -803722	11266286	Masjid Nurul Muttaqin		
+-803717	11263799	Masjid Nurul Iman Arjowinangun Kota Malang		Puri Kartika Asri Arjowinangun Kedung Kandang، Malang
 -803711	11263373			
 -803671	11209970	Galipat-Mbahman-Ponggok		
 -803631	11265931	Musholla Waqof Al-Hidayah		
+-803600	11217478	Masjid Jami' Al-Ittihad		Dsn Dayu Nglegok، Blitar
 -803582	11265305	Masjid Jami' Al Falah		
 -803519	11265636	Masjid Al-Barokah		
 -803489	11262707	Musholla Nur Hasyim Asyari		
 -803464	11252367	AL-AMIN		
+-803463	11272896	Masjid Baiturrohim Wangkal Kidul		Jl. Argosuko Wangkal Kidul، Malang Kabupaten
 -803448	11262536	Masjid Al-Huda		
 -803423	11247079	Miftahul Janah		
+-803387	11264236	Masjid Al Basyirah		Puri Cempaka Putih 2، Malang
 -803367	11262797	Musholla Asmari		
 -803333	11252483	AL-BAROKAH		
 -803328	11262520	Musholla Nurul Huda		
 -803318	11263083			
 -803318	11264728			
 -803301	11262413	Musholla Al-Muttaqin		
+-803277	11280740	Masjid Sabilul Muttaqiin		Kunci، Malang Kabupaten
 -803265	11252262	BAITUROHMAN		
 -803246	11265208	Masjid Riyadlul Muttaqin		
 -803202	11262126	Masjid Jami` Quthbut Tijaniyah		
+-803183	11264082	Masjid Al Aqsha		Jl. Mayjen Sungkono، Malang Kota
 -803153	11262729	Masjid Riyadhus Surur		
 -803131	11263080	Langgar Wali Songo Sunan Ampel		
 -803122	11220144	Masjid Darul Kurmain		Jl. KH Imam Kurmain، Blitar
 -803110	11261460	Masjid Salsabila		
+-803055	11208951	Masjid Al Khasan Ngobalan		Blitar
 -803036	11252459			
 -803032	11221592	Masjid Besar Mustawan		"Jl. Raya Penataran No.39, Selorejo, Nglegok"، Blitar
 -803022	11263526	Masjid Ar-Raudhah		
 -803009	11265262	Mushollah Darul Muttaqin		
+-802995	11219445	Masjid - Baabussalaam		Blitar
 -802978	11264130	Al Bashiroh		
 -802962	11248085	Mushola		
 -802953	11248937	Masjid Fuad Qolib Umar Sulton		
@@ -473,37 +891,53 @@
 -802825	11261529	Masjid Al-Abror		
 -802824	11262582	Masjid Miftahul Jannah		
 -802781	11248126	Masjid Nurul Huda		
+-802778	11274840	Masjid AT-Taqwa Kebonsari Tumpang Kab. Malang Jawa Timur		Jl. Raya Kebonsari Kecamatan Tumpang Kab. Malang Jawa Timur، Malang
 -802774	11265141			
 -802761	11264077	Musholla Nawawi		
 -802744	11200289			
 -802718	11260435	Mushola Al-Musthofa		
 -802696	11260585	Masjid Walii Barokah		
+-802647	11201816	Mushola Al Hikmah Kebonagung		Ds. Kebonagung, Kec. Wonodadi, Kab. Blitar، Wonodadi
 -802647	11263240	Masjid Miftahul Jannah		
 -802645	11248024	Masjid Darussalam al-Amin		
 -802636	11261550			
 -802633	11247172	BAITURROHIM		
 -802618	11247520	Mushola Muhtajudim		
+-802578	11209618	Masjid Mambaul Huda Subontoro NU		Blitar
 -802573	11248158	Mushola Miftahul Huda		
 -802569	11260464	Masjid Jami` Ulul Azmi		
+-802497	11270792	Masjid Al-Fadlol		Jalan Raya، Malang Kabupaten
+-802474	11208804	Masjid Banatu Hail		Jl. Toko Rejeki No.521، Blitar
 -802472	11247267	Masjid Nurulhuda		
+-802455	11249369	Masjid Agung Iman Sujono		Jl. Kawi Indah No.39، Malang
 -802445	11247773	Mushola Ar-Rahmad		
 -802442	11262183	Masjid Asy-Styifa		
 -802413	11264771	Musholla Al-Munawaroh		
 -802393	11260264	Musholla Nurul Hikmah		
 -802391	11261583	Masjid Al-Hijrah		
+-802323	11275806	Masjid Baitut Taqwa		Malang Kabupaten
 -802321	11249128	Masjid Baitul Ulum		
 -802301	11266789	Masjid Jabal Nur		
 -802289	11264719	Masjid Hidayatul Muhtadin		
 -802213	11251427	Mushalah Miftahul Huda		
 -802190	11226057			
+-802184	11235884	Masjid Darussalam Sumberarum Tegalasri		Sumberarum Tegalasri Kec. Wlingi، Semen
 -802179	11260014	Masjid Al-Muhajirin		
+-802174	11206255	Masjid Nur Ali		Blitar
+-802160	11276784	Masjid Baitul Muttaqin		Malang
 -802153	11248849			
 -802123	11262092	Masjid Besar Nurul Muttaqin		
 -802113	11276709	Baitul Muttaqin 1		
 -802111	11247881			
 -802097	11264733	Musholla An-Nawawi		
+-802065	11272079	Masjid Ar Rojihi Pandaan		Jalan raya pandaan bangil km 2، Malang Kabupaten
 -802034	11263457	Masjid Sabilul Muhtadin		
 -802010	11247725	Masjid Amantubillah		
+-802007	11283885	Masjid		Jl Raya Gubugklakan، Malang Kabupaten
+-801981	11281585	Masjid Baitul Muttaqien		Unnamed Road، Malang Kabupaten
+-801946	11221428	Masjid Al Falah		Blitar
+-801928	11262946	Musholla Al-Sakinah		Jl. Kolonel Sugiono، Malang Kota
+-801927	11224458	Masjid Baitul Hamid		Jl. Raya Karangrejo، Blitar
 -801921	11262018	Masjid Asyura		
 -801902	11257835	Musholla Al-Istiqomah		
 -801891	11249064	binti khuwailid		
@@ -513,27 +947,37 @@
 -801817	11265185	Masjid RW 04		
 -801815	11257443	Musholla Roudlotul Jannah		
 -801811	11257876	Masjid Al-Jariyah		
+-801806	11261308	Masjid Muhammadiyah Al Firdaus		Malang Kabupaten
 -801800	11255705	Masjid Darussalam		
 -801777	11250940	Mushalah		
+-801745	11259887	Masjid Thariqul Khair		Jalan Raya، Malang Kabupaten
 -801716	11250938	MUSHOLA		
 -801708	11261241	Langgar Waqof Al-Ikhlas		
 -801698	11249415	BAITUROHMAN		
 -801694	11262799	Masjid Al Ihsan		Jalan Kolonel Sugiono، Malang
 -801664	11249345	Masjid Al - Ikhlas		
 -801657	11260499	Masjid Sabilillah		
--801645	11262897			
+-801645	11262897	Masjid Al Iksan Malang		
 -801602	11250819	MUSHOLA		
 -801559	11262050	Masjid Al-Rosyid		
+-801548	11202857	Masjid Darussalam		Blitar
 -801529	11261984	Masjid Nurul Huda		
 -801510	11263598			
 -801485	11263483	Masjid Al-Ishlah		
 -801472	11260358	Masjid Ar-Ridho		
+-801442	11200497	Masjid al-Jamil Tunjung		Udanawu
+-801398	11230647	Masjid Muhammadiyah Puthuk Rejo		Blitar
+-801364	11275608	Masjid As-Saajidin		Malang
 -801355	11264472			
 -801318	11249631	AL-IKLAS		
 -801313	11264281	Masjid Baitul Makmur		
+-801300	11263535	Masjid Al Ishlakh		Jl. Kyai Parseh Jaya No.41، Malang Kota
 -801299	11208925			
 -801280	11200444			
 -801248	11260062	Masjid Nur Sa'adah		
+-801241	11205592	Masjid Al Muttaqin		Sukosari, Sukorejo, Udanawu, Sukorejo، Sukorejo
+-801240	11262878	Masjid Al Ikhlas		Jalan Brawijaya, Kauman، Malang
+-801224	11236209	Masjid Sabilatu Rohmah Praneman		Blitar
 -801224	11259092	Langgar Al-Mustofa		
 -801223	11249497	SABIHUL MAFRUH		
 -801213	11259444	Masjid Besar Al Ihsan		
@@ -541,10 +985,12 @@
 -801139	11254009	Masjid As Syuhada'		
 -801123	11258551	Mushola Baiturrahman 2		
 -801120	11209086			
+-801116	11275726	Masjid At Taqwa Kebonsari Tumpang		Kebonsari, Tumpang, Kec. Tumpang, Malang, Jawa Timur 65156، Malang
 -801090	11260842			
 -801083	11249673	MUSHOLA		
 -801070	11258371	Musholla Miftahul Jannah		
 -801056	11259516	Langgar Waqof Bayturrohman		
+-801045	11205830	Masjid Al Muttaqin		Sukosari, Sukorejo, Udanawu، Blitar
 -801029	11258543	Masjid Jami` Miftahul Huda		
 -801027	11263146	Masjid Al Muhajirin		Jalan Gadang Gang 9، Malang
 -801020	11259863	Langgar Waqof Thoriqus Salam		
@@ -552,12 +998,17 @@
 -800969	11259692	Masjid Al-Muttaqim		
 -800959	11259489	Masjid As-Syafi		
 -800940	11262969			
+-800938	11262141	Masjid Noer Salam		Jalan Simpang Kepuh 4، Malang Kota
 -800930	11259552	Musholla Arridlo		
 -800917	11250934	MUSHOLA		
+-800899	11200814	Masjid Al-Hadi		Krajan، Blitar
+-800858	11209552	Masjid Sawo Agung		Bacem
 -800846	11260802	Masjid Baiturrohman		
 -800838	11261001	Masjid Baitul Ummah		
 -800825	11262912	Masjid Ali Mustofa		Jalan Gadang Gang IV، Malang
+-800821	11261357	Masjid al Mu Minun		Jalan Pelabuhan Ketapang 2، Malang
 -800816	11262538	Masjid Ali Mochtar		
+-800766	11255829	Mosque Jami' Roudlotun Na'im		NGINGRIM PANDANREJO، Malang Kabupaten
 -800719	11254880	Masjid Al-Jariyah		
 -800714	11250393	MUSHOLA DUSUN MINARJO		
 -800690	11261285	Galipat-Baitur Rohim - Ketapang		Jalan Pelabuhan Ketapang 1، Malang
@@ -574,7 +1025,9 @@
 -800524	11257962			
 -800516	11261308	Masjid Baitul Haq		Jalan Klayatan 3، Malang
 -800514	11257642	Masjid Sabillilah Sunan Bonang		
+-800509	11235329	Masjid al-Fattah		Blitar
 -800496	11250696	MUSHOLA BAITUROHIM		
+-800486	11276210	Al Hurriyyah Great Mosque		Jl. Raya Tumpang No.48، Malang Kabupaten
 -800473	11260220	Masjid Miftahul Huda		
 -800454	11260389	Masjid Darul Jannah		
 -800450	11262012	Masjid Babussalam		
@@ -582,13 +1035,18 @@
 -800446	11257446	Mushola At-Taubah		
 -800438	11263915	Mushola Sunan Giri VI		
 -800409	11258949	Musholla Nurul Hidayah		
+-800408	11262512	Subulussalam Mosque		Jl. Janti Sel.، Malang Kota
+-800398	11214500	Masjid Jami' Puthon		Blitar
 -800381	11260172	Masjid Miftahuzzami		
 -800380	11261248	Masjid Jami' An-Nawawi		Jl. Kemantren Gg. 3، Malang
 -800371	11250725	MASJID SUMBERSUKO		
+-800368	11221376	Mushola Baitul Mustofa Mbabadan Sumber Kecek		mbabadan sumber kecek dsn. Sumber Kecek, ds، Blitar
 -800360	11263308	Masjid Miftahul Jannah		
 -800358	11261341	Masjid Muthoharun		Jl. Klayatan، Malang
 -800354	11266810	Langgar Baiturrahman		
 -800343	11261592	Masjid Husnul Khotimah		
+-800338	11212125	Masjid Baiturrahim		Jl. Brawijaya No.17، Blitar
+-800331	11293715	Masjid Baiturrahim LTMNU Ranu Pani		Lumajang
 -800320	11262705			
 -800316	11257249			
 -800296	11262934	Masjid Syarifussoleh		
@@ -596,25 +1054,32 @@
 -800294	11235690	masjit ptk dawung		
 -800278	11264327	Musholla Al-Ikhlas		
 -800274	11263958	Masjid Al-Akbar		
+-800253	11261602	Masjid Muthohharun		Jl. Klayatan Gg. 3 No.02, RT.8/RW.2، Malang Kota
 -800221	11265999	Mushola Al Hidayah		
--800193	11262374			
+-800193	11262374	Masjid As-Sakinah		
+-800188	11203268	Masjid Darul Huda		Blitar
+-800185	11202090	Pondok Pesantren Barokatil Quran Masjid Kuning		Masjid Kuning، Blitar Kabupaten
 -800168	11259675	Musholla Bustanul Ullum		
 -800167	11265732	Mushola Darul Mukaramah		
 -800155	11264527	Langgar Waqof Nurul Iman		
+-800141	11262172	Masjid Darus Sholihin		Jalan Janti Bar. 58، Malang
 -800137	11260267	Masjid Siti Hajar		
 -800119	11257937	Masjid Al-Fatih		Kabupaten Malang
 -800118	11259568	Mushollah Al-Hidayah		
 -800118	11261755	Masjid Nurul Huda		
 -800118	11264258	Masjid Jami' Darul Muhtadiin		
 -800106	11265283	Masjid SHSS Al-Jufri		
--800100	11259704			
+-800100	11259704	Masjid Nurul Falah		
 -800095	11265608	Mushola Miftahul Jannah		
 -800095	11266308	Langgar Nashirudin		
 -800084	11261488	Masjid Al-Ikhsan		Jalan Klayatan II
 -800081	11263329	Masjid Pondok Pesantren Nurul Huda Salafiyah Mergosono		
+-800076	11273690	Mushola Al-Hidayah		Jalan Wiroto 17، Malang
+-800073	11210529	Masjid Darussalam		Blitar
 -800059	11265792	Mushola Thoriqol Jannah		
 -800051	11259604	Musholla Miftahul Jannah		
 -800047	11263206	Musholla Nurul Jannah		
+-800025	11261800	Masjid Khusnul Khotimah		Jalan Klayatan 2، Malang Kota
 -800013	11263966	Mushola Al-Furqon		
 -800006	11254165			
 -800003	11266394	Langgar Al Bari		

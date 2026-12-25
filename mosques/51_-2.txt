@@ -7,6 +7,7 @@
 5155542	-178453	Swindon Ismaili Jamatkhana		Savernake Street، Swindon
 5156402	-177887	Swindon Masjid		Broad Street، Swindon
 5156497	-178028	Hasrat Shahjal Al Mosque		Swindon
+5156532	-177880	Swindon Diyanet Omer Halisdemir Camii		47 Beatrice Street، Swindon
 5157169	-177447	Al-Habib Islamic Centre		Chapel Street، Swindon
 5173821	-121951	Ahlul Bayt Centre		Oxford Road، Oxford
 5174215	-123699	Madina Masjid		Stanley Road، Oxford
@@ -17,3 +18,5 @@
 5175572	-123651	Oxford Centre for Islamic Studies		
 5175897	-125602	Oxford University Islamic Society Prayer Room		
 5177681	-148701	Witney Mosque (Elsharkawy Islamic Culture Centre)		Cranbrook Court، Witney
+5189040	-116733	Bicester Mosque		Kingsmere Community Center، Bicester
+5195383	-131208	Newbury Park Masjid		Bicester

@@ -2,17 +2,28 @@
 1507832	7653853	Jamia Masjid		
 1508428	7654474	Noorani Masjid		
 1510502	7653454	Dowlathpur Masjid		
+1511542	7690575	Masjid-e-Ahmed Raza		SH 19، Ballari
 1513161	7693413	Masjid E Mustafa		
 1513283	7690198	Madeena Masjid		
 1513352	7692126	Madeena Masjid		
+1513358	7692718	Elahi Masjid		Ballari
+1513465	7692352	Noorani Masjid		Bangalore Road, Bapu Ji، Ballari
+1513584	7693198	Court Mohalla Masjid		near bustation kera kachchh، Ballari
 1513670	7689903	Khuni Thana Masjid		
+1513675	7690486	Yasin Saheb Mosque		Ballari
 1513822	7689938	Masjid Abdussalaam Rahimahullaah		
+1513863	7692657	Jumma Masjid		Jumma Road، Ballari
+1513874	7690272	Sunni Jumma Masjid		jumma masjid street, cowl bazar, Bellary - 583102، Ballari
 1513951	7690629	Pakali Masjeed. Cowl Bazar.		
 1513986	7690546	Masjid e Bilal		
 1513994	7692933	Masjid-e-Ibrahim		
+1514158	7692603	Khadriya Masjid sunni		Bangalore Rd, near Khadriya Masjid، Ballari
 1514241	7690468	Sara Bee Jamath Masjid.		
+1514315	7691168	Tippu Sultan Masjid		Fort Road، Ballari
 1514441	7689054			
+1514501	7692825	Tippu Sultan Masjid		Fort Road، Ballari
 1514791	7689613	Masjid		
+1515013	7693296	Sunni Police Lane Masjid		DAR police lane, S N, SN Pet، Ballari
 1515038	7691633	Makkah Masjid		
 1515339	7688618	Taha Masjid Ahle Hadees Ballari		
 1516052	7694828	Mehaboobia Mosque		
@@ -24,9 +35,13 @@
 1525300	7642700	Kariganuru Masjid		
 1525547	7668910	Jamia Masjid		
 1526027	7635262	Jamia Masjid		
+1526159	7637528	Yaseen Masjid		Dam Road، Hosapete
 1526412	7637780	Tayyaba Masjid		
 1526866	7638431	Madina Masjid		
+1526872	7638228	Taha Masjid		Hosapete
+1526941	7639449	Momin Masjid-Hospet		J. F. Road، Hosapete
 1527008	7638927	Momina Masjid		
+1527048	7638463	Noorani Masjid		Hosapete
 1527052	7640004	Quba Masjid		
 1527637	7639958	Masjid-e-Ilahi (Markaz) Mosche		
 1527664	7669587	Mavinahalli mosque		
@@ -34,6 +49,7 @@
 1528267	7631845	Eidgah		
 1530494	7647769	Noorani Masjid		
 1531109	7650754	Mustafa Masjid		
+1534350	7615383	Masjid e Yusufiya		Jawahar Rd، Koppal
 1534843	7683446	Sunni Jamia Masjid		
 1537736	7650394	Eidgah		
 1539809	7670623	Masjid-e-bilaal		
@@ -47,6 +63,9 @@
 1542985	7653195	Berun Aabadi Masjid		
 1543072	7652728			
 1543077	7652795			
+1543472	7653336	Hajrat Bilal Masjid		Hajrat Bilal Masjid Road, July، Gangavathi
+1543486	7652123	Gousiya Masjid		Gousiya Colony, Vidya، Gangavathi
+1543866	7653197	Jamiya Masjid Gangavathi		Gangavathi
 1544077	7652105	Madeena Masjid		
 1544625	7648888	Khwaja Nagri Darga		
 1545147	7667855	Mehaboob Subani Dargha		
@@ -55,14 +74,19 @@
 1555052	7657022	Jamiya Masjid		
 1557624	7642459	Madina Masjid		
 1557917	7665181	Jamia Masjid		
+1563057	7689287	Masjid E Abubakar Sidduqe - r.z Ahle Sunnat Wal Jamat Siruguppa".		15TH WARD KOTRESHWAR NAGAR SIRUGUPPA، Siruguppa
+1564124	7688944	Sunni Jamiya Masjid		Siruguppa
+1564150	7689055	Vallur Masjid		Siruguppa
 1565015	7686817	Jamiya Masjid		
 1565996	7627283	Yamanuraswami Darga		
 1567534	7677597	Noorani Masjid		
 1571427	7609177	Masjid		
 1573270	7601894	Jamiya Masjid		
 1573880	7670595	Jamia Masjid		
+1575798	7619204	Zamiya Masjid		Kushtagi
 1576449	7674442	Masjid e Muhammadiya		
 1577070	7671824	Makkah Masjid		
+1577298	7674667	Masjid E Touheed		Mohammed Fazl Ur Rehman Alias Iqbal Ahmed, Indira Nagar, 3rd Cross Road، Sindhnu
 1577372	7676084	Jamia Masjid		
 1577429	7675415	Jamia Masjid		
 1578541	7676825	Jamia Masjid		
@@ -71,4 +95,6 @@
 1595214	7665570	Masjid E Bilal		
 1595902	7611298	Madina Masjid		
 1596104	7611597	Hazrath Sayyed Laadle Mashaq Dargha		
+1596108	7611967	Minar Masjid		Hungund
 1596158	7611480	Noorani Masjid		
+1596430	7611208	Ibrahim Masjid		Main Road، Hungund

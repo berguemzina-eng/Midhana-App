@@ -1,24 +1,82 @@
+201098	11131935	Masjid Al-Ansar, Kampung Selalang.		Sarikei
 202435	11191104	Masjid Darul Hidayah		
+211393	11153241	Masjid Nur Permai		Jalan Permai، Sarikei
+211470	11152740	Masjid Nur Permai		Jalan Permai، Sarikei
+211745	11152296	Surau Darul Ibadah		Flat Kastam Sarikei، Sarikei
 212719	11151703	Masjid Al-Muttaqin		Jalan Masjid Baru، Sarikei
 212882	11148125	Surau Darul Sa'adah		
+213180	11151610	Surau Darul Huda		54, Jalan Pengiran Kadir، Sarikei
 213402	11150624	Masjid Ar-Rahmah		Jalan Melor، Sarikei
 214714	11165882	Surau Al Muhajirin		
+215464	11125378	Masjid Darul Ibadah		Daro
 215658	11132792			
+215858	11125762	Masjid Kampung Rajang		Daro
+216105	11163647	Masjid Darul Taqwa Bintangor		Jalan Mahkamah، Kampung Bintangor
 216141	11162791	Surau Darul Ikhsan Kampung Melayu Bintangor		
 216503	11162900	Surau Abang Taib		
 216776	11163394	Masjid Darul Taqwa		
+217028	11163533	Masjid Bintangor		Meradong
+220253	11122205	Masjid Al Haj Baru		Masjid Al Haj، Tanjung Manis
 222837	11121485	Masjid Darul Arqam Tanjung Manis		
+222964	11121402	Masjid Darul Arqam, Kampung Belawai		Daro
+223176	11121707	Masjid Darul Arqam.belawai		Daro
+223281	11121846	Kampung Masjid Baru Belawai		Daro
 223931	11197217			
 224110	11197055	Masjid Al-Madinatul Husna Sibu Jaya		
+224442	11184962	Masjid Darul Istiqamah		12 Jalan Sukun، Sibu
 224493	11197663	Surau Darul Husna		
+224678	11185117	Masjid Darul Istiqamah, Sibu		3 Lorong Sukun 3، Sibu
+226931	11186187	Masjid Al		334, Lorong Sentosa 2، Sibu
+226957	11186385	Masjid Al Muhajirin		Jalan Sentosa، Sibu
+227677	11187005	Masjid Al Muhajirin Sibu		Masjid Al Muhajirin, Lot 1399,Lorong Utara, 5, Jln Sentosa، Sibu
 228058	11199244	Masjid Al-Hidayah Sibu		
+229116	11190517	Surau Darul Hijrah		Jalan Ulu Oya، Sibu
 229274	11182479	Masjid Al-Qadim (Masjid Lama Kampug Nyabor)		
+229649	11191913	Surau Al Mustaqim		Jln Oya، Sibu
 229694	11182052	An-Nur		
+229937	11184325	Masjid Al-Madinatul Husna Sibu Jaya		Sibu Jaya، Sibu
+230000	11181699	Rumah Wakaf, Masjid An-Nur		Sibu
+230013	11190436	Masjid Babussalam Kampung Jeriah		Jalan Kampung Jeriah Barat، Sibu
+230297	11181960	Dewan Lakis, Masjid An Nur, Sibu		Jln Awg Ramli Amit، Sibu
+230302	11189384	Masjid Darul Amilin		Lot 1242, Jln Permai Barat، Sibu
+230442	11181805	Surau Darul Saadah		Sibu
+230471	11190055	Surau Darul Edruce		4, Jalan Kampung Jeriah Barat، Sibu
+230565	11182207	Surau Darul Ibadah, Penjara Pusat Sibu		Penjara Pusat Sibu, Jalan Awang Ramli Amit، Sibu
+230604	11181864	Surau Darul Ehsan		Jln Kampung Hilir، Sibu
+230730	11183769	Surau Darul Taqwa		Lor Rejang Park 13، Sibu
+231084	11182444	Surau Darul Jannah		Jalan Kampung Datu Baru، Sibu
+231107	11182241	Surau Darul Qaramah		Sibu
+231452	11182500	Surau Darul Islam Sibu		Jalan Bandong 96000، Sibu
+231653	11183566	Surau Darul Huda, IPD Sibu		Jalan Tun Abang Haji Openg، Sibu
+232111	11184967	Surau Darul Firdaus sibu		Jalan Apollo,Lorong 6، Sibu
+232195	11184971	Darul Firdaus Mosque (Town Mosque		Lor Apollo 4، Sibu
 232594	11185346	Surau Swan Square		
+233870	11196554	Surau Darul Ukhuwah Kemuyang		Taman Desa Kemuyang، Sibu
 234179	11184234			
+235237	11185743	Masjid Darul Halim		Kampung Bahagia Jaya، Sibu
 235955	11185802	Masjid Darul Halim (Baru)		
+241933	11140113	Masjid Darul Al		Daro
+251074	11143076	Masjid Besar Daro		Daro
+251156	11143137	Masjid Tunku Abdul Rahman Daro		Daro
 251187	11142965	Masjid Al Muhsinin Daerah Daro		
+251237	11143307	Kampung Masjid Lama		Hj. Rahim Tiong @ Ibrahim No. 107 Kampung Masjid Daro 96200 Daro Sarawak، Daro
+251353	11143347	Masjid Darul Ihsan Kpg Lemang Pek Daro		Daro
 251574	11142943	Masjid Tunku Abdul Rahman Daerah Daro		
 251829	11143549	Surau Darul Taqwa		
+252375	11142531	Masjid Besar Daro		Daro
+252704	11142183	Kpg Masjid Daro		Daro
+256153	11145721	Masjid Kpg.pangtray Daro		Daro
+263852	11151395	Masjid kampung tian		
+267304	11156444	Surau Annajam		Matu
+267608	11153309	Masjid Darul Hidayatullah Kampung Jemoreng Matu		Kampung Jemoreng، Matu
+270840	11137495	Masjid Kg. Bruit		Kg. Bruit، Daro
+271048	11147466	Masjid Kg. Kuala Matu		Matu
+271146	11137744	Masjid Al-Qudwah Kampung Bruit Daro		KAMPUNG 96200، Daro
+271810	11157027	Masjid Kpg Sekaan Besar		Matu
+274347	11194299	Masjid Almuslihin Dalat		Dalat
+280079	11191607	Masjid An Nur		Dalat
+282262	11189423	Masjid As-Salam, Kpg Teh Dalat		Dalat
+282285	11170756	Masjid Darul Falah Igan		Kampung Igan
+286008	11187887	Kampung Masjid Oya		Oya، Dalat
 286061	11187768	Masjid At Taqwa		
 288104	11196915	Masjid Darul Falah		

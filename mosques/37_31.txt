@@ -1,7 +1,8 @@
+3700000	3177194			
 3700219	3175641			
 3700278	3110615	Camii		
 3700288	3175426			
-3700483	3103540			
+3700483	3103540	Pınarcık Köyü Camii		
 3700600	3177914			
 3700645	3100146	Camii		
 3700997	3122931			
@@ -18,6 +19,7 @@
 3703845	3135564	Camii		
 3703899	3173503			
 3703920	3100568			
+3704182	3178562	Akseki Merkez Camii		Akseki Merkez Antalya، Akseki
 3704341	3174078			
 3704351	3129838	Camii		
 3704617	3179214	Camii		
@@ -25,7 +27,7 @@
 3704849	3179512	Camii		
 3705802	3107083			
 3706306	3127229			
-3706772	3170070			
+3706772	3170070	Arslanagic Camii		
 3707206	3100830	Hacı Hasanlar Cami		
 3707354	3158266	Ormana Merkez Camii		
 3707488	3158107	Ormana Aşağı Camii		
@@ -49,7 +51,7 @@
 3718665	3198628	Kuruçay Mahallesi Çatayağı Cami		
 3719199	3176080			
 3719247	3183938			
-3719433	3176336			
+3719433	3176336	Cevizli Merkez Camii		
 3722360	3163823			
 3722401	3180849	Cami		
 3722421	3163886			
@@ -160,7 +162,7 @@
 3746516	3122584			
 3746567	3182516	Bahçelievler Camii		Konya
 3746645	3186975	Karabulak Mahallesi Camii		Konya
-3747094	3104314			
+3747094	3104314	Çobanisa Köyü Camii		
 3747160	3101314			
 3747520	3157794	Huğlu Mahallesi Sanayi Camii		Konya
 3747599	3157994	Huğlu Mahallesi Merkez Camii		Konya
@@ -212,6 +214,7 @@
 3757586	3197041	Oğlakçı Mahallesi Camii		Konya
 3757595	3192268	Tol Mahallesi Camii		Konya
 3757740	3158082	Çay Camii		Konya
+3757748	3180096	Bayavşar Merve Camii		
 3757799	3158729	Gurra Efendi Cami		Konya
 3758011	3158266	Topal İsmail Cami		Konya
 3758037	3179957	Bayavşar Mahallesi Merkez Camii		Konya
@@ -243,7 +246,7 @@
 3766740	3172947	Beytepe Mahallesi Camii		Konya
 3766760	3173935	Fatma - Savaş Karadağ Camii		Konya
 3766874	3172417	Fatih Camii		Konya
-3766971	3171758			Konya
+3766971	3171758	Yeni Ravza Camii		Konya
 3767017	3171851	Ravza Camii		
 3767066	3199718	Mescit		
 3767080	3198425	Karacaören Mahallesi Camii		Konya
@@ -257,6 +260,7 @@
 3767619	3102806			
 3767622	3173293	Hamidiye Mahallesi Camii		Konya
 3767639	3172753	Mevlana Cami		
+3767699	3172495	Beyşehir Hastahane Camii		Beyşehir
 3767809	3173070	Hatuniye Camii		Konya
 3767849	3172382	Cuma Cami		
 3767890	3172432	Çarşı Cami		
@@ -275,6 +279,7 @@
 3768731	3141976	Kurucuova Mahallesi Aşağı Camii		Konya
 3768752	3172112	Tatbikat Cami		
 3768912	3173043	Müftü Mahallesi Ensar Cami		Konya
+3768946	3172654	Ensar Camii		Müftü Mahallesi 1075 Sk، Konyq
 3769091	3172230	Bahçelievler Cami		Beyşehir / Konya
 3769163	3140617	Kurucuova Mahallesi Yeni Camii		Konya
 3769165	3140863	Kurucuova Mahallesi Hüdaverdi Cami		
@@ -320,7 +325,7 @@
 3779990	3189264	Doğanbey Mahallesi Yenice Camii		Konya
 3780002	3188974	Doğanbey Mahallesi Sokakbaşı Camii		Konya
 3780021	3177582	Emen Mahallesi Merkez Camii		Konya
-3780086	3107228			
+3780086	3107228	Yenice Camii		
 3780101	3189027	Doğanbey Mahallesi Cami Kebir Camii		Konya
 3780146	3188849	Doğanbey Mahallesi Aşağı Camii		Konya
 3780193	3189229	Doğanbey Mahallesi Çarşı Camii		Konya
@@ -410,6 +415,7 @@
 3796379	3155771	Vali K.Karataş Aktepe Camii		
 3796681	3148184			
 3797292	3193313	Karalar Mahallesi Camii		Konya
+3797417	3127994	Belceğiz Aşağı Camii		Şarkikaraağaç
 3797634	3162165	Suludere Mahallesi Camii		Konya
 3797802	3152947	Sevgili Mehmet Cami		Konya
 3798036	3162254	Suludere Mahallesi Yukarı Camii		Konya

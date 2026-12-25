@@ -1,6 +1,11 @@
 2809082	7016884			Chak No 261/P
+2830000	7013330	Bhong Mosque Sadiqabad, Rahim Yar Khan		Sadiqabad
+2831618	7013497	Jamia Rehmania Masjid		Sadiqabad
 2838239	7036410	Amangarh Mosque		
 2839732	7001219	Masjid Farooq e Azam		Kacha Bhutta
+2841043	7032331	Masjid Alfareed		Rahimyar Khan
+2841322	7030032	Masjid Ya RasoolAllah		Airport Rd، Rahimyar Khan
+2841818	7030127	Akbar Masjid		Rahimyar Khan
 2842001	7030765	Jamia Qadria Masjid o Madrassa		Jamia Qadria Road، رحیم یار خان
 2842127	7030585	Jamia Moti Masjid		Bano Bazar، رحیم یار خان
 2842143	7029875	Jamia Masjid		Uni-Lever Avenue، Rahim Yar Khan
@@ -13,13 +18,20 @@
 2842551	7028515	Jamia Masjid Khizra		Bahadarpur Road (Shehbaz Pur Road)، Rahim Yar Khan
 2842554	7028710	Jamia Masjid Gulzar e Madina		Basti Mad Darari، Rahim Yar Khan
 2842748	7031957	Red Mosque/ لال مسجد		
+2843453	7028807	Muhammadi jamia masjid		Rehman Colony Street No. 02، Rahimyar Khan
 2844663	7027573	New Tablighi Markaz		
 2844843	7036381	Rahman Pur		
 2847665	7040062			
 2848105	7040188			
+2859345	7097029	Dingarh Masjid Chak 223/1l		Head Fareed، Liaquatpur
 2865111	7072125			
+2865198	7064654	Setlite Town Khanpur Mosque Alrehman		Khanpur
 2865355	7064695			
+2865482	7065538	Jamia Taj Masjid		
+2865502	7064325	Zakaria Masjid Tableegi Markaz Khanpur		Zahir Pir Rd، تحصیل خان پور
 2866673	7069609	Darbar Jetha Butha		
+2881246	7052364	Jamia Masjid Khurshidya		Chachran Sharif Rd، تحصیل رحیم یار خان
+2893535	7095681	جامع مسجد البدر اہلحدیث لیاقت پور		Liaquatpur
 2896024	7036850	جواجہ غلام فرید کا دربار		Darbar Rd، Kot Mithan
 2896155	7036606			Darbar Rd، Kot Mithan
 2897518	7035737			Railway Rd

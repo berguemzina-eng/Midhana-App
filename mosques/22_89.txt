@@ -100,9 +100,11 @@
 2229079	8982386	North Tafal Houses Baitul Noor Jami Mosque		
 2229321	8928850	Katmarchar Southpara Mosque		
 2229327	8930511	South Gazipara Jame Mosque		
+2229479	8995370	বহেরাতলা জামে মসজিদ মঠবাড়িয়া		বহেরাতলা তুষখালি মহাসড়ক ফেরদৌস বাবু، Mathbaria
 2229485	8984690	Central Kadmatala Maulvi Ghar Noor Jami Mosque		
 2229744	8930342	Gazipara Jame Mosque		
 2229925	8982701	Jame Mosque of East Khada Jowaddar house		
+2230000	8995000	বহেরাতলা জামে মসজিদ মঠবাড়িয়া		বহেরাতলা তুষখালি মহাসড়ক ফেরদৌস বাবু، Mathbaria
 2230065	8928693	Katmarchar sardar bari jame mosque		
 2230175	8978777	South Rajapur Mosque		
 2230193	8984912	Mosque beside cyclone center on the west side of Zillbuwania Vere Bada		
@@ -194,6 +196,7 @@
 2238216	8930963	Hayatkhali Bazar Mosque		
 2238248	8927992	Shimla's Ait Macce Jame Mosque		
 2238286	8978344	South Guilshakhali Jame Mosque		
+2238308	8994291	Momin Masjid		Village: Udaytara Burirchar, Akon Bari, P.O: Tushkhali, Upazila: Mathbaria, Dist
 2238372	8928793	Kalna North Para Jame Mosque		
 2238424	8928122	Kalna Antobunia Shimla's Ait Jame Mosque		
 2238451	8928994	Antabunia Baitul Aman Jame Mosque		
@@ -278,6 +281,7 @@
 2242599	8986711	Gabtola Mosque		
 2242711	8983949	Bisheri Ghata Baitul Mamur Jam e Mosque		
 2242721	8986133	Baijora Mosque PSF		
+2242791	8903020	Probajpur Shahi Mosque		Probajpur
 2242845	8987090	Gabtola Mosque		
 2242879	8933158	Sataliya south para jame mosjid		
 2242886	8993338	School Mosque		
@@ -316,6 +320,7 @@
 2245129	8933451	Baitul Mamur Jame Mosjid		
 2245194	8971322	Aysha (R) Jame Masjid		
 2245266	8983953	North Sharliya Baitus Jam e Mosque		
+2245276	8984644	সোনাখালী কেন্দ্রীয় আহলেহাদীস জামে মসজিদ, মোড়েলগঞ্জ, বাগেরহাট।		সোনাখালী, মোড়েলগঞ্জ, বাগেরহাট।، Bagerhat
 2245321	8975401	Boroitola Mollabari Mosque(বরইতলা মল্লাহ বাড়ি মসজিদ)		
 2245354	8957677	Banishanta Baitun Aman Jami Mosque		
 2245440	8969520	"Masjide Ekor Jame Masjid, Hazi Bari"		
@@ -369,6 +374,7 @@
 2247588	8957663	Amtola Uttarpara Jami Mosque		
 2247697	8958124	Katakhali Switch Gate Jami Mosque		
 2247807	8965166	Sonakhali Masjid		
+2247867	8978678	বহরবুনিয়া জান্নাতুল ফেরদাউস আহলে হাদিস জামে মসজিদ,মোড়েলগঞ্জ,বাগেরহাট		জান্নাতুল ফেরদাউস জামে মসজিদ\n\n\n\n، Bagerhat
 2247883	8962160	Atim Khana Mosque		
 2248098	8943848	Sutarkhali Bainpara Jame Mosque		
 2248339	8969647	Ghoper Hat Jame Masjid		
@@ -430,6 +436,7 @@
 2256798	8941282	Gorkhali Sabila Khatun Mosque		
 2257091	8940742	Gorkhali Old Char Jame Mosque		
 2257119	8940743	Gorkhali Modinatul Ulum Mosque\		
+2257126	8997715	Baitul Hamd Jame Mosque		বলাকা ক্লাব রোড، পিরোজপুর
 2257358	8942985	Kakrabuniya Jannatul bag jame Mosque		
 2257523	8949664	baroi khali darmul rahman jame mosjid		
 2257593	8948829	Uttarpara ponchegan mosque		
@@ -452,6 +459,7 @@
 2258902	8948036	khona jame mosjid		
 2259598	8944185	Naldanga Moddopara Jame Mosque		
 2259618	8948076	thana north mosjid		
+2259803	8924776	Khasbagan Jamea Mosque		Khasbagan، Banka
 2260158	8940790			
 2260489	8926281	Baka Bazar Jame Mosque		paikgacha
 2260564	8938847			
@@ -498,12 +506,16 @@
 2265327	8977687	An Nur Forkaniya Mosjid		Barishal Khulna Highway
 2265371	8978119	Aoliabad Jame Mosjid		
 2265382	8978948	খান জামে মসজিদ		
+2265454	8978655	সোনাতলা আউলিয়া বাদ জামে মসজিদ,বাগেরহাট।		Bagerhat Town
 2265489	8977925	Baitul Nazat Jame Mosjid		
+2265496	8977376	Al-Aqsa Jame Masjid		Badamtala - Fultala Rd، বাগেরহাট
 2265622	8979499	"Railway Jame Mosque, Bagerhat"		
 2265640	8978542	Chalte Tola Mosjid		
 2265643	8979200	Alia Madrasa Mosque		
 2265643	8979929	Hazi Arif Jame Mosqe		
+2265680	8979639	Mosque City of Bagerhat		Bagerhat
 2265781	8979363	Shaltola Jame Mosjid		
+2265790	8977002	বাগমারা জামে মসজিদ		বাগমারা, মগরাহাট, বাগেরহাট সদর, বাগেরহাট।، বাগেরহাট
 2265827	8978685	Old Police Line Mosjid		
 2265833	8979575	Bagerhat Town Jame Mosjid		
 2265834	8979023			Panjekhana Jame Mosjid
@@ -513,6 +525,7 @@
 2265886	8978868	West Zone Power Distribution Company Limited Mosque		Rail Road Bypass (Old Rupsa Bagerhat) Road
 2265916	8978734	Fire service and civil defense station mosque		
 2265919	8964150	Bharoshapur Bus Stand Mosque		
+2265920	8980466	আমরবুনিয়া নূর-ই-মদিনা জামে মসজিদ Amarbunia Nur E Madina Jame Mosjid		Amarbuniya, Morrelgonj، Bagerhat
 2265927	8979538	কেন্দ্রীয় কোট মসজিদ		"কোট মসজিদ রোড, বাগেরহাট"، বাগেরহাট
 2265952	8979172	মিঠা পুকুরপাড় জামে মসজিদ		"খান জাহান আলী রোড, মিঠা পুকুর পাড় বাগেরহাট"
 2265958	8978639	Noor Mosjid		
@@ -530,6 +543,7 @@
 2266433	8977935	Hazir Mor Mosque		
 2266458	8978963	Haziarif Mosque		
 2266473	8978218	PC College Mosque		
+2266670	8980000	Shat Gombuj Mosque		Shat Gombuj, Bagerhat Sadar,، Bagerhat
 2266685	8979038	আনসারও ভিডিপি জামে মসজিদ		"বাগেরহাট সদর শাখা , বাগেরহাট"
 2266765	8978905	সদর হাসপাতাল জামে মসজিদ		বাগেরহাট সদর হসপিটাল রোড
 2266808	8975805	Ronobijoypur Masjid		
@@ -538,6 +552,7 @@
 2266896	8978251	khatune Jannat Jame Mosque		Munigonj to Harikhali PC College Rd
 2267018	8979128	Moniganj Jame Mosjid		
 2267038	8978063	Hari Khali Paschimpara Jame Masjid		West Harikhali Road
+2267097	8974786	ষাট গম্বুজ মসজিদ,বাগেরহাট -Sixty Dome Mosque, Bagerhat.		Bagerhat,Khulna,Bangladesh.، Bagerhat
 2267114	8978387	তাকওয়া মসজিদ		হাড়িখালি রোড
 2267242	8978296	Harikhali Baitul Falah Jame Masjid		Harikhali Road
 2267283	8974253	Singair Masjid		
@@ -633,6 +648,7 @@
 2271049	8907545	Islami Academy Rafaie Jama Mosque		Rodkhola Bill Road
 2271097	8908195	Shofiul Ajom Jama Mosque		Mosque Road
 2271112	8907268	Thana Jame Mosjid		Thana Road
+2271161	8964645	শুকদাড়া জামে মসজিদ		Khulna - Mongla Rd، বাগেরহাট সদর উপজেলা
 2271181	8906825	Kamal Nagor Alhaa Hadis Mosjid		
 2271189	8906405	Kamalnagor Uttar Para Baytun Nur Jama Mosjid		
 2271193	8907774	Baitul Jannah Jama Mosque		Lomba Tali Road
@@ -648,6 +664,7 @@
 2271534	8907528	Satkhira Sohor Jamayta Alha Hadis Jama Mosjid		
 2271597	8907404	Baytul Aman Jama Mosjid		Polaspole
 2271631	8907697	Puraton Court Mosque		College Road
+2271666	8974451	Bagerhat Shat Gombuj Mosque		Bagerhat
 2271761	8907768	Satkhira Resistry Office Para Jama Mosque		Restri Office Road
 2271791	8906818	Judge Court jame Mosjid		
 2271799	8908263	Baitus Salam Jama Mosque		Dhopa Pukur Road
@@ -657,6 +674,7 @@
 2271893	8907906	Khan Kaya Khach Mojaddaia Mosque		Restri Office Road
 2271983	8908095	Al Kuraishi Jama Mosque		Hugli Bakari Road
 2272012	8906892	Palash Pol Alhadis Jamia Masjid		
+2272013	8905483	বকচরা মাঝের পাড়া জামে মসজিদ		সাতক্ষীরা
 2272031	8907098	পালতি পুকুর মসজিদ		
 2272056	8907245	বাইতুল মাওলা জামে মসজিদ		
 2272062	8907732	Master Para Jame Mosjid		
@@ -688,12 +706,15 @@
 2273373	8906246	মসজিদে বেলাল		
 2273574	8906508	Saberi Ahelhadith Jame Mosjid		
 2273586	8983957	Badokhali Mosque		
+2274434	8926366	বায়তুল মা’মুর জামে মসজিদ । মুন্সিবাড়ী,কপিলমুনি,খুলনা		
 2275065	8967304	Boltoli Dhali-Para Jame Mosjid		
 2275932	8902802	মল্লিকপাড়া ঐতিহ্যবাহী জামে মসজিদ		
+2276091	8995548	দীঘিরজান বাস স্ট্যান্ড জামে মসজিদ		Hoglabunia - Deghirjan Rd، নাজিরপুর উপজেলা
 2276513	8995228	দীঘিরজান বাজার জামে মসজিদ		
 2276924	8901605			
 2277471	8961924			
 2277481	8961663	Khudir Bot Tola Jame Masjid		
+2278269	8957842	Jinnahpara Ahle Hadees Jame Masjid		24 Motiakhali Main Road, Shipyard، খুলনা
 2278705	8987831			
 2278938	8948137			
 2279088	8948388	Kya Bazar Jame Mosque		
@@ -703,42 +724,64 @@
 2279810	8948969	Green Valley Mosque		
 2279821	8952906	Khulna Zero Point Panjegana Mosque		Khulna
 2279829	8956335	Baitun nazat jame mosjid		
+2279869	8955772	Bagmara Darul Makam Jame Masjid		1 Bagmara Main Rd، খুলনা
 2280080	8955452	Nirala Jam-E Masjid		Khulna
 2280107	8954125			Khulna
 2280112	8956319	Khademul Islam Mosque		Purba Baniakhamar Main Rd، Khulna
+2280120	8957553	Jinnahpara Ahle Hadees Jame Masjid		24 Motiakhali Main Road, Shipyard، খুলনা
 2280139	8954315			Khulna
 2280208	8956938	Mohi Bag Jame E Mosjid		Khulna
 2280209	8953574	KU Central Mosque		Khulna
 2280216	8955237	Tabligh Markaz Mosque		Sher E Bangla Road، Khulna
 2280275	8954620	Masjid-ul-Kuba		Khulna
 2280294	8954318	Al-Hera Jame Mosque		Khulna
+2280306	8956784	PTI Jamae Mosque, Khulna		PTI Mor, Khulna، খুলনা
+2280357	8957771	Shatgombuj Mosque,bagerhat		Bagerhat، খুলনা
 2280412	8957378	Khanjahan Ali (RAH) jame mosjid		Glaxor mor، Khulna
 2280490	8956308	Purba Baniakhamar Baro Masjid		
 2280492	8956310	Purbo Baniakhamar Boro Masjid		Purba Baniakhamar Main Road، Khulna
 2280497	8954875			
 2280534	8956027	Shekh Bari Jame Mosjid		Purba Baniakhamar Main Road، Khulna
+2280609	8955862	Talabwali Jame Mosque		Musolman Para Main Rd، খুলনা
 2280639	8957086	Central Mosque		Khulna
+2280641	8957534	বেলাল(রা.) জামে মসজিদ		31 A, 31 Gagan Babu Rd، খুলনা
 2280645	8954593			Khulna
 2280736	8954707			Khulna
 2280789	8956590	PTI Jaam E Masjid		PTI More، Khulna
 2280800	8954846			Khulna
+2280812	8953638	Masjid At-tawhid & Islami Complex		Shah-E-Shrin Sorok، Khulna
+2280897	8954870	খানজাহান আলী রহমতুল্লাহ জামে মসজিদ		Haji Ismail Rd، খুলনা
 2280980	8956283	City College Mosque		Khulna
 2281010	8955916			Khulna
+2281079	8955305	Rahmat Para Mosque		Basupara Road، খুলনা
+2281105	8956325	Taltola Jame Mosque		Rayhan, Taltola Ln، খুলনা
 2281114	8956135	Al Hera jamemosjid		Khulna
+2281114	8957356	Munshipara Jame Mosque		Munshipara 1st Lane، খুলনা
 2281268	8956389	Moti Mosjid		Khulna
 2281271	8955733	Moilapota Jam-E Masjid		KDA Avenue، Khulna
 2281273	8957436			Khulna
+2281416	8955051	Pallimangal Shamsul Ulum Khademul Islam Madrasha and Masjid		Hazi Ismail Road, Khulna، খুলনা
+2281417	8957224	Town Jaam-E-Mosque		K.D. Ghos Rd، খুলনা
+2281497	8956902	টাউন জামে মসজিদ,খুলনা।		কেডি ঘোষ রোড খুলনা، খুলনা
 2281541	8956333	Dharmo shova madani mosjid		Dharma Shabha Rd، Khulna
 2281608	8956244	Dak Bangla jame mosjid		Cemetry Rd، Khulna
 2281614	8954038	tarminal mosque		
 2281615	8954039	Tarminal mosque		
+2281744	8955338	শেখপাড়া মসজিদ শ্রীকন্ঠপুর Sheikh Para Mosjid Sreekanthopur		Sreekanthopur Sheikh Para Paikgacha Khulna، খুলনা
+2281952	8955643	বাইতুল মামুর জামে মসজিদ		নিরালা, শের-ই-বাংলা রোড, খুলনা।، খুলনা
+2282047	8954953	KDA Jame Masjid		Majid Sarani، খুলনা
 2282401	8955139	Baitun nur Mosque Complex		Jessore Road، Khulna
+2282531	8954145	Karimnagar Jame Mosque Complex		Karim Nagar Rd، খুলনা
 2283586	8952353	Royermahal Boro Masjid		Jalil Sarani، Khulna
+2283593	8975523	Dwiganga Uparah Ahlehadith Jame Mosque		বাগেরহাট জেলা
+2283596	8952243	রায়েরমহল বড় মসজিদ		Jalil Sarani، Khulna
 2283686	8953901	Baitus Salam Jame Mosque		
 2283843	8952337	Royermahal EID-gah		Royermahal School Cross Road، Khulna
 2283846	8952338	Eid Gah		Royermahal School Cross Road، Khulna
+2284448	8954344	Khulna Polytechnic Mosque		Palpara Rd، খুলনা
 2285578	8952598			Khulna
 2285581	8953755	Moti Mashjid		Khulna
+2286126	8953519	Darus-Salaam Masjid		Lp Square, Chittrali Bazar,khalishpur.، খুলনা
 2286380	8955574	STAR mosque		
 2286399	8954593			
 2286766	8952795			
@@ -782,6 +825,7 @@
 2290007	8950658	Jabdipur Jame Mosjid		Khulna
 2290237	8921997	Keshabpur College Campus Mosque		
 2290447	8989811	memorial mosque		
+2290568	8922057	কেশবপুর থানা জামে মসজিদ		কেশবপুর যশোর، কেশবপুর
 2290612	8989593			
 2290633	8921617	Keshabpur Court Mosque		
 2290768	8950429	Jogipol Railgate Mosque		Khulna
@@ -800,3 +844,5 @@
 2297609	8946570	Super Jute Mill Misque		
 2297771	8946963	Phultala M.M College Mosque		
 2298093	8945510			
+2299413	8980367	ফুলতলা জামে মসজিদ, মানিকদাহ, গোপালগঞ্জ।		Manikdah Road، গোপালগঞ্জ জেলা
+2299662	8981455	Upozila Mosque		Chapail Road، গোপালগঞ্জ সদর উপজেলা

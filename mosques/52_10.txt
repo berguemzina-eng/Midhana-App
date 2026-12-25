@@ -3,6 +3,7 @@
 5214626	1040921	Moschee		
 5216534	1052297	Yeþil Camii		Schützenstraße، Wolfenbüttel
 5216566	1035005	Türkisch-Islamische Gemeinde Salzgitter-Lebenstedt		Gesellensteig، Salzgitter
+5216654	1032380	Al-Furqan-Moschee in Salzgitter مسجد الفرقان في زالتسغيتر		Salzgitter
 5217036	1032729	Kulturverein zur Förderung und Integration von Jugendlichen in Salzgitter		
 5223578	1099613	Helmstedt Fatih Camii		Im Bohnenkampe، Helmstedt
 5223826	1047799	Bosnische Moschee		
@@ -19,7 +20,8 @@
 5242776	1078275	Ditib - Türkisch Islamische Gemeinde zu Wolfsburg e.V.		
 5246011	1053473	Albanisch-Islamischer Kulturverein e.V. Gifhorn		Am Allerkanal، Gifhorn
 5247962	1054126	DITIB Türkisch Islamischer Kultur Verein e.V.		Bahnhofstraße، Gifhorn
-5256242	1010746			Im Nordfeld، Nienhagen
+5256242	1010746	Mevlana Mosque		Im Nordfeld، Nienhagen
+5260875	1006074	جامع السلام		Waldweg 102، Celle
 5263170	1006558	Diyanet - Merkez Camii		Kampstraße، Celle
 5296599	1055743	Moschee Uelzen		Ringstraße، Uelzen
 5296927	1056148	DARUS-SUNNAH		

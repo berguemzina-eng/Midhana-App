@@ -2,8 +2,16 @@
 1605676	7594945	Madina Masjid		
 1605682	7595563	Bilal Masjid		
 1606160	7594024	Noorulhuda Masjid		
+1611930	7593603	Masjid Chikkamagi		Chikkamagi، Hungund
 1616478	7537035	Jamiya Masjid		
+1616639	7565421	Madina Masjid		Bagalkot
+1616888	7565565	Quba Masjid Complex		Bypass Rd، Bagalkot
+1616937	7565992	Anjuman Masjid		Vidayagiri، Bagalkot
 1618598	7569682	Makkah Masjid		
+1618806	7570160	Aksa Masjid		Bagalkot
+1619129	7570494	Jamya Masjid		Bagalkot
+1619134	7570382	Panka Masjid		Bagalkot
+1619857	7550166	Madina Masjid		Shellikeri Cross, Kaladgi، Bagalkot Sub-District
 1623613	7517484	Noorani Masjid (noorani Mohalla) Yadawad		
 1633498	7528060	Jamia Masjid		
 1633843	7563837	Jamia Masjid		
@@ -12,6 +20,7 @@
 1638402	7511201	Madeena Masjid		
 1638615	7510951	Makka Masjid		
 1647096	7569712	Jamiya Masjid		
+1647694	7511545	Jamiya Masjid Rampur		Jamkhandi
 1648083	7582982	Jamia Masjid		
 1648589	7507199	Madeena Masjid		
 1648797	7507529	Jamiya Masjid Hanagandi		
@@ -47,35 +56,57 @@
 1680030	7572163	Seerat Masjid (masjid E Mustafa)		
 1680378	7572195	Madina Masjid		
 1680639	7542061	Jamiya Masjid		
+1681000	7571983	Jamal Masjid		Vijayapura
 1681294	7570747	Madina Masjid		
+1681791	7572149	Masjid E Nabvi		Vijayapura
 1681807	7531850	Mahasabi Dargha Kannal		
+1681822	7571758	Haveli Masjid		Haveli Galli، Vijayapura
 1681909	7597988	Madina Mosque		
 1681916	7572147	Al Aksa Masjid		
+1681946	7572849	Masjid E Aaisha Siddiqa		Vijayapura
 1681977	7572529	Abubakar Masjid		
+1681995	7571997	Jami Masjid		Vijayapura
 1681995	7572698	Jamiya Masjid		
 1682008	7568788	Masjid -e- Abu Hurera Ahle Hadees Masjid		
+1682011	7573380	Taqwa Masjid		Vijayapura
+1682024	7573032	Mohammadia Masjid		Vijayapura
 1682093	7572120	Anjuman Masjid		
 1682117	7571208	Masjid E Fatima		
 1682157	7598139	Noorani Masjid		
+1682159	7576460	Masjid Alhashmi		Gulbarga Bijapur Road, Munishwar، Vijayapura
 1682190	7572884	Jama Masjid		
 1682220	7571120	Usmaniya Masjid		
 1682221	7597992	Makka Masjid		
+1682261	7571482	Sakafia Masjid		Vijayapura
 1682261	7572607	Baitullah Khan Mosque		
+1682262	7572369	Jamiya Yusuf Masjids		Vijayapura
+1682275	7572250	Juma Masjid		Jumna Masjid Road، Vijayapura
+1682277	7572897	Jumma Masjid		1 Km Southwest Of Gol Gumbaz، Vijayapura
 1682278	7598395	Jamia Masjid		
+1682317	7571285	Chinch Diddi Masjid		Vijayapura
+1682344	7573565	Pahad Khan Masjid		Vijayapura
 1682364	7571897	Suleman Masjid		
+1682478	7570873	Khaja Nagar Masjid		Vijayapura
 1682524	7571997	Makka Masjid		
+1682603	7572227	Asar Masjid		Asar Mahal complex, Asar Mahal Rd، Vijayapura
+1682690	7574329	Masjid E Mandir		Vijayapura
 1682709	7570207	Ibrahim Rauza Masjid		
+1682889	7569574	Masjid Ad Dua		Vijayapura
 1682980	7575295	Yogapur mosque		
+1683114	7571438	Sikandar masjid		Vijayapura
 1683134	7571217	Idgah		
+1683208	7572144	Shahpet Masjid		Apmc Road, Gacchinakatti Colony، Vijayapura
 1683384	7570568	Hazrat Nizamuddin Masjid		
 1683419	7552201	Hazrat Hajimastan Darga		
 1683435	7576832			
 1683483	7568387	Saad Masjid		
 1683531	7552062	Eidgah		
+1683637	7569920	Firdous Masjid		Vijayapura
 1683814	7570157	Rahamat Mosque		
 1683814	7570836	Mulla Masjid		
 1683911	7552209	Aqsa Masjid		
 1684242	7552320	Jamiya Masjid		
+1684314	7570243	Bara Tang Masjid		Vijayapura
 1684421	7551507	Noorani Masjid		
 1684988	7570044	Momin Jamat Chand Masjid		
 1688839	7560689	Hazrat Khawja Rajebaxar Darga		

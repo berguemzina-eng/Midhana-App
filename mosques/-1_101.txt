@@ -1,34 +1,65 @@
+-99962	10156909	Al Hidayah Mosque		Jorong Sidomulyo، Tebingtinggi
+-95859	10151757	Masjid Az-Zikra		Jr. Ranah Pulau Punjung, Nag، Dharmasraya
+-95758	10156462	Masjid Jami' Siguntur		Dharmasraya
+-95584	10150179	Masjid Raya Babussalam Pulau Punjung - Dharmasraya		Jl. Lintas Sumatera، Dharmasraya
+-95142	10149107	Masjid Raya Babussalam Pulau Punjung - Dharmasraya		Jl. Lintas Sumatera، Dharmasraya
+-94895	10147518	Masjid Al Barakah		Jalan Lintas Sumatera، Dharmasraya
+-88854	10135915	Masjid Nurul Iman Kiliranjao		Jalan Lintas Sumatera Sungai Lansek، Sijunjung
+-86945	10137093	Masjid Al Ikhlas		sungai tambang، Sijunjung
+-86297	10138181	Masjid Agung AlMadani		Sijunjung
+-85837	10112455	Masjid Sibakur		Sijunjung
+-83523	10102852	Masjid Al Ihsan Lubuk Tarok		Jorong Sei Jodi Nag. Lubuk Tarok، Timbulun
+-80100	10106623	Masjid Baiturrahman Taratak Baru		Sijunjung
+-76918	10112603	Masjid Nurul Iman		Jl. Lintas Sumatera، Sijunjung
+-76057	10103303	Masjid Al-Iklas		Jl. Lintas Sumatera، Sijunjung
+-75427	10101646	Masjid Agung Istiqlal Muaro		Jalan M Syafei Muaro Gambok، Sijunjung
 -67419	10148455			
 -66812	10148102			
 -66775	10147917	Surau Sintonga		
 -66484	10147845			
 -66403	10147784	Masjid Al-Maghfirah		
+-66043	10146516	Masjid Saadah		Pasar، Kuantan Singingi
 -61956	10138952			
 -58801	10151080	Masjid Besar Muhajirin		
 -58288	10151517	Masjid Ar-Rahman		
 -55824	10152335	Masjid Nurul Falah		
 -55747	10156038	Musholla An-Nuurrahman		Taluk Kuantan
 -55687	10155885	Musholla Asy-Syabur		Taluk Kuantan
+-55338	10153879	Masjid Al-Hidayah		Pintu Gobang، Kuantan Tengah
 -55284	10155979	Masjid As-Syuhada		Jl. Dusun Irok، Taluk Kuantan
 -55167	10156644	Masjid Al-Hidayah		
+-54522	10154469	Masjid Nurul Iman		Koto Kari, Kuantan Tengah, Kuantan Singingi، Kuantan Singingi
+-54522	10155044	Masjid Baitul Hikmah		Kuantan Singingi
 -54314	10156248			
+-54293	10157252	Surau Nurul Yaqin		Unnamed Road، Kuantan Tengah
+-54222	10156562	Masjid Imam Asy-Syafii - Taluk Kuantan		Simandolak
 -53523	10156892	Masjid Al-Jihad		
 -53407	10155800	Masjid Baitul Hamdi		
 -53300	10157434	Masjid Annisa' Taqwa		
+-53185	10196906	Masjid Agung Peranap		Indragiri Hulu
 -53073	10156420	Masjid Makkah		
 -53029	10157147	Masjid Raya Teluk Kuantan		
 -52924	10157554	Masjid Muttaqin		
+-52924	10196851	Masjid Raya Peranap		Jl. Sutan Muda، Indragiri Hulu
+-52887	10155620	Masjid Al Muhajirin		Jl. Proklamasi، Kuantan Singingi
 -52855	10156814	Masjid Jannatul Makwa		
 -52707	10156183	Masjid Al-Muqarrabin		
 -52565	10193830			
+-52447	10157303	Masjid Syuhada Beringin Taluk		RT./RW/RW.003/001، Kuantan Singingi
+-52222	10196532	Masjid Al-Mukhlisin		Jl. Sudirman، Indragiri Hulu
 -52120	10153439	Masjid Agung Kuantan Singingi		
 -51847	10186875	Masjid Babul Jannah		
 -51701	10192880	Masjid At-Taqwa		
 -51158	10149335	Masjid Al-Kautsar		
 -50782	10184068	Masjid Nurul Huda		
+-50570	10153854	Masjid Pemda Kabupaten Kuantan Singingi		Komplek Perkantoran Pemda Kuansing، Taluk Kuantan
 -50248	10189031	Masjid Nurul Iman		
+-50146	10190491	Masjid AT TAQWA Cerenti		Kuantan Singingi
 -49796	10186847	Masjid Raudhatul Jannah		
 -49541	10185527			
+-49425	10160055	Masjid Raudhatul Jannah		Kota Sentajo, Kuantan Tengah، Desa Koto Sentajo
+-49331	10158773	Masjid Mukhlisin		Kuantan Singingi
+-49057	10166375	Masjid Taqwa Gunung Kesiangan		Benai
 -47153	10171844	Masjid Al-Ikhlas		
 -47092	10176910			
 -46199	10177948			
@@ -42,6 +73,7 @@
 -43527	10172272	Mushalla Safa-Marwa		
 -43519	10171884	Mushalla AT-Taqwa		
 -43517	10172098	Masjid Al-Mukhlisin		
+-43477	10172945	Masjid ASH-SHALIHIN Lama Diatas Toko Cempaka Tiga		Jl. Moh. Yamin، Kuantan Singingi
 -43463	10172045	Mushalla Muhajirin		
 -43399	10171571	Mushalla Nurul Iman		
 -43306	10171769	Masjid Al-Mukarramah		
@@ -49,14 +81,22 @@
 -43064	10166574	Masjid Nur Hidayah		
 -42957	10170310	Masjid Al-Kautsar		
 -42929	10171996	Mushalla Al-Hidjrah		
+-42719	10167818	Masjid Jami Koto Pangean		Pangean
 -41903	10171331	Mushalla Raudatul Muhaqiqin		
+-41380	10168363	Masjid Taqwa		Kuantan Singingi
 -40616	10132737	Masjid Al-IKhlas		
 -39652	10135056	Masjid Al-Muttaqin		Jalan Jendral Sudirman، Muaralembu
 -38037	10168306			
+-37760	10168457	Masjid Al-Ikhlas, Perhentian Luas		Logas Tanah Darat
 -34534	10134749	Mesjid Al-Hisab		
 -33010	10142407	Masjid Baitul Mu'minin		
+-27298	10149841	Masjid Baitul Rahman Kuantan Sako		Kuantan Singingi
+-27194	10154478	Masjid Al Ikhlas		Unnamed Rd، Logas Tanah Darat
 -23344	10132009	Masjid Istiqomah		
 -22969	10131973	Masjid Al-Hidayah		
 -21320	10142852	Masjid Baiturrohmah		
 -17464	10139437			
 -14581	10128057	Masjid Baiturrahman		
+-5837	10126045	Masjid Al-Muqarrabin		Singingi Hilir
+-3247	10101373	Masjid At-Taqwa Kuntu		Kuntu, Kec. Kampar Kiri, Kabupaten Kampar, Riau، Kuntu
+-2800	10134301	Masjid Raya An-Nur, Gunung Sari		Gunung Sahilan

@@ -1,5 +1,8 @@
+-499993	12000010	Masjid Al Huda Pekayon Jaya		Jl. Irigasi Pekayon Jaya، Bekasi
 -499976	12015230			
 -499948	12020273			
+-499547	12006071	Masjid Nurul Mubin		Matajang, Mappalo Ulaweng، Matajang
+-499478	12027975	Masjid al Hidayah		Salómekko
 -499433	12011084	mesjid		
 -499216	12013323			
 -499197	12027677	Masjid Al Hidayah		
@@ -7,7 +10,9 @@
 -498410	12010258	mesjid		
 -498404	12011402	mesjid		
 -497605	12029093			
+-497389	12011406	Masjid NuruR RahmaN,Kahu Bone		Palatae
 -497368	12023976			
+-497340	12012611	Masjid Nurul Hidayah		Jl. Andi Cekele، Bone
 -497121	12012560	mesjid		
 -497069	12011325	mesjid		
 -497041	12027125			
@@ -18,30 +23,34 @@
 -495492	12007880			
 -495193	12010255			
 -494953	12014529			
--494895	12011748			
+-494895	12011748	Masjid Nurul Falah		
 -494705	12012072			
 -494570	12011726			
 -494419	12014300			
 -494405	12008152	MASJID		
 -493982	12021268			
 -493502	12003865			
--492590	12004602			
+-492590	12004602	Masjid Al-Azhar		
 -491195	12030986			
--490933	12028238			
+-490933	12028238	Masjid Besar Al-Manar Tonra		
 -489181	12012153	mesjid		
 -488466	12028514			
+-486488	12008829	Masjid Ir. Abd. Rasjid PG Camming		Bone
 -484912	12027383	MESJID		
 -484477	12002810	Masjid Jami Nurul Amin		
 -484272	12031225			
 -483431	12002239			
 -481633	12007234			
 -481303	12003058			
--481111	12007861			
+-481111	12007861	Masjid Al-abrar Camming		
+-481014	12034312	Masjid al-Ikhlas		Bone
 -480844	12001839			
--480627	12034243			
+-480816	12034856	Masjid Nuzul Qur'an		Jalan. Arung Pao، Bone
+-480627	12034243	Masjid Raya Mare		
 -480614	12005321			
 -480015	12002254	Ar Rahman		
 -479981	12004530	Masjid dusun lakeppang		
+-479965	12034064	Masjid Babul Jannah		Bone
 -479451	12000634			
 -479173	12000250			
 -477859	12003135	masjid nurul huda		
@@ -49,17 +58,22 @@
 -477005	12003963			
 -476072	12004283	Masjid Babul Janna Bulu Tobea		
 -475608	12003789	Masjid Raya Mattiro Deceng		
+-474662	12008424	Islamic Center Mappesangka		Mappesangka Kel., Ponre, Bone, Indonesia، Ponre
 -473030	12019816			
 -472880	12002674			
+-472424	12031589	Masjid Makmur PG Bone		Bone
 -472153	12029087			
+-472040	12030380	Masjid Nurul Iman		Bone
+-471762	12005499	Masjid Nurul Ikhlas		Jalan Poros Camming-Sinjai، Bone
 -470957	12001871			
 -468322	12027610	mesjid		
 -468317	12003778	mesjid		
 -467948	12023114			
 -467413	12027405			
 -467361	12032725			
+-466859	12000776	Masjid al-Mustawa		Jalan Poros Bone Makassar، Bone
 -466668	12002356			
--466656	12036117			
+-466656	12036117	Masjid Besar Istiqbal		
 -466637	12034792			
 -466498	12034956			
 -466497	12035610			
@@ -70,15 +84,19 @@
 -466104	12034712			
 -466006	12035213			
 -464548	12035349			
+-464230	12030048	Masjid Hasanuddin		Jl. Poros Bone، Bone
 -464002	12036368			
 -463830	12006090	mesjid		
 -463493	12006124	mesjid		
 -463311	12037142			
--462480	12034837			
+-463186	12030428	Masjid Jami Alkhaifin		Jalan Poros Bone-Sinjai، Bone
+-462480	12034837	Masjid Jami Al Muqarrabin		
+-462278	12019991	Masjid Jami Nurul Amin		Sulawesi
 -462274	12040035			
 -462174	12032650			
 -461962	12038238			
 -461906	12031566			
+-461818	12031436	Masjid titik cahaya		Jalan Poros Sinjai-Bone 18، Bone
 -461812	12038703			
 -461541	12039239			
 -461464	12039347			
@@ -87,16 +105,21 @@
 -460983	12031512			
 -460629	12034348			
 -460353	12039163			
--460332	12026944			
+-460332	12026944	Masjid At-Taubah		
 -460161	12031675			
 -459641	12028128	"Mesjid Nurul Huda, Kajaolaliddong"		
 -459447	12038868			
 -459024	12028692	MESJID NURUL IMAN BALANGE		
+-459009	12036725	Masjid Rahmatullah		Jalan Inspeksi Pam, Indonesia، Watu
+-458942	12031812	Masjid Nurul Yaqin		Bone
 -458852	12037310			
+-458841	12033829	Masjid Nurul Hidayah		Jl. Poros Pattito Bajo، Bone
+-458778	12005394	Masjid Nurul Yaqin		Jalan Poros Bone Makassar
 -458755	12036961			
 -458494	12037000			
 -458450	12036501			
 -458201	12037319			
+-458149	12033745	Masjid Nurul Huda		Jl. Poros Pattito Bajo، Bone
 -458049	12037810			
 -458041	12021950			
 -458040	12005888	Mesjid		
@@ -104,25 +127,46 @@
 -457685	12033469			
 -457486	12006293	Mesjid		
 -457308	12037267			
+-457307	12032408	Masjid Al Muhajirin		Bone
 -457038	12036268			
 -456929	12017320	Masjid		
--456667	12006299			
+-456693	12032952	Masjid Al Muawanah		Bone
+-456667	12006299	Masjid Al Wustha		
+-456667	12033819	Masjid Al-Muhajirin		Tim, Prumnas، Bone
+-456421	12033221	Masjid Quba Islamic Centre		Jalan Arung Salampe، Bone
+-456410	12024794	Masjid Babussalam		Jalan Congko, Sopeng Riaja, Congko
 -456260	12033557	Masjid		
+-456244	12026743	Masjid Saiful Muttaqin		Bone
 -456231	12025411			
--456158	12029944			
+-456158	12029944	Masjid Subul Assalam		
 -455930	12030227			
 -455814	12038047			
--455591	12031858			
+-455801	12035509	Masjid Muhajirin		BTN Pepabri, Tanete Riattang, Cellu, Tanete Riattang Tim، Bone
+-455613	12033801	Masjid Al-Djufri Makkadera		Jl. Abu DG. Pasolong، Bone
+-455591	12031858	Masjid Syuhada 45		
+-455523	12033130	Masjid Nurul Islam Biru		Jl. Jenderal Sudirman، Bone
 -455500	12023117			
 -455499	12033648			
+-455479	12033913	Masjid Al Muttaqin		Bone
+-455450	12038447	Masjid Zahratuddin		Bone
 -455388	12038558			
+-455346	12025979	Masjid Nurul Amal		Bone
+-455336	12038218	Masjid Nahdatus Saadah		Bone
 -455221	12038443			
+-455205	12027631	Masjid Bahrul ulum		Jalan Tirong، Palakka
 -455200	12031813			
+-455120	12032481	Masjid Lailatul Qadar		Jl. A. Sulolipu، Bone
+-455027	12031551	Masjid Miftahul Khaer		Jl. Lapawawoi Karaeng Sigeri، Bone
 -454951	12038048			
 -454921	12037890			
--454889	12038258			
+-454899	12028185	Masjid Jami' Nurul Haq		Jalan Tirong، Palakka
+-454889	12038258	Masjid Nurul Huda Bajoe		
 -454878	12037794			
--454798	12031810			
+-454840	12032841	Masjid Nurul Yaqin		Jln. Andi Pangeran Petta Rani (BTN Dea Permai)، Bone
+-454798	12031810	Masjid Nurul Jihad		
+-454779	12032621	Masjid Al-Markaz Al-Maarif		Jalan Jenderal Ahmad Yani، Bone
+-454736	12036949	Masjid Amirul Ikhtiar		Bone
+-454700	12031404	Masjid Nurul Bahrah		Jl. Salak No.54، Bone
 -454700	12037222			
 -454685	12036353			
 -454660	12038324			
@@ -130,18 +174,22 @@
 -454638	12037334			
 -454574	12037488			
 -454550	12032115	Nurut Tijanah		Watampone
+-454543	12031429	Masjid Al Qadar		Jalan Salak، Bone
 -454506	12031722			
--454478	12031123			
+-454478	12031123	Masjid Bayturahman		
 -454466	12038398			
+-454447	12032817	Masjid Al Faatihah		Jalan Andalas، Bone
 -454423	12035508			
 -454419	12035340			
 -454405	12034790			
+-454350	12032419	Masjid Hikmah		Bone
 -454307	12031498			
 -454269	12038499			
+-454252	12031943	Masjid Nur Al-Wahid		jalan Wahid، Bone
 -454241	12031120			
 -454219	12034359	Masjid Qadrul Islam		"Tipojong, Tanete Riattang Tim., Kabupaten Bone, Sulawesi Selatan"، Watampone
 -454205	12032209			
--454195	12003181			
+-454195	12003181	Masjid Nurul Huda Lawara		
 -454181	12033542			
 -454162	12033751	Masjid Besar Al Mubarak		"TA, Tanete Riattang, Kabupaten Bone, Sulawesi Selatan"، Watampone
 -454131	12032910	Al-Istiqamah Korem 141/TP		
@@ -150,51 +198,84 @@
 -454082	12030903	Masjid Agung Bone		
 -454077	12038335			
 -454028	12000523			
+-454028	12031894	Masjid Makmur		Jl. Jend. Ahmad Yani، Bone
 -454015	12032523	Masjid Nurul Manshurin		"Manurunge, Tanete Riattang, Kabupaten Bone, Sulawesi Selatan"، Watampone
 -454009	12031319			
 -453980	12034038	Masjid Al Ikhlas		"Jl. Sungai Limboto Watampone No.18, TA, Tanete Riattang, Kabupaten Bone, Sulawe
+-453977	12032322	Masjid Songkok Recca		Jl. Jend. Ahmad Yani، Bone
+-453973	12007288	Masjid Nurul Amin Koppe		Jl. Poros Leppangeng - Watampone, RT.02/RW.01، Bone
 -453961	12030057	Masjid Jami Al Zikra		
 -453919	12034136	Masjid Raodhatul Asyiqin		"TA, Tanete Riattang, Kabupaten Bone, Sulawesi Selatan"، Watampone
--453844	12036257			
+-453863	12032500	Masjid al Manar		Bone
+-453861	12032999	Pembangunan Masjid Nurul Amal Kamp. Baru		Bone
+-453844	12036257	Masjid Nurul Falaq		
 -453828	12028037			
 -453807	12032287			
+-453747	12029559	masjid andi haking		Jalan M. T. Haryono، Bone
 -453738	12032687	Masjid Nurul Mujaddidin		"Watampone, Tanete Riattang, Kabupaten Bone, Sulawesi Selatan"، Watampone
+-453737	12034942	Masjid Al Arasy		Tibojong, Sulawesi Selatan, Indonesia، Bone
 -453711	12032440	Masjid Nurul Yaqin		"Jl. Gunung Latimojong No.11, Watampone, Tanete Riattang, Sulawesi Selatan"، Wat
 -453707	12032515	Masjid Darul Rasjid		"Jl. Benteng Lama, Watampone, Tanete Riattang, Kabupaten Bone, Sulawesi Selatan"
+-453685	12038397	Masjid Ummul Hajja Mondeng		Bone
+-453650	12030766	Masjid Al-Ikhlas		Perumahan Griya Kayu Manis، Bone
 -453603	12032984	Masjid Tua Al-Mujahidin		Jalan Sungai Citarum، Watampone
+-453596	12029409	Masjid Nuru Saadah		Tamappalalo, Tamatto, Bulu Tempe, Tanete Riattang Bar، Bone
+-453491	12010443	Masjid Jami Takwa		Jalan Poros Bone Makassar
 -453470	12032522			
--453461	12038388			
+-453461	12038388	Masjid Al Amin Tippulue		
 -453447	12028398	Masjid		
+-453427	12033456	Masjid Achmad Yani		Jl. Sungai Musi، Bone
+-453422	12031784	Masjid BTN Karmila		BTN Karmila Sakti، Bone
+-453408	12032921	Masjid Raya Watampone		mesjidraya watampone، Bone
+-453329	12030922	Masjid Nurul Halim		kompleks perumahan Harfana Halim Indah، Bone
 -453203	12032682			
 -453152	12037634			
--453131	12028989			
+-453131	12028989	Masjid Maqshadul khair		
+-453062	12033889	Masjid Samanhudi		Bone
 -452979	12032476			
 -452907	12036669			
+-452897	12030521	Masjid Fathur Rahman Pinra		Jalan A. M. Yusuf، Bone
+-452878	12034138	Masjid Kampung Qur'an Palanga		Bone
 -452855	12037732			
--452833	12032353			
+-452833	12032353	Masjid Darussalam		
 -452639	12028740			
 -452630	12011717	Masjid		
 -452605	12032192	Nurul Iman Mellojena		
 -452558	12032425			
+-452549	12031380	Masjid Nurul Barlian Akil		Jalan Dr Wahidin Sudirohusodo، Bone
 -452052	12028481			
 -452044	12028698			
+-452025	12036020	Masjid Baitul Iman		Bone
 -451829	12007824			
 -451777	12005387			
--451708	12027672			
--451358	12026363			
+-451755	12017551	Masjid Nurul Jalal		Bone
+-451741	12030740	Masjid Habibullah		Kelurahan، Bone
+-451708	12027672	Masjid Jami Nurul Falah		
+-451664	12035602	Masjid Jami Nurul Hidayah		Tim، Bone
+-451477	12031266	Masjid Miftahul Khaer		Bone
+-451358	12026363	Masjid Jami Darussaadah		
 -451279	12025225			
 -451184	12024101			
--451044	12023504			
+-451044	12023504	Masjid Jami' Al-Amin		
+-450879	12032889	Masjid Bentenge		Bone
+-450847	12019898	Masjid Al Mubarak		Bone
+-450727	12019058	Masjid Ihtisaba		Bone
 -450496	12034145	Masjid Jami Pappolo		Cempalagi، Bone
 -450318	12027082			
+-450244	12018072	Masjid Al Munawwarah		Bone
 -450164	12008327			
 -450074	12036442			
 -450036	12034485			
+-449879	12018696	Masjid Nurul Hidayah Maduri		Bone
 -449179	12001542	Bangunan Masjid		
+-447554	12034955	Masjid Al Anshar Lappo Batue		Lappobatue، Bone
+-447494	12029849	Darul Muttaqin Mosque		Bone
 -446964	12033669			
--446194	12034519			
+-446252	12036150	Masjid Al-Mujahidinbacu		Mallari, Awangpone, Mallari, Watampone، Pallette
+-446194	12034519	Masjid Desa Kading		
 -446116	12033852			
 -445989	12034351			
+-445985	12015350	Masjid Al Mubarak		Bone
 -445961	12035628			
 -445755	12035502			
 -445507	12032664			
@@ -206,31 +287,49 @@
 -444990	12031823			
 -444957	12001085	mesjid		
 -444878	12033704			
--444488	12029213			
+-444488	12029213	Masjid nurul amin		
 -444187	12031410			
 -443687	12030442			
 -443589	12000848	mesjid		
--443530	12006061			
+-443530	12006061	Masjid Mitahussurur		
 -443506	12033460			
+-443491	12028243	Masjid Nurul Jannah Watang Lempu		Bone
+-443331	12003104	Masjid Besar Nurul Jihad Citta		Jl. Watancitta,soppeng, Sulawesi selatan، Labaesoppeng
 -443283	12034370			
--442919	12034179			
+-442919	12034179	Masjid Nurur Rahman Lompo		
 -442904	12033330			
 -442542	12000498	Masjid Atakka		
 -441981	12000054	Masjid Babbuljannah		
 -440623	12018810			
+-440515	12000006	Masjid Nurul Irsyad		Soppeng
 -440029	12013824	Masjid Jami Darussalam		
+-439984	12032937	Masjid Al-Muqarribin		Bone
 -439838	12001163			
+-439497	12010506	Masjid Nurul Qur'an		Kelurahan Mampotu Kec. Amali Kab. Bkne، Bone
 -439448	12000424			
 -439405	12017411			
 -439065	12017207			
+-438256	12026284	Masjid Nurul Ikhlas		Jl. Poros Bone - Wajo، Bone
 -436881	12000240			
+-436408	12005945	Masjid Salamatuddaraini		Soppeng
 -435694	12005356			
+-435458	12030857	Masjid Nurul Irsyad Kacumpureng		Bone
 -434541	12029814			
 -433838	12035841			
+-433615	12034643	Masjid Nurul Huda Indolimbang		Indolimbang، Watampone
 -433590	12035178			
+-433487	12025291	Masjid Jamiul Amin		Bone
+-433107	12000494	Masjid Al-Aqsa		Tanjong, Mns Cut Langien, Bandar Baru، Soppeng
+-433036	12033045	Masjid Nurul Hidayah		Bone
+-432906	12031833	Masjid Mursydul Awwam		Bone
+-432870	12004347	Masjid Darul Khaer		Assorajangnge, Lili Rilau، Soppeng
 -432360	12015194			
+-432354	12022684	Masjid babul Khair		Bone
+-431567	12018855	Masjid Jamiul Ulum		Jl. Poros Sailong، Bone
 -431065	12018370			
 -430720	12017797			
+-430479	12006538	Masjid Imanullah		Unnamed Road، Soppeng
+-430407	12024701	Masjid Jamiul Nur		Wide, Desa، Bone
 -430324	12016990			
 -430224	12015585			
 -429671	12005166	MASJID KAMPUNG		
@@ -238,22 +337,30 @@
 -429544	12023612			
 -429418	12000840			
 -429348	12024421	Masjid Besar Jamiul Ihsan		
--429008	12027036			
+-429247	12024133	Masjid An Nur		Jl. Petta Sewang، Bone
+-429008	12027036	Masjid Jamiul Mahmudin		
 -428906	12024436	Masjid Riyadhul Muttaqin		
 -428888	12025516			
 -428273	12024712			
 -428240	12018661			
+-428118	12020560	Masjid Nurul Amin		Bone
 -427938	12008744			
 -427706	12025194			
 -427168	12024875			
 -426878	12016029			
+-426871	12009635	Masjid Nurul Ittihad Barere		Jl. Poros Watansoppeng - Pompanua، Bone
+-426381	12011080	Masjid Jami Taufiq		Paciro، Bone
 -425900	12016797			
+-425739	12015182	Masjid Nur Rahman		Sulawesi
 -425649	12001104	mesjid		
--425642	12015259			
+-425642	12015259	Masjid Al Muhajirin		
 -425272	12017322			
+-424661	12015465	Masjid Anre Guru Sepe'e		Jl. Poros Timurung - Pompanua، Bone
+-424442	12007854	Masjid Lailatul Qadri		Wajo
 -423757	12015590			
 -423372	12018837			
--423272	12018465			
+-423350	12001247	Masjid Darussalam paoramba		Wajo
+-423272	12018465	Masjid Jami Nurul Istiqamah		
 -423264	12018634			
 -423048	12014272	Masjid Nurul Hidayah Syekh Abdullah Bafaddal		
 -422971	12018144			
@@ -261,70 +368,120 @@
 -422806	12016476			
 -422755	12015770			
 -422754	12017410			
+-422613	12014666	Masjid Nurul Hidayah Pompanua Riattang		Bone
 -422600	12015097	Masjid Besar Nururrahmah		
 -422575	12014285			
 -422574	12015868			
 -422545	12016825			
--422508	12014569			
+-422508	12014569	Masjid Taqwa		
 -422455	12015387			
 -422089	12013286			
 -421933	12019778			
--421869	12012150			
+-421869	12012150	Masjid Jami Mujahidin Kampiri		
 -421864	12001074	mesjid		
 -421731	12011860			
--421085	12000923			
+-421328	12011081	Masjid Darul Iman Paotanre Kampiri		Wajo
+-421085	12000923	Masjid Al Mujahidin Sabbangparu		
+-420826	12001430	Masjid Nur Ilahi		Canru, Sabbang Paru, Sompe، Sengkang
 -420731	12013949			
+-420551	12008392	Masjid Zainal Abidin		Maroangin Kel Pammana, Pammana، Pammana
 -420504	12009238	Masjid Nurul Huda		
+-419745	12009943	Masjid Babuttaqwa		Jl. Pampanua - Sengkang, Cina, Pammana, Kabupaten Wajo, Sulawesi Selatan 90971، 
 -418952	12015798	MASJID KAMPUNG 1		
 -418814	12007726			
+-418793	12007235	Masjid Jabal Nur		Bulu Patila Desa Patila, Pammana, Patila، Wajo
 -418699	12007613			
 -418602	12001186	MESJID		
 -418447	12001772			
--417919	12003811			
+-418378	12007556	Masjid Jami Al Badar Patila		Wajo
+-417919	12003811	Masjid Babussaadah		
+-417797	12008812	Masjid Darussalam		Doping Lama, Penrang، Wajo
 -417534	12019100			
 -417390	12000694			
+-417306	12003705	Masjid Syuhada 45		Wajo
+-416693	12004595	Masjid Nurul Muminin		Jl. Bajo، Sengkang
+-416336	12006946	Masjid Nurul Amin		Padaelo Desa Lampulung, Pammana, Lampulung، Lampulung
+-416125	12001873	Masjid Nur Taqwa Lampajo		Sengkang
+-415745	12003490	Masjid Nurul Hidayah		Wajo
+-415733	12003860	Masjid Al-Anshar		Jalan Baja، Sengkang
+-414966	12003996	Masjid Nur Ibrahim		Wajo
+-414866	12008874	Masjid Fastabiqul Khairat Sabbang		Wajo
+-414736	12002319	Masjid Al Abrar		Waringpalannae, Tempe, Wiring Palenae، Wajo
+-414717	12005969	Masjid Nurul Bashar		Wajo
+-414568	12003977	Masjid Ashabul Jannah		Jl. Sawerigading، Wajo
+-414441	12003082	Masjid Nurul Amin		Jln.H.A.Tanjong، Sengkang
+-414341	12003939	Masjid Hidayat Al-Ashar		Jl. Sawerigading، Wajo
 -414014	12003117	Masjid Agung Ummul Qura Sengkang		
+-413986	12003345	Masjid Darus Salam		Impa Impa Pakkanna, Tanasitolo، Wajo
+-413949	12003057	Masjid Jami' Ummul Huda		Menge Desa Tellulimpoe, Mauleng, Siengkang، Wajo
 -413811	12002981	Mesjid Jami		
+-413752	12003832	Masjid Nur Asmidarrahman		Unnamed Road، Wajo
+-413717	12003324	Masjid Nurul Ilmi		Wajo
 -413588	12002959	Darul Arqam		
--413225	12003533			
+-413573	12003490	Masjid As'adiyah Padduppa Timur		JL. Bayangkara، Wajo
+-413411	12003207	Masjid Nurul Amanah Sengkang		Jl. Maluku No.9، Wajo
+-413377	12003907	Masjid Ahmad Shubban		Jl. Sawerigading، Wajo
+-413225	12003533	Masjid Jabal Ilmi		
+-413220	12003242	Masjid Al Ikhlas Muhammadiyah		Jl. Sulawesi، Wajo
 -413162	12002797			
+-413162	12003021	Masjid LDII Babussalam		Jl. Timor Timur، Wajo
 -413056	12002171	Mesjid Nurur Rahma		
+-413007	12002908	Masjid At-Taubah		Jl. Andi Malingkaan No.34، Wajo
 -412976	12001782	Mesjid Nurur Rahim		
+-412900	12003407	Masjid H. A. Panaungi Mude		Jl. Jabal Rahmah، Wajo
+-412873	12001695	Masjid Taqwa Baru Orai		Baru Orai Laelo, Tempe, Laelo، Wajo
 -412851	12002005	Mesjid Taufik Baru Alau		
--412780	12003264			
--412776	12002862			
+-412804	12003998	Masjid Raodatul Muttaqin		Jl. Sawerigading، Wajo
+-412780	12003264	Masjid Jami Nurul Istiqamah Lapongkoda		
+-412776	12002862	Masjid Taqwa		
+-412667	12003102	Masjid Nurul Waliwalidayyah		Jl. Melati، Wajo
+-412639	12003201	Masjid Babul Jannah Sengkang		Jalan . Kartika Candra Kirana، Sengkang
 -412550	12002234	Masjid Al Manar Tempe		
--412533	12002660			
+-412533	12002660	Masjid Nurul Ittihad		
 -412450	12003305	MASJID LAILATUL QADRI		
--412309	12003073			
+-412435	12006322	Masjid Al-Amin Sengkang		Wajo
+-412309	12003073	Masjid Jami' Sirajul Muminin		
 -412284	12002366			
--412263	12002656			
+-412263	12002656	Masjid BaiturRahman Peneki		
+-412234	12003421	Masjid Adiyaksa Kejaksaan Negeri Sengkang		Jl.kejaksaan Sengkang، Sengkang
+-412175	12002837	Masjid Ta'mirul Mukhlishin		Jl. Bau Baharuddin، Wajo
 -412092	12002672			
 -412089	12002249			
--411995	12011794			
+-412048	12003389	Masjid Nurul Istiqamah		Jl. Veteran Sengkang، Wajo
+-411995	12011794	Masjid Tua Tosora, Wajo Sulsel		
 -411912	12003150	MESJID BABUSSALAM		
--411883	12002725			
+-411883	12002725	Masjid Jami Al-Ikhlas		
 -411878	12005575	MESJID BABUSSALAM		
 -411835	12002179	Masjid Al Wahyu Cappawengeng		
 -411742	12003352	Mesjid Musdalifah nurdin		
 -411559	12002599			
 -411509	12004082			
--411454	12003066			
+-411454	12003066	Masjid Anas bin Malik		
 -411364	12002178	Masjid Tae		
 -411218	12002848			
+-411184	12002415	Masjid Fastabiqul Khaerat		Jl.Rusa، Wajo
 -411013	12002579			
--410617	12002282			
--410409	12005640			
+-410617	12002282	Masjid Darul Huda		
+-410594	12009443	Masjid Jami Atu Zikra		Paung Desa Tua, Mauleng, Tua، Tua
+-410502	12002837	Masjid Nurul Ulya'a Cenrana'e		Jln Andi Cege، Wajo
+-410409	12005640	Masjid al Munawarah Totinco		
 -409864	12013260			
 -409670	12030812	MASJID		
 -409601	12002419	Masjid Darussalam		
--408567	12029566			
+-409354	12002332	Masjid Nushratullah		Wajo
+-409247	12003457	Masjid Ar-Rauff		Jl. Andi Unru، Wajo
+-408571	12002296	Masjid Al-Hidayah		Jl. Poros Anabanua - Sengkang، Wajo
+-408567	12029566	Masjid Al Huda		
 -407703	12002105			
--407584	12002271			
+-407584	12002271	Masjid Ar-Raodhah		
 -407506	12002371			
+-407506	12003475	Masjid Al Mubarak Ujung		Ujungnge Tana Sitolo
 -407265	12026257			
 -407145	12032430	MASJID KAMPUNG		
+-406439	12001970	Masjid Taqwa Tancung		Sulawesi
+-406259	12007508	Masjid Djami Al-Ukhwah Pasabaru		Wajo
 -406246	12020164			
+-406223	12018164	Masjid Syahidain		Wajo
 -405938	12002618			
 -405915	12013098			
 -405569	12008749	mesjid		
@@ -335,13 +492,24 @@
 -405082	12002908			
 -404974	12030976	mesjid		
 -404959	12033480	MASJID KAMPUNG 1		
+-404032	12032142	Masjid Wihdatul Ummah		Jl. Pahlawan، Wajo
+-403993	12026308	Masjid Firdaus Tironge		Wajo
+-403982	12032724	Masjid Nurul Iman Akkajeng		Wajo
+-403937	12021668	Masjid Jami Darusalam		Sanrangang Desa Botto Tanre, Mauleng، Wajo
 -403220	12022874	Masjd ampung		
 -403217	12000428			
+-403198	12020724	Masjid Miftahul Jannah Lapotta		Jalan Poros -Doping، Wajo
 -403197	12012416			
+-402988	12003635	Masjid Babussalam Labuangpatu		Jalan A. Pallewangi، Wajo
+-402936	12020090	Masjid Nurul Haq		Wajo
 -402380	12014493			
--402276	12014963			
--401886	12004037			
+-402276	12014963	Masjid Raya Paria		
+-401967	12015783	Masjid Nurul Falah		Wajo
+-401910	12015427	Masjid Besar Ahsanul Jamiah Kecamatan Majauleng		KELURAHAN PARIA، Wajo
+-401886	12004037	Masjid Asasul Muslimin Lajokka		
 -401873	12017914	mesjid		
 -401740	12001195			
+-401266	12004337	Masjid Fastabiqul Khaerat		Wajo
+-400970	12018577	Masjid Nurul Huda Pao Pao		Wajo
 -400950	12013802			
 -400378	12031657	MASJID KAMPUNG 2		

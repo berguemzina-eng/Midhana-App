@@ -12,6 +12,7 @@
 -784124	10992567			
 -784094	10992934			
 -784093	10991801			
+-784083	10992128	Masjid Baiturrahman Depokrejo		Keburuhan
 -784015	10991727			
 -783999	10992761			
 -783904	10992819			
@@ -21,8 +22,8 @@
 -783651	10997935			
 -783549	10994167			
 -783481	10991985			
--783456	10998681			
--783317	10997695			
+-783456	10998681	Masjid Khusnul Khotimah		
+-783317	10997695	Masjid Al-Munawar		
 -783284	10992163			
 -783266	10989319			
 -783170	10991876			
@@ -40,9 +41,10 @@
 -782435	10996442	Masjid Darussalam Ngombol		
 -782426	10997328			
 -782379	10998646			
--782338	10999829			
+-782338	10999829	Masjid An-Nuur Purwodadi		
 -782315	10997558			
 -782079	10997627			
+-781940	10987286	Masjid Abdul Rahman		Purworejo
 -781858	10995360			
 -781778	10997481			
 -781758	10996169			
@@ -52,21 +54,26 @@
 -781556	10999561	Masjid At - Taqwa Purwodadi		
 -781353	10994180			
 -781328	10994430			
+-781254	10982365	Masjid Mu'awiyah Bin Abi Sufyan Mirit Kebumen		Jl. Daendels, Kawerengan, Wiromartan, Kec. Mirit، Kebumen
 -780834	10983882	Masjid Darussalam		
--780820	10999343			
+-780820	10999343	Masjid Tiban Jenar Kidul		
 -780785	10999979			
 -780777	10999762			
+-780697	10980690	Masjid Al Idris		Jalan Dandels، Kebumen
 -780649	10996199			
 -780593	10999080			
 -780571	10982993	Masjid Nurul Huda Rowo Mirit Kebumen		
 -780520	10995876			
--780500	10979973			
+-780500	10979973	Masjid Al Mansur		
 -780474	10999165			
--780426	10995411			
+-780432	10981435	Masjid At Taqwa Wergonayan		jalan Desa Wergonayan، Kebumen
+-780426	10995411	Masjid Tiban Singkil		
 -780373	10995571			
+-780362	10979034	Musholla Nurul Falah		Dk, Bedahan Wetan, Mirit, Kecamatan Mirit، Kabupaten Kebumen
 -780265	10998723			
 -780047	10981731	Mushola / masjid		
 -780042	10999959	Mushola Al Iman		
+-779972	10979071	Masjid Al Iman		Kebumen
 -779947	10999284			
 -779909	10979284	Masjid Nurul Huda Tlogopragoto		
 -779881	10997120			
@@ -74,6 +81,7 @@
 -779857	10978830	Masjid Baitussalam Desa Mirit		
 -779694	10995224			
 -779686	10997250			
+-779636	10976023	Masjid Darunnawaa		Jalan، Kebumen
 -779591	10998080			
 -779588	10994698			
 -779541	10977886	Masjid Al Ikhlas		
@@ -83,6 +91,7 @@
 -779372	10995015			
 -779280	10999612			
 -779259	10991273			
+-779193	10982461	Mushola Al-Huda		Ds. Ngasinan، Kecamatan Bonorowo
 -779183	10992244			
 -779145	10998199			
 -779077	10976980	Masjid Darussalam Blengorwetan		
@@ -100,6 +109,7 @@
 -778717	10990656	Baiturrokhim		Purworejo
 -778692	10979631	Masjid Nurul Hikmah		
 -778653	10996303			
+-778642	10972099	Masjid Al Aziz		Jalan Dandels، Kebumen
 -778620	10993314			
 -778619	10993218			
 -778602	10977484	Masjid Umum Desa Blengor Wetan		
@@ -122,7 +132,9 @@
 -778297	10977643	langgar mbah situr		
 -778242	10991326			
 -778229	10977382	Masjid Baitun Nur		
+-778212	10970615	Masjid Nurul Huda		Kebumen
 -778211	10977710	musholah pucang karanggede		
+-778154	10991114	Masjid At Taqwa		Dukuhdungus، Purworejo
 -778141	10998316			
 -778126	10982005	Musholah Nurul Huda		
 -778114	10992931			
@@ -145,7 +157,7 @@
 -777624	10999345			
 -777607	10995588			
 -777593	10983563	masjid al ikhlas		
--777589	10996972			
+-777589	10996972	Masjid Al Istighfar		
 -777575	10999418			
 -777571	10977985	Mushola Al - Ikhsan		
 -777555	10997871			
@@ -162,6 +174,9 @@
 -777264	10993284			
 -777264	10997589			
 -777255	10996125			
+-777197	10987117	Masjid Salafiyah		Wareng, Butuh، Purworejo
+-777190	10991636	Masjid Nurul Qulub		Jono, Bayan، Purworejo
+-777176	10963223	Masjid Roudlotul Mubtadiin		Tanggulangin, RT.02 / RW.03, Klirong, Dukuh Entak, RT.02/RW.03، Kebumen
 -777145	10977837	Masjid/MTs Miftahul Huda		
 -777131	10997997			
 -777109	10997009			
@@ -170,6 +185,7 @@
 -777042	10993683			
 -776965	10998144			
 -776915	10974956	Masjid Al Hidayah		
+-776904	10993318	Masjid Sabilul Muhtadin		Pogungrejo, Bayan، Pogungrejo
 -776892	10980981	Mushola Roudhotul Jannah Rowosari		
 -776876	10998163			
 -776872	10999066			
@@ -177,14 +193,16 @@
 -776803	10997022			
 -776712	10995582			
 -776690	10985150	Masjid Nurul Huda		
+-776641	10958278	Masjid Darussalam		Jalur Pantai Selatan Jawa، Kebumen
 -776625	10974343	Masjid Baitussalam Krajan Sidoluhur Ambal		
 -776622	10998377			
 -776593	10974199	Musholla Darul Ikhsan		
 -776593	10994265			
--776591	10994193			
+-776591	10994193	Masjid Baitul Karomah Tegal Miring		
 -776588	10977968	Masjid senden mangunranan		
 -776569	10978593	Masjid ash shidiq mangunranan		
 -776547	10986100	"Masjid Kyai Faqih, Tegalsari"		
+-776541	10967136	Masjid Nurul Huda		Kebumen
 -776467	10986630	Mushola Nurul Ahadiyah		
 -776446	10975255	Masjid NURUSSALAM		
 -776421	10984225	Masjid Baitut Taqwa		
@@ -193,6 +211,7 @@
 -776357	10986386	Mushola Al Hidayah Karangjoso		
 -776351	10974081	Masjid Baiturrahman		
 -776333	10995741			
+-776313	10957230	Masjid Al Hasyim		Kebumen
 -776308	10975216	TPQ Al Huda Tunjung Sidoluhur		Dk. Tunjung، Kebumen
 -776307	10981115	Masjid Jami' Nur Fatwa		
 -776242	10996554			
@@ -200,21 +219,26 @@
 -776135	10995624			
 -776109	10997232			
 -776067	10976691	Baitus Salam Mosque		
+-776016	10943880	Masjid Al Huda		Kebumen
 -775999	10997648			
 -775982	10984716	Masjid Al - Huda		
 -775965	10979268	Masjid Nurul Huda		
 -775962	10979467	Masjid / musuhola		
 -775953	10977590	Masjid Kauman Pekutan		
+-775950	10991853	Masjid Jami Nurull Huda		Jebor, Ketiwijayan، Purworejo
 -775895	10996018			
 -775839	10973124	Masjid Baqo'ul Huda		
 -775819	10999195			
+-775818	10945786	Masjid Al-Masalik		Jalan Pantai Ayah، Kebumen
 -775796	10997014			
 -775789	10980363	Masjid / musuhola		
 -775747	10980230	Masjid SDN Sirnoboyo		
 -775727	10947978	Mushalla SPBU Pansela Suwuk		
+-775706	10942262	Masjid At Taqwa Srati		Jatibungkus RT 03 RW 05 Srati Ayah Kebumen، Kebumen
 -775703	10995714			
 -775677	10951125			
 -775632	10974131	Masjid Al Ghazali Desa Sinungrejo		
+-775624	10958685	Musholla Suluhul Jama'ah		Jl. Pantai Petanahan، Kebumen
 -775624	10998979			
 -775563	10982113	Masjid / musuhola		
 -775488	10959331	Masjid Al Istiqomah		
@@ -228,6 +252,7 @@
 -775340	10941275			
 -775338	10976202	Masjid Al-Ishlah		
 -775320	10977998	Masjid Kembaran		
+-775304	10997386	Masjid Al-Falah		Jalan Raya Banyuurip 15، Purworejo
 -775256	10980917	Masjid Bonrowo		
 -775223	10984798	Mushola Baitul Jannah		
 -775188	10984036	Masjid Darussalam		
@@ -241,21 +266,29 @@
 -775107	10976700	Masjid al-iman		
 -775100	10946179	Masjid Nurul Istiqomah		
 -775033	10974767	Masjid Al-Hikmah		
+-775025	10901566	Masjid Hasbunallah		Cilacap
 -774817	10988671	Masjid Al-Mufid		
+-774696	10978216	Masjid Miftahul Hikmah		JL. Winong, Mirit، Kebumen
 -774673	10959524	Masjid Al-Azhar		
 -774643	10997377			
+-774605	10959792	Masjid Nurul Huda		Kebumen
 -774592	10958799	Masjid Az-zuhud		
+-774565	10961189	Masjid Baitul Makmur		Jalan Soka-Petanahan, Km. 4 RT. 05 RW. 03، Kebumen
 -774559	10998380			
+-774457	10953034	Masjid AL ikhlas		Dukuh، Kebumen
 -774410	10901187	Musholla Al khoiriyah		
 -774400	10980979	Masjid bonjok kidul		
+-774393	10939891	Masjid Baitul Mutaqin Argopeni		Kebumen
 -774363	10998887			
 -774356	10901285	Masjid Al-Bahriah 1		
 -774349	10998212			
--774275	10957407			
+-774346	10959210	Mushola Abdul Hadi		Gang Pelem, Rt/Rw : 02، Kebumen
+-774275	10957407	Masjid Jami' Al-Jihad Petanahan		
 -774215	10956835			
 -774187	10999383			
 -774170	10999537			
 -774164	10984321	masjid / mushola		
+-774153	10962076	Masjid Baitul Atiiq		Kebumen
 -774128	10901221	Masjid Al Huda		
 -774101	10965888			
 -774086	10901665	Musholla Miftahul Huda		
@@ -274,7 +307,8 @@
 -773807	10901428	MUSHOLA AL BIRRU		
 -773804	10900417	MASJID BAITUSSALAM		Jalan Pemintalan، Cilacap
 -773786	10900428	Masjid Baitussalam		
--773744	10999667			
+-773763	10952824	Masjid Al Mujahidin		Jl. Puring - Gombong No.5000، Kebumen
+-773744	10999667	Masjid At-Taqwa		
 -773735	10901333	MUSHOLA AL HUSNA		
 -773715	10901707	Masjid Al-Istiqomah		
 -773703	10941028			
@@ -292,29 +326,38 @@
 -773521	10901317	Masjid Al Hidayah		
 -773466	10901991	Musholla Baitul Ridwan		
 -773461	10901936	Masjid Baturrohman		
+-773456	10976775	Masjid Nuurul Huda		Kebumen
 -773453	10901998	MUSHOLA RT 3/15		
 -773448	10901836	Musholla Baitul Mutaqin		
 -773430	10900885	MASJID AL HIKMAH		
 -773429	10900639	MASJID ARROHMAN		
+-773401	10952246	Masjid At Taqwa		Jl. Gandasuli No.1، Kebumen
 -773372	10901535	Masjid At-Taqwa		
 -773363	10966501	Musala		
 -773356	10901310	Masjid Al Huda		
 -773334	10901750	Musholla Al Hikmah		
 -773331	10901753	MUSHOLA AL HIKMAH		
 -773321	10900148	Masjid Abdul Qadir		JL RE MARTADINATA RT07 RW07
+-773300	10990768	Masjid Jami' At Taqwa		Jl. Sawunggalih، Purworejo
+-773298	10997852	Masjid Nurul Jannah		Condongsari, Banyuurip، Purworejo
+-773275	10951978	Masjid Al-Hikmah		Jl. Kepatran، Kebumen
 -773265	10900489	MASJID UKHUWAH		
 -773265	10939874	Masjid Darul Fallah		
 -773241	10901981	Masjid Al Firdaus		
 -773231	10901779	Musholla Al-Ikhlas		
+-773223	10997913	Masjid Al Ikhlas		Jl. Raya Banyuurip-Candingasinan، Purworejo
 -773214	10901789	MUSHOLA AL-IKHLAS		
 -773204	10980664	Masjid Al Ikhlas		
 -773185	10988680	Masjid Jami' Nurul Iman		
+-773175	10973466	Masjid Kalijirek		Rejosari، Kecamatan Ambal
 -773163	10901676	Masjid Al-Ilham		
 -773155	10901675	MASJID AL-ILHAM		
+-773141	10997643	Masjid Al-Munir		Jl. Kenteng Dukuh، Purworejo
 -773098	10901163	Masjid Al Huda		
 -773073	10901803	Musholla Al Amin		
 -773033	10901637	Masjid Sunan Kalijaga		
 -773027	10986930	Masjid Jami Jannatuna'im		
+-773012	10988297	Mushola Ar-Rohman		Jl. Andong - Sruwoh، Purworejo
 -772998	10980559	Mushola Al Huda		
 -772995	10902010	Mushola Rodhotusalam		
 -772978	10982305	Masjid Baiturrahman		
@@ -325,10 +368,13 @@
 -772906	10901588	Masjid Baitussalam		
 -772906	10901896	Masjid Mifthul Jannah		
 -772906	10901975	Mushola Baitul Ridwan II		
+-772846	10999097	Masjid Al Akbar Trukan		Pangenjuru Tengah RT. 03 / RW. 04، Purworejo
 -772838	10902174	MUSHOLA AL - KAMAL		
 -772838	10902174	Mushola Al Kamal		
+-772829	10900961	Masjid At-Taqwa.		JL. Kol. Sugiono №. 15، Cilacap Regency
 -772804	10902100	Masjid Nur Hidayah		
 -772771	10901916	Mushola Al Muhajirin		
+-772766	10900388	Masjid Agung Darussalam		Jalan Jenderal Sudirman، Cilacap
 -772735	10986298	Musholla		
 -772730	10900857	Masjid Agung		
 -772715	10900864	Masjid Agung Darussalam		
@@ -340,65 +386,101 @@
 -772616	10980943	Mushola Baitus Sa'adah		
 -772585	10900627	Masjid Sholahuddin		Jalan D. I. Panjaitan، Cilacap
 -772583	10998721			
+-772580	10971078	Masjid Jami' Nur Ahmad Jangli		Kebumen
+-772577	10900150	Masjid Al Huda		Cilacap
 -772560	10982436	Masjid Al Musthofa		
+-772554	10958701	Masjid Al Mukhtar		Petanahan Kebumen، Kecamatan Petanahan
 -772519	10986130	Musholla		
+-772514	10992055	Masjid Al Muttaqien		Bandung Kidul, Bayan، Purworejo
+-772449	10987033	Musholla Nurul Iman		Dlangu، Purworejo
 -772434	10986095	Musholla		
 -772427	10980964	Mushola Al- Hidayah keceren		
 -772394	10999664			
 -772388	10990624	Masjid Al Ikhsan		
 -772382	10999112			
+-772376	10958299	Mushola Al-Ikhlas		Jl. Karang Jambe، Kebumen
 -772365	10985664			
 -772338	10939491	Masjid Logending		
 -772337	10980046	Masjid Kauman Prembun		
 -772333	10998555			
 -772311	10982118	Musholla Al Hidayah		
 -772303	10942091			
+-772294	10990057	Mushola Jami' Darussalam		Katerban, Kutoarjo، Purworejo
+-772290	10901476	Masjid Al-Hikmah		Jl. Bromo No.8a، Cilacap
 -772284	10994454	maajid Ulil Albab		
 -772263	10985957	Masjid Jami' Darul Akhirah		
+-772246	10979482	Masjid Loji Prembun		Kebumen
 -772231	10999888			
 -772173	10985113	Masjid / musuhola		
+-772173	10992595	Masjid Al Irsyad		Purworejo
 -772169	10973519	Mushola Al Hidayah		
 -772159	10941447			
+-772129	10953773	Masjid Al-Huda Bumirejo		Kebumen
 -772128	10900388	Masjid Darussalam		
 -772118	10999346			
 -772107	10902356	Mesjid Nurul Bahri		
 -772099	10902257	Mesjid Nurul Bahri		
+-772084	10993025	Masjid Al Barokah		Jalan Gajah Mada Besole Bayan Purworejo، Purworejo
+-772079	10993546	Masjid Darussalam		Jalan Gajah Mada Km.7 Batoh, Bayan، Purworejo
 -772066	10998639			
+-772048	10963165	Masjid Alfatah Sitirejo Klirong		Kebumen
+-772047	10990469	Mushola Nurul Hidayah		Purworejo
 -772046	10982768	Masjid Aula Assalaf		
 -772038	10991360	Masjid Jami' Al-Izhar kutoarjo		
 -772034	10996321			
+-772024	10995557	Masjid Al Badaruddin Grantung		Grantung، Purworejo
+-772005	10978832	Masjid Gentan		Kebumen
 -771999	10902339	Masjid Al Azhar		
 -771899	10952623			
 -771892	10941062			
 -771887	10940820			
 -771882	10998492			
 -771869	10996863			
--771828	10941594			
+-771848	10967870	Masjid Al-Amin		Kebumen
+-771836	10901576	Masjid Al Azhar RSUD Cilacap		Jl. Indraloka No.2b، Cilacap
+-771828	10941594	Masjid Miftahul Huda		
+-771827	10992507	Masjid Jami Umar Mustofa		RT.02/RW.03، Purworejo
 -771818	10999986			
+-771807	10977979	Masjid Al Umar		Jalan Raya، Kebumen
 -771794	10902686	Masjid Baitul Hasanah		
 -771773	10900143	Masjid Al-Huda		
 -771771	10996678			
 -771764	10996485			
 -771760	10998802			
+-771754	10901308	Masjid Al Amin		Cilacap
 -771751	10998616			
+-771739	10974551	Masjid Al Akrom Desa Ungaran,Kutowinangun		Kebumen
+-771705	10901485	Masjid Al Falah Gunungsimping		Jalan Gatot Subroto 150، Cilacap
 -771685	10972895			
 -771676	10991824	Masjid Al Muttaqin		
 -771673	10975729	Masjid Al-Ikhlas Yayasan Miftahul Huda		
+-771667	10980000	Mushola Tanbihul Ghofilin		jl kayuputih, rt 2 rw 2 ds pesuningan، Kebumen
 -771657	10997629			
 -771656	10902815	Masjid Al-Huda		
+-771653	10973482	Masjid Al Munawwar Kebejen		Dusun Kebejen RT 02 02، Kebumen
 -771641	10996289			
+-771626	10991460	Masjid Darussalam, Komplek Perguruan Muhammadiyah Kutoarjo		Purworejo
 -771621	10902598	MASJID NURUT TAQWA		
 -771617	10999458			
+-771611	10901481	Masjid Al-Ishlah		Cerme St، Cilacap
 -771611	10942024			
 -771606	10939154	Masjid At-Taqwa Ayah		
 -771604	10999229			
 -771595	10941346			
 -771592	10940692			
+-771545	10901792	Baabussalaam Mosque		Jl. Pipa Timur No.20، Cilacap
+-771498	10972668	Masjid Jami Al-Karim		Kebumen
 -771493	10902924	Mushola An Nur		
+-771432	10973895	Masjid Jami Zainuddin		Jl. Raya Lundong، Kebumen
 -771404	10900291	Masjid Al-Karim		
 -771403	10998562			
 -771392	10942074			
+-771384	10965036	Masjid Baiturrohman		Unnamed Road، Kebumen
+-771382	10901978	Masjid al-Minan		Cilacap
+-771370	10972771	Musholla Baiturrohmah		Jl. Kaliputih, RW.05، Kebumen
+-771342	10902254	Masjid Al Ishlah Cilacap		Cilacap
 -771322	10997306			
+-771307	10992155	Masjid Al Falah		Rt.01 / Rw.05 Kelurahan Bandung، Purworejo
 -771306	10941191			
 -771289	10999430			
 -771286	10940693			
@@ -406,11 +488,13 @@
 -771258	10997388			
 -771250	10941375			
 -771241	10991608	Masjid Al-Jihad		
+-771208	10901318	Masjid Baiturrahmah		Komplek pertamina Lomanis، Cilacap
 -771199	10998169			
 -771191	10901888	Masjid Al irsyad		
 -771174	10968772	Mushola Poerwadi Big Family		
 -771155	10997757			
 -771127	10998030			
+-771103	10901542	Masjid Al Israa		Jl. Kendeng, RT.007/RW.014، Cilacap
 -771062	10903388	Masjid Al Hidayah		
 -771038	10902413	Masjid Baiturroqib		
 -771005	10941389			
@@ -418,23 +502,34 @@
 -770947	10903266	MASJID BAITUSSALAM		
 -770902	10997510			
 -770892	10902068	Masjid Al Mifatul Royan		
+-770856	10971457	Masjid Ash Shidiqqiah		Jl. Pekunden، Kebumen
 -770852	10903549	Masjid Jami Al Kautsar		
+-770844	10900723	Masjid Baiturrahman		Jalan MT Haryono، Cilacap
 -770839	10996912			
+-770812	10937827	Mushola Syamsul Huda		Jalan Cempaka 4، Cilacap
 -770806	10902246	Masjid At Taqwa		
+-770800	10963134	Masjid Al-Aqsho Dorowati Kamal		Kebumen
+-770747	10900252	Masjid Jami' Al-Huda		Jalan Kalidonan، Cilacap
 -770715	10902465	Masjid Al Mubarok		
 -770702	10997693			
 -770701	10903585	Mushola Sabilul Hidayah		
 -770672	10902307	Masjid Al Muhtadin		
 -770612	10903893	Mushola Al Islah		
 -770592	10941413			
+-770577	10978893	Masjid Jami' Baiturrohiim		Prembun، Kebumen
 -770542	10998001			
+-770540	10975366	Mushola Al Mubaarokah		Jl. Raya Babadsari، Kebumen
 -770539	10941701			
+-770533	10901942	Masjid Nurul Khasanah		Jalan Kendeng، Cilacap
 -770529	10902769	Masjid Al Ikhlas		
+-770510	10993869	Musholla Baitul Amin		Jalan Sampoerna، Purworejo
 -770501	10997785			
+-770478	10902106	Masjid Nur Yaasiin		Jl. Karimunjawa، Cilacap
 -770478	10997367			
 -770465	10998299			
 -770429	10997781			
 -770423	10942050			
+-770417	10966142	Masjid Al-Muttaqin		Gg. AL-Muttaqin 3 V No، Kebumen
 -770415	10997580			
 -770409	10995748			
 -770390	10902484	Masjid Mahad Imam Syafei		
@@ -446,13 +541,17 @@
 -770340	10941504	Masjid Nurul Huda		
 -770330	10999381			
 -770317	10903879	Masjid Baitl Mu'minin		
+-770309	10935805	Masjid Umar Bin Khatab		Simanis, Banjarsari، Cilacap
 -770290	10997625			
+-770281	10902756	Masjid Al Falah Gunungsimping		Jalan Gatot Subroto 150، Cilacap
+-770265	10982692	Masjid Darussalam		Tersidi Kidul - Pituruh، Pituruh
 -770264	10904137	Masjid Al Muttaqin		
 -770238	10942208	Masjid / Mushola At Takwa		
 -770228	10966437	Masjid Rumah Sakit		
 -770223	10998142			
 -770218	10999796			
 -770184	10902277	Masjid Nur Yasin		
+-770166	10957043	Masjid Baitul Ikrom		Jl. Protokol, RT.01/RW.01، Kebumen
 -770158	10903162	Masjid PPRQ		
 -770158	10942746			
 -770113	10900603	Masjid At Taqwa		
@@ -463,25 +562,36 @@
 -770079	10995964			
 -770074	10900715	Mushola Baitul Muttaqin		
 -770061	10900899	Masjid Al Istiqomah		
+-770031	10903170	Masjid Al Mukhlis		Jalan Dokter Rajiman 98، Cilacap
+-769996	10902011	Masjid Al-Manaar V		Jl. Flores، Cilacap
+-769996	10988594	Masjid An-Nur		Purworejo
+-769995	10935751	Masjid Anas Bin Malik		Banjarsari، Cilacap
 -769991	10997839			
 -769989	10904380	Mushola Maqomul Huda		
 -769970	10900720	Masjid Darul Muttaqin		
 -769940	10995498			
 -769934	10942927	Masjid Al Huda		
 -769913	10902759	Masjis Al Fallah		
+-769908	10984290	Masjid Tunjung Tejo		Tunjungtejo
 -769840	10905018	Mushola Safinatul Janah		
 -769835	10942179			
 -769816	10901015	Masjid Baitul Munir		
 -769816	10902408	Masjid Baitur Rohim		
 -769776	10999591			
+-769754	10969927	Mushola Al Fatah		Jl. Jatisalam، Kebumen
 -769745	10900740	Masjid Al Muqorob		
 -769722	10996637			
+-769710	10998055	Masjid Al-Hamidiyah Tritis Lor		Tritis Lor، Purworejo
 -769707	10996706			
 -769683	10905301	Masjid Al Hidayah		
+-769657	10965167	Masjid Ar-Rahman		Kebumen
 -769645	10999359			
+-769639	10999876	Masjid Saudah Nawawi		Berjan, Jl. Kh. Zarkasi، Purworejo
 -769609	10905143	Mushola Roudhotul Janah		
 -769605	10999141			
 -769603	10942352			
+-769591	10967048	Masjid Al-Hidayah		Jl. Gentan Ketraman، Kebumen
+-769575	10950757	Masjid An Nash		Kebumen
 -769570	10900645	Mushola Al Ikhwan		
 -769557	10940425	Masjid Baiturrohman		
 -769541	10998976			
@@ -489,21 +599,30 @@
 -769494	10942839			
 -769470	10999767			
 -769464	10996780			
+-769430	10999903	Masjid Shiddieq Zarkasyi		Berjan Purworejo، Purworejo
 -769428	10942136			
 -769424	10905541	Masjid Al Barokah		
+-769410	10982500	Masjid Bani Nur		Blekatuk, Pituruh, Blekatuk، Sumber
 -769398	10998620			
+-769388	10970107	Masjid Jami Nurul Yaqin		Kebumen
 -769351	10904455	Mushola Baitul Amin		
 -769313	10996921			
 -769305	10998391			
 -769284	10998827			
 -769277	10997006			
+-769259	10989595	Masjid Al Hidayah		Gg. Masjid Al Hidayah Jl. Kemiri Kidul، Purworejo
 -769242	10939919	Masjid Besar Kauman Mafani		
+-769225	10964509	Masjid Baitul Muslimin		Jln. Karangduwur Wetan، Kebumen
 -769224	10999943			
 -769223	10905285	Masjid Baitul Mutaqin		
 -769213	10902687	Masjid Al Iftitah		
+-769132	10963858	Masjid Azizah Sokabaru		sokabaru، Kebumen
 -769121	10902512	Masjid As-Syifa		
+-769108	10932851	Sayyid Syuhada Mosque		Cilacap
+-769103	10905100	Masjid Jami' Al-Bahri		Perum. Griya Jembar Lestari Gumilir Cilacap Utara Jawa Tengah، Cilacap
 -769069	10999596			
 -769063	10953076	Masjid Baetussalam		
+-769062	10965975	Masjid Al Falah Ketugon		Jl. Pemuda No.202، Kebumen
 -769027	10903760	Majid Sekolah		
 -769016	10903100	Masjid Baitussakinah		
 -769014	10917601	MUSHOLA OBJEK WISATA SODONG		
@@ -512,28 +631,43 @@
 -768935	10997178			
 -768914	10905777	Masjid baitul muttaqin		
 -768827	10997431			
+-768823	10982972	Masjid Darussalam		Dlisen Wetan، Purworejo
+-768812	10969677	Masjid Al Fattah		Jl. KRT. Kertinegara، Kebumen
 -768800	10902742	Masjid Baitu Makmur		
 -768785	10904981	Masjid Nurul Hidayah		
 -768765	10930504			
 -768740	10903437	Masjid Al Furqon		
 -768728	10999876	Masjid Al Mujahidin		
--768726	10904517			
+-768726	10904517	Masjid Baitut Taqwa Gumilir		
 -768712	10903767	Masjid Al Kautsar		
+-768711	10927409	Mushola Baitussalam WP		Cilacap
 -768710	10998935			
 -768700	10902888	Masjid Al-Falah		
 -768664	10998490	Mushola Darrusalam		
 -768632	10903582			
+-768631	10967063	Mushola Baitul Muslim		Jl Gesing, RT.03/RW.12، Kebumen
+-768630	10904847	Masjid Baitul Mutaqin		Jl. Bisma No.15، Cilacap
 -768617	10916206	Masjid Tulung		
 -768617	10998923			
 -768602	10997362			
+-768600	10966209	Masjid Jami Jama'atul Muhlisin		Taman Winangun,Kebumen Jawa Tengah، Kebumen
 -768589	10917264	MUSHOLA NURUL HUDA		
+-768546	10969321	Masjid Jami' Baitussa'adah		Kebumen
 -768532	10940748			
+-768516	10908752	Masjid At Taqwa PLTU Cilacap		Jalan Lingkar Timur، Cilacap
 -768499	10966502	Masjid		
+-768480	10928122	Masjid Darussalam		Jalan Gunung Tengah 35، Cilacap
+-768463	10904679	Masjid al-Firdaus		Cilacap
 -768459	10998824			
 -768458	10905701	Masjid Nursalam		
 -768447	10902730	Masjid Al-Hidayah		
+-768414	10936345	Masjid Jami Imam Bukhori		Desa Banjareja Kecamatan Nusawungu، Cilacap
 -768405	10903775	MASJID AL FIRDAUS ABADI		
+-768398	10987524	Masjid Al-Huda Rejosari		Jln Protokol، Purworejo
+-768397	10967280	Masjid Banyumudal		Dukuh, Jl. Kuwarisan Kidul, RT.03/RW.11، Kebumen
 -768382	10915758	Mushola Cikal Asma		
+-768363	10984409	Masjid Jami' Al Ikhlas Kalikotes		Kalikotes، Purworejo
+-768360	10964964	masjid baitul mubarokah		Kebumen
 -768351	10997703			
 -768350	10997396			
 -768344	10928626			
@@ -543,125 +677,210 @@
 -768318	10918528	MASJID PURNAMA SULTHON		
 -768291	10926634			
 -768272	10901915	Masjid Al-Munir		
+-768269	10967023	Musholla Toserba Affa Mart		Belakang Toserba Affa Mart, Jl. Kutoarjo No.14، Kebumen
 -768269	10998357	Mushola AL-Karim		
 -768262	10927118			
 -768245	10998948			
 -768228	10998136	Masjid Darun Najah		
 -768217	10904794	MASJID AL JIHAD		
 -768200	10905638	Mushola Nurrohman		
+-768160	10921139	Masjid Al Falah		Glempang Pasir, RT 2 RW 4, Adipala، Cilacap
 -768159	10966175	Mushola Stasiun Kebumen		Jalan Stasiun، Kebumen
 -768149	10941497	Masjid Attaqwa kemusuk		
 -768141	10904696	Mushola Assholihin		
 -768132	10939264	Masjid Jami Nurul Hidayah		
 -768129	10910211	Masjid Baitul Mutaqin		
 -768113	10904352	AL MUHAJIRIN		
+-768112	10989229	Masjid Al Firdaus Kemiri		Kemiri Lor Kemiri Purworejo Jawa Tengah، Purworejo
+-768105	10983144	Masjid Baiturrohman		Binorong, Megulung Kidul، Purworejo
 -768104	10903704	MASJID AL HIKMAH		
 -768087	10998251	Mushola'syuhada'		
 -768079	10913648	Masjid PLTU		
+-768060	10903252	Masjid Nurul Hikmah (LDII)		Jl. Albiso No.120, RT.001/RW.008، Cilacap
+-768051	10984344	Masjid Al Irsyad Kauman Pituruh		Kauman، Purworejo
 -768036	10998609	Masjid Nurul Asror		
 -768026	10918755	Masjid Safinatul Jannah		
 -768025	10999954			
 -768023	10918989	Mushola Baitul Anwar		
 -767996	10905156	MASJID QORIATUL KHOIRIYAH		
 -767979	10902738	Masjid Al-Hikmah		
+-767975	10967020	Musholla Roudlotus Sholihin		Jl. Tentara Pelajar No.25، Kebumen
 -767965	10998271			
+-767962	10964062	Nurul Hikmah Mosque		Kebumen
 -767896	10902435	Masjid Jami' Nurul Barokah		
 -767893	10914509	Mushola SDN 02 Bunton		
+-767882	10966682	Musholla Al Hikmah		Jl. Ahmad Yani، Kebumen
+-767840	10985321	Masjid Cumantoko		Prigelan, Pituruh، Purworejo
 -767815	10905521	MAsjid Baiturrohim		
+-767810	10965743	Musholla Al-Azhar		Nggamel, Kradenan، Kebumen
 -767792	10906250	Masjid Al-Miftah		
+-767788	10905296	Masjid Luhur Arrosyid		Jalan Kelinci Brt, CILACAP, Indonesia، Cilacap
 -767787	10997763			
+-767785	10963841	Masjid Jami' Al Irshad		Jalan Raya Sokka، Kebumen
 -767748	10940006	Masjid Al Amin Candirenggo		
 -767740	10902671	Masjid Al-Ikhlas		
 -767695	10933737			
 -767686	10901946	Masjid An-Nur		
 -767663	10905493	Masjid Nur Amin		
+-767662	10963177	Masjid Al Iman Kuwayuhan		Kuwayuhan, Pejagoan، Kebumen
 -767655	10941748	Masjid Al Falah Kaliputri		
--767630	10967039			
+-767630	10967039	Musholla Assaraa Polres Kebumen		
 -767609	10905636	Musholla Baitul Muttaqin		
 -767607	10903941	MASJID AL IKHLAS		
 -767602	10913636	Masjid Sirojul Umah		
+-767595	10905148	Masjid Al Mujahidin		Jl. Sadang No.8، Cilacap
+-767595	10905328	Mushola Ar-Rosyid		Jl. Maesa No.Rt 03/06، Cilacap
 -767581	10941364			
+-767569	10906126	Masjid Mini Raudlotul Jannah		Jl. Landak Rt 02/03 Rw 04، Cilacap
 -767544	10902592	Masjid Baiturrahim		
+-767515	10968057	Masjid Darul Iman		Jl. Joko Sangkrip No.Km.1,2، Kebumen
 -767504	10939312	Masjid Roudhotul Huda		
+-767502	10967078	Islamic Centre Kebumen		Panggel,Panjer,Kabupaten Kebumen,Jawa Tengah، Kebumen
 -767488	10903114	MASJID NURUL HUDA		
 -767452	10914640	Masjid Jami Miftahur Rohman		
+-767450	10984435	Masjid Nurul Qadir		Karanganyar, Pituruh، Purworejo
+-767444	10908575	Masjid An Naba Cilacap		Jl. Lingkar Timur (Timur RSPC), Tegalkmulyan, Cilacap Selatan، Cilacap
+-767435	10969558	Masjid Al Ikhlas Candimulyo		Kebumen
+-767433	10919302	Mushola Safinatul Jannah Jl.protein Rt 02 Rw 01 Pedasong Adipala Cilacap		JL.PROTEIN RT 02 RW 01 PEDASONG ADIPALA، Cilacap
+-767433	10992255	Masjid Al-Mubarak		Purworejo
+-767427	10978812	masjid al ihwan		Kebumen
 -767410	10917497	Mushola RT 2		
+-767395	10991631	Masjid Daruttaqwa		Jalan Wirun-Bruno، Purworejo
 -767370	10913007	Musholla Baitul Mukmin		
 -767350	10915744	Masjid Tawakal		
 -767341	10915924	Mushola Babul Huda		
 -767332	10915536	Masjid Miftahul Huda		
 -767323	10904094	MASJID AL QOMAR		
+-767318	10966098	Mushola Al Huda		Jalan Mangga Nomor 22 Rt.05 / Rw.07، Kebumen
 -767264	10917587	Mushola Al Ikhlas		
 -767263	10915530	Mushola An Nur		
 -767262	10940434	Masjid Jami' Attaqwa Blader		
 -767251	10934863			
+-767222	10965414	Masjid Al Mahfudz		RT.04/RW.06، Kebumen
+-767204	10905148	Masjid Nurul Hidayah		Jalan Rawa Bendungan، Cilacap
 -767170	10917441	Mushola Al Hidayah		
 -767156	10929192			
 -767151	10902838	Masjid Nurul Falah		
 -767145	10940947	masjid assyafiiyah tembelang		
+-767143	10962060	Masjid Jami' Assu'ada		Giwangretno Sruweng Kebumen، Kebumen
 -767138	10909720	Masjid Miftahul Huda		
+-767124	10961650	Mushola Nurul Huda		Kebumen
+-767101	10923465	Masjid at-Taqwa		Cilacap
+-767072	10903621	Musholla Nurkhasanah		Jl. Klepu، Cilacap
+-767059	10903800	Masjid Taman Hati		Tritih Kulon، Cilacap
+-767043	10965677	Masjid AnNur Wanatawang		Wanatawang Rt4/Rw3 Buluspesantren، Kebumen
+-767021	10908540	Masjid Darulfalah Karangkandri Cilacap		Jalan Lingkar Timur 5، Cilacap
 -767000	10941382	Masjid Baitul Muttaqin		
 -766979	10905822	Masjid al munawaroh		
+-766977	10970655	Mushola Nurul Huda		desa tanahsari rt:01 rw:01، Kebumen
+-766947	10965473	Masjid Yamp		Jalan Pahlawan 75، Kebumen
 -766944	10941796	Masjid al asas		
+-766931	10961807	Masjid Nurul Islam		Jabres Dukuh, RT.02/RW.04، Kebumen
 -766928	10942177	Masjid An Nur		
 -766914	10966055	Masjid Pasar Koplak		
+-766913	10984970	Masjid Nur Islam		Krajan Ngandagan, Pituruh, Dusun I, Ngandagan، Purworejo
 -766904	10965363			
+-766903	10907143	Masjid Jami' Al-Ma'wa		Jl. Soekarno Hatta No.100، Cilacap
 -766897	10909621	Masjid LDII Al Hidayah		
 -766889	10913199	Musholla Istiqomah		
+-766881	10909182	Masjid Nurul Hikmah		Cilacap
 -766876	10965024	Masjid Agung Kebumen		
 -766870	10942613	Masjid Al Ikhlas Jatijajar		
+-766836	10970509	Masjid Jami'atikul Kubro		Kebumen
 -766805	10917693	MUSHOLA AL MUNAWAROH		
 -766800	10903854			
 -766786	10965755	Masjid Mujahidin		
 -766752	10913373	Masjid Baitussuhada		
+-766741	10985696	Masjid Desa Wonosari		Wonosari
 -766736	10926683			
 -766726	10905184	masjid muttaqin		
 -766708	10905718			
+-766708	10961851	Masjid At-Taqwa Jabres		Kebumen
 -766707	10965297	Masjid SMA Negeri 1 Kebumen		
 -766700	10912919	Musholla Baiturahman		
 -766698	10917424	MUSHOLA MIFTAHUL HUDA		
+-766667	10914999	Masjid Jaami'baitul Muttaqin Doplang adipala		Jln.polisi sarmukid، Cilacap
+-766667	10964999	Masjid At Taqwa Srati		Srati, Ayah، Kebumen
+-766664	10903575	Mushola Sabilul Haq Ustadz Muhajir		Jalan Nusantara 12، Cilacap
 -766647	10965415	Musholla Al Ikhlas		
 -766620	10965289	Musala SMP Negeri 2 Kebumen		
+-766618	10961387	Masjid Baitul Mustaqim		Desa Klepusanggar، Kebumen
 -766599	10913968	Masjid Darul Hidayah		
+-766592	10924812	Masjid Baitul Muttakin		Jl.jend.sudirman Jepara Wetan Binangun Cilacap، Cilacap
+-766591	10904404	Masjid Darul Arqom		Lesan Puro، Cilacap
 -766585	10941128			
 -766584	10914237	Musholla Tabiyatun Siban		
+-766572	10950937	Masjid Kauman Babussalam		Jl. Puring - Gombong، Kebumen
+-766556	10908353	Masjid Darussalam Cilacap		Cilacap
 -766552	10940252	Masjid SMP Muhammadiyah ayah		
 -766542	10903934	MASJID AL MUKMINUN		
+-766533	10968667	Masjid Al Makmur Tejasari		Tejasari، Kebumen
 -766532	10941353	Masjid Al Mukhtar		
+-766519	10964587	Komplek Masjid Kauman		Jalan Pahlawan, ID، Kebumen
 -766519	10966204	Musholla		
+-766487	10970584	Masjid Su'ada		Jl. Masjid Su'ada، Kebumen
 -766479	10909510	Masjid Baiturrohim		
 -766467	10941699	Masjid Al Huda		
 -766462	10965537	Masjid Al-Falah		
+-766452	10904020	Masjid Al Ikhsan		Jl. Truntung، Cilacap
 -766429	10966834	Masjid Al-Awwabin		Jl. Jend. HM Sarbini No.128
 -766397	10941392	Masjid Al Falah		
 -766388	10918802			
+-766386	10966679	Masjid Al Muttaqin		Jl.Arumbinang Kebumen، Kebumen
+-766361	10965870	Masjid Babussalam		Gunung Mujil, Bumirejo، Kebumen
 -766356	10920278			
+-766344	10983778	Masjid Jami Al Ikhlas Kalikotes		Jl. Pituruh - Kalikotes، Kalikotes
 -766342	10906085	Masjid al ikhkas		
+-766332	10961211	Masjid Roudhotul Muttaqin		Jalan Raya Sruweng, Depok، Kebumen
+-766328	10964716	Masjid LDII Baitussalam Mertokondo		Gg. Kerkop، Kebumen
 -766311	10922219	Mushola Sabillunnajah		
 -766306	10917265			
 -766279	10966627	Masjid Jami Nurul Barokah		Jalan Cincin Kota، Kebumen
+-766263	10907732	Mushola Sunan Kalijaga Kesugihan		Jalan Kemerdekaan Timur 24، Cilacap
 -766261	10913536	Musholla Assafina		
 -766250	10945562	Mushola Nurul Iman		
+-766247	10969967	Masjid Darunna'im		Kebumen
 -766216	10914168	Musholla Darul Busro		
+-766214	10925053	Masjid Nurul Hidayah		Cilacap
+-766200	10979277	Masjid Nurul Ulum		Jln. Pejengkolan Km. 0.5، Kebumen
+-766194	10910074	Masjid Agung Nur Tjokrosiwojo		Cilacap
+-766187	10930614	Masjid Jami Attaqwa		Jl. Asisten Sayid، Cilacap
 -766163	10928606			
+-766151	10949144	Masjid KUA Buayan		Kebumen
+-766150	10960818	Masjid Darussalam		Kebumen
+-766138	10915958	Masjid Al Ishlah Adirejakulon		Jl. Srandil No.221، Cilacap
+-766118	10940211	Darul Hasanah Mosque		Demangsari Rw 3، Kebumen
+-766112	10950883	Masjid Addin Mangli		prapatan mangli, Jl. Gombong، Kebumen
+-766103	10915078	Masjid Besar Al-Hikmah		Jalan Laut Adipala، Cilacap
 -766095	10910629			
+-766087	10966347	Masjid Nurul Huda Klepubener		Jl. Cemara No.78، Kebumen
 -766062	10916496			
+-766031	10929544	Masjid Al Istiqomah		Jl. Siwedi, Kemojing، Cilacap
 -766023	10939377	Masjid Desa Kedungweru		
 -765992	10909897			
--765962	10928512			
+-765962	10928512	Masjid Nurul Hikmah		
 -765952	10913683	Musholla Nurul Kawstar		
 -765951	10945572	Masjid Nur Hikmah		
 -765921	10911475	Masjid Al Munawaroh		
+-765862	10914568	Masjid Nur Hidayah		Jl. Kauman Adipala No.44، Cilacap
+-765833	10956923	Masjid Baitul Muttaqiin		Karangjati, RT.02/RW.06، Kebumen
+-765818	10950230	Masjid Asasutaqwa		Desa Madureso Kuwarasan، Kebumen
 -765796	10927394			
 -765785	10916144			
+-765779	10948631	Masjid Daarul Mawa		Kebumen
+-765735	10905270	Masjid ITTIHADUL UMMAH		Gg. Arjuna, RT.01/RW.05، Cilacap
+-765712	10963973	Masjid AL HUDA		Kebumen
 -765710	10966812			
 -765689	10909773			
 -765685	10930113	Mushalla Miftahul Fallah		
 -765683	10913281	Masjid Baiturrohman		
+-765622	10966422	Masjid Miftahul Huda		Kebumen
 -765611	10930266	Mushalla Al-Mukaromah		
 -765561	10939229			
 -765544	10959539	Musholla Baitussalam		Karangdep، Kebumen
 -765533	10941558			
+-765525	10960396	Masjid Bani Abdusyakur		Jl. Raya Kejawang، Kebumen
+-765524	10982245	Masjid Darunnajah		Girigondo
 -765517	10964701			
 -765497	10911342	Masjid Al Muta'alim		
 -765489	10928877	Masjid Al-Azhar Dusun Sigandu		
@@ -670,25 +889,32 @@
 -765442	10965604	Mushola Nurul Huda		
 -765426	10913731	Masjid An Nur		
 -765422	10957836	Mushola		
+-765407	10964523	Masjid An-Nur Tanuraksan		Jalan Karangsabung، Kebumen
+-765400	10904696	Masjid Al Barokah		Jalan Raya، Cilacap
 -765385	10929728	Mushalla Corotso		
 -765373	10965774	Musholla		
 -765355	10929397	Mushalla Al-Hidayah		
 -765353	10913682	Musholla Baitul Malikul Mulki		
--765257	10910529			
+-765332	10924109	Masjid Darul Huda		Jalan Calah، Cilacap
+-765257	10910529	Masjid Jami Syahrul Ikhsan		
 -765199	10910164			
 -765154	10957712	Masjid		
 -765139	10927970			
 -765120	10942055	Masjid Baitul Haddy		
 -765107	10928255	Masjid Abdul Razaq Abdul Rahman		
 -764961	10925022			
+-764911	10904510	Masjid Nurul Falah		Jl. Raya Cilacap - Wangon No.17، Cilacap
 -764888	10910150			
 -764806	10934705	Masjid Besar Darussalam		
 -764789	10913828	Masjid Qubatul Izza		
 -764724	10910446			
 -764723	10940686			
+-764703	10922216	Masjid Karangturi		Cilacap
+-764645	10904191	Masjid Tarbiyatul Husna Bojong Kawunganten		Cilacap
 -764558	10907361			
 -764544	10930512			
 -764536	10908111			
+-764505	10960680	Masjid Jami Nurul Huda		Kebumen
 -764486	10929773			
 -764462	10925035			
 -764456	10912101	Masjid Al Mukhtar		
@@ -696,262 +922,677 @@
 -764375	10931026			
 -764359	10932535			
 -764290	10930855			
+-764232	10957870	Masjid Al Falah		Unnamed Road, Kedokor, Plarangan, Kec. Karanganyar, Kabupaten Kebumen, Jawa Teng
 -764187	10931183			
 -764169	10908505			
 -764166	10930996			
 -764141	10925910			
+-764123	10960430	Musholla Roudlotus Sholihin		Jl. Serkitik، Kebumen
+-764068	10905984	Masjid Baitul Mutakin		Cilacap
+-764034	10949134	Masjid Darul Hasan		Kebumen
 -764019	10911988	Masjid Miftahul Jannah		
 -763977	10929381			
 -763950	10907232			
+-763904	10904686	Masjid Rohmatul Barokah		Cilacap
+-763767	10904853	Masjid Nurul Huda		Jl. Anggrek، Cilacap
 -763764	10928325			
 -763731	10914312			
+-763671	10965008	Masjid Roudlotush Sholihin		Masjid Roudlotush Sholihin, Kompleks، Kebumen
+-763647	10957467	Masjid Raudhatul Jannah Kebumen		Kebumen
+-763590	10966855	Masjid Baiturrahim Wonosoro Kemangguan Alian Kebumen		Jl. Wanasara, Wonosoro, Karangtanjung, Alian, Kabupaten Kebumen, Jawa Tengah 543
 -763566	10916795			
+-763520	10965707	Masjid Baiturrakhim		Jl. Karangsambung، Kebumen
 -763466	10957986			
 -763444	10914606			
--763427	10929934			
--763354	10915185			
+-763427	10929934	Masjid Nuur Islam		
+-763365	10975231	Masjid Darussalam Kebuman Jawa Tengah		Desa Kebapangan kebumen، Kebumen
+-763354	10915185	Masjid Jami' Baiturrahim		
 -763340	10907598			
--763323	10924987			
+-763333	10956699	Masjid Assalaam Jetis Jaten Karanganyar Jawa Tengah		JETIS KULON، Kebumen
+-763329	10925437	Masjid At Taqwa		Jl. Jend. Gatot Subroto No.43، Cilacap
+-763323	10924987	Masjid Al-Shantuba		
+-763318	10970827	Masjid Nurul Islam		Kebumen
+-763301	10957648	Masjid Kyamira		Jl. Kemakmuran No.52، Kebumen
 -763297	10916152			
 -763290	10906153			
+-763246	10924162	Masjid Besar Darussalam		Jl. Jenderal Sudirman No.93، Cilacap
 -763216	10932232			
+-763194	10920806	Masjid Miftahul Jannah Medang Pekuncen		Jl. Mataran Medang Pekuncen kec Kroya، Cilacap
+-763139	10924210	Masjid Darunnajah		Jl. Kendeng، Cilacap
 -763100	10910665			
 -763072	10914910			
--763039	10957227			
--762947	10910861			
+-763039	10936105	Masjid Jami Al-Hasan		Jl. Tentara Pelajar I، Banyumas
+-763039	10957227	Masjid Al Mujahidin | Masjid Agung eks Kabupaten Karanganyar		
+-762995	10924670	Masjid Miftahul Huda		Kroya، Cilacap
+-762986	10903472	Mushola Al Kautsar		Cilacap
+-762954	10925220	Masjid Darussalam		Jl. Ktr. Pos، Cilacap
+-762947	10910861	Masjid Istiqomah		
+-762862	10925723	Masjid Daruttaibin		Dikatakan, Bajing, Kroya, Cilacap, Jawa Tengah، Cilacap
 -762850	10907973			
 -762776	10928095			
+-762758	10966003	Masjid Baitul Makmur		RT.05/RW.02، Kebumen
 -762733	10940856	Masjid Al Ikhlas Karang Pucung		
 -762718	10914760			
 -762714	10929008			
 -762707	10927317			
--762588	10929831			
+-762588	10929831	Masjid Al Mujahidin		
+-762584	10953787	Masjid Nurul Ishlah		Kebumen
+-762548	10931284	Masjid Miftahul Huda Alur		Jl. Wijaya Kusuma RT. 03/08 Sibalung، Banyumas
 -762542	10908480			
 -762529	10930681			
+-762527	10925060	Masjid Baitul Munawwaroh		Jl. Mangga، Cilacap
 -762521	10914739			
+-762512	10911919	Masjid Assasunnajah		Jalan Kemerdekaan Timur، Cilacap
 -762505	10939196			
 -762434	10914621			
+-762427	10958160	Masjid Al Falaah Plarangan		Kebumen
+-762403	10970374	Masjid Jami Al-Istiqomah		Kebumen
+-762251	10901979	Masjid Besar Miftahul Huda		Jl. Raya Cilacap - Wangon، Cilacap
+-762240	10936141	Masjid At Taqwa		Banyumas
+-762234	10928797	Masjid Mujahidin		Banyumas
 -762163	10920219	Mushola Burhanul Hidayatulloh		Pelus، Cilacap
+-762142	10907320	Masjid Alkautsar		Cilacap
+-762113	10912543	Masjid Al Istiqomah		Cilacap
+-762074	10914336	Masjid Maos Mawardi Polres Cilacap		Jl. Serayu Raya، Cilacap
+-761961	10914088	Masjid Al-Hikmah		Cilacap
+-761934	10912054	Masjid Al Falah		Kauman - Kesugihan، Cilacap
 -761882	10920239	Mushola Baitul Muslim		Suratman Adi، Cilacap
 -761874	10907524			
+-761845	10908215	Masjid Abu Bakar Ash Shiddiq		Cilacap
+-761811	10918595	Mushola Darussa'adah		Jl. Merak No.36، Cilacap
+-761779	10929031	Masjid Al-Ittihad		Jalan Desa Sirau، Banyumas
+-761779	10938892	Masjid Jami' Baitus Sholikhin		Gumelar Kidul، Kecamatan Tambak
 -761735	10919476			
+-761715	10908618	Masjid AT-TUBA		Jl. Kyai Suyuti، Cilacap
+-761705	10941489	Masjid Baitul Hamid		Jl. Raya Pesantren، Banyumas
+-761703	10936475	Masjid Al Iman		Kopyah, RT.01/RW.01، Banyumas
 -761701	10913030			
+-761633	10965431	Masjid Jami' Al Falah		Kebumen
+-761511	10940944	Masjid Baiturrohim Tambak		Jalan، Banyumas
+-761429	10978297	Masjid Al-Ikhlas		Kebumen
 -761409	10927908			
+-761406	10918488	Masjid Baiturrahman Mernek		Gunung Bawang Mernek، Cilacap
 -761327	10908012			
+-761325	10936433	Masjid Besar Syuhada Sumpiuh		Jl. Raya Sumpiuh، Banyumas
+-761318	10939887	Masjid Ainunniyyah		Kebumen، Banyumas
+-761292	10940246	Masjid darul arqom		Jl. Raya Barat Tambak No.18، Banyumas
+-761291	10942866	Masjid Baitul Karim		Klepusari, Pesantren، Banyumas
+-761206	10970459	Masjid Ainul Hidayah		Sawangan Alian، Kebumen
+-761200	10941366	Masjid Baiturrahman Tambak		Tambak، Banyumas
+-761186	10954588	Masjid & TPQ Baiturrahim		Gang Dieng، Kebumen
+-761147	10952255	Masjid Ldii Gombong		Gg Bogowonto, Srampadan, Wero، Kebumen
+-761127	10942343	Masjid An Nur		Purwodadi, Tambak، Banyumas
+-761057	10911665	Masjid Babussalam		Pantai Serayu, Gg. Masjid، Cilacap
 -761055	10950811	Mushola Stasiun Gombong		
+-761009	10951846	Masjid Al-Muttaqin		Jalan yos sudarso، Kebumen
+-760985	10952965	Ath Thoriq Mosque		Jl. Yos Sudarso No.181، Kebumen
+-760969	10938892	Masjid Hidayatul Ummah		Banyumas
+-760969	10948662	Masjid Al-Ikhlas Purbowangi		Jl. Raya Gombong No.177، Kebumen
 -760962	10950244	Masjid Asy Syifa RS PKU Muhammadiyyah Gombong		
--760919	10950789			
+-760919	10950789	Masjid Jami Nururrohmah		
+-760908	10931122	Masjid Nurul Falakh		Jl. Balaidesa Nusamangir No.RT. 01 / 01، Banyumas
+-760858	10929561	Masjid An Nur		Karangjati, Kemranjen, Pringtali, Kebarongan، Banyumas
+-760856	10953877	Masjid Nurul Falaah		Jl. Pucang, RT.05/RW.02، Kebumen
 -760823	10928834			
+-760799	10939915	Masjid Al Masum		Lemahmendek, Kamulyan، Banyumas
 -760763	10901531			
+-760758	10921930	Masjid Jami' Baitul Mukhlisin		Jl. Temulawak I No.16، Cilacap
+-760742	10950201	Masjid Al Ma'arif Kruwed		kruwed selokerto، Kecamatan Sempor
+-760701	10952313	Masjid Al Barokah		Kebumen
 -760692	10914748	Baitussuada Mosque		
+-760676	10947245	Mushola Taqwa		Jl. Raya Gombong No.9، Kebumen
+-760662	10950709	Masjid Nurul Hidayah		Kebumen
+-760579	10944202	Masjid Jamiul Muttaqin		Kebumen
+-760557	10946238	Masjid Al-Fath		Jl. Raya Kebumen-Cilacap No.9، Kebumen
 -760490	10908052			
+-760489	10932113	Masjid Jami Darussalam Sibrama		Banyumas
 -760486	10906912	Masjid Baittut Tholibin		
+-760480	10943120	Masjid Sikeris		Banyumas
+-760451	10946205	Masjid Darul Istiqomah		Jl. Raya Kebumen-Cilacap No.16، Kebumen
+-760449	10900916	Mushola Miftahul Ulum		Cilacap
 -760413	10950817			
 -760387	10913880			
+-760383	10944203	Masjid Ainunniyyah		Jalan Raya Ngijo، Kebumen
 -760308	10914550	Raudlatul Ikhsan Mosque		Jalan Raya Maos-Sampang، Maos
 -760231	10927415			
 -760199	10912680			
+-760196	10924757	Masjid Al-Jihad		Jl. Pertanian No.35, RT.1/RW.2، Cilacap
 -760177	10909140			
 -760143	10913703			
+-760064	10950793	Masjid Jami AL-ISLAH		Desa Semanding، Kebumen
+-760019	10921284	Masjid Jami Baitul Mumin Tinggarjati Lor		Cilacap
 -760000	10921568			
+-759975	10944441	Masjid Jami' Baiturrohman		Kebumen
+-759911	10946067	Masjid Al Karomah		Desa No.rt03/01، Kebumen
+-759895	10914627	Masjid Syamsul Huda		Jl. Sawo No.250، Cilacap
+-759846	10945329	Masjid Al Ikhlas Ijo Selatan 354		Rt.8/I Bumiagung Kec. Rowokele، Kebumen
 -759801	10914797			
 -759801	10951802			
+-759798	10939573	Masjid Nurul Iman		Banyumas
+-759775	10928610	Masjid Al Ittihad		Kebarongan, Kemranjen، Banyumas
 -759767	10915015			
 -759753	10914706	Al-Munawaroh Mosque		
--759738	10928808			
+-759738	10928808	Masjid Jami' Teleng Kebarongan		
 -759639	10910531			
+-759636	10932633	Masjid Al-Hikmah		Jalan Raya Sumpiuh B، Banyumas
 -759589	10926422			
+-759555	10922100	Masjid Al-buhori		Cilacap
 -759450	10917348			
+-759396	10911640	Masjid Rodotul Huda		Jl. Gerilya No.46، Cilacap
+-759396	10936944	Masjid Nurul Islam		Selanegara, RT. 02/IV, Sumpiuh، Banyumas
 -759368	10928355			
+-759337	10966736	Masjid Jami' Subulussalam Kedungwaru		Kebumen
+-759277	10925715	Rismaba Masjid Baitul Muttaqin Desa Buntu		Jalan Teuku Umar 31، Cilacap
+-759268	10927153	Masjid Nurussalam		Pageralang, Sidamulya, Kemranjen، Banyumas
+-759263	10976593	Mushola Al-Ikhlas		Silemped, Kaligowong, Wadaslintang، Wonosobo
+-759247	10926941	Masjid Baitussholichin		National Rte 3، Banyumas
+-759242	10950103	Masjid Al Amanah		Kebumen
+-759234	10943522	Mushollah Miftahul Ulum		Bonjor, RT. 05 RW. 01، Kebumen
+-759233	10928727	Masjid Baitussalam		Kemranjen، Banyumas
+-759165	10925616	masjid baitussolichin		Jl. Raya Cilacap-Banyumas، Cilacap
 -759159	10914608			
 -759129	10926536			
+-759092	10994633	Masjid Kalipuring		Puspo
+-759084	10925458	Masjid Nurul Jannah		Jl. Kebasen-Buntu No.Km. 2,5، Banyumas
+-759076	10967452	Masjid Desa Gayam		Kaligending Gayam، Kebumen
+-759014	10971127	Masjid Nurul Huda Pesawahan		Kebumen
+-759010	10965536	Musholla Darussalam Djati		Jl. Damar Djati Raya، Kebumen
+-758912	10902446	Masjid Al Falah		Cilibang, Jeruk Legi، Sumingkir
+-758879	10931292	Masjid Baitul Muslimin Jamang Kidul		Jl. Sokawera - Kemranjen، Banyumas
+-758728	10966309	Masjid Alhikmah Kadus Klapasawit		Pejagoan
+-758647	10949937	Masjid At Taqwa/TPQ AT TAQWA		Jalan، Kebumen
+-758634	10924583	Masjid Al Munawaroh		Cilacap
 -758631	10927589			
+-758507	10928008	Masjid AL IKHLAS		Banyumas
+-758250	10990991	Masjid Jamiul Muslimin		Unnamed Road، Pakisarum
+-758215	10967399	Masjid Jami Hidayatuttholibin Sembada		Jl. Pejagoan - Karanggayam، Kebumen
+-758199	10964763	Masjid Gajah Mada Watulawang		Ds. Watulawang Kec. Pejagoan, Kebumen - Jawa Tengah
+-758151	10928762	Masjid Al-Amin Pageralang		Posangit، Banyumas
+-757943	10989952	Masjid Nglamat		Purworejo
+-757913	10949485	Masjid Agung Pancasila Sempor		Kebumen
+-757720	10928232	Masjid Jami Nurussalam		Banyumas
+-757419	10986317	Masjid Hudatuttholibien		RT.07/RW.04، Pamriyan
+-757340	10935391	Masjid Adhiya		Ketanda, RT. 06 No. 1, Sumpiuh، Banyumas
+-757124	10948880	Masjid Agung Pancasila Sempor		Kebumen
+-757119	10993304	Masjid Al Isma'iliyyah		Purworejo
 -757058	10952832	Masjid Baiturrahman		
+-757058	10992874	Masjid At Taqwa		Jl. Raya Brondong، Purworejo
+-757055	10922344	Masjid Jami' Baitul Muslimin		Karang Jati، Cilacap
+-756901	10946591	Masjid Al Ikhsan Kalimangir		Unnamed Road، Kebumen
 -756855	10900568			
+-756850	10924458	Masjid Jami Baitul Mukarromah		Banyumas
+-756834	10931254	Masjid Al Barokah		Jl. Somagede - Kemranjen, Tanggeran, Somagede، Banyumas
 -756688	10976051	Masjid Jami' Al-Ghazali		
+-756667	10989153	Masjid Darunnajah Dusun Sirebut		Purworejo
 -756659	10900063			
+-756593	10918822	Masjid Al Muhammadi		Karangtengah Sampang، Cilacap
 -756491	10918499	Mushola At Taqwa		Lapangan، Cilacap
+-756470	10920012	Masjid Besar Baitul Muttaqin		Jl. Gerilya No.70، Cilacap
+-756443	10989884	Masjid Albuhori		Jalan Raya، Cepedak
+-756416	10986883	Masjid Mamba'ul Ulum		Karanggedang, Bruno، Purworejo
+-756409	10990062	Masjid Darul Falah		Jalan Raya، Cepedak
 -756375	10928644			
+-756346	10919561	Masjid Baiturrahman Sampang		Jalan Tugu Barat 24، Sampang
 -756267	10920081			
 -756209	10902491	Mushola Al Barkah		Jl. Watu Sela
+-756187	10988146	Masjid Baitul Munir Gondosuli		Cepedak
+-756122	10922330	Masjid Al Ikhsan		Jl. putaran، Banyumas
+-756089	10982248	Masjid Barokatussalam		Wonosobo
+-756043	10915499	Masjid Nurul Hidayah		JL Desa Losari, RT. 04/III, Kecamatan Rawalo، Banyumas
 -755974	10902390	Masjid Nur Huda		Jl. Nata Bangsa Dusun Pulasari، Jambusari
 -755943	10915010			
 -755909	10920021			
+-755904	10932242	Masjid Al-Ikhlas karangsalam		RW.kentos، Banyumas
 -755829	10902205	Masjid Al Ikhlas		Jl. Nata Bangsa Dusun Pulasari
 -755693	10922414			
+-755509	10963914	Masjid Darul Hikmah		Kebumen
+-755475	10911948	Masjid Ar Rohman		Jalan Raya، Banyumas
 -755186	10915790	Masjid Al Ikhlas		
 -755125	10915971	Mushola An-Nur		
 -755061	10915702	Masjid Baitul Muttaqin		
+-754975	10982846	Masjid Baitul Mutaqin		Kemutug Jl. Raya Tirip، Wonosobo
 -754812	10914658			
 -754491	10908951			
 -754449	10908580			
+-754437	10921552	Surau Al Istiqomah Kalisalak		Timur Lapangan Kalisalak, Jalan Gang Budaya, RT 01/RW 04 Desa Kalisalak, Kecamat
 -754372	10907860			
+-754307	10915384	Masjid Al Hidayah		Menganti, RT. 03 RW. 05, Rawalo, Rahayu، Banyumas
+-754290	10908800	Masjid Bantar		Banyumas
 -754282	10908613			
 -754275	10908885			
--753980	10911876			
+-754260	10907650	Mushola Rawakembang		Jl. Rawakembang، Banyumas
+-754245	10909955	Masjid Miftakhul Huda		Gg.Akhmad Suhadi، Banyumas
+-754172	10904745	Masjid Manarul Huda		Banyumas
+-753980	10911876	Masjid Al Mujaahadah		
+-753904	10913584	Masjid Jami Nurul Iman		Banyumas
+-753830	10926937	Masjid Baiturrohim		RT.05/RW.02، Banyumas
 -753786	10920018			
 -753640	10919479	Mushalla		
+-753630	10904773	Masjid al-Muhajirin		Banyumas
 -753606	10920165	Mushalla		
 -753596	10918017	Masjid Besar Ar Rohman		
 -753502	10921848			
+-753500	10906702	Mushola Al Hayat Bojong		Unnamed Road، Banyumas
 -753402	10912110	Masjid Besar Babul Qudus		
 -753350	10919677			
 -753345	10920095	Masjid Baitul Mukminin Kebasen		
 -753329	10922069			
 -753236	10921387			
 -753059	10930502	Mushola Al Barokah		
+-752980	10921051	Masjid JAMI BAITUS SUNGADA		Jl. Martal، Banyumas
 -752953	10930632			
 -752857	10929213			
+-752821	10999171	Masjid Al Anwar		Pungangan, Jangkrikan, Kepil، Wonosobo
+-752803	10931008	Masjid Nurul Iman		Sokawera، Banyumas
+-752779	10971597	Masjid Nurul Huda Jojogan		Unnamed Road، Kebumen
+-752674	10919521	Masjid Keramat Nurul Karomah		Jalan Purwokerto, Bonjok Wetan, Tambaknegara، Purwokerto
+-752629	10905102	Masjid Roudlotul Iman NU Ranjingan		Banyumas
+-752602	10931319	Masjid Nurul Huda		Banyumas
+-752547	10907053	Musholla Nurul Yaqien		Jl. KH Ahmad Dahlan Kalipetung Desa Klapagading Kec. Wangon Jawa Tengah، Banyuma
+-752443	10907703	Masjid Baitul Muttaqien		Kalipetung، Banyumas
+-752387	10998835	Masjid An Nur		Jalan Polowono Jangkrikan, Kepil, Pungangan, Jangkrikan، Teges Wetan
+-752163	10929614	Masjid Al Muhajirin		Banyumas
 -752092	10982079	Musholla Hidayatul Anwar		
+-752047	10907408	Masjid Al-Imla		Jalan Raya Timur Wangon، Banyumas
 -752021	10982115	Musholla Dusun Lemiring		Dusun Lemiring، Wonosobo
+-752007	10905383	Masjid Sabilul Muttaqin		Gg. Mushola، Banyumas
+-751987	10926387	Musholla Al Barokah		Bogangin, RT.04/RW.02, Temawing, Bogangin، Banyumas
+-751941	10965971	Masjid Al Hikmah Giritirto Karanggayam		Dk.Lokidang RT 01/RW 01, Desa Giritirto, Kecamatan Karanggayam، Kebumen
+-751915	10926740	Masjid Jami Nurul Huda		Jalan Raya Ciberem, Ciberem، Banyumas
 -751886	10982262	Masjid Al-Hasan Nur Huda		
+-751851	10929556	Masjid At-Tanwir		Jl. Eyang Driya No.33، Banyumas
+-751827	10929379	Masjid Al Haq Purwokerto		Jalan Pramuka Purwokerto، Banyumas
+-751801	10972058	Musholla Baitussalam/Pelaosan		Jl. Kedunglegok، Kebumen
 -751794	10947226			
+-751783	10906002	Masjid Al-Huda		Ranca Benteng، Banyumas
+-751715	10905614	Masjid Baitul Makmur		Raya Utara Perempatan، Banyumas
+-751667	10928300	Masjid Soko Tunggal Baitul Ikhlas		kalibagor، Banyumas
+-751663	10905363	Masjid Al Irsyaad		Jalan Raya Barat، Banyumas
+-751663	10933945	Masjid Al amanah		Banyumas
 -751658	10929251	Masjid Agung Nur Sulaiman		Jalan Budi Utomo، Banyumas
+-751606	10905173	Ponpes Islamic Centre Bin Baz Wangon		Pondok Pesantren Modern Daarus Sunnah Wangon 2\n\nSMP & SMA BIN BAZ Putra/i \nKo
+-751577	10929948	Masjid Besar At Taqwa		Kedunguter, RT. 04, RW. 03، Banyumas
+-751529	10928019	Masjid Baitul Ulum		Kalisube, RT. 03, RW. 03, Karangkamal, Kalisube, Kec. Banyumas، Banyumas
+-751488	10913866	Masjid Al-Ma'muroh Lesmana		Jalan Lesmana 3، Banyumas
+-751480	10927709	Masjid Batik Banyumas		Jalan Adipati Mrapat Desa Kalisube Kecamatan Banyumas، Banyumas
+-751434	10928909	Masjid Annur		Jalan Jaya Sirayu، Banyumas
+-751410	10972191	Mushola Nurul Hikmah		Kebumen
+-751338	10932314	Masjid Darussalam		Banyumas
+-751311	10922069	Masjid Al Istiqomah		Dusun II, Kalikesur, Kedung Banteng، Tumiyang
+-751297	10906266	Masjid LDII AGUNG NUURULLOOH		Gg. Veteran Sunarto 2، Banyumas
+-751246	10936189	Mosque Riyadul Mukhlisin		Pedongkolan، Banyumas
+-751147	10930476	Masjid Al Muhajirin		Banyumas
+-750998	10903364	Masjid Al Fathiyah		Banyumas
+-750983	10917233	Masjid Baitul Ilmi		Pasinggangan, RT.02 RW.03, Luwuk, Pasinggangan, Kec. Banyumas، Pesawahan
+-750949	10906259	Masjid Al Huda Ledar		Banyumas
 -750949	10982335	Masjid Nurul Iman		
+-750795	10929694	Masjid At-Tabayyun		Jalan Wogen، Banyumas
+-750674	10928555	Masjid Al Huda		Desa Kaliori, RT 04 RW 02 Kecamatan Kalibagor، Banyumas
+-750669	10928663	Masjid Jami al-Huda		Jalan Raya Kaliori، Banyumas
+-750525	10907332	Masjid Jami Darussalam		Jl. Karangtawang، Banyumas
+-750515	10915430	Masjid Baitul Ghufron Bleber		Banyumas
+-750463	10932264	Masjid Baitul Jannah Srowot		Banyumas
+-750460	10907419	Masjid Al Ikhlas Karang Tawang Des. Banteran.		Karang Tawang - Des. Banteran. Wangon - Banyumas، Banyumas
+-750442	10927308	Masjid Jami Baitussalam		Banyumas
+-750400	10999971	Masjid Amanah Sirukem		Jl. Wonosobo - Purworejo No.16، Wonosobo
+-750232	10926195	Masjid PITI Andre Al Hikmah		Jl. Raya Patikraja-Banyumas No.KM. 03، Banyumas
+-750161	10923745	Masjid At Taqwa		Jalan Desa Tumiyang, Kecamatan Kebasen, Area Gn., Mandirancan, Kec. Banyumas، Ba
+-749982	10939203	Mushola Al-Mustaqim		Banjarnegara
+-749586	10991106	Masjid Jami Al Qohhar		Tambimalang Depok Kalibawang Wonosobo، Wonosobo
 -749551	10922188	Mesjid 1		
+-749482	10940859	Masjid Al-Fatah Gumelem Banjarnegara		Jl. Raya Gumelem، Banjarnegara
+-749455	10906178	Islamic Center Daarussunnah Wangon		Banyumas
+-749414	10929137	Masjid As Salam Kaliori		Banyumas
+-749374	10943946	Masjid Miftahussalam		Jl. Raya Derik, RT.06/RW.03، Banjarnegara
+-749263	10940823	Masjid Nurul Hikmah		Jl. Raya Gumelem، Banjarnegara
+-749116	10929783	Masjid Kalimasada		Jl. Raya Banyumas - Kalibagor No.15، Banyumas
 -749066	10922202			
+-748991	10906222	Masjid Baiturrosyad		Desa، Banyumas
+-748843	10922227	Masjid Patikraja Banyumas		Jl.Raya Patikraja، Banyumas
+-748732	10929811	Masjid Al Jannah SMKN 1 Kalibagor		Banyumas
 -748620	10934827	Masjid AL Hikmah		"Bantardau Plana, Kec. Somagede Kab. Banyumas"
 -748596	10922389			
+-748072	10997947	Masjid As Shidiqin		JL. Kalilusi Pecekelan, Sapuran، Wonosobo
+-747878	10990774	Masjid Genting		Wonosobo
+-747866	10912035	Masjid Jami' Baitul Mutaqien		Jalan Inpres، Banyumas
+-747733	10940059	Masjid al-Hidayah		Purwokerto
+-747701	10946176	Masjid At Taqwa		Jl. Desa Pagak Selatan، Banjarnegara
+-747642	10920805	Masjid Al-Qorieb		rt04, RW.06، Banyumas
 -747540	10928607			
 -747517	10929960			
--747246	10930495			
+-747401	10929822	Masjid Legowo Kendalisada		Jalan Bumper Kendalisada, Kalibagor، Kalibagor
+-747393	10905576	Masjid Jami Baitussalam (Masjid saka tunggal)		RT.02/RW.4، Banyumas
+-747374	10938763	Masjid At Taqwa		Majatengah Purbalingga، Purbalingga
+-747354	10942709	Masjid Darul Falah		Jl. Pramuka No.62a، Banjarnegara
+-747298	10909137	Masjid Al-Islah		Banyumas
+-747246	10930495	Masjid Baitul Muttaqin RW l		
+-747090	10948857	Masjid Baiturrahim Simbang		Simbang 2، Banjarnegara
+-747082	10957818	Masjid Al Fatah 1		Banjarnegara
+-747073	10928241	Masjid LDII Baitul Ghofur		Jl. Depok، Banyumas
+-747032	10954711	Masjid Baitul Makmur		Jl. Hartono Ratim Gligir No.354, RT.06/RW.3، Banjarnegara
 -746809	10925909			
+-746785	10921168	Masjid Al Muhajirin		Kebumen, Kedungrandu، Banyumas
+-746754	10955646	Masjid Al-Hikmah		Jl. Merden-Kalimendong، Banjarnegara
+-746737	10919913	Masjid Baitul Mujahidin		Jl. Desa Kedungwuluh، Banyumas
+-746718	10943096	Masjid SDIT Mutiara Hati		Jl. Klampok، Banjarnegara
 -746704	10925587			
--746572	10929814			
+-746691	10924680	Mushola At Taqwa		Perum Jl. Bumi Tlk. Permai، Banyumas
+-746572	10929814	Masjid Korem 071 Wijayakusuma		
+-746564	10904032	Masjid Baitul Hikmah		Banyumas
+-746544	10960229	Masjid al-Hikmah Somarame		Banjarnegara
+-746467	10953635	Masjid Al Falaah		Karangkajen Merden Purwanegara، Banjarnegara
+-746425	10913616	Masjid Miftahul Huda		Banyumas
+-746388	10924020	Masjid Jami' Al-Istiqomah		Jl. Raya Gn. Tugel، Banyumas
 -746376	10931399	Masjid Jam'i Baiturrosyad		
 -746359	10931097	Masjid Nurul Hidayah		
+-746288	10997813	Masjid Besar Bir Ali Sapuran Wonosobo		Jl. Kalibawang - Sapuran No.1، Wonosobo
+-746264	10999942	Masjid Kebon Salam		kebon salam، Wonosobo
 -746257	10936801	Langgar		
 -746246	10937294	Langgar Desa		
 -746202	10937056	Masjid Baiturrahman Pegandekan		
 -746151	10927895			
 -746139	10937115	Masjid Baiturrahman Desa Pegandekan		
+-746118	10924987	Masjid Attauhid Karangjengkol		Karangjengkol, Teluk، Banyumas
 -746079	10930029	Masjid Sokaraja Kidul		
+-745971	10982926	Mosque Baiturrahman Gambaran		Gambaran Km 5. Lamuk
+-745897	10927726	Masjid Baitul Muqorrobin		Jl. Menteri Supeno No.10، Banyumas
 -745875	10993706			
+-745872	10985570	Masjid Besar Darojatul 'Ula		Wonosobo
+-745865	10929605	Musholla Arridwan		Jl. Budi Utomo، Banyumas
 -745847	10929186	Masjid Dailalul Khoerot		
+-745840	10931602	Masjid Al-Fadhilah Kalibagor		Jl. Haji Ilyas Kalibagor، Banyumas
+-745793	10944674	Masjid Jami' Ummu Umar Nurul Hidayah		Jl. Raya Klampok No.01/13، Banjarnegara
 -745702	10928958	Masjid Baitul Muslimin		
 -745651	10929525	Masjid Kauman Sokaraja		
+-745615	10921765	Masjid Agung Purwokerto		Banyumas
+-745494	10952451	Masjid Jami Salafiah		Banjarnegara
 -745488	10929103			
--745458	10928454			
+-745467	10952534	Masjid Jami Salafiyah Mandiraja Kulon		Banjarnegara
+-745458	10928454	Masjid Salahuddin		
 -745392	10928091			
+-745390	10906946	Mushola Baiturrohim Windunegara		Banyumas
 -745374	10929088			
 -745282	10930751			
 -745274	10931973	Masjid Besar Baiturrahman Desa Kalisogra Wetan		
+-745261	10952262	Masjid At Taqwa		Banjarnegara
 -745257	10925601	Masjid Nurul Ikhlas		Jalan Cemara Raya
--744941	10930490			
+-745239	10924264	Masjid Nurul Huda		Jl. Raya Gn. Tugel، Banyumas
+-745161	10951560	Masjid Al Mujahidin Gohong		Banjarnegara
+-745128	10925238	Masjid Jami' Al-Birru (Masjid Nahdlatul Ulama)		Jl. Lesanpura No.Rt03/03، Banyumas
+-745087	10963247	Masjid Al Falah Majalangu		Jl. Majalangu, RT./Rw/RW.01/07، Banjarnegara
+-745075	10938931	Masjid At Taqwa Bakulan		Purbalingga
+-744941	10916674	Masjid Jami Baiturrohman		Jalan، Banyumas
+-744941	10930490	Masjid Jami Istiqomah Kedungwuluh karangduren sokaraja Banyumas		
+-744927	10924782	Masjid Al Ikhlas		Gg. Mawar, RT.01/RW.02، Banyumas
+-744874	10920355	Masjid Al Hidayah Kediri		Banyumas
+-744819	10953463	Masjid Darul Falah Danaraja		Banjarnegara Kalimendong Danaraja Kec. Banjarnegara، Banjarnegara
 -744805	10930716			
 -744748	10994395			
 -744722	10928101			
+-744720	10907008	Masjid Al Huda		Banyumas
+-744716	10921624	Masjid Thoha		Jl. Raya Pengasinan، Banyumas
+-744660	10907123	Masjid Istiqomah Tipar Kidul		Jl. Masjid Istiqomah، Banyumas
 -744605	10931487			
+-744558	10943144	Masjid Al-Inganah		Jalan Raya، Purbalingga
 -744555	10931080	Masjid Karen Indah 3		
 -744540	10930929	Masjid Karen Indah 1		
+-744491	10988791	Masjid Jami' Hasan Busro		Jalan KH Abdul Hamid, Tempursari، Kaliputih
+-744457	10924175	Masjid Jami' Az-Zahra'		Jl. Kyai H. Wahid Hasim، Banyumas
+-744424	10931969	Masjid Jami Al-Mujahidin		Banyumas
+-744421	10925492	Masjid Sabilillah		Jl Suwatio Karanggayam, Teluk, Kec. Purwokerto Sel., Kabupaten Banyumas, Jawa Te
 -744396	10930043			
+-744357	10922824	Masjid Abdullah Sholeh Tanjung		Jalan Gerilya Barat Gg 4، Banyumas
 -744266	10931503	Masjid Klahang		
+-744241	10927177	masjid dd margono		jl. Dr. Gumbreng margono، Purwokerto
 -744236	10930777	"Masjid An Nur Griya Karen Indah 2, Klahang, Sokaraja"		
 -744217	10923361	Masjid Tanjung Elok		Guerrilla Rd.
+-744195	10923532	Masjid Baiturrahim		Jl. Perintis Kemerdekaan، Banyumas
+-744108	10914323	Masjid Umar Bin Khattab		Jalan Raya، Banyumas
+-743997	10931526	Masjid Bahrul Ilmi		Banyumas
+-743985	10924803	Masjid Jami' Al-Barokah		Jl. Hos. Notosuwiryo Gg. 1، Banyumas
 -743936	10924402	Masjid Jami' Al-Faruq		
+-743935	10925971	Masjid At Thalibin		Jl. Karangbenda Raya، Banyumas
 -743926	10932982	Mushola		
 -743890	10926499			
+-743867	10924010	Masjid Al-Firdaus		Perumahan Pondok Indah, Jl. Suka Damai No.20 Blk H، Banyumas
+-743849	10927465	Masjid Jamik Sirojul Munir		Jl. Pasukan Pelajar Imam No.18، Banyumas
 -743822	10923489	masjid baitulrohman		
+-743804	10923898	Masjid Jami' Baitul 'Adn		Jl. Patriot No.47-48 RT02, RW.03، Banyumas
+-743726	10929117	Masjid Roudhotul Huda Pliken		Pliken Kidul، Banyumas
 -743709	10926820	as syifa		
+-743691	10928576	Masjid Al-Hikmah		Banyumas
 -743664	10927015			
 -743650	10933421	Mushola Taqwa H. Muhni		
+-743632	10931813	Masjid Nurul Aini		Jalan Brawijaya، Banyumas
 -743579	10930989			
 -743567	10933214	Masjid K.H. Abu Dardiri		
 -743414	10934031	Masjid Baabussalaam		
 -743366	10933420	mushola		
+-743345	10929169	Mushola Riyadhul Jinan		Banyumas
 -743343	10934073	Mushola		
 -743299	10928976			
+-743227	10925654	Masjid An-Nuur		Sarwodadi,pancurawis,karanganyar، Banyumas
+-743218	10943724	Masjid Fatimah Djuweni Putri Pondok Pesantren Nuurul Qur'an		Jl. Waru Doyong, RT.02/RW.07، Purbalingga
+-743195	10956770	Ikatan Remaja Masjid Raudhatul Jannah Purwonegoro		Purwonegoro Kulon RT 06/ RW 03، Banjarnegara
+-743131	10921260	Masjid Al-Falah Pasirmuncang		Jl. Veteran No.100، Banyumas
+-743116	10924695	Musholla Asy-Syakur		Perumahan Arcawinangun، Banyumas
 -743105	10933981	Masjid Desa Blater		
--743015	10928966			
+-743088	10924076	Masjid Bhayangkara		Jl. Perintis Kemerdekaan، Banyumas
+-743074	10926306	Masjid Al Mubarok		Jl. HM Bahrun، Banyumas
+-743066	10922076	Masjid Muhammadiyah At Taqwa Pasirmuncang		Banyumas
+-743062	10972279	Masjid Wirasari		
+-743032	10923729	Masjid Darussalam Kranji		Jl. Kali Bener Gang 2 No.14 Purwanegara, Purwokerto Utara، Banyumas
+-743015	10928966	Masjid Jami' Al-Muttaqien		
+-742970	10925410	Masjid Al Hidayah Purwokerto Kidul		Jl. Menuju Surga، Purwokerto
+-742946	10997387	Masjid Mangunsari		Jl. Wonosobo - Purworejo، Wonosobo
 -742927	10933896	Musola Al Insyaf		
+-742924	10927355	Nurul Huda Mosque		Perum Ledug Sejahtera، Purwokerto
+-742906	10943327	Masjid Besar Nurul Falah		Purbalingga
+-742849	10957321	Masjid Al-Haq		Jl. Raya Banjarnegara - Purwokerto، Banjarnegara
 -742840	10934093	Mushola		
 -742832	10926738	Lazismu Mersi		Adipati Mersi، Purwokerto Timur
+-742830	10927426	Masjid Baihaqi		Kembaran, Ledug Lor, Ledug، Banyumas
+-742825	10920985	Masjid Assalam GSMT		Perum. Griya Satria Mandalatama، Banyumas
+-742820	10921276	Masjid Ambar Adhy		masjid ambar adhy, Jl. Veteran، Banyumas
 -742820	10923391	Musholla		
+-742814	10965996	Masjid Semayun Jurang		Banjarnegara
 -742792	10929746			
+-742787	10912829	Masjid Batuanten		Banyumas
+-742758	10926190	Masjid Daerah Ldii Almubarok		Purwokerto
+-742755	10920139	Masjid Umar Bin Khotob		Purwokerto
+-742737	10986430	Masjid Al Mubarok Tawangsari		Wonosobo
+-742707	10923874	Musholla BSI KC Purwokerto Sudirman 1		Jl. Jend. Sudirman No.433، Banyumas
+-742702	10924579	Masjid Jami' An-Nur		Banyumas
+-742685	10924858	Masjid al Islah		Jalan Brigjen. Katamso، Purwokerto
 -742653	10933636			
 -742627	10934158			
 -742612	10923658	Masjid Darussalam		Jalan Merdeka، Purwokerto
+-742605	10927708	Masjid Permata Harmoni		Jl. Permata Harmoni، Banyumas
+-742605	10937905	Masjid Al-Hidayah		Jalan Masjid No. 05, RT. 01 / RW. 10, Purwosari, Toyareka, Kemangkon، Purbalingg
+-742590	10924595	Masjid Jami' Al-Istiqomah		Jl. Kauman Lama No.32, RT.001/RW.005، Banyumas
+-742555	10924781	Musholla Nurul Anwar		Jl. Moch.Iksan، Banyumas
+-742553	10987209	Masjid Krasak		Wonosobo
+-742514	10923158	Masjid Agung Alun-Alun,Purwokerto		Banyumas
+-742511	10925314	Masjid Baitul Hikmah		Purwokerto
 -742499	10924332	Masjid Taqwa		
 -742497	10985429	Masjid Al Azhar		
+-742494	10946354	Masjid Nurul Huda		Jl. Bukateja - Kutawis, Dsn Karang Jati, Ds، Purbalingga
 -742481	10933722			
 -742468	10934301	Mushola Al-Barokah		
 -742454	10922924	Masjid Baitussalam		Purwokerto
 -742434	10934061	Masjid H. Abdul Ghoni		
+-742426	10923965	Masjid AT-TA'ARUF		Jalan M. Yusuf 498، Banyumas
 -742424	10999366			
+-742420	10924815	Masjid Jami' Al-'Ichsan		Jalan Brigjen Katamso، Banyumas
+-742396	10924974	Masjid Jami' Wakafiah		Jl. Wakafiah، Banyumas
 -742345	10925295	Masjid Ampel		
+-742343	10922945	Masjid Subulussalam Pekunden		Jalan Masjid 29، Banyumas
+-742327	10921866	Masjid Al-Hidayah		Banyumas
+-742314	10923914	Darussalam Mosque		Purwokerto
 -742285	10907748	Masjid pancasan		
--742264	10920008			
+-742285	10922805	Mushola Imam Tabri		Jl. Pekih No. 0، Banyumas
+-742274	10923508	Masjid Jami' Nushrat (Ahmadiyah)		Jl. Kolonel Sugiri Cikebrok No.36، Banyumas
+-742264	10920008	Masjid Al Barokah		
 -742235	10933796			
+-742217	10922716	Masjid Al Amanah		Jl. Yosodarmo No.43، Banyumas
 -742203	10931154	Sabilul Hidayah		
 -742201	10923999			
 -742140	10998960			
+-742086	10955067	Masjid Al-Hidayah		Kincang Gadog Rt003 Rw002، Banjarnegara
 -742072	10924828			
+-742064	10923304	Masjid Soedirman Purwokerto		Jalan Gatot Subroto، Purwokerto
 -742064	10923456	Masjid Jenderal Soedirman		Jalan Jenderal Gatot Subroto، Purwokerto
+-742052	10923868	Masjid Jami' Miftahul Huda		Gg. III No.48، Banyumas
 -742019	10924247	Masjid Mangga Sholat		
+-742017	10933746	Masjid Baitul Fallah		Jl. Masjid، Purbalingga
 -741993	10925115	Masjid Gelora Indah		
+-741992	10924373	Masjid NURUL HUDA Jatiwinangun Purwokerto		Jalan Banowati 12، Banyumas
+-741929	10913853	Masjid Al Hikmah		jl.masjid alhikmah، Banyumas
 -741850	10922543			
 -741842	10927174	Musholla Puri Nirwana		
 -741829	10924691	Masjid Ma'unatul Hakim		Mangunjaya، Purwokerto Lor
+-741828	10927037	Masjid Baitul Afiah		Jl. Raden Patah، Banyumas
 -741821	10929957			
 -741806	10922224	Masjid Al Ikhlas		
 -741768	10930040			
 -741759	10924592	Mushola Nurul Hidayah		
+-741747	10921204	Masjid MWC NU Purwokerto Barat		Jalan Semingkir، Purwokerto
+-741725	10982793	Masjid Al Manshurin (LDII)		Wonosobo
 -741687	10922397	Mushola Darul Hikmah		Purwokerto
 -741683	10924703			
+-741669	10918240	Masjid Al Hilal Karangkemiri		Jl. Nasional No.9، Banyumas
+-741660	10925519	Masjid Darul Falah Perumahan		Jl. DR. Soeparno No.41، Banyumas
 -741651	10999739			
 -741638	10933917	Musholla Nurul Iklhas		
 -741638	10933926	Musholla Nurul Ikhlas		
+-741601	10923135	Masjid 17 Purwokerto		Jl. Dr. Angka، Banyumas
 -741589	10924330			
 -741578	10999032			
+-741557	10922279	Masjid Al Arafah		Masjid Al Arafah Kober، Banyumas
+-741542	10983703	Masjid Nurul Ikhsan Jlamprang		Wonosobo
 -741535	10927022	Masjid Al-Falah		
+-741516	10980048	Masjid At-Taqwa		Rt 01 Rw 02، Wonosobo
 -741501	10925640	Mesjid Asy Syakur		Jl Arcawinangun Estate، Arcawinangun
+-741477	10981150	Masjid At-Taubah Bojanegara		Jl. Ajibarang Secang، Banjarnegara
 -741470	10922965			
--741409	10923752			
+-741468	10917342	Masjid Nurul Huda | Banyumas		Desa Langgongsari، Banyumas
+-741445	10921642	Langgar Musholla An Nur		Jln. Raya KS Tubun، Banyumas
+-741432	10991575	Masjid At-Taqwa		Karangsari, Sumberwulan، Plobangan
+-741423	10969649	Masjid Darul Arqom Slimpet Argasoka		Banjarnegara
+-741409	10923752	Masjid Baiturrohmah		
+-741392	10921344	Masjid Nurul Amal Sapphire Regency		Sapphire Regency Blok D KS Tubun، Banyumas
+-741372	10916993	Masjid Daarul Awwabiin		Kebontebu, Pageraji, Cilongok، Banyumas
 -741340	10999640			
+-741324	10925729	Masjid Safira		Banyumas
 -741313	10998182			
+-741302	10937585	Masjid Nur Kamila		Bojong Purbalingga، Purbalingga
+-741284	10921473	Masjid Nurul Falah		Jl KS Tubun, Perum. Sapphire Regency, Purwokerto، Purwokerto
 -741277	10927275	Masjid UMP		
 -741272	10924220			
+-741271	10957709	Masjid An-Nur		Jl. Adipati Kolopaking، Banjarnegara
+-741214	10933260	Masjid Al-Mustahal		Karangsari, Kalimanah، Purbalingga
+-741211	10937686	Masjid Al-Hikmah		Jalan Raya Banjaransari Sidamulya Kembaran Kulon Kec. Purbalingga، Purbalingga
 -741178	10921843	Masjid Al-Muhajirin		
 -741142	10998944			
+-741086	10923737	Masjid Baitul Hikmah		Bancarkembar، Purwokerto
+-741065	10978728	Masjid AL-HUDA Gribig Wetan		Banjarnegara
+-741063	10926121	Masjid Al Ikhlas		Banyumas
 -741045	10920672	Masjid Al Ikhlas		
--741034	10988586			
+-741038	10997305	Masjid baitulmizan		Wonosobo
+-741034	10988586	Masjid Nurul Iman		
 -741016	10910982			
+-741010	10932890	Masjid Al Baasith Karangsari		Purbalingga
+-740985	10924225	Masjid Baitul Hikmah		Jl. Ringin Tirto، Banyumas
+-740981	10907673	Masjid Manba'ul 'Ulum		Jl. H. Nursidik، Banyumas
+-740975	10920171	Masjid Syekh Maqdum Wali		Pasir Kulon, Karanglewas, Banyumas، Purwokerto
 -740954	10907851	Masjid Ajibarang		
+-740949	10933448	Masjid Al Falah Klapasawit		RT.02/RW.01، Purbalingga
+-740939	10937542	Masjid Nuurul Huda		Jl. Purbalingga - Banjarnegara، Purbalingga
 -740932	10910996			
 -740880	10910872	Masjid Baitul Muslimin		
 -740846	10907980	Masjid Ajibarang		
+-740785	10936634	Mushola Al-Ikhlas		Jl. Soekarno Hatta، Purbalingga
+-740758	10924541	Masjid Nurul 'Ulum Universitas Jenderal Soedirman		Jl. H.R Boenjamin، Purwokerto
+-740751	10993744	Komplek Masjid Nurul Huda Semayu Selomerto Wonosobo		Wonosobo
+-740733	10979234	Masjid nurul huda		Legok، Wonosobo
+-740727	10922030	Masjid Al Hasan		Jalan Gunung Rinjani 1، Purwokerto
+-740727	10923085	Masjid Jami Khoirul Mabadi		Banyumas
+-740714	10991390	Masjid Al-Huda Limbangan		Limbangan kadipaten، Selomerto Wonosobo
+-740700	10960253	Masjid Nurul Huda Joho		Banjarnegara
 -740693	10924826	Masjid Baitul Makmur		Jalan Gunung Muria
+-740676	10908838	Masjid Baitul Hidayah		Banyumas
 -740644	10970952	Masjid Al-Huda		
+-740640	10910258	Masjid Jami Nurul Ikhsan		Banyumas
 -740614	10907572			
+-740613	10938705	Masjid Al Falaah Toyareja		Purbalingga
 -740600	10921399	Masjid Baitussalam		
 -740583	10925052	Masjid Fatimatuzzahroh (Mafaza)		
--740461	10923685			
+-740506	10925994	Masjid Umar bin Khattab		Banyumas
+-740477	10922990	Masjid Besar Al-Hidayah Karangsuci		Banyumas
+-740461	10923685	Masjid Baitul Arqom		
+-740425	10962773	Masjid Al Hidayah		Banagara, Mantrianom, Bawang، Banjarnegara
 -740408	10934695	Masjid SMEGA		
 -740405	10923356			
+-740393	10928287	Masjid Jami' Darul Hikmah		Banyumas
+-740384	10924110	Masjid Nurus Saadah		Masjid Nurus Sa'adah، Banyumas
+-740369	10922221	Masjid Al Ishlah Puwokerto		Banyumas
+-740362	10935902	Purbalingga Islamic Center		Purbalingga
+-740359	10914886	Masjid Al - Islakh Cilongok Wetan		JL. KH Thoyib Desa No.10, RT.05/RW.05، Banyumas
 -740324	10924491	Masjid Nurul Ulum		
+-740301	10913739	Masjid At-Taqwa		Banyumas
 -740295	10934546	Masjid SMKN 1 Purbalingga		
+-740294	10992564	masjid baitul muttaqien		Dermonganti, RT.01/RW.06، Wonosobo
 -740293	10935440	Musolla		Jalan Soekarno Hatta، Purbalingga
 -740289	10923188			
 -740274	10925100			
--740237	10924873			
+-740271	10958727	Masjid Al Iklas		Banjarnegara
+-740270	10928425	Masjid Fastabiqul Khoirot		Jl. KH. Ahmad Dahlan، Banyumas
+-740237	10924873	Masjid Darul Himah		
+-740227	10932716	Masjid Manarul Ilmi Official		JALAN RAYA KEDUNGWULUH، Purbalingga
+-740210	10925262	Masjid As-Sakiinah		Gg. Durian Raya Jl. Kenanga، Banyumas
 -740192	10934603	Al Muhajjirin		
+-740188	10935423	Masjid Al Hasan Kalikabong		Jalan Sawo 9، Purbalingga
 -740185	10993506	Masjid Baitul Muttakin		Kawista، Adiwarno
 -740183	10995869	Masjid Klilin		
+-740178	10921157	Masjid Al Iman		Banyumas
+-740170	10924163	Masjid Baitul Amanah		Jalan Desa Sumampir, RT. 03، Banyumas
 -740152	10935498	Masjid Kalikabong		
--740144	10921713			
+-740146	10972908	Masjid Darulfatah		Gumingsir, RT. 05 RW. 01, Pagentan, Keponggok, Sokayasa, Kec. Banjarnegara، Banj
+-740144	10921713	Masjid Wijaya Kusuma Purwokerto		
+-740069	10914332	Masjid Tablighul Hidayah Bedolan		Jl. Bedolan Jl. Masjid، Banyumas
+-740064	10934949	Masjid Utsman Bin Affan		Komplek Pasar Sega Mas Purbalingga، Purbalingga
+-740054	10913070	Masjid Baitul Mattien		JL Pernasidi, Cilongok، Banyumas
+-740048	10933399	Masjid Baitussalam		Purbalingga
+-740035	10935297	Masjid Al Hasan		Kalikabong، Purbalingga
+-740012	10935070	Masjid Ash-Shobari		Jl. Soekarno Hatta No.16، Purbalingga
 -740006	10924603	Masjid Perumahan Prabu Bima		
+-739955	10957760	Masjid Al Hikmah		Singamerta, RT. 01 RW. 02, Sigaluh, Pangedulan, Singamerta, Kec. Banjarnegara، B
+-739944	10924332	Mushola Nurussyifa		Banyumas
 -739939	10976670	Pondok Pesantren Miftahusolihin		
 -739899	10934915	Masjid Polres Purbalingga		
 -739875	10966677	Masjid Kholid bin Walid		Banjarnegara
 -739872	10965526	Masjid Islamic Center Ash-Shiddiq		Banjarnegara
+-739847	10915217	Masjid Nur Hidayah Pageraji Lidah		Jl. Kalongan Utara، Banyumas
 -739817	10994846			
--739726	10988982			
+-739772	10923210	Masjid Al-Ishlah		DEPAN MASJID AL-ISHLAH، Banyumas
+-739771	10954201	Masjid Jami' An-Nur		RT.01/RW.01، Purbalingga
+-739761	10994664	Masjid Al Umdah		Kalisuren Surengede، Wonosobo
+-739753	10959702	Masjid Al-Islah		Tapen jurang, Tapen, Wanadadi، Banjarnegara
+-739730	10935022	Masjid Soleman SS		Purbalingga
+-739726	10988982	Masjid At-Taqwa Kalierang		
+-739716	10968678	Masjid Al-Munawaroh		Kutaringin، Banjarnegara
+-739716	10994856	Mushola		kalisuren, surengede, kertek, wonosobo، Wonosobo
 -739715	10911877			
+-739694	10963393	Masjid Al-Itqon		Jl. Raya Gemuruh، Banjarnegara
 -739687	10976603	Masjid Brayut		
+-739656	10902522	Masjid Jami Al Huda		Jl. Alternatif Cibangkong Tung Gumelar، Banyumas
 -739640	10911622	Masjid At-Taqwa Karanglo		
+-739631	10963733	Masjid At Taqwa		Blambangan RT O1 RW 02 Kecamatan Bawang، Banjarnegara
 -739626	10934863	Al Ikhwan Masjid		
+-739616	10995618	Masjid Abdurohman		Jl. Kertek - Selomerto، Wonosobo
 -739611	10969407	Masjid An-Nur Banjarnegara		
 -739590	10911902	Musala At-Taqwa Karenglo		
+-739585	10970100	Masjid Ar-Rohmah		Jl. Veteran No.13, RT.01RW/RW.05، Banjarnegara
 -739583	10975954	Mushola		
 -739546	10976003	Mushola Nur Mutaqin		
 -739506	10935797	Masjid Nurussalam		
@@ -959,172 +1600,330 @@
 -739487	10975924	Masjid Baitussalam		
 -739480	10911923			
 -739480	10976064	Mushola		
+-739461	10957723	Masjid Jami' Nurul Huda		Jalan Raya Lengkong، Banjarnegara
 -739446	10995870			
+-739425	10925359	Masjid Al Amin		Karangwangkal, Purwokerto Utara، Banyumas
 -739423	10934134	Masjid Al Ikhlas		
 -739422	10934477	Al Mukhlisin		
 -739421	10975992	Mushola		
 -739415	10935962			
--739409	10998704			
+-739409	10998704	Masjid Agung Bunyanul Huda		
 -739380	10975878	Mushola		
+-739371	10917611	Masjid Darul Hayat Singasari		RT 02/06,، Banyumas
 -739360	10902346	Masjid Jami Al Istiqomah Kedung Urang		
 -739358	10972566	Mushola Al Ikhlas		
+-739355	10937518	Masjid Aly		Jl. Pucung Rumbak No.8، Purbalingga
+-739345	10922333	Masjid Baitul Mukmin		Banyumas
+-739297	10970141	Masjid Al Fitroh		Jl. Letnan Karjono No.10، Banjarnegara
+-739273	10944456	Masjid Baitul Muhsinin		Jagalan RT 02 RW 05, Desa Sinduraja، Kecamatan Kaligondang
+-739256	10912023	Masjid AL IKHWAN		Banyumas
 -739255	10995775			
 -739247	10971004			
+-739212	10918955	Masjid Baetussolihin		Jalan Raya Karanggandul، Banyumas
 -739180	10996424			
+-739135	10925690	Masjid Al Hidayah		Jl. Sunan Ampel، Banyumas
 -739132	10972152			
+-739111	10926765	Masjid Jami Al-Huda Tambaksogra Rw 03		Jalan Raya Tambak Sogra 3، Banyumas
 -739111	10950739	Mesjid Jami Baitul Muttaqin		
 -739108	10975864	Masjid Jami Desa Sigaluh		
+-739104	10913158	Masjid An Nur		Banyumas
+-739100	10908796	Masjid Syaikh Abdullah at-Tuwariqy		Gg. Murong 1، Banyumas
 -739099	10912548	Masjid Jami Baitul Muqorrobin		
--738902	10936221			
+-739098	10937439	Masjid Baitul Qodim		Jl. Ahmadi، Purbalingga
+-738962	10955064	Masjid Baitul Muttaqin		Banjarnegara
+-738902	10917686	Masjid Jami Umariyah		Babakan، Banyumas
+-738902	10936221	Masjid Agung Daarussalam		
+-738900	10913297	Masjid Al Fallah		Jalan Singadipa، Banyumas
+-738867	10970054	Masjid Al Anshor		Tretek، Banjarnegara
 -738845	10996312			
+-738840	10996030	Masjid Al Akbar (LDII)		Jl. Bojasari، Wonosobo
+-738821	10907355	Masjid Al Hikmah		Jl. Raya Tegal - Purwokerto, RT.04/RW.03، Banyumas
 -738812	10996400			
 -738802	10995231			
 -738794	10968345	Musholla		Banjarnegara
 -738779	10935158			
+-738746	10911020	Masjid Al Barkah		Banyumas
 -738731	10968387	Musholla At-Taqwa		Banjarnegara
 -738725	10968424	Masjid Al-Wustho		Banjarnegara
+-738712	10937498	Masjid As Salaam Merden		Penaruban Rt 02 Rw03، Purbalingga
 -738680	10968342	Musholla		Banjarnegara
 -738675	10935093	Masjid SMA 1		
+-738647	10922174	Masjid Al-Ikhsan		Banyumas
 -738640	10936100			
--738603	10999460			
+-738603	10999460	Masjid Dusun Luwihan		
 -738568	10902399	Masjid Al Istiqomah Petir		
 -738541	10997251			
+-738503	10918784	Masjid At Taqwa Babakan		Dusun II, RT.02/RW.01، Banyumas
 -738464	10935661			
 -738441	10933396	Musolla		
+-738425	10923058	MASJID Baitunnurohmah		Jl. Masjid Prompong، Banyumas
 -738412	10902161	Mushola RT 06		
 -738379	10997014			
+-738339	10935394	Masjid Da'isalam		Purbalingga
 -738335	10933222	Masjid Nurul Hikmah		
+-738333	10968301	Irmasal Islamic Center		Klapa, Punggelan، Banjarnegara
+-738326	10989588	Masjid Nur Rusyamsi		Jl. Muntuk، Wonosobo
+-738323	10911517	Masjid al-Barkah		Banyumas
 -738321	10902296	Mushola		
 -738306	10933486	Musolla		
+-738290	10992509	Masjid Jami Baitussolikhin		Jalan Kertek، Wonosobo
 -738270	10933367	Musolla		
 -738229	10902336	Mushola Al Hikmah		
+-738214	10997166	Masjid Baitul Mustofa Al Muttaqin		Dusun Pangempon Lor, Desa، Wonosobo
 -738188	10933465	Musolla Al Amin		
 -738175	10931610			
--738145	10995060			
+-738145	10995060	Masjid Asmalaqob Munfisi		
 -738090	10935473			
+-738072	10941761	Masjid Al Mashud		Purbalingga
 -738034	10995339	Masjid abdullah		
+-738006	10971935	Masjid Agung Bantarwaru		Banjarnegara
+-737979	10973363	Masjid Baitussalam		Banjarnegara
+-737953	10924132	Masjid Jami' Al-Hidayah		Jl. Raya Baturaden، Banyumas
+-737902	10926939	Masjid Al-Ikhlas Sidakangen		Banyumas
+-737902	10931763	Masjid Baitul Mu'minin		Purbalingga
+-737887	10941277	Masjid Nurul Hidayah		Jl. Kalikajar, RT.02/RW.04، Purbalingga
 -737881	10935845			
 -737796	10989804	Masjid Abu Daldiri		
 -737771	10994541	Masjid Baiturrohman		Jalan Raya Kertek، Wonosobo
+-737715	10936427	Masjid Jami Nurul Hidayah		Jalan Tentara Pelajar No. 78A RT. 01 / RW. 01, Wirasana، Purbalingga
+-737676	10917479	Masjid Nurul Huda Walangsanga		Jalan Sunyalangu 3، Banyumas
+-737645	10967804	Masjid At Taqwa		Banjarnegara
 -737571	10979631	Masjid Baitu Taqwa		
+-737557	10924653	Mushola Al Ikhlas		Gg. Gewok, RT.04/RW.02، Banyumas
+-737546	10966415	Masjid Abu Bakar Assidiq		Banjarnegara
 -737533	10979806	Masjid Baitussalam		
+-737473	10915737	Masjid Baitussaid		Jl. Wijayakusuma, RT.06/RW.08، Banyumas
+-737472	10997684	Masjid Purwojati		Jalan Raya Kretek، Wonosobo
+-737444	10996889	Mushola Al Huda		Wonosobo
+-737407	10990316	Masjid Baitus Sholehah		Jalan Krengseng Krugu, Kaliwiro, Sruni, Jaraksari, Kec. Wonosobo، Wonosobo
+-737391	10915490	Masjid Maslakhul Jannah Assayuti		Jalan Gunung Lurah، Banyumas
+-737362	10989315	Masjid Jami' Baytul Muttaqin		Jalan Mlipak, RT.02/RW.02، Wonosobo
+-737303	10963398	Masjid Sajarotil Huda		Jl. Masjid Kauman Wanadadi sajarotil huda، Banjarnegara
+-737295	10998103	Masjid Al Mahmud Baitul Abidin		Jl. Sindoro No.206، Wonosobo
 -737288	10998217			
+-737220	10999203	Masjid Darussalam Gumingsir		Dusun Gumingsir، Wonosobo
 -737209	10998571			
+-737196	10913632	Masjid Darussallam		Jalan Desa Sambirata، Banyumas
+-736948	10912195	Masjid Jami Al Falach		Jalan Raya Curug Cipendok km. 3، Banyumas
 -736916	10990199			
 -736909	10924161			
 -736875	10990310			
+-736866	10992738	Masjid Nurul Falah		Jl. Mayjen Bambang Sugeng، Wonosobo
 -736802	10962399	Masjid Sabilurrosyad		
+-736798	10908421	Masjid Baiturrohim		Banyumas
 -736796	10999633			
--736645	10992223			
+-736755	10935665	Masjid Al Qoryawan		Purbalingga
+-736739	10936935	Masjid Al Ikhlas		Dusun 2, Galuh، Purbalingga
+-736697	10989960	Masjid Al Mujahidin		Jl. Bhayangkara No.18، Wonosobo
+-736645	10992223	Masjid kretek		
+-736561	10922785	Masjid Kulon Kebumen		Banyumas
 -736560	10990308			
 -736548	10989724	Masjid Al Arqom		
+-736538	10935589	Masjid Daarunnajaa		Jl. Purbalingga - Bobotsari، Purbalingga
+-736530	10990099	Masjid Muhammad Al-Fatih Wonosobo		Wonosobo
+-736481	10968139	Masjid Al Ittihad		Banjarkulon, RT. 01 RW. 02, Banjarmangu، Banjarnegara
 -736420	10907380			
+-736409	10908545	Masjid Baiturrahman Pasiraman Lor Pekuncen Bayumas		Jalan Pasiraman، Banyumas
+-736339	10931061	Masjid Istiqomah		Jl. Raya Karanggambas No.129، Purbalingga
+-736247	10989960	Masjid Jami'atul Ikhwan		Sirandu, Pagerkukuh, Sumberan Barat, Wonosobo Bar., Kec. Wonosobo، Wonosobo
 -736232	10990530	Masjid Sariagung		Wonosobo
 -736228	10990352	An Nur		Wonosobo
+-736195	10988315	Masjid Al Anwar Gondang		Wonosobo
+-736166	10990227	Masjid Abu Bakar		Kliwonan kel Wonosobo، Wonosobo
+-736126	10923765	Masjid Al-Barokah Nur Hidayah		RT.3/RW.4، Banyumas
 -736102	10931577	Masjid Al-Muttaqien		
 -736093	10990161	Masjid Kliwonan		
 -736050	10927973	MASJID PERUM SHAMARA		
+-736019	10918970	Masjid Wahabbul Anwar		Jalan Raya، Banyumas
 -736003	10931829	Masjid Al-Huda		
 -735993	10927182	mushola Al-Muttaqin		
+-735948	10999276	Masjid Al Jihad Muhammadiyah Kertek		Kertek-Wonosobo، Wonosobo
+-735936	10966049	Masjid Al Fajar		Medayu, Wanadadi، Banjarnegara
 -735925	10990093	Masjid Besar Jami		
 -735924	10990093	Masjid Agung Jami' Wonosobo		Jalan Pemuda، Wonosobo
 -735908	10927309	Mushola Al Azhar		
+-735906	10919182	Masjid Baitulmustaqim		Jl. Balai Desa، Banyumas
+-735901	10990903	Masjid Nurul Uswah		RT.Mulyojoyo/RW.Mulyojoyo، Wonosobo
+-735896	10908725	Masjid Darul Huda		Jl. Ajibarang-Brebes، Banyumas
 -735864	10990650	Masjid Shalahuddin Sabuk Alu		Jalan Sabuk Alu، Wonosobo
 -735864	10990650	Masjid Shalahudin		
+-735863	10956013	Masjid Jami Nurul Huda		Banjarnegara
 -735816	10926832	masjid al-hidayah		
 -735784	10925025	Mushola Nurul Iman		Gang Kelinci
--735673	10932808			
+-735673	10932808	Masjid Subulussalam Walik		
 -735662	10934002			
 -735654	10990689			
+-735628	10994055	Masjid Baitul Muqodas		Trenggiling,Sariyoso، Wonosobo
+-735617	10990513	Masjid Fatimatuzzahra		Jalan Mertoaji، Wonosobo
+-735581	10905907	Mushola Al Istiqomah		Banyumas
 -735557	10933607			
+-735492	10930758	Masjid Bilal Bin Rabah		Purbalingga
 -735476	10998372			
 -735428	10933878	Masjid Al Fatah		
 -735426	10933480			
 -735393	10990366	Masjid Al-Mansyur		Jalan Diponegoro، wonosobo
 -735390	10933609			
 -735352	10954471	Masjid Al Falah Raudha		Jalan Raya Danakerta
+-735289	10935819	Masjid Al-Amin Karang pule		Dusun Karang Pule، Purbalingga
 -735278	10901401	Masjid Nurul Iman		
+-735258	10912249	Masjid AL HIDAYAH		Jalan Curug Cipendok 3، Banyumas
 -735253	10934965	Masjid Baitulsalam Brubahan		
+-735252	10969047	Masjid Darul Farhan		Jl. Raya Banjarmangu No.12، Banjarnegara
 -735230	10935338	Masjid Baiturrohmah Bojongsari		
 -735220	10976622			
+-735219	10931087	Masjid Darussalam		Masjid Darusalam, Dusun 1, RT.4/RW.2، Purbalingga
 -735191	10901230	Masjid Al Mutaqin		
 -735174	10991098	Masjid Jlegong		
 -735113	10933933			
+-735077	10994351	Masjid Al Mukminin		Ponjen, Bomerto، Wonosobo
 -735055	10935249	Mushola Ar Ridho		
 -734992	10901579	Masjid Karang Anyar		
+-734983	10990612	Masjid At-Taqwa		Jl. Pangeran Diponegoro No.19، Wonosobo
 -734954	10933889			
 -734923	10901757	Masjid Bribis		
 -734916	10991079			
 -734902	10933151			
+-734877	10931058	Masjid Darul Mujahidin		Purbalingga
 -734823	10933602			
 -734779	10935184	Masjid Nur Islami		
 -734756	10934810			
 -734744	10935407			
 -734742	10990108			
+-734694	10934581	Masjid Al Falakh		Klapasawit, Kalimanah، Purbalingga
 -734690	10934196	Masjid Nurul Barokah		
+-734688	10990853	Masjid Baitul Istiqomah Al-Manshur		Jl. Kyai Karim No.19، Wonosobo
+-734685	10991956	Musholla Al-Barokah		Jalan Karya Tralis 1, Jlamprang، Wonosobo
+-734671	10933881	Mushola Nurul Islam Rt04 Desa Beji		Beji، Kecamatan Bojongsari
 -734670	10934018	Mushola At-Tauhid		
--734642	10930179			
+-734642	10930179	Masjid Jami Nurul Huda Kedungjampang Karangreja Kutasari		
 -734637	10934156	Mushola Nurul Huda		
 -734624	10935486	Mushola SMP		
 -734575	10935510	Mushola		
 -734562	10935380			
 -734557	10976381	Masjid Abu Bakar Sidiq		
--734556	10990140			
+-734556	10990140	Mushola Sabilinnajah		
 -734548	10933950	Masjid Jami' Al Falah Beji		Jl. Raya Beji، "Dusun I, Beji, Kecamatan Bojongsari, Kabupaten Purbalingga, Jawa
+-734542	10932174	Masjid Alhikmah		Jl. Raya Kutasari-Tobo، Purbalingga
 -734512	10934217			
+-734496	10908177	Mushola Al-Ikhlas		Unnamed Road, RT.01/RW.01، Banyumas
+-734443	10922482	Masjid Jami' At Taqwa		Jl. Raya Baturaden Bar. Karangtengah، Banyumas
 -734429	10990607	Masjid Perumahan Argopeni		
 -734319	10991097	Musholla AL Gufron		Jalan Lurah Sudarto
 -734319	10991097	Musholla Al Gufron		Jalan Lurah Sudarto
--734282	10907075			
+-734296	10923614	Masjid Al Hijrah Kalarasa		Jalan Raya Kemutug 2، Banyumas
+-734282	10907075	Masjid Jami' at-Taqwa Desa Kranggan Kec. Pekuncen, Banyumas		
 -734224	10996757			
 -734146	10990310			
 -734092	10993031			
+-734036	10991639	Masjid al Maun Limbangan Mudal		Wonosobo
 -734032	10994648			
 -733991	10988913			
 -733980	10993760			
+-733978	10990867	Masjid Al Ikhlas | Wonosobo		Jalan Raya Dieng Buntu، Wonosobo
 -733930	10933894	Mushola Nur Hasanah		Jl. Raya Beji، "Dusun Jaleka, Beji, Kecamatan Bojongsari, Kabupaten Purbalingga,
+-733891	10990845	Mushola Al-Fath		Central Baru RW.X Kalianget، Kecamatan Wonosobo
+-733854	10932778	Masjid At Taqwa		Sumingkir, Kutasari, Lemahmeteng, Sumingkir، Purbalingga
+-733852	10907269	Masjid Saka Tunggal (Pekuncen Ajibarang)		Banyumas
+-733764	10925047	Masjid Syuhada		Jl. Pramuka، Banyumas
+-733673	10927018	Masjid Jami Al Husna		GANDATAPA، Banyumas
 -733636	10904532	Masjid Keduagung		
--733633	10990975			
+-733635	10925205	Masjid Al-Falah Kotayasa		Banyumas
+-733633	10990975	Masjid Jawahirul Akbar		
 -733485	10989288			
 -733361	10934578	Masjid Maemunah Gayunan		
 -733361	10934579	Maemunah Gayunan		
+-733348	10936903	Masjid R Sayid Kuning		Purbalingga
 -733347	10923573	Masjid Al Khoiriyah		
 -733243	10933427	Al Ikhlas Rejeh		
 -733242	10933421	Masjid Al Ikhlas Rejeh		
+-733232	10907183	Masjid Jami' Al Islah		RT.2/RW.08، Banyumas
 -733220	10905420	Masjid Patuguran		
 -733185	10923502	Masjid Baitussalam		
+-732938	10991843	Masjid Al-Muhajirin		Unnamed Rd، Wonosobo
+-732818	10922899	Masjid Nurul Ilmi		Dusun II Jurangmangu، Banyumas
+-732772	10951723	Mushola Al Falaah		RT.3/RW.3، Purbalingga
 -732768	10923294	Masjid Baitul Hidayah		
 -732758	10923145	Al-Amin		
+-732753	10922544	Masjid Bani Oemar		Jalan Raya Baturraden Barat، Banyumas
+-732748	10922646	Masjid Baitul Karim		Gg. Wisanggeni، Banyumas
 -732706	10928333			
 -732670	10994488			
+-732630	10991264	Masjid Baitul Quran KH Muntaha Al Hafidz		Jalan Dieng، Wonosobo
 -732611	10923371	Masjid Miftahul Afkar		
+-732601	10991123	Masjid Sunan Bayat		Sibunderan Krasak, Mojo Tengah، Wonosobo
 -732586	10922917			
 -732586	10923274	Masjid Al-Ikhlas		
+-732548	10929738	Masjid Jami Al Barokah		Purbalingga
 -732515	10924753			
+-732500	10946597	Masjid Al Muttaqiin Karangmoncol		Karangmoncol، Purbalingga
+-732488	10930891	Masjid Al Fithroh		Karangcegak RT 11-12 RW 5، Purbalingga
+-732443	10990434	Masjid Baiturrahmah		jambean، Wonosobo
 -732399	10923226	Masjid Al-Mubarok		
+-732380	10990254	Masjid Yamp - Mojo Tengah		Jalan Jawar، Wonosobo
 -732225	10923485	Al-Fallakh		
 -732213	10930051			
+-732198	10991625	Masjid Raudhatul Muttaqin		Jln. Dieng km 05 desa krasak rt 02 rw 06 kec. Mojotengah Kab.Wonosobo Propinsi J
+-732164	10988570	masjid wonoyoso		Wonosobo
 -732115	10930055			
+-732113	10928125	Masjid Nurul Huda		Jalan Tanggeran-Galuh, RT.2 RW.06, Bojongsari, Dusun 3، Limbangan
+-732070	10991847	Masjid Sunan Bayat		Sibunderan Krasak, Mojo Tengah, Krasak, Kec. Wonosobo، Wonosobo
+-732009	10905566	Masjid Baitul Hikmah Winduaji		Jalan Raya Paguyangan، Brebes
+-731974	10990803	Masjid Baitul Shomad		Manggisan Baru, Mojo Tengah، Wonosobo
 -731954	10923203	Mushola Al Barokah		
+-731913	10900378	Masjid Al Mubarokah Cilancing Kedungoleng		Cilancing Kedungoleng، Paguyangan
 -731889	10923245	Masjid Fatkhul Huda		
+-731800	10983939	Masjid Al Ikhlas		Klesem Lor, Watumalang, Guntur Madu, Kec. Wonosobo، Pasuruhan
+-731775	10947340	Masjid Wali Prakasa		Purbalingga
 -731764	10936205	Masjid Muhammad Cheng Hoo Purbalingga		
+-731735	10929932	Masjid Nurussalam		Jalan Dusun 3 2، Purbalingga
+-731721	10991100	Masjid Al Faqih		Bumen Bumirejo, Mojo Tengah, Bumirejo, Kec. Wonosobo، Wonosobo
+-731621	10989061	Masjid Mojotengah		Wonosobo
 -731565	10923293	Masjid Baiturrahman		
+-731492	10944173	Mushola Al Mutaalimin Desa Karangtengah Kertanegara		Dusun II, Karang Tengah, Kertanegara, Kabupaten Purbalingga, Jawa Tengah 53354، 
+-731395	10927551	Masjid Baitul Muhlisin Bogoan		Kutasari
+-731341	10992985	Masjid Baitul Muttawiin		Wonosobo
+-731296	10988678	Masjid Serang Dero Ngisor		No.16, Serang, Jl. Derongisor، Wonosobo
+-731289	10922912	Masjid Jami' As-Syafir		Jl. Syaikh Muhammad Al-Khidhir، Banyumas
+-731196	10992907	Masjid Al Furqon		Unnamed Road، Wonosobo
 -731172	10929783			
 -731160	10991361			
+-731074	10951238	Masjid Besar Jend Sudirman Darul Falah Bodaskarangjati		jl monumen kediaman Jendral Sudirman KM 1 Desa Bodaskarangjati، Purbalingga
+-731055	10964496	Masjid TORIQUL JANNAH		Banjarnegara
 -730972	10929606	Musola AL-MU'MIN		
+-730938	10937316	Masjid Baitul Muttaqien		Majapura Rt 03 Rw 05، Purbalingga
+-730727	10989834	Masjid Al-Mannan		Wonosobo
 -730674	10929313			
 -730607	10929228			
+-730574	10906069	Masjid Nurul Amin		Brebes
+-730531	10936814	Masjid Bobotsari		Purbalingga
+-730516	10993754	Masjid Jami Hidayatullah Dawuhan		Wonosobo
 -730510	10929443	Masjid AT-TAQWA		
 -730498	10929277			
+-730462	10991026	Masjid Jami' Al-Mukhayat		Jl. Kalilawang Suruan No.16، Wonosobo
+-730428	10931586	Masjid Al-Huda		Campakoah, Mrebet، Purbalingga
 -730280	10947581	Musalla Al Hidayah		Purbalingga
+-730114	10941271	Masjid Al Hilal Kaliputat		Purbalingga
+-730047	10903773	Masjid Darussalam Pengasinan Taraban		Brebes
+-730024	10936486	Masjid Al-Huda		Jalan Kenanga Gandasul, Bobotsari، Purbalingga
+-729924	10903641	Masjid Besar Darussholihin		Paguyangan، Brebes
+-729910	10948596	Masjid Nurul Huda		Purbalingga
 -729848	10980443	Mushola		
 -729698	10980403	Mushola		
+-729656	10949406	Masjid al Fajar Makam, Rembang Purbalingga		Jalan Raya Makam، Purbalingga
 -729559	10980250	Mushola		
+-729548	10992107	Masjid Fatimah Garung		Jl. Indah Sychar، Wonosobo
+-729515	10903447	Ahmad Dahlan Mosque		Jalan، Brebes
+-729509	10986320	Masjid Al Islah		Wonokampir, Watumalang, Wonokampir، Pasuruhan
+-729471	10987887	Masjid Baitut Taqwa		Jl. K.H. Asy'ari، Wonosobo
+-729299	10987940	Masjid Al-Mujahidin Deroduwur		Jalan Kh. Hasyim Asy Ari.، Wonosobo
 -729247	10933410	Musala Baiturrohman		
+-729192	10931492	Masjid Jami nurul huda Pengalusan		Jalan raya lapang, koplek lapangan، Purbalingga
+-729184	10993786	Masjid Nurul Badri		Mlandi, Garung, Srangkel, Mlandi، Wonosobo
 -729180	10932918	MASJID DARUSSALAM		
 -729063	10933479	Musholla Al-Ikhlas		
 -729046	10933204	MUSHOLA 1/4		
 -729044	10979021			
+-729033	10984653	Masjid Abdul Wahhab		Wonosobo
 -728978	10978957			
 -728923	10979078			
 -728816	10946616			
@@ -1135,56 +1934,97 @@
 -728518	10932699	Masjid Sabillurohman		
 -728471	10933005	Mushola miftaahul falaah		
 -728358	10932866			
+-728256	10991733	Masjid Baiturrahman		Wonosobo
+-728235	10941839	Masjid Baitussalam Maribaya		Purbalingga
 -728162	10947265			
+-728150	10902543	Masjid Kampus Alfiah Nasucha		Brebes
 -728135	10930278	Baituokhim		Binangun Kec.Mrebet، Purbalingga
+-728058	10991686	Masjid Al Jabbar		Wonosobo
 -727940	10932255	Masjid Al-Huda		
+-727920	10905556	Masjid Al Hidayah		Dk، Brebes
 -727854	10932144			
 -727797	10947245			
+-727770	10994162	Mushola Kalitengah		Jl. Dieng No.22، Wonosobo
+-727766	10902119	Masjid Al Hidayah, Paguyangan		Pagojengan، Brebes
 -727685	10931950	Mushala Al-Ikhlas		
 -727683	10932257			
+-727664	10989919	Masjid At-Taqwa		Siwade, Tegalsari، Wonosobo
 -727550	10936066	MUSHOLA		
 -727471	10936043	Mushola		
 -727434	10935938	Masjid Al-Hikmah		
+-727399	10936993	Masjid Nurul Huda		Purbalingga
 -727390	10946775			
 -727364	10947145			
+-727345	10996602	Masjid Al Falah		Wonosobo
 -727292	10930886	mosq		
 -727204	10930801			
+-727125	10958501	Masjid Curug Muncar		Banjarnegara
 -727103	10930708			
--727102	10973251			
--727053	10947086			
+-727102	10973251	Masjid Jami Al Huda		
+-727089	10974189	Masjid Baitus Shomad		Jl. Raya Karangkobar Pejawaran، Banjarnegara
+-727053	10947086	Masjid Jami Nurul Yaqin		
+-727048	10975204	Masjid At taqwa dusun jomblang		jomblang kubang wanayasa، Karangkobar
+-727046	10994646	Masjid Al Ikhlas		Jl. Dieng No.13، Wonosobo
 -727007	10930630			
 -727004	10946615			
 -726928	10939371	Masjid Jami' Nurul Hikmah		
+-726882	10993375	Masjid Baitul Hidayah		Jalan Tempuran, Garung, Tempuran, Tlogo، Wonosobo
+-726865	10974084	Masjid Jami Al Khumaidi		Jalan Raya Karangkobar، Banjarnegara
 -726807	10945861			
 -726765	10947061			
 -726652	10946825			
 -726541	10901322	musholla Aenul Yaqin		
 -726406	10930579	Mushola		
 -726356	10901051			
+-726321	10941510	Masjid al Hidayah		Purbalingga
+-726311	10908700	masjid trerepan pandansari		Brebes
+-726258	10990633	Masjid Baiturrokhim		Gandoran, Mlandi، Sitiharjo
 -726204	10946095			
+-726163	10905031	Masjid Miftahul Jannah		Brebes
+-726067	10933614	Masjid Al Khasanah		Jl. Pemalang - Purbalingga No.16، Purbalingga
 -726010	10900742	Baitul Muqorrobin		
 -725908	10901003			
 -725903	10900486	Baiturrohmah		
 -725847	10930331	Mushola Baitur Rohman		
 -725792	10900848			
--725686	10901479			
+-725787	10956957	Masjid Ar-Rohman		Banjarnegara
+-725686	10901479	Masjid Al Jalal Pagenjahan		
 -725683	10900623			
 -725677	10900322			
+-725564	10968072	Masjid Al-Ikhlas dukuh sabrang		Unnamed Road، Banjarnegara
+-725480	10967648	Masjid Kalibombong		Kalibening
+-725478	10900957	Masjid Al Mubarokah		Jalan KH Achmad Dahlan Kalierang، Brebes
+-725426	10901763	Masjid Jami Nurul Iman		terminal bus, Jl. Lingkar sebelah selatan، Brebes
+-725369	10900747	Masjid At-Taqwa		Desa Pruwatan, Kecamatan Bumiayu, Brebes, Jawa Tengah، Brebes
+-725319	10900484	Masjid Raya Al-Furqon Pruwatan		Desa Pruwatan kecamatan Bumiayu, Brebes, Jawa Tengah، Brebes
+-725305	10900113	Masjid Uswatun Khasanah Lama		Jl. H Iksan Bandung Dage، Brebes
+-725283	10933574	Mushola Adireja		Jalan Raya Karangreja، Purbalingga
 -725252	10900577	Masjid Agung		
 -725203	10930230	Mushola		
+-725149	10900760	Masjid Istiqlal		Brebes
+-725105	10994908	Masjid Serang Sari		Wonosobo
 -725034	10930209			
+-724861	10995233	Masjid Uswatun Choiriyah		Wonosobo
 -724859	10901796	Masjid Baiturrahim		"Karang Pulang, Adisana, Bumiayu"، Brebes
+-724828	10929942	Masjid Miftakhul Huda		Jl. Raya Serang، Purbalingga
 -724822	10901917	Masjid Darul Arqom		Jalan Adisana Raya
+-724787	10995084	Masjid Al Muttaqin		Gataksari, Kejajar، Wonosobo
 -724745	10901927	Mushola Darussalam		"Gang Darussalam, Blere, Adisana, Bumiayu"، Brebes
 -724703	10979448			
 -724503	10958406			
 -724433	10977546			
+-724322	10979285	Masjid Al-fatah Pegundalan		Unnamed Rd، Banjarnegara
+-724212	10901662	Masjid Jami Baitul Muttaqien		Jl. Lingkar، Brebes
+-724179	10974970	Masjid Baiturrohman Wanayasa, Banjarnegara		Jalan Raya Wanayasa، Banjarnegara
 -724147	10972618	Masjid		
 -724105	10928921			
 -724025	10972770	TPQ Al-Falah		
 -723941	10972428	Makam Dusun Baniara		
 -723909	10972719	Masjid Jami' Al-Ikhlas		
+-723834	10902242	Masjid Nurul Huda Adisana		Jl. Raya Adisana No.RT01 RW 01، Brebes
+-723728	10902077	Masjid Baitul Atiq		Brebes
 -723612	10928014	Mushola		
+-723601	10983583	Masjid Nurul Hidayah Sidengok		Jl. Krajan No.02، Banjarnegara
 -723558	10928083			
 -723492	10969782			
 -723481	10926591			
@@ -1198,14 +2038,16 @@
 -723262	10926781			
 -723213	10927001	MASJID BAITUL QUBA		
 -723181	10927249	Musholah Nur Huda		
--723074	10901336			
+-723074	10901336	Masjid Aisyah		
 -723058	10928677	Mushola		
 -723040	10977685			
 -723009	10928099	Masjid Baitul Hikmah		
+-722965	10982053	Masjid Al-Muallim		Ratamba Pejawaran، Penusupan
 -722956	10927435	Mushola		
 -722935	10928298	Mushola		
 -722866	10928667	Mushola		
 -722855	10927000			
+-722776	10994615	Masjid Al-Huda		Wonosobo
 -722722	10929574			
 -722699	10926656	Mushola		
 -722675	10926553	mushola		
@@ -1216,51 +2058,87 @@
 -722582	10926837	Mushola		
 -722501	10929055	Mushola		
 -722463	10927112	Mushola		
+-722389	10963807	Masjid Jami' Baitul Qiblat		Banjarnegara
 -722338	10927537	Mushola		
 -722316	10929597			
+-722297	10964115	Masjid Alfurqon Dusun Parakan		Banjarnegara
+-722274	10963803	Masjid Al Ikhsan		Banjarnegara
 -722256	10927791			
 -722254	10927608	Tempat Pembelajaran Qur'an		
 -722226	10929531			
 -722225	10928066	Masjid Kutabawa		
+-722207	10908463	Masjid Al istiqomah		Dukuh, RT.2/RW.02، Brebes
+-722143	10987499	Masjid raya sidengok		Desa Sidengok، Banjarnegara
 -722139	10929046	mushola		
+-722121	10963750	Masjid Al Mujahidin		Jl. Raya Kalibening، Banjarnegara
 -722077	10929260			
 -722069	10928626	Mushola		
 -722066	10928886	Mushola		
+-722025	10912690	Masjid AL KHOERIYAH Kalipedes		Kalipedes Sigedong Bumijawa، Tegal
 -722014	10929054			
 -722006	10929194	Tempat Pembelajaran Qur'an		
 -722006	10929349	mushola		
+-721991	10987636	Masjid Jami Babussalam		Banjarnegara
+-721873	10910115	Masjid Nurul Ikhlas		Unnamed Road، Brebes
+-721866	10984398	Mushola Baiturrohmah Kaliputih		Kaliputih, Sumberejo, kec. Batur، Banjarnegara
+-721796	10904762	Masjid Al-Fudhola		Jl. Desa Manggis No.2، Brebes
+-721718	10931221	Masjid Baitul Karim		Pemalang
+-721454	10910414	Masjid Baitul Mukarromah		Lagaran Kaligiri، Brebes
+-721435	10964509	Masjid Al Huda		Jl. Raya Banurejo، Banjarnegara
 -721302	10997066			
 -721235	10990927			
--721078	10983460			
+-721223	10985738	Masjid An Nur		Pasurenan, Batur, Woroyoso, Pasurenan، Banjarnegara
+-721117	10908999	Masjid YAMP		Brebes
+-721078	10983460	Masjid Nurul Huda		
+-721068	10916677	Mushola Jabalussalam		Jalan Gunung Slamet 4، Tegal
 -721062	10982721	Masjid Az-Zulfa		
+-721007	10983605	Komplek Mushola Al Ikhlas Sumberejo		Sumberejo، Banjarnegara
 -720971	10962898			
 -720971	10992407			
+-720953	10909168	Mushola Nurhidayatulloh		padanama, Mendala, Jawa Tengah، Tegal
 -720914	10929952			
 -720914	10992551			
+-720890	10912061	Masjid Nurul Huda		Unnamed Road، Tegal
+-720834	10979880	Masjid Al Ikhlas Genting		Banjarnegara
 -720809	10909832	Masjid Nuruh Hikmah Gelempang		
--720790	10992212			
+-720806	10909032	Masjid Baitussabil		Padanama, Mendala Kec. Sirampog, Kab. Brebes, Jawa Tengah، Tegal
+-720790	10992212	Masjid Sunan Fattah		
 -720742	10982815	Masjid Al-Kautsar		
 -720654	10991207			
 -720557	10991093	Masjid Jami Baiturrohman		Jalan Rake Sanjaya، Dieng
--720533	10982477			
+-720533	10982477	Masjid Al-Hasbi		
+-720502	10928853	masjid darussalam		Jalan Raya، Pemalang
 -720486	10962471			
 -720472	10982804	Masjid Taqwa Batur		Batur
--720254	10926686			
+-720419	10984778	Masjid Baiturohman		Batur, RT. 01 RW. 05, Santren, Pekasiran، Pekasiran
+-720254	10926686	Masjid Baiturrohman		
 -720179	10991005			
+-720177	10911579	Mushola Nurul Iman		Jl. Wadasmalang No.RT 03، Tegal
 -720160	10990784			
 -720148	10998638			
 -720104	10989941	Masjid Barokatul Hidayah		Banjarnegara
 -720048	10962879			
+-719996	10992002	Masjid Yamp		Tieng, Kejejer, Dieng, Wonosobo, Kalilembu, Dieng، Wonosobo
 -719932	10998877			
+-719866	10998746	Masjid Miftahul Hidayah		Temanggung
+-719767	10912412	Masjid Jami Darussalam		Jalan Raya Batu Mirah، Tegal
+-719764	10911472	Masjid Nurulhuda Wadasmalang Lor		Jalan، Tegal
 -719698	10915926			
+-719659	10905520	Musholla Nurussalam		Brebes
+-719620	10916017	Mushola Baitul Amin		ow.Guci, Jl.lingkar barat، Tegal
 -719553	10961601			
 -719370	10964762			
 -719357	10965414			
+-719295	10964619	Masjid Imam Al-Musysroh		Desa Sirukun، Kecamatan Kalibening
+-719292	10910844	Mushola MIZAN KUBRO		Tegal
+-719126	10951916	Masjid Tembelang		Tlagasana, Watukumpul، Pemalang
 -719004	10999569			
 -718819	10933131			
 -718691	10902443			
--718584	10902699			
+-718665	10941517	Masjid Sabilul Mutaqin		Kauman, Karanggintung، Pemalang
+-718584	10902699	Masjid Fadlulloh		
 -718581	10902902			
+-718573	10932944	Masjid Kua Belik		Pemalang
 -718562	10999175			
 -718521	10902251			
 -718502	10902752			
@@ -1268,59 +2146,260 @@
 -718465	10903224			
 -718453	10902405			
 -718446	10901621	Baitul Muttaqin		
--718434	10901824			
--718371	10901433			
+-718434	10901824	Masjid Mujahidin		
+-718371	10901433	Mushola Nurul Hikmah		
 -718345	10901155	Nurul Huda		
 -718290	10901272	Masjid Jami Tonjong		
+-718234	10997555	Masjid Al Hikmah		Kendal
+-718116	10936360	Musholla Prapatan Kuta		Jl. Raya Belik - Watukumpul، Pemalang
 -718069	10902537	Baitusallam		
+-718039	10915485	Masjid Mujahidin		jl Dk karanganyar، Tegal
 -718004	10902063			
 -717999	10902207			
+-717968	10900988	Masjid Baitussalam		Jl. Raya Tonjong No.01، Brebes
+-717832	10919389	Masjid Miftahul Janah		Tegal
+-717786	10959396	Masjid Baitul Abror Paninggaran		Jalan Raya Paninggaran Km. 47 Pekalongan Provinsi Jawa Tengah Kode Pos 51164، Pa
 -717767	10901349			
+-717585	10958460	mushola wanasida		Jl. Raya Lumeneng، Pekalongan
 -717499	10901870			
+-717447	10959748	Mushola Al Fitroh		Pekalongan
 -717419	10916459			
+-717366	10908337	Masjid Al-Ikhsan		RW.04، Tegal
 -717010	10913401	masjid beasar Nurul Huda		jalan pasar bumijawa، tegal
 -717005	10917022			
+-717003	10924962	Masjid At Taqwa		Pemalang
+-716946	10958498	Masjid Jami Khoirul Huda		Jalan Raya, Dukuh، Pekalongan
+-716885	10907815	Masjid Jami Baitusolihin		Jalan Raya Gunungagung، Tegal
+-716725	10918842	Masjid Nurul Iman Kedawung Bojong Tegal		Kedawung
+-716712	10957928	Masjid Istiqomah Gondang		Jalan Raya، Pekalongan
 -716640	10912763	Masjid raya bumijawa		jalan raya telkom bumijawa، tegal
+-716620	10917606	Masjid Attaqwa simpar bojong tegal		Tegal
+-716477	10909029	Masjid Jami Baitul Mukhlisin		Jl. Rw. Kuning No.3 02, RW.5، Tegal
+-716281	10919286	Masjid Baitul Muttaqin		Pemalang
+-716169	10914841	Masjid Al Muhajirin		Tegal
+-715995	10908693	Masjid Baetul muhtadin		Jl. Sanjur، Tegal
+-715856	10926307	Masjid Baitul Ihsan		Jalan Raya Tandes، Pemalang
+-715640	10942134	Masjid Besar Raudatul Muttaqin		Jalan Raya Watukumpul 73، Pemalang
 -715393	10940591			
+-715391	10943254	Masjid Jami Sabiilul Muttaqien		Jalan Raya Majalangu، Pemalang
+-715383	10943346	Masjid Roikhatul Jannah		Majalangu، Pemalang
 -715250	10915220	Masjid Al Muhajirin Babakan Tuwel		
+-715206	10943516	Masjid Ponpes Aswaja		Utara، Pemalang
+-714813	10923473	Masjid Baetussalam Sima Gintung		Desa sima، Pemalang
 -714562	10999557			
+-713994	10930591	Masjid Jami Bulakan		Pemalang
 -713706	10999109			
+-713685	10914926	Masjid Besar Annur		Tegal
 -713567	10994348			
+-713561	10925089	Masjid At Taqwa		Jl. Raya Moga - Pulosari، Pemalang
 -713522	10994225			
+-713473	10951899	Masjid Jami' Daarun Naaim Harjosari		Unnamed Road، Pekalongan
+-713219	10958707	Masjid At Taqwa Bandingan		Desa Tenogo Kecamatan Paninggaran Kabupaten Pekalongan Provinsi Jawa Tengah، Ban
 -712912	10998570			
+-712841	10922054	Masjid Jami' Baitul Mu'minin		Pemalang
+-712652	10918811	Masjid Baitul Muttaqin Masigit		Jl. Raya Dukuh، Tegal
 -712441	10924470	Masjid Jami Baitul Muttaqin		
+-712205	10912644	Masjid Agung Al Ikhlas		Tegal
 -712006	10996006	Masjid Baitussholeh		kendal
 -711953	10996208	Masjid An Nur Kepyar		kendal
+-711935	10924521	Masjid At-Taqwa		Pemalang
+-711928	10990985	Mushola dk. Cepit Deles		Batang
+-711878	10918088	Masjid Baiturrokhman Danasari Diwung		jl.Danasari Diwung، Diwung
+-711872	10917989	Masjid Nurul Huda		Bumijawa
 -711860	10995006			
+-711815	10918185	Mushola Darussalam danasari diwung		Jalan Wanasari 12، Tegal Kabupaten
+-711795	10930766	Masjid Baitul Ghofur		Jl. Pemalang - Purbalingga، Pemalang
+-711596	10924607	Masjid Annikmah		Jl. Raya Moga، Pemalang
+-711187	10931918	Masjid Asy Syifa		Jl. Randudongkal - Belik No.KM.1، Pemalang
+-711172	10915456	Masjid Nurul Huda		Tegal
 -711131	10992422			
--710478	10932504			
--710409	10991488			
+-711073	10992741	Masjid Jamiatul Amaliah		Batang
+-711023	10985439	Masjid At Taqwa Pagilaran		Batang
+-710972	10993212	Masjid Jamiatul Amaliah		Batang
+-710840	10991271	Masjid Jami' Nurul Ikhlas		Jl. Klawen، Batang
+-710835	10932407	Masjid Baitussalim		Jalan Raya Sodong، Pemalang
+-710759	10916797	Masjid Baitul Muttaqin		Jalan، Tegal
+-710596	10992102	Masjid Baitussalam Bawang		masjid Baitussalam Dk.sambongsari، Batang
+-710586	10919473	Masjid Baitul Muttaqin		Desa, RT.02/RW.01، Tegal
+-710478	10932504	Masjid Baiturrohim		
+-710409	10991488	Masjid Besar Bawang		
 -710342	10932705			
+-710228	10912968	Masjid Al Mubarrok		JL. Desa Kalibakung, Balapulang، Tegal
+-710141	10932346	Masjid Baitul Hikmah		Jl. Gajah Mada، Pemalang
+-710111	10905861	Masjid Nurul Iman		Tegal
+-710105	10934183	Masjid Jami' Baitul Atqiya		Pemalang
+-709949	10932733	Musholla Baitul Hadi Randudongkal		Jl. Sultan Agung No.253، Pemalang
+-709944	10932115	Mushola Baitul Karim		Jl. Jend. Sudirman Samping Mushola Baitul Karim No.45، Pemalang
 -709904	10932491	Masjid Agung Randudongkal		
--709496	10991369			
--709361	10992426			
--708841	10993348			
+-709821	10936893	Masjid Jami'at Taibun		Jl. Majapahit، Pemalang
+-709739	10902698	Masjid Baiturrohman		Jl. Wanasari، Tegal
+-709649	10915105	Masjid Jami Al Barokah		Dk. Slapi, Desa Danareja، Tegal
+-709573	10998085	Masjid Al Kautsar		JL. Tambi, Plantungan، Kendal
+-709496	10991369	Masjid Suhada		
+-709387	10901955	Masjid Jami' At-Taqwa Margasari		Tegal
+-709361	10992426	Masjid Baitul Muttaqin		
+-709276	10902330	Masjid Ar Rokhmah		Jl. Raya Margasari، Tegal
+-709237	10925610	Masjid Darussalam Pamulian		Dusun Pamulian No.005, RT.001، Pemalang
+-709224	10923178	Masjid Jami' I'thoillah		Jl. Raya Pakembaran-Warungpring، Pemalang
+-709166	10905386	Masjid Darussalam		jembayat، Margasari
+-708841	10993348	Masjid Desa Purbo		
+-708730	10948936	Perempatan Masjid At-Taqwa Jatingarang.		Pemalang
+-708722	10908192	Masjid Jami' Nurul Islam		JL. Margasari - Slawi، Tegal
+-708674	10985234	Masjid Semare		Batang
+-708660	10905842	Masjid Cilangkap Jembayat		Tegal
+-708617	10991887	Mushola Darul Hikmah		Tunggoro، Batang
+-708616	10983858	Annur Mosque		Batang
+-708606	10905208	Masjid At Taqwa		Jl. Tegal - Cilacap، Tegal
+-708569	10987912	Masjid Jami' An Nur		Batang
+-708516	10930734	Masjid Baitu Abdillah		Jalan Raya Gembyang، Pemalang
 -708493	10931164	MUSHALLA BAITUSSALAM		Pemalang
+-708475	10904777	Masjid Dukuh Gayam		Jembayat، Tegal
+-708138	10987164	Masjid Baitussalam		kecamatan reban، Batang
+-707974	10985131	Masjid alhidayah besani		Batang
+-707962	10980598	Masjid Jami' Nurul Muttaqien		Jl. Raya Kambangan Bandar، Batang
+-707945	10987789	Masjid At Taqwa Dukuh Kernon		Batang
+-707797	10904877	Masjid Bukasari		Tegal
+-707645	10925131	Masjid Baitul Muttaqin		Dusun Gombong، Pemalang
+-707589	10926453	Masjid Al Makmur		Dk. Krajan Warungpring، Pemalang
+-707569	10901578	Musholla Baetul Mu'minin		Jalan، Tegal
 -707396	10995543			
+-707227	10932780	Musholla Sabiluttaqwa		Jalan Raya، Pemalang
+-707192	10997189	Mushola dk.SIBOBOR		Unnamed Road، Batang
+-707186	10983307	Masjid Al Ishlah Blado		Blado، Batang
+-707077	10937151	Masjid Alfalah		Jl. Pemalang - Purbalingga، Pemalang
 -707010	10997308			
--706188	10924472			
+-706779	10937287	Masjid Tanwirul Huda Pegiringan		Pemalang
+-706764	10979017	Komplek Masjid Al Hikmah Wonomerto, Bandar, Batang, Jawa Tengah		Dk. Klesem Desa Wonomerto، Bandar
+-706733	10950775	Masjid Windurojo		Pekalongan
+-706721	10903715	Masjid Al Mujahidin		Jl. Kedawung، Tegal Kabupaten
+-706541	10982445	Masjid Banyuanyar		Batang
+-706533	10938062	Masjid Al-Muttaqien		Jl. Pemalang - Purbalingga، Pemalang
+-706449	10933162	Masjid Darussa'adah.		Jalan Raya، Pemalang
+-706395	10931783	Masjid Al Huda		Jl. Puskesmas، Pemalang
+-706328	10984136	Masjid as-Said		Jalan Raya Blado، Batang
+-706298	10999075	Masjid Ds. Jati		Kendal
+-706215	10982388	Masjid Baitussalam		Jl. Bringin, Tumbrep, Bandar، Batang
+-706188	10924472	Masjid Besar Baiturrahman		
 -706121	10924247	mushala		
+-706121	10924599	Masjid ABA Aisyah - Muhammadiyah Jatinegara-Tegal		Jl. Jatinegara-Lembasari، Tegal
 -706010	10924478	Masjid Muhammadiyah Jatinegara		
 -705957	10997614			
+-705626	10940649	Masjid Nur Muqorobien		Pemalang
+-705619	10932789	Masjid Baitul Khamid Kalitorong		Pemalang
 -705459	10996938			
--704338	10914672			
+-705393	10939698	Masjid Nurul Huda		Pemalang
+-705180	10914609	Musholla Nurul Iman		Tegal
+-705178	10914394	Mushola Baitul Makmur		Jl. SDN Lebaksiu I No.3، Tegal Kabupaten
+-705024	10937421	Masjid Nurul Inayah		Jalan Raya Semingkir - Watukumpul
+-705021	10956685	Masjid Jami Yasmin Gandarum		Jalan Diponegoro، Pekalongan
+-704874	10909834	Mushola Baitus Salam		Jl. Modes Balapulang Wetan، Tegal
+-704793	10910101	Masjid Jami Al-Mujahidin		JL، Tegal
+-704771	10911772	Masjid Darusalam		Durensawit, Kesuben, Lebaksiu، Tegal
+-704681	10914658	Masjid Al Firdaus		Jl. Raya Tegal - Purwokerto، Tegal
+-704671	10902441	Masjid Darun Ni'mah		Jl. Raya Jatilaba, RT.02/RW.11، Tegal
+-704657	10913120	Masjid Baetusallam		Yomani Yamansari، Tegal Kabupaten
+-704512	10903065	Masjid Jami Nurul Amal		Jl. Margasari - Jatibarang No.16، Tegal
+-704494	10998402	Masjid Baitul Muttaqin Sidengkeng		Jl. Dukuh Sidengkeng، Kendal
+-704447	10980971	Masjid Al Muttaqien		Batang
+-704412	10989859	Masjid Nurul Iman		Batang
+-704407	10909914	Masjid jami Al Mujahidin		Jl balapulang raya، Tegal
+-704369	10911879	Masjid Al Falah		Tegal
+-704338	10914672	Masjid Baiturrahman		
+-704247	10963116	Masjid Al Ikhlas, Karanganyar, Kab. Pekalongan		Jalan Krajan 2، Pekalongan Kabupaten
+-704245	10937025	Masjid Nurul Islam Dk Lumpang		Jl. Sambeng-Dk. Lumpa، Pemalang
+-704209	10980279	Masjid Az-Zaky		JL. Wonokerto, RT. 07 RW. 01, Bandar, Batang، Batang
+-704107	10914622	masjid Besar Al firdaus		Jalan Lebaksiu Lor، Tegal
+-704107	10986805	Masjid Al-Bariki Ampelgading		Jl ampelgading، Batang
+-704093	10913110	Mushola Darul Ittihad Kalimiring		RT.4/RW.11، Tegal
+-704082	10982191	Masjid Margoyoso		Batang
+-703947	10982477	Masjid Baiturrokhim Margosari		Margosari، Batang
+-703911	10913531	Mushola Baiturrahman		Dusun Tegal Kubur Jl. Kajenengan Indofood Gg Bimoli II RT/RW 02 08، Tegal
+-703878	10913107	Masjid Al Bayinah Kalimiring		Tegal
+-703828	10952328	Musalla Al Ikhlas		Jl. Raya Karyomukti No.347، Pekalongan
+-703777	10952491	Masjid Baiturohim Karyomukti		Pekalongan
+-703618	10937608	Masjid Besar Raudlatul Muslimin		Jl. Raya Bantar Bolang، Pemalang
+-703617	10938068	Masjid Agung Bantarbolang		Bantarbolang، Pemalang
+-703581	10973035	Masjid Jami Baiturohman		Pekalongan
+-703508	10957644	Mushola Al-Majid Gandarum Kajen		Pekalongan
 -703474	10997680			
+-703405	10979897	Masjid bandar Batang		Batang
+-703339	10957733	Masjid Jami Kajen		Jl. Diponegoro، Pekalongan
+-703282	10912720	Masjid Jami Asyiqien		Jl. Anyelir، Tegal
+-703222	10938716	Masjid Nurul Huda		Jl. Kenanga، Pemalang
+-703221	10985899	Masjid Baitut Taqwa Dukuh Sideleg Lor		Jl. Sideleg Kidul Selokarto، Batang
+-703219	10962476	Masjid Al-Ikhlas Kecamatan Karanganyar		Pekalongan
+-703195	10996131	Masjid Al-Hidayah Pekuncen Rejosari Timur		Jl. Tersono - Bawang، Batang
+-703158	10993507	Masjid Roudhotoul Abidin		Batang
+-703005	10957899	Masjid Al-Ikhlas Kajen		Jl. P. Diponegoro No.754، Pekalongan Kabupaten
+-702997	10974846	Masjid Al Fatah		Jalan Kedung Malang, Sengare, Talun، Pandansari
+-702969	10995844	Masjid Baitussalam Mlangi Tersono		Dk.Mlangi Ds.Tersono Kab.Batang، Batang
+-702931	10959926	Masjid Baitussalam		Jl Kyai Sinangu، Pekalongan
+-702907	10962550	Masjid Jami Al Asyari		Jalan Raya Kalugeritan، Pekalongan
+-702843	10966738	Masjid NURUL IMAN Sidoharjo Doro		Rt 002/001 Dk Kodol Sidoharjo Doro، Pekalongan
+-702787	10957215	Masjid Agung UIN K.H Abdurrahman Wahid		Rowolaku, Kec. Kajen, Kabupaten Pekalongan، Pekalongan Kabupaten
+-702736	10968946	Masjid Jami' Al Ikhlas		Jl. Raya Doro - Pekalongan، Pekalongan
 -702695	10923369			
+-702683	10958900	Masjid Al Muhtaram Kajen		Jl. Krakatau No.1 Kajen، Pekalongan
+-702675	10959441	Masjid Al Muhtaram W/ 789 Others		Kajen، Pekalongan
 -702659	10959014	Masjid Al Muhtarom Alun Alun Kajen		Pekalongan
 -702650	10996323			
--702384	10996361			
+-702607	10995180	Masjid Pejaten Rejosari Barat		Batang
+-702606	10911272	Masjid Jami' At-Taqwa		Tegal
+-702515	10978071	Masjid nurul islam PROTO		Proto، Bandar
+-702472	10982220	Masjid Al Baitussalam		Rt 03، Batang
+-702460	10956831	Mushola Alhidayah Gutoko Kebonagung Kajen		Pekalongan
+-702398	10992077	Masjid Jami Al-Ittihad		Batang
+-702384	10996361	Masjid Jami' Raudlatul Muttaqin		
 -702383	10958438	masjid al muhtarom		
+-702377	10978828	Masjid Baabussalaam Bandar		Batang
+-702340	10959492	Masjid Baiturrohim		Jl. Teuku Umar، Pekalongan
 -702338	10996718			
+-702336	10979956	Masjid Jami' at Taqwa		Jalan Raya Wonokerto، Batang
 -702200	10958400	Masjidnya mas pp		
+-702175	10911277	Masjid Jami Muthashowifin		Jl. Raya Kambangan, RT.13/RW.02، Tegal
 -702136	10996445			
+-702131	10964799	Masjid Darul Qoror		Jl.raya Wonosirno Kutosari، Pekalongan
+-702043	10907398	Masjid Jami Baiturrohman		Tegal
+-702011	10997250	Masjid At-Taqwa		Batang
+-701978	10977798	Masjid Al-Ikhlas		Batang
+-701934	10954938	Masjid Baitur Rohmah		Pekalongan
 -701908	10970974			
+-701894	10969299	Masjid Nurul Huda		Pekalongan
+-701842	10979883	Masjid Jami Wonokerto		Batang
+-701817	10952797	Masjid Darul Muttaqin		Jalan Raya Karangrejo، Pekalongan
 -701779	10996189			
+-701752	10968803	Masjid Al-Huda		Gumelar kutosari doro، Pekalongan
+-701731	10952233	Masjid Jami' Al Istiqomah		Jl. Raya Kesesi No.76، Pekalongan
+-701681	10963190	Masjid Majapahit Kayugeritan		Kayugeritan Karanganyar Kajen Jateng، Pekalongan
+-701636	10959705	Masjid Baitussalam Serang Asem		Pekalongan
 -701628	10983785			
+-701595	10991982	Musholla Al Hidayah		Jl. Limpung - Kalisalak No.40، Batang
 -701585	10992124	Masjid Besar Nurul Huda Limpung		
+-701418	10949091	Musholla Nurul Huda Nasir Aflall		Jl. Raya Kesesirejo، Pekalongan
+-701367	10977127	Masjid Al Mujahidin		JL. Krajan, Wono Tunggal, Sigayam، Batang
+-701341	10909206	Masjid Jamie Darussalam		Tegal
+-701320	10992252	Masjid Jami' Nurul Huda Limpung		Masjid Jami' Nurul Huda Limpung، Batang
 -701319	10978758			
+-701298	10977334	Masjid Miftahul Janah		JL. Gombang, Wono Tunggal, Kemligi، Batang
+-701244	10976326	Masjid Jami At-Taqwa		Dukuh Sumber, Desa Wonotunggal, Kecamatan Wonotunggal، Batang
+-701129	10915202	Masjid Al Huda		Desa Penusupan، Tegal
+-701123	10906892	Masjid Nurul Huda		Jl. Raya Randusari No.37، Tegal
+-701106	10917593	Masjid Al Barokah		Jl. Raya Cacaban، Tegal
+-701027	10968549	Masjid Kaliketing		Pekalongan
+-701023	10992221	Masjid Al Huda Sikebo Limpung		Dk. Sikebo, Jl. KH. Wahid Hasyim, RT.01/RW.04، Batang
+-701009	10913099	Mushola Assalam		Tegal
+-700978	10904149	Masjid Jami' Al Ikhlas KRPGB		RT.03/RW.01، Tegal
+-700850	10911864	Mushola Al-Akhyar		RT.05/RW.07، Tegal
+-700708	10992454	Masjid Al-Hidayah		Jl Raya Sempu Limpung، Batang
 -700589	10905475	Mushola Pager Barang		Desa Pager Barang، Tegal
+-700516	10950196	Masjid Attakwa Srinahan		Jl. Raya Srinahan No.184, RT.005/RW.002، Pekalongan
+-700501	10955161	Masjid Makam Siti Ambariyah		Pekalongan
+-700470	10913345	Masjid Al-Mujahidin Dukuhwringin		Jalan Wahid Hasyim، Tegal
+-700447	10905167	Masjid Besar Baitul Mutaqin Pagerbarang		Jl. Taman Sirna Raga No.13، Tegal
+-700438	10950726	Masjid Jami Attaqwa Kalimade		Desa Kalimade Kecamatan Kesesi، Pekalongan
+-700390	10917008	Masjid Jami Baitul Muttaqin		Jl. Cemp. I، Tegal
+-700297	10912302	Masjid KHO Tegalandong		Tegalandong, Lebaksiu, Tegal, Indonesia، Tegal
+-700272	10967895	Masjid Baitul Muttaqin		Pekalongan
+-700225	10914042	Masjid Jami Darussalam		Tegal
+-700193	10915276	Masjid Jami Darussalam Penusupan		Tegal
+-700168	10958802	Masjid Agung UIN K.H Abdurrahman Wahid		Rowolaku, Kec. Kajen, Kabupaten Pekalongan، Pekalongan

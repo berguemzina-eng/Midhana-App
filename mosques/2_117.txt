@@ -1,27 +1,58 @@
+205280	11727231	Masjid Jami' Al-Muhajirin		Jl. GAJAH MADA، Berau
+205481	11730451	Surau Al-Amin Labanan Makmur		Jl. Kuledang RT XI، Berau
+206321	11730288	Masjid Nurul Jannah		Jl. Rambutan، Berau
 206898	11734636	Masjid Al Masyiah		
 212346	11749440			
-212885	11748255			
+212885	11748255	Masjid At Taubah		
 213063	11747778			
+213089	11749339	Masjid Al Fattah		Jalan Dr. Murjani، Berau
 213441	11748902			
+213506	11748472	Masjid Nurul Khasanah		Jl. Gn. Panjang، Berau
 213507	11748085			
-213977	11750626			
+213977	11750626	Masjid Al Muqarrabin		
 213986	11741799	Masjid Baiturrahim		
-214185	11749645			
+214019	11749989	Masjid Darul Falah		Jalan Dr.Murjani 2 Gang H.M. Thoyib, Karang Ambun، Berau
+214070	11751283	Masjid At-Taqwa		Jl. Poros Limunjan، Berau
+214185	11749645	Masjid Baitus Salam		
+214254	11750339	Masjid Al-Inaabah Perumahan Berau Indah		Perumahan berau indah، Berau
 214281	11748092			
-214295	11750516			
-214336	11748524			
+214295	11750516	Masjid Al A'la		
+214336	11748524	Masjid Al Inaabah		
+214400	11750143	Masjid Al Ijtihad		Jl. Dokter Murjani، Berau
 214629	11747957			
 214659	11743455			
 214682	11749319	Mesjid Al-Bainah		Jl. Pulau Panjang، tanjung redeb
 214688	11749328	Masjid Al-Bayyinah		Gang Gotong Royong، tanjung redeb
+214745	11748693	Masjid Lailatul Huda		Jl. Durian III، Berau
 214833	11742267	Masjid Al Akbar		
+214851	11745579	Masjid Fastabiqul Khoirot		Tlk، Berau
 215021	11749922	Masjid Subulussalaam		Jalan Akb Sanipah 2، Berau
 215104	11750408	Mesjid Agung		
-215520	11749341			
+215147	11748678	Masjid Aswaja Darussalam		Jalan Pulau Semama، Berau
+215211	11749174	Masjid Al-Falaah		Jl. Pemuda، Berau
+215211	11750358	Masjid Utsman bin Affan Berau		Jl. Mangkubumi, Sambaliung, Kec. Sambaliung, Kabupaten Berau, Kalimantan Timur، 
+215277	11748547	Masjid Jend Sudirman		Jl. Pulau Sambit، Berau
+215338	11746998	Masjid Mardhatillah		Bedungun, Jl. Gatot Soebroto، Berau
+215420	11750745	Masjid Al-Husna		Jalan Milono، Berau
+215520	11749341	Masjid Rayatul Ikhlas		
 215619	11750096			
+215716	11750642	Surau Al Mu'min		Jl. Milono، Berau
+215790	11749651	Masjid Asy-syahadah		Jl. Gajah Mada، Berau
 215802	11750368			
 215888	11746154	Majid Al Ghafur		
-215950	11749929			
+215945	11750289	Surau Al Istiqomah		Jl. Pangeran Diguna، Berau
+215950	11749929	Masjid An Nuur		
+216019	11745621	Masjid Sabilillah		Jalan Raja Alam 1، Berau
+216027	11749116	Masjid Al Hijrah		Jalan Manunggal، Berau
+216142	11749812	Masjid Al Badar		Jl. Yos Sudarso، Berau
+216478	11745733	Masjid AL ISRO Teluk Bayur		Berau
+216539	11746101	Masjid Baiturrahim Jalan Ketapang Rt 13		Gang Ketapang 8، Berau
+216723	11749879	Masjid Al Kautsar		Berau
+216748	11747360	Masjid Jannatul Mulk		Jalan Abu-Abu، Berau
+216793	11744540	Masjid Nurul Falah		Jl. Marsma Iswahyudi، Berau
+216818	11745535	Masjid Nurutta Ibin		Gg. H. Suryani K، Berau
+217404	11746882	Masjid Baitul Jannah		Jl. Tipalayo، Berau
+218793	11711712	Masjid Baitul Makmur Tepian Buah		Berau
 219253	11749828	Masjid Al Amin		
 220148	11767909	Mesjid Kampung Merancang Ilir		
 224079	11749116	Masjid Al Islam		
@@ -43,7 +74,7 @@
 283022	11735731	Masjid Sultan Maulana Muhammad Kasimuddin		
 283059	11736356			
 283163	11734434	Masjid Jabal Nur Yakin		
-283267	11737884			
+283267	11737884	Masjid Darussalam		
 283323	11736416	Masjid Jami' Habib Ahmad Alkaf		
 283483	11735606			
 283486	11734421	Masjid Jami Darul Falah		
@@ -63,6 +94,7 @@
 284553	11735242			
 284612	11735094	Masjid Jami Al Amin		
 284737	11737164	Masjid Al Furqon		
+284846	11737010	Masjid Agung Al Istiqomah		Jl.Skip II، Tanjung Selor-Bulungan
 284909	11735687			
 285041	11744959	Masjid Baitur Rahman		
 285049	11739901			
@@ -74,11 +106,12 @@
 285386	11736366			
 285432	11736655	Masjid Jami Nurussalam		
 285502	11742178	Masjid Al Hikmah		
-285511	11737168			
+285511	11737168	Masjid Nurul Mukhlisin		
 285999	11736481			
 286025	11736811			
 286427	11769732			
 286904	11738839	Masjid Al Anshar		
+286977	11737682	Masjid Al Akbar		Jl. Sabanar Lama، Bulungan
 287583	11737759			
 293818	11734263			
 294814	11734658			

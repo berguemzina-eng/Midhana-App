@@ -5,6 +5,7 @@
 4102760	1998867			
 4102873	1998369			
 4103197	1971008			
+4104464	1965571	Xhamia Zhame sektor Lushnje		Zhamë-Sektor, Tërbuf, Fier, Shqipëria، Tërbuf
 4104588	1975048	Xhamia me Sahat		Rruga Beklehem، Peqin
 4104661	1995003			
 4105252	1963806			
@@ -28,24 +29,30 @@
 4113995	1963273			
 4115500	1960880			
 4115991	1950087			
+4116126	1950067	Xhamia Bago		bago,kavaje albania، Kavajë
+4116637	1957666	Xhamia Bilal		Rruga Kodres، Kavajë
 4117650	1948748			
 4117704	1959583			
 4117727	1954966			
 4117958	1956511	Teqe Halveti		
 4118075	1984560			
+4118088	1954160	Xhamia Synej		Rruga Qazim Karriqi، Kavajë
 4118127	1955651			Rruga Zguraj
 4118387	1956228	Xhamia Kubelie		Rruga Tabakëve
 4118403	1954804			
 4118740	1958488			
-4119751	1955443			
+4119751	1955443	Xhamia Letrës		
 4119840	1982351	Xhamia Mustafakoç		
+4120329	1971086	Xhamia Pezë-Helmës		Peze Helmas، Tirana
 4121155	1952588			
 4121570	1995179	Xhamia e Profetit		
+4121930	1969650	Xhamia Pezës Madhe		Pezë e Madhe, 1038, Pezë, Shqipëria، Pezë
 4123615	1993346			
 4123760	1992691			
 4124376	1995411			
 4124409	1998627			
 4124663	1990173			
+4124690	1952914	Xhamia Golem		Bulevardi i Palmave، Kavajë
 4124797	1953279	Xhamia Golem		Bulevardi i Palmave، Golem
 4124994	1993392			
 4125252	1966097	Teqe		
@@ -53,19 +60,22 @@
 4125458	1985785	Mosque		Petrelë
 4125647	1990608			
 4126079	1968964			
+4126138	1968814	Xhamia e Hadmit		Pezë e vogël، Tirana
 4126723	1987551	Haxhi Jonuz Kastrati		
 4127371	1981907			
+4127809	1980930	Xhamia Picalle		rruga picalle، Picall
 4128008	1989017			
 4128750	1974483			Fortuzaj
 4128858	1992446			
 4129063	1998161			
 4129313	1996496			
+4129760	1987230	Xhamia e Madhe Farke		Rruga Demokracia، Farkë e Madhe
 4129849	1987285			Agallarreve
 4129955	1983504			
 4130062	1984745			Rruga Hamid Dalipi، Tirana
 4130112	1974470			Vaqarr
 4130620	1957848			
-4130755	1977978			
+4130755	1977978	Xhamia e re Kombinat		
 4130759	1980716	Xhami		Rruga Selita e Vjetër
 4130864	1975597			Tirana
 4130891	1949062	"Xhamia Islame,Plazh"		
@@ -80,15 +90,19 @@
 4131601	1977710			Rruga Hamdi Cullhaj، Tirana
 4131658	1979130	Xhami		David Selenica
 4131699	1981454	Xhamia e Tiranës së Re		Rruga Ymer Kurti، Tirana
+4131833	1944966	Xhamia Fatih		Center، Durrës
 4131836	1992114			
 4132004	1970505			
 4132085	1985449	Xhamia Mahmut Vrapi		Rruga Pjetër Budi
 4132145	1973969			
+4132250	1979855	Xhamia e Vjetër		Sheshi Sulejman Pasha، Tiranë
 4132570	1982420	Xhamia e Namazgjasë	مسجد نامازجه	Tirana
 4132632	1984348	Xhamia e Lagjes Ali Demi		Tirana
+4132659	1982488	Namazgjah Mosque		Tiranë
 4132678	1982801	Xhamia e Tabakëve		Rruga Shyqyri Ishmi، Tirana
 4132749	1977194			
 4132780	1981933	Xhamia e Et'hem Beut	مسجد أدهم باي	Tiranë
+4132851	1983056	Xhamia Ali Demi - Faqja Zyrtare		Ali Demi، Tiranë
 4132856	1981223	Xhamia Dine Hoxha		
 4132942	1982104	Teqeja Helvetie		Rruga e Barrikadave، Tirana
 4132989	1978675			
@@ -101,6 +115,7 @@
 4133403	1981834	Teqeja Dervish Hatixhese		
 4133552	1949529			
 4133730	1977421			
+4133921	1982259	Xhamia tek ish Restorant Durresi		Tiranë
 4134254	1980560	Agimi Islam		
 4134303	1986031	Xhamia e Artë		Rruga Dalip Topi، Tirana
 4134352	1984286	Xhamia Xhura		Tirana
@@ -115,16 +130,17 @@
 4135244	1967997			
 4135470	1982779			Paskuqan
 4135474	1987648			
-4135532	1977724			
+4135532	1977724	Xhamia e Bletes		
 4135701	1978532	Xhamia Paskuqan 2		Paskuqan
 4135808	1948078	Xhamia Vrinas		
 4135874	1970690	Xhamia Kashar		Rruga Asdreni، Tirana
 4136081	1975736	Xhamia H. Ismael Ndroqi		Tirana
 4136569	1976442			Kamëz
 4136697	1985354			
+4136796	1954920	Xhamia Sukth i Ri Faqja Zyrtare		Sukth i Ri, Durrës, Shqipëria، Durrës
 4136843	1977908	Xhamia e lagjes Bathore		Kamëz
 4136994	1987166			
-4137022	1979417			Kamëz
+4137022	1979417	Xhamia Nura		Kamëz
 4137266	1968252			
 4137425	1962543	Xhamia e Marikajt		
 4137433	1954366			
@@ -160,20 +176,22 @@
 4142857	1999751			
 4142943	1993433			
 4143008	1952745			
-4143128	1967266			
+4143128	1967266	Xhamia Preze		
+4143348	1999388	Xhamia Bastar Murrize		bastar murrize، Bastar Murriz
 4143390	1968223			
 4143718	1996514			
 4144041	1992031			
 4144129	1958486			
 4144322	1978435			
 4144355	1953953			
-4144409	1974159			
+4144409	1974159	Xhamia Nikël		
 4145037	1967038			
 4146601	1997084			
 4146941	1965826			
+4147063	1971692	Xhamia Arrameras - Arrameras Masjid		Rruga e Tiranes، Fushë-Krujë
 4147142	1972010	Xhamia e Re Fushe Kruje		
 4148731	1972913	Teqeja e Shemimi Baba		
-4148762	1972656			
+4148762	1972656	Xhamia Fushë-Krujë		
 4149096	1976989	Mosque		
 4149927	1954342			
 4150608	1979280	Teqeja e Dollmës		
@@ -183,7 +201,9 @@
 4152347	1965154			
 4152413	1960709			
 4153140	1956731			
+4153220	1971920	Xhamia "Borizanë"		Rr. Shkolles, Burizane, Kruje, Shqiperi.، Borizanë
 4154060	1959124			
+4154530	1960000	Xhamia Ishem		Qender ,Ishem، Ishëm
 4154780	1967806			
 4155615	1949227			
 4155891	1966680			
@@ -196,11 +216,15 @@
 4166706	1970280			
 4167210	1966990			
 4177738	1964437	Xhamia e Lezhës		Lezhë
+4188737	1930725	Džamija Štoj / Xhamia e Shtojit		Štoj Shtoj، Ulcinj
+4190096	1927590	Džamija Štoj / Xhamia e Shtojit		Štoj Shtoj، Ulcinj
+4190236	1930282	Džamija Štoj / Xhamia e Shtojit		Štoj Shtoj، Ulcinj
 4190239	1930890	Džamija Štoj		Вељка Влаховића
 4192225	1939424			
 4192436	1920446	Xhamia e Detarëve		
 4192566	1921340	Xhamia e Pinjeshit		
 4192588	1920380	Pašina džamija - Xhamia e Pashës		
+4192924	1921073	Xhamia e Madhe - Pinjesh		Ulica Kosovska، Ulcinj
 4192946	1955019			
 4192973	1920768	Xhamia e Namazgjahut		
 4193075	1920917	Xhamia e Kryepazarit		
@@ -210,7 +234,7 @@
 4194573	1928455	Xhamia ë Zogajvë		
 4194936	1925636	Xhamia e Pistullit		
 4195437	1954241			
-4196564	1953766			
+4196564	1953766	Xhamia Bushat		
 4197165	1954266			
 4197996	1948377			
 4198010	1938670			
@@ -220,4 +244,5 @@
 4198852	1952154			
 4199087	1932465	Džamija Šas		
 4199597	1926663	Xhamia e Klleznës		
+4199830	1926191	Xhamia e Klleznës - Ulqin		Ulcinj، Gornja Klezna
 4199911	1921372	Džamija Gorana		

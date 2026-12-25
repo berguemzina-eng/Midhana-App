@@ -6,7 +6,7 @@
 -199256	10137627	Nurul Huda		
 -199209	10137304	Masjid Istiqomah		
 -199191	10137519	Baitul Istiqamah		
--199121	10137560			
+-199121	10137560	Masjid Raya Tigo Luhah		
 -199025	10137356	Masjid Nurul Iman		
 -198971	10139318	Baitul Ihsan		
 -198969	10137651	Nurul Falah		
@@ -20,25 +20,33 @@
 -198538	10136865	Masjid Nurul Iman		
 -198165	10138148	Masjid Al-Jihad		
 -198035	10132859			
+-197220	10135825	Masjid Asy-Syuhada Telago Biru Siulak		Desa Telago Biru Siulak Gedang، Kerinci
+-196932	10135806	Masjid An-Nur Desa Mukai Seberang		Kerinci
 -196683	10135427	Almujahidin		
+-196575	10135645	Masjid Jamik Siulak Mukai		Kerinci
 -196501	10135265	Baitul Muslihin		
+-196358	10136924	Masjid Nurul Iman Sungai Langkap		Jl. Mukai Hilir - Sungai Langkap، Siulak Mukai
 -196219	10135025	Nurul Iman		
+-195479	10136297	Masjid Baiturrahman, Desa Mukai Pintu, Siulak Mukai, Kerinci		Kerinci
+-194872	10135115	Masjid Baitussalam Talang Tinggi - Mukai Tinggi		Kerinci
 -194624	10133414	Masjid Pahlawan		
 -194048	10132967	Masjid Baitul Ikhlas		
 -193358	10132501	Masjid At-Taqwa		
 -193351	10126570	Masjid At-Taqwa		
 -193034	10132238	Nurul Ikhlas		
 -192800	10132122	Al-Muttaqin		
+-192027	10129549	Masjid Robbani		Siulak Tenang Kel., Gunung Kerinci, Kerinci, Indonesia، Siulakderas
 -190461	10129979	Mushalla Nurul Ihsan		
 -189762	10130011	Mushalla Nurul Akbar		
 -189503	10129973	Baitul Ishlah		
 -187392	10128805	Mushalla Nurul Ikhlas		
+-186661	10121398	Masjid Baiturrahmi Sungai Betung Mudik		Gunung Kerinci
 -186119	10127598	Baitul Abrar		
 -183128	10125936			
 -182670	10127920	masjid Al Haidar		janah street، jambi
 -182413	10125690	Nurul Falah		
 -182267	10125723	Fajar Islam		
--181266	10127649			
+-181266	10127649	Masjid Jihadil Akbar		
 -181105	10126928	Istiqomah		
 -179806	10123933	Masjid Nurussalam		
 -179531	10129645	Masjid Sungai Tanduk		
@@ -58,12 +66,14 @@
 -173755	10132720	Nurul Iman		
 -173142	10133315	Baitul Mu'min		
 -171960	10134467	Nurul Iman		
+-171678	10135636	Masjid Baitul Hamdi		Gunung Tujuh
 -171422	10134500	Masjid Raya Pelompek		
 -167663	10187707	Mushola		
 -165561	10190934	Mushola		
 -164634	10193274	Masjid Al-Hikmah		
 -164054	10193882	Al- Falah		
 -163914	10193801	Musholla		
+-159908	10126662	Masjid Al 'Afuww		Solok Selatan
 -159688	10199132	Masjid Nurul Huda		
 -159388	10117316			
 -159364	10199390	Mushola		
@@ -104,7 +114,7 @@
 -149266	10106144			
 -149107	10104595			
 -148822	10103567			
--148630	10106226			
+-148630	10106226	Masjid Nurul Hikmah Bariang Rao-rao		
 -148506	10105775			
 -148363	10103279	Masjid Al-Mukhlishin		
 -148121	10105956	Masjid Raya Koto Baru		
@@ -113,23 +123,45 @@
 -147685	10104543	Masjid Jannatul Firdaus		
 -147286	10103596			
 -147217	10131500	Masjid Jami' Padang Air Dingin		
+-146180	10103104	Masjid Raya Alam Surambi		Pasir Talang، Solok
 -145689	10186575	Musholla Al-Ikhlas		
 -143804	10184803	Masjid Raudhatus Sa'adah		
 -143745	10101465	Masjid Raya Pakan Rabaa		
 -143722	10187333	Masjid Raya Baiturrahman		
+-143021	10101667	Masjid Jami'atul wustha		Jl. Sungai Pangkua، Solok Selatan
 -142789	10190569	Masjid Nurul Iman		
 -141630	10199371			
 -141627	10135651	Masjid Raya Mr. Syarifuddin Prawira Negara		
 -141571	10100054			
 -141393	10135241	Mesjid Darratun Nashihin		
 -141137	10195982	Masjid Baiturrahman		
+-140186	10192419	Masjid Baitul Qudus Rantau Embacang		Tanah Sepenggal Lintas
 -139583	10136038	Al-Jihad Syaikh Abdul Manan		
+-139487	10194972	Masjid Jami' Sungai Lilin		1°23'41.5S 101°56'59.0E، Tanah Sepenggal Lintas
 -137490	10185826	Masjid Al-Hijrah		
+-127210	10166485	Masjid Baitul Rahim		Dharmasraya
 -126387	10184297	Masjid Al-Muttaqin		
+-124137	10163932	Masjid Baitur Rahman		Bukit Gading, Sungai Rumbai، Dharmasraya
+-122813	10190334	Masjid Agung Baiturrahim Pulau Batu		Jujuhan Ilir
+-122583	10173897	TPQ/TPSQ Bustanul 'Ulum, Masjid Muslimin		Dharmasraya
+-122492	10173821	Masjid Al Furqon		Dharmasraya
 -122335	10174064	Masjid Al Ikhwan Sungai Rumbai		
+-121830	10173945	Masjid Al-Ikhlas		Komplek Dinas Kehutanan Sungai Rumbai Timur، Dharmasraya
 -116099	10198565			
 -113990	10179468	Masjid Raya Darussalam Padukuan		
+-113121	10172318	Masjid Istiqomah Koto		Jl. Koto، Dharmasraya
+-112670	10168378	Masjid Jami		Sei Langkok, Koto Baru, Ampang Kuranji، Dharmasraya
+-112569	10171870	Masjid Babussalam		Dharmasraya
+-111838	10186514	Masjid Al Mahmudah		Jorong Salam Baru، Dharmasraya
 -110280	10183615	Masjid Al-Mkmin		
 -109489	10184475	Masjid Jami' Al-Muhlisin		
+-109488	10174065	Masjid Besar Al Ikhlas		Dharmasraya
+-108517	10174672	Masjid Al-Huda		tiumnang، Dharmasraya
 -105790	10164374	Masjid Amanah UNDHARI		Lintas Sumatra، Dharmasraya
 -105153	10162941	Masjid Agung Dharmasraya		Lintas Sumatra، Dharmasraya
+-103420	10168204	Masjid Darul Fallah		sei.salak jorong، Dharmasraya
+-103104	10161695	Masjid Nurul Aman		Jl. Lintas Sumatera، Dharmasraya
+-101590	10159471	Masjid Nurul Mukhlisin		Dharmasraya
+-101347	10164197	Masjid Al-Hidayah		Dharmasraya
+-101274	10165444	Masjid Fathul Jannah		Pinang Makmur, Sitiung، Dharmasraya
+-101211	10149962	Masjid Nailul Khairat		Sikabau Punjung Island، Pulau Punjung

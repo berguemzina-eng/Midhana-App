@@ -1,15 +1,23 @@
 -399998	12254935	Masjid Nurul Mulia		
+-399978	12249419	Masjid al-Hijrah		Kendari
 -399971	12250306	Masjid Al-Mumtaz		
+-399951	12250658	Masjid Nur Amaliah		Jl. K.H. Ahmad Dahlan, Lrg. Amaliah، Kendari
 -399919	12251153	Masjid Al-Ikhlas		
--399917	12254742			
+-399917	12254742	Masjid Asy Syifaa		
+-399865	12250193	Masjid Al-Amin BTN Satria Nugraha		jl liambo btn satria nusantara، Kendari
 -399792	12250626	Masjid Al Furqan	مسجد الفرقان	Jl. Kelapa Kuning
 -399780	12252501	Masjid Ad Da'Wah		
+-399740	12248007	Surau Bahagia Kendari		Jl. Tunggala No.Dalam، Kendari
 -399721	12250865			
 -399695	12251601	Masjid Nurul Hikmah		
 -399681	12254958	Masjid Nurul Istiqomah		
+-399644	12250390	Masjid Lailatul Qadri		Jl. Tanukila، Kendari
+-399633	12256828	Masjid Al ishlah		Kendari
 -399611	12260312	Masjid Raoda Alfatah		
 -399483	12260945	Masjid Nurul Haq Nambo		
 -399451	12250721	Masjid Al-Iqra		Jalan Sorumba، Kendari
+-399435	12250347	Masjid Al-Mujahidin		Jl. Benteng، Kendari
+-399421	12253658	Masjid Al-Ikhlas		Kendari
 -399409	12251831	Masjid Al Muhajirin		
 -399344	12251075	Masjid Al-Hikmah		
 -399305	12255866	Masjid An Nur Anggoeya		
@@ -21,6 +29,7 @@
 -399180	12261227	Masjid Al Ittihad Bungkutoko		
 -399174	12259122	Masjid Babul Khair		
 -399139	12250024	Masjid Al-Kawakib		
+-399136	12256970	masjid kamil ad dhuha		Kendari
 -399116	12249606	Masjid Nur Ikhlas		
 -399113	12249805	Masjid Nurul Faisal		
 -399107	12250865	Masjid Al Khairat		
@@ -29,6 +38,7 @@
 -399047	12250693	Masjid Babul Khair		
 -399035	12251693	Masjid Nur Saja'ah		
 -399030	12253195	Masjid Jami Asy Syifah		
+-398909	12253680	Masjid An nuur BPN Kendari		Kendari
 -398864	12249320	Masjid Nur Rahmat		
 -398863	12251821	Mesjid Nurul Jannah Bende		
 -398794	12251329	Masjid Nurul Hidayah		
@@ -39,12 +49,14 @@
 -398567	12250110	Masjid An Nur Kendari		
 -398566	12251554	Masjid BTN 1		
 -398500	12257603	Masjid Musyahada Abeli		
+-398453	12250973	Masjid An Nur Kendari		Jl. Jend. Ahmad Yani، Kendari
 -398385	12250463	Masjid Darul Mu'minin		
 -398378	12249912	Masjid Babul Muttaqin		
 -398358	12258342	Masjid Nurul Jannah		Kendari
 -398353	12251552			
 -398346	12257914	Masjid Baitul Mu'min		Kendari
 -398332	12258063	Masji Al Miqad		Kendari
+-398328	12259956	masjid al muhajirin		Kendari
 -398317	12250155	Masjid Al-Munawwarah		
 -398304	12251726	Masjid Al Istiqomah		
 -398279	12259648	Masjid Fajar Mulia		
@@ -55,10 +67,17 @@
 -398162	12261185	Masjid At Taqwa Bungkutoko		
 -398146	12258910	MASJID NURUL HIDAYAH		KENDARI
 -398132	12259266	Masjid Nurul Ni'mah		
+-398123	12250109	Masjid Jami Bin Furaidan ICM		Kendari
+-398078	12249216	Masjid Baitul Amal Kdi		Jl. Chairil Anwar، Kendari
 -398052	12247320			
+-398006	12253139	Masjid Terapung Al-Alam Kendari		Jl. By Pass Kemaraya, Kendari Bar., Kota Kendari, Sulawesi Tenggara 93873، Kenda
 -397991	12259145	MASJID DIT POL AIRUD		
+-397890	12254464	Masjid Terapung Al-Alam Kendari		Jl. By Pass Kemaraya, Kendari Bar., Kota Kendari, Sulawesi Tenggara 93873، Kenda
+-397878	12249156	Masjid Babul Jannah		Jl. Chairil Anwar، Kendari
 -397844	12242727	Masjid Hidayatullah		
+-397809	12251100	Masjid Babul Muluk		Jalan Jend. A. Yani، Kendari
 -397802	12254456	Mesjid Al Alam Kendari		
+-397772	12251660	Masjid Baitul Muttaqien		Jl. Ahmad Yani (Kompleks Pertanian)، Kendari
 -397723	12250044	Masjid Al Mi'raj		
 -397674	12241893	Masjid An Nur		
 -397657	12250494	Masjid Al Ikhsan Pondambea		
@@ -66,68 +85,107 @@
 -397630	12252523	Mesjid Nurul Hijrah		
 -397608	12251543	Masjid Al Muhajirin		
 -397604	12251241	Masjid Sabilal Muhtadin		
+-397587	12252776	Masjid Baitul Makmun		Jl. Tapak Kuda، Kendari
+-397580	12252317	Masjid Raudhatul Jannah		Jl. Made Sabara، Kendari
 -397478	12249866	Masjid Baiturrahman		
 -397476	12251941	Masjid Baitul Djalil		
+-397379	12251447	Masjid MTQ		Kendari، Kendari
 -397371	12252464	Masjid Baja Raya Al Hadid Korumba		
 -397343	12250903	Masjid Nurul Huda Pondambea		
+-397287	12259985	Masjid Nurul Jamaah Kessilampe		Jalan R. A. Kartini، Kendari
+-397221	12248528	Masjid Bukit Marwah Kdi		Jl. Banda Kel. Watulondo Kec Puuwatu، Kendari
 -397207	12251257	Masjid Baitul Rahim		
 -397173	12259147	Masjid Babussalam Kendari Caddi		
 -397168	12251810	Masjid Zaenab Latjinta		
 -397163	12258688	Masjid Raya Kota Lama		
+-397158	12251553	Masjid At Taqwa		Amonggedo Baru, Amonggedo, Korumba، Kendari
 -397110	12246932	Mesjid An Nur		Kendari
 -397110	12252138	Masjid Baitur Ridwan	مسجد بيت الرضوان	
 -397003	12260479	Masjid Safinna Tunnaja	مسجد سفينة النجاة	
 -397000	12252319	Masjid Al Jaariyah		
 -396984	12256858	Masjid Al-Madani	مسجد المدني	
+-396972	12251776	Masjid Al Arif		Jalan Malik Raya 2، Kendari
+-396971	12258819	Masjid Babul Iman		Balantang, Malili Luwu Timur، Kendari
 -396963	12247459	Masjid Raudatus Shalihin	مسجد روضة الصالحين	
--396920	12257358			
+-396920	12257358	Masjid At-Taqwa		
 -396915	12248622	Masjid Al MI'raj	مسجد المعراج	
+-396888	12258829	Masjid Al Hairat		Alangga, Andolo, Kp. Salo، Kendari
+-396867	12246053	Masjid Hj. Dalmina Dachlan		Jalan M. Yamin، Kendari
 -396867	12257768	Masjid Nurul Iman		
+-396824	12256962	Masjid Al Muminin		Jl. Diponegoro، Kendari
+-396791	12259406	Masjid Nurul Iman		Routa, Routa, Mangga Dua، Kendari
+-396780	12252608	Masjid Nurul Sholihin		Jl. Bunga Duri No.2، Kendari
+-396766	12259010	Masjid Amal Shaleh		Watu, Amonggedo، Kendari
 -396763	12249210	Masjid Jabal Rahmah	مسجد جبل الرحمة	
 -396758	12249853	Masjid Jabal Nur	مسجد حبل النور	
+-396750	12259499	Masjid Kampus Universitas Halu Oleo		Kendari
 -396744	12252822	Masjid Nurul Syakirah		
+-396722	12225848	Masjid Al-Akhlaq Desa Amesiu		Amesiu Masjid Al Akhlaq، Konawe
 -396716	12246335	Masjid Nurul Falah	مسجد نور الفلاح	
 -396712	12248303	Masjid Mujtahiddin	مسجد المجتهدين	
 -396698	12259113	MESJID NURUL HIKMAH		Kendari
 -396697	12256523	Masjid Akbar		
+-396689	12251365	Masjid Darul Muttaqin		Jl. Laute 2، Kendari
+-396649	12252450	Masjid H.Saeka Latiho STIE 66		Jl. Bunga Duri 1 No.22، Kendari
 -396617	12249461	Masjid Babbussalam	مسجد باب السلام	
 -396608	12248703	mesjid miftahul ni'mah		
 -396608	12252644	Masjid Al-Anshar		
 -396598	12251666	Masjid Agung Al-Kautsar		
 -396595	12255681	Masjid Nurul Jihad		
+-396573	12258942	Masjid LDII Gunung Jati Kendari		Lorong timur, RT.01/RW.03، Kendari
+-396564	12247466	Masjid As-Siddiq		Lorong Tepule، Kendari
 -396557	12254965	Masjid Babut Taqwa	مسجد باب القوى	
 -396551	12246831	Masjid Ruhul Iman	مسجد روح الإيمان	
+-396498	12253003	Masjid Al-Amin		Uatanggonawe, Sawa, Lahundape، Kendari
 -396488	12252855	Masjid Al-Munawwarah	مسجد المنورة	
+-396464	12251898	Masjid Al-Irsyad Mal Mandonga		Jl. Drs. Abd Silondae، Kendari
 -396446	12254581	Masjid Al Mizan	مسجد الميزان	
+-396434	12251324	Masjid Sabbi Darussalaam		Kendari
 -396429	12253797	Masjid Jabal Rahmah	مسجد جبل الرحمة	
+-396406	12250687	Masjid Babun Nur		Jln R Suprapto، Kendari
 -396406	12253481	Masjid Nurul Jannah	مسجد نور الجنة	
 -396406	12259686	Masjid Nurul Islam	مسجد نور الإسلام	
 -396396	12252300	Masjid Al-Muqarrabun	مسجد المقربون	
 -396383	12258493			
 -396336	12254250	Masjid Fastabiqul Haerat	مسجد فاستبقوا الخيرات	
+-396326	12253954	Masjid At-Tarbiyah		Kendari
 -396323	12250178	Masjid Miftakhur Khair	مسجد مفتاح الخير	
 -396244	12261238	Masjid Nurul Islam		
+-396234	12251894	Masjid Al Ikhwan		Kendari
+-396158	12251183	Masjid Ar Rahman		Kendari
 -396152	12260901	Masjid Al-Hidayah		
+-396132	12253329	Masjid Nurul Falah Kemaraya Kendari		Kemaraya، Kendari
 -396114	12231499	Masjid Amosilu		
 -396102	12253131	Masjid Nurul Falah		Sam Ratulangi Street
 -396092	12252698	Masjid Al Mukhlishin Kemaraya		
+-395842	12252090	Masjid Shiratal Mustaqim		Jl. Sawerigading، Kendari
 -395820	12250771	Masjid Jabal Nur	مسجد جبل النور	
 -395801	12250247	Mesjid Baiturrahim		Jl. Palakka، Kendari
+-395799	12257134	Masjid Dawatul Haq		Jalan Malaka, KENDARI, Indonesia
+-395722	12247527	Masjid Al Fatih Kota Kendari		Lokasi Masjid Al Fatih Kota Kendari. Jl. Abdul Ghani, Jl. Kembar, Watulondo, Puu
 -395697	12250716	Masjid Al-Aydrus	مسجد العيدروس	
+-395638	12207307	Masjid Baiturrahim Lambuya		Konawe
+-395621	12249744	Masjid Jannatul Baqi		Perum.Umpungeng, Jl. Gn. Latimojong No.30، Kendari
 -395538	12250148	Masjid Nurul Huda	مسجد نور الهدى	
 -395446	12251613	Mesjid Nurussalam		
+-395352	12222630	Masjid Al-Ikhlas		Konawe
 -394802	12249640	Masjid Assaqatul Jannah		
 -394743	12206695			
 -394743	12251067	Masjid Arrachmad		
+-394612	12219323	Masjid At Taubah Wukusao		Sulawesi
+-394506	12260931	Masjid Buttaqwa		Jalan Kadue 14، Kendari
+-394458	12249216	Masjid Al-Anshar		Jln. Dr. Sutomo، Kendari
 -394311	12250061	Masjid Saghira		
 -394175	12248913	Masjid Lalodati		
 -394117	12250749	Masjid Babussalam	مسجد باب السلام	
 -394071	12242693	Masjid Desa Wonua Morini		
 -393865	12262567	Masjid Arridho		
 -393665	12248816	Masjid At Taqwa	مسجد التقوى	
+-393649	12217447	Masjid Al - wahid		Sulawesi
 -393544	12263967	Masjid Tapulaga		
 -393502	12250220	Masjid Al Ikhlas	مسجد الإخلاص	
 -393006	12249987	Masjid Sabilil Muttaqin	مسجد سبيل المتقين	
+-392965	12216180	Masjid Al-Iksan		Jl. Poros Unaaha - Pondidaha، Sulawesi
 -392874	12264508	Masjid Al-Ilham		
 -392580	12265843			
 -392536	12266284			
@@ -141,28 +199,45 @@
 -390083	12258083			
 -389911	12246638	Masjid Babul Taqwa	مسجد باب التقوى	
 -389424	12251763	Masjid Al-Muslimin	مسجد المسلمين	Jalan Poros PLTU Nii Tanasa
+-389353	12251350	Masjid Nurul Huda		Sulawesi
 -389093	12251129	Masjid Al Azhar - Desa Lalonggasumeeto		Jalan Poros Wisata Batu Gong
 -388760	12203050	Masjid Tamesandi		
 -388571	12250052	Masjid Nurul Jihad	مسجد نور الجهاد	
 -388538	12222575			
+-388036	12204028	Masjid Al Ihsan Anggopiu		Konawe
 -387987	12222837			
+-387751	12211160	Masjid Raya Wawotobi		Jalan Sultan Hasanudin، Konawe
+-387678	12249671	Masjid Babul Khairat Desa Labotoy		Sulawesi
 -386687	12207774	Mesjid Asy Syifa RSUD Konawe		
--386394	12204196			
+-386551	12206472	Masjid Al Jannah Tuoy		kelurahan، Konawe
+-386394	12204196	Masjid Al Muhajirin		
 -386244	12250338			
--386133	12205067			
+-386174	12203783	Masjid Al-Markas Al-Islami		Jl. Liambo، Konawe
+-386133	12205067	Masjid Kubah		
+-386121	12206406	Masjid Syaikhah Nuuroh		Konawe
 -385933	12203541	Masjid		
+-385727	12202876	Masjid Al-Ikhlas BTN Puosu		Unnamed Road، Konawe
+-385531	12210934	Masjid Yamp		Inobolu, Kulahi Wowotobi, Kulahi، Kulahi
 -385466	12203104	Masjid AT-Taqwa		
+-385432	12204962	Masjid Babussalam		Unaaha، Konawe
 -385423	12205137	Masjid		
 -385289	12204085	Mushola		
 -385175	12204338	Mushola		
 -385169	12204229	Mushola		
 -384682	12213170	Masjid Nurul Iman		
+-384546	12208898	Masjid Kelurahan Unaasi		Konawe
 -384415	12207508	Masjid Nurul Hudaa Kelurahan Anggaberi		
+-384178	12206632	Masjid Kelurahan Unaaha		Sulawesi
 -384156	12213313	Masjid Yaumiddin		
 -383750	12213297	Masjid Babutaqwa		
+-383169	12208752	Masjid Kel. Lawulo		Sulawesi
 -382545	12218628	Masjid Jami Al-Mujahidin		
+-372143	12231760	Masjid Nurul Hidayah		Sulawesi
+-371445	12231375	Masjid Nurul Iman		Jl. Poros Bungku Sel. - Kendari، Sulawesi
+-361221	12219741	Masjid Kelurahan Molawe		Sulawesi
 -353906	12213804	Musholah		
 -352769	12212797	Masjid Baburrahman		
--351487	12210840			
+-351487	12210840	Masjid Raya As Salam		
 -342191	12207374			
 -335015	12204334			
+-305220	12238736	Masjid Arrahim		Kelerang, Bungku Selatan، Sulawesi

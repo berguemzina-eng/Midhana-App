@@ -48,6 +48,7 @@
 -780375	10828030	Masjid Al-Ikhlas		
 -780186	10839265	Masjid Baitur Rahman		
 -780182	10837411	Masjid DKM Riyadul Huda		
+-780162	10827712	Masjid Al-Jabbar Cikalong		Tasikmalaya Kabupaten
 -780155	10827575	Musholla Desakolot		
 -780080	10827192	Masjid Al-Maghfirah		
 -779966	10824695	Masjid Madarisululum		
@@ -61,6 +62,7 @@
 -779703	10825141	Masjid Al Ikhlas		
 -779624	10822821	Masjid Miftahul Khoier		
 -779545	10822234	Masjid Bahrul Huda		
+-779460	10834498	Masjid Nurul Bayan		Pangandaran
 -779434	10839756	Masjid Miftahul Huda		
 -779432	10840899			
 -779408	10840984	Masjid Al-Hidayah		
@@ -108,6 +110,7 @@
 -776545	10817235	Masjid Agung Al Huda		
 -776303	10817311	Mushola Al Ikhlas		
 -776283	10819085	Masjid Al Ikhlas RT 2 RW 9		
+-776282	10816991	Masjid Sindanghurip		Jl. Sindanghurip، Tasikmalaya Kabupaten
 -776233	10816605	Masjid Jami Sindanghurip		
 -776209	10816629	Masjid Jami		
 -776196	10816345	Masjid Ciombek		
@@ -144,6 +147,7 @@
 -774812	10818123	Masjid Al Qoiriah		
 -774744	10849606	Masjid Al-Furqon		
 -774740	10849683			
+-774705	10818852	Masjid Dkm Sukahurip		Tasikmalaya
 -774700	10801043	Masjid Assunah		
 -774667	10818073	Masjid DKM 2 Cikaret		
 -774645	10848369	Mesjid Alfatah		
@@ -155,6 +159,7 @@
 -774508	10827762			
 -774473	10818328	Masjid Al Barkah		
 -774468	10848042	Masjid Miftahul Ulum		
+-774421	10801640	Masjid Jami Al Falah		Tasikmalaya Kabupaten
 -774415	10849710	Masjid Al-Bahar		
 -774338	10813598	Masjid Hidayatul Mutaqim		
 -774332	10800743	DKM JEPARA		
@@ -199,9 +204,12 @@
 -772487	10802941	Masjid DKM Al Hikmah		
 -772154	10899983	Masjid Al-Fatah		
 -772059	10811849	Masjid Nurul Iman		
+-772026	10847437	Masjid Nurul Iman		Jalan Raya Cijulang، Pangandaran
 -771532	10803109	Masjid DKM Al Mukhlisin		
+-771421	10807578	Masjid Nurul Iman Leuwipicung		Kertasari
 -771299	10814476	Masjid Miftahul Salam		
 -771016	10897151			
+-771002	10817635	Masjid Gandasoli		kp Barengkok، Tasikmalaya
 -770927	10849672	Masjid Al Hikmah		
 -770914	10897797			
 -770830	10898304			
@@ -241,13 +249,17 @@
 -768867	10865759	Masjid Al-Fitrah		
 -768816	10851827	Masjid Jami As-Salam		
 -768756	10852275	Masjid DKM Al-Huda		
+-768728	10853435	Mushola Darul Iman		Pengandaran، Pangandaran
 -768689	10866506	Masjid Hajarus Salam		
 -768661	10899340			
+-768552	10866633	Masjid Agung Pangandaran		Jl.Raya Pangandaran، Pangandaran
 -768544	10853272	Masjid Att Tarbiyah		
 -768483	10853905	MASJID AL ISLAH		
 -768482	10865292	Masjid Agung Pangandaran		Jalan Merdeka، Pangandaran
 -768477	10852570	Masjid Nurul Qolbi		
+-768465	10862312	Masjid Agung Pangandaran		Jalan Pantai Pangandaran، Pangandaran
 -768405	10866041	Masjid Al Hikmah		
+-768333	10864999	Masjid Al Ihsan Sukaresik		Sukaresik Sidamulih Pangandaran، Pangandaran
 -768325	10850834	Masjid Baitul Rohmah		
 -768321	10865608	Masjid Ar Rahman		
 -768311	10847965	Masjid Jami Ar-Riyadul Ihsan		
@@ -261,13 +273,19 @@
 -768149	10854950	MASJID AL-IKHLAS		
 -768148	10854778	MASJID AT-TAQWA		
 -768139	10876063	Masjid Jami' Ar-Rohman		
+-768132	10864942	Masjid Alfurqon Pangandaran		Karang Sari Rt01/Rw3، Pangandaran
 -768119	10861227	MASJID AL ANFAL		
+-768084	10866380	Masjid Al Barokah		Pangandaran
 -768055	10849463	Masjid Al-Fatah		
 -768017	10854910	MASJID AL-ISTIQOMAH		
+-767975	10866663	Masjid RS Budiman 45		Pangandaran
 -767908	10855709	MASJID HIDAYATUL FALLAH		
+-767903	10864978	Masjid Al-Barokah Bojong Jati Pangandaran		Pangandaran
+-767851	10856053	Masjid Baeturrohmat CAP JAGO		Budiasih Cibenda Parigi Pangandaran، Pangandaran
 -767845	10866972	Masjid Al Huda		
 -767840	10864408	Masjid Al Hikmah		
 -767787	10856145	MASJID AL-HIKMAH		
+-767767	10867068	Masjid Sirojul Muhsinin		Pangandaran
 -767759	10848139	Masjid Al-Falah		
 -767758	10856638	MASJID AL-HUDA		
 -767757	10852211	Masjid Baitul Qurba		
@@ -284,9 +302,12 @@
 -767596	10860985	MASJID AL IDHAR		
 -767595	10861322	MASJID AL ISTIKMAL		
 -767587	10833496	Mushola Kp. Baru		
+-767553	10860226	Masjid Al Ihsan Sukaresik		Sukaresik Sidamulih Pangandaran، Pangandaran
+-767536	10860661	Masjid At-Taqwa		Jl. Raya Cijulang، Pangandaran
 -767535	10856810	MASJID AL-HIDAYAH		
 -767509	10834575	Masjid DKM Al Istikomah		
 -767507	10859421	MASJID DARUL HIKMAH		
+-767495	10863747	Masjid Al-Muttaqin		Pangandaran
 -767472	10858010	MASJID JAMI AL IKHSAN SAAT BIN MUAD		
 -767426	10868076	Masjid Al Amanah		
 -767402	10862431	Masjid Bani Husen		
@@ -295,6 +316,7 @@
 -767306	10868698	Masjid At Taqwa		
 -767241	10868962	Masjid Al Ikhlas		
 -767228	10867761			
+-767171	10862881	Masjid al-Islahiyah Prembun		Pangandaran
 -767075	10868944	Masjid Nurul Iman		
 -767065	10861361	MASJID AL KHOIRYAH		
 -767044	10850334	Masjid Baitul Muchlisin		
@@ -329,8 +351,11 @@
 -766120	10865208	Masid Jami Al-Ihsan		Jalan Purbahayu، Pangandaran
 -766065	10897557			
 -766039	10855793	Masjid Al Falah		
+-766031	10832610	Masjid Jami Baiturrohman		Tasikmalaya
 -766007	10897749			
+-766000	10873092	Masjid Al-Jabbar		Jl. Raya Banjar - Pangandaran No.4، Pangandaran
 -765989	10802441			
+-765981	10808041	Masjid Nurul Hidayah		Tasikmalaya
 -765935	10855486	Masjid Baiturrahman		
 -765931	10868802	Masjid Nurul Hasanah		
 -765861	10855150	Musholla Al-Mujarot		
@@ -356,6 +381,10 @@
 -765396	10868826	Masjid Al Ammanah		
 -765345	10890731	Mushola Nurul Iman		
 -765338	10891098	Mushola Hidayatul Atqiya		
+-765305	10861478	Masjid Baitussalam		Kampung Nambo، Pangandaran
+-765282	10848299	Masjid Al-Hidayah		Jl. Jadimulya, Langkaplancar، Pangandaran
+-765239	10878587	Mushola Baitul Muslimin.		Cilacap
+-765190	10875034	Masjid Al-Ikhlas Warung Bungur		Jl. Raya Banjar - Pangandaran، Pangandaran
 -765140	10856112	Masjid Al Insan		
 -765115	10889535	Masjid Al-Barokah		
 -765044	10853738	Masjid Al-Falah		
@@ -365,13 +394,16 @@
 -764919	10857433	Masjid Riyadussolihin		
 -764917	10856573	Masjid Al Ikhlas		
 -764879	10855101	Masjid Al-Hikmah		
+-764835	10895815	Musholah Baitul Mukminin		Cilacap
 -764774	10895070			
+-764737	10894394	Mushola Nurul Islam		Cilacap
 -764709	10893863			
 -764684	10897083			
 -764591	10891713	Masjid Al-Hikmah		
 -764569	10856833	Masjid At Takwa		
 -764525	10875195	MASJID BAITUSSALAM		
 -764475	10890887	Mushola Miftahul Jannah		
+-764453	10814008	Masjid Jami' Al Khoeroyah		Kp. Ciawitali, RT.01/RW.03، Tasikmalaya Kabupaten
 -764446	10833455	Masjid		
 -764437	10891599	MASJID NURUL IMAN		
 -764386	10856324	Masjid As Salam		
@@ -381,10 +413,12 @@
 -764200	10868724	Masjid Nurul Huda		
 -764198	10857683	Masjid An Nur		
 -764089	10891651			
+-763967	10875298	Masjid Nurul Iman Kalipucang		Pengkolan Girisetra Kalipucang، Pangandaran
 -763833	10835739			
 -763768	10895128			
 -763752	10869879	Masjid Nurul Ikhlas		
 -763631	10890755	Masjid Al-Barokah		
+-763630	10874945	Masjid Al-Miftah		Jl. Raya Kalipucang، Pangandaran
 -763599	10891474			
 -763561	10833164	MASJID BAIITURROHMAN		
 -763386	10835763	MASJID AL ISTIQOMAH		
@@ -392,11 +426,17 @@
 -763310	10892198	MASJID NURUL HIKMAH		
 -763302	10891225	MASJID NURUL HUDA		
 -763171	10891623	MUSHOLA AL BAROKAH		
+-763130	10811697	Masjid Jamie Al-Mubarok		Jl. Raya Karangnunggal No.16، Tasikmalaya
 -763016	10868467	Masjid At Taqwa		
+-763009	10813258	Masjid Besar Al-Hasan Karangnunggal		Jalan Raya Karangnunggal، Tasikmalaya
+-762920	10876595	Masjid Darul Huda		Cilacap
+-762907	10873863	Masjid Jami Karangsari		Jl. Raya Kalipucang، Pangandaran
 -762797	10835511	MASJID MANBAULFALAH		
+-762748	10876646	Masjid Al Ihsan Sidamukti Patimuan		Cilacap
 -762527	10892037			
 -762465	10894919			
 -762445	10878119	Masjid		
+-762316	10813892	Masjid Miftahul Huda		Tasikmalaya Kabupaten
 -762314	10810439			
 -762284	10894273			
 -762280	10876563			
@@ -411,12 +451,12 @@
 -762141	10894339			
 -762134	10833588	MASJID BAITUL HUDA		
 -762123	10895334			
--762091	10810545			
+-762091	10810545	Masjid Jami' Assalam		
 -762089	10810186			
 -762079	10878246			
 -762048	10833972	MUSHOLA SMPN 4 PANCATENGAH		
 -762027	10895037			
--761952	10810414			
+-761952	10810414	Masjid Al Istiqomah		
 -761948	10893925			
 -761912	10896996			
 -761836	10894011			
@@ -425,6 +465,7 @@
 -761675	10895463			
 -761671	10896936			
 -761623	10893417			
+-761605	10875342	Masjid Jami' Darul Ulum		Cilacap
 -761511	10898020			
 -761489	10893286	Masjid Bojong		
 -761452	10877313			
@@ -446,6 +487,7 @@
 -761011	10835180	MASJID MIFTAHUL FALAH		
 -760983	10838768			
 -760919	10892612			
+-760854	10891890	Masjid Agung Kawunganten		Jalan Raya Kawunganten، Cilacap
 -760844	10892686			
 -760817	10892545			
 -760677	10879508			
@@ -455,9 +497,11 @@
 -760551	10822069	Masjid Burujul Jaya		
 -760490	10893574			
 -760408	10893271			
+-760342	10815663	Masjid Cikukulu Karangnunggal		Jl. Raya Karangnunggal، Tasikmalaya
 -760339	10892970			
 -760272	10830914	MASJID AL IKHLAS		
 -760266	10822932	Masjid Sindangrasa		
+-760139	10892248	Masjid Tarbiyatul Husna		Jl. Kebo، Cilacap
 -760124	10826868	MASJID PONPES NURULHIKMAH		
 -760113	10876751			
 -760016	10835612	MASJID NURUL FALAH		
@@ -465,6 +509,7 @@
 -759882	10891832			
 -759867	10835337	MASJID RIYADHUL HUDA		
 -759862	10827263	Mesjid Cikapil		
+-759852	10875986	Mushola Al-Hikmah		Cilacap
 -759839	10822680	Masjid Cireungkep		
 -759823	10894318			
 -759801	10827300	Mesjid Gunung		
@@ -492,6 +537,7 @@
 -759136	10879385			
 -759130	10826388	MESJID CITATAH		
 -759095	10826426	MESJID PARUNG ASEUPAN		
+-759047	10875280	Masjid Al-Himmah		Cilacap
 -759045	10815418			
 -759033	10877223			
 -759002	10820875	Masjid Pasir Jambe		
@@ -512,6 +558,8 @@
 -758403	10896836			
 -758390	10892918	Masjid Jami' Al Muawanah		
 -758383	10880475			
+-758380	10892678	Masjid Al Barokah Kawunganten		Jl kalijeruk، Cilacap
+-758370	10807518	Masjid Manarul Huda		cioga 1، Tasikmalaya Kabupaten
 -758361	10894845			
 -758306	10895249			
 -758305	10897349			
@@ -526,7 +574,9 @@
 -758201	10894565			
 -758178	10891088			
 -758142	10826347	MASJID CIPARAKAN		
+-758106	10868288	Masjid Nurhasanah		Desa Panglanjan Bojongsari, Padaherang، Pangandaran
 -758105	10880088			
+-758104	10875522	Masjid Patimuan		Cilacap
 -758101	10879733			
 -758065	10891330			
 -758063	10890559			
@@ -535,11 +585,14 @@
 -758040	10871121	MASJID AL HASANAH		
 -758040	10891799			
 -758035	10889286	MASJID BAITUL HIKMAH		
+-758006	10816206	Masjid As-Syukur		Jalan Raya Karangnunggal، Tasikmalaya
 -757997	10828143	MASJID CINYOMANG		
 -757974	10894246			
 -757901	10875729			
+-757887	10891965	Masjid Baitut Taqwa		lor, Jl. Kawunganten، Cilacap
 -757865	10827549	MASJID LENGKONG		
 -757849	10893608	Mushola Harum		
+-757804	10813038	Masjid Jami Nurul Ikhsan		Tasikmalaya
 -757792	10889225	MASJID AT TAQWA		
 -757739	10827213	MASJID MIFTAHUL JANNAH		
 -757679	10835536			
@@ -551,7 +604,9 @@
 -757566	10820801	Masjid Jami Al Ikhlas		
 -757549	10821000	Masjid Cilangkap 2		
 -757547	10893078	Masjid As Salafiyah		
--757499	10876666			
+-757538	10886533	Masjid Baitul Khoir		Desa Bantarsari, Kecamatan Bantarsari، Cilacap
+-757530	10809319	Masjid Jami Al-Ikhlash		kp Parungpung ds، Tasikmalaya
+-757499	10876666	Masjid Al-Hidayah Cinyawang		
 -757455	10847954	Masjid Al-Anwar		
 -757349	10876453			
 -757163	10887871	MASJID ASSALAM		
@@ -560,16 +615,18 @@
 -757134	10848854	Musholla Al-Mukminin		
 -757067	10892678	Masjid Darussalam		
 -756973	10899793			
+-756972	10808170	Masjid Agung Pamijahan		Tasikmalaya
 -756972	10827760	MASJID CIDATAR KUPA		
 -756948	10887651	MASJID AL ISTIQOMAH		
 -756946	10892035			
 -756834	10818219	Masjid At Taqwa		
 -756800	10887911	MASJID BAITUL MUTTAQIN		
 -756733	10899970			
+-756665	10886678	Masjid Ainul Anwar Zuhdi dan TPQ - Madin Ainul Anwar		Cilacap
 -756610	10849125	Masjid Al-Maidah		
 -756607	10889544			
 -756602	10827600			
--756585	10891644			
+-756585	10891644	Masjid Al-Hikmah Kawunganten Lor		
 -756579	10892010			
 -756565	10899837			
 -756547	10850089	Masjid Baiturrahman		
@@ -589,18 +646,21 @@
 -756196	10847644	MAsjid Al-Ikhlas		
 -756159	10853153			
 -756134	10887716			
--756116	10891671			
+-756116	10891671	An-Nuur Sarwadadi Mosque		
 -756073	10876008			
 -756009	10850715	Masjid Al-Falah		
+-755964	10877663	Masjid Darussalam Rejadadi		Cilacap
 -755949	10889021	MASJID BAITUSSALAM		
 -755926	10887913	MASJID AL HUDA		
 -755892	10847814	Musholla Al-Hidayah		
 -755740	10888599			
 -755730	10850964	Musholla Al-Muhajirin		
 -755520	10848106	Musholla		
+-755499	10817950	Masjid jamie al-ikhsan		jln cipanas cipining rt03/rw010 desa parung kecamatan cibalong kabupaten tasikma
 -755475	10888573	MASJID AINUL YAQIN		
 -755452	10892074			
--755350	10875342			
+-755403	10887876	Masjid Darussalam Agraria		Cilacap
+-755350	10875342	Musholla Baitul Muttaqin		
 -755284	10888316	MASJID NURUL FATAH		
 -755274	10891451			
 -755252	10817601	MASJID AL FALAH		
@@ -608,18 +668,22 @@
 -755080	10891079			
 -755030	10891459			
 -755012	10875855			
--755006	10875249			
+-755006	10875249	Musholla Baiturrosyidin Sidanegara		
+-754999	10879189	Masjid Miftahul Huda		Kedungreja
+-754957	10873210	Masjid Jami' Baitur Rohman		Pangandaran
 -754943	10879463			
 -754899	10819219	MASJID AL IKHSAN		
 -754820	10887941			
 -754763	10817775	MASJID AL BAROKAH		
--754679	10883761			
+-754762	10869326	Masjid al iksan		Gg.curug cileutik, RT.04/RW.01، Pangandaran
+-754679	10883761	Masjid Baitussalam		
 -754649	10891819	Masjid Baitul Mukmin		
 -754606	10890660			
 -754578	10886109			
 -754572	10869537	Masjid		
 -754467	10884142			
 -754467	10888108			
+-754456	10869326	Masjid Agung At-Taqwa		Padaherang، Pangandaran
 -754361	10834115	SD N 1 Jayasari		
 -754299	10889437			
 -754296	10884007			
@@ -629,7 +693,7 @@
 -754216	10891962	Masjid Darussalam		
 -754190	10883992			
 -754137	10828792			
--754122	10886405			
+-754122	10886405	Masjid Jami Baiturrohim		
 -754089	10828634			
 -753998	10882006			
 -753959	10869837			
@@ -642,45 +706,62 @@
 -753681	10835100	Masjid At Taqwa		
 -753642	10841889	Masjid Cibunar		
 -753577	10892356	Masjid Al-Huda		
+-753546	10868710	Masjid Al Furqon		Desa Kedungwuluh, Padaherang، Pangandaran
 -753491	10835000			
 -753478	10890765			
 -753376	10835867	Mushola Al Falah		
 -753364	10835487	Masjid Assalam		
+-753321	10892509	Mushola Al-Kautsar		Jl. Raya Kedung Borang، Cilacap
 -753280	10818541	MASJID AL IKHLAS		
+-753212	10804277	Masjid DKM An-Nur Balangendong		Tasikmalaya
 -753185	10817399	MASJID AL HIDAYAH		
 -753086	10892513	Masjid Taqwa		
+-753042	10885834	Masjid Al Fata		Cilacap
+-752947	10868266	Rest Area Masjid Mutiara Sunnah Pangandaran		Jl. Raya Banjar - Pangandaran، Pangandaran
 -752940	10836600	Masjid Babakan		
 -752776	10834871	Masjid Al Anwar Huda		
 -752758	10841384	Masjid Agung Al Hidayah		
 -752632	10817561	MASJID AT TAQWA		
+-752609	10878362	Masjid Darul Iqomah		Cilacap
 -752546	10837745	Masjid Al-Falah		
 -752526	10890276			
 -752475	10817332	MASJID AL IKHLAS		
 -752459	10889617			
 -752453	10889112			
+-752389	10874566	Masjid Nurul Islam		Cilacap
+-752359	10889368	At-Taqwa Mosque		Jl. DPU، Cilacap
 -752260	10837421	Masjid Bustanul Arifin		
 -752256	10836400	Masjid Al-Hamidiyah		
+-752200	10885296	Masjid Besar Al-Ikhlas		Jl. Raya Gandrungmangu No.RT 01/03، Cilacap
+-752123	10873092	Masjid Jami' Al-Hidayah Tarisi		Pangandaran
 -752072	10820720			
 -752038	10835961	Masjid Riyadul Ulum		
 -751918	10820232			
 -751912	10837247	Masjid Passanggrahan		
+-751905	10884978	Mushola SD Cahaya		Jalan Gandrung Mangu، Cilacap
+-751879	10838641	Masjid Nurul Huda		DUSUN CIGARAGU DESA BOJONGKONDANG
 -751874	10868031			
 -751848	10811450	MASJID CIBUNTU		
+-751829	10877879	Masjid Jami' Nurul Huda		Jl. Kenir, RT.01/RW.05، Cilacap
 -751770	10867695			
 -751751	10834950	Masjid Cigorowek		
 -751743	10867793			
+-751688	10827173	Masjid Agung Kecamatan Salopa		Jalan Raya Salopa، Tasikmalaya
 -751649	10840834	Masjid Cioray		
 -751624	10862373			
 -751429	10833962	Musholla Pasir Pari		
 -751382	10864092			
 -751348	10891113			
--751240	10865156			
+-751240	10865156	Al Hidayah Grand Mosque		
 -751169	10863101			
 -751164	10809118	MASJID DERAH		
+-751041	10884023	Masjid Al Fataa Gandrungmanis		Gandrungmangu، Cilacap
 -751003	10811828	MASJID CIJOLANG		
 -751002	10826971	DKM Al-Ikhlas		
 -750913	10808911	MASJID DERAH		
--750906	10863312			
+-750906	10863312	Masjid Jami Babussalam		
+-750851	10869711	Mushola Al-Hidayah Sindangsari 08/03		Pangandaran
+-750821	10859360	Masjid Al-Huda Cibeet		Langkapsari، Ciamis
 -750819	10810378	MASJID CIKONDANG		
 -750693	10824498			
 -750684	10810652	MASJID CIPADUNG		
@@ -690,13 +771,19 @@
 -750533	10872983			
 -750489	10897934			
 -750466	10845646	Masjid Jami' Al-Hikmah		
+-750442	10826852	Masjid Al Akhowain		Jalan Raya Salopa-Manonjaya، Salopa
 -750278	10842152			
+-750273	10879375	Mushola Pondok Pesantren Al Falah		Jl. Suhada Desa No.104، Cilacap
 -750217	10817021	Masjid Al-Barakah Pangbadongan		
 -750145	10873180			
+-750057	10864146	Masjid Tegalsari		Ciamis
 -750052	10897476			
 -750037	10809507			
 -750000	10825354	Masjid Nurul Huda		
+-749949	10873670	Masjid At-Taqwa Sidasari		Selatan, RT.3/RW.6، Cilacap
+-749921	10878790	Masjid Jami Nurul Aswad		Cilacap
 -749909	10808684	Masjid Assatibi'iah		
+-749867	10889625	Masjid Raya Cikedondong		Desa Cikedondong, Kecamatan Bantarsari, Kabupaten Cilacap، Cilacap
 -749851	10826099	Masjid Burujul		
 -749821	10825320			
 -749682	10897028			
@@ -704,21 +791,28 @@
 -749527	10875039			
 -749489	10808795	Mushola Burujul Wetan		
 -749394	10808644	Masjid Nurul Falah		
+-749373	10815101	Masjid Besar Al-Ikhlas Parung Ponteng		ponteng rt 01 rw 01 kecamatan parungponteng, Jl. Raya Parung، Tasikmalaya
 -749353	10822881			
 -749346	10825328	Masjid Nazmul Huda		
--749300	10869918			
+-749328	10871919	Masjid Jami' Nur Taqwa		Pangandaran
+-749320	10825105	Masjid Jami Ar Rahmah		Tasikmalaya Kabupaten
+-749300	10869918	Al Muhajirin Grand Mosque		
+-749288	10861721	Masjid Nurul Iman		Jl. SMP Negeri 1 No.156، Ciamis
 -749260	10863561			
 -749246	10825564	Masjid Saga		
 -749243	10808504	Mushola Burujul Kulon		
 -749241	10827212	DKM Kertajaya		
 -749239	10815771	Masjid Cilimus Al-Ikhlas		
 -749232	10825032			
+-749210	10823884	Masjid Jami Al Hidayah Datarjati Hanaslangah		Jl.hanaslangah, RT.001/RW.004، Tasikmalaya Kabupaten
+-749162	10858221	Masjid Jami Miftahul Huda		Jalan Sukadana، Ciamis
 -749157	10808730	Mushola Pasir Tamela		
 -749147	10808885	Masjid Cipaseh		
 -749130	10808919	Mushola Cipaseh		
+-749103	10819074	Masjid At-Taqwa Cigeureung		Tasikmalaya
 -749099	10808176	Masjid Al Falah		
 -749091	10825907	Masjid Sawah Saat		
--749078	10861914			
+-749078	10861914	Masjid Besar AT - Taqwa Cibadak Banjarsari		
 -749034	10808434	Masjid Al Amanah		
 -749026	10826259			
 -748993	10807941	Masjid Al Barokah		
@@ -727,44 +821,68 @@
 -748932	10865486			
 -748911	10808991	Masjid Sukawarni		
 -748907	10825708	Masjid Al-Fatah		
+-748901	10899638	Masjid Al Ghifari		Jl. Kali Pelus، Banyumas
 -748885	10807859	Masjid Nurussalam		
 -748880	10880043	Masjid Al Mutaqin		
+-748876	10805241	Masjid Agung Sodonghilir		Tasikmalaya
+-748844	10862569	Masjid Jami Darunnajah		Ciamis
+-748838	10813079	Masjid Al Barokah		Jalan Nagrog, Parung Ponteng، Desa Burujul Jaya
 -748773	10807882	Masjid Bahrul Ulum		
 -748760	10809012	Mushola Cicadas		
+-748735	10861906	Dta Masjid Jamie Al Haef Cikuman		Jalan Dusun Sukamaju 6، Ciamis
+-748707	10804550	Masjid Nurul Iman Cibengang		Kp. Cibengang، Tasikmalaya
+-748706	10880961	Masjid Nurun Naja		Jl. Citembong No.29، Cilacap
 -748673	10846723	Masjid Jami' Al-Ghazali Al-Faruq		Jalan Malabar، Ciamis
 -748651	10808614	Masjid Cimencek		
 -748645	10808485	Masjid Babakan Jati		
 -748642	10815754	Masjid DKM Al-Ikhwan		
+-748606	10881087	Masjid Yusufiyah		Jl. Citembong No.29، Cilacap
+-748589	10860963	Masjid Al Huda		Dusun Neglasari Rt04/02، Ciamis
 -748579	10846090	Masjid Munjul		
+-748564	10822922	Masjid Cisarewu		Tasikmalaya
 -748508	10846785	Masjid Masalikul Huda		
 -748440	10879095	Masjid Baitus Salam		
 -748438	10816655	Masjid Al-Muhajirin		
 -748438	10863328			
 -748393	10870603			
 -748393	10878910	Musholla		
+-748369	10876880	Masjid Jami' Assidiq		Unnamed Road، Cilacap
 -748360	10816439	Masjid Miftahussa'adah Padasuka		
+-748344	10864874	Masjid Hidayatut Tholibin Padomasan		Ciamis
 -748320	10808009	Masjid Al Istiqomah		
 -748256	10865474			
+-748224	10860516	Masjid Jami AL-HIKMAH,Cikohkol...		Pangandaran، Ciamis
 -748224	10878860	Masjid Al-Hikmah		
 -748199	10816091	Masjid DKM Al-Ikhlas		
 -748128	10848346			
+-748046	10892702	Masjid Al Ikhlas Legik		Kedungwadas، Cilacap Regency
+-748041	10860873	Masjid Nurul Falaah		Ciamis
 -748018	10807737	Masjid Citamiang		
 -748014	10866772			
 -747926	10878399	Masjid Sulton Zayed		
+-747908	10884477	Masjid Nurul Iman		Cilacap
 -747901	10879244	Masjid Al Mujahidin		
+-747880	10861346	Masjid Gede Bani Ra'uf Sindanglaya		Jl. Pahauran، Ciamis
 -747846	10814065	Masjid DKM Miftahul Hidayah		
--747841	10862105			
+-747841	10862105	Baitul Muqorobin Grand Mosque		
+-747755	10820757	Masjid Dkm Cigaru		Salopa
 -747699	10863679			
 -747623	10877905	Masjid Nurul Huda		
+-747607	10817313	Masjid Jami' Al-Hidayah Gorowong		Kp. Gorowong, Jl. Abdul Muis No.Ds، Tasikmalaya
 -747546	10815494	Masjid Al-Ikhlas Kaduheulang 1		
+-747534	10860217	Masjid Sukajadi II		Ciamis
 -747494	10812565	Masjid Kampung Lembur Sawah		
 -747485	10815595	Masjid Al-Khairiyah Kaduheulang 2		
+-747475	10898490	Masjid Al Ikhlas		desa kec kab، Banyumas
+-747464	10885537	Masjid Al-Mansyur Ciloning		Jalan Raya Karanganyar
 -747417	10808308			
 -747359	10847779			
 -747341	10831677			
 -747329	10813817	Masjid DKM Miftahul Khair		
 -747183	10813369	Masjid DKM Legok Randu		
+-747172	10803767	Masjid Jame Miftahul Huda cikalongpogor		cikalongpogor، Tasikmalaya
 -747148	10814485	Masjid DKM Al-Barakah Babakan Surupan		
+-747123	10817519	Masjid Al Mubarok		Sambongjaya، Sirnajaya
 -747114	10815751	Masjid Al-Istiqomah		
 -747099	10808187	MASJID SMP SODONG 2		
 -747076	10812989	Masjid Januti		
@@ -778,86 +896,136 @@
 -746802	10812881	Masjid Al Huda		
 -746773	10808034	MASJID BOJONGJAYA		
 -746768	10812094	Masjid Miftahul Ulum		
+-746701	10880065	Masjid Bustanil Arifin		Cilacap
 -746677	10866607			
 -746672	10813536	Masjid Darul Falah		
+-746616	10877121	Miftahul Huda Mosque		Cilacap
 -746563	10877558	Masjid Hidayatut Taufiq		
 -746520	10808139	MASJID SMK AL MUKHTARA		
 -746480	10800856	Masjid Miftahul Falah		
 -746452	10811768	Masjid Kampung Rancekeling		
 -746408	10807883	MASJID CISINDANG		
--746306	10869305			
+-746311	10876496	Masjid Agung Darussalam		Cilacap
+-746306	10869305	Masjid Al Ikhlas Sindang Mangunjaya		
+-746283	10853236	Masjid Jami Nurul Bayan		Ciamis
 -746259	10864579			
 -746203	10855139			
+-746152	10819538	Masjid Al Askary		Janggala Sukaraja، Tasikmalaya
+-746127	10867985	Masjid Jamie Miftahul Huda Purwajaya		Jl. Lakbok - Sidareja، Purwadadi
+-746086	10870267	Masjid Jamie Bani Rouf		Pangandaran
 -746066	10814081	Masjid Cibungur		
 -746054	10867435			
 -746007	10804768	Masjid Riyadul Huda		
+-745995	10856103	Masjid Al Furqon		Jalan Raya Pangandaran Km 12، Ciamis
+-745961	10856913	Masjid At-Tumaninah		Ciamis
 -745895	10800878	Masjid Al-Muawwanah		
+-745875	10873904	Masjid Nurul Yaqin		Jl. Sadewa، Cilacap
+-745875	10874738	Masjid Miftahul Jannah		Jl. Merpati Rt06/Rw01Margasari، Cilacap
 -745843	10852367	Masjid Miftahul Hidayah		
+-745825	10822788	Masjid Al-Muslih Kalapasari		Tasikmalaya
+-745818	10818945	Masjid Al-Amanah		Tasikmalaya
 -745787	10852059			
 -745777	10866531			
+-745770	10853918	Masjid Kubang Calincing Wetan		Ciamis
 -745762	10807755	MASJID CIROYOM		
+-745751	10853045	Masjid Kubangbogo Kulon		Ciamis
 -745749	10852338	Masjid Besar Baitudzdzikri		Jalan Raya Pamarican، Pamarican
 -745748	10807267	MASJID KADUAGUNG		
+-745717	10852431	Masjid Agung Adz Dzikri		Jalan raya Paya Pamarican، Ciamis
 -745674	10812540	Masjid Cibarengkok		
 -745606	10808764	MASJID PARAKANTILU		
+-745586	10866387	Masjid Jami' Sabilul Huda		Sindangsari، Ciamis
 -745549	10802078	Masjid Nurul Huda		
+-745505	10874374	Mushola Jawahirul Hikmah		Cilacap
 -745443	10866510			
+-745418	10873792	Masjid Nurul Huda		Cilacap
 -745370	10866372			
+-745203	10818961	Masjid Legok Pasarkolot.		Jl. Cibalanarik، Tasikmalaya
 -745200	10866610			
+-745196	10819395	Masjid Sukaraja		Jl. Karangnunggal، Tasikmalaya
 -745159	10803871	Masjid Al-Hidayah		
 -745152	10804821	Masjid Miftahul Huda		
+-745145	10851797	Masjid Angsana		Ciamis
 -745053	10804590	Masjid Al-Hikmah		
 -745034	10806370	MASJID AL FURQON		
+-745007	10858350	Masjid Jami Al-Muwahhidin		Kertasari RT. 04 RW. 01 Sidaharja، Ciamis
 -745006	10804503	Masjid Miftahul Jannah		
 -745000	10844872			
+-744969	10853999	Masjid Nurul Haq Kubangpari		Dusun Kubangpari RT 4 RW 2 Desa Bangunsari Kecamatan Pamarican، Ciamis
 -744944	10846528	Masjid Jami' Raudlatul Huda		
 -744913	10804574	Masjid Miftahul Khair		
+-744876	10834446	Masjid Caringin		kp cikurawet، Tasikmalaya
 -744855	10809258	MASJID CIHASEUM		
--744806	10880252			
+-744836	10854128	Masjid DKM 1 Kubang Pari		Ciamis
+-744806	10880252	Masjid Dusun Pala		
 -744747	10809537	MASJID NAGROG		
 -744644	10808461	MASJID CININDA		
 -744566	10856635			
 -744472	10803232	Masjid Nurul Huda		
+-744421	10892800	Masjid Baiturrahim Wanasri		Wanasri_Cingebul_Lumbir، Banyumas
+-744385	10819495	Masjid Jami Al-Ikhlas		Jalan Kh. Syeikh Abdul Munyi، Tasikmalaya Kota
 -744367	10805511	MASJID AL BAROKAH		
 -744289	10802223	Masjid Al-Hikmah		
+-744177	10854650	Masjid Cikarang		Bangunsari, Pamarican, Kabupaten Ciamis, Jawa Barat 46382، Ciamis
 -744169	10888798			
 -744101	10804976	MESJID AL IKHLAS		
 -744075	10805927	MASJID AN NUR		
 -744013	10802559	Masjid Al-Ikhlas		
+-744011	10819473	Masjid Baitul Jannah Ciseureuh		Tasikmalaya Kota
+-743976	10860825	Mushola Al-Ijabah		RT.14/RW.04، Ciamis
+-743926	10872321	Masjid alhidayah purbosari		Cilacap
 -743917	10809026	MASJID CIPICUNG		
 -743917	10876376	Masjid An Nur		
+-743888	10875957	Masjid AL-A'LAA		Jl. Cipari - Majenang، Cilacap
 -743829	10888120			
+-743802	10876577	Masjid Abdulloh Bin Abbas		Jl. Kyai H. Ahmad Dahlan، Cilacap
+-743785	10873854	Masjid Miftachul Jannah Mulyasari		Cilacap
 -743779	10852973			
 -743778	10836354			
 -743714	10804651	MESJID AL FALAH		
 -743667	10804108	Masjid Miftahul Ulung		
+-743547	10876366	Masjid As-Sa'adah Cipari		Jl. Kyai H. Ahmad Dahlan، Cilacap
 -743474	10802978	Masjid Baitul Mutaqim		
 -743399	10828207			
 -743392	10803964	Masjid Al-Ikhlas		
 -743390	10805638	MASJID CILANGKAP & PAUD AL MUNAWAR		
 -743329	10803574	Masjid Al-Barkah		
+-743225	10866439	Masjid Jamie Baetussalam		Padaemut 011/007، Ciamis
+-743187	10818305	Masjid Jamie Galumpit		Kp. Galumpit، Tasikmalaya
 -743177	10806257	MESJID AL BAROQAH		
 -743155	10806036	MESJID AL BAROKAH		
 -743137	10802656	Masjid Al-Hidayah		
+-743119	10875600	Musholla Darussalam Sukuwaka		Cilacap
 -742981	10803263	Masjid Nurul Amal		
 -742901	10802776	Masjid Nurul Iman		
 -742870	10805894	MESJID ALHIKMAH		
+-742741	10874999	mushola darussalam		Cilacap
 -742640	10877753			
 -742600	10866259			
 -742522	10803022	Masjid Miftahul Jannah		
+-742444	10823266	Masjid Islahul Hidayah Setiawargi		Jl. Sukajaya، Setiawargi
 -742342	10836922			
+-742329	10834667	masjid jami Annur		Jln.Cimanggu، Tasikmalaya
+-742227	10834274	Masjid Nurul Ikhlas		Tasikmalaya
 -742222	10880020			
 -742205	10869494			
+-742171	10854822	Masjid al Hikmah		Ciamis
 -742132	10879772			
+-742085	10888948	Mushola Baeturrohman		jl.Simpangan blisuk dusun suryan Rt 03 Rw 08، Cilacap
+-742025	10869971	Masjid Jami' Baitul MUTTAQIN Cisangku		Cisangku، Ciamis
 -741986	10818315			
 -741951	10817977			
 -741921	10806056	Masjid Al-Istiqomah		
 -741895	10880238			
 -741850	10879487			
+-741848	10866642	Masjid Jami Al-Ijtihad		Ciamis
+-741830	10894816	Masjid Al Ikhsan		Banyumas
 -741817	10866507	Masjid Tangogo		
 -741786	10828433			
 -741784	10807149	Masjid Al-Mujahidin		
+-741717	10889941	Masjid Nurul Iman		Jalan Sindang Barang 5، Cilacap
 -741641	10807150	Masjid Al-Falah		
+-741640	10869841	Masjid Jami' Hidayaturrohmah-Mekarjaya		Ciamis
 -741600	10806970	Masjid Nurul Huda		
 -741541	10834723			
 -741458	10805683	Masjid Al-Hikmah		
@@ -870,6 +1038,7 @@
 -741272	10817973			
 -741252	10834970			
 -741216	10877817			
+-741089	10844637	Masjid Besar Daarul Ulum Cidolog		Jl. Raya Cidolog، Ciamis
 -741074	10834554			
 -741048	10877424			
 -740986	10806897	Masjid Al-Ukhuwah		
@@ -903,10 +1072,12 @@
 -740346	10865690	Masjid Agung Lakbok		
 -740337	10801317	Masjid Jami Al Husna		
 -740325	10832750			
--740225	10873939			
+-740313	10874930	Masjid Nurul Hidayah		Cilacap
+-740225	10873939	Masjid Raudlatul Jannah Sawangan		
 -740214	10836908			
 -740188	10836276			
 -740029	10834894			
+-740018	10889435	Masjid Sabilul Huda		Jalan Raya Citando، Cilacap
 -740011	10805241	Mushola Cicurug		
 -740008	10833855			
 -740007	10874916			
@@ -935,13 +1106,16 @@
 -739619	10803666	Masjid Kampung Karanganyar		
 -739612	10836474			
 -739582	10835428			
+-739555	10823541	Masjid Al-Muhajirin		Perum Taman Jaya Indah، Tasikmalaya Kota
 -739547	10837485			
 -739546	10870160	Masjid At-Taqwa Meluwung		
 -739545	10869057			
 -739536	10828667			
 -739510	10831551			
+-739506	10898674	Masjid Siti Aisyah		Cirebah Rt 03/08، Banyumas
 -739489	10834625			
 -739463	10835665			
+-739437	10854277	Masjid Nurun Nisa		Banjar
 -739424	10802412	Masjid Nurul Ikhsan		
 -739388	10800599	Masjid At Tohariyah		
 -739367	10802703	Masjid Alhidayah		
@@ -951,12 +1125,13 @@
 -739315	10803781	Mushola Kampung Babakan Saronge		
 -739308	10835966			
 -739281	10802480	Langgar Cibongkok		
--739257	10836047			
+-739257	10836047	Masjid Assalam Cineam		
 -739221	10873500			
 -739220	10817036			
 -739218	10803587	Masjid Kampung Saronge		
 -739193	10802945	Mushola Kampung Hayu		
--739159	10835575			
+-739166	10898362	Masjid Jami' Nurul Iman Cihonje		Jalan Raya Kr Bawang-Gumelar، Banyumas
+-739159	10835575	Masjid Besar Kecamatan Cineam		
 -739153	10802828	Masjid Jami Al Hikmah		
 -739130	10828804			
 -739091	10837655			
@@ -965,6 +1140,7 @@
 -739027	10881696			
 -739020	10816709	Masjid Miftahul Huda		
 -739014	10836386			
+-739013	10819386	Masjid Jame Cipawela		Jl. Air Tanjung، Tasikmalaya
 -738944	10881145			
 -738941	10829137			
 -738940	10803069	Masjid Jami Ciomas		
@@ -973,32 +1149,49 @@
 -738846	10834999			
 -738845	10838169			
 -738830	10801741	Masjid Jami Nurul Huda		
+-738808	10898454	Mushola Nurul Janah		Banyumas
 -738804	10868641	Masjid Roudlotul Huda		Jalan Sidadadi RT 02/RW 07
 -738795	10802181	Masjid At Taqwa		
+-738715	10887949	Masjid Al-Ishlah		Jl. Raya Ciporos، Cilacap
+-738677	10815951	Masjid Jami Baiturrahim Kp. Cilingga		Jalan Raya Sukamenak، Tasikmalaya
+-738659	10848811	Masjid Uswatun Hasanah		Jl. Manonjaya - Banjar No.43، Situbatu
 -738650	10802337	Masjid Al Barokah		
+-738626	10820831	Masjid Al-Ihya		Jl. Syekh Abdul Muhyi، Tasikmalaya
+-738605	10817558	Masjid Riyadlul Arifin		Tasikmalaya Kota
 -738591	10835569			
 -738507	10837287			
 -738489	10887057			
 -738462	10829790	Yayasan Pendidikan Islamiyah Al-Abror		Gimbal، Manonjaya
 -738429	10838568			
+-738395	10821455	Masjid al luthfi		Jl. Pagaden، Tasikmalaya
 -738368	10814267	Masjid Al Muttahidin		
+-738346	10835303	Masjid Assalam Cineam		cineam,jawabarat, indonesia، Tasikmalaya Kabupaten
 -738325	10840133			
 -738304	10853328	Masjid Jami Komp. RBM		
 -738302	10800523	MASJID KAMPUNG CICAANG		
 -738282	10839444			
+-738275	10852792	Masjid Al-Mukarromah		Banjar
+-738253	10865765	Masjid Jami Baiturrohman		Tambakreja, Lakbok، Ciamis
 -738236	10814546	Masjid Jami An-nur		
+-738229	10821461	Masjid Jami Assalam		Perumahan Pondok Tandala, Jl. Rambutan، Tasikmalaya Kota
+-738225	10854051	Masjid Baitul Jannah		Jalan Raya Batulawang، Banjar
 -738215	10814333	RA Asyaidiyah		
+-738179	10820821	Masjid Besar Kawalu		Tasikmalaya
 -738167	10814236	Masjid Al-Mujahid		
 -738144	10832111			
 -738142	10831808			
 -738092	10835361			
 -738088	10855433			
+-738044	10877473	Masjid Baitul Isti'dad		Cilacap
+-738040	10854378	Masjid Nurul Huda		Banjar
+-738025	10821666	Masjid Nurul Hikmah Al-Anwar		Jl. Nusawangi، Tasikmalaya
 -738023	10835789			
 -738007	10868616	Musholla		
 -737977	10829191			
 -737975	10838427			
 -737944	10839083			
 -737940	10853629	Nurul Iman		
+-737930	10880212	Masjid Murub		Cilacap
 -737900	10819940	Masjid STAI Al Hidayah		
 -737877	10837886			
 -737877	10853768	Baitul Falah		
@@ -1006,13 +1199,17 @@
 -737844	10834092			
 -737825	10868580			
 -737824	10800623	MASJID AR RUSLAN		
+-737821	10855362	Masjid Al Barkah Gang wirya lembur Balong RT 1 RW 8		Lembur balong, RT.001/RW.008، Banjar
 -737819	10832867			
 -737785	10853917	At Taqwa		
+-737706	10860917	Masjid At Taubah		Jalan Ir. Purnomosidi، Banjar
 -737696	10828962			
 -737694	10815776	Masjid Al-Barakah		
 -737692	10853753	Masjid Al-Ikhlas		
 -737668	10839850			
+-737620	10898093	Masjid Besar Miftakhul Huda		Banyumas
 -737591	10800876	MASJID AL ISLAH		
+-737579	10870074	Masjid YAMP Al Huda		Masjid YAMP Al'Huda Sukawera Bantar Cilacap Jateng Indonesian، Cilacap
 -737568	10836290			
 -737545	10868234	Masjid Al Falah		
 -737543	10832793			
@@ -1020,12 +1217,15 @@
 -737483	10837425			
 -737465	10802640	Masjid Nurul Yakin		
 -737465	10854641			
+-737465	10887088	Masjid Baitun Ni'mah		Cilacap
 -737450	10825970			
 -737445	10800521	MASJID AS SALIM		
+-737436	10823114	Masjid AL IKHLAS		Tasikmalaya
 -737435	10839495			
 -737420	10831347			
 -737419	10836643			
 -737396	10826624			
+-737383	10803051	Masjid At Taqwa Salawu		Jl. Raya, RT.02/RW.01، Tasikmalaya
 -737378	10825951			
 -737367	10801448	MASJID PASIRANGIN		
 -737359	10800186	MASJID KAMPUNG CIPARI		
@@ -1035,11 +1235,15 @@
 -737275	10855802			
 -737273	10815017	Masjid Al-Ikhlas		
 -737262	10868536			
+-737259	10846031	Masjid Al Falah Cimaragas		Jl. Cimaragas، Ciamis
+-737250	10853288	Darul Ikhlas Mosque		Jl. Muhamad Hamim، Banjar
 -737249	10867922			
 -737244	10802885	Masjid Al Makbul		
 -737235	10802893	MI Al Barokah		
+-737228	10869204	Masjid Al-Falah Tarisi		Jl. KH. Hasyim Asy'ari No. 09 Dsn. Tarisi RT. 003 RW. 012 Ds. Bantar Kec. Wanare
 -737212	10802380	Masjid Al Manan		
 -737206	10802923	Mushola Ar Rohman		
+-737191	10819431	masjid alhidayah gunung subang		Jalan Kereteg، Tasikmalaya Kota
 -737185	10853701			Banjar
 -737181	10829627			
 -737122	10814650	Masjid Damamiyatul Khabariyah		
@@ -1050,75 +1254,111 @@
 -737095	10846392			
 -737090	10827452	Masjid Siti Hajah Marnah		Tasikmalaya
 -737074	10880779			
--737067	10853747			
+-737067	10853747	Masjid Al-Lathif		
+-737057	10854575	Masjid Jami Nurul Amal		cikadu، Banjar
 -737003	10826636			
 -737001	10826173			
+-736984	10818435	Masjid Ranca Gede		Jl Ranca Gede RT02/RW10, Karang Anyar, Kawalu، Tasikmalaya
 -736972	10809229			
 -736952	10831662			
 -736949	10854105	Masjid Agung Baiturrahman		Banjar
+-736945	10853771	Masjid Agung Baeturrohman		Jalan Perintis Kemerdekaan، Banjar
 -736924	10834936			
+-736919	10825018	Masjid Baabussalaam		Jl. Subang Perum No.Blok 04, RT.02/RW.18، Tasikmalaya Kota
+-736892	10813493	Masjid Al Muawanah Muara Sukarame		Jl. Sukarame، Tasikmalaya
 -736854	10802796	Masjid Al Hafidz		
 -736846	10801860	Masjid Al Islah		
 -736840	10853407			
 -736829	10856695	Al Uhkuwah		
 -736823	10867649			
+-736815	10830087	Masjid Al Mubtadiin		Jl. Gn. Tj.، Tasikmalaya
+-736797	10853618	Masjid Al Hikmah		Jl. Rd. Dewi Sartika Cibulan، Banjar
 -736795	10803121	Masjid Al Mutaqien		
+-736759	10820384	Masjid Al Khoeriyah		Jl. Saguling No.110، Tasikmalaya Kota
+-736755	10886529	Masjid Baitul Mu'minin		Jl. Genteng - Majenang، Cilacap
+-736743	10869478	Masjid Jami' As Sa'Ad		RT.02/RW.11، Cilacap
 -736730	10835344			
 -736729	10876195			
--736725	10856450			
+-736725	10856450	Masjid Nurul Falah		
 -736662	10868618			
+-736655	10877193	Masjid Nurul Hikmah		Jalan Pentasan، Cilacap
 -736648	10839794			
 -736647	10802076	Masjid Nurussalam		
 -736641	10801638	Masjid Istiqomah		
 -736639	10856208	Masjid At-Taqwa		
 -736636	10843406			
--736610	10839254			
+-736632	10819495	Masjid Al-Ikhlas Sindangasih		Jalan Kereteg، Tasikmalaya Kota
+-736611	10862386	Masjid Baetul Muflihin		Sukarahayu, RT. 08 RW. 08, Waringinsari, Langensari, Kota Banjar، Banjar
+-736610	10839254	Masjid At Tauhid		
+-736610	10869962	Masjid Al Mubarok Buntu Bantar		Cilacap
 -736598	10801845	Masjid Alfalah		
 -736589	10836727			
 -736588	10856393	Nurul Hikmah		
 -736583	10824456			
--736566	10854294			
+-736566	10810144	Masjid Agung Mangunreja		Jalan Raya Mangunreja، Tasikmalaya
+-736566	10854294	Masjid Al Ikhlas		
 -736551	10835976			
 -736550	10837626			
 -736544	10801608	Masjid Nurul Ikhsan		
+-736499	10821833	Masjid al Furqon		Tasikmalaya
 -736492	10838104			
 -736489	10852120	Masjid Al Aziz		
+-736415	10822546	Masjid Ar Ruhaeniah		Jalan، Tasikmalaya Kota
+-736385	10820245	Masjid Al Ikhlas Markaz Dakwah		Jalan Gubernur Sewaka، Tasikmalaya
 -736383	10855871	Mushola Al-Falah		Kompleks Proyek Citanduy، Banjar
 -736381	10824417			
 -736349	10848651	Masjid Jami		
+-736312	10823429	Masjid Al Wasilah		Jl. Nagarakasih No.10، Tasikmalaya Kota
+-736287	10850719	Masjid Darul Ulum		Banjar
 -736284	10833535			
 -736271	10833254			
 -736254	10876473			
 -736252	10885607	Musholla Al-Barokah		"Jalan Sindanghaji II, Gang Musholla"، Cilacap
+-736228	10822223	Masjid Al Mutaqin II		Jalan Campaka, Cineam, Karsamenak، Tasikmalaya Kota
+-736215	10850310	Masjid Al Huda		Perum Blok D، Banjar
 -736207	10885742	Masjid At-Taqwa		Jalan Raya Cimanggu KM1، Sindanghaji
+-736206	10899789	Masjid Cinurug		Banyumas
 -736203	10864949			
 -736172	10856081	Masjid At Taubah		
 -736166	10863640			
+-736153	10821903	Masjid Al Misbah		Jl. Tamansari No.21، Tasikmalaya Kota
 -736151	10810374	Masjid Pesantren Cintawana		
 -736143	10834907			
+-736143	10854300	Al Hidayah Mosque Katapang		Banjar
 -736101	10885625	Musholla An-Nur		
 -736082	10810630	Masjid SMC Asyifa		
 -736067	10835837			
 -736061	10809767	Masjid As Syarif		
 -736058	10847596	Masjid		
 -736036	10856430	Mesjid Istiqomah		Jalan Siliwangi، Banjar
+-736020	10818934	Masjid Al Ikhlas		Sukahening, Kota/kab, Jl. Kereteg No.1، Tasikmalaya Kota
+-736013	10814452	Masjid Al Falah Gunung Badak		Tasikmalaya
 -735967	10866049			
 -735958	10864526			
 -735957	10885164	Masjid Al Iklas		
+-735947	10834586	Masjid Al Hikmah		Tasikmalaya
+-735943	10821678	Masjid Jamiatulhuda		Tasikmalaya Kota
 -735923	10856581	Mesjid AL Muamalah		Jalan Siliwangi، Banjar
 -735922	10854198	Masjid Jami Kec. Purwaharja		
--735920	10863670			
+-735920	10863670	Masjid LDII Baitul Makmur - Langensari		
 -735905	10864952			
 -735891	10863834	Masjid Agung Assalam		
 -735888	10855980	Masjid Raya Randegan		
 -735883	10884445	Masjid Al Muhajirin		
+-735875	10818288	Masjid Gunung Siman		Jalan Mangkubumi، Tasikmalaya Kota
+-735875	10826536	Masjid Al-Qoyyimah Cibangun Tengah		Jl. Cibangun، Tasikmalaya Kota
 -735855	10864141			
 -735846	10810658			
 -735822	10866429			
+-735817	10811248	Masjid Agung Kabupaten Tasikmalaya		Tasikmalaya
 -735816	10863617			
+-735812	10864935	mushola nurul iman		Jl. Kedung Waringin، Banjar
+-735808	10821977	Masjid Al Hidayatul Muttaqin		Pasir Pogor, Sambong Jaya, 46181، Tasikmalaya Kota
+-735800	10823081	Masjid Fathul Khoer		Jl. Sukanagara - Sindanggalih RT.15, Kahuripan, Tawang، Tasikmalaya Kota
 -735797	10856351			
 -735794	10855955			
 -735781	10876135			
+-735774	10823230	Masjid Syari'atul Huda		Ambong sari kersanegara، Tasikmalaya Kota
 -735761	10856920	Masjid Baiturrahman		
 -735744	10857119			
 -735744	10873416			
@@ -1129,11 +1369,15 @@
 -735667	10847330	Masjid		
 -735665	10809320	Masjid Al Madinah		
 -735663	10875955			
+-735661	10823984	Masjid Al-Musyawarah		Negla Kidul RT 1 RW 8 Kelurahan Setiajaya Kecamatan Cibeureum، Tasikmalaya
 -735636	10885012	Masjid Darussalam		
 -735624	10810367	Masjid Kampung Cikoropok		
 -735618	10847530			
+-735610	10822337	Masjid Jami At-Taqwa Cikunten Indah		Jl. Cikunten Indah, RT.04/RW.10، Tasikmalaya Kota
 -735608	10810652	Masjid At Taqwa		
+-735586	10821393	Masjid Jami Baitul Marhamah 1		Tasikmalaya Kota
 -735544	10847361	masjid miftahul huda		
+-735542	10832736	Masjid Annur		Jalan Raya Banjar، Tasikmalaya
 -735540	10846495	Masjid Abubakar Sidk		
 -735538	10846958	Musola		
 -735536	10880507			
@@ -1150,18 +1394,27 @@
 -735425	10840076			
 -735423	10812298	Masjid Al Muhajirin		
 -735412	10854849	Al Iman		
+-735407	10822867	Masjid At Tajdid		Jl Noenoeng Tisnasaputra، Tasikmalaya
 -735394	10884949	Masjid Al Muhajirin		
 -735371	10865070			
+-735359	10808603	Masjid Al-Hurriyah		Jl. Desa Sukamanah، Tasikmalaya
 -735355	10840448			
 -735341	10866066			
 -735324	10847112	musola		
+-735318	10840761	Masjid Ad Dzikra		Jl. Otista، Ciamis
 -735294	10812716	Miftahunajah		
 -735280	10830264	Masjid Al-Burhan		
+-735274	10823817	Masjid Miftahul Huda		Jl. Kb. Teh Kp. Kebon Enteh، Tasikmalaya Kota
+-735270	10817494	Masjid Jami' Al-Mukhtariyah		Tasikmalaya Kota
 -735243	10867146			
+-735241	10826220	Masjid Besar		Jalan Kh. Khoer Affandi، Tasikmalaya
 -735239	10812212	Masjid Moh Kusairi		
+-735211	10811076	Masjid Miftahul Najah		Rancamaya, Singaparna، Tasikmalaya
 -735201	10846139			
+-735200	10831481	Masjid Jami AL FATWA		Jalan Cirahong 17، Tasikmalaya
 -735180	10803215	Masjid Al-Ikhlas		
 -735178	10867531			
+-735159	10862479	Masjid Nuurul Huda Rancabulus		Banjar
 -735150	10896760			
 -735126	10830719	Masjid Agung Manonjaya	مسجد الجامي مانونجايا	
 -735118	10846982	MASJID JAMI JAMIATUL MUSLIMIN CIBEKA		DUSUN CIBEKA DESA KARANGKAMULYAN
@@ -1173,16 +1426,20 @@
 -735051	10843042			
 -735043	10873086			
 -735039	10846384			
+-735031	10810549	Masjid Al Hikmah		Jl. Garut - Tasikmalaya No.130، Tasikmalaya
 -735028	10812069			
+-735025	10893649	Masjid Al Aisyah Bojongneros, Desa Ciruyung		Jl Nawireja No 10 Bojongneros Desa Ciruyung Karangpucung 53255، Cilacap
 -735024	10834524	Masjid Al-Ianah		
 -735023	10867611			
 -735022	10895686			
 -735015	10802971	Masjid Al-Hikmah		
 -735007	10846027			
+-735007	10883907	Masjid Jami Baiturrohman		Cimanggu Wetan, RT.02/RW.01، Cilacap
 -735003	10846484	Masjid Jami Al-Hikmah		
 -734998	10835434	Masjid As-Su'ada		Jalan Leuwigede، Ciamis
 -734994	10811007	Masjid Akbar Singaparna		"Singaparna, Tasikmalaya"
 -734985	10834718	Masjid Al-Barokah		
+-734979	10815842	Masjid Al Ajhar		Jalan Cikadongdong، Tasikmalaya
 -734979	10848695	Musola		
 -734948	10812906	Mesjid Pondok Pesantren Cipasung		Jalan Kiai Haji Ruhiat، Tasikmalaya
 -734942	10848198			
@@ -1191,12 +1448,18 @@
 -734934	10864945			
 -734933	10848609	MUSOLA SPBU KARANGKAMULYAN		
 -734930	10829692	Masjid Hasan Bin Shabit		Jalan Raya Manonjaya، Tasikmalaya
+-734927	10822346	Masjid Al Muhajirin		Jl. Siliwangi No.24، Tasikmalaya Kota
 -734914	10884730	Masjid Al Barkah		
 -734901	10843365			
+-734899	10855232	Masjid Al Amanah		Mekarharja, RT. 32/13، Karangpanimbal
+-734884	10838946	Masjid Nurussalam		Desa Handapherang Kec Cijeungjing Ciamis، Ciamis
 -734881	10847747			
 -734869	10895372	Musholla Dusun Cikeu		
 -734864	10812866	Mesjid Pondok Pesantren Nurul Hasanah		
--734842	10812607			
+-734852	10822929	Masjid Jami Nurul Ikhlas		Jalan Cilolohan, RT.03/05، Tasikmalaya Kota
+-734852	10825732	Masjid Al Ikhlas		Jl. Letkol Basir Surya No.16، Tasikmalaya Kota
+-734850	10820541	Masjid Jami' Nurul Huda		Kp. Cinunjang، Tasikmalaya
+-734842	10812607	Masjid Jami' Baitur Rahim (Ahmadiyah)		
 -734838	10801339			
 -734836	10834477	Masjid Jami' Baiturrahman		
 -734831	10834216			
@@ -1204,16 +1467,21 @@
 -734818	10835676	Masjid Jami' Nurul Huda		
 -734803	10886376			
 -734793	10848439			
--734790	10848790			
+-734790	10848790	Masjid Jami Baiturrohim		
+-734787	10822820	Masjid As-Saif		Jl. Siliwangi No.66-64، Tasikmalaya Kota
 -734786	10816587	Masjid Nurul Qulub		
 -734786	10866794			
 -734785	10848923	Musola Baitul Aziz		
+-734770	10839104	Masjid Jami Aliya Al-Falih		Perum Surung Dayung، Ciamis
 -734769	10834170	Masjid Miftahul Khoer		
 -734768	10845212			
+-734767	10852082	Masjid Asy-Syukur		Ciamis
 -734759	10834740	Masjid Al-Falah Cijeruk		
 -734753	10864256			
 -734736	10895518			
+-734728	10823492	Masjid An Najiyah		Tanjung mulang Cibeureum، Tasikmalaya
 -734726	10812866	Masjid Jami'e Nurul Hidayah		Cihaur
+-734724	10822464	Mosque Ulul Albab		Jalan Bkr، Tasikmalaya
 -734697	10843448			
 -734686	10864993			
 -734682	10843002	Masjid Baiturrohim		Jalan Raya Ciamis-Banjar، Ciamis
@@ -1224,37 +1492,62 @@
 -734656	10895985	Masjid Baitul Mutaqien		
 -734653	10834065			
 -734651	10835305			
+-734646	10821058	Masjid Al Barokah		Jalan Lukmanul Hakim، Tasikmalaya Kota
 -734645	10895506	Masjid Nurul Iman		
+-734644	10812437	Masjid Miftahul Jannah (Mijan)		Tasikmalaya Kabupaten
+-734641	10822762	Masjid Al Muhtadin		Jl. Siliwangi No.102، Tasikmalaya Kota
+-734626	10820281	Masjid Al Hikmah		Gang. Al Hikmah, Jl. Sambongpari Kulon، Tasikmalaya Kota
 -734618	10876962			
 -734612	10842610			
 -734608	10866628			
 -734596	10873275			
 -734586	10834304	Masjid Nurul Ikhsan		
+-734579	10812086	Masjid Qoshrul Muhajirin		Badakpaeh، Tasikmalaya
 -734573	10801770	Masjid Nurul Bayan		
+-734573	10817428	Masjid Jami Al-Hamid		Tasikmalaya Kota
 -734568	10834833	Masjid Riyadlul Huda		
 -734565	10895280			
 -734540	10848768	masjid Al-Fatah		
 -734536	10877187			
 -734531	10834122	Masjid Ahsan Hafiah		
+-734526	10810896	Masjid Al-Hijrah		kp Jl. Raya Citeureup No.02/07، Tasikmalaya
+-734521	10835164	Masjid Jami Al-Ishlah		Jalan Leuwigede, Lingkungan Pereng, RT.003/RW.008، Ciamis
 -734509	10851670			
+-734505	10817620	Masjid Al Arif		Jalan AH Nasution 7، Tasikmalaya
 -734493	10895552	Musholla Dusun Cikeu		
+-734486	10818761	Masjid Cordoba Andalusia		Tasikmalaya Kota
+-734479	10821378	Masjid Al-Ikhlas		Jl. Cibaregbeg No.74 A, RT.003/RW.006، Tasikmalaya Kota
 -734479	10850020	Masjid Al-Ikhlas		
 -734472	10872883			
 -734469	10802313	Masjid Al-Huda		
 -734460	10812746	Masjid Borolong		
 -734459	10865193			
+-734446	10821732	Masjid Al Ikhwan		Jl. Cibaregbeg No.2، Tasikmalaya Kota
+-734445	10837965	Jami Masjid An-Nur		Ciamis
+-734413	10817191	Masjid Al Hidayah		Jl. Ranca Kukun، Tasikmalaya Kota
+-734413	10818404	Masjid Al Ishlah Cibatur Wetan		Cibatur Wetan, RT.01/RW.12، Tasikmalaya Kota
 -734387	10834402	Masjid Al-Mahfudhiyah		
+-734380	10818495	Masjid An Nahl		Jalan Patahunan Mangkubumi Mangkubumi Kec. Mangkubumi، Tasikmalaya Kota
+-734367	10813656	Masjid Al-Baroroh Ponpes Daarun Nizhaam		Kp. Cimuta, RT.012/RW.003، Tasikmalaya
 -734343	10895937			
 -734312	10877482			
+-734298	10812767	Masjid Al Falah		Borolong، Tasikmalaya Kabupaten
+-734295	10816207	Masjid Al Hasan		Jl. Garut - Tasikmalaya، Tasikmalaya Kota
+-734240	10870663	Masjid Nurul Huda		Cimucung Adimulya, Wanareja, Area Sawah, Adimulya، Cilacap
+-734238	10820318	Masjid Jami' Al-Anwar		Jl. Abr Cikurubuk، Tasikmalaya Kota
+-734228	10817382	Masjid Jami AL- HASAN RancaKukun		Jl. Ranca Kukun No.34، Tasikmalaya Kota
 -734225	10870851	Masjid At Taqwa Cukangleles		
 -734222	10886077	Masjid Al Iklas		
 -734215	10875372			
+-734190	10821551	Masjid Al Ishlah		Plaza Asia، Tasikmalaya Kota
 -734168	10801661	Masjid Al-Iztihad		
 -734160	10825159			
 -734141	10810867	Masjid Al Muhaemin		
 -734130	10833989			
 -734116	10877868			
 -734105	10870575	Masjid Al Amin Cukangleles		
+-734099	10851669	Masjid Jamie Uswatun Hasanah Lebak Kembang Pasirpeuteuy Sidamulya Cisaga		Lebak Kembang Rt 17 Rw 09 Dusun Pasirpeuteuy, Desa Sidamulya, Kec. Cisaga, Kab. 
+-734091	10840886	Masjid Al Istiqomah		Ciragama, Ciharalang، Ciamis
 -734084	10802581	Masjid Baitul Amanah		
 -734078	10833862			
 -734070	10836906	Masjid Jami' At-Taqwa		Jalan Pelita Graha، Ciamis
@@ -1262,25 +1555,40 @@
 -734024	10810422	Masjid Almawadah		
 -734022	10834922	Masjid Al-Karomah		Jalan Benteng، Ciamis
 -734003	10824859	Al-Abror Mosque		
+-733997	10816702	Masjid Asy-Syuja Gunung Nangka		Jl. Gn. Nangka، Tasikmalaya Kota
 -733971	10824788	Al-Khoeriyah Mosque		
 -733969	10835680	Masjid Jami' Nurul Huda		
+-733960	10825320	Masjid Baiturrahman		Tasikmalaya
 -733935	10868288	Masjid Al-Hikmah		
 -733931	10836918			
+-733920	10822416	Jami Masjid AT-Taqwa RW 17 Cikalang Girang		Jl. Cikalang Girang، Tasikmalaya Kota
 -733916	10836987			
 -733912	10886618	Masjid Al Hidayah		
 -733909	10802187	Masjid Al-Ihsan		
 -733896	10832882			
 -733895	10802598	Musholla		
+-733892	10823054	Masjid Al-Ma'ruf Cikalang Kota Tasikmlaya		Jl. Siliwangi No.169، Tasikmalaya Kota
+-733848	10870329	MasjidMu Al Amin		Jl. Gatot Subroto Km 2 Cukangleuleus Wanareja، Cilacap
 -733844	10834107	Masjid Jamie Asshobariyah		
 -733783	10835246	Masjid Al-Ikhlas		Jalan Kapten Harsono Sudiro، Ciamis
+-733781	10826962	Masjid Jami Awiluar		awiluar، Tasikmalaya Kota
 -733743	10869749	Masjid Baitul Mu'minin Cisalak		
+-733730	10810527	Masjid jami Miftahul Jannah		Jalan Raya، Tasikmalaya Kabupaten
 -733730	10835480			
 -733724	10821223	Masjid Al-Kautsar		
+-733723	10821840	Masjid Al-Manar		Jl. HZ. Mustofa No.278، Tasikmalaya Kota
+-733704	10836631	Masjid Al Falaah		Ciamis
+-733678	10820406	Masjid Al-Ittihad		Jalan Pasar Cikurubuk Timur No.1، Tasikmalaya Kota
+-733658	10822292	Masjid At-Taqwa Dadaha		Jl. Lingkar Dadaha، Tasikmalaya Kota
 -733638	10855863	Al Faruq		
+-733636	10819565	Masjid Pesantren Al - Munawar Addimyati		Tasikmalaya Kota
 -733629	10808186	Masjid Jamie Al-Mukhtar		
 -733615	10835429	Masjid Jami' Wahdatul Ummah		
 -733573	10851480			
+-733565	10839163	Masjid An-Namiroh PCNU Kabupaten Ciamis		Dewasari Cijeunjing، Ciamis
+-733561	10820754	Masjid Jami Parhatul Muflihin		Jl. Situ Gede, Sukajaya، Tasikmalaya Kota
 -733559	10835358	Masjid Al-Ikhlas		Jalan Raden Okas Bratakusumah، Ciamis
+-733550	10817172	Masjid Jami al Mujahidin Ciparay		M57C+RM4, Kp.Ciparay, RT.05/RW.05, Cipari, Kec. Mangkubumi, Kab. Tasikmalaya، Ke
 -733543	10832678			
 -733541	10833089			
 -733508	10835107	Masjid Ar-Raudhah		Jalan Benteng، Ciamis
@@ -1288,8 +1596,11 @@
 -733494	10868589	Masjid Besar Al-Istiqomah Wanareja		
 -733486	10835937	Musholla Al-Ikhlas		
 -733482	10835514			
+-733457	10822201	Masjid Nurul Iman		Jalan Cihideung Balong, RT.03/10، Tasikmalaya Kota
+-733449	10892377	Masjid Miftahul Ullum		grb depok, desa No.Rt02/02، Cilacap
 -733439	10839234	Masjid Kampus UID (Formerly IAID)		
 -733435	10838394	Masjid Jami' Al-Hidayah		
+-733433	10807181	Masjid Miftahul Falah		Bojong، Tasikmalaya
 -733423	10868621	Musholla		
 -733414	10832112			Jalan Lingkar Selatan، "Panyingkiran, Ciamis, Kabupaten Ciamis, Jawa Barat"
 -733396	10841675	Masjid At-Taqwa		
@@ -1297,141 +1608,232 @@
 -733385	10832788			
 -733374	10835396	Masjid Jami' Al-Maqbul		Jalan Doktor Ciptomangunkusumo، Ciamis
 -733371	10809986	Masjid Al Bakrah		
+-733370	10820122	Jami Masjid Al-Hidayah		Jl. Cilembang، Tasikmalaya Kota
+-733368	10821217	Masjid Jami Nur'aeni		Jl. Paseh، Tasikmalaya Kota
+-733353	10821642	Masjid Al-Fadilah		Jalan Nagarawangi, RT.01/04، Tasikmalaya
 -733352	10835073			
--733343	10823631			
+-733343	10823631	Masjid Al-Muttaqin		
+-733333	10820000	Masjid Ar Rohman		Sambong Tengah, Mangkubumi, Sambongjaya، Tasikmalaya Kota
 -733328	10835263	Masjid Nur Khilafat		Jalan Doktor Ciptomangunkusumo، Ciamis
 -733302	10835679	Masjid At-Tauhid		
 -733298	10885938	Masjid Al Huda		
 -733297	10867397			
 -733295	10867161			
+-733293	10822735	Masjid Al Muhajirin		Jl. Saptamarga No.03، Tasikmalaya Kota
 -733251	10885628	Masjid Al Hidayah		
+-733223	10826102	Masjid Besar Kecamatan Purbaratu		Tasikmalaya Kota
+-733175	10822073	Masjid Bani Ismail		Tasikmalaya Kota
 -733163	10835570	Masjid Jami' Al-Ihsan		
+-733154	10821904	Masjid H. Bakri		Jl. Babakan Payung I, RT.07/RW.06، Tasikmalaya Kota
 -733150	10835204	Masjid Jami Miftahul Huda		Jalan Haji Oemar Said Cokroaminoto
+-733141	10822585	Masjid Ash-Shodiqin RSUD Tasikmalaya		Rumah, Jalan Cieunteung 54، Tasikmalaya
+-733140	10840383	Masjid Pamalayan		Jalan Raya Ciamis-Banjar، Ciamis
 -733139	10834707			
+-733130	10864415	Masjid Jami Al-Falah Madura		Cilacap
 -733126	10840162			
+-733114	10806660	Masjid Nurul Barokah, Rancapeundeuy		Unnamed Road، Tasikmalaya
 -733094	10834020			
 -733085	10835922	Masjid Al-Ashr		
+-733073	10819924	Masjid Darul Huda		Jalan Cagak، Tasikmalaya Kota
 -733062	10834244	Masjid Al-Manshuriyah		
 -733046	10833947	Masjid Al-Ikhlas		
 -733045	10832552			
+-733030	10801206	Masjid Jami Al Falah Panyandungan		kp.panyandungan، Tasikmalaya
 -733028	10834386	Masjid Jami' Al-Arifin		
+-733026	10821755	Masjid Al Mubarokah		Jalan Babak Payung, Gg Masjid، Tasikmalaya
 -733004	10835530	Masjid Al-Kautsar		
 -732992	10836057			
 -732984	10812201			
 -732975	10833038			
 -732975	10835410			
 -732971	10835162	Masjid Al-Hidayah		Jalan Karang Paningal RT. 05 RW. 25، Ciamis
+-732962	10831530	Masjid Istabiqul Khoir		PERUM TAMAN JATI INDAH، Ciamis
+-732941	10839657	At Tohaeroh Mosque		Jl. Ciamis - Banjar، Ciamis
 -732937	10832521			
+-732925	10820184	Ahsanul Mahmuda Mosque		INDIHIANG، Tasikmalaya
 -732921	10834837	Masjid Jami' Nurul Jannah		
+-732912	10820001	Masjid Jami Bani Rus'aniyah		Gg. Lembang Jaya، Tasikmalaya Kota
 -732910	10833974	Masjid Jami' Sikuraja		
+-732906	10809423	MASJID AL HIKMAH. Selawangi. Sariwangi		Jl. Cilawa، Tasikmalaya
 -732906	10863636			
 -732905	10868359			
 -732903	10832073	Masjid Yonzipur 3		
 -732898	10834525	Masjid Nurul Ihsan		
+-732885	10823123	Masjid Al Ikhlas		Jl. Sutisna Senjaya No.106، Tasikmalaya Kota
 -732870	10887562	Masjid Al Makmur		
 -732867	10836615			
 -732863	10814394			
+-732854	10852615	Masjid Miftahusa'adah		Ciamis
+-732843	10839102	Masjid Nahjussalam		Pamalaayan kulon، Tasikmalaya
 -732821	10844482	Masjid Baiturrahman		
 -732816	10834487	Masjid Al-Fataa		
+-732809	10834910	Masjid Stikes Muhamadiyah Ciamis		Rancah Petir، Ciamis
 -732807	10834280	Masjid Jami' Sabilurrosyad		Jalan Insinyur Haji Juanda، Ciamis
+-732800	10823191	Masjid At Taqwa		Jalan Leuwianyar, Sukamanah، Tasikmalaya
+-732790	10820821	Masjid Miftahussunnah Gedung Renald		Tasikmalaya Kota
+-732786	10836551	Islamic Centre Ciamis		Jalan Mr. Iwa Kusumasoemantri، Ciamis
+-732774	10836458	Masjid Islamic Center Ciamis		Jl. RAA Sastrawinata No.2، Ciamis
+-732763	10821464	Masjid Hayatul Ulum		Citamiang، Tasikmalaya
 -732762	10844350	Masjid Baiturrahim		
 -732758	10835953			
 -732756	10881742			
+-732737	10822267	Masjid Uswatun Hasanah		Jl. Mayor Utarya No.28, RW.01، Tasikmalaya Kota
+-732734	10837183	Masjid Jami As-Shulton		Jl. Kertasari Samping No.5، Ciamis
+-732731	10821677	Masjid Bani Mansyur		Gg. Sukawarni I، Tasikmalaya Kota
 -732729	10814647			
 -732727	10836747	Masjid At-Taqwa		
+-732726	10821358	Masjid Baetul Hikmah		Tasikmalaya
 -732707	10802048			
+-732702	10862237	Masjid Husnul Khotimah		Jl.Raya Banjar Majenang Km 12، Cilacap
+-732694	10819344	Masjid al-Barokah		Tasikmalaya
 -732685	10834832	Masjid Al-Hidayah		
+-732679	10835612	Masjid At-Taqwa		Jl. Stasiun No.10، Ciamis
 -732677	10834180	Masjid Nurul Huda		
 -732676	10831513			
 -732670	10836628			
 -732669	10831868	Masjid As-Siddiq		
 -732667	10835109	Masjid Agung Ciamis		Jalan Jenderal Sudirman، Ciamis
 -732667	10836797			
+-732662	10821441	Masjid at Taqwa		Tasikmalaya
 -732640	10852010			
+-732629	10822081	Ahsanul Mahmuda Mosque		INDIHIANG، Tasikmalaya
 -732627	10836208			
+-732626	10823631	Masjid Jami Al - Hidayah		Jalan Margalaksana, Karyabakti, Parungponteng، Tasikmalaya Kota
 -732623	10836564			
 -732615	10836989			
 -732612	10838152			
+-732611	10816690	Masjid Cigaluma		cipawitra mangkubumi، Tasikmalaya Kota
 -732607	10821996	Masjid Agung		
 -732607	10833939			
 -732599	10834599	Masjid Besar Al-Ikhlas		Jalan Jenderal Sudirman، Ciamis
 -732595	10808343	Masjid Assholaul Ma'arif		
 -732593	10834011	Mushola Miftahul Khoer		Gang Haji Hanan، Ciamis
 -732588	10834403	Masjid Al-Djumhuri		
+-732585	10859927	Masjid al-Istiqomah		Dusun Ciawitali، Panulisan
 -732579	10836459	Masjid Al-Mukarromah		
+-732578	10876157	Masjid Al-Hikmah Mulyasari		Jl. Cempaka Mulyasari، Cilacap
 -732565	10835861	Masjid Al-Muttaqin		
 -732560	10834149			
+-732546	10836073	Masjid Al-Ikhlas		Jl. Panoongan، Ciamis
 -732544	10835228	Masjid An-Nur		Jalan Jenderal Sudirman، Ciamis
 -732536	10808299	Masjid Nurul Qomar		
--732533	10837754			Jalan Raya Ciamis-Banjar، "Dewasari, Kecamatan Cijeungjing, Kabupaten Ciamis, Ja
+-732533	10837754	Alun Alun Masjid Agung Ciamis, Jawa Barat		Jalan Raya Ciamis-Banjar، "Dewasari, Kecamatan Cijeungjing, Kabupaten Ciamis, Ja
 -732513	10834235	Mushola Al-Fatah		Gang Haji Umar Basri، Ciamis
+-732505	10819038	Komplek Masjid Al Khudloriyyah		Jl. Masjid Al Khudloriyyah Lengo RT/RW 01/07, Bantarsari, Bungursari، Tasikmalay
 -732493	10833463			
 -732491	10835693			
+-732483	10820200	Masjid Jamie Amanatul Ikhsan		Depan، Tasikmalaya Kota
 -732479	10808237	Masjid Al-Muhajirin		
 -732454	10834066	Masjid Al-Barkah		Ciamis
+-732452	10838583	Masjid Al-Fajar Ciluncat		Ciamis
+-732438	10821595	Masjid Jami Azhariyah		Jl. Gunung Sabeulah، Tasikmalaya Kota
 -732436	10801759			
+-732429	10822198	Masjid At-Taqwa		Jl. Tarumanagara، Tasikmalaya Kota
+-732406	10806738	Masjid Jami Al-Ittihaad Cibatu		Cibatu، Tasikmalaya
 -732402	10808305	Masjid Jami As-salam		
+-732394	10816006	Masjid Al-Ikhlas Rancakoret		Unnamed Road، Tasikmalaya
+-732379	10878497	Mushola Nurul Falah		Jl. Kartini، Cilacap
 -732369	10833748	Masjid Jami' Al-Falah		
+-732365	10807628	Masjid Jamie Darussalam		M3GG+GGW, Jl. Sukajadi, Sariwangi, Kec. Sariwangi, Kabupaten Tasikmalaya، Kecama
 -732363	10843691	Masjid As-Sunnah		"Jl.Prabudimuntur Sukamulya, Kertabumi, Kec.Cijeungjing"، Ciamis
+-732356	10821310	Masjid Jami Al-Azhariyah		Jalan Sukalaya Barat, RT.06/02، Tasikmalaya
+-732355	10821722	Masjid Ahsanul Mahmuda		Jl. Panyingkiran No.23، Tasikmalaya Kota
 -732352	10808386	Masjid Al-Istiqomah		
 -732337	10808324	Masjid Nurul Iman		
 -732336	10808238	Masjid At-Taqwa		
 -732327	10829658	Masjid Jami' Hidayatus Salam		
+-732324	10822227	Masjid Jami An-Nawawi		Jl. Tawang Sari No.28، Tasikmalaya Kota
+-732300	10814534	Masjid Siti Khadijah		Jl. Kp. Gn. Kawung، Tasikmalaya
 -732281	10863397			
+-732253	10820994	Masjid Jami Barokatul Muslimin		Jl. Ampera No.Kel، Tasikmalaya Kota
+-732252	10819827	Masjid Aisyah		Jl. Ir. H. Juanda No.39، Tasikmalaya Kota
+-732231	10821999	Masjid Darussalam		Tasikmalaya
 -732228	10835621	Masjid Nurul Iman		
 -732214	10822369	Musholla Stasiun Tasikmalaya		
+-732214	10876231	Masjid Arrahmah Danasari		Jl. Teratai، Cilacap
 -732213	10838103			Jalan Utama I، Ciamis
 -732209	10832486	Masjid Jami' Riyadlul Jannah		Jalan Jenderal Sudirman، Ciamis
+-732195	10864616	Masjid Assalam Ciupas		Cilacap
 -732189	10834742	Masjid Uswatun Hasanah		Jalan Kian Santang، "Maleber, Kecamatan Ciamis, Kabupaten Ciamis, Jawa Barat"
 -732185	10878153			
+-732174	10815387	Masjid Darul Ihsan		Tasikmalaya
+-732170	10820766	Masjid at Taqwa		Tasikmalaya
 -732154	10837240	Masjid Al-Muhajirin		Ciamis
 -732133	10837060	Masjid At-Taqwa		Ciamis
 -732131	10836906	Musholla Al-Barokah		
 -732130	10864190			
 -732129	10835627			
 -732102	10837843			Jalan Utama II، Ciamis
+-732095	10893916	Masjid Baeturahman Kalipada		Cilacap
 -732083	10834704	Masjid Daarul Huda		
 -732069	10838263	Masjid Nurul Iman		Jalan Utama I، Ciamis
 -732053	10838002	Masjid Al-Maemunah		Jalan Utama II، Ciamis
+-732052	10821458	Masjid Gudang Pasantren		Jalan Gudang Pasantren, Panglayungan، Tasikmalaya
 -732049	10835672			
 -732036	10834064			
 -732029	10838124	Masjid Jami' Al-Barokah	مسجد جامع البركة	Jalan Utama I، Ciamis
 -731991	10811565	Masjid Jami Al-Ikhlas		
 -731971	10831942			
+-731965	10821605	Masjid Jami An-Nur		Jl. Gudang Jero II No.22، Tasikmalaya Kota
+-731956	10873788	Masjid Jami' Abdul Hamid		Jl. Abdul Patah, RT.01/RW.04، Cilacap
 -731947	10838216			Jalan Utama I، Ciamis
 -731940	10833673			
+-731933	10831535	Masjid Al Gani		Jalan Raya Ciamis - Tasikmalaya، Ciamis
+-731932	10822886	Masjid Riyadul Ulum WD		Jl. Mohamad Hatta No.148، Tasikmalaya Kota
+-731927	10837083	Masjid Jami At-Taqwa Bangunsirna		Bangunsirna، Ciamis
+-731922	10809334	Masjid Al Falah Selareuma		Tasikmalaya
 -731922	10875184			
 -731921	10837496	Masjid Al-Mabrur		Ciamis
 -731908	10838084			
 -731896	10877524			
 -731893	10850993			
+-731870	10820675	Masjid Rahmatullah		Jl. Cendramerta No.1، Tasikmalaya Kota
+-731869	10820181	Masjid Al Mustofa		Jl. Cimuncang، Tasikmalaya Kota
 -731866	10850555			
+-731862	10830671	Masjid Nurul Ihsan		Jalan Raya Imbanagara، Ciamis
+-731841	10822121	Masjid ALmansyur Burujul Tasikmalaya		Jalan Burujul I 2، Tasikmalaya
 -731821	10838162			Jalan Utama I، Ciamis
+-731787	10822218	Masjid Al Istiqomah		Jalan Burujul I 1، Tasikmalaya
 -731758	10808407	Masjid dan Yayasan Al-Wasliyah		
 -731754	10808255	Masjid Jami Assyirod Wal Arsyad		
 -731750	10807978	Masjid Ar-Rosyifah		
+-731750	10808571	Masjid al-Ikhlas		M3JP+X7W, Linggamulya, Kec. Leuwisari, Kabupaten Tasikmalaya، Kecamatan Leuwisar
 -731743	10808145	Masjid Baiturahman		
 -731740	10808342	Masjid Ar-Roja		
+-731727	10810439	Masjid Jamie Al-Hasan		M4M5+H37, Ciputat, Jayamukti, Kec. Leuwisari, Kabupaten Tasikmalaya, Jawa Barat 
 -731721	10846705			
 -731709	10808148	Masjid Al- Ukhwah		
 -731708	10829944	Masjid Jami' Al-Hidayah		Jalan Majalaya، Ciamis
 -731693	10808421	Masjid Al-Furqon		
+-731691	10821944	Masjid Jami As-Salam		Jl. Burujul I، Tasikmalaya Kota
 -731687	10808384	Masjid Al-Hikmah		
 -731686	10827968			
 -731684	10832656			
 -731668	10808377	Masjid Al-Ikhwan		
+-731654	10822236	Masjid Baetul Hidayah		Jalan Mayor Elang Subandar، Tasikmalaya
 -731653	10808131	Masjid As-Siddiq		
+-731645	10827805	Masjid Jamie Nurul Huda		Jl. Gegempalan No.13، Ciamis
+-731602	10831577	Masjid Jami Darul Falah		Jl. Kapten Heru Suryadi No.85، Ciamis
+-731599	10831948	Masjid Baitul Munawaroh		Jl. Sirnarasa No.189، Ciamis
 -731581	10832441	Masjid Nurul Fatah		
--731554	10819716			
+-731580	10874644	Masjid Baitunnur		Cilacap
+-731578	10814211	Masjid Al-Fatah		Jalan Pahlawan Hudaya، Tasikmalaya
+-731554	10819716	Masjid Syahidan		
 -731525	10832480	Masjid Jami' Miftahul Jannah		
 -731515	10835222	Masjid Al-Muhajirin		
 -731485	10832864			
 -731467	10835779			
+-731457	10809900	Masjid Nuurud Da'Wah		Tasikmalaya
 -731449	10819164			
+-731443	10822905	Masjid Nur Rafi'i		Jl. Mohamad Hatta, RT.04/RW.14، Tasikmalaya Kota
 -731430	10835355	Masjid Nurul Iman		
 -731421	10832555			
+-731388	10831837	Sirnarasa Nurul Ikhsan Mosque		Ciamis
+-731375	10879829	Masjid Al-Asror		Jl. Winong, RT.004/RW.008، Cilacap
 -731365	10831290			
+-731354	10887129	Musholla Al-Hidayah Kalimati		Cilacap
 -731324	10838198	Musholla Al-Asy'ariah		
+-731322	10828703	Masjid Subulussalam Cimari		Jalan Raya، Ciamis
 -731319	10835375	Masjid Al-Hidayah		
 -731304	10835475	Masjid Raudhatul Muttaqin		
 -731302	10831505	Masjid Al-Hasanah		
@@ -1439,87 +1841,159 @@
 -731297	10831391			
 -731271	10835155	Masjid Ikhwanul Karimah		
 -731238	10830998			
+-731221	10831887	Masjid Al Rahmat		Jalan Sirnarasa، Ciamis
+-731205	10811711	Masjid DARUL ARQAM.		Jalan Leuwisari، Tasikmalaya
 -731180	10815065	Musholla As-Salam Cipanengah		
+-731132	10871457	Masjid Baitul Muttaqin		Kroya Wanareja, Wanareja, Kroya, Limbangan، Cilacap
 -731123	10830974			
 -731123	10833386	Masjid Uswatun Hasanah		
+-731099	10879659	Masjid Al-Musthofa Cilopadang		Cilacap
 -731063	10807758	Masjid Al-Mu'minun		
 -731052	10833606	Masjid Al-Mujahidin		
 -731047	10830650			
 -731042	10831013			
+-731034	10821680	Masjid Jami Al-Ikhlas		Jl. Cigeureung No.6، Tasikmalaya Kota
 -731034	10839464	Masjid Miftahussa'adah		Cijeungjing
+-730961	10826702	Masjid Al-Kautsar		Taman Kanak-Kanak Islam Al-Kautsar, Jl. Raya Cikoneng No.312, RT.01/RW.04، Ciami
+-730960	10878994	Masjid At-Taqwa Pakuaji		Cilacap
+-730938	10800739	Masjid Al Falah Parakanpanjang		Kp.Parakapanjang Ds.Sukamanah Kec.Cigalontang، Cigalontang
+-730926	10819994	Masjid Al Hikmah Setiarasa		Jl. Setiarasa، Tasikmalaya Kota
+-730919	10821626	Masjid Alhilaal Kp Mancogeh Tasikmalaya		Tasikmalaya
 -730916	10818592			
 -730913	10830957	Masjid Al-Mubarok		
 -730822	10804642	Masjid DKM Al Mukorobin		
 -730821	10804692	Masjid Al Falah		
 -730793	10886573	Muholla An-Nur		
+-730755	10820831	Masjid Al Muhlisin		Jalan R.E. Martadinata 247، Tasikmalaya
+-730755	10837083	Masjid Al Ikhlas		Jalan Jenderal Sudirman 330، Ciamis
 -730753	10830765	Masjid Asy-Syukur		Jalan Cibeunying، Ciamis
+-730716	10819495	Masjid Al Mujahidin		Jl. Letnan Harun، Tasikmalaya Kota
+-730713	10819091	Masjid al-Barkah		Tasikmalaya
+-730707	10874541	Masjid Baitul Muminin		Jl. Masjid Baitul Muminin، Cilacap
 -730694	10818991			
+-730688	10867722	Masjid Al Mujahidin		Cilongkrang Selatan, Wanareja, Majingklak، Cilacap
+-730686	10879486	Masjid Nurul Muntaha Pakuaji Cilopadang		Cilacap
 -730683	10807022	Komplek Masjid dan Pesantren Miftahul Falah		
 -730672	10855572			
+-730661	10823880	Masjid Jami Al Urwatul Wutsqa		Perum Graha Persada، Ciamis
+-730651	10811947	Masjid Jamie I'ttihaadul Umami Kp. Lulurung		Tasikmalaya
 -730627	10825984			
 -730614	10806975	Masjid Jami Al-Ikhlas		
 -730599	10830803	Masjid Al-Barkah		Ciamis
 -730593	10849975			
 -730584	10820820	Masjid Al Ilyas		"JL. Panyingkiran, RT.02/01, Panyingkiran, Kec. Indihiang"، Tasikmalaya
+-730526	10827084	Masjid Jami Al - Ihsan Persatuan Islam		Jl. Lokasana، Ciamis
 -730514	10804629	Masjid Al Mubarok		
 -730476	10804429	Masjid Babul Jannah		
+-730450	10841060	Masjid DKM 8 Desa Karanganyar		Ciamis
+-730434	10832906	Masjid Senekung		Ciamis
+-730428	10837293	Masjid Miftahul Hikmat		Jalan Babakan Tengah 93، Ciamis
+-730416	10821053	Masjid At Thoyyibah		Jl. Leuwidahu Kaler No.126، Tasikmalaya Kota
+-730412	10819396	Masjid al-Jamal Ibrahim al-Tamimi		Jalan Letnan Harun، Tasikmalaya
 -730409	10820396	Masjid Al-Ikhlas		
+-730371	10815473	Masjid Baitul Makmur Pinggirsari		Tasikmalaya
+-730366	10816783	Masjid Besar Bungursari		Tasikmalaya
 -730354	10819731	Mesjid Nurhidayah		
 -730350	10831082	Masjid Jami' Al-Falah		Jalan Singa Perbangsa، Ciamis
+-730342	10836098	Masjid Besar At Taqwa		Ciamis
+-730334	10822684	Masjid Jami at-Tazakka		Jalan Cisalak, Nagarasari، Tasikmalaya
 -730302	10843463			Jalan Dipakusumah
 -730274	10838067			
 -730259	10818302			
 -730221	10872095	Masjid H. Ahyat		
 -730219	10838128			
 -730212	10826638			
+-730196	10819675	Masjid Ahmad Dahlan		Tasikmalaya
 -730192	10827723			
 -730188	10871690	Masjid Usman		
+-730165	10824030	Masjid Al-Huda		National Rte 3 No.64، Ciamis
 -730122	10872450	Masjid Al Hustho		
 -730116	10855528			
+-730100	10826147	Komplek Masjid Ash Shohabah.		Jl. Panaragan, Kel. Margaluyu، Ciamis
+-730094	10876444	Masjid jami Baiturrohim		Tanjungsari، Cilacap
 -730075	10878064			
+-730064	10822176	Masjid Jami Al-Junaedi		Jl. Mohamad Hatta Belakang Masjid Rafii, RT.4/RW.14، Tasikmalaya Kota
+-730024	10876727	Masjid Sabilul Huda		Cilacap
+-730019	10827486	Masjid Nurul Huda		Jalan Cantigi Kujang، Ciamis
+-729996	10875745	Masjid al-Azhar		Cilacap
+-729993	10836591	Masjid Al Munawar		Ciwalungan, RW.07، Ciamis
+-729956	10819978	Masjid Al-Muhajirin BSM		R. E. No.261,, Jl. R.E. Martadinata، Tasikmalaya Kota
 -729954	10842832			
+-729953	10812388	Masjid Besar Al Irsyad		Tasikmalaya
+-729932	10877164	Masjid Assafi'iyyah Majenang		Cilacap
 -729901	10878046			
+-729887	10820155	Masjid Al Huda		Jl. Raya Sumedang - Cibeureum No.30، Tasikmalaya Kota
 -729886	10803884	Masjid DKM Al Ikhlas		
+-729884	10877528	Masjid BESAR Mujahidin		Jalan Diponegoro 285، Cilacap
 -729871	10876203	Majenang Grand Mosque		
+-729853	10835514	Masjid Desa Saguling		Ciamis
 -729827	10818610			
+-729812	10890901	Masjid Al-Hidayah Karangsari Landh		cilaccap، Cilacap
+-729777	10810615	Masjid Al Ihlas		JL. Cigula، Tasikmalaya
+-729754	10817866	Masjid Fajrul Islam Rancabungur		Rancabungur Bungursari، Tasikmalaya Kabupaten
+-729728	10876637	Masjid Al Furqon		Jalan Anggrek Sindangsari, Majenang, Kab Cilacap، Cilacap
 -729717	10878080			
 -729713	10873066	Masjid Istikom		
 -729698	10817485			
+-729680	10815819	Masjid Al-fata Rancaremis		Tasikmalaya
 -729659	10888005			
 -729646	10842871	Masjid Baitul Mu'minin		Ciamis
+-729642	10837005	Masjid Nurul Jakin		Jl. Raya Cipaku No.1، Ciamis
+-729636	10877178	Masjid Al Kahfi		Jalan Dokter Wahidin No.20، Cilacap
+-729617	10826549	Masjid Al Bayinah		Ciamis
 -729586	10873397	Masjid At Taqwa		
 -729583	10874535			
+-729556	10819801	Masjid Al Islam		Jl. Nagrog Kidul No.121، Tasikmalaya Kota
 -729494	10889529			
 -729489	10889614			
--729475	10874642			
+-729481	10822898	Masjid Jami Desa Gunungcupu Sindangkasih Ciamis		jl raya gunungcupu، Ciamis
+-729475	10874642	Miftahul Anwar Mosque		
 -729473	10873236	Al Amin		
 -729462	10889370			
+-729435	10823268	Masjid Al-Furqon		Dusun Cidolog، Ciamis
 -729430	10889519			
 -729359	10888207	Masjid Nurul Iman		
 -729351	10849897			
 -729337	10855103	Masjid Agung Bangunharja		
+-729325	10825764	Masjid Jamie al-Hidayah Mendem		Ciamis
 -729320	10854998			
--729311	10873966			
+-729313	10819244	Masjid Ahsanul Mahmuda		Jl. Letnan Harun No.99، Tasikmalaya
+-729311	10873966	Masjid Karmal Madjid Komplek Ponpes Miftahul Huda		
 -729293	10829664			
+-729249	10820015	Masjid Besar Ar Rosyad		Jl. Letnan Ibrahim Adji، Tasikmalaya Kota
+-729246	10876234	Mushola Al Huda		Belakang Pabrik Sinlik، Cilacap
+-729243	10814635	Masjid As-syukur		Jl. Kikisik، Tasikmalaya
+-729240	10822477	Masjid al-faridah		Budiharja، Tasikmalaya Kota
 -729197	10819948			
+-729173	10820526	Masjid Nurul Ikhsan		Jalan Sinar Galih، Tasikmalaya
 -729107	10871361	Masjid Dusun Cibeet		
+-729058	10820026	Masjid jami Al-Hudda		Jl.ibrahim ajie kp.pangkalan, Rt01, RW.07، Tasikmalaya Kota
+-729043	10811578	Masjid Al-Istiqomah Mudawamah		Kp. Karangdan، Tasikmalaya
+-728980	10899375	Masjid Sirotol Mustaqim Penanjung 1		Brebes
+-728931	10819766	Masjid Al-Ikhlash Sukamajukidul		Jalan Mang Koko 4، Tasikmalaya
 -728725	10837320			
+-728700	10823771	Masjid Al-Hikmah Cipaku		Ciamis
 -728625	10837351	Masjid Jami' Al-Ikhlash		
--728614	10812644			
+-728614	10812644	Masjid Siti Zainab Nyalindung		
 -728612	10889156			
 -728602	10872578			
 -728584	10818023			
+-728571	10816481	Masjid Darul Falah		Tasikmalaya
 -728518	10842307	Masjid Ar-Rahman		
 -728466	10887045			
+-728458	10821105	Masjid Al-Iman		Dusun Brunggendis II Sukaraja Sindangkasih Ciamis، Ciamis
 -728417	10898423			
 -728317	10812251			
 -728224	10871650	Masjid Dusun Pangoyongan		
 -728221	10887040			
 -728176	10813583			
+-728161	10830827	Masjid Jami Desa Mangkubumi		Jl. Mangkubumi، Ciamis
 -728106	10888381	Masjid At Taqwa		
+-728098	10869448	Masjid Sabililbirri		Golempang، Cilacap
 -728087	10888308			
 -728067	10819126	Mesjid Al Fauzan		
 -728063	10811734			
+-727979	10818847	Masjid Baladduin Amin		Jl. Gn. Manggu، Tasikmalaya
 -727974	10887945	Masjid Darul Falah		
 -727963	10887219			
 -727961	10887071	Masjid Al Hidayah		
@@ -1527,10 +2001,14 @@
 -727902	10811359			
 -727901	10887301			
 -727885	10887067			
+-727865	10821247	Masjid Jami Al-Falaah		Citungku، Ciamis
+-727840	10818387	Masjid Jami Al-Ishlah Bojongkupa		Jl. Bojong Kupa، Tasikmalaya
 -727836	10829873			
 -727794	10832800			
 -727741	10830124	Masjid Jami' Al-Barkah		Ciamis
 -727724	10817266			
+-727589	10802625	Masjid Yatmika Saraya Ds. Parentas		jl. H. Juanda Kertapura Ds. Parentas، Tasikmalaya Kabupaten
+-727581	10859397	Masjid Al-Munawaroh		Samping Pasar Jl. Soekarno، Cilacap
 -727488	10827218			
 -727481	10830883	Masjid Ampera		
 -727363	10873858			
@@ -1538,42 +2016,68 @@
 -727187	10812003			
 -727096	10816875	Masjid Miftahul Khoir		
 -727032	10816658	Masjid Assyiar		
+-727028	10815236	Masjid Jami Darussalam		Tasikmalaya
 -727017	10872453			
+-726926	10816659	Masjid Baiturrohim		Tasikmalaya
 -726890	10811508			
+-726714	10816949	Masjid Jami Akhlaqul Karimah		Tasikmalaya
 -726705	10856112			
 -726593	10855805			
+-726519	10818534	Masjid Al-Fattah		Tasikmalaya
 -726497	10856417			
+-726404	10815682	Masjid Agung Kecamatan Salopa		Jalan Raya Salopa، Tasikmalaya
 -726370	10844006			
+-726359	10852660	Masjid Al Furqon Cipasang		Ciamis
+-726262	10899882	Masjid Al-Istiqomah Laren		Jl. Jenderal Sudirman No.11، Brebes
+-726232	10896261	Masjid Jami' Istiqlal		Brebes
 -726185	10884201	Masjid Al Istiqomah		
+-726154	10819677	Masjid Jami Nurul Hidayah		Jl. Raya Cihaurbeuti No.149، Ciamis
+-725984	10861154	Masjid Jami Al-Hikmah		Cilacap
+-725940	10850407	Masjid Al-Falah		Dusun Mulyasari، Ciamis
 -725892	10846219			
+-725755	10897469	Masjid Darussalam Pamijen Bawah		DK Bawah, RT.2/RW.2، Brebes
+-725729	10814516	Masjid Besar Al Isti'la		Jl. Raya Cisayong، Tasikmalaya
 -725721	10846195			
+-725716	10830656	Masjid jami baeturohim sadananya		Sadananya، Ciamis
 -725644	10872198			
 -725608	10858803			
+-725563	10878558	Masjid Al Yaqin		Walahir Boja Majenang، Cilacap
 -725537	10872734	Masjid Dusun Pagelaran		
 -725500	10814205	Masjid Al-Ikhlas Citepus		"Santanamekar, Cisayong"، "Tasikmalaya, West Java"
 -725357	10871801	Masjid Dusun Pagelaran		
 -725326	10899973			
+-725261	10814186	Masjid AT TAQWA Citepus		Jl. Citepus No.60، Tasikmalaya
 -725196	10850734			
 -725165	10895523			
+-725109	10896021	Masjid Jami' Nurulloh		Brebes
+-725053	10895618	Masjid Al Hikmah Buaran		Jl. Bumiayu - Bantarkawung Raya No.22، Brebes
+-725032	10817998	Masjid Alhuda		kp langkob، Tasikmalaya
 -725032	10873612			
 -725010	10895716			
--725003	10895450			
+-725003	10895450	Masjid Jami Al Faizin		
 -724993	10891029			
+-724908	10819555	Masjid At Toyyibah		NASIONAL3، Ciamis
 -724900	10864596			
+-724856	10853513	Masjid Al-Furqon		Jalan Desa Tambak Sari، Ciamis
 -724621	10854607			
 -724596	10862667	Masjid Al Mutadiin		
 -724589	10861156			
+-724581	10838123	Masjid Jami Al-Ulum Munjul		Jl. Munjul Buniseuri، Ciamis
 -724460	10830809	Masjid Al-Khoeriyah		
 -724460	10857289			
 -724453	10861581			
 -724443	10860872			
 -724416	10830651	Masjid Al-Istianah		
 -724395	10861445	Masjid Hudayatul Muktadiin		
+-724341	10816859	Masjid Kampung Nagarawangi		Tasikmalaya
+-724341	10837737	Masjid almunawar,buniseuri		Ciamis
 -724332	10830605	Masjid Cilopadang		
+-724261	10834557	Masjid Bebera Cikandung		Jl. Cikandung، Ciamis
 -724201	10822105	Masjid Jami' At-Taqwa		
 -724190	10895254			
 -724187	10822249			
 -724136	10853182	Masjid Jami' Al-Ikhlas		
+-724129	10892676	Masjid Baiturrahim Pangebatan		Brebes
 -724088	10819698			
 -724086	10861329			
 -724075	10818990	Masjid At-Thiyah		
@@ -1582,6 +2086,7 @@
 -724040	10818638	Masjid Al-Hidayah		
 -723960	10861418	Masjid Hidayatul Qoriah		
 -723764	10861444	Masjid Baitul Salam		
+-723659	10855662	Masjid Al Furqon		Jalan Desa Tambak Sari، Ciamis
 -723655	10873930			
 -723622	10818254	Masjid Baitul Muhajirin		
 -723608	10818538	Masjid Al-Muhajirin		
@@ -1605,6 +2110,7 @@
 -722954	10818680	Masjid Baitur Rahman		
 -722952	10862186	Masjid Al Barokah		
 -722942	10885039			
+-722925	10887798	Masjid Baiturohim		Brebes
 -722920	10861978	Masjid Baitul Mu'min		
 -722912	10845311			
 -722904	10816782	Masjid Jami Nurul Huda		
@@ -1635,27 +2141,44 @@
 -722381	10816062	Masjid At Taqwa		
 -722376	10815799	Masjid Matlaun Anwar		
 -722375	10816464	Masjid Al Munawaroh		
+-722365	10813495	Masjid Singabarong		Tasikmalaya
 -722306	10814335	Masjid Mitahul Huda		
 -722306	10815148	Masjid Al Multajam		
 -722294	10820260			
 -722287	10865368			
 -722282	10815336	Masjid Al Huda		
+-722210	10833246	Masjid Jami Al-Ikhlas		Jalan Sadananya-Kawali، Ciamis
+-722171	10836475	Masjid Al-Huda Cieurih		Q9P4+62C, Cieurih, Kec. Cipaku، Ciamis
 -721922	10878268			
 -721888	10851264	Masjid Jami' At-Taqwa		
 -721829	10820021			
+-721750	10818997	Masjid Jami Al Huda 1 Sukajadi		Tasikmalaya
+-721699	10854105	Masjid An Nur		Jl. Cibitung-Sukasari، Ciamis
+-721636	10819268	Masjid Abu Bakar Ash-Shiddiq		Jalan Layang Rajapolah Tasikmlaya، Tasikmalaya
 -721592	10846649	Masjid Al-Ikhlas		
+-721587	10899647	Masjid Al-Hikmah		Brebes
 -721577	10873554	Masjid Al-Ikhlas		
+-721527	10838368	Al Ittihad Grand Mosque		Jl. Raya Kawali No.409، Ciamis
+-721470	10848165	Masjid Sabilul Huda		Dusun Sukamaju، Ciamis
 -721456	10845449			
 -721454	10871870			
 -721445	10875604	Masjid Baitul Salam		
 -721436	10819477	Masjid Al-Falah		
--721377	10884523			
+-721433	10835585	Masjid Al-Huda Cieurih Ciamis		Ciamis
+-721377	10884523	Masjid Al Hidayah Mayana		
 -721357	10875045	Masjid Miftahul Jannah		
+-721322	10891817	Masjid Nurul Hidayah Bantarkawung		Brebes
+-721276	10800321	Masjid Jami Al-Misbah		hilir، Cigadog
 -721228	10876302	Masjid Al-Falaq		
 -721153	10819122	Masjid Hudal Ikhsan		
+-721073	10886089	Masjid Nurul Islam		Brebes
+-721061	10892349	Masjid al Manshur		Brebes
 -721055	10819166	Masjid Ar-Rohmat		
 -721018	10819031	Masjid RT.04 Manggungsari		
 -720940	10882831			
+-720928	10890253	Masjid Jami Al Hidayah		Brebes
+-720927	10838384	Masjid Jami Al Fatah		Jalan Raya, RW.16، Ciamis
+-720829	10849738	Masjid al-Huda Dusun Sindang		Ciamis
 -720765	10850167			
 -720742	10819104	Masjid Al-Istiqomah		
 -720728	10859617			
@@ -1671,117 +2194,279 @@
 -720470	10869448			
 -720398	10818340	Masjid Al-Husna		
 -720372	10849065			
--720360	10819854			
+-720360	10819854	Masjid Jami Al-Hikmah		
 -720350	10818899	Masjid Madrasah		
 -720344	10820785			
 -720293	10850181			
 -720291	10851052	Masjid Jamie Miftahul Huda		
 -720290	10819277	Masjid Al-Ikhsan		
 -720262	10849186			
+-720201	10848682	Masjid Jami Al Falah		Jl. Raya Rancah - Rajadesa، Ciamis
 -720018	10859464			
 -719982	10819074	Masjid Cirende		
+-719939	10835143	Masjid DKM Ciawitali		Jl. Raya Ciakar، Ciamis
 -719930	10850459			
 -719872	10838075			
 -719855	10859032			
 -719837	10864481			
 -719774	10837891	Masjid Al-Ittihad		
 -719752	10850331	Masjid Besar Baiturrahman		Jalan Raya Rancah – Rajadesa، Ciamis
+-719749	10850198	Kemakmuran Masjid Al-Ikhlas Kubangkuul		Jl. Kubangkuul, Desa Situmandala, Kec. Rancah، Ciamis
 -719664	10850261			
 -719635	10850816			
 -719624	10850907			
 -719571	10859314			
 -719507	10820071			
 -719477	10863082	MASJID NURUL IMAN		
+-719454	10833112	Masjid Al Barokah		Jalan Barugbug 01/10، Sindangsari
 -719431	10850328	Masjid Al-Hilal		
 -719397	10835640			
 -719358	10860408			
 -719353	10850042			
+-719329	10845299	Masjid Raudatul Mutaqin		Cikawung Sukaharaja, No. 02/07, Rajadesa، Ciamis
+-719302	10837322	Masjid Agung Kawali		Kawali، Ciamis
 -719251	10863496	MASJID NURUL HIKMAH		
 -719206	10851759	Masjid Jamie Al-Ikhlas		
+-719168	10845186	Masjid Miftahussadah		Sukamaju Tanjungsari No.03/02، Ciamis
+-719164	10850302	Masjid Al-Islah Karanganyar		Jl. Cisema، Ciamis
+-719122	10813686	Masjid Al Hidayah		Jalan Gombong، Tasikmalaya
 -719040	10879468			
+-718991	10836835	Masjid Al Iman		Ciamis
 -718981	10859016			
 -718971	10879781			
 -718940	10802162	masjid alkautsar papandak		jalan papandak، wanaraja
 -718838	10864899	MASJID AL FURQON		
+-718826	10834792	Masjid Al-Barkah		jln babakan، Ciamis
+-718823	10834580	Masjid at-Taubah		Ciamis
 -718808	10837232			
+-718800	10818060	Baitul Amanah Mosque		Jl. Raya Jamanis، Tasikmalaya
 -718796	10864223	MASJID AL HIKMAH		
 -718717	10836910			
+-718712	10814513	Masjid Abdul Aziz		Tasikmalaya
 -718672	10836205	Masjid Ar-Rahman		
 -718643	10836401	Masjid Ar-Rusyd		
+-718592	10816771	Masjid Al-Barokah		Kp. Sedong، Tasikmalaya
+-718583	10844811	Masjid Nurul Qomar		Dusun Sirnasari, RT.04/RW.08، Ciamis
 -718549	10836852	Masjid Besar At-Taqwa		Jalan Kaum، Ciamis
 -718427	10835547			
+-718424	10843864	Masjid Agung Rajadesa		Jalan Raya Rajadesa، Ciamis
+-718325	10814503	Masjid Lampegan		Tasikmalaya
 -718301	10844025			
 -718285	10843450	Masjid Besar Baitul Huda		
 -718204	10843744			
+-718186	10880568	Masjid Jami Al Furqon		Salem Majenang، Brebes
+-718122	10881003	Masjid H. Suroso		Jl. P. Diponegoro، Brebes
 -718017	10819128			
 -717870	10849580			
+-717858	10880109	Masjid Al-Mujahidin		Jl. Raya Brak، Brebes
+-717804	10837962	Masjid Baitul Hidayah		Ciamis
 -717764	10875838			
 -717266	10854753			
+-717185	10842016	Masjid Almanar Jatinagara		Jl. Raya Jatinagara، Ciamis
 -717063	10816588			
 -717011	10854874			
+-716815	10834566	Masjid Jami Al-Hikmah		Jalan Raya Kawali-Panjalu، Ciamis
 -716769	10843635			
+-716707	10892754	Masjid Baitul Muttaqin		Brebes
+-716647	10815494	Masjid Persatuan Islam Ciawi Panyusuhan		Jalan Raya Perjuangan 3، Tasikmalaya
 -716543	10819953			
 -716447	10850908	Masjid Miftahul Huda		Ciamis
 -716279	10800869	Masjid Jami Al-Hikmah		
 -716246	10800763			
 -716213	10851324	Masjid Al-Hikmah		Ciamis
 -716183	10800849			
+-716172	10835226	Masjid al - Ikhlas Banjarpinang		Ciamis
 -716054	10800918			
+-715998	10820190	Masjid Agung Miftahus Sholihin		Jl. Raya Panumbangan No.16، Ciamis
+-715944	10834762	Masjid Al Faqihiyah		Desa Lemahneundeut Awiluar, Lumbung، Ciamis
+-715894	10813802	Masjid Al Fatah		Kp Leles Kidul، Tasikmalaya
+-715871	10814825	Masjid Besar Ciawi		Tasikmalaya
+-715850	10814659	Masjid Agung Ciawi		Jalan Raya، Tasikmalaya
+-715846	10834728	Masjid Baiturrohim Kadubengkung		Desa Kadubekung Awiluar, Lumbung، Ciamis
+-715806	10815356	Masjid Jami Raudlatul Jannah		Tasikmalaya
 -715760	10831688			
+-715749	10832468	Masjid As-Siroj		Unnamed Road, RT.53/RW.18، Ciamis
 -715699	10875690			
--715698	10800125			
+-715698	10800125	Masjid Cilame		
+-715696	10815845	Masjid Jami Mujahidin Cipondok		Jl. Ciawi - Panumbangan Desa, RT.01/RW.01، Tasikmalaya
+-715662	10814698	Masjid Besar Al-Ridla Kec. Pagerageung		V5P9+M9 Pagerageung, Tasikmalaya, Jawa Barat، Tasikmalaya
+-715585	10800098	Masjid Al Hasan		Unnamed Road، Garut
 -715430	10875807			
+-715356	10829340	Masjid Sang Sirnarasa Ciomas		Ciamis
+-715296	10840543	Masjid Jami Al Istiqomah Lebakayu		Dusun Lebakayu Rt/009 RW/003,، Ciamis
+-715270	10834310	Masjid Asy Syuhada		Ciamis
 -715227	10819892	Masjid Muta'ali		
 -715167	10820030	Masjid Darul Quran		
 -715159	10850972	Masjid Jamie al Jihad		
 -715113	10854558			
 -715056	10819433	Masjid Girang		
 -715033	10819432	Mushola Girang		
+-715006	10897918	Masjid Baiturrohman		Jalan Kutamandala، Brebes
 -714992	10819802	Masjid Al Ikhsan		
 -714885	10875971			
+-714848	10800653	Masjid Al Mubarokah		Mula Baruk، Garut
+-714795	10817814	Masjid Al-Ishlah		Tanjungsirna, RT.02/RW.06، Tasikmalaya Kabupaten
 -714750	10819976	Masjid Cibubu		
+-714689	10847289	Masjid Jami Miftahul Jannah		Jl. Cihawar، Ciamis
+-714570	10814759	Masjid Ar-Rifaahiyyah		Jl Raya Sukamantri Ciawi، Tasikmalaya
+-714495	10829652	Masjid Al-Munawaroh		Ciamis
 -714239	10820053	Masjid Hegarsari		
 -714201	10819681	Masjid Albarokah Padasuka		
+-714149	10814716	Masjid Bani Zein		Jl. Raya Sukamantri No.217، Tasikmalaya
 -714137	10820035	Masjid Nurul Iman		
--714133	10814114			
+-714133	10814114	Masjid Nurul Jannah		
 -714104	10820167	Mushola Cicalung Wetan		
+-714092	10824159	Masjid Al Ikhlas		Desa Banjarsari Jayagiri, Panumbangan، Ciamis
+-714091	10820853	Masjid Al Fatah		Desa Sukapulang Kertaraharja, Panumbangan، Ciamis
 -714067	10820038	Masjid Persis		
+-714052	10814677	Masjid 'Ibadurrohman		Kp/Ds. Pasirhuni، Tasikmalaya
 -714037	10819743	Masjid Persis		
+-713969	10817147	Masjid Cikukuk		Tasikmalaya
 -713960	10820161	Mushola Kp. Mekasrsari		
 -713956	10820102	Mushola Mekarsari		
 -713684	10827093	Masjid Al-Huda		
 -713606	10820120	Mushola Impres		
+-713592	10850066	Masjid Al-Barkah Giriharja		Ciamis
 -713576	10826996	Masjid Al-Karomah		
+-713562	10896188	Masjid Baitussalam		-7.135628, 108.961877, Prupuk Selatan,Margasari, Tegal, Jawa Tengah, Tegal، Tega
 -713541	10826909			
+-713534	10833059	Masjid Jami Pasir Laja		Ciamis
 -713484	10826736			
 -713476	10826889	Masjid Besar Panjalu		
 -713457	10860805			
+-713455	10879151	Masjid Pasirpanjang 2		Brebes
+-713437	10832679	Masjid Jami Daarul Huda		Dusun Parungsari, RT33/RW13 (Blok، Ciamis
 -713404	10827046			
+-713392	10896413	Musholah Hidayatulloh		RT 01 RW 06 Desa Prupuk Selatan, Blok Ust. Fauzan، Kecamatan Margasari
 -713315	10826826	Masjid Al-Falah		
+-713261	10814594	Masjid Hasanurrohmah		Cipanas Pamoyanan Tasikmalaya، Tasikmalaya
 -713153	10820454	Masjid Datarjaya		
+-713110	10822724	Masjid Jami At-Taqwa Sindanghurip		Ciamis
+-713087	10826630	Masjid Raya Situ Panjalu		Jl. Raya Panjalu No.244، Ciamis
 -712994	10814336			
+-712835	10838094	Masjid Jamie Al - Ikhlas		Jl. Cikijing - Kawali No.28، Ciamis
+-712782	10853095	Masjid Agung AT TAQWA		Jl. R. Wirananggapati, RT.04/RW.01، Kuningan
+-712729	10854021	Masjid "Ar-Rohman" Tirtamulya		Dusun Kliwon Desa Jalatrang Kec. Cilebak، Kuningan
+-712660	10847221	Masjid Baetul Huda Bentuksari		Ciamis
+-712495	10814571	Masjid Jame Al-Ittihad		Tasikmalaya
 -712367	10860616			
 -712283	10821317	Masjid Nurul Ulum		
 -712267	10898297			
+-711983	10826624	Masjid Jami Al-Hidayah		Jl. Cikijing-Panjalu، Ciamis
+-711975	10820123	Masjid Jami Al- Abror		Tasikmalaya
+-711971	10898594	Masjid Baeturrohman		Jalan Kaligayam، Tegal
+-711955	10863161	Masjid al'ikhlas Karangsari Desa Citundun		Citundun
+-711774	10837959	Masjid Al-Hikmah		Ciamis
+-711695	10813073	Masjid Jami' Al-Firdaus		Tasikmalaya
 -711630	10838016			
 -711585	10899093			
 -711457	10898402			
--711356	10899150			
+-711356	10899150	Masjid Al-Mu'awanah		
+-711326	10816843	Masjid Besar Al Ridla		Tasikmalaya
+-710484	10820063	Masjid Besar Al-Ridla Kec. Pagerageung		V5P9+M9 Pagerageung, Tasikmalaya, Jawa Barat، Tasikmalaya
 -709988	10825308	Masjid At-Taqwa		Jalan Babakan، Ciamis
+-709825	10818092	Masjid Baitul Rohman		Pagerageung
+-709810	10828831	Masjid Jame Al-Hikmah Babakan Cibeureum Sukamantri		Jl. Babakan، Bahara
 -709778	10825554	Masjid Asy-Syahidin		Jl. Payungagung - Hujungtiwu، Ciamis
+-709737	10837470	Masjid Jami Al Hidayah		Jalan Raya، Ciamis
+-709533	10815237	Masjid Besar Al-Ridla Kec. Pagerageung		V5P9+M9 Pagerageung, Tasikmalaya, Jawa Barat، Tasikmalaya
+-709452	10831969	Masjid Al-Mu'min		Ciamis
 -709381	10810083	Musholla Stasiun Cipeundeuy		
+-709201	10860944	Masjid Al Falah Citikur		Desa Citikur Kecamatan Ciwaru، Kuningan
+-708721	10828220	Masjid Agung Sukamantri		Ciamis
+-708715	10881003	Masjid Nurul Islam		Brebes
 -708387	10862104	Mesjid AL -Hidayah		Jl. Marta Atmaja No.01، Desa Cilayung
 -708314	10862089	Mushola Miftahul Jannah		Gg. Rt 0006، Desa Cilayung
+-708270	10875954	Mushola Al-Ikhlas		Kuningan
+-708230	10806599	Masjid Jami Al-hidayah Desa Sanding		Garut
+-708124	10875717	Masjid Noersungeb		Kuningan
 -708036	10815771			
 -707846	10815640			
+-707769	10882017	Masjid Jami Al-Ikhlas		Jalan Raya Nyagak - Bandungsari، Brebes
+-707768	10838432	Masjid An Nuroh		Jl. Cikijing - Kawali No.273، Ciamis
+-707736	10898650	Masjid BAITUL AJIB (LDII)		Jl. H. Muhidin، Tegal
+-707703	10862690	Masjid Al Mujahidin		Jalan Siliwangi Sukaresmi-Ciwaru، Kuningan
 -707634	10898779			
+-707621	10804681	Masjid An-Najah Waluran		Sukamaju
+-707583	10898339	Masjid Hubbuttaqwa Marga Ayu-Margasari-Kab. Tegal		Jl. H. Usman Ds. Marga Ayu-Margasari-Tegal، Margasari
+-707569	10809361	Masjid Agung Malangbong Garut		Malangbong Garut، Garut
+-707549	10809479	Masjid Jamie Kp. Pasirbaros		Jalan Raya Malangbong، Garut
+-707105	10882623	Masjid Jami Nurul Islam		Jalan Merdeka، Brebes
+-706945	10875687	Masjid Noersungep		Kuningan
+-706910	10805300	Masjid AL-ASY'ARI Lewo Kidul		Garut
+-706401	10881193	Masjid Jami At Taqwa Cipajang		Brebes
+-706393	10878679	Masjid Penanggapan		Jl. Pejuang، Brebes
+-706383	10875748	Masjid At-Taqwa		Sukaharja, Jawa Barat، Kuningan
+-706057	10808658	Masjid Agung Malangbong Garut		Malangbong Garut، Garut
+-705922	10863120	Masjid Jami Nurul Amal		Dusun Gandol Desa، Kuningan
+-705854	10807516	Masjid Al Falah		Jalan Raya Malangbong، Garut
+-705778	10875812	Masjid Al-Anwar		Ds. Cibingbin، Kuningan
+-705649	10806403	Masjid Al-Barokah		Mesjid Al Barokah، Garut
+-705559	10802264	Masjid Ibnu Sina		Kp. Ibnusina Rt 01 Rw 05 Desa Nanjungjaya Kersamanah Garut، Garut
+-705478	10875009	Masjid Baiturrahman		Kuningan
+-705440	10805036	Masjid Jami Kaum Lewo		Jalan Raya Lewo، Garut
+-705357	10803728	Masjid Ar-Rahman		Jalan Kurnia، Garut
+-705328	10802227	Masjid Babussalam Garut		Jln Raya Malangbong، Garut
 -705284	10803602	Masjid Besar Kersamanah		
+-705052	10818808	Masjid Al Hikmah		Cipasung, Lamahsugih، Majalengka
+-705012	10860428	Masjid Baiturahim		Desa Galaherang، Lebakwangi
+-704464	10835150	Masjid Jami Assa'adah		Majalengka
+-704225	10899192	Masjid Al-Hikmah Jannatunna'Im		Brebes
+-704215	10822871	Masjid Legok Panjang		Majalengka
+-704196	10837507	Masjid Nurul Jannah		Cikijing
+-704033	10899311	Musholla Baitul Ittihad		MUSHOLLA BAITUL ITTIHAD، Jakarta
 -704016	10865707	Pontren Darussalam		
+-703990	10888646	Masjid Dukuh Campur		Dukuh, RT.21/RW.05، Brebes
 -703961	10835471	Mesjid At Taqwa Desa Ciranjeng		Jalan Desa، Cingambul
+-703941	10863919	Musholla Al-Azhar Baok		Jl. Raya Luragung - Ciwaru، Kuningan
+-703898	10899266	Masjid Jami'Hidayatulloh		Bajangan، Brebes
 -703782	10872086			
+-703282	10899621	Masjid Jami Attaqwa Ds. Songgom Lor		Jl. Slawi - Songgom No.276، Brebes
+-703106	10899242	Masjid Al Mujahidin Songgom		Desa Songgom Lor، Brebes
+-703090	10899693	Masjid Al Azhar Songgom		Brebes
+-702890	10899822	Masjid Muhammadiyah Songgom Lor		Jalan Panca Sakti, Songgom Lor، Brebes
+-702875	10834486	Masjid Mus'ab bin Umar		Majalengka
+-702817	10882700	Masjid al-Mabrur		Brebes
+-702667	10856817	Musholla al-jihad		Gg. Puhun 1، Kuningan
+-702613	10856670	Masjid Hikmatul Islam		Mesjid Hikmatul Islam Desa, Maleber، Kuningan
+-702579	10894329	Masjid Sekardoja		RT.SEKARDOJA/RW.1، Brebes
+-702546	10875667	Masjid Al Hidayah		09, RW.02، Kuningan
+-702528	10867662	Masjid Jami Nurul Huda		Kuningan
+-702456	10858701	Masjid Albarokah Cinagara		Cinagara، Kuningan
+-702446	10817348	Mosque NURUL IMAN Lemahsugih		Jalan Babakan 2، Majalengka
+-702371	10859028	Masjid Miftahul Falaah		Jalan Cineumbeuy، Kuningan
+-702235	10837047	Masjid At-Taqwa		Majalengka
+-702105	10856236	Pintu masjid At-Taqwa desa Kutaraja		Ds.Kutaraja، Kuningan
+-702031	10839365	Masjid Hidayatul Muslimin		10/04 Pahing Cipasung, Darma، Kuningan
+-701974	10836008	Kubah masjid		cingambul، Majalengka
+-701741	10863536	Masjid Raya Luragung		Jalan Luragung، Kuningan
+-701709	10836791	Masjid Agung Al Akbar		Majalengka
+-701638	10836579	masjid al akbar cikining		Majalengka
 -701629	10862527			
+-701624	10821838	Masjid Jamie Malongpong		Majalengka
+-701503	10837421	Masjid Jame Desa Cidulang		Jl. Desa Cidulang No.45، Majalengka
+-701389	10862212	Masjid Jami Nurul Islam		Desa Baok، Kuningan
+-701339	10842561	Masjid Darul Falah		Jl. Nanggeleng - Cirahayu No.1910، Kuningan
+-701294	10835855	Masjid Al Hidayah		Kasturi, Cikijing، Majalengka
+-701221	10836079	Masjid Agung Cikijing		Majalengka
 -701128	10868700			
+-701121	10801031	Masjid Salman Alfarisyi		Kp. Bobos Ds. Putrajawa Kec. Selaawi، Garut
+-701108	10821066	Masjid at'taqwa godabaya		godabaya، Majalengka
+-701084	10841759	Masjid Jami Baiturrahman		Kuningan
+-701078	10894640	Masjid Baiturrohman		Jalan Pramuka، Brebes
+-700967	10835062	Masjid Umum Al-Aatiin Kataji		Jalan Cikijing-Talaga 2، Majalengka
+-700839	10816871	Masjid Blok Ciloa		Majalengka
+-700820	10834521	Masjid Umum Al-Aatiin Kataji		Jalan Cikijing-Talaga 2، Majalengka
+-700769	10899017	Masjid Jami Al Barokah Gegerkunci		Jln Raya,gegerkunci Songgom، Brebes
 -700653	10840509			
 -700528	10840352	Masjid Jami Syiarul Muttaqien		Kuningan
 -700456	10845266	Mesjid Baiturrohmah		
+-700405	10894608	Masjid Besar Al-Mubarok		Jl. Tirto Barat No.3، Brebes
+-700379	10817697	Masjid Al Falah		Batu Balay Brgj, Lamahsugih، Majalengka
+-700334	10846238	Musholla Anasrulloh		Kuningan
+-700327	10855347	Masjid Asy-Syauqi Mekarmulya		Jalan Desa Mekarmulya، Kuningan
+-700283	10817749	Masjid Ar Rum		Cikawung, Lamahsugih، Majalengka
+-700224	10803021	Masjid Jami Cileles		Jalan Raya Selaawi، Garut
 -700172	10840901	Masjid Al-Istiqomah		Jl. Darma-Bakom، Kuningan
+-700085	10854708	Masjid Al Barokah		Jalan Salakadomas, RT. 02 RW. 02، Kuningan
+-700074	10888577	Masjid Nurul Falah		Brebes

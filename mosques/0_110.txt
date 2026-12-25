@@ -1,22 +1,53 @@
 794	11085842	Masjid Al Ilham		
+1222	11010437	Masjid Nurul Iman		Jl. Ahmad Yani، Sanggau
+1656	11089957	Masjid Jami' At-Taqwa		Masjid At-Taqwa, Jalan، Sekadau
 1661	11090046	Masjid at Taqwa		
+1706	11089507	Masjid Al-Ikhwan		Jl. Merdeka Timur، Sekadau
+1880	11088294	Masjid Al-Muhajirin		Jalan Merdeka Barat 40، Sekadau
 2221	11088937			
+2317	11088853	Masjid Al~Falah Sekadau		Sekadau
+2338	11089760	Masjid Babussalam		Sekadau Hilir
 2447	11088927	Masjid Al Falah		
+2472	11088611	Masjid Al-Muhtadin		Jl. Tamtama، Sekadau
+4806	11095621	Masjid Nurul Iman		Merapi II
 6029	11093246	Masjid Silaturrahman		
+8149	11066797	Masjid Al-Mansyur		Unnamed Road، Sanggau
 11112	11076516	Mushola		
 11709	11076748	Masjid Al - Khair		
 11832	11092165	Masjid SP 1		
 11855	11059115	Masjid Mujahidin		
+11956	11057796	Surau At-Taqwa		Jl. Riam، Sanggau
+12010	11058421	At Tanwir Mosque		Sanggau
+12016	11059702	Masjid Al iklas		Jl. Kartini، Sanggau
+12031	11061701	Masjid Nurul Jannah		Jalan RE. Martadinata, Sanggau Kapuas, Tj. Sekayam، Sanggau
+12189	11060605	Masjid Jami Sulthan Ayyub		Jalan Pangeran Mas، Sanggau
+12190	11057771	Masjid Ar-Raudhah		Jl. Lintas Kalimantan Poros Tengah، Sanggau
 12449	11060226	Masjid Agung Al-Muawwanah		
 12468	11060940	Masjid Nurul Yaqin		
 12512	11059643	Masjid Nurul Iman		
+12551	11061967	Masjid al-Falah		Jalan Jend. Sudirman، Sanggau
+12564	11060363	Masjid Al Muawwanah		Jalan H.Abbas Sanggau, Sanggau Kapuas, Sungai Sengkuang، Sanggau
+12589	11059460	Yayasan Masjid Agung Sanggau		Jalan H Abbas Sanggau,Beringin,Kapuas، Sanggau
+12808	11058559	Masjid Risumjan		Jl. Bujang Malaka، Sanggau
+12983	11060070	Masjid Adz-dzikro		Jl. Cempaka، Sanggau
 13308	11054931	Masjid Al Jihad		
+13475	11056184	Masjid An-Nur		Jalan Jendral Sudirman No.KM.7، Sanggau
+13584	11010193	Masjid Al-Ikhlas		Sembatu، Sanggau
+17870	11016370	Masjid Al-Muhajirin		Jalan Raya Sosok Batan Tarang
+18115	11095020	Masjid Ar Rayyan Sekadau		Sekadau
 18589	11080156	Masjid		
 24388	11063344			
 26053	11081102			
+28900	11023522	Masjid Alkhair Sosok Tayan Hulu		Dusun Tahan، Sanggau
+29407	11023818	Masjid Besar Ar-Rahman Sosok		Jl. Lintas Kalimantan Poros Tengah، Sanggau
 74897	11010421	Masjid Nurul Yaqin		
 78634	11046230	Masjid Ar-Raudah		
 78973	11072610	Masjid Al-Ikhlas		
+81492	11041726	Masjid Muhajirin		Sekayam
+82714	11043876	Masjid At-Taqwa		Balai Karangan، Sanggau
+83044	11043112	Islamic Center Al Hazza Sekayam		Jl. Lintas Malindo، Sanggau
 83551	11061722	Masjid Al-Hidayah		
+83655	11042461	Surau Al-Falah		Jl. Raya Entikong Km. 1، Sanggau
+97017	11035685	Masjid Al-Hijrah Entikong		Jl. Lintas Malindo، Entikong
 98229	11035124	Masjid Al-Muhajirin Entikong		
 99125	11035262	Masjid Tebedu		

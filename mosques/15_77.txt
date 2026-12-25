@@ -1,4 +1,8 @@
+1516414	7737363	Eidgah Masjid Mosque		16، Guntakal
+1516747	7737363	Khadria Masjid		6/1462 D، Guntakal
 1516881	7737334			
+1539493	7750224	Eidgah-E-Jamiya Masjid		Pathikonda، Pattikonda
+1539713	7787398	Eidgah Masjid		Dhone
 1540722	7748844	Masjid		
 1540844	7748770	Masjid		
 1543308	7715044	Alla Vari Dargha		
@@ -11,10 +15,25 @@
 1554024	7732100			
 1559763	7745714			
 1562381	7727858	masjid		
+1562506	7727639	Moulana Masjid		H/no.12/345, near Moulana Masjid، Adoni
 1562543	7727291	Masjid		
 1562677	7743710			
+1562716	7728107	Deewane Shah Qadri Dargah and Masjid		Adoni
+1562787	7727101	Hazrath Dhoolsha Pahelwan Mosque and Dargah		13/1، Adoni
+1562837	7727298	Sultanpur Masjid		Maratwadi Street, Apgovin، Adoni
+1562850	7727813	Mehaboob Peer Masjid		Bharpet، Adoni
+1562921	7727577	Mehathar Masjid		Adoni
+1562950	7727729	Jamia Masjid Ahle Hadees Ghodkar		near post office، Adoni
+1563575	7727879	Bara Kaman Masjid		Adoni
+1563925	7726715	Masa Masjid		Adoni
 1565843	7736732	MASJID		
 1566260	7722918	Hazart Dada Peer Saheb Dharga		
+1570009	7798880	Masjid E Habibullah		Kallur
+1576426	7726200	Jamia Masjid Pedda Thumbalam		Pedda Thumbalam، Adoni Sub-District
+1577116	7748298	Jamia Mosque		Plot No-354, main road، Yemmiganur
+1577193	7747889	Jamia Masjid Yemmiganur		Yemmiganur
+1589769	7794870	Minnapadu Masjid		Minnapadu، Manopad
+1594296	7765625	Masjid, Chinnathandrapad		Venisompuram to ChinnaTandrapad، Aiza mandal
 1598370	7786948			
 1598839	7704682	Masjid E Taqiya		
 1598917	7704867	Jamiya Masjid		

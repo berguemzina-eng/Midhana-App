@@ -1,5 +1,12 @@
+-299674	11436623	Masjid Nurul Hidayah		Kualakapuas
+-299392	11440107	Masjid al-Amin		Kapuas
+-299229	11439608	Masjid Darul Aman		Kapuas
+-299180	11477618	Musholla		2Q5G+JFM, Jl. Sma, Penghulu, Kec. Marabahan, Kabupaten Barito Kuala, Kalimantan 
 -298644	11475731	Masjid Nurul Anwar		
+-298526	11440037	Masjid At Taubah		Jl. Pemuda No.17، Kapuas
+-298478	11440237	Masjid al-Muhajirin		Kapuas
 -298453	11477477	Masjid Agung Al Anwar		
+-298441	11474158	Masjid LDII Berkah Luhur		Jl. Perkantoran، Barito Kuala
 -298407	11475370	Mesjid Al Istiqamah		
 -298397	11442820			
 -298264	11441218			
@@ -15,7 +22,8 @@
 -297833	11440329			
 -297709	11475822	Masjid Darul Muflihin		
 -297651	11474430			
--297350	11475472			
+-297350	11475472	Masjid Jami Nurul Hidayah		
+-297328	11436723	Masjid Al Muhajirin		Sumber Makmur, B 4, Mantangai, Basungkai، Basungkai
 -296908	11498697	Masjid Asy-Syajarrah		KM.12
 -296806	11442884			
 -296432	11441631			
@@ -60,6 +68,7 @@
 -285320	11499964	Mushola		
 -284594	11499961	Masjid		
 -284426	11499978	Mushola		
+-280710	11463848	Masjid Nurul Muslimin		Rangga Surya, Belawang، Barito Kuala
 -280451	11489813			
 -280273	11493220	Masjid		
 -280021	11493417	Mushola		
@@ -68,15 +77,21 @@
 -279628	11494111	Masjid		
 -279536	11494351	Mushola		
 -279436	11494613	Mushola		
+-278013	11420341	Masjid Miftahul Hidayah		Mantaren I Kahayan Hilir، Pulang Pisau
+-277987	11427252	KH Ahmad Dahlan Pulang Pisau Mosque		Jl. Lintas Kalimantan، Kalimantan
+-277053	11426237	Masjid Agung Pulang Pisau		Pulangpisau
+-276915	11426538	Masjid Agung Arraudah		Jl. Pembangunan Rei II Arah Pelindo)، Kalimantan
 -276576	11493693			
 -276202	11428204	Mesjid		
 -275924	11493231			
 -275873	11493334			
+-271457	11476627	Masjid Miftahul Jannah		Barito Kuala
 -267530	11479302			
 -257854	11481261			
 -256729	11482979			
 -255552	11483667			
 -252694	11418947	Masjid Agung Al-Jabir		
+-252693	11419053	Masjid Al Jabir		Jabiren Jabiren Raya، Jabiren
 -252430	11476600			
 -252259	11448716	Langgar Al-Ikhlas		Mantangai Hilir، Kapuas
 -251792	11449019	Langgar Baitus Salam		Jalan Mantangai Hilir، Kapuas
@@ -84,13 +99,17 @@
 -251679	11491689			
 -251087	11449402	Langgar Al Ihsan		Jalan Beringin، Kapuas
 -250782	11449550	Langgar Fathurrahmah		Jalan Kanamit، Kabupaten Kapuas
+-250519	11449559	Masjid Nurul Islam Mantangai		Jl. Mantangai Hilir، Kapuas
 -248285	11473677			
 -246821	11486963			
 -246700	11487236			
 -246148	11495234			
+-233399	11487791	Masjid Jami Nurul Yakin		Kalimantan
 -228526	11403451	Masjid Al-Hijrah		
+-228007	11401160	Masjid Darut Taqwa Kalampangan		Palangka Raya
 -226509	11406221			
 -222999	11494415	Masjid Telang Baru		
 -220580	11400520			
 -210870	11493048			
+-209816	11487443	Masjid Nurul Abidin		Desa Teluk Timbau
 -203471	11489824	Masjid Besar Hidayatussalikin		

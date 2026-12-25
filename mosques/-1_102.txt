@@ -1,40 +1,99 @@
+-96426	10256731	Masjid Jamik Rengat		Jl. R. Seoprapto، Rengat
 -95883	10273165	Masjid Al-Muttaqin		
+-94086	10271407	Masjid Chairul Umam desa Suban RT. 9		Indragiri Hilir
+-87233	10280981	Masjid Baitul Hikmah		Jl. Penunjang، Kemuning
 -75843	10225036	Masjid Baitul Ma'mur		Indragiri Hulu
 -75530	10224819	Mushola		
+-74560	10292646	Masjid AT TAQWA dusunduku KotabaruSeberida KeritangInhil		JL. Parit Satu Dusun Duku، Indragiri Hilir
+-74327	10292654	Masjid Mau'idzatul Hasanah		Jl. Riau، Indragiri Hilir
+-74215	10292774	Masjid Al-Wahidin		Jl. Pemuda، Indragiri Hilir
 -73183	10250087	Masjid Al-Fadhillah		
+-72503	10250642	Masjid Raya Seberida		Indragiri Hulu
+-71233	10264625	Masjid Hidayatul Muttaqin		Jalan Lintas Samudera
+-71070	10293230	Surau Al-Hidayah		Keritang
+-69704	10248896	Masjid Al-Ikhsan		Batang Gansal
 -69323	10252352	Masjid Ar-Rahman		
+-64362	10276157	Masjid Jami Al Istiqamah		Jl.Ahmad Yani & Jl. Datuk Ayib، Indragiri Hilir
+-60443	10289070	Masjid Nurul Huda		KM 8، Indragiri Hilir
 -59096	10238949	Masjid Al-Falah		
+-58834	10233042	Masjid Nurul Jannah		Jl. Lintas Selatan، Seberida
+-57833	10293822	Masjid Al-Hidayah		Blok C، Kempas
+-56246	10241068	Masjid Nurul Mubin		Indragiri Hulu
+-55005	10241156	Masjid Raya Nurul Hidayah		belakang optik mutiara، Indragiri Hulu
 -54509	10285472			
 -54505	10243334	Masjid Al-Ikhsan		
--51617	10292864			
+-54190	10241550	Masjid Al-Ikhlas		Jl. Blk. B Simpang 4، Indragiri Hulu
+-54173	10241401	Mushollah		Kulim، Indragiri Hulu
+-54061	10241817	Surau SBA		jalan SBA، Indragiri Hulu
+-54060	10240826	Masjid Bahrul Ulum		Indragiri Hulu
+-53659	10239940	Masjid Al-Hidayah		Indragiri Hulu
+-51617	10292864	Masjid Al-Qoror		
+-48714	10241148	Masjid At-Taqwa Desa Danau Tiga, Rengat Barat		Jl. Tunas Karya Desa Danau Tiga، Sungairaya-hulu
 -47408	10295694			
+-46169	10298319	Masjid Nurul Iman		Jalan Lintas Rengat Tembilahan، Indragiri Hilir
+-45462	10299219	Masjid Al-Muhajirin		Jalan Lintas Rengat Tembilahan، Indragiri Hilir
+-45178	10222105	Musholla Darul Iman		morong, kec sungai Lala, kabupaten Indragiri hulu، Kecamatan Sungai Lala
+-44784	10207858	Musholla Al Amin Pelangko		Kelayang, Indragiri Hulu, Indonesia، Kelayang
+-44558	10235707	Masjid Al Muttaqin Pt. Inecda, Riau		Kompleks Perumahan C04 PT. Inecda، Hulu Sungai Selatan
 -41697	10245218	Masjid Nurul Ibadah		
+-40242	10241206	Masjid Miftahul Jannah		Jalan Lintas Timur 63، Indragiri Hulu
+-40072	10219552	Masjid Mambaul Huda		Indragiri Hulu
 -39916	10240943			
 -39768	10245497	Masjid Nurul Huda		
+-39601	10242381	Masjid Al Muhajirin		Bukit Petaling, Rengat Barat, Bukit Petaling، Sungai Dawu
 -39560	10244634	Masjid Darul Ihsan		
+-39533	10244737	Masjid Nurul Khairat		Indragiri Hulu
 -39296	10245193	Masjid Miftahul Jannah		
 -39113	10244240	Masjid Raya Nurul Iman		
+-38905	10257104	Surau Hidayatullah		Rengat, Indragiri Hulu, Indonesia، Indragiri Hulu
 -38785	10245613	Masjid At-Taqwa		
+-38391	10211631	Masjid Baiturrahman		SP V, Desa Kulim Jaya، Indragiri Hulu
+-38301	10254778	Masjid Al-Muttaqien Rengat		Jl.Patimura Rawajadi، Indragiri Hulu
+-38171	10255146	Masjid Nurul Hidayah		Jl. Patimura No.10، Indragiri Hulu
 -38111	10244179	Masjid AL HIDAYAH		
+-38002	10254100	Masjid Darus Saadah		Jalan Dwikora، Indragiri Hulu
+-37987	10255257	Masjid Darussalam		Jl. Hang Tuah، Indragiri Hulu
+-37941	10238272	Masjid Almustaqim		Bar.، Indragiri Hulu
+-37731	10228480	Masjid Al-Mujahiddin Lirik		jl.buma sungai limau lirik inhu riau، Indragiri Hulu
 -37728	10228636	Masjid Raya Al Mujahidin		
+-37539	10228719	Surau Al-Kautsar		Jln.Taman Kusuma Air Molek I، Indragiri Hulu
+-37521	10254806	Masjid Jamik Rengat		Jl. Raya Suprapto No.81، Indragiri Hulu
 -37491	10227107	Masjid Jami' At Taqwa		
 -37482	10227949	Masjid Al-Muttaqin		
 -37394	10229394	Masjid Nurul Hidayah		
+-37373	10253756	Masjid Besar Ar Rahim		Jl. BSMI Jl. Sultan Ibrahim No.56، Indragiri Hulu
 -37132	10228819	Masjid Al-Muttaqin		
 -37096	10229220	Mushollah Niftahul Jannah		
+-36974	10252013	Masjid Al Jihad		Jl. Pematang Rebah - Rengat Kota، Indragiri Hulu
+-36869	10254192	Masjid Syuhada Rengat		Jalan Kahar Maskur، Indragiri Hulu
 -36800	10229062	Masjid Al-Ihsan		
+-36789	10252877	Masjid Mukhlisin		Jalan Padat Karya، Indragiri Hulu
+-36779	10254163	Masjid Agung Ar-Rahman Rengat		Jl. Hang Lekir No.66، Indragiri Hulu
+-36717	10229422	Masjid Al-Mujahiddin Lirik		jl.buma sungai limau lirik inhu riau، Indragiri Hulu
 -36577	10229336	Masjid Al-Muslimin		
+-36320	10228698	Masjid Raudatul Ulum Kavlingan Desa Candi Rejo		Kaplingan Candirejo, Pasir Penyu، Indragiri Hulu
 -36227	10225717	Masjid Al-Mukhlisin		
+-36116	10234799	Masjid Sholihin Japura		Indragiri Hulu
 -36102	10229264	Masjid/Mushollah		
+-36044	10251666	Surau Nurul Hidayah		Indragiri Hulu
 -35921	10229651	Musholla Nurul Hidayah		
+-35889	10254993	Masjid Nurul Islam		Indragiri Hulu
 -35877	10229999	Masjid Mujahiddin		
+-35822	10230521	Masjid Al-Huda		Jl HR Soebrantas، Airmolek
+-35708	10229340	Surau Al Amin		Jl. Airmolek - Taluk Kuantan No.222، Pasir Penyu
+-35610	10229414	Masjid Al Ikhlas		Indragiri Hulu
 -35526	10229050	"Mushollah ""Miftakhul 'Ulum"""		
+-35353	10251750	Masjid Taqwa		Jl. Pasir Jaya Raya، Indragiri Hulu
 -34472	10232986	Mushalah Khairun Nashihin		Jln Khairun Nashihin، Lirik
 -34383	10233356	Masjid At-Taqwa		Gang SD 007، Lirik
 -30290	10230281			
+-22328	10223756	Masjid al anshor		Jalan Lintas Timur
+-15772	10210662	Masjid Nurul Huda		Pelalawan
 -14127	10216901	Masjid Nurul Iman		Lintas Timur، Ukui
 -13757	10216300			
--12534	10215430			
+-13005	10215676	Masjid Besar Nurul Iman		Bukit Gajah، Pelalawan
+-12534	10215430	Masjid Jami' Al Muslimin		
+-11991	10211466	Masjid Nurul Iman UKUI		Ukui
 -8756	10229421	Masjid At-Taqwa		
 -8228	10229146			
 -5311	10211071	Masjid Al-Khairat		

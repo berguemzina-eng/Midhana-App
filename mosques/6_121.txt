@@ -1,17 +1,22 @@
 600663	12130845			
+604175	12100573	Masjid Kasanyangan Jolo,Sulu		Jolo
 604247	12101807			
 604258	12100574	Kasanyangan Mosque		"Jolo, Sulu"
 604423	12100070	PC Mosque		
-604576	12100840			
+604576	12100840	Kasalamatan Masjid, Jolo,Sulu Philippines		
 604782	12101407	Masjid MSU		"Jolo, Sulu"
+605222	12100201	Kasalamatan Masjid, Jolo,Sulu Philippines		Jolo
 605226	12101343	Masjid Abu Harris		
 605453	12100223	Hussin Amin Worship Center		Busbus Road، "Jolo, Sulu"
 605462	12100234	Masjid Al-Baladiyyah		"Jolo, Sulu"
 605713	12100470	Bus-bus Jami		
 605739	12100502	Masjid Jami		
-605850	12100748			
+605850	12100748	Masjid Laud Lambayong		
 605868	12100622	Masjid Lungan Gihtung		
+605888	12101013	Masjid Kasulutan		Unnamed Road، Jolo
 606043	12100814	Lambayong Mosque		
+606131	12102869	Masjid Al-Imam Ahmad		Bus-Bus Lungan Gi'tung, Jolo Sulu، Jolo
+606826	12101814	Masjid Datu Kamaladdin		Umangay patikul sulu، Patikul
 611719	12184324			
 628854	12196354			
 630827	12198458			
@@ -36,10 +41,12 @@
 666100	12158790			
 667023	12160820			Hadji Muhtamad
 667317	12192099			Isabela
+667586	12196382	Geras Masjid		Brgy Geras، Isabela
 668758	12195081			
 669237	12196127			
 669545	12196124	Geras Mosque		
-669682	12196643			Isabela
+669682	12196643	Masjid Mubarakat		Isabela
+669829	12196952	Attaqwa Mosque		Isabela
 669911	12196237			
 670235	12196658			
 670253	12197193			
@@ -49,4 +56,7 @@
 673413	12195066			Isabela
 673489	12146707			Hadji Muhtamad
 693561	12199827	Baitul Ahad Mosque		Zamboanga City
+693810	12199635	Masjid Hji. Kiram		A Pitogo Sinunuc, Purok 10، Zamboanga City
 695280	12196160			
+695434	12196040	Masjid Lappasan		Zamboanga City-labuan-limpapa Road، Zamboanga City
+697343	12193892	Masjid At-Ta'awun		Purok 1 talisayan، Zamboanga City

@@ -1,29 +1,44 @@
 -3419406	1843400	Simon's Town Mosque		Thomas Street، Simon's Town
 -3415132	1835095	Ocean View Mosque		
 -3413351	1885297	Gustrouw Masjid		
--3412465	1844984			
+-3412465	1844984	Kalk Bay Mosque		
+-3412332	1884039	Nolte Street Masjid		Nolte St، Strand
+-3412195	1884240	Jamia Mosque		Strand
 -3411478	1882730	Nural Anwar Masjid		
 -3408291	1853841	Masjidul Falaah		Albatross Street، Cape Town
+-3407561	1847032	Masjidur-Rasheed		C/o Military Rd &, 98 Diamond Dr، Cape Town
 -3407197	1858499	Baview Islamic Masjid		
 -3407145	1855419	Musjid ul Bahr		Dennegeur Avenue، Strandfontein
 -3406856	1848675			
--3406814	1848299			
+-3406814	1848299	Rahmanieyah Mosque		
 -3406677	1861836	Kapteinsklip Majiet		
 -3406424	1852703	Pelican Park Sunni Masjid		
 -3406418	1874808	Masjid Nurul Latief		
 -3406405	1875059			
 -3406304	1860880	AL Masjiduth Thanie Mosque		
 -3406128	1875991	Masjid As Sabireen		
--3405348	1834141			
+-3405609	1864021	Masjid Amina		2 Brandwacht St، Mitchells Plain
+-3405432	1861799	Al-Masjidur Rawbie		345 Merrydale Ave، Mitchells Plain
+-3405348	1834141	Hout Bay Masjid - Masjidul Bahrain		
 -3404804	1852716	Masjidul Kareem		Eleventh Avenue، Eagle Park
+-3404653	1842632	Masjid Monier - Constantia		Spaanschemat River Road, Constantia، Cape Town
 -3404324	1849179	Masjid Ahmediyah		
+-3404179	1863097	Al-Masjiduth Thaalith		39 Lords St، Mitchells Plain
+-3404059	1851537	Masjidul Ishraaq		5th Ave، Grassy Park
 -3403756	1853026	Majid Maahir		
+-3403451	1859833	Masjidul Irshaad Mosque		Mitchell Ave، Mitchells Plain
+-3403400	1858239	Masjid Al-Khair		1 Weltevreden Rd، Mitchells Plain
 -3403318	1849396			Blackbird Avenue West
--3403222	1861427			
+-3403222	1861427	Masjid Al-Mieftagh		
 -3402926	1852079	Masjid Ummah		Marius Road، Lotus River
--3401512	1850578			De Wet Road
+-3402876	1861507	Masjidul Miftaah, Lentegeur, Mitchells Plain, Cape Town, South Africa		C/O A. Z. Berman Dr and Marguerite St, Lenteguer، Mitchells Plain
+-3402320	1843669	Masjid Mahmoud Constantia		63 Constantia Main Rd، Cape Town
+-3402305	1860044	Masjidul Huda		52 Hans Aschenborn Rd، Cape Town
+-3402101	1860724	Salaamudien Masjid		90 Portulaca Cres، Mitchells Plain
+-3401512	1850578	Ahlul Bait Mosque Complex		De Wet Road
 -3401270	1863051	Mandalay Masjid		Tennyson Street، Cape Town
 -3401224	1847301	Park Road Mosque		
+-3400928	1851543	Ottery Mosque - www.dollcor.net		1 Shaftesburg، Cape Town
 -3400919	1851703	Ottery Islamic Society Mosque		Old Strandfontein Road
 -3400528	1871558	Forest Drive Mosque		
 -3400506	1847162	Yusufeyyah Masjid		

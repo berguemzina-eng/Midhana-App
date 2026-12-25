@@ -1,21 +1,41 @@
+103724	10961186	Masjid Besar Darul Fikri		Jalan Raya، Ledo
+111560	10903715	Masjid Nuurush Shoobah		Jl. Berkarya Bersama Dusun Batu Bedindinh, Desa Sungai Toman, Kec. Salatiga، Sal
+113443	10907553	Masjid Istiqbal Seladu		Semparuk
+114997	10911723	Sahabat Masjid Syahidin Senyawan		Dusun Senyawan, Desa Matang Labong, Kecamatan Tebas, Kabupaten Sambas, Provinsi 
+115245	10912302	Sahabat Masjid Syahidin Senyawan		Dusun Senyawan, Desa Matang Labong, Kecamatan Tebas, Kabupaten Sambas, Provinsi 
+116866	10916528	Masjid Nurul Haq		Sambas
+117284	10908928	Masjid Ummatul Islam Semparuk Sebangkau		Jl. Tunas Muda، Sambas
 117765	10910574	Masjid al - Muhajirin		"Senseng, Segedong"، Tebas
+117838	10905440	Masjid As-Sholeh Pelaik		Jl. Ahmad Yani، Semparuk
 118700	10908503			
-120031	10910741			
+120031	10910741	Masjid Al-Khairat Puting Beliung		
 122354	10914444			
+122417	10914059	Masjid Al-Mannar Tebas		Sambas
 122433	10914744			
-122641	10914167			
-122710	10914465			
+122641	10914167	Masjid Ar-Rasyid		
+122710	10914465	Masjid Jami' Al-Wustha Tebas		
+122807	10914252	Masjid Al-Istiqomah		Jl. Sinar Baru، Sambas
+122966	10914705	Masjid Al Atqia Tebas		Jl. Raya Tebas، Sambas
+123511	10915204	Masjid Darul Fuad Makrampai		Jalan Raya Tebas، Sambas
 123881	10903857			
+123949	10951234	Masjid Al-Furqan		Subah
+123996	10915765	Masjid Haji Husin Bekut		Jl. Raya Bekut، Sambas
+124163	10916019	Masjid Bahrul Fuad Bekut		Jl. Raya Bekut، Sambas
 124221	10904821			
 124811	10906382			
+124850	10916994	Masjid At-Taqwa Sempalai		Sempalai, Tebas، Sambas
 125123	10907083			
+125825	10904244	Masjid Nurul Islam Semperiuk		Desa Semperiuk A, Kecamatan Jawai، Jawai Selatan
+126125	10918401	Masjid Al-Falah		Sambas
 126276	10918753			
+127228	10950843	Masjid Al-Muhajirin		Subah
 127465	10919548			
 128001	10907081			
 128245	10920070			
-128398	10904026			
+128398	10904026	Masjid Nurul Huda		
+128681	10921227	Masjid Al-Akram		Sebawi
 128874	10906561			
-128962	10917489			
+128962	10917489	Surau Raden Sulaiman		
 129458	10917499			
 129578	10918967			
 129948	10903794			
@@ -34,28 +54,75 @@
 133442	10934442			
 133604	10934181			
 133644	10935771			
+134090	10928733	Masjid Lumbang Ngadang		Sambas
+134317	10919115	Masjid Ceramai		Tekarang
 134333	10921472			
 134378	10934495			
+134570	10930276	Surau Komplek H. Subhan		Jl. Keramat، Sambas
 134766	10933869			
 135028	10922139			
+135135	10929255	Masjid Perum		Perum Jl. Komp. Mutiara Indah، Sambas
 135271	10923594			
 135810	10931368	Markas Tabligh		
 135968	10906643			
 136023	10923230			
+136135	10931486	Masjid Jami' Istana Sambas		Jl. Istana، Sambas
 136138	10930703	Masjid Babul Jannah		
+136164	10920875	Masjid Seberkah		Sambas
+136207	10931800	Surau Nurul Jalal Dalam Kaum		Jl. Sultan Moh. Tsyafiuddin، Sambas
+136251	10930170	Masjid Raya Sambas		Sambas
+136265	10932962	Masjid At-Tauhid		Jl. Sukaramai Dusun Sukamantri، Sambas
+136308	10929607	Masjid Jami' al-Jihad		Desa Lorong، Sambas
 136488	10923433			
 136833	10923801			
-137036	10921399			
-137684	10907195			
+137036	10921399	Masjid Nurul Iman		
+137684	10907195	Masjid Al-Manar Lambau		
 137814	10924448			
 137861	10920546	Masjid Asy-Syahadah Sebelitak		
 138331	10922384			
+138498	10927293	Remaja Masjid Al-Atqiya' Kartiasa		Dusun Bindang, Desa Kartiasa، Sambas
+138502	10926962	Remaja Masjid Al-Atqiya' Kartiasa		Dusun Bindang, Desa Kartiasa، Sambas
 138613	10922633			
 139407	10923032			
+139452	10907713	Masjid Nursalimah Sarang Burung Kolam		Sambas
+140163	10924812	Masjid Baitul Makmur Kubung		Teluk Keramat
+140561	10907819	Masjid Baiturrahman		Desa Sarang Burung Kuala, Kecamatan Jawai، Jawai
+140817	10941337	Masjid Kuayan		Sajad
+141223	10924110	Masjid Baitul Atiq Bangang		Jl. Kartiasa-Tanjung Harapan، Sambas
 141945	10906227			
+142243	10932323	masjid sembuai		Sambas
+142734	10906154	Masjid Nursalimah		Depan Rumah Bpk.Usa Maliki,RT 018,Dusun Matang Batu Desa Mutus Darussalam، Jawai
+142759	10929567	Masjid Jami'atul Khairiyah		N Trans Kalimantan، Sejangkung
+142812	10929827	Surau Nurul Iman Sekuduk		N Trans Kalimantan، Sejangkung
+146531	10921786	Masjid Al-Munawwarah		Jl. Keramat, Sekura Barat، Sambas
+147149	10922143	Masjid Besar Al-Hilal Sekura		Jl. Kesehatan، Sambas
 147440	10924358	Masjid Al-Ikhlas Selumar		Jalan Raya Selumar، Sambas
 147641	10933960			
 147684	10925944	Masjid Baitulrahman Karti		Jalan Raya Karti، Sambas
+147975	10922873	Masjid Al-Amin Teluk Kalong		Dusun Teluk Kalong، Sambas
+149174	10992275	Masjid Darul Ibadah Kampung Sampadi Lundu		Kampung Sampadi Lundu Sarawak، Lundu
+151413	10935495	Masjid Nurul Iman Kupak Rebung		Jl. Raya Galing Dusun Kupak Rebung، Galing
+153077	10958475	Masjid Besar Al-Jihad Sejangkung		Sambas
+153953	10917036	Masjid Nurul Huda Simpang Empat		Sambas
+153967	10935986	Masjid Muhajirin Galing		Jl. Raya Galing، Sambas
+154729	10915370	Masjid Al-Ijtihad		Sambas
+161433	10968236	Surau Kampung Jangkar		Sambas
 161643	10968431	Surau Al-Hidayah		
 161817	10965031	Masjid Sabilal Mustadin		
+165033	10924522	Masjid Nurul Iman		Jl. Ahmad Yani، Paloh
+165686	10986004	Masjid An Nur Kpg Stunggang Melayu Lama		Lundu
+165932	10985818	Surau Al-Amin		Lundu
+166336	10996680	Surau Hadiatul Mustaqim		Jalan Selang/Sampadi، Lundu
+166667	10985001	Masjid Dearah Lundu		Lundu
+166787	10985197	Surau Darul An-nur Kampung Dagang		7, Q526، Lundu
+166868	10985175	Surau Al-Nur		Kpg Dagang، Lundu
+167246	10985197	Masjid An Nur Kpg Stunggang Melayu Lama		Lundu
+167326	10985487	Masjid Darul Iman		65, Jln Kampung Sileng Melayu، Lundu
+168229	10985410	Masjid Darul Taqwa		Lorong Sekambal 4
+168265	10985296	Masjid Dearah Lundu		Lundu
 171254	10986480	Masjid Darul Ikhwanil Muslimin Kampung Sekambal		
+174012	10933775	Masjid Rahmatullah Paloh		Desa Nibung, Kecamatan Paloh, Kabupaten Sambas، Sambas
+179578	10978524	Surau An Nur Trusan Jaya Hulu		Sematan
+179940	10975042	Masjid Darul Sahadah		Jalan Sebat - Pueh, Kampung Sebat Baru, Sematan، Sematan
+180454	10977760	Masjid Noorul Islam Sematan		Jalan Lundu - Sematan، Sematan
+180466	10977315	Masjid Noorul Islam Sematan		Jalan Lundu - Sematan، Sematan

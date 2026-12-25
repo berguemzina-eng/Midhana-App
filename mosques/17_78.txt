@@ -1,233 +1,841 @@
+1704170	7812078	Chowlpally West Jamia Masjid		Chowlapalle، Farooqnagar
+1706511	7821149	Masjid E Syed Abdul Malik and Islamic Center		Station Rd، Farooqnagar
+1706788	7820921	Masjid E Quba		Farooqnagar
+1713388	7843362	Masjid E Mannan Khan		Maheswaram
+1717480	7833131	Muchintal Road Masjid		Near Water Tank, Muchintal Road، Munchintal
+1720158	7846981	Jama Masjid Rahmania Mankhal		Maheswaram
+1721821	7844798	JAMA Masjid Shamshabad		Jhanda Chowrasta، Hyderabad
+1721983	7833621	Pedda Shapur Jamia Masjid		Bangalore Highway, Pedda Shapur، Shamshabad
+1723266	7854260	Masjid Adhibatla		Near Grama Panchayathi, Adhibatla، Hyderabad
 1723765	7839601			
+1724765	7837336	Tondupalli Village Masjid		Tondupalli Village, Shamshabad Mandal, Ranga Reddy، Shamshabad
+1725122	7889140	Masjid E Rahmania		Choutuppal
+1726035	7839218	Masjid E Omer Farooq		Shamshabad M, Ranga Reddy، Hyderabad
+1726567	7838126	Masjid E Omer Farooq		Rallaguda Rd، Hyderabad
 1726769	7847193	Pahadi Shareef Dargah		
+1727095	7842559	Qutub Shahi Masjid E		Suchirindia timberlea, N2، Hyderabad
+1728441	7845015	Jama Masjid, Jalpally		Jalpally Rd، Hyderabad
+1728462	7845475	Masjid-e-umme sulaim hyd		Hyderabad
+1728965	7847930	Masjid-e-Rahmania		Unnamed Rd، Hyderabad
+1729461	7847309	Masjid-E-Quba		16-220/2, Srisailam Hwy، Hyderabad
+1729578	7847624	Jame Masjid Kanzul-Uloom		State Highway 5, R.G.I Airport Road، Hyderabad
+1729732	7847022	Ali Nagar Masjid		Pahadi Shareef Main Road, Minar Colony, Ali Nagar, Errakunta، Hyderabad
+1730015	7847052	Errakunta Masjid		Panda Shareef Main Road, Errakunta، Hyderabad
+1730056	7847670	Jama Masjid Ghouse-e-Azam		Sadat Nagar, Erra Kunta، Hyderabad
+1730080	7846306	Masjid E Ayesha		Mountain View Colony, 407، Hyderabad
+1730084	7846908	Mohammad Nagar Masjid		Mohammad، Hyderabad
+1730257	7848906	Jama Masjid Fatimah		Bismillah Colony, Saroornagar, Kothapet, Ranga Reddy، Hyderabad
+1730293	7846597	Masjid-e-Khalsa		Ghousenagar Rd، Hyderabad
+1730355	7849347	Jama Masjid Ibrahim		Mahmood Colony, Saroor Nagar, Kuttah Pate، Hyderabad
+1730382	7846742	Shaik Hussain Masjid		Hyderabad
+1730427	7847397	Masjid E Rasheediya		Barkas Main Road, Kesav Giri, Chandrayangutta، Hyderabad
+1730489	7846675	Jamia Masjid		Hyderabad
+1730651	7848885	Fatima Masjid		Arafat Colony، Hyderabad
+1730795	7846590	Masjid-E-Amina		18-13-8/mn/67، Hyderabad
+1730845	7846077	Jahangirabad Masjid		No 837, Noori، Hyderabad
+1730900	7846464	Masjid Mohammed Badruddin Haleema		18-13-8/N/381، Hyderabad
+1731204	7846296	Masjid e Osman Ghani		Bandlaguda Rd، Hyderabad
 1731237	7847615	Dargah Sha Wajoodi Shamsi Chisti Qadri (RH)		Hyderabad
+1731263	7847109	Masjid e Habeeb saleh		Hyderabad
+1731271	7848565	Masjid Ula		Salalah Road، Hyderabad
 1731311	7847770			
 1731368	7847852	Dargah Hazrat Aashiq-e-Khwaja (Peeli Dargah)		"Salalah ,Barkas road"، Hyderabad
+1731391	7847966	Masjid-e-Abubaker		Salalah Road، Hyderabad
+1731440	7849060	Elahi Masjid		Hyderabad
+1731445	7847451	Bandlaguda Masjid		Mumtagbagh Salai، Hyderabad
+1731500	7849504	Masjid E Mohsin		Balapur Rd، Hyderabad
+1731514	7842552	Masjid Noor Mohammed Shareef		Aramghar X Road, opp. AG College Gate، Hyderabad
 1731565	7858894	Dargah		
+1731574	7846711	Jama Masjid al Amodi		Bandlaguda Road، Hyderabad
+1731610	7849932	Jama Masjid Raushan Ud Daulah and Eidgah		Near Salzee Garden Functional Hall, Janpriya Nagar, Kanchan، Hyderabad
+1731651	7848182	Jamia Masjid Barkas		Barkas، Hyderabad
+1731742	7842888	Masjid-e-Kahaf		Utkoor - Mogdumpur Rd، Hyderabad
+1731750	7845010	Mohammad Masjid		Hyderabad
+1731809	7846538	Nur Masjid		Hyderabad
+1731824	7849298	Royal Colony Masjid		Balapur Main Road, Janpriya Nagar, Kanchan، Hyderabad
+1732064	7845798	Roshan Masjid		Hyderabad
 1732068	7840151	Rajendra Nagar Masjid		
 1732074	7849222	Majid-E-Omer Farooq C Block (Basti Dawakhana)		"Balapur Rd, Hafiz Baba Nagar South, Hafiz Baba Nagar, Hyderabad, Telangana"، Hy
 1732174	7845568	Omer Shah Masjid		
+1732212	7849111	Masjid E Ali		Masjid E Ali Ln، Hyderabad
+1732229	7848823	Masjid E Hamza		Hyderabad
 1732236	7849469	Masjid-e-Harmain (Ahle Hadees)		"C Block, Hafiz Baba Nagar South, Kanchan Bahg, Hyderabad, Telangana"، Hyderabad
+1732275	7847015	Masjid-e-Saleha Qasim		Hyderabad
+1732281	7846179	Masjid-e-Bismillah Wahid		Hyderabad
 1732309	7849675	Masjid e Fatima Naimatullah		"C Block, Hafiz Baba Nagar South, Kanchan Bahg, Hyderabad, Telangana"، Hyderabad
 1732322	7849727	Masjid-e-Quba (Ahle Hadees)		"C Block, Hafiz Baba Nagar South, Kanchan Bahg, Hyderabad, Telangana"، Hyderabad
+1732323	7844411	Masjid-E-Fazalur Rahaman		Hyderabad
+1732328	7845202	Jama Masjid Mahmoodah Abdur Raheem Begum		Unnamed Road، Hyderabad
 1732338	7849517	Farah Masjid (Mehdaviya)		"AS Ln, Hafiz Baba Nagar North, Hafiz Baba Nagar, Hyderabad, Telangana 500058"، 
+1732339	7847316	Masjid-E-Khadria		Hyderabad
 1732348	7852685			
+1732365	7844524	Masjid E Obaid		Hyderabad
+1732377	7856176	Masjid E Quba		EWS-14, Hyderabad - Nagarjuna Sagar Rd، Hyderabad
+1732389	7827443	Masjid Al Harmain		Challenger International School Village, Surangal Rd, beside Moinabad، Moinabad
+1732426	7846560	Zohara Masjid		Hyderabad
 1732428	7849500	Masjid Abul Hasnat AHLE SUNNAT UL JAMAT		"Shahbaz Lane 1, C Block, Hafiz Baba Nagar South, Kanchan Bahg, Hyderabad, Telan
+1732434	7844778	Masjid-e-Abdur Rahman bin Auf		Hyderabad
+1732504	7845981	Masjid e Hashmi		Hyderabad
+1732510	7845776	Guntal Shah Baba Ki Masjid		Hyderabad
+1732522	7847809	Masjid e Shahenshahi Chand-Tara		Aziz colony St، Hyderabad
+1732524	7847401	Masjid E Ali Ahle Hadees		18-13-7/11 a, 1, Inner Ring Rd، Hyderabad
+1732530	7844332	Ali Bhai Ki Masjid		opposite to Welcome Kirana Store، Hyderabad
+1732531	7846363	Gaffuriya Masjid		Hyderabad
+1732533	7843504	DARUL ULOOM JAMA Masjid		DARUL ULOOM JAMA MASJID UNIT NO 10 BLOCK B AREA، Hyderabad
+1732549	7847529	Ibrahim Masjid		Hyderabad
+1732549	7848731	Masjid E Hijaz		18-12-418, H/71, Balapur Rd، Hyderabad
+1732560	7848935	Omer Colony Masjid 1		Near Aliya Garden, Mohammadia Main Road, Omer Colony, Hafiz Baba Nagar North، Hy
+1732591	7843893	Qutub Shahi Mosque		Hyderabad
 1732603	7859938	Mosque		
 1732611	7827587	Jama Masjid		
 1732625	7827417	Aashoor Khana		
+1732649	7853758	Masjid-E-Mohammadia		U-10, Nandanavanam Colony, Hanuman Nagar Colony, Meerpet، Hyderabad
+1732652	7860013	Hayath Baqshi Begum Masjid		Hayathnagar Baqshi Begum Masjid، Hyderabad
+1732674	7846093	Masjid E Noor Ul Hasnath		19-3-9/1, Farook Nagar, Vattepally، Hyderabad
+1732725	7827098	Masjid-e-Gaffar		Government Hospital, Chevella Rd، Moinabad
 1732729	7841821			HYDERABAD
+1732734	7846858	Aisa Masjid		Hyderabad
+1732743	7846636	Masjid E Farooq E Azam		Hyderabad
+1732753	7845627	Masjid E Sharfunnisa Abid		Opposite New Garden Function Hall, Vattepally، Hyderabad
 1732770	7847966	Dargah		
+1732777	7847444	Masjid E Nikath		18-2/31/1/9 Falaknuma Road، Hyderabad
+1732780	7848204	Masjid Mohammed		Hyderabad
+1732781	7846447	Masjid Syed Kazim Pasha Quadri		Hyderabad
+1732791	7841457	Budvel Mosque		Hyderabad
+1732795	7844592	Masjid Ashrah Mubasharah		Quadri road، Hyderabad
+1732871	7846006	Masjid E Abdullah Guloom		19-3-a/2, Farook Nagar, Vattepally، Hyderabad
+1732917	7848682	Jamia Masjid Al Azhar		18-12-418-10-1، Hyderabad
+1732936	7847448	Jaama Masjid Sayeed-va-Noora Ahle Hadees		Hyderabad
+1732953	7849158	Masjid E Ikhlaas		18 12 418 d 1 63, 18-12-418/D/1/63، Hyderabad
+1732992	7851216	Masjid-E-Bagh Siraj Ul-Mohammedia		Balapur Road، Hyderabad
+1733017	7845523	Masjid Salehan Numan		Mustafa Nagar, Nawab Saheb Kunta، Hyderabad
+1733093	7847822	Masjid E Asim Kofi		Gazia-e-Millat Colony, Falaknuma، Hyderabad
+1733101	7844942	Masjid-e-Sattar		Owasi hills road,kings colony، Hyderabad
 1733120	7851297	Masjid Bagh Siraj Unnisa Madrsa Taleem Ul Quran		
+1733161	7846244	Madina Colony Masjid		Madina Colony, Falaknuma، Hyderabad
+1733227	7848750	Masjid E Hassan		Gulshan-e-Iqbal Colony, Phool، Hyderabad
+1733235	7849173	Masjid E Al Noor		Near Masjid-e-al-Noor, Hafez Baba، Hyderabad
+1733240	7845452	Shiek Ki Masjid		Mustafa Nagar, Ansari Road، Hyderabad
+1733335	7845856	Jama Masjid Shafi Ul Muneer Rasheede		Vattepally Rd، Hyderabad
+1733337	7845963	masjid Umme Salma		19-3-262/50/33/A, Vattepally Rd، Hyderabad
+1733349	7848197	Masjid E Abubakar Al Siddique		18-1-510/107, Kandikal Gate Rd، Hyderabad
+1733353	7844799	Quba Masjid		Beside Khan Mansion, Manali Garden Left Lane, Shastripuram Colony, Nawab Saheb K
 1733356	7837100			
+1733398	7845107	Nawab Sahab Kunta Masjid		Ansari Main Road, Owaisi Hill Colony, Nawab Sahab Kunta، Hyderabad
+1733556	7858220	Hayathnagar Masjid		Masjid Complex، Hyderabad
 1733561	7857920	Autonagar		Autonagar، "vanasthalipuram,hyderabad"
+1733619	7846506	Masjid Khulafa E Rashideen		Hyderabad
+1733630	7847267	Masjid E Mariyam		18-2-654/4/3, Ravindra Naik Nagar, Falaknuma، Hyderabad
+1733640	7842422	Masjid E Hafiz Mohammad Ali Khan		Hyderabad
+1733655	7846428	Masjid Ihya-Us-Sunnah, Hyderabad, Telangana.		Hyderabad
+1733658	7845315	Masjid E Rahmatiya		Rahmath Nagar, Santosh Nagar, Rahmat Nagar, Nawab Saheb Kunta، Hyderabad
+1733741	7837188	Masjid-E-Abu Bakr		Don Bosco Nagar - Darga Khaliz Khan Rd، Hyderabad
+1733743	7845465	Mosque		Hyderabad
+1733829	7844253	Masjid Ahmed E Khatoon		Hassan، Hyderabad
+1733835	7842939	Akbar Masjid		Hyderabad
+1733903	7845729	Sanjay Gandhi Nagar Masjid		Sanjay Gandhi Nagar, Nawab Sahab Kunta، Hyderabad
 1733922	7845347	Masjid e Saliheen		
 1734006	7836224	Masjid-E-Himayath sagar		
+1734030	7844107	Masjid Abdul Sattar Fatima		Mahmood Nagar Rd، Hyderabad
+1734047	7845438	Nawab Sahab Kunta Masjid		Nawab Sahab Kunta، Hyderabad
+1734047	7846030	Masjid E Haleem Ullah Shah		Jahanuma, Nawab Saheb Kunta، Hyderabad
+1734054	7846464	Jama Masjid Jahanuma		18/4/39/41/9, Shama Talkies Rd، Hyderabad
+1734073	7846855	Masjid-e-Hashmia		Falaknuma Rd، Hyderabad
+1734114	7843627	Noornai Masjid		Hyderabad
+1734116	7850380	Zafaria Mosque		Hyderabad
 1734180	7837341			
+1734245	7846320	Masjid E Rahmath E Quba		Hyderabad
+1734279	7845113	Nawab Sahab Kunta Masjid		Khaja Pahadi, Tad Bund، Hyderabad
+1734297	7850412	Mohammadia Masjid		Hyderabad
+1734330	7846359	Masjid-e-Ameer Hamza		Hyderabad
 1734333	7845559	Masjid E Osman Zun Noorain Ahle Hadees		
+1734370	7845853	Madina Masjid		Hyderabad
+1734383	7846470	Masjid E Abul Hasnaath		Idgah Road، Hyderabad
+1734383	7847423	Lal Darwaja Masjid		Phool Bagh Chaman, Lal Darwaja، Hyderabad
+1734396	7846778	Masjid E Hassan Basri		19-3-549، Hyderabad
+1734405	7845405	Jama Masjid Osman Zunoorain Ahle Hadees		Hyderabad
+1734411	7843721	Hassan Nagar Masjid		Near Miralam Tank، Hyderabad
+1734419	7842349	Masjid-e-Shaika Syed Mohammed		Suleman Nagar Main Road، Hyderabad
+1734419	7847032	Aliabad Masjid		No 18-4-674, Aliabad، Hyderabad
+1734427	7845181	Masjid e Bilal رضی اللہ تعالیٰ عنہ. Ğhöųšë nagar Nawab Shab Kunta		Hyderabad
+1734461	7849277	Masjid-E-Ameena		Hyderabad
+1734474	7846810	Masjid E Noor		19-3-1074 Falaknuma Road، Hyderabad
+1734478	7845676	Masjid E Ghouse Ul Saqlain		Mecca Colony, Bushrath Nagar، Hyderabad
+1734499	7850537	Jamia Masjid Hasnabad		375/23/2, near Jamia Masjid، Hyderabad
+1734529	7849963	Moin Bagh Masjid		Moin Bagh, Riyasathnagar، Hyderabad
+1734534	7842636	Abdul Rahman Masjid		Imad Nagar, Chintalmet، Hyderabad
+1734537	7846642	Masjid E Mohammadiya		Hyderabad
+1734551	7848512	Dargah Hazrath Syed Shah Khaki Masjid		No 18-7-455, Kandikal Village, Lalitha Bagh Road, Patel Nagar, Sulthan، Hyderaba
+1734557	7845974	Ali Bagh Masjid		Ali Bagh, Kalapather، Hyderabad
+1734559	7846132	Misri Gunj Masjid		Chunne Ki Bhatti, Misri Gunj, Phool Bagh, Jahanuma، Hyderabad
+1734577	7845345	Jama Masjid Siddique Akbar		Jamma Masjid, Mega Tea Point، Hyderabad
+1734580	7849810	Masjid-E-Suffah		Moin Bagh Rd، Hyderabad
+1734586	7845181	Masjid e umar farooq		New Shamsheer Gunj Rd، Hyderabad
+1734630	7845101	Masjid E Abubakr		Nehru Zoological Park Road، Hyderabad
 1734653	7841515	Masjid-E-Faizul Quran		
+1734653	7846319	Masjid e sahaba,phoolbagh		Innerphoolbagh، Hyderabad
+1734653	7849656	Masjid E Fatima Begum Saheba		18-8-104/129, P N Nagar, Mubarak Daula Nagar, Jyothi Colony, Edi Bazaar، Hyderab
 1734662	7832736	Masjid-E-Razzaq		
+1734669	7842413	Jame Habibiya Masjid		bus stop، Hyderabad
+1734688	7847055	Masjid E Yaseen		Falaknuma Rd، Hyderabad
+1734700	7849450	Masjid-e-Abubakar Siddique Razi Allahu Anhu		Moin Bagh, Fateb Shah، Hyderabad
+1734712	7846942	Masjid Takiy E Zahoor Shah		Hyderabad
+1734762	7849602	Masjid-E-Hajira		Rajaiah Bagh, Band Naka Rd، Hyderabad
 1734766	7845384	Masjid e Assalaam Ahle Hadees		
+1734766	7850805	Masjid E Sahaba rz		Migh 75, Qualendar Road، Hyderabad
+1734787	7841094	Upparpally Masjid		Golden Heights Colony, Upparpally، Hyderabad
+1734797	7849508	Masjid E Ameer Hamza		18-8-104/51/4/8/A، Hyderabad
 1734831	7850288	مسجد بغدادیہ		Hyderabad
+1734837	7854977	Jama Masjid Mohammadia		3-3-41, E Mohammedia, Masjid Rd، Hyderabad
+1734848	7848739	Sulthan Shahi Masjid		Road No 6, Bhavani Nagar, Sulthan، Hyderabad
+1734875	7846954	Masjid-e-Syedna Omer Farooq		Charminar Rd، Hyderabad
+1734908	7854421	Masjid and Dargah Shareef Hazrath Mahboob E Elah		Near Laxman Reddy Godown, Saroor Nagar Road, Lbnagar, Danapur، Hyderabad
 1734909	7846546	Masjid e Pyaaru Miyan		
+1734935	7842257	Masjid e Nabi (Ahle sunnat wal jamaat)		Hyderabad
 1734945	7846089	Masjid Qutub Shahi		Chandulal Baradari، Hyderabad
+1734953	7850492	Masjid E Nusrath		Hyderabad
+1734956	7847122	Masjid E Sub'han		20-6-365/4, Shahalibanda Road، Hyderabad
+1734961	7845852	Bilal Masjid Kalapather		Kalapather bhadurpura، Hyderabad
+1734983	7845738	Noor Masjid		Hyderabad
+1735009	7849610	Masjid E Ghousia		Edi Bazar Road، Hyderabad
+1735018	7854418	Masjid Mahboob Gulshan		Saroor Nagar Post Office Road، Hyderabad
+1735073	7848126	Amen Shahab Mosque		Hyderabad
+1735077	7847037	Masjid E Hussani		Near Shadi Banda Road, Shaker Gunj، Hyderabad
+1735092	7848644	Masjid Haji Mohammed Wazir		Bhavani Nagar, Talab Katta، Hyderabad
+1735093	7848902	Masjid Othman Bin Affan		18-7-425/77/3, Aman Nagar B Colony, Talab Katta، Hyderabad
+1735097	7842233	Masjid-e-Muqeem		Hyderabad
+1735108	7849012	Masjid E Bilal		Hyderabad
+1735118	7848480	Masjid E Fatima Nashaman Nagar		Nasheman، Hyderabad
+1735119	7849188	Quba Masjid		Bader Colony، Hyderabad
+1735137	7850351	Mansoor Masjid		Mansoor Masjid Lane، Hyderabad
+1735138	7856316	Masjid Siddique Akbar		Sahara Estates Road, Mansoorabad، Hyderabad
 1735151	7845539	Jamia Masjid Ramnaspura		Hyderabad
-1735173	7837439			
+1735173	7837439	Masjid Vizarath Rasool Khan		
+1735176	7847938	Masjid E Shakker		Sultan Shahi Rd، Hyderabad
+1735180	7850198	Madina Masjid		Banu Nagar, Madannapet, 17-1-181/m/114, Standard Tutorials Rd، Hyderabad
+1735210	7849790	Jama Masjid Gaffaria		17/1/178/A Milad Road، Hyderabad
+1735211	7847019	Mahbooballah Islamic Center		Hyderabad
 1735226	7845704	Masjid Noor		Hyderabad
 1735237	7850688	Masjid-e-Bilal		
+1735239	7848536	Hidayath Masjid		Murad Mahal Road، Hyderabad
+1735256	7846515	Miskeen Masjid		Shagunj, Misrigunj Road, Badi Gummas, Chunneki Bhatti, Misrigunj، Hyderabad
+1735272	7849877	Masjid e Hibatul Jabbar		17-1-179/A/68, Milad Rd، Hyderabad
+1735294	7846937	Arboan Ki Masjid		Hyderabad
+1735296	7848037	Masjid Mashak Shah		Alkaf MASHAK, SHAH, Sultan Shahi, Masjid-E، Hyderabad
+1735338	7850328	Masjid E Ambiya		17-1-193/6/C، Hyderabad
+1735342	7849332	Masjid E Farooq Azam		Rein Bazar Road, Yakutpura Station Rd، Hyderabad
+1735345	7841757	Masjid E Ali Rashed Zehmi		Fort View Colony, Upparpally, Rajendra، Hyderabad
 1735358	7849964	salar mulk masjid		darabjung colony، hyderabad
+1735372	7846552	Jame Masjid-e-Ahle Hadees		X, Fateh Darwaza Rd، Hyderabad
 1735376	7856456	Dargha Hazrath Syed Sadaatullah Qadri		
+1735382	7849706	Masjid E Ilahiya		Abu Sayeed Colony, Rain Bazaar، Hyderabad
+1735383	7847285	Masjid-E-Zamrud		Asha Talkies Rd، Hyderabad
+1735387	7843021	Masjid E Rasheedia		13/6/2016، Hyderabad
+1735436	7848200	Masjid E Quba		Charminar, Talab Katta، Hyderabad
 1735457	7846376	جامعہ مسجد حکیم میر وزیر علی		
 1735459	7846356	Jamia Masjid Hakeem Mir Wazir Ali		Hyderabad
 1735485	7853239			
+1735490	7848959	Masjid E Quba		Madina Nagar B-Block، Hyderabad
+1735506	7846995	Masjid Neenbu Wali		Khilwathh X Road, Shah Ali Banda, Qazipura، Hyderabad
 1735512	7847387	Mosque - Shah Ali Banda		Shah Ali Banda، Hyderabad
 1735513	7847326	الله مسجد		Shah Ali Banda X Road، Hyderabad
+1735535	7849142	Jamia Mosque		Madina Apartment, Vijaynagar Colony, Sbh Colony, Karwan، Hyderabad
+1735548	7845098	Masjid E Hussaini		19-4-370/A/64, Bahadurpura West، Hyderabad
+1735551	7848372	Masjid Fateh Shab		18-7-358/24, Talabkatta Rd، Hyderabad
 1735569	7863704	مسجد رشیدیہ		KUNTALOOR، HYDERABAD
+1735586	7847808	Moghalpura Masjid		No 20-4-32، Hyderabad
+1735618	7850166	Sangri Mac Masjid		Hyderabad
+1735619	7849630	Jama Masjid Rauzatul Hadees		Rein Bazar Gandhi Statue، Hyderabad
+1735651	7854563	Masjide Hazrath Bilal		Beside Raitu Bazaar, Nh9, Lb Nagar Main Road, Lb، Hyderabad
+1735672	7846112	Zeenath Masjid		Hyderabad
 1735681	7853083			
 1735692	7852996			
+1735699	7847583	Jama masjid chamkura		khilwath Charminar، Hyderabad
+1735700	7846913	Jama masjid chamkura		khilwath Charminar، Hyderabad
 1735708	7845887	Jamia Masjid Chanda BiBi		Hyderabad
+1735727	7848691	Masjid-e-Kulsum		18-7-306/124، Hyderabad
+1735734	7847758	Masjid E Bab-us-Salam		water tank, 23-1-954, Gauhar Function Hall Rd، Hyderabad
+1735740	7847979	Masjid e Sahaba		Hyderabad
+1735767	7849474	Arafat Masjid		17-3A-399/A/1, Rein Bazar Rd، Hyderabad
+1735788	7847294	Charminar Masjid		Near Charminar Bus Stop، Hyderabad
 1735794	7883107			
+1735812	7848900	Masjid e Askari A.S Trust		Sadath Nagar، Hyderabad
+1735828	7846756	Masjid Qutub-e-Alam Bukhari R.H.		20-3-27/1, 27/1, Amir-E-Kabir St، Hyderabad
+1735831	7848222	Masjid E Hussaini Kothi		Hussaini Kothi, Rangeli Khidki، Hyderabad
+1735850	7850227	Masjid-e-Noor		Hyderabad
+1735872	7849775	Masjid Noorulasfiya		17-2-1147/25, Waheed Basthi, Madannapet Colony، Hyderabad
+1735904	7851925	Saidadad Colony Masjid		S B H A Colony, Gaddiannaram، Hyderabad
 1735915	7846859	Masjid-E-Rohella		
+1735915	7847864	Masjid E Mir Pasha		Moghalpura Rd، Hyderabad
+1735917	7847737	Jama Masjid Hafiz Danka		near, Hafiz Danka Masjid Rd، Hyderabad
+1735921	7848639	Jama Masjid		Imlibun, Charminar, Yakhutpura، Hyderabad
+1735931	7849849	Masjid e Ibrahim		17-2-181/30/A, Upperguda Rd، Hyderabad
+1735932	7847238	Masjid-E-Ruksana Shareef		Hyderabad
+1735940	7847119	Masjid Momin Shah		Moti Gali Rd, 20-4-228, Khilwath Rd، Hyderabad
 1735943	7844125	Bee Saheba Masjid		
 1735949	7844385	Mohammedia Masid		
+1735954	7848080	Jaffery Masjid		Alijah Kotla, Yakutpura، Hyderabad
 1735958	7845714	Dargah Hazrat Muhammad Abdul Qadeer Siddiqi Qadri		
+1735968	7849629	Masjid-e-Hazarim		Hyderabad
+1735984	7846717	Shah Gunj Masjid		Hussaini Alam, Shah Gunj، Hyderabad
+1736032	7847610	Charminar Masjid		Mohalla Chowk، Hyderabad
 1736034	7844211	Masjid e Summaiya Ahle Hadees		
+1736043	7848209	Khader Daola Masjid		No 223/1, 23-1-223/1, Kotla Alijah Road, Rangeeli Khidki, Bibi Bazaar, Yakhutpur
 1736047	7847358	Mecca Masjid	مسجد مكة	
+1736063	7850825	Qutub Shahi Masjid		Luxury Apartment 16-1-14/27 Saidabad Amin Road Luxury Apartment، Hyderabad
+1736067	7851538	Masjid E Quadri		Hyderabad
+1736079	7847883	Masjid-E-Ibrahim Khali		Charminar Road، Hyderabad
+1736080	7849118	Masjid e Bagh e Narqi		Kuramguda Madannapet Road, Yakutpura, Hyderabad 500023, India، Hyderabad
+1736087	7848505	Masjid e Imam e Jafar e Sadiq		17-3-222/11، Hyderabad
+1736094	7847219	Masjid-e-Julu Khana		Hyderabad
+1736113	7849612	Masjid E Noorul Asafiya		Hyderabad
+1736157	7849787	Masjid-e-Bagh-e-Narqi		Hanuman Rd، Hyderabad
+1736174	7849430	Reti Ki Masjid		Chowni Road، Hyderabad
+1736181	7848657	Masjid E Lal Mohammed Sahab		Yakutpura Station Rd، Hyderabad
 1736189	7847047	Masjid		
+1736202	7847495	Jama Masjid Shujaiya		Panje Shah Road، Hyderabad
 1736224	7854206	MASJID - E - MOTHIYA SIR NIZAMAT JUNG		
+1736227	7832353	Narsingi Mosque		Moinabad
+1736233	7849630	Mama Ramzane Masjid		Hyderabad
+1736233	7850825	Masjid E Noor		Saidabad Amin Road, Sapota، Hyderabad
 1736238	7848010	Masjid e Lashkar Jung		
 1736248	7844282	Masjid E Azher Shah		
+1736287	7847847	Masjid Saqawa		Panjeshah Rd، Hyderabad
+1736298	7848255	Masjid-e-Raza		22-3-210، Hyderabad
 1736321	7844376	Nizam-E-Mohammedia Masjid		
 1736369	7850384	Masjid-e-Ujaale Shah Sahib		
+1736371	7855179	Do Minar Masjid		Road Number 17، Hyderabad
+1736372	7846430	Sulaimani Masjid And Jamat Khana		20-2-607, Husaini Alam Baragali، Hyderabad
+1736414	7846691	Masjid E Mahboob Shahi		Opposite Moosa Bowli Bus Stop, Moosa Bowli، Hyderabad
+1736437	7849189	Rathi Ki Masjid		Hyderabad
 1736450	7844146	Mohammedia Masjid		
 1736479	7848594	Kali Masjid		
+1736502	7846177	Masjid Koka Tatti		Hussaini Alam Road، Hyderabad
 1736505	7848847	Masjid		
 1736513	7847531	khader Yar Khan Masjid		
+1736542	7850546	Masjid-e-Taqiuddin		Hyderabad
+1736547	7851232	Masjid-e-Bilal		near Golden Cafe، Hyderabad
 1736565	7848589	alawa bibi		
+1736584	7850432	Masjid-e-Aliya Begum Sahiba		Hyderabad
 1736594	7848602	Noor masjid		
 1736596	7849806	Masjid e Saliheen		Chanchalguda Main Road، Hyderbad
 1736600	7848481	Osmania Masjid		
 1736619	7848719	Darga kamli wale shah sahab		
-1736622	7849202			
+1736622	7849202	Chanchalguda Masjid		
+1736623	7839608	Masjid E Qutub Shahi		Hyderabad
 1736641	7848766	Masjid		
 1736715	7848765	Masjid		
+1736755	7849096	Masjid Moosa Miya Awwal		Subedar Ameer Ali Khan Rd، Hyderabad
 1736759	7848552	masjid		
+1736770	7849364	Masjid Munawaria		Chanchalguda New Road, Chanchalguda، Hyderabad
+1736775	7851524	Masjid-e-Madani Shah		Hyderabad
+1736784	7849689	Masjid E Mahboobia		Chanchalguda، Hyderabad
+1736829	7850454	Masjid E Akbari		Sdr Complex، Hyderabad
+1736861	7849078	Masjid Omar Bin Khattab		16-4-730, 16-4-660/3, Subedar Ameer Ali Khan Rd، Hyderabad
 1736869	7847742	جامع مسجد دیوان دیوڑی		
+1736880	7849553	Moulvi Sahab Masjid		16-4-517, Kaatib Syed Ashraf St، Hyderabad
+1736902	7847982	Masjid-e-Kooche Khateeb		City Civil Ct Rd، Hyderabad
+1736902	7849455	Khundmeer Miya Saheb Masjid		16-4-337/2, Moulvi Sahab Masjid St، Hyderabad
 1736917	7847561	بادشاہی عاشور خوانہ		
+1736917	7849354	Masjid Hafiz Dawood Miyan		16-4-386, Officers Colony, Chanchalguda، Hyderabad
+1736946	7850597	Masjid-E-Ameer Fatima		Malakpet, Akberbagh، Hyderabad
+1736964	7844967	Masjid E Abdul Razzak Sha Qhadri		No 13-3-1108، Hyderabad
+1736988	7847962	Islamic Centre		22-8-586، Hyderabad
+1737019	7849927	Pathar Ki Masjid		Hyderabad
+1737020	7851408	Mohammadia Mosque		Dilsukh Nagar Main Road، Hyderabad
+1737037	7844218	Masjid-E-Aqasha		Kamela Road، Hyderabad
+1737038	7849810	Masjid Ekminar Ekelvi		Hyderabad
+1737065	7848272	Masjid e Ibadat Khana-e-Hussaini		Darulshifa، Hyderabad
+1737088	7844471	Masjid-e-Rasool Gulshan		Pancha Bhai Alawa Rd، Hyderabad
+1737096	7848750	Qubul Pasha Ki Masjid		Hyderabad
 1737099	7840803	Dargah		
 1737105	7848160	Jamia Masjid Dar-ul-Shifa		Hyderabad
 1737109	7848144	جامعہ مسجد دارالشفاء		
+1737141	7849461	Gulzar Masjid		Hyderabad
 1737160	7847001	Massjid		
+1737161	7848674	Masjid-E-Qubool Pasha		Balshetty Khet Rd، Hyderabad
 1737217	7849971	جامع مسجد عثمانیہ صرفخاص پلٹن		
+1737233	7844843	Karwan Masjid		Sabzi Mandi, Karwan، Hyderabad
 1737249	7850039	جامع مسجد عثمانیہ صرفخاص پلٹن		
+1737263	7849212	Masjid Pasha Ali Sahab		Bank Colony, Malakpet، Hyderabad
 1737281	7848234	Aza Khana E Zehra		
+1737324	7860543	Madina Masjid		Tattiannaram Village, Hayathnagar Mandal, Rk Nagar, Nagole، Abdullapurmet mandal
+1737344	7842731	Masjid-e-Ghousia		1/B/108/A, 1-C/68, 9-1، Hyderabad
+1737352	7848521	Masjid e Noorul Umra		Hussaini-E-Zehra Road، Hyderabad
 1737368	7848316	مسجد حاجی کمال		
 1737376	7854985	Masjid Ek Minar		
+1737395	7849406	Masjid e Peeranshah sahab chanchalguda		New road chanchalguda، Hyderabad
+1737410	7847585	Jama Masjid Afzal Gunj		Kafan Shop, S No 15-6-93، Hyderabad
+1737411	7848402	Haji Kamal Masjid		Chaderghat Road، Hyderabad
 1737423	7845075			
+1737466	7843909	Toli Masjid		Karan Singh Marg، Hyderabad
 1737490	7849894	مسجد حسینی		
+1737504	7846724	Chand Tara Masjid		Bedarwadi Road، Hyderabad
+1737519	7850953	Jama Masjid Saleem Nagar		Hyderabad
+1737530	7847440	Shahi Masjid Nam		Shahi Masjid Baghe Aam,nampally، Hyderabad
+1737534	7849343	Sahifa Mosque, Azampura, Hyderabad		Hyderabad
+1737594	7848566	Masjid-e-Imamia		22-1, 119/120, Chaderghat Rd، Hyderabad
 1737596	7849617	مسجد محی الدین انیسہ بیگم		
 1737615	7849227	صحیفہ مسجد		
 1737621	7847392	Afzalgunj Masjid		
 1737625	7847510	Jamia Masjid		
+1737630	7844324	Jama Masjid Taleem Amlapur		Near Masjid E Mohammodia, Tallagadda, Karwan، Hyderabad
 1737630	7850357	مسجد عثمانیہ		Hyderabad
+1737702	7841002	Masjid-e-Kausar		kancha, 9-8-110/14، Hyderabad
 1737705	7849799	Masjid Idara-e-Milia		Hyderbad
 1737714	7849803	idar-e-milia masjid		hyderabad
 1737722	7848767			
 1737723	7844913	Majid -e-Aqsa		"Natraj Nagar Jirra,"
+1737743	7849305	Masjid-e-Qadriya		16-7-780, Malakpet Station Rd، Hyderabad
+1737758	7841244	Masjid E Ibad Ur Rahman		9-8-110/c/141، Hyderabad
 1737801	7850001	masjid-e-ahmed ali khan		Race Course Road، hyderabad
+1737803	7840969	Masjid E Sahaba		9-8-110/2/20، Hyderabad
+1737847	7848059	Afzalgunj Jamia Masjid		Hyderabad
+1737862	7850330	Masjid E Kausar		No 16-9-749/1, Papaiah Basti, Old Malakpet, Malakpet، Hyderabad
+1737927	7841234	Masjid E Noorani		Fort Rd، Hyderabad
+1737937	7846255	Aghapura Masjid		Seetarampet, New Aghapura، Hyderabad
+1737987	7846109	Masjid E Akbari		No 13-1-39A, Amar Nagar Colony, Mangal Ghat، Hyderabad
+1738020	7847241	Top Khana Masjid		Old Top Khana Road, Street No 16, Gaffar Hussain Complex، Hyderabad
+1738101	7840915	Masjid E Hamd		saadat nagar, chota bazaar Golconda fort، Hyderabad
+1738101	7844403	Masjid-E-Salman Farsi		12-2-389/، Hyderabad
 1738106	7850289	Masjid-e-noor		"Street no. 12,Ranibagh"، hyderabad
+1738116	7849786	Masjid-e-Shehzadi Begum Saheba		Shankar Nagar Road، Hyderabad
+1738186	7847495	Masjid E Fasih Jung		5-2-1008, NH 65، Hyderabad
+1738194	7849897	Masjid Hadiya Amreen		Madhina Colony, Old Malakpet، Hyderabad
+1738224	7844559	Masjid-e-Khaja Ali		12-2-386/A/8, Asif Nagar Rd، Hyderabad
+1738239	7845723	Jama Masjid Hazrat Watan Chisty Chanan		Near Darga Hazrat Chisty Chaman, Chisty Chaman, Mangal Ghat, Begum Bazar، Hydera
+1738240	7850076	Masjid E Abu Baker		Shankar Nagar Colony, Old Malakpet، Hyderabad
+1738245	7844905	Masjid-e-Abu Bakr		487, 40, Tappa Chabutra Rd، Hyderabad
+1738261	7852714	Masjid-e-Hussaini		Hyderabad
+1738276	7841276	Masjid E Hazrat Umar Rz		Near Shangri La English School, Moti Darwaza Outside, Afsar Khan Colony, Golcond
+1738288	7843972	Masjid Bagh Burq Jung		12-2-416/36, Gudi Malkapur Rd، Hyderabad
 1738293	7842180	golkonda fort		
 1738311	7844411	Masjid e Gulam Rasool		
 1738320	7850415	Masjid-e-saad		wahed nagar، hyderabad
+1738346	7851889	Masjid E Siratal Mustaqeem		3 665 A, 2, Amberpet, Ganga، Hyderabad
 1738356	7850327	Khair unnisa masjid		wahed nagar، hyderabad
 1738383	7847422	Masjid e Mahboob Shahi		
+1738388	7850198	Masjid-e-Zia-ul-haq		Hyderabad
+1738406	7852529	Masjid E Bilal		2-3-603/7/3/A/2, Patel Nagar Rd، Hyderabad
+1738408	7841639	Masjid-e-Syed Abdul Lateef		bagdad, Company Bagh Rd، Hyderabad
+1738420	7836345	Narsingi Masjid		Osman Sagar Road, Alkapur Township، Hyderabad
+1738420	7840334	Masjid E Hanzalah Rz		Masjid E Hanzalah Rz, Near Saiz Medical, Resham Bagh, Banjari Darwaza, Golconda 
+1738425	7846156	Masjid E Hazrat Sardar Baig Sahab		Bioguda Kaman, Aghapura، Hyderabad
+1738459	7850674	Masjid E Syedna Omer Farooq		New Wahed Nagar, Old Malakpet، Hyderabad
+1738494	7843345	Masjid Qutab Shahi		Tallagadda Road، Hyderabad
+1738509	7849215	Masjid E Mahadavia		No 3-2-285, Kachiguda، Hyderabad
+1738511	7840841	Masjid E Buridi		Jhansi Bazar, Golconda Fort، Hyderabad
 1738603	7844086	Mosque		"Priya Colony, Gudimalkapur, Mehedipatnam"، Hyderabad
 1738613	7852449	Masjid		
+1738639	7843662	Masjid e Ibrahimi Qader bagh		Hyderabad
+1738650	7844571	Masjid-E-Quadria		Syed Ali Guda، Hyderabad
 1738653	7837252	Dargah Hazrat Syed Asadullah Shah Qadri Shaheed (Ra)		
+1738694	7850050	Anjuman Masjid		Amberpet Road، Hyderabad
+1738701	7844792	Mumtaj Masjid		Hyderabad
+1738708	7846731	Masjid Hazrat Syed Nooruddin Qamees Ul Quadri		Near Darga Shakhamoors, Darusalam Road، Hyderabad
+1738709	7852114	CPL Masjid		Police Quarters, Police Lines، Hyderabad
+1738732	7844279	Choti Masjid		Viswash Nagar, Murad، Hyderabad
+1738771	7847359	Masjid E Habib Ali Shah		Road Number 2، Hyderabad
+1738773	7835450	Jama Masjid Narsingi		Hyderabad
+1738775	7840635	Madina Tayba Mosque		Hyderabad
+1738782	7849242	Hari Masjid		Veerappa Yadav Marg، Hyderabad
+1738794	7848067	Masjid E Zoorawar Khan		4-1-23/A, Troop Bazar Rd,, Troop Bazar Rd، Hyderabad
+1738811	7839902	Masjid-e-Sidrali		9-10-68/A/466، Hyderabad
+1738819	7846820	Masjid-e-Raheemia		Hyderabad
+1738838	7840363	Masjid E Khabab Bin Arth		Kathora House, Golconda Fort، Hyderabad
+1738869	7850656	Masjid E Bhaadur Shareef Madani		No 2-3-764/5, Shanthi Nagar, Golnaka, Zinda Tathilism، Hyderabad
+1738876	7851348	Masjid E Ibrahim		No 2-3-54/11/H/18/1, Quadri، Hyderabad
+1738890	7846294	Masjid-e-Sultan Nawaz Jung		Habeeb Nagar Main Rd، Hyderabad
+1738917	7847614	Masjid-e-Aamera		On The Cross Roads, Abids Road، Hyderabad
+1738924	7846976	Masjid-e-Mohammedia		Gandhi Bhavan, NH 65, behind aadaab hotel، Hyderabad
+1738946	7840039	Masjid E Neemboli		Neem Bowli, Golconda Fort، Hyderabad
+1738979	7846695	Gulbano Masjid		Hyderabad
+1738980	7840537	Masjid E Kalan		Near Government Girls High School, Jamali Darwaza, Golconda Fort، Hyderabad
+1738984	7845835	Ghatala Masjid		New Mallepally، Hyderabad
 1739022	7847391	Shia Imami Ismaili Jamat Khana		
 1739023	7847390	Shia Imami Ismaili Muslim Prayer Hall		Chirag Ali Lane، Hyderabad
+1739024	7845044	Ashoor Khana and Masjid e Ahlebait		S.No.10-2-504, Anjuman, Beside Petrol Pump, Asif Nagar, Asif Nagar Rd، Hyderabad
+1739051	7841622	Masjid-e-Arqam		9-3-213-A/5, MD Line, Near Shah Hatim Nagar, Toli Chowki, Darga nagar, Toli Chow
 1739060	7846797	Ek Minar Masjid		
+1739073	7844473	Masjid e Siddiqui		Sufiyan Residency, Masjid e Siddiqua، Hyderabad
+1739081	7849044	Masjid E Wazeer Ali Bakshmi		No 3-4-303/10, Beside, Hp Petrol Pump, Kachiguda، Hyderabad
 1739106	7848074	BogulKunta Masjid		
+1739109	7852232	Masjid E Ghaffaria		Hyderabad
+1739111	7840231	Shahi Masjid Nam		Shahi Masjid Baghe Aam,nampally، Hyderabad
+1739113	7846193	Masjid Al Furqan (Ahle Hadees)		Habeeb nagar near Owaisi community hall Nampally Vegetable Market, Bazar Ghat، H
+1739114	7845093	Mecca Masjid, Charminar		Hyderabad
+1739144	7842655	Masjid-e-Quba		Nanal Nagar Rd، Hyderabad
+1739160	7844654	Masjid-e-Bowli		12-2-37/B/38، Hyderabad
+1739165	7851316	Masjid-e-Quadri Bagh		NH 163, Opp. Limra Cafe، Hyderabad
+1739177	7845316	Masjid e Firdous		Vijay Nagar Colony Rd، Hyderabad
+1739182	7847498	Masjid-E-Bilal		Abids Shopping Centre, Jagdish Market Rd، Hyderabad
+1739184	7845978	Makkah Masjid		Makkah Masjid، Hyderabad
 1739199	7851910	Amberpet Mosque - Darga Amber Baba		
 1739200	7845787	Mallapaly Masjid		
+1739201	7852029	Masjid E Mohammedia		Masjid E Mohammadia، Hyderabad
+1739202	7852433	Masjid-e-Kareema Omer		Akash Nagar, Amberpet، Hyderabad
+1739203	7852296	Masjid E Ahlehadeeth		No 3-444/20, 2, Akash، Hyderabad
 1739204	7861015			
+1739210	7843764	Masjid e Bagdadiya		M b haat, santosh nagar,، Hyderabad
 1739214	7850461	Masjid e Hanifa		Bone Factory Road
+1739220	7851458	Masjid-e-Mohammadia		3-59,, 2, National Highway 163, Quadri Bagh, Amberpet، Hyderabad
+1739240	7846920	Jama Masjid Khursheed Jahi		Hyderabad
+1739249	7852727	Omer Farooq Masjid		Chenna Reddy، Hyderabad
+1739284	7849984	Masjid O Madarsa Shams Unnisa Begum Saheba		No 3/4/897/2, St 11، Hyderabad
 1739303	7852384	Masjid e Lateef		Owaisi Nagar، Hyderabad
+1739306	7841492	Masjid E Azmath Ul Islam		Hyderabad
+1739308	7852045	Jama Masjid		Amberpet Main Rd، Hyderabad
+1739322	7847570	Chiragali Lane Masjid		Opposite Chermas Showroom, Abids، Hyderabad
+1739343	7846664	Masjid-e-Quba		Masjid-E-Quta، Hyderabad
+1739359	7846456	Masjid E Teen Posh		teen, 11_5_130/1, Posh masjid durga road، Hyderabad
+1739361	7848230	Masjid		Hyderabad
+1739374	7846070	Qutub Shahi Masjid		Qutub Shahi Masjid، Hyderabad
+1739399	7844274	Masjid E Khaja		Asif Nagar Road، Hyderabad
+1739441	7848069	Masjid Judi		Near Kingkoti Circle, Kingkoti، Hyderabad
+1739476	7839088	Taqwa Masjid		Diamond Hills, Qutub Shahi Tombs، Hyderabad
+1739515	7845583	Masjid-e-Hussaini		10-3-317/N22، Hyderabad
 1739561	7840992	Masjid-E-Habeeb		
+1739583	7851554	Zam Zam Masjid		2-2-647/235/2، Hyderabad
 1739589	7841743	Ghouse- Ka-Chillah		
+1739607	7844302	Masjid-E-Azizia Humayun Nagar		Masjid Azizia، Hyderabad
+1739615	7844847	Masjid-e-Jahan Ara		10-3-283/4/1 venkatadri Nagar colony shaik Ismail estate، Hyderabad
+1739618	7833463	Masjid E Munawara		Moinabad
+1739638	7852697	Masjid E Deeni		Hyderabad
+1739673	7840779	Masjid E Khadija		Near St Mariya High School, Vali Colony, Mahboob Garden Colony, Towlichowki، Hyd
+1739693	7847478	Jama Mosque Aliya		Jawaharlal Nehru Road، Hyderabad
 1739732	7848904	Masjid		
+1739760	7840354	Masjid e Bilqis		S.A Colony, 7 Tombs Road, Tolichowki، Hyderabad
+1739810	7839880	Masjid E Abdullah Qutub Shahi		Shaikpet Main Rd، Hyderabad
+1739818	7847859	Masjid-e-Hyderguda		5-9-1033&1034, Bhartiya Vidya Bhavan Rd، Hyderabad
+1739829	7840004	Masjid-e-Tawheed		7 Tombs Rd، Hyderabad
+1739830	7841241	Masjid-e-Ghousia Parveen		7 Tombs Rd، Hyderabad
 1739835	7845682	Alamgiri		
+1739839	7841652	Jama Masjid Bilal		NH-9، Hyderabad
 1739896	7841567	Mosque		
+1739897	7839657	Masjid E Noor		Gulshan Colony، Hyderabad
+1739898	7846597	Masjid Ul Dar Ul Irfan		Hyderabad
 1739929	7853571	Masjid-E-Qutub Shahi		
+1739948	7848294	Masjid E Omar Farho		Near Cdr Hospital, Muthyala Bagh, Hyderguda، Hyderabad
+1739957	7844884	Masjid-e-Hasan		Hyderabad
+1739962	7844568	Masjid E Quba		Near NMDC Bus Stop، Hyderabad
+1740003	7846550	Masjid E Prince Shahamat Jah Bahadur		FTCCI Marg، Hyderabad
 1740059	7846901	Shahi Masjid		
 1740062	7839312	Mumtaz Masjid		
+1740107	7840628	Masjid e Bilqis		SA Colony, 7 Tombs Rd, near Al Saba Hotel، Hyderabad
+1740113	7841501	Masjid-e-Shujat		Hyderabad
+1740159	7844814	Masjid-e-Noor		Masjid-E-Noor Rd، Hyderabad
 1740175	7856614	Uppal Two Minar Muslim Mosque		Hyderabad
+1740184	7841173	Masjid A Quba Adams Colony		Adams Colony Tolichowki، Hyderabad
+1740184	7847333	Masjid E Fateh Maidan		Hyderabad
 1740185	7839253	Masjid-e-Sayeeda Moin		
 1740209	7848748	Masjid		
+1740212	7840544	Masjid-E-Bilkis, Sa Colony, Tolichowki		Hyderabad
+1740279	7859753	Jamia Masjid Aasifa Sultana		Prashanthnagar, Rd2, Canara Nagar Main Rd، Hyderabad
+1740305	7846225	Masjid Husainee		View Towers، Hyderabad
+1740334	7840018	Shaikpet Masjid		Sita، Hyderabad
+1740336	7844446	Jama Masjid Qadriya		Hyderabad
+1740346	7841604	Masjid-e-Taqwa		Hyderabad
+1740402	7845496	Masjid Alamgir-Shanti Nagar		Shantinagar Colony, Masab Tank, Hyderabad, Telangana، Hyderabad
+1740433	7841607	Masjid-E-Hafsa		opposite Promising scholars high school، Hyderabad
+1740436	7851371	New Nallakunta Masjid		Anjaiah Nagar Colony, New Nallakunta، Hyderabad
+1740446	7839670	Mosque		Sai Baba Temple Road، Hyderabad
+1740495	7845720	AC Guards Badi Masjid		Hyderabad
+1740507	7841127	Masjid-e-Fatima		Tolichoki، Hyderabad
+1740542	7843589	Banjara Hills Masjid		Road No 12, Kaman, Syed Nagar, Banjara Hills، Hyderabad
+1740542	7844400	Masjid Ameer-O-Khanam		FIRST LANCER، Hyderabad
+1740568	7845881	Masjid Rahmania		AC Gaurds، Hyderabad
 1740588	7851149	Vidyanagar Mosque		
+1740639	7849703	Masjid E Azamabad		7, RTC X Rd، Hyderabad
+1740650	7847724	Masjid e haneef		Hyderabad
+1740652	7843220	Jama Masjid Hazrath Bilal		Syed Nagar 2، Hyderabad
+1740652	7845937	Masjid E Raheem O Sughra		6, 2/323, Hill Colony، Hyderabad
+1740657	7856096	Masjid E Munnwara		Near Sri Ramalayam Temple, Beerappagadda, Srinagar, Pharmapuri Colony, Uppal، Hy
+1740678	7810035	Parveda Mosque		Parveda mosque، Shankarpalle
+1740691	7841228	Masjid E Ayesha		Paramount Hills Colony, Gate No.1, ToliChowki، Hyderabad
 1740718	7839033	Masjid-e-Umar Farooq		
+1740724	7844580	Masjid-e-Baqi		8-2-703, Road No. 12، Hyderabad
+1740726	7843313	Mustafa Masjid		Syed Nagar, Mehdipatnam، Hyderabad
+1740762	7841569	Jama Masjid Mohammedi Wadi-E-Quba		Hyderabad
+1740769	7841286	Masjid-e-Imam Hussain		8-1-523, B/52/2، Hyderabad
+1740785	7840918	Masjid E Ibrahim		Mini, 8-1-143/MB/5، Hyderabad
 1740817	7851652	Mosque		Street no:6، Adikmet
 1740835	7855277	مسجد ایک مینار		Hyderabad
+1740856	7851455	Masjid-E-Mohammed Haji Ismail		1-9-337/1، Hyderabad
 1740857	7846331	Khairatabad Mosque		
 1740909	7840062	Jamme Masjid Qutub Shahi		
+1740910	7840659	Masjid Koh E Sar		Hyderabad
+1741013	7843361	Masjid-E-Aliya		Road No 12، Hyderabad
 1741019	7855688	مسجد کیشوری بیگم صاحبہ		
+1741022	7850513	Madina Masjid		Hari Nagar Main Rd، Hyderabad
 1741051	7839463	Masjid-e-Bilal		Dargah Hussain Shah Wali road
+1741057	7850086	Masjid E Quba		Zamistanpur، Hyderabad
 1741082	7846373	Dargah		
 1741112	7838962	Dargah Hussain Shah Wali		Hussain Shah Wali Dargah
 1741176	7841349	Hakeem Baba Dargah		
-1741184	7858537			
+1741184	7858537	Masjid-E-Qutubshahi Alamgir		
+1741264	7851000	Masjid E Mohammadia Salafiya		Hyderabad
+1741293	7851343	Masjid-ul-Quba		Hyderabad
+1741307	7852072	Darul Uloom Gousia Jama Masjid		Adikmet Main Road، Hyderabad
+1741336	7843666	Masjid E Mustafa		Hyderabad
+1741391	7844091	Masjid E Dawood		No 8-2-601/G/14, Gowri Shankar Colony, Road No 11, Banjara Hills، Hyderabad
+1741510	7850496	Masjid E Jounpur		Hyderabad
+1741524	7844468	Masjid E Rahmat E Alam		No 8-2-609/1/1/A, 63 And 66, Road No 10, Banjara Hills، Hyderabad
+1741560	7843444	Mahmood Habib Masjid and Islamic Center		BANJARA HILLS, ROAD NO.9، Hyderabad
+1741570	7850093	Masjid Hazrath Hussey Miyan Saheb		Street No. 1، Hyderabad
+1741578	7850343	Shah e Khasim Masjid		Masjid E Shah Qasim Mujtahid-e-Guroh, Street Number 9، Hyderabad
+1741580	7843594	Masjid E Madina		Opp:8-2-603, B/34/23/A, Road No. 10، Hyderabad
+1741600	7848930	Masjid Firdous ahle hadees,bholakpur musheerabad		Park View Apartments, 50 Indira Park Road، Hyderabad
+1741622	7849595	Masjid-e-Hamza		1-4-882/8/1، Hyderabad
 1741642	7850408	masjid		Musheerabad، Hyderabad
+1741707	7843863	Masjid-E-Rahmath		8-2-602,18/1, Road No. 10، Hyderabad
+1741727	7851580	Jame Masjid-E-Kausar		Secunderabad, Warasiguda Street No. 2، Hyderabad
+1741753	7863703	Jama Masjid Hazrath-E-Biala		6/58، Secunderabad
+1741778	7846360	Masjid Al-Habib		1, Raj Nagar Rd، Hyderabad
 1741817	7849311	Masjid e Omar		
 1741826	7849783	Qutub Shahi Jamia Masjid		
+1741831	7851334	Masjid E Firdous		11-3-591/27/A، Hyderabad
+1741836	7849535	Masjid-e-Hazrat Bilal RZ		Bakaram, Musheerabad, Bangladesh Market, Gandhi Nagar Road، Hyderabad
+1741841	7845133	Masjid E Azam Jahi		Hyderabad
+1741849	7849673	JamiaMasjidMusheerabadHyderabad.		Secunderabad
+1741879	7844418	Jama Masjid Barkat Villa		Rd Number 7، Hyderabad
+1741958	7850125	Masjid		Street No. 4، Hyderabad
 1741966	7849947	Rahimia Masjid		
+1741994	7851062	Shahbazguda Masjid		11-3-359/1، Hyderabad
 1742086	7848434			
+1742157	7846487	Masjid e Ansaar		Hyderabad
 1742166	7849502	Masjid e Firdoos		
 1742195	7842472	Masjid Chiraan Palace		
+1742275	7845459	Masjid-e-Nizamia		NIMS HOSPITAL، Hyderabad
+1742279	7846345	Abbu Bakar Masjid		43 Block، Hyderabad
 1742288	7851169	Al Madina Jamia Masjid		
+1742291	7856205	Masjid E Aksa		Near Sri Hanuman Temple, Chilkanagar, Uppal, Ida Nacharam، Hyderabad
+1742291	7856907	Masjid E Rahammate Alam		Near Bommak Balaih Function Hall, Hema Nagar, Boduppal، Hyderabad
+1742398	7844317	Mohamdiya Masjid		Road No 5, Deverkonda, Banjara Hills، Hyderabad
 1742416	7854678	مسجد بلال		Hyderabad
+1742474	7848695	Masjid-e-Hazrat Ali		1-3-1036/3/6, Tank Bund Rd، Hyderabad
+1742527	7845298	Jame Masjid Bi Sahiba		No 6-3-433, Punjagutta، Hyderabad
 1742622	7838851	Masjid-e-Qutub Shahi		
+1742655	7848661	Masjid Sonab Abdullah		Necklace Road، Hyderabad
+1742683	7852167	Sitaphalmandi Masjid		Sitaphalmandi, Ravindra، Secunderabad
+1742822	7861332	Chengicherla Masjid		Chengicherla X Main Road, Chengicherla, Ranga Reddy District، Secunderabad
 1742880	7846072	Masjid E Subhani		
+1742918	7851037	Jama Masjid Ahle Hadees Chilkalguda		11-4-746، Secunderabad
+1743060	7845007	Masjid-e-Qubur		6-3-775, Near Big Bazaar, Ameerpet Rd, next to Panjagutta Colony، Hyderabad
+1743093	7841079	Jubilee Hills Mosque and Islamic Centre		Road No. 36، Hyderabad
 1743108	7855014	Noor Masjid		Nacharam، Hyderabad
 1743137	7843132	Masjid E Khairul Anam		
 1743165	7854959	Jame Masjid Nacharam		Nacharam، Hyderabad
+1743358	7843944	Imamguda Masjid		Hyderabad
+1743445	7855132	Masjid E Mohammadia Baba Nagar Nacharam		BABA NAGAR NACHARAM، Secunderabad
+1743450	7844232	Yellareddyguda Masjid		Beside Suncity Apartments, Yellareddyguda، Hyderabad
+1743461	7844445	Masjid E Aktarunissa Begum		Sanjeeva Reddy Nagar Main Road، Hyderabad
+1743475	7848779	Masjid E Nallagutta		Ramgopalpet، Secunderabad
+1743475	7849321	RP Road Masjid		Opposite Reliance Mobile Store, Rp Road، Secunderabad
+1743493	7841903	Venkatgiri Nagar Masjid		Near Icrisat Colony, Venkatgiri Nagar, Yousufguda، Hyderabad
 1743549	7842841	Mosque		Yousufguda Main Road، hyderabad
+1743556	7850378	Masjid-e-Regimental Bazaar		6th Ln، Secunderabad
+1743566	7853679	Masjid E Aksha		Shanthi Nagar, North Lalaguda، Secunderabad
+1743632	7843958	Masjid-e-Qaisari		Mosque, Jayaprakash Nagar Rd، Hyderabad
+1743645	7848907	Jama Masjid		Subhash Road، Hyderabad
+1743758	7842644	Masjid E Ilahi		Yousufguda Check Post, Tairvila Colony, Yousfguda، Hyderabad
+1743830	7853598	Jamia Masjid, Lalaguda, Secunderabad		lalaguda, secunderabad, hyderabad، Secunderabad
+1743833	7847623	Masjid E Naziria		Patigadda Rd، Hyderabad
+1743840	7849031	EK Minar Masjid		Near Cheekoti Complex, Dhan Bazar، Secunderabad
+1743840	7849820	Masjid E Haji Lal		Shivaji، Secunderabad
+1743902	7830011	Masjid Shameem Hamodi		673, Praneeth Pranav Pride Rd، Hyderabad
+1743976	7845720	Masjid-e-Kareem		Parallel Rail Rd، Hyderabad
+1743999	7836432	Masjid-e-Habeebia		2-64/69, 2-64/69, Gachibowli - Miyapur Rd، Hyderabad
+1744013	7853698	Masjid E Haza Shasha Pahadi		11-160/250/1, Babu Jagjivanram Colony، Secunderabad
 1744064	7844823			
+1744092	7845135	Masjid Mustafa Yar Khan		Masjid Lane، Hyderabad
 1744098	7848327	Shia Imami Ismaili Khoja Jamatkhana		Prenderghast Road
 1744116	7843011			
+1744126	7835551	Masjid-e-Ibrahim		74، Hyderabad
 1744161	7836033	Indra Nagar Mosque		
 1744274	7852753			
 1744276	7851492	Masjid E Noorani		
 1744277	7847026			
+1744322	7825034	Kollur Mosque		Shankarpalle
 1744363	7856782	EIDGAH Masjid		Mallapur، Hyderabad
 1744373	7847256	Spanish Mosque		
-1744493	7833195			
+1744405	7842107	Masjid E Eraj		Khamar manzil، Hyderabad
+1744440	7851764	Masjid E Mohammadia		Tukaram Gate, Mahendra Hills، Secunderabad
+1744477	7846774	Masjid-E-Sher Khan		Service Road، Hyderabad
+1744493	7833195	Masjid-e-Mohammedia		
 1744550	7844407	BK Guda Mazid		BK Guda Road
+1744664	7850552	Jama Masjid West Marredpally		22,10-2, Marredpally Mosque, 175, Road No. 2، Secunderabad
+1744683	7836294	Masjid E Bilal		Beside Aditya Sarovar Premier Hotel, Gachibowli، Hyderabad
+1744740	7839709	Alamgir Masjid		Alamgir Masjid Lane, Masid e Alamgir Rd، Hyderabad
+1744802	7841566	Masjid-e-Fatima		Plot No.125/1، Hyderabad
+1744825	7843566	Masjid-e-Hakeem Abul Razzaq		8-3-167/A/25, AG Colony Rd، Hyderabad
+1744885	7841771	Masjid-e-Ibrahim Khaleelullah		Habeeb Fathima Nagar Rd، Hyderabad
+1744890	7840920	Masjid-E-Noor		J-582, Anna Nagar Rd، Hyderabad
+1744890	7842276	Masjid E Syedina Umar		Near Janatha Function Hall, Sriram، Hyderabad
+1744893	7840606	Masjid-E-Haneefa		Hyderabad
+1744912	7847667	Masjid-E-Ilahi		1-38-1, Indiramma Nagar St، Hyderabad
+1744923	7845657	Masjid E Mamoor		Tatachari Colony, Shyamlal Building, Begumpet، Hyderabad
 1744927	7853701	ASRA MASJID		
 1745025	7842636	Mosque		
+1745062	7841868	Rahmaniya Mosque		Hyderabad
+1745078	7847597	Masjid Muhamadiya Aisha		Muhamadiya Nagar Inside, Police Line Road, Muhamadiya Nagar, Ambedkar Nagar, Gun
+1745094	7836684	Jama Masjid Nauman		32/135، Hyderabad
+1745095	7841489	Madina Masjid		8-3-169/60/69، Hyderabad
+1745104	7841238	Masjid E Hira		8-4-396/211/65/188, Rajiv Gandhi Nagar، Hyderabad
 1745106	7836890			
 1745108	7852481	ABU BAKAR MASJID		
 1745108	7852481	ABU BAKR MASJID		
+1745182	7842825	Masjid-e-Mohammadia		plot no, 133, Sultan Nagar Erragadda Rd، Hyderabad
+1745197	7840740	Masjid-e-Ibrahim Gulshani		Hyderabad
+1745242	7845026	Masjid e Noor Ahlehadees		7-2-49/5/2A, Balkampet Rd, beside Church، Hyderabad
+1745262	7844894	Jafari Masjid		Dnm Colony Road، Hyderabad
+1745277	7843124	Masjid E Noor		Sultan Nagar Erragadda Rd، Hyderabad
+1745291	7841396	Mehraj Masjid		Hyderabad
+1745306	7844777	Jama Masjid Jaffri Sanathnagar		SanathNagar، Hyderabad
 1745329	7840888	Tauheed Masjid		
+1745363	7840997	Jama Masjid E Mohammadia		Near Urwah Model School, Swaraj Nagar, Nrr Puram Site Ii, Borabanda، Hyderabad
 1745389	7830561			
+1745433	7847012	Hayath Bakshi Begum Mosque		Hyderabad
+1745473	7843101	Masjid E Khaja Pasha		Prem Nagar, Erragadda, Gowthampuri Colony، Hyderabad
+1745506	7840820	Masjid-e-Quba		Allapur Borabanda، Hyderabad
+1745544	7842715	Masjid E Sultan Bagh		8-4-379 Ashok marg opposite to Janapriya Apartments، Hyderabad
 1745574	7841036	Fareed Masjid		
 1745588	7831997	Jumua		
+1745591	7845053	Masjid-E-Syed Ahmed Kabeer Shah		Fat̪eh Nagar Main Rd, Near Metro Station، Hyderabad
 1745595	7839928	Parvath nagar Masjid		
-1745690	7856444			
+1745690	7856444	Masjid-E-Alamgir		
 1745700	7841016	Masjid		
 1745776	7849108			
-1745780	7848436			
+1745780	7848436	Masjid E Siddiqui		
+1745874	7844314	Jama Masjid Jaffri Sanathnagar		SanathNagar، Hyderabad
+1745907	7836483	Masjid E Jafriya		Kothaguda، Hyderabad
 1745922	7837872			
-1746052	7849855			
+1745937	7841388	Masjid E Habibia		Near Rajiv Gandhi Nagar, Railway Track Bridge, Rajiv Gandhi Nagar, Borabanda، Hy
+1745975	7840525	Masjid-e-Yousuf		14-8-1-/Y/58/B/2، Hyderabad
+1745981	7853991	Masjid E Akbar		Masjid-e-Akbar, E Anandbagh Main Rd، Secunderabad
+1746020	7841205	Masjid-e-Sharfuddin		14-20-561/3, Masjid-e-Sharfuddin Rd، Hyderabad
+1746052	7849855	Jamia Masjid Karkhana Bazaar		
+1746071	7855583	Masjid-e-Sahaba		350/1, Moula Ali Rd، Secunderabad
+1746083	7855802	Masjid-e-Abban Saab		S.No.41-23/3, Moula Ali Rd, near Kaman، Secunderabad
+1746133	7840680	Masjid E Aqsa Safdarnagar		930، Hyderabad
+1746148	7856385	Masjid E Aamina		Secunderabad
 1746171	7849803			
+1746185	7844950	Fathe Nagar Masjid		Fateh Nagar Road، Hyderabad
+1746202	7845845	Masjid E Noorul-Anwaar		Hyderabad
+1746229	7850899	Karkhana Masjid		Jyothi Colony، Secunderabad
+1746274	7855240	Masjid Ghousia		Hanuman Nagar Colony, Moula Ali، Secunderabad
 1746279	7847135	khadar jhanda		Bowenpally، secunderabad
 1746294	7855595	Moula Ali hill		
+1746360	7843310	Gadda Rahemaniya Masjid E Rahemaniya		Prabhakar Reddy Nagar, Jinkalwada, Moosapet، Hyderabad
+1746391	7834646	Masjid E Shiak Umar		Kondapur Road، Hyderabad
+1746429	7855742	Masjid-E-Meraj		Secunderabad
 1746441	7837603			
+1746482	7847054	Masjid E Noor		1-4-58, Pension Ln، Secunderabad
 1746513	7847307	Majid-E-Miskeen shah quadri		New bowenpally
 1746521	7847300	Baba shah miskeen shah quadri dargah		
 1746593	7855946	Chandabagh-Masjid		MoulaAli، Secunderabad
 1746721	7834203			
+1746776	7844352	Bala Nagar Masjid		Near Bala Nagar Bus Stop, Bala، Hyderabad
 1746786	7836735	Mosque		
-1746823	7836673			
+1746823	7836673	Kondapur Masjid		
 1746858	7845732	Masjid-e-Ilahiya		
 1746869	7855673	Moula Ali Dargah		
+1746944	7842525	Jama Masjid		Kukatapally, Muncipal Road، Hyderabad
+1747118	7842632	Masjid-e-Qizra		Anjaiah Nagar Main Road, Moosapet Cross Rd، Hyderabad
+1747165	7855782	Masjid E Khatijathul Kubra		42-259/1/A, Shramika Nagar, Moula Ali Hill, Moula Ali، Secunderabad
+1747174	7848818	Masjid E Fatima		No 45 .And 46, 60, Ahmed Nagar, Hasmathpet Road, Bowenpally، Secunderabad
 1747348	7848773	Jamia Masjid Hasmatpet		
+1747552	7835699	Masjid-e-Yasmeen		4-1214, 2nd A St، Hyderabad
+1747603	7849584	Saifee Masjid, Secunderabad		Secunderabad
+1747630	7849784	Masjid E Ibrahim		Lalamiya Basti, Rtc Officers Colony, Trimulgherry، Secunderabad
+1747633	7847746	Old Bowenpally Masjid		Secunderabad
+1747732	7835937	Marthanda Nagar Masjid		Marthanda Nagar, New Hafeezpet، Hyderabad
 1747820	7849055	Eidgah Hasmatpet		
 1747871	7849086	Hasmatpet Qabristan		
-1748482	7841431			
+1747969	7852769	Masjid E Ayesha Siddiqua		No 33-90/2, 33, Sv Officers Colony, Rk Puram, Tirumulagherry، Secunderabad
+1747971	7835334	Masjid E Khatejat Ul Kubra		Prem Nagar, New Hafaeezpet, Serilingampally، Hyderabad
+1748037	7849203	Masjid -E- Arfath Rajiv Gandhi Nagar		Rajiv Gandhi Nagar، Secunderabad
+1748078	7847686	Aziziya Masjid		Secunderabad
+1748112	7836059	Masjid E Hameedia		Plot No. 8/A, Masjid Hameedia, Near Flyover Bridge, Miyapur Road, New Hafeezpet,
+1748173	7828654	RC Puram Masjid		Road No 10, Vidyut Nagar, Bhel-Mig, Phase 2, Rc Puram, Serilingampally Mandal, M
+1748200	7854729	Masjid-E-Firdous		Secunderabad
+1748353	7846154	Dilkushnagar Mosque		Dilkushnagar Rd، Hyderabad
+1748390	7832052	Moti Masjid		Railway Station, Bapu Nagar، Hyderabad
+1748418	7832652	Masjid e Bilal		Hyderabad
+1748465	7836155	Jama Masjid-E-Ibrahimia		2-253, Hafizpet Station Rd، Hyderabad
+1748482	7841431	Kukatpally Jama Masjid		
+1748582	7832117	Citizen Colony Masjid		Citizen Colony, Bharat Petroleum, Lingampally، Hyderabad
+1748661	7844376	Jama Masjid-E-Noor		Hyderabad
 1748685	7840088	Masjid-e-Mohammadia		
 1748687	7831752	Aqsa		lingampally، HYDERABAD
+1748904	7856905	Masjid-E-Siratal Mustaqeem		Sai Baba Nagar, Near Eid Ghah, Dammaiguda Road, Kapra، Secunderabad
 1749299	7844224	Masjid e mohammedia		
+1749461	7845301	Masjid E Qutub Shahi		Hyderabad
 1749475	7832966	Tree Mosque		
+1749675	7832038	Jama Masjid Sayyedna Umar Farooq		Masjid-E-Omar Farooq, 1-46/1, NH 65، Hyderabad
 1749841	7835676	Qutub Masjid Mosque		
+1750144	7858442	Ahile Sunnatwal Jamaat Jama Masjid E Noori		Sai Baba Nagar Colony, Kapra, Ecil، Secunderabad
 1750373	7842988	Eidgah E Maqdum Nagar		
+1750387	7850017	Masjid E Ammar		1-4-19, Retreat Colony, Janaki، Secunderabad
 1750388	7844810			
 1750469	7858875	Majid		
+1750530	7850938	Masjid-e-Rahmania		Masjid-E-Rehmania, Alwal، Secunderabad
+1750551	7851150	Masjid E Quba Alwal		1-7-100/1، Secunderabad
+1750580	7830952	Ashok Nagar Madina Masjid		Bhavanipuram, Ashok Nagar, Patancheru Mandal, Medak District، Hyderabad
+1750673	7841270	Dharani Nagar Masjid		Allwyn Colony, Phase-2, Dharani، Hyderabad
 1750695	7842133	masjid rgk		
-1750798	7840785			
+1750798	7840785	Ghareeb Nawaz Masjid		
 1750839	7861482	Masjid-E-Ahmediya (Ahle-Sunnat-Ul-Jamath)		Ahmedguda
 1750840	7861484	Masjid-E-Ahmediya		Ahmedguda
 1750859	7843107	Masjid - E- rahman		
+1750927	7888393	Masjid-e-Chowk		Fish Market, Azad Rd، Bhongir
+1750951	7843130	Magdum Nagar Masjid		No 5-25-361/2, Magdum Nagar, Jagathgirigutta، Hyderabad
 1751062	7842869	Masjid - E- Gousiya		
 1751140	7842190	Masjid E Quba		
+1751224	7848022	Masjid E Noor E Jamia		4-17, National Highway 44, Bashirabad, Jeedimetla، Hyderabad
+1751413	7837669	Jamia Masjid Mohammedia		Phase 1, Indiramma Colony, Nizampet، Hyderabad
 1751464	7834849	Maktha Masjid		
+1751466	7857124	Chennapur Masjid		Secunderabad
+1751504	7855820	Balaji Nagar Masjid		Venkateshwara Colony, Balaji Nagar, Shameerpet M, Ranga Reddy، Secunderabad
 1751525	7842619			Gajularamaram Road، Hyderabad
 1751621	7843667	Haji Ali Masjeed		Gajularamaram Road، Hyderabad
+1751673	7888258	Madina Masjid		Bhongir
 1751728	7842696	Masjid E Shams		
 1751797	7843453	Aqsa masjid		Gajularamaram Road، Hyderabad
+1751807	7842518	Prakasam Pantulu Nagar Masjid		Near Umcc Hospital, Prakasam Pantulu Nagar, Gajularamaram، Hyderabad
+1751838	7844513	Jama Masjid Hohammadi		Sanjay Gandhi Nagar, Shapur Nagar, Jeedimetla، Hyderabad
+1751847	7859961	New Jamia Masjid e Muhammadia		Rgk Colony, Ahmedguda، Dammaiguda
+1751933	7839872	Rahmaniya Masjid		Pragathi Nagar, Quthbullapur, Kukatpally، Hyderabad
 1751939	7844299	Masjid-E-Ghousia		
 1752295	7854185	Masjid-e-Mohammadia		
 1752371	7842433	dargha		
 1752784	7836623			
 1752994	7826257	masjid		patancheru
+1753290	7858430	Malkaram Mosque		Secunderabad
+1753505	7826542	Patancheru Masjid		Mg Road, Patancheru Mandal, Medak District، Hyderabad
 1754197	7837928			
 1755591	7836264			
 1755642	7835993			
+1755760	7834884	Bollaram Masjid		Gandhi Nagar, Ida، Hyderabad
+1756947	7835141	Juma Masjid		Jinnaram
 1758618	7809659	مسجد احمد		
+1760588	7807318	Amiri Masjid Sangareddy		Masjid E AMEERI, AMEERI MASKAN، Hyderabad
 1760824	7808275	Masjid-e-mustafa		
+1760946	7807593	Masjid-e-Imam Hussain		Sangareddy
+1761082	7827506	Jamia Masjid		Solakpally Road, Shiva Nagar، Patancheru
 1761478	7894571	Hussainia Masjid		
+1761749	7808624	Masjid E Quba		Quba Masjid Rd، Sangareddy
 1761774	7848903	Ek minar masjid		medchal
+1762050	7809079	Masjid E Azizea		Sangareddy
+1762085	7808801	Noori Masjid		Sangareddy
+1762135	7835085	Vavilala Masjid		Vavilala Village, Jinnaram Mandal, Medak District، Jinnaram
 1762442	7808199	Masjid		
+1762639	7808719	Numania Madarsa and Masjid		Sangareddy
 1762867	7808473	Masjid		
+1763194	7847820	Jama Masjid Madina		Medchal
+1765779	7842532	Jam E Masjid		Srirangavaram، Medchal
+1767247	7859296	Jame Masjid E Hayat		Rajiv Road، Shamirpet
+1772184	7819656	Madina Masjid		Devulapalli، Hathnoora
+1773548	7828438	Masjid E Safa		Narsapur Main Road، Narsapur
 1783594	7826860			
 1784630	7847755	Masjid-E-Gaari Baowli		
 1784755	7868129	Madina masjid		

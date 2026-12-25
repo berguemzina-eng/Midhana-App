@@ -1,5 +1,7 @@
 -199132	10564516	Masjid Desa Penyampak		
+-197331	10587714	Masjid Nurul Falah Bakam		Jl.Raya Pangkalpinang - Mentok، Bangka
 -195567	10585039	Masjid Nurul Falah - Dalil		Jalan raya Mentok
+-193893	10576371	Masjid Nurul Huda		Bangka
 -190147	10571178			
 -188776	10569097			
 -187876	10575014			
@@ -8,8 +10,17 @@
 -184722	10580602			
 -183542	10583205			
 -178058	10585324	Mesjid		
+-177054	10599271	Masjid Kayu Areng		Riau Silip
+-174627	10545713	Masjid Baiturrohman		Bangka Barat
 -173627	10586859			
+-172346	10543363	Masjid Jami		Bangka Barat
 -172285	10590390			
+-166845	10550415	Masjid Baitussalam		DUSUN BUKIT LINTANG DESA PUPUT KEC. PARITTIGA، Bangka Barat
 -166396	10551354	Masjid AL-HUDA		Batu Tulis، Parittiga
 -163621	10577379	Mushola RSBT Belinyu		
+-163549	10576183	TPA AN NUR - Masjid Baburrahman		Jalan Pahlawan 12 Air Jukung، Bangka
+-163046	10576007	Masjid Miftahurrahmah		Jl. Jendral Sudirman No.100، Bangka
+-163013	10577899	Masjid Nashrullah		Bangka
+-162850	10575373	Masjid Nurul Hidayyah		Jl. Yos Sudarso، Bangka
+-162566	10577675	Masjid Jami Baitul Rahman		Bangka
 -162455	10573698	Masjid Al Kautsar		

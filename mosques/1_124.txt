@@ -1,15 +1,36 @@
 100145	12430718	Masjid Al Ikhlas Mondatong	مسجد اللإخلاص	
 100211	12431091	Masjid Besar Mondatong		
+100664	12489512	Masjid Al Hidayah		bentanan، Minahasa Tenggara
 100724	12430920	Masjid Al Musyafir Durian		
 102320	12430982	Musholla Tanamon		
 102562	12430785	Masjid Al Ikhlas Tanamon	مسجد الإخلاص	
 102646	12430985	Masjid At Taqwa Tanamon	مسجد التقوى	
 102948	12430830	Masjid Baiturrahman Tanamon Utara	مسجد بيت الرحمن	
+105245	12480093	Masjid Nurul Hasanah		Minahasa Tenggara
 108946	12433448	Masjid Ongkaw		
+109028	12433459	Masjid Al Ikhlas Ongkaw 3		Jalan Ongka Malino 3، Palu
 109244	12438479	Masjid Al Mustaqim Tiniawangko	مسجد المستقيم	
 110339	12434537	Masjid An Nur Ongkaw	مسجد النور	
 112730	12435240	Masjid Al Mujahidin Blongko	مسجد المجاهدين	
+115670	12484483	Masjid Baiturrahman Langowan		Langowan، Minahasa
+115754	12483989	Masjid Baitul Ikhlas		Waleure, Langowan Timur، Minahasa
+116180	12484561	Masjid Attaqwa Langowan		Unnamed Road، Minahasa
+116581	12443379	Masjid Ar-Rayan		Minahasa Selatan
+116811	12486965	Masjid At-Taqwa Waleure		Minahasa
+117146	12444526	Masjid Al-Fathu		Jl. Trans Sulawesi Desa Lebo، Minahasa Selatan
+117691	12446311	Masjid Al Munawarah		Minahasa Selatan
+118192	12447858	Masjid Pltu Amurang		PT. PLN ULPLTU AMURANG, Jl. Trans Sulawesi timur، Minahasa Selatan
+118299	12440310	Masjid Al Muhajirin		Minahasa Selatan
+118394	12456908	Sekretariat Masjid Al-Mu'minun		Kelurahan Ranoiapo Amurang، Minahasa Selatan
+119893	12479066	Masjid Besar Nurul Huda Kawangkoan		Minahasa
+121420	12459795	Masjid Alkahfi Polres Minsel		Polres Minahasa Selatan، Minahasa Selatan
+124386	12461413	Masjid Al-Akbar		Jaga I Desa Tumpaan Satu Kec. Tumpaan Kab. Minahasa Selatan، Minahasa Selatan
+124583	12461665	Masjid Al-Musabirin Tumpaan Baru Minsel		Minahasa Selatan
 124614	12461903	Tumpaan Baru		
+125141	12483987	Masjid Praja IPDN		Minahasa
+125304	12461281	Pemuda Remaja Masjid Al-Hikmah Matani		Minahasa Selatan
+129575	12483812	Masjid Jami' Al Muhajirin		walian dua lingk 5، Tomohon
+129737	12482325	Masjid Besar Nurul Iman		Jl. Pinaras، Tomohon
 129875	12483371	Mushola Uluindano		
 129987	12489831	Masjid Al-Hijrah		
 130136	12490118	Masjid Al-Haq		
@@ -19,69 +40,132 @@
 130905	12492292	Masjid Ali Abdul Mutawa		
 131038	12491955	Masjid AL-Falah Kiay Modjo		
 131370	12491924	Masjid Diponegoro		
+131671	12490517	Masjid Al-Hikmah		Minahasa
+131706	12491774	Masjid Agung Alfalah Kiay Modjo Kampung Jawa Tondano		Jalan Kyai Modjo، Tondano
+131724	12492074	Masjid Diponegoro Tegal Rejo Tonsealama		jl P Diponegoro Tegal Rejo Tonsealama Jaga I Kec Tondano Utara Kab Minahasa، Min
 131817	12458414			
+131899	12483749	Masjid Agung Al-Mujahidin - Tomohon		Jl. Raya Tomohon، Tomohon
 131972	12484957	Musholla Al - Musyafirin Jalan Teterake		
+132059	12451718	Masjid Al-Huda Wawontulap		Masjid Al-Huda, Wawontulap, Kec. Tatapaan, Kabupaten Minahasa Selatan, Sulawesi 
+132303	12483850	Masjid al Muhajirin		Tomohon
+136503	12483188	Masjid At Taqwa Tomohon		Kinilow، Tomohon
 136688	12483124	Masjid At Taqwa		
+137763	12455791	Masjid An-Nur Arakan		Minahasa Selatan
+139264	12467789	Masjid An Nur Tanawangko		Tanawangko، Minahasa
+139637	12468114	Masjid An Nur Borgo		Jl. Raya Tanawangko، Minahasa
+139814	12468307	Masjid Fastabiqul Al Khairat		Minahasa
+140506	12499482	Masjid Alhidayah Perum Agape Griya		Tumaluntung، Minahasa Utara
+141072	12499836	Masjid Al-Hidayah		Perum Agape Griya Tumaluntung، Minahasa Utara
+141128	12499990	Masjid Alhidayah Perum Agape Griya		Tumaluntung، Minahasa Utara
 141186	12498623	Mushola Jamiatus Sholihin		
 141560	12484108	Masjid Imam Bonjol		
 141833	12498575	Masjid Agung Pangeran Diponegoro		
+142370	12499796	Masjid Al-Hijrahtussalam		Unnamed Road، Minahasa Utara
+142380	12483603	Masjid Al-Mustaqim		Jl. Raya Tomohan Pineleng، Minahasa
+142702	12498232	Masjid Jami Istiqlal		Airmadidi Atas Airmadidi، Minahasa Utara
+142783	12479977	Masjid Imam Bonjol Lotta		Jalan Jaga 18، Tondano
+142825	12479734	Masjid Nurut Takwa		Jaga 7، Minahasa
+142932	12479262	Masjid Baitul Ilmi		Minahasa
 142978	12483887	Mesjid Imam Bonjol Pineleng		
+143011	12478989	Masjid Al Hidayah Grisela 3		Desa Sea Jaga VII، Minahasa
 143747	12483630	MASJID AL MUTAQIN		
+143810	12480006	Masjid Ar-Rasyid		Masjid Ar-Rasyid, Sea II, Pineleng, Minahasa Regency, North Sulawesi، Minahasa
+144054	12475513	Masjid Al-Fitrah		Jl. Hutama Karya، Minahasa
+144150	12479242	Masjid Ash Shabirin		Desa Sea TUMPENGAN، Manado
 144410	12480766	Masjid Al Muhajirin		
 144475	12475639	Masjid Al Ijtihad Tateli		
+144546	12475298	Musholah Al_ Ikhlas Tateli Dua		Tateli Dua JA، Minahasa
+144639	12483525	Masjid Al-Muttaqin		Winangun Satu، Manado
 144692	12483754	Masjid At Taqwa		
 144724	12482405	Mushola Al Baidah		
 144841	12484503	MASJID JAMIATUL MUSLIMIN		
+144884	12478774	Masjid Al Muhajirin		Malalayang Permai، Manado
 144981	12475359	Mushollah Ummu Salma Tateli Dua		
 145121	12481730	Masjid		
 145122	12481190	Masjid Besar Azidin		
+145241	12495864	Masjid Al Muhajirin Sukur		Jl. Sukur - Likupang، Minahasa Utara
 145330	12484736	MASJID AL HIJRAH		
 145381	12483188	Masjid		
-145421	12480532			
+145421	12480532	Masjid As Syifa		
 145450	12485227	Masjid Al Asmaul		
 145456	12492367			
 145490	12483512	Masjid Iqro Karombasan		
+145595	12493949	Masjid Al-Jihad		Minahasa Utara
+145654	12483928	Masjid Nurul Huda		Jalan RE Martadinata VII، Manado
 145716	12481291			
 145781	12482247	Masjid		
+145794	12481258	Masjid Al Falah		Manado
+145801	12492630	Masjid Al Muhsinin Kalawat		Baru, Perum Bumi Kawangkoan، Minahasa Utara
+145810	12480233	Masjid Baiturrahim		Manibang، Manado
+145840	12482756	Masjid Ulil Albab Unsrat		Bahu Malalayang، Manado
+145849	12479263	Masjid Asmaul Husna Malalayang 2		Manado
 145858	12483922	Masjid Al Abrar		
 146012	12484570	Masjid Al Fajar		
+146033	12484103	Masjid At-Taqwa Aspol Pakowa		Jl. Batu Angus, Aspol، Manado
+146105	12483919	Masjid Al-Ikhlas Asgab Wanea		Asrama Gabungan Sapta Marga، Manado
 146147	12486053	Masjid Al Makbulin		
+146175	12487988	Masjid At-Taubah Rutan Manado		Jalan Cenderawasih Malendeng Manado، Manado
+146194	12492354	Masjid Nurul Ikhlas		Jalan Veteran 5، Banjarmasin
+146343	12483439	Masjid Al Qodri		Jl. Bethesda No.58، Manado
 146390	12488546	MASJID AL AMANAH		
+146407	12487566	Masjid Darussahada Paal4		Manado
+146429	12482613	Masjid Al Azhiim Lapangan		Jalan A.A. Maramis، Manado
+146456	12485464	Masjid Baitur Rahim		Jalan Pomorow، Manado
 146495	12487677	Masjid al-Djufrie Lingk. I		
 146536	12488016	Mushalla Quba		
+146542	12483378	Masjid Nurul Jihad		Polda Sulawesi Utara, Jl. Bethesda، Manado
 146615	12483806	Masjid Al Mujahidin		
 146651	12485759	Gereja GMIM Bethesda		
 146651	12487460	Musholla Al Faiz Malendeng		
+146664	12484960	Masjid Annur Teling Atas		Jalan Teling Atas 4، Manado
 146673	12487635	MASJID AL GUFRAN		
 146739	12484689	Masjid Nurul Birri		
+146773	12492944	Masjid Al Muhajirin Asabri Koltem		Kolongan Tetempangan، Minahasa Utara
 146787	12488566	MASJID IAIN AL JAMIAH		
 146793	12488358	MASJID QORDOVA		
 146819	12485894	Masjid Al Mawaddah		
+146862	12485127	Masjid Lailatul Qadri		Jl. Lingkungan 5، Manado
 146870	12487347	MASJID AL ISTIQOMAH		
+146871	12483118	Masjid Nurul Yaqin		Jl. Ahmad Yani 15 No.7، Manado
 146916	12486318	Masjid Al Ansar		
 146919	12487965	MASJID AL - HADAD		
 146943	12487996	MUSHOLA AS-SHABIQ		
 146946	12487832	MASJID JAMI' NURUT TAQWA		
 146985	12488235	MASJID AL HIDAYAH		
+147053	12486234	Baitul Islam Mosque		Jl. Siswa Taas، Manado
+147149	12484307	Masjid Al-Mukmin		Manado
 147196	12483354	Masjid Hidayatullah		
+147242	12486143	Masjid Alanshar Taas		Taas، Manado
+147247	12484238	Masjid Ikhlas		Jl. 17 Agustus، Manado
 147289	12485382	MASJID NURUR RAHMA		
 147309	12485221	Masjid Al Maghfira Banjer		
 147323	12489686			
 147372	12486942	MASJID AT TAMIR		
+147384	12484005	Masjid Assalaam		Jl. 17 Agustus، Manado
 147418	12484731	Masjid		
 147423	12487240	MASJID ATTAQWA		
+147428	12484235	Masjid al-Istiqomah		Manado
 147480	12484320	Masjid		
+147529	12485315	Masjid Al Muhajirin		Banjer Kmpung Loyang، Manado
 147540	12484154			
 147561	12490576	Masjid		
 147569	12484571	Masjid		
+147586	12483532	Masjid Al-furqan Lorong pencak		Jl. Sam Ratulangi 18 No.25، Manado
+147613	12487560	Masjid Nurul Jannah		Jl. Raya Perkami، Manado
 147689	12484868	Mushola At - Tohirin		
 147698	12483446	Masjid Firdaus		
+147722	12490867	Masjid Al Hidayah		Minahasa Utara
+147755	12486204	Masjid Nurul Jariyah		Jl. Daan Mogot No.62، Manado
+147763	12487215	Masjid al jamil		Jl. Immanuel، Manado
 147780	12485011	MASJID THURUL ARQAM		
 147791	12483965	Masjid R A Kartini		
 147793	12485268	Mosholah Al Marhamah		
 147829	12486679	Mushola Madani Merpati		
+147840	12483463	Masjid Besar Miftahul Jannah		Jl. Piere Tendean، Manado
 147866	12484936	Masjid Al Kautsar TVRI Sulawesi Utara		
+147921	12487633	Masjid Nurul Islam		Jl. Lengkong Wuaya، Manado
 147938	12484777	MASJID USWATUN HASANAH		
+147969	12486476	Masjid Al-Amien Dendengan Dalam		Jl. Pingkan Matindas No.36، Manado
 147973	12486350	Masjid Al-Amin		
 147990	12485143	MASJID AR RAHMAH		
 148089	12485698	Masjid Al-Ihsan Dendengan Dalam		
@@ -90,12 +174,18 @@
 148242	12485336	Masjid As-Sallihin		
 148347	12484930	Musholla Al-Fajar		
 148432	12486686			
-148500	12483636			
-148529	12486530			
+148469	12486056	Masjid Al-Mustaqim		lingkungan Jl. Rajawali No.10، Manado
+148472	12483337	Musholah Mega Mall		Mega Mall Manado Lt. 3، Manado
+148488	12487893	Masjid Sabilul Muhtadin Pal		Unnamed Road، Manado
+148500	12483636	Masjid Al Muttaqin Kampung Pondol Manado		
+148529	12486530	Masjid Al-Iskandaria		
 148540	12485532	Masjid Al Hijrah		
 148622	12485573	Masjid Darussalam		
+148646	12486350	Masjid Qordova Malendeng		Jl. STAIN No. 1، Manado
 148655	12484269	MASJID ALMUBARAKHA		
+148655	12484575	Masjid Nurullah		Jl. Diponegoro 7A No.54، Manado
 148685	12483899	Masjid Kyai Modjo Wenang Utara		
+148717	12486776	Masjid Jabal Rahma		Manado
 148786	12484326	Masjid Raya Ahmad Yani Manado		
 148824	12485932	Mushola		
 148827	12485017	Mushola Raudhatul Jannah		
@@ -103,6 +193,8 @@
 148888	12484241	Masjid Awwabiyn Kampung Kodo		
 148910	12485178	Masjid		
 148927	12485374	Masjid		
+148933	12485505	Masjid Jami Miftahul Jannah		Kel. Ternate Baru Lingk. II Kec. Singkil Manado، Manado
+149044	12487184	Masjid Al-Qadri		Unnamed Road، Manado
 149060	12486007	Masjid		
 149081	12484847	Masjid		
 149112	12485081	MASJID AL IKHLAS		
@@ -112,51 +204,95 @@
 149167	12485318	Musholla		
 149169	12485712	MASJID BABUL JANNAH		
 149198	12485886	Masjid		
+149352	12483944	Masjid Al Markaz Al Khairiyah		Jl. Piere Tendean، Manado
 149362	12485538	Masjid		
 149399	12484888	MASJID AL AMANAH		
 149407	12487868	Masjid		
 149468	12486140	Masjid		
 149469	12484578	MASJID MASYHUR		
+149493	12486718	Masjid Darul Arqom		Manado
 149498	12486421	MASJID ASHABUL KAHFI		
 149527	12487328	Masjid Al Irsyad		
 149575	12486024	Masjid		
 149576	12484667	MUSHOLA ASSYAFIAH		
+149594	12486350	Masjid Al Fajri		Manado
+149629	12485063	Masjid Kampung tela		Jl. Arie Lasut 4 No.168، Manado
+149679	12484941	Masjid Djabal Nur		Jl. Arie Lasut No.1، Manado
 149682	12484527	Masjid		
 149768	12484447	Masjid		
 149771	12487041	Masjid		
 149784	12485093	Masjid Nurul Hidayah		
+149812	12485407	Masjid Al-Qadir		Manado
+149844	12484162	Masjid Pasar Bersehati		Pasar BERSEHATI MANADO، Manado
+149908	12484366	Sindulang 1 Lingk.2 kompl. Musholah Nurulfalah		Manado
+149949	12485555	Masjid Al Muhajirin		Manado
 149955	12485263	Masjid		
+149970	12485094	Masjid bunayya Al-ikhlas		kapleng, Jl. Beringin Wonasa، Manado
 150005	12484184	Masjid		
 150079	12490718	Masjid Raudhatul Jannah Asrama Polda		
+150127	12485774	Masjid Nurul Amin		Perumahan Wale Manguni Indah، Manado
 150150	12484868			
 150391	12484628	Musholla		
+150440	12492323	Masjid Nurut Taqwa		Manado
+150460	12485470	Masjid Al-Fithroh		Manado
+150492	12485033	Masjid Ar Rahmah		Jl. Soputan، Manado
+150646	12491422	Masjid Baiturrahman		Jl. Raya Paniki Atas، Manado
 150655	12484573	Masjid		
 150657	12484368	Musholla		
 150657	12484783	Masjid		
 150784	12486813	Masjid Al Kafhi		
+150795	12484922	Masjid Khairul Bariyyah		Manado
+150874	12489109	Masjid Jami Al Kautsar		Jl. Raya Politeknik No.174، Manado
+150956	12484602	Masjid Darus Salam II		Jl. Hasanuddin 18، Manado
 151018	12486489	Musholla Al-Akbar		
 151161	12485718	Masjid Baitul Istighfar		
+151167	12489397	Masjid An-Nur		Manado
+151175	12486647	Masjid Attaqwa		Manado
 151201	12485074	Masjid		
+151244	12491690	Masjid Al Ikhlas Mako Brimob		Jl. A.A. Maramis، Manado
+151258	12491980	Masjid Al Muhajirin		Jl. Durian Raya No.01، Manado
+151273	12484839	Masjid Baitul Ma'mur		Jl. Pogidon No.12a، Manado
 151315	12485792	Musollah Darul Marwah		
+151352	12485581	Mushollah Darul Makwa		Manado
+151398	12486788	Masjid Al-Ilham		Jl. Sadang Sumompo، Manado
+151477	12486630	Masjid Al-Anshar		Jl. Sandak، Manado
+151496	12486478	Masjid An Nur Sumompo		Jalan Eddy Gagola Kelurahan Sumompo Lingk.III، Manado
 151568	12486255	Masjid Nurul Alam Sumompo		
 151588	12484695	Musholla		
 151593	12484993	Musholla		
+151605	12485437	Masjid Nur Muhammad		Jl. Santiago No.6، Manado
+151661	12484780	Masjid Al-Hidayah		Jl. Pogidon 8 Lingkungan IV No.8، Manado
+151744	12491314	Masjid Bumi Kilu Permai		Perumahan Bumi Kilu Permai، Manado
+151750	12486769	Masjid Al Haqq		Jl. Sadang Sumompo، Manado
+151753	12485130	Masjid Al-Ikhwan		Lrg. Mahawu No.156، Manado
+151768	12484682	Masjid Al Ijtihad Maasing		Jl. Pogidon No.9، Manado
 151773	12498782	Masjid Al Mujahidin	مسجد المجاهدين	
+152093	12485120	Masjid Jamie Al-Munawarah, Tuminting		Manado
+152136	12490868	Mushola Arrayan Kantor Regional XI Manado		Kantor Regional XI BKN Manado، Manado
 152196	12484907	Masjid		
+152201	12485679	Masjid Al-Multazam Sumompo		Perumahan Tuminting Hijau Permai Sumompo، Manado
+152244	12488245	Masjid Sabilal Muhtadin Buha		Jalan Raya Politeknik 1، Manado
+152257	12485318	Masjid Ibnu Amin		Manado
 152295	12484566	Masjid		
 152317	12485185	Masjid		
 152395	12493918	Masjid Al Ikhlas		
 152413	12485531	Masjid		
 152418	12485355	Masjid		
+152424	12486831	Masjid Baitul Ulya		Jalan raya wori No.km. 6، Manado
 152461	12484752			
 152496	12485071	Masjid Darussalam		
 152671	12484604	Masjid		
 152683	12492681	Musholla Baiturrahman Mapanget		
 152684	12485547	Masjid		
+152820	12486705	Masjid Al Hikmah Camar Buha		Mesjid Alhikmah, Jl. Camar Buha، Manado
+152839	12493475	Masjid Al Aziz		Minahasa Utara
 152911	12484629	Masjid		
+153110	12486096	Masjid Baitul Muslimin Tanah Lamo		Bailang Kampung Ramo، Manado
 153140	12485181	Masjid		
 153340	12484874	Masjid		
 153397	12484851	Mushola		
+153424	12487669	Masjid Bengkol		Jalan Manado-Wori، Manado
+153510	12490321	Masjid Rabbani GPI Mapanget		Jl. Dahlia Utama II F No. 01, Perum Griya Paniki Indah، Manado
 153558	12491609	Masjid Jabal Nur		
 153562	12485268	Masjid		
 153717	12483520	Masjid		
@@ -164,22 +300,34 @@
 153803	12484949	Masjid		
 153986	12485076	Masjid		
 154059	12492865			
+154231	12491805	Masjid Hijratussalam Mapanget		Lapangan, Mapanget Barat، Manado
+154255	12489648	Masjid Baitul Khair		Griya Paniki Indah, Jl. Rambutan Raya No.70، Manado
 154407	12492220	Musholla Bandara Sam Ratulangi		
 154427	12492272	Prayer Room		
+154563	12487487	Masjid Al fatah		puri manado permai، Manado
 154749	12499810	Masjid Nurul Huda Wasian		Jalan Sukur - Likupang
 154793	12485116	Mushola		
 154810	12485293	Masjid		
 155106	12482944	Masjid		
+155146	12486140	Masjid Nurul Fatah		Jl. Pandu 2، Manado
 155205	12492242	Musholla Al Ichlas		
+155739	12487342	Masjid Al hijrah pandu		Unnamed Road، Manado
+155919	12486961	Musholah Al-Aqsho		PERUM PANDU LESTARI، Manado
+155939	12491047	Masjid Nurul Jariah Tamara		perumahan Tamara، Manado
 156062	12491940	Masjid Al Amanah Koka		
 156293	12487447	Masjid Nurul Iman Pandu		
+156353	12487792	Musholla Al Maghfirah Pandu		Manado
 156820	12481338			
+157444	12480981	Masjid Alkautsar Bailang		Bailang Loreng، Manado
 157915	12486930	Masjid Al Ikhlas Kompi Kavaleri Panser Pandu	مسجد الإخلاص	
 159236	12483767	Masjid Al-Badar Termegah Wori		
 159799	12485904	http://gis.wwf.or.id/arcgis/rest/services		
-159903	12477561			
+159903	12477561	Masjid P.Bunaken		
+160093	12486912	Masjid Alhikmah		Minahasa Utara
 161208	12486955	Masjid Hikmah Akbar		
+161442	12487381	Musholla AL FURQON TALAWAAN BAJO		North Minahasa Regency
 161444	12487140	Masjid Al Hilal Talawaan Bajo	مسجد الهلال	
 161783	12492642	Masjid Nurul Mubiin		
+164596	12493294	Masjid Al-Miftah		Minahasa Utara
 169343	12497740	Masjid Al-Manar		
 178352	12478912	Masjit		

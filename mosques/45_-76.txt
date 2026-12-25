@@ -1,5 +1,9 @@
+4523642	-7572559	Mac Barrhaven Islamic Centre Musallah (Bic)		3971 Greenbank Rd,، Nepean
+4526928	-7530206	Russell-Embrun Musalla		Second floor, 767 Notre-Dame St Unit 9، Russell
+4528499	-7587653	Tulip Islamic Center		335 Michael Cowpland Dr، Ottawa
 4528906	-7572665	SNMC Center & Masjid		Woodroffe Avenue
 4529037	-7567131			Limebank Road
+4531060	-7582843	Jami Omar Mosque		572 Moodie Drive، Nepean
 4531167	-7582844	Jami Omar		Old Richmond Road
 4532147	-7582573	Islamic Shia Ithna Asheri Asociation of Ottawa		Old Richmond Road
 4532608	-7571999	MAC Qurtuba Islamic Centre		
@@ -7,14 +11,19 @@
 4535178	-7564732	Masjid ar-Rahmah	مسجد الرحمة	Hunt Club Road
 4535607	-7592838	Kanata Muslim Association		Sandhill Road
 4536384	-7578785	Albatool Fatima Association		Bond Street
+4536443	-7563083	Assalam Mosque The Ottawa Islamic Centre		Ottawa
 4537449	-7562411	Ismaili Jamat Khana		Conroy Road
+4537510	-7567110	Khaled ibn AlWaleed Islamic Centre of Canada		1757 Bank St، Ottawa
 4537710	-7564591	Iman Ali (As) Masjid		Walkley Road
 4538311	-7562053	Ottawa Islamic Centre & Assalam Mosque		St-Laurent Boulevard
 4539488	-7568129	Ottawa South Mosque		Fairbairn Street
 4539558	-7584481	Aylmer Mosque		Rue Park، Gatineau
 4540147	-7574134	Ottawa Muslim Association		Northwestern Avenue
+4541200	-7569627	Centretown Mosque		397 Kent St، Ottawa
 4541527	-7569688	Islam Care Centre		Somerset Street West
+4542120	-7569186	Masjid-an-Noor, Newfoundland		Ottawa
 4542830	-7565684	"Abu Thar al-Gofary Mosque, Ottawa"		Donald Street
+4542887	-7563565	Masjid-Daril-Salam		1240 Donald St، Ottawa
 4542903	-7573211	Centre Islamique de L'Outaouais		Rue Lois، Gatineau
 4542980	-7564018	East Ottawa Masjid		St-Laurent Boulevard
 4546216	-7548469	"Masjid Bilal, Islamic Society of Cumberland"		Innes Road

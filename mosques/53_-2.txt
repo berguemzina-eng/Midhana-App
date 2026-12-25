@@ -31,6 +31,7 @@
 5340455	-143793	Yorkshire Muslim Academy		
 5340461	-144096	Sheffield Grand Mosque		
 5340631	-145295	Jamia Dar Ul Uloom Qadiria Jillania Centre		
+5340661	-145660	Masjidul Aqsa		Sheffield
 5340730	-143601	Madni Jamia Masjid		
 5340774	-143348	Masjid Al Khair		
 5340816	-144958	Jamia Masjid Ghausia		Sheffield
@@ -43,10 +44,12 @@
 5342557	-135076	Jamia Masjid		
 5342628	-135649	Faizan E Madinah		
 5342798	-137693	Ferham Islamic Cultural Centre		Rotherham
+5342822	-135490	Masjid Jamiat Ahl-E-Hadith		Masjid ahl e hadith, Moorgate St، Rotherham
 5342969	-138359	Jamia Masjid Noor-Ul-Huda		
 5343107	-136434	Jemia Mosque		
 5343134	-136846	Jamia Masjid		College Road، Rotherham
 5343406	-134512	Markazul Uloom Al Islamiyya		Ridge Road، Rotherham
+5343593	-134835	Madina Islamic Centre Rotherham		Fitzwilliam Road، Rotherham
 5343761	-134961	Jamia Masjid Abu Bakr Mosque		
 5343791	-134600	Masjid Uthman		Rotherham
 5343992	-134238	Masjid Al-Salam		Rotherham
@@ -56,6 +59,7 @@
 5355267	-150298	Barnsley Muslim Community Centre		Dodworth Road، Barnsley
 5363157	-181384	The Eden Centre		Dryclough Road، Huddersfield
 5363249	-179759	Hanfia Masjid		Huddersfield
+5363573	-179625	Shahjalal Masjid and Madrassah		Fenton Road، Huddersfield
 5363585	-180260	Jam-E-Masjid-Bilal		
 5363619	-179195	Madni Jamia Masjid		
 5363660	-179544	Shah Jalal Masjid		
@@ -66,10 +70,13 @@
 5364948	-179050	Masjid Iman		
 5365094	-177976	Baitus Samad		Lower Fitzwilliam Street، Huddersfield
 5365121	-179295	Faizan e Madinah		
+5365346	-178694	Huddersfield Council of Mosques		Clare Hill Centre, Clare Hill، Huddersfield
+5365644	-179151	Salafia Mosque		62 Halifax Old Road، Huddersfield
 5365820	-178234	Markazi Jamia Masjid Anwar-e-Madina		Clara Street، Huddersfield
 5365824	-178487	Masjid Ibrahim		Halifax Old Road، Huddersfield
 5365861	-178935	Masjid Omar		
 5365918	-178628	Markazi Jamia Masjid Riza Islamic Centre		
+5365974	-178924	Huddersfield Dawah Islamic Centre		2 Crescent Rd، Huddersfield
 5366240	-178558	Baitul Tauhid Mosque		Spaines Road، Huddersfield
 5366731	-147812	Masjid Zakariya		Wakefield
 5366873	-147942	Madina Masjid		St. Catherine Street، Wakefield
@@ -88,8 +95,11 @@
 5367979	-166498	Jamia Masjid Ghausia		
 5367998	-148758	Wakefield Central Mosque		South Street، Wakefield
 5368006	-165668	Anwar-E-Madina		
+5368076	-163284	Masjid Al Hidayah - Dewsbury		Caledonian Road، Dewsbury
+5368082	-165753	The Mosque Committee		Crawshaw St، Dewsbury
 5368101	-162813	Markazi Mosque		
 5368104	-163056	Madrassah Islamiyah		
+5368124	-164727	zakaria mosque		2 chapel street، Dewsbury
 5368150	-148600	Jamia Sawafia Mosque		Park Hill Lane، Wakefield
 5368228	-166920	Naqshbandiyya Mujaddadiyya Aslamiy		
 5368246	-164882	Islam Dewsbury		
@@ -115,6 +125,7 @@
 5370289	-163112	Jame Masjid		Henry Street، Batley
 5370325	-163084	Madresah Taleemudeen		
 5370360	-162526	Jamia Al Saeed		
+5370380	-160350	Masjid Ibraheem		Leeds
 5370580	-165346	Baitul Atta Mosque		Garnett Street، Dewsbury
 5370632	-165526	Masjid Al-Hira		
 5370701	-164122	Jamia Ghausia Madressa		
@@ -139,7 +150,9 @@
 5371888	-187846	Makki Masjid		
 5371976	-188579	Jamia Masjid Ahl-e-hadith		Hopwood Lane
 5371982	-164320	Masjid Ar-Rashideen		
+5372093	-162891	Masjid Taqwa		Park Road، Batley
 5372102	-189021	Jami' Masjid Noorani		
+5372130	-170955	Al-hira Islamic Centre		4 Marsh St، Bradford
 5372157	-187483	AICP Sunniyy Centre		
 5372198	-187562	Al Jamia Al Zahra		
 5372205	-187485	Jeelaaniyy Building		
@@ -152,6 +165,7 @@
 5376848	-178810	Faizan E Raza Masjid		
 5377058	-182339	Al Hidaya Academy		
 5377315	-154876	Masjid Ibraheem		
+5377438	-176495	BD5 Masjid		49 Hastings St، Bradford
 5377488	-175696	Markaz-E-Masjid Dar-Ul-Irfan		
 5377527	-155246	Abu Huraira Masjid		
 5377534	-179558	Masjid-At-Taqwa		
@@ -210,6 +224,7 @@
 5379642	-149957	Leeds Swahili Cultural Community		
 5379719	-173670	Al Hikmah		
 5379722	-173716	Jamiyat Tabligh-ul-Islam		
+5379729	-159848	Masjid Al KHAIF Armley		Christadelphian Hall, Town Street,، Leeds
 5379736	-173352	Jalalabad Islamic Association		
 5379751	-172402	Al-Amin Jame Masjid & Madrasha		Al Amin Square، Bradford
 5379767	-174255	Al Abrar Academy Masjid		
@@ -221,6 +236,7 @@
 5379840	-173236	UKIM Byron Masjid		
 5379963	-171458	Jamia Masjid Ya Rasool Allah		
 5379974	-179608	Al-Hikam Institute		
+5380006	-178777	Jamiyat Tabligh-Ul-Islam Mosque Hoxton Street		28 Hoxton St، Bradford
 5380034	-176029	Masjid Nimrah		
 5380051	-182247	Jamia Masjid		
 5380064	-155994	AhlulBayt Cultural Centre		
@@ -230,6 +246,7 @@
 5380125	-171845	Madrassa Abbassiya		Moor Park Drive، Bradford
 5380132	-176257	Mohiuddin Institute		
 5380186	-178569	Girlington Muslim Welfare Association		
+5380215	-169082	Pudsey Mosque		Pudsey
 5380220	-178579	Masjid-E-Umar		
 5380239	-177653	Jamia Masjid Naqshbandia Aslamia		
 5380241	-181586	Hussain Islamic Academy		
@@ -274,6 +291,7 @@
 5381518	-153619	Al-Amin Masjid		
 5381567	-180359	Masjid Nur		
 5381576	-152248	Masjid Quba		Leeds
+5381577	-179833	Masjid Nur - The Lūx Mosque		Haworth Road، Bradford
 5381686	-180716	Jamiyat Tabligh-Ul-Islam Mosque		
 5381709	-152004	Shahjalal Jamia Masjid		
 5381758	-174806	Iqra Masjid		

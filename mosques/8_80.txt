@@ -7,7 +7,9 @@
 833294	8041112	Mohideen Grand Mosque		
 835869	8051082	Mihintale Jummah Masjidh		Old Jaffna Road، Mihintale
 835869	8051086	Mihintale Jumma Masjidh		Old Jaffna Road، Mihintale
+836675	8070137	Dahanakwewa Jummah Mosque		Dahanakwewa، Kahatagasdigiliya
 856040	8081939	kiwulakada jummah mosque		Vavuniya-Horowpotana Road، horowpothana
+857162	8068259	Jamiul Milfar Jumma Masjidh		Nikawewa, Horowpothana، Anuradhapura
 858633	8031744			
 858835	8089595	Mosque		
 859745	8092073	Masjidhul Hudha Jumma Masjid		
@@ -34,4 +36,4 @@
 894002	8097965	Masjidul Saddam		
 894149	8098683	Pulmoddai Grand Mosque		
 894167	8098656	Mohedeen Jumma Mosque		
-897234	8015071			
+897234	8015071	Periyamadu West Masjid		

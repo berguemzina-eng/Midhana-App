@@ -3,11 +3,15 @@
 3105696	7433416	Naqashbandia Mujadadiya		
 3110277	7436169	Shrine of Sahari Shah		
 3110867	7446877	Darbar Baba Kamal Chishti (R.A)		Kasoor
+3111518	7444652	Jamia Masjid Mulla Takna		Circular Rd، تحصیل قصور
 3111523	7444830	Paradise Mosque		
 3111781	7444328			
 3112107	7444772	Darba Baba Bulleh Shah		
 3112162	7445186	Noor Masjid		
 3112163	7445186	Masjid e Noor		
+3112185	7445658	Jamia Masjid Toheed		Main Shahbaz khan Road kasur، Kasur
+3112581	7446914	Jamia Masjid Ali a.s Kasur		Link Haji Fareed Road Kasur، Kasur
+3112788	7444522	Jamia Masjid Madina		Basti Khadim Abad, Khara Rd، تحصیل قصور
 3117922	7449566			
 3122265	7417403	مزار مبارک بابا کالا پیر		
 3122534	7416286	Darbar Mian Umar Din Sabri		
@@ -21,14 +25,17 @@
 3124787	7421866	Hamza Mosque		رائے ونڈ روڈ، Raiwind
 3124833	7437929	Noor		
 3124906	7422004	Jamia Masjid Hanfia		Cabin St، Raiwind
+3125440	7421780	Jamia Masjid Hazrat Shah Jamat		Haveli Telian wali,Kasur Road Raiwind، Raiwind
 3125709	7422251	رائے ونڈ تبلیغی مرکز		
 3125771	7422066	صدیقیہ		
 3126421	7407904			
 3126481	7420343			
 3128592	7419756			
+3128613	7407469	Masjid/Imam Bargah Jageer e Hussain a.s		Main Street Rizvi Colony Manga Mandi Lahore، Lahore
 3130247	7422543			
 3131509	7438579			
 3131913	7440215	Jamia Masjid Nasheman		
+3133148	7410974	Masjid Aqsa		35 km Multan Rd، تحصیل رائے ونڈ
 3133463	7419886	Sharif Medical City Mosque		
 3134340	7436571	Jamia Muhammadia Masjid		Lahore
 3134794	7436916	Masjid Jamia Usmania		Lahore
@@ -40,22 +47,34 @@
 3136766	7435323	Madina Masjid		Lahore
 3136861	7418464	Grand Jamia Mosque Bahria Town		
 3136868	7453088	Shrine of Syed Noor Jamal Sarkar		
+3136938	7418508	Jamia Mosque Bahria Town Lahore		Bahria town sector c، Lahore
 3136950	7436463	Thane Wali Masjid		Lahore
 3137078	7417099	Jamia Masjid Khalil-ullah		
 3137125	7436000	Gulzar-e-Madina Masjid		Lahore
 3137242	7435553	Makki Masjid		Lahore
+3137267	7418493	Masjid Ahl-e-Hadith Abdul Rahman Bin Auf		40 St A، تحصیل رائے ونڈ
 3137309	7436364	Muslim Masjid		Lahore
 3137377	7417809	Sarwar Mosque		
+3137489	7422875	Jamia Masjid Anwar e Mustafa		Jamia Masjid Anwar e Mustafa Chamrupur Chak Number 62 Raiwind Road Lahore، Lahor
 3137512	7436274	Masjid Usman-e-Ghani		Lahore
 3137597	7435792	Noori Masjid		Lahore
+3137600	7417357	Jamia Masjid Anwar e Madina Sheikh Da Kot		Main Bazar Sheikh Da Kot near Effile Tower Bahria Town Lahore، Lahore
+3137860	7420071	مسجد الحسین ع و امام بارگاہ جاگیر شہزادہ علی اکبر ع بحریہ ٹاؤن لاہور		مسجد و امام بارگاہ جاگیر شہزادہ علی اکبر ( علیہ السلام ), حسین بلاک، بحریہ ٹاؤن،
 3138012	7419372	Masjid Abu Bakr		
+3138203	7417685	Alfalah Masjid		Al-Falah Mosque, Central Blvd W، تحصیل رائے ونڈ
 3138224	7418997	Ali Block Masjid		
+3138270	7418640	Jamia Mosque Bahria Town Lahore		Bahria town sector c، Lahore
 3138721	7419413	Qurtaba Mosque		
 3138802	7418406	Ashiq-e-Rasool Masjid		
 3138844	7432023			Lahore
 3139348	7434297			
+3139754	7425668	Jamia Masjid Khizra		Sunrise Rd، تحصیل ماڈل ٹاؤن
 3139789	7416932	Imperial University Mosque		
+3139804	7435480	Jamia Masjid Anwar-e-Mustafa		Green Cap Rd، تحصیل ماڈل ٹاؤن
 3139812	7426701	Valencia Graveyard		
+3139915	7434886	Jamia Masjid Taqwa		Green Cap Rd، تحصیل ماڈل ٹاؤن
+3140012	7436045	Ibrahim Masjid		21-km Lahore – Kasur Rd، تحصیل ماڈل ٹاؤن
+3140040	7435940	Masjid Ibrahim Gajju Mata Lahore		Near commisioner house، Lahore
 3140169	7421228	CIIT Mosque		
 3140282	7419686			
 3140506	7433890			
@@ -66,30 +85,40 @@
 3140898	7416537	Tricon Mosque		Tricon Village، Lahore
 3140985	7435915	Masjid Rasool Allah (SA) Ahle-Hadees		
 3141089	7435865			
+3141114	7435526	جامع مسجد باب السلام		Berry, Street، تحصیل ماڈل ٹاؤن
+3141205	7424798	Masjid o Imam Bargah Memona Mumtaz		Plot #24 Sajjad Ave، تحصیل رائے ونڈ
 3141237	7420346	Jamia Masjid Al Falah - LDA Avenue 1		
+3141961	7425943	Jamia Masjid, K-1 Block Wapda Town		
 3142003	7435646	Jamia Masjid Faizan e Mustafa		
+3142110	7436186	Jamia Masjid Ghosia		Block, Jamia Masjid Gausia, Bilal، تحصیل ماڈل ٹاؤن
 3142175	7417680			
 3142312	7435700	Jamia Masjid Noor		
 3142408	7428469	Shrine of Khaki Shah		
 3142594	7438480	B Block Masjid		Lahore
+3142797	7434909	Masjid Al-Ghadeer		Hoza Ilmia jamia tul Mustafa, 18km Ferozpuroad، Lahore
 3142809	7438459	Jamia Masjid Block A		Lahore
 3142884	7421434			
 3142936	7421146	Jamia Masjid Darbar Wali		
 3142983	7427940			
+3143019	7417294	مسجدوامام بارگاہ قصرِعلی اکبرٔچوہنگ		Mohallah Jogi Peer Chung Multan Road Lahore، Lahore
 3143032	7425577	G-5 Mosque		
 3143106	7421140	Jamia Masjid Ghulzar-e-Madina		
 3143154	7421378	Jamaya Masjid Sadiq Ul Amin		
 3143170	7434649	Masjid Gulzar		
 3143233	7425929	Jamia Masjid G-3 Block Wapda Town		
 3143257	7429315	Noor-ul-Huda		
+3143275	7423458	Maryam Masjid O Imam Bargah		Masjid Maryam Sahjowal، Lahore
 3143340	7434958	Ayesha Masjid		Lahore
+3143388	7435701	Masjid E Hajra Yaqoob		Lahore
 3143399	7429766			
 3143427	7435111	Masjid Bilal		Lahore
 3143439	7426661	Jama Masjid Ahle Hadees		Wapda Avenue، Lahore
 3143465	7434995	Jamia Masjid Umer Farooq		Lahore
 3143548	7430346			
 3143591	7429838			
+3143595	7424202	Behria Grand Masjid		Lahore
 3143630	7428092	Jamia Mosque Nespak D1		
+3143656	7429955	Masjid Ali Ul Murtaza		تحصیل ماڈل ٹاؤن
 3143660	7435663	Jamia Masjid Hajira Yaqoob		
 3143692	7428952	Kulsoom Mosque		
 3143732	7437868	Masjid Taqwa		Lahore
@@ -99,14 +128,15 @@
 3143921	7429124			
 3143928	7428919	Allah Hoo Masjid		
 3143948	7421358	Jamia Mosque		
+3143970	7427155	Jamia Mosque D3 Wapda Town		Jamia Mosque D3, Street No. 11، تحصیل ماڈل ٹاؤن
 3144007	7431001	Jamia Masjid Al-Bilal Ghausia		Lahore
 3144047	7443475	C Block Mosque		
 3144050	7431415	Jamia Masjid Kir Kalan		
 3144123	7435478	Jamia Masjid Miraj		Lahore
 3144133	7429467			
 3144160	7440197			
-3144196	7422322			
-3144223	7427708			
+3144196	7422322	Jamia Masjid - Agrics Town		
+3144223	7427708	Jamia Masjid		
 3144245	7435431	Masjid Quba		Lahore
 3144255	7435276	Jamia Muhammadia Saifia		Lahore
 3144259	7431664	Jamia Masjid Noori		Lahore
@@ -119,24 +149,35 @@
 3144706	7429558			
 3144723	7421257	"Masjid Quba, J Block"		
 3144736	7438753	Makki Masjid		
+3144851	7435997	Jamia Masjid Sadiqiyah		Main Bazar، تحصیل ماڈل ٹاؤن
 3144857	7430841	Minhaj-ul-Quran		
+3144877	7429191	Jamy Masjid Fatima-tuz-Zahra		Jamia Mosque Fatima Azohra، تحصیل لاہور شہر
+3144903	7439644	Masjid E Nimra Bankers Town		Masjid e nimra bankers cooperative housing society limited kumahan interchange r
 3144905	7440507	Jatt Mosque		
 3144906	7440507	Jatt mosque		
 3144987	7435243	Imam Bargah Al-Hassan		Lahore
 3144997	7434902	Madina Masjid Ahl-e-Hadees		Kacha Jail Road، Lahore
 3145042	7435282	Jamia Masjid Sher-e-Rabani Almashor		Ferozepur Road، Lahore
 3145061	7421147			
+3145072	7420417	Jamia Masjid Al Raheem		Pakistan
+3145098	7429401	UMT South Block Mosque		University Of Management and Technology
 3145120	7429175			
+3145179	7424433	Jamia Masjid Ghausia		Raiwind Rd، تحصیل رائے ونڈ
 3145212	7443601	"Askari Heights Mosque, Sector B"		"Secor B, Askari 11"، Lahore
 3145232	7436226	Jamia Masjid Gulzar-e-Madina		Shanghai Road، Lahore
 3145240	7435159	Bilal-e-Mustafa Masjid		Lahore
+3145244	7431875	Iqra Muhammadi Masjid		Block# 4, Sector A2، تحصیل ماڈل ٹاؤن
 3145350	7422225			
 3145379	7435171	جامع مسجد لاہور جنرل ہسپتال		Ferozepur Road، Lahore
+3145452	7426334	Masjid Ibrahim		
 3145461	7434729	Jamia Masjid Khalid Bin Waleed		Lahore
 3145470	7436133	Masjid Tawheed Ahl-e-Hadee		Muhammadi Rd، Lahore
 3145481	7435383	Sher-e-Rabbani Masjid		Lahore
 3145493	7426967			
+3145511	7436493	Jamia Masjid F Block PCHS		
+3145513	7437585	Jamia Masjid Aqsa		Khalid Park Opposite Punjab Co Operative Housing Society Gate#1, Shanghai Road n
 3145518	7422839	جامع مسجد	مسجد جامع	
+3145530	7428767	Jamia Masjid Hujveria		Plot 642, Suleman Nadvi Rd، تحصیل ماڈل ٹاؤن
 3145538	7435633	Jamia Masjid Firdosia		Lahore
 3145582	7436769	Sector E Jamia Masjid		
 3145613	7435544	Kulsoom-e-Ghani Masjid		Lahore
@@ -144,7 +185,8 @@
 3145672	7422656	Fazil Masjid		
 3145682	7434754	Jamia Masjid Farooqia		Lahore
 3145706	7435205	Jamia Masjid Muhammadi		Lahore
-3145725	7432084			
+3145725	7432084	Jamia Masjid ul Quds		
+3145725	7435962	Zaqqi Mosque street 4 yaseen town		Street No 4، Raiwind
 3145738	7437145	Jamia Masjid Islamia		
 3145762	7435264	Jamia Masjid Jamal-e-Mustfa		Lahore
 3145764	7441813	Sector J Mosque (Makki Masjid)		DHA Phase 5 Block J، Lahore
@@ -156,6 +198,9 @@
 3145852	7440578	Sector H Mosque		Street 5
 3145883	7439951	Sector L Mosque		
 3145897	7436231	Jamia Masjid Muhammadi		Lahore
+3145897	7441397	Jamia Masjid		Sector F, Phase V, DHA
+3145915	7424546	Fatima Masjid		2km RAYWIND Road LAHORE، Lahore
+3145938	7427346	Al Faisal Masjid		Plot Number، 379 Street 3، تحصیل لاہور شہر
 3145963	7443947			
 3145984	7434707	Masjid Noori Ghosia		Lahore
 3145992	7444260	Darbar Jamman Shah		
@@ -164,19 +209,24 @@
 3146040	7432618	Jamia Masjid Rahmania		Maulana Shaukat Ali Road، Lahore
 3146072	7441932	Sector C Mosque		
 3146082	7435610	Jamia Masjid Taiba		Lahore
+3146096	7429890	Masjid Kanz ul Eman		Ghazan Rd، تحصیل ماڈل ٹاؤن
 3146153	7437035	AA Jamia Masjid		
 3146154	7434684	Shameem Masjid		Lahore
 3146163	7436536	Jamia Anwar-e-Madina		Lahore
+3146165	7410027	Jamia Masjid Minar Wali		Purani Sabzi Mandi, Circular Rd، تحصیل شرق پور
 3146170	7431425			
 3146183	7435650	Noor Masjid		Lahore
+3146190	7430968	Al-Madina Masjid		Al-Madina Road، تحصیل ماڈل ٹاؤن
 3146215	7440774	G Mosque Ph 5		
 3146224	7435873	Allah Hu Wali Masjid		Lahore
 3146255	7431931	Jamia Masjid Al Habib		Maulana Shaukat Ali Road، Lahore
 3146256	7433763	Maki Madni Masjid		
 3146289	7428270			
 3146290	7433917	Sabri Masjid		
+3146330	7410000	رضی اللہ عنہJamia Masjid Hassan		Main Circular Road Near Girls D College، Sharqpur
 3146343	7460777	Abu Bakr Siddique		
 3146349	7431204			
+3146357	7430774	Jamia Masjid Noor Township		Block No 16 Sector B1 Township, Lahore، Lahore
 3146397	7431749			
 3146443	7438694	Main Masjid Ph 4		
 3146496	7441535	Sector D Mosque		
@@ -187,49 +237,58 @@
 3146585	7441006	F Mosque		
 3146593	7437939	CC Masjid		
 3146604	7435772	Jamia Masjid Umer		Lahore
+3146683	7425517	Abdullah Bin Masood Islamic Centre		504، تحصیل لاہور شہر
 3146698	7439877	Sector G Mosque		
 3146718	7431703	Jamia-e-Ashrafia		
 3146747	7432517	Bukhari Mosque		
 3146765	7442036	Sector B Mosque		
+3146835	7437287	Jamia Mosque X Block		Street 18, X Block, DHA
 3146895	7431009			
+3146901	7433150	Jamia Masjid Ali Muhammad Ahle Sunnat		Dilksha, Road، تحصیل ماڈل ٹاؤن
 3146926	7430256	مسجد بلال		Maulana Shaukat Ali Road، Lahore
 3146942	7427534			
 3146946	7440923	LUMS Masjid		
+3146951	7426377	Emporium Mall Mosque		Johar Town
 3147016	7432160	Masjid Eden Villas		
 3147088	7443325	Shah Jamal Mosque		Lahore
 3147121	7438497	Sec Z Ph 3 Masjid		
-3147128	7429945			
+3147128	7429945	Jamia Masjid Al-Madina		
 3147142	7441792	Jamia Masjid Ghousia Qadria Hanifiya Lahore		Street 17، Lahore
 3147174	7432599			
-3147191	7430661			Faisal Town
+3147191	7430661	Jamia Masjid Madni		Faisal Town
 3147193	7426091	Minhaj ul Hussain Mosque		Expo Centre Road، Lahore
 3147203	7439654	Jamia Masjid Sector S DHA		
 3147213	7439650	Sec S Ph 2 Masjid		
-3147217	7429073			
+3147217	7429073	Quwwat ul Islam Mosque		
 3147277	7441942	Jamia Masjid Qowat Ul Islam		Bedian Road، Lahore
 3147307	7433436	R Block Mosque		
 3147310	7428663			
+3147330	7441713	Jamia Masjid Riaz ul Junnah		تحصیل لاہور کنٹونمنٹ
 3147332	7434307	Jamy Masjid Hasanaat-ul-Uloom		Ferozepur Road، Lahore
 3147337	7430066			
 3147345	7435895	Jamia Masjid Taqwa		
 3147375	7440267	Sec T Ph 2 Masjid		
 3147382	7440263	Jamia Mosque		
-3147406	7430715			
+3147406	7430715	Jamia Masjid Anwaar-E-Risalat		
 3147470	7439107	مسجد بلال		
 3147579	7434226			
 3147581	7430081	Masjid Tauheed		Maulana Shaukat Ali Road، Lahore
 3147621	7424937	Jamia Masjid Noor e Mustafvi		Canal View Main Road، Lahore
+3147621	7429882	Jamia Masjid Anwar e Mustafa		Block B Main Boulevard، تحصیل ماڈل ٹاؤن
 3147626	7424714	Jamia Masjid Khatam un Nabiyeen		
 3147629	7439270	K-Block Masjid		Lahore
 3147632	7439273	Sec K Masjid Ph 1		
-3147638	7431271			
+3147634	7440673	V Block Mosque		
+3147638	7431271	Madina Masjid		
 3147644	7427992			Lahore
 3147655	7441562	جامع مسجد	مسجد جامع	Faisal Ghulam Shaeed Road، Lahore
 3147657	7432430	G Block Masjid		Model Town Block G، Lahore
 3147697	7428415			
 3147749	7437656	Sec. W Ph 3		
 3147796	7440831	V Block Sector Mosque		
+3147813	7433741	Ittefaq Mosque		
 3147821	7431990	F Block Mosque		
+3147823	7427619	Jamia Masjid Gulab Shah Wali		Plot 376، تحصیل لاہور شہر
 3147827	7428955	Jama Masjid Abu Bakar Siddiq		Johar Town، Lahore
 3147861	7434292	Chidren Hospital Mosque		Ferozepur Road
 3147867	7425497			
@@ -238,18 +297,21 @@
 3147926	7445576	Community Mosque - Sector J Phase 6 DHA Lahore		
 3147936	7433355	Jamia-Tul-Muntazar		Model Town Block H، Lahore
 3147944	7431471			
+3147951	7429382	Jamia Masjid Ghousia		Main bazar, Punjab, Shah Di Khoi Rd، تحصیل ماڈل ٹاؤن
 3148010	7432542	DPS Masjid		Circular Road، Lahore
+3148030	7427642	Jamia Mosque PCSIR 1		Pcsir Phase 1
 3148030	7442081	Society Mosque		Street2، Lahore
 3148083	7442963	Jamia Masjid Fatima		Lahore
+3148091	7428403	Jamia Masjid Jamal E Mustafa		15/A G1 Block johar Town، Lahore
 3148117	7438705	Sec C Ph 1 Masjid		
-3148132	7429131			
+3148132	7429131	Ali Masjid-o-Imam Bargah		
 3148159	7440924	Q Block Mosque		
 3148171	7441620	جامع مسجد فیضان جمال مصطفی		Malikpur Road، Lahore
 3148175	7427466	PCSIR Phase 1 Masjid		Street 4، Lahore
 3148206	7426000	Al - Madina Masjid		Canal View، Lahore
 3148208	7429072			
 3148267	7425664	Shrine of Hazrat Syed Abul Faiz Qalandar Ali Soharwardi (RA)		
-3148269	7430333			Milaad Street، Lahore
+3148269	7430333	Jamia Masjid Abu Bakr		Milaad Street، Lahore
 3148271	7433008	A Block Mosque		Circular Road، Lahore
 3148301	7439252	Allah-o-Akbar Mosque		Khyaban e Jinnah، Lahore
 3148302	7433552	Block A Mosque		
@@ -257,7 +319,9 @@
 3148342	7442196	jamia masjid darya e rehmat		Bedian Road، Lahore
 3148344	7441236	Jamia Masjid Gulshan E Madina		
 3148374	7438224	Sec B Masjid Ph 1		
+3148376	7439180	H block Mosque		Masjid Chowk
 3148388	7441559	Jamia Masjid Bilal		
+3148440	7439240	DHA Masjid Chowk		H Block, DHA، Lahore
 3148482	7442758	Chaar Minari Masjid		Service Road، Lahore
 3148488	7442314	Jamia Masjid Gulzar-e-Madina		Bedian Road، Lahore
 3148492	7440300	M Block Mosque		St 167 Sec M Ph 1، Lahore
@@ -277,24 +341,35 @@
 3148733	7441657	Markaz Rooh ul Islam		
 3148749	7439929	Jamia Masjid N-Block Phase.1		St 121 Sec N Ph 1، lahore
 3148762	7430713	Jamy Masjid Dar-ul-Huda		Usmani Road، Lahore
+3148769	7431277	Dr Israr Masjid		
 3148795	7432710	Shah Ismail Masjid		
 3148800	7426585			
+3148805	7429823	Jamia Masjid Allama Iqbal Medical College Lahore		Jamia mosque ,Allama Iqbal Medical College، Lahore
+3148815	7437038	Jamia Masjid Muhammad Mustafa		Shahtaj Colony Walton Road Lahore Cantt، Lahore
+3148817	7423683	Jamia Masjid Hanfia hawali bahir wali Ariyan		Niazbeg Rd، تحصیل لاہور شہر
 3148819	7440874	Real Cottages Mosque		
 3148825	7435661	Irfan		
 3148898	7430048	Colony Masjid		UBD Canal Bank Road، Lahore
+3148910	7432604	C Block Masjid		
 3148920	7447575	Jamia Masjid Sadeeqia		Lahore
+3148937	7437085	Allama Hairy Masjid		Near Billa Foto State، Lahore
 3148939	7441882	Jamia Mosque		
 3148960	7425525			
 3148965	7440982	ImamBargah		
 3148999	7424797			
 3149018	7431857	D Block Mosque		
 3149046	7440138	MWT Media		Keer Road، Lahore
+3149047	7437875	Al Ribaat Islamic Center		Main Boulevard, DHA، Lahore
+3149052	7440910	Jamia Masjid o ImamBargah Darbar-e-Hussain		Bhatta Chowk، Lahore
 3149061	7427217	طیبہ		
 3149075	7431068			
 3149079	7440043			
+3149082	7426429	Jamia Masjid Badar		92- Kamran Park, Multan Rd، تحصیل لاہور شہر
+3149082	7429523	Sheikh Zayed Islamic Center Punjab University		Punjab University، Lahore
 3149089	7442568	Mewati Masjid 03024437422		lahore
 3149127	7430929			
 3149181	7437840	Masjid Toheed		
+3149190	7441100	Badshahi Masjid		Atari-Chabal Road، Lahore
 3149201	7438766	NB Masjid		
 3149222	7432418	بیت النور		Model Town Block C، Lahore
 3149230	7442166	Masjid Al-Khair Ahle Hadees		Lahore
@@ -305,6 +380,7 @@
 3149311	7432732	C Block Mosque		Block C Circular، Lahore
 3149330	7425448			
 3149336	7438517	Askari 8 Masjid		
+3149360	7426397	Mansoorah Mosque		Multan Rd، تحصیل لاہور شہر
 3149365	7440579	Jamia Masjid Tauheed		
 3149397	7432033	شیر شاہ		
 3149406	7440060			
@@ -318,9 +394,11 @@
 3149537	7441634			
 3149541	7443239			Lahore
 3149621	7438539	Masjid Zakreya		
+3149630	7435672	Jamia Masjid Madni Qadria Rizviya		Makah Colony
 3149630	7442589	Jamia Masid Noor Mustafa		Service Road، Lahore
 3149645	7437481			اسٹریٹ 6، lahore
 3149664	7438765	Bab-ul-ilm Imam Bargah		
+3149684	7436407	Al Ribaat Islamic Center		Main Boulevard, DHA، Lahore
 3149685	7440425	Jamia Masjid Usmania		
 3149713	7440852	Jamia Jelania		Syed Imran Ali Street، Lahore
 3149714	7426926	Modudi Masjid		
@@ -328,19 +406,24 @@
 3149825	7430464	جامع مسجد	مسجد جامع	
 3149846	7433360	Jamia Mohammadia		Ferozepur Road، Lahore
 3149868	7441375	Jamia Masjid Hassan		Lahore
+3149914	7425201	Idhara Tehlimate Islamia Masjid		Farooq Park، 60-62، تحصیل لاہور شہر
 3149916	7432270	Barkat Market Masjid		Main Boulevard Garden Town، Lahore
 3149951	7432420			Lahore
 3149973	7440936	Masjid Ghausiya Hanfiya		Street No 1، lahore
 3150000	7436654	Khalid Masjid		
 3150017	7441952	Masjid Eden Avenue Ext.		Lahore
 3150027	7442297	Markaz Al-Hadi		Lahore
+3150049	7435376	Jamia Masjid Ihsan-ur-Raheem		76-84 K Block Gulberg 3، تحصیل لاہور کنٹونمنٹ
+3150064	7425609	Jamia Masjid Al Khaliq		130/A Block N Marghzar Society, Multan Road Lahore، Lahore
 3150087	7426044	Kosar Masjid		
 3150110	7440916	Masjid Al Aqsa		
 3150111	7440930	Masgid Al Aqsa		
 3150190	7425177			
 3150263	7441399	جامع مسجد	مسجد جامع	
+3150297	7434719	Jamia Muhammadia Rizvia Masjid		24 Firdous Market Rd، تحصیل لاہور کنٹونمنٹ
 3150307	7433147	Bab-ul-Mustjab		Ferozepur Road، Lahore
 3150326	7440976			
+3150363	7431631	Madina Masjid		Ahmad Block, New Garden Town
 3150371	7424815			
 3150406	7427712	Masjid AIT		
 3150412	7427726	Allah wali Masjid(Mosque)		Karim Blk AIT، Lahore
@@ -348,35 +431,47 @@
 3150466	7430770			
 3150471	7426136	Rizwan Masjid		
 3150472	7430189			
+3150479	7432742	Jamia Masjid Islamia		120-A، Pakistan
 3150493	7427990	Masjid Abu Huraira (Mosque)		
 3150515	7431537	مسجد بلال		
 3150544	7438485	Jamia Mazaharul Uloom		
 3150565	7443539	Jamia Masjid Sehajpal		Lahore
+3150617	7427917	Masjid Abu Huraira		37-Karim Block, Allama Iqbal Town، Lahore
 3150643	7443567	Masjid O Imam Bargah Sehajpal		Lahore
 3150703	7429013			
 3150704	7433540			لاہور
 3150759	7436897	Masjid Askari Villas		
 3150883	7435360	Shane islam		
+3150893	7431182	Jamia Masjid Ghosia Muslim Town		New Muslim Town
 3150899	7439328	New Mazhar Lines Masjid		
+3150901	7428803	Masjid Usman Nizam Block		498 NIZAM Block Allama Iqbal Town، Lahore
+3150948	7430872	Masjid Shaikh Zayed Hospital		12 B, 12 B، تحصیل ماڈل ٹاؤن
 3150951	7435721	Qadriya Rizvia		
-3150986	7432466			
+3150986	7432466	Badar Masjid		
 3151004	7443703	DHA Phase 8 Masjid		Lahore
 3151047	7427863	ابوبکر صدیق		
+3151113	7429033	Jamia Masjid Noor-ul-Huda		Hoouse No 1021, Gulshan-e-Iqbal Rd, Nizam Block, Allama Iqbal Town, Lahore, Punj
 3151214	7429536			
 3151236	7426809			
 3151251	7435501	Ghalib Market		
 3151331	7438574			
 3151332	7427522	Abu Bakr Masjid		
+3151360	7431234	Jamia Masjid Madina Muslim Town		27 B New Muslim Town Lahore، Pakistan
 3151371	7439403	Jamia Masjid Anwar E Madina		
+3151435	7432793	Masjid Chughtaian Since 1935		Qaddafi Metrobus Station، Pakistan
+3151454	7431782	Bilal Mosque		122b Noon Ave، تحصیل ماڈل ٹاؤن
 3151506	7433404			
 3151556	7434594	Hijaz Mosque		
+3151589	7434312	Badshahi Masjid,Lahore		Walled City, Lahore, Pakistan، Lahore
 3151596	7439346	Jamia Mosque Iqbal Camp		
 3151666	7443120	Jamia Masjid Norani Faizan Madina		Lahore
 3151688	7443194	Jamia Masjid Ahl-e-Hadees		Lahore
+3151731	7437832	Jamia Masjid Al Aqsa		279 Munir Rd، تحصیل لاہور کنٹونمنٹ
 3151739	7428766	محمدی		
 3151778	7441228	Airport Masjid		
 3151785	7438202	پی اے ایف مسجد		
 3151811	7443371	Jamia Masjid Baitul Ateeq		Lahore
+3151828	7429670	Masjid Shah e Khurasaan		Neelam Block Iqbal Town Lahore، Lahore
 3151847	7428270			
 3151876	7446240	Jamia Masjid Umer-e-Farooq		Lahore
 3151922	7445592	جامع مسجد	مسجد جامع	Lahore
@@ -385,40 +480,53 @@
 3151933	7428554			
 3151961	7444899	C Block Masjid		Lahore
 3152034	7436823	Shrine of Shah Miskin		
+3152055	7429873	Bait Ul Huzan Mosque		Allama Iqbal Town
+3152066	7431836	Masjid e Muhammadia		تحصیل ماڈل ٹاؤن
 3152098	7435027	Jamia Masjid Hanfiyah		Zahoor Elahi Road، Lahore
 3152106	7426912	Tajdar e Ambiya		Main Boulevard - Sabzazar Road، Lahore
 3152107	7435020	Jamia Hanfiyah Masjid		
 3152137	7432150	سعید		
 3152166	7434258	B Block Mosque		
+3152166	7435479	Jamia Masjid Gung Mahal		Block T, Gulberg، تحصیل لاہور کنٹونمنٹ
 3152191	7437603	مسجد محبوبیہ		لاہور
 3152193	7437229	Masjid Nusratul Islam		
+3152214	7432583	Jamia Ashrafia Lahore masjid		7 Lahore – Kasur Road Main Ferozepur Road Muslim Town Diversion، Pakistan
+3152221	7429208	Mosque Sutlej Block		Sutlej Block
 3152271	7432655	Hassan		
 3152299	7444483	D-Block Mosque		L:ahore
 3152310	7436355	عسکری 2		لاہور
 3152317	7431383	Barkaat-e-Madina		
+3152338	7445509	Masjid Al Noor Paragon City		Street 4, Imperial 1 Block, Paragon City، Lahore
 3152340	7431133	Shrine of Baba Shah Kamal		
 3152345	7428664			Lahore
 3152402	7434506	Main Market Mosque		
+3152412	7431221	Jamia Masjid Qudsia		Montgomery Road near lakshmi chowk Lahore Pakistan، Lahore
 3152425	7446126			
 3152456	7431936	جامعہ مسجد محمدیہ حنفیہ		Sultan Ahmed Rd
 3152460	7431819	جامعہ مسجد توحید الحدیٽ		Rehmanpura
 3152485	7453281			
 3152502	7438369	Jamia Masjid Zarar aka Sher Khan Masjid		
 3152518	7429530	Bayt al-Ahzan	بَيْت ٱلْأَحْزَان	
+3152554	7434155	Mohammadi Mosque		Hali Rd
+3152598	7435833	Millat Colony Masjid, Lahore		Lahore
+3152600	7433012	Jamia Masjid Javed Bin Ismail		4 St 3، Pakistan
 3152601	7428789			
 3152607	7454074	Juttan Wali Masjid		Baba Rehmat St، Manhala
 3152611	7429377	فاروقیہ		
-3152614	7426361			
+3152614	7426361	Masjid Gulzar E Habib, E-Block, Sabzazar, Lahore		
 3152618	7445119	جامع مسجد	مسجد جامع	Lahore
+3152691	7446431	Masjid Al Noor Paragon City		Street 4, Imperial 1 Block, Paragon City، Lahore
 3152697	7454301			
 3152713	7428843	Muhammadi Masjid		
 3152786	7437264	مسجد قدسی		لاہور
 3152803	7454347	Bazar Wali Masjid		Bazar Masjid Wali St، منہالہ
 3152809	7432893	Shrine of Shah Jamal	ضريح جمال شاه	
 3152830	7435709	رحمانیہ		کالج روڈ، لاہور
+3152837	7432043	Masjid Al Hussain		Lahore
 3152850	7454152			
 3152903	7442526	Masjid Baba Jalal		Lahore
 3152906	7428844	Masjid Al-Firoz		
+3152912	7428462	Jamia Masjid Rahmat Ul Lilaalmeen		Grand Battry Stop، Lahore
 3152920	7434274	Imrania		
 3152965	7430883	Hanfia Ghosia		
 3153032	7454589	Taqiya Mare Shah Masjid		
@@ -427,14 +535,17 @@
 3153086	7431546	Jattan Waali		
 3153096	7452243			
 3153107	7454188			
+3153123	7430146	Imamia Masjid Samanabad		Fazal e Haq Rd، تحصیل لاہور شہر
 3153125	7454443	Manhala Shahi Masjid		Stadium Road، Manhala
 3153128	7430948	Sharif		
 3153129	7432099			
 3153150	7431265	Takia Lehri Shah		
+3153154	7430846	جامع مسجد شوکت اسلام چاہ جموں والا نیو سمن آباد		مین بازار چاہ جموں والا، Lahore
 3153179	7454146			
 3153185	7431195	Miraj Din		
 3153195	7428798	انجمن حمایتِ اسلام		
 3153246	7431360	Kamboh		
+3153246	7431726	Jamia Masjid Umar Bin Khattab		23 Km Gajjumata Lahore، Lahore
 3153275	7436007	گلشن رسول		لاہور
 3153322	7453929			
 3153353	7441947	Sector D		
@@ -443,29 +554,41 @@
 3153378	7446172	Jamia tul Madina Paragon City		
 3153393	7441132	Mosque Sector C/E		
 3153394	7441135	Qardoba		
+3153409	7431873	Jamiya Masjid Noor Din		Jamiya Masjid Noor Din, Usman Bazar, Ichhra، Lahore
 3153411	7454047			
+3153448	7432063	Jamia Masjid Noor		Kachi abadi shah jamal colony، تحصیل ماڈل ٹاؤن
 3153481	7430844	Jamia Ghous ul Uloom		
 3153482	7431618	مسجد بلال		
+3153494	7434611	Masjid Noor		Jail Rd، تحصیل لاہور کنٹونمنٹ
 3153519	7429489	Mosque Baba Lal Shah		
+3153532	7430603	جامعہ مسجد ابراہیم		86 Ghazali Rd، Lahore
+3153554	7441251	Sector B Masjid(askari 10)		Lahore
 3153566	7431533	Pir Ghazi		
 3153588	7437900	Habib Road Mosque		
 3153606	7431934	Nagina		
 3153711	7441955	"Askari X, Sector A Mosque"		
 3153714	7441953	Sector A		
 3153745	7432280	Shrine of Shershah Wali		
+3153756	7431235	Muhammadi Masjid Rasool Park		Street 4، تحصیل ماڈل ٹاؤن
 3153757	7424590	Jamia Masjid Madrassa Ashiq e Rasool		Khwaja Moinnuddin Chishti Road، Lahore
 3153760	7441316	Askari Sector B Masjid		
 3153761	7441318	Sector B		
 3153767	7427630	Masjid Jamia Rasool		Lahore
 3153777	7426995	Jamia Masjid Ghosia		Bund Road، Lahore
+3153860	7432804	Shadman Mosque		Shadman Market
+3153883	7435392	Club Mosque		Club Mosque, Zafar Ali Rd، تحصیل لاہور کنٹونمنٹ
 3153910	7431341	Rehman Masjid		
+3153920	7427617	Jamia Masjid Nooria		Nooria Masjid ST, Unnamed Road، تحصیل لاہور شہر
 3153936	7432598	Qasr-e-Batool Mosque & Imambargah		Lahore
 3153966	7430447	Aqsa Jameel		
 3153999	7431928	Shama		
+3154004	7431264	Darul uloom Usmania Mosque		تحصیل ماڈل ٹاؤن
 3154007	7426794	Jamia Masjid Babu Sabu		Lahore
+3154022	7432633	Jamia Masjid Rahmania		Plot 205، تحصیل ماڈل ٹاؤن
 3154035	7427285	Abu Bakar Masjid		Lahore
 3154101	7437730	Cantonment Board Mosque		
 3154117	7430550	Sharif		
+3154132	7435931	Jamia Masjid Hanfia Ghousia		تحصیل لاہور کنٹونمنٹ
 3154146	7429608	Darbar Haji Abdul Kareem		
 3154181	7430078	مسجد بلال		
 3154194	7428942	مسجد بلال		
@@ -476,10 +599,14 @@
 3154299	7432909	جامع مسجد	مسجد جامع	
 3154314	7442345	Jamia Masjid Gulzar e Habib		Zarar Shaheed Road، Lahore
 3154379	7429292	Mubarik		
+3154389	7434885	Aks Gunmbad-e-Khizra Mosque		Mall Road
+3154405	7427734	Grand Masjid Al Aqsa		79 F Gulshan e Ravi، Lahore
 3154420	7435052	Mall Masjid		
+3154426	7448859	جامعہ حیات الاسلام		Lahore
 3154452	7442485			Lahore
 3154490	7440254	Jamia Masjid Madani		
 3154516	7441973	Majid Alzizia AhalHadees		Guldasht Town، Lahore
+3154546	7430259	Jamia Masjid Islamia Park		Poonch Rd، Lahore
 3154551	7437745	Farooq-e-Azam		
 3154564	7429482	عالی		
 3154620	7426547	Salkeen Lahore		Lahore
@@ -498,6 +625,7 @@
 3154796	7443700	Mehfooz Shaheed Garrison Mosque		Lahore
 3154797	7435714			UBD Canal Bank Road، Lahore
 3154804	7429639	P&T		
+3154810	7428443	Masjid Aziz Rashid		H. No 698 A، تحصیل لاہور شہر
 3154815	7442727	Aik Minar Wali Masjid		Lahore
 3154828	7440662	Mosque Fairoz		
 3154836	7436009	Shrine of Mian Mir		
@@ -506,7 +634,9 @@
 3154895	7427306	Jammah Masjid e Madina		
 3154920	7430845	Shrine of Hazrat Tahir Bandagi		
 3154964	7426653			Lahore
+3154970	7434361	Jamia Masjid Madenah		Naya Pul, Mughal Pura، Lahore
 3154975	7431156	Haji Meraj Din		
+3154987	7431495	Grand Masjid Al Aqsa		79 F Gulshan e Ravi، Lahore
 3155003	7430890	Shrine of Khawaja Feroz-ud-Din		
 3155007	7435738	Ibrahim		UBD Canal Bank Road;Tokhar - M2 Link، Lahore
 3155009	7430181	Mamoor		
@@ -518,9 +648,11 @@
 3155072	7426638	Al-Azizah Masjid		Lahore
 3155090	7429496	Khajoor Wali		
 3155092	7432440	Badri (Dawoodi Bohra)		
+3155123	7440112	Jamia Masjid Mohiban-e-Rasool		تحصیل شالیمار
 3155126	7429147	Jamia Masjid Barkhurdaran		
 3155131	7439364	پی اے ایف کالونی مسجد		
 3155148	7431233	Saadi Park		
+3155153	7436356	Ghosia Mosque		Gosia masjid, 2 Allama Iqbal Rd، تحصیل لاہور کنٹونمنٹ
 3155160	7432283	Ibrahim		
 3155161	7429858	Al-Hilal		
 3155182	7431874	Tauheed		
@@ -535,9 +667,12 @@
 3155371	7436286	Qubra		
 3155373	7442606	Jamia Masjid Gulzar-e-Madina		
 3155380	7430926	Pir Sarkar Shrine		
+3155385	7430430	Jamia Masjid Karimiah		
 3155400	7428213	Taleem ul Quran		
 3155441	7436090			
 3155442	7430027	نورانی		
+3155445	7439235	Jamia Masjid Rehmatullah Ahlehadees		Muhammadi Masjid St، تحصیل شالیمار
+3155449	7435049	Mayo Garden Masjid		تحصیل لاہور کنٹونمنٹ
 3155454	7441782	Al-Falah Masjid		Lahore
 3155454	7442945	Littan wali sarkar		
 3155462	7428956	Ghousia Ashrafia		
@@ -575,6 +710,7 @@
 3155822	7432501	Qudsia		
 3155835	7434261	Habibullah		
 3155837	7428014	Umar (Unchi Masjid)		
+3155842	7434821	Jamia Masjid Gulzar e Madina Baghay Shah		Habib Ullah Road، Lahore
 3155855	7434687	Shrine of Bagh-e-Shah		
 3155870	7427973	Ayesha (Choti Masjid)		
 3155872	7428716	Taj		
@@ -588,6 +724,7 @@
 3155951	7439976	آمنہ مسجد		لاہور
 3155952	7430281	Bait-ul Mukarram		
 3155990	7428396	Sabri		Zahoor Din Rd، Lahore
+3155993	7432740	Jamia Masjid Sughra		Pakistan
 3156015	7443031			
 3156032	7429156	Anwar-e-Toheed		
 3156058	7435346	Shrine of Gondi Pir		
@@ -611,6 +748,7 @@
 3156216	7428180	Jamia Mosque Sher e Rubbani		
 3156216	7441047	Gujja Peer Shrine Mosque		
 3156227	7428193	Sher-e-Rabbani		
+3156240	7433967	Jaamia Naemia Mosque		Garhi Shahu، Pakistan
 3156243	7441062	Shrine of Gujja Peer		
 3156261	7434892	Qadariya		
 3156265	7432742	Faletti's		
@@ -626,6 +764,7 @@
 3156396	7435073	Mehrab Wali		
 3156398	7434450	Shrine of Jan Muhammad Hazoori		
 3156410	7431072	Shrine of Mauj Darya		
+3156415	7438754	Jamia Masjid Akbar		Jehangir Rd، تحصیل شالیمار
 3156426	7437852	Imam Bargaah		Mughalpura
 3156440	7430804	مبارک		
 3156440	7433988	بی بی پاک دامن		
@@ -633,6 +772,7 @@
 3156465	7431374	شاہ چراغ		
 3156465	7432882	Imambargah Gulistan-e-Zahra		
 3156483	7434294	Naemia		
+3156514	7429270	جامعہ اُم کلثوم للبنات		جلال سٹریٹ نمبر 84 نزد سراج بلڈنگ ،عالمگیر روڈ ،اسلام پورہ(کرشن نگر)، Lahore
 3156561	7431960	KEMNU		
 3156573	7429464	Hamdia Rizvia		
 3156618	7438764	Maki Masjid		
@@ -640,6 +780,7 @@
 3156644	7432716	Qudsia		
 3156672	7434281	Shrine of Syed Nizam Uddin Chishti		
 3156682	7433783	Bagh Wali		
+3156712	7435584	Jamia Masjid Razay Mustafa		Lahore
 3156728	7429372	Sahib-Uz-Zaman		
 3156731	7433085	Ghousia		
 3156735	7432918	Rehmania		
@@ -689,6 +830,7 @@
 3157281	7433303	حضرت بلال		
 3157292	7429255	Lateefiah		Out Fall Rd، Lahore
 3157299	7437542	کوثر		
+3157312	7441724	Jamia Masjid Barkat		تحصیل شالیمار
 3157315	7429478	Masjid Ahle Hadees		Lnk Civil LIne Rd، Lahore
 3157319	7431622	موتی		
 3157325	7430960	Ghous al Azam		
@@ -707,6 +849,7 @@
 3157430	7433343	شہیداں		
 3157450	7437785	Janazagah Chotay Mian		
 3157460	7443460	Jamia Masjid Miraj-ul-Nabi		Lahore
+3157476	7431396	Jamia Masjid Qutab Ud Din		Anarkali Aebak Road، Pakistan
 3157487	7442894	Jamia Masjid Siddique-e-Akbar		Lahore
 3157489	7433911	Dai Anga Mosque		
 3157518	7431027	Shrine of Syed Shahabuddin Shah		
@@ -720,6 +863,7 @@
 3157543	7433010	Imam Bargah Aliya Khatoon		
 3157546	7428698	Khalida		
 3157572	7431884	باغ والی		
+3157588	7431400	Masjid Lohari Gate		Lohari Gate، Pakistan
 3157598	7431741	Sabeel Wali		
 3157608	7439031	Shrine of Pir Abdul Rehman		
 3157615	7433447	نوری		
@@ -751,11 +895,14 @@
 3157859	7432328			
 3157873	7430441	Shrine of Ali Hajveri		
 3157875	7430862	بلیوں والی سرکار		Data Darbar Road، Lahore
+3157889	7429174	Jamia Masjid Masoomia		Malik Park ملک پارک, Mujahid Rd، تحصیل لاہور شہر
 3157893	7430456	داتا دربار		
 3157905	7433195	Shrine of Kaku Shah Chishti		
 3157906	7431410	Abdia Gulab		
 3157921	7429514	Riaz		
+3157930	7439651	Jamea Masjid Gulzar-e-Madina		Rasheedpura، Lahore
 3157935	7431338	نظامیہ رضویہ		
+3157935	7437801	Jamia Masjid Riyaz Ahle Hadees		Daras Rd، تحصیل شالیمار
 3157950	7431969	فاروق اعظم		
 3157952	7432255	نثار حویلی		
 3157956	7430826	محمدی		
@@ -792,6 +939,7 @@
 3158139	7432138	حنفیہ تکیہ سادھواں		
 3158143	7432432	نمرہ		
 3158144	7431094	حبیبیہ غوثیہ		
+3158145	7442347	Jamiya Masjid Naqshbandia		Moeez Town Near Bba Bhoa Peer Tample Grave Yard، Lahore
 3158148	7430745	المجاہد		Data Darbar Road، Lahore
 3158148	7436784	مرکز بلال پارک		
 3158149	7431314	پتھرانوالی		
@@ -820,6 +968,7 @@
 3158286	7430479	پیر مکی عزیز الدین حسنی حسینی		
 3158289	7433025	Sabz		
 3158292	7430897	نورانی		
+3158298	7450071	Masjid o Imam Bargah Jamal e Mustafa		Masjid o imam Bargah Jamal E Mustafa Saww، Lahore
 3158301	7431697	Ghousia Gujjran		
 3158301	7435995	Shrine of Shah Badar Diwan Qadri Baghdadi		
 3158311	7431968	سنہری مسجد		
@@ -885,12 +1034,15 @@
 3158639	7432085	Ramazan		
 3158643	7430966	امام بارگاہ مائی عیداں		
 3158654	7442208	Jamia Masjid Faiz-e-Mustafa		Lahore
+3158677	7440564	Jamia Masjid Noor madrassa Noor ul Quran Deoband darogha wala		Jamia Masjid Noor Near Gourmet Bakery GT Road Darogha Wala Lhr، Lahore
 3158682	7432037	Imambara		
 3158686	7430406	Imam Bargha Zainat-al-Hussain		
 3158704	7432362	اقصی		سرکلر روڈ، لاہور
+3158706	7431115	Baadshahi Mosque Lahore		Lahore
 3158707	7433133	Lal		
 3158709	7431777	مریم الزمانی بیگم شاہی مسجد		
 3158710	7429345	Rehmat-e-Rahimia		
+3158722	7434222	Jamia Masjid Main Bazar Raiwind City		Main Bazar Raiwind City، Raiwind
 3158728	7430401	Barkat Bibi Hanfia Barelvia		
 3158761	7429465	Tajdar-e-Madina		
 3158761	7443043	Masjid Khuda Baksh		Lahore
@@ -914,6 +1066,7 @@
 3159100	7436601	Bilal Jani Pura		
 3159125	7429896	Gulzar-e-Madina		
 3159135	7429417	بابا جھنڈے شاہ		
+3159223	7444527	Jamia Masjid KC colony		7 Grand Trunk Rd، تحصیل شالیمار
 3159236	7436403	Muhammadia Rizwia Darbar Wali		
 3159267	7436040	Arshad Iqbal		
 3159272	7448364	Jamia Masjid Faizan E Madina		
@@ -935,6 +1088,7 @@
 3159679	7449081	Masjid Gulazar-e-Madina		"Batapur, Lahore"
 3159691	7446628	Jamia Masjid M.Asad		
 3159692	7445164	Sotar Mill Jamia Masjid		
+3159737	7436525	Abu Bakr Masjid		، Main Boulevard China Scheme، تحصیل شالیمار
 3159747	7431904	Panj Pir Mosque		
 3159755	7447782	Jamy Masjid Sarwariya Naqshbandiya		
 3159787	7442891	Ibrahim Mosque		
@@ -942,6 +1096,7 @@
 3159810	7424648	Jamia Masjid Anwar-e-Madina		Lahore
 3159828	7425219	Jamia Masjid Umer Farooq		Lahore
 3159860	7430830	Grand		
+3159865	7437949	Al Jannat Masjid		Shelar Chowk, Bogiwall Rd، تحصیل شالیمار
 3159870	7447446	Al Raheem Garden Phase IV Mosque		
 3159876	7440347	Jamia Masjid Muhammad Ali		Lahore
 3159884	7449692	Dhobi Mohalla		
@@ -949,6 +1104,8 @@
 3159966	7440260	Jamia Masjid ShadiPura		Lahore
 3159996	7430872			
 3160010	7434144	Balag-ul-Tawheed		
+3160041	7435971	Nagina Masjid, Champaner		977 block b 3 gujar pura china scheem، Lahore
+3160047	7434011	Imamia Masjid Imambargah Shadbagh		16/G Imamia Masjid, Shadbagh، Pakistan
 3160077	7431381	Jamia Masjid Hanfia Siddiqia		Badami Bagh Flyover، Lahore
 3160095	7449236	Farooq-e-Azam		
 3160107	7446321	Garrison Garden Mosque		
@@ -960,12 +1117,16 @@
 3160210	7449120	Ali Haider Karar		
 3160256	7430101	Ahle Hadees		Grand Trunk Road، Lahore
 3160340	7430427	Muqaddas Hanfia		
+3160357	7437433	Jamea Masjid Ilme Fatima		Bhogiwal Road، Lahore
 3160450	7424780	Jamia Masjid Ghousia		Lahore
 3160458	7439539	Takiya Wali Masjid Mehmood Booti		Lahore
+3160507	7432607	Jamia Masjid Norani		تحصیل لاہور شہر
+3160511	7435125	Jamia Masjid Qamar Din		تحصیل لاہور شہر
 3160570	7429175	Sultania		
 3160614	7439448	جامع مسجد	مسجد جامع	Lahore
 3160634	7428348	Masoom Shah		
 3160739	7430328	مسجد بلال		Ring Road، Lahore
+3160757	7430517	Badshai Masjid		Badshahi Masjid, Opp Minto Park, Besides Walled City of Lahore، Lahore
 3160772	7451353	Lakkan Shrine		
 3160774	7433824	Shrine of Pir Ronki		
 3160854	7440651	Jamia Masjid Bilal		Lahore
@@ -982,20 +1143,29 @@
 3161457	7429300	Jamia Masjid Nimrah Hanfi		Grand Trunk Road، Shahdara
 3161508	7427013	Imam Bargah Ali Shah-e-Mardan		Jaranwala - Lahore Road، Shahdara
 3161703	7428311	Faisal		Jaranwala - Lahore Road، Shahdara
+3161717	7424561	Jamia Bilal Masjid Ahle Hadees Dasako Chowk		Abu Alkhair Rd، تحصیل فیروزوالہ
 3161736	7446214	Natt Mosque		Lahore
 3161744	7428229	Muhammadia		Jaranwala - Lahore Road، Shahdara
+3161979	7486092	Bakar Mandi Masjid		Dr Ambedkar Road، Amritsar
 3162007	7424721	Jamia Masjid Madni		Lahore Sheikhupura Road، Shahdara
 3162078	7428866	Jamat-I-Islami		Grand Trunk Road، Shahdara Bagh
 3162295	7428902	Jamia Masjid Noori		Grand Trunk Road، Shahdara
+3162400	7423661	جامعہ تعلیم القرآن اہل حدیث منڈیکی بیریاں سیالکوٹ پاکستان		Munday Ki Barian، Pakistan
 3162514	7429538	Qazi Park		Grand Trunk Road، Shahdara
 3162559	7428849			Grand Trunk Road، Shahdara
+3162607	7430882	Jamia Masjid Haideri & Imam Bargah Haideria Pari Mahal		Imam Bargah Haideria، تحصیل لاہور شہر
 3162644	7428177	Nazd Masjid Khalil		Kot Abdul Qadir، Lahore
+3162655	7487831	Jama Masjid Jaan Mohammad		jama masjid Shareef، Amritsar
 3162753	7428860	Jamy Masjid Al Minar		Grand Trunk Road، Shahdara
 3162765	7428249	Masjid Saddiquea		"Hussain street, Shahdara"، Lahore
+3162912	7489902	Jamia Masjid Madni Ghousia, Punj Peer Bazar		Madni Ghousia, Jamia Masjid, Dera Panj Peer, Golden Avenue, Bazar، Amritsar
 3162937	7451798	Husnain Karimein		
+3162956	7480777	Jama Masjid Deen Mohammad		Amritsar
+3162962	7487503	Masjid Khairuddin		Amritsar
 3163428	7450382	Faizan-e-Madinah		
 3163598	7452586	Siddique-e -Akbar		
 3163755	7450257	Anwaar e Madina		
+3163802	7420966	Grand Jamia Masjid Lahore Motorway City		Lahore Motorway City، Lahore
 3163965	7450245	v		
 3163977	7450503	بلال		
 3164211	7428262	Jamia Masjid Muhammadia Ghousia		Grand Trunk Road، Shahdara
@@ -1007,6 +1177,7 @@
 3167766	7427574	Jamia Masjid Bilal Ranatown		Grand Trunk Road، Rana Town
 3168573	7407160			
 3170194	7402083	Jamia Masjid Rizwia		Lahore Sheikhupura Road، Sheikhupura
+3170697	7402031	Jamia Masjid Bilal		
 3170878	7427066			Grand Trunk Road، Kala Shah Kaku
 3171022	7400620	Faizan-E-Madina		Sheikhupura - Sargodha Road، Sheikhupura
 3172960	7426659			
@@ -1024,8 +1195,10 @@
 3180183	7425333			Grand Trunk Road، Muridke
 3181233	7425162	Jamia Masjid Farooqia Ghosia		Grand Trunk Road، Muridke
 3183834	7425942	Masjid Ummul Qura		
+3191030	7451360	Jamiya Masjid Norani Narang		Narang, panjab, pakistan، Narang
 3196026	7422391	Masjid Quba		Grand Trunk Road، Kamoki
 3196362	7422561	Makki Mosque		Grand Trunk Road، Kamoki
+3196918	7422911	Jamia Masjid Al Sakeena		Railway road mohallah karman wala، Kamoke
 3197571	7422249	Masjid Ahl e Hadees		Grand Trunk Road، Kamoki
 3197650	7422303	Muslim Masjid		Grand Trunk Road، Kamoki
 3197711	7421569	Masjid Mehbob-e-Haque		Tatly Ally Road، Kamoki

@@ -21,7 +21,7 @@
 3706511	2967573			
 3707213	2971012			
 3707573	2934948			
-3707653	2934330			
+3707653	2934330	Çameli Merkez Çarşı Camii		
 3707854	2920135			
 3707955	2929154			
 3709394	2961206			
@@ -34,12 +34,16 @@
 3710626	2923370			
 3711018	2973928			
 3712619	2925861			
+3712935	2927080	Yaylapınar / Ova Camii		Yaylapınar Sokak, 20980, Yaylapınar, Çameli, Türkiye، Çameli
 3712950	2915981			
+3713330	2950000	Gölhisar Çarşı Camii		Gölhisar
 3713407	2932064			
 3713694	2950522	Bilal-i Habeşi Cami		
+3713817	2950666	Gölhisar Armutlu Çarşı Camii		Gölhisar
 3713838	2950856	Armutlu Çarşı Cami		
 3713898	2912602			
 3714041	2950454			
+3714225	2950786	Gölhisar Çarşı Camii		Gölhisar
 3714359	2950873			
 3714403	2951571			
 3714460	2990672	Cami		
@@ -48,10 +52,12 @@
 3715166	2951430			
 3715266	2969337			
 3715399	2950534			
+3715473	2969037	Cavdir Carsi Camii		Çavdır
 3715544	2968904	Cami		
 3715577	2970374			
 3715648	2969383	Cami		
 3715649	2919323			
+3715692	2951231	Konak Mah. Taş Camii		Gölhisar
 3716100	2952153			
 3716135	2969808			
 3716196	2968331			
@@ -67,7 +73,7 @@
 3719239	2974726			
 3719537	2919952			
 3719639	2953060			
-3719916	2953055			
+3719916	2953055	Yusufça Merkez Camii		
 3719992	2964188			
 3720177	2964501			
 3720717	2927278			
@@ -98,15 +104,17 @@
 3730105	2977521			
 3730536	2999618			
 3730797	2977438			
+3730947	2977273	Tefenni Çarşı Camii		Tefenni
 3731042	2977699	Cami		
 3731415	2977303			
-3731585	2977826			
+3731585	2977826	Göçmen Camii		
 3732430	2910109			
 3732563	2952332			
 3732674	2951939			
 3732695	2952164			
 3732829	2997680			
 3733142	2902033			
+3733184	2902312	Çağırgan Merkez Camii		Tavas
 3734158	2976173			
 3734467	2911558			
 3734687	2911646			
@@ -148,9 +156,11 @@
 3742632	2935159	Acıpayam Merkez Camii		
 3742637	2991312			
 3742737	2934207			
+3743063	2934931	Müftülük Camii		Hürriyet Cad 113 Sok، Acıpayam
 3743299	2935372	Garbı Karaağaç Camii		
 3744707	2993775			
 3745051	2913086			
+3745273	2913154	Tavas Ovacik Köyü Merkez Camii		
 3745682	2934250			
 3746549	2953458	Kurtlar Mahallesi Camii		
 3747032	2901020			
@@ -179,7 +189,7 @@
 3750734	2907894			
 3750763	2901686			
 3750894	2908126			
-3751139	2933069			
+3751139	2933069	Yassıhüyük Çarşı Camii		
 3751182	2916737			
 3751243	2916787	Aydoğdu Camii		
 3751299	2916549			
@@ -221,6 +231,7 @@
 3757773	2926160			
 3757886	2926451			
 3758037	2926169			
+3758193	2926626	Serinhisar Asağı Mah. Camii		Serinhisar
 3758206	2990222			
 3758220	2935143			
 3758246	2926251			
@@ -238,13 +249,14 @@
 3763171	2976496			
 3764514	2910912			
 3764905	2936984			
+3765004	2990444	Büyükyaka Köyü Camii Ve Kur'an Kursu Yaptırma Ve Yaşatma Derneği		Kuran kursu camii، Büyükyaka
 3765263	2964808			
 3766298	2974898			
 3767204	2956843			
 3767273	2957107			
 3768192	2921334	Cami		
 3768336	2917618	Karataş Mahallesi Camii		Karataş Sokak، Denizli
-3768406	2921466			
+3768406	2921466	Cankurtaran Camii		
 3768609	2941730			
 3768665	2941866			
 3768780	2921291			
@@ -256,7 +268,8 @@
 3772810	2913075	Kervansaray cami		Denizli
 3772918	2915279	Hacı Şam Cami		Denizli
 3772978	2913609	Ömer-ul Faruk Cami		Denizli
-3773061	2912641			
+3773049	2916579	Gökpınar Tekke Camii		Pamukkale
+3773061	2912641	Abdulhamit Han Camii		
 3773230	2913887	Fatma-tül Zehra cami		Denizli
 3773302	2916267	Gökpınar merkez cami		Denizli
 3773312	2912607	Ebubekir Sıddık Cami		Denizli
@@ -276,8 +289,10 @@
 3774528	2911506	Çarkıt Cami		Denizli
 3774532	2972423			
 3774552	2905702	Fetih Cami		Denizli
+3774574	2909660	Pamukkale Üniversitesi Külliye Camii		Pamukkale
 3774645	2912242	Cami		
 3774810	2910965	Asmalı Evler Cami		Denizli
+3774811	2910140	H.ibrahim Sırma Camii		6404. Sk، Pamukkale
 3774847	2905238	Servergazi Yeni Cami		Denizli
 3774915	2909461	Siteler Cami		Denizli
 3774957	2911381	Göker Cami		Denizli
@@ -285,8 +300,9 @@
 3775002	2931971			
 3775013	2908775	Fatih Cami		Denizli
 3775014	2956132			
+3775088	2909878	Çelebi Camii		Pamukkale
 3775135	2911872	Kayhan Merkez Cami		Denizli
-3775267	2927014			
+3775267	2927014	Gürlek Köyü Camii		
 3775320	2926516	Hisar Camii		
 3775381	2904237			
 3775436	2911323	Kayhan Keskin Cami		Denizli
@@ -315,6 +331,7 @@
 3776321	2904137	İbrahim Deveci Cami		Denizli
 3776418	2908238	Hacı Hasan Feyzi Efendi Kuşpınar Cami Şerifi		Denizli
 3776498	2908738	Kasap Cami		Denizli
+3776541	2912984	Karakurt Camii		sokak No:3 no 137، Pamukkale
 3776545	2910378	Fatih Merkez Efendi Cami		Denizli
 3776580	2900839	Şirinköy Halıköy Cami		Denizli
 3776593	2916138			
@@ -337,6 +354,7 @@
 3777186	2909513	Pelitlibağ Mehmet Arslan Camii		
 3777191	2908152	Musa Cami		Denizli
 3777202	2909215	Kurbağalık Camii		Denizli
+3777203	2908272	Mimar Sinan Camii		Merkezefendi
 3777217	2907881	Gürpınar Camii		Denizli
 3777241	2909900	Pazarbaşı Camii		Pamukkale/Denizli
 3777250	2900234	Hallaçlar Cami		Denizli
@@ -346,14 +364,17 @@
 3777334	2903441	Bahçelievler Yeni Cami		3025. Sokak، Merkezefendi/Denizli
 3777348	2908466	Çaybaşı Camii		Denizli
 3777391	2903925	Bahçelievler Merkezi Cami		Merkezefendi/Denizli
-3777394	2910233			
+3777394	2910233	Muhtaroğlu Camii		
 3777453	2907717	Günbattı Camii		Denizli
 3777501	2907222	Mehmet Özcan Cami		Denizli
 3777516	2902958	Salihler Camii		Merkezefendi/Denizli
 3777570	2910631	Boyacıoğlu Cami		Denizli
-3777634	2908165			
+3777634	2908165	Saltak Mosque		
 3777642	2906718			Denizli
+3777665	2904599	Diyanet Eğitim Merkezi Camii		Merkezefendi
 3777691	2905878	Ertuğrul Gazi Cami		Denizli
+3777701	2906590	Üzüm Dedesi Hulusi Efendi Camii		1839/1. Sk.، Merkezefendi
+3777702	2908676	Denizli Gürcan Camii		Merkezefendi
 3777715	2901684	Cami		
 3777737	2911263	Fatih Yunus Emre Cami		Denizli
 3777739	2908387	Hacıkaracalar Camii		Denizli
@@ -363,9 +384,11 @@
 3777796	2907434	Akkonak Cami		Denizli
 3777797	2908103	Übeydullah Cami		Denizli
 3777802	2909993			
+3777810	2903453	Denizli Somuncu Baba Camii		Adalet Mahallesi، Merkezefendi
 3777824	2910411	Deliktaş Cami		Denizli
 3777827	2900949	Bereketli Gürpınar Cami		Denizli
-3777845	2908737			
+3777845	2908737	Ucancibasi Mosque		
+3777858	2907833	Sirakapilar Camii		1777. Sk. 19-15، Merkezefendi
 3777861	2907944	Sırakapılar Hacı Salih Özdemir Cami		Denizli
 3777925	2940656			
 3777964	2909210	Cami		
@@ -400,6 +423,7 @@
 3778596	2901342	Beşyüz Evler Cami		Merkezefendi/Denizli
 3778610	2907113	Horoz Tepe Cami		Denizli
 3778658	2908551	Bakırcılar Cami		Denizli
+3778660	2902584	Gaye Camii İnşaat Alanı		748. Sk No:1, 20030، Merkezefendi
 3778662	2905523			
 3778684	2909439	Cami		
 3778711	2908587	Hacılar Cami		Denizli
@@ -415,6 +439,7 @@
 3778967	2909265	Sümer Akçeşme Cami		Denizli
 3778987	2905023	Cami		
 3779024	2902070	Emir Sultan Camii		Denizli
+3779054	2906192	Meska Evler Camii		329. Sk.، Merkezefendi
 3779057	2908227	İkinci sanayi cami		Denizli
 3779083	2910301	Zeybek Camii		Denizli
 3779102	2901254	Çakmak Cami		Denizli
@@ -441,8 +466,9 @@
 3779776	2911709	Akvadi TOKİ Camii		
 3779786	2907152	Gümüşler Yenimahalle Camii		
 3779794	2910856	Erenler Camii		Denizli
-3779952	2904985			
+3779952	2904985	Hacı Ahmet Ayşe Hatun Camii		
 3779989	2901971	Hilal Camii		Merkezefendi/Denizli
+3780022	2906930	Erikler Camii		5007. Sokak 1، Merkezefendi
 3780057	2911071	Dörtyol Cami		Denizli
 3780067	2920442	Cami		
 3780073	2905851	Yunus Emre Camii		Denizli
@@ -452,16 +478,18 @@
 3780185	2903364			
 3780235	2910579	Sevindik Merkez Camii		Denizli
 3780310	2907796	Cami		
+3780330	2932779	Kocabaş Mezarlık Camii		Honaz
 3780430	2911095	Tunalı Cami		Denizli
+3780472	2902391	Hilal Camii Denizli		Ali Marim Bulvarı, 20050, Karahasanlı, Merkezefendi, Denizli, Türkiye، Merkezefe
 3780481	2907109	Cami		
 3780533	2924178	Denizli OSB Camii		
-3780626	2911582			
+3780626	2911582	Karşıyaka Şehitler Camii		
 3780627	2910363	Gültepe Cami		Denizli
 3780686	2905145			
 3780756	2932808	Cami		
 3780847	2910786	Sevindik Boztepe Cami		Denizli
 3780917	2902560			
-3780942	2939537			
+3780942	2939537	Aşağı Dağdere Camii		
 3780990	2910715	Nur Tepe Cami		Denizli
 3781053	2906500	Akçeşme Cami		Denizli
 3781172	2932173			
@@ -475,6 +503,7 @@
 3781590	2961754			
 3781753	2938516			
 3781832	2960009	Eski Cami		
+3781851	2903185	Üçler Babadağlilar Toki Konutlari Camii		Karahasanli MH. Babadaglilar Toki Sitesi.2254 SK.، Merkezefendi
 3781927	2960419	Hamidiye Cami		
 3781948	2961405	Muhammed Şahin Cami		
 3781965	2903647			
@@ -487,6 +516,7 @@
 3782258	2904995	Hz. Ali TOKİ Camii		
 3782265	2967022			
 3782288	2904568			
+3782315	2961010	Bozkurt Merkez Camii		Bozkurt
 3782347	2960827	Çarşı Cami		
 3782437	2905038			
 3782506	2967123			
@@ -495,7 +525,8 @@
 3782978	2941478			
 3783067	2966833			
 3783098	2961043	Tutluca Mahallesi Asfalt Camii		
-3783100	2940907			
+3783100	2940907	Dört Yol Hafız Bekir Sabah Camii		
+3783242	2941499	Şehit Adem Buran camii		Honaz
 3783310	2954903			
 3784235	2945898			
 3784506	2910878	Cami		
@@ -539,18 +570,20 @@
 3795258	2907999			
 3795572	2908058	Akköy Yukarı Camii (eski)		
 3795771	2907802			
+3795955	2907348	Akköy Aşağı Camii		Pamukkale
 3796066	2910402			
-3796527	2910332			
+3796527	2910332	Karahayıt Fatih Camii		
 3796593	2997639			
 3796819	2993834			
 3797010	2906980			
 3797350	2906771			
 3797637	2960925			
 3797646	2960637			
-3797856	2960875			
+3797856	2960875	baklan merkez çarşı camii		
 3797941	2961073	Tekke		
 3797980	2921781			
-3798049	2991415			
+3798003	2990947	Bozan Köyü Camii		Bozan Köyü İç Yol, Bozan Köyü، Dazkırı
+3798049	2991415	Bozan Köyü Camii		
 3798119	2904860			
 3798268	2921747			
 3798822	2903746			

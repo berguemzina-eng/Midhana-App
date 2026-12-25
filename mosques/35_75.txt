@@ -5,10 +5,12 @@
 3512037	7582935			
 3526359	7563409	Manthal Mosque		
 3526493	7563419			
+3527965	7562926	Masjid Abu Talib		LT Col ihsan Ali khan Rd، سکردو تحصیل
 3528079	7562372	Shaheed Ali Murtaza Shad Masjid		
 3528237	7563382			
 3528265	7563251			
 3528342	7562122	Gultari Community Hall		Masoomin area، Skardu
+3528366	7564064	Jamia Masjid Shah Hmdan S Town Skardu		LT Col ihsan Ali khan Rd، سکردو تحصیل
 3528404	7564257	جامع مسجد اہل حدیث سکردو		سکردو
 3528622	7562194			
 3528802	7563362			
@@ -35,11 +37,18 @@
 3530657	7561760			
 3530996	7561011			
 3531179	7561338			
+3536281	7564552	Jamia Masjid Strangdungmo		B9 1st Lane، سکردو تحصیل
 3541349	7573819	Amburiq Mosque		
 3541563	7550524			
+3542176	7573434	Shigar Jamia Masjid		Skardu
+3542223	7574327	Khilingrong Mosque		شگر تحصیل
+3543330	7573330	جامع مسجد صاحب الزمان چھورکاہ شگر		Shigar
 3546975	7585518			
+3560072	7521529	Ghazi Mosque		Gilgit-Skardu Rd، روندو تحصیل
 3560254	7506874	Imam Bargah Mosque		Gilgit - Skardu Highway
 3560523	7506875	Imam Ali Mosque		
+3560708	7520878	Markazi Jamia Masjid		S-1، روندو تحصیل
+3566036	7549707	Haider Abad Shigar Masjid and Imam Bargah		Shigar Valley Rd، شگر تحصیل
 3568239	7581751	Askole Mosque		
 3569804	7571233	Jama Masjid Zahra (SA) Masam Abad Pakora		
 3571965	7553229			

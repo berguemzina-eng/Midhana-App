@@ -1,10 +1,54 @@
+202019	9924924	Masjid Jami Ar-Rahim Sibudil		Dusun Sibudil، Pangaribuan
+202768	9987717	Masjid Raudhatul Jannah		Desa، Labuhanbatu
+203829	9987349	Masjid Nurul Iman		Jl. Kijang No.56، Labuhanbatu
+204338	9988030	Masjid Taqwa		Jl. H. M. Said No.156، Labuhanbatu
+204414	9987259	Masjid Nurjalena Jadda		Jl.Kijang Lingkungan Kp.Sawah II, III Sigambal (H.Rajin Pakpahan & Hj.Nurjalena 
+204520	9987576	Masjid Jami' Darul Jannah		Jln hm said kelurahan pardamean، Labuhanbatu
+204913	9987122	Masjid Birrul Walidain		Jalan Lintas Sumatera Utara - Riau، Labuhanbatu
+205291	9986687	Masjid Al Falah		Jl. lintas sumut - pku، Labuhanbatu
+205416	9986135	Masjid Adz-Dzikro		Jalan Cempaka, Ilir Kota، Labuhanbatu
 205739	9994966			
+206588	9985905	Masjid Ar Ridho Ujung Bandar		masjid Ar-ridho، Labuhanbatu
+207039	9985606	Masjid Nurjalena Jadda		Jl.Kijang Lingkungan Kp.Sawah II, III Sigambal (H.Rajin Pakpahan & Hj.Nurjalena 
 207335	9985667	Masjid Raya Al-ikhlas		
+207834	9983762	Masjid Buyung Rahimah		Jl. Taruna No.45، Labuhanbatu
+208253	9983950	Masjid Darus Sunnah		Jl. Surya، Labuhanbatu
+208385	9984897	Masjid Al Akbar		Labuhanbatu
+208676	9985257	Masjid Nurul Huda Purwodadi Simpang Mangga		Simpang Mangga Bawah، Labuhanbatu
+208882	9982466	Masjid Islahiyah		Labuhanbatu
 208983	9984302	Masjid Baitul Muhsinin		
-210466	9982463			
+209005	9983064	Masjid Ikhlashiyah		Labuhanbatu
+209123	9984030	Masjid Al Imam Asy Syafi'i Aek Nabara Labuhanbatu		3X68+PFM MESJID IMAM ASY SYAFI'I PERUMNAS BAKARSN BATU AEK NABARA, Perbaungan, K
+209477	9986108	Masjid Al-Huda		Jl. Dewi Sartika، Labuhanbatu
+209743	9981641	Masjid Jami' Al-Munawwarah		Jl. Olahraga No.12، Labuhanbatu
+209768	9984376	Masjid Jami' At Taqwa		Jl. Dewi Sartika، Labuhanbatu
+209912	9982967	Masjid Al-Ikhlas, Lokasisatu, Bandar Kumbul		Lokasi 1, Sentral ni huta Bandar Kumbul, Bilah barat، Labuhanbatu
+209924	9983929	Masjid Al Muttaqin		Jl. Asrol Adam No.28، Labuhanbatu
+210002	9981923	Masjid Al-Hidayah		Jl. Pelita I No.22، Labuhanbatu
+210045	9982657	Masjid Baiturrahmah		Jl. K. H. Ahmad Dahlan، Labuhanbatu
+210154	9981555	Masjid Uchwatun Hasanah		Jl. H. Adam Malik، Labuhanbatu
+210275	9982681	Masjid Nurul Iman		Jl. H. Agus Salim No.80-14، Labuhanbatu
+210322	9982992	Masjid At Taqwa		Jl. Martinus Lubis No.37-113، Labuhanbatu
+210425	9982692	Masjid Uswatun Hasanah		Jl. Paindoan، Labuhanbatu
+210466	9982463	Musholla Baitul Ma'arif		
+210791	9982336	Masjid Uswatun Hasanah Padang Matinggi Rantauprapat		Jalan Padang Matinggi، Labuhanbatu
+211014	9983390	Masjid Al-Amin		Jalan، Labuhanbatu
+211103	9981741	Masjid Furqoniyah		Labuhanbatu
+211146	9982605	Masjid Uswatun Hasanah		Jalan، Labuhanbatu
+211228	9981151	Masjid Ar Rahman		Labuhanbatu
+211400	9977961	Masjid Al-Ajiz		Unnamed Road، Labuhanbatu
+211445	9982190	Masjid Kodim Rantauprapat		Labuhanbatu
+211713	9995387	Masjid Al-Iman		Jl. Pendidikan، Labuhanbatu
+212067	9907977	Masjid AD DA'WAH SIPAHUTAR		Kecamatan Sipahutar
 212679	9982202			
+215241	9978439	Masjid Al-Ikhlas		Afdeling II، Labuhanbatu
+215966	9996872	Masjid AN-NUR PULAU INTAN A		Jl. Tj. Harapan، Labuhanbatu
+224893	9977859	Masjid Al Muhajirin		Jln. Milano Desa Pulo bargot kec. Marbau، Labuhanbatu
+225281	9976812	Masjid Nurul Hidayah Dusun V		Labuhanbatu Utara
 225780	9977699			
+226316	9976913	Masjid Nurul Iman		Simpang Merbau، Labuhanbatu Utara
 226379	9987546	Masjid Jami Al Mukhlasin		
+227135	9976205	Masjid Al Muttaqin		Aek Kota Batu, Kecamatan Na IX - X، Labuhanbatu Utara
 227748	9987222	Nurul Iman		Bulungihit، Marbau
 227972	9977215	Masjid Baitul Karimah Kampung Dalam		
 228027	9977854	Masjid Al-Muhajirin		
@@ -13,40 +57,201 @@
 228371	9976755	Masjid Pulo Jantan		
 228673	9975489	Masjid Ar-Rohim Aek Tampang		
 228700	9978345	Masjid Baiturrahman Pulo Jantan		
+229981	9974590	Masjid As-Sunnah		Jl Mulia Indah، Na IX-X
 230183	9974036	Masjid Raya Al-Akmal Kampung Pajak		
-234711	9972054			
+230691	9987470	Masjid Jami Ad-Din		Marbau
+233503	9906576	Masjid Agung Al Hadhonah Balige		Jl. Mesjid، Toba Samosir
+233812	9908201	Masjid Al Muhajirin Tampubolon		Jl. P. Siantar No.2، Toba Samosir
+234711	9972054	Masjid Al-Munawwaroh		
+235496	9912435	Masjid Nurul Iman Laguboti		Jl. Sisingamangaraja No.Kelurahan، Toba Samosir
 237719	9976062			
-240226	9969423			
+239447	9919737	Masjid AD DA'WAH		Silaen، Sitorang
+240226	9969423	Masjid Al Hidayah		
 244245	9966273			
+244514	9965729	Masjid Jami' Siamporik		BATAS ASAHAN-RANTAU PARAPAT
 244694	9915627	Mesjid Raya Al-Hidayah		
+247383	9914433	Masjid As Syuhada		Siraituruk، Kecamatan Porsea
 247395	9964192			
-250514	9963229			
+247623	9963627	Masjid Raudhatul Jannah Damuli Kebun		Kualuh Selatan
+247914	9963142	Masjid Al Ikhlas		Labuhanbatu Utara
+249204	9962598	Masjid Raya Nurul Iman		Kualuh Selatan
+250514	9963229	Masjid Al Madani		
+251488	9913134	Masjid-Tobasa.com		Masjid Fii-Sabilillah, Desa Lumban Lobu, Kec. Bonatua Lunasi، Toba Samosir
+251930	9912231	Masjid-Tobasa.com		Masjid Fii-Sabilillah, Desa Lumban Lobu, Kec. Bonatua Lunasi، Toba Samosir
+252123	9968959	Masjid At-Taqwa Gunting Saga LK12		Lintas Sumatera,Gunting Saga، Guntingsaga
+252396	9965464	Masjid Al Falah		JL Lintas Sumatera, Lingkungan 1, Gunting Saga, Kualuh Selatan، Kualuh Selatan
 252820	9966056			
-256533	9965505			
-256849	9965483			
-271533	9961613			
+253014	9966109	Masjid Guntingsaga		Bts. Asahan-Rantau Parapat، Guntingsaga
+256173	9984676	Masjid Alhuda Baitussalam Sonomartani		Desa Sonomartani Kecamatan Kualuh Hulu Kabupaten labuhan Batu Utara Propinsi Sum
+256533	9965505	Masjid Raya Al-Aman		
+256576	9933392	Masjid Nurul Falah Tangga		Toba Samosir
+256740	9965080	Masjid Istiqomah		Jl. Kaptu Mahmun Lubis No.29، Labuhanbatu Utara
+256849	9965483	Masjid Taqwa Muhammadiyah Aek Kanopan Timur		
+257011	9965237	Masjid Taqwa Aekkanopan Barat		Jalan Serma Maulana S، Labuhanbatu Utara
+257255	9965278	Masjid Jami'		Jl. Jenderal Sudirman No.281، Labuhanbatu Utara
+257263	9965580	Masjid Ar-Rahman		Jl. Flamboyan، Labuhanbatu Utara
+257302	9964748	Masjid Al-Faruq Aek Kanopan		Jl. Nusa Indah, RT.Pulo Tarutung/RW.Lk 1، Labuhanbatu Utara
+257348	9964139	Masjid Al Amin		Jalan Nusa Indah Lk.2 Pulo Tarutung، Asahan
+258150	9965260	Masjid Raya An Nur		Asahan
+258238	9966108	Masjid Baitul Iman		Aek Ledong
+259068	9964877	Masjid Al Ihsan Ledong Barat		Jln. Flamboyan، Asahan
+259774	9956577	Masjid Aek Bange Dsn 5		Asahan
+264094	9970161	Masjid Istiqamah		JL. Lk.V Aek.Loba Pekan، Aek Ledong
+264216	9959301	Masjid Al-Huda		Unnamed Road، Aek Kuasan
+264334	9970025	Masjid Jami		Dusun II Aek Loba, Aek Kuasan، Aek Ledong
+265200	9963213	Masjid AT TAQWA Aekloba		Batas Asahan-Rantau Parapat، Asahan
+265952	9970084	Masjid Jami		Aek Kuasan
+266443	9962636	Masjid Jami		Simpang Aek Kuasan Lingk.VI، Aek Kuasan
+269294	9959834	Masjid Jariyah		Pulau Rakyat
+269942	9962158	Masjid Istiqomah		Asahan
+271487	9961440	Masjid Taqwa		Jl. Inpres Dusun 3، Asahan
+271533	9961613	Masjid Al-Amin Sei Piring		
 272198	9960912			
+276137	9960898	Masjid Al-Bakhti		Teluk Dalam
+277178	9933176	Nurul Iman Islamic Centre		Desa Bandar Pasir Mandoge, Dusun VI، Asahan
+278394	9932167	Masjid Al-Ikhlas		Dusun I Perkebunan Dollok, Lima Puluh، Bandar Pasir Mandoge
+278531	9932579	Masjid Al-Hidayah		Dusun I Sei Belara, Meranti، Bandar Pasir Mandoge
+278673	9932436	Masjid Jamik At Taqwa		Kel. Aek Loba Pekan، Asahan
+279978	9962514	Masjid Al-Kholil		Pulau Maria, Simpang Empat، Teluk Dalam
+280563	9966690	Masjid Muhammdiyah Mekar Tanjung		Simpangampat
+282003	9962219	Masjid Al-Huda Air Batu		Asahan
 283487	9963711			
+285728	9902731	Masjid Al-Mujahidin		Jl. Parapat، Simalungun
+287154	9950069	Masjid Syuhada Desa Buntu Pane		Jalan Besar Bp Mandoge
+287794	9947709	Masjid Nurul Huda Pondok Bukit Ambalutu		Buntu Pane
+288881	9911291	Masjid Agung Jam'iyyatul Islamiyah		Hataran Jawa, Nagori Marubun Jaya Kecamatan Tanah Jawa Kabupaten Simalungun، Pem
+288902	9915746	Masjid Al-Ikhlas Balimbingan		Tanah Jawa
+289176	9969044	Masjid Taqwa		Jl. Lintas Sumatera No.16، Air Batu
+289491	9956831	Masjid Nurul Yaqin		Tinggi Raja
+289771	9903158	Masjid Al-Hadi		Jalan Lintas Sumatera Siantar - Parapat
+290070	9956925	Masjid Al-Ahyak		Tinggi Raja
+291996	9909345	Masjid Al-Kautsar		Simalungun
+292097	9971351	Masjid Al Hilal		Asahan
+292109	9965561	Masjid Nurul Hasanah		Dusun VI Pinang Sipan, Air Batu، Sei Dadap
+292237	9964169	Masjid Al-Huda		Sei Dadap
 292552	9970447			
+292831	9968890	Masjid Al Huda		Asahan
+292897	9986012	Masjid Raya Sei Kepayang		Jl. Tj. Balai - Tj. Ledong، Sei Kepayang
+292934	9963573	Masjid Nurul Hasanah		Sei Dadap
+293646	9907417	Masjid Al-Hilal		Jalan Melaton Jl. Melanthon Siregar، Pematangsiantar
+294172	9978831	Masjid Ihyaa' Ussunnah		Tanjungbalai
+294244	9982008	Masjid An-Nur Kota Tanjung Balai		21374, Tanjungbalai, Indonesia، Tanjungbalai
+294509	9958064	Masjid Al-Falah		Pulo Bandring
+294536	9904810	Masjid Al Huda Rindam I/BB		Pematangsiantar
+294540	9979832	Mushola Saksi		Jl. Anwar Idris، Tanjungbalai
+294616	9906848	Masjid Alhidayah		Pematangsiantar
 294673	9907132			
-295072	9977824			
+294749	9923643	Masjid Jami' Nagojor Nagori Jawa Maraja		Pematang-Tanahdjawah
+294919	9905387	Masjid Darul Aman		Jl. Enggang No.4، Pematangsiantar
+294929	9901521	Masjid Nurul Iman		Nagori Rukun mulyo، Panombeian Panei
+294974	9904224	Masjid Asy Syafaat		Jalan Sisingamangaraja 20، Pematangsiantar
+294975	9904988	Masjid Al Ihsan		Jalan Rajawali 64، Pematangsiantar
+295006	9907796	Masjid Nurul Ikhwan		Lapangan Sepak Bola, Jalan، Pematangsiantar
+295007	9905186	Masjid Al Hasanah		Pematangsiantar
+295072	9977824	As-Salamah Mosque		
+295086	9978741	Masjid Al-Ihsan		Jl. H. M. Nur No.21، Tanjungbalai
+295132	9903619	Masjid Siti Omeh		Jl. H. Sanggup Ketaren، Pematangsiantar
+295155	9964665	Musholla Al-Hidayah Sentang		Jalan Kemiri, Sentang Kisaran، Asahan
+295196	9979781	Masjid Ar Rahmah		Tanjungbalai
+295200	9905293	Masjid Taqwa As Sholeh		Jl. Silimakuta Jl. Blk. B No.30، Pematangsiantar
 295335	9906791	Mesjid Alfalah mosque		
+295384	9905988	Masjid Nurul Huda Komp PT PLN Cabang Pematangsiantar		Jalan Kapten Mh Sitorus 1، Pematangsiantar
+295396	9904784	Masjid Ubudiyah		Jl. Teratai، Pematangsiantar
 295404	9905720	Masjid Raya		
-295578	9907504			
+295410	9979414	Masjid Silaturrahim		Jl. Jendral Sudirman No.101، Tanjungbalai
+295441	9964697	Masjid Jami'		Jl Markisa، Asahan
+295515	9906661	Masjid Al Hilal		Jl. Cipto No.116، Pematangsiantar
+295528	9904507	Masjid Al-Ikhlas		Jl. Sisingamangaraja، Pematangsiantar
+295578	9907504	Masjid Jamik Assaidah		
+295614	9906623	Masjid Nurul Hikmah		Jl. Lintas Sumatera، Pematangsiantar
+295721	9905887	Masjid Nurul Huda Komp PT. PLN (Persero) Cabang Pematangsiantar		Jl. Kapten. M. H. Sitorus، Pematangsiantar
+295753	9905138	Musholla Amaliyah		Jl. Rajamin Purba، Pematangsiantar
+295770	9905358	Masjid Dakwah		Jl. Maluku No.33، Pematangsiantar
+295991	9980329	Masjid Nurul Iman		Jl. M.T. Haryono No.37، Tanjungbalai
+295997	9906596	Masjid Al Munawaroh		Pematangsiantar
+296028	9980003	Masjid Saksi		Jl. S.Parman، Tanjungbalai
 296088	9907013	Masjid Taqwa Muhammadiyah		Jalan Merdeka، Pematangsiantar
+296101	9909064	Masjid Al Hikmah Siantar Estate		Nagori, Huta Melati, Jl. Parel Pasaribu، Pematangsiantar
+296151	9906760	Masjid Baiturrahmah		Jl. Tanah Jawa، Pematangsiantar
+296218	9981100	Masjid Syuhada		Jl. Masjid No.21381، Tanjungbalai
+296223	9905367	Masjid Dakwah		Jl. Jawa، Pematangsiantar
+296272	9980962	Masjid Nurul Jalal		Jalan Mesjid، Tanjungbalai
+296283	9905915	Masjid Al Ikhlas Banjar		Jl. Serdang Gg. Langgar، Pematangsiantar
+296295	9905272	Masjid Al ikhlas.		Jl. Ampi No.12، Pematangsiantar
+296308	9906408	Masjid Al-Hanif		Jl. Ade Irma Suryani No.10، Pematangsiantar
+296313	9906717	Masjid Syamsul Maarif		Jalan Sriwijaya, Melayu, Kec. Siantar Utara، Pematangsiantar
+296334	9979965	Musholla Istiqlal		Jalan Pahlawan، Tanjungbalai
+296353	9963300	Masjid Baiturrahim		Jl. Prof. M.Yamin. SH, Kisaran، Asahan
 296372	9963963			
+296394	9980082	Remaja Masjid Raya Sultan Ahmadsyah Kota Tanjungbalai		Jalan Masjid، Tanjungbalai
+296464	9906230	Masjid Al Hilal		Jalan Rakoetta Sembiring، Pematangsiantar
+296476	9980032	Masjid Baitul Rahim		JL. Tamian، Tanjungbalai
+296496	9907513	Masjid Ilham		Jl. Ahmad Yani No.43، Pematangsiantar
+296498	9903236	Masjid Nurul Huda		Jl. Sibatu-Batu، Pematangsiantar
+296522	9905954	Masjid Nurul Hadi		Jalan Singosari, Indonesia، Pematangsiantar
+296596	9980241	Masjid Taqwa		Jl. Taqwa، Tanjungbalai
+296601	9906336	Masjid Al-Ikhlas		Jl. Nagur No.45، Pematangsiantar
+296615	9979941	Masjid Nurul Iman		Kapias BT.Delapan, Tanjung Balai، Tanjungbalai
 296622	9980625	Masjid raya Sultan ahmadsyah		
+296644	9979317	Nur Hasanah Al-Akbar Mosque		Jalan Arteri، Tanjungbalai
+296647	9905200	Masjid Al Abrar Jln Aru Pematangsiantar		Pematangsiantar
+296689	9909610	Masjid Asy-Syuhada		Jl. Asahan No.17، Simalungun
 296702	9959633			
+296760	9979454	Masjid Nurul Jalal		Jl. Mesjid، Tanjungbalai
+296800	9980029	Masjid Jami' At-Taufiq		Tanjungbalai
 296808	9960569	Masjid Al-Ikhlas		
-297065	9979949			
+296840	9979704	Masjid Baiturrahman		Jl. Aman، Tanjungbalai
+296854	9981658	Masjid al-Mubaroq Sei Serindan		Jalan Besar Sei Kepayang Barat، Asahan
+296933	9906797	Masjid Al-Furqon		Jl. Musyawarah No.55، Pematangsiantar
+296942	9904694	Masjid Al hikmah		Jl. Sibatu-Batu kompleks masjid، Pematangsiantar
+296977	9907750	Masjid Darul Azhar		Jalan Aman, Asuhan, Siantar Tim، Pematangsiantar
+296985	9979396	Masjid An-Nur		Bangsal PJKA، Tanjungbalai
+297033	9952745	Masjid Sumber Agung		
+297065	9979949	Masjid Taufiq Hidayah		
+297092	9909961	Masjid Nurul Islam		Jl. Teratai I، Simalungun
+297121	9922140	Masjid Afd II Bah Jambi		Simalungun
+297170	9963454	Masjid Nurul Yaqin		Jl. KH. Agus Salim، Asahan
 297191	9980377			
 297199	9979894			
-297317	9962633			
+297219	9913294	Masjid Al-Ikhlas		Jl. Mahoni Raya No.2، Simalungun
+297317	9962633	Masjid Al-Ikhlas		
 297427	9964424			
+297496	9906767	Masjid Al Hilal		Jalan Rakoetta Sembiring، Pematangsiantar
+297527	9979496	Masjid Baiturrahmat		Jl. DI Panjaitan، Tanjungbalai
+297573	9907494	Masjid Baitul Abror		Jalan Meranti, Kahean, Kec. Siantar Utara، Pematangsiantar
 297650	9963772			
-297915	9964688			
+297705	9916985	Masjid Al Huda PTPN III Kebun Bangun		Kebun Bangun، Pematang-Tanahdjawah
+297757	9980949	Masjid Al Ittihad		Dusun II، Tanjungbalai
+297848	9961353	Masjid Al Islamiyah		Jl. R. A. Kartini No.198، Asahan
+297855	9962990	Masjid Raya Kisaran		Jl. Imam Bonjol، Asahan
+297883	9906870	Masjid Nurul Iman		JL Rakutta Sembiring, No. 37, Siantar Utara, Nartoba، Pematangsiantar
+297886	9963950	Taqwa Muhammadiyah Mosque		Asahan
+297915	9964688	Masjid Siti Zubaidah		
+297920	9962348	Masjid Ar-Rasyidin		Jl. Veteran No.20، Asahan
+297920	9978707	Masjid Djamil Muhammadiyah		Tanjungbalai
+298156	9962878	Masjid Al Huda		Bar.، Asahan
+298159	9961771	Masjid Al-Husna		Jl. Sisingamangaraja، Asahan
+298195	9979785	Masjid Rahmad Suhada		Tanjungbalai
+298221	9908037	Masjid Jami'		Jl. Ke Medan، Pematangsiantar
+298362	9979836	Masjid Pusaka Syuhada		Tanjungbalai
+298395	9919640	Masjid Bangun		Bahbayu
+298403	9961459	Masjid Nurul Huda		Jl. Malik Ibrahim Kisaran، Asahan
+298457	9907166	Masjid Al-Falah		Jl. Rakutta Sembiring No.20، Pematangsiantar
+298546	9962287	Masjid Al Hidayah		Jl. Mas Mansyur، Asahan
+298594	9979910	Masjid Ubudiyah		Jl. Letjend. Suprapto، Tanjungbalai
+298702	9962085	Mushola Rabiatul Hasanah		Asahan
+298746	9964266	Masjid Al-Muttaqin		Jalan Ir. H. Juanda، Asahan
+298791	9922297	Masjid Taqwa Bah Jambi		Nagori Bah Jambi I, Kec. JMB Jambi، Simalungun
+298858	9963459	Musholla Ihsaniyah		Jl. Ir. Juanda No.162، Asahan
 298864	9961111	Masjid Agung Ahmad Bakrie Kisaran		"Jl. Jendral Ahmad Yani, Sidomukti, Kisaran, Kabupaten Asahan, Sumatera Utara"
 298902	9962074			
+298933	9963676	Masjid Nurul Amin		Jl. Bayan، Asahan
+298945	9980010	Di Musholla Al Ikhwan Sipori Pori		Tanjungbalai
+299044	9963950	Masjid Nurul Iman		Jalan Elang Kel.Astani, Kisaran Timur, Gambir Baru, Kisaran Tim، Asahan
 299202	9976048			
 299220	9961237	Masjid Attaqwa		
+299255	9962640	Masjid Nurash Syiam		Asahan
 299397	9962513			
+299419	9980365	Masjid Baitul Rahman		JL. Terasi Lingk. II، Tanjungbalai
+299508	9971952	Masjid Taqwa Muhammadiyah		Jl. Protokol No.16، Asahan
+299899	9908901	Masjid Al-Ikhlas LDII		Jl. Bongbongan Raya، Pematangsiantar

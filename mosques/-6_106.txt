@@ -3,42 +3,61 @@
 -599914	10604927	Mushala Al-Muhajirin		
 -599905	10603654	Masjid Al-Muthowir		
 -599901	10605046	Masjid Nurul Iman		
--599742	10606000			
+-599742	10606000	Masjid Jami'atul Muhajirin		
 -599731	10607076	Masjid Al-Fudholah		
 -599717	10604997	Masjid Al-Falah		
+-599676	10601063	Masjid Al Mujahirin CRM		Cilegon
 -599652	10606524	Masjid Al-Qodar		
 -599642	10605075	Mushala Al-Maghfiroh		
 -599638	10605315	Masjid At-Taqwa		
+-599506	10607513	Masjid Al Mutaqin		Jl.Link.Tunggak، Serang
 -599420	10605963	Masjid Al-Hidayah		
 -599374	10604947	Masjid Safiinatul Muttaqien		
+-599332	10603433	Mushola besi jl besi 4		Cilegon
 -599313	10604520	Masjid As-Salaam		
+-599301	10603951	Masjid Al Qodar		Jalan Kawat 1 2، Cilegon
+-599248	10604859	Masjid Safinatul Muttaqien		Jalan Luwung Sawo, Purwakarta, Kotabumi, Kec. Purwakarta، Cilegon
+-599236	10603255	Masjid Al-Kautsar		Jalan Gunung Kupak، Cilegon
+-599236	10607622	Masjid Baiturahman Grand Pesona Cilegon		Serang
 -599191	10603125			
--599174	10603879			
+-599174	10603879	Al-Qadar Mosque		
+-599159	10603345	Jejak Masjid		Jalan Semang Raya 1، Cilegon
 -599132	10602867			
 -599061	10605345	Masjid At Taqwa		
 -599025	10605227	Masjid Al Iman		
 -598989	10602927	Masjid At Taqwa		
 -598963	10605111	Masjid Darussalam		
 -598939	10601452	MUSHOLA		
--598937	10603353			
+-598937	10603353	Masjid Jami Asy-Syifa		
 -598931	10605854	Masjid Imadul Muttaqien		
 -598879	10602716	Masjid Ar-Rohmah		
+-598830	10630421	Mushola Nurul Anwar		KP. SUPUNG RT.001 RW.001 DS.ALANG-ALANG، Kecamatan Tirtayasa
+-598810	10604153	Masjid As Syuhada		Link. Serdag 4/8، Cilegon
 -598790	10601594	MASJID AL IKHLAS		
 -598718	10605127	Masjid Al Muttaqien		
+-598717	10626421	Masjid Jami Al-Kautsar Domas		Serang
 -598692	10605738	Masjid Al Ikhsan		
 -598597	10603385	Masjid Fi Sabilillah		
+-598591	10602850	Masjid Nurul Qomar		Puri Hijau, Puri Cilegon Hijau, Jln. Akses Jl. Klp. Hijau، Cilegon
 -598563	10601753	MASJID ALMUHAJIRIN		
+-598549	10603894	Masjid al hidayah		Jl. Batu Kalimaya، Cilegon
 -598531	10602776	Masjid At Taqwa		
 -598512	10602478	Masjid Nurul Qomar		
 -598462	10603248	Masjid Baiturohman		
 -598419	10600818	MASJID DARURROHMAN		
 -598406	10603228	Masjid Fastabiqul Khairat		
 -598384	10605965	Masjid RoudhOTUL jANNAH		
+-598328	10605187	Masjid Jami Nurudin Kedawung		Jl. Pabean Kp. kedawung No.22، Cilegon
 -598325	10601414	MASJID ASSURUR		
 -598310	10602912	Masjid Nurul Iman		
 -598309	10601224			
+-598298	10601041	Jabal Rahmah Mosque Masjid Jabal Rahmah		Jalan Raya 4، Cilegon
 -598273	10601648	MASJID AL MUNAWAROH		
+-598256	10602485	Masjid Darunnajah		Jalan Sasradikarta، Cilegon
+-598255	10626404	Masjid Jami Al-Anshor		Kmp Baru Cerocoh, RT./RW/RW.02-03، Serang
+-598250	10606460	Masjid Kp Tengkurak		Jl. Desa Lambangsari، Serang
 -598220	10600990	AL ANSHOR		
+-598216	10609149	Masjid Darussalam		Jl. Wadasari، Serang
 -598186	10603296	MASJID NURUL MUSTAKIM		
 -598153	10600867	MASJID PT BJS		
 -598136	10602784	MUSHALA AL BAGHDADI		
@@ -51,33 +70,49 @@
 -597905	10601517	MUSHOLA NURUL HUDA		
 -597905	10605726	Masjid Radhatul Muttaqin		
 -597868	10603069	MASJID AL BAROKAH		
+-597827	10608981	Masjid Raya Nurul Iman		Serang
 -597772	10600790	MASJID BJS		
 -597761	10602900	MUSHALA AL IKHLAS		
+-597702	10630656	Masjid Jami Darussalam		Kp. Kebon RT/W 06/02, Ds، Serang
 -597684	10603068	MASJID RAUDATUL JANNAH		
+-597674	10605080	Masjid Nurul Ikhlas		Jl.link. Duku malang، Cilegon
+-597621	10605363	Masjid Ma'Badul Muslimin		Cilegon
 -597555	10602866	MASJID AL HIDAYAH		
 -597497	10604946	MASJID AL MUTAQIN		
 -597424	10600855			
 -597356	10600579	Masjid LDII PC Kec Grogol		
+-597342	10609577	Masjid Al-Amin		Jl. Ky H. Abdul Kohar Gg. Bunt، Serang
 -597313	10603803	MUSHALA AR ROHIM		
 -597301	10603284	MASJID JAMI AT TAQWA		
+-597297	10609663	Masjid Al_Ikhlas Dukuh Margagiri		Dukuh Margagiri، Serang
 -597257	10605086	MASJID KHUSNUL HUDA		
 -597249	10600511			
 -597216	10605235	MASJID AL ITIHAD		
--597129	10630590			
+-597216	10609792	Masjid Darul Falah		Jalan Raya، Serang
+-597210	10608873	Masjid Baitul Muttaqien		Serang
+-597130	10628458	Masjid Jami Nurul Islam		Jalan Raya Lontar 14، Serang
+-597129	10630590	Masjid Jami Nurul Islam Lontar		
 -597072	10603827	MASJID AR ROHMAN		
+-597050	10606619	Masjid Jamik Kp Pengrango		Serang
+-597049	10609417	Masjid Baiturrahman		Jalan Bojonegara KM 15، Serang
+-596981	10609655	Masjid baiturrohman kp. Kejangkungan		Jl. Akses Desa، Serang
 -596789	10601854			
 -596586	10605116	MASJID RAUDHATUL JANNAH		
 -596413	10605103	MASJID AL AWI		
 -596271	10603736	MUSHALA AL A'LA		
 -596199	10604883	MASJID RIDHALLAH		
 -596137	10604764	MASJID AL ISTIKOMAH		
+-596117	10609501	Masjid Nurul Huda		Kp. Nyamuk margagiri، Serang
+-596033	10602713	Masjid Nurul Ihwan		gerem cupas kulon, RT.02/RW.rt 07، Cilegon
 -595914	10603966	MUSHALA CI PEDE		
+-595830	10600650	Masjid Jabal Nur SPBU		Cilegon
 -595725	10603390			
 -595383	10600527	Masjid Roudotul Jannah		
 -595245	10600740	Mushola Nurul Iman		
 -595058	10602578	MASJID MUHAJIRIN		
 -594840	10604221			
 -594646	10602409	MASJID NURUL AD DA'WAH		
+-594616	10605505	Masjid Hidayatul Jannah		Jln Gunung Batu Kecakup,klurahan Desa Pengarengan,kecmatan Bojonegara,kabupaten 
 -594425	10603903			
 -594334	10600446	MASJID AL HIDAYAH II		
 -594245	10600296	MASJID AL HIDAYAH		
@@ -88,6 +123,7 @@
 -593542	10600870	MASJID AL JIHAD		
 -593472	10600587	MUSHOLAH NURUL HUDA		
 -593462	10600387	MUSHOLAH AL BAYAN		
+-593363	10608001	Masjid Jami' Nurul Iman Cikebel		Jl. Raden Ireng No.2، Serang
 -593260	10600335	Masjid Al Munawaroh		
 -593190	10600736	Masjid At Taqwa		
 -593177	10600023	Masjid Besar Al-Ikhlas		
@@ -96,7 +132,9 @@
 -593102	10600500	Masjid Raudhatul Jannah		
 -593096	10601629	MASJID AL MUTAQIN		
 -593089	10600266	Masjid Al Hidayah		
+-593046	10600127	Mushollah Babakanturi		Jl. Merdeka No.4، Cilegon
 -593012	10600459	Masjid Baitul Amin		
+-592847	10610338	Masjid Taufiqul Ikhlash		Jalan Raya Salira Indah، Serang
 -592611	10602927	MUSHALA KAMPUNG KEDOKAN		
 -592550	10603096	MUSHALA KAMPUNG RAMBUTAN		
 -592458	10603033	MASJID AL MUFLIHUN		
@@ -123,10 +161,14 @@
 -591080	10601005	MASJID SABILI TAQWA		
 -591021	10603465	MUSHALA NURUL IKHLAS		
 -590795	10603367	MASJID NURUL IMAN		
+-590779	10607572	Masjid Al-Kautsar Sumuranja		Serang
+-590650	10602087	Masjid Al-Muhsinin		Lb. Gede, Pulomerak, Kota Cilegon, Banten - Link, Jl. Temposo No.06, RT.RT، Cile
 -590650	10602191	MASJID AL MUKHSININ		
+-590644	10608212	Masjid Gondara		Serang
 -590565	10601915	MUSHALA LINGKUNGAN SAWAH		
 -590555	10603198	MASJID AL IKHLAS		
 -590428	10601758	MASJID AL MUKAROMAH		
+-590365	10608602	Masjid Pulo Kali		Serang
 -590146	10603132	MASJID AR RAHMAN		
 -590128	10602545	MUSHALA MUTTAKIM		
 -590116	10601963	MASJID AL HIKMAH		
@@ -134,8 +176,12 @@
 -590056	10602818	MASJID AL MUTAQIN		
 -590016	10602478	MUSHALA AL BAROKAH		
 -589926	10603324	MASJID AL HIDAYAH		
--589724	10602539			
+-589724	10602539	Masjid Raudhatul Jannah		
+-589519	10602178	Masjid Raudhatul Jannah		Komplek PLTU Suralaya، Cilegon
+-589470	10603320	Masjid Nur Kahrobah		Jl. ADB، Cilegon
 -588797	10604413			
+-588623	10605448	Masjid Al-Muhajirin Sitong		Kp. Sitong Desa Salira Kec. Pulo Ampel، Serang
+-588531	10605055	Masjid Baiturrahman PT LBE		Serang
 -585739	10661699	Masjid Al-Ikhlas		
 -581380	10627778			
 -581364	10628519			

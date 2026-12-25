@@ -66,6 +66,7 @@
 3711010	3254810	Hamzalar Mahallesi Yeni Camii		Konya
 3711058	3254668	Hamzalar Mahallesi Topraklık Camii		Konya
 3711061	3237012	Sipahiler Camii		Konya
+3711166	3296114	Başkışla Köyü Camii		Karaman
 3711383	3221034	Örencik Cami		Konya
 3711488	3225660	Karabayır Mahallesi Camii		Konya
 3711900	3284278			
@@ -364,6 +365,7 @@
 3757040	3278976	Koyuncu Camii		Konya
 3757055	3276366	Hacı Süleyman Koyuncu Camii		Konya
 3757070	3278216	Ulu Cami		Çumra
+3757071	3278398	Kümbetli Camii		Çumra
 3757140	3277176	Selçuklu Camii		Konya
 3757231	3266536	Köprübaşı Cami		Konya
 3757255	3278667	Hacı Şakir Camii		Konya
@@ -373,6 +375,7 @@
 3757334	3277531	Bardakçı Camii		Konya
 3757362	3266044	Sarıaliler Yeni Camii		
 3757389	3275942	Yolbaşı Camii		
+3757389	3277384	Bardakçi Camii		Bardakçı Mah، Çumra
 3757408	3277089	Garaj Camii		
 3757420	3275247	Santral Camii		
 3757457	3279297	Armutlubük Camii		Konya
@@ -520,8 +523,10 @@
 3776566	3240620	Hatip Cami		Meram/Konya
 3776574	3249381	Alakova Mahallesi Buyuk Cami		Konya
 3776607	3241347	Muhammed İkbal Cami		
+3776657	3249373	Alakova Buyuk Camii		Alakova Mah، Meram
 3776680	3237002	Çayırbağı Mahallesi Hasan Camiİ		Konya
 3776759	3237952	Çayırbağı Mahallesi Kurs Camiİ		kONYA
+3776992	3252209	Konya kardeşler camii avizeleri		Dicle Caddesi, 42140, Alakova, Meram, Konya, Türkiye، Meram
 3777203	3240254			
 3777214	3240698	Hatıp Ömer El Faruk Camii		Konya
 3777217	3250854	Telafer Yaşar Ali Camii		
@@ -642,6 +647,7 @@
 3782540	3244549	Medine Cami		Konya
 3782604	3256898	Saraçoğlu Camii		Konya
 3782620	3240983	Krom Magnezit Camii		Konya
+3782635	3252038	ELMACI CAMİİ		Elmacı mah، KARATAY
 3782683	3243555	Sarıgül Cami		Konya
 3782688	3249802	Yaylapınar Yunus Emre Camii		Konya
 3782711	3247058	Cafer-i Tayyar Camii		Konya
@@ -676,6 +682,7 @@
 3783139	3254415	Yegen Hasan Cami		Karatay/Konya
 3783163	3248241	Rıfat Börekçi Cami		Konya
 3783188	3250926	Eröğütler Camii		Konya
+3783203	3248738	Hadimi Camii		Doğu Hadimi Mah.، Meram
 3783210	3245175	Sinan Cami		Konya
 3783232	3252897	Selim Sultan Fatih Camii		Konya
 3783252	3249095	Demirgeçit Cami		Meram/Konya
@@ -726,6 +733,7 @@
 3783928	3242051	Ahmed Yesevi Cami		Meram/Konya
 3783930	3243456	Lale Bahçe Çakılırmak Cami		İlkokul Sokak، Meram/Konya
 3783966	3251212	Ulu Cami		Meram/Konya
+3783970	3242266	Ahmet Yesevi Camii		Nevcivan Sok، Meram
 3783977	3249928	Büyük Aymanas Hayber Camii		Konya
 3783998	3251561	Selim Sultan Şehitler Camii		
 3784003	3243745	Kaynakçı Ömer Cami		Aşkabat Sokak، Meram/Konya
@@ -835,6 +843,7 @@
 3785281	3252229	Ortabirlik Camii		
 3785305	3250991			
 3785307	3252738	Küçükkumköprü Avniye Cami		Küçük Kumköprü Caddesi، Konya
+3785322	3243675	Alavardı Nurhak Camii		Alavardı Mah. Bilgili Sok. No: 15، Meram
 3785322	3246421	Küçükkeleş Camii		Azerbaycan Caddesi، Konya
 3785332	3254268	Menzil Camii		Konya
 3785343	3241223	Yeni Değirmenönü Camii		Konya
@@ -869,13 +878,15 @@
 3785614	3240794	Midilli Camii		Konya
 3785618	3240411	Dere Dumanas Camii		Konya
 3785637	3238755	Ömerul Faruk Camii		Konya
-3785637	3255447			
+3785637	3255447	Bahri Dağdaş Camii		
 3785640	3245936	Zeliha Kulluk Sanayi Cami		
 3785648	3239752	Cami Kebir Cami		Konya
 3785648	3241039	Esentepe Camii		Konya
 3785649	3251838	Tellioğlu Camii		Konya
 3785650	3250620	A.Niyazi Özdemir Camii		Konya
 3785657	3247721	Aydoğdu Büyük Camii		Konya
+3785658	3252384	Yavuz Sultan Selim Camii Konya		Mehpare Sok، Karatay
+3785674	3254305	Aktömek Camii		Akabe Mah، Karatay
 3785689	3248014	Aydoğdu Geçit Camii		Konya
 3785700	3253717	Ufuk Cami		Karatay/Konya
 3785713	3242160	Köyceğiz Camii		Konya
@@ -896,6 +907,7 @@
 3785843	3239768	Körhayrat Camii		Konya
 3785852	3262766	Müftüoğlu Camii		Konya
 3785892	3246803	Yeni Odunpazarı Camii		Konya
+3785898	3244119	Ateşbaz-ı Veli Camii		Ateşbaz-ı Veli Mah. Toros Sok. No: 26، Meram
 3785899	3240037	İmam Sekisi Cami		Konya
 3785912	3248145	Pirebi Mevlana Camii		Konya
 3785913	3253621	Çayır Camii		Konya
@@ -931,6 +943,7 @@
 3786237	3248531	Pirebi Cami		Konya
 3786239	3250998	Sarıyakup Hamzaoğlu Camii		Konya
 3786242	3249338	Erbaş Mescidi		Taşcami Uzunharmanlar Caddesi، Konya
+3786261	3246751	Arafat Camii		Havzan Mahallsi Ebusuhud Efendi Caddesi، Konya
 3786263	3249827	Sinan Çelebi Camii		Konya
 3786263	3251782	Hz. Amine Hatun Camii		Konya
 3786264	3249508	Külahcı Camii		Şeyh Galip Sokak، Konya
@@ -985,12 +998,14 @@
 3786591	3251267	Topraklık Kerim Dede Camii		Kerimler Caddesi، Konya
 3786613	3250707	Akçeşme Camii		Konya
 3786615	3249570	Gazezler Cami		Konya
+3786616	3245148	Kocatepe Camii Ankara		Meram
 3786618	3250208	Tolluoğlu Cami		Konya
 3786621	3251024	Topraklık Hacı Hasan Cami		Konya
 3786625	3249798	Kızılay Nuzumlaer Cami		Konya
 3786642	3291278	Göçü Mahallesi Camii		Konya
 3786644	3249696	Kömürcüler Cami		Meram/Konya
 3786650	3249246	Furgan Dede Camii		Konya
+3786672	3251502	Mehmet Şen Topal Hoca Camii		Ekinciler Sk. No:4، Karatay
 3786674	3245023	Necip Fazıl Mahallesi Cami		Konya
 3786697	3247862	Tuncer Camii		Konya
 3786704	3253452	Mezbaa Cami		Konya
@@ -1091,6 +1106,7 @@
 3787395	3250301	Ahmet Fakih Sarı Cami		Köprübaşı Caddesi، Karatay/Konya
 3787410	3250042	Kasap Sinan Camii		Konya
 3787411	3245487	Alavardı Ömer-Ül Faruk Camii		Konya
+3787412	3211590	Mehmet Savaş Hoca Camii		1 24856. Sk.، Meram
 3787412	3250426	Şecauddin Cami		Konya
 3787415	3249624	Hatuniye Cami		Konya
 3787422	3251648	Eskici Hacı Osman Ağa Camii		Konya
@@ -1157,6 +1173,7 @@
 3787907	3251650	Polatlar Mahallesi Hatip Cami		Sedirler Caddesi، Konya
 3787910	3248499	Tevhide Anne Nişantaşı Yeşil Cami		Konya
 3787910	3251057	Ahmet Dede Mirliva Fazıl Camii		Konya
+3787929	3249657	Ankara Caddesi Musalla Girişi		Selçuklu
 3787963	3251721	Sedirler İrşadiye Camii		Sedirler Caddesi، Konya
 3787966	3250606	Salahaddin Eyyubi Camii		Konya
 3787969	3244254	Faruk Camii		
@@ -1178,6 +1195,7 @@
 3788095	3246609	Mehmet Akif Ersoy Cami		Konya
 3788100	3248464	Selçukoğlu Cami		Konya
 3788104	3253056	Sedirler Orta Mescid Gözli Cami		Karatay/Konya
+3788139	3249222	Konya Selimiye Camii Ve Mevlana Müzesi		Mevlana، Karatay
 3788140	3251775	Çataloğlu Cami		Konya
 3788180	3250708	Keçeciler Sabahi Camii		Konya
 3788186	3251409	Ahmetdede Yediler Cami		Konya
@@ -1198,6 +1216,7 @@
 3788330	3248234	Hatice Hatun Cami		Konya
 3788333	3250556	Araplar İğdeli Camii		
 3788341	3246924	Mürsemen Camii		
+3788359	3249436	Tekstil Pazarı Elmalılı Hamdi Yazır Camii		Musalla Bağları Mah. Turgut Reis Sok. No: 4، Selçuklu
 3788362	3251274	Cihannuma Sarı Camii		Konya
 3788396	3250824	Hacı musa faydasıçok cami		
 3788411	3249845	Kalenderhane Camii		Konya
@@ -1228,6 +1247,7 @@
 3788660	3244834	Hocacihan Aşağı Camii		Konya
 3788690	3252919	Sedirler Kümbetli Camii		
 3788719	3247320	Veysel Karani Cami		Konya
+3788719	3253233	Sedirler Yanık Camii		Karatay
 3788740	3250456	Araplar Karacihan Camii		Konya
 3788756	3251938	Laleli Camii		Konya
 3788762	3247863	Azizzade Camii		Konya
@@ -1248,6 +1268,7 @@
 3788953	3253577	Aşık Ferit Cami		Sedirler Caddesi، Karatay/Konya
 3788954	3250743	Araplar Ak Camii		Konya
 3788960	3248155	Kılıçaslan Camii		Sille Caddesi، Konya
+3788961	3246516	Molla Gürani Camii		Taşova Sokak 9، Selçuklu
 3788990	3247597	Hacı Hüseyin Atılgan Cami		Adakale Caddesi، Konya
 3789000	3247294	Büyükkapçı Camii		Adakale Caddesi، Konya
 3789000	3252390	Hacı Sadık Beşyol Camii		Konya
@@ -1317,6 +1338,7 @@
 3790112	3250396	Lastikçiler Sanayi Camii		Konya
 3790129	3248401	Fatih Cami		Konya
 3790137	3245043	Arafat Cami		Konya
+3790137	3251428	Mahmut Sami Efendi Camii		Hekim Gaznevi Sk. No:31/A، Karatay
 3790141	3249359	Halim Hocalar Camii		Konya
 3790146	3252691	Fevzi Çakmak Şehristan Camii		Konya
 3790181	3246355	100. Beş Evler Cami		Selçuklu/Konya
@@ -1369,6 +1391,7 @@
 3791222	3249920	Şehitler Cami		Konya
 3791247	3251011	Hizarcılar Sanayi Camii		Konya
 3791269	3249157	Akabe Camii		Konya
+3791286	3249000	Osmanlı Camii		Selçuklu
 3791288	3248791	Selmani Farisi Camii		Konya
 3791295	3247824	Yeni Saadet Cami		Konya
 3791315	3252177	Büyük Buğday Pazarı Camii		Konya
@@ -1425,6 +1448,7 @@
 3792839	3241984	Ak Cami		
 3792861	3241818	Mezarkaya Cami		
 3792882	3249558	Kuba Cami		Konya
+3792892	3253524	Aykent Ayakkabıcılar Camii		Yemamul Ekber Cad، Karatay
 3792898	3241501	Karataş Camii		
 3792921	3228413	Küçük Muhsine Mahallesi Aşağı Camii		Konya
 3792931	3229074	Hacı Haydar Sultan Türbesi Dergahı		
@@ -1435,6 +1459,7 @@
 3793004	3246857	Şirinevler Camii		
 3793010	3253062	Başak Cami		Konya
 3793017	3256069	"Mehmet Ali, Kadriye Atiker Camii"		Konya
+3793041	3251951	Selçuklu Sanayi Camii		Selçuklu
 3793151	3228323	Küçük Muhsine Mahallesi Camii		Konya
 3793187	3250934	Fatih Cami		Konya
 3793195	3246045			
@@ -1448,6 +1473,7 @@
 3793429	3250132	Şükrü Coplan Cami		Konya
 3793450	3243626	Göztepe Konutlar Camii		Huşu Sokak، Konya
 3793466	3257393	Ravza Camii		
+3793484	3252316	Uzman Sanayi Camii		Ehad Cad، Selçuklu
 3793545	3249009	Abdül Hamid Cami		Konya
 3793588	3254601	Gülistan Camii		Konya
 3793739	3250858	Eyüp Sultan Cami		Eyüp Sultan Caddesi، Konya
@@ -1465,6 +1491,7 @@
 3794214	3249840	Şeyh Şamil Cami		Konya
 3794267	3253886	Horozlu Cami		Konya
 3794344	3251113	Serhat Cami		Konya
+3794405	3254781	Kobisan Üç Sanayi Camii		Fevzi Çakmak Mah.، Konya
 3794462	3249420	Hz. İsmail Cami		Konya
 3794478	3250832	İmam-ı Gazali Cami		Konya
 3794544	3250453	Süleyman Çelebi Cami		Konya
@@ -1472,17 +1499,20 @@
 3794734	3249635	Selçuklu Merkez Camii		Doç. Dr. Halil Ürün Caddesi، Konya
 3794791	3251716	Aziz Mahmut Hüdai Camii		Konya
 3794912	3200545	Hacı Ahmet Mahallesi Aylıdere Camii		Konya
+3794956	3248866	Hz. Ali Camii		Parsana Mh. Atardamar Sk. No:7، Selçuklu
 3794984	3250862	Yeni Otogar Camii		
 3795001	3250667	Otogar Zeki Altındağ Camii		Konya
 3795034	3218371	Akpınar Korugüneyi Camii		Konya
+3795057	3250947	Lalebahçe Hatıp Oğlu Camii		Doç. Dr. Halil Ürün Cad، Selçuklu
 3795087	3248743	Hz. Ali Cami		Konya
 3795103	3216610	Akpınar Mahallesi Camii		Konya
 3795125	3254171	Essalihin Camii		Konya
 3795225	3245657	Hz Eyüp El Ensari Camii		Konya
 3795235	3249588	Zeki Altındağ Cami		Konya
 3795261	3247124	Hz. Enes Camii		Güldiken Sokak، Konya
-3795263	3236973			
+3795263	3236973	Tatköy Mahallesi Zeytindalı Şehitler Camii		
 3795267	3252205	Sancak Cami		Konya
+3795275	3252540	Sancaktepe Helvacı Hacı Yusuf Camii		Taçmahal Cd. No:40/1، Selçuklu
 3795277	3252645	Sancaktepe Helvacı Yusuf Camii		Konya
 3795283	3248369	Ashab-ı Suffe Külliyesi Camii		Konya
 3795326	3236270	Tatköy Mahallesi Camii		Konya
@@ -1491,16 +1521,20 @@
 3795460	3245365	Hüseyin Özkoyuncu Cami		Konya
 3795492	3246118	Bağlarbaşı Cami		Konya
 3795514	3251536	Tek Muradiye Camii		Konya
+3795533	3249375	Mehmet Sadık Karaca Camii		Yazır Mah. Öztekinler Sk. No: 43C، Selçuklu
+3795550	3248651	Parsana Yayla Camii		Selçuklu
 3795602	3248521	Parsana Mustafa Koyuncu Camii		Konya
 3795616	3246681			
 3795632	3251173	Hazreti Huzeyfe Cami		Konya
 3795642	3250064	Ecdat Camii		Öztekinler Sokak، Konya
+3795675	3257062	Tümosan Fabrika Camii		Tümosan، Selçuklu
 3795704	3259715	Tümosan Fabrikası Lojmanları Camii		Konya
 3795745	3236920	Kandil Camii		Konya
 3795873	3248930	İmam-ı Asım Camii		Konya
 3795901	3252318	M.T.A. camisi		Konya
 3795927	3250872	Yıldırım Beyazıt Cami		Konya
 3795974	3247408	Yelda Ak Cami		Konya
+3796018	3250193	Elmalılı Hamdi Yazır Camii		Selçuklu
 3796025	3249896	Hafız Halil Necati Coşan Camii		Konya
 3796244	3253077	H. Ahmet Acar Cami		Konya
 3796262	3249460	Elmalı Hamdi Yazır Camii		Konya
@@ -1531,6 +1565,7 @@
 3798427	3249184	Selçuklu 2016 Toki Cami		
 3798547	3250862	Ensar Camii		
 3798562	3258539	Kayacık Sultan Reyhani Camii		Konya
+3798569	3251231	Kuba Camii		Beyhekim Mah، Selçuklu
 3798633	3252245	Tuğba Camiİ		Konya
 3798773	3248376	Fazlı Yalçın Camii		Konya
 3798944	3251695	Mustafa Adile Kağnıcı Camii		Konya

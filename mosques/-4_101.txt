@@ -1,10 +1,14 @@
 -346827	10194224	Masjid Al-Mukminin		
 -340012	10195807	Masjid Jamik Al-Ikhlas		
+-336141	10183599	Masjid Akbar Ketahun_Bengkulu		Bengkulu Utara
+-325443	10165485	Masjid At-Taqwa		Sp.Air Muring، North Bengkulu
+-324700	10164861	Masjid At Taqwa		Unnamed Road، Bengkulu Utara
 -324310	10163749	Masjid Baabul Jannah		
 -323073	10166948	Masjid Jamik Nurul Huda		
 -322879	10163423	Masjid Al Jihad		
 -321570	10164909	Masjid Al Khidmah		
 -320763	10165349	Masjid Miftahul Jannah		
+-319828	10181375	Masjid Al Muhajirin		Dusun lll، Sumatera
 -319826	10186064	Masjid Al-Falah		
 -318691	10171194	Masjid Al-Muhajirin		
 -316037	10175250	Masjid Almutmainnah		

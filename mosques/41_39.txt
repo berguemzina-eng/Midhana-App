@@ -1,6 +1,6 @@
 4100008	3972808			
 4100008	3974163	Temel Araz Camii		
-4100032	3951332			
+4100032	3951332	Kaleönü Ömeroğlu Camii		
 4100040	3932605			
 4100054	3968806	Toklu Sahil Cami		
 4100057	3944449			
@@ -9,6 +9,7 @@
 4100090	3971231	Erdoğdu Bey Cami	مسجد أردوغدو بك	Kıble Sokak
 4100101	3971930			
 4100104	3972214	Yeni Cuma Cami	مسجد يني جمعة	
+4100117	3970680	Muhittin Camii		Ortahisar
 4100129	3972768	Tavanli Camii		
 4100130	3969837	Yeni Fatih Cami		
 4100173	3970238	Yavuz Sultan Selim Cami		
@@ -28,6 +29,7 @@
 4100430	3971278	Hamza Paşa Cami		
 4100441	3920240	Yeşilköy Merkez Camii		
 4100455	3971951	Ortahisar Fatih Büyük Camii	اورتاهيسار الكبير مسجد فاتح	Trabzon
+4100500	3972690	Deliklitaş H.n.kurşunoğlu Camii		Ortahisar
 4100501	3973240	Iskender Paşa Camii		Trabzon
 4100509	3972269	Tabakhane Cami		
 4100521	3970532			
@@ -43,7 +45,7 @@
 4100708	3971840	Molla Siyah Cami		
 4100720	3972467	Ebubekir Camii		Trabzon
 4100726	3961269			
-4100740	3962065			
+4100740	3962065	Kanuni Sultan Süleyman Camii		
 4100751	3972351	Çarşı Camii	مسجد شارشي	
 4100779	3972187	Sakız Hasanağa Camii		
 4100780	3972446	Hacı Salih Cami		
@@ -57,11 +59,13 @@
 4100838	3971141	Hal Cami		
 4100910	3933704			
 4100938	3957234	Sarıtaş TOKİ Cami		
+4100949	3961536	Hicret Camii		Cihangir Sk. No:3، Akçaabat
 4100960	3955654			
 4100984	3930573			
 4101010	3956761	Sarıtaş Cami		
 4101010	3972132	Hanife Hatun Cami	مسجد حنيفة خاتون	
 4101016	3958899	Dörtyol Sanayi Camii		
+4101022	3943645	Çilekli Köyü Camii		Çilekli Köyü، Akçaabat
 4101039	3960653	Trabzon Üniversitesi Camii		
 4101119	3951034			
 4101139	3933177			
@@ -69,8 +73,8 @@
 4101198	3918374			
 4101200	3960379	Söğütlü Merkez Cami		
 4101202	3958027			
-4101241	3901072			
-4101255	3959726			
+4101241	3901072	Daylı Köyü Camii		
+4101255	3959726	Yavuz Selim Camii		
 4101265	3960601	Ulu Cami		
 4101292	3958398			
 4101351	3955928			
@@ -80,7 +84,7 @@
 4101413	3916749			
 4101422	3941946			
 4101444	3952839			
-4101479	3958563			
+4101479	3958563	Yaylacık Fatih Camii		
 4101483	3954497			
 4101488	3923400			
 4101541	3959223			
@@ -88,15 +92,22 @@
 4101594	3942686			
 4101601	3956417			
 4101693	3912205			
+4101700	3957808	Yaylacık Nuraniye camii		Akçaabat
 4101702	3950114			
 4101745	3926750			
 4101748	3914700			
 4101756	3903644			
+4101799	3952157	Kanuni Camii		Akçaabat
 4101804	3909520			
-4101845	3951192			
+4101827	3956311	Abdülhamid Han Külliyesi Yusuf Taşkın Kuran Kursu ve Camii yaşatma derneği		Dürbinar mah.Pulathane iş merkezi Kat:2 No:203 Akçaabat/TRABZON، Akçaabat
+4101845	3951192	Ahanda Fatih Camii		
+4101855	3958142	Yeşilyurt mah. merkez camii		yeşilyurt، Akçaabat
 4101868	3957018	Dürbinar Mahallesi Merkez Cami		
-4101892	3935948			
+4101890	3957390	Yaylacık Nuraniye camii		Akçaabat
+4101892	3935948	Hamzalı Köyü Yukarı Camii		
+4101898	3943402	kovanlı köyü takva camii		Çarşıbaşı kovanlı köyü takva camii، Çarşıbaşı
 4101986	3943080			
+4102002	3956661	Orta mah. Camii		Akçaabat
 4102009	3957725	Kireçhane Cami		
 4102093	3952803			
 4102099	3908543			
@@ -106,10 +117,12 @@
 4102166	3956761	Yeni Cami		Akçaabat / Trabzon
 4102199	3956840			
 4102212	3956486			
+4102216	3956647	Akçaabat Yeni Camii		Akçaabat
 4102267	3919513			
 4102309	3918203			
 4102343	3954571			
 4102367	3913781			
+4102367	3918070	Kutluca Mahallesi Merkez Camii		
 4102399	3956560	Belediye Camii		
 4102423	3934637			
 4102456	3941992			
@@ -122,16 +135,16 @@
 4102638	3928723			
 4102664	3904889			
 4102701	3905216			
-4102759	3910525			
+4102759	3910525	Kekiktepe Köyü Merkez Camii		
 4102767	3956287	Yenimahalle Cami		Akçaabat / Trabzon
 4102818	3906256			
 4102941	3950785			
 4102970	3947955			
-4102994	3918431			
+4102994	3918431	Kutluca Mahallesi Merkez Camii		
 4103067	3900029			
 4103098	3901269			
 4103101	3920882	Takazlı mahallesi camii		
-4103116	3935967			
+4103116	3935967	Vakfıkebir Mahmutlu Köyü Camii		
 4103124	3953859			
 4103149	3938399			
 4103156	3900316	Hasan Ağa Cami		
@@ -143,16 +156,19 @@
 4103246	3909311			
 4103284	3903153			
 4103291	3914805			
+4103293	3911486	Tekeli Mahallesi Camii		Eynesil
 4103301	3936634			
 4103372	3913213			
 4103421	3910400			
 4103424	3955960	Kavaklı Rahman Cami		
+4103425	3911348	Kekiktepe Köyü Merkez Camii		Kekiktepe Köyü، Eynesil
 4103466	3930476	Tarlacık Köyü Camii		
 4103522	3953885			
 4103528	3947474			
 4103577	3934384			
-4103604	3925037			
+4103604	3925037	Camlık Mahallesi Asagi Camii		
 4103631	3943747			
+4103653	3939270	Çilingiroğlu Camii		Çilingir Küme Evler، Trabzon
 4103752	3955311			
 4103767	3912694	İshaklı Paşagil Camii		
 4103800	3911640	Aralık Köyü Camii		
@@ -167,16 +183,20 @@
 4104215	3935879			
 4104302	3953708			
 4104312	3945623			
+4104375	3934622	Hamzalı Köyü Yukarı Camii		
 4104380	3923300			
 4104422	3938262			
 4104502	3950646			
+4104535	3915999	Ören Merkez Camii		Eynesil
 4104546	3948607			
-4104615	3927247			
+4104615	3927247	Ensar Camii		
 4104677	3927843	Vakfıkebir Yeni Camii		Vakfıkebir
+4104696	3935050	Hamzalı Köyü Yukarı Camii		
 4104711	3948053			
 4104719	3954553			
 4104738	3953082			
 4104746	3927575	Vakfıkebir Eski Camii		
+4104860	3923972	Kültür merkezi camii		Beşikdüzü
 4104891	3928010	Yavuz Sultan Selim Camii		
 4104920	3935756			
 4104951	3947239			
@@ -196,27 +216,30 @@
 4105540	3936493			
 4105587	3916821	Çorapçılar Camii		
 4105615	3922339			
+4105625	3948728	Çamlıdere Mahallesi Merkez Camii		Akçakale
 4105649	3913551			
 4105726	3935289			
 4105763	3952894			
 4105794	3942355			
 4105821	3915526			
-4105880	3931402			
-4106053	3949058			
+4105840	3921986	Yeni Camii Mahallesi		YeniCami Mahallesi، Beşikdüzü
+4105880	3931402	Kirazlık Sahil Camii		
+4106053	3949058	Çamlıdere Mahallesi YENİ CAMİİ		
 4106210	3943465			
 4106223	3921201			
 4106256	3951118			
 4106332	3915859			
-4106350	3914089			
+4106350	3914089	Eynesil Merkez Yeni Camii Avlusu		
 4106568	3933851			
-4106637	3934028			
+4106637	3934028	Küçükdere Mahallesi Yalı Camii		
 4106785	3914795			
 4106916	3948022			
 4106933	3920374	Adacık Cami		
 4106939	3938090			
+4107084	3951138	Akçagaz camii		Trabzon
 4107092	3942253			
 4107145	3915771			
-4107209	3950635			
+4107209	3950635	İspendam Camii		
 4107239	3940940			
 4107286	3939244			
 4107399	3936255			

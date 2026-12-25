@@ -1,3 +1,4 @@
+-95586	11048595	Masjid An-Nuur		Sungai Laur
 -43720	11075518			
 -42425	11075838			
 -42249	11075490			
@@ -5,7 +6,18 @@
 -42076	11075858			
 -41882	11075878			
 -31850	11062409			
+-26492	11081710	Masjid Al-Muttahiddin Nanga Taman		Sekadau
+-24527	11010471	Masjid Teraju		Sanggau
 -20462	11079921			
+-12695	11028996	Masjid Besar Al-Ittihad Meliau		Sanggau
+-12526	11028768	Masjid An-Naim		Sanggau
+-9887	11038349	Masjid Baiturrahman		Sanggau
+-4135	11013232	Masjid Al-Majid		Jl. Pembangunan، Sanggau
+-3824	11012056	Masjid Jami Darussalam		Sanggau
+-3709	11011359	Masjid Al-Furqan		Jl. Pembangunan No.1، Sanggau
 -2744	11010959			
 -824	11092937			
 -515	11094172			
+-488	11095516	Masjid Rhaudatul Mutaqin		Jalan Jend. Ahmad Yani، Sekadau
+-463	11079092	Masjid Jami al-Mutt'aqin		Sekadau
+-313	11095868	Masjid Rhaudatul Mutaqin		Jalan Jend. Ahmad Yani، Sekadau

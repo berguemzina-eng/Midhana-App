@@ -53,7 +53,7 @@
 3719989	4251957			
 3720043	4252982			
 3720132	4252274			
-3720347	4253872			
+3720347	4253872	Başverimli Camii		
 3720529	4251192			
 3720898	4205587			
 3721005	4250924	Hicret Camii		Şırnak
@@ -67,12 +67,14 @@
 3723934	4245993			
 3723941	4250725			
 3724038	4247536			
-3724137	4249937			
+3724137	4249937	Bersis Toki İmam Nevevî Camii		
 3724414	4247387			
+3724476	4247250	Ulu Camii		Merkez Çarşı، Silopi
 3724489	4246729	Merkez Camii		Şırnak
-3724560	4245717			
+3724560	4245717	Selahaddini eyyubi camii silopi		
 3724589	4251916			
 3724710	4245426	Miraç Camii		Şırnak
+3724771	4245624	Çardaklı köyü camii		Şırnak، Silopi
 3724813	4246646	Nur Camii		Şırnak
 3724826	4248357	Nebi Camii		Şırnak
 3724835	4247027	Çarşı Camii		Şırnak
@@ -128,6 +130,7 @@
 3732557	4217544			
 3732602	4219298			
 3732614	4218667	Seyit Nüsret Camii		Özalp Sokak، Şırnak
+3732636	4219113	Hacı Arap Ekinler Camii		Cizre
 3732663	4218323	Hacı Ramazan Camii		Mehmet Akif Sokak، Şırnak
 3732685	4219232			
 3732749	4221941	Hacı Ömer Camii		Şırnak
@@ -143,7 +146,7 @@
 3733261	4218302			Şırnak
 3733346	4218178			
 3733393	4219750	Cudi Camii		Şırnak
-3733435	4256928			
+3733435	4256928	Görümlü Merkez Camii		
 3733482	4212010			
 3733496	4220542			
 3733535	4217502	Peygamber Camii		Sırt Sokak، Şırnak
@@ -191,11 +194,13 @@
 3749209	4251753			
 3750012	4249134			
 3750719	4242949	Kampüs Camii		
+3750811	4243115	Şırnak Üniversitesi Camii		Şırnak Üniversitesi Mehmet Emin Acar Kampüsü، Şırnak
 3750919	4242461			
 3751150	4245162			
 3751319	4245985			
 3751355	4246340			
-3751600	4244459			
+3751600	4244459	Toki Camii		
+3751778	4244304	Şırnak Hz. Osman Camii		Şırnak
 3751825	4246182			
 3751870	4245288	Geylani Camii		
 3751891	4244623			
@@ -205,6 +210,7 @@
 3752131	4245968			
 3752168	4245068	Hazreti Bilal Camii		Şırnak
 3752289	4243145			
+3752303	4245372	Cizre Ulu Camii		Şırnak
 3752420	4245265			
 3752507	4245750			
 3752527	4245504			
@@ -215,6 +221,7 @@
 3766452	4214405			
 3769538	4210847			
 3774730	4217716	Gâvsi Âzam Cami		Eruh/Siirt
+3774860	4218190	Eruh Çarşı Camii		Eruh
 3774875	4218059			
 3775089	4218563	Darul Beka Cami		Eruh/Siirt
 3775160	4218002	Mekke Cami		Eruh/Siirt
@@ -258,6 +265,7 @@
 3794989	4201190			
 3795024	4201359			
 3795028	4201286			
+3795085	4201065	Sultan Memduh Turbesi Ve Camii		İbrahim Hakkı Çalıpkulu Blv. No:14، Tillo
 3795259	4201501	Tillo Kuran Kursu Cami		
 3795509	4218136			
 3796060	4220031			

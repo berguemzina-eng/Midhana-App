@@ -16,17 +16,19 @@
 3700912	3734373			
 3700934	3780469	Hz. Ali Camii		Gaziantep
 3700958	3779654	Metin Özmen Camii		Gaziantep
+3700970	3779420	Nizip Şahinbey Camii		Nizip
 3700999	3741703			
 3701006	3778754	Bilal Çeker Camii		Gaziantep
 3701016	3778930	Nizip Çarşı Camii		Gaziantep
 3701048	3742836			
 3701090	3735663	Sultan Nebevi Cami		
+3701090	3736233	Akkent Hz. Abdullah Camii		Akkent Parkı Karşısı، Şahinbey
 3701109	3798673			
 3701120	3779334	Müftülük Camii		Gaziantep
-3701121	3797707			
+3701121	3797707	Gökdoğan Camii		
 3701188	3778011	Hz. Ömer Camii		Gaziantep
 3701196	3706334			
-3701212	3734369			
+3701212	3734369	Adil Karcılar Camii		
 3701235	3737083	İbrahim Erpamukçu Camii		Gaziantep
 3701241	3736381	Hasan Şazeli Camii		Gaziantep
 3701246	3780610	Çoşkun Özkaya Camii		Gaziantep
@@ -35,6 +37,7 @@
 3701383	3733954	Mehmet Kırkıncı Hoca Efendi Camii		Gaziantep
 3701383	3779672	Marufoğlu Camii		Gaziantep
 3701401	3750668	Çaybaşı Mahallesi Camii		Gaziantep
+3701437	3735866	Akkent Hz. Abdullah Camii		Akkent Parkı Karşısı، Şahinbey
 3701467	3778961	Hacı Müslüm Kaya Camii		Gaziantep
 3701472	3735181	Barbaros Ersaatçi Camii		
 3701485	3779355			
@@ -43,16 +46,18 @@
 3701511	3734541	Emine Nakıpoğlu Camii		
 3701534	3733540	Boyacı Mahmut Zilan Cami		
 3701575	3718639			
+3701587	3736516	Şahinbey Millet Camii Sosyal Tesisi		134013 Nolu Sk No: 30/B، Şahinbey
 3701603	3778688	Hacı Osman Camii		Gaziantep
 3701605	3736712	Şahinbey Millet Camii		Gaziantep
 3701629	3797238			
 3701647	3780810	Hacı Habeş Pekmez Camii		Gaziantep
 3701674	3719409			
-3701677	3797662			
+3701677	3797662	Amine Hatun Camii		
 3701683	3780153	Selimiye Camii		Gaziantep
 3701686	3735429	Adil Özberk Camii		Gaziantep
 3701782	3738280	İbni Sina Seyyitler Camii		Gaziantep
 3701857	3737172			
+3701867	3779535	Yeşil Camii		Nizip
 3701886	3733518	Hasan Hoca Efendi Camii		Gaziantep
 3701932	3778765	Kadirefendi Camii		Gaziantep
 3701935	3734416	Nihayet Tahmazoğlu Cami		
@@ -74,6 +79,7 @@
 3702529	3734570	Kuba Cami		Gaziantep
 3702551	3733188	Abdülkadir Sökücü Camii		Gaziantep
 3702589	3720709			
+3702590	3778590	Nizip Şahinbey Camii		Nizip
 3702611	3799266			
 3702627	3731801	Saatçi Abdulkadir Güldiken Camii		Gaziantep
 3702687	3797801	Tekke Camii		
@@ -136,6 +142,7 @@
 3704247	3743695	Mehmet Arslan Camii		Gaziantep
 3704276	3739114	Mehmet Durdu Doğmuş Cami		90005. Sokak
 3704312	3740845	Başsimitci Camii		Gaziantep
+3704318	3736445	Tulay Hatun Camii		Şahinbey
 3704390	3736758	Hacılar Camii		Gaziantep
 3704395	3733466	Bülbülzade Cami		Şahinbey/Gaziantep
 3704458	3738748	Mehmet Murat Cami		
@@ -154,6 +161,7 @@
 3704665	3787619			
 3704667	3736142	Ahmet Atak Camii		Gaziantep
 3704707	3732771	Tevfik Karslıgil Cami		Gaziantep
+3704717	3740809	Ocaklar camii		Şahinbey
 3704738	3741443	Abuzer Gaffari camii		Gaziantep
 3704744	3739546	Nur Camii		Gaziantep
 3704748	3734823	Okçular Cami		
@@ -180,6 +188,7 @@
 3705007	3743529	Necip Fazıl Kısakürek Cami		Gaziantep
 3705028	3736408	Gümüştekin Camii		Gaziantep
 3705057	3740305	Salavat Camii		Gaziantep
+3705067	3740492	Selavat Camii		Şahinbey
 3705071	3739697	İmam-ı Azam Camii		Gaziantep
 3705074	3738515	Zahide Bacı Camii		Gaziantep
 3705080	3738813	Mehmet Kasapoğlu Camii		Gaziantep
@@ -201,6 +210,7 @@
 3705293	3702074			
 3705349	3736989	sanayi camii		
 3705371	3737873	Çamlıca Cami		
+3705377	3740244	مسجد سلطان العلماء		95027. Sk. No:42، Şahinbey
 3705381	3739562	Ersoy Camii		Gaziantep
 3705413	3784513			
 3705421	3736154	Ömer Özmimar İmam Hatip Lisesi Camii		Gaziantep
@@ -226,7 +236,7 @@
 3705785	3738647	Ali Göymen Cami		
 3705806	3737314	Şahveli Camii		Gaziantep
 3705809	3737960	Hastane Camii		İstasyon Caddesi، Gaziantep
-3705848	3732996			
+3705848	3732996	Barış Eruslu Camii		
 3705896	3738879	Ağa Camii		
 3705939	3739116	Şeyh Fethullah Camii		Gaziantep
 3705965	3736502	Yeşil Cami		Gaziantep
@@ -247,6 +257,7 @@
 3706123	3738799	Tekke Camii		
 3706153	3725605			
 3706172	3735803	Kavaklık Cami		Gaziantep
+3706180	3731867	İmam Çağdaş Camii		Osmangazi Mahallesi، Şahinbey
 3706182	3738597	Karatarla Camii		Gaziantep
 3706196	3738848	Boyacı Camii		
 3706205	3739525	Emine Mustafa Humuzlu Camii		Gaziantep
@@ -265,9 +276,11 @@
 3706484	3738230	Handanbey Cami		
 3706502	3741079	Hafızoğlu Camii		Gaziantep
 3706504	3738477	Tahtani Cami		
+3706518	3735000	Türktepe Camii		Şehitkamil
 3706536	3734416	Şht. Mehmet Nakıboğlu Camii		Gaziantep
 3706541	3732817	Fatma Meral Uslu Camii		Gaziantep
 3706564	3740157	Fatih Camii		Gaziantep
+3706565	3744533	Taşlica Camii		Şehitkamil
 3706595	3738179	Şirvani Cami		
 3706616	3739724	Mehmet Bozgeyik Camii		Gaziantep
 3706639	3736504	Muhtar Aratmaz Camii		Gaziantep
@@ -305,7 +318,7 @@
 3707252	3739840	Hz Aişe Camii		
 3707255	3737826	Şehitkamil Hatice Hatun Camii		Gaziantep
 3707271	3740520			
-3707284	3741677			
+3707284	3741677	Seyrantepe Hacı Nermin Bayel Ve Cengiz Bayel Camii		
 3707285	3733433	Sağlamcılar Camii		Gaziantep
 3707327	3742133			
 3707377	3734344	Ülgan Konukoğlu Camii		Gaziantep
@@ -315,10 +328,11 @@
 3707538	3736342	Mahmudiye Cami		Gaziantep
 3707562	3732612	Mahmut Erbalcı Cami		Gaziantep
 3707594	3772853			
+3707633	3743891	Esnaf Camii		60011. Cd. No:172، Şehitkamil
 3707687	3733355	İmam-ı Rabbani Camii		Gaziantep
 3707688	3738274			
 3707728	3742414			
-3707738	3738892			
+3707738	3738892	Hacıbaba Hz. Hüseyin Camii		
 3707821	3739261			
 3707835	3745334	25 Aralık Sanayi Sitesi Camii		Gaziantep
 3707836	3741765	Ukkaşe Bin Mihsan Camii		Gaziantep
@@ -333,12 +347,14 @@
 3708013	3736630			
 3708058	3738675	Hasırcıoğlu Camii		Gaziantep
 3708063	3736164			
+3708072	3735557	Abdulkadir Büyükkonuklu Camii		52019. Sk.، Şehitkamil
 3708075	3737282	Nesimi Cami		Gaziantep
 3708137	3732214	Tacettin Göymen Camii		Gaziantep
 3708144	3734230	Yükseliş Cami		Şehitkamil/Gaziantep
 3708175	3704549			
 3708191	3714350			
 3708210	3741687			
+3708213	3741485	Seyrantepe Hacı Nermin Bayel Ve Cengiz Bayel Camii		Şehitkamil
 3708215	3733325	Hz. Enes Bin Welit Cami		Gaziantep
 3708233	3739298	Yunus Emre Camii		Gaziantep
 3708251	3737753	Dülük Baba Cami		
@@ -348,7 +364,7 @@
 3708371	3731754	Açıkkol Camii		Gaziantep
 3708391	3732749	Münife Güllüoğlu Camii		Gaziantep
 3708426	3738278	Kocatepe Camii		Gaziantep
-3708433	3736934			
+3708433	3736934	Mehmet Ali Hamamcıoğlu Camii		
 3708445	3735271	Hacı Fazlı Okkıran Cami		Şehitkamil/Gaziantep
 3708468	3743868	İmamı Azam Camii		Gaziantep
 3708497	3728497			
@@ -356,12 +372,15 @@
 3708532	3738949	Ömer Bin Abdulaziz Camii		Gaziantep
 3708532	3742419	İmam-ı Buhari Camii		Gaziantep
 3708564	3737793	Hz. Yuşa Cami		Gaziantep
+3708608	3738218	Şehitkamil Müftülüğü Kocatepe Camii		Kocatepe، Şehitkamil
 3708612	3736381			
 3708650	3736884			
 3708667	3734782			
 3708668	3735946	Nuri Maviş Camii		
+3708682	3742555	Hacı Ahmet Ercan Camii		2015. Cd. No:11، Şehitkamil
 3708695	3739480	Abdullah Dalar Camii		Gaziantep
 3708767	3738360	Eyüp Sultan Camii		Gaziantep
+3708785	3737496	Hasan-ı Basri Camii		Şehitkamil
 3708817	3734374			
 3708831	3738885	Said Nursi Camii		Gaziantep
 3708839	3733539	Akşemseddin Camii		
@@ -371,7 +390,7 @@
 3708930	3743447	Sanko Cami		
 3708936	3740055	Bahaeddin Nakıboğlu Camii		Gaziantep
 3708955	3739116			
-3708968	3737003			
+3708968	3737003	Sehit Astsubay Hanifi Yüceler Camii		
 3708976	3737819			
 3708977	3742576	Hacı Faik Demir Camii		Gaziantep
 3708990	3744394	Hacı Mehmet Yüceler Camii		Gaziantep
@@ -379,11 +398,12 @@
 3709056	3741214	Seyyid Hasan Camii		Gaziantep
 3709079	3728000			
 3709101	3737354	Aliye Hüseyin Gani Cami		
-3709129	3738424			
+3709129	3738424	İmam Hasan Camii		
 3709135	3791354			
-3709154	3735483			
+3709154	3735483	Hacı Yasin Kaplan Camii		
 3709188	3736741	Sait Seyda Cami		Gaziantep
 3709191	3732072	Hacı Celal Yaşamalı Camii		Gaziantep
+3709211	3740354	Ahmet Şireci Camii		Asrii Mezarlik، Şehitkamil
 3709229	3733879	Hamdiye Camii		Gaziantep
 3709280	3791083			
 3709294	3732888	Cahit Nakıpoğlu Camii		Şehitkamil/Gaziantep
@@ -402,12 +422,15 @@
 3709711	3727211			
 3709832	3743846	Hayriye Büyükeşi Camii		Gaziantep
 3709867	3741280			
+3709908	3737738	Selimiye Camii Cinderesi		Şehitkamil
 3709971	3730612	Ahmet Özbay Camii		Gaziantep
 3710006	3743272	Şeyh Muhammed Hazin Camii		Gaziantep
-3710079	3738676			
+3710079	3738676	Ayse Fatma Alapar Mosque		
+3710221	3733225	Gaziantep Salih Bülbül Camii		Şehitkamil
 3710222	3737616			
 3710228	3732542	Salih Bülbül Camii		Gaziantep
 3710276	3724899			
+3710279	3740056	Otogar Camii		Şehitkamil
 3710280	3740210	M.Saip Konukoğlu Camii		Gaziantep
 3710442	3792981			
 3710612	3737738			
@@ -432,8 +455,10 @@
 3713008	3754318			
 3713135	3742095			
 3713164	3742999			
+3713247	3742282	Beykent Ebubekir Camii		Şehitkamil
 3713551	3742674			
 3713694	3728720			
+3713801	3730127	Başpınar Camii		Gaziantep Kahramanmaraş Yolu No:87، Şehitkamil
 3714166	3738451			
 3714805	3730942			
 3714866	3729389			
@@ -442,7 +467,7 @@
 3715333	3763495			
 3715822	3747844			
 3716445	3704922			
-3716506	3731449			
+3716506	3731449	Hacı sani Konukoğlu camii		
 3716555	3788759			
 3716970	3744767			
 3717249	3708790			
@@ -456,6 +481,7 @@
 3718528	3723908			
 3718553	3728673			
 3718566	3728059			
+3718645	3727427	Aktoprak Nesimi Camii		Şehitkamil
 3719028	3728516			
 3719033	3790340			
 3719126	3750605			
@@ -472,6 +498,7 @@
 3721837	3739121			
 3721852	3740436			
 3721894	3729001			
+3721951	3729127	İncesu Mahallesi Camii		Gaziantep
 3721983	3740771			
 3722087	3737509			
 3722107	3794419			
@@ -506,6 +533,7 @@
 3725705	3790950			
 3725750	3720138			
 3725778	3720066			
+3725798	3707031	Pazarcık Ulu-Camii		Pazarcık
 3725887	3730241			
 3725938	3760395			
 3726354	3798344			
@@ -516,6 +544,7 @@
 3727108	3738409			
 3727174	3797948			
 3727801	3727312			
+3727886	3785279	Halfeti Batık Camii		Savaşan Mah
 3727912	3794262			
 3727933	3721117			
 3728825	3774044			
@@ -558,8 +587,10 @@
 3739736	3753563			
 3739849	3762972			
 3740077	3725485			
+3740404	3758030	Gelinbuğday Köyü Camii		Gaziantep، Gelinbuğday Köyü
 3740418	3797246			
 3740446	3758213			
+3740504	3774662	Fakili Koyu Mosque		Gaziantep
 3740747	3773466			
 3741861	3799150			
 3742359	3768310			
@@ -583,7 +614,7 @@
 3746942	3761789			
 3748011	3729028			
 3748780	3730098			
-3748970	3729535			
+3748970	3729535	Pazarcık Merkez Ulu Camii		
 3749117	3730747			
 3749330	3730147			
 3749367	3729736			
@@ -618,7 +649,7 @@
 3759354	3797637			
 3760048	3713345			
 3760532	3700399			
-3760572	3702214			
+3760572	3702214	Ali Kuytul Camii		
 3760873	3775773			
 3762216	3763667			
 3762229	3701213			
@@ -628,7 +659,7 @@
 3767715	3787417			
 3767889	3786497			Adıyaman
 3768607	3787062			
-3768640	3784516			
+3768640	3784516	Toki camii		
 3768751	3786103			
 3768821	3786354			
 3768850	3785009			
@@ -662,7 +693,7 @@
 3778282	3766132			
 3778496	3763280			
 3778545	3764348	Yeni Cami		Gölbaşı
-3778612	3763990			
+3778612	3763990	Erek Baba Camii		
 3778683	3762896			
 3778684	3763755			
 3778707	3764994			
@@ -685,7 +716,7 @@
 3781714	3775803			
 3783735	3774497			
 3792352	3704604			
-3793037	3794864			
+3793037	3794864	Erkenek Gedikağzı Camii		
 3793057	3794214			
 3793294	3701815			
 3796996	3767303			

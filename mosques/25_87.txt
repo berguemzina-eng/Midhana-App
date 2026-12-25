@@ -1,6 +1,67 @@
 2500230	8784502			
 2500850	8783233			
 2500887	8783557			
+2501284	8798835	Khaskole Jame Masjid		Khaskole، Manikchak
+2501988	8798758	Nasirchak Jame Masjid		English Bazar
+2503192	8799958	Milki Jame Masjid		English Bazar
+2503330	8731670	Jama Masjid Lougain		Mahagama
+2504481	8797340	Nathinagar Mominpara Masjid		Manikchak
+2504904	8797124	Chandipur Markaz Masjid		Manikchak
+2506174	8799427	Chandpara Jama Masjid		Chandpara, Ekborna, Pukhuria، Ratua-II
+2507772	8796242	Salabatganj Boro Masjid		Salabatganj، Manikchak
+2508108	8793870	Enayetpur Jama Masjid		Manikchak
+2510841	8720660	Chaknathu Masjid		Bhagalpur
+2511314	8709599	Tarchha Jama Masjid		Road، Goradih
+2516950	8792935	Baharal Jama Masjid		Ratua-I
+2517032	8793704	Baharal Jama Masjid		Ratua-I
+2517051	8751079	Dokadih Masjid		Taledih، Mandro
+2519648	8704170	Machipur Jama Masjid		Goradih
+2520294	8792397	Momin Para Masjid		Ratua-I
+2522645	8705857	Jama Masjid Rajpur		Rajpur، Bhagalpur
+2522909	8795158	Pakurtola Jame Masjid		Bhado
+2524109	8762945	Jame Masjid		Sahibganj District، Sahibganj
+2524338	8703569	Jama Masjid Fatehpur		Fatehpur, Sabour، Bhagalpur
+2524390	8704852	Sabour Muslim Tola Masjid		Bhagalpur
 2524518	8700047			Barahpura
+2526303	8700964	Jama Masjid Mustafapur		Mustafapur, Near kuppaghat, Mayaganj، Bhagalpur
+2526780	8788998	Makaiya Masjid More		Makaiya, Makaiya masjid more، Ratua-I
+2526792	8702050	Jama Masjid Barari		Barari Road, Barari، Bhagalpur
+2527856	8795550	Kashimpur Zama Masjid		Kashimpur، Chanchal-II
+2532959	8786577	Shirishbona Jame Masjid		Shirishbona Rd، Harischandrapur-II
+2534164	8729808	Jama Masjid Birbanna		Kahalgaon
+2535138	8788230	Tulsiaghat Jama Masjid		Tulsiaghat, Dd Mondal Ghat Road, Tarapukur West, Dakshineswar، Matiari
+2536853	8700620	Rahmani masjid purvi gharari kharik		(Rahmani mohalla )Purvi gharari kharik، Kharik
+2537372	8779399	Chandpur Juma Masjid		Babupur
+2537448	8778440	Islampur Jame Masjid		Babupur
 2540760	8767234	Mosques		
+2542142	8790102	Dakshin Rampur Masjid		Dakshin Rampur Masjid، Harischandrapur-I
+2543899	8794524	Dumorkola Jama Masjid		Dumorkola, Dumarkola، Harischandrapur - I
+2552114	8756512	Raza Jama Masjid		64، Katihar
+2553804	8757806	Jama Masjid Hariganj Mohalla		Katihar
+2554074	8757377	Jama Masjid Barbanna		RK Mission Rd، Katihar
+2554871	8756985	Larkania Tola Masjid		Katihar
+2556421	8792900	Jaama Masjid Gajhout		Azamnagar
+2560695	8720080	Jama Masjid		Salim Babu Haveli, Bhandsar State Naiyer Babu Residence, Bhandsar State, Bhawani
+2562994	8769796	Auliya Masjid Magurjan		Auliya Masjid Magurjan، Katihar
+2563912	8767337	Aulia Masjid Magurjan		Dandkhora
+2566435	8710603	Latambari Jama Masjid		Latambari Masjid Rd، Dhamdaha
+2566701	8782194	New Tola Alapokher Masjid		below district Katihar، Kadwa
 2577125	8745518	masjid sipahi tola		
+2577183	8749283	Islamia Masjid		Islam Nagar, Madhopara, Purnea، Purnia
+2577911	8746341	Jama Masjid		Purnia
+2578134	8749149	Chhoti Masjid		Chhoti Masjid Rd، Purnia
+2579196	8751657	Khuskibagh Mosque		Krityanand Nagar
+2585339	8790937	Dakshin Patnour Jama Masjid		Baldia Gachhi، Karandighi
+2585488	8753391	Jama Masjid Jhanda Chowk		Butcher Tola, Jhanda Chowk, Masjid Rd، Kasba
+2586131	8772842	Raza Jama e Masjid Bangama		Raza Nagar Bangama(RNB)، Baisi
+2586616	8785017	Mallickpur Masjid		Milikpur، Milikpur
+2587746	8784296	Reza Masjid Dalkhola		Ward No. 07, New Masjid Rd، Karandighi
+2588297	8782143	मरकज़ी रशीदी जामा मस्जिद दरगाह शरीफ पंचायत ताराबाड़ी		Markazi Rashidi Jama Masjid,Tarabari، Baisi
+2589907	8788492	Noori Zama Masjid Ziagachhi Market		Kamartua، Hemanpur
+2591814	8777625	مرکزی رشیدی جامع مسجد		Baisi
+2592095	8762984	Jame Masjid Baraidgah		Baraidgah Bazar، Amour
+2593394	8784822	Surjapur Jama Masjid		Faridpur School Para Road, Industrial Area, Surjapur، Goalpokhar-II
+2596286	8793041	Jamira Jama Masjid		Zameera، Jalsua
+2596581	8706954	Jama Mosque Zorawarganj		Kumarkhand
+2597450	8710744	Masjid Birnagar		Bhargama
+2597942	8750679	Madarsa Rahmania Masjid		Nij Gehan, Jalalgarh, Purnia، Jalalgarh

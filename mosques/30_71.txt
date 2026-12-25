@@ -4,8 +4,11 @@
 3003642	7181864	School Masjid		Ghareeba Abad Road، Jahanian
 3003754	7181867			
 3004088	7181715			Jahanian
+3004153	7182465	Jamia Masjid Sulemani		Jinnah colony b, near Nadra office، تحصیل جہانیاں
 3004200	7181829	Jamia Masjid Usman-e-Ghani		جہانیاں
 3004299	7181495	Jamia Rehmania		RailwayStation Road، جہانیاں
+3004622	7118798	Masjid Noor Tablighi Markaz Ali Pur Rood		Masjid Noor Tablighi Markaz Ali Pur Rood، Muzaffargarh
+3004639	7119295	Masjid Noor Tablighi Markaz Ali Pur Rood		Masjid Noor Tablighi Markaz Ali Pur Rood، Muzaffargarh
 3004666	7119385	Allah Wali Mosque		
 3005309	7118976			
 3006898	7120798	Maheria Masjid		
@@ -26,6 +29,7 @@
 3016861	7143251	Awano Wali Masjid Basti Awan Wali		ملتان
 3017000	7143223	مسجد اسٹریٹ 9		ملتان
 3017042	7145856	Jamia Masjid Anwar e Madina		Jammu wala Road
+3017307	7146946	جامع مسجد امجدیہ		Mushahid Trade Centre، تحصیل ملتان شہر
 3017348	7140612			ملتان
 3017386	7145312	Nimra Mosque		ملتان
 3017389	7144722	Jamia Masjid Farooq e Azam Madina Abad.		ملتان
@@ -42,6 +46,7 @@
 3018526	7146456	Jamia Mosque Bagh Bagi		ملتان
 3018678	7146567	Shrine Complex of Allah Dad Ghurmani		
 3018793	7147954	Shrine of Munshi Ghulam Hasan Shaheed		
+3018811	7145476	Masjid Al Habib Multan		Al Habib، Multan
 3018819	7147335	Neem Wali		
 3018822	7143806	Laal		ملتان
 3018835	7148513	Khair-ul-Madaris		
@@ -64,6 +69,7 @@
 3019217	7146679	Qamarul Masajid		
 3019233	7147575	Noor Muhammad Wali		
 3019245	7148618	Shrine of Pir Roshan Shah		
+3019253	7149346	جامع مسجد سلطان المدارس شریف پورہ		Main Bazar sharif Pura Multan، Multan
 3019276	7146376	Shah Wali		
 3019284	7147716	Shrine of Shah Dana Shaheed		
 3019306	7147261			
@@ -80,6 +86,7 @@
 3019517	7147458	Sirajha		
 3019522	7151437	Jamia Masjid Al-Hafiz Al-Sheikh Muhammad Ameen Bin Abdurehman		408 A shah rukn alam coloney، ملتان
 3019526	7144995	Masjid Kakian Bibi Wali		
+3019539	7152423	Jamia Masjid Umar		تحصیل ملتان شہر
 3019558	7148490	Hafiz Jamal Multani		
 3019609	7147730	Shrine of Meeran Shah		
 3019637	7147940	Qadimi Markazi Imam Bargah		
@@ -99,12 +106,14 @@
 3020104	7148380	Shrine mosque		
 3020131	7146441	Wazir Khan		Kacheri Rd، ملتان
 3020207	7151538	madni masjad		
+3020275	7150436	Jamia Masjid Darussalam		Plot 75، تحصیل ملتان شہر
 3020395	7151995	Mosque Baqar Abad		ملتان
 3020409	7146424	Sawi Tomb		
 3020432	7152259	"Gulzar E Madina Mosque, Block V,"		
 3020437	7147681	Rehmania		
 3020459	7147958	Dawat-ul-Haq		
 3020474	7151527	Jamia Islamia Anwaar-ul-uoom		
+3020640	7152478	Jama Masjid Bilal Mughal Pura Hanafi Barelwi		Street No.4, Mughal Pura, Samijabad No.2 Multan، Multan
 3020679	7151617	Khizra		
 3020702	7147573	Mehriya		
 3021029	7147816	Darbar Syed Ahmed Saeed Shah Kazmi Sarkar		Khanewal Rd، ملتان
@@ -113,6 +122,7 @@
 3021380	7146868	Peer Khursheed Mosque		Pir Khursheed Rd، ملتان
 3021493	7143796	Bahare Madina Mosque		ملتان
 3021511	7154219	پی ایف ایل مسجد		
+3021570	7147730	جامع مسجد سیدنا معاویہ		Street # 15 Osman Abad، Multan
 3021784	7143803	Shrine Complex of Shah Ali Akbar		
 3021895	7143582	Imam Bargah Sher Shah		Suraj Miani Road، Multan
 3021906	7148316			
@@ -120,6 +130,8 @@
 3021983	7143918	Imam Bargah		ملتان
 3022017	7147140	مسجد بلال		
 3022096	7148153	Zain ul Islam		
+3022289	7145858	Jamia Masjid Bab E Rahmet		Lodhi Colony, Multan, Punjab\n0304 0955277\n، Multan
+3022316	7162312	جامع مسجد فیضان غوث اعظم مدرستہ المدینہ غوثیہ دعوت اسلامی		Multan
 3022371	7153679	NFC IET Mosque		
 3022693	7142900			
 3022749	7147306	Haidria Masjid		ملتان
@@ -141,10 +153,15 @@
 3026488	7150693	jamia masjid staff colony		
 3027288	7150706	BZU Jamia Mosque		
 3028436	7163475	جامع مسجد	مسجد جامع	
-3029382	7192030			
+3028507	7192105	Jamia Masjid Shahi Islam Pura		168/10R, 168/10R Khanewal، تحصیل خانیوال
+3029078	7194350	Tablighi Markaz Madni Masjid		تحصیل خانیوال
+3029310	7193120	جامعہ عنائتیہ پرانی سبزی منڈی خانیوال		جامعہ عنائتیہ پرانی سبزی منڈی خانیوال، Khanewal
+3029382	7192030	Aik Minar Masjid		
 3029586	7134306			
 3029744	7134430			
-3029774	7192094			
+3029754	7191684	جامعہ عنائتیہ پرانی سبزی منڈی خانیوال		جامعہ عنائتیہ پرانی سبزی منڈی خانیوال، Khanewal
+3029774	7192094	Markazi Jamia Masjid		
+3030660	7194747	Jamia Masjid Khatme Nabuat		Jamia Masjid khatme nabuat Gulberg town khanewal، تحصیل خانیوال
 3032073	7100256	Ayesha masjid Chowk sethar		
 3034206	7127642	Al-Imran Mosque		
 3046622	7103090	Jamia Masjid Zaman		Noor Shah Road
@@ -157,7 +174,9 @@
 3071211	7123421			
 3074618	7169995	Hazrat Mian Hassah Masque		ahmadpur sial
 3077844	7122687	Jamia Masjid Ghousia		
+3081103	7186921	Masjid-e-Hussain		Astana e Hassan, Darbar e Aliya, Hazrat Sakhi Sultan Bahu, Near Garh Maharaja، J
 3081703	7186527	darbar sultan bahu		
+3085945	7107272	مرکز اہلسنت دارالعلوم جامعہ انوار حبیب لدھانہ ضلع لیہ		تحصیل لیہ
 3096364	7121157	Azam Jamia Masjid		
 3096542	7120889	Bilal Masjid Dawat E Islami		
 3098630	7120714	Markaz Imam Bukhari (ahlehadis)		

@@ -1,128 +1,253 @@
+306413	9825334	Masjid Sabilul Jannah		Jl. Juhar Tigabinanga No.simpang simpang، Karo
+307249	9824688	Masjid Al-Istiqomah		Jl. Kutacane، Karo
 307318	9824150			
+307390	9824812	Masjid Al Huda Kuala Baru		Jl mesjid، Karo
+307427	9825179	Masjid Al Huda Kuala Baru		Jl.H.Rahmad Sebayang I، Karo
 307452	9852329			
+308235	9842155	Masjid Ar-Rahman		Munte
+309480	9808612	Masjid Jami Laubaleng		Laubaleng، Laubalang
+310005	9849027	Masjid Taufiq, Samura, Kabanjahe		Jalan Samura، Karo
+310103	9848520	Masjid Taqwa Muhammadiyah		Jl. Mesjid، Karo
+310378	9850499	Masjid Taufiq, Samura, Kabanjahe		Jalan Samura، Karo
+310474	9849812	Masjid Agung Kab. Karo		Jl. Meriam Ginting، Karo
+311537	9850425	Masjid Nurul Ikhlas		Jl. Letjen Jamin Ginting No.53، Karo
+311742	9846860	Masjid Taqwa Desa Budaya Lingga		Desa Lingga Kecamatan Simpang Empat، Kabanjahe
+311878	9823679	Masjid Harapan		Tigabinanga
 312464	9838357			
 313008	9838278			
+313254	9850689	Masjid Al Huda		Karo
+313268	9892991	Masjid Jamik Sindar Raya		Jl. Durian Banggal، Simalungun
+313459	9836409	MASJID NURUL ISLAM Tiga Nderket		Tiganderket
+314119	9846081	Masjid Al-Mukhlishin Ndokum Siroga		Karo
+314586	9856010	Masjid Ar-Rizal		Barusjahe
+315160	9850706	Masjid Al Ihsan		Karo
 315269	9805276			
+315275	9847763	Masjid Al-Hidayah		desa No.ujung، Karo
+316093	9828683	Masjid Siti Fatimah Siabang Abang		Desa، Kutabuluh
+316185	9848953	Masjid Baitur Rahim		Simpang Empat
 316443	9814626	Masjid Nurul Huda		
 317219	9827911	muttaqin		
-319985	9852535			
+317231	9884715	Masjid Al Jihad Nagori Dolok		Silou Kahean
+317444	9813135	Masjid Al-Hidayah		Laubaleng
+318233	9850805	Masjid An-Nur		Karo
+318495	9842643	Masjid Yamp		Sukanalu, Simpang 4, Sukanalu، Suka Nalu
+319326	9851589	Masjid Al Ikhlas		Jl. Desa Teknol، Karo
+319680	9850626	Masjid Istihrar		Jl. Perwira No.213، Karo
+319694	9849707	Masjid Nur Huda		Karo
+319708	9851865	Masjid Husnul Khotimah		Jalan Djamin Ginting، Kecamatan Berastagi
+319858	9851456	Masjid Al Karomah		Jalan Desa Lembah Katisan No. 13، Kecamatan Berastagi
+319985	9852535	Masjid Mu'athi		
+320123	9851079	Masjid Baitut Taqwa		Jl. Jamin Ginting Jl. Lau Gumba No.desa، Karo
+320324	9850723	Rahimul Amin Mosque		Jl. Kolam Renang No.160، Karo
+320412	9853381	Masjid Al-Muttaqin		Dusun III Tongkoh، Berastagii
+321844	9852293	Masjid Ibnul Qoyyim		Jl. Doulu، Karo
 322152	9853248			
+323025	9800900	Masjid Taqwa		Jl. Kutacane-Tigabinanga، Mardingding
+323589	9854035	Masjid Amal Bakti		kode pos, Jl. Jamin Ginting No.km 55، Berastagi
+326066	9893683	Masjid AR,Rohman desa Silandoyung		Silou Kahean
+326106	9871433	Masjid Raya Al Jami		Tiga Juhar STM Hulu، Marubun
+326282	9854346	Masjid Al Hilal Bandar baru		Jl. Jamin Ginting No.55، Deli Serdang
+326605	9894705	Masjid Pondok Bengkok		Jalan Besar N Dolok، Simalungun
+328501	9855682	Masjid Al Kamal		JL. Letjen Jamin Ginting, Suka Makmur, Sibolangit، Deli Serdang
+329979	9880795	Masjid Raya Sungai Buaya		Jl. Besar Gn. Meriah، Silinda
+330781	9857397	Masjid Al Kamal		Jalan Letjen Jamin Ginting Suka MakmurSibolangit, BANDARBARU, Indonesia، Deli Se
+331151	9839597	Masjid Nurul Yakin		jl. telagah، Langkat
 332674	9856633	Al-Fadanta		
+333371	9898052	Masjid Istiqomah		Serdang Bedagai
 333443	9876717			
 335733	9888856	Masjid		
 337135	9859261	Nurul Ikhwan		
 337184	9885119	Masjid		
 338261	9890639	Masjid		
+339157	9859801	Masjid Dawatul Islamiah		Jl. Jamin Ginting، Deli Serdang
+339859	9885455	Masjid Fukaha		Paya Kuda, Galang، Galang
+340040	9859895	Masjid Ummul Mu'minim Khadijah		Jl Letjen Jamin Ginting Tiang layar pancur batu، Deli Serdang
 340194	9848953			
+340213	9859872	Masjid Silaturahmi		Dusun IV Lau Magen Kec. Pancur Batu، Deli Serdang
+341209	9850937	Masjid AL Hajar		Kutalimbaru
 341464	9848966			
 342103	9886986			
 342235	9847587			
+342709	9890369	Masjid Khairiyah		Jl. Masjid Link. IV Galang Kota، Deli Serdang
+342712	9889645	Masjid Nurul Awal		Deli Serdang
 343162	9887821	Mesjid An-Ni`mah PTPN III		
+343201	9889956	Masjid Jami' Galang Kota		JL Perintis Kemerdekaan, Galang, Deli Serdang، Deli Serdang
+343527	9864702	Masjid Al-Hidayah		jalan، Deli Serdang
 343635	9886571	Masjid Al-Amin		
 343829	9849496			
 344020	9887298	Masjid Bani Abdullah		
+344355	9871166	Masjid Al-Huda Desa Patumbak I		Jalan Pertahanan Ujung، Deli Serdang
 344624	9860591	Mushola Al Ikhlas		
 344724	9847139			
 344728	9860398	Masjid Nurul Yaqin		
 345141	9859723			
+345182	9888141	Masjid As Salam Jaharun B		FV2J+FHF, Jl. Jaharun A, Pertangguhan, Kec. Galang, Kabupaten Deli Serdang، Keca
+345359	9868674	Masjid Tawakkal		Jl. Besar Delitua Biru Biru، Deli Serdang
 345609	9852581			
+345624	9865350	Masjid Al-Jihad		Jl. Sembahe - Namorambe، Deli Serdang
+345890	9888105	Masjid Habibullah		Jaharun A, dusun I، Deli Serdang
+345989	9848971	Masjid Arroudhothul Ikhlas - Kampung Hijrah Namotating		Desa Durian Lingga, Kampung Hijrah Namo Tating، Langkat
 346102	9859660	Mesjid Pertampilen		Jalan Letjen. Djamin Ginting، Pancur Batu
+346568	9866489	Masjid Sultan Muhammad Husinsyah		Deli Serdang
 346610	9871450	Masjid Al Qomar		
+346789	9875723	Masjid Jamik Tungkusan		Sinembah Tanjung Muda Hilir
+346824	9861710	Masjid Al Haj Wara Rumah Mbacang		Jl. Deli Tua - Pancur Batu، Deli Serdang
 347158	9871392	Masjid Nurul Iman		
+347370	9824909	Masjid Ar Rahman		Jl. Binjai، Salapian
 347371	9871320	Musholla An-Nur		
 347737	9859499	Masjid Jami		Jalan Srikandi، Pancur Batu
-348001	9866937			
+347836	9859753	Masjid taqwa muhammadiyah cabang pancur batu		Jl. Deli Tua، Deli Serdang
+348001	9866937	Masjid Aisyah Abdullatif Farah		
+348017	9898422	Masjid Nurul Anbiya		Pegajahan
+348103	9869087	Masjid Haroen Al Rasyid		Jl. Pesona No.1، Deli Serdang
+348243	9830011	Masjid Raya Kecamatan Salapiah		Langkat
+348490	9874651	Musholla Ar-Rahman		Perum. HIJAU 3 & GRIYA T. ASRI, Jl. Besar Medan Sinembah، Deli Serdang
 348525	9866152			
 348592	9868768			
+348663	9869890	Masjid Asy Syakirin		Kec. Patumbak، Deli Serdang
 348677	9856560	Masjid Nur Hidayah		Jl. Besar Kutalimbaru
+348686	9874232	Masjid Nurusysyahadah		Jalan Limau Manis, Dusun 1, Medan Sinembah, Tanjung Morawa, Jl. Pertahanan، Deli
 348823	9866104			
+348871	9867979	Masjid Tarbiyah Delitua-Pamah MEDAN		Jln. Delitua Pamah، Deli Serdang
 348888	9865742			
+348950	9884788	Musholla NUR-HIDAYAH		dusun Gg. Wakaf No.5، Deli Serdang
 349040	9871220			
-349281	9868246			
+349166	9883699	Masjid Baiturrahim		Deli Serdang
+349195	9860745	Mushola Nur Yatin		Jl. Simpang Kongsi، Deli Serdang
+349281	9868246	Masjid Jami As Syakirin		
 349339	9870737			
 349422	9868872			
+349451	9818385	Masjid Raya Bahorok		Langkat
+349498	9871115	Masjid Ash Shirahtal Adha		Jl. Pertahanan، Deli Serdang
 349547	9868042			
+349567	9869605	Masjid Al-Muhtadin		Deli Serdang
+349591	9818204	Masjid Nurul-Fatah		Jl. Berdikari No.71، Langkat
+349655	9857707	Musholla Al-Fattah		Jl. Tunas Mekar، Deli Serdang
+349683	9884480	Masjid Al Muttaqin Simpang Permina Tanjung Morawa		Deli Serdang
+349687	9818565	Masjid Raya Bahorok		Langkat
+349699	9861146	Masjid Al-Wathan		Deli Serdang
+349731	9866989	Masjid As-Salam		Komplex PU Jalan Medan, Jl. Besar Namorambe Lingkungan 6، Deli Serdang
 349757	9868424			
 349783	9864097			
-349844	9868116			
+349806	9876576	Masjid Baitus Syariah		Jl. Limau Manis، Deli Serdang
+349844	9868116	Masjid Al-Muttaqin		
 349877	9863525			
+349885	9859976	Masjid Muslimin		Jl. Bunga Pariama I، Medan
 349945	9863377			
 350003	9893984			
 350011	9819103			
+350027	9868226	Masjid Muslimin Nias		Jl. Satria Ujung, Dusun XI Kampung Keling, Marindal Satu, Kec. Patumbak، Deli Se
 350035	9856535			
 350039	9867758			
+350042	9878889	Masjid Al-Badar		Jl. Limau Mungkur، Deli Serdang
 350058	9860172	Masjid Al-Ikhlas		
+350067	9866565	Masjid Al Ikhwan		Jl. Raflesia Raya، Deli Serdang
 350150	9868273			
-350228	9868179			
+350206	9857616	Masjid Assunnah tuntungan		Deli Serdang
+350228	9868179	Remaja Masjid Al-Yusmar		
+350259	9876836	Masjid Al Istiqomah		Jl. Limau Manis، Deli Serdang
+350378	9866644	Masjid Graha Deli		Komp Graha Deli Permai Jalan Tani Bersaudara - Johor، Deli Serdang
+350385	9878994	Masjid Baitus Sujud		Jl. Limau Mungkur Dusun 1 Desa، Deli Serdang
+350413	9864745	Masjid Darul Ilmi Murni		Medan
 350416	9868267			
 350558	9864921	Masjid Nurul Iman		
+350568	9878521	Masjid Al_ikhlas Bandar Labuhan,tanjung Morawa		Jalan Bandar Labuhan، Deli Serdang
+350581	9876809	Masjid Syuhada		Gg. Syuhada، Deli Serdang
+350612	9863386	Masjid AL-IKHLAS nilam - simalingkar		Medan، Medan
 350643	9871514			
 350722	9863417			
 350880	9867252			
 350884	9867111	Masjid Al-Issyah Hakim		
 350886	9866010	Masjid = Al-Ihsan		
-350893	9863350			
+350893	9863350	Masjid Silaturrahim		
 350903	9862999	Masjid Darul Ikhwan		
 350913	9868729			
 350923	9832863			
 350952	9816102			
 350979	9861673			
-350995	9868010			
-351018	9868223			
+350995	9868010	Masjid Taqwa Muhammadiyah		
+351018	9868223	Masjid Nurul Burhanuddin		
+351031	9855745	Masjid Al-Ikhlas		Kuta Jurung Dusun V Desa Sei Glugur، Deli Serdang
+351118	9854939	Musholla Nurulfalah		Deli Serdang
+351130	9866905	Masjid Agung Binjai		Jalan Soekarno- Hatta Timbang Langkat Kec. Binjai Tim، Deli Serdang
 351195	9864915	Masjid Al-Ikhlas Komplek IDI		
+351200	9867869	Masjid Al Madinah		Gg. Pantai Mawar، Deli Serdang
+351202	9849332	Al Ikhlas Mosque-Pondok Besar		Pondok besar pasar IV Namu Trasi، Langkat
+351243	9866874	Masjid Al Akbar		Perumahan Grand Monaco, Jl. Eka Surya، Medan
 351248	9863403	Masjid Al Hijrah		
 351291	9861547	Masjid Iklab		
+351291	9890135	Masjid AL HUDA		Deli Serdang
 351310	9862703	Mesjid Baiturahman		
-351354	9868526			
+351323	9878324	Masjid Ar-Ridho		Jl. Bandar Labuhan، Deli Serdang
+351354	9868526	Masjid Baiturrohim Jln Purwo Delitua		
 351401	9863356	Masjid Amaliyah		
+351432	9865212	Masjid Al-Furqon		Jalan Pasar 21، Medan
+351452	9869804	Mosque Al Muttaqin		JL Kebun Kopi, PASAR 5 DUSUN 4 DESA MARINDAL-1، Deli Serdang
 351487	9867925			
 351496	9866540	Masjid Muslimin		
 351516	9866842	Masjid Al-Amin		
 351520	9863159	Masjid Baitul Rahman		
+351533	9869635	Masjid Taqwa Marindal		Jl. Sidodadi No.Desa، Deli Serdang
+351587	9878552	Masjid Khairul Fatihin		Dusun 2 Jl. Tirta Deli، Deli Serdang
 351605	9861559	Masjid Taqwa Kemenangan Tani		
+351618	9877356	Masjid Al Abror		Pasar XIII, Jl. Limau Manis، Deli Serdang
 351624	9867395	Masjid An-Nur		
 351636	9867284			
-351650	9862933			
+351650	9862933	Masjid Al-Ikhlas Cengkeh		
 351678	9876594			
 351695	9868540			
 351697	9865205	Masjid Al-Halim		
+351734	9877917	Masjid Budi Luhur		Gg. Pantai Sanur No.234، Deli Serdang
 351744	9867945	Masjid Lahmudin Dalimunthe		
+351749	9879074	Masjid Nurul Ikhwan		Jl. Dahlan Tj.، Deli Serdang
 351755	9863112			
 351783	9870859			
-351812	9866830			
+351812	9866830	Masjid Ar-Raudhah		
 351814	9871335			
 351824	9889535	Masjid Raya Baitul Amin		
 351828	9867324	Masjid Ainul Iman		
+351840	9878120	Masjid Ukhuwah Islamiyah		Dusun IIIB Desa Limau Manis Tg.Morawa، Deli Serdang
 351848	9863306	Masjid Taqwa		
 351871	9868429			
-351937	9863114			
-351943	9863711			
+351880	9877816	Masjid Nurul Iman		Jl. Limau Manis، Deli Serdang
+351887	9869796	Masjid Al-Ikhlash		Jl. Marindal No.Raya Dusun 4 Desa، Deli Serdang
+351920	9860697	Masjid Nurul Iman		Jl. Cardiac Center، Medan
+351937	9863114	Masjid Raya Al-Ikhlas		
+351943	9863711	Masjid Al Muhajirin		
 351947	9861657			
 351952	9867203	Masjid Taqwa Gedung Johor		
 351960	9855639			
 351969	9879414	Masjid Jami'		
+351988	9858626	Masjid Al-Ikhlas		Jalan Glugur Rimbun, Tanjung Anom, Pancur Batu، Deli Serdang
 352013	9867573	Masjid Al-Hidayah		
 352027	9863502	Musholla Al Hidayah		
 352062	9862897			
-352085	9866210			
+352085	9866210	Masjid Annazhirin		
 352114	9863359			
 352127	9867810			
+352132	9878874	Masjid Al-Muttaqin		Deli Serdang
 352160	9866793			
 352178	9868939	Masjid Al Ikhlas		
+352189	9872572	Masjid Al-Mustaqim The Mosque Of Mustaqim		Jalan Marindal 2، Deli Serdang
 352191	9867297	Masjid Amanah		
-352201	9878174			
+352201	9878174	Masjid Ubudiyah Aulawiyah		
 352203	9862625			
 352207	9865144	Masjid Al Muhajirin		
-352234	9872457			
+352225	9878573	Masjid Nurul Huda Gg BO		Jalan Tanjung Morawa Lubuk Pakam KM، Deli Serdang
+352234	9872457	Masjid Muhajirin		
+352251	9878974	Masjid TAQWA MUHAMMADIYAH cab.Tanjung morawa		Jalan Medan- Lubuk Pakam، Deli Serdang
+352293	9871567	Masjid Ubudiyah		Jl. Dusun II No.2 Patumbak Kp، Deli Serdang
 352308	9865867	Masjid Fajar Ramadhan		
 352328	9879327	Mushola Al Ikhwah		
+352372	9854954	Masjid Al-Hidayah		Jl. Glugur Rimbun - Diski Dusun II Desa، Deli Serdang
+352373	9856580	Masjid Nurul Fajar		Jl. Purwojoyo Desa، Deli Serdang
 352376	9867889	Masjid Al-Muharram		
 352386	9869370	Musholla Baiturrahman		
 352392	9862662	Masjid Nurul Yaqin		
 352396	9869754	Masjid Al Ihsan		Sumber Amal
 352399	9860917	Masjid Nurul Hayat		
 352409	9868512			
-352421	9866579			
+352421	9866579	Masjid Al Buchari		
 352455	9873311			
 352456	9872401			
 352474	9867186	Masjid Nurul Falah		
@@ -132,624 +257,1146 @@
 352587	9840456			
 352619	9863856	Masjid Nurul Iman		
 352620	9860711			
+352638	9877745	Masjid Ubudiyah		Jalan Permai, Sidorame Tim., Medan Perjuangan، Deli Serdang
 352641	9834825			
-352644	9866565			
-352656	9866232			
+352644	9866565	Masjid Al Muhajirin		
+352656	9866232	Masjid Baiturrahman		
+352659	9866889	Masjid Assyakirin		Jl. Eka Suka XIV، Medan
+352677	9838787	Masjid Raya Istiqomah		Langkat
 352684	9854996			
-352734	9867661			
-352775	9868494			
+352695	9861700	Masjid Nurussalam		Jalan Stella 1 45، Medan
+352734	9867661	Masjid Sholihin		
+352775	9868494	Masjid Al-Hidayah		
+352788	9868308	Musholla Awaluddin		Jalan Brig. Jend Zein Hamid Lk.10, Gang Tapiannauli، Medan
 352801	9879792	Mushola Al husain		
-352803	9863048			
+352803	9863048	Masjid Al-Aslamiyah		
 352813	9860928	Masjid Al-Haudh		
 352838	9865153	Masjid Ar Rahman Al Azhar		
-352850	9839900			
+352843	9861124	Masjid Al-Falah		Jl. Bunga Rinte، Medan
+352850	9839900	Masjid Al-Ikhsan		
+352870	9868237	Masjid Al-Hidayah		Jln.Brig Zein Hamid، Medan
 352919	9866164	Musholla Nurul Iman		
 352953	9860325	Masjid Al-Muhajirin		
-352981	9867339			
+352974	9875050	Masjid Nur Saadah		Jalan Raya Medan, Tanjung Morawa، Deli Serdang
+352981	9867339	Masjid Al-Badar		
 352984	9860530			
+352985	9841654	Masjid Al-Ikhlas		Langkat
 353019	9865269			
 353030	9869708	Masjid Al-Ikhlas		
-353042	9873661			
-353143	9867789			
+353042	9873661	Masjid Al Hidayah		
+353052	9868979	Masjid Daurun Nur		Jl. Suka Eka، Medan
+353087	9875336	Masjid Shirotud Diin		Gg. Rasmi، Deli Serdang
+353101	9877959	Masjid Nurul Fathonah		Deli Serdang
+353110	9874294	Masjid Ar Raudah		komp. Taman riveira، Medan
+353126	9864220	Masjid Nurul Iman		Jl.Jamin Ginting، Medan
+353143	9867789	Masjid Muslimin		
 353149	9868205			
 353150	9868629	Masjid Al Mahmudiyah		
 353150	9868965	Masjid Al-Munawwaroh		
 353154	9867116	Masjid Al-Mukhlishin		
-353184	9877588			
-353214	9865630			
+353184	9877588	Husin Ar Rasyid Mosque		
+353214	9865630	Masjid Amaliyah Citra Wisata		
+353229	9866470	Masjid Thoriq Al Jannah		Komplek Bukit Johor Mas, Jl. Karya Kasih Blok H، Medan
 353234	9871255			
 353236	9870070	Masjid Ar-Rahmat		
-353260	9872380			
-353288	9864716			
+353238	9869753	Mushola Al- Hidayah		Gg. Langsat، Medan
+353254	9868124	Masjid Al Hamid		Jl. Metrologi Gg. Abdul Hamid، Medan
+353260	9872380	Masjid Nurul Iman		
+353288	9864716	Masjid Nurul Huda		
 353316	9861323	Masjid Al-Munawwarah		
+353320	9861739	Masjid Hajjah Khairuna Fauzy		Jl. Lizadri Putra، Medan
+353334	9872314	Masjid Raya Medan Al-Ma'sun		Jalan Sisingamangaraja 1، Medan
 353354	9867424	Masjid Nurul Ikhwan		
 353406	9866597	Masjid Ar-Rahman		
+353415	9867249	Masjid Al-Ikhwan		Jl. Karya Kasih، Medan
 353416	9868846	Mesjid Daurun Nur		
+353418	9867789	Masjid Baiturrahmah		Jl. Karya Jaya No.101، Medan
 353448	9864157			
 353465	9869872	Masjid Daarul Azhar Jadid		
+353475	9880215	Masjid Shalatul Falah		Jl. Medan - Lubuk Pakam، Deli Serdang
+353477	9870554	Masjid Taqwa		Jl. Bajak IV No.51FF، Medan
 353481	9869222	Masjid Al-Muslimin		
 353490	9871859			
 353494	9871170	Masjid Al-Hikmah		
 353509	9866444	Masjid Al-Ikhlas		
 353512	9871659			
+353520	9867167	Masjid Baitussholihin		Jl. Karya Bakti، Medan
+353523	9854994	Masjid Jamik Al Barokah		Jalan Glugur Rimbun - Diski Dusun III Glugur Kuta, Desa، Deli Serdang
 353532	9870322	Masjid Baiturrahman		
 353560	9868680			
 353566	9867365	Masjid Nurul Aldys		
 353591	9841665			
-353629	9867930			
+353629	9867930	Masjid Al-Mustafa		
 353639	9868134			
 353688	9870548	Masjid Baiturrahmat		
 353709	9865726	Masjid Muslimin J City		
+353719	9877042	Masjid Al-Muttaqin		Unnamed Rd، Deli Serdang
 353726	9868394	Mesjid Arrahman		
 353753	9860685	Masjid Al-Hidayah		
-353772	9859221			
+353772	9859221	Masjid Baiturrohman		
 353799	9868290			
 353822	9867063	Masjid Al Ikhlas		
 353846	9868679	Masjid Dan Pesantren Abdurrahman bin 'Auf		
-353861	9870634			
+353855	9869812	Masjid Ar-Ridho		Jl. Jenderal Besar A.H. Nasution No.17، Medan
+353861	9870634	Masjid Ar Riva'i		
+353871	9859439	Masjid Jami Tanjung Selamat		Jl. Rehulina No.13، Medan
 353890	9867838			
-353898	9866422			
+353898	9866422	Masjid Nurul Muslimin		
 353905	9866040			
-353910	9870254			
+353910	9870254	Masjid Jami' SM Raja		
 353912	9862670	Masjid Syuhada		
+353925	9869221	Masjid As-Syafiiyah		Jalan Suka Rukun، Medan
 353988	9865687	Masjid Muttaqin		"Jalan Luku 1, Kel. Kwala Bekala Kec. Medan Johor"
 354009	9863673	Masjid Al-Amin		
-354010	9870737			
+354010	9870737	Masjid Ridho Shobirin		
 354019	9859925	Masjid Ar Rahman		
 354059	9868449	masjid Baitusallam		
 354060	9861091	Masjid Taqwa Flamboyan		
 354069	9813343	Mesjid Muawannah		
+354087	9870064	Masjid Ramadhan		Jl. Garu VI، Medan
+354095	9864188	Masjid Al-Hikmah		Jl. Ngumban Surbakti No.38A، Medan
 354112	9813550	Mushallah		
 354113	9867342	Masjid Namiroh		
+354114	9868076	Masjid Al Munawwaroh		Jl. Karya Utama No.1، Medan
 354120	9867367	ASRAMA HAJI SUMATERA UTARA		
 354122	9869798	Masjid Al-Hilal		
+354207	9869152	Masjid al-Muslim		Medan
 354220	9870372			
 354232	9871400			
+354246	9864830	Masjid Nurul Mumin		Jalan Bunga Kantil 18، Medan
 354275	9865265	Masjid Al-Ikhlas Pasar VII		
+354284	9861862	Masjid Al-Ikhlas		Jl. Raharja No.25, RW.Lingkungan 12، Medan
 354304	9868597	Mushola Amaliyah		
+354309	9870849	Masjid Ismail		Jl. Garu III، Medan
 354321	9871139	Musholla Al-Mukhlishin		
 354350	9869691	Masjid Al-Huda		JL. Bajak 1، Medan
+354351	9860583	Masjid Al Ikhlas		Jl. Cendrawasih No.24، Medan
 354361	9869065	Masjid Al-Ikhlas		
 354363	9869366	Mushola		
+354369	9863268	Masjid Baitul Mukmin		Medan
+354371	9861330	Masjid Baiturrahman		Tanjung Selamat, Medan Tuntungan، Medan
+354373	9872335	Musholla Nurul Hidayah		Jl. Biola Gg Musholla No.11، Deli Serdang
+354379	9870020	Masjid Shillaturrahim Garu 3 Medan		Jalan Garu 1 3، Medan
 354390	9871769	Masjid Jamik Kelurahan Amplas		
 354408	9867718			
+354455	9888102	Masjid Babuttaqwa		Jl. Galang No.15، Deli Serdang
 354458	9865653			
 354493	9878380			
+354528	9865589	Masjid Syuhada		Jl cempaka V komplek pemda، Medan
 354559	9868172			
 354561	9868473	Masjid Al Muttaqin Titi Kuning		
 354573	9866312	Masjid Taqwa Ikhwanus Shofa		
-354574	9852726			
+354574	9852726	Masjid Nur Al-Ishaq II		
+354575	9886520	Masjid Nurul Iman		Kawasan Pemerintahan Deli Serdang, Jl. Raya Medan، Deli Serdang
 354605	9866476	Masjid Silaturrahim		
 354621	9864654	Masjid Nabawi		
+354630	9871552	Masjid Al Arif Billah		Jalan Garu II-B, Gg. Rahayu, Lk XIV, NO، Medan
 354650	9869309	Mesjid Al Maksum		
-354663	9865696			
-354687	9812902			
+354663	9865696	Masjid Taqwa		
+354687	9812902	Masjid Bustanul Mukminin		
 354690	9866884	Masjid Qiblatin		
+354699	9864003	Masjid Al-Muhtadun		Jl. Sembada No.179، Medan
 354703	9869929	Masjid Muhammadiyah		
 354713	9865021	Masjid Nurul Mukmin		
 354727	9868944	Masjid Al-Falah		
 354728	9862536	Masjid Masi'ah Al-Ikhlas		
+354755	9881218	Masjid Al Barokah		Deli Serdang
 354770	9861686	Masjid Al Arasy		
+354772	9869055	Masjid Raudhatul Akmal		Jl. Suka Damai No.4A، Medan
+354779	9871669	Masjid Amaliyah		Jalan Panglima Denai، Medan
+354797	9882652	Masjid Baiturrahman		Desa Tanjung Baru، Deli Serdang
 354810	9870411	Masjid Ikhlashiyah		
 354821	9867429			
 354844	9870576	Masjid Al-Aqsha		
 354858	9867328			
 354875	9860719	Masjid Salsabila		
+354908	9871834	Masjid Nurul Barkah		Jl. Selambo IV، Medan
 354910	9860996	Masjid Ar-Razaq		
+354929	9863940	Masjid Salamiyah		Jl. Bunga Wijaya Kesuma No.50D، Medan
 354930	9865272	Masjid Al-Gufron		
 354949	9863756			
+354974	9884032	Masjid Ar Rawiyah		Deli Serdang
+354976	9864650	Masjid Al-Ikhwan		Jl. Bunga Wijaya Kesuma، Medan
+355005	9867720	Masjid Silaturahmi Jln Antariksa No 64 Kel Sarirejo Medan Polonia		Jalan Masjid 64، Medan
 355009	9861734			
 355011	9870321	Masjid Ittihadul Ikhwan		
 355083	9870762			
+355107	9867028	Masjid Nurul Huda		Medan
 355124	9865832	Masjid Baitul Muslimin		
-355126	9863829			
+355126	9863829	Masjid Nurussalam		
 355127	9862346	Masjid Al-Muhajirin		
+355130	9862570	Masjid Al-Anshor		Jl. Ring Road No.3، Medan
 355131	9869833	Masjid Tarbiyah		
+355133	9863062	Musholla Nurul Huda		Medan
 355133	9869146	Masjid Salman		
+355152	9885300	Musholla Nurussyifa		Jl. Medan - Pematang Siantar، Lubuk Pakam
+355156	9871062	Masjid Hijraturridho		Jl. Selamat Ujung Gg. Subra، Medan
 355175	9886957	Masjid Agung Sultan Thaf Sinar Basarsyah Deli Serdang		
+355201	9868977	Masjid Al Utamaniyah		Jalan Utama 1، Medan
 355204	9886811	Masjid Kampus Widyaloka		
+355205	9867355	Masjid Hasanah Jalan Teratai Polonia		Medan
 355252	9885108			
+355262	9867270	Masjid Al Hasanah		Medan
 355265	9870011	Masjid Syi'ar Islam		
-355274	9870736			
-355299	9863094			
+355269	9885593	Masjid Al-Ihsan		Jalan Pantai Labu, Desa Beringin، Deli Serdang
+355274	9870736	Masjid Nurul Islam		
+355296	9857285	Masjid Al-Mukminin		Rorinata Residence Tahap IX، Deli Serdang
+355299	9863094	Masjid Muslimin		
 355302	9884371			
+355320	9860182	Masjid Nurul-Hidayah		Deli Serdang
+355323	9868703	Masjid Jami' 1915		Kp. Baru، Kecamatan Medan Maimun
 355326	9866103	Masjid Istiqna		
+355333	9863602	Masjid Al-Ikhlas		Graha Tanjung Sari، Medan
+355350	9864310	Masjid Al-Hidayah		Medan
 355363	9870179	Masjid Al-Hasanah		
 355384	9861352	Musholla LPMP		
 355392	9887048	Masjid Al Ikhwaniyah		
 355405	9865524	Masjid Al-Muttaqien		
 355433	9868342	Musholla Imaniyah		
 355438	9866393	Mushalla Al-Hidayah		
+355461	9869218	Masjid Amal Taqwa		Gg. Bali، Medan
+355463	9871703	Masjid Amal Muslimin		Jalan Menteng VII 1، Medan
+355514	9872122	Masjid Al-Hidayah		Perumahan Menteng Indah Jl. Panglima Denai، Medan
+355520	9887894	Musholla Rahmatullah Lubuk Pakam		Jalan Imam Bonjol 17، Medan
+355530	9868137	Masjid Silaturrahim		Jl. Antariksa، Medan
 355561	9862953	Masjid Al-Ikhlas		
 355565	9861372	Masjid Hj Adja Bisni		
 355574	9861985	Masjid Al Amri		
 355577	9867590	Masjid Al Jihad		
 355586	9861748	Masjid Furqon Abar		
+355600	9869810	Masjid Al-Huda		Jl. Kemiri 3 No.28، Medan
+355620	9871176	Al Fajar Mosque		Jl. Harapan Pasti، Medan
+355626	9854803	Masjid Al-Hidayah		JL. Sei Mencirim, Gg Skip، Deli Serdang
 355630	9886031	Masjid Misbanul Bunir		
 355638	9863494			
+355645	9868578	Masjid Ar Rahmaan		Medan
 355649	9887744	Mushola		
+355652	9858591	Masjid Nurul Hakim		Jl. Suka Maju Indah، Deli Serdang
 355655	9861535	Masjid Darussalam		
-355656	9862103			
+355656	9862103	Masjid Al-Jannah		
 355663	9888527			
-355683	9887017			
+355683	9887017	Masjid Nurul Huda		
 355694	9886608	Masjid Muslim Pancasila Deliserdang		
 355694	9886762	Mushola RSUD		
-355699	9865650			
+355699	9865650	Musholla FISIP USU		
 355737	9886639	Mushola Kejaksaan		
-355755	9866557			
-355769	9864262			
+355755	9866557	Masjid Al Hidayah		
+355769	9864262	Masjid Ar-Ridho		
+355789	9869396	Musholla Spiritual Company WS SMRaja		Medan
+355802	9858109	Masjid Al-Muhajirin		Rorinata Residence، Deli Serdang
 355820	9888011	Masjid Jami' Agung Lubuk Pakam		
 355826	9841510			
 355845	9862542	Mesjid		
 355846	9886717	Masjid Amal Islamiyah		
-355851	9865505			
+355851	9865505	Musholla Al-Mukhlisin		
 355856	9863606	Masjid Taqwa		
-355888	9866777			
+355887	9861964	Masjid Sutan Ibnu Hasyim		Jl. Ps. 1 No.20، Medan
+355888	9866777	Masjid Amaliyah		
 355890	9862716	Masjid Baiturridho		
 355899	9887165	Masjid Raya Lubuk Pakam		
 355901	9869589			
+355921	9870540	Masjid Ridho Bakti		Jl. Air Bersih Ujung، Medan
 355923	9865015	Masjid Ar Raudhah		
+355979	9865584	Masjid Al-Muslimun FMIPA USU		Medan
 355995	9868839	Masjid Nurul Huda		
-356022	9879012			
+356022	9879012	Masjid Nurul Huda		
 356029	9863875	Masjid Al-Muttaqin		
 356034	9869495	Masjid Amal Bhakti		
+356068	9887325	Taqwa Muhammadiyah Mosque		Jl. P. Diponegoro No.1، Deli Serdang
 356073	9869736	Masjid SD Muhammadiyah 10		
+356073	9880213	Masjid Jami'		Jl. Utama samping masjid jami، Deli Serdang
+356082	9885873	Masjid Rahmatullah		Jl. Keluarga Paluh Kemiri، Deli Serdang
 356083	9865368	Masjid As-Syifa' Fakultas Farmasi USU		
+356085	9868895	Masjid Jami Aur		JL. Brigadir Jenderal Katamso, No. 35 A، Medan
 356101	9861935	Masjid An-Nur		
+356151	9870142	Masjid Al-Waqif		Jl.sempurna، Medan
+356157	9872015	Masjid Jamik		Jalan Menteng, Indonesia، Medan
+356172	9864101	Masjid Darul Jihad		Jl. Kenanga Sari No.31، Medan
+356181	9865498	Musholla Teknik Elektro		Fakultas Teknik USU، Medan
 356190	9869363	Mesjid UISU		Jalan Sisingamangaraja
 356202	9866961	Masjid Al Sakinah		
 356217	9863674	Masjid Nurul Mukminin		
-356254	9866193			
+356254	9866193	Masjid Al-Hasanah		
+356256	9869019	Musholla Masyithah		Jl. Brigjend Katamso، Medan
 356272	9868937	Masjid Al-Abidin		
 356282	9862485	Masjid Nurul Huda		
 356288	9863004			
+356298	9872115	Masjid Amaliyah		Jl. Panglima Denai No.63، Medan
 356305	9859398			
 356316	9865797	Masjid Al-Ikhlas FKG USU		
+356320	9862592	Masjid Sukamaju		Komplek Perumahan Sukamaju، Medan
+356330	9888049	Masjid Nurul Ikhlas		Jl. Pantai Labu، Deli Serdang
 356338	9869508	Masjid Muslimin		Medan
+356381	9888892	Masjid Al Hidayah		Jl. Pembangunan I No.20، Deli Serdang
 356391	9861715	Masjid Al-Manshurin		
 356398	9890361			
 356406	9865941			
-356438	9859643			
+356427	9868864	Masjid Al Fajar		Jalan Brigjend Katamso, Gg Al Fajar، Medan
+356432	9860445	Masjid Syuhada		Perumahan Sri Gunting، Medan
+356438	9859643	Masjid Taqwa Sunggal Kanann		
+356454	9870996	Masjid Baiturrahman		Jl. Pelajar No.173، Medan
 356457	9870064	Masjid Silaturahim		
 356491	9865853			
+356498	9860260	Masjid Umar Bin Khatab Sunggal Kanan		jl. masjid dsn 3 sunggal kanan, Jl. Masjid Umar، Deli Serdang
 356526	9895306	Mushola Nurul Amaliyah		
 356533	9869093			
+356536	9879420	Masjid Al-Muhibbah		Jln. Sultan Serdang Kuala Namu - Batangkuis, Dusun VI Desa Dalu 10-A, Jl. Datuk 
 356543	9891778			
 356548	9858138			
-356552	9866277			
+356552	9866277	Pemuda masjid Nurul Hasanah_Official		
 356594	9865181	Masjid Nurul Hidayah		
 356608	9866690			
+356609	9865934	Masjid Ar-Rahmah FK USU		Jl. Dr. Mansyur، Medan
+356609	9895573	Masjid Taqwa Muhammadiyah		Serdang Bedagai
+356624	9871838	Masjid Amal Bakti		Gang Abadi، Medan
 356634	9859399			
 356643	9893120			
+356656	9856645	Muhammadiyah Taqwa Mosque Sei Mencirim		Jl. Jati، Deli Serdang
 356698	9869667	Masjid ITM		Medan
+356705	9857794	Masjid Nurul Ikhlas		Jl . Jati, , SIMPANG, LOWOK DUSUN 1A No.DESA، Deli Serdang
+356719	9857235	Masjid Abu Bakar Shiddiq (MAB)		Gg. Pendidikan، Deli Serdang
+356729	9885999	Masjid Babussalam		Jl. Purwo No.Desa، Deli Serdang
 356735	9862050	Masjid Al-Arif Tasbih II		Medan
+356737	9866096	Masjid Bulan		Gang Mesjid, Jl. Jamin Ginting gang mesjid bulan No.23، Medan
 356740	9864448	Masjid Istiqomah		
+356746	9895885	Masjid Raya Perbaungan		Serdang Bedagai
 356756	9896098	Masjid Sulaimaniah		
 356772	9869178	Mesjid Zending Islam Indonesia		
 356780	9869262	Musholla		
 356802	9899686			
 356813	9868913	Masjid Amal		
 356813	9869913	Mesjid Muslimin		Medan
-356815	9897958			
+356815	9897958	Masjid Nur Ikhlas		
+356826	9871852	Masjid Al Amir		Jl. Menteng Raya، Medan
 356827	9865089	Masjid Al Ghufron		
+356832	9872070	MasjidRayaAlHasanah		Jl. Menteng Raya No.4، Medan
 356842	9864320			
 356847	9887999	Masjid Tarbiyah		
+356850	9895724	Masjid Nurul Huda		Jl. Kabupaten No.50، Serdang Bedagai
 356852	9863837	Masjid Al-Musabbihin		
+356874	9836867	Masjid Al-Muttaqin		Jl. Jamin Ginting، Selesai
 356876	9870166	MASJID QUATUL MUSLIMIN		Medan
+356886	9895282	Masjid Ar-Rasyid		Jl. Kabupaten No.1، Serdang Bedagai
 356898	9861424			
+356918	9870548	Masjid Quatul Muslimin		Jl. H.M Jhoni، Medan
 356925	9865607	Masjid Dakwah Kampus USU		
 356927	9868572			
+356934	9866660	Masjid Taqwa Polonia		Gg. A No.43، Medan
 356943	9869678	MASJID TAQWA LAWANG		Medan
 356958	9868974	Masjid Al Munawwarah		
 356982	9858184			
-356995	9862157			
+356995	9862157	Masjid Nur Abyadh		
 357045	9868587			
 357048	9870195	Masjid Al Hidayah		
 357056	9869669	Mesjid Muslimin		
 357058	9870471	Mesjid Al-Chairat		
 357058	9871548			
+357063	9868011	Masjid As-Sakinah Medan Polonia		Jln polonia komplek TNI -AU Lanud Soewondo Polonia Medan، Medan
 357092	9872342	Masjid Arafah		
+357108	9886978	Masjid Jami Ar Rahman		Jl. Bakaran Batu، Deli Serdang
 357110	9858575			
-357110	9867758			
+357110	9867758	Dirgantara Mosque		
 357126	9872992			
+357129	9862586	Masjid Masiah Al-Ikhlas		Jalan Arteri Ring Road 5، Medan
 357145	9869306	Masjid Pahlawan Muslimin		
 357152	9869688	Mesjid		
-357160	9863784			
+357160	9863784	Masjid Al-Huda		
+357186	9879797	Masjid Almukmin		Jalan Batang Kuis، Deli Serdang
+357191	9858455	Nurul Amin Mosque		Jl. Asahan No.5، Deli Serdang
 357195	9868875	Masjid An Nazafah		
+357199	9891153	Masjid Raya Nurul Hidayah		Jalan Pantai Labu, Desa Suka Mandi Hilir, Kecamatan Pagar Merbabu، Pagar Merbau
 357203	9870176			
 357209	9868171	Nurul Muslimin		
-357214	9863000			
+357214	9863000	Masjid Al-Muttaqin		
+357217	9870606	Masjid Al Misbah		Jl. Kolam No.49، Medan
 357222	9866356			
+357222	9868607	Masjid Ash Sholihin		Jalan Brigadir Jenderal Katamso، Medan
 357239	9894822	Masjid Al Muawah		
-357249	9864994			
+357249	9864994	Masjid Al Istiqomah		
 357256	9869162	Masjid Istiqlal		
 357265	9868740	Masjid Taqwa Muhammadiyah		
-357288	9864142			
+357277	9872867	Masjid Uswatun Hasanah		Jl. Jermal XII No.16، Medan
+357288	9864142	Masjid Nurul Qalam		
 357291	9864346			
+357293	9871947	Masjid Taqwa Salam		Gg. Salam، Medan
 357294	9865818	Mesjid		
+357297	9871544	Masjid Al Hidayah		Jalan Bromo Gg. Masjid Al-Hidayah، Medan
 357303	9869575	Mesjid		
 357305	9872316	Masjid Al Mukhlishin		
+357313	9863739	Masjid Ldii Muhajiril Anshor Medan		Jalan Abadi، Medan
 357314	9868369	Masjid Al-Mukhlish		
-357330	9868974			
+357326	9857296	Masjid Al-Ikhlas		Jl. Masjid، Deli Serdang
+357330	9868974	Masjid Thawalib		
+357337	9876041	Masjid Baitul Mustaghfirin Al-Amir		Jl. Mahoni Pasar II Timur, Desa Bandar Klippa, Tembung, Kecamatan Percut Sei Tua
 357359	9871160	Masjid Muslimin		
+357372	9870432	Al Muhajirin Mosque		Jl. Seto، Medan
+357401	9870187	Al Ikhlas Taqwa Mosque		Jl. Medan Area Selatan No.129، Medan
 357409	9869248			
 357420	9866778			
 357431	9870815	Masjid Taqwa Bromo		
+357441	9864713	Surau Qutubul Amin		Jl. Sei Batu Gingging Ps. X No.65، Medan
+357441	9869621	Musholla Khairiyah		Jl. Utama No.135/71، Medan
 357443	9863127			
 357447	9868023	Masjid Thoyyibah		
-357451	9863650			
+357451	9863650	Masjid Ar-Ridho		
 357452	9869736			
 357474	9871068	Masjid Baiturrahman		
+357480	9871842	Masjid Ikhlasiyah		Jl. Bromo، Medan
 357504	9864035			
 357507	9872915	Masjid Ar-Rahman		
 357507	9895582			
+357515	9870587	Masjid Amanah		Jl. Bromo No.30، Medan
 357517	9865296	Masjid Assyidda		
 357517	9868730	Mesjid Raya Al Mashun Medan		
+357538	9871558	Musholla Terapung		Jl. Bromo No.39، Medan
 357562	9872352	Masjid Ash-Shobri		
-357590	9864548			
+357571	9871800	Masjid Al Muttaqin		Jl. Rw. Cangkuk III No.28، Medan
+357585	9865514	Masjid Ash Shidah		Jalan Sei Belutu 21، Medan
+357590	9864548	Masjid Al-Ishlah		
 357592	9869986	Mesjid Amaliun		
+357607	9880022	Masjid Nurul Hidayah		Telaga Sari، Kecamatan Tanjung Morawa
+357614	9871335	Masjid Al-Muslimun		Gg. Aman No.43-45، Medan
 357619	9870997	Musholla Setia Budi		
+357626	9895914	Masjid Nurul Jadid		Jl. Masjid Dusun I Desa، Serdang Bedagai
 357641	9873303	Masjid Al-Ridha		
+357650	9846741	Masjid Al-Jahir		Jl. G. Sinabung، Binjai
 357651	9825464			
+357654	9846185	Masjid Al-Ma'arij		Jalan Gunung Sinabung III 125، Binjai
 357654	9869116	Masjid Al Manar		
 357660	9872731	Masjid Miftahul Iman		
 357664	9871218			
 357669	9866956	Mushola		
 357672	9868182	Masjid Al - Husna Dian Al - Mahri		
+357675	9862077	Masjid Ar-Ramadhan		Jl. Sunggal No.333، Medan
 357676	9871151	Masjid Taqwa Muhammadiyah		
+357686	9871559	Jannatul Alim Mosque		Jl. Pancasila، Medan
+357699	9869017	Masjid Al-Muttaqin		Gg. Tengah No.16، Medan
+357718	9865010	Masjid Nurul Huda		Jl. Sei Serayu No.38، Medan
 357737	9865865	Masjid Al Jihad		
-357796	9858941			
-357834	9862460			
+357743	9862934	Masjid Al-Ikhlas		Jl. Mega، Medan
+357782	9868306	Masjid Muslimin		Pantai Burung Lorong 3، Medan
+357783	9869177	Mushola Ummul Mukminin		Medan
+357784	9869746	Musholla Darusalam		Jl. Puri No.158، Medan
+357796	9858941	Masjid Jamik		
+357809	9871126	Nurul Iman Mosque		Lrg. Sedar Jl. Rw. I No.28، Medan
+357834	9862460	Masjid Al-Ikhwan		
 357847	9869637	Masjid Al-Wahdah		
 357848	9869258	Masjid Syekh Hasan Maksum		
-357851	9863187			
+357849	9872697	Masjid Salafy		Medan
+357851	9863187	Masjid Taqwa Istiqlal		
+357851	9868488	Taqwa Mosque		Jl. Mahkamah No.36، Medan
+357853	9859439	Masjid Al-Amri Nur		Jl. Bengawan، Sunggal
 357864	9870183	Masjid Jami' Kelurahan Sukaramai I		
-357865	9858614			
+357865	9858614	Musalla Al Hikmah		
+357879	9886452	Kubah Masjid		Jalan Bakaran Batu 25، Deli Serdang
 357884	9863894	MASJID AL HIKMAH		
+357895	9867186	Masjid Al-Amanah		GKN) Medan, Gedung Keuangan Negara, Jl. Pangeran Diponegoro No.30A، Medan
+357904	9862983	Masjid Riyadhus Sholihin		Tanjung Rejo, Jl. Sunggal No.212، Medan
 357908	9866203	Masjid Nurul Muslimin		
 357908	9873193	Masjid Taqwa Muhammadiyah		
-357940	9864229			
+357940	9864229	Masjid Al Hidayah		
+357959	9869946	Khalid Ibnul Walid Mosque		Jl. Rahmadsyah No.366, RT.02، Medan
 357960	9862092	Masjid Al-Yasmin		
-357966	9864352			
+357966	9864352	Masjid Taqwa Muhammadiyah		
+358002	9870940	Masjid Al-Falah		Jalan Rawa 1/2 No.17، Medan
 358013	9863649	Masjid Al Jihad		
+358034	9865279	Mukhlisin Mosque		Rumah Masjid mukhlishin, Jl. Sei Rokan No.2، Medan
+358043	9861428	Masjid Al-Hafiz		Jl. Tahi Bonar Simatupang، Medan
+358058	9868116	Masjid Jami'Aur		Medan
 358061	9872209	Masjid Ar Rahman		
 358073	9861933			
 358074	9872046	Masjid Taqwa Muhammadiyah		
+358080	9867987	Masjid Al Muhajirin Kantor Direksi PTPN IV		Jl. Badur، Medan
+358080	9874407	Masjid Al-Hamdy		Jl. Sultan، Deli Serdang
+358081	9849000	Masjid AT TAQWA Binjai		Jl. G. Bendahara No.12، Binjai
+358101	9872556	Masjid Al-Quba		Jl. Denai No.268، Deli Serdang
+358107	9867694	Masjid Dirgantara		Jalan Imam Bonjol, Medan Maimun, Suka Damai, Medan Polonia، Medan
 358134	9862368	Masjid An-Namirah		
+358134	9873669	Masjid Nurul Huda		Jl. Datuk Kabu، Deli Serdang
+358135	9875702	Masjid Al-ma'wa Psr.6 Tembung		Deli Serdang
 358142	9867010	Masjid Ibnu Sina Smansa		Jalan Teuku Cik Ditiro، Medan
+358146	9860281	Masjid Ar-Rasidah		Jl. Tanjung Balai، Medan
 358152	9869773			
+358153	9871658	Istiqomah Mosque		Jl. Denai No.158، Medan
+358158	9895995	Musholla Nurul Ikhlas		Perbaungan
 358161	9864762	Masjid As-Sholihin		
+358161	9870203	Masjid Al-Mukhlisin		Jl. Sutrisno Jl. Sehati، Medan
 358163	9873097	Masjid Nur Hidayah		
+358167	9872147	Masjid Taqwa		Jl. Denai No.212 E، Medan
 358168	9867214	Masjid Agung Medan		Jalan Diponegoro، Medan
+358183	9870885	Masjid Daarul Asjaad		Jl. Denai No.10 A، Medan
+358202	9867533	Musholla Baitul Haq		Medan
+358208	9868530	Masjid Maa'ul Hayah		Jl. Sisingamangaraja No.1، Medan
 358211	9872716	Masjid Taqwa Al-Azhar		
-358229	9864351			
+358214	9869495	Masjid Taqwa Muhammadiyah		Jl. Demak Jl. Bugis No.3، Medan
+358215	9863303	Masjid Al-Irma		Jl. Rajawali No.44، Medan
+358228	9863952	Masjid Al-Hikma		Jl. Kiwi No.7، Medan
+358229	9864351	Masjid Al-Muhtadin		
+358237	9866890	Masjid Tajul Madina		Jl. Teuku Cik Ditiro No.65، Medan
+358246	9861713	Masjid al-Muawanah		Gang Mawar، Medan
 358258	9871149	Masjid Taqwa Muhammadiyah		
 358268	9863000			
+358274	9871439	Masjid Fauzul Azim		Jl. Tangguk Bongkar X No.46، Medan
 358276	9861807			
-358305	9865785			
+358278	9869898	Masjid Jami Darul Ikhlas		Jl. Batu No.13، Medan
+358284	9866808	Masjid Nurul Islam		Jln. S. Parman Lor Family، Medan
+358305	9865785	Masjid Muslimin		
+358310	9867484	Masjid al Falah Bank Sumut		Medan
+358311	9867791	Masjid Shalahuddin DJP Sumut 1		Jl. Suka Mulia، Medan
+358332	9869154	Masjid Al-Amin Kampung Kubur		Jalan Airlangga 31، Medan
+358338	9872971	Masjid Ar-Rahman		Jalan Pinguin No.16، Deli Serdang
+358338	9874049	Masjid Baitul Muslimin		Gg. Mesjid Jl. Datuk Kabu، Deli Serdang
+358342	9872201	Masjid Al-Muthmainnah		Jl. Gelatik 9، Deli Serdang
+358344	9868200	Masjid As-Salam Km 12,5		Jl Orde Baru، Medan
 358367	9859577			
+358377	9867434	Masjid al Muslimin Lantai. 7		Mandiri Building 7th Floor، Medan
 358403	9863667	Masjid Darul Huda		
+358413	9847791	Masjid Baitul Mal		Jalan Samanhudi، Binjai
+358417	9866844	Masjid Ghaudiyah		Jl. KH. Zainul Arifin No.200C، Medan
 358449	9862883	Masjid Al-Ikhlas		
 358453	9864557	Masjid Al-Ihsan		
+358455	9873450	Masjid Al-Muhajirin		Jl. Panglima Denai، Deli Serdang
+358474	9895381	Masjid Al-Huda		Jalan Bajak 1، Kota Pari
+358478	9873692	Masjid Nurul Huda		Jl. Datuk Kabu، Tembung
+358509	9874504	Masjid Taqwa Al-Jalil		Deli Serdang
 358513	9867979	Masjid Al Massawa		
 358514	9861470	Masjid Isti'adah		
+358525	9866213	Masjid Raya Aceh		Jalan Mengkara 57، Medan
+358552	9867544	Masjid Al Ikhlas		Jalan Jongkong 1، Medan
+358554	9874171	Masjid Al-Falah		Jl. Ps. V، Deli Serdang
+358558	9864752	Masjid Abdul Qadir		Jl. Titi Papan No.184، Medan
+358560	9867258	Masjid Jami' Darul Amin		Medan
 358572	9864025	Masjid Al-Ikhlas		
-358634	9864299			
+358579	9866911	Masjid Al-Amin Kampung Kubur		Jalan Airlangga 31، Medan
+358587	9869762	Masjid Silaturrahim		Jalan Emas 10، Medan
+358596	9867363	Masjid Baitussyuro Sekretariat DPRD Sumut		Jl. Imam Bonjol No.5، Medan
+358597	9862715	Masjid Al Jariah		Jl. Merpati، Medan
+358598	9886053	Masjid Noer Ida		Jl. Bakaran Batu، Deli Serdang
+358614	9870348	Amal Silaturrahim Mosque		Jl. Asia، Medan
+358634	9864299	Masjid Nurul Hikmah PTPN 3		
+358659	9871160	Masjid Muslimin Mandala		Medan
+358661	9861624	Masjid Al-Washliyah		Jl. Sehat No.18، Medan
+358663	9873468	Masjid An-Nur		Jl. Garuda Raya، Deli Serdang
 358668	9867801	Masjid Lama Gang Bengkok		
 358672	9863086	Masjid Baiturrahman		
 358673	9866993	Masjid Jamik		
-358706	9867229			
+358683	9875677	Masjid Ikhwan al - Anshor		Jalan Pasar VII 126، Deli Serdang
+358684	9869305	Masjid Al Ikhlas		Jl. M.H Thamrin No.43 lantai 6، Medan
+358706	9867229	Masjid Baitul Haq		
+358725	9866726	Masjid Agung		Jalan Letjen S Parman، Medan
 358732	9866829	Masjid Ubudiyah		
 358735	9861893	Masjid Al-Muhajirin		
+358744	9873302	Remaja Masjid Al-Mukhlishin		Jl. Enggang No.1 Perumnas Mandala، Deli Serdang
 358745	9859762			
 358745	9864015	Masjid Taqwa Muhammadiyah		
 358748	9863933	Masjid Nurul Huda		
 358762	9865297	Masjid Taqarrub Darussalam		
 358769	9871164	Masjid Raya Mandala		
 358780	9861653			
+358800	9870683	Masjid Jamik Sairus Salam		Jalan Selam 4، Medan
 358811	9860040			
 358848	9872526			
-358870	9872717			
+358849	9864645	Mushollah Amaniyah		Jl. Titipapan Gang Pertahanan No.24 Kota Medan Sei Sikambing D، Kecamatan Medan 
+358855	9862509	Masjid Nur Rukiah		Lingkungan VII, Sei Sikambing B, Kec. Medan Sunggal، Kota Medan
+358870	9872717	Masjid Hidayatul Iman		
 358874	9863622	Masjid Al Basyir		
+358877	9873833	Masjid Al-Ikhlas		Jl. Kiwi 7، Deli Serdang
 358878	9850587	Masjid An Nur		
+358880	9848446	Mushollah Al Hidayah		Jl. Gn. JayaWijaya، Binjai
+358886	9873170	Masjid Raya Asy Syahadah		Jl. Parkit 14، Deli Serdang
 358889	9863359	Masjid Dermawan		
 358892	9861431	Masjid Al Muhajirin		
 358913	9864442	Masjid Jami Darul Amin Universitas Pembangunan Panca Budi		
+358941	9871171	Masjid Ubudiyah		Jalan Rajawali، Medan
 358944	9840652	istiqomah		jalan rel kereta api no.2، langkat
+358952	9871706	Masjid Silaturrahim		Jl. Tangguk Bongkar No.32، Medan
+358973	9864566	Masjid Az-Zuhdi		Jalan Gatot Subroto, Simpang Tanjung, Medan Sunggal، Medan
+358982	9869206	Surau QUTUBUL AMIN Medan		Jalan Sei Musi 65، Medan
 359008	9862881			
 359011	9863631			
+359014	9872877	Masjid Al-Amin		Jl. Belibis 11، Deli Serdang
 359020	9868070	Masjid Al-Hidayah		Jalan Jawa، Medan
+359036	9887986	Mushola Nur ikhlas		Unnamed Road، Deli Serdang
+359041	9864685	Masjid Al Hasanah		Jl. Gatot Subroto No.1، Medan
 359047	9873436			
-359055	9868540			
+359055	9868540	Masjid Raya Pusat Pasar Medan		
+359063	9874030	Masjid Ar Rahman		Jl. Pelikan 5 No.431، Deli Serdang
+359065	9855144	Masjid Al-Mukhlisin		Jl. Sei Mencirim، Deli Serdang
 359068	9871450	Mesjid Rahayu		
+359070	9861933	Masjid Al-Muhajirin		Jl. Perwira Utama No.18، Medan
 359072	9849179			
-359102	9867511			
+359095	9848061	Masjid As Salam Jl Gunung Semeru Binjai		Binjai
+359097	9874612	Masjid Al-Ubudiyyah		Jl. Beringin Ps. VII، Deli Serdang
+359102	9866736	Masjid Istiqomah Pasar Petisah		Pasar Petisah، Medan
+359102	9867511	Masjid Al-Musabiqin		
 359106	9849929	Masjid Ar-Rahman		
 359107	9850668	Mushola Jabal Makmur		
 359126	9867581			
 359137	9850139	Mushola		
+359147	9871159	Masjid Muhammadiyah Taqwa MANDALA		Jl. Mandala By Pass، Medan
+359148	9874169	Masjid Al Ubudiyah		Dusun IX, Tembung, Percut Sei Tuan, Sudirejo I, Deli Serdang-Medan، Medan
 359151	9862361	Masjid Al Badar		
 359152	9865863	Masjid Taqwa		
-359173	9848991			
+359166	9864761	Musholla dermawan		Gg. Johar No.11، Medan
+359173	9848991	Masjid Al-Hidayah		
 359174	9863512			
 359185	9866127	Masjid Al Yasamin		
 359190	9869638	Masjid Hidayatul Islamiyah		
 359212	9862021			
 359214	9864593	Musholla Al-Karim		
+359217	9865183	Masjid Ar Ridwan		Jalan Semeru 25، Medan
 359235	9872094			
 359238	9864928			
 359241	9865261			
+359243	9844272	Masjid Nurul Hasanah		dusun melati cinta No.dapat، Binjai
 359244	9870385	Mesjid Istiqomah		
+359249	9870037	Masjid Hidayatul Hisaniyah		Gg. Aman No.8، Medan
+359268	9848229	Masjid Al-Muhajirin		Jalan Rinjani Jalan P U Binjai Estate Binjai Sel، Binjai
 359270	9870838	Mesjid Al- Ishlah		
 359270	9873120	Masjid Al Muslimun		
-359296	9866049			
+359273	9856226	Masjid Shilaturrahim		Jalan Pasar Besar، Deli Serdang
+359296	9866049	Masjid Al-Ihsan		
+359299	9872307	Masjid Taqwa		Jalan Pertiwi 11، Kota Medan
+359301	9872562	Masjid Hidayatullah		Jl. Pertiwi No.33، Medan
+359307	9866407	Masjid Assalam Plaza Medan Fair		Jl. Gatot Subroto، Medan
 359321	9871258	Mesjid Al-Falah		
 359332	9864828	Musholla Taqwa		
 359344	9862762	Masjid Taqwa		
 359355	9860855	Masjid Lama Raudhatussuffah		
+359360	9870161	Masjid Silaturahmi		Gang Lumumba، Medan
 359360	9875694			
 359384	9863066	Masjid Al-Ma'ruf		
 359414	9863415			
+359416	9867200	Masjid Jami' Silalas Sei Deli		Jalan Sei Deli 1A، Medan
 359421	9863857	Masjid Universitas Tjut Nyak Dhien		
 359423	9864146	Masjid Taqwa Muhammadiyah		
+359426	9868906	Masjid Al Mukhlisin		Jalan GB Yosua 8، Medan
 359441	9864488	Masjid Al-Ishlah		
+359448	9872153	Masjid Al-Mukhlisin		Gg. Masjid Jl. Sosro No.1، Medan
+359450	9863721	Musholla Al Ikhlas		Medan
 359453	9870937	Masjid Al-Muqorrobin		
-359455	9872772			
+359455	9848190	Masjid Baitul Makmur		Jalan Baguldah, Binjai Selatan، Binjai
+359455	9872772	Masjid Al-Abror		
+359471	9865302	Masjid Nurul Islam		Jl. Kertas No.2، Medan
+359473	9873219	Masjid Babussalam		Jl. Bersama No.260، Medan
 359477	9862134	Masjid At-Taqwa		
+359479	9869512	Masjid Al Huda		Jl. Malaka، Medan
 359480	9862540	Masjid At Taubah		
+359489	9874749	masjid al Raudhoh Gg. pisang Tembung		Deli Serdang
 359493	9850195	Mesjid Al Amin		
 359496	9867924	Masjid Istiqomah Kandatel Medan		
+359497	9864771	Masjid Al-Khairiyah		Jl. Kertas No.90، Medan
+359500	9868715	Masjid Al Furqon		Jl. Asahan No.85a، Medan
+359501	9849055	Musholla Nur Ihsan		Jl. Letjend Jamin Ginting No.69، Binjai
 359505	9861122	Masjid Al-Ikhwan		
+359513	9877692	Masjid Al- Muhajirin		Jalan Gambir 25، Deli Serdang
+359527	9868193	Masjid Ar Rahman		Jalan Prof. HM. Yamin Sh 363، Medan
 359530	9867719	Masjid Mukhlisin		
+359541	9871991	Masjid Hidayatul Muslimin		Jl. Bersama، Medan
+359542	9873473	Masjid Al-Muhtadin		Jl. Bantan، Medan
 359548	9882309			
+359558	9863667	Masjid An Nur		Jl. Budi Luhur No.75a، Medan
+359562	9870045	Masjid Sentosa		Jl. Sentosa Lama No.59، Medan
+359571	9864143	Masjid Ar-Ridho		Jalan Budi Luhur Gg.Ar-Ridho، Medan
+359573	9863215	Masjid PRSU		Jl. Budi Luhur، Medan
 359579	9868074			
 359605	9871278	Masjid Al-Ikhlas		
+359605	9883139	Masjid Arraudhah		Deli Serdang
+359609	9863121	Masjid Al Hidayah		Jl. Budi Luhur، Medan
+359625	9870881	Masjid Taqwa		Jl. Pukat I، Medan
 359629	9860960	Masjid Jamik		
 359633	9870750			
+359655	9869901	Masjid Ikhlashiyah		Jl. Sei Kera No.275، Medan
+359665	9849139	Masjid KH.A. Karim		Jl. KHA Karim No.18، Binjai
 359666	9867820			
 359667	9874006	Masjid Darul Amin		
-359670	9870390			
+359670	9870390	Syuhada Mosque		
+359671	9874418	Masjid Jamik Al Jihad		Jl. Besar Tembung، Medan
+359673	9867912	Musholla Grand Jati Junction		Jl. Gaharu، Medan
+359673	9868255	Masjid Al-Ikhlas		Jl. Kemuning No.38، Medan
 359685	9861652	Masjid Al-Masturah		
+359702	9872470	Masjid Al Hikmah		Jl. Letda Sujono، Medan
+359703	9875399	Masjid Raya Al-Firdaus		Jl. Besar Tembung No.1، Deli Serdang
 359703	9877846	Masjid Nur Fitri		
 359708	9854640			
+359712	9851798	Masjid Nurul Masyir		Jl. Gajah Mada، Binjai
+359722	9871362	Masjid Al Hikmah		Jalan Letda Sujono Gg. Amal 1، Medan
+359725	9873063	Masjid Al-Ijtima'iyah		Jl. Letda Sujono No.152، Medan
+359731	9855077	Musholla Mukhlissin		Deli Serdang
+359736	9858994	Masjid Al Syakirin		Deli Serdang
 359736	9871547	Masjid Raya Al-Hidayah		
 359738	9864224	Masjid Al Ikhlasiyah		
-359743	9896878			
+359743	9896878	Masjid Al-Ikhlas		
 359747	9867503	Masjid At Taqwa		
+359759	9860954	Masjid Al Amin Pinang Baris		Jalan Pinang Baris, Lalang, Medan Sunggal، Medan
+359778	9868900	Yayasan Masjid Perjuangan		Jalan Prof HM Yamin SH 51، Medan
 359784	9847869	Mesjid Baiturrahman		
 359789	9842974			
 359793	9870027	Masjid Al-Amin		
+359794	9869534	Masjid Al-Fajar		Gg. Kelambir No.6، Medan
+359799	9881173	Mushola Sulaiman		jln. Tanjung morawa - kualanamu، Deli Serdang
+359816	9859895	Musholla Adz-dzakirin		jl km 10 dusun VII Gg. Desa payageli، Deli Serdang
 359824	9882919	Masjid An Nur		
+359831	9867357	Masjid Attaubah		Jalan Putri Hijau 6، Medan
 359838	9868521	Masjid Al Ikhsan		
+359840	9863058	Masjid Al Ikhlasiyah		Jalan Amal Luhur 29، Medan
 359850	9857268			
+359855	9866246	Masjid Ay Syura		Jalan Surau Medan، Medan
+359856	9847035	Masjid Nurul Iman		Masjid Nurul Iman (Berngam)، Binjai
 359858	9859308			
+359862	9848152	Masjid Baiturrahman		Jalan Mesjid Baiturrahman، Binjai
 359865	9848398			
+359878	9859599	Masjid Al Falah		JL. Medan Binjai, Km. 10, 2, Komplek STTP, Paya Geli, Sunggal، Deli Serdang
+359880	9866773	Masjid KH. Abd. Madjid		Jl. Waringin No.37، Medan
+359880	9867583	Akmal Mosque		Jl. Putri Merak Jingga No.20، Medan
+359886	9866521	Masjid Jamik Al Qanitin		Jalan Sei kambing No.46، Medan
 359886	9869221	Mesjid Perjuangan '45		
 359902	9864340	Masjid Al Hidayah		
 359903	9869914	Masjid Al-Majidiyah		
 359908	9848747			
-359917	9866996			
-359918	9863711			
+359917	9866996	Masjid Al Muflihin		
+359918	9863711	Masjid Al Ikhlas		
 359919	9874803			
+359921	9867324	Masjid Baitus Syifa		Jalan Kolonel Yos Sudarso 12، Medan
+359929	9858463	Masjid Al Istiqomah		Jl. Binjai، Deli Serdang
 359939	9869663	Masjid Ar-Rahim		
 359955	9859848	Masjid Jami Muttaqiin		
+359964	9866721	Musholla Abbasyiah Desa Sei Baharu		Jln. Tanjung Amis Dusun I Sei Baharu، Medan
 359965	9861157	Masjid Quba		
+359966	9864776	Masjid An-Nasuha		Jalan Tinta، Medan
+359979	9869484	Masjid At-Taufiq		Jl. M. Yakub No.76، Medan
 359988	9862948	Masjid Imanurrahman		
 359994	9860674	Masjid Nurul Amaliyah Lalang		
 360000	9859513	Musala Al Muwaffiqin		
 360001	9869252	Masjid Ikhwaniyah		
 360016	9868186	Masjid Ulul Albab		
+360017	9856068	Masjid Taqwa Mulyo Rejo		Km.14, Jl. Medan - Binjai Jl. Kenduri Raya No.17 Dusun VIII، Deli Serdang
 360040	9867867	Masjid Hikmatul Ilmi		
 360043	9869997	Musholla Al-Hidayah		
-360048	9875016			
+360048	9875016	Masjid Al Muhajirin		
 360058	9870220	Masjid Malikus Saleh		
+360060	9855530	Masjid Tan'im Padang Hijau		Jl. Binjai No.16، Deli Serdang
 360060	9868348	Masjid Nurul Falah		
-360082	9864118			
+360080	9870737	Masjid Al-Qurra'		Jl. Williem Iskandar No.7A، Deli Serdang
+360082	9864118	Masjid Amaliyah		
 360087	9869447	Masjid Al-Muslimin		
 360088	9870356	Nesjid Al-Ikhsaniyah		
 360090	9842650			
 360095	9867741	Musholla Darul Tafsir		
 360132	9864780			
-360136	9862560			
+360136	9862560	Masjid Al-Muhajirin		
+360141	9856648	Masjid Nurul Huda		Jl. Medan - Binjai No.61، Deli Serdang
 360141	9870110	Masjid Ar-Rahmah		
 360147	9866786			
-360152	9863055			
+360150	9862814	Masjid Amaliah - Link V dwikora medan		Jalan Setia Luhur 1، Medan
+360152	9863055	Masjid Al Ikhlas		
+360154	9858605	Masjid Ukhuwah		Jl. Makmur، Deli Serdang
+360159	9870636	Masjid At Tawwabin		Jl. Pimpinan، Medan
 360165	9869550	Masjid Al-Falaah		
+360178	9867677	Masjid Baiturrahman		Jl. Gaharu No.47، Medan
 360178	9878226	Masjid Chaibar Al-Qudus		
 360182	9868860	Musholla Taqwa		
-360197	9875139			
+360194	9869220	Masjid Amar MA'ruf		Medan
+360196	9868691	Masjid Ar-Ramlah		Jl. Sejati، Medan
+360196	9875844	Nurul Hidayah Mosque		Jl. Sidomulyo، Deli Serdang
+360197	9875139	Masjid Nurul Aman		
+360201	9875722	Masjid Taqwa		Deli Serdang
+360201	9876386	Masjid Al-Falah		Jl. Sidomulyo، Deli Serdang
 360208	9860751	Masjid Nurul Ikhsan		
+360214	9871711	Masjid At-Taqwa UMA		Jl. Kolam No.30 B، Deli Serdang
+360220	9848486	Masjid Al-Insyirah		Jl. RA. Kartini، Binjai
+360252	9848348	Masjid Jami' AL Ihsan Kebun Lada Binjai		Jl pahlawan، Binjai
 360259	9848725	Masjid Nurul ikhlas		
+360269	9874694	Masjid Jami' al-Muharram		Jalan M Yakub Lubis، Deli Serdang
 360284	9864176	Masjid Shilaturrahmi		
 360285	9870267	Masjid Al-Ikhlas		
-360332	9872220			
-360356	9865201			
+360306	9850026	Masjid Al Iklas Timbang Langkat		Binjai
+360322	9858572	Masjid Nurul Mukhlisin		Jl. Makmur No.2، Deli Serdang
+360323	9865923	Masjid Syuhada		Jl. Danau Singkarak No.2c، Medan
+360332	9867371	Masjid Taqwa		Jalan Mustafa Glugur Darat I Kec. Medan Tim، Medan
+360332	9872220	Masjid Al Izzah IAIN SU		
+360341	9870543	Masjid Ikhlashiah		Jalan Bubu No.142، Medan
+360344	9860418	Masjid Jami Al-Ikhlasiyah		Jl. Stasiun No.75A، Deli Serdang
+360351	9870045	Masjid Baitul Ghafur		Jl. Perjuangan No.72، Medan
+360356	9865201	Masjid Nurul hidayah		
 360361	9867938	Mesjid Nurul Huda		
-360419	9866480			
+360403	9854222	Jama'ah Masjid Al-Ikhlas Desa Serbajadi		jalan Serbajadi، Deli Serdang
+360419	9866480	Masjid Al-Muttaqin		
 360421	9847816	Musolah Al Wahab		Gang Langsat، Binjai
+360421	9869131	Masjid Ar Ridho		Jl. Rakyat No.31، Medan
 360426	9853086			
+360431	9867204	Masjid Raudhatul Islamic		Jl. H. Adam Malik Gg. Peringatan No.1، Medan
 360464	9848592	Masjid Tawa		
+360469	9858489	Musholla Al Muhajirin		Jl. Makmur، Deli Serdang
+360477	9863726	Masjid Kauman		Jl. Gaperta No.73 D، Medan
+360490	9867934	Masjid Taqwa		Jl. Sutomo، Medan
+360493	9851402	Masjid Baitul Makmur		Jalan Danau Laut Tador، Binjai
+360501	9869740	Masjid Darul Jalal		Jl. Taut No.29، Medan
+360504	9850608	Pancaran Bhakti Mosque		Jl. Ikan Tenggiri، Binjai
+360507	9849066	Masjid Amal		Jalan T. Imam Bonjol, Binjai Kota، Kota Binjai
+360524	9861887	Masjid Al Ikhwan		Gg. Wakaf No.7، Medan
 360524	9868730	Masjid Jami' Ubudiya		
+360530	9860451	Masjid Al-Hasanah		Jl. Stasiun، Medan
+360542	9866447	Masjid Taqwa		Jl. Karya gg. Madrasah، Medan
+360543	9856370	Masjid Mauzah Mubarok Al Kawari		Jl. Bintang Terang، Deli Serdang
+360548	9861362	Masjid Babussolihin		GANG REMAJA III DUSUN XV PEKAN TANJUNG BERINGIN، Medan
+360548	9867075	Masjid Haji Maraset		Jalan Sei Deli No. 139, Medan Barat، Medan
+360576	9851796	Masjid Nurul Amal		Jl. Gajah Mada، Binjai
+360576	9866006	Masjid Nur Akhiriyah		Jalan Danau Poso 169، Medan
+360583	9865182	Masjid Al Istiqomah		Gang Indah 1، Medan
 360587	9868283	Masjid Taqwa Muhammadiyah		
 360587	9870348	Masjid Ubudiyah		
+360604	9847696	Masjid Al-Amin		Jl. Kurma، Binjai
 360619	9847470			
 360621	9868399	Masjid Thaharah		
-360647	9846218			
-360649	9871929			
+360629	9872556	Masjid Baiturrahman Unimed		Williem Iskandar Street, Pasar Lima Medan Estate، Deli Serdang
+360645	9857548	Masjid Assalam Km 12.5		Jln.orde Baru Km 12.5 Akses Tol Mdn Bibjai، Deli Serdang
+360647	9846218	Masjid At-Tanwir		
+360649	9871929	Masjid Baiturrahman Unimed		
+360649	9874268	Masjid Darul Haq		Jl. Tuan Guru Suman، Deli Serdang
+360653	9862438	Masjid Ar Rahman		Jl. Mesjid Arrahman No.15، Medan
+360657	9848607	Masjid Musyawarah Al-Aziz		Jl. Pandai Dingin، Binjai
+360658	9846442	Masjid Tanzilul Azimah		Jalan Gatot Subroto 208AB، Binjai
 360659	9865993			
 360664	9863343	Masjid At-Taqwa		
+360669	9858363	Masjid Nurul Huda		Jl. Mesjid، Deli Serdang
+360678	9864241	Masjid Asy-syakirin		Jalan Gaperta VIII، Medan
+360689	9877945	Masjid Raya Nurul Iman		Jl. Medan - Batang Kuis، Deli Serdang
+360705	9851138	Masjid Al-Hilal		Jalan Ikan Arwana، Binjai
+360706	9859818	Masjid Al-Hidayah		Jl. H.Abbas، Deli Serdang
+360708	9869399	Masjid Ubudiyah Medan		Jl. Permai No.100، Medan
+360722	9876688	Masjid Alfaridho		Jl. Medan - Batang Kuis No.15، Deli Serdang
+360734	9875234	Masjid Al-Ishlah		Jl. Bustamam mesjid al-ishlah No.samping، Deli Serdang
+360735	9867968	Masjid Thaharah		Jalan Pelita II No.29، Medan
 360739	9868456	Masjid Jami' Bustanul 'Ulum		
 360745	9849990			
-360748	9852240			
+360748	9852240	Masjid Silaturrahim		
 360768	9849438			
-360778	9855415			
+360778	9855415	Masjid Taqwa		
+360781	9875825	Masjid Umar bin Abdul Aziz Tembung		Jl. Pusaka، Deli Serdang
 360789	9849732	Masjid Agung Binjai		
+360793	9874742	Masjid Fastabiqul Khairat		Jl. Moh. Yakub Lubis، Deli Serdang
 360799	9840343			
+360806	9850180	Musholla Al-Ikhlas		Jl. Ikan Hiu، Binjai
 360812	9866747	Masjid Al Ikhlas Wakaf		
+360822	9843877	Masjid As-Syakirin		Jl Jendral Gatot Subroto Sei Skala, Dusun VI، Binjai
 360828	9848901	Masjid Raya Binjai		
 360832	9868703	Masjid Ar-Raudah		
+360837	9880742	Masjid Baitul Quddus		Jalan، Deli Serdang
+360843	9867014	Masjid Syarifaturrahman		Jl. Sekata Gg. Madrasah، Medan
 360857	9847216	Masjid Al-Musyawarah		Jalan Limau Bali، Binjai
 360890	9865240	Masjid AL Ikhlas		
-360905	9866514			
+360905	9866514	Masjid Jami' Karya Sei Agul		
 360908	9870208	Masjid Jami' Nurul Ihsan		Jalan Durung
 360911	9864257	Masjid Al-Basyir Rusmi		
 360924	9861192	Masjid Al-Hasanah		
+360925	9866830	Masjid Al-Halim		Jl. Suka Damai Ujung No.28، Medan
+360931	9851022	Masjid Ar Rahmah		Turiam، Medan
 360934	9868181	Masjid Al-Hidayah		
+360936	9852673	Masjid Al-Huda		Jl. Danau Laut Tawar No.31، Binjai
+360939	9874367	Masjid Al-Rasyid		Jl. Benteng Hilir، Deli Serdang
+360944	9870068	Masjid Taqwa		Jalan Pimpinan Gg.Delima، Medan
 360946	9869219	Masjid Arrahman		
-360988	9850126			
+360958	9869791	Masjid Jami Nurul Ihsan		Jalan Durung 134، Medan
+360967	9866251	Langgar Bakti Musholla		Jl. Karya Dame No.46، Medan
+360985	9858043	Masjid Al-Huda		Jl. Pembangunan No.54، Deli Serdang
+360986	9875942	Masjid Baitul Aziz		Jl. Pusaka Ps.، Deli Serdang
+360987	9867192	Masjid Raudhatul Islam		Jl. Sekata، Medan
+360988	9850126	Masjid Darussalam		
 360993	9867396	Masjid Jami' At-Tartib		
-361061	9863218			
+361009	9865536	Masjid Al-Ikhlas		Komplek Pondok Surya 3، Medan
+361028	9860300	Masjid Al- Ahsani		Jl. Stasiun، Medan
+361059	9888874	Masjid At Taqwa		Jl. Pantai Labu، Deli Serdang
+361061	9863218	Mushollah AL HIKMAH		
+361063	9874036	Masjid Nurul Hasanah		Jl. Bejo Gg. Pribadi، Deli Serdang
 361080	9864823	Masjid Al Ikhlas		
 361087	9861100	Masjid Taqwa Muhammadiyah		
-361112	9875061			
+361087	9870659	Masjid Al Ihsan		JL. Suluh, No. 148, Sidorejo, Medan Tembung، Medan
+361105	9847587	Masjid Al-Hidayah Sukaramai		Kelurahan Sukaramai, Jalan Letnan Umar Baki 435، Binjai
+361112	9875061	Masjid Al-Mizan		
 361117	9863411	Masjid Al-Muhajirin		
 361119	9869628			
+361126	9846378	Masjid Al-Ikhlas		Jalan Amal, Badai Bingai, Suka Ramai، Binjai
 361153	9848971			
 361153	9865040	Masjid Ar Raudah		
+361160	9868509	Masjid Amal Sholeh		Medan
 361166	9855398			
 361167	9860699	Masjid Miftahul Jannah		
+361174	9868619	Masjid Al Amin		Jl. Mapilindo No.46، Medan
 361182	9849601			
+361182	9869111	Masjid Al-Ishlah		Jl. Rakyat No.123، Medan
 361194	9863515	Masjid Taqwa Muhammadiyah		
 361197	9861319			
+361207	9847569	Masjid Al Ikhlas		Jl. Letjen Umar Baki No.190، Binjai
 361228	9841144	Majid Raya Pekan Selesai		
+361237	9879971	Masjid Jami' Ar Rasyid		Jl. Medan - Batang Kuis، Deli Serdang
 361249	9863042			
-361252	9848153			
+361252	9848153	Masjid Baiturrahman		
+361265	9860562	Masjid Al-Kamal		Dusun II Klambir V kampung، Kota Medan
 361277	9863623	Masjid Al-Falah		
 361283	9870209	Masjid Ikhlasiah		
-361297	9850877			
+361290	9849606	Musholla Al Ikhlas Meranti		Jl. Meranti، Binjai
+361297	9850877	Masjid Nurul Yaqin		
 361300	9864110	Masjid Al Mukhlisin		
 361313	9865477	Masjid Umar Bin Khatab		
 361338	9869811			
 361344	9864541	Masjid Al-Mustaqim Helvetia Timur		
-361353	9853091			
+361347	9873994	Masjid Baitul Makmur		Gg. Makmur، Deli Serdang
+361352	9862380	Masjid Al-Ikhlas		Jl. Lembaga Pemasyarakatan، Deli Serdang
+361353	9853091	Masjid Nur Akhiriyah		
 361357	9868695	Masjid Taufiq		
 361367	9860504	Masjid Shafa Marwah		
+361378	9866008	Masjid Asy Syarifah		Jl. Pd. Surya، Medan
 361382	9867943			
 361401	9867603	Masjid UMSU		
+361414	9863475	Masjid Nurul Iman		Jl. Melati XIII، Medan
+361421	9867246	Masjid Al-Muflihun		Lorong 9 Jl. KL. Yos Sudarso، Medan
+361424	9855432	Masjid Al-Aziz Terang Bulan		Jl. Medan - Binjai، Deli Serdang
 361431	9850648			
-361438	9860900			
+361433	9869550	Masjid Al-Ikhlas		Jl. Ambai، Medan
+361438	9860900	Masjid Al - Mukhlisin		
+361440	9865669	Masjid An Nur		Medan
+361442	9869382	Masjid Ash-sholihun Tegal Rejo		Jalan Sehati، Medan
 361446	9860146	Musholla Al Madani		
 361459	9860427	Masjid Al-Badar		
+361470	9867957	Masjid Babul Huda		Jalan Selamat 8، Medan
 361480	9863095	Masjid Al-Falah		
+361483	9865127	Musholla Al-Falah		Jl. Mesjid No.118، Medan
+361499	9868257	Masjid Ash-Sholah		Jl. Pendidikan No.39، Medan
 361503	9866716			
 361507	9849564			
+361525	9860735	Masjid Hijir Ismail		Medan
 361546	9852668			
 361547	9865276	Masjid AL Hasanah		
 361547	9865276	Masjid Al Hasanah		
-361549	9850446			
+361549	9850446	Masjid Al-Hidayah		
+361556	9851785	Masjid Silaturrahim		Jalan Dr. Wahidin, Sumber Mulyorejo, Binjai Tim، Binjai
+361558	9870361	Masjid Al-Mukhlisin		Jl. Tuasan No.134، Medan
 361563	9869921	Nurul Muslimin		Jalan Tuasan، Medan
 361576	9867469	Masjid Al-falah		
+361580	9875125	Masjid Al Mubiin		Masjid Al Mubiin, Jalan، Deli Serdang
 361601	9864934	Masjid Taqwa		
+361604	9862016	Masjid Husnul Hidayah		Jl. Tj. Permai Perumahan Tanjung Permai No.9، Deli Serdang
+361616	9848298	Masjid Jami'atul Ikhlas		Jalan Mahoni LIMAU SUNDAI، Binjai
 361617	9867326	Masjid Nurul Iman		
 361618	9868693	Masjid Ubudiyah		
 361630	9868440	Masjid Muttaqin		
+361649	9866467	Masjid Asy Syafiyah		Jalan Karya Dalam 34، Medan
+361689	9849335	Masjid Al Huda		Binjai
 361703	9860833			
 361708	9850759			
 361708	9864566	Masjid Al Muttaqin		
 361716	9868192	Masjid Mubarak		
+361717	9851083	Masjid Taqwa Nangka		Jl. A.R. Hakim، Binjai
+361741	9852824	Masjid Nurul Fallah		Jalan Danau Tonda 19، Binjai
 361746	9851855			
 361756	9848925			
+361770	9845840	Masjid At Taqwa PTPN2 Tanjung Jati Binjai-Langkat		Tanjung Jati Kec. Binjai Barat Kota Binjai، Binjai
 361791	9870763	Masjid Asshalihin		
 361819	9866945	Masjid Rabithatul Muslimin		
-361821	9867765			
+361821	9867765	Gedung Islamic Centre Muhammadiyah / Masjid Taqwa		
 361828	9870540			
+361843	9866518	Masjid Nurul Islam		Jl. Karya No.203، Medan
 361847	9860225	Masjid Ubudiyah		
+361849	9846148	Masjid At Taqwa PTPN2 Tanjung Jati Binjai-Langkat		Tanjung Jati Kec. Binjai Barat Kota Binjai، Binjai
+361852	9879926	Masjid Ar-Rahman		Jl. Ampera، Deli Serdang
 361858	9870404	Musholla Nurul Iman Indra Kasih		
 361872	9868389	Masjid Al-Barkah		
+361878	9860548	Masjid Nurul Huda Medan		Jl. Kelambir 5 No.2، Medan
 361917	9849720			
 361971	9870375			
+361993	9870531	Yayasan Masjid Nurul Aldys		Jalan Karya Bakti 34، Medan
+362005	9867413	Masjid Al Ikhlas		Jalan Umar، Medan
+362018	9874069	Masjid Al-Hijrah		Jl. Perhubungan، Deli Serdang
+362020	9880024	Musholla Griya Safa Marwah		Griya Safa Marwah blok D no 1، Deli Serdang
+362034	9865726	Masjid Istiqomah Helvetia Pasar 2 medan.		Jalan.Istiqomah.Gang Masjid..Helvetia - Medan.، Medan
+362049	9866711	Masjid Al-Fajar		Jl. Karya Cilincing، Medan
 362064	9869110	Masjid Al- Ikhlas Madio Santoso		
+362079	9850191	Masjid Al-Munawwarah		Jl. Tengku Amir Hamzah No.4، Binjai
+362087	9850799	Masjid As-Shobirin		Jl. Teuku Umar، Binjai
+362089	9874825	Masjid Jami' Al Ikhlas		Jl. Pengabdian، Deli Serdang
+362100	9858185	Masjid Nurul Hasanah		Jl. M. Suripno No.53، Deli Serdang
+362104	9848859	Masjid Al Hidayah		H.A. Lk III Jl. H.A. Halim، Binjai
 362146	9878228			
 362150	9867292	Mushola Al Mu'min		
+362152	9866799	Masjid Muslimin		Jl. Karya No.41، Medan
+362170	9870846	Masjid Akbar Baitus Sujud		Jl. Meteorologi Raya No.9b، Medan
+362215	9869611	Masjid Hidayatullah		Jl. Medan Utara No.3، Medan
 362222	9866496			
-362229	9872833			
+362229	9872833	Masjid Al-Hidayah		
 362234	9868003	Masjid taqwa		
+362265	9870879	Masjid An Nur		Jl. Meteorologi I No.11، Medan
 362277	9868776	Masjid Al Ridha		
+362287	9876870	Mushollah AMALIYAH		Psr, Jl. Pusaka Ps. No.13، Deli Serdang
 362288	9812823			
+362322	9856184	masjid aliklas		Deli Serdang
+362325	9867686	Masjid Al Waritsiin		Jl. Bilal No.73، Medan
+362342	9866309	musholla nurul falaah		Jl. Karya Ujung، Deli Serdang
 362351	9872874	Musholla Al-Ikhlas		
+362374	9874636	Masjid Al Hadi		Jl. Pembinaan Hilir Bandar Setia No.461، Deli Serdang
 362382	9867159	Masjid Syuhada		
+362410	9876849	Mushola Al-Ikhlas		Jl Medan Batang Kuis Pasar X Tembung، Deli Serdang
+362413	9859783	Masjid Afnawinuh		Jl. Kelambir 5 Kebun، Deli Serdang
 362438	9868373	Masjid Al Ikhlas		
+362449	9868168	Musholla Al-Qunut		Jl. Bilal Ujung، Medan
+362454	9866261	Masjid Khasyi'in		Jl. Karya Ujung No.Desa، Deli Serdang
+362457	9870917	Masjid Al-Anwar		Unnamed Road، Deli Serdang
+362462	9869238	Musholla Siti Hawa		Gg. Hibah Jl. Sidoiling No.8، Deli Serdang
 362491	9888763			
 362555	9867852	Masjid Baitul Huda		
-362578	9849543			
-362578	9869464			
+362563	9866013	Masjid Nurul Ikhwaan		Jalan Kapten Sumarsono، Medan
+362578	9849543	Masjid Taqwa Muhammadiyah Pahlawan		
+362578	9869464	Masjid Ar Ramli		
 362591	9868802	Masjid Al-Ma'ruf		
+362671	9850723	Masjid Nurul Quran		Jalan Tengku Amir Hamzah, Perdamaian, Jati Makmur، Binjai
 362688	9868335	Masjid Daarul Ma'arif		
-362691	9849475			
+362691	9849475	Masjid Jami Al-Ihsan		
+362708	9850114	Masjid Silaturrahim		Jl. Teratai، Binjai
 362728	9869207	Masjid Nur Chadijah		
 362775	9886821			
+362776	9869931	Masjid Amal Ikhlash		Jl. Cemara Lrg. II Timur No.4 PSR 1، Deli Serdang
 362781	9888912	Masjid Nurul Ikhsan		
 362817	9867126			
-362825	9886903			
+362825	9886903	Masjid Kualanamu		
 362842	9867259			
 362859	9867532	Masjid Al-Muslimin		
+362872	9848080	Masjid Nurul Huda		Jl. Let Umar Baki Kelurahan Payaroba، Binjai
 362873	9871486	Masjid Raya Istiqomah		
 362879	9866914	Masjid Al-Jihad		
-362929	9866316			
+362926	9868035	Musholla Al Ikhlas		Jl. Klp. II، Medan
+362929	9866316	Masjid Al-Ihsan		
 362932	9870686			
 362950	9849488			
 362958	9869460	Masjid Al- Musannif		
+362965	9847993	Masjid Al-Hidayah Sukaramai		Kelurahan Sukaramai, Jalan Letnan Umar Baki 435، Binjai
 363017	9890072	Masjid Nurul Iman		
 363019	9887223			
+363040	9865891	Masjid Nurul Iman ,medan ,helvetia,sumatera Utara		Medan
+363106	9867854	Masjid Al- Mukhlisin		Jalan Lingkungan V 1، Medan
+363107	9849146	Nurul Amin Mosque		Jl. Perintis Kemerdekaan، Binjai
+363162	9885397	Masjid Nurul Ikhlas		Jalan Pantai Labu, Lubuk Pakam, Wono Sari, Perbaungan-Deli Serdang، Deli Serdang
 363180	9867621			
+363183	9868236	Masjid Al-Iman Komplek DPRD TK I SUMUT MEDAN		jalan sidang raya، Medan
+363224	9849657	Musholla Kompleks Damai Indah		Binjai
+363269	9855447	Masjid Jami' Raudhatul Jannah		Jl. Paya Bakung، Deli Serdang
+363300	9867335	Masjid Baiturrahman		Medan
 363359	9871438			
-363388	9868253			
+363388	9868253	Masjid Al Iman		
 363407	9890705	Masjid Nurul Huda		
 363452	9848856			
+363455	9875149	Masjid Alikhlas Bandar Setia		Jl Terusan Bandar Setia، Deli Serdang
 363460	9871595	Masjid Mathla'ul Anwar		
 363468	9866308			
+363496	9856353	Masjid Al Muttaqin		Jalan Inpres Dusun IV I-B Barat, Jl. Paya Bakung، Deli Serdang
+363514	9887865	Masjid Kualanamu		Kualanamu International Airport، Deli Serdang
+363521	9866105	Musholla Abbasyiah Desa Sei Baharu		Jln. Tanjung Amis Dusun I Sei Baharu، Medan
+363532	9849374	Masjid Al-Muhtadin		Binjai
+363556	9888084	Masjid Al Kausar		Deli Serdang
+363571	9865916	Masjid Al-Huda		Jl. Veteran No.V، Medan
 363595	9848997			
+363603	9847829	Masjid Nurul Iman		JL. Letnan Umar Baki, No. 33, Binjai Barat، Binjai
+363612	9851054	Masjid Al Awwabin		Jl. Tengku Amir Hamzah No.562، Binjai
+363624	9867741	Masjid Bustanul Huda		Jl. Perwira 1 No.41، Medan
 363633	9857602			
+363650	9887937	Musholla Kualanamu		Kualanamu Airport، Deli Serdang
 363651	9866628	Masjid Sultan Deli		
-363661	9849064			
+363661	9849064	Masjid An Nuur		
+363662	9876237	Masjid Baburrahman		Jalan Swadaya I 7، Deli Serdang
+363694	9848710	Masjid Al Anshor		Binjai
 363731	9868470	Masjid Amaliyah Pulo Brayan Bengkel		
 363751	9860388			
+363774	9875079	Masjid Baitul Rahman		Deli Serdang
 363785	9849026			
+363870	9892442	Masjid Ibadurrohman		denai lama dsn 1، Deli Serdang
 363888	9866390	Masjid Al - Amanah		
 363891	9860202			
-363930	9867541			
-364041	9869079			
+363930	9867541	Masjid Jam'iyyatush Shoolihiin		
+363957	9867960	Masjid Al-Ridha		Jl. Alumunium I، Medan
+364041	9869079	Masjid Al-Syarifah		
 364048	9857178	Musholla		
 364059	9851728			
-364066	9867750			
-364139	9867381			
+364066	9867750	Taqwa Muhammadiyah Mosque		
+364071	9877718	Masjid Jamik Al Hakim		Desa، Deli Serdang
+364139	9867381	Masjid As-Sa'adah		
+364139	9868346	Masjid Ar-Rahim		Jl. Metal، Medan
 364181	9869321			
 364185	9867654			
+364193	9888544	Masjid Burj Al Falah		Bandara Kualanamu، Kecamatan Pantai Labu
+364288	9850993	Masjid Jami' Al-Fath		Jl. Tengku Amir Hamzah tp Y، Binjai
 364299	9867072	Mushollah Arraudah		
 364338	9866123	Masjid Al-Rakid		
 364386	9851463			
+364400	9867099	Musholla Al Istikharah		Jl. Kawat No.1، Medan
+364408	9867315	Masjid Nurul Hidayah		Jl. Kawat I No.LK. 15، Medan
+364463	9876801	Masjid Al Hamdy		Deli Serdang
 364465	9864511			
 364485	9867693	Masjid Ar-Ridha		
 364531	9867147			
+364598	9839125	Masjid Agung Desa Selayang		Jl. Soekarno Hatta، Langkat
+364628	9866696	Masjid Al Mustaqiem		Jl. Alfaka V No.19c، Medan
+364629	9868141	Musholla Nurul Azmi		Medan
 364679	9890239	Masjid Almuthmainnah		
-364841	9865693			
+364680	9867243	Nurus Sujud Mosque		Jl. Pematang Pasir، Medan
+364806	9898591	Masjid nurul falah		Jl. Mayjen H. T. Rizal Nurdin، Serdang Bedagai
+364841	9865693	Masjid Al-Jihad		
 364858	9867213			
-365080	9869654			
+364888	9851015	Masjid Asy Syakirin		Jl. Tengku Amir Hamzah No.6، Binjai
+364899	9866798	Masjid Al-Furqaan		Jl. Alfaka Raya & Jl. Alfaka 8، Medan
+365056	9865843	Masjid Nurul Huda		jalan sidomulyo lingkungan 24 deli- medan، Medan
+365080	9869654	Masjid Amaliyah		
 365134	9871686			
 365213	9868620	Masjid Al-Istiqomah		
 365222	9889352			
+365303	9871348	Surau Daarul Muhajirin		Deli Serdang
+365387	9889597	Masjid Baiturrahman		Jalan Besar Desa Regumuk Jl. Pantai Labu No.113، Deli Serdang
 365404	9870492	Mesjid Jami Ulayat		Jl. Mesjid Ulayat، Deli Serdang
+365416	9851185	Masjid Istiqomah		Jalan Teuku Amir Hamzah 19، Binjai
 365428	9869264			
+365454	9859605	Masjid Nursa Adah		Jl. Klambir Lima، Deli Serdang
 365468	9868897			
+365527	9865726	Masjid Al-Huda		Jalan Veteran, Helvetia, Pasar V، Deli Serdang
+365531	9865848	Masjid Al Muttaqin		Jl. Veteran Ps. 7، Medan
+365559	9867615	Masjid NURUL IHSAN		jl، Medan
 365574	9866911			
 365591	9866613			
+365622	9859229	Masjid Umaryana		Jl. Kelambir 5، Deli Serdang
+365673	9868704	Masjid Al-Amin		Jl. Rumah Potong Hewan No.92، Medan
 365769	9867088			
+365796	9848084	Masjid Ubudiyah		Jl. Pacul dusun III، Langkat
+366000	9865947	Masjid Amalyatul Huda		Jalan Nusa Indah، Medan
+366046	9866555	Masjid Al-Muttaqin		Medan
 366253	9845592			
+366281	9865725	Masjid Al-Muwahhidin		Kilang Padi Link 27, Jalan، Medan
+366284	9880714	Masjid Baitul Makmur		Jl. Masjid، Deli Serdang
+366303	9864180	Masjid Madani Markaz		Jalan Primer Pasar VIII - Marelan، Hamperanperak
 366329	9867878			
 366333	9871747			
+366340	9874595	Masjid Nurul Qomar		Jl. Besar Percut Desa Saentis، Deli Serdang
 366359	9872062			
-366414	9875061			
+366414	9875061	Masjid Subulul Huda Saentis		
 366448	9890045	Masjid Nurul Ihsan		
+366472	9867932	Masjid Subulus Salam		Pasar 2, Jl. Mangaan VI Lingk XV، Medan
+366514	9867638	Musholla Al-Ichsan		Jalan Mangaan, M A. B A. R, Medan Deli، Medan
+366548	9859311	Masjid Al Furqon PTPN II Klumpang Kebun		Deli Serdang
+366554	9851067	Uswatun Hasanah Mosque		Jalan Tengku Amir Hamzah 28، Kota Binjai
+366568	9865626	Masjid Al-Muttaqin		Pasar 9 , Manunggal, Jl. Veteran، Deli Serdang
+366649	9851073	Masjid Asy Syakirin		JL. Teuku Amir Hamzah, LK. VI, Kelurahan Jati Karya، Binjai
 366656	9845490			
 366750	9836077			
 366822	9872020	Masjid Nurul Huda		
 366844	9882151			
+367038	9850970	Masjid Al-Falaah		Jl. Tengku Amir Hamzah No.699، Binjai
+367153	9866636	Masjid Al Amal		Jl. KL. Yos Sudarso، Medan
 367170	9847649			
 367366	9888431	Masjid Nurul Iman		
 367449	9865997			
-367452	9865558			
-367527	9867483			
+367452	9865558	Masjid Nurul Khairiyah		
+367527	9867483	Masjid Al Munawwarah		
+367529	9875307	Masjid Al Iman, Desa Cinta Rakyat		Deli Serdang
+367557	9873074	Masjid Istiqomah		Jl. Piso surit Dusun 8، Deli Serdang
+367638	9844611	Masjid Raya Baiturrahman		Jl. Tengku Amir Hamzah No.054، Langkat
 367661	9886735	Masjid Al-Kautsar		
+367801	9867218	Masjid Baitul Hamdi		Medan
 367845	9865200			
 367867	9836549			
 367870	9866597			
@@ -757,12 +1404,15 @@
 367914	9869225	Masjid Al-Iman		
 367930	9868729			
 368020	9884424	Masjid Al-Hasanatul Badariyah		
+368071	9846243	Masjid Attaufiq Walhidayah		Binjai
 368084	9865114	Musholla Asshobirin		
+368098	9867000	Masjid Al Ma'ruf		Jl. Platina 1، Medan
 368099	9873405	Masjid Nurul Iman		
 368101	9865346	Masjid Al-Hasan		
 368107	9868915	Masjid At-Taubah		
 368168	9867357			
 368176	9837923			
+368227	9884293	Masjid Sultan Basyarudin Rantau Panjang		Rantau Panjang، Deli Serdang
 368265	9865873	Masjid Taqwa Muhammadiyah Titi Papan		
 368271	9867232			
 368314	9865998	Masjid Al-Ikhlas		
@@ -777,29 +1427,38 @@
 368542	9865812	Masjid Al-Ihsan		
 368551	9870318			
 368568	9864697	Masjid Baiturrahman		
+368578	9870141	Masjid Al-Jihad Imam Nawawi		Jl:pasifik raya,griya2martubung، Medan
+368637	9850877	Masjid Islahiyah		Kp. Kab.، Deli Serdang
 368660	9867220	Masjid Sabilunnajah		
 368698	9864243	Masjid Taqwa Muhammadiyah Baitul Makmur		
 368711	9863794	Masjid Al-Muttaqin		
+368772	9876511	Masjid Raya Nurul Yaqin		Deli Serdang
 368788	9863964	Masjid Luqmanul Hakim		
 368799	9865940			
+368817	9874128	Masjid Miftahul Jannah		Jl. Lembaga، Deli Serdang
 368834	9871334			
 368838	9866239	Masjid Ar-Ridha		
 368854	9869046			
-368870	9866758			
+368870	9866758	Masjid Al-Abraar		
 368901	9863720	Masjid Ar-Rahman		
 368911	9864772	Masjid Al-Ikhlas		
 368915	9865261	Masjid Al-Ikhlas		
 368923	9864097	Masjid Nurul Yaqin		
 368933	9869650	Masjid Ash-Shaffat		
+368995	9864503	Masjid Nurul Yaqin		Jalan Marelan Psr. I Rel، Medan
 369059	9869071			
 369184	9864470	Masjid Jami'atul Khairiyah		
 369190	9874149	Musholah Al Falah		
 369195	9866739	Masjid Ar-Rahman		
+369251	9869405	Masjid Al-Falah Rawe IX Kel. Tangkahan		Jl Rawe IX Kelurahan Tangkahan Kampung Keluarga / Griya III، Medan
 369254	9865731	Masjid Al-Muhajirin		
 369258	9868354			
-369327	9867745			
-369334	9868558			
+369313	9867494	Masjid Baiturrahman		Jl.kl.yos Sudarso kel.besar martubung، Medan
+369327	9867745	Masjid Al-Muhajirin		
+369334	9868558	Masjid Fisabilillah		
 369334	9868998	Masjid Raya Al-Husain		
+369350	9863773	Mushollah Baitul Muminin		Jl.marelan VII Ling.V Kel.tanah600 Kec.medan Marelan، Medan
+369434	9863483	Masjid Nurul Yaqin		Jl. Marelan Psr. I Rel، Medan
 369451	9866042	Masjid Al-Amaliyah		
 369464	9868648			
 369474	9863772	Masjid Istiqbal		
@@ -816,16 +1475,17 @@
 369705	9863709	Masjid Nurul Hidayah		
 369715	9866195	Masjid Baiturrahman		
 369750	9864820	Masjid Al-Fajar		
-369757	9867339			
+369757	9867339	Masjid Jami'		
 369758	9864269	Masjid Silaturahmi		
 369830	9869390	Masjid Al-Hijrah		Medan City
+369892	9865095	Musholla Nurul Amin		Pasar 2 Barat, Jl. Marelan V Gg. Musholaa Lingkungan No.17، Medan
 369897	9865499	Masjid Al-Falah		
 369911	9868692			
 369913	9863423	Masjid Al-Isnin		
 369957	9864861	Masjid As-Syukur		
 369975	9867276			
 369977	9869509			
-369999	9868638			
+369999	9868638	Masjid Al-Muhajirin		
 370019	9864117	Masjid Nurut Taqwa		
 370040	9865357	Masjid Al-Muhajirin		
 370134	9865742	Masjid Nurul Iman		
@@ -833,11 +1493,13 @@
 370141	9863386	Masjid Baiturrahman		
 370156	9864948	Masjid Nurul Yaqin		
 370171	9864353	Masjid Sayyidah Al Rosnita		
-370185	9865873			
+370185	9865873	Masjid Taqwa		
 370191	9867070	Masjid Jami' Nurul Huda		
 370247	9867922			
 370269	9863721	Masjid Baiturrahmah		
+370302	9852721	Masjid Al-Ihsan		Jl. Besar Tandem Hilir I، Deli Serdang
 370340	9851065			
+370349	9850618	Masjid Ar-Ridho Azir Rais		Binjai - Langkat، Deli Serdang
 370398	9868085	Masjid Baitul Mukarram		
 370427	9866490	Masjid Nurul Huda		
 370465	9865561	Masjid At-Thoharoh		
@@ -848,6 +1510,7 @@
 370589	9863597	Masjid Taqwa Muhammadiyah Terjun		
 370620	9866044	Masjid Baitul Jannah		
 370781	9865874	Masjid Babussalam		
+370784	9870008	Masjid Al-Falah Rawe IX Kel. Tangkahan		Jl Rawe IX Kelurahan Tangkahan Kampung Keluarga / Griya III، Medan
 370810	9865946			
 370811	9867710	Masjid Al-Munawwarah		
 370824	9859152			
@@ -869,15 +1532,17 @@
 371350	9864356	Masjid Al-Hidayah		
 371384	9865112	Masjid Nurul Ikhwan		
 371391	9867971	Masjid Baitul Amal		
+371408	9858585	Masjid Al-Irtiqo'		Jl. Mesjid Tandam Hilir II Dusun I، Deli Serdang
 371451	9862681	Masjid Rohmatullooh		
 371463	9863647	Masjid Nurul Yaqin		
 371465	9869190			
 371486	9865996	Masjid Ar-Ridha		
+371490	9863334	Musholla Al-Mukminin		Jl. Baru، Medan
 371701	9867656	Masjid Fatimah		
 371832	9865690			
 371900	9866572	Masjid Al-Hidayah		
 371922	9863420	Masjid Al-Ikhlas		
-371988	9868733			
+371988	9868733	Masjid Al-Ikhlas		
 372037	9868066	Masjid Baitul Muhtadi		
 372055	9865743	Masjid Jami' Al-Hafiz		
 372088	9867135	Masjid Nurul Hikmah		
@@ -896,6 +1561,7 @@
 372766	9867501	Masjid Al-Ikhwan		
 372894	9849469			
 373011	9867179			
+373018	9838403	Masjid Raya Al Hasanah Bingai		Wampu
 373123	9848841			
 373201	9867380			
 373225	9867623	Masjid Al-Osmani		
@@ -917,25 +1583,30 @@
 374459	9844575	Masjid Asy-Syuhada		Jl. Proklamasi
 374496	9868165	Musholla Al-Ikhlas		
 374541	9846542	Masjid Al Muhajirin		
+374556	9867237	Musholla Al Husna		Medan
 374714	9852150			
 374747	9867550			
 374763	9853044			
 374768	9844937	Masjid Asy-Syakirin		Jl. Proklamasi، Stabat
 374892	9867141	Masjid Dja'far Warahmah		
+375056	9824940	Masjid Baitulhuda Benteng Teladan		Langkat
 375062	9847237	Masjid Nurul Huda		
 375090	9845233	Masjid Amaliyah		
 375104	9867453	Masjid Al-Ittihad		
 375162	9867173			
 375185	9852487			
 375223	9852872			
+375257	9867349	Musholla al-Huda		Jalan Young Panah Hijau، Medan
+375311	9825175	Masjid Baitulhuda Benteng Teladan		Langkat
 375324	9853943			
-375371	9869796			
+375371	9869796	Masjid Al Muhajirin		
 375419	9865838	Masjid Quba		
-375471	9845559			
+375471	9845559	Masjid Al-Ikhwan Kompleks Sanggar		
 375474	9845142			
 375492	9867917	Masjid Al-Ikhlas		
 375542	9843441			
 375565	9844414			
+375618	9847864	Masjid ar rahman		Langkat
 375680	9845835			
 375687	9865870	Musholla Nurul Aqidah		
 375707	9865479			
@@ -943,79 +1614,102 @@
 375757	9866357	Masjid Nurul Hidayah		
 375816	9866063			
 375835	9844791			
-375918	9845684			
+375918	9845684	Masjid Istiqomah		
 375947	9858169			
 376034	9865985			
 376260	9846565			
 376263	9844983	Masjid Raya Stabat		
+376391	9847738	Nurul Hidayah Mosque		Langkat
 376473	9868161			
 376475	9859069	MASJID		
+376708	9867982	Masjid Jamik		Medan
 376762	9852957	Masjid Amaliah		
 376827	9846470			
 376857	9868307			
 376995	9868251			
 377004	9844231	Masjid Al Muhajirin		
-377055	9867871			
-377173	9868239			
+377055	9867871	Masjid Al Aqobah		
+377173	9868239	Masjid Salam		
 377189	9843672			
 377258	9870442	Masjid Nurul Hilal		
 377287	9846964			
-377365	9867914			
+377365	9867914	Masjid Al Istiqomah		
 377421	9843390			
 377568	9870553	Musholla Ar-Rasyid		
 377586	9870182			
+377594	9868237	Masjid Nurul Iman		Gg. 10، Medan
 377630	9870271	Mesjid Nurul Falah		
 377752	9870323			
 377869	9843133			
 377871	9870229			
 377896	9868220			
+377932	9870914	Masjid Gabion		Medan
+377960	9836825	Masjid Nurul Huda		Dusun I Bukit belah، Langkat
+378033	9868316	Musholla Daarul Ittihad		Jl. Bliton، Medan
+378079	9868538	Masjid Jamik Belawan Jl.slebes		Medan
 378155	9868937			
 378215	9842833	Masjid Awaliyah		
 378273	9868154			
 378342	9868360	Masjid Taqwa Muhammadiyah		
 378350	9868153			
 378369	9869989			
+378480	9869350	Masjid Muslimin		Pelabuhan Belawan، Medan
 378542	9869160	Baitut Tasyakkur Mosque		
 378581	9868311	Masjid Nurul Falah		
 378618	9868975	Musholla Al-Mina		
-378729	9870349			
+378729	9870349	Masjid Muslimin		
+379017	9848130	Masjid Jami' Ashabirin		Secanggang
 379166	9867882			
 379190	9868084	Masjid Baiturrahman		
 379213	9858041			
+379302	9827191	Masjid Al Karimah		Langkat
 379694	9858940			
+380636	9835400	Masjid Al Huda		Unnamed Road، Langkat
+380659	9848670	Masjid Ar-Rahman		Secanggang
 382031	9859096			
-386135	9842400			
+382446	9848583	Masjid Al Ikhlas		Dusun Tanjung Mulia، Secanggang
+383147	9832986	Masjid Besar Al-Ikhlas		Jl. Raya Batang Serangan No.Kelurahan، Langkat
+383324	9842632	Masjid Ar Ridho		Jl. Lintas Medan - Jl. Banda Aceh No.74، Langkat
+385946	9848610	Al Hikmah Mosque		Jl. Ps. Gn.، Langkat
+386135	9842400	Masjid Asshalihin		
 386295	9835337	Masjid		
-387355	9842234			
+386993	9854643	Masjid Raya Aziziyah Secanggang		Secanggang
+387355	9842234	Masjid Nurul Falah Pedes Kedondong		
 387516	9857168			
 388240	9842153			
+388776	9842758	Masjid NURUL FALAH Batu Melenggang		Desa Batu Melenggang Dusun 8 Kecamatan Hinai Kabupaten Langkat، Langkat
+389070	9836890	Masjid Al-Huda		Langkat
 389157	9842399	Masjid Raya Azizi		
 389303	9842320			
 389349	9843570			
+389371	9842243	Musholla Baiturrahim		Tanjungpura-Simp. Pangkalan Susu، Langkat
 389479	9842844			
-389705	9842200			
+389705	9842200	Masjid Taqwa Muhammadiyah Pekan Tanjungpura		
 389883	9842611			
 390041	9841557	Masjid Nurul Iman		
 390791	9842493			
 390796	9841763			
-391423	9842847			
-391554	9841810			
+391423	9842847	Masjid Nurul Huda		
+391554	9841810	Masjid Al-Munawwarah Desa Teluk Bakung		
 391709	9825578			
+391896	9839998	Masjid Al-Hidayah		Jl. Lintas Sumatera No.28، Langkat
+392844	9841869	Masjid Nurul Islam		Lorong Wonogiri، Tanjung Pura
+392930	9836871	Masjid Amaliyah		Unnamed Road، Gebang
 392937	9844344			
 393378	9838439			
-394081	9837607			
+394081	9837607	Masjid Al FALAAH Gebang		
 394550	9817212			
 394882	9838768			
 395374	9833020			
 395389	9845878			
-395457	9836859			
+395457	9836859	Masjid Istiqomah		
 395470	9842253			
 395508	9837674			
 396095	9833463			
 396176	9836370			
 396454	9836993			
-396783	9836327			
-396825	9835816			
+396783	9836327	Mushola Nurul Hudha		
+396825	9835816	Masjid Raya Riyadhush Shalihin Gebang		
 396914	9836750			
 397026	9837271			
 397208	9835078			
@@ -1029,3 +1723,5 @@
 398644	9831746			
 398779	9832435			
 399128	9832307			
+399535	9827261	Masjid Nurul Khairiyah		Langkat
+399809	9830077	Surau MZA		Langkat

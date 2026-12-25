@@ -1,6 +1,49 @@
+2615732	8180512	Jama masjid		Amethi، Amethi
+2620340	8169058	Gauriganj Masjid		Masjid Road, Gaurigang، Gauriganj
+2620713	8169397	Raibarely Masjid		Raibarely Road, Gaurigang، Gauriganj
 2622345	8123393	mehboob-a-alam		
+2623101	8122874	Ayesha Mosque		Ali Nagar, Andaroon Quila، Rae Bareli
+2623580	8121271	Masjid E Shah Alamullah		Takia Kalan, Maidanpur، Raebareli
+2626009	8154828	Madina Masjid		Tiloi
+2631219	8197850	Kamalpur Masjid		To Kamalpur، Sultanpur
+2632380	8133991	Mustufa Masjid		Raebareli
+2634872	8198035	Gulam Nabi Jama Masjid		Sultanpur Sub-District
+2647879	8157804	Al Noor Masjid and Madarsa		Musafirkhana
 2648058	8156664			
+2649371	8164336	Ashrafiya Masjid Purebaaz		Purebaaz، Musafirkhana
+2650889	8162031	Masjid Barsanda		Barsanda، Musafirkhana
+2650973	8162691	Tetar Pur Masjid		Tevar Pur، Musafirkhana
+2655457	8160273	Jama Masjid Ashishpur		Musafirkhana
+2655825	8104196	Jama Masjid Nigohan		Mohanlalganj
+2662024	8113951	Hussaini Masjid		Mohanlalganj
+2668316	8142504	Mosque Madina		Haiderghar Road, Naysadak، Haidergarh
+2674741	8174171	Shakesayeya Masjid Sofiyana		Rudauli
+2674759	8174988	Masjid Babu Miyan		Rudauli
+2674796	8198467	Masjid Suchittaganj		Sohawal
+2675224	8175254	Pure Jami Masjid		Rudauli
+2678245	8175118	Bhelsar Masjid Syedna Bilal		Bhelsar - Rudauli Rd، Rudauli
 2680163	8100538	Rehmani Masjid		
+2681071	8175978	Jama Masjid Haleem Nagar		हलीम नगर भेल्सर मार्ग हपाबगिया शुजागंज، Rudauli
+2682704	8132698	Zaidpur Masjid		Barabanki Road, Zaidur Bazar Area، Nawabganj
+2682961	8132558	Zaidpur Masjid		Barabanki Road, Zaidur Bazar Area، Nawabganj
+2683916	8164944	Jama Masjid Kenhaura		Dariyabad
+2684048	8164149	Hira Masjid		Aliabad Chauraha، Ramsanehighat
+2684783	8106143	Laulai Jama Masjid		Lucknow
+2685924	8104165	Farangi Mahal Islamic Centre of India		Lucknow
+2686724	8123452	Masjid Tamarsepur		Tamrse Pur، Barabanki
 2686965	8103772	Ashraf Vihar Masjid		
+2687002	8103515	Haruni Masjid		Haruni Masjid، Lucknow
+2687123	8103430	Choti Masjid		Malhaur Railway Station Road, near Sumani Traders، Lucknow
+2687402	8103690	Shahi Jama Masjid		Satrikh Rd، Lucknow
+2687584	8103194	Masjid-e-Umar		GC- 0 , Masjid Wali Gali, Faizabad Rd، Lucknow
+2688407	8100626	Pani Gaon Masjid		Lucknow
 2688492	8100507	Masjid insaf nagar		
+2688704	8155543	Chini Masjid		Ramsanehighat
+2688732	8155805	Aaga Meer Masjid		Nai Bazar, Str Road، Ramsanehighat
+2688851	8155488	Jama Masjid		jama masjid road، Ramsanehighat
 2689119	8106437	Mosque		
+2689609	8100791	Sunni Madina Masjid		Sunni Madina Masjid Ghazi Nagar Mayawati Colony Road Takrohi Sector 11 Indira Na
+2692720	8119140	Jamah masjid khinjhna		Khinjhna، Fatehpur
+2692991	8119694	Badi Masjid Rasoolpur		Barabanki
+2693253	8118890	Masjid E Aminah		Ghosiyana, Preet Vihar Colony، Barabanki
+2695064	8124753	Qadri Masjid		Raza Nagar, Lucknow-Colonelganj-Gonda Rd، Nawabganj

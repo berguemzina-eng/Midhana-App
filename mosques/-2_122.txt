@@ -1,9 +1,16 @@
+-147240	12236324	Masjid Nurul Iman		Unnamed Road، Sulawesi
+-146665	12232829	Masjid An Nur'ain		Banggai
+-146500	12224255	Musholah nurul huda		Sulawesi
+-145635	12233385	Masjid Amirul Insani		Jalan Ahmad Yani 17، Banggai
+-145559	12232869	Masjid At-Taqwa Tanah Abang		Desa، Banggai
 -144819	12233471	Masjid Baitul Hikmah		Toili
+-144116	12240736	Masjid Amirul Insani		Jl. Ahmad yani No. 17 Desa singkoyo Kec. Toili Kab. Banggai، Banggai
 -137386	12244326			
 -137355	12243749			
 -136773	12245262	Masjid AL-IKHLAS		
 -134035	12249920	Mesjid Nurul Jihad Noge		
 -133790	12252701	Masjid Nonong		
+-132838	12238715	Masjid Muhajirin Ombolu		Sulawesi
 -132639	12250672	Masjid Nurul Bilad Noge		
 -131947	12251001	Masjid Al-Ikhlas Kayowa		
 -131405	12252032			
@@ -18,4 +25,14 @@
 -127963	12255973	Masjid Djami Batui		1، Batui
 -127875	12255234			
 -127758	12255954	musolah		
+-126482	12256154	Masjid Al-Irsyad		Sulawesi
+-124125	12261280	Masjid Ulul Albab		Sulawesi
 -123684	12245756			
+-115370	12266128	Masjid Jami Nurul Yakin		Sulawesi
+-115226	12266334	Masjid Al-Ikhlas		Desa Samadoya، Kintom
+-108819	12272695	Masjid Al Hijrah		Banggai
+-108244	12267123	Masjid Al inayah		Mendono II, Kintom، Nambo Padang
+-107796	12273478	Masjid Al Amin		Jl. Nambo, Nambo Lempek، Banggai
+-107752	12273106	Masjid Al Ikhlas		Banggai
+-107238	12274039	Masjid Al-Istiqamah		Sulawesi
+-100708	12279408	Masjid Jabal Nur Kelurahan Tanjung Tuwis Kecamatan Luwuk Selatan		Banggai

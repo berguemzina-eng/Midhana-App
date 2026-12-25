@@ -1,19 +1,70 @@
 -97805	10337801	Masjid Raya At-Taqwa		
+-93201	10356545	Masjid Nurul Falah Pangkal Duri		Jl. H. Ambo Pairu, Pangkal Duri، Mendahara
+-87810	10339682	Masjid Maqbulin		Tanjung Jabung Barat
+-85219	10341788	Masjid Raudhatul Muttaqin		Tanjung Jabung Barat
 -82911	10346633	Masjid Al-Ukhuwwah		
+-82633	10346068	Masjid Agung Al-Istiqomah		Jalan Pelabuhan Lama، Tanjung Jabung Barat
+-82583	10346854	Masjid Darussalam		Tanjung Jabung Barat
+-82580	10314960	Masjid Raya Al Jamik Senyerang		Senyerang
+-82448	10345780	Masjid Al-Amin		Tanjung Jabung Barat
 -82409	10346460	Nurul Iman		
 -82183	10347158	Darul Jannah		
+-82153	10346168	Masjid Baiturrahim		Jl gagak (gang kelinci)، Tanjung Jabung Barat
+-82080	10349095	Masjid Syekh Ustman Tungkal		Unnamed Road، Tungkal Ilir
+-82066	10346471	Masjid Ridhwaniyah		Jl. Panglima H. Saman، Tanjung Jabung Barat
+-81914	10346105	Masjid Asy-Syuhada		Tanjung Jabung Barat
 -81846	10346262	Nurul Ihsan		
+-81725	10346670	Masjid Miftahul Jannah		Jl. Slt. Syarif Hidayatullah، Tanjung Jabung Barat
+-81693	10346352	Masjid Al-Mujahidin		Tanjung Jabung Barat
+-81579	10346049	Masjid Sepakat		Jl. Imam Bonjol No.50، Tanjung Jabung Barat
+-81434	10345978	Masjid Raya Al-Muttaqin		Tanjung Jabung Barat
 -81414	10346354	Masjid Agung		
+-81270	10346729	Masjid Ittifaqul Muslimin		Jl. Kp. Nelayan، Tanjung Jabung Barat
 -80782	10347970			
 -69705	10301774	Masjid An-Nuur Seberang Pebenaan		Jalan Pemuda Seberang Pebenaan، Kecamatan Keritang Kabupaten Indragiri Hilir
+-68694	10320567	Surau Al-Muqarrabien		Reteh
 -52244	10328094			
+-51976	10338837	Masjid Baiturrahman		Lorong Tengah Kelurahan، Indragiri Hilir
+-51759	10338988	Masjid Nurul Jalal		Pasar Kuala Enok, Kecamatan Tanah Merah, INHIL، Indragiri Hilir
+-51221	10338717	Masjid Jami Darussalam Tanah Merah		RW. 05 Desa Tanah Merah, Kec. Tanah Merah, Indragiri Hilir، Indragiri Hilir
+-50671	10310036	Masjid Taufiqurrahman		Indragiri Hilir
+-38999	10358992	Surau Raudhatul Jannah		Kuala Indragiri
+-35081	10316882	Masjid Al-Jama'ah		Jalan Anggur Merah RW.06، Indragiri Hilir
+-34953	10311129	Masjid Darul Mukhlisin		Jl. Baharuddin Yusuf، Tembilahan Hulu
+-34916	10318221	Masjid At-Taybah		Bronto Sakti، Tembilahan
+-34690	10316916	Masjid Muhammadiyyah		Jalan Kartini، Indragiri Hilir
+-34585	10316928	Masjid Nurul Hasanah		Sei Arah, Tempulin، Indragiri Hilir
+-34367	10316740	Masjid Nurahim		PRT. Sei Nibung, Tempulin, Tembilahan، Indragiri Hilir
 -33937	10313238	Masjid Al-Ikhlas		
+-33287	10314339	Masjid Ta'alimul Huda		Jl. Sapta Marga، Indragiri Hilir
+-33172	10314099	Masjid Darussalam		Jl. Pelita Jaya، Indragiri Hilir
+-32989	10314603	Masjid Raudhatul Jannah		Jalan Kayu Jati 9، Indragiri Hilir
+-32959	10313644	Surau Nurul Hidayah		Unnamed Road، Indragiri Hilir
+-32920	10315650	Masjid Agung Al-Huda		Jl. Jenderal Sudirman، Indragiri Hilir
+-32911	10314478	Surau Al-Mukarramah		Gg. Bismillah Jl. Kayu Jati، Indragiri Hilir
+-32784	10315004	Masjid Al-Ishlah		Jalan Sederhana، Indragiri Hilir
+-32653	10315579	Surau Al-Istiqamah		Jl. Kihong، Indragiri Hilir
+-32343	10316176	Masjid Al-Mushlihat		Indragiri Hilir
+-32252	10316560	Masjid Jami' Al-Ghulam		Jalan pangeran Hidayat Tembilahan Hilir، Indragiri Hilir
+-32211	10315161	Masjid Darul Hikmah		Indragiri Hilir
+-32127	10316726	Masjid Jami' Al Ghulam Tembilahan		Jalan P Hidayat 16، Indragiri Hilir
+-31826	10315791	Masjid Kubah Emas		Jl. Kembang Lrg. Sempurna، Indragiri Hilir
+-31644	10314849	Mushola Imam Asy Syafi'i		jl.Batang Tuaka، Indragiri Hilir
 -31625	10316103	Islamic Center Tembilahan		
 -31609	10316431	Masjid Miftahul Jannah		
+-31509	10317178	Masjid Jami' Daarul Hudhari		Indragiri Hilir
 -31461	10315492	Masjid An Nur		Jalan Tanjung Harapan، Tembilahan
 -31417	10315808	Mosque Pancasila		
 -31086	10315879	Masjid Raudhatul Jannah Tanjung Sari		Lrg. Tg. Sari Indah III، Tembilahan
+-31049	10315234	Masjid Al-Muawanah		Jl. Tj. Harapan، Indragiri Hilir
+-30771	10315777	Musholla Almujahidin		Jl. Lkr. Jadi، Indragiri Hilir
+-30105	10314697	Masjid Nurjihad		Jalan Tanjung Harapan Kelurahan Sungai Beringin Tembilahan Indragiri Hilir Riau،
+-29423	10314220	Masjid Nurjihad		Jalan Tanjung Harapan Kelurahan Sungai Beringin Tembilahan Indragiri Hilir Riau،
+-29120	10316976	Masjid Al-Hasanah		Jl. Sungai Beringin، Indragiri Hilir
 -27399	10359435	Masjid Nurul Iman		
+-23657	10327402	Masjid Al-Mujahidin		Batang Tuaka
+-18253	10336913	Surau Raudhatul Hasanah		Jl. Merdeka، Indragiri Hilir
+-18252	10335886	Surau Baiturrahman		Indragiri Hilir
 -18231	10335599	Masjid Al-Falah		
 -18225	10336119	Masjid Jami' Al-Hasanah		
 -16683	10345625	Masjid Saudra Jannah		
@@ -22,3 +73,5 @@
 -10198	10333950			
 -9935	10334192			
 -9765	10333997	Masjid Baiturrahman Lahang		
+-9355	10320686	Masjid Syuhada Belantaraya		Baran
+-9046	10315815	Surau Raudhatul Jannah		Gaung

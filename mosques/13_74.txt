@@ -2,30 +2,49 @@
 1300260	7483091	Muhiyuddin Jumma Masjid		
 1302432	7483921	Soorinje Mjm Masjid		
 1303480	7478438	Valiyulla Darga Sharif Moschee		
+1305674	7481495	Thokur Jamia Masjid trust		Mangaluru Sub-District
 1307200	7480332	Salafi Masjid Kolnad		
 1307260	7482731			
 1309092	7479667			
 1309714	7477310	Hejmady Kodi Masjid		
+1311256	7477670	Kannangar SSW Jumma Masjid		Mangaluru Sub-District
 1311625	7490117	Jumma Masjid		
 1313013	7498452	Noorani Masjid		
+1316476	7476155	Masjid E Nimrah		Masjid-e-Nimrah, Kochi - Panvel Hwy، Udupi Sub-District
 1316749	7476152	Jamiya Masjid		
 1318562	7493142	Nitte Masjid		
 1319620	7474898	Jumma Masjid Muloor		
 1320098	7499559	Masjid And Madrasa		
 1321124	7476635	Hazrath Mohammed Shah Dargah		
+1321717	7478473	Masjid E Noor		Kapu taluku
 1322645	7481235	Masjid-e-noor		
 1327152	7476404	Jumma Masjid		
 1328196	7474422	Mosque		
 1329410	7476910	Rahmaniya Jumma Masjid Manipura		
 1331858	7499350	Noorani Masjid		
+1332570	7476671	Umar Ibn Al Khattab Masjid		Udupi - Karkala Rd، Udupi
 1334257	7474968	Jamia Masjid		
+1334423	7474860	Hazrat Sultan Sayed Masjid		Udupi Agumbe Road، Udupi
 1335413	7479245	Masjid e Manipal		manipal
 1338791	7472254	Umme Aysha Jamia Masjid		
+1339233	7490332	Jumma Masjid Perdoor		Perduru Alangar، Udupi Sub-District
 1340628	7470008	Jadeed Jumma Masjid		
+1347791	7471217	Sasthan Mosque		Kochi Panvel Highway، Udupi Sub-District
 1363684	7468647	Masjid		Kundapura
+1363777	7476292	Jumma Masjid		JM، Kundapura
+1365330	7466580	Sultan Masjid		Sultan Mohalla, Gangoli، Kundapura
 1365904	7488478	Badriya juma masjid		jansale
 1367274	7469789			
 1370513	7470613	Badriya Juma Masjid		
 1370647	7476605	Jumma Masjid		
 1396354	7454051	Masjid Alfalah		
+1396670	7456670	Shazali Masjid - Tabligi Markaz Bhatkal		Shazali Masjid, Takiya street، Bhatkal
+1397625	7457005	Masjid E Shuib Rame		Kochi Panvel Highway، Bhatkal Sub-District
+1398306	7455185	Khalfa Jamia Masjid		Corner Of Khalifa Street, On The Bank Of Sharabi River، Bhatkal
+1398321	7455353	Jamia Masjid		Soosgadi، Bhatkal
 1399383	7455021	Noor Masjid		
+1399675	7454019	Masjid-E-Tooba		Tuba Street, Bhatkal, 2nd Cross Rd، Bhatkal
+1399679	7455010	Masjid Bariyyah		Shamsuddin Circle, Near, Sagar Road، Bhatkal
+1399764	7454445	Masjid Imam Bukhari		Devinagar، Bhatkal
+1399778	7454986	Masjid Saad Bin Abi Waqqas		Near Amita Hospital Sagar Road, Bandar Rd، Bhatkal
+1399815	7454254	Masjid Salman Farsi		Salman Abad، Bhatkal

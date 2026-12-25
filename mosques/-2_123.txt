@@ -2,7 +2,14 @@
 -171435	12358810	Masjid Al-Iqra Matanga		Jalan Poros Matanga، Banggai Laut
 -171215	12358535			
 -171185	12359385			
+-163304	12351610	Masjid Besar Al-Amin Adean		Banggai Laut
+-160890	12349796	Masjid Agung Banggai		Jl. Jogugu Zakaria، Banggai Laut
+-160373	12349896	Masjid Al Baqa		Banggai Laut
+-159303	12350343	Masjid Imam Asy-Syafi'i		Kompleks, perumda keraton، Banggai Laut
+-158982	12350504	Masjid Al-Ikhlas		jl. Zakaria uda'a، Banggai Laut
 -158967	12350132	Masjid At Taqwa		Jalan Beringin، Luwuk Banggai
+-158216	12349603	Masjid Baburahman		Jl. Cumi، Banggai Laut
+-156226	12355374	Masjid Nurul Iman		Banggai Laut
 -151424	12324921	AL-IHKLAS		balayon
 -149434	12324480			DESA BOYOMOUTE
 -146882	12348620			
@@ -10,4 +17,12 @@
 -146710	12348532			
 -145992	12347159			
 -142479	12317216			
--138002	12348662			
+-141814	12352621	Masjid Nurul Jihad		Sulawesi
+-138002	12348662	Masjid Baiturrahiim		
+-133224	12310161	Masjid Babut Taubah		Bulagi I, Bulagi، Sulawesi
+-131216	12329555	Masjid Agung Nur Hidayah Pemda Bangkep		Jl. Bukit Trikora، Salakan
+-131129	12328892	Masjid At Taqwa		Salakan
+-130871	12329198	Masjid Al Mubarak		Kecamatan Tinangkung، Banggai Kepulauan
+-130553	12329839	Masjid Yayasan Muslim Pancasila Nurul Hikmah Salakan		Jl. KRI. Tri Sula، Banggai Kepulauan
+-127007	12343421	Masjid Al Mutahidah		Sulawesi
+-125365	12331347	Masjid Jami Nurul Yakin		Sulawesi

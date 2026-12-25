@@ -3,9 +3,12 @@
 4759252	132246	Mosquée Sunna de Blois		Rue de la Mare، Blois
 4770309	150055			
 4778135	161991	Mosquée El Mouhsinine		
+4779427	105588	Masjid-at-tawba Vendôme		20 Rue du Maréchal de Rochambeau، Vendôme
 4780770	106870	Mosquée		
 4782933	169118	Mosquée de Meung sur Loire		Rue de la Gare، Meung-sur-Loire
+4783119	193774	Mosquée Ensar		8 Av. Claude Guillemin، Orléans
 4783758	192845	Mosquée Annour (Orléans Sud)		Rue Jules Ferry، Orléans
+4783856	193538	Mosquée Annour		Orléans
 4789284	183595	Mosquée Annour		
 4790235	189871	Masjid Ibn-Badiss		
 4790868	192946			
@@ -15,3 +18,4 @@
 4792360	196968	Mosquée de Saint-Jean de Braye		
 4794264	191631			
 4794311	192836	Centre Culturel AMF		Rue de Curembourg، Fleury-les-Aubrais
+4795237	186173	Mosquee Saran - Orléans nord		560 Rue Camille Claudel، Saran

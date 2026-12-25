@@ -1,3 +1,4 @@
+4100013	2926422	Sultanbeyli Mimar Sinan Camii		Sultanbeyli
 4100016	2904650	Ahmet Taci Büyükhanlı Camii		
 4100019	2914712	Hacı İsmail ve Zehra Alkılıç Camii		
 4100025	2922261	Samandıra Halilurrahman Camii		
@@ -5,6 +6,7 @@
 4100032	2927723	Şehitler Cami	مسجد شهيتلر	Neyzen sokağı، İstanbul
 4100038	2902284	Sultan Abdulhamit Han Camii		İstanbul
 4100043	2918029	Des Sanayi Sitesi Camii		İstanbul
+4100059	2912494	Elif Sitesi Camii		Gönülden Sk. No:39 D:45، Ümraniye
 4100076	2913365	Sümeyye Hatun Camii		Esenli Sokak، İstanbul
 4100081	2908540	Yunus Emre		
 4100114	2906210	Ünalan Mahallesi Kuba Camii		
@@ -16,11 +18,17 @@
 4100231	2916179	İmes Cami		İstanbul
 4100238	2907502	Tahralı Hacı Halil Bakır Câmii		
 4100250	2925680	Mimar Sinan Camii		İstanbul
+4100256	2905230	Tepe Camii		Kadıköy
+4100267	2902253	Protokol CAMİİ		Haydarpaşa Garı Yolu، Kadıköy
 4100272	2925305	Hz. Ali Camii		İstanbul
 4100291	2904883	Şehit Fethi Camii		
+4100294	2925104	Sancaktepe Yenidoğan Hz. Ali Camii		Sancaktepe
 4100300	2907964	Zekeriya Bey Câmii		
 4100324	2919472	Hacı İzzet Dursun Camii		Pazar Sokağı، İstanbul
+4100332	2901635	Kavak İskelesi Camii		Üsküdar
+4100339	2921419	Sinpaş Sancaktepe Merkez Camii		Namık Kemal Cad، Sancaktepe
 4100381	2915318	Keyap Camii		
+4100385	2907124	Ayasofya Kebir Camii		Beşiktaş
 4100412	2906731	Sadıklar Camii		
 4100444	2906367	Tepeüstü Camii		
 4100445	2913559	Korkmaz Camii	جامع كوركماز	
@@ -28,6 +36,7 @@
 4100487	2921996	Battalgazi Cami		
 4100502	2904018	Ahmet Süt Camii		İstanbul
 4100504	2920622	Abdullah Baba Camii		İstanbul
+4100516	2922853	Faruk Aydın Camii		Sevenler Cd.، Sancaktepe
 4100545	2908295	Esatpaşa Merkez Camii		İstanbul
 4100548	2909614	Hz. Ali Merkez Camii		İstanbul
 4100549	2914134	Mehmed Zahid Kotku Camii		İstanbul
@@ -35,6 +44,7 @@
 4100554	2907520	Fetih Camii		
 4100602	2904396	Faik Paşa Camisi	جامع فائق باشا	
 4100618	2921132	Sarıgazi Merkez Hacı Fatma Çelik Cami		Lise Caddesi، İstanbul
+4100652	2903232	Üsküdar Acem Camii		Kadıköy
 4100667	2918075	Sait Kaya		İstanbul
 4100683	2997538			
 4100699	2905175	Acıbadem Merkez Çavuşoğlu Camii		
@@ -47,6 +57,7 @@
 4100787	2921794	Fitnat Hanım Cami		
 4100788	2912832	Mustafa Efendi Camii		
 4100791	2923328	Hz. Osman Camii		İstanbul
+4100837	2920569	Fatma Fitnat Hanım Camii		Sancaktepe
 4100842	2911880	Selman-i Farasi Camii		
 4100854	2915121	Tuğlaharmanlar Camii		İstanbul
 4100871	2911422	Refiye Soyak Camii		
@@ -73,8 +84,10 @@
 4101125	2908609	Söğütlüçayır Molla Camii		
 4101135	2925266	Safa Camii		İstanbul
 4101141	2922383	Hacı İbrahim Efendi Camii		İstanbul
+4101156	2907499	Çamlıca Büyük Camii		Üsküdar
 4101173	2906764	Bodrumi Ömer Lütfi Efendi Camii		
 4101185	2907279	Hazreti Muhammed Camii		
+4101197	2914054	Doğanevler Camii		Buhara Cami Sk. No:21، Ümraniye
 4101212	2918762	Hacı Hakkı Ekşi Camii		
 4101212	2923661	Eyüp Sultan Cami		
 4101215	2907946	Abdullah Bey Camii		
@@ -95,6 +108,7 @@
 4101322	2921563			Minber Sokağı، İstanbul
 4101326	2906133	Küçük Çamlıca Subaşı Camii		İstanbul
 4101335	2904993	Validebağ Koru Camii		Rauf Sokak، İstanbul
+4101339	2908119	Emanet Alemdar Camii		Karlıdere Caddesi 61، Üsküdar
 4101339	2909781	Ulu Camii		
 4101339	2919469	Çamlık Camii		Derviş Sokağı، İstanbul
 4101376	2902066	Aşçıbaşı Camii		
@@ -122,6 +136,7 @@
 4101626	2914809	Cami		
 4101649	2901991	Nalçacı Halil Camii		
 4101649	2907430	Fatih Camii		
+4101667	2903333	Kara Ahmed Pasha Mosque		Üsküdar
 4101683	2916333	Merkez Kaleli Cami		
 4101684	2902442	Divitciler Camii		
 4101689	2903558	Hacı Emin Yıldırım Camii		
@@ -176,6 +191,7 @@
 4102046	2901656	Ahmediye Camii		
 4102056	2904547	Altunizade Camii		
 4102058	2922006	Hazreti Ali Camii		
+4102068	2911080	Ümraniye Halilülrahman Camii		Atakent Mahallesi Muhsin Ertuğrul Caddesi، Ümraniye
 4102074	2903757	Marmara İlahiyat Camii		
 4102084	2921683	Halit Bin Velit Camii		
 4102091	2918536	Çekmeköy İmam Hatip Lisesi Camii		İstanbul
@@ -197,6 +213,7 @@
 4102225	2916138	Aşağı Dudullu Köyiçi Camii		İstanbul
 4102226	2901427	Aziz Mahmut Hüdayi Camii		Aziz Mahmut Efendi Sokağı، İstanbul
 4102229	2910946	Nermin İmamoğlu Camii		
+4102232	2913568	Arifan mescidi camii		Fevzi Çakmak Cd. 14 A، Ümraniye
 4102244	2917753	Hacı Nurten Camii		
 4102260	2900885	Ayazma Cami		İstanbul
 4102280	2903250	Gonca Gül Camii		
@@ -206,9 +223,12 @@
 4102307	2903416	Bağlarbaşı Camii		
 4102313	2901621	Karadavud Paşa Camii		
 4102316	2902357	Fatma Hatun Camii	جامع مرات ريّا	
+4102317	2905958	Mehmetağa Camii		Emlak Timur, Mısırlı Bahçe Sokak 22، Beşiktaş
 4102317	2908056	Namazgah Camii		
 4102329	2908728	Santral Mustafa Avni Camii		İstanbul
+4102332	2906311	Uskudar Selami Ali Efendi Mosque Mufti Sheikh		Selami Tekkesi Sk. No:4، Üsküdar
 4102341	2916639	Bedir Camii		İstanbul
+4102347	2924093	Hamide Sancak Camii		Öztürk Cd. No:1، Çekmeköy
 4102357	2907217	Asım Ülker Camii		
 4102367	2901513	Gülfem Hatun Camii		
 4102373	2902027	Toygar Hamza Çelebi Camii		
@@ -217,9 +237,12 @@
 4102395	2914165	Yeşildere Bayraktar Camii		İstanbul
 4102404	2911605	Deniz Sanayi Sitesi Camii		
 4102406	2901841	Karakadı Alaattin Camii		
+4102414	2910081	Ümraniye Sondurak Merkez Camii		İstiklal Mah Şadırvan Sokak، Ümraniye
+4102415	2913507	Dumlupınar Camii		Dumlupınar Cd. No:28، Ümraniye
 4102416	2923284	Fatih Camii		
 4102432	2901461	Geredeli Çelebi Camii		
 4102440	2902358	Selami Ali Efendi Tekkesi Camii		
+4102441	2907311	Üsküdar Kisikli Asim Ülker Camii		Kısıklı Mahalle Muhtarlığı, Ferah Caddesi 34، Üsküdar
 4102450	2989037			
 4102460	2921984	Hz. Hüseyin Camii		
 4102462	2917295	Dudullu Süleymaniye Camisi		
@@ -229,6 +252,8 @@
 4102478	2901504	Yeni Valide Camii		Hakimiyeti Milliye Caddesi، İstanbul
 4102487	2902777	Şuca Ahmet Paşa Cami		
 4102488	2904796	Hz.Ali Camii		
+4102497	2909101	Cevheraga Mosque		İshakpaşa Sk No:92، Ümraniye
+4102500	2903280	Kuzguncuk Uryanizade Ahmet Esat Efendi Camii		Üsküdar
 4102519	2901950	Serçe Hatun Mescidi		
 4102521	2926115	Tevhid Camii		
 4102527	2901209	Üsküdar Marmaray Mescidi		
@@ -246,27 +271,33 @@
 4102638	2913222	Müzdelife Cami		
 4102640	2910236	İmam-ı Azam Camii		İstanbul
 4102641	2908380	Abdurrahman Külünk Camii		
+4102663	2907085	Üsküdar Kisikli Asim Ülker Camii		Kısıklı Mahalle Muhtarlığı, Ferah Caddesi 34، Üsküdar
 4102665	2916563	Cami		
 4102669	2924596	Selahaddin Eyyubi Camii		
 4102670	2918513	Hamidiye Cami		İstanbul
+4102674	2906772	مسجد جاملجة		إسطنبول، Üsküdar
 4102682	2901597	Mihrimah Sultan Camii		
 4102694	2903248	Kuruçeşme Selami Ali Camii	جامع كورتشمه	
 4102699	2907358	Sefatepesi Camii		
 4102702	2904028	Kazdal Camii		İcadiye Bağlarbaşı Caddesi، İstanbul
 4102736	2906228	Büyük Çamlıca Şehit Onur Ayanoğlu Camii		
+4102744	2916116	Çamlıca Camii		ÇAMLICA CAMİİ، Üsküdar
 4102751	2917545	Yeşilkayalar Camii		
 4102752	2902038	Halep Mollası ve Müderris Abdülbaki Efendi Camii		
+4102761	2906859	Yeni Çamlıca Camii		Çamlıca Tepesi، Üsküdar
 4102762	2907612	Şemsi Sivasi Camii		İstanbul
 4102778	2911831			
 4102781	2905668	Hacı Harun Ekşi Camii		
 4102787	2901911	Hacı Hesna Hatun Camii		
 4102799	2914810	İmam-ı Şafi Camii		İstanbul
 4102815	2910301	Mustafa Yaman Camii		İstanbul
+4102822	2912630	Yeşilvadi Camii		Fatih Sultan Mehmet Cd.، Ümraniye
 4102876	2916314	Cami		
 4102888	2918424	Huzur Cami		
 4102898	2913846	Trabzonpark Camii		İstanbul
 4102903	2922122	Osman Ekşi Camii		
 4102919	2903503	Hacı Osmanoğulları Yeraltı Camii		
+4102974	2908642	Ümraniye Tantavi Mahallesi Rahmet Camii		Ümraniye، Ümraniye
 4102994	2923929	Kevser Camii		İstanbul
 4103016	2908069	Yavuz Selim Camii		
 4103029	2905245	Akabe Camii	جامع العقبة	
@@ -293,6 +324,7 @@
 4103284	2906182	Mehmet Ağa Camii		
 4103308	2924173	Hacı Fatma Talip Kahraman Camii		İstanbul
 4103326	2905674	Kıroğlu Camii		
+4103326	2908039	Orsunler Mosque		Üsküdar
 4103373	2904832	Halis Süheyla Dişçi Camii		İstanbul
 4103391	2906391	Esentepe Camii		Tomruk Caddesi، İstanbul
 4103413	2907637	Hazreti Ebubekir Camii		
@@ -312,6 +344,7 @@
 4103748	2995126			
 4103752	2911543	Hacı Nusret Yıldırım Camii		Sokullu Caddesi، istanbul
 4103753	2910458	Orta Camii		İstanbul
+4103804	2925536	Nişantepe Yeni Camii		Çekmeköy
 4103858	2908800	Yavuztürk Veysel Karani Camii		İstanbul
 4103890	2906254	Kirazlıtepe Hacı Tevfik Karademir Camii		Camialtı Sayal Sokak، İstanbul
 4103911	2908202	Yavuztürk Mahallesi Camii		İstanbul
@@ -321,6 +354,7 @@
 4103963	2904841	Küplüce Camii		
 4103969	2911712			
 4104043	2918017	Hacı Hediye - Ali Rıza Elçiçek Camii		
+4104049	2909518	Üsküdar Çamlıca Camii		Ümraniye
 4104071	2926037	Nişantepe Camii		
 4104074	2906556	Cami		
 4104083	2910848	Mevlana Camii		İstanbul
@@ -330,10 +364,13 @@
 4104165	2905454	Cennet Cami		
 4104202	2910639	İmam-ı Gazali Camii		İstanbul
 4104237	2900615	Sinan Paşa Camisi	جامع سنان باشا	
+4104278	2904276	Beylerbeyi Abdullahağa Camii		Beybostanı Sk. No:1، Üsküdar
 4104289	2900286	Kaptan İbrahim Ağa Camii		
 4104303	2907217	Cami		
+4104316	2910851	Kazım Karabekir Güney Camii		Asil Cad Taksim Sok، Ümraniye
 4104320	2957528	Darlık Köyü Camii		
 4104353	2926800	Emlak Konut Camii		İstanbul
+4104359	2906116	Vahdet Camii		Kavuklu Sk.، Üsküdar
 4104360	2900012	Ekmekçibaşı Mescidi		
 4104367	2900847	Ertuğrul Tekke Camii		
 4104406	2901271	Asariye Camii		
@@ -362,6 +399,7 @@
 4104799	2924184			
 4104812	2910730	Güney Camii		İstanbul
 4104821	2923927	Alemdağ Merkez Cami		
+4104871	2911937	Kocatepe Camii		Kavim Sk. No:13، Ümraniye
 4104873	2909704	İmam Ali Camii		İstanbul
 4104909	2906024	Hz. Hamza Cami		
 4104915	2909274	Erden Camii		İstanbul
@@ -374,6 +412,7 @@
 4105028	2907577	Çamlıktepe Camii		
 4105029	2905292	Hamdullah Paşa Camii		
 4105054	2906622	Gazneli Mahmud Camii		İstanbul
+4105086	2906066	Beyazıt Camii		Üsküdar
 4105087	2924616	Çatalmeşe Ubeydullah Camii		
 4105092	2905477	Kerime Hatun Camii		
 4105103	2903325	Defterdar İbrahim Paşa Cami		Muallim Naci Caddesi، İstanbul
@@ -381,7 +420,9 @@
 4105172	2910082	Mirac Cami		İstanbul
 4105173	2996772			
 4105185	2909592	Merkez Efendi Camii		İstanbul
+4105213	2901746	Orhaniye Kışla Camii		Beşiktaş
 4105244	2908742	Yavuztürk Bilali Habeş Camii		İstanbul
+4105255	2911008	Molla Hüsrev Camii Hacı Fevzi Dinç Gençlik Merkezi		Gerze Sk. No:1، Ümraniye
 4105288	2901074	Makine fakültesi B blok mescidi		
 4105325	2905855	Şehit Osman Yılmaz Camii		İstanbul
 4105332	2901149	Mekatronik E2 BLOK MESCİDİ		
@@ -409,7 +450,8 @@
 4106259	2906475	Rasathane Camii		İstanbul
 4106275	2910847	Beykoz Kent Orman Mescidi		İstanbul
 4106277	2949069	Oruçoğlu Camii		İstanbul
-4106324	2916039			
+4106324	2916039	Hacı Zehra Aydın Camii		
+4106343	2903617	kuruçeşme üstü camii		Fide Sk No:32، Beşiktaş
 4106402	2908590	Errahman Camii		İstanbul
 4106410	2905522	Vaniköy Camii		
 4106417	2902768	Ulus Ambarlıdere Camii	جامع اولوس امباليدرى	
@@ -419,18 +461,23 @@
 4106652	2909787	Cemile Hatun Cami		İstanbul
 4106663	2907629			
 4106712	2908801	Yenimahalle Merkez Cami		İstanbul
+4106749	2901956	T.C. Beşiktaş Müftülüğü Barbaros Camii		Selen Sokağı No:12، Beşiktaş
 4106789	2904516	Tevfikiye Cami		
 4106794	2993319			
 4106827	2901006	Hacı Nimet Özden Camii	جامع الحاج نعمت اوزدين	
+4106829	2907695	Hoca Mahmut Bayram Camii		Hekimbaşı Çiftlik Cd. No:94، Beykoz
 4106853	2908178	Yeni Mahalle Şeref Yıldız Cami		İstanbul
 4106865	2968444	Yazımanayır Camii		İstanbul
 4106889	2966449	Teke Mahallesi Camii		
 4106928	2947563	Bıçkıdere Mahallesi Camii		
 4106958	2909403	Mürüvvet Hatun Camii		
+4107018	2933768	Ömerli Merkez Camii		Çekmeköy
 4107021	2900497	Esentepe Camii		
 4107039	2946096	Artvinler Camii		Karatay Sokak
 4107106	2906669	Nuri Cıngıllıoğlu Camii		İstanbul
+4107153	2903833	Arnavutköy Camii		Beşiktaş
 4107162	2945335	Kervansaray Camii		
+4107246	2904587	Arnavutköy Camii		Beşiktaş
 4107283	2907221	Mescit		
 4107285	2900184	Hacı Sefer Dursun Camii		
 4107292	2908129	Arkboyu Camii		arkboyu caddesi، istanbul
@@ -441,9 +488,12 @@
 4107473	2902266	Belediye Sitesi Camii		İstanbul
 4107488	2979892	Çataklı Köyü Camii		
 4107497	2907467	Nişangah Cami		İstanbul
+4107554	2901842	Şehit İbrahim Turan Camii		Beşiktaş
 4107582	2906841	Hacı Zihni Gürler Cami Küçüksu		
 4107587	2906851	Kadınlar Namaz Yeri		
 4107628	2900087	Mescid-İ Aksa Camii		
+4107632	2909890	Havuzbaşı Merkez Camii -Kavacık		Beykoz
+4107662	2902731	Akmerkez Camii		Nisbetiye Caddesi 54، Beşiktaş
 4107665	2932905	Ömerli Merkez Camii		İstanbul
 4107681	2904405	Bebek Cami		
 4107707	2988033	Yumuşak Köy Cami		
@@ -453,14 +503,17 @@
 4107808	2906568	Mihrişah Valide Sultan Camii		
 4107824	2900508	Ortabayır Merkez Camii		Mescit Sokağı، İstanbul
 4107825	2926299	Hacı Erhallar Camiİ		İstanbul
+4107837	2925510	Resadiye Koyu Mosque		Sultan Reşat Cd. No:36، Çekmeköy
 4107881	2977559	Göksu Mahallesi Camii		İstanbul
 4107882	2901451	Barbaros Hayrettin Paşa Camii		İstanbul
 4107895	2999739	Beylerbeyi Kuzey Mahallesi Camii		
 4107909	2907469	Peksimetçi Salih Ağa Cami	جامع بيكسيمتجي صالح أغا	
 4107914	2901761	Levent Cami		
 4107931	2986728	Sungurlu Camii		
+4107952	2903226	Molla Fenari Camii		Beşiktaş
 4107959	2943611	Kömürlük Mahallesi Yeni Camii		İstanbul
 4108036	2905228	Kayalar Mescidi		İstanbul
+4108058	2907310	Anadolu Hisarı camii		Beykoz
 4108073	2900160	Dutluk Cami		
 4108077	2915646	Yavuz Selim Merkez Camii		
 4108087	2913904	Çavuşbaşı Merkez Camii		
@@ -478,6 +531,7 @@
 4108555	2904601	Nafi Baba Camii		
 4108566	2987994	Hacıköy Camii		İstanbul
 4108614	2900490	Emniyet Cami		İstanbul
+4108688	2902637	Rumeli Hisar Ustu Camii		Beşiktaş
 4108704	2951579	Ulupelit Mahallesi Camii		İstanbul
 4108708	2905671	Hacı Kemalettin Camii		
 4108714	2915057	Ebu Bekir Camii		İstanbul
@@ -497,15 +551,19 @@
 4109249	2967194	Yaylalı Camii		
 4109253	2911133	Göztepe Sadıkoğlu Camii		İstanbul
 4109295	2903941	İmam-ı Azam Camii		
+4109306	2908584	Hasan Yavuz MOSQUE		Okul Cd.، Beykoz
 4109320	2903185	FSM Mahallesi Camii		
+4109386	2903916	Fatih Sultan Mehmet Mahallesi imamı azam camii		Sarıyer
 4109388	2904407	Armutlu Boğaziçi Cemevi		
 4109414	2901490	Ahmet Akyıldız Camii		İstanbul
 4109461	2987149	Hatipler Nur Camii		İstanbul
 4109499	2905056	Cami		
 4109504	2990514	Çelebi Köyü Camii		
 4109512	2903491	Küçükarmutlu Merkez Camii		İstanbul
+4109515	2900354	Veysel Karani Camii		Başak Sk. No:1، Kağıthane
 4109521	2909936	Rüzgarlıbahçe Merkez Camii		İstanbul
 4109619	2903858	Hacı Nadir Müyesser Altun Camii		İstanbul
+4109664	2914891	Çengeldere Merkez Camii		84, Çengeldere Cd. Çengeldere Merkez Cami، Beykoz
 4109745	2907542	Ubeydullah Efendi Cami		
 4109775	2980441	Gökmaslı Mahallesi Camii		İstanbul
 4109788	2905288	Baltalimani Serhazir Suleyman Aga Camii		
@@ -527,12 +585,14 @@
 4110676	2908215	Çubuklu Halil Ağa Camii		
 4110716	2982448	İsaköy Camii		
 4110925	2901841	Maslak Üç Yol Camii		
+4110972	2904090	Doğanevler Mosque		Muradım Sk No:8، Sarıyer
 4111021	2990508	Kadıköy Camii		
 4111054	2920751	Polenezköy Cami		İstanbul
 4111068	2910103	Çiğdem Merkez Camii		İstanbul
 4111107	2910569	Bilali Habeşi Camii		İstanbul
 4111110	2910946	Kazım Karabekir Paşa Camii		İstanbul
 4111111	2909436	Karagözsırtı Caferağa Camii		İstanbul
+4111171	2912746	Acarkent Acarlar Camii		Beykoz
 4111178	2909006	Karagöz Sırtı Camii		İstanbul
 4111182	2904857	Boğaziçi Camii		İstanbul
 4111205	2909876	Çiğdem Maslak Camii		İstanbul
@@ -563,31 +623,40 @@
 4111873	2910659	Çukurçayır Merkez Camii		İstanbul
 4111918	2906524	Yeniköy Yeni Camii		
 4111963	2909732	İncirköy Sinanağa Camii		İstanbul
+4112042	2910929	Havuzlarüstü Camii		Tomurcuk Sk. No:71، Beykoz
 4112053	2900372	Şerife Bacı Camii		İstanbul
+4112113	2911565	Gümüssuyu Ciftehavuzlar Fetihtepe Camii		Battalgazi Sok، Beykoz
 4112149	2911214	Çifte Havuzlar Fetih Camii		İstanbul
 4112150	2900080	Yeşiltepe Camii		İstanbul
 4112178	2906923	Yeniköy Çarşı Merkez Camii		İstanbul
 4112184	2910341	Harman Tepe Camii		İstanbul
 4112247	2913394	Işıklı Çeşme Cami		İstanbul
 4112260	2947622	Yeşilvadi Camii		
+4112292	2905508	Baglar Mevkii Cevahirler Camii Serifi		Güzelce Ali Paşa Cd. No:82، Sarıyer
+4112293	2904766	Yunus Emre Camii		Sarıyer
 4112317	2964999	Yeniköy Camii		Yeniköy Caddesi، İstanbul
 4112338	2910754	Çiftehavuzlar Mevlüt Meryem Özer Cami		İstanbul
 4112410	2912288	Beykoz Karlıtepe Merkez Camii		İstanbul
 4112477	2910817	Gümüşsuyu Bağlık Camii		İstanbul
+4112488	2906003	Bağlar Mevkii Cevahirler Camii		Yeniköy, İstanbul, Türkiye، Sarıyer
 4112618	2904130	Ferahevler Vatan Caddesi Yeni Camii		İstanbul
 4112692	2986839	Dikbucak Camii		
 4112733	2910215	Gümüşsuyu Vakfı Merkez Camii		İstanbul
+4112762	2915924	Zerzevatci Koyu Merkez Camii		Beykoz
 4112775	2910985	Gümüşsuyu Ayazma Camii		İstanbul
 4112808	2903448	Şehit Çetin Can Camii		İstanbul
 4112829	2911365	Hacı Nurten Özyurt Camii		İstanbul
 4112841	2915959	Zerzevatçı Mahallesi Camii		İstanbul
 4112861	2926623			
 4112915	2909685	Çamlıtepe Camii		İstanbul
+4112933	2903492	Bahçekoy Camii		Cami Sokak 29، Sarıyer
 4112935	2926036	Cami		
 4112944	2902934	Çamlıtepe Merkez Camii		İstanbul
 4112955	2904820	Dedeman Camii		İstanbul
 4112962	2915054	Toygar Camii		Camii
 4113016	2903296	Çamlıtepe Hz. Ebubekir Camii		İstanbul
+4113039	2910567	Gümüşsuyu Korubaşı Camii		Erdal Sk. No:54، Beykoz
+4113125	2904055	Ferahevler Merkez Camii		Sarıyer
 4113135	2984231	Yakuplu Mahallesi Camii		
 4113334	2980094	Şuayipli Camii		
 4113374	2982586	Kurfallı Camii		
@@ -595,6 +664,7 @@
 4113497	2909444	Meryemzade Mescidi		İstanbul
 4113538	2985623	Yeni Camii		Yeni Cami Sk.، İstanbul
 4113589	2902489	Fatih Ormanı Camii		
+4113630	2909830	Kavacık Yıldırım Beyazıt Camii		Beykoz
 4113687	2904268	Ecdat Camii		İstanbul
 4113712	2904830	Hz. Ebubekir Camii		İstanbul
 4113756	2913322	Elmalı Köyü Esma-ül Hüsna Cami		
@@ -612,35 +682,48 @@
 4114235	2914563	Tepetarla Merkez Camii		
 4114307	2908273	İşçi Evleri Camii		
 4114321	2903864	Tarabya Dost Evler Camii		İstanbul
+4114321	2913808	Yenimahalle Şeref Yıldız Camii		Yayla Sokak 2، Beykoz
 4114331	2968851	Kabakoz Mahallesi Camii		İstanbul
 4114337	2908931	Bağüstü Camii		İstanbul
 4114347	2915682	Fatih Sultan Mehmet Cami		
 4114358	2904439	Ömürtepe Merkez Camii		Araba Yolu Caddesisss، İstanbul
+4114458	2908270	Kundura Fabrikası İşçi Evleri Camii		Beykoz
 4114529	2908675	Ortaçeşme Merkez Camii		İstanbul
 4114539	2909506	Hünkartepe Camii		İstanbul
+4114617	2973871	Ağva İmrenli Köyü Camii		Şile
 4114655	2903282	Cami		
 4114661	2903597	Cami		
 4114699	2909919	Cevizlibahçe Hz. Ali Cami		İstanbul
+4114712	2901592	Bahçekoy Camii		Cami Sokak 29، Sarıyer
 4114740	2909059	Vakıftepe Camii		İstanbul
+4114768	2957743	Ahmetli Mh. Camii		Kızıltoprak Cd No:13، Şile
 4114790	2904594	Gümrükçü İshak Ağa Camii		
 4114829	2908374	Çamlıbahçe Camii		
 4114861	2916742	Şirindere Merkez Camii		
+4114881	2908968	Uzun Evliya Camii Ve Turbesi		Beykoz
 4114969	2964843	Çayırbaşı Camii		İstanbul
+4115127	2911721	Akbaba Merkez Camii		Akbaba Mh. Köyiçi Cd.، Beykoz
 4115130	2908995	Tokatköy Mahallesi Camii		Hazreti Yuşa Caddesi، İstanbul
+4115189	2918868	Mahmut Şevket Paşa Köyü Camii		Beykoz Cd. No:8، Beykoz
 4115228	2912905	Molla Fenari Camii		
 4115337	2929957	Kılıçlı Mahallesi Camii		İstanbul
 4115358	2908574	Ayazma Camii		İstanbul
+4115363	2909147	Tokatköy Yuşa Mahallesi Yeşil Camii		Su Deposu Sk. No:23، Beykoz
 4115409	2909365	Sultan Aziz Camii		İstanbul
 4115582	2953881	Kızılca Mahallesi Camii		İstanbul
 4115672	2909557	Tokatköy Yeni Camii		İstanbul
 4115692	2903601	Kaptan-ı Derya Cezayirli Gazi Hasan Paşa Camii		
 4115695	2902298	PTT Evleri Garipler Camii		
 4115700	2911650	Canfeda Hatun Camii		
+4115709	2907780	Hacı Beşir Ağa Camii		Unnamed Road، İstanbul
+4115712	2903210	Çayırbaşı Yeni Mahalle Camii		Sarıyer
+4115772	2911432	Akbaba Türbe Camii		Beykoz
 4115946	2902595	Kazım Karabekir Mh. Orta Camii		
 4116038	2904305	Büyükdere Camii		
 4116240	2908466	Hz. Yuşa Camii		
 4116262	2902900	Çeşme Üstü Mrk. Camii		
 4116368	2927185	Bozhane Köyü Camii		
+4116447	2958544	Kumbaba Yeni Camii		Şile
 4116540	2903093	Esentepe Camii		İstanbul
 4116619	2959536	Şirin Pehlivan Çeşme Camii		İstanbul
 4116715	2957598	Hacı Harun Ekşi Camii		İstanbul
@@ -657,6 +740,7 @@
 4117514	2903321	Çimacı Hacı Mehmet Cami		
 4117514	2906383	Cami		
 4117520	2960987	Çavuş Ahmet Camii		
+4117558	2961951	Şile 15 Temmuz Şehitler Camii		Şile
 4117712	2961106	Günani Camii		
 4117745	2961506	Hacı Osman Ağa Camii		
 4117787	2904970	Maden Tepeüstü Camii		İstanbul
@@ -675,6 +759,7 @@
 4119793	2905423	Cami		
 4120188	2941319	Sahilköy Mahallesi Camii		İstanbul
 4120769	2913235	Poyraz Köy Camii		
+4121423	2910874	Garipçe Köyü Camii		Garipçe Cd. No:82، Sarıyer
 4121715	2915197	Hamid-i Evvel Camii		
 4121946	2902241	Uskumruköy Camii		
 4122372	2921768	Riva Camii		

@@ -4,11 +4,15 @@
 1200375	7554709			
 1200432	7554242			
 1200471	7534198	Vellikkeel Juma Masjid		
+1200935	7526199	Umarul Farook Masjid		Mattul Pazhayangadi Rd، Kalliasseri Block
 1201085	7536844			
 1201332	7538009	vadakanchery juma masjid		
+1201515	7520779	Badar Masjid		Taliparamba
 1201604	7524942	"Al-Ameen Juma Masjid, Mottambram"		
+1201667	7525974	Tahir Mosque		Kalliasseri Block
 1201696	7524953	salafi centre		
 1201808	7525119	noor masjid		
+1201827	7543671	Therlayi Juma Masjid		Taliparamba
 1201841	7557807	Blathur Jumha Masjidh		
 1201916	7533109			
 1201925	7524756			
@@ -28,25 +32,32 @@
 1202826	7526225			
 1202884	7528480	muhyaddheen juma masjid		
 1202951	7536382			Taliparamba
+1203173	7530610	Pattuvam Juma Masjid		Pattuvam Kadavu Road، Taliparamba
 1203242	7526550	Masjidu Sahaba		
 1203414	7527051	salmin juma masjid		
 1203549	7534552	pulimparamb		
 1203657	7536053			
 1203730	7541101	chorukkala mosque		
 1203818	7535796	Masjidu Swahaba (Highway juma masjid)		
+1203850	7540836	Chorukkala Juma Masjid		Taliparamba
 1203890	7536156			
 1203904	7536489	Salafi Masjid		
 1203932	7541145	darussalam juma masjid		
 1203943	7566351	ulikkal masjid		
 1203950	7541566	taqwa masjid		
 1203977	7537484	juma masjid		
+1203998	7535982	Shaduli Masjid		Kakathod Market Road, Velapuram، Taliparamba
+1203999	7564472	Nuchiyad Juma Masjid		Ulikkal-Mundanoor-Payyavoor Road, Nuchiyad، Taliparamba
+1204006	7542611	Pokkund Juma Masjid		Pokkundu، Taliparamba
 1204040	7528219			
+1204135	7522266	karamuttam juma masjid		Palakode Rd، Payyannur Taluk
 1204144	7542705	salafi musjid kurumathoor		
 1204169	7548243			
 1204170	7536093	Thaliparamba Juma Masjid		Thaliparamba – Iritty Road، Taliparamba
 1204201	7536488	Saidar masjid		
 1204208	7536872	Haddad Masjid Manna		
 1204266	7535504	KP Hasan Jumamasjid		
+1204271	7549093	Chengalayi Juma Masjid		Chengalayi، Taliparamba
 1204281	7535914	Thangal Masjid		
 1204300	7537170	Masjidul Hadi		
 1204383	7536560	Kundamkuzhi Badr Juma masjid		
@@ -56,15 +67,17 @@
 1204604	7550967	Seekandapuram juma masjid		
 1204714	7551031	puthiya palli		
 1204845	7536819	Syed Nagar Juma Masjid		
+1204940	7534662	Juma Masjid Kuppam		Kuppam Kadavu Road، Taliparamba
 1205111	7534410	juma masjid kuppam north		
 1205217	7533326			
 1205258	7536757	Azad Nagar Juma Masjid		
-1205350	7537356			
+1205350	7537356	Badar Juma Masjid		
 1205453	7534169	ch nagar masjid		
 1205660	7537561	Gandhi Nagar Mosque		Pushpagiri، Thaliparamba
 1205895	7525227	Rifaaiyya jumua masjid		cheruthazham
 1206069	7537654	Oman Masjid		
-1206093	7533563			
+1206093	7533563	Chudala Aulia Masjid		
+1206140	7532527	Pariyaram Juma Masjid		Kochi Panvel Highway، Taliparamba
 1206172	7526067	mandoor juma masjid		
 1206178	7526096	Mandoor Juma Masjid		
 1206295	7533567			
@@ -72,7 +85,8 @@
 1206437	7523812	Badar juma masjid kovvappuram		
 1206454	7524268	Shauduli mosque		
 1206837	7523919	Sidiq masjid thalayi		
-1206947	7533105			
+1206890	7524259	Chemmattila Juma Masjid		Kannur
+1206947	7533105	Pariyaram Juma Masjid		
 1207093	7525927	"Masjidu Rahma,Chumaduthangi"		Pilathara - Pazhayangadi - Pappinisseri Road
 1207311	7546209	Chuzhali Juma Masjid		
 1207438	7519017	Farooque masjid		
@@ -81,12 +95,14 @@
 1207555	7523908			Edat-Kunhimangalam-Hanumarambalam Road
 1207600	7532701	"Masjidu sahaba, Ammanappara juma masjid"		
 1207601	7518772	Usman Masjid		
+1207734	7534021	Iringal Juma Masjid		Kutyeri
 1207859	7539380	Salafi masjid		
 1207957	7546426			
 1207995	7518254	Ramanthali Juma Masjid		
 1208003	7518273	17 Shuhada Makkam		
 1208075	7526294	jumah masjid		pilathra
 1208135	7519435	Rifaea Juma Masjid		
+1208244	7555999	Pooparamba Juma Masjid		Taliparamba
 1208386	7525715	Juma masjid pilathara		Kasargod-Kannur-Calicut Highway
 1208484	7539568			
 1209071	7519435	Syed noor al bukhary masjid		
@@ -115,16 +131,22 @@
 1211352	7536770	Thotteekal Juma masjid		
 1211552	7521721	Perumba Juma Masjid		
 1211661	7535876			
+1211776	7521758	Kankol Town Bader Masjid		kankol، Taliparamba
+1212032	7517664	Badar Juma Masjid		Olavara-Udumbunthala-Valvakkad، Hosdurg
+1212286	7594080	Mapilathoad Kallai Masjid		Virajpet
 1212337	7539472			
 1212442	7536722	Fathima masjid		
 1212455	7518035	Safali Juma Masjid		
+1212529	7518580	Thalichalam Mariyam Masjid		Hosdurg
 1212600	7541324			
 1212710	7540804	khaleel juma masjid		
 1212733	7535148	Farooq Nagar Juma Masjid		
 1212756	7541083	Haddad masjid		
 1212791	7541221			
+1212834	7516557	Mettammel Juma Masjid		Hosdurg
 1212855	7517882	Karolam Palli		
 1212899	7541217	Chapparappadavu juma masjid		
+1212973	7521758	Kankol Town Bader Masjid		kankol، Taliparamba
 1213159	7540405			
 1213229	7517778	Huda Masjid Bericheri		
 1213303	7518347	Noor Masjid		
@@ -140,10 +162,12 @@
 1214338	7517466			
 1214382	7517704	Town Juma Masjid		
 1214422	7517899			
+1214675	7515763	Ayitty Jumua Masjid		Pekkadam
 1214834	7517730			
 1214840	7517017	pekkadam masjid		
+1215021	7521497	Chenome Juma Masjid		Vellur
 1215362	7516987	udinoor juma masjid		
-1215482	7518462			
+1215482	7518462	Vadakkumbad Juma Masjid		
 1215578	7534208	Usman ibn masjid		
 1216442	7514670	Rifahiya Masjid Thekkekad		
 1216546	7515201			
@@ -160,26 +184,38 @@
 1219468	7512745			
 1220123	7513790			
 1220191	7518601	Badar Juma Masjid Vellachal		Vellachal Road، Vellachal
+1220459	7514222	Kubbah Masjid		Hosdurg
+1220493	7584101	Moideen Juma Masjid		Bilugunda، Virajpet
+1220938	7528320	Aravanchal Juma Masjid		Payyanur-Cherupuzha Road, Aravanchal، Taliparamba
+1221032	7543992	Juma Masjid Rayarome		Taliparamba
 1221334	7513603			Cheruvathur-Achanthuruthu
 1221347	7537487	muhyadheen Juma masjid		
+1221435	7514031	Muhyudheen Juma Masjid		Hosdurg
+1221641	7543444	Moonnamkunnu Mosque		Rayarome-Prapoyil Road، Rayarome
 1221674	7516244	Rahmaniya Masjid		
 1221680	7513280	kottapally Jumua masjid		Cheruvathur-Achanthuruthu
 1221778	7512731	madakkara juma masjid		
 1221787	7512978	badr masjid		Cheruvathur-Achanthuruthu
 1222207	7515847			
+1222341	7573699	Badriya Sunni Masjid		Kadanga Marur، Madikeri Sub-District
 1222782	7533555	Jma masjid		
 1222978	7537657	Mosque badar juma peringala		
 1223803	7523145	Bazar Juma Masjid		
 1224148	7518975	Valiyapoil Juma Masjid		Chervathur-Kayyur Road، valiyapoil
 1224318	7511708			
 1224972	7532933	Al-maquar masjid		
+1224977	7510374	Ziyarathinkara Juma Masjid		Dt، Hosdurg
 1225273	7532664	vayakkara juma musjid		
 1225299	7526270			
+1225308	7512139	Rehmaniya Masjid		NH-66، Hosdurg
 1225427	7538846	Prapoyil juma masjid		
 1225738	7513717			
-1226611	7511385			
+1226386	7527502	Amathala Juma Masjid		Cheemeni - Palavayal - Odakolly Rd، Hosdurg
+1226611	7511385	Padanakkad Juma Masjid		
 1226983	7535949	Jumaa Masjid		Peringome-Cherupuzha Road
 1228077	7537155	kannikkalam jumaath masjid		
+1228502	7514830	Bengalam Juma Masjid		Bengalam، Hosdurg
+1229276	7541067	Pulingom Makam Juma Masjid		Pulingome، Taliparamba
 1230180	7510006	Kovvalpally Juma Masjid		
 1230571	7511762	Arayi Juma Masjid		Arayi، Kanhangad
 1230588	7510523			
@@ -194,6 +230,7 @@
 1232439	7508497	Badariya Juma Masjid		
 1232932	7507855	Iqbal jumma masjid		Ajanur Kadappuram Road
 1233176	7508142	Thekkepuram Juma Masjid		"Kasaragod - Kanhangad Rd, Tekkeppuram, Ahingal, Kanhangad, Kerala 671531"
+1233522	7507321	Kolavayal Juma Masjid		Muttunthala Poyyakkara Rd، Kanhangad
 1233563	7507991	Athinhal Juma Masjid		
 1233947	7507739			
 1234742	7519326	Thayannur Masjid		Thayannur، thayannur
@@ -205,8 +242,9 @@
 1236946	7505816	Ibrahim Badusha Juma Masjid		Chettukundu
 1237092	7524397	Juma Masjid Pararppa		Parappa
 1237095	7524392	"Juma Masjid, Parappa"		Parappa
+1237319	7524263	Parappa Town Juma Masjid		Odayanchal Cherupuzha Road، Kallanchira
 1237517	7506259	Muhyidheen Juma Masjid Mukkood		Poochakkad - Mukkood Road، Pallikkare
-1237548	7505326			
+1237548	7505326	Thekkupuram Masjid		
 1237788	7513679	Parapally Juma Masjid		
 1237833	7505142	Poochakkad Masjid		Poochakkad، Pallikkare
 1238150	7505538	Farookiya masjid		Poochakad
@@ -220,6 +258,7 @@
 1239036	7504236	Pallikere Masjid		Pallikkare، Pallikkare
 1239192	7508770			
 1239410	7504908	Farooqiya Masjid		Pallikkare
+1239647	7503263	Bekal Hydros Juma Masjid		Hosdurg
 1239707	7503772			
 1239726	7505268	Masjid Thaqwa		Charalkadavu، Pallikkare
 1239774	7503211	Rifahiya Masjid Bekal		Main Road Bekal، Bekal
@@ -241,8 +280,10 @@
 1240926	7504037	Badariya Juma Masjid		Parayanganam، Haddad Nagar Rd
 1241002	7504903	Thachangad		
 1241327	7586445	Mousqe Kakauppa Dargha		
+1241423	7507863	Hamd Masjid		Kuniya, Panayal، Hosdurg
 1241796	7507592	Masjid Ayisha Kuniya		Kuniya - Thokkanam Road، Kuniya
 1241865	7502200			
+1241992	7568592	Masjid-e-Naseem		SH-88، Madikeri
 1242186	7502434	station juma masjid		
 1242320	7503043	thiruvakoli masjid		
 1242437	7573867	Madina Masjid		
@@ -250,6 +291,7 @@
 1242499	7502252			
 1242515	7504589	Kottapara Badar Juma masjid		Panayal
 1242743	7501610	kappil juma masjid		
+1242761	7507605	Cherumba Rifahiyya Juma Masjid		Panayal، Hosdurg
 1242771	7599674	Jamiya Masjid		
 1242818	7501972	read masjid		
 1242848	7573936	Badriya Juma Masjid		
@@ -257,31 +299,41 @@
 1243112	7503350	Manarul Islam Masjid		
 1243113	7503350	MANARUL ISLAM MASJID		
 1243254	7594757	Idgah		
-1243374	7522478			
+1243374	7522478	Kottody Juma Masjid		
 1243456	7502620	pakayra juma masjid		
 1243781	7594708	Jamia Masjid		
 1243834	7501172			
 1243986	7503054	Nalamvathukkal Juma Masjid		
 1244703	7503460			vedikkunn
+1244746	7502995	Farook Juma Masjid		nalamvadukel، Hosdurg
 1244877	7500131	dhirayathul islam madarasa		
 1244990	7500206			
+1245020	7502275	Kalanad Badr Masjid		Kasaragod Sub-District
 1245374	7595348	Thaqwa Masjid		
 1245446	7501936	Hydros Juma Masjid Kalanad		
 1245488	7535146	Juma masjid panathur		Panathur
 1245488	7535147	Juma Masjid Panathur		Panathur
+1245513	7500764	Chathankai Grand Juma Masjid		Tunnel، Kasaragod Sub-District
 1245581	7536639	Chemberi Juma Masjid		Chemberi
 1245698	7514182	Kundamkuzhy Juma Masjid		Kundumkuzhy
 1245728	7535536	Town Masjid Panathur		Panathur
+1245821	7501252	Kattakkal Juma Masjid		Edapally Panvel Thrissur Kuttippuram Road، Kasaragod Sub-District
 1245830	7502908	Masjid Al Rahma		Mangad
 1245965	7534858	CHIRAMKADAV MASJID		
+1245993	7500740	Al fatah Masjid Kainoth		Melparamb - Kainoth Rd، Kasaragod Sub-District
 1246581	7500750	Muhiyudheen Juma Masjid		Melparamba
 1246592	7500751	muhiyudeen juma masjid		
 1246799	7501338	makkod al jabari masjid		
+1246810	7500360	Oravangara Junction( masjid )		Kalnad، Kasaragod Sub-District
 1246824	7501588	makkod al-jabiri masjid		
 1246921	7504654	Eyyala Juma Masjid		Chattanchal Mangad، Eyyala
+1247172	7500858	Masjid E Noor		Melparamba، Kasaragod Sub-District
+1247188	7505069	Bendichal North Mosque		Udma Thekkil Road، Kasaragod Sub-District
 1247618	7505236			
 1247904	7503620			
 1247943	7502301	masjid		
+1247974	7511099	Ariyil Juma masjid		Ariyil, 2nd ward, Ariyil Rd، Kasaragod
+1248021	7558020	Koyanadu Juma Masjid		Monnangeri، Madikeri Sub-District
 1248055	7508093	Munambam Jumma Masjid		
 1248171	7505793	Chattanchal Juma masjid		Kasargod-Kannur-Calicut Highway، Chattanchal
 1248341	7506412	noor masjid puthariyadukkam		
@@ -292,6 +344,7 @@
 1248992	7507487	Hydros Juma Masjid Thaira		Thaira Road، Chemnad
 1249344	7505267	Thekkil Jumma Masjid		
 1249366	7507580	mundakii jumma masjid		
+1249389	7556536	Sampaje Salafi Masjid		Sh 88, Sampaje Bus Stop, Sampaje، Sulya
 1249487	7500238	Masjid E Sahaba		
 1249489	7506145	mosque		
 1249502	7505595	bevinja jumma masjid		
@@ -314,6 +367,7 @@
 1250961	7504542	Mubarak Masjid		
 1250974	7507906	masjid		
 1251009	7507334	Juma Masjid		
+1251022	7502748	Chengala Masjid		Kasaragod Sub-District
 1251066	7503778	Jumma Masjid		
 1251085	7504195	salafi masjid		
 1251115	7502030	Umar Juma Masjid Chalakunnu		
@@ -329,7 +383,9 @@
 1251676	7501116	Vidyanagar Juma Masjid		
 1251680	7504896	Juma Masjid		
 1251846	7501613	Noor Masjid		
+1251931	7547006	Badriya Juma Masjid		SH 88، Sulya
 1252027	7502193	Thayal Naimarmoola Masjid		
+1252497	7501646	Mubarak JumaMasjid Paduvadukkam		Mubarak Juma Masjid, Paduvadukam Road، Kasaragod
 1252551	7500228	"Juma Masjid, Parakatta"		
 1252767	7507240	Noorul Huda Madrasa -korikarmoola (edneer)		
 1253239	7515506	Bukhariyya Masjid		
@@ -341,18 +397,24 @@
 1254019	7507158	ethirthod mosque		
 1254149	7509236	"PAIKAM MANAVATTI MAKHAM ,PAIKA"		Nellikatte-Mulleria Road، "PAIKA,KASARAGOD"
 1254175	7509409	Paika Juma Masjid		
+1254193	7508554	Badar Masjid Baladka		Baladka Masjid, Nellikkatte - Mulleria Rd، Kasaragod Sub-District
 1254238	7506712	Fathima Juma Masjid Amoos nagar		
 1254488	7507038	Nellikatta Juma Masjid		
+1255148	7509557	Badar Juma Masjid		Po، Kasaragod
 1255196	7520073			
 1255340	7509381	Quwathul islam Madrasa		
 1255361	7509384	Farook Juma Masjid		
+1255516	7539383	Muhiyuddin Jumah Masjid Sullia		Sulya
 1255564	7506886	Charladka Juma Masjid		
+1255838	7512014	Narampady Juma Masjid		Nekrampara Arladka Nerampady Yethadka Road، Kasaragod Sub-District
 1256438	7507407	Thayal Nekraje Juma Masjid		
 1257429	7507297	Beejanthadka Juma Masjid		
 1257808	7516630	Juma masjid		
 1258178	7516832	Masjid		
+1258444	7522319	Khilar Juma Masjid		Karnoor Juma Masjid, Galimukha - Ishwaramangala Rd، Putturu taluk
 1258802	7507389	badiadka mosque		
 1259445	7509420	Vidyagiri Badar Juma Masjid		
+1261205	7500951	Muhimmath Juma Masjid		Puthige، Kasaragod Sub-District
 1261435	7507979	Pallathaduka Masjid		
 1261556	7502189	Ponnangala Mosque		
 1261764	7501006	Farooq Majid		puthige، kumbla
@@ -366,23 +428,49 @@
 1265065	7511300	Marthya Juma Masjid		
 1265219	7527252	Badriya Juma Masjid		
 1265912	7536739	Masjid Aboobakkar Siddiq		
+1267228	7544400	Rifayiya Masjid		Sh 100, Yenmooru, Muchila، Sulya
 1267370	7511612	Badariyya Juma Masjid Adkasthala		
 1267396	7511661	Mash-hoor Valiyullahi [R.A] Dargah Shareef. Adkasthala		
+1269008	7528838	Noorul Huda Juma Masjid		Keyyur، Puttur
+1271041	7527810	Baithul Rahman Sunni Juma Masjid		Puttur
+1271266	7504288	Noor Juma Masjid		Muligadde Beripadavu Road، Manjeswaram
 1272241	7500052	Rifayiya Juma Masjid		
+1273203	7522008	Sampya Masjid		Mangalore Puttur Madikeri Mysore Highway، Puttur
 1274466	7528475	Juma Masjid		
+1274657	7520393	Parladka Masjid		Puttur
 1274900	7549926	Masjid Al Moula Mardala		
+1275308	7521866	Peer Mohalla Jumma masjid		SH 100، Puttur
 1275343	7502315	Thwaha Masjid Kabbinamoole		Manjeswar Road، kabbinamoole
+1276219	7520118	Kendra Juma Masjid-Puttur		SH-88، Puttur
+1276957	7518419	Karjal Masjid		Kodippadi Road، Puttur
+1277211	7505858	Vitla Parthippady Jumma Masjid		Bakrabail-Salethur-Vittala Rd، Bantwal
+1277721	7517945	Kallega Mosque		Puttur
+1277746	7519595	Bannur Jumma Masjid		Nehru Nagar Bannur Highway، Puttur
+1278314	7589770	Masjid Muthukote		Muthukote, Byadagotta، Somvarpet
+1278346	7511724	Shafi Masjid		Vittal Ananthady Rd، Bantwal taluk
 1278713	7515457			
+1279658	7531684	Athoor Juma Masjid		Ramkunja Jodmarga Post، Puttur
 1280997	7529672	Gandibagilu Kuthbiya Juma Masjid		
+1281257	7521588	Kodimbady Masjid		Puttur Uppinangadi Rd، Puttur
 1281822	7526113	Qilriyya Masjid Kollejal		
+1282097	7506647	Masjidul Huda Bolanthur		Bantwall
 1282767	7521498	Badriya Juma Masjid Samsul Ulema Nagara Karvel		
+1283591	7540394	Nellyady Mosque		Puttur
 1285012	7541074	Rifhayiyya Sunni Juma Masjid		
+1285819	7505651	Hawwa Juma Mosque		Mangalore Bangalore Highway، Bantwal
+1286046	7540488	Badriyya Sunni Masjid		Beltangadi
 1287376	7537461	Jumma Masjid Pattur		
+1287407	7504682	Juma Masjid Akkarangadi		Bantwal
+1287604	7503909	AM Masjid Goodinabali		Bantwal
+1288043	7502107	Muhiyuddin Juma Masjid		Kaikamba Rd، Bantwal
+1292017	7509430	Kelagina Vogga Masjid		Kadabettu، Bantwal
 1293938	7578379	Masjid E Humaun		
 1294017	7578649	Bilal Mosque		
 1294516	7588905	Jamiya Masjid		
 1294562	7579083	Jamiya Masjid		
+1294613	7578904	Lababeen Masjid		Sakleshpur
 1295015	7593874	Palya Masjid		
+1295107	7517038	Punjalkatte Masjidh		Punjalkatte, Maladi، Vogga
 1295245	7502216	Muhiyudeen Jumma Masjid Arala		
 1295643	7591507	Masjid Hassan Sakleshpur		
 1299639	7531650	Muhiyuddeen Juma Masjid		

@@ -12,6 +12,7 @@
 5205586	464965	Al Hijra		Busken Huetlaan، Waddinxveen
 5205686	447314	El Kibla		
 5205726	427195	Ahmadiyya Anjuman Isha'at Islam Lahore		
+5205787	430246	Stichting Koerdish-Nederlands centrum moskee		Lau Mazirellaan 409، Den Haag
 5206032	430741	As-Soennah moskee	مسجد السنة	Fruitweg، 's-Gravenhage
 5206189	429360	Rukun Islam Den Haag		Schalk Burgerstraat، 's-Gravenhage
 5206240	433670	ISN Molenwijk Moskee		Stuwstraat، 's-Gravenhage
@@ -21,8 +22,10 @@
 5206390	432967	El Mouahidin		
 5206575	429113	Medressye Nuriye		
 5206580	429588	Moskee El Ferdous		
+5206685	449002	Moskee Anwar-E-Ashrafia		Broekwegschouw 199، Zoetermeer
 5206694	429936	Moskee el Islam		
 5206704	428810	Noeroel Islam		Scheepersstraat، 's-Gravenhage
+5206714	429328	Pakistani Islamic Moskee		Schalk Burgerplein 11، Den Haag
 5206741	464008	Moskee Arrahman		
 5206865	428960	Jamiat Ahl Al Hadith		Paul Krugerlaan، 's-Gravenhage
 5206877	430392	Seyh Said Camii		
@@ -44,10 +47,12 @@
 5207260	427297	Jamia Madinatul-Islam		
 5207262	429312	Moskee Al Ichlaas		
 5207327	427779	Moskee Anware Mustafa		Herschelstraat، 's-Gravenhage
+5207415	427966	Stichting Islamitische Wereldmissie		Kepplerstraat 284، Den Haag
 5207422	428131	Moslim Informatie Centrum		Beeklaan، 's-Gravenhage
 5207493	431322	HDV Mescid-I Aksa Camii		
 5208024	487611	Islamitisch Cultureel Centrum Woerden		Essenlaan، Woerden
 5208575	475994	El Fath		Burgemeester Kremerweg، Bodegraven
+5208714	430067	Islamitische Stichting Nederland		Javastraat 2، Den Haag
 5209494	438798	Stichting Eenheid		
 5209529	431311	Mobarak Moskee		Oostduinlaan، 's-Gravenhage
 5213657	467259	El-Fath Moskee		
@@ -56,19 +61,29 @@
 5216688	450761	Mimar Sinanmoskee		
 5216866	449815	Islamitisch Centrum Imam Malik		
 5217638	441281	Moskee Abu Hurairah		
+5217811	441279	Islamitische Vereniging Katwijk		1e Mientlaan 156، Katwijk
 5220295	485590	Hak Yol		
 5221571	486030	Omar Ibn Al Khattab		Diamant، Mijdrecht
 5222888	452606	El Imman Moskee		
 5223545	444457	Arrahman		
+5223981	482991	Mosque Al Irchaad		Amsterdamseweg 8، Uithoorn
+5225933	476446	Moskee Attawba		Zwarteweg 77A، Aalsmeer
 5228810	457923			
 5229570	468874	Ar-Rahman		
 5231575	497974	Djame Masdjied Taibah		
+5231942	496536	Mosque Al Fajr		Gulden Kruis 819، Amsterdam
+5233883	496650	Moskeediemen.org		Emmastraat 12A، Diemen
+5234142	496442	Moskeediemen.org		Emmastraat 12A، Diemen
 5234853	483149	Blauwe Moskee		
+5234877	465334	Moskee Dar As Salaam		Betuwelaan 15، Haarlem
+5235158	485116	Moskee Salam		Legmeerstraat 79، Amsterdam
+5235202	492413	Noori Masjid		Bessemerstraat 25، Amsterdam
 5235336	491720	Moskee Al Fath Al Moebien		
 5235347	491731	Eyub Sultan		
 5235349	491030	Moskee Al Kabir	المسجد الكبير	
 5235439	490262	Masjid Al-Karam		
 5235489	490434	Arrahman		
+5235523	492404	Zaandam Osmanlı Camii Hafizlik Kuran Kursu		Steve Bikoplein 23، Amsterdam
 5235674	479690	Faried-ul-Islam Moskee		
 5235697	479681	Masjid Euromoslim Amsterdam		
 5235769	479463	Masjid Al Mohiuddin		Borrendammehof، Amsterdam
@@ -76,12 +91,17 @@
 5235826	499498	Moskee IJburg		Erich Salomonstraat
 5235851	478945	Haci Bayram Camii Osdorp		
 5235871	464959			
+5235953	482689	Mosque Imam Malik		Johan Huizingalaan 148، Amsterdam
 5235986	466430			
 5236044	493324	Nasr		
+5236077	493007	Moskee Al-Karama		Pontanusstraat 278A، Amsterdam
+5236103	479033	Masjid Al-Ikhlas		Amsterdam
 5236129	480572	Cafer-i Sadik Moskee		
 5236325	480009	Moskee Stichting Faried-Ul-Islam		Vrijburg، Amsterdam
+5236332	483758	Moskee Oumma		Postjesweg 179، Amsterdam
 5236359	483916	El Ouma		
 5236515	480007	Moskee Suleymaniye		
+5236575	486619	Amsterdam Merkez Camii		Amsterdam
 5236622	486063	Westermoskee		
 5236632	493895	Ulu Camii Moskee		Zeeburgerdijk، Amsterdam
 5236777	486390	El Tawheed		
@@ -93,17 +113,20 @@
 5237672	480587	Stichting Kümbet Moskee		Nicolaas Ruychaverstraat، Amsterdam
 5237696	484070	IGMG Mevlana Moskee		Ernest Staesplein، Amsterdam
 5237714	487475	Assoena Moskee		
+5237770	490010	Masjid Taibah.		Amsterdam
 5237937	480692	Erdem Moskee		Dr. H. Colijnstraat، Amsterdam
 5238052	483347	Mescid-I-Aksa Moskee		Johannes Poststraat، Amsterdam
 5238332	491314	El-Mouhssinine		
 5238336	463389	Arrahman		Ursulastraat، Haarlem
 5238390	484672	Moskee Badr		Willem Leevendstraat، Amsterdam
 5238551	492307	Islamitisch Centrum Quba		
+5238653	463721	Haarlem Fatih Moskee		Lange Herenstraat 8، Haarlem
 5238927	491031	S.I.C.A.N. Islam Merkezi Vakfı		
 5239407	491303	Kuba Camii Moskee		
 5239476	485300	Moskee Taqwa		Generatorstraat، Amsterdam
 5239648	495575	Moskee Arrayan		Ganzenveldstraat، Amsterdam
 5240046	494401	Emir Sultan Moskee		
+5240524	489861	Moskee El Moutaquine		Nageljongenstraat 150، Amsterdam
 5241597	494779	Baitul Mahmood		Termieterweg، Amsterdam
 5242983	483919	Essalam Moskee		
 5243818	484355	Stichting moskee Al-Himmah		
@@ -117,11 +140,16 @@
 5248528	476645	Ar-Rahma Moskee (in aanbouw)		Omweg، Assendelft
 5248548	466516	Aksemseddin Moskee		Zweedselaan، Beverwijk
 5248900	467300			
+5249341	465204	Fatih Mosque Beverwijk		Wijk aan Duinerweg 12، Beverwijk
 5249773	467771	Milli Görüs		Duitslandlaan، Heemskerk
+5250557	475772	Cultureel Centrum en Moskee Anadolu		Witte Klaverlaan 18a، Krommenie
 5251256	496461	Multi Cultureel Centrum Waterland		Jonkheer van Cittersplein، Purmerend
 5251478	496604	Taâluf		Sportlaan، Purmerend
+5261429	474762	Bilal Moskee Alkmaar		Montalbaenpad 4، Alkmaar
+5261999	475330	Ensar Moskee 🕌		Stalpaertstraat 5، Alkmaar
 5262191	474678	Haci Bayram		
 5262649	471909	Al-Islaam		Mesdaglaan، Alkmaar
+5267411	484769	Mimar Sinan Moskee		Van Teylingenlaan 1، Heerhugowaard
 5269985	482015	Al-Mohsinien Moskee		
 5293834	474989	Ayasofia Camii		
 5295015	475546	Nida ul Islam		

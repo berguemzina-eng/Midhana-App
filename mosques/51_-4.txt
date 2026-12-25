@@ -1,11 +1,15 @@
 5101472	-310710	Taunton and Somerset Islamic Centre		Tower Lane، Taunton
+5101511	-309314	Taunton Central Mosque		113a E Reach، Taunton
 5112697	-300362	Bridgwater Islamic Centre		Friarn Street، Bridgwater
 5146551	-316708	Imam Ali Centre		Mount Stuart Square
 5146806	-316970	South Wales Islamic Centre		Alice Street، Cardiff
 5146842	-318185	Masjid Abubakr		
 5147029	-318544	Masjid At-Tawheed		Penarth Road، Cardiff
 5147281	-317329	Noor El Islam Mosque		
+5147339	-325080	Ely Mosque		Cardiff
 5147478	-318689	Rabbaniah Islamic Cultural Centre		
+5147787	-318618	Uthman Mosque		37 Plantagenet St، Cardiff
+5147811	-319046	Jalalia Mosque		Machen Pl، Cardiff
 5147943	-321369	Baitur Raheem Mosque		Sanatorium Road، Cardiff
 5148370	-320028	Bilal Mosque		
 5148768	-317523	Al-Manar Centre		
@@ -15,9 +19,14 @@
 5149312	-317365	Shah Jalal Mosque		Cardiff
 5149584	-317174	Madni Mosque		
 5149597	-317573	Madina Mosque		Cardiff
-5160998	-397742			
+5149790	-317717	Medina Mosque Community Centre		4 Bruce Street، Cardiff
+5153537	-313997	Darul Isra Mosque		Cardiff
+5159261	-377933	Port Talbot Mosque		Oakwood Ln، Port Talbot
+5160998	-397742	Sketty mosque		
 5161432	-399053	Sketty Mosque		
 5161503	-395735	Imam Khoei Islamic Centre		
-5161860	-395290			
+5161860	-395290	Swansea Mosque & Islamic Community Centre		
 5162053	-399009	Bethel Chapel		
 5172121	-344761	Islamic Centre Aberdare		Phillip Street
+5174877	-337726	Aberdare Islamic Centre		Merthyr Tydfil
+5177588	-316543	Berea Masjid		Berea Cl، Ebbw Vale

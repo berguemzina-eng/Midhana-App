@@ -1,3 +1,4 @@
+5301840	904192	Hadschi-Bairam-Moschee		Ottostraße 1، Achim
 5302007	905314	Ravza Camii		Hasseler Straße، Achim
 5310806	914840	Ottersberg Camii		
 5311042	941409	Küçük-Ayasofya-Moschee		Fuhrenstraße، Rotenburg (Wümme)
@@ -19,7 +20,10 @@
 5355689	996526	Mevlana Moschee		
 5357043	972274	Hanimlar Mescidi		Pulverstraße، Wedel
 5357781	973210	Al-Iman Moschee Wedel		
+5358033	971970	aksa camii wedel		Wedel (Holstein)
 5358354	994334	Fazle-Omar Moschee		Wieckstraße، Hamburg
+5359786	947516	DITIB Stade Mevlana Camii/Moschee		Wallstraße 1، Stade
+5360027	948993	At-Tawbah Moschee Stade / مصلى التوبة		Grünendeicher Straße 1A، Stade
 5360362	948992	Bait-ul-Karim Moschee		Am Bullenhof، Stade
 5363428	990493	Bait-ur-Rasheed Moschee		Pinneberger Straße، Hamburg
 5366592	999029	Eyüp-Sultan-Moschee		In de Tarpen، Norderstedt
@@ -29,6 +33,7 @@
 5373596	997824	Darul-Erkam-Moschee		Quickborner Straße
 5375567	965336	türkisch islamischer Kulturverein e.V. Elmshorn		Biernatzkistraße، Elmshorn
 5375596	965478	Islamisches Bildungs- und Integrationszentrum e.V.		
-5378935	942328			
+5375677	966024	As-Salâm Moschee		Friedenstraße 2، Elmshorn
+5378935	942328	Türkisch islamische Vereinigung Sehzade Camii-Glückstadt		
 5383315	995096	Veysel Karani Camii		Funkenberg، Kaltenkirchen
 5392539	951014	Ulu Camii		

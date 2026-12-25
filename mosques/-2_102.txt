@@ -1,11 +1,15 @@
 -199432	10298558	Masjid Simpang Kertopati		
 -197723	10237995	Masjid Raya Asy-Syuhada		
+-194952	10252984	Masjid Baitul Muttaqin		Jl. Samosir, Bukit Suban, Air Hitam, Sarolangun, Jambi.، Limbur
+-193168	10243114	Masjid Nurul Huda		Tabir Selatan
 -191059	10229966	Masjid Miftahul Jannah		
 -191016	10299272	Masjid Al-Badar		
 -191006	10296854	Masjid Al-Fatah		
 -188470	10299545	Masjid Amal Bakti		
 -188091	10299457	Masjid Jami' Al-Khairiyah		
 -184742	10299627	Masjid An Nur		
+-184274	10230518	Masjid Agung at Taqwa		
+-182203	10226689	Masjid Al Mubarok		Pasar Baru Rantau Panjang Rt. 08/02, Kel. Pasar Baru، Tabir
 -180599	10225602	Musholla Nurul Huda		
 -177279	10246894	Masjid Muhajirin		
 -176964	10240201	Masjid Baiturrahman		
@@ -15,6 +19,7 @@
 -172236	10249910	Masjid Al-Mutaqin		Jl. Murai
 -171537	10250545	Masjid Al-Iman		
 -171213	10250216	Masjid Al-Hudha		Jl. Parkit
+-167975	10250423	Masjid BAITUL MUTTAQIN		Jl. Jakarta، Tabir Timur
 -167811	10241772	Al-Mubarok		
 -166154	10299988	Mushalla Dhoyupurrahmah		
 -165992	10299355	Masjid Pematang Gadung		
@@ -24,8 +29,9 @@
 -163598	10289091	Masjid Miftahul Khatami		
 -162318	10219243	Nurul Ihsan		
 -161865	10221441			
+-161820	10219167	Masjid Almubarok		Penapalan, Tengah Ilir، Bungo
 -160847	10222045	Musholla		
--159873	10231577			
+-159873	10231577	Masjid Al-Huda Kuning Gading		
 -159234	10281624	Masjid Al-Amaliah		
 -159056	10200814	Musholla		
 -158196	10233153	Al-Hidayah		
@@ -34,6 +40,7 @@
 -156371	10273415	Masjid Baitul Makmur		
 -156331	10215251	Mushola AN - Nur		
 -155917	10218310	Masjid Almuhajirin		
+-155424	10210161	Masjid Nurul Ihsan		Rimbo Tengah
 -154414	10272197	Masjid Nurul Jalal		
 -154327	10217854			
 -153166	10270676	Masjid Al-Amin		
@@ -41,35 +48,45 @@
 -152639	10205490			
 -152161	10204388			
 -151808	10212580			
+-151640	10211581	Masjid Al Ikhlas		Jl. R. M. Thaher، Rimbo Tengah
 -151596	10212207			
 -151551	10212786			
+-151348	10212877	Masjid an nabawi		Jl. Sungai Buluh، Bungo
 -150705	10208443	Masjid Jihadul Ihsan		
+-150700	10211081	Masjid Jauharul Hikmah		Bungo
 -150659	10206086	Masjid Istiqomah		
 -150476	10210284	Musholla		
 -150232	10204957			
 -150180	10206935	Musholla		
 -150045	10234552	Masjid Nurussaadah		
+-149998	10210375	Masjid Salamatul Ihsan		Jl. Lintas Sumatera، Bungo
 -149947	10214286	Langgar Nurul Ikhsan		
+-149939	10212190	Masjid Al Ikhwan Cadika		Bungo
 -149904	10210033	Baitul Mutaqin		
 -149785	10226358	AL - Falah		
 -149761	10211186			
--149750	10211772			
+-149750	10211772	Masjid Darusalam		
 -149662	10206992			
 -149564	10211425			
 -149514	10207214	Mushala Arraudhoh		
--149457	10210312			
+-149483	10211772	Masjid Nurul Iman		Jl. Tembesu No.26، Bungo
+-149457	10210312	Masjid Baitul Makmur		
 -149437	10211979	Muhammadiyah		
 -149271	10211140	Musholla		
 -149269	10212136			
+-149241	10220361	Masjid As Syuhada		Rantau Duku, Muara Bungo، Dusun Simpang Babeko
 -149148	10207788			
 -149148	10211025	Masjid Al Kautsar		
 -149138	10211768	Masjid Al-Jumhuriah		
+-149083	10244163	Masjid "tauladan" Sumber Sari		Sumber sari. kel tebing tinggi. kec tebo tengah. Kabu tebo، Tebo
 -149035	10244281	Masjid Jami' Assa'adah		
 -149006	10211740	Damkar		
 -148973	10213129	Nurul Iman		
+-148892	10211179	Masjid raya istiqomah muara bungo		kusuma، Muara Bungo
 -148883	10210241	Masjid Mujahidin		
 -148827	10211281			
 -148819	10209426			
+-148819	10211603	Masjid Al Kautsar		Bungo Barat Muara Bungo Bungo Barat Ps. Muara Bungo، Muara Bungo
 -148811	10210779	Masjid Jihad		
 -148748	10208825			
 -148733	10211943			
@@ -79,19 +96,23 @@
 -148431	10212040			
 -148421	10211096	Masjid Al-Mujjahirin		
 -148391	10211806	Masjid Istiqomah		
+-148325	10265816	Baitul Muttaqin Mosque		Jalan Batas Bute-Sei Bengkal
 -148281	10210910	As Salam		
 -148163	10211463	Masjid Jami		
 -148103	10245484	Masjid Nurul Ikhlas		
 -148076	10211228	Nurul Huda		
+-147947	10212508	Masjid Al Mukarrom		Jalan Raya Muarabungo-Jambi,Kel.Manggis Bathin III، Bungo
 -147926	10211715			
 -147499	10212134			
+-147470	10211115	Masjid Baitussalam Bungo Taman Agung		Muara Bungo
 -147390	10211631			
 -147138	10212015			
 -147069	10255518	Masjid Nurul Ihsan		
 -146998	10213123	Al-Mukarrom		
+-146986	10266652	Masjid Nurul Iman		Tebo
 -146967	10236123	Masjid KH Zahruddin Usman		
 -146924	10238112	Masjid Al-Hidayah		
--146885	10212078			
+-146885	10212078	Masjid Al-Atiq		
 -146745	10243825	Masjid Al-Ittihad		
 -146375	10212732	Al-Hijrah		
 -146129	10221489	AT - Taqwa		
@@ -108,6 +129,7 @@
 -142772	10203609	Masjid Al-Hikmah		
 -142565	10201294			
 -142527	10205037			
+-142382	10233074	Masjid Baitul A'la (LDII)		Jl. Apokat، Rimbo Ilir
 -142225	10242132			
 -141282	10231232	Masjid Nurul Ikhwan		
 -139785	10206335			
@@ -117,6 +139,7 @@
 -136986	10204171	Nurul Huda		
 -136867	10231702	Al-Mujahiddin		
 -135306	10208979			
+-133805	10292233	Masjid اَلْهِدَايَه Dusun III Desa Lampisi		Jln. Merpati 3 Ds Lampisi، Merlung
 -132156	10211295			
 -131745	10210603	Nurul Fallah		
 -131677	10209993	LANGGAR		
@@ -129,7 +152,9 @@
 -131270	10211155	Mushola		
 -131102	10210172	Al Islah		
 -131087	10210425			
+-130910	10210588	Masjid Raya Rimbo Bujang		Tebo
 -130826	10210613			
+-130798	10210260	Masjid mutathahirin		Tebo
 -130659	10208534	Nurul Iman		
 -130433	10210991			
 -130123	10212335	Musholla		
@@ -137,6 +162,7 @@
 -129359	10219100	Musholla		
 -128231	10226706	Masjid At-Taqwa		
 -127610	10209453	Musholla		
+-127133	10213000	Masjid Nurul Islam		Jl. 26 No.RT. 001، Tebo
 -126856	10209462	MASJID NURUL IMAN		
 -126605	10251258			
 -126374	10205989			
@@ -154,3 +180,5 @@
 -114792	10204701	Masjid Al-Abror An-Nizomiyah		
 -111551	10296648	Masjid Al Kirom		
 -107402	10297006	Masjid Jami' Riyadussolihin		
+-106262	10295706	Masjid Al-Ihsan		Jl. Lintas Sumatera، Tanjung Jabung Barat
+-102950	10287173	Masjid al-MA'mur		Jalan Batas Riau-Merlung، Tanjung Jabung Barat

@@ -28,36 +28,77 @@
 -190982	10089790			Jalan Koto Gadang، Air Haji
 -190309	10087258	Masjid Darul Muttaqin		Jalan Raya Koto Panai Air Haji، Air Haji
 -190044	10087733	Mushalla Rimbo Kalam		
+-188907	10086517	Uswatun Hasanah Mosque		Jl. Koto Panai No.212، Pesisir Selatan
 -188884	10084659	Masjid Raya Ath-thayyibah		
 -188448	10088770	Masjid Nurul Iman		
 -188011	10087344	Masjid Raya Baitul Ihsan		
 -187680	10088479	Masjid Baiturrahman		
+-184502	10087087	Masjid Ahsanul Khaliqin Lagan		Pesisir Selatan
+-180559	10080333	Masjid Fajar Sidiq Air Tambang		Jl. Air Tambang Nagari Nyiur Melambai، Pesisir Selatan
 -179750	10083737	Masjid Nurul Hikmah		
 -178696	10082741	Masjid Istiqlal		
+-178693	10083337	Masjid Darul Mizan		Jl.Limau Sundai Teratak Panas Nagari Pelangai Gadang Kec. Ranah Pesisir Kab. Pes
 -178278	10081739	Masjid Jami' Nurul Islam		
 -178038	10080099	Masjid Al Manar		
 -178024	10078367	Masjid Raya Taqwa		
+-173161	10073881	Masjid Baitul Makmur Lakitan		Jalan Raya Painan-Air Haji، Pesisir Selatan
+-172396	10074879	Masjid Amar Ma'ruf Drt Marantiah		Pesisir Selatan
+-171509	10072173	Masjid Darus Sabil		Pesisir Selatan
 -171109	10071902	Masjid Nurul Ikhlas		
 -170332	10071629	masjid padang marapalam		
 -169980	10071231	Masjid Jami'shilaturrhaim		
+-169795	10071110	Masjid Ansharullah Pasar Kambang		Pesisir Selatan
+-167423	10072853	Masjid Nurul Mukminin		Padang Panjang II، Pesisir Selatan
+-167102	10075729	Masjid Al Imam		Pesisir Selatan
 -165473	10068234	Masjid Nurul Haq		
+-160781	10064652	Masjid Nurul Islam Sungai Sirah		Jln sungai sirah، Pesisir Selatan
+-157211	10067537	Masjid Nurul Huda		Pesisir Selatan
+-154899	10063493	Masjid Nurul Iman		Jalan Raya Painan - Air Haji، Pesisir Selatan
 -153548	10063256			
+-149310	10062526	Masjid Raya Al Jadid		Pesisir Selatan
+-147608	10060957	Masjid Tanah Kare. Batang Kapas.		Jalan Raya Painan-Air Haji
+-146873	10060812	Masjid Baitul Makmur		Pasar Ambacang، Pesisir Selatan
+-144327	10060055	Masjid Baitul Makmur		Pasar Kuok, Batang Kapas، Pesisir Selatan
 -143889	10059578	Mushollah		
 -143725	10059439	Musholla Nurul Iman		
 -140567	10099501	Istiqomah		
 -136356	10097428	Surau Al-Muhajirin		
 -135441	10057713	Mushalla Jabal Qubis		
+-135279	10057372	Masjid Terapung Samudera Ilahi Carocok Painan		Carocok Painan، Pesisir Selatan
+-135177	10056660	Masjid Terapung Samudera Ilahi Carocok Painan		Carocok Painan، Pesisir Selatan
+-135158	10059338	Masjid Darul Muthmainah		perumnas,b 6 No.13، Pesisir Selatan
+-134930	10059102	Masjid Nurul Hidayah		Painan
 -134691	10096782	Masjid Ar-Rahman		
+-134654	10058347	Masjid Agung Al-Amilin		Pesisir Selatan
 -134526	10057899	Masjid kbar Baiturrahman		
 -134418	10096402	Nurul Ikhsan		
+-133581	10057793	Masjid Muttaqin		Pesisir Selatan
+-133272	10057310	Surau Batu Pasar Salido		Jalan Lintas Barat Sumatera 20، Pesisir Selatan
+-132597	10056857	Masjid Nurul Amal		Pesisir Selatan
 -132481	10095095	Ihya		
+-131397	10055544	Masjid Jabal Rahmah		Jl. Ujung Tj.، Pesisir Selatan
 -130939	10093513			
+-130625	10051404	Masjid Raya Baitul Ikhlas		Jalan Pasar Baru Lumpo، Pesisir Selatan
+-130617	10054594	Masjid Mujahidin Kampung Baru Sago		Pesisir Selatan
+-130575	10054192	Islamic Center Sago Painan		Jl. Padang - Painan، Pesisir Selatan
+-130398	10051274	Masjid Darul Hasanah		Jl. Bundo Kanduang No.67، Pesisir Selatan
+-129629	10048893	Masjid Mujahidin Api-api		Batas Kota Padang-Batas Kota Painan، Pesisir Selatan
 -128983	10092447	Masjid Ukhuwwah Ulu Suliti		
+-128961	10053070	Masjid Jami Al-Munawwarah Gurun Panjang		Pesisir Selatan
 -128516	10092089	Masjid Miftahul Jannah		
+-127569	10057670	Masjid Nurul Iman Ampuan		Jalan Raya Ampuan Lumpo، Painan
+-127309	10058292	Masjid Raya Pahlawan Lumpo		Pesisir Selatan
+-127158	10090562	Masjid Jabal Nur Suliti		Jl. Padang - Surian، Solok
 -126668	10089914			
+-125734	10051569	Masjid At Taqwa		Pesisir Selatan
 -125666	10046868			
--125442	10046709			
--123153	10054402			
+-125500	10088741	Masjid Raya surian		Solok
+-125442	10046709	Masjid Raya Ampang Pulai		
+-125405	10052607	Masjid Baiturrahmah		Jl. Lubuk Pasing، Pesisir Selatan
+-124750	10047179	Masjid Taqwa Tanjung		Pesisir Selatan
+-124363	10053526	Masjid Raya Baitul Makmur		Koto Berapak, Bayang, Kabupaten Pesisir Selatan, Provinsi Sumatera Barat، Pesisi
+-123995	10048473	Masjid Darusalam		Jl. Raya Padang-Painan، Pesisir Selatan
+-123153	10054402	Masjid Raya Al-Munawwarah Kapelgam		
 -121712	10056284			
 -120022	10057858	Masjid Taqwa Asam Kumbang		
 -119400	10058797	Masjid Baiturrahim		
@@ -67,9 +108,12 @@
 -117262	10061049			
 -117196	10083569			
 -117149	10061100			
+-117129	10050048	Masjid Raya Babul Khairat		Pesisir Selatan
 -116704	10061427			
 -115386	10066671			
 -114859	10062959			
+-114286	10093876	Masjid Jihad Sariak Bawah		jorong sariak Bawah، Solok
+-113887	10049267	Masjid Raya Barung Barung Belawai Painan		Pesisir Selatan
 -111590	10038584	Musholla Nurul Ikhlas		
 -109638	10078225			
 -109517	10077937			
@@ -79,21 +123,28 @@
 -109081	10046981			
 -108774	10048979	Masjid Darul Jadid		
 -108763	10078378			
--107791	10077637			
+-107791	10077637	Masjid Ummi Lembah Gumanti		
+-107639	10044711	Masjid Raya Mahabbatul Qulub Siguntur		Jalan Raya Padang Painan، Pesisir Selatan
 -107502	10078620			
+-107268	10041243	Masjid Fattahussiddiq		pasar، Padang
 -106380	10078490			
+-106149	10076291	Masjid Al Wustha		Jalan Pasar Baru، Solok
 -105564	10078262	Masjid Nurul Yaqin		
 -105526	10077479			
--105417	10072944			
+-105417	10072944	Masjid Raya Nurul Jama'ah Bancah		
+-105416	10041287	Masjid Syarif Cindakir		Cindakir، Padang
 -105235	10078616			
 -105064	10077032			
 -104816	10078767			
 -104778	10070751			
+-104269	10077379	Masjid Nurul Falah Taratak Pauh		Jl. Syekh Mhd Sekin، Solok
+-103955	10041193	Masjid Nurul Yaqin Muhammadiyah		Bungus - Teluk Bayur، Padang
 -103383	10039095	Mushola Muhajirin		
 -103104	10038604	Mushola Al Munnawaroh		
 -103083	10076419			
 -102960	10041268	Mushola Al Muhsinin		
 -102876	10041346	Mushola Abdul Muhsin		
+-102830	10078321	Masjid Raya		Solok
 -102808	10039737	Masjid Baitul Mutaqien		
 -102741	10040028	Masjid Nurul Hidayah		
 -102677	10039489	Mushola Nurul Ikhlas		
@@ -109,5 +160,7 @@
 -101641	10041678	Masjid Nurul Qalbi		
 -101432	10041613	Mushola Nurul Yaqin		
 -100904	10039370	Masjid Jabal Firdaus		
+-100744	10043358	Masjid Nurul Istiqamah		Timbalun, Bungus Timur، Padang
+-100449	10062866	Tuo Kayu Jao Mosque		Unnamed Road، Solok
 -100187	10063452			
 -100173	10038808	Masjid Al Kahar		

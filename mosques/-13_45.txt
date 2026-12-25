@@ -99,7 +99,7 @@
 -1280054	4527728	Grande Mosquée de Pamandzi		
 -1279972	4527463			
 -1279970	4521437	Mosquée		"6627+4P7, 14 Chem. Ma Nema, Mamoudzou 97600, Mayotte"
--1279952	4527688			
+-1279952	4527688	Mosquée De Pamandzi		
 -1279863	4527472	Mosquée de Sandravoingue		
 -1279703	4527717			
 -1279671	4521556	Mosquée		
@@ -127,6 +127,7 @@
 -1278801	4528123	Mosquée de La Vigie		
 -1278784	4522032	Mosquée de Maévantana		Rue Maévantana، Mamoudzou
 -1278778	4527177	grande mosquée du vendredi de l'Abattoir		
+-1278771	4513663	Mosquée mfilaouni		MFILAOUNI، Tsingoni
 -1278757	4517691			
 -1278757	4521751			
 -1278721	4522332			

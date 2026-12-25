@@ -2,7 +2,7 @@
 -843544	12420620			
 -843528	12456755	Masjid Larabahi		
 -841975	12449080			
--837690	12408692			
+-837690	12408692	Masjid Tarbiyah Illu		
 -836733	12409912			
 -836366	12408713			
 -836185	12409383			
@@ -24,14 +24,15 @@
 -828947	12443132			
 -828378	12443942			
 -828083	12444349			
--827834	12430282			
+-827834	12430282	Masjid Nurussyuhada Kolijahi		
 -827591	12434166			
 -827147	12440916			
 -827046	12444868	Masjid Nurul Haqq		
 -826962	12429861			
--826929	12441084			
+-826929	12441084	Masjid Nurulhayat Alor Kecil		
 -826830	12442060			
--826617	12442656			
+-826786	12440802	Masjid Baiturrahim Kampung Makasar Alor Kecil		Alor-kecil
+-826617	12442656	Masjid Nurul Hayat		
 -826447	12441496			
 -826316	12443135			
 -826032	12451103			
@@ -39,7 +40,7 @@
 -825660	12452202			
 -825578	12451208			
 -825561	12440742			
--825484	12444663			
+-825484	12444663	Masjid Darul Arqam Buvaita		
 -825391	12445176			
 -824976	12442979			
 -824741	12442150			
@@ -49,10 +50,17 @@
 -823559	12440571			
 -823324	12440206			
 -822480	12432535			
--821880	12453972			
+-822437	12450205	Masjid Nurul Mujahidin Tameming		Tameming, Kel. Kal Barat, T.Timur، Alor
+-822109	12450671	Masjid Al-Furqan Buono		Alor
+-821965	12451093	Masjid Nurul Haq Moepali		Moepali Binongko Teluk Mutiara Teluk Mutiara Binongko Alor، Alor
+-821880	12453972	Masjid Al Muhajirin		
+-821868	12451717	Masjid Istiqomah Kalabahi		Alor
+-821744	12451565	Masjid Agung Al-Fatah Kalabahi		Jalan Kartini 29، Kota Kupang
+-821541	12451154	Masjid Al-Ikhlas		Dulimai Desa T.Timur Motongbang Tlk. Mutiara، Alor
+-821530	12452718	Masjid Baiturrahman		Alor
 -821455	12453008			
 -821031	12437699			
--820821	12452752			
+-820821	12452752	Masjid Domloli		
 -819301	12442314			
 -818330	12437612			
 -817462	12451836			

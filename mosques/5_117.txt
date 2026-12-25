@@ -1,19 +1,43 @@
 540673	11794988	Masjid Kampung Megaris.		
 542146	11794128	Masjid Kampung.		
+549121	11783493	Masjid Al-Jihad		Pekan Bukit Garam, Sabah، Kinabatangan
 550064	11783714			
-556362	11791558			
+551123	11795416	Masjid Aali Sulaiman		Kinabatangan
+551707	11783235	Masjid Baitul Mukmin, Kg. Kasih Sayang		Kinabatangan
+556314	11790043	Surau Al-Ikhlas		Kg. Jaya Baru Hujung
+556362	11791558	Surau Al-Ikhlas		
+556388	11704987	Masjid An Nur Kg Entilibon Tongod Sabah		Tongod
 556686	11784890			
+556783	11789342	Masjid An Najam Kg Jaya Baru		Kg Jaya Baru، Kinabatangan
 557011	11788253	Surau Ar-Rahim		
 557217	11787886	Masjid An-Najam		
 557380	11784918			
+557480	11783189	Masjid al-Hilal		Jalan Bukit Garam، Kinabatangan
+557547	11787099	Masjid An Najam Kg Jaya Baru		Kg Jaya Baru، Kinabatangan
 558649	11784831	Masjid Kinabatangan		
 559678	11782684	Masjid Al Ghaffar		
 561278	11785982	Masjid Al Hidayah		
 562918	11712651	Masjid Yusof Al Qardhowi		
+562968	11713303	Masjid Darul Huda		Telupid
 563207	11782428	Masjid Al-Falah		
-564101	11718339			
+563821	11717345	Masjid Telupid		Sebelah Restoran Rosalinda Anak Mama، Telupid
+564101	11718339	Masjid AlAshry, Kg Gambaron 2		
+565919	11706507	Masjid Nurul Hidayah		Telupid
+566664	11701569	Masjid Nurul Hidayah		Telupid
 569975	11778452			
+571398	11761732	Masjid Nurul Iman Berkat Setia		Beluran
+575924	11770811	Masjid Jamiur Rahman		Sandakan
+575959	11776830	Masjid Al-Majid, Checkpoint, Batu 32, Sandakan		Sandakan
+576126	11775924	Masjid Al-Majid, Checkpoint, Batu 32, Sandakan		Sandakan
+584004	11756976	Masjid Saadatud Darain Beluran		Kg Matanggar/ pelantong KM5 Jln Beluran Lama Peti surat 463، Beluran
+586018	11756148	Masjid Saadatud Darain, Matanggar		Kampung matanggar، Beluran
+587547	11755485	Masjid Al Muhajirin		Beluran
 589245	11791968	Masjid Kampung Gum Gum		
 589597	11755782	Masjid Pekan Beluran		
+589647	11755502	Surau an-Nur		Beluran
 589806	11755761			
+590884	11799841	Surau At-Taqwa		Unnamed Road، Sandakan
+590998	11791982	Masjid Darul Aman Kg Gum Gum		Kg Gum-Gum، Sandakan
+592215	11797763	Masjid datuk hj basra		Sandakan
+592694	11796529	Masjid Nurul Ihsan		Sandakan District
 596005	11798154	Masjid Raya Seri Aman		

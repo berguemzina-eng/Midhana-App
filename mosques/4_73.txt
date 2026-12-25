@@ -8,7 +8,7 @@
 417277	7350806	Masjidhul Jalaaluhdheen		
 417388	7350640	Masjid Ali Hussain		
 417429	7351561	Masjid Al Afeefudhdhdeen		
-417441	7348402			
+417441	7348402	Masjidhul Ikhlaas		
 417453	7351449	އިބްރާހީމް މިސްކިތް	مسجد إبراهيم	
 417467	7351158	Masjidhul Salaahuhdheen		
 417482	7350430	Eedhu Miskiy		
@@ -32,8 +32,11 @@
 418779	7353567			
 418781	7352678			
 418841	7352715	Muslim Prayer Room		
+420642	7354216	Masjid Al-Noor		Malé
 420748	7353901	Saharaa Miskiy		
 420773	7354095	Masjid		
+420860	7354277	Masjid Al-Waalidhain		Hulhumale
+421025	7353648	Masjidhul Amaanee		Hulhumale
 421245	7354230	Masjid Azeeza Miskiy		Chanbeylee Magu
 421252	7353697	Masjid Al Asdiqaa		
 421503	7354167	Masjid Rasheed		
@@ -44,13 +47,18 @@
 422607	7352003			
 422799	7354775	މަސްޖިދު ހަސަން އާދަމް		
 423358	7354927	Masjid Al-Iman		
+425031	7354658	Mosque @ Sheraton Maldives		Furanafushi Island، Furanafushi
 426873	7349133			
-428352	7355434			
+428352	7355434	Paradise Island Resort Mosque		
 430919	7357001			
+430986	7356919	Masjidhul Inaara		K.Himmafushi، Hinmafushi
 431005	7357155			
+431223	7357113	Masjidhul Inaara		K.Himmafushi، Hinmafushi
 433186	7360037	Dhonbandaraa Misky		
 433270	7360097			
 434977	7361879	Mosque		
+437325	7365382	Thulusdhoo Mosque		
+437334	7365009	Thulusdhoo Mosque		
 437533	7365173			
 444301	7371397	Mosque		
 452038	7366019			

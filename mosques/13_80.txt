@@ -1,67 +1,175 @@
+1300284	8020676	Khadeeja Masjid and Madrasa		No 616, Mkn Road، Chennai
 1300374	8027275	Masjid Allah		
 1300902	8019587	Juma Masjid		
+1301018	8022467	Raj Bhavan Masjid		Little Mount, Guindy، Chennai
+1301220	8022454	Masjid e Mohammedia		Old # 27/2, New # 9, Velachery Road, Mosque Lane، Chennai
+1301269	8023130	Masjid E Ibrahimia		Near Anna University Campus, 1st Street, Srinagar Colony, Saidapet، Chennai
+1301341	8017322	Jamia Masjid		Manapakkam، Chennai
 1301500	8020882	Masjid ul Mubarak		Labor Colony Roas
 1301503	8020882	Masjid ul mubarak		Labor Colony Road
+1301654	8024553	Habeeb Mosque		Varadapuram, Kotturpuram، Chennai
+1301664	8011761	Pattur Jummah Mosque		Chennai
+1301978	8015773	Masjid e rahmaniyyah		2nd St، Chennai
 1302022	8021867	Nawab Sadatullah Khan's Jumma Masjid		
 1302025	8020130	Jumma Masjid		
 1302224	8023129	Government Quarter Mosque		
+1302335	8011851	Jamia Makka Masjid Pattur		34, Mangadu Main Rd، Chennai
 1302348	8021246	Masjid-E-Hameediya		"Munusamy St, Sarathy Nagar, Saidapet, Chennai, Tamil Nadu 600015"
 1302540	8024091	Ayesha Mosque		
 1302567	8022721	Dastageer Sahib Jamia Masjid		
+1302640	8027510	Madina Masjid		Chennai
+1302787	8018125	TNTJ Mosque		No 12/5, 1st Street, Sri Ram، Chennai
 1302811	8023489	Nawab Fazeelathunnisa Begum Sahiba Masjid		
 1302926	8021169	Masjid -E- Taqwa		"Shop No. 11, Muslim Welfare Association 133, Lake View Road, 123, Erikarai St, 
+1302941	8026570	Edkah Mosque		St Marys Road, Mandaveli، Chennai
+1302953	8019193	Masjid noor,Nesapakam		NSC Bose St، Chennai
 1302987	8022281	Dharga		Vandiakran Street، Chennai
+1303010	8017309	Masjid E Hameedia		1st Main Rd، Chennai
+1303020	8027617	Holy Mosque(Chargaman)		Chennai
+1303028	8026976	Aga Mohideen Masjid		Mosque St، Chennai
+1303202	8011132	Syed Sadiq Jamma Big Mosque		203, Kundrathur Main Rd، Chennai
+1303457	8027308	Jumma Mosque		Mylapore، Chennai
+1303479	8015431	Mosque		Mount Poonamalle Highway, Porur، Chennai
+1303541	8027250	Arundale Street Mosque		Arundel Street, Madhavaperumalpuram, Mylapore، Chennai
 1303614	8015685	Masjid-e-Mohammadia		"Arcot Road, Porur"، Chennai
+1303684	8026862	Masjid Al Huda		Kalvi Varu St, Near Railway Track، Chennai
+1303757	8017939	Masjid e Munavvara		135-A, Chowdry Nagar 18th St، Chennai
 1303914	8023126	Jamia Masjid (Shafi'i)		
+1304188	8025216	Faizul Islam Masjid		Rajakrishnan Street, Venus Colony, Teynampet، Chennai
+1304383	8024490	Anjuman-e-Himayath-e-Islam Masjid		Shop No: 16, B.N Reddy Road, No: 16, Dr B.N. Reddy Rd, off Vijayaraghava Road، C
+1304396	8027435	Akbar Basha Mosque		Dr Natesan Road، Chennai
+1304518	8016682	Masjid-e-Aqsa and Arabi Madrasa		Plot No. 1, M.G. Chakrapani Nagar 9th St، Chennai
 1304560	8022308			
 1304673	8019169			
+1304702	8018746	Masjid-e-Gowsia		4-25, Annex Rd، Chennai
 1304796	8027481			
 1305004	8009897	Mosque		
+1305033	8018859	Makkah Masjid, Chennai		Chennai
 1305041	8021268	Masjid E Haqqani		"Arcot Rd, Sarvamangala Colony, Vadapalani, Chennai, Tamil Nadu 600026"
+1305065	8026254	IRGC Masjid		Gowdiamutt Rd، Chennai
+1305097	8018613	Masjid Al Noor		2-18، Chennai
 1305275	8022774	Masjid Mahmood		UI Colony 1st Main Road، Chennai
-1305312	8027343			
-1305438	8026646			
+1305312	8027343	Masjid Haafiz Ahmed Khan		
+1305327	8025952	The New College Mosque		Peter's Rd، Chennai
+1305335	8026926	Jamia Masjid Bathri		Peter's Rd، Chennai
+1305351	8026732	Ameerunisa Masjid and Burial Ground		New.No.66 Old, 238, Peter's Rd، Chennai
+1305374	8027417	Big Mosque, Poonamallee		Chennai
+1305405	8018158	Masjid Abdul Hameed Madrasa		12, Pillaiyar Koil Street، Chennai
+1305428	8022926	Kodambakkam Puliyur Masjid		32, Arcot Rd، Chennai
+1305438	8026646	Masjid E Hussainy		
 1305509	8025510	Thousand Lights Mosque		
 1305554	8027178	Triplican Lebbai Mosque		ponnapan street
-1305907	8027174			
+1305688	8021130	Masjid-e-Anwarul Islam		18/83, Shastri Nagar, Jawaharlal Nehru Salai، Chennai
+1305732	8026051	Thousand Lights Mosque & Imam Bargah		Chennai
+1305761	8025221	Thousand Lights Mosque & Imam Bargah		Chennai
+1305832	8015177	Makkah Masjid, Chennai		Chennai
+1305907	8027174	Masjid-e-Ameerunnisa Begum Sahiba		
+1306000	8027000	Triplicane Big Mosque		Chennai
+1306013	8027704	Masjid E Hujjathul Qayam		No 10, Akbar Sahib Street, Police Quarters, Triplicane، Chennai
+1306038	8017717	TNTJ Mosque		10th Street, Abhirami Nagar, Koyambedu، Chennai
 1306087	8024290	Village Road Mosque		
-1306251	8027554			
+1306101	8025459	Masjid-e-Rahmaniya		Opp.Apollo Heart Centre, Begum Sahib St، Chennai
+1306232	8014909	Jumma Masjid		No 195, Phase Road, Pallikuppam، Chennai
+1306251	8027554	Big Street Mosque		
+1306275	8027335	Masjid-o-Anwari		Vallaba Agraharam St، Chennai
+1306284	8026423	Bahram Jung Masjid		Anna Salai, next to Witco، Chennai
 1306332	8026896			
 1306370	8027279	Triplicane Big Wallajah Mosque		
+1306409	8026997	Quaid E Mittath Jumma Masjid		Thayar Sahib Street، Chennai
 1306456	8027824	Masjid d Qudusia		
+1306467	8023037	Masjid-e Mahamoodh & Madrasa, Choolaimedu		81, Basha Sahib St، Chennai
+1306533	8026588	Makka Masjid Chennai		Mount، Chennai
+1306546	8025248	Mana Muna Masjid		Nungambakkam, Moores Rd، Chennai
 1306596	8027545	Dargah Hazrath Syed Akbar Ali Shah Khaderi Rah		
+1306631	8027163	Naulband Mosque		Ellis Road، Chennai
 1306650	8026761	Makkah Mosque		
 1306829	8021776	Azad Nagar Mosque		
 1306988	8027118	Ghulam Hussain Mosque		
+1307090	8026619	Masjid E Mahmood		Narayana Naicken St، Chennai
+1307189	8025375	Al Huda Masjid		48, SAIT Colony 2nd St، Chennai
+1307374	8021716	Masjid Al Falah Jumma Mosque		No 4&5, Peter raja، Chennai
 1307378	8027539	Governers Bodyguard Mosque		
+1307402	8022635	Mosque		519/552، Chennai
+1307432	8022524	Thowheed Masjid Aminjikarai		: 19B, Pulla Ave، Chennai
 1307591	8026968	Masjid Osmaina		
 1308106	8027239	Siddique Sarai		
+1308114	8018421	Jamia Masjid		39, Pari Rd، Chennai
 1308420	8025605	Aysha Masjid		
 1308469	8027018	Periamet Masjid		Raja Muthiah Road، Chennai
+1308682	8025180	Masjid aysha		Shop No:7, 4, Pandaram St، Chennai
+1308906	8021827	Masjid Javeed Pallivasal Anna Nagar Islamic Centre		H-5, 3rd Ave، Chennai
 1309040	8028410	Memon Mosque		
 1309041	8028218	Godown Street Mosque		
+1309070	8027988	Masjid-e-Noor		66, Narayana Mudali Street، Chennai
+1309085	8028501	The Memon Masjid, Anderson Street		ANDERSON STREET, opposite to BROADWAY BUS STOP، Chennai
 1309114	8022754	Madina Mosque		
 1309149	8029016	Saifee Mosque		
+1309302	8028435	Masjid E Kathoon		28/56, Kandappa Chetty St، Chennai
+1309337	8026685	Tableeghi Markaz and Masjid		72 A, Sattanathan Street, Thattankulam, Choolai، Chennai
+1309420	8025022	Thaha Jumma Masjid		90A، Chennai
 1309450	8029012	Mamoor Mosque		
+1309494	8022845	Masjid-E-Mohammadia		Chennai
 1309636	8028721	Maqdoomi Mosque		
 1309662	8028498	Mualla Mosque		
+1309707	8017862	Padi Mosque		Quaid E Milleth Street، Chennai
+1309718	8023264	Masjid-e-Muazzam		NMK St، Chennai
 1309736	8029078	Ashraf Mosque		
-1309739	8025529			
+1309739	8025529	Masjid E Hafeezia		
+1309746	8026439	Masjid E Ameen		42, 4th St، Chennai
+1309876	8019333	Masjid Thaqwa		Park Rd، Chennai
+1309888	8025948	Masjid-e-Muqaddas		Perambur Barracks Rd، Chennai
+1309951	8025401	Halima masjid Noor madresa		28, 1, New Farrance Rd, opp. : SPR Flats and Sri Ram School، Chennai
+1309952	8026196	Puliyanthop Mosque		No-15, Pulianthope High Road، Chennai
 1310075	8029188	Edgah Mosque		
+1310176	8028186	Sevenwells Masjid Ul Hudha		Hakker Jesson, Seven Wells Street, Seven Wells North, George Town، Chennai
 1310206	8028814	George Town Mosque		
-1310218	8029181			
+1310218	8029181	Ilayangudi Mosque		
+1310291	8022454	Masjid E Ilahiya		No 253/2, Ayanavaram، Chennai
 1310396	8028455	E Islah Sazan Mosque		
 1310570	8009799			
 1310604	8029556	Mufaddal Park Bohra Masjid		
+1310605	8019919	Masjid-e-Noor		A-28, SIDCO Nagar, SIDCO Industrial Rd، Chennai
+1310620	8024945	Masjid-e-Ikhlas		16, Perambur High Rd، Chennai
+1310628	8021183	Masjid-E Rahmaniah		Tiru Vi Ka St، Chennai
+1310638	8027667	Masjid e Ahrar		9/5, KATHBADA, 21, 3rd Ln, near MINT BUS STAND AND WASHERMENPET METRO STATION، C
+1310882	8029415	Royapuram Masjid		West Mada Church Road, Royapuram، Chennai
 1310952	8028119	The Cutchi Memon Masjid		
+1311174	8027642	Jamiyah Qasmiyah Mosque		Mint Modern City, 21، Chennai
+1311194	8027997	Lalagunda Mosque		Jayaram Street, Korukkupet, Tondiarpet، Chennai
 1311236	8027767	Madarsa Dawathul Huda		
 1311331	8021647	Masjid Nooriya		
+1311378	8022060	Masjid Al Huda		19th St، Chennai
+1311382	8023736	Masjid E Hussaini and Madrasa		Mohammaden Street, Perambur، Chennai
+1311385	8028312	Masjid E Khadeem		West Cemetery Road، Chennai
+1311491	8023684	Masjid-E-Fidayan-E- Islam Mosque		Chennai
 1311540	8010477	Masjid e-Mubarak		
+1311540	8019225	JUMMA Masjid thirumalisai		NO 391,TH ROAD,THIRUMALISAI، Chennai
 1311591	8015411	Masjid-un Noor		Bazaar Street، Chennai
+1311704	8012966	Makkah Masjid		Senthil، Chennai
+1311777	8024218	Rahmania Jumma Masjid		Madavaram High Road، Chennai
 1312054	8006443	Pattabiram Mosque		
+1312139	8020188	Masjid-E-Hidayath		2A, 3rd Street, Jawaharlal Nehru Salai، Chennai
+1312567	8026033	Masjid Us Salaam TNTJ MKB Nagar		18th Central Cross Street، Chennai
+1312933	8025490	Masjid E Aalameen		No 1/2, 2nd Link Road, Thiruvalluvar Nagar, Kodungaiyur، Chennai
+1313008	8021481	Masjid-e-Anware Islam Ahle Hadees		11, 1st line، Chennai
+1313251	8024755	Al Ameen Masjid		South Avenue، Chennai
+1313393	8027729	Nethaji Nagar Mosque		4th Street، Chennai
+1313651	8019879	Madrasa and Masjid Dawathul Huda		near Thirumal Nagar 2nd Main Rd، Chennai
+1313871	8029753	Masjid E Jadeed		41, 38/7 3rd Street New Washhermenpet, Cherian Nagar, Tondiarpet، Chennai
+1314012	8010236	Masjid-E-Ilahi		Chennai
 1314652	8006045	AMS Masjid		
+1314698	8029816	Thangal Kudabi Wakf Juma Masjid		No 1063, Th Road, Thangal, Thiruvottriyur، Chennai
+1316267	8030322	Masjid E Khudhus		No 259C، Chennai
+1316975	8024989	Masjid Ul Aqsa		3rd Main Road, Mmda Layout، Chennai
+1317015	8019369	Masjid E Muhammadiya kavangarai, ks nagar, puzhal		24th Avenue, Kannada Palaiyam, Puzhal، Chennai
+1317140	8029175	Masjid E Nabawi Jumma Masjid		Abdul Sarthar St، Chennai
 1318631	8031680	Masjidhe Mubarak and Madarasa		
+1318955	8018726	Ayisha Masjid		158, GNT Rd، Chennai
+1319439	8015106	Masjid E Habibiya and Madrasa		Avadi Main Road, Annai Indira Ninaivu Nagar, Nallur Village, Redhills، Chennai
+1320079	8017715	Rahamaniya Mosque		Chennai
+1323195	8022506	Makkah Masjid and Madarasa		58 bavani amma garden, Madras، Ponneri
 1328217	8026070	Mosque		
 1341622	8031762	Big Jamia Masjid		
+1359044	8003286	Jama Masjid Tada		Tada
 1363870	8013559	Venadu Dharga		
 1372864	8016707			

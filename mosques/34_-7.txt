@@ -12,17 +12,21 @@
 3400960	-653080	مسجد السنة		
 3400962	-685849	Mosquée Akkari مسجد العكاري	مسجد العكاري	
 3400975	-677216	مسجد التضامن		
+3401008	-677504	مسجد المالية القرية سلا		karia sale، سلا
 3401094	-686511	Masjid Reda		
+3401126	-685856	مسجد الهدى		Al Houda Mosque Avenue Sidi Mohamed Ben Abdallah kebibat، الرباط
 3401309	-686059	Masjid		
 3401335	-683293	مسجد السنة		
 3401382	-684768			Avenue Hassan II
 3401383	-685387	Mosquée Al Houda مسجد الهدى	مسجد الهدى	Zenkat Seddik H'sain
 3401388	-676621	مسجد بلال		
+3401484	-685281	Mosquée El Houda مسجد الهدى		Rue el hind، الرباط
 3401497	-685003	Mosquée Attazi		
 3401546	-676473	Mosquée Nasr مسجد النصر	مسجد النصر	
 3401565	-685927	Masjid Douar Askar		
 3401734	-685361			Avenue Al Mouqaouama شارع المقاومة
 3401748	-676787	Mosquée Al Mouhssinin	مسجد المحسنين	
+3401790	-683400	Mosquée Assouna		الرباط
 3401928	-684848			
 3402021	-676148	Mosquée Hssayen	مسجد احصين	
 3402065	-683469	Mosquée Moulina		الرباط
@@ -31,14 +35,17 @@
 3402182	-684014	Mosquée Sidi Lghandour		
 3402190	-676805	مسجد الامانة		
 3402202	-676151	Mosquée Ar-Rahma	مسجد الرحمة	
+3402236	-682088	مسجد حسان الرباط		Mosquée Hassan، الرباط
 3402249	-682187	Mosquée Hassan مسجد حسان	مسجد حسان	
 3402261	-676464	Mosquée La Sunna	مسجد السُنّة	
 3402351	-683731	Mosquée Moulay Slimane		الرباط
 3402356	-677170	مسجد شافية		
 3402360	-683872			
 3402378	-674729	Mosquée Al Iman		
+3402410	-682289	مسجد حسان العمر		مسجد حسان العمر، الرباط
 3402418	-684909	Mosquée Taqwa		
 3402450	-683923			الرباط
+3402468	-683824	Mosque Moulay Sliman مسجد مولاي سليمان		25 زنقة سيدي فاتح، Rabat
 3402504	-676221	Mosquée Anas ibn Malik		
 3402546	-682956	Mosquée El Mellah		
 3402564	-683894			الرباط
@@ -62,6 +69,7 @@
 3403037	-677700	Mokari موكاري	موكاري	
 3403109	-681032	Mosqué Palestine		
 3403207	-683604	Mosquée Al Atiqa المسجد العتيق	المسجد العتيق	
+3403287	-683997	مسجد الشهداء		الرباط
 3403423	-682361	Mosquée Réda		
 3403595	-681181	Masjid Al Nour		
 3403598	-682801	Mosquée Sheikh Zayed		Rue Al Ayachi، Bab Lamrissa باب لمريسة
@@ -75,11 +83,14 @@
 3403976	-681235	Masjid Ohod		
 3403993	-680309			
 3404030	-682744	Grande Mosquée المسجد الأعظم	المسجد الأعظم	
+3404093	-681212	مسجد المحضر		سلا
 3404165	-680415	مسجد الموحدين		
+3404167	-682873	المسجد الاعظم( سلا المدينة)		سلا
 3404276	-678749	Masjid Al-Quds		Avenue Allal Al Fassi
 3404317	-680764	Mosquée Lhihi مسجد الحيحي	مسجد الحيحي	
 3404348	-679209	Mosquée Soudane		
 3404376	-677845	Mosquée Al Fath		
+3404424	-677957	Mosquee El Fath Hay Essalam		1540 Avenue Abdellah Guenoune، سلا
 3404460	-681460	Masjid an Nasr		
 3404501	-682334	Masjid Imam Malik		
 3404505	-679884			
@@ -88,6 +99,7 @@
 3404578	-680017	Masjid Haj el Abed		
 3404641	-679668	Mosquée Soudane مسجد السودان	مسجد السودان	
 3404676	-678782	Masjid Al Salam		
+3404767	-678602	مسجد السلام		سلا
 3404890	-680491	Masjid Bellafqih - Tabriquet		
 3405067	-681893	مسجد الفتح		
 3405122	-678690	Masjid Noor Arrahman		
@@ -286,9 +298,10 @@
 3433372	-647417			
 3463446	-630612			
 3467300	-635061			
+3467825	-601557	مسجد احد		
 3468072	-634742			
 3468776	-630025			
 3468904	-634315			
 3487525	-629541			
 3488531	-626623			
-3488583	-629069			
+3488583	-629069	Mosquée		

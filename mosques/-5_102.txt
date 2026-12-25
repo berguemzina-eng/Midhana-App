@@ -3,19 +3,28 @@
 -449534	10294338	Masjid Syuhada		
 -449292	10292774	Masjid Mujahidin		
 -447912	10289986			
+-447744	10290312	Masjid Sirajul Huda		Jalan Sma 2، Bengkulu Selatan
 -447118	10290239	Masjid Ash Shodiqin		
 -447028	10293511	Masjid Muslim		
 -446899	10292511	Masjid Al-Iman		
+-446875	10291100	Masjid Al-Muqarrabin		Jl. Kemas Jamaluddin، Bengkulu Selatan
 -446831	10291327	Masjid Muttaqin		
 -446693	10290860	Masjid Nurul Ikhlas		
 -446590	10291203	Masjid Al Falah		
 -446507	10290054	Masjid Nurul Huda		
+-446489	10290681	Masjid Jami Manna		Bengkulu Selatan
+-446343	10291612	Berendau Masjid Rukis		Bengkulu Selatan
 -446242	10290659	Maria Affan		
+-446034	10292113	Masjid Al-Abrar		Bengkulu Selatan
 -446020	10297777	Masjid Baitul Amal		
 -445707	10294368	Masjid Al Ikhlas		
+-445662	10292039	Masjid Al-Mustaghfirin		Bengkulu Selatan
 -445583	10290623	Al Muwatagah		
 -445388	10291301			
--445223	10291055			
+-445223	10291055	Masjid Baitussalam		
+-445183	10291908	Masjid Al-Azam		Bengkulu Selatan
+-445018	10292410	Masjid Salam		Jl. Jenderal Ahmad Yani، Bengkulu Selatan
+-444841	10290808	Masjid Al-Furqaan		Jalan Raja Muda، Kecamatan Kota Manna
 -444368	10292773	Masjid Al-Muttaqin 1		
 -444054	10289521			
 -443051	10289425	Masjid Nurul Islam		Jalan Padang Panjang، Manna
@@ -28,6 +37,7 @@
 -434916	10279485			
 -431305	10275407	Masjid Alhuda		
 -430734	10276214	Masjid Al-Ikhlas		
+-428191	10278297	Masjid Darussalam Muara Timput		Muara timput kecamatan Semidang alas maras kabupaten seluma، Seluma
 -427775	10284444	Masjid Al-Ikhlas		
 -425035	10281121	Masjid Al-Hidayah		
 -421361	10261699	Masjid Al-Muhajirin		
@@ -42,6 +52,7 @@
 -411751	10261273	Masjid Al-Fattah		
 -411708	10261287	Masjid Nurul Fallah		
 -409878	10260667	Masjid Kota Agung		
+-409481	10255549	Masjid Petai Kriting		Sumatera
 -408100	10257580	Masjid Tanah Lupis		
 -407889	10257731	Masjid Baitus Salam		
 -407486	10257362	Masjid Baitul Falihin		

@@ -1,8 +1,11 @@
+602407	12513981	Masjid Ar rahmaan		Hadji Omar St. Prk. Banisil Brgy. Tambler، General Santos City
 605376	12528387	MOSQUE		
 606661	12512263	White Mosque		
+610019	12515842	Muslim Mosque		General Santos City
 610125	12529341			
 610253	12516094			Labangal Road، General Santos
-610648	12516846			Pedro Acharon Boulevard، General Santos
+610648	12516846	Silway Mosque		Pedro Acharon Boulevard، General Santos
+610695	12517789	Purok Islam Mosque		P. Acharon Blvd، General Santos City
 611073	12518373	Maranao Mosque		General Santos
 611337	12523860			
 611825	12515274			
@@ -14,11 +17,16 @@
 622270	12525033	Mosque		
 623712	12500139			
 624619	12520533	Masjid Afra Bint Humaid		General Santos City
+625437	12525980	Batomeong Mosque		Digos-Makar Rd، General Santos City
 632010	12514638			
+641669	12561001	Malita Mosque		Malita
 660350	12540148			Malalag
+668770	12537596	Aplaya Mosque		Aplaya، Hagonoy
 674578	12535852	Masjid Al Muhmin		
 674942	12538489	Masjid Al Hajj		
 677080	12533700	Masjid Al Muadz		Digos City
 678688	12538510			
 683874	12535068			Digos City
 698076	12517033	Mosque		
+699093	12508228	Baclid Compound Mosque		Barangay, Purok Makopa، Makilala
+699720	12549435	Masjid Al-Adalah Landas Compound		Brgy Lizada toril davao city، Davao City

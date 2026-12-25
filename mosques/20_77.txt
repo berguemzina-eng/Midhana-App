@@ -1,3 +1,12 @@
+2010142	7713623	Peer Gaibi Masjid		Washim
+2047855	7749126	Nawab Subhan Khan Masjid		Karanja
+2048131	7748920	Jama Masjid Markaz Karanja		Jama Masjid MasjidPura Gandhi Chowk(Saraf Line)، Karanja
+2048159	7749220	Jama Masjid Markaz Karanja		Jama Masjid MasjidPura Gandhi Chowk(Saraf Line)، Karanja
+2048242	7749094	Nagina Masjid		Bhaiya Sahib Thakur Marg، Karanja
+2048480	7748762	Gawlipura Masjid		Karanja
+2057547	7706456	Qadriya Masjid Khadakpura		Barshitakli
+2058053	7706660	Minara Masjid		Barshitakli
+2073465	7737521	Kasabpura Masjid		MH SH 212، Murtijapur
 2086500	7773428	JAMA MASJID JUNI BASTI BADNERA		
 2086518	7773576	Markaz Masjid Badnera		
 2086668	7773496	Masjid E Almas Badnera		
@@ -5,8 +14,10 @@
 2086786	7773772	Harmain Masjid		
 2091400	7774904	Pahelwanbaba Shah		Amaravti
 2092393	7777213	Choti Alimgir Masjid		Amaravati
+2092867	7733153	Markaz Masjid Duryapur		Markaz masjid daryapur، Daryapur
 2092895	7777096	Dargah		
 2092920	7776224	Usmania Masjid		
+2092941	7775174	Jama Masjid Markaz Saban		Amravati
 2093031	7774871	Jama Masjid Markaz		
 2093069	7774816	Sagunpuar Mosque		
 2093289	7775030	Sayad Baba Dargah		
@@ -24,6 +35,7 @@
 2093963	7773806	Mosque		
 2093963	7774316	Masjid-E-Noor		
 2094016	7774038	AQSA Masjid		
+2094045	7778465	Darga Masjid Chaman Shah Wali		Amravati
 2094102	7774100	Mahdavia-masjid-e-jamat khana		
 2094118	7774584	Masjid Siddique		
 2094187	7774182	masjide quba		
@@ -45,6 +57,7 @@
 2095100	7774341	Masjid-E-Khizra		
 2095230	7773545	Rabiya Masjid		
 2095255	7775149	Hazrat Sufi Basheer Ahmed Qadree (Reh.) Dargah Shareef		
+2095296	7773859	Nur Nagar Masjid		Amravati
 2095309	7775035	Mosque		
 2095348	7773553	Masjid-E-Musheer		
 2095385	7774341	Majid-E-Fatema		

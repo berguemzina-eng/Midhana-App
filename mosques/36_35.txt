@@ -3,6 +3,7 @@
 3608400	3597877	Samandağ Merkez Camii	جامع السويدية المركزي	
 3608505	3598064	Terzi Mehmet Camii	جامع السويدية	
 3612836	3593960	Kapısuyu mah cami		
+3616616	3599078	Batıayaz Merkez Camii		Samandağ
 3622096	3595138	Büyükoba Mahallesi Camii		Hatay
 3624660	3597296	Ceylandere Mahallesi Camii		Hatay
 3629244	3578735	Kale Mahallesi Camii		Hatay
@@ -30,6 +31,7 @@
 3669398	3553880	Kaldırım Mahallesi Yeni Camii		Adana
 3669809	3534364	Çimeli Mahallesi Camii		Adana
 3669890	3508969	Hakkıbey Camii		Adana
+3670098	3508999	Tuzla Uğurkaya Camii		Karataş
 3672267	3552664	Göbekören Camii		Adana
 3672809	3540076	Sirkenli Mahallesi Camii		Adana
 3674814	3556805	Kuzupınarı Mahallesi Tahriye Camii		Adana
@@ -48,6 +50,7 @@
 3679651	3568828	Ayvalık Mahallesi Camii		Adana
 3680217	3533694	Solaklı Hilal Camii		Adana
 3680244	3509187	Çöplü Mahallesi Camii		Mersin
+3680369	3533369	Solaklı Merkez Camii		Yüreğir
 3680607	3533544	Solaklı Merkez Camii		Adana
 3680627	3534086	Solaklı Fatih Camii		Adana
 3680767	3529205	Hacıali Mahallesi Cami		Adana
@@ -55,6 +58,8 @@
 3681124	3541156	Paşaköy Mahallesi Camii		Adana
 3681164	3555907	Belören Mahallesi		Adana
 3681315	3533523	Solaklı Nur Camii		Solaklı Cumhuriyet، Adana
+3681376	3527883	Yunusoğlu Merkez Camii		Yunusoğlu cumhuriyet mahallesi، Yüreğir
+3681417	3527584	Yunusoğlu Köyü Camii		4883. Sokak، Yüreğir
 3681464	3528044	Yunusoğlu Camii		Adana
 3681716	3560496	Akpınar Mahallesi Camii		Adana
 3682168	3504726	Yaramış Mahallesi Camii		Mersin
@@ -129,11 +134,15 @@
 3697546	3533107	Şehitduran Maahllesi Camii		Adana
 3697582	3536803	Kerbela Camii		1041. Sokak، Adana
 3697612	3538793	Abdulkadir Geylani Camii		Adana
+3697692	3532047	Şeyh Ahmet El Haznevi Camii		Seyhan
+3697758	3533196	Sugediği Camii		Şehitduran Mahallesi، Adana
 3697775	3591122	Aydınlar Mahallesi Camii		Adana
 3697890	3555954	Suluca Mahallesi TOKİ Camii		Adana
+3697925	3537544	Adana Sümer Camii		Yüreğir
 3697954	3538218	Levent Camii		Adana
 3697958	3522521	Sarıhamzalı Merkez Camii		Adana
 3697985	3508141	Arıklı Mahallesi Camii		Arıklı Sokak، Mersin
+3697996	3508256	Arıkoğlu Camii		Tarsus
 3697998	3532916	Şeyh Zülfo Camii		
 3698008	3539682	Ağaç İşleri Camii		Adana
 3698010	3536536	Nezihe Yalvaç Örnek Camii		Adana
@@ -141,13 +150,16 @@
 3698060	3532882	Alemdar Camii		
 3698083	3533138	Mestanzade Camii		
 3698138	3531124	Dumlupınar Camii		Adana
+3698146	3532296	Şehit Burak Uçar Camii		Seyhan
 3698148	3532642	Ali Dede Camii		
 3698245	3532771	Hasan Ağa Camii		Adana
+3698344	3531078	Adana Seyhan Gülpınar Camii		Gülpınar mahallesi، Seyhan
 3698348	3512959	Zeytinli Mahallesi Camii		Adana
 3698365	3532714	Yağ Camii		
 3698368	3511724	Çukobirlik Cami		Adana
 3698410	3531417	Yeşil Çelebi Camii		36041. Sokak، Adana
 3698413	3533956	Sanayi Camii		Adana
+3698441	3524571	Irfan Tepe Mosque		46181. Sk. No:1، Seyhan
 3698448	3534934	Halil'u Rahman Camii		Adana
 3698452	3530224	Yeşil Camii		39011. Sokak، Adana
 3698456	3511147	Pehlivan Camii		Mersin
@@ -170,6 +182,7 @@
 3698763	3530320	Hasan Gülek Camii		Bakımyurdu Caddesi، Adana
 3698814	3538454	Yeni Doğan Merkezi Cami		
 3698841	3532369	Yeni Cami		
+3698852	3532563	Tahtali Mosque		27039. Sk. 14 B، Seyhan
 3698860	3538828	Yenidoğan 5 Ocak Camii		Adana
 3698870	3550987	Kükkçüler - Yürekli Mahallesi Camii		Adana
 3698895	3533005	Şeyhoğlu Camii		
@@ -177,6 +190,8 @@
 3699045	3526928	Onur Camii		45023. Sokak، Adana
 3699096	3528607	Şakirpaşa Camii		42020. Sokak، Adana
 3699097	3516959	Kıvanç Tekstil Camii		Kıvanç Tekstil، Adana
+3699125	3533962	Sabancı Merkez Camii Adana		Yüreğir
+3699147	3531238	Mustafa Özgür Camii		Seyhan
 3699149	3536633	Hz. Osman Camii		Adana
 3699174	3537727	İl Özel İdaresi Cami		
 3699175	3533405	Sabancı Merkez Camii	جامع صابانجي المركزي	Adana
@@ -184,18 +199,24 @@
 3699213	3526474	Hacı Mahmut Camii		45163. Sokak، Adana
 3699260	3543962	İncirlik Merkez Camii		Adana
 3699306	3531093	Özgür Camii		
+3699306	3533278	مسجد سابنجي الكبير		Yüreğir
 3699316	3525553	Arif Rıfat Börekçi Camii		Adana
 3699326	3535143	Sadakat Camii		Kozan Caddesi، Adana
+3699338	3537725	Yuregir Koyhizmetleri Camii		Yüreğir
 3699348	3513430	Kestel Camii		Adana
 3699359	3545028	Hacı Ali Osman Şahin Camii		
 3699381	3527415	Ünlüağaç Camii		Adana
 3699381	3527702	Ramazan Güleç Camii		Adana
 3699472	3534279	Zincirli Camii		Adana
 3699477	3531877	M. Nuri Sabuncu Cami		Seyhan/Adana
+3699485	3531428	Adana Eyüp Sultan Camii		Seyhan
+3699487	3533977	Sabancı Mosque		Seyhan
 3699496	3526856	Barkal Durak Camii		Adana
 3699507	3525371	Yeni Sebze Hali Cami		
 3699529	3519224	Aziziye Camii		Adana
 3699553	3596244	Selimiye Mahallesi Camii		Adana
+3699562	3526725	Otogar Mosque		Seyhan
+3699591	3535924	Adana Sabancı Merkez Camii		Yüreğir
 3699612	3534656	Aksantaş TOKİ Cami		
 3699637	3524936	Yeni Hal Camii		Adana
 3699642	3526643	Otogar Camii		Adana Merkez Otogar، Adana

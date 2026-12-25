@@ -1,39 +1,59 @@
 200992	4524677			
+201806	4530355	Masjid Al-iimaan - Kaaraan		Kaaraan، مقديشو
+202060	4527482	Masjidka Acuudu Ee Degmada Wadajir		Degmada Wadajir، Mogadishu
 202114	4532780			
+202229	4530469	Masjid Al-iimaan - Kaaraan		Kaaraan، مقديشو
+202361	4531395	Masjidka Cali Jimcaale		Waberi، مقديشو
+202369	4530706	Masjidka Cali Jimcaale		Waberi، مقديشو
 202383	4530808	Masaajidka Cali Jimcaale مسجد علي جمال	مسجد علي جمال	
+202503	4529693	Masjidka Al Catiiq مسجد العتيق		مقديشو
 202721	4528610	Masjid Alhaji Muhammad مسجد الحاج محمد	مسجد الحاج محمد	طريق أكارا، مقديشو
 202836	4528934	Masjid Abubakr Sadiiq مسجد أبو بكر الصديق	مسجد أبو بكر الصديق	Jid Cadaha، مقديشو
 203079	4526162			
+203083	4533862	Fakr ad-Din Mosque		مقديشو
 203091	4527225	Masjidka Saldhiga Galbeed		
+203264	4533918	Masjidka Marwaas, Xamar Wayne		Xamar weyne,Mogadishu, Somalia، مقديشو
 203336	4533962	Marwaas Mosque مسجد مروة	مسجد مروة	Via Roma
+203367	4533578	Fakr ad-Din Mosque		مقديشو
 203518	4534252	Wednesday Mosque Rukun		
+203528	4533485	Masjidka Marwaas, Xamar Wayne		Xamar weyne,Mogadishu, Somalia، مقديشو
 203576	4533042	Masjidka isbahaysiga جامع التضامن الإسلامي	جامع التضامن الإسلامي	مقديشو
 203621	4531181	Masjidka Abdirishid مسجد عبد الرشيد	مسجد عبد الرشيد	مقديشو
 203634	4529737			
 203664	4532322			
+203812	4534157	مسجد الشيخ عبد الصمد في حي شنغاني		1-da luuliyo، مقديشو
+203861	4530597	Masjidka Cabdi Cali		Al-Baraka, Degmada Hodon، مقديشو
 204034	4529215	Masjidka Xaaji Maxamuud Qaaje مسجد الحاج محمود قاضي	مسجد الحاج محمود قاضي	
 204048	4534287			
 204169	4502588			
+204182	4529487	Masjidka nuurul bayaan		Zone key، مقديشو
 204230	4524444			
 204264	4530288	المسجد التركي Turkish Mosque		
+204425	4531388	Masjidka Sheekh Cali Suufi		Shiiq cali suufi، مقديشو
 204532	4533667			
 204678	4532346	Masaajidka Biimaalow		
+204781	4534964	Shibis Masjid Al-Rowda		Shibis Nasiib Buundo، مقديشو
 204782	4532526			
 204809	4532839			
 204978	4507153			
+205010	4523945	Masjidu Fatxi raxman مسجد فتح الرحمن		2aad Street, Kaxda, Banadir، مقديشو
 205186	4532999	Xerta Sheikh Aadan Dheere		
+205252	4537009	Masjidka Sh Aadam Dheere		Kaaran، مقديشو
 205307	4533584			
 205349	4536649			
 205482	4531380	Masjid Cabdi Cali		Mogadishu
+205749	4528546	Masjidka Taaju-Diin		oodweyne، Mogadishu
 205770	4534049			
 205832	4537166			
 205906	4531630	masaajidka dugsiga imam malik		
 206003	4534620			
 206077	4523205			
+206127	4532996	Masjidka Sh. Cabdi - Calikamiin		Calikamiin، مقديشو
 206214	4522311			
 206216	4533844			
 206379	4533985			
 206396	4533466	Masjidka Mogadishu		
+206658	4534296	Masjidka Marwaas مسجد مرواس		Suwak2012@hotmail.com، مقديشو
 206740	4520574			
 206781	4533849			
 207277	4535869			
@@ -138,6 +158,7 @@
 224937	4539592			
 224950	4519532			
 225963	4530191			
+226236	4524648	Masjidka Al-Naciim		Nasteexa Wadajir، Mogadishu
 226327	4555225			
 226689	4522797			
 227385	4525361			

@@ -1,6 +1,7 @@
 -99085	11697841	Masjid Nurul Jannah		
 -98073	11698074	Langgar Al-Muttaqien		
 -97865	11672045	Masjid Negara		
+-97667	11670649	Masjid Negara, Ibu Kota Nusantara		@HBO_27 : Masjid Nusantara, IKN، Penajam Paser Utara
 -97485	11669717			
 -97435	11686825	Masjid Al-Hidayah		
 -97138	11669945	Masjid Al Imaniyah		
@@ -18,7 +19,12 @@
 -92198	11689558	Masjid Istiqomah		
 -91718	11676088	Musholla Al-Ikhlas		
 -91632	11685768	Masjid Fastabiqul Khoirot		
+-91419	11681778	Masjid besar Darussalam		Penajam Paser Utara
+-91352	11676395	Masjid Al Furqan		Jl. Pelabuhan, RT. 10, Bukit Raya, Sepaku، Penajam Paser Utara
+-91214	11679989	Masjid Al Muhajirin		Penajam Paser Utara
+-91122	11674923	Masjid Sabilal Muhtadin		Penajam Paser Utara
 -91068	11687187	Masjid Raudhatul Jannah		
+-91012	11677836	Masjid Syaikhona Cholil		Penajam Paser Utara
 -90992	11687355	GPdI Sukomulyo		
 -90928	11682201	Musholla Nurul Iman		
 -90911	11680969			
@@ -32,9 +38,11 @@
 -90206	11677905	Musholla Durrotun Nasikhin		
 -89947	11676910	Masjid Darul Ibadah		
 -89187	11677310	Masjid Al-Akbar		
+-83849	11666904	Masjid Al-Muhajirin ITCI Kenangan		Sepaku
 -73992	11626905	Masjid Nurul Mu'min		
 -72937	11627446	Masjid Al-Hidayah		
 -69247	11631446	Masjid Al-Hijrah		
+-64200	11676207	Masjid Al-Mizan		Jalan Loa Kulu Kota، Samarinda
 -60314	11688657			
 -60125	11688704	Masjid Miftahul Iman		
 -57164	11609253	Masjid Madinaturrahmah		
@@ -52,7 +60,7 @@
 -50330	11699558			
 -49718	11684437			
 -49659	11618894			
--49420	11684356			
+-49420	11684356	Masjid At-Taqwa		
 -49360	11699642			
 -49323	11684790			
 -49296	11699053			
@@ -78,20 +86,23 @@
 -45283	11681011			
 -45275	11699706			
 -45071	11686348			
+-44935	11698540	Masjid Darul Muqarrobin		Jalan Sopoyono، Kutai Kartanegara
 -44874	11699227			
 -44768	11699294	Langgar Al Mutabarah		
 -44745	11699579			
+-44539	11652941	Masjid Al Hijrah		Kutai Kartanegara
 -44460	11699373			
 -44423	11699047			
 -44172	11689072			
--44022	11699603			
+-44022	11699603	Masjid Al Anshar		
 -43979	11698785			
 -43893	11698796			
 -43722	11612464			
 -43660	11698786			
 -43627	11612838			
 -43398	11699481	Masjid Darul Muqarrobin		Jalan Soponyono RT. 5 Kel. Timbau Tenggarong
--43233	11695893			
+-43276	11699339	Masjid Almuqorobin		Jalan Wolter Monginsidi، Kutai Kartanegara
+-43233	11695893	Masjid Abu Hurairah		
 -43223	11635046	Masjid An-Nur		
 -43110	11648564			
 -43068	11699381			
@@ -105,29 +116,37 @@
 -42827	11698717			
 -42781	11697928			
 -42759	11699258			
+-42720	11696782	Masjid Baitul Banun (NU)		Jl. Mangkuraja، Kutai Kartanegara
 -42720	11697617			
 -42685	11696856	Langgar Al Jariah		
+-42658	11697118	Masjid Hayun Mubaroq		penyinggahan، Kutai Kartanegara
 -42623	11698210			
+-42586	11697189	Musholla Darul Falah		Kutai Kartanegara
 -42570	11697958			
 -42491	11677843	Al Istiqomah Mushalla		
 -42412	11699279	Langgar Al-Irsyad		
 -42389	11697757	Masjid Al Musafirin		
--42341	11698462			
+-42341	11698462	Masjid Al Hikmah		
 -42303	11698205			
 -42232	11690866	Masjid Al-Hidayah		
 -42197	11698121			
+-42105	11698107	Masjid Alhilal Tenggarong		Jl. Kartini Gg. Langgar No.RT 56، Kutai Kartanegara
+-42070	11699225	Masjid Al Falah		Jl. K.H. Ahmad Muksin، Kutai Kartanegara
 -42031	11697090			
 -41971	11698232	Langgar Al Qadar		
 -41924	11697498			
 -41872	11698079			
--41796	11698776			
+-41796	11698776	Masjid Al-Qadar		
 -41755	11698538			
 -41719	11697964			
 -41690	11698292			
 -41578	11698231	Langgar Ash Shabur		
 -41554	11653863			
+-41542	11697947	Masjid Jami Al Ikhlas, Tenggarong		Griya Tenggarong, Jalan Mangkuraja 8، Kutai Kartanegara
 -41541	11699137	Langgar An Nur		
--41468	11697510			
+-41468	11697510	Masjid Al-Mubarakah Tenggarong		
+-41458	11698479	Masjid Agung Sulaiman		Jalan Monumen، Kutai Kartanegara
+-41424	11698878	Masjid Agung Sulaiman		Jalan Monumen، Kutai Kartanegara
 -41389	11628723	Masjid Jam'iyatut Taqwa		
 -41335	11698683	Masjid Agung Sultan Sulaiman		
 -41310	11698881	Masjid Jami Amir Hasanudin		
@@ -136,11 +155,13 @@
 -40988	11669774			
 -40985	11698300	Langgar Jannutunjanah		
 -40616	11694708			
--40582	11698127			
+-40610	11698874	Masjid Dawatul Khair		Jl. APT Pranoto، Kutai Kartanegara
+-40582	11698127	Masjid Nurun Ala Nurin		
 -40553	11696551	Langgar Darussalam		
 -40514	11653872			
 -40506	11676146			
 -40406	11694467			
+-40224	11694057	Masjid Al Kautsar		Kutai Kartanegara
 -40192	11676584	Masjid Ar-Rahman		
 -40075	11695777	Langgar Al-Musaqobillah		
 -39882	11698909	Masjid Sadjid		
@@ -165,6 +186,7 @@
 -37901	11655606			
 -37827	11655844			
 -37796	11697738			
+-37736	11655270	Masjid Al Ikhlas		Kutai Kartanegara
 -37455	11655816			
 -37332	11656504	Mosque At-Taqwa		Jl. Poros Samarinda-Melak
 -37249	11668493			
@@ -172,7 +194,7 @@
 -36621	11673335			
 -36479	11669237			
 -36071	11639543	Masjid Al-Fajar		
--36008	11699682			
+-36008	11699682	Musholla Darunnajah		
 -35993	11639096	Mushala Nurul Jannah	مصلى نور الجنة	
 -35809	11639028	Masjid Besar Asy Syakirin	مسجد الكبير اسي سياكرين	
 -35690	11633464			
@@ -196,6 +218,7 @@
 -31749	11649012	Langgar Al-Muqarrabin		
 -31488	11665836			
 -31330	11666589			
+-30920	11697048	Masjid Jami At-Taqwa		Kutai Kartanegara
 -30814	11666074			
 -29526	11683269	Masjid Nurul Huda		
 -29043	11658527	Masjid Al-Musafirin		
@@ -214,7 +237,9 @@
 -24480	11632971			
 -24221	11653925	Langgar Al-Ikhlash		
 -23929	11655452			
--23520	11657775			
+-23520	11657775	Masjid Al-ukuwah Desa Liang		
+-23110	11672456	Masjid Nurul Iman Muara Kaman		RPV8+6M3, Muara Kaman Ulu, Kec. Muara Kaman, Kabupaten Kutai Kartanegara, Kalima
+-22145	11672453	Masjid Nurul Iman Muara Kaman		RPV8+6M3, Muara Kaman Ulu, Kec. Muara Kaman, Kabupaten Kutai Kartanegara, Kalima
 -20680	11654715	Masjid Jumratul Ula		
 -19704	11688353	Masjid RT.18		
 -19619	11688994	Mushola Al Hidayah		
@@ -273,6 +298,7 @@
 -15630	11692414			
 -15590	11692981	Masjid Nurul Hidayah		Jl. Srigunting
 -15528	11693260	Masjid AL-Huda		
+-15522	11695370	Baiturrahman Mosque		Kutai Kartanegara
 -15405	11691962	Mushola Miftahul Ulum		
 -15182	11671785	Masjid At Taqwa		
 -15168	11691651	Mushola Nur Rohman		

@@ -1,3 +1,5 @@
+2300000	9139803	Rampur Baitul Mukarrom Mosjid রামপুর বায়তুল মুকাররম মসজিদ		
+2300161	9117207	ইদিলপুর উত্তরপাড়া ভূঁইয়া বাড়ি জামে মসজিদ		ইদিলপুর উত্তরপাড়া ভূঁইয়া বাড়ী জামে মসজিদ، Senbag
 2300266	9140369	Doudhpur Chowdhury Bari Masjid		
 2300403	9109305	Bazra masjid		
 2300426	9140387	মিপতাহুলঊলুম মাদ্রাসা ও মসজিদ		
@@ -5,6 +7,7 @@
 2300542	9138504	Hazi Nazir Ahmed jame Mosjid Complex হাজী নাজির আহমেদ জামে মসজিদ কমপ্লেক্স Mosqu		
 2300617	9174417	Islampur Jame Mosjid		
 2300684	9138541	Jamea Amena Hosainia Madrasah Masjid		
+2300692	9146097	সায়ীদ বিন ফারুক জেদনি মসজিদ,মিয়াজী বাড়ী সংলগ্ন		সায়ীদ বিন ফারুক (জেদনি) মসজিদ,মিয়াজী বাড়ী সংলগ্ন.، Paschim Chhagalnaiya
 2300782	9140354			মুন্সী বাড়ী সড়ক، Feni
 2300814	9140020	Feni Boro Jame Mosjid		
 2300909	9139671	Johiria Masjid		
@@ -12,21 +15,30 @@
 2301076	9139882	ফেনী কোর্ট মসজিদ		
 2301118	9140079			
 2301246	9140176	Feni Govt. Pilot High School Mosque		
+2301323	9114071	Chairman bari Jame Masjid		ramkishnapur، Sonaimuri
 2301342	9139794	Alia Madrasha Masjid		Mizan Road، Feni
 2301359	9139439	Pathabari Mosjid		
 2301392	9140031	Tomizia Masjid		College Road، Feni
+2301560	9122330	Bijbag Darul Qarar Jame Mosque		Bijbagh, Senbagh, Noakhali, Bangladesh., 3862، Senbag
+2301569	9107628	মোঘল স্থাপত্য ঐতিহাসিক বজরা শাহী মসজিদ		Bazra, Sonaimuri, Noakhali، Bazra
 2301584	9139594			
 2301627	9139767			
+2301704	9139394	হাজী মান্নান জামে মসজিদ		পুরান মুন্সীর হাট বাজার, ফেনী, বাংলাদেশ، ফেনী
 2301704	9139923			
 2301718	9136998	Bathaniya Jame Mosjid & Madrasha.		
 2301733	9115114	কাশিপুর বাজার কেন্দ্রীয় জামে মসজিদ		Noakhali
 2301750	9140322	Kamal Hazari Mosque		
+2301912	9129419	সত্যপুর ভূঁইয়া বাড়ি জামে মসজিদ		দাগনভূঞা উপজেলা
+2301960	9138907	মসজিদ, স্থানীয় সরকার প্রকৌশল অধিদপ্তর		Grand Trunk Rd، ফেনী
 2302002	9138784			
 2302033	9136912	বায়তুল আমান জামে মসজিদ		
+2302250	9107471	উত্তর রফিকপুর বাইতুল মামুর জামে মসজিদ		আনোয়ার হুজুরের বাড়ি,গ্রাম: রফিকপুর, পোস্ট: জমিদারহাট উপজেলা: বেগমগঞ্জ\n، Begumga
 2302260	9138342	"বাইতুল করীম জামে মসজিদ, ফেনী জামিয়া ইসলামিয়া"		গ্র্যান্ড ট্রাঙ্ক রোড، ফেনী
+2302432	9138805	Galia Jame Mosjid গালিয়া জামে মসজিদ		Shawdagor Para, 8no Ward, Barahipur, Feni Powroshova, Feni، ফেনী
 2302484	9115487	উত্তর কাশিপুর কেন্দ্রীয় জামে মসজিদ		North Kashipur Road، Sonaimuri
 2302500	9138294	Rabeya Latif Mosque.Mosque		
 2302610	9138174	Tanjimul Ummah Hifz Madrasah তানযীমুল উম্মাহ হিফয মাদরাসা		
+2302721	9109956	সোনাইমুড়ী কেন্দ্রিয় মসজিদ		Sonaimuri
 2302840	9140603	chowrasta jame masjid		
 2302877	9130092			
 2302936	9136618	Sultania Jame Mosque		
@@ -35,19 +47,26 @@
 2303272	9130234			
 2303373	9138988	Mojlishpur boro badi jame masjid		
 2303702	9110487			
+2303929	9109608	সোনাইমুড়ী কেন্দ্রিয় মসজিদ		Sonaimuri
 2305090	9134324	Gazaria Kandi Jame Mosque		
 2305411	9136321	"Zinnatur Nesa Jamey Mosque, জিন্নাতুর নেসা জামে মসজিদ"		
 2305429	9145291			
+2305577	9117576	নূরে মদিনা জামে মসজিদ		সেনবাগ উপজেলা
 2306056	9107212			
 2306257	9136027	মোঃ আলী বাজার ঈদগাহ		
 2306258	9136060	Mohammad Ali Jam-e Mosque মোহাম্মদ আলী জামে মসজিদ		
+2306397	9111475	Porkora Bhuiyan Bari Jame Masjid		বেগমগঞ্জ উপজেলা
+2306573	9148121	উত্তর সতর নদীর কূল নতুন জামে মসজিদ		Unnamed Road، ছাগলনাইয়া উপজেলা
 2306614	9123668	Bakshaganj Bazar Jame Masjid		"A189,Bakshaganj Bazar Road"، Comilla
 2307253	9136066	Dottosar Madrasa Masjid		
 2307527	9106392			
+2307531	9128117	Gunabati Central Mosque		Gunabati,Chouddagram، Comilla
 2307577	9135128	উত্তর লাটিমী জামে মসজিদ		
 2307798	9135927	Forayeji Bari Jame Masjid		
 2307881	9120495	দোঁলখার বাজার জামে মসজিদ		comilla
 2307926	9107375			
+2308002	9135815	South Kaichuty Baitul Nur Mosque		চৌদ্দগ্রাম উপজেলা
+2308042	9106438	আলোকপাড়া বাইতুল মামুর জামে মসজিদ Alokpara Baitul Maamur Jame Masjid		Place: Munshibari, Village: Alokpara, Post Office: Sarashpur, Upazila: Manoharga
 2308101	9102558	বায়তুল হামদ্ জামে মসজিদ		
 2308164	9135854	মধ্যম কাইচ্চুটি পূর্ব পাড়া জামে মসজিদ		মধ্যম কাইচ্চুটি সড়ক، কুমিল্লা
 2308190	9121335			
@@ -67,6 +86,7 @@
 2310350	9100260			
 2310453	9109844	বাঁকরা স্কুলবাড়ী জামে মসজিদ		
 2310476	9108949			
+2310542	9198128	Khagrachhari Central Shahi Jame Mosque		Bazar Jam-e Masjid, Bazar, Road، খাগড়াছড়ি
 2310857	9108276			
 2310889	9109212			
 2310972	9197674	Shanti Nagar Mosque শান্তি নগর মসজিদ		
@@ -80,16 +100,21 @@
 2311739	9133749	Betiara Juma Mosjid		
 2311962	9102239	শ্রীপুর উত্তর পাড়া জামে মসজিদ		Cumilla
 2312095	9199511	Police Line Jam-e Mosque পুলিশ লাইন জামে মসজিদ		
+2312146	9111201	মাস্টার বাড়ি দারুল আমান জামে মসজিদ		Hatimara، Natherpetua
 2312164	9133043	কাককরা বায়তুল মোকারম জামে মসজিদ		
+2312176	9125381	বেতাগাঁও মধ্যপাড়া জামে মসজিদ। নাঙ্গলকোট পৌরসভা, কুমিল্লা		Nangalkot Powrosova, Nangalkot,Comilla-3580، Nangalkot
 2312227	9132407			
+2312587	9111973	মাস্টার বাড়ি দারুল আমান জামে মসজিদ		Hatimara، Natherpetua
 2312990	9132492	South Narankora Mosque দক্ষিণ নারানকরা জামে মসজিদ		
 2313330	9103970	Dadghor Keyari Dakhil Madrasha Mosque		
 2313520	9117272	শাকতলী কেন্দ্রীয় জামে মসজিদ		
 2313546	9132362	Narankara Madrasah Mosque		
+2313602	9134640	Chandrapur Mosque		Bhairabnagar، Rajnagar
 2313714	9132671	Mosque - জগন্নাথদীঘি শাহী জামে মসজিদ		
 2314290	9106625	কাশিপুর জামে মসজিদ		
 2314370	9100318			
 2314640	9132427	Khondoker Bari Mosque		
+2315148	9127551	জামিয়া ইসলামিয়া কনকাপৈত - الجامعة الإسلامية كنكافيت		Konkapoit، Chauddagram
 2315228	9132395	Dimatoly Mosque		
 2315242	9105889	"উপজেলা মডেল মসজিদ ও ইসলামী সাংস্কৃতিক কেন্দ্র, মনোহরগঞ্জ, কুমিল্লা"		
 2315573	9105876	Monohorgonj Upazila Mosque		Cumilla
@@ -98,6 +123,7 @@
 2315848	9100636	Sharifpur Shahi Mosjid		
 2315975	9114264	বেপারী বাড়ি জামে মসজিদ		
 2316147	9105788			
+2316157	9127319	কনকাপৈত বাজার মসজিদ		কনকাপৈত, চৌদ্দগ্রাম, কুমিল্লা, বাংলাদেশ، Batisa
 2316182	9106525	দিশাবন্দ পূর্বপাড়া জামে মসজিদ		
 2316239	9105769	Monohorganj Jame Masjid		Cumilla
 2316269	9132113	Sujatpur Mahila Madrasa Road		
@@ -110,6 +136,8 @@
 2316551	9114939	নুরানী মাদ্রাসা জামে মসজিদ		
 2316777	9132027	Jame Muszid		
 2316867	9112889			
+2317182	9127821	ভুলকরা জামে মসজিদ		2 Bhulkara Rd، চৌদ্দগ্রাম উপজেলা
+2317208	9116880	কুরকুটা দঃপাড়া জামে মসজিদ		Kurkuta Mojumder Bari,Dayem Chatti,Nangalkot، Comilla
 2317961	9102271	কেন্দ্রীয় জামে মসজিদ		"Zadabpur - Norhoripur Road, Monohorganj"، Cumilla
 2317983	9104339	Bachair Mizibari Jame Masjid		
 2317986	9105531	Bodorshah Mazar Sharif Jame Masjid		Cumilla
@@ -140,8 +168,15 @@
 2321904	9131033	Mosque - উত্তর ফাল্গুন করা জামে মসজিদ		
 2322391	9131381	Chauddagram Central Jame Masjid চৌদ্দগ্রাম কেন্দ্রীয় জামে মসজিদ		Chauddagram
 2322499	9131451	Chauddagram Masjid		
+2322581	9120496	মসজিদ বিলাল রাদিআল্লাহু তাআ'লা আনহু - Masjid Bilal Bangodda		বাঙ্গড্ডা ইউনিয়ন পরিষদ সংলগ্ন, সালাফী পাড়া, বাঙ্গড্ডা বাজার, নাঙ্গলকোট, কুমিল্
+2322631	9119976	ধানওড়া বাজার জামে মসজিদ		A186، লাকসাম উপজেলা
 2322959	9111317	Nawab Faizunnesa Jame Masjid		Laksam College Road، Cumilla
+2323049	9111575	বাগান বাড়ি জামে মসজিদ লাকসাম		পশ্চিমগাও، লাকসাম
+2323050	9128680	জামিয়া ইসলামিয়া কনকাপৈত - الجامعة الإسلامية كنكافيت		Konkapoit، Chauddagram
+2323153	9131171	চৌদ্দগ্রাম উপজেলা মডেল মসজিদ।		Chauddagram
+2323593	9112386	অশ্বতলা উত্তর পাড়া সালাফিয়াহ্ জামে মসজিদ		লাকসাম
 2323713	9131217	"Kamol Pur Central Eidgha Ground, Kamol Pur, Chauddagram, Comilla"		
+2324285	9126974	Jugirhat Mazumder Bari Jame Masjid		চৌদ্দগ্রাম উপজেলা
 2324409	9130865	বারাইশ পশ্চিম পাড়া মসজিদ		
 2324461	9112874	Gondamara Mosque		Atim Khana Road، Laksam
 2324508	9108334	ভাকড্যা বাইন্নাপাড়া জামে মসজিদ		
@@ -202,9 +237,12 @@
 2339930	9109051	Bhuyan Bazar Eidgah		
 2340040	9119880	Chaora Jama Masjid		
 2340137	9111533			
+2340166	9122826	লক্ষিপুর কেন্দ্রীয় জামে মসজিদ		Comilla Chittagong Bypass Rd، কুমিল্লা আদর্শ সদর উপজেলা
 2340291	9111642	Adinamura Majar		
 2340296	9111639	Adinamura Masjid		
+2340445	9120683	প্রতাপ পুর বায়তুল জান্নাত কেন্দ্রীয় জামে মসজিদ		Comilla Sadar Dakkhin، কুমিল্লা সদর দক্ষিন
 2340517	9105349			
+2340827	9105503	মুগুজী দিঘিরপার গাউছিয়া জামে মসজিদ		Muguzi، বরুড়া উপজেলা
 2340948	9119761	Upazila Complex Mosque		
 2341293	9120586			
 2341431	9118650	Madina Jama Masjid Mostafapur মোস্তফাপুর মদিনা জামে মসজিদ		
@@ -213,6 +251,7 @@
 2342053	9116736	Bhabanipur Mosque		
 2342290	9113687	ময়নামতি জাদুঘর মসজিদ		
 2342298	9116966	Sreeballovpur Paschim Para Baitul Jannat Jame Mosjid		
+2342467	9115734	সাওড়াতলী পূর্বপাড়া জামে মসজিদ কমপ্লেক্স		Elahipur, Comillah، কুমিল্লা সদর দক্ষিন
 2342595	9115382	সাওরাতলী জামে মসজিদ		
 2342634	9100398			
 2342729	9113273			
@@ -220,26 +259,35 @@
 2342924	9115691	Baitul Mamur Mosque		
 2343064	9117169	P.D.B. Jame Masjid পি.ডি.বি. জামে মসজিদ		
 2343134	9103590	East Elashpur Jame Mosjid		
+2343180	9117490	Ramnagar Jame Masjid		Ram Nagar, Jangalia, Comilla, PDB Colony Rd، কুমিল্লা সদর দক্ষিন
 2343407	9103568			
 2343472	9113665	কুমিল্লা পলিটেকনিক জামে মসজিদ		
+2343474	9104827	গাঊছিয়া মসজিদ ও হাফেজিয়া মাদ্রাসা		Adampur, Barura,Cumilla، Adampur
 2343510	9117229	Kendrio Bus Terminal Jame Mosjid কেন্দ্রীয় বাস টার্মিনাল জামে মসজিদ		
+2343754	9117276	সাওড়াতলী পূর্বপাড়া জামে মসজিদ কমপ্লেক্স		Elahipur, Comillah، কুমিল্লা সদর দক্ষিন
 2343848	9117409	Noagao Jame Mosjid নোয়াগাও জামে মসজিদ		
 2344095	9123761	Durlovpur Madina Jame Mosjid		Durlovpur Road، Comilla
 2344233	9124429	Durlovpur Jame Mosjid		Durlovpur، Comilla
 2344312	9117469	Roads and Highway Office Jame Mosque		
 2344639	9114767	Kotbari Highway Jame Masjid		
 2344702	9125278	Uttor Surjonagor Jame Mosjid		
+2344966	9118267	Uttor Ashrafpur Jame Masjid		Dr Akhtar Hameed Khan Rd، কুমিল্লা
 2344993	9117853	Tomsom Bridge Jame Mosjid		
 2345166	9117914	New Hostel Jame Mosjid		
 2345190	9119750	2no Section Jame Masjid		Comilla
 2345195	9119983	4no Section Jame Masjid		Medical-Nurpur Road، Comilla
+2345320	9117552	Thakurpara Jaame Mosque		কুমিল্লা
 2345393	9117975			
 2345512	9119734	Bakhshi Jame Masjid		Comilla Bypass Road، Comilla
 2345615	9112910	মদিনা জামে মসজিদ		
 2345641	9116560	Victoria College Mosque		
 2345649	9117971	Education Board Jame Mosjid		
 2345671	9119983	Nure Qaderiya Jame Masjid		
+2345745	9117699	Modina Jame Masjid Road, Thakurpara, Evince.		EvinCe BD, Modina Jame Masjid Road, Thakurpara, Cml-30 Road، কুমিল্লা
+2345773	9103221	তাম্বুলিয়া জামে মসজিদ		Tambulia, Chandina,Comilla، চান্দিনা
+2345870	9119107	Janumia Jami Mosque		CML08، কুমিল্লা
 2345963	9117317	Ranir Bazar Jame Masjid		
+2345980	9115706	গাউছে পাক জামে মসজিদ		চম্পকনগর আদর্শ সদর কুমিল্লা، Comilla
 2346050	9118694	Daroga Bari Majar		
 2346126	9117942	Darus Salam Jame Masjid		
 2346244	9117288	Bagichagoan Boro Mosque		
@@ -248,22 +296,28 @@
 2346568	9118675	Chatipotti Jame Masjid		
 2346665	9102743	Chandiara Eidgah		
 2346695	9121146			
+2346697	9118587	Shah Suja Masjid Gate		Shahshuja Mosque road، কুমিল্লা
+2346730	9108683	উত্তর চন্ডীপুর মেহের আলী মোল্লা বাড়ি জামে মসজিদ		Ramganj
 2346730	9117583	Comilla City Corporation Office Masjid		
 2346795	9118147	Gonopurto Office Jame Masjid		
 2346832	9121270			
+2346850	9118370	পুরাতন চৌধুরী পাড়া তারা জামে মসজিদ		পুরাতন চৌধুরী পাড়া, কুমিল্লা، কুমিল্লা
 2346882	9118200	Tara Masjid ( T&T Masjid)		
 2346886	9117909	Collectorate Jame Masjid		
 2346905	9116777	Nur Masjid		Badshah Mia Bazar Road، Comilla
 2347117	9117212	মডেল মসজিদ কুমিল্লা		
 2347140	9125822	Baitus-Sala Jam-E Mosque		
+2347200	9117777	Jangli Bibi Mosque		Chotora Jangli Bibi Masjid Road، কুমিল্লা
 2347263	9114228	Alekharchar Eid Gah		
 2347303	9123962	Shah Pur Darbar Sharif		
 2347543	9126232	Sonamura Town Masjid		Near Sonamura Police Station، "Sonamura, Tripura"
+2347626	9126274	ফকিরাদোলা বাইতুন নুর জামে মসজিদ		U.N.C NAGAR,MATINAGAR، Sonamura
 2347686	9120286	Markaj Masjid		
 2347703	9108347	Dubair Char Baitul Aman Jame Masjid		
 2347743	9121756			
 2347755	9107893	Kabila Eidgah		
 2347772	9117444	Bishnupur Moulovipara Jame Mosjid		
+2347849	9107776	কাবিলা শাহী জামে মসজিদ		বুড়িচং উপজেলা
 2347879	9111890	Cantonment Board Jame Masjid ক্যান্টনমেন্ট বোর্ড জামে মসজিদ		
 2347933	9107221	বনফুল শাহি জামে মসজিদ		
 2347974	9123470	Shawalpur East Para Jame Mosjid		
@@ -290,28 +344,42 @@
 2349358	9118970	North Majigachha Sadar Gazi Para Central Jami Mosque		
 2349451	9118461	Jashpur Jami Mosque		
 2349467	9108268	নামতলা বড়বাড়ী জামে মসজিদ		
+2349631	9117966	বাইতুস সালাত জামে মসজিদ		বাখরনগর মিরপুর পূর্বপাড়া, মুরাদনগর, কুমিল্লা، Comilla
 2350228	9117332	Shim Pur Northern Para Baitul Mamur Jami Mosque		
+2351439	9109422	Masjid e Abu Bakr RA		Comilla، বুড়িচং
+2351640	9122698	Matinagar Bazar Jame Masjid		matinagar bazar, sepahijala,tripura، Sonamura
 2351659	9116582	Rasulpur Dokkhin Para Masjid		
 2351882	9116484	Rasulpur Gausia Jame Masjid		
 2351954	9116916	Rasulpur Central Jame Masjid		
 2351997	9116923	Rasulpur Eidgaha		
+2352244	9147868	Khilpara Jur Dighir Par Masjid		Khilpara، Matarbari
+2355626	9110955	এদবার পুর উঃ পাড়া বাইতুস সালাম জামে মসজিদ।		Comilla
 2358908	9111572	Shahebbazar Eidgah		
+2361158	9116370	Madhya Boxanagar Jame Masjid		Boxanagar
+2361576	9128865	নগর কেন্দ্রীয় জামে মসজিদ		Sonamura
 2364561	9115662	চাঁন মিয়া ফকির জামে মসজিদ		Uttar Narayanpur
 2364614	9115969	নারায়নপুর দক্ষিনপাড়া জামে মসজিদ		Uttar Narayanpur
 2364685	9115807	নারায়নপুর দক্ষিণপাড়া কেন্দ্রীয় ঈদগাহ		Narayanpur، Uttar Narayanpur
 2364845	9102637	খাইয়ার বক্তার বাড়ীর কেন্দ্রীয় জামে মাসজিদ		"গ্রাম, খাইয়ার বক্তার বাড়ি।"، Cumilla
 2364928	9115973	Narayanpur Madhyapara Noore Madina Jame Masjid		Uttar Narayanpur
+2365191	9114455	উপজেলা মডেল মসজিদ ও ইসলামিক সাংস্কৃতিক কেন্দ্র, ব্রাহ্মণপাড়া, কুমিল্লা		Brahmanpara Upozila، Brahmanpara
 2365238	9115967	নারায়নপুর উত্তর পাড়া জামে মসজিদ		Uttar Narayanpur
 2365359	9114889	নারায়নপুর জামে মসজিদ		Manara - Narayanpur، Uttar Narayanpur
 2365368	9115642	বায়তুল নূর পাঞ্জেগানা মসজিদ		Uttar Narayanpur
 2374020	9100212	Coleege MOSQUE		
 2374390	9100281	Masjid		
 2378375	9113322	Monkashair Bazar Masjid		
+2379085	9116528	নেমতাবাদ বাইতুল জান্নাত কেন্দ্রীয় জামে মসজিদ		নেমতাবাদ, কসবা, ব্রাহ্মণবাড়িয়া।، কশবা
 2379877	9121803	টনকী পূর্বপাড়া জামে মসজিদ		
+2380419	9106212	বল্লভপুর মধ্যপাড়া কেন্দ্রীয় জামে মসজিদ, কসবা, ব্রাহ্মণবাড়িয়া		Comilla
 2380565	9121177	টনকী কেন্দ্রীয় জামে মসজিদ		
-2383002	9128758			
+2380921	9122384	তুলাই শিমুল জামেমসজিদ		নিজের এলাকা، Gangasagar
+2383002	9128758	Gedu Mian Mosque		
+2383062	9128368	Shantipara Masjid		Agartala
+2383433	9126015	South Ramnagar Masjid		Jay، Agartala
 2386107	9106113	ভাতুরিয়া কেন্দ্রীয় জামে মসজিদ		"Bhaturia, Bitghar - 3417, Nabinagar"
 2386295	9105938	নূর-এ-মদিনা জামে মসজিদ		"Bhaturia, Bitghar - 3417, Nabinagar"، Brahmanbaria
+2394522	9121225	ফকিরপাড়া শাহী জামে মসজিদ		Adompur Rd، ব্রাহ্মণবাড়িয়া সদর উপজেলা
 2395054	9109688	Ulchapara Shahi Masjid		
 2397388	9110633	Dighir Par Jame Mosque		Brahmanbaria
 2397430	9110836	Maulavipara Jame Mosque		Brahmanbaria

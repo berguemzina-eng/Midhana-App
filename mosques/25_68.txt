@@ -4,7 +4,9 @@
 2512283	6853604	Qadri Masjid		Sajawal Road، Tando Muhammad Khan
 2512284	6854170	Masjid Nazr E Mustafa		Tando Muhammad Khan-Mirpur Bathoro Road، Tando Muhammad Khan
 2512311	6853332	Aqsa Masjid		Sajawal Road، Tando Muhammad Khan
+2512441	6853294	Jama Masjid Ali - As		Tando Muhammad Khan
 2512661	6853728	AIK MINAR WALI MASJID		Sajawal Road، Tando Muhammad Khan
+2513029	6854008	Bukhari Masjid		Bukhari street، تعلقہ ٹنڈو محمد خان
 2513765	6853338	DC-Masjid		Hyderabad Badin Road، Tando Muhammad Khan
 2514194	6852745	Masjid Tnado Saindad		Hyderabad Badin Road
 2519547	6856531	Jam-e-Masjid		Rajo Nizamani
@@ -20,10 +22,12 @@
 2534971	6835924	Jamia Rehanul Quran		Palh Road، حیدرآباد
 2535039	6838044	Jamia sufi masjid		gulshan e zealpak society hyderabad
 2535045	6838408	jamia masjid siddiq e akbar		gulshan e zealpak society site area
+2535151	6835599	Masjid Zam Zam Hyderabad		Hyderabad
 2535168	6836200	Directions Qadri Jamia Masjid		Latifabad Unit 11، حیدرآباد
 2535203	6835860	Aqsa		Palh Road، حیدرآباد
 2535313	6835671	Moti		Palh Road، حیدرآباد
 2535424	6836330	Bilal Eidgah Jamia Masjid		AIRPORT ROAD، حیدرآباد
+2535445	6835550	Rehmani jamia masjid		unit 11 Rd، تعلقہ لطیف آباد
 2535520	6835055	Madinah Masjid		حیدرآباد
 2535528	6835940	Rehmania		AIRPORT ROAD latifabad 11 Road، حیدرآباد
 2535546	6839610	Bilal Masjid Zeal Pak Market		Hyderabad Badin Road، حیدرآباد
@@ -117,14 +121,18 @@
 2537864	6831989			
 2537880	6838243	Ghosia Masjid Hanafi Barelvi		Hali Road، حیدرآباد
 2537897	6832974	Ahle Hadees Mosque		National Highway، حیدرآباد
+2537920	6836830	Ameer Hamza Masjid		Unit # 5,near Mehboob Ground, Latifabad, Hyderabad,Pakistan، Hyderabad
 2537957	6837205	Noor-E-Mustafa		Hali Road، حیدرآباد
 2538004	6837690	Bait ul Huda		Hali Road، حیدرآباد
 2538005	6838196	Masjid Faizan Attar		Tando Yousuf Road، حیدرآباد
+2538032	6832417	جامع مسجد حیسکو کالونی حیدرآباد		Hesco Colony، Hyderabad
 2538051	6837523	Muhammadi Hanafi Barelvi		Hali Road، حیدرآباد
 2538055	6833695			
 2538116	6838302	Jama Masjid		Tando Yousuf Road، حیدرآباد
 2538159	6837427	Madina		Station Road، حیدرآباد
+2538173	6832446	Barkati Masjid Hyderabad		تعلقہ قاسم آباد
 2538175	6838461	Rahmania Masjid Hanafi Barelvi		Tando Yousuf Road، حیدرآباد
+2538178	6832908	Faizan E Maryam Masjid		Hyderabad
 2538232	6833331	جامع مسجد	مسجد جامع	National Highway، حیدرآباد
 2538249	6831525	Makki		
 2538261	6837012	Muhammadi		
@@ -132,20 +140,26 @@
 2538361	6834567			SHAHBAZ FLYOVER، حیدرآباد
 2538384	6831731	Sahrish Nagar		
 2538401	6836021	Gymkhana		THANDI SARAK، حیدرآباد
+2538422	6836480	Al Mustafa Masjid		Sindh Uni Rd، حیدرآباد
 2538467	6838392	Norani		Tando Yousuf Road، حیدرآباد
 2538470	6837095	Shrine of Abdul Wahab Shah Jilani		Pakka Qila Road، حیدرآباد
 2538502	6836245	Babul Islam Mosque		Liaquat Road، حیدرآباد
 2538537	6832260	London		
 2538595	6836883	Shahjahan		
+2538597	6837027	Jamia Masjid Khizra		Holmstead Hall Chari, Gari Khata, Hyderabad, Sindh، حیدرآباد
 2538611	6835422	مسجد بلال		THANDI SARAK، حیدرآباد
 2538628	6838211	Jama Masjid		Islamabad Road، حیدرآباد
 2538633	6837293	Mohammadi Ahl-e-Hadith		Pakka Qila Road، حیدرآباد
 2538656	6833946	Eidgah		National Highway، حیدرآباد
+2538659	6837085	Jamia Masjid Muhammadi		Pakka Qilla Rd، حیدرآباد
+2538700	6837721	Jama Ilahi Masjid / جامع الہیٰ مسجد		Guru Nagar , Peshawari Muhalla, JAMA Masjid Ilahi، Hyderabad
 2538710	6833365	Tableeghi Markaz		Hosh Muhammad shidi، حیدرآباد
 2538764	6836907	Pakka Pir		
 2538775	6833613	مسجد بلال		Hosh Muhammad shidi، حیدرآباد
 2538812	6837877	Misri Shah		Islamabad Road، حیدرآباد
+2538845	6836810	Lakha Masjid Hyderabad Sindh		Hyderabad
 2538880	6837856	Shrine of Misri Shah Bukhari		Tando Yousuf Road، حیدرآباد
+2538915	6833040	Masjid Al Habib		، Lal Quaters Anwer Villas، تعلقہ قاسم آباد
 2538946	6832457	Sheedi Goth		
 2538958	6832203	Rehman		
 2538961	6837939	Faizan-e-Madina		Tando Yousuf Road، حیدرآباد
@@ -154,6 +168,7 @@
 2539080	6833625	Al-Khair		
 2539144	6832987	Aqsa		
 2539144	6837902	Hasan Ali Afandi Yadgar		
+2539166	6833567	Masjid Khalid Bin Waleed		иєαя ραкσяα ѕтσρ، Hyderabad
 2539279	6832450	Quba		
 2539289	6837518	Nigae Madina		Haji Ehsan Ali Road، حیدرآباد
 2539304	6839037	Phuleli Jamia Mosque		
@@ -162,12 +177,14 @@
 2539381	6833817	Habib Mosque		Wadhu Wah Road، حیدرآباد
 2539445	6832880	Mohammadi		Naseem Nagar Road، حیدرآباد
 2539468	6837518	Haji Shah		
+2539477	6837325	Golandaz Masjid		Hyderabad
 2539516	6837600	Shahdadpuri		
 2539522	6833350	Roze Dine		Main Qasimabad Road، حیدرآباد
 2539550	6837142	Bukhari		
 2539553	6833608	Makhdoum Bilawal		Naseem Nagar Road، حیدرآباد
 2539553	6837094	Madina Ahl-e-Sunnat		
 2539598	6832987	Ghaffari		
+2539600	6836565	Ghousia Masjid		حیدرآباد
 2539609	6838588	ALLAH Wali Masjid		
 2539615	6833749	Goll		Wadhu Wah Road، حیدرآباد
 2539647	6839380			
@@ -176,6 +193,7 @@
 2539723	6833174	Madina		
 2539731	6837613	Muhammadi		
 2539757	6837778	Hanfia		
+2539766	6839658	1 Minar Rahmaniya masjid		Hyderabad
 2539886	6833937	Janat ul Firdous Masjid		Wadhu Wah Road، حیدرآباد
 2539929	6837770	Aqsa		
 2539951	6837061	Prince Aga Khan Ismaili Jamaat Khana		
@@ -190,6 +208,7 @@
 2540121	6835370	جامع مسجد	مسجد جامع	National Highway، حیدرآباد
 2540139	6836951	Fatima		
 2540195	6837120	Shahbazi		
+2540257	6836387	Haji Baba Hayaat Jamia Masjid		Pathan Colony Rd، حیدرآباد
 2540265	6834082	Karimi		Naseem Nagar Road، حیدرآباد
 2540271	6838657	Jamal E Mustafa Masjid		
 2540285	6836835	Madina Deobandi		
@@ -208,6 +227,7 @@
 2540712	6833357	Naqqash Villas Phase - II Masjid		Hyderabad Bypass، حیدرآباد
 2540737	6837013	Lal		
 2540779	6835984	Mohamamdi		National Highway، حیدرآباد
+2540781	6827846	Hussaini Masjid		Pakistan
 2540869	6834434	Hawa		Happy Homes Road، حیدرآباد
 2540902	6836414	Qadri Mosque		National Highway، حیدرآباد
 2540907	6834267	Sayedna Shah Mardan Shah Sani		Happy Homes Road، حیدرآباد
@@ -219,6 +239,7 @@
 2541103	6836459	Qadeemi		National Highway، حیدرآباد
 2541106	6835224	Saifee		Jamshoro Road، حیدرآباد
 2541143	6834771	Muhammadi		Citizen Road، حیدرآباد
+2541328	6836364	Madina Masjid Kalhora Colony		near eye hospetal and central jae l، Hyderabad
 2541368	6889574	Village Qazi Noor Muhhammad's main Masjid		Masjid street، Qazi Noor Muhhammad Laghari
 2541509	6836703	Mubarak Jamat Khana		Street 5، حیدرآباد
 2541544	6838169	MASJID SHAMS		حیدرآباد
@@ -231,10 +252,16 @@
 2541699	6836289	Masjid Gulistan e Fatima		Street 13، حیدرآباد
 2541828	6834968	مسجد بلال		Dr Saleh Memon Road، حیدرآباد
 2541842	6837927	Subhanallah Masjid		حیدرآباد
+2541905	6834295	Banu Hashim Masjid By Pass Qasimabad Hyderabad		Gul، Hyderabad
 2542079	6835540	Jamia Masjid Ahlehadees Diplai Memon		Dr Saleh Memon Road، hyderabad
 2542193	6834365	Bhitai Nagar		Jamshoro Road، حیدرآباد
 2542198	6837973			
+2542241	6834054	جامع محمدی مسجد شہباز ٹاؤن قاسم آباد		جامع محمدی مسجد شہباز ٹاؤن قاسم آباد حیدرآباد نزد ہونڈا پیلس، Hyderabad
+2542269	6827755	Masjid Imam Zamana		Jam Shoro
+2542864	6837767	Jamia Masjid Faizan-e-Ameen		Byepass Town, near Jamia Masjid Aqsa and Iqbal Sweet and Nimko، تعلقہ قاسم آباد
+2542881	6827996	Masjid sajjadia jamshoro		jamshoro phatak، Jam Shoro
 2543009	6828379			Jamshoro Road، Jamshoro
+2543075	6852631	Talpur Village Masjid		nizamani، تعلقہ حیدرآباد دیہی
 2543351	6835315			
 2543365	6827418	LUMHS Mosque		Indus Highway، Jamshoro
 2543419	6838203	Isra University Mosque		National Highway
@@ -250,6 +277,7 @@
 2545747	6871971	Qibla Masjid		Mirwah Road، Tando Allahyar
 2545923	6871980	Moj Darya Masjid		Mirwah Road، Tando Allahyar
 2545948	6838910			
+2545967	6871404	Jamia Masjid Dar Al Uloom Tando Allahyar		Chamber Road، Tando Allahyar
 2545993	6871776	Farooqi Masjid Tando Allahyar		Chambar Road، Tando Allahyar
 2546282	6839194	Harmain Mosque		
 2546293	6872284	Faizan-e-Madina		Tando Allahyar
@@ -273,11 +301,14 @@
 2559476	6844865	Haji Hashim Masjid		National Highway، matiari
 2559620	6844601	Memon Masjid Matiari		National Highway، Matiari
 2559626	6844311	Madina Masjid		National Highway، matiari
+2559632	6844048	Masjid Imam Zain Ul Abdeen As Matiari		Masjid Imam Zain Ul Abdeen as Matiar، Matiari
 2559681	6844615	Qazi Masjid(Mosque)		National Highway، Matiari
 2559691	6844689	Hafiz Noor Muhammad Masjid		National Highway، Matiari
 2559720	6844591	Jamia Masjid Matiari		National Highway، Matiari
 2559817	6844678	Afzal Shah Waari Masjid		National Highway، Matiari
 2559843	6844568	Shah Warayo Mosque		National Highway، Matiari
+2559988	6844666	Munara Masjid Matiari		Munara Masjid Matyari، Matiari
+2560000	6845000	Masjid Imam Zain Ul Abdeen As Matiari		Masjid Imam Zain Ul Abdeen as Matiar، Matiari
 2570116	6856173	Odero Lal Shrine		
 2575684	6865452	Masjid Darus salam Mosque		Tando Adam Bypass، Tando Adam
 2575770	6864737	Masjid-ul-Muslim'meen		Tando Adam Bypass، Tando Adam
@@ -287,14 +318,20 @@
 2576025	6865485	EidGah		Tando Adam Bypass، Tando Adam
 2576334	6865635	Farooqi Masjid		Tando Adam Bypass، Tando Adam
 2576385	6865387	Firdous Masjid Old Markaz Tando Adam		Tando Adam Bypass، Tando Adam
+2576460	6865558	Hira Masjid Toor Colony Tando Adam		Toor Colony، Tando Adam
+2576479	6866131	جامع مسجد ختم نبوت ٹنڈوآدم		ایم اے جناح روڈ، Tando Adam
 2576527	6865797	Makki Masjid		Tando Adam
+2576677	6865900	Masjid Al Quba		جامع مسجد قباء اہلحدیث، Tando Adam
 2576716	6865615	Juman Shah Masjid Tando Adam		Tando Adam
 2576757	6866054	Pathan Masjid		Tando Adam
 2576815	6866226	Madani Markaz Faizan E Madina		Tando Adam
 2576891	6866646	Huzaifa Masjid		Tando Adam
 2580652	6849131	Shrine of Shah Abdul Latif Bhittai		
 2583198	6839990			
+2584164	6868357	جامع مسجد ختم نبوت ٹنڈوآدم		ایم اے جناح روڈ، Tando Adam
 2585094	6838467			
 2585212	6838415			
 2585253	6838259			
 2586683	6835601			
+2592273	6862315	Lohar Gihtti Markazi Jama Masjid		Shahi Bazar shahdadpur، Shahdadpur
+2592664	6861767	Markaz e Islami Farooqui Masjid		Hospital Road، تعلقہ شہدادپور

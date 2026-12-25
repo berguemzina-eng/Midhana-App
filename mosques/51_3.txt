@@ -1,5 +1,8 @@
 5100813	388365	Moskee Wetteren		Kattestraat، Wetteren
 5103368	374212	Yavuz Sultan Selim Moskee		Langestraat
+5103435	372545	Moskee Nieuw Gent		Nieuw Gent، Gent
+5104371	374699	Moskee Badr		Kerkstraat 188، Gent
+5105000	373330	Moskee Nieuw Gent		Nieuw Gent، Gent
 5105487	373787	Moskee Eyüp Sultan Camii – Grote Moskee van Gent		
 5105799	373678	Moskéé Okba Ibn Nafi		
 5106138	370239	Moskee Al Fath		
@@ -7,14 +10,17 @@
 5106351	370650	Fatih Camii		
 5106876	372939	Moskee Etihad-ul-Muslimeen		Voormuide، Gent
 5107137	370765	Mosque Tevhid Camii		Francisco Ferrerlaan
+5107252	372899	Moskee Ensarija		Makelaarsstraat 45/a، Gent
 5107482	371251	Hazrat Abubakar Sediq		
 5109749	398681	Diyanet Sakarya Moskee		Sterrestraat
 5109978	399404	Imam Malik Moskee		Hoedhaarstraat، Lokeren
 5110751	398920	Sakarya		
 5119507	319472	Islamitisch Cultureel Centrum		Diksmuidse Heerweg، Sint-Andries
+5119813	380358	Moskee El Mohsineen Zelzate		Knikkerstraat 2، Zelzate
 5126587	391182	Ulu Moskee		
 5133315	383562	Bilâl-i Habeşi Moskee		
 5145712	356787	Touba Moskee		
 5148075	360030	Yıldırım Beyazıt Moskee		
 5148908	361501	Al Rahman Moskee		
 5149974	388001	Moskee Arrahman		
+5150320	362057	Yildirim Beyazit Camii Middelburg		Oostkerkplein 5، Middelburg

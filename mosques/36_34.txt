@@ -10,6 +10,7 @@
 3638345	3402341	Esenbel Camii		Mersin
 3639427	3404996	Karadedeli Camii		Mersin
 3640820	3407105	Emine Persentili Camii		Mersin
+3641702	3408278	Susanoğlu Merkez Camii		Silifke
 3642242	3408454	Fatih Sultan Camii		Mersin
 3643145	3407874	Merdivensay Mahallesi Cami		Mersin
 3646281	3414600	Kızkalesi Mah. Merkez Camii		Mersin
@@ -51,6 +52,7 @@
 3660039	3419348	Dr. Nazım Baş Camii		Mersin
 3660261	3430679	Erdemli Ulu Camii		Mersin
 3660305	3429956	Akdeniz Camii		Güzeloluk Caddesi، Mersin
+3660431	3430820	Çamlık Camii Erdemli		Alparslan Türkeş Bulvarı 127، Erdemli
 3660498	3427870	Mehmet Akif Ersoy Camii		Mersin
 3660579	3431916	Kuyuldak Camii		Erdemoğlu Bulvarı، Mersin
 3660685	3429502	Koyuncu Camii		Mersin
@@ -61,6 +63,8 @@
 3660813	3427351	Hz. Osman Camii		Mersin
 3660876	3429879	Uhud Mescidi		Mersin
 3660877	3426162	Hz. Hamza Camii		Mersin
+3661103	3431156	GÜNeŞ Camİİ		Sümbül Sk.، Erdemli
+3661111	3430240	Erdemli Türbe Camii		Erdemli
 3661240	3432062	Yeşil Camii		Alparslan Türkeş Bulvarı، Mersin
 3661254	3431161	Osmanlı Camii		3007. Sokak، Mersin
 3661274	3427095	Karyağdı Camii		Mersin
@@ -98,6 +102,7 @@
 3664751	3436934	Aşağı Tömük Camii		
 3665030	3430433	Karakeşli Mah. Camii		Mersin
 3665099	3433992	Arpaçbahşiş Merkez Camii		
+3665117	3438045	Tömük Yeşilyurt Camii		Erdemli
 3665235	3438213	Yeşilyurt Camii		Mersin
 3665299	3406625	Tapuerli Merkez Camii		Mersin
 3665406	3431700	Selimiye Camii		Mersin
@@ -109,10 +114,12 @@
 3666645	3438325	Sarıbeyli Camii		Mersin
 3666833	3435690	Tömük Cumhuriyet Camii		Yayla Caddesi، Mersin
 3667133	3439188	Özmen Camii		Mersin
+3667430	3440262	Kargıpınarı Fatih Camii/ Erdemli		Erdemli
 3667475	3440405	Fatih Camii		Merkez
 3667487	3433208	Kuba Camii		Mersin
 3667492	3436623	Tömük Mah. Yukarı Camii		Kargıpınarı Caddesi، Mersin
 3667545	3434308	Tömük Yeşildere Camii		Yayla Caddesi، Mersin
+3667590	3441016	Cesmeli Camii		Erdemli
 3667703	3418436	Aslanlı Mah. Camii		Mersin
 3667723	3402527	Hz. Ebubekir Camii		Mersin
 3667745	3441156	Kargıpınarı Mah. Merkez Camii		Mersin
@@ -145,6 +152,7 @@
 3671726	3437860	Çamlı Camii		Merkez
 3671816	3447762	Aliyyul Murtaza Camii		Kazım Karabekir Caddesi، Mersin
 3672167	3449093	Fatih Camii		Mersin
+3672178	3449325	Davultepe Camii		İstiklal Caddesi 1، Akdeniz
 3672279	3437927	Hacıhalilarpaç Mah. Merkez Camii		Merkez
 3672512	3447119	Davultepe Anayurt Camii		Mersin
 3672936	3450454	Hz. Bilal-i Habeşi Camii		39644. Sokak، Mersin
@@ -184,10 +192,12 @@
 3676971	3412151	Limonlu Camii		Mersin
 3677040	3412779	Aydınlar Mah. Merkez Camii		Mersin
 3677203	3455768	İl Özel İdaresi Camii		Hüseyin Okan Merzeci Bulvarı، Mersin
+3677242	3456563	Hz. Omer Camii		Yenişehir
 3677261	3456797	Kumluk Camii		Mersin
 3677277	3455338	Hacı Halide Altay Camii		2351 Sk.
 3677311	3411721	Hocaoğlukuyusu Camii		Mersin
 3677355	3456430	Hazreti Ömer Camii		2257 Sk.، Mersin
+3677524	3456104	Yörükler Camii		Yenişehir
 3677608	3442637	Pelitkoyağı Mahallesi Camii		Mersin
 3677639	3457842	Mustafa Yıldırım Camii		Adnan Menderes Bulvarı، Mersin
 3677686	3457369	Göçmen Camii		
@@ -197,8 +207,11 @@
 3677894	3435225	Olukönü Camii		Merkez
 3677918	3459242	Kültürpark Mesciti		Kültür Parkı، Mersin
 3677995	3455755	Hz. Hüseyin Camii		2627 Sokak، Mersin
+3677997	3459971	Miktat Camii		Yenişehir
 3678054	3454994	Şehit Erol Olçok İHO Mescidi		23146 Sk.، Mersin
+3678057	3456373	Hz. Omer Camii		Yenişehir
 3678061	3410529	Çadırkent Camii		Mersin
+3678230	3456455	Menteş Camii		Yenişehir
 3678262	3460130	Muğdat Camii		
 3678276	3460588	Pirireis Camii		2. Cadde، Mersin
 3678467	3401360	Güneyli Mah. Camii		Merkez
@@ -245,6 +258,7 @@
 3680276	3445094	Cemilli Mahallesi Camii		Mersin
 3680302	3459480	Palm City AVM Mescidi		Mersin
 3680321	3455699	Laleli Camii		Mersin
+3680345	3455919	Deniz Mahallesi Laleli Camii		Yenişehir
 3680391	3461455	Zeytinli Bahçe Camii		
 3680410	3462208	Eski Hal Camii		Mersin
 3680491	3461685	Saltoğlu Mehmet Efendi Mescidi		Sait Çiftçi Caddesi، Mersin
@@ -313,9 +327,11 @@
 3682751	3462859	Kuba Camii		
 3682803	3446699	Turunçlu Mahallesi Camii		Mersin
 3682823	3459975	Hazreti Hamza Camii		Mersin
+3682861	3461573	Mersin Toroslar Nur Camii		Toroslar
 3682863	3467355	Şair Nabi Camii		63100. Sokak، Mersin
 3682867	3465739	Hal Camii		Mersin Sebze ve Meyve Hal Kompleksi، Mersin
 3682887	3461977	Nur Camii		Mersin
+3682898	3462213	Mersin Toroslar Nur Camii		Toroslar
 3682919	3433000	Mühlü Camii		Mersin
 3683082	3461326	Hazreti Eyüp Cami		Mersin
 3683101	3463723	Hz. Aişe Camii		5894. Sokak، Mersin
@@ -380,6 +396,7 @@
 3687044	3419589	Hacıalanı Mah. Dudaklılar Camii		Mersin
 3687129	3455640	Işıktepe Mahallesi Camii		Mersin
 3687130	3465187	Hz. Ali Camii		24414. Sokak، Mersin
+3687345	3465878	Civanyaylağı Merkez Camii		Civanyayla Mah، Akdeniz
 3687382	3465785	Bekirde Mahallesi Camii		
 3687517	3458628	Buluklu Mahallesi Camii		
 3687640	3482594	Fatih Camii		
@@ -429,11 +446,14 @@
 3691461	3487096	Darül Hadis Camii		Mersin
 3691463	3491324	Hacı Ahmet Gül Camii		Yeni Tarsus Devlet Hastanesi، Mersin
 3691507	3482249	Bağlarbaşı Merkez Camii		Mersin
+3691540	3489097	Tarsus makam camii		Tarsus
+3691545	3489632	Tarsus makam camii		Tarsus
 3691561	3489748	Tarsus Ulu Camii		Mersin
 3691561	3490785	Tekke Sanayi Camii		Mersin
 3691598	3487468	Mithatpaşa Cami		Tarsus/Mersin
 3691618	3489390	Melik Tahir Camii		Mersin
 3691630	3491533	82 Evler Camii		Mersin
+3691670	3490000	Tarsus Yeşilyurt Mahallesi Mollakerim Camiinde		Tarsus
 3691774	3489783	Eski Camii		
 3691777	3486365	Hz. Mevlana Camii		Mersin
 3691829	3466255	Hebilli Camii		Mersin
@@ -460,6 +480,7 @@
 3692554	3486381	Gaziler Mahallesi Merkez Cami		
 3692561	3437477	Hacı Veli Camii		Mersin
 3692624	3493399	Ferahim Şalvuz Mahallesi Cami		Mersin
+3692649	3488296	Tarsus Yeşilyurt Mahallesi Mollakerim Camiinde		Tarsus
 3692711	3489735	Mahallesi Merkez Cami		Mersin
 3692736	3484957	H. Rikap Toprak Camii		Mersin
 3692754	3454054	Korucular Mahallesi Camii		Mersin

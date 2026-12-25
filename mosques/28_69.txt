@@ -1,4 +1,7 @@
+2801689	6931619	Village Achhi Masjid, Daharki, Sindh		Village Achhi Masjid, Dad Laghari, Daharki, Sindh, Pakistan، Ghotki
+2803330	6955000	جامع مسجد ميرپور ماٿيلو		مدرسه مفتي غلام الله خان ڪولاچي، Mirpur Mathelo
 2803717	6968646	Engro Mosque Daharki		
+2804079	6941897	Faizan Attar Masjid Sarhad		Station Rd، تعلقہ گھوٹکی
 2805605	6932350	Masjid Darai Ghoto		
 2808865	6945813			
 2808882	6946215			
@@ -7,10 +10,13 @@
 2813939	6905452			
 2819855	6903045			
 2823174	6918357			
-2842309	6991136			
+2824462	6917905	Madni Masjid Kandhkot Markaz		Near Court Building
+2825003	6918155	Jamia Masjid Al Hamad		Al Hamad Masjid Near Twon Committee Kandhkot، تعلقہ کندھ کوٹ
+2842309	6991136	Bhong Mosque		
 2842535	6968549	Muhammadi Masjid		
 2842975	6969004	Makki Masjid		
 2843314	6968484	جامع مسجد	مسجد جامع	
+2843341	6958058	السعیدی مسجد کشمور سندھ		
 2843381	6968169	Madani Masjid		
 2843414	6967662	Ghousia Masjid		
 2843548	6968427	Faridi Masjid		

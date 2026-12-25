@@ -291,6 +291,7 @@
 3848183	4340963	Hacıbekir Mahalle Marünüs Camii		
 3848229	4332949	Hacı Abdurrahman Camii		Van
 3848233	4338322	Sultanoğlu Camii		Van
+3848239	4336134	Hatuniye Camii		İpekyolu
 3848260	4333280	Eminpaşa Zinnureyn Camii		Van
 3848275	4335796	Sohbetiye Camii		
 3848289	4339705	Hacı Süleyman Camii		Van
@@ -334,6 +335,7 @@
 3849050	4337033	Yeni Sofubaba Camii		
 3849055	4342389	Furkan Camii		Van
 3849081	4333882	Sefa Camii		Van
+3849124	4339787	Yeni Şehir Camii		İpekyolu
 3849136	4339051	Hacı Hüsnü Camii		
 3849177	4339568	Behiye Şavur Camii		
 3849187	4333915	Dörtyol Camii		Van
@@ -373,6 +375,7 @@
 3849833	4339501	Ezberciler Camii		Van
 3849874	4338296	Akyıl Camii		Van
 3849882	4340762	Şerefiye Camii		
+3849904	4340481	Dervişoğlu Camii		Şerefiye Mah، İpekyolu
 3849909	4339185	Hacı Ethem Soydan Camii		Van
 3849923	4339037	Selahaddin Eyyübi Mescidi		Van
 3849923	4344058	Bostaniçi Mahalle Mehmet Atıf Camii		Van
@@ -430,6 +433,7 @@
 3850468	4337406	Yusuf Edhem Mescidi		Van
 3850490	4338112	Arvas Camii		Van
 3850492	4394051	Bağrıaçık Mahalle Akgöl Camii		Van
+3850517	4333270	Van Tarihi Hüsrevpaşa Camii		Van Kalesi، İpekyolu
 3850521	4339688	Seyyit Taha Mescidi		Van
 3850539	4335172	Hz.Ali Camii		
 3850610	4341590	Jandarma Kışla Camii		Van

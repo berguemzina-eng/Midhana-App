@@ -1,5 +1,13 @@
+2700073	8359380	Chhapiya Village Masjid		Chhapiya Village Rd، Maharajganj Sub-District
+2700881	8361627	Noori Jama Masjid		Maharajganj
+2703444	8322581	Mosque Pachma		Pachma، Campierganj
 2708622	8323514			
+2714981	8356294	Noori Jama Masjid		Bismil، Maharajganj
 2715592	8318500			
+2724367	8326874	Masjid Ahirauli		Brijmanganj Rd، Pharenda
+2727489	8308396	Jama Masjid		Naugarh
+2737419	8380194	Bahuar Masjid		Amara Urf Jhulanipur، Nichlaul
+2741261	8314193	Jama Masjid		Nonhawa, Piparsan، Naugarh Sub-District
 2745360	8305317	मस्जिद		
 2745664	8301887	मस्जिद		
 2745694	8303696	मस्जिद		
@@ -13,14 +21,19 @@
 2746719	8302998	रौजतुल असफ़र मदरसा		
 2746865	8307229	जामा मस्जिद		
 2747048	8388387	Mahalbari Mosque		
+2747076	8300417	Masjid-E-Islam Suthauli Bhansar		Yashodhdra Ward 5, Suthauli Bhansar, Kapilvastu, Nepal، Lumbini
 2747316	8300267	मस्जिद		
 2747656	8300680	मस्जिद		
 2748921	8330691	Mosk		
 2749473	8306128	मस्जिद		
 2749832	8314903			
+2750000	8345000	Masjid Rahmaniya - Bhairahawa, Nepal		Siddharthanagar
 2750295	8301171	मस्जिद		
 2750365	8305885	नुरी मस्जिद		
 2750599	8344929	Jama masjid rahamaniya		
 2750812	8344602	Jama masjid ahle hadees jamia mohammadiya		
+2750955	8353738	रजा जामा मस्जिद धकधई		रोहिणी गाउँपालिका धकधई वार्ड न.3 रुपन्देही नेपाल، Sitapur
 2751754	8344617	Madina Jama Masjid		
 2760181	8348073			
+2786852	8354471	Tansen Jama Masjid		Bhagwati Tole، Tansen
+2798545	8376983	Abre Rahamat Sunni Jame Masjid - Waling		Mirdi، Waling

@@ -5,10 +5,16 @@
 2113625	9218822			
 2114201	9219148			
 2114311	9219289			
+2117157	9215561	থাইংখালী ষ্টেশন জামে মসজিদ		থাইংখালী বাজার، Balukhali
 2118814	9215653			
 2118991	9216012			
 2121135	9213537			
+2126738	9210999	দক্ষিণ রত্না সাদৃকাটা জামে মসজিদ		Ratnapalong Setu, Cox's Bazar - Teknaf Hwy، কক্সবাজার জেলা
 2127180	9210574	ঝাউতলা কেন্দ্রীয় জামে মসজিদ		
+2127758	9209512	রুমখাঁ কোলাল পাড়া জামে মসজিদ		Ukhiya
+2130701	9213564	বাইতুল করিম মসজিদ		কক্সবাজার জেলা
+2132777	9211601	Dokkin Dariar Dighi Rabar Drame Jame Masjid		drame jamek musjid, Unnamed Road Dokkin dariar dighi rabar، কক্সবাজার
+2133780	9207909	Dakkhin Khuniya Palong Station Jame Masjid		Cox's Bazar - Teknaf Hwy، কক্সবাজার জেলা
 2142621	9217493			
 2142687	9208192	Tachipool Jamee Mosjid		
 2142745	9217868			
@@ -17,11 +23,13 @@
 2143004	9217804			
 2146473	9210214	Nurpara Jame Masjid		
 2147257	9209816	জোয়ারিয়া নালা এমদাদুল উলুম মাদ্রাসা		
+2153511	9202949	দক্ষিন নাইক্যংদিয়া কেন্দ্রিয় জামে মসজিদ		দক্ষিণ নাইক্যংদিয়া, পোকখালী,
 2153807	9205587	maiz para masjid		
 2154162	9205396	South Maiz Para Central Jame Masjid		
 2154445	9206754	Hazarat Abu Bakar Siddique (R) Jame Mosque		
 2154589	9205930	Uttaor maiz para masjid		
 2154695	9206212	Golam Mostafa Jame Masjid গোলাম মোস্তফা জামে মসজিদ		
+2155367	9206656	ঈদগাঁও আদর্শ শিক্ষা নিকেতন মসজিদ		Idgaon Bus Station، কক্সবাজার সদর
 2155452	9206156	"Jalilia Mosque,idgoan Bazar South."		
 2160761	9206130	Noyapada Mosque		
 2161554	9206680	Khutakhali Bazar Jame Mosjid		"Khutakhali Bazar, Chakaria (Chittagong Cox's Bazar Highway)"، Cox's Bazar
@@ -29,6 +37,7 @@
 2162638	9207692			Chittagong Cox's Bazar Highway، Chakaria
 2164504	9231932			
 2165222	9230847			
+2166129	9207433	পশ্চিম মাইজপাড়া জামে মসজিদ।		ডুলাহাজারা ইউনিয়ন، Cox's Bazar
 2166399	9207457	Maizpara Mosque		
 2166720	9207875	Safari Park Jame Mosque সাফারি পার্ক জামে মসজিদ		
 2167171	9207461	Police Fari Jame Mosque		
@@ -46,6 +55,7 @@
 2175704	9207660	Coachpara Jame Masjid কোচপাড়া জামে মসজিদ		
 2176204	9207579	Chiringa Society Jam-E Masjid		
 2176211	9207551	Society Baitul Mawa Shahi Jame Masjid		
+2176257	9220567	চাম্পাতলী বায়তুল আমান জামে মসজিদ		lama -sualock রোড এর কাছে, চাম্পাতলী,১নং ওয়ার্ড,লামা পৌরসভা,، Bandarban
 2176647	9207638	Chiringa Station Jame Masjid		
 2177046	9207475	Ward No. 2 Baitur Rahman Jame Masjid		
 2177501	9208418	বায়তুন নুর জামে মসজিদ		
@@ -75,7 +85,9 @@
 2196029	9206116	রাতার কূল জামে মসজিদ		
 2196392	9206195	Mosjide Saleqin		
 2196766	9206326	Shah Saheb Gate Jam-e Masjid		
+2197811	9206310	শাহ্ জব্বারিয়া জামে মসজিদ কমপ্লেক্স - Shah Jabbaria Jame Masjid Complex		Chunati Hadur Pahar, Chunati, Lohagara، Chittagong
 2197864	9207585	Hazir Para Masjid		
 2197996	9208084	সুফি মিয়াজি পাড়া জামে মসজিদ		
+2198752	9206232	কবির মোহাম্মদ সিকদার পাড়া জামে মসজিদ		চট্টগ্রাম জেলা
 2199011	9208503	Islamia Madrasha Jame Masjid ইসলামিয়া মাদ্রাসা জামে মসজিদ		
 2199159	9208669	লোহাগাড়া স্টেশন জামে মসজিদ		

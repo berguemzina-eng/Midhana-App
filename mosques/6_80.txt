@@ -8,10 +8,14 @@
 603594	8022008	Masjid Al Hussain		
 603606	8022160			
 603706	8024730			
+603816	8022832	Thalapitiya Muhiyadeen Jumma Masjid		Abdul Wahab Mawatha,، Galle
+603829	8021004	Kandewatta Quadir Jummah Masjid		Kandewatta Mosque Road، Galle
 603844	8022350	Muhiyaddeen Jumma Masjid		
+603850	8022237	Mohideen Jumma Mosque		Galle
 604087	8022411	Nabaviyya Taikka		
 604428	8022048			
 604527	8022246			
+604731	8022564	Masjid Muhyiddeen Thaika.		Galle
 605203	8023856	Haliwala Jumma Masjid		
 605290	8019034	Piyadigama Mosque		
 606665	8018051	Bawan-Thakkiya Mosque		
@@ -20,20 +24,30 @@
 607019	8021456	Navinna Jumma Masjid		
 607196	8017843	Ginthota Muhiyiddeen Jumma Mosque		
 611870	8067158	Jumma Mohideen Mosque		
+612111	8047972	Mosque Godapitiya Akuressa		Akuressa
 612365	8048435	PORWAI JUMMAH MOSQUE		
 628253	8004068	Balapitiya Mosque		
 643884	8000418	Grand Mosque - Muhiyaddeen Jummah Masjid		Dharga Town
+644143	8000750	Meera Masjid		Zavia Rd، Aluthgama
+644191	8001545	Dharul Hudha Masjid Dharga Town		Dharga Town East
+644566	8000390	Dharul Hudha Masjid Dharga Town		
 658065	8057357	Jumma Masjid		Pelmadulla - Embilipitiya - Nonagama Highway، Kahawatta
 658191	8014611			
 662923	8072329	Masjid Kirimetithenna		weliyoya road
+664628	8070602	Balangoda Grand Mosque		Grand Jumma Masjid,Gorakahamda., 167 Kaltota Rd، Ratnapura District
 665057	8069915	Town Masjid		Balangoda Main street
+667942	8040427	Saviya Mosque		Ratnapura
 668028	8040851			
+668278	8039920	Nahoor Meera Jum Ah Mosque		vihara mawatha، Ratnapura
 676802	8096154			
+682969	8099508	Bandarawela Jumma Mosque		Welimada Road، Bandarawela East
 683121	8057235			
 683146	8098804	jummah masjith mosque		
 683659	8027663	Baduwaththa Muhiyadeen Jumma Masjid		
+684306	8092281	Gurutalawa Grand Mosque		Welimada Town
 685669	8009307	Masjidun Noor Jumma Mosque		Meepe-Ingiriya Road، padukka
 685903	8025563	Masjidul Noor		Eheliyagoda
+685926	8008432	Masjidul Al-Azeeza		224, School Road, Galagedara.، Padukka
 689034	8092403			
 689185	8059904	Hatton Jumma Mosque		
 690507	8091127	Welimada Mosque		
@@ -42,8 +56,12 @@
 693722	8066169			
 694760	8001219	Raxapana Jumma Mosque		
 695355	8021239	Jumma Masjid		Avissawella
+695429	8001831	Malwana mosque		Malwana
 695621	8001907	Al-Masjidul Musthafaviyyah Thakkiya		
 695688	8022061	Talduwa Jumma Mosque		
 696259	8093932	kottagoda jummah masjith		
+697086	8078358	Nuwara Eliya Mosque		Nuwara Eliya
 697217	8078117	Jumma Masjid		Hawaeliya
 697618	8076591	Al Kabeer Grand Mosque		Nuwara Eliya
+697938	8075070	Masjidul Umar		Masjidul Umar Muslim Mosque, No 25, Shanthipura, Nuwara-Eliya، Nuwara Eliya
+698333	8026670	Shabeel Ur Rashad Mosque Inamil Hassan		Bamunumulla، Atulugama

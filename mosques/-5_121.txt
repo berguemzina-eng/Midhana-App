@@ -6,41 +6,88 @@
 -479453	12179957			
 -478670	12174740			
 -478285	12158592			
+-478221	12158743	Masjid Nurul Wathan Bajo		Bombana
+-478006	12158295	Masjid Raya Boepinang		Jalan Poros Boepinang-Kolaka، Bombana
 -477969	12179056			
 -476043	12173515			
+-474861	12172082	Masjid Nurul Ashar		Desa Tampabulu
 -474644	12177129			
 -474440	12171009			
+-474073	12152441	Masjid Desa Barangga		Jalan Poros Boepinang-Kolaka
 -474027	12172516			
+-471701	12194208	Masjid Nurul Jadid		Taubotno، Sulawesi
 -470064	12152522			
 -469590	12152975			
 -467586	12150011			
 -461462	12199147	MASJID AL-KAUTSAR		
 -461271	12199408			
--443334	12152130			Jln. Poros Desa Tondowolio، Polewali
+-458649	12147374	Masjid Raya Nurul Jihad Toari		Matabundu
+-456022	12150356	Musolla BAHRUL ULUM		Blok CB No. 7 Desa، Kolaka
+-448202	12151467	Masjid Nurul Yaqin		Kolaka
+-443334	12152130	Masjid Darussalam		Jln. Poros Desa Tondowolio، Polewali
 -442109	12151960	Masjid Al Qiamah	مسجد القيامة	
 -440524	12152326			
 -438249	12155132	mesjid raya popalia		
 -437861	12156667	mesjid kecil popalia		
 -437621	12152079	mesjid raya anaiwoi		
 -437313	12152362	mesjid hijau		
+-433541	12151921	Masjid Darut Taqwa		Jl. Poros Pomalaa-Boepinang، Sulawesi
 -432661	12193047			
--430374	12192714			
+-431809	12153223	Masjid Al-Gazali		Sulawesi
+-430374	12192714	Masjid RAYA Penanggo		
 -430193	12191957			
 -429972	12190390			
+-428922	12155909	Masjid Darussalam Oko-oko		Sulawesi
 -428667	12191454			
 -421999	12190546			
 -420679	12185405			
 -419402	12193624			
 -419273	12159867			
 -419124	12193231			
+-417969	12160768	Masjid Ar Rahmat		Kolaka
+-417919	12161568	Masjid At-Taqwa		Bandar Udara PT. Antam، Kolaka
 -417905	12161223	Masjid Tajjudin	مسجد تاج الدين	
 -417702	12163856			
+-417580	12161324	Masjid Nurul Huda		Jl. Mesjid Raya، Kolaka
+-417462	12164904	Masjid Babussalam		Jalan Poros Tangettada-Kolaka
+-417295	12161704	Masjid nurul taqwa		Tonggoni pomalaa، Kolaka
 -417171	12165877	Masjid Nurul Taqwa	مسجد نور التقوى	
+-416768	12169370	Masjid Puulemo		Sulawesi
 -415901	12191937			
+-415374	12191475	Masjid Nurul Yaqin		Atula, Ladogi، Kolaka
+-414888	12189362	Masjid Al -Khlas Bendungan Ladongi		Ladongi
 -413673	12190722			
+-412934	12190805	Masjid Ldii ladongi		Kolaka
+-411693	12168400	Masjid Almujib Desa Tikonu		Jl. Sangia Nibandera, Desa Tikonu، Kolaka
+-411474	12167747	Masjid Bilal Bin Rabah Wundulako		Kolaka
+-409496	12189239	Masjid Babul Jannah Lamoare		Kolaka
+-408743	12189016	Masjid Nurul Jihad Loea		Kolaka
+-408451	12164705	Masjid Babul Jannah		JL.poros kolaka-Kendari ,depan terminal sabilambo، Kolaka
 -408352	12163995	Masjid Babut Taaqwa	مسجد باب التقوى	
+-407932	12163303	Masjid Jami' Nurul Iman Lalombaa		Jl. Pemuda No.28، Kolaka
+-407875	12163921	Masjid Al Amin		Perumnas Lalombaa، Kolaka
+-407284	12162401	Masjid Agung Khaerah Ummah Kolaka		Kolaka, Sulawesi Tenggara، Kolaka
+-406932	12161674	Masjid Nurul Ikhlas		Jl. Karya Indah، Kolaka
+-406592	12162229	Masjid Nurul Iman		Kolaka
+-406580	12160976	Masjid Khoirul Bariyah		Jalan By Pass، Kolaka
+-406553	12161190	Masjid Riyadhus Shalihin		Jl. Ahmad Mustin، Kolaka
+-406410	12161800	Masjid Manunggal Al-Jariah		Jl. Pemuda No.106، Kolaka
 -406289	12160999	Masjid Babul Gaffar	مسجد باب الغفار	
+-406100	12160571	Masjid Al Ichlas		Jl. Merpati، Kolaka
+-406049	12159649	Masjid AL-FADHIILAH		Pasar Raya Mekongga Kolaka، Kolaka
 -405938	12159172	Masjid Agung Kolaka		
+-405823	12160888	Masjid Nurul Yaqin		Jalan Pramuka، Kolaka
+-405723	12159375	Masjid Darussalam		Jl. Mesjid Raya، Kolaka
+-405649	12159129	Masjid Agung Khaera Ummah		Jalan Pahlawan 28، Kolaka
 -405616	12160125	Masjid Hidyatullah	مسجد هداية الله	
 -405371	12159220	Masjid Besar At-Taqwa		
 -405012	12159142	Masjid An - Nur Kolaka		
+-404947	12159385	Masjid Al Fadilah		Komp. Pasar، Kolaka
+-404880	12158273	Masjid Mir'atul Mujahid		Jl. TPI No.14، Kolaka
+-404774	12157932	Masjid Ummu Zahra		h., Gg. Laura، Kolaka
+-404568	12189364	Masjid Jabal Nur Rate Rate		Rate-Rate Tirawuta، Kolaka
+-404503	12157790	Masjid Babul Khaerat		Jalan Abadi، Kolaka
+-402788	12191565	Masjid Fathul Huda		Sulawesi
+-401399	12150682	Masjid Induha		Jl. Poros Ranteangin - Kolaka، Sulawesi
+-401345	12155096	Masjid Al Hidayah		Kolaka
+-401106	12187330	Masjid Jahid Al Munawar		Sulawesi

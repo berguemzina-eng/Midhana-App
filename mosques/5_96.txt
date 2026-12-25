@@ -1,33 +1,46 @@
+505138	9690299	Masjid Darul Jadid		Dusun Blang Ranto No.24394، Sawang
 511448	9670991			
 513535	9672400			
+514357	9686861	Masjid Jamik Istiqamah Leubu Mesjid		Jln.Sp.Leubu Ulee Glee Km2 Leubu Mesjid, Kec.Makmur، Bireuen
 514465	9671597			
 514584	9671984			
+514698	9671455	Masjid Al-Hidayah		Blang keutumba, Juli, Bireuen, Nanggroe Aceh Darussalam، Seuneubok Rawa
+515152	9677698	Masjid Baitul Muttaqin Uteun Gathom		Peusangan Selatan
 515654	9669273			
+515687	9631451	Masjid Raudhatul Mualla		Bandar Dua
+515946	9670236	Masjid Mns. Lampoh		Mns. Lampoh، Bireuen
 516057	9662451			
 516144	9648516			
 516219	9662159			
 516234	9660833			
 516356	9630284			
+516484	9679912	Masjid Jami' Baitul Abrar		Peusangan Siblah Krueng
 517164	9608622			
 517187	9661534	Meunasah Desa Alue Sijuek		
 517569	9662613			
 517575	9629288			
+517586	9632851	Masjid Babul Iman		Jalan Banda Aceh-Medan، Pidie Jaya
 517629	9634478			
 517684	9637789			
 518102	9670451			
+518105	9635030	Masjid Baro		Jalan Batas Pidie-Bireuen، Samalanga
 518395	9626806			
+518407	9658538	Masjid Jamik Tgk. Muqaddin		Peudada
 518450	9670358			
 518531	9650834	Mesjid Imum Syafi'i		Jalan Raya Banda Aceh - Medan، Jeunieb
 518586	9652777	Mesjid Ar-Rauzah		Bireuen
 518588	9678858	MEUNASAH GAMPONG SEUNEUBOK ACEH		
+518664	9647439	Masjid Besar Jeunieb		Jln. Medan - B. Aceh، Jeunieb
 518764	9694906			
 518781	9636400			
 518782	9671914			
 518817	9660845			
+518855	9670581	Masjid Cot Meusjid		Bireuen
 518892	9636455			
-518945	9637828			
+518945	9637828	Masjid Baitul Atiq		
 519006	9695138			
 519096	9663878	Masjid Al Mukarramah Ulee Ceu		
+519109	9649149	Masjid Baiturrahim Jeunieb		Desa Blang Mee Barat,kecamatan Jeunieb,kabupaten Bireuen.Aceh، Bireuen
 519178	9649635	Meunasah		Jalan Meunasah، Jeunieb
 519234	9649879	Mesjid Baitul Munawwarah		Jalan Mesjid Lancang Raya
 519259	9679088	MUSHALA KAMPUS TIMUR		
@@ -35,18 +48,23 @@
 519466	9649675	Meunasah Blang Lancang		
 519480	9681015			
 519557	9672780			
-519633	9658791			
+519563	9640778	Masjid Jami' Blang Mane		Bireuen
+519633	9658791	Masjid Baitunnur Peudada		
 519635	9638618			
+519720	9678451	Masjid Jami' AL-Istiqamah		Matang mesjid, Peusangan, Bireuen, Nanggroe Aceh Darussalam، Bireuen
 519720	9681675			
 519725	9678915	Masjid Besar Peusangan		
 519734	9680398			
 519767	9660870			
 519783	9668434			
 519791	9670211	Masjid Agung Bireuen		
+519859	9677646	Masjid Jami' AL-Istiqamah		Matang mesjid, Peusangan, Bireuen, Nanggroe Aceh Darussalam، Bireuen
+519862	9631671	Masjid Al-Istiqamah		Jl. Medan - Banda Aceh No.1، Pidie Jaya
 519931	9671048			
+519969	9669037	Masjid Jamik Al Asyi Mukim Bireuen		bireuen meunasah reuleut، Bireuen
 520011	9661028			
 520035	9639232			
-520100	9670552			
+520100	9670552	Masjid Al-Amin		
 520108	9682798	Masjid Al-Falah		Jl. Water Intake PT. PIM Gampong Blang Mee، Bireuen
 520138	9635256			
 520139	9679860	Masjid At-Taqwa		
@@ -61,11 +79,14 @@
 520435	9668333			
 520502	9666523			
 520503	9670612	Masjid Geudonggeudong		
-520528	9669511			
+520528	9669511	Masjid Jamik Al Asyi Mukim Bireuen		
 520565	9662050			
 520579	9636207			
 520594	9665655			
+520616	9672810	Masjid Al Mujahidin Mukim Geudong		Bireuen
+520635	9637218	Masjid At-Taqwa Muhammadiyah		Jl. Rheum، Bireuen
 520684	9669950			
+520693	9679892	Masjid Jami Baitul Ghafur		Pante pisang, Peusangan, Bireuen, Nanggroe Aceh Darussalam، Cot Ara
 520699	9673930			
 520700	9639174	Mesjid		
 520755	9675808	Masjid Cot Ijue		
@@ -74,8 +95,10 @@
 520798	9673895	Meunasah Cot Girek		
 520804	9625283			
 520857	9636677			
-520858	9636199			
+520858	9636199	Masjid Jami' Al-Ghamamah		
 520865	9670592			
+520945	9669695	Masjid Jami' Tuha Krueng		Bireuen
+521040	9681402	Masjid Jamik Baitul Izzah		Krueng Panjoe، Bireuen
 521042	9673975			
 521155	9674786			
 521176	9667052	Menasah Geulumpang Payoeng		
@@ -86,9 +109,12 @@
 521312	9674296			
 521679	9667520	Masjid Taqwa Lipah Reyeuk		desa Glumpang Payung، Bireuen
 521683	9674181			
+521773	9611126	Masjid Al-Fuqara		Bandar Baru
 521811	9674302	Masjid Cot Bada		
 521898	9696455	"Masjid Babut Taqwa, Ulee Geudong"		Aceh Utara
 521909	9676237	Masjid Jamik Balee Seutui		
+522247	9670998	Masjid Jami Al-Ikhlas		Jl. Kuala، Kuala
+522265	9678773	Masjid Jami' Ibadurrahman		Bireuen
 522271	9696263	"Meunasah Dusun Cot Mesjid, Ulee Geudong"		Aceh Utara
 522480	9625749			
 522492	9625559			
@@ -101,43 +127,62 @@
 523103	9621687			
 523122	9691846	Masjid Besar Jabal Rahmah		
 523192	9698388	Masjid Sultan Malikussaleh		
+523236	9689006	Masjid Besar Taqwa Gandapura		Jl. Medan - Banda Aceh No.3، Bireuen
 523295	9626128			
 523476	9696018	Masjid Babul Imarah		Aceh Utara
+523485	9679099	Masjid Jami' Lamkuta		Jl. Jangka No.KM. 4 5، Bireuen
 523488	9687067			
+523518	9690415	Masjid Munawwarah		Bireuen
+523558	9691412	Masjid Jamik Baitannur		Jl. Lintas Krueng Mane - Sawang، Aceh Utara
 523579	9684235			
 523622	9690112			
 523848	9685770			
 523891	9677197			
-524178	9691461			
+523903	9603136	Masjid Baitul Izzah Aron		Glumpang Tiga
+524041	9624898	Masjid Agung Tgk. Chik Pante Geulima		Meunasah Lhok Meureudu، Pidie Jaya
+524069	9622542	Masjid Tgk. Dipucokkrueng Beuracan		Jalan Batas Pidie-Bireuen، Pidie Jaya
+524178	9691461	Masjid Jamik Sunnah Al-Izzah		
+524286	9622002	Masjid Jami' Quba Pangwa		Jl. Medan - B. Aceh, Pangwa، Pidie Jaya
 524594	9601377			
+524699	9681014	Masjid Jami' Bugak		Bugak Krueng، Boega
 524727	9626169	Masjid Madinah		
 524755	9601004			
 524897	9622999			
 524960	9691272			
+525034	9605881	Masjid Liwaul Hamdi		Pidie Jaya
 525221	9685837			
 525249	9699040			
-525395	9605825			
+525310	9693598	Masjid Blang Panyang		Jl. Medan - Banda Aceh، Aceh Utara
+525395	9605825	Masjid Ar-Raudhatuz Zahra Dayah Jeumala Amal		
 525481	9606251			
 525498	9697979			
 525520	9682199			
 525581	9683357			
 525587	9696485	Masjid Nurul Falah		Jalan Raya Medan Banda Aceh، Aceh Utara
 525643	9695205			
+525660	9606264	Masjid Al Falah		Pidie Jaya
+525714	9618352	Masjid Islamic Center At Taqarrub - Pidie Jaya		Jl. Medan - Banda Aceh، Pidie Jaya
+526028	9610510	Masjid Nur Abdullah		AH25، Bandar Baru
 526283	9684090			
+526299	9617538	Masjid Jami' Quba Pangwa		Jl. Banda Aceh, Mesjid Jami' Quba Pangwa, Trienggadeng، Pidie Jaya
 526452	9616508			
 526489	9605004			
 526939	9600456	Tempat Umum		
 528226	9600147			
+528435	9604092	Masjid Baiturrahmah		Gelumpang Baro، Pidie
 529060	9601136			
 529338	9600961	Masjid		
+529977	9603292	Masjid Kampong Asan		24182, Jl. Kembang Tj. Simpang Tiga، Kembang Tanjong
 530042	9600875	Masjid		
 530351	9601380	Masjid		
+530581	9600488	Masjid Besar Nurul Mukmin		Jl Sigli - Kb Tanjong، Pidie
 531169	9601276	Masjid		
 531214	9601853	Masjid		
 531423	9600129	Masjid		
-531567	9605632			
+531567	9605632	Masjid Pasi Lancang		
 531596	9600694	Masjid		
 531941	9605248			
+531970	9603087	Masjid Meunasah Jareng		Pidie
 532051	9605232			
 532246	9602467			
 532341	9603372	Masjid		

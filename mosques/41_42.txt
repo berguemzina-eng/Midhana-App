@@ -7,11 +7,12 @@
 4108514	4257826			
 4108693	4203100			
 4109138	4213158			
+4109346	4266612	Ardahan Toki Yunus Emre Camii		Ardahan
 4109562	4266507			
 4110609	4269235	Site Cami		Ardahan
 4110695	4271006	Nalbantlar Cami		Ardahan
 4110802	4270037	Karagöl Mahallesi Cami		Ardahan
-4110878	4271141			
+4110878	4271141	Ardahan Yeni Mahalle Camii		
 4111082	4270454	Merkez Camii		
 4111249	4269756			
 4111360	4270714	Gülbahar Hanım Cami		Ardahan
@@ -49,12 +50,14 @@
 4121746	4279397			
 4122254	4225305			
 4122337	4203595			
+4122829	4238791	Yavuz Köyü Camii		D010، Şavşat
 4122888	4223353			
 4123166	4225647			
 4124188	4236538			
 4125226	4236019	Kemal Paşa Camii		Artvin
 4125239	4226978			
 4125294	4235609	Merkez Camii		Artvin
+4125308	4232259	Tepeköy Köyü Camii		Artvin Şavşat Tepeköy، Artvin
 4125400	4233332			
 4125656	4233911	Söğütlü Mahallesi Cami		
 4130107	4290548			

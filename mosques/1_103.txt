@@ -1,51 +1,104 @@
-100326	10343473			
+100146	10340058	Masjid Jabal Rahmah		Masjid Jabal Rahmah Gg Awang Noor Bukit Dang Merdu Meral، Karimun
+100326	10343473	Masjid Arrahman		
 100620	10342278			
+100706	10343118	Masjid Jami' Nurul Iman		Karimun
+100747	10342361	Masjid Al Hikmah Kapling		Karimun
+100871	10340954	Masjid Nurul Hasanah Paya Manggis		Karimun
 100873	10396809	Masjid An Nikmah		
 101030	10342741			
+101221	10342093	Masjid An Nabawi		Karimun
 101281	10341839			
+101310	10395001	Masjid An Nur Kav. Melati		Jalan Dapur 12، Batam
 101448	10393001	Masjid Nurul Iman P.Buluh		
+101579	10340970	Masjid Agung Kab. Karimun		Poros, Meral، Karimun
 101662	10338145	Masjid Nurul Huda		Karimun
+101708	10341183	Masjid Al Mujahiddin		Jl. Al-Mujahidin Jl. Kp. Harapan No.20, RT.002/RW.002، Karimun
 101741	10339644	Mushola Al Affaf		
+102077	10394923	Masjid al-Ikhlas		Batam
 102104	10396264	Masjid An Nur Dapur 12		
+102190	10342327	Masjid Al-Ikhlas		Kp.Baru Tebing، Karimun
+102376	10395773	Musholla Jami'atul Jannah		Kav. Seroja Blok B1, Kel، Batam
+102391	10337228	Jamiatul Khair Mosque		Karimun
+102437	10396565	Masjid Bukhori Muslim		Perumahan Buana Raja Residence. Kel. Sei Pelenggut. Kec Sagulung, Jl. Dapur 12، 
+102480	10395555	Masjid Baitullah		Kav. Seroja Blok C1, Sungai Pelunggut, Sagulung، Batam
+102555	10395936	Masjid Alhuda		Jl. Dapur 12، Batam
 102558	10339057	Mesjid Agung Tanjung Balai Karimun		
 102674	10392567	Masjid Al Muhajirin Pel.Sagulung Rt1Rw1		
+102711	10397720	Masjid Ar Raudhah		Perumahan Phoenix Garden، Batam
 102782	10387926	Masjid Jabal Nur Bulang		
 102797	10395813	Masjid Malikussaleh		
+102877	10395248	Masjid Baitul Hamdi		Kavling seroja، Batam
 102904	10396189	Masjid Al Ukhuwah		
+102951	10396899	Masjid Hidayatul Ulum		Jl. Kav Bukit Kamboja Jl. Dapur 12 No.sei، Batam
+102966	10342130	Masjid al-furqan		Jln DI panjaitan، Karimun
+102976	10394358	Masjid Aminah		Jalan Kav. Lekop, RW.10، Batam
+103052	10396040	Mushola Syirotol Mustaqim		Jl. Dapur 12، Batam
+103111	10394278	Masjid ATTIN		Batam
+103114	10397476	Masjid Nurul Falah		Griya Batu Aji Asri Tahap 4 blok c3n0 16، Batam
 103125	10394486	Masjid Al-jannah		
+103158	10399390	Masjid Syahrhom Ba'dawi		Jl. Mutiara No.127، Batam
 103180	10396200	Masjid Flamboyan		
 103187	10395527	Masjid Jami Al-Amin		
+103200	10397691	Masjid Baabul Jannah		Griya Batu Aji Asri Tahap 4 No.26، Batam
+103246	10394178	Mushola Al Hikmah		Batam
 103254	10394523	Masjid An-nur		
+103275	10340339	Musholla al fattah		Karimun
 103302	10397509	Masjid Hidayatul Akbar Griya Batugi Asri		
 103314	10395758	Masjid Al - Muttaqin		
+103368	10394994	Mushollah Jabal Nur		Batam
 103407	10399598	Masjid Dhiya'ul Jannah		Jl.Trans Barelang، Batam
 103413	10397588	Masjid Al Ikhlas		
 103416	10395313	Masjid Al Hijrah		
 103418	10394267	Masjid Baitussalam		
+103448	10397376	Masjid Al-Fattah		Unnamed Road Jl. Muka Kuning Pratama No.Perumahan، Batam
 103449	10395731	Masjid Al Ikhwan		
+103464	10397773	Masjid Al Jihadul Akbar		Griya Batu Aji Asri Tahap1Blok U No 4، Batam
+103481	10335817	Masjid Nurul Ikhlas		Parit Benut II, Meral, Darussalam, Meral Bar، Karimun
+103487	10398296	Masjid Ar-Rahman		Perumahan Taman Anugerah, Jalan Jend Suprapto، Batam
 103513	10396047	INSANUL MADANI NAHDATUL WATHAN		KAV NATO NBERSERI، BATAM
 103519	10395508	Masjid Syuhada Nurul		
+103522	10340084	Musholla Pesantren Ar-Raudah		Jl. Raya Komp. Timah CV Dina، Karimun
 103539	10396188	MASJID DARUL IKHSAN		KAV NATO BERSERI، BATAM
+103583	10399116	Masjid Al-Ikhlash Villa Muka Kuning		Villa Muka Kuning، Batam
+103584	10396893	Masjid Al Muttaqin		Jl. Kav. Baru، Batam
+103605	10394658	Masjid Ussisa Alat Taqwa		Kav.Sagulung Baru، Batam
+103613	10396694	Masjid Hidayatul Akbar		Batam
+103650	10396568	Masjid Al-Hidayah		Jl. Kav. Baru Blok A No.7، Batam
 103661	10397255	Masjid Al Muslimin		
+103670	10394920	Masjid al-Hidayah		Batam
 103679	10394217	Musholla Miftahhul Jannah		
 103719	10394441	Masjid Nurul Hidayah		
 103722	10393944	Masjid Al- Ikhlas		
 103741	10397240	Masjid At Taqwa Graha Nusa		
 103746	10394863	Masjid Al-Muhajirin		
+103773	10394316	Masjid Nurul Yaqin		Jalan Raya Sagulung Baru، Batam
 103793	10394200	Musholla Al Jihad Muhajirin		
+103829	10398695	Masjid Baiturrozzaq Sari Padjadjaran		Jalan Perumahan Sari Pajajaran 1، Batam
+103847	10334490	Masjid Nurul Ikhlas Pangke		Karimun
+103862	10397559	Masjid Al Hidayah		Kav. Patam Lestari، Batam
 103883	10399526	Masjid Al Amin		
+103921	10335602	Masjid as-Syafa'ah		Karimun
+103950	10393726	Surau Dagang Imam Bonjol		Jalan Sie Binti، Batam
 103950	10394887	Masjid Darusalam		
 103950	10394887	Masjid Darussalam		
 103963	10395791	Masjid Darul Maghfiroh		
 103971	10393855			
 103971	10398620	Masjid Al Izzah		
+104010	10396211	Masjid Nurul Islam Perum Brb2		Batam
 104037	10398856	Mesjid An-Najm		
 104044	10395395	Masjid Nurul Haq		
+104062	10394358	Masjid Syekh Burhanuddin		Kav. Sagulung Baru No.149 BLOK T، Batam
 104076	10398684	Masjid Sabilunnajah		
+104095	10395462	Kompl Masjid Nurul Haq		Batam
 104098	10394119	Al Mutma'inah		
+104132	10396990	Masjid At-Taqwa Graha Nusa Batam		Graha Nusa Batam، Batam
+104157	10393559	Masjid Al-Ikhwan		Batam
 104164	10396038	Mushallah		
+104195	10397626	Masjid Syuhada		Batam
+104196	10394528	Mushola Al-Anshor		RT.01/RW.14، Batam
 104205	10399143	Mushallah Al Ahyahu Sunnah		
 104239	10398723	Masjid Al Jihad		
+104273	10396252	Masjid Nurul Falah Air Mas Plaza		Perumahan Air Mas Plaza، Batam
 104276	10394981	Masjid Nurul Ikhsan		
 104293	10393901	Masjid Al Hidayah + Tpa		
 104297	10393901	Masjid Al Hidayah		
@@ -54,13 +107,17 @@
 104315	10394687	Masjid Babussalam		
 104370	10398163	Masjid Al Mujahidin		
 104377	10394564	Masjid Al Kautsar		
-104402	10393886			
+104402	10393886	Masjid Raudhatul Jannah		
 104415	10399405	Masjid Hj Fatimah		
 104437	10395201	Masjid Babusalam		
 104456	10398581	Masjid Al Mursidin		
+104458	10395565	Masjid Anggara Graha		Perum. Anggara Graha، Batam
 104462	10396067	Mushallah		
+104476	10394833	Masjid Baabul Jannah		Batu Aji Permai، Batam
+104481	10395007	Masjid Asmah Al Hamid		Jalan Perumahan Buana Indah II RW03، Batam
 104503	10394298	"Masjid Al Quba, Pjb"		
 104506	10394308	Masjid Al Quba		
+104513	10394674	Masjid Baiturahim Perum.mantang		Perum.Mantang، Batam
 104523	10393239	Masjid Darul Muttaqin		
 104527	10398092	Masjid Al Muttaqin		
 104533	10399000	Masjid At Taqwa		
@@ -71,12 +128,16 @@
 104653	10394136	Masjid Al-Ikhsan Komplek Jaya Bintan		
 104662	10397034	Masjid Al Ishlah		
 104664	10397722	Masjid Darussalam Mk-1 Rw.04		Mukakuning Indah 1
+104668	10394019	Masjid Sultan Mahmud Riayat Syah Kota Batam		Jl.Brigjend Katamso Kel.Tg Uncang Kec.Batu Aji Kota Batam، Batam
 104675	10397328	Masjid Baitul Falah		
 104676	10398434	Masjid Nurul Haq		
 104697	10394483	Masjid Al Barokah		
 104720	10396605	Masjid Darul Ikhsan		
 104729	10398360	Masjid Ibadur Rocchman		
+104746	10395218	Surau Pkdp/mushola Nurul Yaqin		Jln Raya Kavling Lama,Sagulung,Batu Aji، Batam
+104797	10393510	Masjid Al Amin		Tembesi، Batam
 104797	10398098	Masjid Agung Hidayatullah		
+104819	10396365	Masjid At-Taubah Puskopkar Batam		Puskopkar Blok B، Batam
 104833	10391767			
 104866	10396009	Masjid Al Mujahidin Bamkuning Rw3		
 104881	10396489	Masjid Al Barokah		
@@ -85,24 +146,35 @@
 104921	10394176	Masjid Sirojul Huda		
 104924	10393973	Masjid As Salam		
 104942	10394763	Masjid Besar Darul Ghufron		
+104961	10393451	Masjid Sultan Mahmud Riayat Syah Kota Batam		Jl.Brigjend Katamso Kel.Tg Uncang Kec.Batu Aji Kota Batam، Batam
 105003	10398085	Masjid Al Huda		
 105014	10397174	Masjid Baitul Maghfiroh		
+105024	10396352	Nurul Hidayah Mosque		Perumahan Bambu Kuning B/23، Batam
+105048	10336513	Masjid Almujjahidin Jelutung		Karimun
 105050	10393738	Masjid Miftahul Jannah		
+105069	10336654	Masjid Al-Umara		Kantor Bupati, Kundur، Karimun
+105078	10395949	Masjid Arbiwel		Batam
 105087	10397802	Masjid Baitul Rohimi		
 105093	10397517	Masjid Nurul Iman		
 105113	10393511	Masjid Sultan Mahmud Riayat Syah		
+105127	10393430	Masjid Sultan Mahmud Riyat Syah		Jln Brigjen Katamso، Batam
 105130	10397350	Masjid Baitul Jannah		
+105134	10398698	Masjid Ath Thoyyibah. Perumahan Taman Lestari Blok D		Batam
 105213	10398266	Masjid At Taqwa		
 105248	10394028	Masjid Al-Hidayah		
 105260	10392809	Masjid Al Ikhlas-Sei.Binti Rt2Rw1		
 105262	10395772	Masjid At Taqwa Perum. Permata Hijau Batu Aji		
 105301	10397388	Masjid Al Muttaqim		
 105325	10397662	Masjid Al Muhajirin		Jl.Soeprapto، batam
+105331	10393824	Musholla Attaqwa		Kampung Harapan، Batam
 105350	10397783	Masjid Baitul A'La		Jl.Soeprapto، batam
 105388	10391707	Mushallah ?		
 105410	10394329	Jannatul Firdaus		
 105419	10396059	Masjid An Nur Villa Paradise		
+105424	10395850	Masjid an-Nur		Permata Hijau، Batam
 105426	10397133	Masjid Al Kautsar		
+105433	10398154	Sunnaturrasul Mosque		Jl. Taman Lestari No.Blok A, RW.15، Batam
+105448	10394180	Masjid Jannatul Mawa		Jl. Permata Laguna No.12، Batam
 105484	10398676	Masjid Roudathatul Jannah Tamn Lestari Blkb		
 105490	10398401	Masjid Sunaturrasul Tmn Lestari Blk.A		
 105507	10394670			
@@ -112,42 +184,69 @@
 105580	10397725	Masjid Baitul Rohiman		Jl.Soeprapto، batam
 105585	10391234	Masjid Al Mukmin		
 105585	10395034	Masjid Al Hijrah		
+105726	10397121	Masjid Mujaahid Da'wah		Perumahan Bukit Sakinah، Batam
+105795	10392060	Masjid Al-Ma'arij		Perum Pluto, Jl. Brigjen Katamso، Batam
 105797	10393899	Masjid Baitul Iman		
 105838	10394558	Masjid Baitul Jannah		
 105872	10394818	Masjid Jabal Nur		
 105959	10397506	Masjid Syed Sahul Hameed		
 105982	10393238	Masjid Al Istiqomah		
 105984	10392073	Masjid Al Ma'Rij		
+106102	10392001	Masjid Baitul Muttaqin, Taman Cipta Indah		Batam
 106112	10393869	Masjid Al-Ikhlas		
+106127	10395074	Masjid Daarul Muflihiin		Perumahan Graha Mas Tahap II, RT.04/RW13، Batam
 106183	10393521	Masjid Al-Munawwarah		
+106184	10393325	Masjid An Nur Kotamas Marina		Kotamas Marina, City، Batam
 106222	10391951			
-106237	10394633			
+106237	10394633	Masjid Baabussalam		
+106315	10394957	Masjid Al Muhajirin Saniah Mohammad Said		Perum Graha Namarina، Batam
 106391	10392565	Masjid Baiturrahman		
+106397	10391925	Masjid Al Khairat Perum Barelang Tanjung Uncang		Perum Barelang Tanjung Uncang، Batam
+106432	10395019	Masjid Darul Ittihad Marina Raya		Batam
+106469	10396221	Masjid Darus Said		Batam
+106473	10394637	Musholla Sayyidina Umar		Perumahan citra renggali cluster Bougenville, Kelurahan، Batam
 106534	10395268	Masjid Nurul Mustaqim		
+106573	10391982	Masjid Al-Falah		Batam
 106652	10391675	Masjid Al-Khairat		
 106683	10396154	Mushallah Baitul Solihin		
+106737	10395283	Masjid Nurul Jannah		Perum Laguna Regency, Jl. Raya Marina City No.Kel، Batam
+106748	10394431	Masjid Raja Ali Haji		Batam
+106764	10392059	Masjid Al-Amin		Jl. Brigjen Katamso، Batam
 106834	10395949	Masjid Ya Husnaya		
+106846	10391592	Masjid Al Mu'min Cunting		Brigdjen Katamso tanjung uncang، Batam
 106865	10391747	Masjid Baitul Istiqomah		
+106881	10394159	Masjid Nurul Hidayah		Perumahan Laguna Raya Marina، Batam
+106961	10393803	Masjid Darul Aman		Jl. Perumahan Benih Raya، Batam
+106962	10391705	Masjid Al Khairat Perum Barelang Tanjung Uncang		Perum Barelang Tanjung Uncang، Batam
 107018	10390670	Masjid Al Ikhlas Nippon Steel		
 107567	10390642	Masjid Ar Raudah Islamic Center		
 107975	10395343	Masjid Nurul Anwr		
 107994	10390884			
 108087	10393930	G Gkari		
 108164	10332235			
+108164	10390537	Masjid Al Haq		Batam
 108328	10332340			
+109290	10396353	Masjid Hidayatul Ummah		Perumahan Cipta Village، Batam
 109559	10393463	Mushallah Tg.Riau		
 109628	10393333	Mushallah Al Ikhlas		
 109711	10396270	Masjid Al Mubarokh		
 109818	10393391	Mushallah Al Amin		
 109841	10396453	Masjid Az Zikra		
+109892	10398784	Masjid Amanatul Haq		Tiban Lama، Batam
 109893	10392985	Masjid Nurul Huda		
 109903	10393538	Mushallahushallah Al Mukmin		
 109933	10396272	Masjid Al-Fitrah		
 109949	10393385	Masjid Baiturahmah		
-109952	10396638			
+109952	10396638	Masjid Al Jihad		
+110028	10393358	Masjid Nurul Haq		Tanjung Riau، Batam
 110089	10393574	Masjid An Nur		
 110125	10394981	Mushallah An Nabawi		
 110177	10396283	Masjid An-Nur		
+110255	10394417	Masjid Al-Fauzan		Jl. KH Ahmad Dahlan، Batam
+110258	10394906	Masjid Alhabib Perum Pondok Pratiwi 1		Perum Pondok Pratiwi Tahap 1، Batam
+110266	10394687	Masjid Darul Anwar		Jl. KH Ahmad Dahlan، Batam
+110274	10396704	Masjid At-Tajdid		Tiban Koperasi Blok E No. 99 Sekupang، Batam
+110280	10395471	Masjid Nurul Qomar-Sei Harapan		Jl. KH Ahmad Dahlan، Batam
 110318	10396926	baitul makmur		
 110322	10396073	Masjid Al-Taubat		
 110326	10395168	Masjid Al Ikhsan		
@@ -156,13 +255,17 @@
 110491	10396412	Masjid Drun Nizam		
 110492	10396631	Masjid An-Nahdhah		
 110494	10395074	Masjid Al-Forqan		
+110514	10396882	Musholla Nurul Abror		Perum Villa Diamond، Batam
 110551	10393911	Masjid Al-Ikhlas		
 110559	10398635	Mushallah Nurul Ikhsan		
 110563	10396343	Masjid Jabal Nur		
 110607	10397626	Masjid Ar Rahman Taman Sari Hijau		
 110616	10398395	Muhallah Al Hijrah		
+110617	10396860	Musholla Al-Ikhlas CMR & PG		Cluster Melati Residence، Batam
 110621	10394665	Mushallah Al Mutaqin		
 110621	10396633	Masjid Baitul Muttaqin		
+110629	10393516	Musholla Subulussalam		Batam
+110636	10396731	Masjid Raudhatul Jannah		Jl. Tiban Koperasi، Batam
 110649	10394792	Mushallah Baiturrahim		
 110658	10398659	Mushallah Darussalam		
 110685	10394376	Mushallah Al Barokah		
@@ -176,9 +279,11 @@
 110775	10397307	Masjid Al Kautsar Taman Sari		
 110775	10398370	Masjid Baiturrohim		
 110779	10397298	Masjid Al-Kautsar Taman Sari		Taman Sari، Batam
+110786	10397986	Masjid Jabal Al-Rahmah		Tiban Ayu, Jalan، Batam
 110798	10398631	Masjid Al Muttaqin		
 110824	10393467	Masjid Al Wustha		
 110863	10396067	Masjid Al Aqsha		
+110898	10394032	Masjid Baiturrahman		Jalan Sekupang، Batam
 110910	10395352	Mushallah Al-Jannah		
 110915	10398549	Masjid Nurul Amanatul Haq		
 110919	10395582	Masjid Baiturrahman		
@@ -186,15 +291,20 @@
 110958	10395045	Mushallah Al Jama'ah		
 110964	10397590	Masjid Nur Islam		
 110964	10398880	Mushallah Al-Ikhlas		
+110990	10397432	Masjid Nur Iman Tiban Mas		Tiban Mas, Jl. Gajah Mada، Batam
 111005	10395236	Mushallah Al -Ikhlas		
 111043	10397757	Masjid At Taqwa		
 111082	10393930	Masjid Al Mukmin		
 111095	10396830	Masjid Al Isra'		
+111102	10397885	Musholla SPBU Vitka Point		Batam
+111112	10395977	Masjid Al Mukhilisin		Cipta Garden Sekupang، Batam
 111131	10395156	Mushallah An -Nur		
 111143	10398392	Mushallah Al Ukhuwah		
+111168	10397123	Yayasan Masjid Darul Ikhsan		Kompl Puskopkar Bl A/11,Tanjung Uncang,Sekupang، Batam
 111194	10398536	Masjit Al Kautsar		
 111199	10395460	Mushallah At-Taqwa		
 111213	10396503	Mushallah As Sholihin		
+111222	10395675	Masjid Al-Muhtadin		Batam
 111228	10399558	Masjid Al Baroqah SLCC		
 111256	10395195	Masjid At Taqwa		
 111318	10397268	Mushallah Nabilah		
@@ -202,6 +312,7 @@
 111344	10394713	Masjid An-Nur		Jalan Ir. Sutami، Batam
 111351	10398031	Mushallah		
 111355	10394578	Masjid Al-Ikhlas		
+111373	10395757	Masjid Al-Kautsar (MGM)		Perum Jl. Masyeba Gading Mas No.23، Batam
 111379	10394912	Al-Mizan		Jl.Ir.Sutami، Batam
 111428	10396532	Mushallah Al Falah		
 111440	10398320	Masjid Baitusslam		
@@ -210,9 +321,13 @@
 111470	10395029	Masjid Darul Ihsan		
 111470	10397718	Mushallah Al Ikhlas		
 111481	10396062	Masjid Al Jihad		
+111495	10398670	Masjid Al Iman		Jl. Tiban McDermott، Batam
+111540	10396780	Masjid Al Isro		Jl. Tiban III No.19, RW.3، Batam
 111621	10396365	Masjid Baitul Muhsinin		
+111622	10395718	Masjid Al-Muklis Tiban Riau Bertuah III Batam		Perumahan Tiban Riau Bertuah III، Batam
 111628	10398662	Mushallah Jabal Nur		
 111645	10334014			Karimun
+111646	10396107	Masjid Az Zafron		Batam
 111647	10396201	Masjid Az-Zafran		
 111670	10397961	Mushallah At Taqwa		
 111671	10397451	Masjid Al-Kiram Tiban 1		Batam
@@ -226,34 +341,51 @@
 111814	10398227	Mushallah An Nafiah		
 111943	10396714	Masjid Shalhuddin		
 111952	10393858	Masjid Al Mulk		
+111981	10395920	Masjid Abdul Dhohir		Jl. Patam Asri IX، Batam
+112025	10395571	Masjid Nurul Huda		Jalan, Jl.R. Soeprapto، Batam
 112054	10395818	Masjid Btl Jannah		
 112093	10398054	Masjid Nurul Jannah		
+112129	10396380	Masjid Nurul Hidayah		Perumahan Jl. Pesona Rhabayu، Batam
+112239	10398603	Musholla Al Hidayah		Jalan Lorong II، Batam
+112244	10398185	Musholla Al Fattah		Musholla Al-Fattah, Siriaon Regency، Batam
+112250	10398849	Mushola Arahhman Pondok Pelangi3		Batam
 112337	10398690	Masjid Nurul Yaqin		"Perumahan Graha Permata Indah, Tiban Indah"
 112365	10396746	Masjid Al Munawarah		
+112438	10398378	Masjid Al Muttaqin		Graha Permata Indah, Cluster Dahlia, RT.03/RW.RT.10، Batam
 112447	10393346	Mushallah Guest House Ob		
+112483	10392548	Masjid Jami' Nurul Amanatul Haq		Tiban Kampung، Batam
 112539	10397160	Masjid Al-Ikhlash		
 112719	10396540	Masjid Al Hidayah		
+112719	10398183	Masjid Darul Muttaqin		Jl. Tiban Berlian، Batam
 112732	10392708	Mushallah Al-Ihsan		
 112792	10396025	Mus Al Azis		
 112962	10393365	Mushalla Asyifa		
 112964	10393204	Mushallah Rsob		
 113121	10392528	Masjid Nurul Iman		
+113333	10393301	Dewan Masjid Indonesia Kecamatan Sekupang		Jl. Masjid Baitur Rahman، Sekupang
 113496	10399450	Masjid Al Bahri		
 113977	10399397	masjid el yassin		tanjung uma، batam
 114131	10399384	Masjid Al Istiqomah		
 114252	10399485	masjid al mutaqqin		
 114256	10399489	Masjid Al Muttaqin Tg.Uma		
 114278	10399924	Masjid Nur Ilahi		
+114308	10399314	Mushollah An-Najah		Tanjung Teritip, Jl. Tj. Uma، Batam
+114484	10399776	Mushola Al Amin Bukit Timur		Batam
 114661	10399794	Mushalla Ar Rahman Tg.Uma		
+114664	10388932	Masjid Jannatul Firdaus		Batam
 114786	10399832	Masjid Nurul Hikmah		
 114818	10399517	Masjid Al Mukminin Tg.Uma		
 114923	10399894	Mushallah At Taubah		
-115738	10390211			
+115473	10399596	Masjid Ganteng		KPU Bea Cukai Tipe B Batam، Batam
+115738	10390211	Masjid Puncak Sambu Island		
 121996	10384984			
+122682	10377763	Masjid Pulau Bukom		Pulau Bukom، Singapore
+125125	10381771	Surau @ Palawan Beach, Sentosa Island		palawan beach، harberfrount
 126663	10382451	Masjid Tememggong Daeng Ibrahim		Telok Blangah Road، Singapore
 126999	10382402	Keramat Radin Mas		Singapore
 127277	10384746	Masjid Haji Muhammad Salleh		Palmer Road، Singapore
 127518	10381927	Masjid Al-Amin		Telok Blangah Way، Singapore
+128013	10384554	Musollah@MinLaw		HDB Hub East Wing, HDB Hub, 480 Lor 6 Toa Payoh، Singapore
 128031	10384726	Masjid Al-Abrar		Telok Ayer Street، Singapore
 128087	10378722	Masjid Ahmad		Lor Sarhad، Singapore
 128268	10350323	Surau Al-Wadud		
@@ -264,20 +396,26 @@
 128956	10379863	Masjid Hang Jebat		Jalan Hang Jebat، Singapore
 129138	10377172	Masjid Hussain Sulaiman		Pasir Panjang Road، Singapore
 129165	10382837	Masjid Kampong Delta		Delta Avenue، Singapore
+129198	10385036	Masjid SG		Peninsula Plaza, 111 North Bridge Rd، Singapore
 129298	10381545	Masjid Jamek Queenstown		Margaret Drive، Singapore
 129338	10385043	Masjid Al-Burhani		Hill Street، Singapore
+129803	10350097	Masjid Jamek Perpat Timbul		Serkat
 129813	10380096	Masjid Mujahidin		Stirling Road، Singapore
 129875	10376917	Masjid Tentera Di Raja		Clementi Road، Singapore
 129896	10382238	Masjid Istiqamah - KBRI		Singapore
 129934	10385035	Masjid Bencoolen		Bencoolen Street، Singapore
-130211	10349020			
+130211	10349020	Masjid Jamek Dato' Hj Noh Gadot		
 130222	10385899	Masjid Sultan		Muscat Street، Singapore
 130283	10386295	Masjid Hajjah Fatimah		Beach Road، Singapore
 130377	10383666	Masjid Al-Falah		Bideford Road، Singapore
 130440	10385374	Masjid Abdul Gafoor	مسجد عبد الغفور	Dunlop Street، Singapore
 130512	10385978	Masjid Malabar		Victoria Street، Singapore
+130571	10391622	Masjid Tengku Mizan Zainal Abidin Presint 3 Putrajaya		Singapore
+130723	10381995	Masjid Al-Falah Orchard Road Singapore		Orchard Road Singapore، Singapore
 130996	10392754	Masjid Kampung Siglap		Marine Parade Road، Singapore
 131063	10385406	Masjid Angullia		Serangoon Road، Singapore
+131234	10347517	Surau Nur Hidayah Kg Serkat Barat		No.7 Surau Nurhidayah
+131236	10378732	Surau Ghim Moh		2 Ghim Moh Rd، Singapore
 131239	10387693	Masjid Haji Mohd Salleh		Geylang Road، Singapore
 131248	10377111	Masjid Darussalam		Commonwealth Avenue West، Singapore
 131309	10391274	Masjid Abdul Aleem Siddique	مسجد عبد العليم صديق	Lorong K Telok Kurau، Singapore
@@ -286,6 +424,8 @@
 131364	10389805	Masjid Táhá		Onan Road، Singapore
 131414	10388611	Masjid Khadijah		Geylang Road، Singapore
 131664	10392311	Kubur Kassim		Singapore
+131667	10389690	Musollah at Wisma Geylang Serai		level 3, 1 Engku Aman Rd, #408528 Turn، Singapore
+131669	10350139	Masjid Jamek Kampung Chokoh		Masjid Kampung Chokoh، Ayer Baloi
 131701	10347091	Masjid As-Syakirin		
 131748	10389190	Masjid Wak Tanjong		Paya Lebar Road، Singapore
 131798	10390462	Masjid Darul Aman		Jalan Eunos، Singapore
@@ -304,362 +444,792 @@
 132699	10392635	Masjid Al-Ansar		Bedok North Avenue 1، Singapore
 133290	10387064	Masjid Alkaff Upper Serangoon		Pheng Geck Avenue، Singapore
 133468	10383190	Masjid Omar Salmah		Jalan Mashhor، Singapore
+133491	10385201	Bencoolen Mosque		Singapore
 133537	10371949	Masjid Assyakirin		Yung An Road، Singapore
-133568	10345644			
+133561	10352403	Masjid Sungai Dinar		Kampung Sungai Dinar
+133568	10345644	Masjid Jamek Bandar Permas		
 133668	10391399	Masjid Alkaff Kampung Melayu		Bedok Reservoir Road، Singapore
 133911	10374152	Masjid Al-Mukminin		Jurong East Street 21، Singapore
+134243	10346368	Surau Al-Falah		Smk Sri، Ayer Masin
+134252	10371172	Masjid Maarof Community		Summerdale, 2 Boon Lay Dr، Singapore
 134299	10385206	Masjid Muhajirin		Braddell Road، Singapore
+134364	10345397	Masjid Bandar Permas Kukup		Jalan Kukup، Kukup
 134851	10370498	Masjid Maarof		Jurong West Street 26، Singapore
 135164	10375601	Masjid Ar-Raudhah		Bukit Batok East Avenue 2، Singapore
 135354	10385128	Masjid An-Nahdhah		Bishan Street 14، Singapore
 135540	10393991	Masjid Darul Ghufran		Tampines Avenue 5، Singapore
 135580	10387971	Masjid Haji Yusoff		Hillside Drive، Singapore
+136092	10349632	Masjid Simpang Kiri		Pontian
 136098	10389253	Masjid En-Naeem		Tampines Road، Singapore
+136204	10355088	Surau At-Taqwa Pelabuhan Tanjung Pelepas		Gelang Patah
 136213	10358666	Masjid An-Nur Kampung Pok		
+136243	10355202	Surau At-Taqwa PTP		Surau At-Taqwa, Pelabuhan Tanjung Pelepas، Gelang Patah
+136590	10355367	Masjid Kg Pekajang		Gelang Patah
 136922	10387563	Masjid Al Istiqamah		Seragoon North Avenue 2، Singapore
+136940	10355802	Masjid Al Muhammadi Pekajang		Gelang Patah
 137046	10384603	Masjid Al-Muttaqin		Ang Mo Kio Avenue 6، Singapore
 137106	10396412	Masjid Al-Istighfar		Pasir Ris Walk، Singapore
 137285	10369442	Masjid Pusara Aman		Lim Chu Kang Road، Singapore
+137349	10358620	Surau Ar-Rashidin		Jalan Paya Mengkuang، Gelang Patah
 137494	10371643	Masjid Al-Firdaus		Jalan Ibadat، Singapore
-137593	10359200			
+137593	10359200	Masjid Jamek Al-Irsyad		
+137765	10384731	Masjid Al-Istiqamah Habib Noh		Singapore
 137812	10377276	Masjid Al-Iman		Bukit Panjang Ring Road، Singapore
 137918	10363454	Surau - Prayer room		
-137993	10344203			
+137993	10344203	Masjid Jamik Penerok		
 138264	10375000	Masjid Al-Khair	مسجد الخير	Teck Whye Crescent، Singapore
+138336	10359816	Masjid Abu Hurairah		Jln Masjid Abu Hurairah، Gelang Patah
 138342	10389021	Masjid Al-Mawaddah		Compassvale Bow، Singapore
 138416	10387869	Surau Al-Firdaus		Lorong Buangkok، Singapore
+138467	10357126	Masjid Jamek		Kmpg Tiram Duku
+139046	10342654	Surau Al-Muttaqin Kg Bugis Batu 6		Kampung Bugis Batu 6 Penerok، Pontian
+139092	10363913	Masjid Sultan Ibrahim Nusajaya		Kota Iskandar، Iskandar Puteri
 140127	10390149	Masjid Al-Islah		Punggol Field، Singapore
 140628	10342929	Surau Kampung Timur Raya		
+140632	10342843	Masjid Telok Kerang		Rimba Terjun
 140667	10382067	Masjid Ahmad Ibrahim		Jalan Ulu Seletar، Singapore
 141176	10342570	Masjid Jamek Telok Kerang		
+141837	10359269	Surau At-Taqwa		Aspira LakeHomes (Laman Tasik Aspira), Gerbang Nusajaya، Iskandar Puteri
+141893	10365272	Masjid Sultan Ibrahim Nusajaya		Kota Iskandar، Iskandar Puteri
 142393	10364875	Masjid Kota Iskandar		
 142444	10361667	Surau		
+142450	10364799	Masjid Sultan Ibrahim Nusajaya		Kota Iskandar، Iskandar Puteri
+142487	10347109	Masjid Kampung Belokok, Mukim Sungai Karang, Pontian.		J110، Pontian
 142570	10341909			
 142650	10379616	Masjid Yusof Ishak		Woodlands Drive 17، Singapore
-143234	10341597			
+142992	10366455	Masjid Jamek Kg Tebing Runtuh		
+142995	10361169	Surau @ Student Centre		Multi-varsity Complex, EduCity، Nusajaya
+143234	10341597	Masjid Jamik Kampung Rambah		
+143441	10379523	Masjid An-Nur		Singapore
+143620	10379703	Ar-Raudhah Mosque		Multi Storey Car Park, 608A Woodlands Ring Rd، Singapore
 143686	10383433	Masjid Darul Makmur		Yishun Avenue 2، Singapore
-143756	10393117			
+143756	10393117	Masjid Jalil Hassan Kg Pasir Putih		
 143764	10345807			
 143900	10359317			
+143939	10390705	Surau Johor Port		Jalan Pasir Gudang، Pasir Gudang
+144028	10377475	Masjid Annur Woodland		Singapore
+144065	10382513	Masjid Kampung Wak Hassan		Singapore
 144072	10377188	Masjid An-Nur		Admiralty Road، Singapore
+144084	10341193	Masjid Hj Ahmad Shah Pontian		3 Jalan Kukup، Rimba Terjun
 144443	10364916	Surau		
-144689	10359534			
+144611	10393169	Surau Kg Stulang Baru		Pasir Gudang
+144689	10359534	Surau Ar-Raudhah Nusa Perintis 2		
+144731	10382611	Masjid Kampung Wak Hassan		Singapore
 144763	10340765	Masjid Jamek Kiyai Haji Abdul Jabbar		
 144790	10358136	Surau Nur Taufik		
+145149	10358393	Surau Kampung Melayu Gelang Patah		Jalan Ibadat, Kampung Melayu Gelang Patah، Iskandar Puteri
+145189	10358725	Masjid Jamek Gelang Patah		Masjid Jamek Gelang Patah, Jalan Mentimun، Iskandar Puteri
+145236	10393079	Masjid Taman Tanjung Puteri Resort		Jalan Lampam 21، Pasir Gudang
+145240	10359094	Masjid CIQ		CIQ، Iskandar Puteri
+145278	10358816	Masjid Roliyah Istiqomah		Ngrantan Rt4/1، Gelang Patah
+145512	10390666	Surau Al-Amilin MMHE Flat		6, Jalan 10/1، Pasir Gudang
 145574	10381938	Masjid Assyafaah		Admiralty Lane، Singapore
 145685	10375127	Sultan Abu Bakar Mosque		
 145685	10375128	Masjid Sultan Abu Bakar		
+145694	10391323	Masjid Al-Ittihad		Jalan 9/10، Pasir Gudang
+145704	10375014	Masjid Sultan Abu Bakar, Johor Bharu		Masai
 145715	10376333	Masjid India		
+145780	10349267	Masjid Kampung Sungai Tempayan		Kampung sungai tempayan laut، Pontian
+145808	10357722	Surau Ar Raudah Tmn Nusantara Gelang Patah		Taman Nusantara، Gelang Patah
+145811	10391272	Masjid Air Biru		Pasir Gudang
 145825	10358006	Mosque Ar-Raudhah Taman Nusantara		
+145844	10376369	Surau		JB Sentral، Johor Bahru
 145865	10390889	Masjid Al-'Ulya		
 145866	10358673			
+145900	10364596	Surau Horizon Hills		Surau, Lot 135796, Jalan Persiaran Timur، Iskandar Puteri
 145906	10384175	Masjid Petempatan Melayu Sembawang		Jalan Mempurong، Singapore
+145954	10374512	Surau Poliklinik HSA JB		Johor Bahru
 145966	10375128			
-146148	10340114			
+146009	10376282	Masjid An-Nur Kotaraya Johor Bahru		Galleria@Kotaraya، Johor Bahru
+146024	10393312	Surau Al Abidin		81700, Jalan Kaloi 14، Pasir Gudang
+146064	10376402	Masjid Alattas		Jalan Wong Ah Fook، Johor Bahru
+146148	10340114	Masjid Haji Ahmad Shah		
+146221	10357903	Surau Taman Nusantara		Taman Nusantara، Gelang Patah
 146273	10374001	Surau Al-Hidayah		Jalan Sungai Chat، Johor Bahru
+146274	10375008	Abu Bakar Royal Mosque		Johor Bahru
+146297	10399132	Masjid Kg Tanjung Langsat		Pasir Gudang
+146347	10373621	Surau Kampung Tambatan		Lot 258, Lot 258, Jalan Mohammad Amin، Johor Bahru
+146349	10370078	Surau Taman Laguna		Lot 135257, 135258 Jalan Sri Laguna 4, Taman Laguna، Johor Bahru
+146356	10391030	Surau An-nur		Pasir Gudang
+146363	10394810	Surau Nur Iman		Jalan Selasih 40، Pasir Gudang
+146454	10376598	Surau Utama Wanita BSI		Bangunan Sultan Iskandar، Johor Bahru
+146469	10374500	Surau Bilal Mahmood		14, Jalan Bilal Mahmood، Johor Bahru
+146475	10393234	Surau Al-Baroqah		Jalan Seluang 27، Pasir Gudang
+146494	10375728	Masjid Lama Larkin Jaya, Jalan Serindit		Jalan Serindit، Johor Bahru
 146535	10376113	Masjid Al-Attas		
 146567	10375304	Masjid Kampung Mahmoodiah		
+146575	10370773	Masjid Kampung Sungai Danga		Jalan Mesjid, Kampung Sungai Danga، Johor Bahru
+146611	10390209	Masjid An-Nur Pusat Bandar		Masjid An-Nur, Jalan Mawar Biru، Pasir Gudang
 146670	10390134			
+146683	10350792	Masjid Kg Sg Dinar		Serkat، Pontian
 146752	10376630	Surau ciq		
+146755	10389253	Surau Al-Hakim Taman Mawar Fasa 5		Jalan Mawar، Pasir Gudang
 146762	10375702	Surau Ijtihad Mariam		
-146856	10374178			Jalan Abdul Samad، Johor Bahru
-146868	10373632			
+146856	10374178	Surau Khatijah		Jalan Abdul Samad، Johor Bahru
+146868	10373632	Kolam Ayer Mosque		
+146869	10376730	Surau Apt Pdrm Bukit Chagar		Johor Bahru
 146891	10374582	Surau Al-Rahmah		Jalan Petri 5/1، Johor Bahru
+146895	10368489	Surau Taman D'Utama		Jalan Utama، Johor Bahru
 146904	10373707			
+146939	10373863	Masjid Bandar Segamat		Johor Bahru
+146947	10394215	Masjid Al Firdaus		Jalan Pasir Putih، Pasir Gudang
 146993	10369239	Masjid Jamek Kampung Sungai Danga		
 147024	10378216	Masjid Stulang Laut		
 147025	10378216	Surau An-nur Lebuh Nipah		Jalan Stulang Laut، Johor Bahru
 147072	10339665	Surau		
 147111	10357697			
+147118	10395248	Surau Delima		Pasir Gudang
 147193	10375675	Masjid Habib Hassan al-Attas		
 147195	10374688	Surau Sulaiman Kampung Tarom		Jalan Kemaman، Johor Bahru
+147200	10389530	Surau Al-Falah		Pasir Gudang
+147201	10367759	Surau Jalan Rawa		41, Jln Rawa 22، Johor Bahru
+147203	10386900	Surau Kg Kuala Masai		Masai
+147208	10394815	Surau Raudatul Jannah Jln Cermai		Pasir Gudang
 147215	10363927	Masjid Daing Abdul Rahman		
 147248	10375096	Masjid Jamek As-Syakirin		
-147368	10389331			
+147282	10387986	Masjid Kampung Pasir Gudang Baru		Masjid, Jalan Masjid، Pasir Gudang
+147290	10376163	Masjid Jamek Al-Hana		Jalan Wadi Hana، Johor Bahru
+147322	10358292	Surau Ashabul Jannah		Jalan Nusaria 10/10، Iskandar Puteri
+147353	10358052	Masjid Al-Muhtadin Kg Pulai		Jalan Pulai , Kampung Pulai، Gelang Patah
+147366	10357021	Masjid Jamek Kampung Pulai		Kampung Pulai، Johor Bahru
+147368	10389331	Surau al Barakah		
 147430	10377672	Surau Al - Hidayah		Jalan Merah، Johor Bahru
+147448	10366205	Surau Kontena		Johor Bahru
+147469	10376501	Masjid Tengku Laksamana Johor		Johor Bahru
+147504	10342011	Masjid Kampung Parit Haji Ismail		Rimba Terjun
 147515	10390256	Masjid Jamek Pasir Gudang		
 147532	10363908	Surau Taman Nusa Indah		
-147639	10367338			
-147717	10368758			
+147545	10366544	Surau Raudhatul Indah		Jalan Indah 19/5، Iskandar Puteri
+147592	10376093	Masjid Jamek Al-Hana Wadihana Johor Bahru Johor		Johor Bahru
+147614	10362836	Surau Al Munawwarah		55-71, Jalan Ceria 34، Iskandar Puteri
+147618	10374696	Surau Sulaiman @ Kg Tarom		Jalan Kemaman، Johor Bahru
+147639	10367338	Masjid Jalan Layang		
+147655	10395063	Masjid Jalan Nenas		Jalan Nenas, Kota، Pasir Gudang
+147674	10340379	Surau Datin Hjh Teh, Taman Nilam		Rimba Terjun
+147717	10368758	Surau Taman Sutera		
 147739	10393334	Masjid Taman Pasir Putih		
+147768	10368576	Masjid Al Muttaqin, Taman Sutera, Johor Bahru, Johor		Johor Bahru
 147776	10387345	Surau Raudhatul Jannah		
+147779	10394482	Surau Nur Iman		Jalan Persiaran Kuini، Pasir Gudang
+147871	10358314	Surau Rumah Iskandar Malaysia - SRIM		9 Jalan Prima Niaga 1، Gelang Patah
 148012	10374457	Surau Ar-Rayyan		Jalan Abdul Samad، Johor Bahru
+148036	10389204	Surau Assobirin Jalan Serangkai 25		Jalan Serangkai 25, Pasir Gudang, Johor، Pasir Gudang
 148038	10373876			
 148118	10395145	Masjid At-Taqwa		
 148132	10377236	Masjid Jamek Taman Pelangi		
-148222	10390086			Pasir Gudang
+148133	10360169	Masjid Taman Nusa Bayu		Persiaran Bayu، Iskandar Puteri
+148148	10341846	Masjid Kampung Sungai Bunyi		Batu 35، Rimba Terjun
+148169	10386215	Surau Beringin		Jalan Beringin 14، Masai
+148174	10374506	Surau Al Hadi, Taman Bakti		Johor Bahru
+148202	10365601	Surau		AEON Bukit Indah Shopping Centre، Johor Bahru
+148220	10387771	Surau Al Falah		Masai
+148222	10390086	Surau Al-Hafiz		Pasir Gudang
+148241	10364574	Masjid Taman Bukit Indah, Johor Bahru		Jalan Indah 5/8, Taman Bukit Indah، Iskandar Puteri
 148296	10351798	Masjid Kampung Batu 26		
+148311	10394427	Surau Ar-Rahman		Jln Mangga 5، Pasir Gudang
+148323	10375600	surau pej risda daerah kt/jb/kj		Jalan Kebun Teh, 80250 Johor Bahru, Johor، Johor Bahru
+148350	10386760	Surau Al Asya'irah		Jalan Balau 15، Masai
 148367	10372101	Tunku Laksamana Abdul Jalil Mosque		
+148396	10371738	Masjid taman Skudai kanan		Johor Bahru
+148445	10341007	Surau Al Intisar		Pontian
+148503	10368890	Surau Melana Indah ii		12 Jalan Sutera، Johor Bahru
 148540	10381771	Masjid Jamek Kg Senibong		
 148544	10357484	Nurul Muttaqin Mosque		
 148586	10375934	Surau		Jalan Harimau Telap، Johor Bahru
+148606	10340544	Surau IPD Pontian Johor		J50، Pontian
+148663	10344907	Masjid Kg Sri Bunian		Pontian
 148664	10364568	Masjid Bukit Indah		
 148670	10374361	Surau Al-Berkat		Jalan Serama، Johor Bahru
+148698	10368363	Surau Al-Kauthar		15, Jalan Belibis، Johor Bahru
 148741	10375087	Masjid Taman Dato Onn		Jalan Dato Jaafar، Johor Bahru
-148747	10392877			
+148747	10392877	Masjid Al-Munawwarah		
 148751	10371339	Masjid Ungku Muhamad		
-148787	10390840			
+148752	10387415	Masjid Taman Rinting		81750 Masai, Johor، Masai
+148787	10390840	Masjid Taman Cendana		
 148789	10377130	Surau Taman Sri Tebrau		Jalan Kerambit، Johor Bahru
-148813	10363546			
+148813	10363546	Masjid Selesa		
 148824	10378571	Masjid Jamek Pasir Pelangi		
-148858	10372497			Jalan Suria Muafakat Utama، Johor Bahru
+148835	10395081	Masjid Kristal Terengganu		Pasir Gudang
+148845	10372803	Surau JPN JOHOR		Johor Bahru
+148845	10392910	Masjid Jamek Al-Munawarah		Taman Kota Masai، Pasir Gudang
+148858	10372497	Surau Taman Muafakat		Jalan Suria Muafakat Utama، Johor Bahru
+148861	10385226	Masjid Taman Megah Ria		Masai
 148889	10387143	Masjid Taman Rinting		
-148890	10368687			Jalan Persiaran Perling 1
+148890	10368687	Surau Al-Hidayah		Jalan Persiaran Perling 1
+148900	10375281	Surau Rumah Pangsa Serantau Baru		Jalan Tawakal، Johor Bahru
+148908	10358649	Masjid Setia Eco Gardens		35, Jalan Laman Setia 2/19, Setia Eco Gardens، Gelang Patah
+148911	10392704	Masjid Sultan Abu Bakar , Johor Bharu		Pasir Gudang
+148926	10372731	Masjid An-Nur		Plaza kotaraya، Johor Bahru
 148932	10387773	Al-Kauthar		
-148952	10367935			
-149017	10339551			
+148952	10367081	SURAU As Siddiq		Bandar Uda Utama، Johor Bahru
+148952	10367935	Surau Al-Munir		
+148976	10375240	Surau Al-Mutawakilin		Kg Tawakal، Skudai
+148980	10385983	Masjid Taman Megah Ria		Masjid Taman Megah Ria, Jalan Kempas,81750 Masai, Johor Darul Takzim، Masai
+148986	10388147	Masjid As-Syakirin,masai jb		Masai
+149017	10339551	Surau Hj Abdul Latif		
+149044	10392342	Surau Al-Hidayah		Jalan Duku 18، Pasir Gudang
 149052	10388056	Masjid Al-Muhajirin		
+149094	10373850	Surau Al Jawaher		IPG Kampus Temenggong Ibrahim، Johor Bahru
 149095	10371642	Surau Taman Skudai Kanan		Jalan Barli 1/1، Johor Bahru
 149099	10338724	Pontian Mosque		
+149112	10371532	Masjid taman Skudai kanan		Johor Bahru
 149112	10374272	Masjid Jamek Ar-Rawadhiyah1		
 149120	10338692	Masjid Bandar Pontian		
 149176	10373249			
+149179	10363719	Surau Al Muttaqin		Jalan Silat Cekak، Iskandar Puteri
 149205	10384566	Surau An-Nur		Jalan Kempas
+149215	10370621	L1 Surau@Angsana		Johor Bahru
 149234	10370242	Surau Marin		
+149281	10388416	Surau Malabar Masai Muslim Jama'ath		2, Jalan Punai، Masai
+149401	10375470	Surau At Taqwa		Lot 24954, Idaman, Jalan Idaman Utama، Johor Bahru
 149404	10371585	Surau Al-Falah		Jalan Jagong 4، Johor Bahru
+149405	10380245	Masjid Jamek Pekan Nenas		Masai
+149407	10340585	Masjid Ar Raudhah, Jln Parit Mesjid		Pontian
+149409	10362847	Surau Muhammadi		Jalan Hang Lekiu، Skudai
 149418	10391806	Surau Alpinia		Pasir Gudang
-149428	10391484			
+149422	10378584	Surau Al-Ikhlas		Jalan Pasir Pelangi 4، Johor Bahru
+149428	10391484	Surau Abu Hurairah (Jalan Kijang)		
+149434	10380096	surau taman sri stulang		permas Jaya، Masai
 149479	10375675	Surau Jalan Kurniawati		Lorong 1، Johor Bahru
+149485	10358824	Masjid Jamek Nurul Muttaqin		Kampung Ulu، Gelang Patah
 149487	10376926	Surau		Jalan Songkit، Johor Bahru
+149500	10370554	L1 Surau@Angsana		Johor Bahru
+149503	10369478	Surau Haji Rahmat		Jalan Semikai، Johor Bahru
 149504	10367054	Surau An-Nur		
+149532	10374687	Surau Darul Akhirah Rumah Pangsa Larkin		Surau Darul Akhirah Rumah Pangsa Larkin, Johor Bahru, Johor, Malaysia، Johor Bah
+149534	10372292	Surau Haji Rahmat		9, Jalan Padi Huma 3، Johor Bahru
 149534	10378860	Surau Nurul Falah		Jalan Sri Stulang، Johor Bahru
-149550	10370207			
+149550	10370207	Masjid kg pasir		
+149554	10366984	Dewan Terbuka, Masjid Al Asma'ul Husna, Bandar Uda Utama		Johor Bahru
 149561	10374212	Surau		
 149577	10340179	مسجد جامع الهجرة		
-149578	10367788			
+149578	10367788	Masjid Jamek Taman Perling | Johor Bahru		
+149611	10370991	Surau Pangsapuri Panti		Jalan Skudai Kanan، Johor Bahru
 149617	10390426			
+149620	10367036	Masjid Al-Asma'ul Husna Johor		Johor Bahru
 149649	10388183	Surau Al - Husna		Jalan Suria 47، "Bandar Seri Alam, Masai"
-149684	10371315			Jalan Padi Mahsuri 1، Johor Bahru
+149683	10367409	Masjid Al-Asma'ul Husna Johor		Johor Bahru
+149684	10371315	Surau An-Nur		Jalan Padi Mahsuri 1، Johor Bahru
 149685	10391720	Surau Al-Hikmah		Pasir Gudang
-149814	10375568			Jalan Anugerah، Johor Bahru
+149719	10392489	Surau Al-Istiqamah		Unnamed Road، Pasir Gudang
+149759	10366013	Surau Flora Skudai		Jalan Persiaran Flora، Johor Bahru
+149813	10369091	Surau Muhammad		Jalan Sri Perkasa 1/1، Johor Bahru
+149814	10375568	Masjid Jamek Kampung Kurnia		Jalan Anugerah، Johor Bahru
 149816	10390681	Surau		
-149821	10341760			
+149821	10341760	Masjid Jamek Kampung Parit Masjid		
 149821	10378450	"Surau Bakar Batu, Al-mubarak"		
+149828	10367046	Masjid Al Asma'ul Husna		1 Jalan Uda Utama 2، Johor Bahru
 149859	10380885	Surau Khadijah Bahriyah		
 149869	10371749	Masjid Jamek Bandar Baru Uda		
 149882	10340499	سوراو النور		
+149889	10373808	Masjid Lama Larkin Jaya, Jalan Serindit		Jalan Serindit، Johor Bahru
+149891	10372041	Masjid BBU		Bbu، Johor Bahru
+149909	10373469	Surau Cenderasari		Taman Perbadanan Islam Larkin Jalan Cenderasari 1، Johor Bahru
+149910	10376608	Jamek Mosque		Taman Majidee، Johor Bahru
 149928	10374376	Surau Darul Akhirah Flat Larkin		
+149943	10365588	Surau Nur Bestari, Nusa Bestari Jaya		Jalan Jati 3, Taman Nusa Bestari Jaya، Johor Bahru
 149944	10382450	Masjid Al-Azim Permas Jaya		
 149962	10385572	Masjid Hajjah Maznah		
-150023	10367893			
+149964	10375025	Masjid An-Nur Taman Larkin Perdana		93, 75, Susur Larkin Perdana 1، Johor Bahru
+149994	10373773	Masjid Lama Serindit		Jalan Serindit، Johor Bahru
+150023	10364818	Surau As-Syakirin		No 1, Jalan Timur 20، Iskandar Puteri
+150023	10367893	Surau Ar-Rahmaniah		
+150093	10384977	Masjid Hajjah Maznah		7، Johor
+150111	10373088	Surau Al Hidayah IKM		Jalan Taruka، Johor Bahru
 150115	10389984	Masjid Nusa Damai		
 150120	10370563	Surau Al-Husna		Jalan Pertanian، Johor Bahru
+150127	10375489	masjid pasir gudang		Johor Bahru
 150164	10378046			
 150167	10371603	Surau Padi Malinja		Jalan Padi Malinja 7، Johor Bahru
+150171	10379994	Surau Abdul Mutalib, Kg.Plentong Tengah		Kampung Plentong Tengah، Masai
+150176	10365160	Surau Tmn Nusa Bestari Jaya		Jalan Jati 11, Bandar Nusajaya، Iskandar Puteri
 150176	10376730	Surau Taman Seri Setanggi		Johor Bahru
 150218	10361829	Surau Nur Hidayah		
 150227	10370746	Surau Baitul Rahman		
+150240	10368851	Surau Sri Serdang		Johor Bahru
 150254	10376087	Surau Taman Suria		
-150267	10388660			
-150282	10378067			
+150267	10388660	Masjid Nurul Hidayah		
+150282	10378067	Surau Jalan Kubur		
+150311	10387413	Musalla Al-Muqarrabin SKBSA		Musalla Al-Muqarrabin, SK Bandar Seri Alam، Masai
 150315	10374877	Surau Haji Omar Ahmad		Jalan Perling، Johor Bahru
+150344	10369661	Masjid Al Makmor		Masjid Al Makmor Taman Kobena, Johor، Johor Bahru
 150348	10377112	Surau As-Syakirin		Jalan Kemenyan، Johor Bahru
+150360	10361591	Surau Al-Muhajirin 5Kedai		Taman Perumahan Rakyat 5Kedai، Skudai
+150374	10340626	Surau Taman Saujan, Pontian		Taman Saujana، Pontian
 150374	10370379	Masjid An-Nur		Jalan Kehakiman، Johor Bahru
+150375	10382711	Masjid Al-Azim Bandar Baru Permas Jaya		Jalan Permas 7, Masai، Masai
 150387	10374082	Masjid Jamek Tun Hussein Onn		Jalan Langkasuka، Johor Bahru
+150420	10382228	Masjid Al-ansar Permas Jaya		Jalan Permas 5/16, Bandar Baru Permas Jaya, 81750 Masai، Masai
 150438	10391802	Masjid Politeknik Ibrahim Sultan		Jalan Kong Kong، Pasir Gudang
 150453	10373777			Jalan Merak، Johor Bahru
-150493	10370914			Jalan Orkid 5، Johor Bahru
+150476	10392914	Surau An-nur Tmn Cahaya Masai		Jalan Delima, Taman Cahaya Masai، Pasir Gudang
+150493	10370914	Surau Al Wardah Taman Orkid		Jalan Orkid 5، Johor Bahru
+150497	10392377	Surau Jumaat Annur Cahaya Masai		Jalan Berlian، Pasir Gudang
 150501	10376896	Surau Darul Abad		Jalan Teratai، Johor Bahru
+150514	10364655	Masjid Raudhatul Jannah		Jln Makmur 55، Skudai
 150540	10339137	Surau Taman Megah		
-150586	10374749			Jalan Tiong، Johor Bahru
+150586	10374749	Surau Ar Rahman		Jalan Tiong، Johor Bahru
+150601	10369969	Surau Al-Amin		Jalan Gajus، Johor Bahru
+150608	10379385	Masjid Dato' Fatimah		Johor Bahru
+150609	10362073	Surau Al-Muhajirin		Lot PTD 100908, Jalan 6، Skudai
+150629	10384277	Surau Petronas Hway Pasir Gudang		Masai
+150639	10388699	Surau Nur Iman		Bandar Seri Alam، Masai
 150640	10374940	Surau Al-Hasan		Jalan Kenangan، Johor Bahru
 150657	10362586	Masjid Al Fatah		
+150663	10395153	Surau Al-Ghufran, Bandar Bestari Perdana		Jalan Ixora 6، Pasir Gudang
+150668	10363594	Surau Al Manar Taman Seri Orkid		Jalan Seri Orkid 34، Skudai
 150733	10375331	Surau Al-Munawwarah		Jalan Rahmat، Johor Bahru
 150733	10376551	Masjid Jamek Nur - Altakzim		Jalan Bunga Mawar، Johor Bahru
 150736	10371418	Masjid Muhajirin Muhammad		Johor Bahru
 150775	10368412	Masjid Taman Tampoi Indah		
-150776	10340489			
+150776	10340489	Masjid Jamek al-Faizin		
+150778	10351134	Masjid Kampung Maju Jaya		Masjid Jamek Kampung Maju Jaya، Pontian
 150805	10375974	Surau Darussalam		Jalan Surau، Johor Bahru
+150821	10350560	Surau Al-Nur		14, Jalan Suria 2، Pekan Nanas
 150860	10376210	Surau Nurul Hidayah		Jalan Bunga Raya، Johor Bahru
+150869	10350626	Surau An-Nur Masjid Lama Pekan Nanas		Kampung Masjid, Jalan Sungai Burung، Pekan Nanas
+150873	10391525	Surau Al Ikhlas		Jalan Pelanduk 1، Pasir Gudang
+150896	10350818	Masjid Pekan Nenas, Pontian		Masjid Pekan Nenas، Pekan Nanas
+150908	10365525	Surau Nurul Iman		Skudai
 150922	10369804	Masjid Ar - Rahman		Jalan Dahlia 33، Johor Bahru
+150935	10371310	Masjid Permai JB		Johor Bahru
 150953	10350698	Masjid Jamek Pekan Nanas		Skudai Pontian Highway
+150954	10386136	Surau Gunung		Jalan Gunung 7، Masai
+150979	10369875	Masjid Jamek Ar-Rahman Taman Dahlia Johor Bahru		Masjid Ar-Rahman Jalan Dahlia 33, Taman Dahlia، Johor Bahru
+151003	10377052	Surau As Sakinah		Jalan 12/6، Johor Bahru
+151009	10388000	Masjid Seri Alam		2, Jalan Rimbun، Masai
 151029	10374795	Surau Bulatan Kg. Melayu Majidee		Jalan Satu، Johor Bahru
+151051	10391231	Masjid Taman Scientex		Unnamed Road، Pasir Gudang
+151068	10375893	Masjid Jamek Kg Bendahara		Kg Bendahara، Johor Bahru
+151090	10390174	Surau Sautul Iman		Taman Flora Heights، Pasir Gudang
+151117	10376877	Surau At Taqwa		56, Jln Anggerik putih kg desa jaya majidee, baruBunga Raya Besar، Johor Bahru
 151132	10370586	Surau An-Nur Taman Kemas		
-151135	10373044			
+151135	10373044	Masjid Jamek Al-Falah Taman Sri Bahagia, Johor Bahru		
+151141	10388278	Masjid Nurul Hidayah		Bandar Seri Alam، Masai
+151200	10376436	Masjid Jamek Kg Bendahara		Masjid Jamek Kg Bendahara Jalan Sawi، Johor Bahru
+151201	10376538	Surau Darul Salam		Jalan Bayam، Johor Bahru
 151203	10386169	Masjid Al-Falah		Jalan Gunung، Masai
+151240	10369261	Surau Al-Jauhar		Jalan Sri Panti، Johor Bahru
+151256	10375350	Masjid Jamek, Kg Melayu Majidee, Johor Bahru		Johor Bahru
 151266	10376259	Masjid Jamek Kampung Bendahara		Jalan Sawi، Johor Bahru
 151293	10381998	Surau As Syakirin		
+151295	10376340	Masjid Kampung Bendahara		Masjid Kampung Bendahara, Jalan Sawi، Johor Bahru
+151298	10372426	Surau Dato' Hassan Omar		Jalan Aliff Harmoni 6/7، Johor Bahru
 151307	10375434	Masjid Kampung Melayu Majidi		Jalan Masjid، Johor Bahru
+151327	10370364	Masjid Jamek As-Solihin SEDC		25 Jalan Kacung 1، Johor Bahru
+151330	10365297	Hajah Mominbi Ahmad Angullia Masjid		Jalan Pendekar 18، Skudai
 151344	10392661	Majid Jamek Kampung Kopok Baru		
-151389	10364433			
+151360	10370735	Masjid Maslee Lama		Johor Bahru
+151374	10387263	Surau An Nur IPD Seri Alam		Masai
+151389	10364433	Dewan Masjid Taman Mutiara Rini		
 151601	10381164	Surau Kampung Plentong Baru		
+151612	10368510	Surau Paradigm Mall Johor Bahru		1st Floor, 2nd Floor, 3rd Floor, nearby FOS and Lift، Johor Bahru
+151634	10372977	Masjid Jamek As-Solihin SEDC		25 Jalan Kacung 1، Johor Bahru
+151634	10391467	Surau Darussalam		Jalan Kenari Utama، Pasir Gudang
+151654	10379135	Masjid Jamek Taman Saujana -Mjts		Masai
 151670	10369921	Surau Maghfirah Taman Cempaka		
 151741	10369975	Surau Al-Maghfirah Taman Cempaka		"Jalan Persiaran Tanjung, 812001 Tampoi Johor"
+151754	10392091	Surau Al Mustaqim		Pasir Gudang
+151756	10372871	Masjid Jamek Al Falah		Tampoi، Johor Bahru
 151756	10374534	Surau Baitul Salam		Jalan Tampoi 5/2، Johor Bahru
 151761	10371704	Surau Al-Falah		Jalan Denai 4
 151777	10364113	Masjid Al Jawahir		
 151798	10369183			
 151805	10379794	Surau As-Syakirin		
+151833	10381324	Surau Kampung Saujana Baru		NO 20، Masai
+151845	10378899	Surau Jumaat Ar Rahman Taman Molek		Jalan Molek 3/19، Johor Bahru
+151851	10341875	Masjid Kg Parit Kudus, Pontian		Jalan Parit Kudus، Pontian
 151857	10372465	Masjid Al Mizan		
+151867	10370973	Masjid Al-Muflihun		Johor Bahru
 151887	10379720	Surau Ar-Raudah		
-151906	10367225			
+151890	10380175	Surau Kg Sri Bahagia		Persiaran Saujana، Johor Bahru
+151906	10367225	Masjid Jamek Nur Hikmah		
 151922	10376253	Surau Aminah Sobirin		Jalan Cekor، Johor Bahru
 151924	10375731	Surau Kampung Ubi Baru		Jalan Ubi Kayu، Johor Bahru
 151984	10381982	Masjid Jamek Plentong		
 151999	10368981	Masjid Al-Mahabbah		
 152013	10389339	Surau		
+152062	10342199	Masjid Kampung Parit Kudus , Pontian		Pontian
+152098	10378927	Masjid Ar Rahman Taman Molek		Taman Molek, Plentong، Johor Bahru
+152137	10392367	Surau Kampung Sentosa		Pasir Gudang
+152144	10380344	Masjid Jamek Taman Saujana		Jalan Saujana 1/2، Johor Bahru
 152191	10374631			Jalan Riang 1، Johor Bahru
+152206	10381035	Surau Saujana		Johor Bahru
 152229	10366199			
+152237	10372556	Surau AlMuhtadin Kempas		Jalan Masjid, Kempas Baru، Johor Bahru
+152239	10366456	Surau Umar Abdul Aziz SMKTS		SMK TAMAN SUTERA,Jalan Pahlawan 2, Taman Ungku Tun Aminah,Skudai، Skudai
+152257	10365470	Surau Darul Salam Taman Sri Skudai Baru		Jalan Hang Tuah 24, Taman Skudai Baru, Johor، Skudai
+152274	10344216	Masjid Jamik Parit Selangor		Parit Selangor، Pontian
 152284	10362761	Surau Jauharul Muttaqin		
+152297	10380282	Masjid Taman Saujana		Km 15, Jalan Masai، Masai
+152303	10376830	Surau An Nur Taman Sri Pandan		Johor Bahru
+152315	10381006	Masjid Jamek Kampung Plentong Baru		Masai
+152368	10367196	Masjid Jamek Batu 10 Skudai Johor		10 Jalan Skudai، Skudai
+152371	10389464	Surau As-Shafie UniKL MITEC		UniKL، Masai
+152380	10364830	Surau Jauharul Muhsinin		Jalan Jasa 51، Skudai
 152390	10363928	Surau Mutiara Aula		
+152427	10355118	Masjid Jamik,al Hakim,ulu Choh		Skudai
 152434	10362163	Surau Al-Falah		Jalan Kemuliaan، Skudai
+152447	10371619	Surau Al Mabrur		58, Lorong 3، Johor Bahru
+152461	10382484	Masjid Jamek Kampung Plentong		Jalan Permas Utara, Taman Permas Jaya، Masai
+152465	10366214	Masjid Khadijah Taman Ungku Tun Aminah, Skudai, Johor		Masjid Khadijah, Jalan Perwira 8, Taman Ungku Tun Aminah، Skudai
 152474	10393295	Masjid Jamek Kampung Cahaya Baru		
 152476	10393294	Masjid An Nur		
 152517	10363309	Surau Mutiara Iman		
 152526	10347147	Masjid Kampung Pengkalan Raja		
 152550	10379819	Surau Taman Molek		
+152562	10367000	Masjid Jamek Laksamana		Jalan Laksamana 3 Lorong 3، Skudai
+152586	10338729	Masjid Jamek Nurul Iman		138-A, JLN SRI PELANG، Pontian
 152598	10378875	Masjid Jannatul Firdaus India Muslim		
+152620	10368436	Surau Al-Adzim Taman Sri Putra		57, Jalan Putra 2، Johor Bahru
+152736	10376024	Surau Nur Iman		Mukim Tebrau, Jalan Sri Purnama، Tebrau
+152766	10387206	Surau Pusat Islam		UiTM Pasir Gudang، Masai
+152766	10387335	Masjid Uitm Pasir Gudang Johor		Masai
+152784	10381056	Masjid Jamek Kg. Plentong Tengah		Jalan permas baru، Johor Bahru
+152802	10354293	Masjid Jamik,al Hakim,ulu Choh		Skudai
 152848	10344811			
-152943	10371695			
+152886	10338969	Masjid Jamek Nurul Iman		Masjid Jamek Nurul Iman, Kampung Jaya Sepakat، Pontian
+152891	10392841	Surau Al-Bararah		Pasir Gudang
+152902	10379363	Surau		Johor Bahru
+152943	10371695	Al Masyhur Mosque		
+152944	10361562	Surau Al Ikhsan		Jalan Perubatan 22، Skudai
+152964	10369593	Surau At-tahirin		Johor Bahru
 152996	10380053	Surau Al Amin		
 152999	10362951	Surau Assyakirin		Jalan Kebangsaan 58
 153021	10337020	Masjid Ar-Rahman		
+153062	10368251	Surau Al-Ettihad		Johor Bahru
 153082	10362326	Masjid Jamek Tan Sri Ainuddin Wahid		Jalan Kebudayaan، Skudai
 153107	10376568	Surau Hajjah Fatimah		
-153178	10363691			
+153108	10381528	Masjid Al-Falah		Johor Bahru
+153119	10381266	Surau Al-Faizin		Jalan Seroja 19، Johor Bahru
+153129	10380098	Surau Al'Amin Rosmerah		Jalan Rosmerah 5/1, Taman Johor Jaya، Johor Bahru
+153137	10362453	Masjid Sultan Ibrahim, UTHM		Universiti Tun Hussein Onn Malaysia، Parit Raja
+153178	10363691	Surau Ar Raudah Tmn Skudai Indah		
 153206	10366482	Surau		
+153216	10376429	Masjid Jamek Kangkar Tebrau		Jalan Kangkar Tebrau, Kawasan Tampoi، Tebrau
+153217	10336919	Masjid Jamek Ar-Rahman Kg. Api-Api Pontian, Johor Bahru.		Pontian Besar
+153238	10366074	Surau @ pinang 60		24 Jalan Inang 6، Skudai
+153287	10371647	Masjid Al-Masyhur Lurah Kempas		Jalan Lurah 2, Kempas Baru، Johor Bahru
 153342	10372367	Surau Al-Ehsan		Jalan Permatang Utama، Johor Bahru
 153350	10375956	Surau Kampung Bunga Ros		
 153382	10375623	Masjid Kg. Kangkar Tebrau		
+153387	10380725	Surau An-Naim		28, Jalan Keembong 46، Johor Bahru
+153401	10371667	Surau TNB Kempas		Johor Bahru
 153409	10361103	Surau Al-ehsan		
 153428	10367230	Surau Al-iman		
+153441	10378950	Surau Al-Falah		Jalan Perwira 2، Johor Bahru
+153446	10357722	Masjid Nurussalam Tmn Pulai Indah		Skudai
 153485	10361445	Surau AL-Mukminun		
+153487	10371324	Surau An-Nur Yard Kempas		Johor Bahru
 153515	10367252			Persiaran Impian Emas، Johor Bahru
 153538	10362016	Masjid Taman Universiti		Jalan Pertanian 13، johor
+153555	10369280	Masjid Taman Anggerik		Masjid Taman Anggerik، Johor Bahru
+153634	10371004	Surau An Nur TNB Kempas		Jalan Dataran Utama، Johor Bahru
 153666	10368032	Surau Al Jawhar		
-153771	10379910			
+153676	10368761	Surau Pangsapuri Kasturi BDO		Pangsapuri Kasturi Bandar Dato Onn، Johor Bahru
+153692	10363438	Masjid istanbul,turki		Skudai
+153692	10382011	Surau Kampung Seri Makmur Plentong		Johor Bahru
+153738	10371147	Masjid Al-Faizun		Jalan Dataran 4/4، Johor Bahru
+153747	10380959	Surau Taman Teratai JB		Tmn Teratai، Johor Bahru
+153771	10379910	Masjid Johor Jaya		
+153774	10367409	Surau @ pinang 60		60 Jalan Impian Emas 60، Skudai
+153793	10347351	Masjid Batu 30 Kampung Pengkalan Raja Pekan Nenas Pontian Johor		Pekan Nanas
+153798	10367587	Surau Al Fateh Taman Impian Emas		Skudai
 153808	10380863	Surau Al Redha		
 153809	10380327	Masjid Al-Istiqamah		
 153820	10358245	Masjid Taman Pulai Indah		
+153863	10366281	Surau Kg Laut Batu 10 Skudai		Skudai
 153885	10363421	Masjid An-Nur		
+153890	10379855	Surau At Taqwa Taman Johor Jaya		Jalan Bakawali 81, Taman Johor Jaya، Johor Bahru
+153911	10370084	Surau Hajjah Hazarabie Mohammad		Johor Bahru
+153987	10378421	Surau Seri Austin,JB		Surau، Johor Bahru
+153997	10374804	Surau As-Sholawatil Hikmah		Tebrau
+154038	10374352	Masjid TAMAN BUKIT MUTIARA		Taman Bukit Mutiara، Tebrau
+154058	10343700	Surau Kampung Parit Selangor		Jln Parit Selangor، Pontian
 154128	10365820	Masjid Jamek Batu 10		
 154139	10376388	Surau Hidayah		
-154155	10375686			
+154155	10375686	Surau Al-Irsyad		
+154172	10378384	Surau Austin Perdana		38, Jln Austin Perdana 3/6، Tebrau
 154174	10361564	Masjid At-Taqwa		Persiaran Pulai Utama، Skudai
 154216	10358353	Surau As-Sakinah		
-154255	10380949			
+154227	10349393	Masjid Kg Sawah		189, Jalan Sawah، Pontian
+154245	10365526	Surau Taman Sri Putri		Jalan Timah 4، Skudai
+154255	10380949	Surau An Nur Taman Johor Jaya,Johor Darul Takzim		
+154268	10365999	Surau Kampung Laut Batu 10		Skudai
 154312	10336477	Surau Parit Haji Dahlan		
 154336	10365048	Masjid Abidin		
+154344	10376408	Masjid Taman Daya		Tebrau
 154440	10362564	Surau Nur Salam		
+154492	10378131	Surau Austin Perdana,Johor Bahru		Jalan Austin Perdana 5, Taman Austin Perdana، Tebrau
 154612	10362794	Mushola Siti Maryam		Jalan Pendidikan، Taman Universiti
+154617	10361532	Masjid Thoriqul Huda Nanggung Banjaranyar Kras		Skudai
+154678	10375156	Surau Al-Kahfi, Taman Adda		10 Jalan Adda 1/10، Tebrau
+154741	10376164	Masjid Tmn Daya		Tebrau
 154749	10372569	Surau Al Mukhlisin		
 154800	10376634	Masjid An-Najah		
+154845	10381040	Surau Al-Ihsan		Jalan EJ 2/7، Johor Bahru
 154856	10375331	Masjid As-Sobirin		
+154895	10378922	Surau As-Sya'rawi		2/1, Jalan Mutiara Emas Utama، Johor Bahru
+154903	10356035	Masjid Jamik,al Hakim,ulu Choh		Skudai
 154917	10380083	Surau Habibilah		
+155044	10362042	Surau Flora		Taman Pulai Flora, Skudai، Skudai
 155190	10380712	Masjid Al Falah		
-155265	10358894			
+155265	10358894	surau dato' hj abd aziz Kangkar Pulai		
 155276	10357816	Surau Al Faiizin		BANDAR BARU KANGKAR PULAI، JOHOR BAHRU
 155299	10366963	Masjid Taman Impian Emas		
 155326	10381308	Surau Al-multaqa		
 155378	10337581	Masjid Jamek Parit Yunos		
 155433	10350522	Surau Nur Hidayah		
+155473	10370005	Surau Lelaki dan Wanita PLUS		North-South Expy، Tebrau
 155624	10340020			
 155649	10356816	Surau ar-Raudhah		Jalan Paprika 2، Johor Bahru
 155736	10364725	SURAU KOLEJ PERDANA		
 155768	10364836	Surau Scholars Inn		
+155805	10336768	Surau Zulkarnain Kg. Sg. Naga, Api-Api, Pontian		Surau Zulkarnain, Kg Sungai Naga، Pontian
 155876	10365064	Surau K9		
 155905	10363599	Surau Muslimat B02		
+155916	10379908	Masjid Taman Gaya, Tiram		Johor Bahru
+155917	10358627	Masjid Jamek Nur Syahadah, Kampung Melayu Kangkar Pulai		Jalan Taqwa، Skudai
 155921	10363605	Surau Muslimin B10		
 155921	10363766	Masjid Sultan Ismail		
+155958	10335622	Masjid Kg Pulai Sebatang		Jalan Pontian، Api Api
 156015	10360856	Masjid Taman Sri Pulai Perdana		Jalan Persiaran Pulai Perdana 3، Taman Sri Pulai Perdana
 156021	10380384	Surau Al-Hafiz		
 156025	10363559	Surau C02		
 156061	10373710	Sultan Iskandar Mosque		
 156087	10364983	Surau K10		
 156119	10375628	Surau An-Nur		
+156160	10376105	Surau At-Taqwa, Jln Pinang 60		Jalan Pinang 60، Tebrau
 156275	10363231	Surau KTHO		
+156291	10382037	Masjid Bandar Cemerlang		44 Jalan Cemerlang، Ulu Tiram
 156299	10359757	Surau Ar Rayyan		
-156330	10348908			
+156330	10348908	Masjid Jamik Kg. Maju Jaya		
+156341	10365125	Masjid Sultan Ismail, UTM		Universiti Teknologi Malaysia، Skudai
+156353	10381022	Masjid Jamek Desa Cemerlang		Jalan Masjid، Ulu Tiram
+156357	10361040	Musolla al-Muttaqin SMK Seri Pulai Perdana		Taman Sri Pulai Perdana، Skudai
 156405	10361738	Masjid Taman Sri Pulai		
 156405	10363786			
 156441	10363524	Surau KTDI		
+156498	10374043	Surau		Perjiranan 10 Bandar Dato' Onn، Tebrau
 156531	10350898	Surau Kampung Sri Gunung Pulai 2		
 156587	10359153	Surau		
 156707	10363499	MA3		
-156707	10379718			
+156707	10379718	Masjid Ar Raudah Taman Gaya		
+156767	10375456	Surau Pangsapuri Setia Baiduri		Tebrau
+156942	10361856	Koperasi Masjid Intan Abu Bakar		Taman Sri Pulai، Skudai
+156969	10360011	Surau Al Amin		Jalan Pulai Jaya 2/2، Pulai
 157036	10361801	Masjid Intan Abu Bakar		
-157107	10358557			
+157107	10358557	Masjid At-Taubah		
+157259	10334740	Masjid Jamek Pulai Sebatang		Jln Pontian - Batu Pahat، Api Api
 157346	10334788	Masjid Jamek Kampung Pulai Sebatang		Jalan Pontian، Pontian
+157375	10374535	Masjid Jamek Kg Kopok		Tebrau
+157440	10371986	Masjid Jamek Kampong Maju Jaya		Tebrau
 157456	10361285	Surau Raudatul Jannah		
 157485	10375359	Surau Nurul Falah		Jalan Setia 6/27، Johor Bahru
-158279	10371788			
+157497	10340530	Masjid Jamek Kampung Parit Sikom Hulu		Pontian
+157565	10381316	Surau As-Salam		16, Jalan Badik 8، Ulu Tiram
+157623	10359616	Masjid Ar-Raudhah As-Sakinah		Pulai
+157664	10377921	Surau Jumaat Al Rayyan		Jalan Persiaran Jaya Putra، Tebrau
+157904	10380338	Surau An-Nur Taman Pelangi Indah		Jalan Cantik 7، Ulu Tiram
+157941	10377332	Surau Al Rayyan JP3		Jalan persiaran Jaya Putra, Taman JP Perdana، Tebrau
+158024	10380412	Surau An-Nur TPI Offpage		Jalan Cantik 7, Taman Pelangi Indah, Ulu Tiram، Ulu Tiram
+158033	10360242	Surau Al-Falah Bandar Pulai Jaya 2		Jalan PJ 55 Bandar Pulai Jaya 2، Pulai
+158279	10371788	Masjid Jamek Al-Falah		
+158281	10349595	surau kg sepakat jaya		kampung sepakat jaya، pontian
+158310	10372980	Surau Taman Perniagaan Setia		Taman Perniagaan Setia, Tebrau, Johor, Malaysia، Tebrau
 158537	10387901	Masjid Al Muttaqin		Ulu Tiram
+158730	10387078	Surau Hajjah Zabidah		17 Jalan Tiram 1/17، Ulu Tiram
+158847	10386013	Masjid Kampung Mulia, Sg Tiram		Surau Al Taqwa,kg Mulia,sg Tiram، Ulu Tiram
 158910	10333454	Masjid Mukim Ayer Baloi		Jalan Pontian، Pontian
+158915	10365015	Masjid Jamek Miftahul Jannah		Jalan Aman، Senai
+158967	10364659	Surau Al-Ikhwan		Jln Bunga Cempaka 1، Senai
 158978	10333350			
+158978	10372076	Surau Annur Kg Sinaran Baru		Jln Kempas Lama، Tebrau
+159024	10342567	Surau Parit Sikom		
+159097	10379991	Masjid Puteri Wangsa		Jalan Kembia 1 Taman Puteri Wangsa Ulu Tiram، Ulu Tiram
+159220	10333891	Masjid Ayer Baloi		Ayer Baloi
+159245	10351060	Masjid As-Syakirin		Masjid As-Syakirin, Kampung Sri Gunung Pulai, No. 3B, Jalan Air Terjun, Kampung 
+159298	10333102	Masjid Jamek Ayer Baloi		Pekan Ayer Baloi, 82100 Ayer Baloi, Pontian, Johor.، Ayer Baloi
+159301	10384951	Surau Al Makmur Ulu Tiram		Jalan Sungai Tiram، Ulu Tiram
 159350	10332896	Surau Al-Falah		
-159451	10364298			
+159386	10380116	Surau Az-Zakirin		37, Jalan Lading، Ulu Tiram
+159451	10364298	Surau Al Ridhuan		
+159742	10378723	Surau At Taqwa		14, Jalan Bestari 24/1، Ulu Tiram
 159807	10372042	Surau An-Nur		
-159878	10382673			
+159809	10371746	Surau Annur Kg Sinaran Baru		Jln Kempas Lama، Tebrau
+159810	10380417	Surau Al Muhajirin Taman Bukit Jaya		Jalan Denai 29، Ulu Tiram
+159823	10388580	Masjid Al-Hikmah, Kg Baru, Sungai Redan		Johor Bahru
+159855	10364747	Masjid An-Nu'man		Jalan Muafakat، Senai
+159878	10382673	Masjid Ulu Tiram		
 159931	10363921	Surau An-Najah		Senai
+160005	10384065	Masjid Jamek Ladang Ulu Tiram		KB 701، Ulu Tiram
+160107	10337539	Masjid Jamek Kampung Jawa		Kampung Jawa Ulu, Pulai Sebatang, Kawasan 7, Mukim
+160185	10371978	Masjid ANNUR Kg Sinaran Baru		Tebrau
 160295	10340934	Masjid Nurul Abyadh		
-160572	10364717			
+160447	10382314	Masjid Ar-Raudah Taman Gaya		Ulu Tiram
+160486	10380511	Surau Al-Hidayah Taman Mawar, Ulu Tiram		Ulu Tiram
+160572	10364717	Masjid Bandar Senai		
+160585	10336594	Masjid Kampung Parit Haji Abdul Karim		Jalan Parit Tengah، Ayer Baloi
+160593	10381153	Masjid Jamek Al-Makmur Taman Bukit Tiram		Masjid، Ulu Tiram
+160600	10381039	Masjid Al-Makmur Taman Bukit Tiram		Jalan Seri Panti, Taman Bukit Tiram,81800 Ulu Tiram.، Ulu Tiram
+160720	10379257	Surau Sabilul Muhtadin		Jalan Bestari 14/3، Ulu Tiram
+160894	10380881	Surau Ar-Raudhah Taman Bukit Tiram		Jalan Soga 10, Taman Bukit Tiram، Ulu Tiram
 160977	10331652	Surau As-Siddiq		
 161095	10382352	Surau MAAJ		
-161274	10364060			
+161128	10331956	surau anak bugis		Ayer Baloi
+161274	10364060	Surau Al-Falah		
+161324	10366072	Masjid As-Solihin		Jalan Padi Mahsuri 7، Senai
+161331	10365686	Surau Al-Irsyad Taman Seri Senai		Senai
+161470	10382622	Masjid Bandar Tiram		Jalan Tiram 1، Ulu Tiram
+161631	10335211	Masjid Jamek Kg Parit Panjang		Masjid Jamik Parit Panjang, Parit Panjang، Ayer Baloi
+161662	10382225	Masjid Bandar Tiram		Jalan Tiram 1, Bandar Tiram، Ulu Tiram
 161834	10331172	Surau Kampung Parit Haji Ahmad		
+162052	10365607	Masjid Assolihin		Taman Senai Baru، Senai
+162655	10365268	Surau Al munawwarah		Jalan Persiaran Selasih، Senai
+162712	10330344	Masjid Sanglang		Ayer Baloi
 162755	10330231	مسجد ڤكن سڠلڠ		
+162759	10361391	Surau Al-Muttaqin		No 1, 36,, Jalan Persiaran Indahpura 3، Kulai
+162962	10391519	Surau Air Putih, Ladang Basir Ismail		
+163037	10363316	Masjid Ar-Raudhah Saleng Senai		Jalan Saleng، Senai
 163099	10362725	Surau		
-163163	10363391			
+163114	10382745	Masjid Al Mujahadah		Kota Tinggi
+163161	10365899	Surau Panasonic		Jalan Cyber 1, Kawasan Perindustrian Senai 3، Senai
+163163	10363391	Masjid		
+163333	10335477	Masjid Jamek Kg Parit Kahar		Pontian
 163576	10366123	Masjid Yayasan Al-Bukhary		
-163587	10375541			
+163579	10333656	Masjid Jamek Hj Muhammad Yusuf		Jalan Parit Saniman، Ayer Baloi
+163587	10375541	Masjid Jamek Al-Falah		
+163609	10392446	Surau Air Putih, Ladang Basir Ismail		
+163694	10368517	Surau Al Ikhlas		Jalan Idaman 2/15، Senai
 163835	10328533	مسجد جامع ڤكن ڤاريت تڠه		
+163957	10362331	Surau Hospital Temenggung Ibrahim		Kulaijaya، Kulai
+164004	10361783	Surau Aeon		Aeon Mall Kulaijaya، Kulai
+164354	10365791	Surau al-Raihan		Senai
+164429	10361871	Masjid As Syakirin Kampung Sri Gunung Pulai		Jalan Air Terjun، Kulai
 164484	10335290	سوراو الهدى		
 164684	10360804	Surau Al-Amiin Balai Polis Kulai		Jalan Iris 1
 164784	10362944	Surau STH		
+164792	10361833	Masjid Jamek Kampung Pertanian		Lorong Duku، Kulai
+164851	10362180	Surau Ar-Raudhah		40954, Jalan Cemara 1، Kulai
 165006	10360514	Masjid At-Taqwa		Lorong Manggis
-165038	10325617			
+165038	10325617	Masjid Temenggong Daeng Abdul Rahman		
 165109	10323241	سوراو الحشر		
 165255	10321373	Masjid Kampung Sungai Besar		
+165314	10358273	Surau Annur Rosevilla		6 Jalan Sri Putri 1/1، Kulai
 165333	10357696	Masjid Ar-Rahman Taman Putri		
+165349	10362294	Surau Al-Hidayah		81000 Kulai, Johor، Kulai
+165557	10359190	Surau Al Falah		Jln Kasawari، Kulai
+165561	10356259	Surau Abu Bakar As Siddiq, Taman Lagenda Putra		Jalan Lagenda 61، Kulai
+165667	10356693	Surau Abu Bakar As Siddiq, Taman Lagenda Putra		Jalan Lagenda 61، Kulai
 165705	10362591	Masjid Al-Mubarak		
+165770	10325536	Surau Kampung Lama		Benut
+165787	10360673	Surau Ibnu Maqtum		Kulai
 165846	10319872	Masjid Jamek Pekan Tampok		
+165869	10364127	Masjid Kota Iskandar		Kota Iskandar، Kulai
 165942	10320199	Surau Al-Mukhlisin		
+166070	10359886	Masjid Jamek Bandar Kulai		Masjid Bandar Kulai, Kampung Melayu, Johor، Kulai
+166155	10363058	Surau An-Nur Faizah		Jalan Nuri, Bandar Putra، Kulai
+166193	10317203	Masjid Jamek Al-Akhbar, Kg Perpat Darat, Rengit.		Batu Pahat
 166237	10352260			
+166250	10363575	Surau An-Nur Faizah		Jalan Nuri, Bandar Putra، Kulai
+166293	10359667	Surau		Kulai Hypermarket, 1.05, Jalan Anggerik 8، Kulai
 166302	10364202	Surau Umar Abdul Aziz		
+166317	10352996	Surau Al-Hidayah		Jalan Jambu، Kulai
+166340	10361169	Surau Al Makmur		Jalan Taman Makmur، Kulai
 166365	10385305			
+166376	10318819	Masjid Jamek At-Taqwa Parit Tengah		Kampung Parit Tengah, Seri Merlong, Rengit، Rengit
+166380	10327492	Masjid Nurul As'ad Pontian		Kampung Parit Mastar، Benut
 166464	10318544	Masjid Jamek Kampung Sungai Merlong		
+166502	10352528	Masjid Al-Baroqah Kg Sri Paya		Jalan Masjid Kg Seri Paya، Kulai
+166523	10362947	Surau Al-Munawwarah Merbuk 13		Jalan Merbuk 13 Bandar Putra، Kulai
 166694	10356773	Taman Tropika Kulaijaya		
+166719	10385902	Surau Nurul Yaqin, Taman Sri Saujana, Kota Tinggi.		Kota Tinggi
+166752	10363882	Surau Ibnu Sina		8600, 8593, Jalan Merak 7، Kulai
+166855	10360319	Surau Altaufiqiyah Kulaijaya		Kulai
+166981	10353912	Surau Al-Falah SK Polis Kem		Jalan Kulai-Air Itam, Kelapa Sawit, 81020 Kulai, Johor, Malaysia، Kulai
 166992	10335410	Masjid Jamek Nurhidayah		
+167004	10360071	Masjid Al Taufiqiyah Kulai		Taman mewah kulai johor، Kulai
+167039	10385199	Surau Nurul Yaqin		Jalan SS 2/4، Kota Tinggi
+167180	10330626	Masjid Jamek Parit Marjunid		Pontian
+167273	10361220	Surau AsSyakirin		Jalan Mutiara، Kulai
 167410	10316772	"Masjid Jamek Nur Islam, Sg. Bagan"		
 167929	10315042	Masjid Jamek Pekan Rengit		
 167952	10315927	Surau Haji Zubir		
+168189	10352670	Surau Helwatul Iman		Kulai
+168244	10352351	Masjid Al-Firdaus Kg. Ayer Manis		Batu 30. Kg. Ayer Manis,، Kulai
+168373	10351813	Surau An-najah		Jalan Dua, Kampung Jambu، Kulai
+168454	10315701	Surau Nur Hidayah		2, Jalan Silat Lincah، Rengit
+168507	10313322	Surau Sungai Dulang Tambak,rengit		kampung sungai dulang tambak,83100 rengit,batu pahat,johor، Rengit
+168515	10314131	Surau Al Falah		Rengit
 168546	10332663	Surau		
+168609	10309706	Masjid Tanjung Labuh		Jalan Tg Labuh، Rengit
+168671	10353107	Masjid Al Ehsan		Jln Besar، Kulai
+168832	10328108	Masjid Parit Ismail		Jalan Parit Ismail Benut، Pontian
 168889	10343242	Surau An-Nur		
+168900	10312564	Masjid Jamek Baitul Rahman		Jln Pontian - Batu Pahat، Rengit
 169535	10330464			
 169612	10311604	سوراو نورالهداية		
+169876	10348676	Surau Kampung Air Bemban		69, Jalan Air Bemban، Sedenak
 170098	10310418	Masjid Jamik Al-Ghafirin		Rengit
 170345	10343937	Masjid Al-muhajirin		
-170510	10347855			
+170510	10347855	Masjid Kg Ayer Manis		
+170560	10343641	Surau SK LKTP FELDA Bukit Batu		Kg FELDA Bukit Batu، Sedenak
+170636	10397543	surau As-syuhada'		Ptd 7336، Kota Tinggi
 170826	10319479	Masjid Jamek Darul Sakinah		
 170898	10323115	SURAU AN-NUR		JALAN MADIRONO، BENUT
-171265	10382858			
+171049	10395686	Masjid Al Ehsan Pasak		Kota Tinggi
+171147	10395555	Masjid Jamek Felda Pasak		Kota Tinggi
+171187	10325007	Masjid Jamek Kampung Parit Haji Ariff, Benut, Pontian.		Benut
+171254	10323693	Masjid Kampung Permatang Palas		Pontian
+171265	10310519	Masjid Jamek Kampung Sungai Besar		Kampung Sungai Besar، Rengit
+171265	10382858	Masjid Jamek Saifudin		
+171676	10329137	Masjid Jamik Al-Masyor Parit Mansor		Parit Mansor, Jalan Parit Ismail, Benut، Pontian
+171920	10396398	Surau Taman Pasak Indah		Jln Pasak 8، Kota Tinggi
+172084	10388615	Masjid Al-Mukhlisin, Taman Sri Ahmad Perang		Jalan Mentimun 5، Kota Tinggi
 172151	10325121	مسجد جامع كمڤوڠ لوبوق سيڤت		
 172160	10312554	مسجد		
+172191	10388969	Surau Nurul Iman		Jalan Kangkong 2، Kota Tinggi
 172275	10307865	مسجد جامع كمڤوڠ بهارو		
+172329	10319418	Masjid Kg Parit Tengah		Parit Tengah، Rengit
 172353	10315547			
 172594	10322439	سوراو الفلاح ٣		
-172820	10388925			
+172820	10388925	Masjid Jamik al-Hakim Kampung Kelantan		
+172889	10390847	Masjid al-Hadi		Kota Tinggi
+172899	10389960	Masjid Jamek Batu 1		5 Jalan Tun Sri Lanang، Kota Tinggi
 172955	10389892	Surau		
 172983	10316981	Masjid Jamek Al-Muttaqin		
+173156	10344563	Masjid Kampung Melayu Bukit Batu		Masjid Kg. Melayu Bukit Batu, Bukit Batu 33، Sedenak
 173164	10318765			
+173222	10306953	Surau Al Syakirin Sg Kalong Getah		Surau Al Syakirin Sg. Kalong Getah، Senggarang
+173255	10390108	Masjid Jamek P.U.B		Masjid Jamek P.U.B, P.U.B. Kolam Air، Kota Tinggi
 173262	10321756	مسجد جامع نورالايمان		
+173294	10389468	Masjid Jamek Lukman Nul Hakim		Kampung، Kota Tinggi
 173310	10313170	سوراو الايمان		
 173312	10325130	سوراو النور		
-173327	10343818			
-173476	10364535			
+173327	10343818	Masjid Bukit Batu		
+173336	10364513	Masjid Nurussa'adah Taib Andak Kulai		Jalan Besar, Felda Taib Andak, Kulai, Johor Darul Takzim، Kulai
+173387	10388685	Surau Nurul Iman, Kg. Bukit Samsu, Kota Tinggi, Johor		Kota Tinggi
+173476	10364535	Masjid Jamek Nur Saadah		
 173561	10315816	Masjid Jamek Kg. Sri Ladang		
 173570	10317804			
+173583	10388546	Surau Taman Kota Jaya 2 , Kota Tinggi		Taman Kota Jaya 2، Kota Tinggi
 173584	10329064	سوراو		
 173615	10306570	Surau Al-Syakirin		
 173641	10329805	مسجد جامع ڤارت حاج ياسين		
 173741	10309606	Surau		
 173757	10337785	Masjid Al-Mukminin		
+173834	10391176	Surau Simpang Pasak		Kampung Makam، Kota Tinggi
+173910	10303328	Masjid Al-Mustaqim		Sg Lurus Laut، Senggarang
 173936	10303140			
 173936	10316568	Masjid Jamek Kg. Sg. Kluang Darat		
 173989	10321690	Surau An'Nur		
+173994	10388966	Masjid Al-Muttaqin		Jln Gelugur 1، Kota Tinggi
+174117	10306355	Masjid An-Nur		Mukim 10, Kampung Sungai Buluh Darat, Senggarang, Batu Pahat، Batu Pahat
 174128	10327200	مسجد جامع ڤاريت واق جابير دارت		
 174139	10310629	سوراو الفلاح		
 174216	10389858	Masjid Jamek		
+174276	10388644	Surau An Nur , Perumahan PDRM Kota Tinggi		Kota Tinggi
+174313	10390322	Surau Nur Al-Fath		Jalan Taib، Kota Tinggi
 174446	10314933			
 174602	10302000	Surau Parit Raja Laut		
 174701	10305689	Surau Kiyai Masrom		Jalan Benut
@@ -668,59 +1238,91 @@
 174799	10300591	سوراو الهداية		
 174807	10314176			
 174871	10304580	Masjid Raudhatul Jannah		
+174957	10316708	Masjid Jamek Seri Ladang, Rengit		
+175056	10304992	Surau Baitulamal PKD official		kampung parit kemang darat, senggarang، Senggarang
 175061	10341455			
 175099	10307870			
 175264	10303561	Surau Haji Taha		
+175282	10355310	Surau Nurul Haq		Jalan Layang-Layang–Murni Jaya، Layang Layang
 175340	10302926	Surau Al-Firdaus		
 175341	10310235	سوراو		
 175459	10342706			
 175529	10301434	مسجد جامع الشكرين		
-175697	10328968			
+175597	10306004	Masjid Jamek Parit Bakong Senggarang		Jalan Sekolah, Kampung Parit Bakong, 83200 Senggarang, MK 10, Batu Pahat, Johor،
+175690	10368024	Rakan Masjid Jamek Al-Sharif		Ulu Sungai Johor
+175697	10328968	Masjid Jamek Al-Mustagfirin		
 175756	10367344			
 175833	10330382			
 175849	10313416			
 176179	10378028			
 176198	10310664	Masjid Ar-Rahman		
+176245	10388261	Masjid Bandar Kota Tinggi		Jalan Sungai Siput، Kota Tinggi
+176466	10330686	Surau Al Huda		Bandar Baru Ibrahim Majid، Ulu Benut
 176605	10302461	Surau An-Nur		
 176728	10318633			
+176728	10391621	Surau Nurul Iman, Kg. Bukit Samsu, Kota Tinggi, Johor		Kota Tinggi
 176793	10308202	مسجد جامع الشاكرين		
 176827	10330649	Masjid Al Huda		
 176845	10378051			
 177041	10310396	سوراو		
 177088	10370590			
+177216	10360992	Masjid Jamik FELDA Inas		Jalan Keranji، Sedenak
+177248	10352080	Masjid As-Solihin, Felda Bukit Permai		Masjid As-Solihin, Felda Bukit Permai، Sedenak
+177365	10385753	Surau Al-Hidayah, Desa Makmur, Kota Tinggi, Johor		Jalan Makmur, Desa Makmur, Kota Tinggi, Johor، Kota Tinggi
+177420	10339526	masjid felda layang-layang		Layang-Layang
 177540	10313271			
+177562	10313421	Masjid Punggur Darat		Batu Pahat
+177589	10387321	Masjid AnNur Batu 4 original		JALAN LOMBONG، Kota Tinggi
+177665	10387367	Masjid an Nur Batu 4		Kampung Batu 4، Kota Tinggi
 177683	10304461	Masjid At-Taqwa		
 177787	10324278	Masjid Jamek Al-Rasyidin Kampung Parit Ghani		Simpang Renggam
-177869	10330774			
+177869	10330774	Masjid Jamek Kg Parit Hassan		
 177968	10310298			
+177983	10373524	Masjid at-Taqwa Desa Mahkota Rantau Panjang		Jalan Desa Mahkota Satu
+177995	10330086	Masjid Al - Huda Bdr Baru Ibrahim Majid		Jln. Melati 1.، Kampong Parit Haji Yasin
+177998	10353976	Masjid AnNajjah Murni Jaya Fanpage		Kg Murni Jaya، Layang-Layang
+178066	10311633	Surau kg pt. Seri menanti		Senggarang
 178162	10335969			
 178206	10308458			
 178347	10304691	Masjid Jamek Parit Kaseh		"Lorong Salman, Parit Kaseh"، Senggarang
 178347	10331018			
-178398	10353709			
+178385	10388560	Surau Kampung Sepak Hilir		166b lot 1801 jln baginda alam, kg, Jln Sepak Hulu، Kota Tinggi
+178398	10353709	Masjid Kampung Murni Jaya		
 178429	10368271	Masjid Ar-Ridzuan		Jalan Sungei Sayong
 178581	10331286			
 178705	10302851			
 178968	10311109			
 178971	10339615	Masjid Jamek Nurul Iman		
+179028	10331388	Surau Al-Mizan		Jalan Bayu، Ulu Benut
 179099	10312753	Masjid Ar Rahman		
 179256	10310793			
 179647	10310915	Surau Nurul Iman		
 179718	10303882	Masjid Jamek Parit Kaseh		
 179767	10301032	Surau An Nur Qaseh		
 180706	10311274			
-180789	10306475			
+180789	10306475	Masjid Kg Seri Muar		
 180969	10330388			
-180987	10348107			
+180978	10332472	Masjid Jamek Al-Huda		Kampung Parit Haji Hashim، Simpang Renggam
+180987	10348107	Masjid pekan Layang Layang		
+181070	10311992	Surau Parit Baru Darat		Kampung Parit Baru
+181181	10348245	Surau Nurul Takzim		Jln Jati، Layang-Layang
 181290	10304536	Masjid Jamek Nur Iman		
+181314	10331384	Surau Al-Imran		Simpang Renggam
 181383	10306523	Surau Nur Al-Huda		
+181497	10347495	Masjid AnNajjah Murni Jaya Fanpage		Kg Murni Jaya، Layang-Layang
 181657	10331498	Surau Taman Rekamas		Jalan Rekamas، Simpang Renggam
+181760	10347646	Masjid Jamek Ar Raudah Kg Melayu		Layang Layang، Layang-Layang
 181802	10311985	Surau Asy-Syakirin		
+181807	10312521	Masjid Al-Firdaus Parit Raja Darat		Parit Raja
+181881	10313587	Surau Al-Falah		Jalan Sekolah، Batu Pahat
 181984	10326305	Masjid Hidayatullah		
 182062	10331697	Surau Saidina Abu Bakar		Jalan Kampung Shaari، Simpang Renggam
+182300	10376884	Masjid Al Falah Bandar Petri Jaya		Kota Tinggi، Ulu Sungai Johor
+182329	10330145	Surau Ar Rahman		Simpang Renggam
 182414	10330260	Surau Taman Indah		
 182435	10313993			
-182481	10332619			
+182449	10372337	Masjid Jamek Felda Linggiu		Felda Linggiu، Kota Tinggi
+182481	10332619	Masjid Kampung Shari		
 182482	10330583	Surau Ar-Rahman		
 182554	10331098	Surau kampung Melayu Simpang Renggam		Jalan Kenanga، Simpang Renggam
 182613	10312473	Masjid Jamek Al-Firdaus		"Parit Raja Darat, Mukim VII"
@@ -730,60 +1332,135 @@
 182912	10331078	Masjid Jamek Simpag Renggam		Laluan Persekutuan 1، Simpang Renggam
 182923	10304242	Surau Lorong 6		
 182970	10399100	Masjid Felda Bukit Aping Barat		
+183142	10332018	Surau Al-Hidayah		Jln Kampung Batu 7 Blok 2، Simpang Renggam
+183260	10363070	Masjid Al-Syakirin Bandar Tenggara		Ulu Sungai Johor
 183300	10308200			
 183325	10333160	Surau Taman Renggam Jaya		Jalan Berlian 13، Simpang Renggam
+183333	10331699	Masjid Al-Mustaghfirin		Kampung Dato' Ibrahim Majid، Ulu Benut
+183349	10311080	Masjid Kg Parit Lapis Sempadan		
+183433	10332648	Masjid Jamek Al-Falah Simpang Renggam Johor		Kampung Batu 7، Simpang Renggam
 183638	10307258	Surau Nurul Falah		
 183673	10306956			
+183685	10330946	Masjid Kg. Chokro		Simpang Renggam
 183701	10304191	Masjid Jamek Kampung Baru		Batu Pahat
 183807	10314055	Masjid Jamek Al-Hidayah		
 183823	10332370	Masjid Jamek Al-Falah		Simpang Renggam
+183836	10332474	Masjid Jamek Al-Falah Simpang Renggam Johor		Kampung Batu 7، Simpang Renggam
+183856	10329604	Surau As-Shafiee Taman Tiara Perdana		Jln Tiara 7/7، Simpang Renggam
+183860	10330468	Surau Al Firdaus		Simpang Renggam
 183876	10333922			
+183986	10311504	Masjid Jamek Parit Daun		Kg. Parit Daun
+183999	10362484	Masjid Al-Syakirin Bandar Tenggara		Ulu Sungai Johor
 184059	10307548	Masjid Jamek Riadhil Jannah		
 184073	10330584			
 184088	10314848	Surau Al-Fallah		
+184170	10306842	Masjid Jamek Fathu'ulum Kampung Parit Samijan		Masjid Jamek Fathul'ulum Kg Pt Samijan، Parit Raja
 184227	10341077			
+184301	10311457	Masjid Jamek Parit Daun		Kg. Parit Daun
+184356	10364381	Masjid Jamek Darun Nadwah Felda Penggeli Timur, Johor		1414,Felda penggeli Timur، Ulu Sungai Johor
+184365	10306529	Masjid Jamek Fathu'ulum Kampung Parit Samijan		Masjid Jamek Fathul'ulum Kg Pt Samijan، Parit Raja
 184459	10315389			
 184468	10330231	Surau Al-Mustakim		
+184520	10364275	Masjid Jamek Felda Penggeli Timur		Ulu Sungai Johor
 184530	10341841			
 184533	10311809	Surau Al-Ihsan Parit Raja		
 184764	10305227	Surau Al-Mukhlisin		
+184772	10307616	Masjid Riadhul Jannah		Kampung Parit Haji Salleh Ros، Parit Raja
+184792	10306879	Masjid Fathul Ulum, Parit Samijan		Kampung Parit Samijan, Parit Raja، Parit Raja
 184837	10314258			
 184856	10315648			
 184888	10306172	Masjid Al-Faizin Tunggul Hitam		
+184894	10309052	Surau An-Nur Parit Haji Rais, Parit Raja, Batu Pahat		parit haji rais، Parit Raja
 184977	10307185	Surau Taman Universiti		
-184995	10302120			
+184987	10396423	Masjid Ar-Raudah Kampung Mawai Baru		Batu 11Kampung Mawai Baru، Kota Tinggi
+184995	10302120	Surau Al Ikhwan Pura Kencanaa		
 185034	10309351	Surau Nur Muhammad		
 185084	10308343	Masjid Jamek Kampung Jelutong		
+185087	10363949	Masjid Jamek Felda Sungai Sibol		Jalan Teratai، Ulu Sungai Johor
+185143	10315973	Masjid Jamek Sri Paya		Kg Sri Paya، Parit Raja
 185160	10304315	Surau		
+185182	10398053	Masjid Ar-Raudhah		Ulu Sungai Sedili Besar
+185237	10307436	Musolla & Rumah Ngaji Al-Khibroh		105a Jalan Universiti 5، Parit Raja
+185251	10358582	Masjid Ladang Pekan		Jln Kenanga، Layang-Layang
 185328	10303075	Masjid Jamek An-Nur Pekan Sri Gading		
+185464	10302559	Masjid Jamek An-Nur Pekan Sri Gading		Sri Gading
+185507	10357558	Masjid Ladang Pekan		Jln Kenanga، Layang-Layang
 185508	10308626	B4 Mussolah		
 185518	10308122	Masjid Sultan Ibrahim		
 185523	10308122	Masjid UTHM		
+185523	10361472	Masjid Jamek Al-Husna, Bandar Tenggara, Johor DT.		Jalan Tun Ibrahim، Ulu Sungai Johor
+185651	10302959	Masjid Jamek Sri Gading		Sri Gading
+185657	10309980	Surau An Nur		Pintas Puding, Parit Sempadan، Parit Raja
 185676	10329789			
 185804	10309942	Masjid Riyad Hussolehin Pintas Puding		
-186275	10361685			
+186006	10310715	Surau Al-Hassan		Jalan Parit Jambul، Parit Raja
+186029	10303075	Masjid Jamek Sri Gading		Sri Gading
+186042	10310440	Surau Jannatul Firdaus		Parit Raja
+186091	10321206	Masjid Kampung Sri Maju Jaya		Machap
+186275	10361685	Masjid Al Husna		
 186279	10300527	Surau Taman Mutiara Ria		
+186298	10361794	Masjid Jamek Al-Husna, Bandar Tenggara, Johor DT.		Jalan Tun Ibrahim، Ulu Sungai Johor
+186308	10310231	Surau Taman Maju Parit Raja		Parit Raja
 186405	10310558			
 186588	10311081	Masjid Abdullah Faqeh		
-186768	10301865			
+186662	10312209	Surau Taman Rona BCB		Parit Raja
+186687	10311762	Masjid Al Faqih,Parit Raja		Parit Raja
+186716	10311063	Masjid Parit Raja Darat		Masjid Parit Raja Darat, Mukim 8، Parit Raja
+186768	10301865	Masjid Kampung Sengkuang		
 186964	10311773			
-187121	10312834			
+186975	10302790	Masjid Jamek Sri Gading		
+186996	10315198	Masjid Parit Kuari		Parit Raja
+187015	10341988	Surau Ladang Renggam		52 Lorong Kemboja، Rengam
+187023	10323530	Masjid Kampung Bukit Batu		Kluang
+187121	10312834	Masjid Sabak Uni		
 187592	10305724	Masjid Tanjung Sebrong		
+187686	10326844	Masjid Jamek Al-Ubudiyah		Mukim، Simpang Renggam
+187957	10326569	Masjid Jamek Kg Sri Machap		Kg Sri Machap، Simpang Renggam
+188110	10314755	Masjid Jamek Institut Veterinar Malaysia		
+188156	10326836	Masjid Kg Setia Jaya		Kg Setia Jaya، Simpang Renggam
 188300	10340077	Masjid Jamek Bandar Renggam		
+188306	10324158	Surau Plaza Tol Machap		Kluang
 188422	10315504			
-188461	10314975			
+188450	10315253	Masjid Jamak Parit Semarang		Kg Parit Semarang، Parit Raja
+188461	10314975	Masjid Parit Semarang		
+189104	10317547	Masjid Pt Semo		
 189572	10322427	Surau		
-189616	10302180			
+189616	10302180	Masjid Jamek Kg Seri Bengkal		
 189649	10316085	Masjid Parit Sonto		
+189945	10310352	Masjid Kampung Sungai Rambut		
+190220	10316487	Masjid Jamek Parit Sonto		Ayer Hitam
 190575	10316857	Surau Sentosa		
+191102	10317177	Surau Nurul Iman		Jalan Gemilang 6، Ayer Hitam
+191209	10319067	Surau Kg.Baru		Kg. Baru، Ayer Hitam
 191235	10302963			
-193374	10303875			
+191242	10355836	Masjid Jamek Al-Maghfirah Ulu Penggeli		Felda Ulu Penggeli، Renggam
+191781	10317778	Masjid Sultan Ibrahim		Yong Peng Rd، Ayer Hitam
+192550	10318291	Surau Petronas, jln. Ayer Hitam		Ayer Hitam
+192654	10317678	Surau Al-Rahman		Ayer Hitam
+193374	10303875	Masjid Nur Hidayah		
 193688	10301675	Surau Parit Senah		
+193813	10312228	Surau As-Salam		Kampung Bonagong
+193837	10319550	Surau Taman Bahagia		Ayer Hitam، Ayer Hitam
 193924	10302427	Surau Parit Suratman		
+194038	10347152	Masjid Al Naim		Felda Ulu Belitong / Bukit Tongkat، Renggam
+194162	10314396	Surau Olak Batu		Batu Pahat
+194218	10303506	Surau Al-Islam		Pekan Parit Yaani
+194434	10335538	Masjid Jamek Mardi		Rengam
+194504	10347350	Masjid An'Naim FELDA Ulu Belitong/Bukit Tongkat		Felda Bukit Tongkat، Renggam
 194643	10323268	Masjid Jamek Felda Air Hitam		
+194723	10312921	Surau As-Salam		Kampung Bonagong
 195057	10301950	Masjid Jamek Sri Wangi		
-195397	10302588			
+195397	10302588	Surau Nur Islam		
+195469	10320856	Masjid Kg Melayu		Jalan Batu Pahat, Kampung Melayu Batu Lima، Ayer Hitam
+195768	10338428	Masjid Nurul Iman		Jln Lingkaran 1، Renggam
 196749	10322304	Masjid Institut Veterinar		
 196965	10304382	Masjid Jamek As-Syakirin		
-197398	10333449			
+197288	10303471	Masjid Jamek Asy-Syakirin Parit Tengah		Kampung Parit Tengah، Yong Peng
+197398	10333449	Masjid Jamek An-Nur Kampung Mengkibol		
+197596	10310752	Masjid sultan ismail batu pahat		Yong Peng
+198212	10324435	Masjid Jamek Sri Lalang		
+198344	10337199	Surau Impiana Kopketa		Kluang
 199340	10324818			
+199560	10300120	Masjid Parit Simis		Masjid Parit Lapis Simis, Mukim 18، Batu Pahat
+199713	10325523	Surau Al Baki		Kluang
+199984	10335881	Surau Al-Muhajirin		Kluang

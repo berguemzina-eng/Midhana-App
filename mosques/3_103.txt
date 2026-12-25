@@ -1,27 +1,79 @@
-301266	10342663			
+301266	10342663	Masjid Merchong		
+305381	10309241	Masjid Lama Muadzam Shah		Keratong
+305577	10308727	Masjid-Masjid Muadzam Shah		Pejabat Agama Islam Daerah Muadzam Shah، Keratong
+306297	10309654	Masjid Lama Muadzam Shah		Bukit Ibam
+306510	10308368	Surau Al-Muhajirin		Jln Permai، Keratong
 306723	10306867	Masjid Tengku Ampuan Afzan		
 306876	10310617	Surau Pinggir Pelangi		Lengkok Pelangi، Muadzam Shah
 307915	10307625	Surau		
-314684	10343855			
+307919	10307491	Surau Hentian Muadzam Shah Sebelah Timur		Muadzam Shah، Muadzam Shah
+314684	10343855	Masjid Kampung Nenasi		
+316854	10314719	Masjid Kota Perdana		Kota Perdana\n، Pekan
+318676	10343896	Masjid Tanjung Batu, Nenasi, Pekan		Pekan
+319678	10344077	Masjid Tanjung Batu Nenasi		
+328491	10318035	Surau Al-Haq KOA RPS Runchang		Muadzam Shah
+331589	10301797	Masjid Chini Timur 1		Gugusan، FELDA Chini Timur
+332204	10301608	Masjid Al Hidayah Felda Chini Timur 2		FELDA CHINI TIMUR 2، Penyur
+338333	10341746	Kg Cenderawasih@Surau		Pekan
+341833	10342385	Masjid Kg Sg Miang Pekan		Masjid Kampong Sungai Miang Pekan Pahang.، Pekan
+346848	10302338	Masjid Ubudiah Kampung Mambang		Salong, Kampung Mambang, Pahang، Pekan
 347039	10309718	Surau Ar-Raudhah IKBN Pekan		
 347205	10306628	Masjid Kampung Pelak		
+347250	10338730	Surau Kg Jalan Rompin Lama		Pekan
+347334	10339536	Masjid Alor Ara		MASJID ALOR ARA، Pekan
 347432	10338754			
+347732	10341933	Surau Taman Sri Pekan Baru		Taman Sri Pekan Baru، Pekan
+347974	10339098	Masjid Padang Polo, Pekan Bandar Diraja		Pekan
+348230	10338767	Masjid Padang Polo, Pekan Bandar Diraja		Pekan
+348329	10338480	Surau Kampung Padang Polo		Pekan
 348622	10309610	Masjid Paloh Hinai		
+348662	10337534	Surau al Hidayah		Pekan
+348867	10338702	Surau Engku Dato		Pekan
 348905	10307593	Surau Kampung Bunut		
-349308	10341693			
+349007	10338624	Surau Kg Parit Engku Datok		Surau Engku Parit Engku Dato'، Pekan
+349118	10339368	The Sultan Abdullah Mosque		Jalan Sultan Ahmad، Pekan
+349308	10341693	Masjid An-Nur Ketapang Hilir		
 349534	10338908	Masjid Lama Pekan		
 349581	10338796	Masjid Sultan Ahmad Shah		
-350312	10338114			
-351016	10339725			
+349836	10338465	Surau Tengku Arif Bendahara Tengku Ibrahim		Jalan Tok Tuan، Pekan
+350312	10338114	Masjid Diraja Pekan,pahang		
+350361	10314346	Masjid Kg Serambi		Kampung Serambi
+350838	10341892	Masjid Pulau Tambun		Pekan
+351016	10339725	مسجيد سري ماولانا / Masjid Sri Maulana		
+351079	10316492	surau Nur Ehsan Kampung Pulau Rumput		Kampung Pulau Rumput
+351108	10339610	Masjid Taman Seri Maulana		C102, Taman Sri Maulana، Pekan
+351313	10339211	Masjid Pekan Lama		Pekan Lahad Datu، Kampung Kelat Rendang
+351418	10340343	Surau Kg Kelat Rendang		1, Lorong Rendang Aman 1، Pekan
+351426	10339095	Masjid Al Huda, Kg Langgar, Pekan, Pahang		Pekan
+351826	10339423	Surau Al Quds Peramu		Jalan Exora، Pekan
+352686	10339157	Masjid Taman Lknp		Taman Lknp، Pekan
+352869	10320068	Masjid Kampung Padang Rumbia		Pulau Manis
 353055	10346091	Masjid Sultan Haji Ahmad Shah		
-353342	10335871			
+353342	10335871	Masjid Al-Huda		
+353396	10338213	Masjid Darul Ulum		Ikmtsya، Pekan
+353641	10331245	Masjid Ganchong		Ganchong
+353896	10342750	Masjid		Universiti Malaysia، Kuala Pahang
 354066	10322582	Masjid Kg Temai		
 354297	10309595	"Surau Al-Hidayah, KOA Menchupu"		
+354371	10328839	Masjid Besar Kampung Ganchong		Ganchong Tengah, Pahang، Ganchong
+354484	10338728	Surau Tan Sri Yahaya Ahmad		Jalan Perdana 4، Pekan
 354732	10338135	Masjid At Taqwa		
 354746	10343095	Masjid Al-Jazari UMPSA		
+354895	10338338	Surau Taman Mentiga Jaya		Jalan Pekan-Kuantan، Pekan
+354991	10338219	Masjid At-Taqwa Pekan		8 Jalan Kuantan-Pekan، Kuantan
+355271	10337830	Surau al-Ehsan Sepekan Jaya		Pahang Tua
+355634	10335348	Surau An Najah Pahang tua		KAMPUNG PAHANG TUA، Pekan
+355751	10337987	Surau Al-Hidayah		10, Peramu Jaya 2، Pahang Tua
+356029	10332384	Masjid Kg Pulau Rusa		
 356405	10338125	"Masjid Pulau Serai, Pekan"		
+357074	10337648	Surau Al-Firdaus		Pahang Tua
+357369	10340106	Surau Kampung Bentan		Kampung Bentan، Pekan
 358410	10341297	"Masjid As-Syakirin, Pekan"		
+358542	10337190	Masjid al-Mukmin Tanah Putih		Tanah Puteh Trading, Lebuhraya Pekan، Pahang Tua
+358778	10341028	Masjid tg selangor		Tanjong selangor، Kuala Pahang
+358929	10334777	Masjid Kg Lamir		Masjid Kg Lamir، Pahang Tua
 358979	10335174			
+360251	10337222	Surau Kampung Sawah		Kuantan
 360518	10332707	Surau Kg. Ubai Pekan		
 361101	10333180	Surau Kampung Ubai		
 361165	10337876	Masjid Kg. Cherok Paloh		
@@ -29,150 +81,287 @@
 361359	10334123	Surau Kampung Ubai		
 363021	10331620	Surau Alludin		
 363190	10336283	Surau Al-Hijrah		
+363642	10331596	Masjid Kg Cherok Paloh, Kuantan		Kampung Cherok Paloh، Penor
 364726	10335216	Surau Kampung Tebing Tinggi Penor		
 364804	10311896	Surau Kampung Pulau Manis		
+365463	10308566	Masjid Al Makmur Felda Lepar Hilir 1 Dan 4		Felda Lepar Hilir 1 Dan 4، Kuantan
 365525	10335669	Masjid Jamek Kampung Kuala Penor		
+365890	10308228	Masjid Al Makmur Felda Lepar Hilir 1 Dan 4		Felda Lepar Hilir 1 Dan 4، Hulu Lepar
+367779	10303030	Masjid Al-Hilal		Jln Cempaka، FELDA Lepar Hilir 2
 368664	10334307	Surau Kampung Sepat		
 370004	10304565	Surau As-Sobirin		
 370026	10333698	Masjid Kampung Sepat		
 370677	10311437	Masjid Gambang		
 370713	10312088	Surau Hentian Gambang		
 371157	10310428	Surau An-Nur		
-371328	10313046			
+371226	10328962	Surau Kg Pahang		Kuantan
+371328	10313046	Masjid Kg Sri Fajar		
 371514	10329543	Surau Al-Amin		
 371721	10332412	Surau Kampung Cempaka		
+372024	10314082	Masjid CFS IIUM - Page		Pusat Asasi, UIAM, Bukit Gambang، Gambang
+372050	10307494	Surau Al-Muttaqin		Gambang
+372119	10329787	Surau Kg Pahang		Kuantan
+372293	10326241	Surau Al-Faruq		Kuantan
+372366	10311948	Masjid Gambang		Kuantan
+372444	10327238	Surau Inderapura Jaya - Official		Inderapura Jaya, Kuantan، Kuantan
+372526	10312467	Masjid Ump		Mec Hwy, Kampung Melayu، Gambang
 372572	10329746	Masjid Kampung Sungai Soi		
 372703	10306393	CFS Mosque		
+372758	10331416	Masjid As-Syakirin		Kuantan
+372872	10312353	Masjid Kg Sri Fajar, Gambang		Kuantan
+372893	10331488	Masjid Negeri Pahang		Kuantan
+372961	10315482	Masjid Puspen Gambang		
 373033	10332113	Surau Al-Basyarah		
+373043	10326206	Surau Fatimah Az Zahra, Perkampungan Indera Sempurna		Perkampungan Indera Sempurna، Kuantan
+373112	10331441	Surau Al Islah PAKR		21, Jalan Kempadang Perdana 2، Kuantan
+373120	10326286	Masjid Fatimah Az Zahra Taman Indera Sempurna		Jalan Kuantan Pekan، Penor
+373418	10331265	Masjid Negeri Pahang		Kuantan
+373492	10329872	Masjid Sungai Soi		Kampung Sungai Soi، Kuantan
 373541	10326644	Masjid Indera Sempurna		
-373586	10331435			
+373586	10331435	Masjid Tareq Bin Ziyad Kempadang Perdana		
 373593	10330649	Surau Muhammad bin Abdullah		
+373609	10316830	Masjid Tengku Mahkota Tengku Hassanal Ibrahim Alam Shah UNIQSAAS		8 Jalan Gambang، Kuantan
 373708	10325489	Surau Ar Raudhah		
+373763	10311656	Surau Plaza Tol Gambang		
+373849	10331625	Masjid Pantai Selamat		15 Jalan Pantai Sepat، Kuantan
 374454	10317727	Surau Saidina Umar Al Khattab		
+374656	10318977	Surau Ramadhan Batu 11		4, batu, 11, Jln Gambang، Kuantan
+374688	10319344	Surau Taufiqiah		Kuantan
+374752	10331005	Surau Al-Makmur		7, Lorong Kempadang Makmur 3، Kuantan
+374829	10326575	Masjid kolej islam		Kuantan
+374986	10327042	Surau Perumahan InderapuraJaya Kuantan Pahang		Inderapurajaya، Kuantan
+375006	10326681	Masjid Ittifaqiah Taman Seri Inderapura		Kuantan
 375042	10319132	Surau		
+375059	10331001	Sar Kafa Masjid Sungai Soi		Masjid Sg Soi Kuantan، Kuantan
+375061	10331905	Masjid Jamek Kampung Kempadang		Kg Kempadang، Kuantan
+375112	10332236	Masjid Kempadang, Kuantan		Kuantan
+375135	10326167	Masjid Kampung Sungai Soi		Jalan Kuantan - Pekan، Kuantan
 375162	10322179	Masjid Al-Amin Sri Damai		
 375270	10321229	Masjid Kampung Jaya Gading		
 375349	10326255	Masjid Ittifaqiyyah Taman Seri Inderapura		
+375491	10317861	Surau Al-Dzahir Taman Tunas Mahkota Permai		Kuantan
+375546	10331227	Surau Tanah RTK		Jalan Pak Mahat، Kuantan
+375573	10316603	Masjid AlMustaqim		Masjid AlMustaqim Kg Seri Mahkota Kuantan، Kuantan
+375593	10319022	Masjid Al - Mustaqim		Lrg masjid,kg mahkota، Kuantan
+375625	10330893	Surau Kg Pak Mahat		Kg Pak Mahat، Kuantan
 375731	10320320	al-Makmur Mosque		
+375824	10323920	Surau Madrasah Al Hijrah Kg Seri Damai		Ds 6 Jalan Samsudin, Batu 7, Jalan Gambang، Kuantan
+375872	10323362	Surau Al Mukmin		Jalan Damai Satu، Kuantan
 376020	10321543	Surau Padang Geroda		
+376066	10319601	Masjid Al-Ihsan Sungai Panching Selatan		Felda Sungai Panching Selatan، Kuantan
+376516	10322999	Surau Baroqah TSDA		Lorong Seri Damai Aman 43,\nPerumahan Seri Damai Aman، Kuantan
 376568	10330789	Surau Ar-Raudhah		
 376640	10319773			
-377033	10324286			
+376699	10320224	Surau At-Taqwa, Pangkalan Udara Kuantan		
+376706	10325022	Surau Al-Ikhtiar		24, Lorong Seri Damai Perdana 41، Kuantan
+376914	10323505	Masjid Jamek Batu 8 Taman Tas Jaya		Jln Gambang، Kuantan
+376990	10323552	Masjid Sultan Ahmad Shah Tok Sira Kuantan Pahang DM		Kuantan
+377033	10324286	Masjid Al-Khairiah Batu 7		
+377119	10332007	Masjid At Tazkiyah		Bandar Putra Tanjung Lumpur، Kuantan
+377120	10327461	Surau Al-Hikmah		Kuantan
 377192	10323281	Surau At-Taqwa		
 377221	10326143	مسجد تڠکو مهکوتا تڠکو حسنال إبراهيم عالم شاه		
-377272	10327001			
-377679	10323697			
+377261	10327163	Koperasi Kariah Masjid Al-Raudhah Taman Guru Berhad		MASJID AL RAUDHAH TAMAN GURU، Kuantan
+377272	10327001	Surau Al-Raudhah, Taman Guru		
+377364	10325404	Surau Taman Aneka Jaya		Kuantan
+377396	10326450	Masjid Mat Kilau		Batu 5، Kuantan
+377552	10328790	Surau Kampung Kurnia		Jalan Kampung Kurnia Belukar، Kuantan
+377596	10327643	Surau Taman Rasau Permata		Sebelah Padang Bola Sepak، Kuantan
+377620	10326904	Masjid Baru Batu 3 1/2 -Masjid Al- Mustaghfirin		Jalan Gambang، Kuantan
+377656	10327934	Masjid Al-Ghazali, Kampung Ghazali		Kuantan
+377679	10323697	Surau Taman Tas		
 377818	10327243	Masjid Al-Hidayah Permatang Badak		
+377908	10326023	Surau KKTM Kuantan		Kuantan
+377925	10323267	Surau Madinah - Taman Pandan Damai 2		Jalan Pandan Damai 2/34، Kuantan
 378021	10328173			
 378048	10321857			
-378112	10328304			
+378112	10328304	Masjid Al Mustaghfirin		
 378190	10332419	Masjid Maahad Tahfiz		
+378261	10332767	Surau Ar-Rahman		26060 Kuantan, Pahang، Kuantan
 378270	10332349	Surau Al-Huda Kampung Peramu		
+378272	10332451	Surau Al-Huda Kampung Peramu Kuantan		Kampung Peramu Kuantan Pahang، Kuantan
 378316	10322999			
 378360	10321474	Masjid Pandan Satu		
+378395	10328967	Pusat Islam Dan Masjid Unipsas		8 Jalan Gambang، Kuantan
+378477	10327289	Surau al-kauthar		Taman Sepakat Batu 4 1/2 Jalan Gambang، Kuantan
 378575	10329196	Masjid Al Fatah		
 378698	10328372	Surau Kampung Sungai Isap		
 378713	10323166	Masjid Kariah Kampung Pandan Dua		
 378776	10327658	Masjid Al-Falah		
+378798	10326048	Surau Ar Rahman		Kampung Baru Permatang Badak، Kuantan
 378801	10327778	Old Mosque Al-Falah		
 378824	10328001	Surau Al-Mawaddah		
-378828	10326859			
+378828	10326859	Masjid Lama Permatang Badak		
 378847	10323679			
+378980	10327490	Masjid Sg Isap Damai		Sg Isap Damai, 39 Lorong Sungai Isap Damai 2، Kuantan
 378991	10327889	Surau Al-Mustaqim		
+379032	10333011	Masjid Tengku Mahkota Abdullah		Kuantan
 379092	10330023	Masjid Al-Mutaqqim		
+379121	10326398	Surau Al- Ridhuan		Kuantan
+379243	10330987	Bazar no. 2 , Masjid Negeri Kuantan		bazar no 2, masjid negeri kuantan، Kuantan
 379248	10330824			
+379265	10316946	Masjid Al-Ehsan		Panching Selatan، Kuantan
+379387	10330835	Surau Warisan Tanah Putih Lama		Medan Warisan، Kuantan
+379440	10331876	Surau Seri Kemunting Kuantan		Lorong Sri Kemunting 1، Kuantan
 379459	10327632	Masjid Sultan Ahmad Shah		
+379545	10330319	Masjid Cenderawasih		Kuantan
+379573	10325504	Surau Ibnu 'abbas, Sekolah Rendah Islam Ibnu 'abbas		Sekolah Rendah Islam Ibnu Abbas، Kuantan
+379665	10326685	surau RRM Permatang Badak 1		Lorong Permatang Badak Baru 5، Kuantan
 379674	10329924	Masjid Saidina Umar		
+379796	10333872	Surau Al Ubudiyyah		3°47'52.8N 103°20'19.3E، Kuantan
+379819	10327116	Surau Al Wahidah		Lorong Permatang Badak 12، Kuantan
+379978	10334064	Masjid Darul Hikmah Tanjung Lumpur		MASJID TANJUNG LUMPUR، Kuantan
+380039	10330019	Surau putih		Jalan Bukit Setongkol، Kuantan
 380078	10326425	Masjid Saidina Othman Ibnu Affan		
+380125	10330766	Masjid Tanjung Api		Kuantan
+380190	10330569	Surau Al Ikhwan Taman Lknp		Kuantan
 380260	10331224	Surau Kg. Jawa		
 380305	10330406	Surau Al-Ikhwan		
 380320	10331998	Masjid Madrasatur Rahmania		
+380340	10330750	Masjid Al Mutaqqin		Kuantan
+380360	10326660	Masjid Saidina Othman Ibnu Affan		74, Lorong Permatang Badak Baru 27، Kuantan
+380400	10332539	Masjid Besar Kuantan, Pahang		Kuantan
+380419	10334061	Masjid Tanjung Lumpur		Kampung Tanjung Lumpur، Kuantan
+380444	10331504	Surau Imam Haji Ali Kg Tengah		Lorong Sri Teruntum 115، Kuantan
+380449	10332334	Surau Di Antara Kuantan Parade & Kompleks Teruntum		Parking Tingkat 3 Kuantan Parade، Kuantan
 380679	10334447	Masjid Tanjung Api		
+380680	10332582	Masjid Tanah 2u		Jalan Mahkota، Kuantan
 380798	10332778	Masjid Negeri Sultan Ahmad 1		
 380844	10331830	Surau Kampung Makbar		
 381049	10330606	Masjid Bukit Setongkol		
+381072	10326333	Masjid Tengku Ampuan Afzan, Indera Mahkota		Kuantan
 381132	10332338	Surau		
 381279	10328997	Surau Ar-Raudhah		
+381281	10328622	Surau Kg Tiram		Jln Kampung Tiram، Kuantan
 381315	10334580			
 381342	10329504	Surau SMK Cenderawasih		
+381454	10333516	Masjid Kariah Kg Pandan 2 Official		Jalan Pintasan Kuantan، Kuantan
 381461	10331363	Surau Kampung Bukit Bay Route		
 381496	10329806	Surau Al-Amin Indera Mahkota 2		
+381520	10331873	Masjid Sultan Ahmad Shah Tok Sira		Kuantan
+381558	10332055	Surau Kg Bukit Ubi		Jalan Lim Hoe Lek، Kuantan
 381595	10332719	Masjid Tepian Putra		
 381602	10327441			
 381682	10328321	Surau Al-Imtiyaz		
 381692	10336516			
 381701	10329577	Masjid Al-Makmur Indera Mahkota 2		
 381752	10320169			
+381801	10334616	Surau Kampung Kubang Buaya		Lorong Kubang Buaya 56، Kuantan
 381950	10327467	Surau Taman Sri Perdana		
 382000	10329739	Surau Al-Fateh		
 382033	10335573	masjid tok sira		
+382092	10329935	Surau An Nur Im2		Kuantan
 382203	10329986	Surau Al-Hidayah		
+382275	10332276	Surau An nur		Maju, No. 3116, Jalan Bukit Sekilau، Kuantan
 382360	10329097	Masjid Al-Muhajirin		
 382360	10330520	Masjid Tengku Ampuan Afzan		
 382377	10334034			
 382422	10334932	Masjid Al-Hidayah		
 382491	10326788	Masjid Ar-Rayyan		
+382493	10332252	Masjid Saidina Ali bin Abi Talib		Lorong Sekilau 1، Kuantan
+382588	10333205	Surau Haji Jaffar Galing Besar		Kuantan
+382686	10333654	Surau AnNur Air Putih 2		Lorong Air Putih 89، Kuantan
 382713	10329801	Surau Al-Kauthar		
 382948	10330357	Surau Taman Mahkota Putra		
 382965	10328478			
 382984	10329229	Surau Kompleks Tun Razak		
 383008	10326787	Masjid Salahuddin Al-Ayubi		
 383029	10327454	Surau Al-Muttaqin		
+383195	10327032	Masjid Pandan 1		Pandan 1، Kuantan
+383469	10330454	Masjid AL-Makmur IM2, Kuantan		Jalan Indera Mahkota 2/1, Bandar Indera Mahkota، Kuantan
 383518	10328146	Masjid Tajul Akbar Indera Mahkota 14		Jalan IM 14
 383536	10327688	Surau Ar-Raudhah Indera Mahkota 13		
-383569	10315876			
+383543	10316148	Masjid Al Huda Felda Sg Panching Utara Kuantan		delatepage، Kuantan
+383569	10315876	Masjid Al-Huda		
 383869	10330372	Masjid Sultan Haji Ahmad Shah		
 383911	10336539	Masjid Pelindung Utama		
 384088	10337166	Musalla Kg. Pelindung Tasik Beserah		
+384264	10321071	Surau R&R Kuantan Arah Barat		Lebuh Raya Pantai Timur
+384385	10330814	Masjid UIA Indera Mahkota		Kuantan
+384439	10332369	Masjid Kem Galing Al Muhammadi		Kuantan
 384588	10329177	Surau Bukit Istana		
 384662	10329258	Surau Astana Permai		
 384694	10336262	Musolla Ar-Raudhah		
 384803	10336953	Surau Al-Hidayah		
-385388	10333442			
+384903	10333659	Surau Asy-Syafie		41, Lorong Semambu Baru 42، Kuantan
+384998	10329133	Surau Al Ukhuwwah		Kuantan
+385388	10333442	Masjid Saidina Abu Bakar Al Siddiq		
 385432	10325807			
 385491	10336671	Surau At-Taqwa Kampung Bugis		
 385497	10336493	Surau Taman Pelindung Bayu		
+385517	10325862	Masjid Kg. Padang, Kuantan, Pahang		Kuantan
+385532	10335792	Surau Al Amin, Kampung Darat Sekolah,Beserah, Kuantan		Kampung Darat Sekolah Beserah، Beserah
 385928	10336794	Surau Al-Fateh Kampung Pantai Beserah		
 385960	10336482	Masjid Jamek Beserah		
 386114	10336560	Masjid Ghairil Jamek Tuan Haji Senik		
-386156	10331144			
+386156	10331144	Masjid Saidina Abu Bakar Polisas		
 386192	10336477	Surau Kampung Tuan		
 386220	10324369			Kuantan
+386441	10336587	Surau Haji Zainon		Beserah
 386519	10336306	Surau Taman Beserah		
+386549	10323498	Surau Hentian Kuantan		Arah Barat
+386621	10336668	Surau Kg Baru Beserah		Beserah
 386654	10336581	Surau Ayah Nik Kampung Baharu Beserah		
 386693	10324986	Surau Al-Mukmin		Jalan Kampung Padang، Kuantan
 386783	10336509	Surau Kg. Alor Ladang		
 387188	10327818	Masjid Imam As-Shafie KotaSAS		
+387292	10327766	Masjid Imam As-Syafie, KotaSAS		Kota Sultan Ahmad Shah، Kuantan
+387481	10333720	Masjid Jamek Sg Karang Darat		Kuantan
+387611	10336169	Masjid Baitulrahman		Masjid Baitulrahman RRM Batu Hitam، Kuantan
 387630	10336402	Masjid Jamek Baiturrahman RRM Batu Hitam		
+387903	10333450	Masjid An-Nur		Taman Dato’ Abdul Rashid Salleh, Jalan Kuantan Bypass، Kuantan
+388128	10326308	Masjid Jamek Perkampungan Pak Ngah Aziz		RTP Bukit Goh، Kuantan
 388215	10336462	Surau Kg. Darat Batu Hitam		
 388443	10336447	Surau Batu Hitam Pantai		
 389347	10335729	Surau Al Furqan		Lorong SKD 8
+389474	10333270	surau as syakirin		6, Lrg BDK 1/11، Beserah
 389635	10336345	Masjid Tengku Panglima Perang Tengku Muhammad		
 389901	10313766			
+389908	10314279	Masjid Hashimiah		Kampung Panching، Kuantan
 389961	10313632	Masjid Kampung Panching		
 390237	10335937	Masjid Jamek Sungai Karang Darat		
+390396	10333514	Masjid Muamalat As Shariff		Kuantan
+390422	10333611	Masjid Muamalat Assharif Damansara Kuantan		Masjid Muamalat Assharif, Bandar Damansara Kuantan، Sungai Karang
 390809	10310410	Surau Al-Ikhlas		
+391215	10325508	Masjid Sultan Ahmad Shah Felda Bukit Goh		Felda Bukit Goh، Kuantan
+391303	10336469	Surau Batu 9 Sungai Karang		Balok
+391392	10325506	Masjid Bukit Goh		MASJID, Lor Bukit Goh 7، Kuantan
 391401	10309640	Masjid Batu Enam		
+391539	10303327	Surau Dayang Diot		Hulu Kuantan
 391736	10330557	Masjid Al-Hidayah		Kampong Alor Batu، Kuantan
+391771	10330637	Masjid Alor Batu		Kampung Alor Batu Jabor، Sungai Karang
+391918	10336277	Surau Wan Ghani		Balok
+392050	10335819	Surau Idaman Bayu		18, Lorong Chengal Lempong Baru 23، Balok
 392079	10303629	Masjid Jamek Kg. Melayu Sg. Lembing		
+392147	10325636	Masjid Jamek PPNA Rtp Bukit Goh		5 Lorong Bukit Goh 1، Kuantan
+392170	10325554	Masjid Ubbudiah Felda Lepar Hilir 3		Felda Lepar Hilir 3، Kuantan
+392267	10336285	Masjid Tengku Abdullah Alhajj		Balok
 392410	10336243	Masjid Tengku Abdullah Al-Haj		
+392472	10335722	Surau TBJ2		Taman Balok Jaya 2، Balok
 392773	10304509	Surau Ad-Dhuha		
 393308	10337129	Surau Al-Amin		
 393389	10336884	Masjid Qariah Balok		Jalan Beserah، Balok
 393474	10336516	Surau Perumahan Balok Permai		
+393493	10336298	Masjid Qariah Balok Kuantan		Balok
 393667	10337381	Surau Al-Hidayah		
 393738	10337588	Surau Ar Raudah		
+393917	10337147	Surau Tengah Kampung Balok		Balok
 393975	10336187	Masjid Al-Khairiah Balok Baru		
 394336	10336207	Surau Nur Hidayah		
 394398	10333477	Masjid Al-Ameen Aspa Cottage		
-395032	10319248			
+394699	10323937	Masjid Al-Azim, Felda Bukit Kuantan		Kuantan
+395032	10319248	Masjid Al Abrar		
 395605	10338570			
 395675	10336903	Surau As-Syakirin		
 395764	10337370	Surau Al-Amin		
 395768	10338823			
 395847	10338887			
 396007	10337396	Surau Al-Hidayah		
+396202	10318848	Masjid At-taqwa		Kuantan
+396367	10338363	Masjid Taman Balok Makmur - Official		MASJID TAMAN BALOK MAKMUR، Balok
+396440	10332407	Surau Taman Perasing		Taman Perasing، Kemaman
 396874	10340630	Surau Kampung Selamat Pelabuhan Kuantan		
 396880	10341413	Masjid Pelabuhan Kuantan		
-397137	10328965			
+397137	10328965	Masjid Kg Perasing Jaya		
 397475	10338181	Surau As-Syakirin		
+399185	10337508	Surau ERC		Sungai Karang

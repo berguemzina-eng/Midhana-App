@@ -56,6 +56,7 @@
 3718290	4077613	Hicret Camii		Mardin
 3718353	4058444	Merkez Kubbeli Camii		Mardin
 3718366	4060553	Galericiler Sitesi M. Sait Öner Camii		Mardin
+3718370	4056684	Kızıltepe Pınarbaşı Camii		Kızıltepe
 3718443	4064443	Elbeyli Mahallesi Yeni Camii		Mardin
 3718465	4071586	Allahu Ekber Camii		Mardin
 3718525	4056992	Nakışlı Mahallesi Camii		Mardin
@@ -64,6 +65,7 @@
 3718613	4058116	İpek Altı Mahallesi Camii		Mardin
 3718664	4058747	Seyda Camii		Mardin
 3718693	4060206	Hacı Hasan Kılıç Cami		Kızıltepe/Mardin
+3718694	4059575	Nakışlı Camii Kızıltepe		Tepebaşı Caddesi 17/g، Kızıltepe
 3718750	4056736	Mevlana Camii		Mardin
 3718756	4059406	Kenan Kösen Camii		Mardin
 3718784	4056422	Yukarı Bahçelievler Camii		Mardin
@@ -74,6 +76,7 @@
 3719010	4057651	Ziya Yiğit Cami		Mardin
 3719041	4058810	Hacı Abdal Dalgıç Camii		Mardin
 3719053	4014311	Atlı Mahallesi Camii		Mardin
+3719080	4057919	Kosar Camii Serefi		Kızıltepe
 3719085	4058170	Hacı Taha Camii		Mardin
 3719240	4059489	Gümüşdere Camii		Mardin
 3719252	4059080	Şeyh Musa Camii		Mardin
@@ -194,11 +197,14 @@
 3732017	4073107	Halid Bin Velid Camii		Mardin
 3732223	4072214	Şakir Nuhoğlu Camii		Mardin
 3732246	4073200	Nuri Saruhan Cami		
+3732296	4071780	Kabala Şeyh Abdülaziz Camii		Artuklu
 3732475	4073720	Yalım Mahallesi Eski Camii		Mardin
 3732559	4072164	Fuat Yağcı Camii		Mehtap Caddesi، Mardin
+3732594	4071734	Hz. Osman Camii		Artuklu
 3732680	4075809	Münir Müzeyen Dede Camii		Mardin
 3732691	4072565	Ekrem Oy Camii		Mardin
 3732750	4071094	Halil İbrahim Camii		Mardin
+3732920	4072347	Hacı Mehmet Dağ Camii		Emniyet 2. Sk. 3، Hatunlu
 3732950	4068115	15 Temmuz Şehitleri Camii		Mardin
 3733059	4071351	Mehmet Edip Fatma Yüksel Camii		Mardin
 3733304	4072477	Hz. Ebubekir Camii		Mardin
@@ -206,6 +212,7 @@
 3733395	4069628	Toki Hacı Kazım Ozan Camii		Mardin
 3733571	4069915	Mahmut Feyzi Yedikardeş Camii		Mardin
 3733628	4071389	Hacı Nuri - Şükran Ensari Camii		Mardin
+3733653	4070031	Hz. Osman Camii		Artuklu
 3733732	4083014	Yeşilli Şeyh Ahmet Demir Camii		
 3733764	4083154	Karşıyaka Camii		Mardin
 3733851	4065771	Çağlar Camii		Mardin
@@ -225,6 +232,8 @@
 3734973	4081075	Nebi Eyyüp Camii		Mardin
 3735260	4084706	Ali Biro Camii		Mardin
 3735307	4080469	Nuhoğlu Camii		Mardin
+3735363	4080625	Kabala Şeyh Abdülaziz Camii		Artuklu
+3735406	4080784	Nebi Eyüp Camii		
 3735451	4080635	Şeyh Abdülaziz Camii		Mardin
 3735498	4083966	Bahçebaşı 1. Merkez Camii		Mardin
 3735701	4078933	Hacı Abdullatif Camii		Mardin
@@ -279,6 +288,7 @@
 3747242	4083342	Pnardere Mahallesi Yeni Camii		Mardin
 3747575	4048136	tezne camii		mardin
 3747583	4048706	Kubbeli Cami		Mardin
+3747617	4049008	Mardin Mazıdağı Merkez Camii		Mazıdağı
 3747680	4047775	Merkez Yeşil Camii		Zümrüt Sokak، Mardin
 3747704	4048903	Eski Camii		Mardin
 3747816	4048386	Kayalar Camii		Mardin
@@ -449,6 +459,7 @@
 3786386	4064090			
 3786527	4024627			
 3786560	4025268			
+3786589	4022379	Yenİ BuĞDay Pazarİ CamİI		Bağlar
 3786606	4023922			
 3786648	4024229			
 3786773	4000422			
@@ -487,6 +498,7 @@
 3790784	4021036	Alipınar Cami		
 3790802	4074102			
 3790808	4023411	Ayn Minare Cami		
+3790839	4022536	Urfa kapı semt pazarı camii		Yenişehir
 3790844	4022953	Hançeri Güzar Camii		Diyarbakır
 3790846	4023622	Salos Camii		Diyarbakır
 3790891	4021168	Sıddık-ı Ekber Camii		Diyarbakır
@@ -523,6 +535,7 @@
 3791373	4027365	İlahiyat Fakültesi Camii		Diyarbakır
 3791386	4022533	Köprücü Camii		
 3791399	4015420	Odabaşı Bal Camii		1156. Sokak، Diyarbakır
+3791406	4024100	Sultan Şeyhmuz Camii		Sur
 3791432	4010851	500 Evler Merkez Cami		Kayapınar/Diyarbakır
 3791435	4023780	Hacı Büzrük Camii		Diyarbakır
 3791478	4020903	Hz. Yusuf Camii		Diyarbakır
@@ -532,7 +545,8 @@
 3791522	4019757	Veysel Karani Cami		Diyarbakır
 3791563	4017515	Enç Camii		1154. Sokak، Diyarbakır
 3791600	4013004	Halidiye Camii		Urfa Bulvarı، Diyarbakır
-3791633	4011910			
+3791623	4023662	Mervani Camii		Sur
+3791633	4011910	Yeşil Kubbe Camii		
 3791642	4022132	Berat Camii		Diyarbakır
 3791660	4020224	Seydababa Camii		Hava Limanı Cd.، Diyarbakır
 3791675	4019494			
@@ -542,19 +556,23 @@
 3791804	4022907	Yeşil Camii (Yıkılmış)		
 3791814	4020483	H. Hüseyin Akyol Cami		Girne Caddesi، Diyarbakır
 3791852	4021034	Hacı Ömer Cami		Diyarbakır
+3791853	4023099	Diyarbakır- Hz. Süleyman Camii		Yenişehir
 3791856	4026590	Mustafa Uzan Camii		
 3791865	4021350	Bedir Cami		Diyarbakır
 3791874	4070787			
+3791907	4021836	Diyarbakır- Hz. Süleyman Camii		Yenişehir
 3791955	4020137			Diyarbakır
 3791968	4022801	Selahaddin Eyyubi Camii		Diyarbakır
+3791998	4017210	Selman- I Farisi Camii		1169 Sok، Bağlar
 3791999	4018731	Nur Camii		Diyarbakır
 3792025	4023741	Hastane Cami		Yenişehir/Diyarbakır
 3792031	4012867	Tepeşehir Camii		553. Sokak، Diyarbakır
 3792039	4015966	Selman Farisi Camii		1198. Sokak، Diyarbakır
 3792060	4022070	Ofis Cami		Dicle Sokak، Diyarbakır
 3792066	4013724	Feqiye Teyran Camii		Diyarbakır
+3792066	4070787	Hacı Halim Camii - Bismil		Esentepe Mahallesi، Bismil
 3792115	4017523	Şeyh Said Efendi Cami		Orhan Doğan Caddesi، Bağlar/Diyarbakır
-3792133	4020065			
+3792133	4020065	Şefik Efendi Camii		
 3792225	4010454	Hz. İsa Camii		
 3792293	4021251	Küba Cami Şerif		Bağlar/Diyarbakır
 3792305	4021752	Muradiye Camii		Diyarbakır
@@ -563,7 +581,9 @@
 3792380	4019638			
 3792395	4016998	Yeni Sebze Hali Camii		Çevlik Caddesi، Diyarbakır
 3792434	4096274			
+3792447	4022175	Hazreti Süleyman Camii		Sur
 3792464	4011342			
+3792498	4021098	Ulu Camii		Diyarbakır، Diyarbakır
 3792581	4026803	Üniversite Fetih Camii		Diyarbakır
 3792645	4023715	Çift Kastal Camii		Diyarbakır
 3792677	4021006	Doğu Yapı Koop. Camii		402. Sokak، Diyarbakır
@@ -574,6 +594,7 @@
 3792760	4019366			
 3792828	4020689	Bayramoğlu Cami		Bağlar/Diyarbakır
 3792838	4014451	Hz. Osman Camii		Diyarbakır
+3792842	4017156	Diyarbakir Ulu Camii		Kayapınar
 3792871	4018352	Toptancılar Sitesi Cami		1102. Sokak، Diyarbakır
 3792894	4079035			
 3792897	4032008			
@@ -581,6 +602,7 @@
 3792984	4023625	Ferit Köşk Mahallesi Camii		Diyarbakır
 3792994	4020200	Halid Bin Velid Cami		
 3793013	4019850	Direkhane Camii		Diyarbakır
+3793142	4018367	Camii halisi medrese evleri halisi ana sinifi halisi		Nazım Hikmet Caddesi 15AD، Kayapınar
 3793157	4012661	Hacı Mehmet Demir Camii		Diyarbakır
 3793160	4020556	Bayındırlık İl Müdürlüğü M.T.A. Camii		Diyarbakır
 3793201	4015825	Hz. Hamza Cami		Diyarbakır
@@ -597,23 +619,24 @@
 3793838	4014360	Hacı Ali Elbey Camii		Diyarbakır
 3793852	4015350	Yunus Emre Camii		Diyarbakır
 3793882	4019580	Mekke Cami		Diyarbakır
+3793902	4026636	Ravda Camii		Silvan Yolu Üzeri Dicle Vadi Evleri Karşısı، Diyarbakır
 3793981	4018695	Ahmede Xane Cami		Diyarbakır
 3793999	4015928	İmamı Şafii Camii		320. Sokak، Diyarbakır
 3794003	4027210			
 3794013	4016918	Hz. Mehdi Cami		Diyarbakır
 3794054	4013370	Hoca Ahmed Yesevi Camii		589/1. Sokak، Diyarbakır
-3794063	4021275			
+3794063	4021275	Şeyh Muhammed Maşuk Camii		
 3794077	4063119			
 3794202	4019671	Abdürrezzak Cami		Diyarbakır
 3794205	4020133			
-3794216	4019067			
+3794216	4019067	Kudüs Camii		
 3794253	4018067	Mehmet Ümit Balcı Cami		Kayapınar/Diyarbakır
 3794320	4089150			
 3794401	4025866			
 3794485	4055595			
 3794492	4033744			
 3794516	4030029			
-3794618	4021119			
+3794618	4021119	Hz. Muhammed Camii		
 3794780	4018085	Diclekent Cami		153. Sokak، Kayapınar/Diyarbakır
 3794782	4017184	Bediüzzaman Camii		
 3794792	4019340			
@@ -652,6 +675,7 @@
 3798095	4014777			
 3798550	4052295			
 3798577	4013735			Diyarbakır
+3798577	4014115	Hz.Hüseyin Camii		Diyarbakır Elazığ Yolu Üzeri Galericiler Sitesi، Diyarbakir
 3798677	4015509			
 3798707	4014446			
 3799012	4037716			

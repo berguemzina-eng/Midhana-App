@@ -4,18 +4,19 @@
 4478702	1592277			
 4478726	1589644	Sokolačka Džamija		
 4480806	1586521			
-4480836	1588721			
+4480836	1588721	Džamija Ribić		
+4481127	1586522	Džamija Ić Hisar		Harmani، Bihać
 4481219	1586437	Gradska Džamija		
 4481329	1586719	Harmanska džamija		
 4481510	1587887	Džamija Gornje Prekounje		
 4481607	1587000	Fethija džamija		
-4481995	1591572			
+4481995	1591572	Džamija Čekrlije		
 4482013	1587329	Džamija Hatinac		
 4482484	1588942			
 4482565	1586745			
 4483559	1581020	Džamija Klokot		
 4483658	1587612			
-4483996	1589101			
+4483996	1589101	Džamija Šehidija Čavkići		
 4484058	1589017	Stara džamija		
 4485037	1581857			
 4485439	1587821			
@@ -36,6 +37,7 @@
 4491687	1581855			
 4491923	1595350			
 4493663	1589550	Džamija Vrelo-Osredak		
+4494878	1597494	Džemat Džamija Polje		Polje bb، Cazin
 4495112	1596422	Džamija Polje		
 4495452	1594999	Džamija Gnjilavac		
 4495571	1589379			
@@ -51,4 +53,5 @@
 4498401	1590702			
 4498464	1587990	Dzemat Horozovici		
 4499182	1598128			
+4499530	1579769	Džamija Tržac		Tržac bb 77225 Tržačka Raštela Bosna i Hercegovina، Trzac
 4499780	1578484			

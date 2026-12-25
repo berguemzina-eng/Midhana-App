@@ -20,30 +20,37 @@
 5115205	645017	Diyanet Merkez Camii		Duvenstraße، Mönchengladbach
 5115224	694065	Masjid Bilal		Richrather Straße
 5115693	644675	Ahmadiyya Muslim Jamaat Mönchengladbach KdöR		Oberheydener Straße، Mönchengladbach
-5116117	643831			
+5116117	643831	Masjid Arrahman MG		
 5116130	643755	Masjid Arrahman		Mittelstraße، Mönchengladbach
 5116618	691894	Arrahman Moschee		Telleringstraße، Hilden
 5116690	691660	Emir-Sultan-Moschee		Otto-Hahn-Straße، Hilden
 5116831	673515	Anadolu Moschee		Schellbergstraße، Neuss
 5117094	685521	Masjid as-Salam		Nürnberger Straße، Düsseldorf
+5117246	644038	Bilal Moschee		Nordstraße 9، Mönchengladbach
 5117543	601029	Tawhied		
 5117574	683472	Fidan - Türkischer Kultur und Sport e.V		Henkelstraße، Düsseldorf
+5117805	682869	Masjid Al-Wadud		Kölner Landstraße 401، Düsseldorf
+5118956	600036	Al-Islam Moskee		Gerrit Verhoevenstraat 16، Roermond
 5119381	601377	Fatih Moskee		
 5120222	668279	DITIB Merkez Camii		
 5120277	685302	Alevitische Gemeinde Düsseldorf		Am Kleinforst، Düsseldorf
 5120391	645846	Integrations- und Bildungsverein in Mönchengladbach e.V.		Neusser Straße، Mönchengladbach
 5120406	684128	Ditib Eller Cami -Türkischer Kulturverein		Festenbergstraße، Düsseldorf
+5120583	682889	Fatih camii		Düsseldorf
 5120642	667774	Yunus Emre Camii		
+5120662	677825	Masjid Bilal		Brunnenstraße 21، Düsseldorf
 5120805	676687	Bosnisches Islamisches Kulturzentrum e.V.		Niederstraße، Düsseldorf
 5121002	677704	Deutsch Islamische Moschee Stiftung DIMS		Bachstraße، Düsseldorf
 5121003	680532	Fetih Camii Düsseldorf		Oberbilker Allee، Düsseldorf
 5121191	681157	El-Muhaxhirin-Moschee - Albanisches Kulturzentrum e.V.		Mindener Straße، Düsseldorf
 5121262	681514	Masjid Ar-Rahman		Ronsdorfer Straße، Düsseldorf
+5121560	669119	Pak Masjid Neuss		Blücherstraße 29، Neuss
 5121749	678850	Masjid Omar / Marokkanisch - Islamische Moscheegemeinde e.V.		Adersstraße، Düsseldorf
 5121781	666202	Alevitisches Gemeindezentrum Neuss		Kaarster Straße، Neuss
 5121809	678949	Maulana Moschee - Türk. Islamischer Verein e.V.		Mintropstraße، Düsseldorf
 5121879	684030	Union der Roma - I.K.U.R. Düsseldorf. e.V		Posener Straße، Düsseldorf
 5122052	679955	Sultan Murad Moschee		Kölner Straße، Düsseldorf
+5122084	679248	Islamic Center Düsseldorf		Düsseldorf
 5122563	679755	IKBS Düsseldorf Camii		Ackerstraße، Düsseldorf
 5122613	679618	al-Markaz al-Islami - Islamisches Zentrum e.V.		Worringer Straße، Düsseldorf
 5124244	672224	DİTİB Beyazit Camii		Hansaallee، Düsseldorf
@@ -56,33 +63,48 @@
 5126798	653723	Islamische Gemeinde Willich		
 5127773	625048	Nettetal Camii		
 5128108	608372	Moskee Errahman		Mariastraat، Reuver
-5130032	683827			Am Westbahnhof، Ratingen
+5130032	683827	Ayasofya Camii		Am Westbahnhof، Ratingen
 5130603	627943	Güzel Vadi Camii		
+5130815	654731	Islamisch-afrikanische Moschee		Gladbacher Straße 551، Krefeld
 5131287	656267	Yunus-Emre-Moschee		Obergath، Krefeld
 5132284	656064	Merkez Camii		
 5132373	656586	Ditib Krefeld Fatih Camii		
-5132899	697456			Bahnhofstraße، Heiligenhaus
+5132899	697456	Ulu Moschee		Bahnhofstraße، Heiligenhaus
 5132954	659288	Islamische Vereinigung Krefeld		Am Verschubbahnhof، Krefeld
+5133146	657752	مسجد النور كريفلد		Seidenstraße 6، Krefeld
+5133585	658275	Hacı Bayram Veli Mosque		Sprödentalstraße 56، Krefeld
+5133957	614552	Islamitische Stichting Nederland Sultan Ahmet Tegelen		Haandertstraat 16، Tegelen
+5134020	613662	Vereniging Marokkaanse Moskee Elfath		De Breuken 7، Tegelen
+5135537	663593	Mimar Sinan Moschee		Lübecker Weg 60، Krefeld
 5135565	616498	Tevhit		
 5135927	664853	Yesil Camii		Niederstraße، Krefeld
 5136326	616276	Alhouda		
 5136639	672239	Yeni-Camii-Moschee		
+5136745	615414	Blerick Camii		Venlo
 5138000	673750	Ayyub-Sultan-Moschee	جامع أيوب سلطان	Ehinger Straße، Duisburg
 5139055	670858	Friemersheimer Bildungs- und Kulturverein e.V.		
+5139619	667015	Fatih Mosque Rumeln		Rheinhausener Str. 17، Duisburg
 5140256	675154	Dschamie Aya Sufia	جامع آيا صوفيا	Wanheimer Straße، Duisburg
+5140868	672169	EyüpSultan camii,DU-Rheinhausen		Atroper Straße 36، Duisburg
 5141509	676209	Islamisch Albanisches Kulturzentrum e.V.	جامع النور	Krummenhakstraße، Duisburg
 5141966	674849	Ahl-al-Bait Islamisches Zentrum e.V.	مسجد مركز أهل البيت الإسلامي	Rheinhauser Straße، Duisburg
 5142167	675298	"Sandzaks Kulturzentrum ""San"" e.V."		Brückenstraße، Duisburg
+5142190	674961	DiTiB Muradiye Mosque		Blücherstraße 100، Duisburg
 5142236	687957	Islamische Gemeinde Hamza Moschee		Friedrichstraße
 5142270	675089	Hochfeld-Moschee	مسجد هوخفلد	Hochfeldstraße، Duisburg
 5142289	675399	Al-Haddschi-Bayram-Wali-Moschee	جامع الحاج بيرم ولي	Wanheimer Straße، Duisburg
 5142387	675541	Madrasa Al-Furqan Moschee	مدرسة الفرقان	Friedenstraße، Duisburg
 5143050	675468	Almogamma Moschee		Juliusstraße، Duisburg
+5143276	688759	Selimiye Camii		Mülheim an der Ruhr
 5143772	687802	Fatih-Moschee		Sandstraße، Mülheim an der Ruhr
-5144630	686832			Neustadtstraße، Mülheim an der Ruhr
+5143985	688056	IGMG Moschee		Josefstraße 28، Mülheim an der Ruhr
+5144630	686832	ATIB Moschee Mülheim a.d. Ruhr		Neustadtstraße، Mülheim an der Ruhr
 5144911	666296	مسجد السنة		Homberger Straße، Moers
 5144921	670427	Homburger Verein zur Förderung der Bildung und Kultur e. V.		
+5145031	669230	Uthman Ibn Affan Moschee		Ottostraße 31، Duisburg
+5145115	686820	DİTİB Ulu Camii Mülheim an der Ruhr		Feldstraße 86، Mülheim an der Ruhr
 5145326	684850	Maryam Moschee		Alstadener Straße، Mülheim an der Ruhr
+5145580	673358	DITIB Kocatepe Mosque Ruhrort		Homberger Str. 4a، Duisburg
 5145652	696599	Merkez-Moschee		In der Hagenbeck، Essen
 5145745	665416	Kocatepe Camii Moers		Römerstraße، Moers
 5146004	664307	Deutsch Libanesischer Kulturverein e.V.	مسجد الجمعية الألمانية اللبنانية الثقافية	Leissstraße، Moers
@@ -97,11 +119,16 @@
 5146914	660206	Islamischer Gemeinschaft Moers (Masjid-Omar) e.V		Raiffeisenstraße، Moers
 5147209	676623			Winterstraße، Duisburg
 5147282	678254	Duisburg Meiderich Haci Bayram Camii	جامع دويسبورغ مايدرش الحاج بيرم	Duisburg
+5147464	670101	Selimiye Camii		Haus-Knipp-Straße 23، Duisburg
+5147598	681986	Bilvanis Buhara Derğahı/Camii Oberhausen		Ruhrorter Straße 139، Oberhausen
 5147627	678364	Suleymaniye Camii		Hagenauer Straße، Duisburg
+5147831	673895	IGMG Ayasofya Camii		Flottenstraße 50، Duisburg
 5147936	687742	Atib Osmanli Camii Kultur- und Bildungszentrum e. V.		
+5147945	673294	IGMG Duisburg Mevlana Camii		Friedrich-Ebert-Straße 345، Duisburg
 5148010	673755	Dschamie Yani Beeck	جامع يني بيك	Lange Kamp، Duisburg
-5148137	684916			Duisburger Straße، Oberhausen
+5148137	684916	DITIB Zentralmoschee Oberhausen		Duisburger Straße، Oberhausen
 5148667	675257	Moschee		
+5148733	691799	Hamidiye Moschee		Dellwiger Str. 41، Essen
 5148738	673908	Masjid Al Nour e.V		Bayreuther Straße، Duisburg
 5148752	674063	Fatih	مسجد الفاتح	Dieselstraße، Duisburg
 5148842	674186	Yildirim		
@@ -111,19 +138,33 @@
 5148986	659319	Türkisch Islamische Gemeinde zu Moers Repelen eV		
 5149375	676417	Uthman-II.-Moschee	جامع عثمان الثاني	Steigerstraße، Duisburg
 5149940	678160	Türkische Moschee	مسجد تركي	Hauffstraße، Duisburg
+5149945	689010	Diyanet Ulu Camii		Oberhausen
 5149966	675185	Masdschid Ali	مسجد علي	Kaiser-Wilhelm-Straße، Duisburg
+5149994	699934	Islamisches Zentrum Essen Salhud-Din Moschee		II. Schnieringstraße 50، Essen
+5150047	675416	As-Siddiq Moschee		Kaiser-Wilhelm-Straße 268، Duisburg
 5150175	687005	Bosnische Moschee Oberhausen		Fahnhorststraße، Oberhausen
 5150206	676132	مسجد الألباني		Dahlmannstraße، Duisburg
 5150243	686948			Fahnhorststraße، Oberhausen
 5150328	687131	Islamische Gemeinschaft		
+5150358	675484	IGMG Moschee		Weseler Str. 60، Duisburg
+5150455	675339	Ulu Camii Kermes		Weseler Straße 80، Duisburg
 5150536	687433	Fatih Moschee		Vestische Straße، Oberhausen
 5150570	675753	Massjid Ar-Rahman		Feldstraße، Duisburg
+5150917	689007	Masjid el Nour Oberhausen/Osterfeld		Rothebuschstraße 58، Oberhausen
 5150935	675387	DITIB-Merkez-Moschee	المسجد المركزي	Warbruckstraße، Duisburg
+5151202	686900	IGMG Selimiye Camii		Ziegelstraße 58، Oberhausen
 5151432	675808	Bosnische Moschee - Islamisches Kulturzentrum e.V.	مسجد مركز الثقافي الإسلامي	Ziethenstraße، Duisburg
+5151945	682188	Hacı Bayram Camii		Weißensteinstraße 62، Oberhausen
 5152022	694544	DITIP Türkisch-Islamische Union		
 5152964	687502	Mevlana Moschee		Wasgenwaldstraße، Oberhausen
+5153317	695591	IGMG Bottrop ULU Camii e.V.		Horster Str. 277، Bottrop
 5153726	673106	Masdschid Quba	مسجد قباء	Oswaldstraße، Duisburg
+5153755	693789	Bottrop Yunus Emre Camii		Bottrop
+5156415	699173	Ravzaa Camii		Steinstraße 70، Gladbeck
 5158142	669407	Grüne Moschee Voerde-Möllen		Schlesierstraße، Voerde (Niederrhein)
+5158372	676092	DiTiB Dinslaken Selimiye Camii		Lohbergstraße 5، Dinslaken
+5165650	660899	Al Rahman Moschee		Pastor-Boelitz-Straße 29، Wesel
+5166283	662147	DITIB Vatan Moschee Wesel		Caspar-Baur-Straße 17، Wesel
 5166468	662021	Selimiye Camii		Breiter Weg، Wesel
 5167040	697722	Selimiye Moschee		
 5167171	697306	Fatih Camii		Am Holzplatz، Dorsten
@@ -133,8 +174,11 @@
 5183912	661987	Ditib Türkische Moschee		
 5185177	688554	Umma Moschee		Landwehr، Borken
 5189087	637848	Ulft Selahaddin-I Eyyubi Merkez Moskee		Debbeshoek، Ulft
+5189238	638350	HDV Ulft Süleymaniye camii		Kloosterstraat 51، Ulft
 5191927	658188	Fatih Moskee Aalten		Bodendijk، Aalten
 5191930	635495	ISN Mimar Sinan Moskee		Vulcaanstraat، Terborg
+5192158	636139	Moskee Terborg		Terborg
 5194291	607243	Mevlana Moskee		
 5197095	629073	Merkez Moskee Doetinchem		
+5198063	670140	Islamitische Stichting Nederland Mescidi Aksa Moskee		Tuberweg 4، Winterswijk
 5198252	691126	Türkisch Islamische Kultur Verein e.V.		

@@ -6,13 +6,16 @@
 -196605	11540616	Masjid Al-Mujahidin		
 -196484	11544104	Masjid Jami Sholaha		
 -195623	11524720	Langgar Nurul Huda		
+-195486	11559754	Masjid Nurul Taqwa		Tabalong
 -193811	11558633	Mushalla Al-Hidayah		
 -193488	11507776	"MASJID ""DAARUL ISLAAH"" IPU MEA"		
 -192812	11553562	Masjid Al-Hikmah		
+-192673	11512183	Masjid Besar Sabilal Mujahidin		Ampah، Tampa
 -192321	11522866	Masjid Ainul Yaqin		
 -190141	11593554	Masjid Al-Muttaqin		
 -189791	11593657			
 -189726	11540863	Masjid Al-Muhajirin		
+-189048	11562908	Masjid Darul Ihsan		Tabalong
 -188691	11554290	Masjid Darussalihin		
 -187663	11520203	Masjid Darul Khairat		
 -187252	11593249	Masjid Asy-Syuhada		
@@ -25,9 +28,15 @@
 -183712	11592727	Musholla Al-hijrah		
 -183525	11593035	Musholla Al Muhajirin		
 -183477	11594758	Masjid Al-Ikhlas		
+-183461	11591837	Masjid Nur Hidayah BKJ		Busui
+-183134	11592711	Masjid An'nur Batu Kajang		Paser
+-183044	11591972	Musholla Riyadhussholihin		Paser
 -183039	11592945	Masjid Besar As-Salam		
 -182731	11587023	Masjid Jami At-Tawwab		
+-182539	11588838	Masjid Al Muhajirin		Jalan Negara، Paser
+-182524	11590308	Masjid Al Kahfi		Desa، Paser
 -182049	11517822	Masjid Nurul Khair		
+-181822	11589744	Mushola Darul Hijrah		RT.07/RW.Songka، Paser
 -181728	11590601	Masjid Nurul Huda		Jl. Negara
 -181515	11592210	Mushalla Al-Furqan		
 -180792	11591831	Masjid Nurul Falah		
@@ -51,18 +60,23 @@
 -172555	11518481	Musholla Baburrahmah		
 -169914	11515597	Masjid Al-Hijrah		
 -169664	11519817	Masjid Miftahul Huda		
+-168818	11581724	Masjid Istiqomah		Jl. Tj. - Kuaro، Paser
 -168561	11581898	Langgar Nurul Ihsan		
 -168397	11502000	Langgar Al-Iklhas Desa Tetei Lanan		Jalan Urbanus Marcun / 73111
+-168014	11581583	Masjid al-Mujahidin Muara Komam		Paser
 -167704	11581744	Langgar Babul Jannah		
 -167694	11580836	Langgar Nurul Iman		
 -163836	11521339			
 -163250	11580534	Masjid Darul Khair		
+-153641	11516061	Masjid Sabilal Mukhlisin Patas I		Buntok
 -149660	11517616	Masjid Baiturrahman		
 -128274	11501372	Masjid Darul Hikmah		
 -126224	11512134	Masjid Istiqamah		
+-124775	11511339	Masjid H. Akhmad Bakrie		Barito Utara
 -123813	11524077	Masjid Nurul Huda		
 -120296	11520334	Langgar Al-Muttaqin		
 -113811	11560152	Masjid Al-Mahabbah		
 -113728	11561994	Langgar Miftahul Khair		
 -109409	11543248	Masjid Darul Hijrah		
+-107827	11508760	Masjid H. Akhmad Bakrie		Butong
 -107782	11508683	Masjid Jami Ahmad Bakrie		

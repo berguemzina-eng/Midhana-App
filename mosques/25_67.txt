@@ -1,12 +1,16 @@
 2500003	6703809			
+2500038	6706310	Jamia Masjid Aziziya		St-4 Sector 5-A/4، Karachi
 2500039	6718217	Minhas Masjid		
 2500111	6713206			
 2500124	6707038	Farooq Azam Jama Masjid		Service Road، Karachi
 2500125	6706436	Jama Masjid Aziziya		Service Lane، Karachi
+2500128	6707554	جامع مسجد بلال		Karachi
 2500147	6706004	Tayaba		Service Lane، Karachi
 2500154	6707404	فلاح دارین		
+2500176	6712030	Markazi Jama Masjid Ahsanabad		Lawyers' Colony, Sector-1, Ahsanabad Rd. 1, Near Maymar Ahsanabad Appartment, Be
 2500177	6706083	Imam Bargah Babul Hawaij		Service Lane، Karachi
 2500202	6707506	Bilal		
+2500225	6706169	Jamia Masjid Tayyaba 5A4, North Karachi		ST 21, Sector 5A/4, North Karachi، Karachi
 2500247	6705398	Jaama Masjid Noor e Haram		Al Amna Avenue، Karachi
 2500256	6707002	Jama Masjid O Imam Bargah e Jafaria		Service Road، Karachi
 2500256	6707243	Imam Ahmed Raza		
@@ -24,6 +28,7 @@
 2500418	6705594	Eid Gaah Ground		Al Amna Avenue، Karachi
 2500450	6712317	Al Hamd		Karachi
 2500476	6705765	Usman Ghani		Shahrah e Usman، Karachi
+2500492	6712420	Masjid Al Hamd Etawah Soceity		etawah soceity، Karachi
 2500501	6714258			
 2500510	6706260	Qadriya		
 2500528	6707892	خضراء		
@@ -32,6 +37,7 @@
 2500552	6706659	Al-Toheed		Service Road، Karachi
 2500564	6705358	masjid Ashat Ul Quran		Al Amna Avenue، Karachi
 2500566	6706769	Khizra		Service Road، Karachi
+2500568	6707639	Haideri Masjid and Imambargah Aza Khana-e-Zehra		Sheda-e-Ahl-e-Bait St، نیو کراچی ٹاؤن
 2500595	6702116	Imam Bargha Salman farsi		
 2500748	6703393	Badarya		
 2500759	6714014	Ashraf		Maymar Avenue Ext، Karachi
@@ -50,6 +56,7 @@
 2501136	6707977	Khatoon-e-Jannat		
 2501202	6711881	Masjid Imam Hussain Mujtaba - Maymar		Karachi
 2501281	6713383	Jamal Masjid		کراچی
+2501318	6713231	Masjid Mamoor Gulshan E Maymar		Sector Z6 Gulshan E Maymar، Karachi
 2501343	6705844	Jama Masjid Fatah		Khwaja Shamsuudin Azeemi Road، Karachi
 2501357	6704207	Jamia Masjid Usman Bin Affan		
 2501364	6712895	Mamoor		کراچی
@@ -69,6 +76,7 @@
 2501805	6732059			
 2501817	6712162	Masjid Abu Hurayraa		Shahbaz Qalander Road، Karachi
 2502002	6705453	Momin Masjid		Al Amna Ave Road، Karachi
+2502014	6707447	Azeemia Jamia Masjid sector 4.c.near burkhia memorial hospital		Azeemia Public School Road، منگھوپیر ٹاؤن
 2502023	6736853	Shah Gazi Mosque		Super Highway، Karachi
 2502038	6713538	Masjid e Amna		Karachi
 2502082	6712585	Imam Bargah Muhibban e Mustafa		Quaid Avenue، Karachi
@@ -83,6 +91,7 @@
 2502324	6709604	Shamim		
 2502324	6712826	Gulshan-e-Maymar		Liaquat Ali Khan Road، Karachi
 2502338	6733314			
+2502407	6714073	Masjid Ibn-e-Adam		گڈاپ ٹاؤن
 2502419	6707240	Farooq-e-Azam		
 2502435	6707501	گلزار محمدی		Surjani Sector 4 D، Kaarchi
 2502461	6706393	Jamia Masjid Anwaar-e-Madina		Khwaja Shamsuudin Azeemi Road، Karachi
@@ -107,12 +116,15 @@
 2503227	6714340	Batool		Sector Q، Karachi
 2503335	6705825	Abdullahbad Masjid		Surjani Town Sector 6، Karachi
 2503351	6700191	خیر النساء مریم		
+2503380	6707177	Jam e Masjid Al Mustafa		Plot St 5، منگھوپیر ٹاؤن
 2503476	6709683	Al-Muhaimin		
 2503683	6709270			
 2504210	6707176	Marium Masjid		Surjani Sector 5 D، Kaarchi
+2504315	6714876	Jama Masjid Darul Irshad		Karachi
 2504429	6705699	2Khatam-ul-Ambia		Surjani Town Sector 11 B، Karachi
 2504495	6731348	Babri Masjid		"28V7+QG2, UC-3, Gadap Town,"، karachi
 2504500	6745426	Jama Masjid		
+2504511	6706398	Jamia masjid usmn.e.ghani		Plot R 186، منگھوپیر ٹاؤن
 2504580	6700257	Madina Mosque		
 2504583	6710838	Khulfa e Rashdeen		
 2504747	6710353	د عثمان غنی		
@@ -142,6 +154,7 @@
 2506652	6749769	Jamia Noor Masjid		
 2506739	6710278	امام ابو حنیفہ		
 2506777	6710520	نور مصطفی		
+2506877	6734073	Faizan e Quran Masjid-BTK		Karachi
 2506893	6710761	خالد ابن ولید		
 2506985	6710245	بيت المعمو		
 2507082	6710335	Muhammad Arbi		

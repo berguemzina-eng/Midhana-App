@@ -1,11 +1,14 @@
 4900764	843864	DITIB Zentralmoschee Karlsruhe		Käppelestraße، Karlsruhe
 4900806	839221	Hagia Sophia Moschee		Hirschstraße، Karlsruhe
 4901040	834642	Annur Moschee		Pfannkuchstraße، Karlsruhe
+4901085	849017	Albanisches, Islamisches Zentrum		Durlacher Straße 41، Karlsruhe
 4902654	834166	Bosniakisch Deutsche Gemeinde Karlsruhe		Pfalzbahnstraße، Karlsruhe
 4903583	843692	Al Salam – der islamische Kulturverein e.V.		Schneidemühler Straße، Karlsruhe
 4903829	870093	Yesil Cami		Bismarckstraße، Bretten
+4904744	827137	DITIB Große Moschee Wörth		Bahnhofstraße 40، Wörth am Rhein
 4906213	899678	Osman-Gazi-Moschee		Burgweg، Güglingen
 4912024	858298	Bait ul-Ahad		Eisenbahnstraße، Bruchsal
+4912025	859285	مسجد الرحمة في بروخسال		Durlacher Straße 82، Bruchsal
 4912892	856896	Sultan Ahmet Camii		Industriestraße، Bruchsal
 4913125	889785	Mevlana Moschee		Ölmühlstraße، Eppingen
 4917685	849290	DITIB Ayasofya Camii		Am Bruhrain، Graben-Neudorf
@@ -13,8 +16,11 @@
 4920640	814269	Islamischer multikultureller Verein Landau e.V.		Danziger Platz، Landau in der Pfalz
 4921023	836277	DITIB Germersheim		Hans-Sachs-Straße، Germersheim
 4921686	837367	Moschee Germersheim Islamischer Verein für Völkerverständigung Germersheim e.V.		Lilienstraße
+4921882	871178	Darul Erkam Moschee Östringen		Hauptstraße 110، Östringen
 4922279	846432	Gemeinschaft Džema'at BIH e.V.		Bruchstücker، Philippsburg
 4922931	851546	Fatih-Moschee		Mannheimer Straße، Waghäusel
+4923154	837028	Islamischer Verein für Völkerverständigung Germersheim e.V. Assalam Moschee		Im Entengrund 5A، Germersheim
+4923810	845956	Hacı Bayram Camii Philippsburg		Goethestraße 15، Philippsburg
 4924503	826828	DITIB Türkisch Islamische Gemeinde Lustadt e.V		Karl-Lehr-Straße، Lustadt
 4924605	888099	DITIB Sinsheim Fatih Moschee		Gutenbergstraße، Sinsheim
 4925205	888332	Mescid-i Aksa Camii		Hauptstraße، Sinsheim
@@ -23,12 +29,16 @@
 4929465	864625	DITIB Walldorf Moschee - islamische Gemeinde Walldorf e.V.		
 4933221	853303	Haci Bayram Moschee		Pfälzer Ring، Hockenheim
 4933890	842096	Fatih Camii		Brunckstraße، Speyer
+4934068	815234	DITIB Fatih Camii Neustadt An Der Weinstrasse		Europastraße 20، Neustadt an der Weinstraße
 4934322	815401	Camii Neustadt		Lachener Straße، Neustadt an der Weinstraße
+4935259	814084	Xhamia QDI e.V. - Neustadt Weinstraße		Brunnenstraße 1، Neustadt an der Weinstraße
 4936333	868213	Yavuz Sultan Selim Camii		Hatschekstraße، Heidelberg
+4938110	856472	Moschee im Schwetzinger Schlossgarten		Schwetzingen
 4938203	839346	Merkez Camii (DITIB - Türkisch Islamische Gemeinde zu Schifferstadt e.V.)		Waldspitzweg، Schifferstadt
 4938255	857985	Süleymaniye Moschee (DITIB)		
 4938742	837443	Muslimische Gemeinde Schifferstadt e. V.		Bahnhofstraße، Schifferstadt
 4940520	863933	Moschee Heidelberg		
+4940616	864017	Verein für Muslime in Heidelberg e.V. جمعية مسلمي هيدلبرج - مسجد هيدلبرج		Kurpfalzring 108، Heidelberg
 4941239	863321	Ahmadiyya		Wernher-von-Braun-Straße، Eppelheim
 4942386	831902	DITIB Türkisch Islamische Kultur Verein e.V.		Hauptstraße، Dannstadt-Schauernheim
 4942462	831709	IGMG Dannstadt		
@@ -63,11 +73,13 @@
 4949417	845874	Fatih Moschee		Böckstraße
 4949444	845897	Fatih Camii IGMG Ortsverein Mannheim e. V.		Böckstraße، Mannheim
 4949525	837170	DITIB - Mevlana-Moschee		Wormser Straße، Ludwigshafen am Rhein
+4949818	848820	Al-Hidaya Moschee		Carl-Benz-Straße 128، Mannheim
 4949882	846929	Al-Faruq Omar Center		Lortzingstraße، Mannheim
 4950102	837164	Dar'ul Erkam e.V.		
 4950245	847184	Ulu Camii		Pettenkoferstraße، Mannheim
 4950368	847415	Ümmet		Huthorstweg، Mannheim
 4950669	852451	Al-Hidayah Moschee		
+4952671	847990	Bangladesh Islamisches Zentrum Mannheim e.V.		Huben Straße، Mannheim
 4953697	835113	Merkez Cami		Kurze Straße، Frankenthal (Pfalz)
 4954322	858151	Sultan Ahmet Moschee - IGMG		Friedrich-Ebert-Straße، Viernheim
 4954575	834716	İGMG KGT Frankenthal		Siemensstraße، Frankenthal (Pfalz)
@@ -82,6 +94,7 @@
 4960874	885715			Im Michelsgrund، Grasellenbach
 4961193	834342	Alevitische Gemeinde Worms und Umgebung		Weinsheimer Straße، Worms
 4962871	836433	Al-Arkam-Moschee		Hagenstraße، Worms
+4963655	836400	Ehli-Beyt Camii/ Moschee Worms		Mainzer Str. 17، Worms
 4964171	836055	IGMG Fatih-Moschee		Bensheimer Straße، Worms
 4964436	836997	Veysel-Karani-Moschee		Hafenstraße، Worms
 4964605	877434	DITIB Fürth Fatih Camii		Carl-Benz-Straße، Fürth
@@ -91,6 +104,8 @@
 4968559	859342	Bashier Moschee		Zeppelinstraße، Bensheim
 4974786	810816	Hicret-Moschee		Bahnhofstraße
 4975169	811601			
+4978423	846858	Ditib Ayasofya Moschee		Stockstädter Str. 5، Biebesheim am Rhein
+4979601	899305	Islamisches Kulturzentrum		Bismarckstraße 24، Höchst im Odenwald
 4979776	859386	Khabeer Moschee		Friedensstraße، Pfungstadt
 4980644	864349	Maria Integration und Kulturverein e.V.		In der Kirchtanne، Darmstadt
 4980688	860434	IGMG		
@@ -98,12 +113,14 @@
 4983185	848511	Aziz-Moschee		Römerstraße، Riedstadt
 4983548	802113	Türkisch Islamischer Kultureller Verein		Wallertheimer Straße، Gau-Bickelheim
 4985319	812199	Sultan Ahmet Moschee		Carl-Benz-Straße، Wörrstadt
+4985862	862922	Ditib Merkez Camii Darmstadt		Riedstraße 16، Darmstadt
 4987128	864322	Al-Rahma moschee		Rheinstraße، Darmstadt
 4987442	864223	Merkez Moschee		
 4988483	864690	Al-Salam Moschee		Sensfelderweg، Darmstadt
 4988523	862098	Nuur-ud-Din Moschee		Haasstraße، Darmstadt
 4988730	862078	Emir-Sultan-Külliye		Mainzer Straße، Darmstadt
 4990636	885301	DITIB Türkisch Islamische Kulturverein Dieburg		Fabrikstraße، Dieburg
+4991286	862064	Emir Sultan Moschee		Mainzer Str. 164، Darmstadt
 4991814	848878	Groß-Gerau Camii		Klein-Gerauer-Straße، Groß-Gerau
 4992508	848279	DITIB Türkisch-Islamische Gemeinde		Fabrikstraße، Groß-Gerau
 4994223	849760	Bait-ul-Shakoor Moschee		Frankfurter Straße، Groß-Gerau
@@ -117,6 +134,7 @@
 4998169	805715	Fatih Sultan Moschee		Max-Planck-Straße، Ingelheim am Rhein
 4998746	857721	Subhan Moschee		Industriestraße، Mörfelden-Walldorf
 4998952	833182	Bait ul-Ghafur Moschee		Lange Streng، Ginsheim-Gustavsburg
+4998985	867449	Assalam Moschee Langen e.V.		Gartenstraße 4، Langen (Hessen)
 4999001	833136	Cemevi Gustavsburg		Lange Streng، Ginsheim-Gustavsburg
 4999034	836000	Yanus Emre Camli		
 4999328	841737	Gebetszentrum - Ahmadiyya Muslim Jamaat KdöR Rüsselsheim		Grabenstraße، Rüsselsheim am Main

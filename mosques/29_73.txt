@@ -1,9 +1,14 @@
 2945911	7314818	مسجد اہل سنت		
 2945934	7314905	مسجد خانقاہ فکر آخرت		Bahawalnagar
 2959893	7312315			
+2960195	7313725	Minhaj-ul-Quran Islamic Center (Masjid zanib) Haroonabad		Minhaj ul Quran Islamic Centre Haroonabad، Haroonabad Municipality
+2960474	7313339	Jamia Salfiah Haroonabad - جامع سلفیہ ہارون آباد		Jamia Masjid Salfiah - Housing Colony، Harunabad
 2960528	7313240	Faisal Masjid		Satellite Town/Housing Colony
 2960536	7313043	Al-Salfia Masjid		
+2960777	7313461	جامع مسجد محمدی اھلحدیث		تحصیل ہارون آباد
 2960990	7314051	Eidgah		
+2961154	7313751	Jamia Masjid Haroonabad		Jamia Masjid Haroonabad، Haroonabad Municipality
+2974732	7323773	Haji Shenay Khan Azizia Masjid		تحصیل بہاولنگر
 2976455	7326567	جامع مسجدنورانی		Dinan Wala - Main Rd، Dinan Bashnoian Wala
 2976513	7326633	جامع مسجدمدنیہ		Dinan Wala - Main Rd، Dinan Bashnoian Wala
 2976550	7326485	مسجدانوارمدینہ		
@@ -11,6 +16,7 @@
 2976734	7326607	Jamia Masjid Ghosia		Dunga Bunga - Rampura Rd، Dinan Bashnoian Wala
 2977028	7326162	مسجدجنت الفردوس		Dinan Wala - Kharajpura Rd
 2977242	7326885	جامع مسجدالراحمٰن		Dunga Bunga - Rampura Rd، Dinan Bashnoian Wala
+2987093	7391418	Noori Jama Masjid Pathanwali		Sriganganagar Sub-District
 2987761	7307179	مسجد امیر حمزہ		اسٹریٹ 3، سندهووالى
 2987764	7307720	مسجد قاسمکی		قاسمکی روڈ، قاسمکی
 2987890	7306933	جامع مسجد		
@@ -18,3 +24,4 @@
 2988132	7305836	مسجد بھوجے والی		اسد شہید روڈ، بھوجے والی
 2988216	7305884	جامع مسجد		اسد شہید روڈ، بھوجے والی
 2993657	7337654	Choti masjid		
+2999629	7325892	Jamia Masjid Mohajir Colony		تحصیل بہاولنگر

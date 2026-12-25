@@ -1,35 +1,76 @@
 3300166	7409379	Masjid Ummaye amara		Bhimber (Ak)
 3304029	7411017	SHARINE BABA SHADI SHAHID		
+3308202	7483298	Masjid Umer		Reasi
 3312400	7413860	ممتاز		
+3321356	7442263	Jamia Masjid Kalakote		Kalakot، Kalakote
+3334702	7405155	Jamea Masjid Ball Sharif		Brootgala Road، تحصیل کھوئی رٹہ
 3335383	7433477	Jama Masjid Badhoon		"Badhoon, Rajouri, Jammu and Kashmir,"
+3335416	7403464	Jamey Masjid Dehari Bagh		تحصیل کھوئی رٹہ
+3336476	7434961	Jama Masjid Nagrota		Samote Loharan Highway, Tralla Gujjran، Rajauri
 3336980	7431588	Jama Masjid Panja chowk		near panja chowk Rajouri
+3337160	7431520	JAMA Masjid UL HUDDA		MADINA COLONEY RAJOURI، Rajauri
 3337537	7431377	Grand Mosque Rajouri		Near Rajouri Airport
-3353091	7423925			
+3337689	7430710	JAMA Masjid UL HUDDA		MADINA COLONEY RAJOURI، Rajauri
+3339662	7432726	Noorani Masjid Dhanore Jarallan		Dhanore Jarallan ward no 04. Near Panchayat Ghar، Rajauri
+3344412	7440552	Sokar Masjid		Sokar Nakka, Sokar، Darhal
+3345473	7432972	Jama Masjid Saaj		Saaj Tower, Madhusudan Banerjee Road, Sarada Palli, Nimta، Thanamandi
+3347487	7404781	Noor Muhammad Mosque		Aghar Bandi Kotli - Fatehpur Road Phugwar Mohra Kotli Azad Jammu and Kashmir، تح
+3348675	7410393	Abu Hanifa Masjid		Kotli Fatehpur Thakyala Road، تحصیل فتح پور ٹھکیالہ
+3348756	7410118	Ghusia Masjid		Al-Madina Plaza, Kotli Fatehpur Thakyala Road، تحصیل فتح پور ٹھکیالہ
+3353091	7423925	Ahmadiyya Muslim Mosque		
+3354145	7437014	Jamia Masjid Thanna Mandi		Mughal Rd، Surankote
 3354574	7427588			
+3356437	7438382	Jamia Masjid Azmatabad		786 Azmatabad، Thannamandi
+3356439	7499450	Masjid Noorul Islam		DH Pora-Chemar Rd, Near Jamia Islamia Qasimul Aloom، Damhal Hanjipora
+3358494	7497552	Jama Masjid Qasba Khul (Noorabad) Kashmir		qasba khull Noorabad
+3359536	7495419	Jama Masjid		Laway, Kaji Mohalla Road, Dariyapur، Thus
+3360138	7493392	Jamia Masjid Kounsarbal		Kounserbal، Damhal Hanjipora
+3360501	7414680	نورالایمان جامعہ مسجد دھڑہ بھیرہ		Bhera,، Mendhar
+3360672	7414400	Jamia masjid Mendharجامع مسجد مینڈھر		Markazi Jamia masjid Mendhar، Mendhar
+3361215	7429862	Jamia Masjid Draba		Surankote Draba Rd، Surankote
 3363271	7482223			
 3363338	7483246			
+3363920	7426105	Jama Masjid		Surankot Poonch Road، Surankote
 3365415	7484061	Jamia Masjid		
 3365502	7483925	Majid Noor		
 3365622	7483914	Mohamadiyya Masjid		
 3365651	7498750	Jamia Masjid Chansar		
+3365797	7489825	Masjid Sharif Heepora		kaprin Gopalpora, Shopian - Kulgam Rd، Shupiyan
+3365866	7489648	Masjid umer r.a kumdalan spn		near jamia aashia sidaqa r.a، Shupiyan
 3366616	7484681	Jamia Masjid		
 3367079	7493681	Azadpora Masjid		
 3367166	7493735	Jamia Masjid Odura		
 3367206	7493615	masjid herpora		
 3368665	7495283			
+3370706	7484087	Jamia Masjid Memender		Nihama Shopian Road، Shupiyan
+3370857	7495565	Jamia Masjid		Shupiyan
+3371089	7499739	Masjid Bilal		Kulgam
+3371231	7495442	Wangipora Masjid		Daderkout-Cholend Road, Chaki Cholend، Shupiyan
 3371676	7483283	Taak Masjid		Shopian، Shopian
 3371695	7483485			
 3371789	7483489	Nav Masjid		Shopian
 3371814	7483300	Jamia Masjid Sjopian		
+3371937	7483127	Jamia masjid reban		Shupiyan
+3374575	7493371	Jamia Masjid Hardoo Handew		Imam Sahib-Bijbehara Rd، Shupiyan
+3375541	7419178	Jamia Madina Masjid Chaktroo		Haveli tehsil
 3375576	7487513	Herpora Masjid		
-3376955	7409127			
+3376151	7497912	Masjid umar		Unnamed Road، Shopian
+3376271	7492303	Jama Masjid Kanigam		33 75, Kani Street, Munireddy Layout, Khb Games Village, Garvebhavi Palya، Shupi
+3376306	7492214	Masjid Bilal		75 33, Cunningham Road, Vasanth، Shupiyan
+3376955	7409127	Masjid Mian Nazamudin		
 3376980	7409518	مسجد فضل		پونچھ
+3380478	7482391	Jamia masjid Qasbayar		qasbayar pulwama، Pulwama
 3382808	7434755			
+3384712	7487047	Jamia Masjid		Pulwama
+3384997	7484026	Masjid Usmania Zaigam		Zagigam، Chadoora
 3385648	7489324	"DPL Masjid, Pulwama"		"DPL, Drussu"، Pulwama
 3385810	7475737	Masjid Sharief		
+3385949	7499572	دارالسلام جامع اہلحدیث رتنی پورہ پلوامہ		Ratnipora Pulwama Kashmir، Pulwama
 3386185	7476463	Masjid Talab-i-Kalan		
 3386203	7476615			
+3387004	7499799	Jamia Ahlihadees Masjid Batpora		Panjgam
 3387041	7492409	"Masjid Shareef, Sheikhpora"		Tengpuna، Pulwama
+3387102	7491100	Darul Quran Islamic Center Koil		Pulwama
 3387117	7490440	Astan Masjid		
 3387118	7492215	Shiekhul Alam Masjid		Tengpuna، Pulwama
 3387142	7490297	Alamdar Masjid		
@@ -40,17 +81,34 @@
 3387452	7489950	Wani Masjid Dalipora		Dalipora، Pulwama
 3387531	7489994	"Jamia Masjid, Malikpora"		Malikpora، Pulwama
 3387645	7490111	Masjid e Arif Hanafi		"Malikpora, Pulwama"، Pulwama
+3387682	7488768	Masjid Sirnoo		Masjid Sirnoo, Sirnoo Chiva Kalan Rd، Pulwama
 3387779	7494911	"Jamia Masjid, Koil"		Koil-Pulwama Road
+3387818	7477510	Masjid Sheikh Ul Aalam		Charar-i-Sharief-Srinagar Road، Chadoora
+3387834	7489860	Masjid Darul-Huda		Nowgam - Pulwama Rd، Pulwama
+3388078	7484153	Jamia Masjid Goosu		Goosu، Pulwama
+3388298	7477835	Masjid Noor		Alamdar Charar-i-sharif، Chadoora
 3389080	7497585	Sheikhul Alam Masjid		Malangpora، Awantipora
 3389181	7498063	"Jamia Masjid, Malangpora"		Malangpora
+3389421	7487819	Jamia Masjid Hergam		Hergam, Karimabad، Chadoora
 3389631	7497711	"Masjid-e-Umar, Malangpora"		Malangpora Eidgah Road
+3389749	7465825	Kachwari Jama Masjid		Gurweth، Khansahib
 3390441	7492413	JAMIA MASJID PINGLENA		
+3390601	7413892	Masjid Anwaar-E-Madina		Haveli, AJK، تحصیل حویلی
 3391778	7494293	Masjid Malik Yarbal		
 3391838	7494454	Jamia Masjid Umar		Ratnipora
 3391931	7494348	Mir Ismail Masjid		
 3392090	7494420	Jamia Masjid Ratnipora		"Ratnipora, Pulwama"
+3392478	7474464	Masjid Zoohama		Jammu and Kashmir 193224، Chadoora tehsil
+3392701	7479235	Jamia Masjid Nagam		Srinagar-Charar-i-Sharief Rd، Budgam
+3393025	7477367	Alamdar Jamia Masjid Sharif Sogam		Chadoora tehsil
+3393180	7457893	Masjid Shareef Brass		Primary School، Beerwah
 3393404	7499932	Masjid Umar		"NH-44, Jawbehara"، Awantipora
+3393770	7496803	Jamia Masjid Wandak Pora Noorabad		Pampore
+3393864	7475451	Jamia Masjid Rangar		Qasba Nagum
+3394070	7475730	Jamia Masjid Rangar		Budgam
+3394302	7471895	Jamia masjid shareef otligam beerwah		jamia mohalla bunpora، Budgam
 3394709	7492999			
+3395043	7479017	Jama Masjid Yarikalan		Yarikalan, Karikalan Main Street, Adambakkam، Budgam
 3395180	7498988	Jamia Masjid Barsoo		Barsoo، Awantipora
 3395186	7499231	Masjid Shareef		Barsoo، Awantipora
 3395377	7498210			
@@ -68,7 +126,11 @@
 3397494	7490315	"Jamia Masjid, Marval"		Marval، Pampore
 3397615	7490378	Masjid Abu Bakr		Marvel، Pampore
 3397943	7495184	Madeena Masjid		Chandhara Main road، Pampore
+3398053	7423640	مرکزی جامع مسجد بلالؓ سیڑھیاں بالا		Village Serian، Kahuta
+3398478	7484092	Masjid E Mola Ali As		Chattergam، Budgam
 3398645	7495486	Masjid		
+3398655	7464968	Jama Masjid Irfan Ul Haq		Watrihail، Beerwah
+3398670	7486605	Markazi Jamia Masjid Wagoora		MARKAZI JAMIA MASJID، Chadoora
 3398791	7494635			
 3399125	7491783	Masjid		"Kandizal, Pampore"
 3399634	7481122	"Qadeem Jamia Masjid, Kralpora"		Kralpora

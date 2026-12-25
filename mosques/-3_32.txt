@@ -4,7 +4,7 @@
 -256554	3290959	AL-MASJID IBRAHIM		Ziwani، Mwanza
 -256391	3292870			Mwanza
 -256115	3292079	Masjid al ghazal		Mwanza
--255734	3291031			Sokoni، Mwanza
+-255734	3291031	Masjid Luqmaan		Sokoni، Mwanza
 -255693	3292062	Masjid Riyaadha		Mwanza
 -254770	3291074	Al_Masjid latwif		Mwanza
 -254502	3291025			Azimio، Mwanza
@@ -24,15 +24,15 @@
 -252600	3292410	Twaqah		Majengo Mapya، Mwanza
 -252574	3291660			Mwanza
 -252402	3294240			Mwanza
--252261	3290161			Mwanza
+-252261	3290161	Masjid Raudhwa		Mwanza
 -252177	3289574			
 -252154	3291214	Al-Madrasatu Jumbe Islamiyya		Rufiji، Mwanza
 -252075	3290962	Masjid Noor		Uhuru، Mwanza
 -252021	3290262	Al Jumaa Mosque		Mwanza
 -251984	3290285	Msikiti wa Ijumaa		Nyerere road، Mwanza
 -251942	3290629	Masjid Abeid		Kilombelo، Mwanza
--251836	3290219			Mwanza
--251830	3290121			Mwanza
+-251836	3290219	Masjid Ebadi Arab Mosque		Mwanza
+-251830	3290121	Masjid Meman		Mwanza
 -251659	3290351	Masjid Sheikh Amin		Mwanza
 -250750	3291886			Mwanza
 -250655	3289998			Mwanza
@@ -41,6 +41,7 @@
 -250424	3289586	Masjid Hudaa		Mwanza
 -250123	3289786	Masjid Shamsiyat		Mwanza
 -249894	3288918			Bukoba، Mwanza
+-249742	3290382	Masjid Taqwa		Makongoro Rd، Mwanza
 -249471	3290480			Mwanza
 -249382	3297970	Wilayani		
 -249251	3291588	Masjid Kiloleli		

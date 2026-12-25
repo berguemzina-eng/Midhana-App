@@ -2,8 +2,12 @@
 3003542	7236195	Khizra Mosque		
 3003600	7235177	Markazi Janazah Gah		
 3003613	7236514	Jamia Masjid Madni		
+3004008	7234127	فیصل مسجد فیصل ٹاؤن وھاڑی		Vehari
 3004016	7235227	Ghausia Wali Masjid		
 3004377	7235198	Bagh Wali Masjid		
+3004383	7235867	Jamia Masjid Thana Sadur		Animal Hospital، تحصیل وہاڑی
+3015768	7267977	Jame Masjid Ghalla Mandi		Mandi Burewala
+3016166	7268352	Jam e Masjid E Block		Mandi Burewala
 3034655	7267014	Darbar Syed Naiz Ali Shah		
 3042229	7202161	مرکزی جامع مسجد		
 3043835	7235519	Makki Masjid		G.T. Road، Mian Channu
@@ -28,6 +32,8 @@
 3048455	7212535	مسجد بریلوی مسلک		
 3050125	7223646	Mehmood Shah Bukhari and Shair Shah Bukhari Tomb		
 3052579	7223406	Molna Tariq Jameel Mosque		
+3052828	7269081	Jamia Masjid		Lateef Super Store، Chichawatni
+3053181	7268876	Noor Masjid		G.T. Road، تحصیل چیچہ وطنی
 3055477	7279258	جامع مسجد		
 3055546	7252945	Imambargah Qasr-e Zainab		Syed Road، Chak No 119/7-DR
 3055587	7252901	Imambargah Qasr-e Hussain		Syed Road، Chak No 119/7-DR
@@ -36,6 +42,7 @@
 3072361	7264628			
 3072531	7264892			
 3072571	7264016	Eid Gah Masjid		
+3072662	7264781	Markazi Mosque		تحصیل کمالیہ
 3073319	7234001			
 3073384	7233851			
 3073493	7243905	Jamia Masjid		chak 671/12 Gb
@@ -52,6 +59,7 @@
 3080865	7231765	Graveyard		East Street-1، Chak No. 329 GB
 3082546	7292478	Darbar Shareef Killian Wala		
 3083010	7207482	Faizan e Madina		
+3083477	7207637	Jamia Masjid Bait ul Zikr		Near Housing Colony، Shorkot
 3085066	7212175			
 3085220	7212025			
 3088834	7263181			
@@ -67,3 +75,4 @@
 3093975	7286431	Jagranwan Mosque		
 3094571	7272270			
 3096524	7281407	Masjid		
+3099838	7246716	Makki Masjid Tabligi Markaz		Jhang - Toba Tek Singh Road، تحصیل ٹوبہ ٹیک سنگھ

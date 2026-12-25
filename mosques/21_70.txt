@@ -1,7 +1,22 @@
 2111038	7052203	Ismaili Jamatkhana		
+2111946	7011045	Jama Masjid		Mangrol
+2112179	7011448	Rawli Masjid		Mangrol
+2112218	7011308	Saiyed Ruknuddin Masjid, Saiyed Wada		TALIB KAZMI، Mangrol
+2151216	7046992	Datar Masjid		Hazrat Jamiyalsha Dargah Premises, Datar, Shree Suryakant Aacharya Marg، Junagad
 2151714	7046112	Dargah		
 2152242	7045968	Chittkhana Chowk		
 2152292	7045528	Dhobi Gali		
 2152360	7046313	Memanwada		
+2152611	7046960	Jama Masjid		Junagadh
 2153057	7046330			
+2154233	7046440	Khirnishah Masjid		Junagadh
+2173384	7044975	Farooqi Masjid		farooqi masjid street، Dhoraji
+2173687	7044968	Rustam Masjid		Luhar St، Dhoraji
+2174022	7028838	Jumma Masjid		Upleta
+2175547	7062555	Baharpura masjid (બહારપુરા મસ્જીદ)		Gigel Steet, Ladi Rd، Jetpur Navagadh
+2175635	7062718	Hussaini Masjid (Dawoodi Bhora)		JP St، Jetpur Navagadh
+2176987	7062141	Madni Masjid		Masjid Road، Jetpur Navagadh
+2195249	7081427	Hussaini Masjid Raah E Barkati Nagar		Hussain masjid, Raah e barkati nagar Moviya, road، Gondal
+2195880	7080326	Makka Masjid		Moti Bazar Rd، Gondal
+2196422	7080247	Madina Masjid		Police Choki, Kadiya Line Rd، Gondal
 2196468	7080120	Taiyabi Masjid		

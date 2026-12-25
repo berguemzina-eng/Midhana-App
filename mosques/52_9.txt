@@ -1,10 +1,18 @@
 5210459	937128	Islamische Gemeinde Hameln		
+5210668	936682	Moschee Nûrul-huda		Sandstraße 14، Hameln
+5210688	935450	DITIB Fatih-Moschee		Thiewall 7، Hameln
+5214889	994722	کلیسای جامع سنت مری		Hildesheim
 5216107	994927	Ayasofya Moschee		Leunisstraße، Hildesheim
+5216525	994068	Selimiye Camii		Bischofskamp 37، Hildesheim
+5216604	996390	DITIB Selimiye-Moschee		Güldenfeld 5، Hildesheim
 5219718	909058	Moschee		Im Emerten، Rinteln
 5226188	905009	Kuba Camisi		
 5232365	918165	Aksa-Moschee		Enzer Straße، Stadthagen
 5232986	919651	Islamische Gemeinschaft Milli Görüs		
 5233090	919164	Islamisches Zentrum Stadthagen e.V.		
+5233881	966700	Masjid Gulzar-e-Madina		Kurze Str. 1، Ronnenberg
+5234570	967384	Ditib Eyüp Sultan Camii Ronnenberg		Chemnitzer Straße 10، Ronnenberg
+5236472	969115	Hasrate Mohammad Mosque		Davenstedter Str. 123، Hannover
 5236918	970993	Jama'at un-Nur		Dieckbornstraße، Hannover
 5237029	970880	Haci Bayram		
 5237107	997942	Selimiye-Camii Moschee		Zum alten Dorf، Lehrte
@@ -24,7 +32,11 @@
 5241099	965442	Kulturverein z. Förderung u. Integration v. Jugendlichen		
 5241613	970069	Moslemische Kultur-Gemeinschaft Behar		Schulenburger Landstraße، Hannover
 5241705	959657	IGMG Garbsen		Sandstraße، Garbsen
+5241739	976060	DITIB Ilim ve Irfan Moschee		Leipziger Str. 112، Hannover
+5241956	969508	Xhamia Hannover		Alt-Vinnhorst 2، Hannover
+5242254	945319	Aksa camii Wunstorf		Bahnhofstraße 107، Wunstorf
 5242269	958421	Türlisch Islamische Gemeinde		Bachstraße، Garbsen
+5242810	965194	Sami-Moschee		Hannover
 5242985	965798	Sami Moschee		Alter Damm، Hannover
 5245261	973828	Selimiye Camii		Karl-Kellner-Straße
 5248785	922696	DITIB Halilü-r Rahman Camii		Starstraße، Rehburg-Loccum

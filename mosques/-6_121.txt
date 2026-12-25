@@ -1,10 +1,14 @@
--535831	12186004			
+-535831	12186004	Masjid Nurul Yaqin		
+-532313	12183788	Masjid Nurul Huda		Sulawesi
 -529075	12186430			
 -527816	12198600	Masjid Ilungkura		
 -527604	12187866	Masjid Al-Muhajirin		Jl. Poros Rahadopi-Tangkeno، Bombana
+-527548	12183678	Masjid Al-Akbar Teomokole		Bombana
 -527505	12192240			
 -527488	12189063			
 -527148	12182463	Masjid rahampuu		
+-526463	12179429	Masjid Bahrul Ulum Sikeli		Sulawesi
+-525980	12179979	Masjid Al Muhajirin Desa Baliara Selatan, Kec. Kabaena Barat, Kab. Bombana		Desa Baliara Selatan، Bombana
 -525197	12196138	Masjid Enano		
 -523594	12195680			
 -522830	12195785	Masjid Lengora		

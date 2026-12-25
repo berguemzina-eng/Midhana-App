@@ -1,4 +1,5 @@
 1000092	7630172	Mosque		
+1000117	7628547	Darussalam Masjid		Yusuf Memorial Lane، Ernakulam
 1000124	7639425	PADATHIKARA PALLI		
 1000305	7674197	"Jilani Juma Masjid,Kadavoor"		Kadavoor، Kadavoor
 1000346	7637132	Brahmapuram Mohiyuddin Mosque		Pinarmunda Infopark Short Road
@@ -6,13 +7,19 @@
 1000383	7629007	Dawa Masjid		Kattayil Road، Ernakulam
 1000466	7657093	ദാറുസ്സലാം ജുമുഅ: മസ്ജിദ്		"എം സി റോഡ്, പുളിഞ്ചോട് കവല"، മുവാറ്റുപുഴ
 1000471	7629506	Kaloor Juma Masjid		
+1000559	7633049	Olikkuzhi Masjid		Ernakulam
 1000620	7695357			
+1000645	7629603	Kaloor Salafi Juma Masjid		Karukapilly Jn، Ernakulam
+1000669	7638470	Pinarmunda Juma Masjid		Kunnathunad
 1000727	7696711			
+1000778	7637649	Thajul Islam Masjid		Padathikkara Thuruth، Kunnathunad
 1000794	7627829	TNT J MOsque		Chittoor Road، Vaduthala Kochi
+1000860	7635281	Badriyya masjid		Nilampathinjamugal Rajagiri Valley Rd، Ernakulam
 1000953	7658356	Thwayyiba Masjid		
 1001198	7632543	Masjid Bait-e-Tahir		Palarivattom-Kakkanad Road، Vazhakkala
 1001204	7629325	Taqwa Juma Masjid		
 1001207	7655715			
+1001384	7636850	Thalakottu Moola Juma Masjid		Masjid Rd، Ernakulam
 1001417	7631199	Juma Masjid		
 1001428	7633254	Hidayatul Islam Madrasa		
 1001432	7633181	Juma Masjid		
@@ -24,10 +31,14 @@
 1001692	7656366	thamarapottakkal juma masjid		
 1001734	7629065	Salafi Juma Masjid		
 1001768	7634174	Masjidul Huda		
+1001899	7635312	Salafi Juma Masjid		Athanikollamkudimugal Road, Kollamkudimugal, Mundampalam، Ernakulam
 1001914	7655028	thablig juma masjid(Noorul huda juma masjid)		
+1001925	7632985	Chathamvelipadam Masjid		Ernakulam
+1001947	7678337	Masjidul Badariya		Thodupuzha
 1001957	7657173	Thattuparamb juma masjid		
 1001977	7659393	Noorul Huda Madrasa and Masjid		
 1002077	7655991	Masjid		എം സി റോഡ്، Pezhakkapilly
+1002102	7635269	Athani masjid		Kollamkudimugal Rd، Ernakulam
 1002186	7666738	cholakkara mosque		
 1002205	7657964	West Mulavoor Masjid		
 1002254	7658976	Badarul Islam Central Juma Masjid		
@@ -62,33 +73,44 @@
 1003020	7659063	Mulavoor Jumua Masjid		Mulavoor
 1003119	7669074	Koovalloor Juma Masjid		
 1003153	7667732			
+1003187	7687201	Central Juma Masjid		Kochi - Madurai - Dhanushkodi Rd، Devikulam
 1003190	7657910	Masjid		
 1003211	7670544			
+1003225	7664619	Badriya Jumua Masjid		Pidavoor - Inchoor - Pallypady Rd، Kothamangalam
 1003276	7666808	Pallarimangalam Juma Masjid		
 1003298	7632493	Pipeline Mosque		
 1003303	7658560	"Darul Masjid, Ponnirickaparambu"		
 1003330	7688041	Irumbupalam juma masjid		
 1003405	7632597			
+1003476	7686375	Town Juma Masjid		Sangulam Power House Road، Devikulam
 1003483	7666928			
+1003515	7670243	Koottamveli Masjid		Oonnukal, Paingottoor Road, Paimattom، Kothamangalam
+1003563	7629538	Ponekkara Juma Masjid		Near, Dr Palpu Rd، Ernakulam
 1003591	7659409	kuruminampara juma masji		
 1003646	7634331	Muhyiddeen Masjid Mundampalam		
+1003717	7665973	Pulikkunnepadi Juma Masjid		Vazhakulam Kothamangalam Road, Adivad، Kothamangalam
 1003750	7631520	Masjid		
+1003750	7632039	Hayathul Islam Masjid and Madrassa		Kummenchery Junction، Ernakulam
 1003772	7634890	Muhiyudheen Juma Masjid		
 1003832	7633458	Thrikkakara Jamaath Masjid		
 1003935	7632421	Mosque		
 1003942	7657979	oorakuzhy masjid		
 1003975	7658471	Nadappuram masjid.		Pllippady - Cheruvattoor Road
+1003979	7631060	Vattekunnam Juma Masjid		Ernakulam
 1003999	7635063	Salafi Juma Masjid		
 1004000	7672817	Thenkode muslim mosque		
+1004016	7629862	Muhyiden Juma Masjid		Cheranallur Rd، Ernakulam
 1004142	7633839	Muhiyadheen Masjid		W/Kaippadamugal
 1004229	7635335	Kangarapady Mosque		
 1004261	7632565			
 1004445	7632991	Salafi Masjid		
 1004463	7628749	Noorul Huda Masjid & Madrasa		"south Chittoor, North Edayakunnam"
 1004472	7639744	Madheena Masjid		
+1004484	7656741	Paipra Central Juma Masjid		Paipra, Manary PO, Muvattupuzha, Cochin, East Paipra Road، Kochi
 1004511	7631710	Njalakam Juma Masjid		
 1004613	7631607			
 1004622	7632353	Masjidul Huda		
+1004659	7634587	Badarulhuda Masjid		Ernakulam
 1004783	7658216	Cheruvattoor Central Mosque		
 1004879	7636411	Thaikkavu Mosque		
 1004881	7673693			puthenkurish
@@ -98,13 +120,16 @@
 1004970	7638275	Masjid Ijabah		
 1005027	7649570	مسجد بیت الہدیٰ		Airapuram
 1005051	7637710	Muhiyudheen Masjid		
-1005084	7633404			
+1005084	7633404	Hidayathu Nagar Juma Masjid		
 1005091	7629443	Muhiyudheen masjid		
 1005152	7638141	Salafi Juma Masjid		
+1005179	7649676	Airapuram Juma Masjid		Pathalapparamb، Kunnathunad
+1005214	7629657	Cheranalloor Juma Masjid		Ernakulam
 1005289	7638469	Maliakkapady Juma Masjid		
 1005317	7657181			
 1005319	7643149	mosque		
 1005431	7637968	prayer room		
+1005470	7629031	Jamiya Asharyya Islamiya Juma Masjid		Ernakulam
 1005480	7634329	Palakkamugal Juma Masjid		
 1005490	7635493	Medical college Masjid		
 1005490	7657728	Parepeedika Juma Masjid		
@@ -116,7 +141,9 @@
 1005840	7633377	Pratheeksha Nagar Masjid		Pratheeksha Nagar-No2، Kalamassery
 1005932	7639415	Safa Juma Masjid		
 1006096	7634547	"Munavvirul Islam Masjid,"		
+1006134	7698826	Anachal Juma Masjid		Anachal, Near Wondervalley، Devikulam
 1006202	7639514	"Badriya Masjid, Wire Ropes"		
+1006260	7663354	Olippara Muhyiddeen Juma Masjid		Olippara, kuttilanji، Kothamangalam
 1006387	7640060	Ambunadu Mosque		
 1006430	7636291	Kuzhikkattukara Muslim Juma Masjid		
 1006499	7634763	Salafi Juma Masjid Mattakkade		
@@ -137,8 +164,10 @@
 1007304	7658608	Chirappady Juma Masjid		
 1007356	7637156	Tabligh Markaz Masjid		
 1007363	7637662	Malepalli Juma Masjid		
+1007389	7629347	Muhiyudeen Jummah Masjid Eloor East		Muhiyudeen Jummah Masjid Eloor East، Ernakulam
 1007558	7635048	Kunnathery Muslim Jamaath		
 1007610	7633530	Muttom - Choornikkara Juma Masjid		
+1007645	7631608	Muhiyudeen Juma Masjid		Pathalan, Eloor Road, Eloor East, Udyogmandal، Ernakulam
 1007645	7634828	"Mahlarathul Qadiriyya, Kunnatheri"		
 1007651	7637886	Chirangara Madeena Masjid		
 1007659	7621068	Nayarambalam Juma Masjid		
@@ -147,7 +176,7 @@
 1007988	7635728	Jalaliya Masjid		
 1008053	7636431	Kodikuthmala Juma Masjid		NAD Road، "Kodikuthmala, Aluva"
 1008078	7633736	Masjid - Thaikkavu		
-1008088	7634792			
+1008088	7634792	Kunnathery Masjid		
 1008138	7620983	RAHMANIA MASJID		
 1008169	7634309			
 1008223	7635945	Mahlardhul Mosque		
@@ -158,6 +187,7 @@
 1008610	7646661	Juma masjid		
 1008666	7620830	Masjidul Huda		
 1008745	7638454	Salafi Masjid		
+1008759	7639498	Nalammile Juma Masjid		Aluva
 1008763	7634282	jumma masjid		
 1008786	7628910	Noorul Huda Masjid		
 1008791	7630336	Edayar Juma Masjid		
@@ -181,11 +211,12 @@
 1009663	7631742	Musjid Al Khidhir Juma Masjid		
 1009704	7633320	Rifaiya Masjid (Elookkara Masjid)		Elookara Road
 1009811	7619018			
+1009835	7620212	Salafi Masjid		Illathupadi Ln، Kochi
 1009923	7623360	MOSQUE		EZHIKKARA CHATHANAD ROAD، ERNAKULAM
 1010032	7630536	Panayikulam Juma Masjid		
 1010033	7630536	kakkuna palli		
 1010066	7648884	Muslim Jama Ath Masjid		Vattakkattupady
-1010142	7636951			
+1010142	7636951	Edayappuram Juma Masjid		
 1010157	7649266	Hira Masjid		Vattakkatupady
 1010178	7620452	sulaiman saitu thaikkavu		
 1010190	7645729	Nedumthod Ilfathul Islam Juma Masjid		
@@ -193,16 +224,26 @@
 1010332	7628938			Koonammavu - Paathalam Road، Aluva
 1010432	7630999	Karipuzha Masjid		
 1010534	7635286	Aluva Town Juma' Masjid		
+1010571	7633091	Manarul Huda Juma Masjid		Bye Lane 1، Paravur
 1010597	7634492	Masjidul Manar		
 1010600	7634936	Market Masjid Aluva		
+1010610	7635131	Jummua Masjid (Aluva)		Masjid Road، Aluva
 1010657	7620438	Edavanakad Juma Masjid		
+1010673	7646799	Kandanthara Juma Masjid		Kunnathunad
+1010708	7633407	Elookara Juma Masjid		Eloorkara Road، Paravur
 1010726	7645933	Munavvirul Islam Masjid		
+1010745	7635813	Aluva Central Mosque		Aluva
 1010755	7635231	Masjid Al Ansar		"Great Lane, Hill Road"
+1010843	7637175	Masjid Al Furqan		Aluva، Aluva
+1010897	7642768	Kanamparamb Juma Masjid		Kanamparamb, Junction, Ezhipuram Rd، Kochi
 1010923	7634373	Kunjunnikkara Juma Masjid		
+1010971	7645124	Mouloodupura Juma Masjid		Mudickal, Mes Public School، Kunnathunad
 1011029	7635079	Salafi Masjid		Aluva
 1011029	7648255	Noorul Hudha Juma Masjid		Perumbavoor-Nellimolam Road، Perumbavoor
 1011030	7635076	Salafi Masjid Aluva		
+1011041	7636966	Thottumugham West Juma Masjid		Thottumugham Padinjare palli Lane، Aluva
 1011068	7645969	Chiramugal Masjid		
+1011076	7646514	Noorul Hudha Masjid		Saddam Rd، Kunnathunad
 1011103	7634915	Masjid Noor - Thaikavu		Bypass Junction، Aluva
 1011117	7637326			Aluva-Perumbavoor Road، Aluva
 1011183	7643473	Kuthiraparambu Juma Masjid		
@@ -212,6 +253,8 @@
 1011299	7641839	Marampally Muslim Juma Masjid		
 1011317	7635243	ASHM Sait Juma Masjid		
 1011319	7635238	ASHM Sait Masjid		
+1011341	7638729	Mahilalayam juma masjid		Aluva، Aluva
+1011374	7632365	Kadungalloor Juma Masjid		Kerasree, Masjid Rd، Aluva
 1011434	7645471	Masjid Noor		
 1011474	7647672	Town Juma Masjid		
 1011474	7647673	town juma masjid		Aluva - Munnar Road، Perumbavoor
@@ -244,11 +287,14 @@
 1012856	7638972			Aluva Kalady Road
 1012860	7637295	Kondotty Juma Masjid		Aluva Kalady Road، Aluva
 1012879	7642918	Vellarappilly Central Juma Masjid		Thekkumbhagom، Ernakulam
+1012893	7646234	Rayonpuram Muslim Jumua Masjid		Kunnathunad
+1012967	7619642	Cherai Juma Masjid		Gowreeswara, Cherai, Vypin، Kochi
 1012982	7632494	Masjidul Rahma Vayalakkad		
 1013026	7629228	Karumaloor Masjid		
 1013035	7629218	Masjid		
 1013050	7633084	Kadupadam Juma Masjid		
 1013054	7633083	Kadoopadam Juma Masjid		
+1013090	7647038	Kanjirakad Muslim Juma Masjid		Kunnathunad
 1013102	7647125			
 1013120	7635295	Juma Masjid		
 1013215	7627843	Masjid		
@@ -257,8 +303,11 @@
 1013515	7624905	Vaniyakkadu Juma Masjid		
 1013566	7632086	Hidayathul Anam Madrassa & Masjid		
 1013593	7631652	West Veliyathunadu Juma Masjid		
+1013711	7646595	Masjidul Farukhiya Muslim Jama-Ath		M C Road، Kunnathunad
 1013880	7670132	"Muhiyadheen Juma Masjid, Njayappilly"		
 1013905	7633023	Millupadi Mosque		Ayroor-Aluva Road، Aluva
+1013935	7635246	Parambayam Jum'a Masjid		Aluva
+1014056	7684440	Methala Muhiyudheen Juma Masjidh		near Thottathikulam - തറവാട്، Kothamangalam
 1014121	7630769	Badriya juma masjid		
 1014139	7631520	Al-Hidaya Masjid		
 1014264	7621726			
@@ -273,6 +322,7 @@
 1015031	7634744	Kunnussery JUma Masjid		Kunnussery، Athani
 1015052	7623603	Pattalam Juma Masjid		
 1015150	7624334	Juma Masjid		
+1015260	7626204	Manjaly Juma Masjid		Paravur
 1015351	7621392			
 1015518	7632860	palaprassery Juma musjid		
 1015560	7628507	Chalakka Juma Masjid		
@@ -283,6 +333,8 @@
 1016184	7624280	Masjidul Irshad Namaskkara Palli		
 1016274	7620385			
 1016297	7621433			
+1016517	7621064	Vadakkekara Juma Masjid		Vadakkakara Munambam Road، Paravur
+1016651	7643796	Kalady Town Juma Masjid		SH 1، Aluva
 1016695	7645963	Juma Masjid		
 1016850	7625060			
 1016883	7635195	mekkad Juma masjid		
@@ -302,18 +354,23 @@
 1023205	7619406	MIT Juma Masjid		
 1023618	7615332	Kara Mosque		
 1023662	7615323	kara Mosque		
+1023888	7626296	Mala Juma Masjid		SH51، Kodungallur
 1024016	7632558	Mosque		
 1024157	7617243			
 1024234	7615538	Kathiyalam Juma Masjid		Kathiyalam
 1024435	7618975	Kothaparambu Juma Masjid		Ponnani-Chavakkad-Kodungallur Highway، കോതപറമ്പ്
 1024844	7631828	Kalloor Siddhiq Juma Masjid		Annamanada Ashtamichira Road
 1025090	7615374	Illichode Mazjid		Illichode
+1025344	7615829	Pathiyassery Juma Masjid		Pathiyassery، Kodungallur
 1025721	7624485	pindani juma masjid		
 1025979	7634170			
 1025980	7627284	Vadama Jumaa masjid		
+1026055	7620224	Karuppadanna Town Juma Masjid		Mukundapuram
 1026057	7621815	Nedunganam Mosque		
+1026107	7618142	Santhipuram Masjid		Kodungallur
 1026178	7622680	Kovilakathukunnu Masjid		Kadalayi - Karumathra Road، kovilakathukunnu
 1026213	7621076	Valiyapalli		
+1026312	7620163	Musafarikunnu Masjid		Karuppadanna، Mukundapuram
 1026441	7623457	maniyankavu palli		
 1026449	7618032	Musuris Angadi		
 1026558	7620494	Kunnath Masjid		
@@ -322,7 +379,9 @@
 1026701	7614096			
 1026739	7614160	Chalippalli P Vemballur		
 1026749	7616040	Masjid		
+1026755	7623994	Maniyamkavu Masjid		Mukundapuram
 1026837	7620688	Masjid Al-rahma		
+1026970	7626477	Marekad Juma Masjid		Chalakkudy
 1027221	7620736	Vellagallur Masjid		
 1027474	7620886	Marhoom Faqeer Mohammed Haji Maqram		
 1027559	7628294			
@@ -332,6 +391,7 @@
 1028787	7613726	Praniyad Juma Masjid		
 1029011	7614190	Thattungal Punnilath Masjid		
 1029127	7616603	mathilakam juma masjid		
+1029159	7623464	Pattepadam Masjid		Mankudi Vellangallur Road، Mukundapuram
 1029557	7615403	Puthiyakavu Juma Masjid		
 1029610	7694614	Sholayar Muslim Janath Mosque and Arabic School		
 1029644	7621802	Mosque		
@@ -342,9 +402,11 @@
 1029932	7622007			
 1030157	7621817	Tharayil Mosque		
 1030450	7621832	vellangallur mosque		
+1030463	7616168	Chakkarapadam Mosque		Kodungallur
 1030521	7615172	Kottamkulam Masjid		
 1031040	7617360	പടിയൂർ ജുമാ മസ്ജിദ്		
 1031111	7622128	Vellangallur Juma Masjid		
+1031129	7633672	Town Juma Masjid		Old Hwy، Mukundapuram
 1031233	7627738	kombidi mosque		
 1031832	7615555	Ponmanikkudam Juma Masjid		
 1031971	7614836	Thottungal Mohiyuddeen Juma Masjid		
@@ -357,12 +419,14 @@
 1032505	7615199	badar		
 1032901	7695520			
 1033199	7634226	Alavi centre juma masjid		
+1033296	7614612	Chalingad juma masjid (ചളിങ്ങട് ജുമാ മസ്ജിദ്)		Chalingad Hidayatul Islam juma masjid , Waqf Reg.No.8003/R.A , Kodungallur Taluk
 1033341	7613967	Jamaath Palli		
 1033426	7640683	"Darusalam Juma Masjid,Koorkamattom"		
 1033568	7614353	calingad mosque		
 1033631	7614895	Chalingad Valiya Juma Masjid		
 1034089	7614644	Amina Masjid		
 1034090	7614641	Amina Musjid		
+1034313	7612387	Koorikuzhi Jumua Masjid		Koorikuzhi Chamakkala Road، Kodungallur
 1034382	7613690	kamaliyya sunnijuma masjid		
 1034785	7621696	Juma Masjid Irinjalakuda		
 1034817	7613349	Masjidul Mujahidheen		
@@ -373,11 +437,13 @@
 1035476	7614068	sunni masjid		
 1035484	7613936	jamaat palli		
 1035588	7611813	Chamakkala mosque		
+1036361	7614973	Siraj Nagar Mosque		Kattoor، Kodungallur
 1036391	7641071			
 1036538	7640635	Muhyudheen juma masjid		
 1036579	7621741	Kattungachira Juma Masjid		
 1036630	7640471			
 1036910	7612505	Palapetty Juma Masjid		
+1037129	7616854	Illikkad Juma Masjid		Irinjalakuda Kattoor Rd، Mukundapuram
 1037486	7615729	Kattoor Juma Masjid		Kattoor
 1037995	7614447	Masjid Al Noor		Edathiruthy
 1038506	7612018	Muriyamthod Masjid		
@@ -389,18 +455,25 @@
 1040383	7618393	Karalam Pattani Saheb Jaram		
 1040497	7621536	Karuvannur Juma Masjid		Kodungallur - Shornur Road، "Cherpu, Thrissur"
 1041157	7617315	chirakkal masjid		
+1041360	7608477	Nattika Juma Masjid		Nattika، Chavakkad
+1041428	7610643	Triprayar Islamic Centre Juma Masjid		Chavakkad
+1041445	7619382	Pottuchira Juma Masjid		Ettumuna Karuvannur Rd، Thrissur
 1041543	7613362	Thanniyam Masjid		
 1041618	7613601	salafi masjid		
 1041657	7612508	Yarathingal Juma Masjid		Post Office Road، "Thanniyam, Peringottukara"
-1041679	7609434			
+1041679	7609434	Nattika Juma Masjid		
 1042103	7638451	Karikulam juma masjid		
+1042200	7668900	Masjid-i-Ala		Chittur
 1042341	7634479	hira masjid		
+1042526	7634592	Juma Masjid		Masjid Rd، Mukundapuram
 1042596	7615093			
 1042629	7611719	Chemmappilly Juma Masjid		
 1042651	7609018	Puthiyangadi Masjid		
 1042681	7615190	Pazhuvil West Juma Masjid		
 1042736	7637959	907 Jaram Maqham		
+1042855	7619670	Padinjattumuri Masjid		Cherpu، Thrissur
 1042874	7612852	Masjid Noor		
+1043063	7619341	Cherpu Cheruchenam Juma Masjid		Thrissur
 1043084	7608686	Thalikulam Juma Masjid		
 1043333	7638301	Palapilly Mosque		
 1043333	7638303	Palapilly Moaque		
@@ -415,32 +488,44 @@
 1045913	7608893	Edassery East Juma Masjid		
 1046236	7608412	edassery west juma masjid		
 1046494	7608259	Masjid Umar;Unimoni Financial Services Ltd		
+1046850	7608138	Vatanappally South Juma Masjid		Beach Road,، Chavakkad
 1048796	7616738	muslim mosque		
 1049734	7622116	Chiyyaram Juma Masjid		Chiyyaram
 1049797	7620226	VADOOKARA JUMA MASJID		
 1050116	7620828	Koorkenchery Juma Masjid		
+1050489	7608108	Kodamukku Juma Masjid		Chavakkad
+1051006	7621088	masjid		Kodungallur - Shornur Rd، Thrissur
+1051215	7621317	Mic Masjid		Sakthan Nagar، Thrissur
 1051582	7620954			
 1051674	7620696	salafi juma masjid		
 1051708	7624738			
 1051857	7618538	Mother Hospital mosque		
 1051949	7621480			
+1052006	7621409	Thrissur Chettiyangadi Hanafi Sunnath Jama Ath Masjid		Post Office Road، Thrissur
 1052036	7617753	Yaseen Juma Masjid Olari		
 1052188	7625433	Krishnapuram Juma Masjid		Krishnapuram، Thrissur
 1052207	7619164	Ayyanthole Juma Masjid		
 1052237	7624656	Klathode Juma Masjid		
 1052280	7621409	chettiyangadi hanafi juma masjid		
+1052406	7625777	Thiruvanikkavu Masjid		Krishnapuram Village، Thrissur
 1052441	7609064	Masjid		
 1052477	7620251			
 1053323	7626559			
 1053449	7621975	chembukkav masjid		
+1053612	7626382	Masjid E Ali Bin Abithalib		Market Road، Thrissur
 1053853	7621197	Patturaikkal Juma Masjid		
+1054240	7602753	Uppapa Masjid		Munakkakadave Rd، Chavakkad
 1054282	7628964	mullakkara uppapa makham shareef		
 1054424	7628872	masjid jamat islami		
 1054458	7603170	Karukamad Juma Masjid		
+1054566	7629302	Mullakkara Juma Masjid		Thrissur Sub-District
 1054750	7630076	masjidul bilal vattakkallu		
 1054855	7632130	aalpara juma masjid		
+1054874	7604101	Palamkadavu Masjid		Kochi Panvel Highway، Chavakkad
 1054967	7630475	mudikode masjid		
+1055066	7601818	Uhad Masjid		Kadappuram، Chavakkad
 1055291	7605053	Venmenad Juma Masjid		
+1055438	7603399	Thaikkadavu Mosque		Ayurvedic Dispensary, Dispensary Rd، Chavakkad
 1055443	7608244			
 1055510	7622828	MEA masjid		
 1055511	7622825	MEA Masjid		
@@ -463,6 +548,7 @@
 1057922	7602518	Salafi Masjid		Chavakkad
 1057953	7601793	manathala mosque		
 1057975	7606490	Mosque		brahmakulam، Chittattukara
+1058008	7655800	Muthukunni Hanafi Juma Masjid		Alathur
 1058137	7610206	Masjeed vaka elavally		
 1058428	7602360	Town Mosque		
 1058981	7600421	Twaha Masjid		
@@ -471,15 +557,20 @@
 1059089	7601957			
 1059147	7615545	Muslim Mosque		
 1059154	7615516	Mundur Highway Masjid		
+1059444	7600072	Padinjare Masjid		Chavakkad
+1059549	7603004	Rajah Masjid		Chavakkad Wadakkanchery Road، Guruvayur
 1059627	7600953	Salafi Masjid		Ponnani-Chavakkad-Kodungallur Highway
 1059820	7600746	Putiyara Juma Masjid		
 1059838	7648848	Mosque and Orphanage		
+1059869	7604197	Bilal Masjid		Chamundeswari Temple Road، Chavakkad
 1059977	7646024			
 1060023	7605942	Thaikkad Mahal Jamaath Niskarapalli		
 1060102	7606021	chowallurpadi juma masjid		guruvayur
 1060221	7606577	salafi masjid		
 1060303	7606322	Chowallur Juma Masjid		
+1060304	7600675	Al Badriya Masjid		Kochi Panvel Highway، Chavakkad
 1060516	7619972	Swanthana Mahal		
+1060833	7674384	Pothampadam Juma Masjid		58 State Highway 58, Muthalamada North، Chittur
 1060957	7613929	Kaiparambu Juma Masjid		
 1061026	7610744	"JUMAH MASJID, VETTUKAD, CHOTILAPPARA"		
 1061099	7608379	juma masjid		
@@ -489,12 +580,16 @@
 1061537	7611322	thavanoor jumahmasjid		
 1061538	7611319	Thuvanoor JumahMasjid		
 1061549	7611317	Thuvanoor Madrasa		
+1061607	7600009	Edakkazhiyoor Juma Masjid		NH 66، Chavakkad
 1061624	7614276	kaiparambu kabristan masjid		Kaiparambu-Thalakkotukara road
+1061683	7621442	Town Masjid Athani		Near Farrago House\nMasjid road Athani، Thrissur
+1061742	7672852	Anamari 17 Juma Masjid		Kollengode Anamari Rd، Chittur
 1061788	7608489	Koonamoochi Muhammad Kutty Masthan Uppapa(R) Makham		
 1061807	7611937	Ladies Prayer Room Kechery		Ladies Prayer Room Kechery، kechery
 1061825	7611923	kechery sunni juma masjid		
 1061840	7608367	Kolangattu Puthanpalli Masjid		
 1061933	7604630	Kottapadi Small Mosque		
+1061946	7607370	Porkalengad Juma Masjid		Koonumuchi Kunnamkulam Road، Kunnamkulam
 1062000	7620176	MIT Juma Masjid		
 1062525	7609921	mosque		
 1062645	7609668	juma masjid		
@@ -503,6 +598,7 @@
 1063033	7602654	Mosque		
 1063096	7608857	Juma Masjid		
 1063176	7614303	Juma Masjid		
+1063253	7622596	Kuranchery Juma Masjid		Kuranchery, Pathazhakundu، Talappilly
 1063599	7613018	Hameediya juma masjid		
 1063623	7636209	Kaliyaroad Mosque		
 1063683	7694582			Meenkarai road، Ambarampalayam
@@ -513,26 +609,34 @@
 1064114	7620728	Aryampadam Mosque		
 1064375	7677761			
 1064447	7607321	Masjid Mosque		
+1064496	7654587	Al hikma Salafi masjid Alathur		Swathi junction alathur, Palakkad,kerala. India، Alathur
 1064513	7612640	Ayamukku Juma Masjid		
+1064557	7623713	Karuthakkad Juma Masjid		Thrissur - Shornur Rd، Talappilly
 1064634	7601193	Kallayil Masjid		
 1064816	7614114	Musjid		
+1064825	7654014	Isha'Athul Islam Masjid		Main Road,، Alathur
 1064843	7606830	Salafi Masjid		
 1064852	7606826	Mujahid Juma Masjid		
 1064860	7601065	Vadakkekad Salafi Masjid Kalloor		
+1064860	7602070	Nhamanghat Juma Masjid		N.M, Chulliyil Colony Rd، Chavakkad
+1064883	7610222	Pazhunnana Juma Masjid		Panthalloor Road، Talappilly
 1064939	7606766	Kunnamkulam Salafi Mujahid Masjid		
 1064999	7600913	Kompathelpadi Sunni Masjid		
 1065010	7698488	Masjidun Noor Sunnath Jamaath Mosque		
 1065011	7606673	Kunnamkulam Juma Masjid		
 1065023	7606669	Kunnamkulam Town Sunni Juma Masjid		
+1065053	7601514	Kaloor Juma Masjid		Chavakkad
 1065085	7663349	Cherikode Juma Masjid		
 1065206	7607169	kkm town juma masjid		
 1065257	7674866	mosque		
+1065291	7624339	Karuthakkad Juma Masjid Official		Talappilly
 1065385	7673302			
 1065503	7624649	Wadakkanchery juma Masjid		
 1065737	7603292			
 1066190	7602678			
 1066312	7653328	nazruthul jumma masjid		arapuzha، alathur
 1066441	7610309	Masjid Marthamkode		
+1066455	7654162	vengannur Jumamasjid		Hidhayathul islam madrassa، Alathur
 1066504	7625476	Salafi Masjid		
 1066540	7624890	Town Juma Masjid		
 1066549	7673102	Athimani Hanafi Masjid		
@@ -561,14 +665,21 @@
 1068562	7642119	Pazhayanur Juma Masjid		
 1068634	7666422	Koduvayur Juma Masjid		Palakkad - Koduvayur - Meenakshipuram Road، Koduvayur
 1068694	7665953	Market Masjid		Koduvayur-Nenmara Road، koduvayur
+1068697	7602102	Chirayankad Kamaludheen Juma Masjid		Ulfathul Islam Madrasa, Pappiruthi Rd، Talappilly
 1068752	7604009	Chirakkal Juma Masjid.		chirakkal
 1068771	7665605	Noor Muhammadiyya Masjid		Koduvayur By pass Road، Koduvayur
 1069198	7620023	Muslim Church		
 1069242	7620645			
+1069274	7634587	SMT Islamic Center മസ്ജിദ് നൂർ		Thrissur . Chelakkara، Talappilly
 1069422	7603262	Ramapuram mosque.		Kattakampal-Changaramkulam Rd
+1069662	7609118	Masjid Al Furqan		Talappilly
 1069754	7628422	valavu Mazjid		
+1069779	7662267	Vilayanchathanur Juma Masjid		Thenkurissi، Alathur
 1069982	7609056	Ansar English School mosque		
+1069986	7611296	Pallikkulam Juma Masjid		PO، Talappilly
+1070025	7606572	Kottol Mahallu Central Juma Masjid		north، Talappilly
 1070391	7608919	Masjidu Rahmah		
+1070862	7631163	Juma Masjid Manalady Chirankonam		Killimangalam PO، Talappilly
 1070875	7630901	chirangonam muslim palli		
 1070900	7608880	Badhriya Juma Masjid		
 1071372	7621941	varavoor mukkam sherief		
@@ -582,6 +693,7 @@
 1072159	7604565	Munavirul Islam Masjid Kizhikkara		
 1072478	7659383	Periyappalam Mosque		
 1072515	7628942			
+1072573	7668656	Thassarack Masjid		Kannadi 2، Kinassery
 1072638	7610508	Alikkara Jummath Masjid		Alikkara، Chalissery
 1072708	7600271			
 1072910	7667294	Thaneerpanthal Mosque		
@@ -592,6 +704,7 @@
 1073207	7600300	Palangapadam Mosque		
 1073252	7608334	AL Ashariya Masjid		
 1073323	7601265	Variyermoola palli		
+1073328	7616746	Juma Masjid		Pattambi - Nelluwaya Rd، Ottapalam
 1073390	7601973	Kanhiyoor Juma Masjid		
 1073468	7603017	Salafi Masjid		
 1073476	7620096	Badar Masjid		
@@ -623,20 +736,27 @@
 1075005	7604325			
 1075115	7602180	Panthavoor Palam Mosque		
 1075134	7616336			
+1075271	7664069	Chadanam Kurussi Juma Masjid		Chadanankurussi، Palakkad
 1075331	7610946			Perumbilavu-Nilambur Road
+1075364	7681707	Athicode Masjid		SH26, Nattukal-Velamthavalam Rd، Chittur
 1075366	7623196	desamangalam masjid		
 1075464	7600834	Kolath Jumua Masjid		
 1075644	7650371	Pilapulli Juma Masjid		
+1075692	7623873	Kattuvettur Juma Masjid		Kattuvattur، Talappilly
 1075763	7667242	Kadamkode Juma Masjid		
 1075765	7675162	Muhyadheen Masjid and Hayathul Islam Madrasa		Palakkad - Pollachi Road، Elappully
 1075799	7627219	Prayer Mosque		
 1075807	7678570	Noorul Huda Masjid		Naithala
 1075853	7675927	Para Valliya Palli		
 1075859	7620266	Juma Masjid Arangottukara		
+1075996	7665000	Hanafi Juma Masjid		Palakkad
+1076155	7601922	Badar Masjid		Kodakkattu Kunnu, Kalachal, Kalachal, Thrissur - Kunnamkulam Rd، Ponnani
 1076165	7665688	Civil Station Juma Masjid		Kenathuparambu، Palakkad
 1076199	7612099	Town Juma Musjid		
 1076232	7612486	Mujahid Mosque		
 1076283	7669862	Erattayal Hanafi Jumua Masjid		Palakkad - Pollachi Road، Palakkad
+1076567	7627105	Shoranur Juma Masjid		Ottapalam
+1076576	7627012	Shornur Town Juma Masjid		Ottapalam
 1076599	7664554	Shafi Juma Masjid		
 1076710	7640816	"Eaanathul Muslim JAMA-ATH Masjid,Paalapuram"		Palakkad-Ponnani Road
 1076732	7664841	Masjid		
@@ -653,6 +773,7 @@
 1077145	7603128	musjid		
 1077168	7664531	Masjid		
 1077201	7668483	Salafi Juma Masjid		
+1077285	7620747	Varavattoor Jumamasjid		Kondayur Rd، Talappilly
 1077304	7667113	Kalmandapam Sunni Juma Masjid		Palakkad - Coimbatore Road، Palakkad
 1077308	7602429	Nellissery Masjid		
 1077358	7642880	Rahmathul Islam Masjid		
@@ -662,6 +783,7 @@
 1077515	7663146	Mepparambu Juma Masjid		Palghat-Ottappalam-Shoranur Road
 1077636	7616366			Perumbilavu-Nilambur Road
 1077722	7645322			
+1077771	7665503	Urdu Jama Masjid		Daira Street، Palakkad
 1077838	7646192	Mount seena mosque		
 1077882	7647415	makkath masjid		
 1077958	7662585	Kurissamkulam Juma Masjid		Palghat-Ottappalam-Shoranur Road
@@ -671,6 +793,7 @@
 1078086	7600806	Hidaya Masjid		
 1078099	7665012	Salafi Juma Masjid		
 1078216	7632669			
+1078246	7622449	Karakkad Valiya Juma Masjid		Ongallur-2، Ottapalam
 1078419	7665016	Parakkunnam Palli		
 1078465	7612848	Badhriya Juma Masjid		Koottanad-Thrithala Road، Trithala
 1078470	7639491			pulinchode
@@ -698,6 +821,7 @@
 1080144	7617958	Pattambi Town Masjid		
 1080149	7617962	Pattambi Town Juma Masjid		Pattambi-Kodumunda Road
 1080224	7640513	Mosque		
+1080231	7618452	Pattambi Juma Masjid		Sh 39، Ottapalam
 1080251	7612642			
 1080265	7612959	Jamaath Islamia Juma Masjid		
 1080407	7678481	Hanafi sunnath jumaath Masjid		
@@ -716,6 +840,7 @@
 1081424	7640883			
 1081632	7682343	poolambara mosque		
 1081672	7683952	Pampumpara Cheriya Sunni Palli		
+1081699	7686251	Velanthavalam Town Masjid		Chittur
 1081804	7622842	juma masjid kalladipatta		
 1081824	7666461	Manthakkad Masjid		
 1081890	7635417			
@@ -723,14 +848,19 @@
 1081956	7636047	panamanna old jumja masjid		
 1082017	7659963	Panniyampadam Masjid		Panniyampadam
 1082107	7635653	PANAMANNA WEST JUMA MASJID		
+1082768	7641107	Ali Ibn Abi Talib Masjid		Ottappalam Mannarkkad Rd، Ottapalam
 1082899	7602320	Campus Masjid		
 1082928	7605408	Kumbidi Juma Masjid		
 1082993	7612280	Palathara Town Masjid		
 1083083	7604980	Kumbidi Town Masjid		
 1083157	7612722	palatahar		
+1083222	7606225	Manniyam Perumbalam Juma Masjid		Thrithala-Kumbidi Rd، Ottapalam
 1083286	7641154	Mosque		
+1083453	7611488	Ahmadiyya Masjid pallippuram		2, Ahmadiyya Rd, Mukkilapeedika Mukkilapeedika Parudur, Kerala 679305, Ahmadiyya
+1083461	7614361	Karakkuthangadi Juma Masjid		Muthuthala Cherukudangadu Road، Ottapalam
 1083638	7624589	Kudalamkunnu Masjid		
 1083778	7624742	Salfi Masjid		Vallapuzha
+1083951	7612803	Chembulangad Juma Masjid		Rd، Ottapalam
 1083953	7634973	mosque		
 1083996	7655829	Nayampadam juma masjid		
 1084050	7625341	Kalaparamb Juma Masjid		
@@ -738,6 +868,7 @@
 1084203	7603204	South Masjid		
 1084321	7617494	Parakkad Juma masjid		
 1084324	7684106	Masjid Rahman		
+1084452	7611728	Nadaparambhu Juma Masjid		Thiruvegapura Pallipuram Road، Ottapalam
 1084472	7625898	Mubarak Masjid		
 1084480	7603496	Juma Masjid	مسجد الجمعة	
 1084896	7617022			
@@ -745,13 +876,18 @@
 1085272	7652102	Mosque		
 1085364	7603838	Masjid Tawheed		"Perasannur Road, Ashpathripadi"، Kuttippuram
 1085433	7618556	Thrithala Koppam Town Juma Masjid		
+1085443	7610662	Karambathur Juma Masjid		High School, near Karambathur، Ottapalam
+1085449	7635388	Attassery Masjid		Thrikkaderi - Attasheri Rd، Ottapalam
 1085546	7605508			
 1085586	7603691	Juma Masjid	مسجد الجمعة	
 1085673	7616668	Rahmaniyya Masjid melmuri		
+1085685	7624492	Eravathra Juma Masjid		Mulayankavu, Kulukkallur، Ottapalam
 1085746	7627543	Pottachira Fathima bheevi maqbarra		
+1085878	7637684	Vazhoor Mosque		Thrikkadeeri-1، Ottapalam
 1085895	7637032			
 1086175	7622646	Masjid		
 1086278	7609615			
+1086301	7625279	Kizhakkumparambu Juma Masjid		Hari Puram، Ottapalam
 1086309	7625719	palli		
 1086431	7601399	chembikal masjid		
 1086436	7655817	Velikkad Juma Masjid		
@@ -765,6 +901,7 @@
 1087339	7613420	Arafa Masjid		
 1087344	7613425	arafa masjid		
 1087360	7644155	Juma Masjid		
+1087391	7629688	Manjakkal Juma Masjid		Ottapalam
 1087429	7634210	Veeramangalam Juma Masjid		Veeramangalam، Palakkad
 1087449	7610127			
 1087534	7644025			
@@ -791,6 +928,8 @@
 1088260	7607798	MES mosque		Valanchery-Koppam Road، valanchery
 1088500	7632070	Kacherikkunnu Jumamasjid		
 1088536	7633056	musilim temple		Palakkad-Perintalmanna Road، 26
+1088598	7620012	Karinganad Juma Masjid		Prabhapuram، Ottapalam
+1088793	7612542	Puramannur Juma Masjid		Ottapalam
 1088796	7635929			Adakkaputhur Road
 1088808	7607346	Juma masjid valanchery		Valanchery - Perinthalmanna Road، Valanchery
 1088955	7605102			
@@ -807,10 +946,13 @@
 1089638	7605355	Padinjakkara Mosque		
 1089652	7604598			
 1089711	7618960			
+1089718	7600046	Konnalloor Juma Masjid		Ananthavoor، Tirur
+1089734	7615097	Masjidu Thouheed		Vengad - Valapuram Rd، Perinthalmanna
 1089760	7611160	College Masjid		
 1089802	7605981	thozhuvanoor jumah masji9d		
 1089863	7651213	Konikkazhi Juma Masjid		
 1089903	7653433	Mohiyadeen Masjid		
+1089921	7617619	Uruniyanpulav Mosque		Ottapalam
 1089950	7653436	Salafiya Arabic College		Kalladikode
 1089966	7615279	Moorkkanad Pazhaya Palli		
 1090028	7653364	Salafi Masjid		
@@ -828,16 +970,23 @@
 1090552	7624734	Juma masjid Kunnakkavu		Cherukara - muthukurussi
 1090585	7605480	Vattappara adi		Calicut-Valanchery-Kuttipuram Highway، Valanchery
 1090589	7609960	Pookkattiri Juma masjid		Valanchery - Perinthalmanna Road، Pookkattiri
+1090599	7640984	Thaqwa Juma Mosque		Ottappalam Mannarkkad Rd، Ottapalam
 1090602	7623791	masjidunnoor pallipadi		Cherukara - muthukurussi
 1090606	7606021	KR'S SN College Masjid		
 1090684	7619250	chakkambalam		
+1090696	7612952	Karuparamba Juma Masjid		Perinthalmanna
 1090739	7605896	Kakkattuppara Masjid		
+1090849	7601092	Kurumbathur Juma Masjid		Tirur
 1090864	7619614	Pulamanthole-Thiruth		
 1090938	7623845	Kuppooth mosque		
+1090982	7616349	Manjalamkuzhi Juma Masjid		Pattambi
 1091011	7606093	Sadhath Nagar Masjid		
 1091082	7653071	Cherulli Masjid		
+1091086	7633146	Kamburam Juma Masjid		Kamburam Rd، Perinthalmanna
 1091099	7652427			
 1091164	7619135			
+1091174	7609075	Moonnakkal Juma Masjid		Moonakkal Juma Masjid
+1091272	7603439	Chottur Jumu'ah Masjid		Chottur، Tirur
 1091332	7605274	Vadakkekolamb juma masjid		
 1091379	7606218	Kaliyala Juma Masjid		
 1091404	7612184	Vengad Juma Masjid		
@@ -847,6 +996,7 @@
 1091837	7609670			
 1091947	7612416	Noraniya Masjid		
 1091986	7652186	"Misbahul Huda,Masjid"		
+1092008	7603774	Salafi Masjid		Calicut Road، Valanchery
 1092115	7605954	Thaniyappan Kunnu Juma Masjid		
 1092230	7603139	karippol Sunni Musjid		
 1092240	7625907			
@@ -861,6 +1011,7 @@
 1092857	7604731	Nooriyyabad		
 1092867	7625981	Rahmaniya Masjid		
 1092889	7635523	Jalaliyya Masjid Muriyamkanni		
+1092896	7602534	Vettichira Mosque		Kochi Panvel Highway، Tirur
 1092923	7604070			
 1092941	7650832	Masjid Kalchira Kund		
 1092984	7627303			
@@ -868,6 +1019,7 @@
 1093118	7630968	"MiM Madrassa, Parakkanni"		Parakkanni، Aliparamba
 1093219	7605798	Moolanchola Masjid		
 1093231	7652784	"Bad'riyya Jumamasjid, Edakurissi"		
+1093249	7628928	Edayikkal Juma Masjid		Edayikkal - Thavalappara Road، Perinthalmanna
 1093291	7606363			
 1093376	7650322	"Vazhampuram Sunni Juma Masjid,Kinarumpadi"		
 1093390	7631139	kalappattukuzhi juma masjid		
@@ -900,6 +1052,7 @@
 1094757	7613724	Musjid-ul-Huda		
 1094816	7651867	Masjid Thaqwa		
 1094863	7622516	Juma Masjid Kunnappalli		Kunnappally، Perinthalmanna
+1094988	7695374	Ahle Sunnath Jamath Takni Masjid		107, Palakkad - Coimbatore Rd، Coimbatore
 1095073	7608323	Mosque		
 1095086	7606713	Kavungalpadi Jum'a Masjid		Karekkad، kadampuzha
 1095095	7603415			
@@ -910,19 +1063,24 @@
 1095300	7632077	masjid		
 1095310	7613470	Nooraniya Juma masjid		
 1095357	7611959	ITC Palli		
-1095375	7606439			
+1095373	7632039	Town Juma Masjid		Perinthalmanna
+1095375	7606439	Karekkad North Masjid		
 1095454	7632019	Karinkalathanni Town masjid		
 1095463	7606521			
 1095602	7617527			
 1095633	7650982	juma masjid		
 1095741	7629882	Thazhekode Juma Masjid		Thazhekode، Malappuram
+1095770	7634826	Parammal Juma Masjid		Mannarkad
+1095858	7629778	Rahmaniya Masjid Paramal		Thazhekode، Perinthalmanna
 1095877	7629685	Salafi Masjid		
 1095877	7630321			
 1095900	7600789	jamaat e islami Juma masjid		
+1095943	7698331	Masjidul Aqsa		6/11, Masthan Sahib St، Coimbatore
 1096040	7612095	Masjidul Fathah Thora		
 1096123	7600787	Sunni Masjid Radathani		
 1096169	7630412	masjid adiyappuram		Tippu Sulthan Road، perinthalmanna
 1096178	7613120	Yerumathadam Masjid		
+1096203	7629025	Kappumugham Juma Masjid		NH213، Perinthalmanna
 1096243	7600034	Kizekkepuram Juma Masjif		Chittani Padam Road، Randathani
 1096262	7634380	Parappurath Puthanappalli Juma Masjid		
 1096321	7608079	pang Jumah Masjid		
@@ -930,18 +1088,26 @@
 1096402	7618705	PUTHANANGADI SUNNI MASJID		
 1096415	7636154	Puthumanakulambu Mosque		
 1096459	7629604	Marampattakkunnu Juma Masjid		Marampattakkunnu Road، Thazhekode
+1096632	7632140	Asaasul Islam Masjid		Muthukumpuram. matterakal.P.O.679341., Thootha – Vettathur Rd، Perinthalmanna
 1096653	7614802	Salaha Masjid		
 1096709	7643872	2nd Mile Juma Masjid		
+1096716	7695056	Masjid Taqwa		Brindavan Layout Street، Coimbatore
 1096717	7606318			
 1096717	7608303	prayer hall		
 1096745	7619142	PUTHANANGADI OLD JUMA MASJID		
+1096761	7627044	Masjidul Farooq		NH-966، Perinthalmanna
+1096784	7699017	Kerala Muslimamath Saffiya Juma Masjid		Nanjundapuram Road، Coimbatore
 1096797	7619203	PUTHANANGADI NEW JUMA MASJID		
 1096809	7635081	Nattukal Juma Masjid		
+1096821	7695360	Masjid al Mahdi		9th Street، Coimbatore
 1096827	7635107	Nattukal Makham		
+1096901	7697304	Masjid-ul-Abrar		Coimbatore
 1096916	7622294			Jubilee Road
+1096917	7697410	Masjidul Aqsa【MAT】		6,Masthan sahib street, Noorabad\nPodanur, coimbatore\n\n\n، Coimbatore
 1096965	7608582	wadissalam juma masjid		
 1096987	7612009	Palakaparambu Juma Masjid		
 1097080	7609667	badarriya masjid		
+1097103	7617024	Mannumkulam Mosque		Panangara Puthanangadi Road، Puthanangadi
 1097107	7608193			
 1097149	7609106	pang valiya juma masjid		
 1097196	7632063	NELLIPARAMBA JUMUA MASJID		
@@ -955,8 +1121,10 @@
 1097509	7621407			Jubilee Road، PERINTHALMANNA
 1097529	7618378	Cholakkulam sunni masjidCherakaparambha		
 1097532	7618359	salafi masjid		
+1097545	7695752	Badrul Islam Sunnath Jama-ath Masjid		Palakkad - Coimbatore Rd، Coimbatore
 1097592	7621922	perinthalmanna thableeg jamat masjid		
 1097602	7622405	Hanafi Masjid Perinthalmanna		
+1097626	7625543	Rahmaniya Masjid Paramal		Thazhekode، Perinthalmanna
 1097631	7613944	nercha palli		
 1097666	7623960	Sunni Masjid PMNA		
 1097674	7619934	Angadippuram Town Juma Musjid		Angadipuram
@@ -974,7 +1142,9 @@
 1097928	7619497	kottaparamba juma masjid		
 1097930	7618662	Paraparambha Juma Masjid		
 1097979	7612791	Namaskarapally Pottipara		
+1098012	7641035	Ariyoor Juma Masjid		NH 966، Mannarkad
 1098023	7603885	ദാറുസ്സലാം ഇന്ത്യനൂർ Darussalam Indianoor		Pallipparamb road، Indianoor
+1098033	7637889	Safi Masjid		Mannarkad
 1098055	7612130	Panachikkad Masjid		
 1098074	7603911	Indianoor Mahallu Juma Masjid ഇന്ത്യനൂർ മഹല്ല് ജുമാ മസ്ജിദ്		Pallipparamb road، Indianoor
 1098084	7614353	village padi palli		
@@ -991,6 +1161,7 @@
 1098380	7645161	Salafi Masjid		
 1098391	7631080	Masjid		
 1098393	7653729			
+1098411	7609643	Vazakode Masjid		Vazhakode Place Pang, Po، Cherukulamba
 1098422	7616718			
 1098468	7610219	Masjidul Huda		
 1098554	7604188	Indianoor Town Mosque		
@@ -1001,37 +1172,46 @@
 1098676	7618927	Masjid		
 1098708	7631301	MASJIDUL ILAHIYYA - JUMA MASJID		
 1098714	7618534	Qasim Darweesh Masjid		
+1098784	7642867	Chungam Masjid		NH 966، Mannarkad
 1098796	7622611	bypass masjid		
 1098813	7614762	Masjidul Nuom		
 1098824	7618442	Nasra Mosque		
+1098848	7635205	Rahmaniya Masjid		
 1098853	7604733			
 1098866	7615136	CHERIYA PALLI		
 1098896	7615229	Pathiramanna Mahal Palli		
 1098923	7645117	"Masjid Thaqwa ,Kodathipadii"		
+1098923	7647597	Nottammala Juma Masjid		Mannarkad
 1098941	7618427	Thirurkkad Sunni Jumma Masjid		Calicut-Malappuram-Palakkad Highway، Thirurkkad
 1098949	7632821	palanazhi masjid		arakkuparamba
 1098957	7644780	Salafi Masjid		
+1098976	7615109	Pathiramanna Juma Masjid		Puzhakkattiri، Perinthalmanna
 1098979	7604614	Salafi Masjid Kooriyad		
 1098984	7644195	kunthipuzha juma masjid		
 1099011	7643793	Masjid		
 1099015	7612812	karinchapadi jumamasjid		
+1099015	7636731	Theyyottuchira Juma Masjid		Theyyottuchira Road، Perinthalmanna
 1099027	7645372	ahmadiyya muslim jama ath		
 1099048	7613973			
 1099051	7696195	Mosque - Kerala Muslim Jamaat		
 1099060	7610219	Cherukulamba Juma Masjid		
 1099060	7610222	Jumha Masjid		
 1099088	7616994			
+1099111	7696578	Masjid al Muslimin		Coimbatore
 1099118	7617560			
 1099119	7644318			
 1099122	7645621	Juma Masjid Mannarkkad		
 1099141	7641676	ariyoor mosque		
 1099164	7610178	Cherukulamba Town Sunni Masjid		
 1099189	7614226	Kattilasheri Mahal Palli		
+1099191	7644158	Mannarkkad Islamic Centre		Kozhikode - Palakkad Hwy, Kunthipuzha, College PO, Mannarkkad, Kerala 678583, In
 1099208	7618232	town masjid thirurkad		
 1099214	7616148	Veloor Juma Masjid		
 1099235	7618726	Azhar mosque		
 1099240	7618261	Mujahid Mosque Thirurkad		
+1099302	7622570	Manathumangalam Jama Masjid		Ooty Road، Perinthalmanna
 1099316	7695847	Mosque		
+1099348	7603713	Villor Juma Masjid		Arichol Villoor Kooriyad Road, Vattapara، Kottakkal
 1099356	7695943	Athar Jamaath Masjid		
 1099364	7638692			
 1099369	7646866	juma masjid nellipuzha		Calicut-Malappuram-Palakkad Road، mannarkkad
@@ -1039,7 +1219,8 @@
 1099457	7623223	Masjid Noor		karyavattom manathumangalam road، Perinthalmanna
 1099492	7643957			
 1099531	7696092	5 Corner Mosque		
-1099558	7615190			
+1099558	7615190	Yarathingal Juma Masjid		
+1099598	7698742	Masjide Noor		Augustine Road، Coimbatore
 1099692	7639162	Kottopadam Juma Masjid		
 1099694	7614626	Grand Masjid		
 1099714	7609498	Jamath Islami Masjid		
@@ -1050,4 +1231,6 @@
 1099862	7609015	chattiparambu town mosque		Kottakkal - Perintalmanna، Chattiparambu
 1099892	7600856			
 1099902	7609100	chattiparambu town salafi juma masjid		Kottakkal - Perintalmanna، Chattiparambu
+1099937	7621685	Masjidu Salam		Valambur Bypass Rd، Perinthalmanna
+1099946	7613518	Ramapuram Juma Masjid		Ramapuram Pallippady، Perinthalmanna
 1099992	7632017			

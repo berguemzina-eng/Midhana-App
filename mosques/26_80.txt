@@ -1,38 +1,243 @@
 2610329	8036732			
+2615876	8016550	Arab Shah Masjid		Arab Shah Masjid Ghatampur، Ghatampur
+2617093	8097206	Badi Masjid		Lalganj
+2628590	8048701	Ahmed Masjid Sarsol		Service Road، Kanpur Sub-District
+2639697	8038000	Qadri Jama Masjid		Kanpur
+2640295	8032259	Barkati masjid (sunni)		Barkati nyi masjid، Kanpur
+2640880	8031680	Hari masjid ghatampur road		281, Hamirpur Rd، Kanpur
+2641259	8033538	Devki Nagar Hari Masjid		37C Service Road، Kanpur
+2641748	8040714	Hari masjid		Durga Vihar Road، Kanpur
+2642372	8029448	Hari Masjid		5، Kanpur
+2642470	8041502	Masjid		115/101, Wazidpur Lane، Kanpur
+2642580	8038945	Masjid E Habiba		Chandar Nagar, Lal Bangla, Jk، Kanpur
+2643011	8039718	Masjid Nabi Kareem		Mukhtar Alam Road، Kanpur
+2643027	8088401	Jama Masjid		name, Jama Masjid Rd, near maulana hasrat mohani inter college، Purwa
+2643114	8039080	Mecca Masjid		Kda Colony, Pokharpur, Jk، Kanpur
+2643133	8026649	Madeena Masjid		Kanpur
+2643170	8039165	Allahuwakbar Mosque		Opposite Pacific Lawn، Kanpur
+2643348	8039227	Madina Masjid		West Gate, Jk، Kanpur
+2643439	8039677	Masjid Fatma		16 Gajju Purwa, 150 Ft Road, Jajmau، Kanpur
+2643489	8040532	Masjid Model Line		Asharfabad, Jk، Kanpur
+2643524	8039214	Masjid-E-Aqsa		Kanpur
+2643568	8087568	Firdausi Masjid Maurawan		Majhkoriya - Pate Bazan, Mariyam Bibi Road، Purwa
+2643603	8034828	Raza Jama Masjid		Kanpur
+2643758	8034209	Masjid-e-Ahle Hadith Babupurwa		130/491-B، Kanpur
+2643838	8040092	Gausiya jama masjid		404/375/6، Kanpur
+2643930	8034344	Nai Masjid		No 132/320, Kidwainagar Avenue, Babu، Kanpur
 2644321	8054832	Mosque		
+2644720	8033046	Hussain Baksh Masjid		Juhi Canal Road، Kanpur
+2644811	8033440	Namak Wali Masjid		near masjid، Kanpur
+2644943	8035300	Ek Minari Masjid		288 Elliot Lane, Harris Ganj, Mirpur Cantonment، Kanpur
+2645094	8034808	Rail Bazar Masjid		34, Jaipuria Rd, Harris Ganj, Rail Bazar، Kanpur
+2645133	8032579	Jama Masjid Param Purwa		Jama Masjid Rd، Kanpur
 2645322	8035125			
+2645452	8035525	Bargad wali masjid		Kanpur
+2646223	8031116	Raja Jama Masjid		Nh 25 Road, Jarib Chowki, Darshan، Kanpur
+2646353	8033235	Halim Primary Masjid		Dev Nagar, Colonelgang، Kanpur
 2646501	8029126	Mosque		"Vijay Nagar, Kanpur"
+2646510	8034241	Bagiya Wali Masjid		Gurudwara Road، Kanpur
+2646732	8034406	Masjid-E-Fatima		Kanpur
+2646798	8033237	Ghadi wali Masjid		Aktar Husen Road، Kanpur
+2646897	8035542	Mosque Patkapur		Kanpur
+2646925	8034620	Jama Masjid Kanpur		Nai Sadak، Kanpur
+2646931	8033480	Shafia Baad Masjid		Chaman Ganj، Kanpur
+2646984	8034746	Pili Masjid		Kanpur
+2646988	8034903	Markat Masjid		Meston Road، Kanpur
+2646990	8035509	Noor Masjid		Kanpur
+2647024	8033450	Gulab Ghosi Masjid		Nala Road Choraha, Chaman Ganj، Kanpur
+2647103	8034323	Hanafia Masjid		95-55, Azimullah Ave، Kanpur
+2647370	8033067	Noori Masjid		Malviya Road، Kanpur
 2647422	8033574	masjid sheikh humayon		colonel ganj، kanpur
+2647425	8033858	Salar Baksh Masjid		Colonel Ganj Road، Kanpur
+2647599	8027520	Masjid-Rawatpur Gaon		Kanpur
+2647813	8028786	Momin Nagar Bilal Masjid		Kanpur
+2648034	8028592	Ek Minari Masjid		117/188، Kanpur
+2648609	8032364	Masjid Rais Bagh		Kanpur
+2649615	8031267	Jama Masjid Nawabganj		Kanpur
+2651717	8002195	Kudwa Masjid		Korhwa، Akbarpur
+2654356	8048978	Shahi Mosque		Unnao
 2661707	8027316			
 2662052	8019377			
+2675052	8095509	Amber Mosque		Opposite Sgpgi Campus, Vrindawan Colony, Raibareilly Road، Lucknow
+2675704	8065204	Teele Wali Masjid		Hasanganj
 2676813	8094406			Lucknow
 2677038	8091204	Shahi Masjid		
 2677175	8091363	Aisha Masjid		
 2677189	8091234	Dargah		
 2677254	8091514	Noorani Masjid		
+2677548	8087949	Aysha Masjid		NH 27، Lucknow
 2677912	8094444	Jama Masjid Gandhinagar		Telibagh، Lucknow
+2679053	8092485	Aamina Masjid		Jail Marg، Lucknow
+2679090	8095629	Ghusiana Masjid		Lucknow
+2679096	8093991	Jama Masjid		Subhani Khera Rd، Lucknow
+2679928	8090455	Madina Masjid		Lucknow
+2680372	8048240	Choti Masjid		Lucknow-Mohan-Hasanganj-Rasulabad Marg, Miyanganj، Hasanganj
 2680672	8089847			
+2680734	8092308	Jail Road Masjid		Jail Road، Lucknow
+2682646	8094513	Masjid-Sadar Bazar		Sadar Bazar Road، Lucknow
+2682997	8094496	Atikul Rahman Masjid		Lucknow
+2683086	8092791	Dargah Va Masjid Khamman Peer Baba		In between tracks, Station Rd, near platform number 8 &9، Lucknow
+2683098	8088942	Masjid		Lucknow
+2683147	8092498	Jama Masjid, Nadan Mahal Road		Lucknow
+2683237	8094169	Masjid Zohar		46, Cantonment Rd، Lucknow
+2683239	8092134	Charbagh-Masjid		Lucknow
 2683301	8094517			
 2683491	8088901			
+2683544	8093634	Masjid Noor mohammad		Aina bibi bagh، Lucknow
+2683693	8083706	Shahadra Shia Masjid		Mohan Rd، Lucknow
+2683824	8093088	Masjid		64/57A, near Alok Medical Store، Lucknow
+2683861	8093815	Sheeshey Waali Masjid		Murli Nagar, Cantonment Road, Udaiganj, Husainganj، Lucknow
+2683964	8092170	Bagh Wali Masjid		Aminabad Rd, near Bheeri Mandi، Lucknow
+2684260	8093340	Bashi Masjid		Lucknow
+2684265	8006369	Madari Masjid		Khan Zada mohalla, GT Road, NH-91, District Kanpur، Bilhaur
+2684280	8092580	Hari Masjid		Qureshi Nagar, Latouche Road, Kasai Bara Rd، Lucknow
 2684329	8088957			
+2684349	8094162	Pioneer Masjid		Vidhan sabha marg، Lucknow
+2684368	8006339	Shahi Masjid		Bilhaur
 2684387	8087310	"Eid Gah, RajajiPuram"		
+2684392	8099846	Masjid Hamzah Hari Masjid Gomti Nagar		Dr Akhilesh Das Gupta Marg، Lucknow
+2684442	8092486	rahmani mosque		phool wali gali, Aminabad Rd، Lucknow
+2684492	8088962	Umrao Mahal Masjid		Near Karbala، Lucknow
+2684514	8085495	Madra E Masjid		Lucknow
 2684525	8091942			
+2684542	8089673	Bulaki Shaha Masjid		Mahan Road, Bulaki Adda Chouraha، Lucknow
+2684599	8090826	Islamic centre of india		Waterworks Road، Lucknow
+2684602	8086910	Masjid-Alam Nagar		Mohan Road، Lucknow
+2684636	8092536	Aljira Masjid		Mumtaz Market, Mumtaz Inter College, Aminabad Rd، Lucknow
+2684702	8093041	Naya Gaon Masjid		Motilal Bose Road, Naya Gaon, Nazirabad, Ghasyari Mandi, Aminabad، Lucknow
+2684746	8089761	Masjid Ziya ul Haram		Shakoor ka khet, near mandir - masjid، Lucknow
 2684751	8093982	Jama Masjid		
+2684830	8087457	Madina Masjid		Lucknow
+2684853	8089912	Kashmiri Masjid		Lucknow
+2684867	8094979	Masjid Takiya Narhi		39/42, Ramtirth Marg، Lucknow
+2684872	8087283	Mohammadi Masjid		Mohan Road, Alamnagar Mohan Rd، Lucknow
+2684875	8093446	Masjid		Bisheshwanath Rd، Lucknow
+2684979	8093949	Sibtainabad masjid		Balmiki Marg, near Coir Bhawan، Lucknow
 2685003	8092513	Masjid		
-2685469	8091113			
+2685020	8090432	Gular Wali Masjid		Lucknow
+2685047	8090040	Masjid		Victoria St, opp. Ayuvedic Hospital، Lucknow
+2685053	8089492	Indra Wali Masjid		Lucknow
+2685086	8092639	Markaz Masjid Lucknow		26, Dr BN Varma Rd، Lucknow
+2685105	8092004	Nazari Masjid-Moulviganj		Lucknow
+2685114	8090116	Masjid Al Farooq		Lucknow
+2685118	8092186	Masjid jamiatul Quraish		163/19B، Lucknow
+2685147	8095477	Masjid Malke Aala Hazrat		Maharana Pratap Road، Lucknow
+2685159	8091862	Masjid-Rakab Ganj		Lucknow
+2685168	8092548	Mosque		Gwynne Rd، Lucknow
+2685187	8091518	Ali Masjid		Lucknow
+2685232	8092997	Mosque at Raushan Ud Daula Kothi		Lucknow
+2685245	8090392	Masjid Baan Wali		Lucknow
+2685336	8090008	Charminar Masjid Chauraha		Lalman Tiwari Road، Lucknow
+2685338	8091166	Badi Masjid		256/32, Shankar Dayal Rd، Lucknow
+2685389	8092496	Ali Ibn Abu Talib Mosque		12, Jagat Narayan Rd، Lucknow
+2685426	8091715	Asifi Masjid		Mashak Ganj، Lucknow
+2685444	8098669	Ujariyaon Ganj Saheeda Masjid		Lucknow
+2685469	8091113	Jama Masjid		
+2685487	8092330	Khajoor Wali Masjid		Jagat Narayan Rd، Lucknow
 2685514	8089355	Karbala Diyanat Ud Daula		
 2685536	8089336	Karbal Diyanat Ud Daula		
+2685583	8087918	Masjid-e-Ayesha		Campbell Rd، Lucknow
+2685615	8089008	Sahadat Ganj Masjid		Lucknow
+2685615	8090776	Taktul Imam Masjid		Lucknow
+2685655	8089967	Masjid German		Lucknow
+2685686	8086845	Habibpur Masjid		Lucknow
+2685737	8089222	Masjid Khair Un Nisa		380/223، Lucknow
+2685742	8090979	Hussain Masjid		Lucknow
+2685768	8090105	Malka kishwar masjid (1800)		kashmiri mohallah road، Lucknow
+2685794	8089107	Purana Chabutra Wala Masjid		Lucknow
 2685843	8094622	Shah E Najaf Imambara		
+2685869	8090783	An Naba Islamic Center		Victoria Street، Lucknow
+2685885	8089902	Choti Masjid		Lucknow
+2685903	8094555	Asafi Imambara Masjid		Lucknow
+2685905	8091482	Masjid E Nabvi(90 dar Wali)		Subhash Marg، Lucknow
+2685975	8089650	Masoomiya Masjid		L.H Khan Maidan, Rustam Nagar, Lucknow, Uttar Pradesh 226003, New Najaf Rd، Luck
+2686003	8088091	Masjid Misri Ki Bagh		Lucknow
+2686018	8089936	فیروزی مسجد Firozi Masjid		Angoori Bagh, 396/363, Kashmiri Mohallah Rd، Lucknow
+2686082	8091328	Subhaniya Masjid-Raja Bazar		Lucknow
+2686105	8088629	Masjid-Rahmaniya		Lucknow
+2686113	8090874	Masjid N. A. S. Mia		Nakhas Road، Lucknow
+2686210	8099076	Hafiz Dada Masjid		Lucknow
+2686232	8089520	Masjid-Rustam Nagar		Durga Road، Lucknow
+2686236	8096669	Masjid-Bhikampur		Lucknow
+2686238	8090247	Masjid Chowk		Lucknow
+2686250	8087876	Talha Masjid		544/3163, Campbell Rd، Lucknow
+2686257	8091268	Imambara Ghuran Naab Masjid		Lucknow
 2686271	8095129	Haidery Masjid		
+2686334	8095748	Chand Masjid		Lucknow
+2686337	8091030	Rasooli Masjid Pata Nala Chowk Lucknow		Lucknow
+2686369	8089193	Madina Masjid		Lucknow
+2686373	8090514	Masjid Hussain		KK Ji Road, Chowk، Lucknow
+2686394	8090822	Bisti Masjid		Lucknow
+2686475	8090008	Masjid-Chopatiya Chauraha		Lucknow
+2686481	8093212	Nadwa Mosque		Lucknow
+2686738	8088070	Yasin Ganj Masjid		Karim Ganj، Lucknow
+2686772	8092845	Masjid-Nabawi		Lucknow
 2686861	8091267	Bara Imambara		
 2686950	8091219	Asfi Mosque		
+2686985	8091797	Dariya Wali Masjid		Mahatma Gandhi Marg، Lucknow
+2686992	8089386	Masjid-Niwaz Ganj		Lucknow
+2687050	8087365	Masjid-Bilali		Lucknow
+2687100	8097326	Masjid Kohna		vali gali kalyanpur, Mazar، Lucknow
+2687127	8091736	Teele Wali Masjid,lucknow		Teele wali Masjid, lucknow، Lucknow
 2687143	8095679			
 2687163	8091443	Tilewali Masjid		
+2687171	8086433	Masjid Faruk		Lucknow
+2687173	8093053	Hari Masjid daliganj Juma 12:45		498/55, Acharya Narendradev Marg، Lucknow
+2687282	8087768	Lal Masjid		Lucknow
 2687290	8090108	Jama Masjid		
+2687315	8087105	Safaid Masjid		Hardoi Road, Sarfarazganj, Ahiran Khera، Lucknow
 2687324	8090408			
+2687421	8090160	Imamiya Masjid		Lucknow
 2687430	8090417			
+2687476	8089727	Injeer Wali Masjid Lucknow		Injeer Wali Masjid Thakurganj، Lucknow
+2687479	8083611	Masjid Sikrauri		Sikrauri، Lucknow
+2687519	8089973	Budhiya Masjid		Lucknow
+2687531	8092994	Shahi Badi Masjid		Sitapur Branch Road، Lucknow
+2687539	8087293	Islamic Centre Of India		Darul Uloom Farangi Mahal, Lucknow U.P (India)، Lucknow
+2687578	8090196	Takiya wali masjid		Husainabad Trust Rd، Lucknow
+2687646	8090541	Harmain Masjid		Gali No. 6، Lucknow
+2687655	8089687	Maliki Masjid		Husainabad Trust Rd، Lucknow
+2687799	8089690	Mehadiya Masjid		Lucknow
+2687826	8090602	Masjid Kuba		Lucknow
+2687841	8092133	Masjid Shekh Alam		Lucknow
+2687842	8091936	Chand Wali Masjid		Lucknow
+2687858	8093090	Masjid-Bilali		Lucknow
+2687907	8098491	Sunni Madina Masjid Takrohi		Sunni Madina Madina Masijd Takrohi Indira Nagar، Lucknow
 2687922	8092312	Ghar Wali Karbala		
+2688021	8092462	Makkaganj Jama Masjid		Lucknow
+2688111	8088690	Madrasa Darul Ulum Ikra Mohmadiya Masjid		Darul Ulum Nadvatul Ulma، Lucknow
+2688127	8024268	Mustafa Masjid		Safipur
+2688153	8084398	Masjid E Aqsa		Mahipatmau، Lucknow
+2688183	8090379	Masjid Kaif		Durgadevi Road، Lucknow
 2688231	8097634	Jama Masjid Anjuman		
+2688272	8098089	Masjid Noor		L/135/66، Lucknow
+2688320	8024237	Surseni Jama Masjid		Surseni Bangarmau Unnao, Lucknow-Mohan-Hasanganj-Rasulabad Marg, Surseni، Safipu
+2688329	8096842	Choti Masjid Sarvodaya Nagar		D-57, क़जियाना मार्ग، Lucknow
+2688350	8092170	Masjid Jamia Al Huda		538B/5/181A، Lucknow
+2688380	8077967	Shahi masjid gola kuan		Tondan Marg، Lucknow
+2688428	8095925	Masjid Market		Lucknow
 2688537	8099742	Munshi Pulia Jama Masjid		
 2688542	8099737	"Jama Masjid Munshipuliya,Indira Nagar"		
+2688584	8098327	Sunni Madina Masjid Takrohi		Sunni Madina Madina Masijd Takrohi Indira Nagar، Lucknow
+2688679	8096878	Muhammadiah Masjid		Lucknow
+2688753	8096330	Shadab Colony Masjid		Shadab Colony, Sector 9, Vikas، Lucknow
+2688902	8095545	Jama Masjid Mehndi Tola		Mehndi Tola Rd، Lucknow
+2688914	8095179	Chaudhari Tola Masjid		Lucknow
+2689336	8097260	masjid E Kuddusu		529GA/257, Tedhi Pulia Ring Rd، Lucknow
+2689357	8021078	Gulam Mustafa Masjid		gulam mustafa، Safipur
+2689519	8020926	Masjid Noori		Bangarmau
+2689634	8097667	Masjid-e-Madina		C/173، Lucknow
+2689820	8096646	Vikas Nagar Masjid		Lucknow
+2689921	8095541	Mohammadi Masjid		1/136, Kursi Rd، Lucknow
+2689952	8096944	Masjid-E-Umar		Juma @ 1pm, Masjid-e-Umar, Kanchana Bihari Marg، Lucknow
+2690218	8094625	Beligarad Masjid		Lucknow
+2690288	8096659	Teele Wali Masjid,lucknow		Teele wali Masjid, lucknow، Lucknow
+2690893	8095607	Jama Masjid		Lucknow
+2691342	8092925	Masjid Naubasta		Lucknow
+2691372	8093223	Purani Masjid		643/549, Madiyanva Rd، Lucknow
+2691561	8088862	Fatima Masjid		Ghaila Road، Lucknow
+2692072	8093008	Darul Uloom Raza-e-Mustafa Ghausiya Masjid		Lucknow، Lucknow
 2692814	8092670			Maharishi Nagar، Lucknow
+2693387	8097823	Gudamba Masjid		Lucknow
+2694310	8059893	New Masjid Niyaz Ali Khera		Ahamad Pur Kasimpur، Hasanganj
+2695766	8099802	Integral University Mosque		Kursi Road, Major District Road، Lucknow

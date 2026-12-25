@@ -1,39 +1,156 @@
+600069	11672615	Masjid Al Kauthar		Jalan Lohan Bongkud، Ranau
 600173	11611713	Masjid Nur Iman		Lorong Kemajuan 1، Kota Kinabalu
 600255	11611878	Masjid Nurul Aman		Jalan Datuk Haji Jumat Haji Idris، kota kinabalu
+600510	11612920	Masjid At-Taqwa		SMKA Tun Ahmadshah، Kota Kinabalu
+600758	11612839	Masjid Ar-Ramadhan Kampung Kalansanaan		Kampung Kalansanaan, Inanam, Sabah، Kota Kinabalu
+600870	11613046	Masjid al Ramadhan		Kota Kinabalu
+600910	11611980	Masjid Nural Hidayah		14, Lorong Kitang، Kota Kinabalu
+601270	11659743	Surau al-Hikmah		Ranau
+601335	11659922	Masjid Al Hikmah		Ranau
+601502	11613434	Masjid Muhajirin Kg Warisan		Kota Kinabalu
+601671	11613488	Surau Al-Ikhlas Taman Puri Warisan		Surau Taman Puri Warisan, block B, Inanam، Kota Kinabalu
+601833	11613606	Masjid Muhajirin Kalansanan		Kota Kinabalu
 601920	11614067	Masjid Al Munir		Kota Kinabalu
+602105	11615234	Masjid Pekan Menggatal		Menggatal، Kota Kinabalu
+602167	11613811	Surau Nur Hidayah		Jalan Tuaran Bypass، Kota Kinabalu
 602718	11646355			
 602860	11611698	Surau Darul Sa'adah		
 603254	11614464	Masjid An-Nur		
+603286	11612811	Surau Al-Jannah Taman Sepanggar		Lorong buah mempelam utama، Kota Kinabalu
+603522	11613044	Surau 1Borneo		Level 2, Kawasan Letak Kereta, 1Borneo Hypermall، Kota Kinabalu
+603522	11613496	KAFA Masjid Darul Hikmah		Lorong Delima 4, Jalan UMS، Kota Kinabalu
+603816	11612527	Masjid University Malaysia Sabah		Masjid Besar UMS، Kota Kinabalu
 604745	11612921	Surau HUMS		
+605045	11616310	Masjid Al-Abid		Kota Kinabalu
+605087	11616616	Masjid al-Falah		Jalan Kampung Tebobon، Kota Kinabalu
+605104	11615761	Masjid Al-Mujahidin		139, Jln Sepangar، Kota Kinabalu
 605309	11617144	Surau Petronas		
+605328	11615054	Surau An Najihin		Kota Kinabalu
 605377	11614974	Masjid Al Ikhwan		Lorong Kuala Menggatal 12
-607591	11618460			
+605440	11611528	Masjid Kariah kk haji taib Kampung Kebagu		Kota Kinabalu
+605536	11612762	Masjid Al-Hidayah Kg Sabang Baru		Kota Kinabalu
+605648	11628452	Masjid al-Hidayah Pekan Kiulu		Tuaran
+605805	11617614	Masjid IAB Cawangan Sabah		Kota Kinabalu
+605826	11614880	Masjid Al-Huda Kg Unggun Jaya		Kota Kinabalu
+605872	11625803	Surau Ar-Rahman Kg Logkou Lama, Kiulu		Kg, Logkou Lama,Kiulu، Tuaran
+605876	11628173	Masjid al-Hidayah Pekan Kiulu		Kiulu
+605965	11615002	Surau As-Salam Kg Lok Poring Sepanggar		Kota Kinabalu
+606443	11612623	Masjid Al-Ikhwan		Jalan University، Kota Kinabalu
+606462	11614997	Surau Al-Munawwarah		Taman Indah Permai، Kota Kinabalu
+606773	11612955	Masjid UITM		Uitm، Kota Kinabalu
+606832	11614575	Masjid Al A'la		Kota Kinabalu
+607591	11618460	Masjid An-Nur		
+607922	11615501	Masjid Al-Falah		Kota Kinabalu
 608366	11615474	Surau Al-Jannah		
 608391	11618944	Surau Taman Putra Perdana		
+608804	11615798	Surau Al Hidayah SJ Melawa		Jalan Teluk Sepanggar، Kota Kinabalu
+608849	11610246	Masjid Ibn Battuta		Jalan Universiti، Kota Kinabalu
+608946	11619349	Masjid Pekan Telipok		Pekan Telipok، Tuaran
+608975	11619559	Surau Al-Amin Taman Putera Perdana		Pekan Telipok، Kota Kinabalu
+609153	11613174	Masjid Nurul Huda Kg. Gentisan		Jalan Universiti، Kota Kinabalu
 609166	11618708	Masjid Lembaga Koko Sabah		
+609281	11616875	Masjid Lembaga Koko		Kota Kinabalu
+609322	11615231	Surau Al Mustafa V19 KKIP		TAMAN SALUT PERDANA، Kota Kinabalu
 609750	11615971	Pusat Islam		
 609813	11614772	SURAU AL HIDAYAH KOMPLEKS JABATAN LAUT MALAYSIA WILAYAH SABAH		JALAN SEPANGGAR، KOTA KINABALU
-614604	11620447			
+610787	11620867	Masjid Umar Al Khattab		89208, jln perumahan telipok ria Fasa 3، Tuaran
+610800	11613134	Masjid Al Kauthar		Kg، Kota Kinabalu
+611361	11686194	Masjid As-Syarif		Morungin 1
+611538	11613783	Masjid Al Akmal Hj Jaafar		Tuaran
+611652	11620625	Masjid Al-Qahhar, Kg. Rugading		Tuaran
+611753	11619453	Masjid Al-Qahhar, Kg. Rugading		Tuaran
+611829	11620587	Surau Nur Amali - KG Giling Tengah, Tuaran		Surau Nur Amali, Kampung Giling Tengah, Jalan Giling Tengah، Tuaran
+612069	11623782	Surau Kg Kauluan		Tamparuli
+613085	11621484	Surau Abu Hassan Ar-Raudhah Tuaran		Kampung Lok Batik، Tuaran
+613638	11615021	Masjid Nurul Ikhwan Kg. Gayang		Kg gayang، Tuaran
+613644	11626772	Ubudiyyah Mosque		Jln Pekan Tamparuli، Tamparuli
+614604	11620447	Nur Falah Mosque		
+614733	11625285	Surau Darul Fikri		Peti Surat 462 Kampung، Tamparuli
+614739	11622470	Masjid Nurul Ikhwaniah		Kg Berungis، Tuaran
+614831	11622869	Masjid Nurul Ikhwaniah Kampung Berungis Tuaran		Kampung Berungis، Tuaran
+614915	11620247	Surau Al-Rahman Kg. Tembiluk		Surau Al-Rahman، Tuaran
+615309	11622138	Masjid Nurul Ikhwaniah Kampung Berungis Tuaran		Kampung Berungis، Tuaran
 616390	11616440	At-Taqwa Mosque		
+616677	11618709	Masjid At-Taubah		Tuaran
 617417	11622910	"Masjid an-Nur, Tuaran"		Jalan Sekadar Batangan، Tuaran
+617637	11624480	Masjid Baitul Rahman Kampung Sungai Damit Tuaran		kampung sungai damit، Tuaran
+617647	11623294	Masjid At-Taqwa Perumahan Laya-Laya Tuaran		Masjid At-Taqwa, Perumahan Laya-Laya\n، Tuaran
+617791	11623199	Masjid Darul Iman Kg. Bunga Tenghilan		kg. Bunga Tenghilan، Tamparuli
 617825	11623061	Surau Nurul Yaqin		
+618663	11619611	Masjid Assajidin		Kg. Tambalang, Jalan Bolong Tambalang، Tuaran
+619100	11621478	Masjid Kg. Kota, Tuaran		Tuaran
+619299	11618086	Masjid Sabandar		kg shah bandar tuaran، Tuaran
+619306	11621577	Masjid Nurussaadah Kg Bolong, Tuaran		Kg Bolong، Tuaran
 619345	11620133	Masjid Hj. Sidek		Jalan kampung
-621231	11620550			
-624453	11623764			
+619762	11621239	Masjid Baitul Makmur		Jalan Bolong، Tuaran
+620162	11617735	Surau Abu Hassan Ar-Raudhah Tuaran		Kampung Lok Batik، Tuaran
+620320	11620575	Masjid Nurussaadah Kg Bolong, Tuaran		Kg Bolong، Tuaran
+621231	11620550	Masjid Al Taqwa Kg. Simpangan		
+621709	11623809	Masjid Sulaiman Kampung Tajau		Tuaran
+621860	11621616	Masjid Al-Muttakin Kg. Indai Tuaran		
+623571	11631290	Surau Kg.Lapasan Tenghilan Tamparuli		jalan Tuaran - kota belud، Tenghilan
+624453	11623764	Masjid Haji Noor		
+624843	11632938	masjid darul iman		Kampung Bunga، Tuaran
+632756	11637465	Masjid Al-Rahman Kg.Paka-Paka		Kg.Paka-Paka، Kota Belud
 633554	11639450			
+634037	11645535	masjid kg tambulion.		Kg Tambulion، Kota Belud
+634141	11642926	Masjid Pirasan KB		Jalan Kota Belud-Ranau، Kota Belud
 634589	11639827			
 634637	11643595	Surau Al Ihsaniyyah Kampung Siasai		Jalan Tamu، Kota Belud
 634935	11643314	Masjid Kg. Siasai		
+635152	11643500	Masjid Kg Siasai		Jln Tamu، Kota Belud
 635286	11646916	Masjid Kampung Tambulion		Jalan Tambulion Tempasuk I، Kampung Tambulion
+635503	11642970	Masjid Jamek Hj. Kadir, Kg Kulambai Dundau,Kota Belud		Kampong Kulambai Dundau، Kota Belud
 635532	11643164	Masjid Daerah Kota Belud		
+635797	11645322	Masjid Al Hidayah Kg. Siasai Jaya Kota Belud Sabah		Kg Siasai Jaya, Kota Belud, Sabah, Malaysis، Kota Belud
+636115	11642390	Masjid Jamek Limatok		Kampung Limatok, Sabah، Kota Belud
+636467	11637075	Masjid Usman Kampung Suang Punggur		Kota Belud
 636558	11642526			
+636866	11642212	Masjid An-Nur Kg. Lebak Engad		Kampung Lebak Engad, Sabah، Kota Belud
 636900	11646902	Masjid Nur Hikmah		
-650028	11677062			
+637666	11637222	Masjid Jamek Hj. Kadir, Kg Kulambai Dundau,Kota Belud		Kampong Kulambai Dundau، Kota Belud
+638001	11642489	Masjid Kg. Labuan		Jalan Kg.، Labuan
+638314	11637862	Masjid Jamek Hj. Kadir, Kg Kulambai Dundau,Kota Belud		Kampong Kulambai Dundau، Kota Belud
+638325	11641621	Masjid Jamek Kampung Wakap		Kota Belud
+638976	11643623	Masjid Nurul Ehsan		Kota Belud
+639496	11688686	Masjid Puncak as-Sakinah		Kota Marudu
+639787	11639987	Masjid Al-Amin		Jalan Payas Payas Pantai Emas، Kota Belud
+640336	11638705	Masjid Jamek Kg Timbang Dayang		kg timbang dayang jalan port Usukan، Kota Belud
+641038	11652408	Masjid Ahlan Wasallan Kampung Rosok		WDT 32, Jln Kawang-Kawang Rosok، Kota Belud
+642252	11641656	Masjid Al-Manshor, Kg. Tamau		Kampung Tamau, Jalan Kudat، Kota Belud
+644364	11649036	Masjid Jamek, Kg. Keguraan, Kota Belud , Sabah		Kota Belud
+645635	11650089	Masjid Kg. Kaguraan		Jalan Kampung Kaguraan، Kota Belud
+647594	11684496	Masjid Al-Hadhari		Kota Marudu
+649691	11676464	Masjid Daerah Kota Marudu		Kota Marudu
+649864	11676996	Masjid Daerah Kota Marudu		Kota Marudu
+650028	11677062	Masjid At-Taqwa		
+652105	11674931	Masjid Al Ikhwan Kampung Rajunah		Kg. Rajunah, Jalan Ranau 89158 Kota Belud Sabah، Kota Belud
 652143	11651556	Masjid Nurul Suhada		
+652239	11675220	Masjid Jamek Al-Munawwar		Pekan Lama، Kota Marudu
+652333	11650224	Masjid Kampung Rampayan Laut		Masjid Kampung, Jln Rampayan Laut، Kota Belud
 652683	11654931			
 653225	11684916			
-688251	11685720			
+657035	11670953	Masjid Jamek Kg. Bengkongan		Jln Kota Belud - Kudat، Kampung Bintasan
+657116	11685891	Masjid Al Azhar, Kg. Taratipan		Kampung Tanjung Batu Laut
+660010	11672523	Masjid Nur Sharif Alam		Jalan Kampung Tamisan، Kota Marudu
+663660	11692873	Masjid Ar-Rahman Kg. Salimpodon Laut		KG.SALIMPODON LAUT، Pitas
+666634	11693465	Masjid Al-Falah		Kampung Pinggan-Pinggan, Pitas, Jalan Langkon Pitas، Pitas
+675688	11671684	Masjid Pekan Matunggong,kudat.		Kudat
+675712	11671234	Masjid Al Munawwarah Matunggong		Kudat
+686015	11668120	Masjid Muhajirin		Kudat
+687939	11685170	Masjid As-Syakirin, Kudat		Jalan Masjid، Kudat
+688251	11685720	Masjid As-Syakirin, Kudat		
 688297	11684627			
-688432	11684097			
-688695	11670914			
+688432	11684097	Masjid al-Akmal		
+688695	11670914	Masjid Ubudiah Sikuati		
+688776	11684808	Masjid Al IHSAN		Kudat
+689403	11671116	Masjid Imam Haji Duasan Kg Korina		Kudat
+689455	11684103	Masjid Kg. Perpaduan Gumpa		Kudat
 689767	11685274	Masjid Tanjung Kapor		Kudat
+689939	11670866	Masjid Imam Haji Duasan Kg Korina		Kudat
+690197	11683723	Masjid Nurhidayah Perpaduan Ria Kudat		
+690647	11683337	Masjid Raya An Nur Kg Ayer		Kg Ayer، Kudat
+691078	11684832	Masjid		Jalan Kampung Tanjung Kapor Pengaraban، Kudat
+691226	11683344	Masjid Al-Ihsan PPR Taman Ehsan		PPR Taman Ehsan, Peti Surat No. 286، Kudat
+695032	11683443	Surau Kampung Bak-Bak		Kudat
+695703	11682269	Masjid Asy Syakirin Kudat		kudat، Kudat

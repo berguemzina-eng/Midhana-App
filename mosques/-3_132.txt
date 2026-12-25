@@ -6,7 +6,7 @@
 -293818	13232161	Masjid Ar-Rahim		
 -293716	13231836	Masjid An-Nur Merapi		
 -293589	13232137	Masjid Al-Munawarah		
--293511	13231607			
+-293511	13231607	Masjid Al-Aqsha		
 -293450	13231318	Masjid Al Akbar		
 -293379	13229946			
 -293355	13231688	Masjid Al-Kautsar		
@@ -17,9 +17,12 @@
 -293158	13231798	Masjid Baitul Rahman		
 -293154	13229979	Masjid Al-Hilal		
 -293139	13230639	Masjid Jami Fakfak		
+-293120	13229671	Masjid Nurul Iman		Fakfak
 -293073	13230383	Masjid Polres		
 -293062	13230846	Mushola		
 -293027	13230142			
+-293022	13229363	Masjid Tua Patimburak Papua		Fakfak, Papua Barat، Fakfak
+-293020	13230244	Masjid al-fatah		Fakfak
 -292994	13227631	Masjid Al-Muhajirin		
 -292930	13229004	Masjid Nurul Taqwa		
 -292920	13217907			
@@ -30,8 +33,9 @@
 -292773	13230181			
 -292770	13228921	Masjid Agung (Raya)		
 -292769	13227027	Mushola Dulan Pok Pok		
+-292765	13229916	Masjid Al-Munawarrah, Fakfak		Fakfak
 -292763	13230594	Mushola		
--292687	13229810			
+-292687	13229810	Masjid Al-Iklas		
 -292675	13226669	Masjid PPI		
 -292634	13220096			
 -292557	13230106	Masjid PUPR		

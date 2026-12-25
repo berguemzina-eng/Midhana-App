@@ -4,12 +4,14 @@
 379055	1153342	Grande Mosquée d'Odza		
 381077	1146604			
 383295	1147964			
+384256	1145920	Centre Islamique du Serviteur des deux Saintes Mosquées - Yaoundé		Nkom-Kana، Yaoundé
+386404	1151925	Central mosque in Younde		Younde، Yaoundé
 386556	1153242			
 386732	1153023			
 386966	1150147	ahla		
 387016	1150217	La Miséricorde du Camp Yeyap		
 387216	1145456			
-387229	1153743			
+387229	1153743	Mosquée		
 387238	1154052	Mosquée d'Essos		
 387438	1154981	Mosquée Muhammad		
 387441	1144993			
@@ -31,12 +33,14 @@
 388540	1154406			
 388782	1149873	Grande Mosquée		
 389298	1153987			
+389488	1150135	Central mosque in Younde		Younde، Yaoundé
 389714	1154044	Mosquée de Ngousso		
 390015	1153828			
 390128	1154541			
 390364	1188340			
 390819	1155333	Mosquée La Paix		
 391320	1155968			
+391638	1152664	Mosquée d'Etoudi		Yaoundé
 391902	1153969			
 392247	1154235			
 395720	1153470	Mosquée Centrale D´OLEMBÉ II		

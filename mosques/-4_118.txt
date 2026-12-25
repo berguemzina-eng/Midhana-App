@@ -1,7 +1,8 @@
 -356976	11893697			
--356867	11894106			
+-356867	11894106	Masjid Baitul Ma'unah Tammalassu		
 -356663	11893850	Masjid Pancasila		
 -356646	11894122			
+-356230	11893543	Masjid H Asnuddin Sokong		Jl. Poros Majene - Mamuju، Majene
 -355838	11894536			
 -355594	11898731			
 -355575	11899451			
@@ -10,14 +11,16 @@
 -355135	11898138			
 -355020	11894802			
 -354970	11895625			
--354961	11895839			
+-354961	11895839	Masjid Agung Ilaikal Mashiir		
+-354903	11895093	Masjid Baiturrafiah Camba		Majene
 -354840	11895341			
 -354764	11894642			
--354657	11896045			
--354607	11896342			
+-354657	11896045	Masjid Suhada 45 Pa Leo		
+-354607	11896342	Masjid Besar Baiturrahman Pangaliali		
 -354573	11897313			
 -354501	11898038			
--354494	11897098			
+-354494	11897098	Masjid Besar Nurul Abrar		
+-354431	11896482	Masjid Raudhatul Taqwa		Jl. Dr. Hamka، Majene
 -354411	11897427			
 -354377	11896893			
 -354374	11897925			
@@ -25,46 +28,56 @@
 -354347	11896180			
 -354298	11898471			
 -354292	11898152			
+-354288	11897018	Mushollah Nurul Fidara		Jl. Wolter Monginsidi، Majene
 -354281	11896411			
 -354255	11896743	MASJID RAYA RAIDATUL ABIDIN		
 -354254	11896748	Masjid Agung Raudhatul Abidin		
+-354186	11896617	Masjid Raudhatul Muhajirin		Buttu Saleppa, Banggae، Majene
 -354137	11898211			
 -354119	11899779			
 -354118	11897363	Masjid DDI Guppi		
 -354076	11897649	Masjid Syuhada 45		
+-354047	11898425	Masjid Nurul Ikhlas		Tim.، Majene
 -353933	11896370			
 -353902	11899236			
--353879	11897298			
+-353879	11897298	Masjid Nurul Ikhsan Tulu		
 -353809	11896934	Masjid Pakkola		
 -353605	11896382			
 -353603	11899401			
+-353596	11894125	Masjid Baitul Hamdani		Deteng Deteng، Majene
 -353503	11897324			
--353418	11896935			
+-353418	11896935	Masjid Raudhatul Akhyar		
 -353346	11899073			
 -353246	11899714	Masjid Miftahul Hijrah		
 -353238	11894265			
 -353152	11896628			
--352889	11896958			
--352531	11896844			
+-352889	11896958	Masjid Raudatuzakirin		
+-352531	11896844	Masjid Raudhatul Muflihin		
 -351892	11898932			
 -351795	11897884			
 -351780	11896055			
 -351426	11897913			
+-351331	11894704	Masjid Jami' Darul Ma'ruf		Baruga, East Banggae
 -350929	11897558			
 -350682	11897034			
 -349889	11895954			
 -349638	11889402			
 -349548	11889444			
+-349520	11897346	Masjid At-Taqwa lombok		Desa galung lombok، Polewali
+-349479	11889516	Masjid Baiturrahim Tinambung		Majene
 -349080	11891868			
 -348991	11889686			
+-348850	11889551	Masjid Al Ikhalas Galung Galung Pamboang Majene		Majene
 -348028	11899278	Masjid Renggeang		
 -346692	11898574			
 -346320	11889535			
 -346304	11887950			
 -345650	11899783			
+-345644	11897204	Masjid Jami Nurul Tandussura		JL Poros, Tandussura، Polewali Mandar
 -344546	11887965			
 -344246	11899030	Masjid Paropo		
 -343360	11899672			
+-343144	11889049	Masjid Miftahul Hijrah		Majene
 -343052	11896249			
 -342459	11899250			
 -342453	11888220			
@@ -72,11 +85,18 @@
 -340405	11898961			
 -339670	11898867			
 -339022	11899500			
+-337818	11884747	Masjid Besar Ridha Allah		Lingkungan Somba Delays, Kelurahan Mosso, Kecamatan Sendana, Kabupaten Majene, S
 -336076	11884674			
 -330048	11885951			
+-328466	11885316	Masjid At-Taqwa		palla-pallang، Majene
+-325029	11884068	Masjid Baiturrahim		Majene
+-324187	11883836	Masjid Besar Miftahul Jannah		Jalan Poros Majene-Mamuju
 -323847	11883468			
 -323215	11885872			
+-310144	11877700	Masjid Nurul Huda		Majene
 -308472	11878286			
 -305121	11887599			
+-302395	11886132	Masjid Asasuttaqwa Pao-Pao		Tambulan bulan، Majene
 -301554	11885662			
 -301084	11885667			
+-300247	11885654	Masjid Nurul Huda Banua		Majene

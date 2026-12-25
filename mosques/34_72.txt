@@ -16,6 +16,7 @@
 3407177	7265574			
 3409100	7206901			
 3411102	7251408	Ibrahimi Masjid		Swabi-Topi Road، Swabi
+3412440	7247327	جامعہ عبد اللّٰہ بن مسعُود رضی اللّٰہ مسجد حکمت خان صوابی		Hospital road swabi، Swabi
 3412694	7264059			
 3413015	7263682			
 3414971	7202110			
@@ -23,8 +24,10 @@
 3419403	7202818	Nehar masjid / نہر مسجد		Nisata Road، Mardan
 3419509	7206503	Madrassa Khair ul Madris		Hoti Road
 3419667	7204160	Cricket Ground Masjid		Mardan
+3419801	7204409	Bagh Masjid Mardan		Bagh Masjid Near Khatme Nabowat Chock(Pakistan Chock)، Mardan
 3419864	7206240	Meenar Masjid		Sikandari Road Bagh Colony
 3419914	7204122			
+3420854	7203634	Jamiah Masjid Maulana Abdul Qayyum Sahib R.A Kuz Kandi		Mohallah Kuz Kandi V&P/o Baghdada, Tehsil and District Mardan، Baghdada
 3434516	7228136	CHA CHA MOSQUE		Rustam Bazzar
 3434609	7228051	Bara Cham Mosque		Bara cham Rustam
 3435748	7207943	Janazgah Katlang Khwar		
@@ -62,6 +65,7 @@
 3467462	7299293	Darul Uloom Ishaatul Islam		Karakoram Highway، Battagram
 3470678	7245667	Chinar Bagh Masjid		
 3473306	7253016			
+3474590	7235595	Saidu Baba Masjid and Mazar		Marghazar Rd، تحصیل بابوزئی
 3475747	7235735	اللہ اکبر مسجد		
 3475965	7235495			
 3476231	7237391			

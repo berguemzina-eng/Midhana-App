@@ -2,13 +2,20 @@
 4400	10202604	Masjid Al-Ihklas Talau		
 9555	10231489	Masjid Al-Falah		
 10971	10220063			
+11428	10207921	Masjid Nurul Iman		Jl Lintas Timur، Bunut
 12193	10207612	Masjid Al-Husni		Lintas Timur
+12578	10207077	Masjid Asy Syuhada		Jl. Olah Raga، Pelalawan
+13375	10207208	Masjid Al-Falah		jl. lintas timur sorek satu، Pelalawan
 21476	10234205	Masjid Raya Al_Huda		Jln. Abdurrahman، Kuala Panduk
 21555	10233711	Masjid Abrar		Jln. Pesisir Kampar، Kuala Panduk
+24237	10217228	Masjid Keriung		Bunut
+27785	10213902	Masjid Sirotul Hudda		74HQ+5J2, Bagan Laguh، Bunut
 29238	10227348	Masjid Nurul Huda		
 32339	10218809	Masjid Nur-Sholihin		
 43857	10208759			
 44328	10209298			
+45000	10208299	Masjid Paripurna Nurul Iman Seikijang		jalan lintas timur km.35 ,kel.Sekijang.kec.Bandar Sei Kijang، Pelalawan
+67862	10202041	Masjid Nurul Iman		Zamrud Camp, BOB PT. BSP -Pertamina Hulu، Sri Indrapura
 76648	10206035	Mushola Al-Hasan		
 77275	10205394	Masjid Nurul Falah		
 77350	10205089			
@@ -16,22 +23,38 @@
 78644	10205453	Masjid Al-Mukarramah		
 78993	10206005	Masjid Sultan Ismail Abdul Jalil Jalaluddinsyah		
 79033	10205914	Mushola Nurul jihad		
+79247	10204951	Masjid Mujahidin		Siak
 79422	10204673	Masjid Raya Syahbuddin		
 79426	10205452	Mushalla Darul Hikmah		
 79580	10205124	Masjid Al-Huda		
 79619	10205967	Mesjid Suhada		
 79842	10205193	Masjid Al-Fatah		"Dr, Sutomo"، siak
 79940	10200856	Masjid Al-Muhajirin		
+80039	10204385	masjid raya syahabuddin siak sri indrapura		jl.sultan ismail, kampung dalam, siak، Siak
 80106	10206563	Masjid Al-Falah		
 80268	10206185	Masjid Salamatul Ummah		
 80511	10201868	Masjid Ash-Shomad		
+80554	10203621	Masjid Raudhatussalam		Siak
+80685	10205334	Dewan Masjid Indonesia Kab Siak		Siak Sri Indrapura، Sri Indrapura
+80795	10201507	Masjid Al Munawwarah		Sungai Mempura، Sri Indrapura
 80860	10203814	Masjid Al-Alim		
+80967	10204985	Masjid Taqwa Siak Sri Indrapura		Siak
+81196	10202866	Sultan Syarif Hasyim Mosque		JL. Komplek Islamic Center، Siak
+81291	10202870	TK Sains Tahfizh Islamic Center		Center Madinatul Ulum, Jl. Islamic، Siak
+81390	10203001	Masjid Sultan Syarif Hasyim		Jalan Kompleks Islamic Center Madinatul Ulum Kampong Kp. Rempak Siak، Sri Indrap
 81524	10202167			
 81584	10203333	Mushola Al-Hasnah		
+81606	10203143	Masjid Baitun Nimah		JL. Yj. Sari, Koto Gasib، Siak
+81687	10203284	Islamic Center Mosque		Sri Indrapura
+81692	10202879	Masjid Asrama Putri Islamic Center		Jl. Buatan-Siak، Sri Indrapura
 81879	10201873	Masjid Al-Kautsar		
+81989	10204241	Musholla Ash Shobirin		Gg. Meranti، Siak
+82214	10203276	Masjid Al-Mujahidin Indah Kiat		Mes 26 K PT.Indah Kiat، Sri Indrapura
+82415	10202647	Musholla Darul Muhajirin		Jl. Bangau No.Road، Siak
 83141	10203659	Masjid Ar-Rahmat		
 83610	10204155	Masjid Baiturrohim		
 92053	10203399	Surau		
+92412	10228571	Masjid Raudhatus Salam Sungai Apit		Seliau, Sungai Apit، Siak Sri Indrapura
 92454	10203908	Masjid Al-Muhajirin		
 93581	10259292	"Masjid Al istiqomah, Sukajadi, Tenan"		
 94344	10247516	Masjid Taqwa		
@@ -44,7 +67,10 @@
 97074	10245452	Masjid Miftahul Jannah		
 98644	10246014	Masjid Aryadzoh		
 98656	10245128	Masjid Nurul Kamaliah		
+98664	10266676	Surau Agung Desa Insit		Jln. KH Afandi Desa Insit، Kepulauan Meranti
 99053	10271606	Masjid Ar Rahman		Jl. Banglas، Selatpanjang
 99156	10270567	Masjid Nurul Iman Banglas Barat		Jl. Perumbi Kanan، Selatpanjang
 99541	10269445	Masjid Sabilunnajah		Jl.Pelajar، Selatpanjang
+99856	10272211	Masjid Darul Hikmah Selatpanjang		Jl. Dorak Selat Panjang Timur, Kec. Tebing Tinggi, Kabupaten Kepulauan Meranti, 
+99875	10270713	Masjid Al-Muwahhidin		Kepulauan Meranti
 99886	10271404	Masjid Al Mujahidin		Jl. Dorak، Selatpanjang

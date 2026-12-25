@@ -1,19 +1,28 @@
+700944	12508900	Grand Mosque and Timako Hill, Cotabato City		Kidapawan
 703771	12572106			
 704474	12558838			
 705136	12558805	Ecoland Muslim Center		
-706249	12561105			Quimpo Boulevard، Davao City
+706178	12561145	Trading Boulevard Mosque		Davao City
+706249	12561105	Davao City Islamic Center		Quimpo Boulevard، Davao City
+706389	12561285	Almendras Mosque		Davao City
 706402	12561739			
 706503	12561901			
 706518	12561974			
+706574	12561082	AL-Muhajirun Masjid Cat.pequeño		Davao City
 706643	12561976	Masjid Piapi		
 706669	12560185			E. Quirino Avenue، Davao City
+706689	12560033	Masjid Mokhlisin- Bankerohan, Davao City		Bankerohan Upas 2-A، Davao City
 706864	12595972			Banaybanay
+706915	12552869	AL-Muhajirun Masjid Cat.pequeño		Davao City
 706917	12562292			
 707003	12560911			
-707145	12562219			
+707138	12561227	Masjid Aldevinco		J P Laurel St corner Roxas St، Davao City
+707145	12562219	Masjid Isla Verde		
 707165	12562526			
 707237	12562435			
 707290	12562578	Kabinga-an		
+707679	12558428	Mosque Al-akbar		Maa، Davao City
+707917	12560091	Masjid Jamio		Garnet Jade Street، Davao City
 708347	12553708	Muslim Kapatiran Dawah Center		Davao City
 708373	12558614	Datu Loho Mosque		Davao City
 708594	12548712			Student Center Lane
@@ -29,7 +38,7 @@
 711415	12558304			
 711447	12563869	Al Ziddig Mosque		
 712637	12537637			
-712672	12589814			Pantukan
+712672	12589814	Masjid Ahmad Saleh		Pantukan
 713288	12565914	Al Ziddig Mosque		
 713364	12557473			Davao City
 713413	12566310			
@@ -37,13 +46,19 @@
 718741	12564990	Mosque		
 725142	12537257			Davao City
 725550	12564846			
+726599	12564126	Licanan Islamic Center		Purok-2,Barangay San Isidro"Licanan",Bunawan Davao City\n، Davao City
 726867	12532858			Davao City
 729741	12566111			Panabo City
 731489	12565441	Datu Abdul Dadia Mosque		
+733446	12585854	Mabini Mosque		National Hwy، Mabini
+733738	12561353	Masjid Al-Jamie Datu Abdul Dadia		Datu Abdul Dadia, Panabo, Davao Region, Philippines، Panabo
 734002	12573833			
 734191	12547254	Masjid Al-Bushra		Davao City
-735913	12570212			Carmen
-737453	12580911			Tagum City
+735913	12570212	Masjid Carmen		Carmen
+736015	12570603	Carmen, Muballigeen,Markaz Mosque		Carmen، Carmen
+737453	12580911	Al Noor Mosque مسجد النور		Tagum City
 737695	12575339			Tagum City
+740518	12577502	Canocotan Mosque		National Hwy، Tagum
+745000	12580191	COVENANT Islamic Center, Tagum City		Roxas Ext. Park, Unit 10, AC Bacaltos Complex, 1st Ave, Pag-asa، Tagum
 745005	12580088			
 745013	12580789			

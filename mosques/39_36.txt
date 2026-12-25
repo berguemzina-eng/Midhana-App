@@ -97,6 +97,7 @@
 3934760	3642837			
 3934940	3640865	MUHSİN YAZICIOĞLU Camii		
 3934946	3640510	Şarkışla Merkez Cami		
+3935022	3640832	Şarkışla Çarşı Camii		Şarkışla
 3935258	3640817	Şarkışla Ulu Cami		
 3935336	3642807			
 3935418	3642090	Yıldırım Beyazıt Cami		
@@ -183,10 +184,10 @@
 3972953	3697676	Süleymaniye Camii		Mimar Sinan Caddesi، Sivas
 3972969	3697213	Mimar Sinan Cami		Şeyh Şamil Caddesi، Sivas
 3972979	3699929			
-3972995	3698971			
+3972995	3698971	Hasan Aksu Camii		
 3973016	3696935	Muhammed Raşit Camii		68-24. Sokak، Sivas
 3973142	3694838	Toki Osmanlı Camii		
-3973172	3698058			
+3973172	3698058	Selçuklu Akşemsettin Camii		
 3973184	3696864	Eyüp Sultan Camii		68-18. Sokak، Sivas
 3973224	3696483			
 3973255	3698423	Kümbet Camii		Sivas
@@ -195,7 +196,7 @@
 3973501	3662441			
 3973514	3698464	Yeşil Camii		
 3973530	3699047			
-3973639	3699463			
+3973639	3699463	Evler Ekinci Camii		
 3973765	3697152	Hüdayi Camii		68-55. Sokak، Sivas
 3973769	3698585	Adem Camii		
 3973903	3699018			
@@ -206,13 +207,14 @@
 3974257	3697638	Abdurrahim Reyhan Camii		Tuzlugöl Caddesi، Sivas
 3974257	3698624	Huzur Camii		
 3974263	3695544	Camii		
-3974317	3699260			
+3974317	3699260	Mescid-i Aksa Camii		
 3974360	3698849	Seher Cami		
 3974366	3699857			
 3974461	3699465	Yayla Camii		
 3974594	3699116	Mehmet Emin Camii		
 3974614	3698723	Hayırlı Evler Camii		
 3974647	3699796			
+3974680	3699555	Ali Muhtar Mosque		56-20. Sk. No:2، Sivas
 3974806	3650529			
 3974859	3699526	Esentepe Cami		
 3974865	3698983	İbadullah Cami		
@@ -228,7 +230,9 @@
 3975672	3670493			
 3975722	3699562	Fatih Camii		
 3975740	3699211	Mehmet Akif Cami		
+3975767	3699087	Halim Özden Camii		Sivas
 3975797	3698567	Ulubatlı Camii		
+3975945	3699379	Halim Özden Camii		Sivas
 3975973	3673956	Sıcak Çermik Camii		
 3976052	3666261			
 3976077	3699746			
@@ -257,9 +261,10 @@
 3986338	3687757			
 3986559	3661058			
 3986641	3659813			
+3986670	3660040	Yıldızeli Çarşı Orta Camii		Yıldızeli
 3986695	3685434			
 3986765	3666170			
-3987148	3659969			
+3987148	3659969	Yıldızeli İmam Hatip Lisesi Tatbikat Camii		
 3987308	3658506			
 3988263	3691993			
 3989749	3610866			
@@ -276,5 +281,6 @@
 3997203	3600688			
 3997294	3605360			
 3999011	3608148			
+3999673	3609119	sulusaray camii		Sulusaray، Tokat
 3999684	3608290			
 3999831	3690667			

@@ -1,39 +1,84 @@
+1206503	7635374	Juma Masjid		SH 33، Heggadadevankote
+1208700	7633018	Jamiya Masjid		Heggadadevankote
 1212155	7648195	Quba Masjid		
 1223716	7618944	Mosque		
 1227509	7621720	Masjid		
 1228022	7628381	Qureshiyan Masjid Azad Nagar		
+1229362	7664899	Khadriya Masjid		Madavachar Rd، Mysuru
 1229693	7667865	Jamia Masjid (bodyguard)		
+1230782	7629318	Mahboobia Masjid		Khazi Mohalla Rd، Hunsur
 1230937	7665660	Masjid-O-Makan Hazral		Mysuru
 1230968	7665184	Mosque		
+1231178	7629876	Masjid E Shahi		Shabbir Nagar, Gulshanabad، Hunsur
 1231403	7665539	Juma Masjid		
+1231505	7663280	Murad Shah Bibi Masjid		Hunsur Road، Mysuru
+1231578	7665689	Cutchi Memon Jamath Masjid		239, Ashoka Rd، Mysuru
+1231709	7665544	Mysore Shafi Masjid		1585, Akbar Rd، Mysuru
+1231800	7665601	Masjid E Baghban		Lashkar Mohalla، Mysuru
+1231803	7665414	Masjid E Fazil		Akbar Rd، Mysuru
 1231825	7668209	Ghousiya Masjid		
 1231870	7665722	Masjid-e-azam		
 1231912	7666166			
 1231941	7665752	Masjid e Azam		
+1231969	7668745	Masjid E Riyazul Jannah		Door no:483, Aswath Rd، Mysuru
+1232002	7665396	Dargahi Masjid		Sawday Rd، Mysuru
+1232181	7665680	Mehdavia Khursheed Masjid		MEHDAVIA KHURSHID MASJID ROAD، Mysuru
 1232201	7668853	Yarub Masjid		
 1232214	7665073	Eidgah Masjid		
+1232250	7665632	Shahi Masjid		2459/1, Pulikeshi Main Rd، Mysuru
+1232423	7664222	Railway Masjid		Railway Quarters, Gokulam 4th Stage, Yadavagiri، Mysuru
+1232463	7668658	Masjid Moula Ali		7th Cross Road، Mysuru
+1232527	7666454	Masjid E Rabani		Maruthi Complex، Mysuru
+1232589	7665861	Masjid E Aqsa		Bangalore Mysore Road، Mysuru
+1232668	7667899	Masjid E Sadiqul Ameen		2nd Cross Road، Mysuru
 1232683	7668773	Abu Aqil Masjid		
+1232724	7668284	Masjid E Ekminar		Sultan Road، Mysuru
+1232807	7668158	Masjid Ali Murtaza Shanthinagar		6 Azeez Sait Double Road، Mysuru
+1232921	7667588	Quba Mosque		14th Cross Road، Mysuru
 1233140	7668848			
 1233221	7668397	Nimrah Masjid		
-1233627	7665747			
+1233313	7668951	Masjid E Ya Rasool Allah		Made Gowda Circle, Rajiv Nagar 1st, Mahadevapura Road, Rajiv Nagar، Mysuru
+1233368	7666565	Masjid E Mubeen		10th cross, Shivaji Rd، Mysuru
+1233469	7667653	Masjid E Al Badar		2nd Stage, All Badar Circle, Rajiv، Mysuru
+1233574	7668636	Masjid E Khaif		8th Main Road، Mysuru
+1233605	7668047	Masjid Madrasa E Khudadaad		1299-1300, 1st Stage, near R.C.M. Sales Point، Mysuru
+1233622	7667846	Masjid E Khairulvara		Masjid e, Khair-ul-wara، Mysuru
+1233627	7665747	Masjid Khadeejatul Kubra		
+1233772	7666552	KR Mills Colony Masjid		2nd Stage Road، Mysuru
 1233798	7666186	Farookia Masjid		
 1233874	7618842	Masjid Chilkunda		
 1233963	7666638	Mosque		
+1233973	7664926	Salafi Masjid		opp. Salafi masjid، Mysuru
+1234083	7665222	Masjid-e-Tippu		Tibu masjid building، Mysuru
+1234367	7667606	Masjid E Yaseen		Phase 3, Yaseen Block, Banashankari, Rajiv، Mysuru
+1234597	7665087	Apna Cottan Masjid E Rifa Hui Muslim		3rd Main Road، Mysuru
 1235974	7654248	Rabbani Mosque		
 1240642	7657303	Mosque		
 1241006	7671363			
+1241371	7658079	Masjid Fatah		Srirangapatna
 1242241	7668892	Masjid-e-Ala		
 1242376	7668346	Fathima Masjid		
+1243755	7637729	Jamiya Masjid		Krishnarajanagara
 1243845	7637904	Shafa E Masjid		
 1250053	7626964	Jamiya Masjid		
 1250136	7667445	Jamia Masjid		
 1250467	7667234	Dargha Syed Mustaqim Shawali		
+1252442	7691001	Safdarabad Masjid		Sh 17, Gautaham Badavane، Mandya
+1252471	7609481	Masjid E Noorul Huda		Halaganahalli
 1252512	7608887	Jamiya Masjid		
+1252754	7690810	Safdarabad Masjid		Sh 17, Gautaham Badavane، Mandya
+1252849	7690858	Mehdavia Sadath Masjid		Guthal Road, Mehdavia، Mandya
 1252952	7625734	Jamiya Masjid		
+1252963	7689343	Jamiya Mosque		510/1, Old MC Rd, Anekere Beedi, Old MC Rd، Mandya
+1253058	7688602	Jamia Masjid Office		Eidgah Complex, Shop No 1، Mandya
 1256080	7626218	Jamiya Masjid		
 1259166	7655942	Jamia Masjid		
+1265580	7626000	Mysore islamic centre		#319, 1st floor, 7th cross, Bannimantap B layout, Siddiqui nagar، Holenarasipura
 1276056	7606632	Jamiya Masjid		
 1278020	7623904	Madeena Masjid		
 1279200	7624391	Jamiya Masjid		
+1281887	7676120	Haneef Masjid		Haneef masjid, road، Nagamangala
+1290877	7639139	Ya Mustafa Mosque		Megalakere، Channarayapatna
 1299834	7609702	Macca Masjid Siddiq Nagar		
+1299878	7609935	Masjid-E-Quba		Hassan
 1299903	7609575	Masjid-e-azam		

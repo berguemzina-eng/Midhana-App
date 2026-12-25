@@ -1,95 +1,226 @@
+-500000	10404757			
 -499431	10485432	Prayer Room Darusalam		
+-499363	10419111	Al-Jami' Mosque		Lampung Barat
 -499183	10485634	Masjid Al-Iklas		
 -497599	10481696	Masjid Alfalah		
+-496435	10455408	Masjid At Taqwa		Dwi Kora, Bukit Kemuning, Dwikora، Tanjung Baru
+-496256	10476685	Masjid Jami Arridwan Subik		Lampung Utara
+-495458	10451589	Masjid Talang Inim		Lampung Utara
 -493814	10479498	Masjid Al Awwabiin		
+-492526	10454623	Masjid Agung Baiturrahman BK		Lampung Utara
 -492430	10479336	Masjid Baitul Muslimin		
 -491950	10479676	Masjid Al Ikhlas		
+-491355	10402018	Masjid Al-Ikhlas		Lampung Barat
 -490773	10480243	Masjid Al Anshor		
+-490537	10454055	Mushola Simpang Pertanian		Jalan Raya Sumber Jaya، Lampung Utara
 -490505	10481409	Masjid Nurul Iman		
+-489482	10454694	Masjid Lailatul Qadar		Lampung Utara
 -488797	10480971	Masjid Syuhada		
 -488454	10478891	Masjid Desa Beringin		
 -488233	10498497	Masjid Nurul Iman		
+-488195	10401145	Masjid Darussalam		Ogan Komering Ulu Selatan
 -487899	10498120	Masjid Al Hikmah		
 -487457	10496611	Masjid Besar Al Ikhlas		
+-487403	10483654	Masjid Nurul Yaqin		Jl. Lintas Sumatera، Lampung Utara
+-487334	10474355	Masjid Al Baroqah		Jl. Lintas Sumatera No.16، Lampung Utara
 -486949	10495930	Masjid Baitul Mutaqin		
 -486937	10464954	Masjid Baiturrahim		
 -486602	10458769	Masjid Asyuhada		
 -486287	10466991	Masjid Baiturrahman		
+-486247	10469485	Masjid Istiqomah		Talang Jembatan, Abung Barat، Lampung Utara
+-486112	10457164	Masjid Agung Baiturrahman		jln. dakwah masjid agung baiturrahman، Lampung Utara
+-486086	10457767	Masjid Nurul Ikhlas Sidaresmi		Jl. Raya Kotabumi No.71، Lampung Utara
 -485808	10460514	Masjid Jami' Nurul Huda		
+-485656	10457143	Masjid Al Hikmah		Lampung Utara
 -485446	10490606	Masjid Al-Ikhlas		
+-485340	10491977	Masjid Al-Musyawarah		Lampung Utara
+-485213	10474297	Masjid Nurul Iman		Pengaringan, West Abung، Kemplas
+-485200	10458221	Masjid TAQWA		Lingkungan 10 Tanjung Balam، Lampung Utara
+-484988	10457587	Masjid At Taqwa		Jalan Lintas Sumatera-Sidodadi، Lampung Utara
+-484954	10490415	Musholla Rahmatullah		Gg. Manggis، Lampung Utara
 -484896	10491219	Masjid Syahmin		
+-484502	10491105	Masjid Al-Ghofur		Wonogiri 1، Lampung Utara
+-484494	10486113	Masjid Miftahul Jannah		Jl. Raden Intan، Lampung Utara
+-484440	10491306	Musholla al-Ikhlas		Lampung Utara
 -484341	10490579	Masjid Al-Amanah		
 -484237	10486968	Islamic Centre Kotabumi		
 -484166	10488788			
 -484113	10490229	Masjid Baiturrohim		
+-484038	10490079	Masjid Al Hidayah		Lampung Utara
+-483922	10489552	Masjid Nurul Iman		Lampung Utara
 -483893	10490061	Masjid Al Ikhlas		
+-483889	10488439	Masjid Raya Ibnu Rusyd		Jalan Lintas Sumatera-Kotabumi، Lampung Utara
+-483683	10487795	Masjid Alfurqon		Lampung Utara
+-483640	10491794	Masjid Sabilul Tholibin		Jl. MT. Haryono، Lampung Utara
 -483594	10489515	Masjid Al Manar		
+-483478	10489660	Masjid Raya Ibnu Rusyd		Jalan Lintas Sumatera-Kotabumi، Lampung Utara
 -483470	10489391	Majid Nurul Ikhsan		
+-483441	10489060	Masjid Baiturrahim		Jl. Ahmad Akuan، Lampung Utara
 -483416	10489790	Masjid Ijtimaiyah		
+-483338	10488467	Masjid Baiturrum		Jalan Gotong Royong, Kota Gapura، Lampung Utara
+-483230	10488003	Masjid Nurul Ihsan		Jl. Penitis No.188، Lampung Utara
 -483165	10489192	Masjid An Nur		
--482956	10488790			
+-482956	10488790	Masjid Al iklas -Pemkab L.U.		
 -482931	10489885	Masjid Baiturrahman		
+-482750	10488211	Masjid Darul Aman		Jl. Tanjung Aman، Lampung Utara
 -482731	10488643	Mushola		
 -482700	10488420	Mushola Al Hikmah		
--482630	10488542			
+-482673	10487955	Musholla Nurul Islam		Lampung Utara
+-482630	10488542	Masjid Al-Iman		
 -482528	10488282	MAsjid		
--482323	10487911			
+-482481	10487760	Masjid Mari Taqwa		Jl. Raden Intan No.132، Lampung Utara
+-482323	10487911	Masjid Al-Jihad Ramanuju		
+-482266	10488989	Masjid Agung Ketapang		Jalan P. G. Bunga Mayang No.Desa, Ketapang, Sungkai Sel، Lampung Utara
 -482244	10488001	Masjid Jami'		
 -482164	10488092			
+-482141	10487599	Masjid Al-Fath		Jalan Ibrahim Ratumarga Kotabumi، Lampung Utara
+-482043	10483215	Masjid AL Muhajirin		Gunung Besar, Central Abung، Lampung Utara
+-482011	10488346	Masjid Annur		Lampung Utara
 -481902	10488098	Mushola Al Amin		
 -481900	10487961	Masjid Agung Kotabumi		
 -481364	10485393			
+-481328	10487920	Masjid Miftahul Huda		Lampung Utara
+-481226	10488065	Masjid Al-Muhsinin		Lampung Utara
 -480936	10485473			
 -479753	10448643	Masjid Al-Iman		
+-479164	10467854	Masjid Ar Ridho		Lampung Utara
+-478664	10491911	Masjid Banjar Agung		Lampung Utara
 -478640	10457805	Masjid Muslimin		
+-478585	10483930	Masjid Al Ikhlas		Madukoro, Kota Bumi, Madukoro Baru، Madukoro
+-477826	10485014	Masjid Jami' Nurul Huda		Jalan Raya Prokimal، Lampung Utara
 -475830	10455674	Masjid Al-Ikhlas		
 -475568	10454070	Masjid Al-Ikhlas		
+-475487	10483513	Masjid Al-Fatah		Jl. Karang Kedempel, Madukoro، Kotabumi Utara
+-474060	10459311	Masjid Solihin		Bengkulu, Gunung Labuhan، Way Kanan
+-473810	10482843	Masjid Istiqomah		kelurahan sawojajar kecamatan kotabumi utara، Lampung Utara
 -472770	10454207	Masjid Agung At Taqwa Baradatu		
+-472568	10454375	Masjid Jami' Muslimin		Jl. Mahbur، Way Kanan
+-471944	10478609	Masjid Baitul Ridwan		Dusun Ketapang, Sungkai Selatan, Gedung Ketapang, Sungkai Sel، N.galih Rejo
 -471697	10479716	Masjid Agung		Jalan Bungamayang، "Ketapang, Sungkai Selatan"
 -471529	10444636			
 -471497	10479993	Masjid Sabil AlMuttaqin		Jalan Merdeka، "Ketapang, Sungkai Selatan"
+-471467	10478416	Masjid Darussalam		Taman Jaya, Sungkai Selatan، Lampung Utara
+-471322	10486784	Masjid Baitul Makmur		Mulya Rejo, Bunga Mayang، Lampung Utara
+-471116	10458315	Masjid Nurul Islam		Way Kanan
+-471031	10458334	Masjid Nurul Hidayah		Tiuh Balak II, Gunung Labuhan، Way Kanan
 -469845	10453358	Masjid Jami' Al-Muttaqin		
+-468982	10439604	Masjid Tanjung Kurung		Way Kanan
+-468737	10440542	Masjid Tanjung Bulan		Way Kanan
+-468215	10435110	Masjid Jami Al Manar Pasar Gincing		Way Kanan
+-467814	10487392	Masjid Babussalam		Lampung Utara
+-467549	10474502	Masjid Nurul Falah		Lubuk Rukam, Sungkai Utara، Lampung Utara
+-467364	10420976	Masjid Jami' At-Taqwa		Buay Pemaca
+-466026	10455814	Masjid Al Muhlisin		Desa Bumi Rejo, Kecamatan Baradatu، Way Kanan
+-465692	10473205	Masjid Al-Hidayah Negeriratu Sungkai Utara		Jalan Raya Negara Ratu
+-465208	10469850	Masjid Baiturrohim		Lampung Utara
 -464524	10454489	Masjid Jami' Al ummi Saadah		
+-463080	10452885	Masjid Al-Mutaqin		Way Kanan
+-462862	10493058	Masjid Nurul Iman Isorejo Rk3		Lampung Utara
+-462569	10475794	Masjid Al Barokah		Iso Rejo, Bunga Mayang, Negara Ratu، Kota Negara
+-462557	10453519	Mushola batu dinding		Mushola batu dinding,bumi ratu,kabupaten way kanan، Blambanganumpu
+-462263	10474084	Masjid Al Waton		Lampung Utara
 -461231	10464118	Masjid Ar-rahmah		
--455620	10406978			
+-460943	10414930	Masjid At-Taqwa		Unnamed Road، Buay Pemaca
+-460818	10454111	Masjid Nurul Huda		Jl. Lintas Sumatera No.16، Way Kanan
+-459734	10483539	Masjid Nurul Muhajirin		Jl. Masjid Nurul Muhajirin, Blok A1, Desa Kotanegara, Kec. Sungkai Utara، Lampun
+-459345	10488474	masjid Nurul iman		Lampung Utara
+-459286	10483146	Masjid Ar Rohman		Lepang Tengah, Sungkai Selatan, Kota Napal، Lampung Utara
+-459124	10487380	Masjid Baiturrohman		Lampung Utara
+-458867	10412867	Masjid Almuhajirin Srimenanti Buay Pemaca		Desa Srimenanti Dusun Sidomulyo Kec.Buay Pemaca، Muaradua
+-458350	10450086	Masjid al-Ikhlas		Simpang Empat-Batas Sumsel، Way Kanan
+-457900	10487309	Masjid Nurul Ummah		Lampung Utara
+-457321	10404630	Masjid Al-Hidayah		Buay Rawan
+-455620	10406978	Masjid Agung Al-Muhtadin		
+-454626	10407956	Masjid Al Furqon Griya		Ogan Komering Ulu Selatan
+-454478	10408768	Masjid al-Muhajirin		Ogan Komering Ulu Selatan
+-453430	10450658	Islamic Centre Way Kanan		Way Kanan
+-453395	10406698	Masjid Al-Muttaqin		Kampung Jati Serdang، Ogan Komering Ulu Selatan
 -453379	10448075	Masjid At. Taqwa		
--453345	10407387			
+-453345	10407387	Masjid Agung Al-Falah		
+-453195	10406402	Masjid Muslih		Ogan Komering Ulu Selatan
+-453193	10407130	Masjid Al-Khoirot		Kp.tanding, Jl. Cut Nyak Dien، Ogan Komering Ulu Selatan
+-452911	10470499	Masjid Nurul Hidayah Tanjung Rejo		Way Kanan
+-452468	10407548	Masjid Jami' Darussalam		Ogan Komering Ulu Selatan
+-452159	10403587	Masjid Al-Munawaroh		Pendagan, Muara Dua, Pendagan، Gedung Lepihan
+-451921	10412487	Masjid Ruhama		Buana Pemaca
 -450419	10446395	Masjid Nurul Iman		
+-450162	10451964	Masjid At-Taqwa		Km. 1، Way Kanan
 -448855	10446955	Masjid		
 -448263	10446826	Masjid Al. Ikhlas		
 -447860	10446575	Musholla		
 -447190	10443493	Masjid		
+-447106	10469006	Masjid Raya Al Hidayah Sukabumi		Way Kanan
 -446562	10443161	Masjid As. Salam		
+-444904	10419193	Masjid Nurul Falah		Jl. Martapura No.40، Ogan Komering Ulu Selatan
 -442802	10442965	Masjid Ar. Rohman		
+-442580	10470644	Masjid Nurul iman		jl. salak desa، Way Kanan
 -442485	10494824	TPA Nur Halimah		KECAMATAN، Kiling Kiling
 -442322	10495961	Masjid Taqwa		
+-442215	10489069	Mushola Nurul Huda		Sri Basuki 06/01، Way Kanan
 -442138	10495716	Masjid Munawwarah		
 -442072	10495042	Masjid Nurul Islam		Jalan Purba، Kiling Kiling
 -441899	10495057	Makam Tuan Purba		PURBA، KILING KILING
+-441026	10433502	Masjid Baiturrahman		Rt. 007 Rw. 002 Desa Tumijaya Kec. Jayapura، Martapura
 -439641	10437685	Mushola Al Munawaroh		
 -439552	10437213	Masjid Al Falakhussa'adah		
 -439028	10434252	Masjid Al mukminun		
 -438738	10437599	Masjid Nurul Huda		Jalan Arah Ramsai
 -438370	10437224	Mushola Sabilul Rosad		
 -438257	10433068			
+-436983	10436414	Masjid Riyadlul Ma'wa OKU Timur		Raman Agung، Ogan Komering Ulu Timur
 -436250	10435524			
 -436192	10435998	Masjid agung Martapura		
 -434794	10435581	Masjid Nurul Hasanah		
 -433259	10409814	Masjid Al-Muttaqin		
 -432552	10409207	Masjid Nurul Huda		
+-432309	10433006	Masjid Al-Hafiz		Jl. Muara Dua - Martapura No.16، Martapura
+-432144	10434621	Masjid Baitulrahma Tj. Kemala		Jln Jendral Sudirman، Ogan Komering Ulu Timur
 -432006	10408667	Masjid Nurul Huda		
+-431965	10434779	Masjid Jami' Martapura		Jl. Jend. Sudirman، Ogan Komering Ulu Timur
+-431596	10434586	Masjid Darussalam Martapura		Ogan Komering Ulu Timur
+-431278	10435021	Masjid Baitul Hasanah		Tanjung Aman Ps، Ogan Komering Ulu Timur
+-430790	10434257	Masjid Al-Azhar		Jl. Merdeka No.850، Ogan Komering Ulu Timur
 -430483	10437940			
+-430374	10434119	Masjid Al Ikhlas Jatirahayu		Ogan Komering Ulu Timur
+-430118	10434525	Masjid Nurul Iman, Tebat Sari		Tebat Sari، Ogan Komering Ulu Timur
+-430017	10464101	Masjid Jami' Al-Azhar Mesir		Kampung Mesir Ilir, Kec. Bahuga, Kab. Way Kanan، Bandar Lampung
+-429938	10434967	Masjid Nurul Iman, Tebat Sari		Tebat Sari، Ogan Komering Ulu Timur
+-429740	10436693	Masjid Baiturrahman		Dusun IV Lipai, RT.013/RW.004، Martapura
 -429251	10469550			
+-429156	10435562	Masjid Al Falah		01, Jl. Rw. Indah، Martapura
+-428885	10436825	Masjid Nurul Iman		Ogan Komering Ulu Timur
+-428713	10434804	Masjid Annur Bukit Mulyo Veteran Jaya		Ogan Komering Ulu Timur
+-428491	10432093	Masjid Nurul Iman, Tebat Sari		Tebat Sari، Ogan Komering Ulu Timur
 -426921	10469925	Karang Agung		
 -426352	10470189	Karang agung		
+-425697	10445686	Masjid Jami Nurul Huda		Gg. Jami', Kab.OKU Timur. Prov.، Ogan Komering Ulu Timur
+-425215	10445775	Masjid Miftahul Huda		Jl. Raya Sukaraja، Ogan Komering Ulu Timur
 -424512	10449911			
+-423949	10441391	Masjid An-Nur		Ogan Komering Ulu Timur
+-423754	10442016	Masjid An Nur Desa Negeri Pakuan		Buay Pemuka Peliung
+-422658	10457603	Masjid Jami Attaubat		Buay Madang Timur
+-422030	10476576	Masjid Darunnajah		ogan kompering ilir palembang، Mesuji Makmur
+-421817	10449728	Masjid Nurul Huda Banjar Sari		Ogan Komering Ulu Timur
+-421593	10464790	Masjid Nurul Huda		Belitang Jaya
 -421372	10452871			
+-421183	10425266	Masjid Hudzaifah Ibnul Yaman		Jl. Jentayu، Baturaja
 -421103	10464289	Mushola Sabilul Mutaqim		
+-420228	10461466	Masjid Nurul Huda		Belitang
 -420096	10455770			
 -420074	10449985			
+-419936	10413412	Masjid Al Mutaqqin		Sosoh Buay Rayap
+-419688	10456315	Masjid Babussalam		Jl. Kali Rejo، Ogan Komering Ulu Timur
+-418731	10459403	Masjid Al-Furqon		Tim., Kabupaten Ogan Komering Ulu، Ogan Komering Ulu Timur
+-418647	10458351	Masjid Al-Muhajirin		Desa Kumpul Rejo RT. 1 Buay Madang Timur OKU Timur، Belitang
+-418523	10463790	Masjid Jami' Uswatun Khasanah		Belitang
+-418235	10410979	Masjid Muhammad Isa Liman		Jl. Isa Liman، Sosoh Buay Rayap
 -417661	10446177			
+-416729	10462357	Masjid Nurul Hidayah		Jl. Raya Karang Kemiri، Belitang
+-416025	10418505	Masjid Al-Ikhlas		Baturaja
+-415872	10461576	Masjid Darussalam Wonorejo		Ogan Komering Ulu Timur
 -415666	10464901	Musholla Nurul Iman		
 -415587	10464819	Masjid Miftahul Jannah		
+-415398	10431202	Masjid Nurul Amin Blok O2		Dusun Wanarata Blok O Baturaden Lubuk Raja، Baturaja
 -415353	10465089	Masjid Al Ikhlas		
 -415184	10464685	Musholla Huda Rahman		
 -414977	10464856	Musholla al Muttaqin		
@@ -98,32 +229,85 @@
 -414726	10464570	Masjid Istiqlal		
 -414609	10464133	Musholla Al Ikhlas		
 -414568	10465213	Masjid Darussalam		
--413925	10418636			
+-414518	10430654	Masjid Al Hidayah Batumarta		BATUMARTA 2، Ogan Komering Ulu
+-414464	10430862	Masjid Al-Muttaqien		Ogan Komering Ulu
+-414371	10458389	Masjid Darul Muttaqin		Buay Madang Timur
+-414315	10463615	Masjid Jami Sabilil Muttaqin		Jl. Raya Ps. Sidodadi، Ogan Komering Ulu Timur
+-414075	10417387	Masjid Muhammadiyah Al-Muttaqin Baturaja		Jalan Padat Karya RT.01 RW.07 Kampung Karangsari Desa Tanjung Baru Kecamatan Bat
+-414018	10417059	Masjid An Nur Elma Arif Billah		Perum Kr Sari..، Baturaja
+-413936	10418763	Islamic Center		JL. Lintas Sumatra، Ogan Komering Ulu
+-413925	10418636	Masjid Agung Islamic Center Baturaja		
+-413874	10417004	Masjid Al Ansyor Markas Jamaah Tablig Baturaja		Baturaja
+-413765	10462234	Masjid Al-Muntaha Sukosari		Belitang
+-413454	10418612	Masjid Agung Baturaja		Komplek Baturaja Islamic Center، Ogan Komering Ulu
+-413393	10415971	Masjid Al-Muhajirin		Ogan Komering Ulu
+-413354	10415742	Masjid Al-Muttaqin		Jl. Gatot Subroto، Ogan Komering Ulu
 -413275	10478438			
+-413248	10417862	Masjid Assu'ada		Jl. Jenderal Ahmad Yani No.2، Ogan Komering Ulu
+-413134	10415975	Masjid Al-Ikhlas		Ogan Komering Ulu
 -413039	10420429	Musholla		
+-412877	10489011	Masjid LDII Pematang Bina Tani		Mesuji Makmur
 -412859	10416716	Masjid Asholihin Baturaja		
 -412843	10418716	Masjid Muslimin		Jl. Lintas Sumatera
+-412770	10415673	Masjid Asma Arrohim		Jl. Letnan Tukiran, RT.06/rw04، Ogan Komering Ulu
+-412720	10416830	Masjid Jami' Pasar Lama		Jalan H. Agus Salim. Kelurahan Baturaja Lama، Ogan Komering Ulu
+-412651	10416102	Masjid At-Taqwa		Ogan Komering Ulu
+-412589	10417461	Masjid Miftahul Jannah		Ogan Komering Ulu
+-412545	10416991	Masjid Al hidayah		Kemalaraja، Baturaja
+-412545	10418420	Masjid Al Wahhab		Nomor 686-41b, Jalan Dr. M. Hatta Lorong Binjai، Ogan Komering Ulu
+-412519	10416730	Masjid KH Hasan Basri		Jl. Jenderal Ahmad Yani، Ogan Komering Ulu
+-412452	10416502	Musholla Baiturahman		Jl. DR. Sutomo، Ogan Komering Ulu
+-412371	10417773	Masjid Nurul Islam		Jl. Raden Fatah، Ogan Komering Ulu
+-412333	10417512	Masjid Muhammadiyah Baturaja		Ogan Komering Ulu
+-412299	10417696	Masjid Ash Sholihin Sukaraya		jl.Prof.Dr.Hamka lr ash sholihin، Baturaja
+-412286	10416713	Masjid Nurul Hakim		Jl. Dr. M. Hatta No.07، Ogan Komering Ulu
+-412274	10417954	Masjid Ar-Riduan Ds. Baturaja		Dubara، Baturaja
+-412181	10416424	Masjid Aruhama		Jl. Komisaris Umar No.14، Ogan Komering Ulu
+-412039	10416685	Masjid Al-Falah		Jl. DR. Sutomo No.92، Ogan Komering Ulu
+-412018	10417532	Masjid Imam Bonjol		Jl. Letjend.S.Suprapto، Ogan Komering Ulu
+-411945	10464673	Masjid Al Falah Tegal Rejo		Unnamed Road، Ogan Komering Ulu Timur
+-411770	10417568	Mushola Sutan Hambo		Lr Pelangi، Baturaja
+-411561	10417656	Masjid Al-Muhajirin		Lorong Yusuf، Ogan Komering Ulu
+-411349	10418366	Masjid Al Barokah		Jl. Padat Karta Desa Air Paoh، Baturaja
+-411344	10464462	Masjid Agung		Ogan Komering Ulu Timur
+-411289	10416857	Masjid Nurul Falah		Jl. Ir. Ibrahim Zahir No.Kelurahan، Ogan Komering Ulu
+-411273	10464925	Masjid Imam Bonjol		Jalan Mojo Ujung No.452، Ogan Komering Ulu Timur
+-411229	10418680	Masjid Al-Janah Air Paoh Baturaja		Air Paoh Smp 7، Baturaja
 -411110	10417414			
+-410924	10417548	Masjid Al-Amin		Jl. Gotong Royong، Ogan Komering Ulu
+-410751	10416716	Masjid As-Sulthon		Unnamed Road، Ogan Komering Ulu
+-410721	10464777	Masjid agung		Taman singa apor، Ogan Komering Ulu Timur
 -410356	10417105			
+-410160	10415804	Masjid Baiturridho Perumhan Berlian Residence Batu Kuniing		Baturaja
 -409634	10419257			
 -409240	10446030			
+-409064	10466947	Masjid Al-Amin		Unnamed Rd، Ogan Komering Ulu Timur
 -408594	10430049			
 -408082	10460272			
 -408033	10420993	Masjid Al-Ikhsan		
 -407207	10461933			
 -405900	10447204			
+-405794	10465626	Masjid Darul Istiqomah		Belitang
+-405652	10421918	MASJID Al Muhtadin (LDII)		Ogan Komering Ulu
 -405451	10420161	Masjid Soelaiman Minanga Ogan		
 -405331	10422436	Masjid Ar Rasyidin		
 -405264	10450905			
 -405184	10422239	Musholla Al-'Aden		
+-405051	10429758	Masjid Amirul Ishlah		Lubuk Raja
 -404828	10419175	Masjid LDII Toriqul Jannah		
 -404546	10418933	Masjid Hidayatullah		
+-404311	10487953	Masjid Darul Iman		jalan poros، Mesuji Makmur
 -404148	10422987			
+-404147	10422570	Masjid Alfalah		Lubuk Batang Lama، Kurungannyawa
 -403937	10418617	Masjid Al-Fatah		
 -403727	10490551			
 -403324	10493580			
 -403200	10493331			
+-403167	10449522	Masjid At Taqwa		Simpang Kepuh-Kurungan Nyawa
 -402794	10493793			
 -402098	10491954			
+-402020	10473509	Masjid Jami At-taqwa Purwodadi		Masjid Jami At-Taqwa Purwodadi Bk 16 Belitang Mulya Oku Timur Sum-Sel، Ogan Kome
 -401655	10492121			
 -401396	10493814			
+-401221	10456771	Masjid Jamiatul Muslimin		Belitang Madang Raya
+-400782	10460019	Masjid Jami'atul Muttaqin		Jaya Bakti, Madang Suku I، Madang Suku I

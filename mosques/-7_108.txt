@@ -1,10 +1,25 @@
--699674	10854764			
+-699961	10892637	Masjid Baitul Mu'minin		Brebes
+-699955	10857994	Masjid Al-Hikmatut Thohiroh Desa Cipetir		RT 08 RW، Kuningan
+-699940	10853810	Masjid Nurul Huda		RT.01/RW.01، Kuningan
+-699892	10845786	Masjid Baiturrohman		Dusun Harja Mukti, Hantara، Kuningan
+-699881	10821806	Masjid Cijambe		Majalengka
+-699844	10853192	Musholla Darul Huda		Kuningan
+-699790	10837358	Masjid Albarokah		Jl. Sukamulya، Majalengka
+-699777	10860452	Masjid Al-Amalah		Kuningan
+-699674	10854764	Masjid Desa Sukamulya		
+-699635	10897504	Mushola Baiturrohman 2		Brebes
+-699631	10866097	Masjid Desa Benda		Kuningan
 -699514	10829123			
 -699452	10829923			
+-699430	10854007	Masjid Jami At Taqwa		Kuningan
+-699395	10821690	Masjid at'taqwa godabaya		godabaya، Majalengka
+-699395	10891999	Masjid Qudus Assyarif		Alternatif Pejagan - Prupuk، Brebes
 -699393	10845906	Mesjid Al-Istiqomah		
 -699275	10830788			
+-699260	10856853	Masjid Al-Hikmah		Manggari، Kuningan
 -699248	10830165			
 -699246	10829250			
+-699235	10899715	Masjid Besar Cenang		Brebes
 -699174	10829149			
 -699152	10830178			
 -699082	10834390			
@@ -13,18 +28,22 @@
 -699051	10834329			
 -699020	10851400			
 -698956	10830073			
+-698944	10847009	Masjid Al Hikmah		Babakan - Cigadung، Kuningan
 -698942	10830898			
 -698926	10830607			
 -698912	10833986			
+-698908	10849696	Masjid Al Muawanah		Winduhaji Kuningan، Kuningan
+-698821	10858943	Masjid Desa Lebaksiuh		Kuningan
 -698813	10828768			
 -698791	10833435			
 -698784	10827440			
 -698676	10832710			
 -698675	10830431			
 -698646	10831115			
+-698642	10846416	Masjid Al-Huda		Cigadung Kec. Cigugur، Kuningan
 -698634	10833370			
 -698621	10827232			
--698615	10885355			
+-698615	10885355	Masjid Al-Husna		
 -698596	10822847	Mesjid AR Rahmah		
 -698593	10830813	Musholla Al-Hikmah		Majalengka
 -698578	10827392			
@@ -32,62 +51,109 @@
 -698560	10831002	Musholla Al-Barokah		Majalengka
 -698550	10831841			
 -698524	10828381			
+-698486	10855712	Masjid Assalam Pagundan		Jl. Pagundan، Kuningan
 -698441	10830855	Musholla Al-Furqon		Majalengka
 -698433	10828275			
+-698428	10867619	Masjid Jami Al Barokah Desa Bunder Kec.cidahu Kab.kuningan		Dusun Pahing Rt 004/Rw 003 Desa Bunder Kec.Cidahu Kab.Kuningan، Kuningan Timur
 -698408	10827416			
 -698374	10832463			
 -698373	10848561			
 -698361	10834048			
+-698353	10848095	Masjid At Tamwil		Jl. Jend. Sudirman No.45، Kuningan
 -698346	10827148			
+-698337	10848332	Kuningan Islamic Center		Jl. Ir. Soekarno Kuningan JABAR، Kuningan
+-698335	10854147	Mushola Baitul Muttaqin		kmp peundeuy، Kuningan
 -698334	10830979	Mesjid Al Islah		
+-698314	10857174	Masjid Jami Al-Falah		Jalan Raya Siliwangi، Kuningan
 -698274	10827740			
 -698274	10830774			
 -698266	10831284	Mesjid Al Hidayah		
+-698242	10848296	Masjid Al Mukhlisin		Cibuntu, RT. 02 / RW. 01, Ganda Mekar، Kuningan
+-698220	10888458	Masjid Kubangsari		Brebes
 -698192	10847644	Mesjid Syiarul Islam		
+-698190	10838246	Musholla Al Hidayah		Unnamed Road، Majalengka
 -698180	10828509			
+-698175	10850349	Masjid Almashud		Kuningan
+-698166	10835350	masjid Al-Hikmah babakan Gunung Manik		Majalengka
 -698161	10831198			
 -698118	10827051			
+-698103	10899059	Masjid Besar Pengilon		Brebes
 -698082	10887995			
 -698080	10832842			
 -698054	10830625			
+-698035	10854736	Mushola At Taqwa		Jl. RE. Martadinata No.16، Kuningan
 -698034	10827582			
+-698017	10898831	Masjid Lama Dk Pengilon		Brebes
 -697998	10827026			
+-697959	10883735	Masjid Al Munawaroh Parereja Kidul		Brebes
 -697922	10830601			
--697897	10832449			
+-697921	10847676	Masjid Assalaam		Jl. Syeh Maulana Akbar No.52، Kuningan
+-697913	10801444	Masjid Miftahul Jannah		Dusun Cidomas RT 01 RW 03 Desa Buanamekar Kec. Cibugel، Sumedang
+-697897	10832449	Masjid Jamie Desa Genteng		
+-697886	10857540	Masjid Babussalam		Unnamed Road، Kuningan
+-697873	10848849	Mushola Al Amin		Kuningan
 -697812	10832682			
 -697802	10831008			
+-697771	10850145	Masjid Dian Arrokhmat		Kuningan
+-697729	10848455	Masjid Nurul Iman		Komplek Stadion Mashudwisnusaputra، Kuningan
 -697662	10831177			
 -697654	10828610			
+-697637	10848250	Masjid Al Muttaqin		Ciporang RT. 03/01 Kuningan Winduhaji Kec. Kuningan، Kuningan
 -697615	10853874	Mushola Al Hikmah		Jalan Sindang Agung، Kuningan
 -697603	10827271			
 -697600	10831644			
+-697587	10848943	Masjid Nurul Islam Lebakkardin		Jl.ir.h.juanda، Kuningan
 -697565	10828683			
+-697555	10817258	Masjid Jami Ar Royyan		RT.2/RW.3، Majalengka
+-697480	10836140	Masjid As Shobirin		Ketrahayu, Talaga، Majalengka
+-697474	10848261	Masjid Al-Munawwar		Jl. Pramuka، Kuningan
 -697459	10827280			
 -697382	10854147	Mushola Al Istiqomah		Jalan Mekarmukti، Kuningan
+-697374	10853381	Masjid At Taqwa		Kertayasa, Kampung Manis، Kuningan
+-697361	10858572	Masjid Al-Hidayah		Jl. Gunung Celeng، Kuningan
 -697348	10826691			
 -697345	10826797			
 -697333	10853943	Mushola Nurul Huda		Jalan Mekarmukti، Kuningan
 -697327	10831351			
+-697327	10844132	Masjid Al Istiqoma		Jl. Cibapang، Kuningan
 -697306	10854011	Masjid Baitul Muttaqin		Jl. Mekarmukti، Kuningan
+-697302	10883923	Masjid Nurul Huda		Brebes
+-697296	10853196	Masjid Al Kautsar		Jalan Ciloa-Kramat Mulya, Kramatmulya, Kec. Kuningan، Kuningan
 -697288	10854204	Mushola Al Hidayah		Jalan Mekarmukti، Kuningan
 -697287	10853817	Mushola Al Munawar		Jalan Mekarmukti، Kuningan
--697257	10832317			
+-697281	10847962	Mushola As Syifa		Kuningan
+-697257	10832317	Masjid Desa Hegarmanah		
+-697245	10897495	Masjid Al Hikmah		Jl. Masjid، Brebes
+-697223	10858260	Masjid At-Taqwa Ciawigebang		Jalan Raya Ciawigebang، Kuningan
 -697191	10853792	Mushola Al Amanah		Jalan Mekarmukti، Kuningan
 -697186	10854092	Mushola At Taqwa		Jalan Mekarmukti، Kuningan
+-697185	10848774	Masjid Ash Shobur		Jl. Siliwangi Gg. Perhutani، Kuningan
+-697167	10865449	Masjid Al-Ikhlas Cieurih		Jl. Jagasara، Kuningan
 -697126	10827091			
+-697118	10852007	Masjid Al-Aman		Jl. Nanggeleng - Cirahayu No.112-108، Kuningan
+-697113	10852251	Masjid As Safiri		Jalan Parenca Kulon, Desa Kertawangunan، Kuningan
 -697071	10832133			
 -697032	10827284			
 -696992	10828140			
 -696977	10850328			
+-696931	10851490	Masjid Agung Ancaran		Jl. Ancaran، Kuningan
+-696923	10849141	Masjid Al Fallah		Jl. Nanjung Mulya No.06/03، Kuningan
+-696880	10888670	Masjid Jami Kubangwungu		Kubangwungu, Ketanggungan، Brebes
 -696868	10831471			
--696845	10845935			
+-696845	10845935	Masjid Al-Jihad Cigugur		
 -696832	10833403			
 -696832	10850529	Masjid Al-Furqon		Kuningan
+-696787	10878646	Masjid Al-Istiqomah		Brebes
+-696767	10802036	DKM Masjid Jami Nurul Huda Cidomas		Dusun Cidomas, Desa Buanamekar, Kec. Cibugel، Sumedang
 -696734	10826566			
 -696579	10827208			
+-696564	10856674	Masjid Jami Baitul Muklisin		Jl. Raya Susukan، Kuningan
 -696546	10832509			
 -696530	10834423			
+-696522	10846783	Masjid Darul Falah		Jalan Cisalak Wetan 13/05، Kuningan
+-696517	10846900	Masjid Miftahul Ulum		Jalan Karanganyar 22/08، Kuningan
 -696474	10824189	Masjid Besar An-Najah Bantarujeg		
+-696455	10844089	Masjid Raya At-Taqwa Babakan Mulya		Kuningan
 -696441	10852621			
 -696407	10846706			
 -696388	10834283			
@@ -96,64 +162,121 @@
 -696371	10826309			
 -696340	10827975			
 -696320	10834423			
+-696312	10831521	Masjid Nurul Falah		Majalengka
 -696279	10823866			
 -696269	10826011			
 -696258	10823641			
--696251	10834436			
+-696251	10834436	Masjid Nurul Iman		
 -696241	10846584			
+-696095	10845040	Masjid Nurul Hidayah Cisantana		Jl. Raya Cisantana، Kuningan
 -696069	10847671	Kuningan Islamic Center		
 -696034	10825392			
 -696009	10834298			
+-695999	10855573	Masjid Susukan		Jalan Raya Susukan-Ciawigebang، Kuningan
 -695976	10825275			
+-695893	10849120	Masjid Al Ikhlas bunga lestari		Jl. Arjuna No.72/73، Kuningan
+-695874	10848923	Masjid Agung Syiarul Islam Kuningan		Bnn Kabupaten Kuningan, Jalan Aruji Kartawinata 27، Kuningan
+-695867	10831078	Masjid Darussalam		desa cimeong, kec. bajaran, kab. majalengka، Majalengka
 -695754	10834804			
+-695725	10869419	Masjid Jatimulya		Kuningan
 -695653	10847622			
+-695650	10894553	Masjid Jami Nurul Islam		Larangan
+-695594	10845287	Masjid Sabillul Muhtadin		Jl. Malaraman، Kuningan
 -695523	10886361			
 -695469	10824641			
 -695456	10888126			
+-695344	10899101	Alun _alun Masjid Kedawon		Dukuh Kedawon، Brebes
 -695342	10886939			
 -695303	10887927			
+-695198	10848887	Masjid Mutiara Nurul Islam		Jl. Pesona Mutiara Kasturi No.5، Kuningan
+-695195	10898762	Alun _alun Masjid Kedawon		Dukuh Kedawon، Brebes
 -695193	10854695			
 -695183	10824016			
 -695176	10847894			
 -695167	10815126			
+-695133	10898420	Masjid Jami Al-Kirom		Desa Lamaran، Brebes
 -695069	10824025			
 -695066	10889154			
 -695033	10887274			
--695023	10887933			
+-695023	10887933	Masjid Al Ittihad		
 -695009	10823739			
 -695005	10813317			
 -695003	10823889			
 -694994	10834491			
--694815	10834456			
+-694985	10877520	Masjid Dukuhjeruk		Brebes
+-694921	10852102	Masjid Al-Muhajirin		Kuningan
+-694913	10897180	mushola baitul izzah sitanggal		Brebes
+-694877	10812618	Masjid Raya Jatinunggal		Jalan Wado-Kirisik، Sumedang
+-694863	10811990	Masjid Nurul Iman Desa Tarikolot		Jl. Wado - Cikijing، Sumedang
+-694815	10834456	Masjid Jamee Desa Sangiang		
 -694809	10818137			
+-694784	10897082	Masjid Jami Babussalam		Brebes
 -694730	10888800			
 -694726	10887143			
--694685	10887850			
+-694685	10887850	Masjid Jami Murni		
 -694684	10850702			
 -694555	10833974			
--694511	10886111			
+-694529	10848748	Masjid Baiturrahim Ciloa		Kuningan
+-694511	10886111	Masjid Baitul Mujahidin		
+-694454	10853651	Masjid Miftahul Hidayah Cimaranten مسجد مفتاح الهداية جمارانتن		Cimaranten المسجد مفتاح الهداية جمارانتن، Kuningan
+-694413	10880213	Masjid Nurul Islam		Brebes
 -694381	10830446	Masjid Jami Al - Ikhlas		
 -694340	10886289			
+-694273	10843935	Masjid Raya Al Istiqomah Palutungan		Jl. Palutungan، Kuningan
+-694271	10895616	Masjid Jami' Nurul Hidayah Slatri		Brebes
 -694246	10890784			
 -694245	10853634			
--693879	10888979			
--693528	10889127			
+-694113	10853461	Masjid Al Hidayah		Sukaraja, Ciawi Gebang، Kuningan
+-693879	10888979	Masjid Besar Izzul Islam		
+-693831	10885887	Masjid Jami Al-Ikhlas		Brebes
+-693828	10886618	Mushola Dukuh Badag Anjun		Dukuhbadag, Ketanggungan، Brebes
+-693721	10847483	Masjid AT TAQWA		Jl. Cilame No.356، Kuningan
+-693528	10889127	Masjid Raya Attahiriyah		
+-693414	10889175	Baitul Mushola Muttaqin		Brebes
+-693347	10830169	Masjid Jami' Al Azhar		Jl. Raya Talaga - Cikijing، Majalengka
+-693346	10851684	Masjid Al Ma'arif		Desa Sindang Barang, RT 03 RW 01, Jalaksana، Kuningan
+-693344	10847690	Masjid Al Hikmah		Kuningan
+-693289	10889350	Masjid al Hikmah Desa Padakaton		Brebes
+-693217	10882768	Masjid Baitul Hamdi		Brebes
+-693213	10894383	Masjid At Taqwa Slatri Utara		Brebes
+-693197	10849614	Masjid Darul Falah		Jl. Kramatmulya - Cikaso، Kuningan
 -693143	10834885			
+-693082	10858099	Masjid Al-Hidayah		Kuningan
+-693079	10849097	Masjid Al Kautsar (MDTA AL Kautsar)		Jalan Ciloa-Kramat Mulya, Kramatmulya, Jl. Kramatmulya - Cikaso، Kuningan
+-693061	10888478	Mushola Baitul Mahmud		Brebes
+-693056	10818286	Masjid Jami Abu Fawaaz Dusun Karanganyar		dusun karang Anyar، Sumedang
 -693048	10834843			
+-693020	10888622	Masjid Darussalam		Jl. RA. Kartini، Brebes
+-693019	10830045	Masjid Al-Hikmah Desa Wanahayu		Jalan Pasukan Sindangkasih، Majalengka
+-692981	10887714	Masjid Jami Baitul Maghfiroh		Brebes
+-692974	10887006	Masjid Izzul Islam		Jalan Pemuda، Brebes
 -692970	10834192			
+-692940	10886217	Masjid Besar Nurul Yakin Kersana		Kersana، Brebes
+-692851	10850124	Masjid Nurul Amal		Kuningan
+-692822	10888534	Masjid At-Taqwa Dukuhtengah 4		Brebes
+-692787	10889331	Masjid Syarifuddin		Jalan Jenderal Sudirman، Brebes
+-692771	10848822	Masjid Al MUSHLIH		Jl. Raya Jalaksana، Kuningan
 -692761	10875343	MASJID AL HUDA		
+-692621	10872021	Masjid Al Hidayah Cigobangwangi		Cirebon Kabupaten
 -692599	10832597			
+-692575	10848685	Mushola SPBU Jalaksana		Kuningan
+-692565	10886298	Masjid Nurul Iman		Jl. Samiaji، Brebes
 -692546	10852040			
 -692468	10868168	Musholla Al-Hidayah		Kabupaten Cirebon
 -692446	10868153	Musholla Jauzaqul Mutaalimin		Kabupaten Cirebon
+-692423	10886742	Masjid Islamic Center Kersana		Brebes
 -692393	10875282	MASJID AL HIKMAH		
+-692384	10848642	Masjid At Taqwa Jalaksana		Jl.Dano، Kuningan
 -692346	10868045	MASJID BAITUSSA'ADAH		
 -692319	10868112	Mushollah Al-Hikmah		Kabupaten Cirebon
 -692317	10867930	Mushola Kyai Ashuri		Kabupaten Cirebon
 -692274	10868243	Mushollah Ustd.Ono		Kabupaten Cirebon
 -692262	10867959	Mushola Ustad Armudi		Kabupaten Cirebon
+-692258	10883310	Masjid Jami Baiturrahman		Brebes
 -692257	10867801	Mushola Manarul Huda (Lokasi Evakuasi)		Kabupaten Cirebon
+-692245	10869083	Masjid At-taqwa Waled Asem		Jl. Waled - Pabuaran No.9a، Jawa
 -692242	10868177	Mushola Nurul Falah		Kabupaten Cirebon
+-692228	10873101	Masjid Jami Baitushsholihin		Cirebon Kabupaten
 -692206	10867983	Mushola Ustad Nuri		Kabupaten Cirebon
 -692176	10868102	Mushola Nurul Iman		Kabupaten Cirebon
 -692140	10867874	Mushola K Nawi		Kabupaten Cirebon
@@ -167,26 +290,35 @@
 -691936	10868349	Masjid Nurul Falah		
 -691887	10867937	Mushola Al Khairiyah (Lokasi Evakuasi)		Kabupaten Cirebon
 -691841	10867966	Mushola K Ahmad Shodiqin		Kabupaten Cirebon
+-691837	10848944	Masjid Al-Hidayah		Jl. Rokib، Kuningan
 -691833	10868109	Mushalla Al-Karim		Kabupaten Cirebon
 -691832	10868469	Musholla Al-Muttaqin		Kabupaten Cirebon
 -691819	10868089	Mushalla Raudlatus Sidqi		Kabupaten Cirebon
 -691780	10868100	Musollah Al-Ikhlas		
+-691775	10807430	Masjid Besar al Kautsar		Sumedang
 -691767	10831743			
 -691750	10867957	Mushola Mamba'ul Ulum		Kabupaten Cirebon
 -691746	10868226	Musholla Nurul Mujahidin		Kabupaten Cirebon
+-691738	10889111	Masjid Nurul Hidayah		Sutamaja No.3، Brebes
 -691735	10868251	Musholla Nurul Mubin		Kabupaten Cirebon
 -691694	10868343	Musholla Al-Khatib		Kabupaten Cirebon
 -691662	10868294	Musholla Riyadhul Aqiyah		Kabupaten Cirebon
+-691654	10855212	Masjid Al Barokah		Singkup, RT. 04 RW. 01, Japara، Kuningan
 -691644	10867971	MASJID AL MUBAROK (LOKASI EVAKUASI)		
+-691640	10849343	Masjid Nurul Hidayah		desa' jalupang muliya, Mesjid Nurul hidayah, kp، Kuningan
 -691602	10868322	Musholla Baitur Rahmah		Kabupaten Cirebon
 -691549	10868254	Musholla Darul Falah		Kabupaten Cirebon
 -691531	10868070	Mushola K Turmudi		Kabupaten Cirebon
 -691519	10848064	Masjid Al Istiqomah		
 -691514	10869905	Al Miftah		
+-691495	10886859	Masjid Attaubah		Jalan، Brebes
+-691476	10897616	Masjid Jami Petunjungan		Jl. Raya Petunjungan, Bulakamba، Brebes
 -691448	10831793			
+-691418	10872825	Masjid Baiturrahman		Cirebon Kabupaten
 -691400	10883173	Masjid Mundu		
 -691394	10870092	Mushola Baitul Taqwa		Kabupaten Cirebon
 -691392	10867924	Mushola Birul Walidain (Lokasi Evakuasi)		Kabupaten Cirebon
+-691335	10880653	Masjid Dukuhsalam		Brebes
 -691332	10869950	Mushola At Taqwa		Kabupaten Cirebon
 -691314	10869765	Masjid Jami Nurul Iman		
 -691310	10831321			
@@ -209,95 +341,175 @@
 -691054	10870042	Musholla		Kabupaten Cirebon
 -691037	10873264			
 -691024	10867602	Mushola Ustad Sholeh		Kabupaten Cirebon
+-691005	10874895	Mushola Baitul Firdaus		Cirebon Kabupaten
 -690965	10869797	Masjid Baitul Ghofur		
 -690963	10869985	Musholla		Kabupaten Cirebon
--690886	10831411			
+-690886	10831411	Masjid Raya Sukasari Kidul		
 -690883	10869867	Musholla		Kabupaten Cirebon
--690874	10848232			
+-690874	10848232	Masjid Al Husna		
 -690866	10870013	Musholla		Kabupaten Cirebon
 -690837	10831842			
 -690832	10875097	MASJID AL HIDAYAH		
+-690813	10848968	Masjid Desa Manislor		Kuningan
 -690726	10836013			
 -690711	10831312			
+-690689	10873661	Masjid Jami' Baitussuada Leuweunggajah		Jl. Letjend S. Parman Jl. Sindang Laut - Ciledug No.02، Cirebon Kabupaten
+-690689	10873895	Masjid Nurul Huda		Jl. P. Walangsungsang Nomor 1 (Jl. Letjen S. Parman) Desa JATISEENG، Cirebon Kab
+-690677	10888979	Masjid Nurul Huda		Jalan Sutamaja، Brebes
 -690609	10850252			
 -690600	10831732			
 -690580	10891550	Masjid Rest Area		
--690534	10898479			
+-690561	10898390	Masjid Raya Jami Baitul Muttaqien Bangsri		\nBangsri Bulakamba Brebes، Brebes
+-690534	10898479	Masjid As Safar		
+-690476	10848994	Masjid Ahlusunnah wal Jamaah		Jalan Raya Jalaksana No.17, Maniskidul, Jalaksana، Kuningan
+-690433	10848717	Masjid An-Nur		Kuningan
 -690431	10850220			
+-690389	10872443	Masjid Baitussalam		Jl. Letjend S. Parman No.7، Cirebon Kabupaten
+-690377	10873617	Masjid Jami Baitul Iman Tenjomaya		Jl. Perdamaian، Cirebon Kabupaten
 -690361	10831574			
+-690337	10874984	Masjid Mujahidin		Gg. KH. Agus Salim No.23، Cirebon Kabupaten
 -690328	10834013			
 -690303	10834853			
 -690274	10898496	Masjid Al Muhajirin		
 -690245	10833064			
+-690241	10873989	Masjid Al-Furqon		Jl. Semboja، Cirebon Kabupaten
 -690230	10833692	Masjid Al-Huda		
 -690191	10832534			
 -690127	10835370			
+-690110	10849053	Masjid Al Adilah		Kuningan
 -690093	10847295			
 -690088	10835687			
+-689981	10872204	Masjid AttaQwa Kota Cirbon Jabar		Cirebon Kabupaten
+-689976	10880665	Masjid Jami' Baitunnur		Unnamed Road، Brebes
+-689804	10875287	Masjid Baiturrochman		Cirebon Kabupaten
+-689778	10875590	Masjid LDII Bojong Negara		Unnamed Road، Cirebon
 -689632	10835633			
+-689621	10886004	Masjid Asroful Amin		Jl. Sena 2، Brebes
 -689593	10850805			
+-689196	10830573	Musholla Noerzaman		Jl. Pasukan Sindangkasih Blok Ahad، Majalengka
+-689164	10830454	Masjid Assalam		Majalengka
+-689147	10830659	Masjid Al-Anhar		Majalengka
+-689120	10869727	Masjid jami Riyadhussolihin		Sindang Laut-Pabuaran No.2، Cirebon
+-689103	10849929	Masjid Desa Sangkanurip		Kuningan
 -688923	10852074			
 -688893	10888737			
+-688886	10830373	Masjid Agung Maja - Majalengka		Majalengka
+-688827	10877843	Masjid Jami Baitul Amilin		Brebes
+-688706	10849026	Masjid Jami Nurul Huda		Jl. Raya Bandorasa، Kuningan
+-688621	10872366	Masjid Jami Alkaromah Hulubanteng		Desa hulubanteng Pabuaran Cirebon، Cirebon Kabupaten
+-688501	10847275	Masjid Al-Barakah		Jl. Linggasana، Kuningan
+-688404	10899125	Masjid An Nasim Naza		Jalan Raya، Brebes
+-688379	10888553	Masjid Attaqwa		Jalan Raya Pejagan، Brebes
+-688154	10886946	Masjid AlMunawwaroh Sengon sabrang wetan		Jalan Kh Kaprawi 1، Brebes
+-688124	10851502	Masjid Jami Al-Falah		Kuningan
 -688110	10870336	Masjid Rest Area		
 -688109	10863399	Musola Nurul Huda		Dusun 5 Blok Karanganyar، Kabupaten Cirebon
 -688090	10868816	Musholla Nurul Mubin		Kabupaten Cirebon
 -687987	10899175			
--687968	10888582			
+-687968	10888582	Masjid Jami Nurul Hidayah		
+-687946	10847357	Masjid Nurul Falah		Cilimus, RT 11 RW 02، Kuningan
+-687894	10872241	Masjid Jami Darussalam		Jl. Kudukeras، Cirebon Kabupaten
+-687887	10849508	Masjid Al-Furqon		Jl. Raya Cilimus، Kuningan
+-687881	10847984	Musholla Miftahul Jannah Linggamekar		Gang Langgar No.09 RW 04، Kuningan
+-687875	10892228	Masjid Nurul Islam Karang Jaya		karang jaya rt 02 rw 09 52253، Brebes
 -687862	10868699	Masjid Al Bayyinah		
 -687781	10899239			
 -687666	10870742	Musholla Al Hikmah		Kabupaten Cirebon
+-687627	10867126	Masjid Al Falah Desa Jatipiring		Cirebon Kabupaten
+-687624	10899411	Masjid Al Istiqomah Luwungragi		Jl. H. Ambari Luwungragi، Brebes
 -687608	10863378	Musola Nurul Hidayah		Dusun 5 Blok Kebonawi، Kabupaten Cirebon
 -687600	10868699	Musholla Baitul Mu'min		Kabupaten Cirebon
 -687599	10870754	Musholla Baitul Mu'minin		Kabupaten Cirebon
+-687515	10878158	Masjid Jami Baiturrahmah		Jalan Letjen D I Panjaitan، Cirebon
+-687499	10884596	Masjid Al-Mubarokah		Brebes
+-687472	10891670	Masjid Baetul Mu' Minin Kluwut Barat Brebes		Kluwut Barat، Brebes
 -687468	10857985	Masjid		Kab.Cirebon
+-687456	10893678	Masjid Baitul Muawanah		R. Bulakamba No.218، Brebes
+-687440	10892314	Masjid Jami Al Munawaroh		Masjid، Brebes
 -687437	10846760			
+-687413	10895927	Masjid Adz Dzaky		Jalan Raya No.8، Brebes
+-687411	10894656	Masjid Besar Attaqwa Bulakamba		Brebes
 -687405	10869962	Musholla Al Ikhlas		Kabupaten Cirebon
+-687388	10872086	Masjid Nurul Huda		Cirebon Kabupaten
+-687374	10849219	Masjid Baiturrahmah		Kuningan
+-687283	10811909	Masjid Al Kamil Jatigede		Jemah, Kec. Jatigede، Sumedang
 -687262	10870743	Masjid Jami Darussalam		
+-687224	10888488	Masjid Jami Assaied		Pejangan, Pejagan، Brebes
+-687199	10828742	Masjid Jami Baiturrahim		Majalengka
 -687121	10863950	Musola Fathurrohman		Dusun، Kabupaten Cirebon
 -687118	10864229	Musola Al-Fitroh		Dusun، Kabupaten Cirebon
+-687099	10812247	Masjid Al Kamil Jatigede		Jatigede، Kecamatan Jatigede
 -687031	10864001	Mushola Mamba'us Sholah		Kabupaten Cirebon
 -687027	10864134	Mushola Baitul Rohmah		Kabupaten Cirebon
 -686946	10864183	Mushola Al-Mutholib		Kabupaten Cirebon
+-686904	10898055	Musholla Al Imron		RT.03/RW.04، Brebes
+-686903	10897282	Masjid Jamie Baitul Muttaqiin		Jalan Raya Pakijangan، Bulakamba
 -686875	10864282	Masjid Jami Al-Furqon		
 -686873	10879280			
+-686872	10848143	Masjid Al Hidayah		Kuningan
+-686866	10892848	Masjid Baitul Azizs		Jalan Dukuh Surnya Utama، Brebes
 -686845	10862456	Masjid Kaligawe		
 -686827	10864360	Musola Ar-Rohim		Dusun، Kabupaten Cirebon
 -686817	10847330	Masjid Al-Mukaromah		
 -686813	10864192	Musola Nurul Saiman		Dusun، Kabupaten Cirebon
+-686811	10869742	Masjid Raudlatul Jannah Serang Kulon		Gg. Masjid، Jawa
 -686774	10864363	Musola Darul Ulum		Dusun، Kabupaten Cirebon
+-686720	10849735	Masjid Agung Cilimus		Jalan Cilimus، Kuningan
 -686719	10849030			
+-686680	10800664	Masjid An Nur		Situ, Sumedang Utara, Sumedang, Indonesia، Sumedang
+-686668	10897778	Masjid Raya Jami Baitul Muttaqien Bangsri		\nBangsri Bulakamba Brebes، Brebes
 -686602	10858488	Masjid		Sedongkidul
 -686540	10861996	Masjid Jami'		Kab.Cirebon
+-686516	10899858	Ikatan Remaja Masjid Nurul Hidayah Klampok DC		Jalan Raya Klampok 7، Brebes
 -686481	10858587	Masjid		
 -686415	10858592	Tajug Balong		Sedong، Kab.Cirebon
 -686302	10858474	Masjid Sedong		Sedong
 -686223	10853104	Masjid		
 -686215	10851900	Masjid Al Ikhlas		
+-686173	10871714	Masjid Baithul Mukhlisin		Jl. Puri Langgeng VII، Cirebon Kabupaten
+-686074	10893425	Musholah Baitul Jannah		Jl. Nila، Brebes
 -686056	10857705	Masjid		Sedong، Kab.Cirebon
 -686046	10861669	Masjid Susukantonggoh		Susukantonggoh، Kab.Cirebon
 -686045	10800555			
--686011	10848517			
+-686011	10848517	Masjid At-Taqwa		
 -685994	10863366	Masjid		Curug، Kab.Cirebon
+-685927	10876041	Masjid Raudlatus Sholihin		Desa، Cirebon Kabupaten
 -685894	10862749	Masjid Balai Desa Wilulang		Cirebon
+-685841	10872636	Masjid Baitussholihin Desa Pakusamben Kec. Babakan Kab.cirebon		Desa Pakusamben، Cirebon Kabupaten
+-685801	10872208	Masjid Nurul Falah		Jalan Pangeran Sutajaya، Cirebon Kabupaten
+-685747	10868028	Masjid al-Fajar		Karangsembung
+-685675	10875991	Masjid Pabedilan Wetan		Cirebon Kabupaten
 -685636	10864492	Masjid		Kab.Cirebon
 -685613	10879885			
 -685515	10864024	Masjid Curug		Kab.Cirebon
+-685457	10856239	Masjid Al Iman		Jalan Windujaya, Putat، Winduhaji
+-685452	10880679	Masjid Baiturrahman		Astanalanggar Losari، Cirebon Kabupaten
 -685396	10859355			Cirebon
 -685320	10856280	Masjid Jami'		Putat
 -685271	10812000	Masjid Al-Munawwar Rohman		
 -685255	10864406	Masjid Pasar Karang Sembung		Cirebon
+-685233	10864127	Masjid Al Falaq		Dusun 1 Blok Puhun RT. 004 RW. 003، Cirebon Kabupaten
 -685231	10859025	Musholla		Kabupaten Cirebon
 -685209	10875822	Mushola Baitunajah		Kabupaten Cirebon
+-685196	10847579	Masjid Jami Alfalah Cibeureum		Kuningan
+-685193	10850520	Masjid Baitul Mamur		Jalan Citanduy 6، Kuningan
 -685169	10875904	Mushola Raudatusa'adah		Kabupaten Cirebon
 -685141	10860117	Masjid		Pesawahan، Kab.Cirebon
+-685087	10894547	Masjid Nurul Huda Pulogading		Jl Masjid Nurul Huda 62، Brebes
 -685041	10859520			Kabupaten Cirebon
+-685034	10824692	Masjid Baitu Zikri		Jl. Pejuang No.45، Majalengka
+-684995	10805103	Masjid An-nur		Dusun jumleng RT/RW 03، Sumedang
 -684974	10875061	Mushola Baiturrohman		Kabupaten Cirebon
 -684939	10862518	Masjid		
 -684924	10875661	Mushola Nurul Huda		Kabupaten Cirebon
 -684917	10875816	Mushola Baitusolihin		Kabupaten Cirebon
 -684916	10875472	Masjid Al Mukaromah		
+-684899	10864777	Masjid Al-Mujahidin Kubangkarang		Jl. Siliwangi No.20، Cirebon Kabupaten
+-684882	10850845	Masjid Sampora		Kuningan
+-684850	10861076	Masjid Taman Manis		Jl. Sindanglaut-Ciawi Gajah، Cirebon Kabupaten
 -684835	10875833	Mushola Nurul Hidayah		Kabupaten Cirebon
 -684830	10874770	Masjid Baiturrohim		
+-684813	10847231	Masjid Annurahman - Bagirang-Kuningan		Desa Bagirang، Cilimus
 -684791	10862007	Masjid Pondok Pesantren		
 -684777	10875053	Mushola At Taqwa		Kabupaten Cirebon
 -684743	10825556	Masjid Nurul Ilmi		Jalan Kebon Kawung، majalengka
@@ -306,28 +518,50 @@
 -684724	10861165	Musholla		Pesawahan، Kabupaten Cirebon
 -684717	10875821	Mushola Al Barokah		Kabupaten Cirebon
 -684714	10860944	Masjid Perumahan		Cirebon
+-684699	10886525	Masjid Nurul Mubarokah Karang Mangu		Brebes
 -684679	10861407	Masjid		Kab.Cirebon
 -684679	10875376	Mushola Al Islah		Kabupaten Cirebon
+-684654	10834044	Masjid Sangkanhurip		Majalengka
+-684621	10851176	Mushola Nurul Falah		Kuningan
+-684618	10850958	Masjid Al-Mukralim		Kuningan
+-684610	10830981	Masjid Jamie Nurul Huda		Majalengka
+-684610	10856769	Masjid Al Karomah		Putat، Kertawangun
 -684596	10862051	Masjid		Asem
 -684578	10875063	Masjid Tersana		
 -684566	10876261	Musholla		Kabupaten Cirebon
+-684565	10881386	Masjid Musyaffa		Brebes
 -684515	10875193	Musholla		Kabupaten Cirebon
 -684512	10875353	Musholla		Kabupaten Cirebon
+-684500	10881130	Masjid Nurul Huda		Jl. Pantura No.62، Brebes
 -684468	10823273	Mushola Al Furqon		Majalengka
 -684443	10862108			
 -684427	10875525	Musholla		Kabupaten Cirebon
+-684402	10811073	Masjid Besar Al-Muhsinin		Sumedang Regency
 -684370	10864010	Masjid Perumahan Karang Sembung		Cirebon
+-684370	10871242	Masjid Nurul Hikmah		Cirebon Kabupaten
 -684369	10862456			
+-684339	10880006	Masjid Al Qodiriyah		Jl. H. Abdul Ngalim No.68، Cirebon Kabupaten
 -684320	10875156			
 -684283	10864143	Masjid Muhammad Abdurrohman Az Zamaan		
 -684277	10880234			
 -684274	10861828			
 -684245	10875463	Musholla		Kabupaten Cirebon
+-684240	10880143	Masjid Arrohman Tuksari		dusun 3 tuksari desa panggangsari kecamatan losari kabupaten cirebon، Cirebon
 -684232	10875183	Musholla		Kabupaten Cirebon
+-684220	10828565	Masjid Jami At-Taqwa Abu Salam		Majalengka
 -684208	10864302	Masjid Jami' Nurul Falah		
+-684208	10880883	Masjid Amirul Mu'minin		Jl. Komp. Masjid Besar Amirul Mu'minin، Cirebon Kabupaten
 -684174	10875660	Mushola Al Hidayah		Kabupaten Cirebon
+-684053	10876492	Masjid Alfalah Pabedilankaler		Losari
+-684016	10801984	Masjid Besar Nurul Iman Situraja		Sumedang
+-683983	10801790	Masjid Agung Situraja		Jl. Sumawijaya, Situraja - Sumedang، Sumedang
+-683913	10812003	Masjid Al Kamil Jatigede		Jemah, Kec. Jatigede، Sumedang
+-683837	10881593	Masjid Jami Al Karomah Mulyasari		Masjid Jami Al Koramah، Cirebon Kabupaten
 -683818	10864020	Mushola Baabussalam		Kabupaten Cirebon
+-683775	10871390	Masjid Nurul Munawwaroh		Desa Kalimaro, Kec. Gebang, Kab. Cirebon، Cirebon
+-683750	10879762	Masjid Darussalam		Losari Lor، Cirebon Kabupaten
 -683724	10862899	MASJID MUARA BENGKENG		
+-683718	10824014	Masjid STIKES YPIB Majalengka		Jalan Gerakan Koperasi، Majalengka
 -683716	10862100	Mushola AL Hidayah 1		Kabupaten Cirebon
 -683716	10863940	MASJID JAMI DARUSALAM		
 -683712	10863929	Masjid Jami Darussalam		
@@ -337,6 +571,7 @@
 -683635	10861684	Mushola Nurul Falah		Kabupaten Cirebon
 -683620	10863648	Mushola Nurul Falah		Kabupaten Cirebon
 -683595	10861595	Mushola AL Hidayah 2		Kabupaten Cirebon
+-683594	10810317	Masjid Istiqomah PLTA Parakankondang		Sumedang
 -683594	10862113	Mushola Al Muttaqiin		Kabupaten Cirebon
 -683582	10862880	MASJID AL FALAH		
 -683567	10822136	Mushola Al Falah		Majalengka
@@ -345,17 +580,23 @@
 -683542	10821740	Msjid Al- Manar Majalengka Kulon		
 -683541	10861986	Masjid Al Iman		
 -683540	10861428	Mushola AL Maun		Kabupaten Cirebon
+-683535	10821974	Masjid Darul Arqom		Jalan Emen Slamet, Majalengka Kulon, Kec. Majalengka، Majalengka
+-683516	10823313	Masjid Agung Majalengka		Jalan Kyai Haji Abdul Halim، Majalengka
 -683466	10862197	Mushola Baitul Muttaqiin		Kabupaten Cirebon
 -683459	10862954	Musholah Dusun 1		Kabupaten Cirebon
+-683450	10825702	Masjid Al-Hikmah		Cigedang Bantarujeg، Majalengka
 -683449	10821557	Masjid Assakinah		
 -683435	10821985	masjid jamie kelurahan Munjul		
+-683432	10824590	Masjid Majalengka Wetan		Majalengka
 -683425	10845550			
 -683415	10861436	Mushola AL Fathonah		Kabupaten Cirebon
+-683389	10838045	Islamic Center Majalengka		Rajagaluh
 -683382	10858366			
 -683380	10861499	Mushola Miftahul Huda		Kabupaten Cirebon
 -683364	10862729	Mushola Al Hikmah		Kabupaten Cirebon
 -683346	10861352	Mushola Baitul Jamil		Kabupaten Cirebon
 -683334	10861459	Mushola Al Hidayah 3		Kabupaten Cirebon
+-683333	10821700	Masjid al - ishlah heuleut		Ds.heuleut kec.leuwimunding kab.majalengka، Majalengka
 -683333	10862554	Mushola Istiqomah		Kabupaten Cirebon
 -683313	10862677	Mushola Al Ikhlas		Kabupaten Cirebon
 -683295	10863519	MASJID AL FURQON		
@@ -368,41 +609,56 @@
 -683181	10861888	Masjid Jami' As Syuhada		Cirebon
 -683139	10863240	Masjid Al Barkah		
 -683132	10863048	Mushola Al hadad		Kabupaten Cirebon
+-683111	10852205	Masjid An-Nuridah		Cirebon
 -683109	10847265			
 -683106	10863857	Masjid Griya Martapada		
 -683102	10820705	Masjid Abdul Latif		
 -683099	10862629	Mushola AL Makmur		Kabupaten Cirebon
 -683077	10869694	MASJID BAITU SUADAH		
 -683068	10863054	Mushola Al Furqon		Kabupaten Cirebon
+-683041	10862282	Mushola Al Ikhlas		Jl. Raya Karangsuwung No.226، Cirebon Kabupaten
 -683018	10862917	Masjid Muta'alimin		
 -683016	10862745	Masjid An Nur		
+-683014	10855145	Mushola Nurul Balad Bakom		Jawa
+-683013	10870816	Masjid Baitul 'Atiq Desa Gagasari		Jalan Kalimaro، Cirebon Kabupaten
 -682982	10869231	MASJID NURUL YAKIN		
 -682947	10862068	Masjid SMKN 1 Lemahabang		Cirebon
+-682937	10870625	Remaja Islam Musholla As-Sholihin		Jl. Kramat Blok Soga Ds. Gagasari-Gebang-Cirebon، Cirebon
 -682928	10877162	Masjid Jami' Gofururahim		
+-682867	10872095	Masjid Babussalam		05, Jl. Alternatif Desa، Cirebon Kabupaten
 -682866	10862905	Musholah Baiturrohim		Kabupaten Cirebon
 -682861	10877021	Mushola Baitul Muslimin		Kabupaten Cirebon
 -682857	10862583	Mushola Nurul Hidayah		Kabupaten Cirebon
+-682824	10862280	PG Mosque Sindanglaut		Cirebon Kabupaten
 -682811	10863107	Mushola Al Furqon		Kabupaten Cirebon
+-682804	10820763	Masjid Darul Falah		Jalan K.H. Mahfudz، Majalengka
 -682765	10862947	Mushola Nurul Haq		Kabupaten Cirebon
+-682738	10876068	Masjid Playangan		Cirebon
 -682737	10862788	Mushola Al Hikmah		Kabupaten Cirebon
 -682730	10862562	Mushola Nurohman		Kabupaten Cirebon
 -682704	10862694	Mushola At Tasliman		Kabupaten Cirebon
+-682690	10822472	Masjid Nurul Ikhlas		Majalengka
 -682666	10872755	Mushola		Kabupaten Cirebon
 -682639	10862596	Mushola Baitul Mutaqin		Kabupaten Cirebon
 -682625	10861824	mushollah pak sadila		Kabupaten Cirebon
+-682600	10825444	Masjid Al Barkah		JL. Karyalaksana، Majalengka
+-682597	10824680	Masjid Jami Babussalam		Kelurahan Cicenang، Majalengka
 -682595	10861763	Masjid Al Furqon		Perumahan Sindang Laut Indah، Cirebon
 -682590	10862893	Masjid Al Huda		
 -682580	10861894	Musholla As Shofa		Kabupaten Cirebon
 -682566	10874750	Masjid AL Amin		
 -682544	10861903	masjid muhammadiyah		
+-682533	10883025	Masjid Jami brebes		Desa Limbangan, Kec. Losari، Brebes
 -682532	10862538	Mushola Nurul Huda		Kabupaten Cirebon
 -682528	10862788	Mushola Al Hadad		Kabupaten Cirebon
 -682493	10874696			
 -682475	10857340	MASJID AL HIDAYAH		
 -682448	10874270	Masjdi Abu Bakar		
 -682443	10864857	MASJID AL HIDAYAH		
--682440	10880647			
+-682440	10880647	Mosque Jami Asy'Syuhada Kalisari		
 -682429	10874808			
+-682426	10819993	Masjid King Abdul Chalim		Majalengka
+-682386	10847726	Masjid Al-Mir'At		Jl. Madirancan، Kuningan
 -682318	10857227	Mushola Al Furqon		Kabupaten Cirebon
 -682287	10873480	PAUD Dahlia		
 -682277	10872400	Masjid Agung Baiturghofur		
@@ -410,96 +666,158 @@
 -682265	10880474			
 -682234	10872662	Masjid Al-Amriyah		
 -682159	10872686	Masjid Abu Alamah		
+-682146	10853501	Masjid Hidayatul Muttaqin		Jl. R.A Kartini No. 39 Desa Durajaya Kecamatan Greged Kab. Cirebon Provinsi Jawa
 -682116	10872014			
 -682097	10873428	Mushola Baitul Muttaqin		Kabupaten Cirebon
+-682061	10819891	Masjid Jatipamor		Jalan Siliwangi، Majalengka
 -682059	10872587	Mushola Baiturahman		Kabupaten Cirebon
 -682055	10873254			
 -682043	10872424			
--682009	10855992			
+-682009	10855992	Masjid Jami al-Hidayah		
+-681998	10822601	Masjid Cikasarung		Majalengka
 -681980	10880419			
+-681973	10883427	Masjid Manarul Huda		Jl. Karang Dempel، Brebes
 -681911	10857851	Masjid Al Istiqomah		
 -681904	10872549	Masjid An Najah		
+-681850	10870399	Masjid kalipasung		Pantura، Cirebon Kabupaten
 -681843	10872741	Masjid Al Istigfaro		
 -681796	10872483			
 -681772	10864789	Mushola Nurul Iman		Kabupaten Cirebon
+-681723	10872343	Baiturrahmah Great Mosque		JL. Cirebon - Brebes، Cirebon Kabupaten
+-681717	10854439	Masjid Nurussalam		Jawa
+-681713	10886130	Masjid Imam Baihaqi prapag		Jl. TPI, RT.03/RW.06، Brebes
 -681666	10870407			
+-681661	10886249	Musolla Baitul Iman		Brebes
 -681640	10858688	Masjid Jami Al Falah		
 -681628	10863170	Masjid Al Bakah		
 -681585	10869660	MASJID NURUL HUDA		
+-681543	10852330	Masjid Nurul Huda		Jalan Kondang Sari، Cirebon Kabupaten
+-681527	10860100	Masjid Mustofa Mansyaul Huda		Cirebon Kabupaten
 -681475	10880397			
+-681474	10869832	Musholah Al Muhajirin		Cirebon Kabupaten
 -681464	10861566	Mushola Mamba'ul Ulum		Kabupaten Cirebon
 -681398	10863713	Masjid Baitul Mutaqien		
 -681335	10863239	Mushola Al Rohman		Kabupaten Cirebon
 -681301	10868082	Mushola Al Karomah		Kabupaten Cirebon
 -681255	10857398	MASJID DESA GUNUNG LEBAK		
+-681252	10844794	Masjid Baiturrahman Desa Paniis		Jalan Raya Paniis، Kuningan
+-681206	10824806	Masjid Jami Al Aman Cholid Bin Walid RA		Jalan Raya Tonjong، Majalengka
+-681186	10863827	Musholla Nurul Huda Ketitang		Jl. Ketitang، Cirebon Kabupaten
+-681077	10861678	Masjid Jami Al Hikmah		Desa Mertapadakulon Kec Astanajapura Kab Cirebon، Cirebon Kabupaten
 -681076	10863508	Mushola Al Magfiroh		Kabupaten Cirebon
 -681066	10868120	Mushola Nurul Huda		Kabupaten Cirebon
 -681061	10864857	Mushola Nurunni'mah		Kabupaten Cirebon
 -681056	10861404	Mushola Patwa		Kabupaten Cirebon
 -681008	10863578	Mushola Nurjati		Kabupaten Cirebon
 -680996	10863649	Mushola Tarbiyatulaulad		Kabupaten Cirebon
+-680913	10825543	Masjid Al Hidayah		Jl. Jatiwangi - Majalengka Komp. Bumdes Kutamanggu Blk. Sukajaya No.18، Majaleng
 -680849	10868163	Masjid Jami Nurul Anwar		
+-680831	10824284	Masjid Sirotol Mustaqien		Jalan Baribis، Majalengka
 -680806	10868514	Masjid Nurul Huda		
+-680777	10863675	Masjid Abu Bakar Japura Kidul		Cirebon Kabupaten
+-680732	10862047	Masjid Al Mustajabah		Dusun 1 Blok Manis, RT. 02 / RW. 01, Kendal, Astanajapura، Cirebon Kabupaten
 -680679	10861462	Masjid Baitul Akbar		Kabupaten Cirebon
 -680640	10860873	MASJID AGUNG PONDOK PESANTREN		
 -680619	10860643	Masjid Al Hikmah		
 -680605	10859956	Masjid At Taufiq		
 -680583	10860416	Mushola Al Mujahidin		Kabupaten Cirebon
+-680575	10818948	Masjid Jami Nuurul Muttaqien		Jl. Desa Panyingkiran No.11، Majalengka
 -680574	10859332	Masjid An Nur		
 -680569	10860061	Mushola Al Inayah		Kabupaten Cirebon
+-680563	10861852	Masjid Baitul Muttaqin		Cirebon
 -680512	10861019	Mushola Nurul Fajar Sidiq		Kabupaten Cirebon
+-680443	10842690	Masjid Nurul Huda		RT.2/RW.01، Kuningan
 -680426	10859233	Masjid Al Barokah		
 -680426	10861378	Mushola Sa'adah		Kabupaten Cirebon
 -680405	10860069	Mushola Al Muawanah		Kabupaten Cirebon
 -680393	10861185	Mushola At Taubah		Kabupaten Cirebon
 -680371	10863771	Mushola		Kabupaten Cirebon
 -680360	10860669	Mushola Babussalam		Kabupaten Cirebon
+-680358	10818536	Masjid Jamie Darussalam		Jl. Kh. Abdul Halim No.1000، Majalengka
+-680351	10816657	Masjid Bonang		Majalengka
+-680341	10863429	Masjid Keramat Al-Karomah		Jalan Syech Lemah Abang، Cirebon Kabupaten
 -680305	10861412	Masjid Al Hidayah		
+-680264	10822138	Masjid Al Huda		Rajin Wetan, Dawuhan, Leuwikidang, Kec. Majalengka، Majalengka
 -680258	10861331	Mushola Al Ishlah		Kabupaten Cirebon
 -680254	10863754	Masjid Darul Falihin		
+-680246	10862448	Masjid Darussalam		Jalan Tol Kanci-Pejagan، Cirebon Kabupaten
+-680242	10863264	Musholla Asy-Syafi'i		Dusun Singkil Utara Desa، Cirebon Kabupaten
 -680241	10861772	Mushola		Kabupaten Cirebon
 -680203	10861290	Mushola Al Amir		Kabupaten Cirebon
 -680171	10867509			
+-680151	10852446	Masjid Maitul Rohman Ci Rebon		Jalan Raya Beber، Cirebon Kabupaten
+-680114	10863170	Masjid Jami Darussalam		Jalan Astana Japura، Cirebon Kabupaten
 -680102	10861516	Mushola Al Anshor		Kabupaten Cirebon
 -680086	10861377	Mushola Al Mustajabah		Kabupaten Cirebon
+-680080	10818126	Masjid Al Muhajirin		Masjid Al Muhajirin, Perum Jl. Griya Prima Pesona، Majalengka
 -680040	10863734	Masjid Al-Hidayah		
+-680036	10882368	Masjid Jami' Baiturrohman		Jawa
 -680028	10861388	Mushola Al Muhajirin		Kabupaten Cirebon
 -679998	10863808	Mushola dan TK Al-Barokah		Kabupaten Cirebon
+-679917	10842841	Musholla Darusalam		Kuningan
+-679796	10821549	Masjid Jatisawit		Jl. Desa Jatisawit No.6، Majalengka
+-679712	10800260	Masjid Jami'at Taqwa		Sumedang
 -679664	10865333	Mushola Al Mukorobah		Kabupaten Cirebon
 -679652	10865404	Masjid Darutuqo		
+-679624	10856483	Masjid Al Akbar		Sinarrancang
 -679590	10865847	Mushola Al Hidayah		Kabupaten Cirebon
 -679573	10866554	Masjid Darussalam		
 -679559	10865980	Mushola Torikul Janah		Kabupaten Cirebon
 -679499	10866476	Mushola Nurul Hikmah		Kabupaten Cirebon
--679482	10846163			
+-679482	10846163	Masjid al-Barokah		
+-679432	10845145	Masjid Al furqon Darussalam		blok karang kancana، Kuningan
 -679318	10866037	Masjid Darul Niam		
--679190	10806043			
--679063	10804177			
+-679290	10806599	Masjid Jami Nural Munawaroh		Cikarah, Desa Bugel Tomo Sumedang، Sumedang
+-679257	10852876	Masjid Sumur Nangka		Beber
+-679190	10806043	Masjid An-Nur Godang		
+-679067	10852725	Masjid Fastabikul Khairat		Jawa
+-679063	10804177	Masjid Raya Nyalindung Sumedang		
+-679056	10802024	Masjid Jami' Baitul Hidayah		Sumedang
+-679035	10846492	Mushola Al Ikhlas Matangaji		Blok Sipetir، Cirebon Kabupaten
+-679021	10832987	Masjid Baitul Mutaqin		Cisetu, Rajagaluh، Majalengka
 -678940	10861774	Masjid Al Karomah		
+-678934	10803378	Masjid Al IKhlas - Silegok		Dusun Silegok، Sumedang
 -678906	10866131	Mushola Baitulmakmur		Kabupaten Cirebon
 -678898	10854641	Masjid Pondok Pesantren Benda Kerep		
 -678878	10864800	MASJID NURUL HUDA		
 -678842	10861394	Masjid Baiturahman		
+-678824	10817313	Masjid Al-Haqq Persis		Jalan Liangjulang، Majalengka
+-678786	10831819	Masjid Desa Jayi		Majalengka
 -678693	10847827	Masjid Al Hidayah		
 -678618	10861168	Masjid Nurul Huda		
+-678602	10857878	Masjid Jami Nurul Iman		Cirebon Kabupaten
 -678585	10847837	Mushala SDN 1		
+-678567	10817233	Masjid Nurul Amal		Jl. Siliwangi RT03/RW11, Blok Jamiasih, Liangjulang, Kadipaten، Majalengka
+-678491	10834566	Masjid Al Himmah		Majalengka
+-678473	10827288	Masjid Al-Mabrur Desa Sukarajawetan		Mesjid Almabrur Sukarajawetan، Majalengka
 -678453	10847215			
 -678445	10800020			
 -678444	10862856	Masjid Ar Raudah		
+-678419	10835763	Masjid Al Barokah		Buah Kapas, Sidawangi، Majalengka
 -678341	10847489	Masjid Al Hikmah		
+-678275	10848002	Masjid agung sumedang		Sumedang، Cirebon
 -678146	10845953	Masjid Al Salam		
 -678107	10861895	Masjid Baiturahim		
 -678104	10840330	MASJID BAITURROHMAN		
--677848	10856747			
+-678026	10841329	Masjid Jami Al'Muslimin Desa Cikalahang		Jalan Raya Cikalahang، Cirebon Kabupaten
+-677951	10859504	Masjid Arrafi Luwung		Perumahan Permata Pelangi، Cirebon Kabupaten
+-677906	10861253	Masjid Al Ihklas		Jalan Desa Setu Patok, Mundu, Kanci Kulon، Cirebon Kabupaten
+-677879	10838132	Masjid AL-Amanah, Sindangwangi		Jalan Imam Bonjol، Majalengka
+-677855	10842786	Masjid Jami An-Nur Desa Mandala		Cirebon Kabupaten
+-677848	10856747	Masjid Darul Muttaqien		
 -677794	10840387	MASJID ASSOBUR		
+-677763	10852660	Masjid Siratol. Mustakim Ciperna		Cirebon
 -677744	10840163	MASJID AL HIKMAH		
 -677739	10840513	MASJID NURUL IKHSAN		
+-677665	10841325	Masjid Jami Al'Muslimin Desa Cikalahang		Jalan Raya Cikalahang، Cirebon Kabupaten
 -677622	10840738	MASJID NURUL HUDA		
 -677619	10840411	MASJID JAMI' AL ISHLAH		
+-677569	10856318	Masjid At-Taqwa		Rest Area KM 207، Cirebon Kabupaten
 -677556	10856820			
 -677498	10856225			
 -677485	10853198			
 -677469	10852082			
+-677432	10817339	Masjid Lapangsari		Majalengka
 -677384	10832986			
 -677356	10856401			
 -677350	10856710			
@@ -512,86 +830,183 @@
 -677170	10832286			
 -677170	10832475			
 -677130	10832187			
+-677119	10860289	Masjid Jami At-Tuqo		Jl. Pantura، Cirebon Kabupaten
 -677107	10856650			
+-677094	10841470	Masjid Al Barokah Balad		Jalan Nyi Ageng Serang 2، Cirebon
 -677091	10832389			
 -677042	10845843			
 -677033	10832460			
 -676987	10851075			
 -676919	10854045			
 -676885	10832894	Masjid At-Taqwa		
+-676866	10856187	Masjid Al Hidayah		Pamengkang، Cirebon Kabupaten
+-676864	10850612	Masjid Jami' Al Kautsar		Cirebon
+-676857	10859225	Masjid Mundu Bestari		Cirebon Kabupaten
+-676828	10854205	Masjid Sumur Tetes		Cirebon Kota
+-676780	10848587	Masjid Syarif Hidayatullah		masjid syarif hidayatullah, Depan، Cirebon Kabupaten
 -676764	10841509			
+-676757	10849271	Masjid Pusaka Gerilya		Wanasaba Kidul, Talun، Cirebon Kabupaten
 -676751	10859195			
+-676727	10816533	Masjid Nurul Islam		Jl. Raya Barat، Majalengka
 -676695	10852607	Masjid Shiraathal Mustaqim		
 -676658	10832135	MUSHOLA AL-MUHAJIRIN		MAJALENGKA
+-676639	10816802	Masjid Al Firdaus Kadipaten		Jl Raya Utara، Kecamatan Kadipaten
+-676570	10813422	Masjid Nurul Iman		Sumedang
+-676562	10846357	Masjid NURUL MUHAJIRIN		Cirebon Kabupaten
+-676546	10848453	Masjid Baitul Hikmah		Gg. Flamboyan 2، Cirebon
+-676481	10855149	Masjid Al Munawaroh		Unnamed Road، Cirebon Kota
 -676480	10852528	Masjid Raudhatul Jannah		
+-676474	10844873	Masjid Jami' Baiturrahman Sindangjawa		Jl. Nyi Ageng Serang No.39، Cirebon Kabupaten
 -676468	10853548			
 -676436	10852882	Mushola		
 -676429	10854346			
--676372	10859751			
+-676395	10816980	Masjid At-Thoohir		Jl. Brawijaya No.1، Majalengka
+-676391	10812872	Masjid Raya Nyalindung		Sumedang - tomo، Sumedang
+-676372	10859751	Masjid Jami Al-Amin		
 -676362	10847827	Masjid Agung Sumber		
+-676336	10851433	Masjid Maslicha		Jl. Albasia Raya No.1، Cirebon Kabupaten
+-676272	10820878	Masjid Anwarul Huda		Gg. H.O.S No.1، Majalengka
 -676255	10832020	MUSHOLA MIFTAHUL HUDA		
--676112	10854396			
+-676241	10846638	Masjid JAM'I AL-GHUFRON, Taman Tukmudal Indah		Cirebon Kabupaten
+-676233	10818097	Masjid Miftahul Jannah		Perumahan Bumi Sawala Baru 7، Majalengka
+-676162	10814731	Masjid Tolengas		Jalan Raya Cijelag-Tomo، Sumedang
+-676161	10856340	Masjid Al-Falah		Jl. Adipura Lestari Raya I، Cirebon Kota
+-676120	10847772	Masjid Manbaul Ulum		Jalan Sunan Malik Ibrahim 4، Cirebon Kabupaten
+-676112	10854396	Masjid Sunan Kalijaga		
+-676109	10855550	Masjid Al Ikhlas		Komplek Taman Kalijaga Permai, JL. Taman 99-I، Cirebon Kota
+-676088	10817524	Mushola Baiturrahman		Jl. Jombol، Majalengka
 -676075	10852963			
 -676060	10851425			
+-676019	10813848	Masjid Besar Nurul Iman		Jalan Raya Cijelag-Tomo، Sumedang
+-675983	10856911	Masjid Al Muhajirin Griya Permai Pamengkang		Gerbang Permai Pamengkang، Cirebon
+-675960	10816727	Masjid Al-Kautsar		Majalengka
+-675960	10819443	Masjid Besar Al Ghufron		Jl. Pakauman No.48، Majalengka
+-675929	10848177	Masjid Al-Azhar Budur Ciwaringin Cirebon		Jl. Dewi Sartika، Cirebon Kabupaten
+-675927	10855427	Masjid Subulussalam		Jl. Permata Raya، Cirebon Kota
+-675914	10848912	Masjid Nur Aswitiyah		Jl. Pangeran Cakrabuana - kemantten، Cirebon Selatan
+-675900	10853346	Masjid Shiraathal Mustaqiim		Jalan Jenderal Sudirman 148، Cirebon
 -675877	10847009			
+-675876	10849860	Masjid Nurul Huda		Jl. Pangeran Cakrabuana، Cirebon Kabupaten
 -675806	10849397	Masjid Aswitiyah		
+-675800	10856934	Musholla Al-Ikhlash		Jl. Meteor III، Cirebon Kabupaten
+-675748	10859383	Al-Falah Great Mosque		Jl Raya Mundu، Cirebon
+-675731	10850730	Masjid An-Nur		Jalan Pangeran Cakra Buana، Cirebon
+-675680	10844348	Masjid Jami' Al-Ikhlas Sindangmekar		Cirebon Kabupaten
+-675639	10857157	Masjid Miftahul Jannah		Jalan Bimasakti, Banjarwangunan، Cirebon Kabupaten
+-675607	10816267	Masjid At-Thohir		Jalan Brawijaya 7، Majalengka
+-675581	10850325	Masjid Omar		Cirebon Kabupaten
 -675569	10853414			
+-675557	10831698	Mushola Al-Qodiri		Majalengka
 -675554	10831423	Masjid Jami Al-Ishlah		Jl. Raya Sindanghaji، Majalengka
+-675524	10854286	Masjid Merah Kedung Menjangan		Jl. Kedung Menjangan، Cirebon Kota
+-675521	10847596	Masjid Siroojul Muttaqiin		Cirebon
+-675510	10851666	Masjid Jami Nurul Huda		Jalan Jend Sudirman، Cirebon
+-675461	10839866	Masjid Nurul Huda		Cipanas, Dukupuntang، Palimanan
 -675445	10847376			
+-675389	10858120	Masjid Baitul Muttaqin		Ktr. Balai Desa Suci، Cirebon Kabupaten
 -675360	10851671	Masjid Desa Kecomberan		
 -675357	10853929			
+-675353	10848988	Masjid Baitul Maarif		Cirebon Kabupaten
 -675350	10847347			
+-675308	10819436	Masjid Jami Al-Islah		Samping masjid jami Al-Islah, jl proklamasi، Majalengka
+-675292	10818984	Masjid Jami Baiturrahman		Desa Genteng, Kec. Dawuan، Majalengka
 -675277	10847275	Musholah		Kabupaten Cirebon
+-675269	10856328	Masjid Al-Furqon		Jl. Gn Bromo No.18، Cirebon Kota
+-675259	10856081	Masjid Al-Ichwan		Jalan Gn. Merbabu Asih 225، Cirebon Kota
 -675236	10852569	Masjid At-Taubah		
+-675203	10845255	Masjid Baitul Makmur		Arukarun Kenanga، Cirebon Kabupaten
+-675180	10856717	Masjid Al-Manshuroh		Jl. GN Lawu، Cirebon Kota
+-675150	10854207	Masjid Jami Al Manaar		Jl. Lap. Udara Jl. Penggung Utara، Cirebon Kota
 -675149	10855947			
+-675108	10855489	Masjid Nurul Muttaqien		Ciremai Giri، Cirebon Kota
 -675030	10854245			
+-674999	10815812	Masjid Jami Al Hidayah		desa، Majalengka
 -674982	10846945			
--674951	10855870			
+-674951	10855870	Masjid Sunan Kalijaga		
+-674940	10819867	Masjid LDII Gandu		Majalengka
+-674934	10848041	Masjid Ar Rodloh		Jl. Raya Kaliwadas، Cirebon Kabupaten
+-674928	10853492	Masjid al-Hadi		Cirebon
 -674898	10854061			
+-674885	10849503	Masjid Kel Gegunung Kec Sumber Kab Cirebon		Cirebon Kabupaten
+-674884	10825005	Mushola Al Fatihah		Majalengka
 -674864	10850615			
 -674860	10856145	Masjid Raya Nurul Amal		Jalan Ciremai Raya No.128
 -674844	10855081	Masjid dan Petilasan Sunan Kalijaga		
+-674834	10843015	Masjid Nurul Falah		Warugede No.RT. 01, RT.01/RW.1، Cirebon Kabupaten
 -674813	10855439			
+-674796	10852822	Masjid Darussalam		Jl. Kalitanjung Jl. situgangga No.11a، Cirebon Kota
+-674795	10855959	Masjid Baitul Ma'mur		Jl. Gn. Guntur D V, RT.02/RW.09، Cirebon Kota
+-674795	10856399	Masjid Al-Banna Tampomas		Cirebon
 -674774	10852954			
 -674759	10854163			
--674745	10822936			
+-674745	10822936	Masjid Jami Baiturrohim		
 -674740	10856124			
+-674713	10853649	Masjid Jami As-Syuhada		Jalan Kalitanjung, Indonesia، Cirebon Kota
+-674661	10817208	Masjid Al Falah		JL Bantar Nagara, Kadipaten، Majalengka
 -674659	10856406			
+-674626	10834215	Masjid Jami Daarul Mutaqien		Majalengka
+-674617	10855960	Masjid Al-Ittibah		Jalan Gunung Kelud 2 Blok D 20، Cirebon Kota
 -674611	10855156	Masjid Kassiti		
 -674605	10855814			
--674598	10856615			
+-674598	10856615	Masjid As Salam		
+-674592	10849115	Masjid Nurul Huda Watubelah		Cirebon Kabupaten
+-674562	10858549	Masjid Miftahul Huda		JL Api Api, RW.09، Cirebon Kota
 -674520	10854271			
 -674472	10852559			
+-674396	10853982	Masjid Ar-Rahman		Jl. Evakuasi No.1A، Cirebon Kota
+-674368	10800585	Masjid Nurul Iman		Jalan Raya Cibodas، Sumedang
 -674357	10854285			
 -674340	10854498			
 -674311	10852157			
+-674309	10853214	Masjid Al Muhajirin		Komplek Mega Nusa Indah, Jalan Sekar Kemuning، Cirebon Kota
 -674282	10855233			
 -674274	10856481			
 -674269	10856785			
+-674264	10849297	Masjid Raya Umc		Jl. Fatahillah, Watubelah، Kecamatan Sumber
 -674263	10852309	Masjid At-Taubah		
 -674252	10856387			
 -674249	10852636			
+-674232	10854224	Masjid Jami' Al-Ikhlas Manarussalam		Jl. Evakuasi Gg. Langgar، Cirebon Kota
 -674225	10851476			
 -674207	10856926	Mushola		
+-674206	10856270	Musholla Tajug Ingsun		Jl. Ahmad Yani، Cirebon Kota
 -674184	10845390	Masjid Al-Hidayah Desa Getasan		Perempatan Desa Getasan، Cirebon
+-674161	10857717	Masjid Pelita Taqwa		Jl. Jend. A. Yani No.143، Cirebon Kota
+-674152	10825242	Masjid Al-Ikhwan		Jl. Nasional 5 No.16، Majalengka
+-674144	10854129	Masjid Al- Karomah		Mekar Cicalung, Jl. Evakuasi Gg. Al-Karomah، Cirebon Kota
 -674136	10853608			
+-674126	10842664	Masjid Jami Baitus Syuada		Ktr. Desa Kepuh Palimanan، Cirebon Kabupaten
 -674110	10857173	Masjid Hijau		
+-674101	10855969	Masjid Perumnas Burung		Jalan Perkutut III، Cirebon Kota
+-674094	10854266	Masjid Ar-Rahman		Jalan Evakuasi, Indonesia، Cirebon Kota
+-674090	10846922	Masjid Jami' Baiturrohmah		Cirebon Kabupaten
 -674088	10847258			
 -674027	10853537	Mushola Al-Iman		
 -674009	10852850			
 -674008	10853172	Masjid Al Husna		
+-674004	10849433	Mushola Polsek Sumber		Cirebon Kabupaten
 -673979	10854043	Masjid Jami' Al Munawaroh Sicalung		
+-673967	10856705	Musholla Baitul Karim		Jalan Kutilang 8 No.201، Cirebon Kota
+-673946	10800948	Masjid Agung Conggeang		Dsn.Kaum, Desa Ke.Conggeang, Kab.Sumedang, Jl. Legok - Conggeang، Sumedang
 -673920	10852557	Masjid Al-Hidayah		Kota Cirebon
+-673920	10855063	Masjid Sunan Gunungjati Garmini		Jalan Kesambi Raya, Indonesia، Cirebon Kota
+-673902	10858234	Masjid Jami' Ar Rayyan		Jl. By Pas Kalijaga Komplek Pegambiran Estate Kel، Cirebon Kota
+-673893	10834721	Mushola Abdul Rouf		Jln. Kiyai Abdul Rouf، Majalengka
+-673875	10856673	Masjid At-Ta'awun		Jl. Ketilang Raya No.39، Cirebon Kota
 -673864	10853637			
--673855	10851960			
+-673855	10851960	Masjid Al-Hikmah		
+-673830	10855042	Masjid As Syifa RS Ciremai		Jl. Pangeran Drajat No.40 A، Cirebon Kota
 -673813	10855393			
 -673804	10852527	Musholla Al Fakhriyah		Kota Cirebon
--673801	10854831			
+-673801	10854831	Masjid Al-Muqoyyim		
 -673795	10852411	Masjid Al-Ikhlas		Kota Cirebon
+-673794	10856155	Masjid Ma'had Dhiya'us Sunnah		Gg. Putat، Cirebon Kota
 -673783	10847544	Mushola Al-haqq		jalan ki gedhe mayaguna perumahan telaga cempaka permai، Kabupaten Cirebon
+-673779	10822419	Masjid At-Taqwa		Majalengka
 -673764	10852241	Masjid Al-Sulthan		
 -673758	10852681	Masjid Graha Alwita		Kota Cirebon
 -673724	10851851	Masjid Al-Fatih		
+-673719	10843942	Musholah babusalam		Jl. Arya Salingsingan، Cirebon Kabupaten
 -673718	10854924	Musholla Shell		Kota Cirebon
 -673709	10853732			
 -673700	10854352			
@@ -600,6 +1015,10 @@
 -673673	10855389	Masjid Jami Nurul Iman		Jalan Pangeran Drajat، Kota Cirebon
 -673666	10854436	Masjid An-Najah		
 -673662	10855067			
+-673653	10857591	Musholla Nurul Huda		Jl. Buyut Jl. Gambir Baru, RT.01/RW.15، Cirebon Kota
+-673616	10854684	Masjid Al-Jumhur		Jl. Sunyaragi No.37، Cirebon Kota
+-673606	10849391	Masjid Raya - UMC		Cirebon Kabupaten
+-673599	10853152	Masjid Al-Kautsar		Jalan Perjuangan، Cirebon Kota
 -673598	10853658	Masjid SMA Negeri 7 Kota Cirebon		
 -673577	10853473	Masjid Al-Istiqomah		
 -673575	10852639	Al-Hidayah		
@@ -609,7 +1028,9 @@
 -673554	10855966			
 -673540	10852066	Masjid Baiturrahman		
 -673536	10853319	Masjid Al-Jami'ah		
+-673532	10855587	Masjid Al Irsyad		Jl. Pangeran Drajat، Cirebon Kota
 -673525	10854019	Masjid Al-Munawarah		
+-673513	10848554	Masjid Keramat Pasalakan		Cirebon Kabupaten
 -673506	10853855			
 -673500	10853581	Masjid Baitul Muttaqin		
 -673483	10853521	Masjid Luhur Al Kautsar		
@@ -622,46 +1043,89 @@
 -673380	10857235			
 -673374	10853386			
 -673352	10857107			
+-673350	10838636	Masjid Hijratul Muttaqin		Perumahan GSI
+-673314	10855902	Masjid Al-Hidayah		Jl. Harapan Mulya, RT.05/RW.05، Cirebon Kota
 -673311	10826153	Masjid Al Huriyah		
 -673295	10858503			
+-673286	10842451	Masjid Ds Cilukrak		Cirebon Kabupaten
+-673283	10849108	Masjid Agung At-Tajdid		Jalan Tangkil Gede, Watubelah، Cirebon Kabupaten
+-673266	10852034	Masjid Perumahan Kedawung Regency 2		Cirebon Kabupaten
 -673260	10853279	Mushalla Bait Al-Hikmah		
 -673226	10851762	Masjid Miftahul Jannah		
+-673223	10855666	Masjid Al Marqi		JL. Simaja Utara, RT.01/06، Cirebon Kota
+-673207	10857569	Masjid Besar Al-Ma'mur		Jalan Kemakmuran، Cirebon
 -673201	10854124	Musholla McD		Kota Cirebon
+-673161	10847148	Masjid Baitul Mutaqin		Jalan Pamijahan، Cirebon Kabupaten
+-673138	10853868	Masjid Rhaudhatul Ilmi (Kampus 3 Unswagati)		Cirebon Kota
 -673128	10829799	Mushola		Jl Jahalaksana، Majalengka
+-673116	10855598	Masjid Gunung Jati -Kesambi		Jalan Kesambi 173، Cirebon
+-673072	10855264	Masjid Al Azhar Hamka		Gg. Melati Suci 8، Cirebon Kota
 -673071	10853625	Musholla		Kota Cirebon
--673032	10852162			
+-673053	10856631	Masjid Kasepuhan, Cirebon.		Cirebon
+-673045	10856002	Masjid Nur Hidayatullah		Jl. Lapangan Bola، Cirebon Kota
+-673032	10852162	Masjid Al Ikhlas		
 -673031	10829648	Al-Hikmah		Gg Mushola، Majalengka
 -673008	10854283	Masjid Sa'adatul 'Amal		
--673007	10854770			
+-673007	10854770	Masjid Margasari Cirebon		
+-673002	10852583	Masjid Jami' Nurul Falah		Kalikoa، Cirebon Kabupaten
 -672991	10855382	Masjid Syarif Hidayatullah		
+-672965	10843502	Masjid Al-Karomah		Desa Depok kec.Depok kab.Cirebon jl jowar no.10، Cirebon Kabupaten
+-672955	10856703	Masjid Jami Cucimanah		Jl. Jagasatru، Cirebon Kota
 -672933	10826713	Masjid Ciborelang		
--672919	10853408			
+-672919	10853408	Masjid as-syauqi		
 -672919	10854567	Masjid Nurul Ilmi		
 -672917	10854254			
 -672880	10829510	Mushola		Jl Blok Rabu - Lebak، Majalengka
 -672835	10829956	Mushola Pa Ilyas		Jl PNPM، Majalengka
+-672807	10821204	Mushola Hidayatul Ikhwan		Majalengka
 -672805	10853835			
 -672780	10829846	Mushola Pa Kosim		Gang Rt 3، Majalengka
+-672769	10851752	Masjid AL MUHAJIRIN		Griya Mukti Asri, Jl. Kedungdawa، Cirebon Kabupaten
 -672735	10829755	Baitul Majid		Jl. Palasah-Pasir، Majalengka
 -672725	10829471	Mushola		Majalengka
 -672724	10829282	Mushola		Jl Palasah - Cisambeng، Majalengka
+-672700	10846532	Musholla al Muhsinin		Cirebon Kabupaten
+-672698	10856329	Masjid Jami' Al Hidayah		Jl. Pekalipan، Cirebon Kota
+-672692	10849062	Masjid Nahdlatul Iman		Kertasari، Cirebon Kabupaten
 -672689	10853038			
 -672688	10857054	Langgar Agung		
+-672669	10850695	Masjid Roudlatul Jannah		Jl. Ki Ageng Tapa No.32، Cirebon Kabupaten
+-672659	10857232	Masjid Pejlagrahan		Cirebon Kota
+-672639	10854920	Masjid Nurul Huda - RW. 05 Sidamulya		Gg. Terate، Cirebon Kota
+-672632	10853556	Masjid Al Jama'ah		Jalan Werkudara Raya, Kedawung، Cirebon Kabupaten
 -672628	10829570	Mushola		Jl Blok Kamis-Blok Minggu، Majalengka
+-672617	10856190	Musholla Nurjati		Jl. Lawanggada، Cirebon Kota
+-672600	10857102	Masjid Kasepuhan Cirebon		Jalan Pesunggingan، Cirebon Kota
+-672580	10855132	Masjid Mubarak		Jl. DR. Cipto Mangunkusumo Gg. Anggrek No.75، Cirebon Kota
+-672575	10857742	masjid al amanah		Kesunean Tengah، Cirebon
 -672560	10852017	Masjid King Abdul Chalim		
 -672555	10857000	Masjid Agung Sang Cipta Rasa		Jalan Jagasatru، cirebon
+-672554	10853883	Musholla Ruang Tunggu TOYOTA AUTO 2000 Cirebon		Lt:II Ruang Tunggu Service Toyota AUTO 2000 Cirebon، Cirebon
+-672545	10845612	Masjid Jami Nurul Huda KEDUANAN		Keduanan, Depok Cirebon، Cirebon
+-672545	10855627	Masjid Miladul Muttaqin		Jl. DR. Sutomo، Cirebon Kota
 -672513	10856498	Tirta Sumirat Langgar Keramat		
+-672505	10843299	Masjid Baitus Salam		Cirebon Kabupaten
+-672479	10851059	Masjid Al-Muhajirin		Perumahan Griya Mukti Asri، Cirebon
 -672472	10829302	Mushola Al Jami		Jl Palasah - Cisambeng، Majalengka
 -672472	10852949			
+-672465	10853246	Masjid Asy Asyauqi Werkudoro Bima Permay		Werkudoro Bima Permai، Cirebon
+-672457	10854957	Masjid Jami Nur Rohman		jln suradinaya utara Gg. Masjid, RT.05/RW.06، Cirebon Kota
 -672435	10829301	Mushola		Jl Palasah - Cisambeng، Majalengka
+-672405	10857237	Masjid Al-Istiqomah		Jl. Kasepuhan, RW.10، Cirebon Kota
 -672378	10854292			
 -672374	10829744	Mushola		Gg Rt 5 Senin، Majalengka
 -672374	10855871	Masjid Jami Nurul Huda		
 -672344	10857492	Masjid Aris Munandar Cangkol Selatan		
--672309	10854003			
+-672342	10846732	Masjid Baitussalam		Cirebon Kabupaten
+-672316	10855139	Masjid Miftahul Jannah		Gg. Cemp. Dalam I No.78، Cirebon Kota
+-672309	10854003	Masjid Nurul Falah		
+-672293	10844416	Masjid Pusaka Sidapurna		Cirebon Kabupaten
 -672267	10854853	Masjid Al-Bahar TNI AL		
 -672251	10856244	Masjid Lautze 3		
+-672245	10817337	Mushola Al Ikhlas		Pakubeureum Kertajati Majalengka، Majalengka
 -672234	10857577	Masjid Jami Bahrul Faraah Lemahwungkuk		
+-672225	10850489	Masjid Al Kalimulmutaqin		Jalan Raya Plumbon - Palimanan, Karangasem، Cirebon Kabupaten
+-672218	10853446	Masjid Fatahillah		Gg. Sijombang، Cirebon Kabupaten
 -672181	10825405	Masjid Jami At-Taqwa		
 -672171	10856691	Masjid Keraton Kanoman		
 -672155	10857132			
@@ -672,39 +1136,59 @@
 -672050	10854710	Musholla Baabusallam		Jalan Sasana Budaya، Kota Cirebon
 -671995	10855998			
 -671979	10855262			
+-671975	10851417	Masjid Toyibah Astapada		Jl.kiageng Tapa Ds.astapada، Cirebon Kabupaten
 -671949	10856575	Masjid Jami Jagabayan		
 -671914	10854859	Masjid Az-Zaytun		Kota Cirebon
+-671888	10816942	Masjid Al istiqomah		Majalengka
 -671885	10855142			
+-671881	10856888	Masjid An-Nur		Jl. Kantor No.34، Cirebon Kota
 -671844	10855901	Masjid Kusuma Bhakti		
 -671823	10825387	Mushola Nurul Huda Wal Arkam		"Jalan Lemah Putih, Jatisura, Jatiwangi"، Majalengka
+-671819	10856747	Masjid Abdurrokhim		Jl. Panjunan No.28، Cirebon Kota
 -671801	10855308			
 -671773	10854313	Masjid Al Istiqomah		
+-671763	10849649	Masjid Nurul Karomah Megu Cilik		Megu Cilik، Cirebon Kabupaten
+-671753	10828990	Masjid Jami' Nurul Yaqiin Cisambeng		Jalan Masjid Desa Cisambeng, Palasah, Indonesia، Majalengka
 -671747	10856607	Masjid Merah Panjunan		
+-671739	10853440	Masjid Darul Ulum		Jl. Cideng Raya No.194e، Cirebon Kabupaten
+-671727	10852101	Masjid Baitul Muttaqiin		Jl. Kedungdawa، Cirebon Kabupaten
 -671723	10856055			
 -671707	10855156			
+-671706	10847240	Masjid Jami Baithurrahman		Cirebon Kabupaten
 -671693	10855224			
 -671690	10849046	Masjid Mu'tamarul Huda		
+-671690	10851731	Musholla Al Firman		Cirebon Kabupaten
 -671659	10855666	Masjid Jami Al-Hidayah		
+-671648	10854501	Masjid At-Taubah		Cirebon Kota
 -671618	10856089	Masjid Miftahul Hayat		
 -671589	10850373	Masjid Kramat Megu Gede		
 -671581	10855468	Masjid Jami Al-Mujahidin		
--671560	10855214			
+-671560	10855214	Masjid Al-Zaitun		
+-671555	10856522	Masjid Asyafi'ie Bayasut		Jalan Pekarungan 70، Cirebon
 -671551	10855117	Masjid Al Barokah		
+-671529	10843140	Masjid Al Minna		Gg. Sumur Bandung, RT./Rw/RW.018/007، Cirebon Kabupaten
 -671505	10854949			
--671497	10855712			
+-671497	10855712	Musholla Al-Fatah		
 -671478	10856212	Masjid Jami Baabussalam		
 -671475	10855622			
 -671463	10855424			
 -671461	10856878	Masjid Nur Mina		
+-671429	10810598	Masjid Al-Falaq		Sumedang
 -671409	10856091	Masjid Al-Barokah		
 -671399	10850021			
--671365	10824264			
+-671393	10849755	Masjid Baitul Mukhlishin		Megu Cilik، Cirebon Kabupaten
+-671389	10852731	Masjid Baitusslam Kedung Jaya Kab Cirebon		Desa Kedung Jaya Kab. Cirebon، Cirebon
+-671365	10824264	Masjid Baetus Safar		
+-671356	10853029	Masjid Jami Al Ikhlas		Cirebon Kabupaten
 -671353	10810388	Mesjid Al Falah Ujungjaya		
--671350	10855549			
+-671350	10855549	Masjid Nur Hidayah		
+-671327	10824149	Masjid Bank Syariah Indonesia Cipali		Rest Area, Jl. Tol Cikopo - Palimanan No.Km 166A، Majalengka
+-671312	10853911	Masjid Al Ittihad		Jl. Simega III، Cirebon Kabupaten
+-671311	10853753	MTs Islamic Centre		Komplek Tuparev No. 111, Jl. Islamic Centre، Cirebon Kabupaten
 -671289	10855066	Musholla MTH		Jalan Dokter Cipto Mangunkusumo، Kota Cirebon
 -671256	10855940			
 -671253	10853193	Mushola		
--671253	10854919			
+-671253	10854919	KSPPS BMT Lariba Islamic Centre Kab.Cirebon		
 -671233	10855176	Masjid Ar Rahman		Jalan RA Kartini، Kota Cirebon
 -671232	10855300	Masjid Jami Al-Fithroh		
 -671199	10849869			
@@ -712,119 +1196,221 @@
 -671176	10845669			
 -671159	10855554	Musholla		
 -671144	10849557			
+-671139	10845314	Masjid Al Imam		Cirebon Kabupaten
 -671139	10855126	Masjid Al-Iman		
+-671130	10848245	Masjid usisa ala taqwa, desa bodesari, plumbon, cirebon		Cirebon Kabupaten
+-671109	10850166	Masjid Nurul Bayan		Cirebon Kabupaten
 -671109	10854996			
+-671073	10850454	Masjid Al Khotib		Jalan Syekh Bayanillah, Setu Kulon, Weru، Cirebon Kabupaten
 -671070	10855414			
+-671060	10832666	Masjid Jami An-nur Desa Gelok Mulya		Jl. Gelok, mulya, Kec. Sumberjaya, Kabupaten Majalengka, Jawa Barat 45468، Majal
 -671040	10853447	Masjid Darussalam		
 -671031	10855078			
+-671030	10853951	Masjid Jami Teja Suar		Jalan Cempaka Wiratama, Kedawung, Kedungjaya، Cirebon Kabupaten
+-671021	10853718	Masjid Teja Suar Muhammadiyah		Jl. Tuparev No.mor 70، Cirebon Kabupaten
+-671007	10843994	Masjid Al-Misbah		Kompl Baloi Satpam Bl A,Baloi,Nongsa، Cirebon Kabupaten
 -670998	10855831	Masjid Raya At-Taqwa		Jalan RA Kartini، Kota Cirebon
+-670983	10841703	Masjid Jami Nurul Falah		Cirebon Kabupaten
+-670977	10850076	Mushola Al-Ikhlas		Cirebon Kabupaten
+-670974	10856547	Masjid Nur Iman (Yayasan Nur Iman)		Jl. Sisingamangaraja, Jl. Sembilang Jl. Nasional 1, RW.1، Cirebon Kota
+-670937	10852718	Al-Falah Mosque		Jl. Raya Cirebon - Bandung No.5، Cirebon Kabupaten
 -670934	10855159			
+-670929	10836115	Masjid Miftaahussa'aadah		Desa Paningkiran، Majalengka
 -670928	10856164			
 -670926	10856711	Masjid Al-Akhlaq		
 -670914	10855499			
 -670903	10852157	MASJIDRT 03/02		
+-670892	10849181	Masjid Darussalam Tegalwangi		tegal wangi، Cirebon Kabupaten
+-670888	10843414	Masjid Besar Raudlatul Muttaqien		Alun-alun Palimanan، Cirebon Kabupaten
+-670868	10856638	Musholla Daarut Taubah		Gg. Lundu، Cirebon Kota
 -670862	10855222			
 -670847	10855690			
 -670829	10856042	Musala		
 -670828	10855451			
 -670819	10855075	Masjid Al-Falah		
+-670807	10850563	Kantor Sekretariat Masjid Besar Al-Mustaqim		Jalan Fatahillah، Cirebon Kabupaten
+-670803	10851991	Mushola		Cirebon Kabupaten
 -670801	10856533			
 -670792	10856026	Masjid Al Ikhlas		
+-670765	10842544	Masjid Nurul Islam		Cirebon Kabupaten
 -670762	10853394	Masjid Ar-Roudhoh		
 -670752	10856464			
 -670742	10847231	Musholla AN NUR		Kabupaten Cirebon
 -670742	10855521			
+-670735	10853872	Masjid Al Hidayah		Kebun Kunir Kedungjaya, Kedawung, Kedungjaya، Cirebon Kabupaten
+-670691	10842903	MBS Musholla Baitus Solihin		Blok Solihin RT 04 RW 01 Desa Lungbenda Kec. Palimanan Kab. Cirebon، Cirebon
 -670683	10855729	Masjid Al-Kautsar		
 -670681	10854971			
 -670672	10855912			
 -670668	10848928	Masjid Al Hikmatur Robbi		"Tegalwangi, Weru, Cirebon, Jawa Barat"
--670654	10855439			
+-670654	10855439	Masjid Nurul Huda		
+-670653	10847768	Masjid Darul Huda		Blok Sawajaba, Desa Gombang, Kecamatan Plumbon، Cirebon
 -670648	10854896			
 -670646	10856719			
+-670633	10843330	Masjid Nurul Ilmi		Cirebon Kabupaten
 -670633	10847331	Musholla Az ZAHROH		Kabupaten Cirebon
--670626	10822508			
+-670626	10822508	Masjid Baetus Safar		
+-670618	10844775	Masjid Dana Winangun, Klangenan		Desa Klangenan، Majalengka
 -670617	10850461	Masjid Musyawirin		
 -670608	10852758			
+-670600	10846022	Mushola Al Muhajirin Perumaha		Mushola Al Muhajirin Perumahan GRAHA ARKHA - Depok 45653، Cirebon Kabupaten
+-670600	10856136	Masjid Ash-Shamad		Jalan Suratno، Cirebon
+-670590	10832635	Mushola Al-Amanah		Majalengka
 -670573	10855575	Musala		Kota Cirebon
+-670565	10825488	Mushola An Nur		Kampoeng Wates، Majalengka
 -670563	10855196			
+-670540	10850773	Masjid wotgali		Jl. Raya Plered - Cirebon، Cirebon Kabupaten
+-670537	10851215	Masjid Al Arofah Weru Kidul		Mas Rara Kemuning, Jl. Nyi Arumsari، Cirebon Kabupaten
+-670531	10841651	Masjid Jami Gempol		Jl. Leuwimunding-Palimanan No.140، Cirebon Kabupaten
 -670524	10855414			
 -670522	10855826			
 -670519	10855074	Masjid Al-Mizan		
+-670502	10851520	Masjid Raya Panembahan Cirebon		Jl. Panembahan Ratu No.128، Cirebon Kabupaten
 -670502	10856114			
+-670478	10842810	Masjid Al-Ikhlas Green Palimanan		Masjid Al-ikhlas Green Palimanan، Cirebon Kabupaten
 -670475	10847991			
+-670475	10853209	Musholla Al Hikmah		Cirebon Kabupaten
+-670471	10851912	Masjid Al-Auliya		Blk. Canggong No.7، Cirebon Kabupaten
 -670470	10855655	Masjid Jami' Assalam		Jalan Stasiun Kejaksan، Kota Cirebon
+-670452	10845877	Masjid Jami Nurul Iman		Blok Rawan، Cirebon Kabupaten
+-670438	10809382	Masjid Al-Ikhlas		Jl. Ujung Jaya Cikamurang No.16، Sumedang
 -670438	10855522	Musala		Kota Cirebon
 -670429	10853453			
+-670425	10851429	Musholla Jatisari		Cirebon Kabupaten
+-670422	10855959	Masjid Al-Falah		Jl. Moh. Toha No.42, RT.004/RW.008، Cirebon
 -670414	10848582	Mushola Duku Setu		Bodesari، Kabupaten Cirebon
--670381	10855783			
+-670381	10855783	Masjid Jami' Al-Karomah		
+-670370	10844852	Masjid An-Nur Jamblang		Cirebon Kabupaten
 -670370	10855505			
--670359	10850698			
+-670359	10850698	Masjid Jami Nurussobah		
 -670359	10855336	Musala Al-Manfaat		
 -670332	10847725	Masjid Karangmulya		"Karangmulya, Plumbon, Cirebon, Jawa Barat"
 -670330	10856463			
+-670325	10849891	Masjid Jambe Tegalsari		Jl. Otto Iskandardinata، Cirebon Kabupaten
 -670320	10854860			
 -670313	10855013			
+-670308	10843165	Mushollah Al-Muhyi		RT.003/RW.002، Cirebon Kabupaten
 -670302	10856228	Masjid Irsyadul Ula		
 -670294	10836068			
+-670291	10846322	Masjid Al-Iman		Cirebon Kabupaten
 -670277	10856042			
--670272	10855266			
--670252	10846772			
+-670272	10855266	Mushollah Al Akbar		
+-670267	10842480	Masjid Nurul Islam		Cirebon Kabupaten
+-670262	10832186	Masjid Jami Al-Falah		Jl. MT. Haryono No.16، Majalengka
+-670253	10827691	Masjid Jami Al-Barokah		Desa Tegalaren، Ligung
+-670252	10846772	Masjid Al Jabbar Plumbon Cirebon		
 -670234	10853228			
 -670233	10848220			
 -670217	10854740	Masjid Adz-Dzikra		
 -670214	10847504	Masjid AL MAKMUR		"Plumbon, Cirebon, Jawa Barat"
+-670205	10845700	Masjid Keramat Kebagusan		Jl Moh Ramdan Blok Kebagusan، Cirebon
 -670180	10855862			
+-670168	10840600	Masjid Nurul Huda		Cirebon Kabupaten
 -670162	10854957	Masjid Santun Muhammadiyah		
 -670156	10855653			
 -670155	10848126			
 -670152	10855086			
 -670137	10856298			
--670136	10855382			
+-670136	10855382	Masjid Mudin Agung		
+-670115	10832671	Masjid Jami Darussalam		Jalan، Majalengka
 -670109	10854047	Masjid Al Hasanah		
 -670102	10855969			
+-670097	10849411	Masjid Jami Al-Barokah		Jl. Nyi Gede Cangkring No.18، Cirebon Kabupaten
+-670095	10850912	Masjid Jami' Al-Munawwir		Jalan Syeh Datul Kahfi Blok. Sibunder Trusmi Kulon، Cirebon Kabupaten
 -670091	10856157	Masjid Nurul Huda		
 -670086	10855043			
 -670053	10855881	Masjid Al-Husna		
 -670047	10855392			
 -670044	10855567			
+-670042	10851295	Masjid Buyut Trusmi		Cirebon Kabupaten
 -670039	10854151			
 -670020	10852559	MASJID PERUM BAD		
 -669963	10856156	Masjid Jami Al Aqobah		
 -669946	10853403			
 -669929	10855254			
+-669923	10845284	Masjid An Nur Sman 1 Jamblang		Jln. Nyimas Rarakerta No. 33 Sitiwinangun Jamblang، Cirebon Kabupaten
 -669915	10855615	Masjid Al Huda		
+-669900	10851945	masjid al multazam		Jl. Triguna No.20، Cirebon Kabupaten
+-669887	10855998	Masjid Al-Barokah		Jalan Samadikun, RT.04/02، Cirebon
 -669885	10851024			
+-669870	10843050	Masjid Baitul Mu'minin		Jl. DR. Setiabudi No.2011، Cirebon Kabupaten
+-669853	10851685	Masjid An-Nur		Jl. Komplek Alun-Alun Nyi Mas Ayu Danawati Blok، Cirebon Kabupaten
 -669834	10856255			
 -669806	10855735			
 -669799	10855895			
+-669782	10811921	Masjid Banggala		RT.13 RW06، Majalengka
 -669776	10855240			
 -669773	10855658			
--669769	10852040			
+-669769	10852040	Masjid Nurul Anwar		
 -669767	10850830			
 -669748	10856003			
 -669716	10854905	Masjid Nurul Iman		Jl. Kav. No. III RT 03/RW 04 Adidharma، Cirebon
 -669698	10855522	Masjid Al-Ikhlas		
+-669596	10850967	Masjid Baitul Muttaqien Wotgali		Jl. Syekh Datul Kahfi No.desa، Cirebon Kabupaten
+-669587	10840269	Masjid Nurul Haq		Unnamed Road، Cirebon Kabupaten
+-669585	10855144	Masjid Purnama Ar-Rohim		Jalan Serbaguna, Adidharma, Gunungjati، Cirebon
+-669556	10839468	Masjid Al-Hidayah Ciwaringin-Cirebon		Cirebon
 -669479	10852420			
+-669476	10842149	Masjid Kuning Pesantren Kempek		Cirebon Kabupaten
+-669475	10837436	Masjid Besar Al Hidayah		Desa Ciwaringin - Cirebon، Cirebon Kabupaten
+-669450	10855669	Remaja Masjid Jakatawa Ciptarasa		Cirebon Kota
+-669422	10844643	Masjid Jami Nurul Huda		Jalan Nyimas Endang Geulis 2، Cirebon
+-669413	10846156	Masjid Al Barokah		Jl. Bakung-Jamblang No.16، Cirebon Kabupaten
 -669332	10852472			
 -669327	10852665			
 -669277	10854611			
 -669262	10855076	Masjid Al-Amin Al-Mubarok		Jl. Sunan Gunung Jati No. 89b، Cirebon
+-669233	10850238	Masjid Syarif Abdurahman		Masjid Syarif Abdurahman, Kaliwulu، Cirebon
+-669212	10842891	Masjid Baiturrohman		Cirebon
+-669174	10854075	Masjid Al Auliah		Batembat, Tetani، Cirebon Kabupaten
+-669100	10837441	Musholla Al Ihsan Lebak Ciwaringin		Lebak Ciwaringin Cirebon، Cirebon Kabupaten
+-669064	10851147	Masjid Nurul Karomah		Jl. Syekh Datul Kahfi No.53، Cirebon Kabupaten
+-669061	10842722	MBS Musholla Baitus Solihin		Blok Solihin RT 04 RW 01 Desa Lungbenda Kec. Palimanan Kab. Cirebon، Cirebon Kab
+-669056	10855429	Masjid Nurul Hasanah		Pasidangan, Cirebon Utara، Cirebon Kabupaten
+-668977	10855618	Masjid Jakatawa Lama		Pasindangan Cirebon Utara Pasindangan، Cirebon Kota
+-668932	10837997	Mushola Assyarqiyah		Rt/Rw 06/05, blok kebon gedang، Cirebon Kabupaten
+-668930	10838114	Masjid Jami Baitul Muslimin		Jalan Raya Beringin Arjawinangun, Kecamatan Ciwaringin، Cirebon Kabupaten
 -668887	10852716	MASJID BAITUL MA'MUR		
+-668779	10844888	Mushollah An-Nur Siglodogan		Rt/Rw 15، Cirebon Kabupaten
+-668772	10844734	Masjid Al-Hidayah		Cirebon Kabupaten
+-668721	10836549	Mushola Duku Tenang		Blok duku tenang, RT./RW/RW.001/001، Majalengka
 -668713	10818517	Masjid Al-Jabbar		
+-668667	10842744	Masjid Jami Al Hidayah		JL. Indramayu، Cirebon
+-668602	10828303	Masjid Baitur Rohman		Majalengka
 -668600	10855899			
+-668564	10844312	Masjid At-Tanwir Cengkuang		Cirebon Kabupaten
 -668513	10847490	Masjid Al Hidayah		
 -668452	10855122	Masjid Pertamina EP Klayan		
--668335	10855834			
+-668335	10855834	Masjid Kanjeng Sunan Gunung Jati Cirebon Jawa Barat		
 -668290	10854681	Mushola Ash-Shahabat		Kabupaten Cirebon
--668194	10836215			
+-668250	10847163	Masjid Al-falah Langgen Wangunharja		Jl.Moh.Ramdhan Blok Langgen Desa Wangunharja Rt.15 Rw.07 Kec.Jamblang-Cirebon Ja
+-668194	10836215	Masjid Jami Al-Muttaqien		
+-668177	10810484	Masjid Nurulzanah		Ujungjaya
 -668163	10844940	Mesjid		
 -668155	10818915			
+-668099	10836282	Masjid Al-Amin Al-Mubarok Raya Tangkil		Jl Raya Tangkil Sblh Spbu، Cirebon
+-667986	10847359	Masjid Al-falah Langgen Wangunharja		Jl.Moh.Ramdhan Blok Langgen Desa Wangunharja Rt.15 Rw.07 Kec.Jamblang-Cirebon Ja
+-667947	10814023	Masjid Cidudut		Jalan Babakan Cuyu
+-667934	10830006	Masjid Miftahul Falah		Majasari, Ligung، Majalengka
 -667894	10807093	Masjid Nurul Amal		
+-667866	10841728	Masjid Jami' Syukrul Maula		Blok Karang Anyar Kidul RT. 03 RW. 05 Desa Winong Kecamatan Gempol Kabupaten Cir
+-667832	10822028	Masjid Al Athhar		Panongan, Jatitujuh، Majalengka
+-667775	10827254	Musholah Al Ikhlas		Jl. Tubagusmanuk, Blok Sabtu, Desa Buntu, Kec. Ligung، Majalengka
+-667770	10837321	Masjid Syekh Djatira		Jawa
+-667765	10854197	Masjid Al-Muhajirin		Jalan Perumahan Wartawan Jl. Puri Mulia، Cirebon Kabupaten
 -667731	10806450	Masjid Al Ikhlas		
+-667731	10826975	Masjid Al Karomah		Desa Buntu, Kec. Ligung, Kab. Majalengka، Ligung
+-667596	10838758	Di Masjid Jami Baitul Mutaqin Galagamba		Desa Galagamba Ciwaringin Cirebon، Cirebon Kabupaten
+-667578	10854372	Masjid Muamallah		Cirebon
+-667518	10849552	Masjid Baitul Makmur		Cirebon Kabupaten
+-667509	10854181	Masjid Syarif Abdurahman		Masjid Syarif Abdurahman, Kaliwulu، Cirebon
 -667503	10854090	Masjid Syarif Abdurachman Cirebon		
+-667471	10842624	Masjid Nurul Huda		Jawa
 -667437	10854279	Mushola Kyai Dasuki		Kabupaten Cirebon
 -667201	10854105	Mushola Kyai Said		Kabupaten Cirebon
 -667194	10853874	Mushola Parid Tengah		Kabupaten Cirebon
+-667158	10835825	Masjid Nuruullah		Desa Tangkil, RT. 04, RW. 01, Susukan، Cirebon Kabupaten
+-667154	10842092	Masjid Al Yusro		Winong Utara No.1، Cirebon
 -667136	10853939	Mushola Pedaleman		Kabupaten Cirebon
 -667122	10853865	Mushola Kang Alim		Kabupaten Cirebon
 -667116	10854069	Masjid Agung Astana		
@@ -832,11 +1418,15 @@
 -667056	10854046	Mushola Kyai Kosim		Kabupaten Cirebon
 -667045	10854226	Mushola Pekuncen		Kabupaten Cirebon
 -667041	10853909	Mushola Parid Utara		Kabupaten Cirebon
+-667033	10833604	Masjid As-Salam		Sebelah Balai Desa Cidenok Kecamatan Sumberjaya Kabupaten Majalengka، Majalengka
 -666967	10854034	Mushola Sangulara		
+-666953	10819231	Panitia Pembangunan Masjid Besar Al-Munawwaroh Kertajati		Jalan Raya Kertajati 1، Majalengka
 -666908	10853664	Musholla Fathul Huda		Kabupaten Cirebon
 -666894	10853787	Mushola AL Ikhlas		Kabupaten Cirebon
 -666891	10854171	Masjid Syekh Bayanillah		
+-666867	10819245	Masjid Al Munawaroh		Majalengka
 -666771	10854006	Mushola Riyadusholihin		Kabupaten Cirebon
+-666769	10834360	Masjid Al-Ikhlas		Jawa
 -666705	10853662	Masjid Al Furqon LDII		
 -666672	10853818	Mushola Al Khoir		Kabupaten Cirebon
 -666650	10853915	Mushola Nurul Anwar		Kabupaten Cirebon
@@ -847,111 +1437,454 @@
 -666514	10854011	Musholla Nur Jati		Kabupaten Cirebon
 -666500	10854253	Masjid Syekh Tolha		
 -666461	10853879	Masjid Ar Rodho		
+-666452	10839561	Masjid Nurul Huda		Desa Jayamulya, Kroya، Cirebon Kabupaten
+-666368	10810603	Masjid Al Hidayah		Majalengka
 -666363	10853759	Mushola Baitul Rohim		Kabupaten Cirebon
 -666333	10853910	Musholla Babus Salam		Kabupaten Cirebon
 -666325	10853627	Mushola Atthohiriyah		Kabupaten Cirebon
+-666284	10845676	Masjid Jami' Baitul Muttaqin		Jalan Nyimas Endang Geulis، Cirebon Kabupaten
 -666261	10853430	Mushola Rohmatul ummah		Kabupaten Cirebon
 -666255	10853565	Mushola Nurul Huda		Kabupaten Cirebon
 -666214	10803089			
+-666118	10849651	Masjid Al-Ihsan		Ds.، Cirebon Kabupaten
 -666089	10853839			
 -666065	10853432	Musholla Al-Ikhlas		Kabupaten Cirebon
+-666057	10841593	Masjid Bani Ma'mun		Arjawinangun Cirebon، Cirebon Kabupaten
 -666032	10853382	Masjid Jami Darus Salam		
 -665958	10853965	Musholla Nur Khasanah		Kabupaten Cirebon
 -665956	10854040	Musholla Ar-Ridho		Kabupaten Cirebon
+-665894	10840987	Masjid Jami' Umar Bin Khottob		Kidas، Cirebon Kabupaten
 -665877	10853885	Masjid Subulus Salam		
 -665872	10854145	Mushola Nurul Anwar		Kabupaten Cirebon
+-665871	10820384	Masjid Al Hidayah		Biyawak, Jatitujuh، Majalengka
 -665821	10853612	Musholla Mualafatul Khuluf		Kabupaten Cirebon
+-665787	10825764	Mushola Al-Istiqomah		Wanasalam، Kecamatan Ligung
 -665750	10853623	Musholla Al-Karomah		Kabupaten Cirebon
+-665749	10820544	Masjid Biyawak		Majalengka
 -665747	10853254	Musholla Toriqatul Iman		Kabupaten Cirebon
 -665731	10853969	Masjid Al-Ikhlas		
 -665693	10853622	Musholla Al-Barakah		Kabupaten Cirebon
 -665693	10853960	Masjid As-Syahadatain		
 -665666	10842654	Masjid Jami Nurul Huda		Jalan Revolusi، Kabupaten Cirebon
+-665652	10851392	Masjid Al Ikhlas Babadan		Blok Dadap، Cirebon Kabupaten
+-665622	10853330	Mushola darul ulum		Jawa
 -665616	10853995	Musholla Babul Khair		Kabupaten Cirebon
+-665437	10840827	Masjid Nurul Jannah		Cirebon Kabupaten
+-665434	10841280	Masjid Nurul Mubin		Cirebon Kabupaten
+-665353	10841173	Masjid Besar Arjawinangun		Arjawinangun، Cirebon
+-665341	10830195	Masjid Al Istiqomah		Majalengka
+-665262	10828239	Masjid Jamie AL MUJAAHIDIN		Jalan Lanud S. Sukani، Majalengka
 -665251	10841049	Musholah Miftakhul Huda		Kabupaten Cirebon
 -665240	10841344	Masjid Nurah Al-Hudaitsi		Jalan Pamungkas، Kabupaten Cirebon
--664905	10841064			
+-665088	10838354	Masjid Jami Al Mujahidin		Gintung Tengah، Cirebon Kabupaten
+-664981	10836924	Masjid Babussalam		Cirebon Kabupaten
+-664905	10841064	Masjid Al I'tisham		
+-664881	10853873	Masjid An Nur Muara		Masjid An-nur Ds.Muara، Cirebon Kabupaten
 -664871	10841196	Musala Al-Maimunah		Kabupaten Cirebon
 -664736	10840693	Masjid Besar Fadlullah		Jalan KH. Syatori، Kabupaten Cirebon
+-664685	10822556	Mushola Al Makmur		Majalengka
+-664509	10838504	Masjid Luwung Ireng Desa Bojong Kulon		Gintung Lor. Susukan. Cirebon، Cirebon Kabupaten
+-664366	10841458	Masjid Jami' Al-Fattah		Cirebon Kabupaten
+-664363	10823013	Masjid Jamie Nurul Huda		Majalengka
 -664343	10837461	MASJID JAMI BABUSSALAM		Jln Ki Bagus Rangin، Kab. Cirebon
+-664300	10839577	Masjid Al-Falah		Komplek Caruban Permai Gintung Lor، Cirebon Kabupaten
 -664286	10841644	Musala Al-Muhajirin		Kabupaten Cirebon
+-663807	10837082	Masjid At Taubah Kejiwan		Cirebon Kabupaten
 -663775	10846464			
+-663766	10852727	Masjid Baeturrahman		Jl. Sunan Gn. Jati No.18، Cirebon Kabupaten
+-663747	10843731	Masjid Jami Matlabulhuda		Cirebon Kabupaten
 -663565	10803923			
+-663504	10838583	Masjid Al Mujahiriyah		Cirebon Kabupaten
+-663323	10848767	Masjid Al-Mukminun Pagertoya		Pagertoya، Cirebon Kabupaten
+-663307	10852614	Mushola Al Amin		Jl. Raya Kapetakan, RT.02/RW.01، Cirebon Kabupaten
+-663186	10837911	Gang Musholla Hidayatullah		Cirebon Kabupaten
+-663170	10837695	Masjid Jami' Al Hidayah Susukan Cirebon		Ciasem، Cirebon
+-663120	10838230	Masjid Jamie Baitul Muslimin Majasri		Cirebon Kabupaten
 -663005	10815627			
+-662719	10845098	Masjid Agung Baiturohmah Panguragan		Panguragan، Cirebon Kabupaten
+-662680	10845789	Masjid Kebon Melati Panguragan		Panguragan Wetan، Cirebon Kabupaten
+-662658	10838569	Masjid Jami Tegalgubug		Masjid Jami Tegalgubug, utama، Cirebon Kabupaten
+-662586	10852042	Dkm Masjid Nurul Jannah Desa Suranenggala		Jl. Sunan Gunung Jati، Cirebon Kabupaten
+-662446	10847964	Masjid Jami Asy-Syuhada		Jalan Syekh Magelung، Arjawinangun
 -662162	10838058			
+-662151	10838613	Musholla Baitul Muttaqien Tegalgubuglor		Jl. Ki Abd. Shomad Blok 3 Tegalgubug Lor, Arjawinangun، Cirebon Kabupaten
+-662141	10845881	Masjid Jami Al Munawwaroh		Cirebon Kabupaten
+-662071	10852190	Masjid Nurul Huda		Masjid Nurul Huda Ds. Suranenggala Lor، Cirebon Kabupaten
+-661922	10838837	Masjid Al-Anwariyah		Tegalgubug Lor، Cirebon Kabupaten
+-661899	10831765	Masjid al Hidayah Kedung Kancana		Kertasemaya
+-661690	10852233	Masjid Nurul Jannah		Jalan Raya Sunan Gunung Jati، Cirebon
+-661458	10838901	Masjid Jami Al-Ibrohimiyah		Gg. Mangga، Cirebon Kabupaten
+-661372	10838475	Masjid BTN TamanPuriSipulo		Cirebon Kabupaten
+-661241	10841942	Masjid Nurul Anwar , Bayalangu Kidul		Cirebon Kabupaten
+-661046	10842249	Musholla Al Istiqomah		Dusun Tiga No.69، Cirebon Kabupaten
+-661027	10841879	Masjid Baiturrahman		Cirebon Kabupaten
+-660870	10851926	Masjid jami' Baiturrahim kertasura		Jalan Sunan Gunung Jati 14، Cirebon
+-660860	10840902	Masjid At Taqwa		Kalideres Dusun No.2، Cirebon Kabupaten
+-660843	10838901	Masjid Jami Darussalam		Karangsambung، Cirebon Kabupaten
+-660727	10837322	Masjid Jami Al Muttaqin		Cirebon Kabupaten
+-660692	10847614	Masjid Baitul Adhim		Cirebon Kabupaten
+-660666	10835658	Masjid Nurul Huda Ujunggebang		Cirebon Kabupaten
+-660615	10826081	Masjid Al Hidayah		Sumber Wetan، Majalengka
+-660355	10847901	Masjid Jami Nurul Mubin		desa kroya، Cirebon
+-660252	10847752	Dkm & Irmas Masjid Baitul Adhim		Jln. Karya Bakti Desa Karanganyar Panguragan، Cirebon
+-659877	10840295	Masjid Al Hidayah		Prajawinangun Wetan، Cirebon Kabupaten
+-659813	10839630	Masjid Jami Nurul Huda		Cirebon Kabupaten
+-659646	10839249	Masjid Jami Darussalam Karangsambung		Karangsambung، Cirebon
+-659560	10838258	Masjid Besar Al Ikhlash		Jl. Raya Ki Gesang Kaliwedi، Cirebon Kabupaten
 -659348	10842148	Masjid Al Barkah		
+-659071	10839643	Masjid Nurul Yaqien		Cirebon Kabupaten
+-659002	10851161	Masjid Baitussalam Desa Pegagan Kidul Kec. Kapetakan Kab. Cirebon		Cirebon
+-658508	10850414	Mushola Al-Munawar		Cirebon
+-658354	10838168	masjid nurul yaqin ujungsemi		ujungsemi، Cirebon
+-658190	10850454	Masjid al-Gufron		Cirebon
+-658171	10850784	Masjid al-Gufron		Cirebon
+-658039	10829348	Halaman Masjid Jami Nurul Huda Rancajawat		Rancajwat , Tukdana , Indramayu، Indramayu
+-657970	10830402	Masjid Jami Sirojul Huda		Jalan Raya Bondan، Indramayu
+-657540	10850673	Masjid Al Mujahidin		Jl. Sunan Gn. Jati No.km 18, RT.17/RW.05، Cirebon
 -657441	10839705			
--657304	10850480			
+-657304	10850480	Masjid Jami Baitul Mu'minin		
+-657149	10843113	Mushola Ar-Rohiim pulorancang blok 5		Jl kisidin, RT.RW002/RW011/RW.blok 5، Cirebon
+-656945	10830421	Masjid nurul Mukminin Desa Kerticala		Indramayu
 -656881	10831901			
--656549	10830630			
--653564	10843095			
+-656549	10830630	Masjid Al Hidayah		
+-656440	10838083	Masjid Jami Nurul Amin		Jl. Bandara Kaliwedi Guwa، Cirebon Kabupaten
+-656408	10838182	Mushollah Subulus Salam		Blok Sekar Petak، Cirebon Kabupaten
+-656255	10835420	Masjid Jami Al-Adhom		Kertasemaya - Indramayu، Indramayu
+-656244	10843184	Masjid Baitul Muhajirin Situnggak, Jagapura Wetan		Jawa
+-655991	10832504	Masjid Nurul Muttaqin		Sk. Gumiwang، Sukagumiwang
+-655629	10827947	Masjid Nurul Huda		Karangkerta, Bangodua, Karangkerta، Indramayu
+-655619	10837312	Masjid Jami Al-Muhtadin Desa Guwa Lor		jalan irigasi desa guwa lor kecamatan kaliwedi، Sumber
+-655258	10828206	Masjid Jami Nurul Huda		Jalan KRN III، Indramayu
+-655120	10840379	Masjid Al Hidayah Dusun Bundel Ds. Slendra		Jawa
+-654590	10831519	Masjid Saadatudaroin		Jl. Raya Sukadana، Indramayu
+-654440	10833430	Masjid saadatudaroin sukaperna		Jalan Raya Sukaperna 12، Indramayu
+-654048	10835185	Masjid Raya Jami All Adhom Tulungagung-kertasmaya		Indramayu
+-654038	10828514	Masjid Jamie Baiturrahman. Desa Tukdana-Indramayu		Indramayu
+-653805	10839373	Masjid Jami Subulus Salam		Kabupaten Indramayu
+-653794	10826611	Masjid Nurul Huda		Kabupaten Indramayu
+-653689	10846231	Musholla Nurul Khola		Ds Kapringan Blok Telaga، Indramayu
+-653564	10843095	Masjid Jami Al Muttaqien		
+-653275	10837297	Masjid Jami Al-Hidayah		Masjid Jami Al-Hidayah Desa Indramyu، Indramayu
+-653197	10802696	Masjid Jami Nurul Huda Sukaslamet		Indramayu
+-653146	10835263	Masjid Ad Da'wah		Jl. By Pass Kertasemaya، Indramayu
+-653005	10849444	Masjid Sidomulya/Krutug		Indramayu
+-652978	10828333	Masjid Jamie Baetul Makmur		Indramayu
+-652916	10836337	Masjid Hidayatut Taqwa Soga		Indramayu
+-652819	10838683	Masjid Jami’ Al-Ishlah Lemahayu		Desa Lemahayu Kecamatan Kertasemaya، Indramayu
+-652636	10839671	Masjid Nurul Iman		Kabupaten Indramayu
+-652611	10849312	Masjid Tegalsemaya Singkakerta		Jalan Raya Krangkeng، Indramayu
 -652353	10800588	Masjid Rahmatan lil 'Alamin		Jalan Al-Zaytun، Indramayu
+-652233	10834935	Masjid Al-Falah		Jl. By Pass Kertasemaya، Indramayu
+-652153	10849129	Musholla AL Muhajir		Jalan Raya Dukuhjati, Gang Jahidin Blok Bakung RT 14 RW 03 Desa Tegal Mulya 4528
+-652152	10846941	Masjid Jami Arrahmah		Jalan Dukuhjati Blok Margunah، Indramayu
+-652111	10839011	Masjid Jambe Irsyadul Kholaiq		Indramayu
 -652055	10825064			
+-651970	10824904	Masjid Rancasari		Jl. Raya Wanasari-Tugu No.97، Indramayu
+-651882	10803281	Masjid Jami' Al-Mustaqim		Blok Gumek Desa Tanjungkerta، Kecamatan Kroya
+-651813	10835673	Masjid Baitul Muttaqien		Tenajar Kidul، Indramayu
+-651790	10834806	Masjid Al Isti'la		Ds Kliwed، Indramayu
+-651681	10840939	Masjid Nurul Muchlisin		Jalan Kedokanbunder، Kedokanbunder Wetan
+-651599	10834541	Masjid jami' al a'dhom		Kertasema، Indramayu
 -651527	10842774			
+-651514	10846856	Masjid Baiturahman Srengseng		Indramayu
+-651480	10821377	Masjid Asy Syahadatain		blok lV، Indramayu
+-651372	10848822	Masjid Djami al-Furqon		Indramayu
+-651358	10828914	Masjid Nurhidayah		Kabupaten Indramayu
+-651101	10833627	Masjid Jami at Taqwa		Kabupaten Indramayu
+-651080	10821021	Masjid Tugu		Jalan Raya Tugu Lelea, Tugu, Lelea، Indramayu
+-651041	10827490	Masjid Nurul Muttaqien Raso		Indramayu
+-651029	10846116	Masjid Jami' Attaqwa		Indramayu
 -650866	10842833	Mushola Kiayi Surman		Indramayu
+-650829	10835683	Masjid Jami Al Karomah Tenajar Kertasemaya		Jalan Desa Tenajar، Indramayu
+-650816	10827740	Masjid At-Taubah		Indramayu
+-650800	10832935	Masjid Ar-Rohman Pilangsari		Pesantren Tahfidz Al-Askar Talia BiQuran Pilangsari Jatibarang indramayu، Garut
 -650757	10839427	Masjid Jami Nurul islam		
 -650711	10842671	Masjid Nurul Islam		
+-650680	10831718	Masjid Al-Muqorrobien		Indramayu
+-650630	10814439	Masjid Jami Nurul Huda Pedati		Jl. Raya Sumurwatu Pasar Pedati No.82, RT.01/RW.06، Indramayu
+-650282	10830594	Masjid Attaqwa, Karanggetas		Indramayu
+-650260	10814582	Masjid Lengek		Indramayu
+-650216	10830948	Masjid Al Ikhlas		Gg. Salka، Indramayu
+-650119	10843615	Masjid Jami Al - Asror Truwali		Jalan Truwali, Kedokanbunder Wetan, Kedokanbunder, Kedokan Bunder، Indramayu
 -650113	10842608			
+-650071	10805938	Musholla		Blok Tegal Desa، Indramayu
+-650053	10836042	Masjid Jami Al - Marfu'iyah		Indramayu
+-650031	10830273	Mushola Salwa Fahad Alfuhaid		Jl. Raya Karanggetas، Indramayu
+-650023	10816879	Masjid Jami' Al - Hidayah Lengek Jatimulya		Gg. Bayangkara Blok Lengek I RT.04 RW.04 Desa Jatimulya Kec.Terisi، Indramayu
 -649946	10840632	Masjid Jami Al - Muttaqin		
+-649869	10814928	Masjid Jami At-Taqwa		Jl. Raya Sumurwatu، Indramayu
 -649415	10842443	Musholla Nurul Huda		Indramayu
+-649345	10830572	Masjid Alimil Amin		Pilangsari, Jatibarang, Tegalgirang، Indramayu
+-649301	10806287	Masjid Kroya		Indramayu
+-649222	10815170	Masjid Jamie Baetul Mu'minin		Jalan Raya Terisi، Indramayu
+-649125	10801756	Majlis Masjid Al-Hidayah Purworejo		Blok : purworejo desa: temiyangsari kec: kroya، Indramayu
+-649072	10844949	Masjid Jami Al-Barokah Kaplongan Kidul		Kaplongan, Kedokanbunder، Karangampel
+-649064	10829627	Masjid Umar bin Khattab		Indramayu
 -649024	10842416	Masjid Jamie BAITUL MUTTAQIEN Pipisan		
 -648992	10821791	Masjid Al-Karomah		
+-648814	10815137	Musholla An Nawawiyah		Indramayu
+-648796	10815346	Masjid Baitussalam		Indramayu
+-648727	10818079	Masjid Jami Baitul Muslimin		Jl. Terisi - Cikedung، Indramayu
+-648621	10822025	Mushola Al Mawaddah		Nunuk
+-648418	10837235	Masjid al-Hidayah Sudikampiran		Indramayu
+-648394	10842577	Masjid Pertamina Mundu Karang Ampel		Indramayu
+-648225	10837582	Masjid al-Hidayah Sudikampiran		Indramayu
 -648118	10830530	Mesjid Al Mu Tadin		
 -647915	10830753	Mesjid BTN		
+-647800	10834587	Masjid Jami Nurul Hikmah		Jl. K H Hasbullah, RT.13/RW.04، Indramayu
+-647784	10825615	Masjid Jamie Baitul Makmur		Bunder, Widasari، Indramayu
+-647709	10830524	Masjid Jami Al-Inabah		Jl. Gudang، Indramayu
+-647642	10833775	Masjid al Istiqomah		Jalan Raya Merdeka 163، Indramayu
+-647637	10831689	Masjid Babussalam		Jl. Banjarsari No.16، Indramayu
+-647596	10831500	Masjid Baabussalaam Bulak Jatibarang Indramayu		Jl. Raya Bulak Jatibarang Indramayu Jawa Barat Indonesia، Indramayu
+-647534	10822625	Masjid Al Mutaqin		Indramayu
 -647533	10817260			
+-647478	10830822	Masjid Al Istiqomah Jatibarang		Indramayu
 -647452	10828214			
+-647375	10828485	Mushola Nurul Hidayah		Indramayu
+-647346	10836954	Masjid Mangir Baitul Magfur		Jl. Raya Blk. Mangir، Indramayu
+-647308	10816275	Masjid Baiturohman		Jalan Lodoyong, Desa Karangasem, Terisi، Indramayu
+-647258	10826559	Masjid Al Munawiroh		Ujungaris, Widasari، Indramayu
+-647240	10845956	Masjid An Nasrullah Pringgacala Karangampel		Jl. Raya Bar. Karangampel، Indramayu
+-647211	10809509	Masjid Hidayah Tusalam		Jalan Sumbon No.2012, Desa Sumbon, Kec. Kroya، Indramayu
+-647139	10815834	Masjid Raudlotussalam, Karang Turi -Terisi		Kp. Karang Turi, Ds. Rajasinga, Kec.Terisi، Indramayu
+-647113	10831879	Masjid Baitul Hakim (LDII)		Jl. Peta، Indramayu
 -647101	10830193	Masjiid		
 -647086	10818338			
+-647019	10829421	Masjid Besar Fathillah		Jl. Mayor Dasuki Desa No.003, RT./w:001/RW.001/003، Indramayu
 -646856	10816600			
 -646833	10819210			
+-646824	10845603	Masjid Al Khasanah Karangampel		karangampel, indramayu jawa barat، Indramayu
+-646815	10845475	Masjid Darussalam Karangampel		Jalan Raya selatan، Indramayu
+-646771	10803162	Masjid Nurul Hidayah Cilegeh		Indramayu
+-646762	10807307	Masjid Nurul Hidayah Sukamelang		Desa Sukamelang، Indramayu
+-646706	10845659	Musholla Al-Hidayah		Blok Ds، Indramayu
+-646672	10829865	Masjid Al Istiqomah Jatibarang		Indramayu
 -646633	10843722	Masjid Al-Ikhlash		
+-646626	10816570	Masjid Jami nurrohman cibereng		Jalan raya cibereng km5، Indramayu
+-646620	10810519	Mushola Marzuqah A'tiq Arruhaelli		Jl. PU. Desa Kedokangabus No.Blok 2, RT.09/RW.04، Indramayu
 -646593	10843833	Masjid Sirotol Mustaqim		
--646228	10818764			
+-646590	10845206	Masjid Ar Rais		Jl. Raya Bar. Karangampel، Indramayu
+-646544	10844722	Masjid Agung Mujahidin		Jl. Raya Jatibarang - Karangampel No.3، Indramayu
+-646515	10810684	Masjid Nurul Hidayah Kedokan Gabus		Indramayu
+-646452	10816094	Masjid Al Hijrah Karangasem		Desa Karangasem, Blok Bucu Komplek SMK BP، Indramayu
+-646422	10834412	Masjid As Salam		Sleman Lor, Sliyeg, Majasari، Indramayu
+-646383	10845721	Masjid Jami Sabilul Hidayah Benda		Indramayu
+-646325	10845252	Masjid Baitul Muttaqin (LDII)		Jl. Raya Indramayu - Cirebon No.97، Indramayu
+-646233	10847813	Masjid Jami' Nurul Huda - Blok Tegalagung		Indramayu
+-646228	10818764	Masjid Jami Baiturrahim		
+-646216	10828961	Musholah Babul Jannah		Indramayu
+-646089	10803325	Mushola Aminul Barokah		Jl. Babakan Dampayang Gantar، Indramayu
+-645958	10816562	Masjid Jami Nurrohman		Jl. Raya Terisi، Indramayu
+-645933	10846375	Masjid Al ISHLAH		Sendang, Karangampel، Indramayu
+-645923	10839606	Masjid Jami Nurul Hidayah		Indramayu
+-645739	10823499	Masjid NURUL AMIN Langgengsari		Desa Langgengsari، Indramayu
+-645689	10835105	Masjid Jami Rohmatul Ummat		kidul، Indramayu
+-645590	10836153	Masjid Jami Al Azhar Gadingan		Gadingan, Sliyeg، Indramayu
+-645542	10813979	Masjid Jami Nurul Mardhiyah		Indramayu
 -645532	10839680	Masjid Jami' Al-Mujahidin Segeran		Jl. Segeran Mundu، Indranayu
+-645480	10828419	Masjid Agung Sumber, Cirebon		Indramayu
+-645413	10828729	Masjid Nurul Falah		Jalan Ujung Jaya، Indramayu
+-645406	10836257	Nurul Hidayah Mosque		Indramayu
+-645355	10846530	Masjid Quwwatul Islam		Indramayu
+-645055	10820882	Masjid Baiturohman Desa Tempel		Indramayu
+-644726	10846385	Masjid Nurul Huda		Dadap, Juntinyuat، Indramayu
+-644641	10824005	Masjid Al Iklas Telagasari Lor		Indramayu
 -644491	10803596	Masjid Jamie Hubaidillah		
 -644280	10809410			
+-644280	10830338	Masjid Jami Darussalam		Indramayu
+-644227	10844975	Musholla Nurul Yaqin Ust. Ahmad		Sepat، Indramayu
+-644184	10812755	Masjid Nurul Huda Manggungan		Indramayu
 -644179	10809479			
--643945	10802785			
+-644146	10824245	Masjid Ash-Habul Kahfi		Indramayu
+-644023	10842323	Masjid JAMI AL MUTTAQIEN JUNTIWEDEN		Indramayu
+-643945	10802785	Masjid Jami' Baiturrahim		
+-643814	10802511	Masjid Miftahul Jannah Kedung Dawa		Gabus wetan، Indramayu
+-643717	10845518	Blok Musholla Nur Hidayah Puloby		Blok Mushollah Nur Hidayah Puloby، Indramayu
 -643525	10809630			
--642265	10807935			
+-643467	10805271	Masjid Jami Baeturrohman		Blok karyajaya-kagok Desa Gabuskulon Kecamatan Gabuswetan Kabupaten Indramayu، I
+-643437	10842386	Masjid At-Taqwa Juntikedokan		Jln. H. Hasan Desa Juntikedokan - Kec. Juntinyuat - Kab. Indramayu، Indramayu
+-643375	10836848	Masjid Jami' Al-Hidayah		Indramayu
+-643217	10830064	Masjid Nurul Muhtadin		Jalan Jatisawit, Jatibarang, Jatisawit، Indramayu
+-643213	10843729	Masjid Jami Nurul Hidayah Desa Juntinyuat		Juntinyuat، Indramayu
+-643116	10836729	Masjid Jami Darussalam Tugu		Jalan Raya Tugu، Indramayu
+-643052	10828335	Masjid At Taqwa Leuwigede		JL، Indramayu
+-643033	10829263	Masjid Bojongslawi		Indramayu
+-642844	10827558	Masjid Al-Anwar		Jl. Raya Lohbener، Indramayu
+-642829	10839507	Masjid Al Hidayah		Jl. Alternatif Tinumpuk - Segeran، Indramayu
+-642561	10825885	Masjid Al Mubarok		Indramayu
+-642543	10800712	Masjid Jamie Al Manaar		Jl. Raya Kedung Dawa، Kecamatan Bongas
+-642486	10842555	Musholah Nurul Fajar		Indramayu
+-642367	10807840	Musholla Al Barokah		Indramayu
+-642360	10825606	Masjid Jami Al-Ikhlas		Indramayu
+-642265	10807935	Masjid Jami Muawanah		
 -641750	10828917			
 -641685	10808041	Masjid Al-Jannah		
+-641592	10842930	Masjid Abdurrahman Samarqandy		Indramayu
+-641431	10829231	Masjid Jami Darussalam Legok Kolot		Indramayu
+-641406	10839822	Musholla Al Muhajirin Tinumpuk		bekel IV Ds. Tinumpuk، Indramayu
+-641403	10843350	Blok Musholla Nur Hidayah Puloby		Blok Mushollah Nur Hidayah Puloby، Indramayu
+-641379	10825880	Masjid almubarok waru		Desa waru blok kedung kecamatan lohbener kabupaten Indramayu، Indramayu
 -641321	10806588			
--641173	10836908			
--640679	10805065			
+-641173	10836908	Masjid Abah Umar Al-Muttaqin gms		
+-641109	10821211	Masjid Al-isti'la		Jl. KH. Abdul Rozaq، Kabupaten Indramayu
+-641032	10841078	Masjid Jami'e Darur Ruhama		desa lombang، Indramayu
+-640868	10830029	desa krasak blok masjid		Indramayu
+-640864	10836970	Musholla Muftahul Jannah		Indramayu
+-640851	10837164	Masjid Jami Al-Jihad		Indramayu
+-640813	10821067	Musholla Adzikro		Kabupaten Indramayu
+-640801	10825664	Masjid Nurul Huda Larangan		Indramayu
+-640774	10824207	Masjid Jami Miftahul Huda		By Pass Langut, Lohbener، Indramayu
+-640749	10836842	Masjid Al Hakam 1		Blok Ngor، Kabupaten Indramayu
+-640701	10833622	Masjid Nurul Huda		Jl. Malangsemirang No.Blok Desa, RT.09/RW.02، Indramayu
+-640679	10805065	Masjid Jamie Asalam		
+-640522	10826555	Masjid Nurul Fajriyah		Indramayu
+-640508	10822860	Masjid Jami Hidayatul Muttaqien		Kiajaran Wetan، Lohbener
+-640502	10813285	Masjid BAITUL MUTTAQIEN		Muntur
+-640440	10802224	Masjid Sidamulya Blok Krasak Kec Bongas		Indramayu
 -640325	10804531			
+-640314	10830050	Masjid Jami "nurul Huda" Kalimati		Indramayu
+-640098	10814252	Masjid Muntur Jamie Baitul Muttaqien		Desa Muntur، Indramayu
+-640082	10825630	Masjid Nurul Imam Al Wasi'ah		blok ceplik، Kabupaten Indramayu
+-639996	10808915	Lulua Al Dowailea Mosque		Blok Tlepak, RT.001/RW.001، Indramayu
+-639945	10828292	Al-Istiqomah Jami Mosque		Jl. Raya، Indramayu
+-639861	10816645	masjid jangga (losarang) indramayu		Indramayu
+-639853	10840835	Masjid Limbangan		Juntinyuat
+-639813	10837652	Musholla Al-ma'muriyah		Desa plumbon، Indramayu
+-639774	10816685	Islamic Centre Indramayu		Indramayu، Indramayu
+-639753	10801456	Masjid Baeturohim		Jalan Benda, Sida Mulya, Bongas, Sidamulya، Indramayu
+-639743	10830177	Masjid Baitul Muslimin		Indramayu
+-639678	10815590	Masjid Yayasan Da'i Annur		Indramayu
+-639659	10818330	Masjid Miftahul Falah		Ds. Jumbleng, Losarang Indramayu، Indramayu
+-639603	10809312	Masjid Jami' Nurul Huda Wirakanan		Desa wirakanan Kecamatan Kandanghaur Indramayu، Indramayu
+-639543	10805938	Masjid Jami Al-Malik Druntenwetan		Blok Kamplong Kulon RT/RW 07, RT.03/RW.03، Indramayu
+-639527	10817588	Masjid Miftahul Falah		Jumbleng, Losarang، Indramayu
+-639507	10820938	Musholla Miftahul Jannah		Desa Pangkalan kec.losarang
+-639477	10829554	Musholla Tsamrotul Murobbatoh		Jl. Paok، Indramayu
 -639437	10809409			
--638561	10810166			
+-639433	10810161	Masjid Al-Amin		Jl.Makam Syeh Jamaludin Blok BBC، Indramayu
+-639406	10815679	Masjid Baiturrohman Losarang		Losarang، Indramayu
+-639310	10828770	Masjid Al Manar		Kd. Wungu, Anjatan، Indramayu
+-639306	10815195	Masjid Baiturrohman Losarang		Indramayu
+-639256	10814310	Masjid Baitul Mu'minin Santing		Unnamed Road، Indramayu
+-639243	10828683	Masjid Jami Al Muqoddimah		Jl. Tambak Bayar I، Indramayu
+-639223	10836930	Masjid At Taqwa		Jalan Raya، Indramayu
+-639205	10800921	Masjid Al Manar		Jalan Cipedang, Bongas, Sidamulya، Indramayu
+-639149	10815197	masjid jangga (losarang) indramayu		Indramayu
+-639064	10814841	Masjid Jami’ Baitul Muttaqin Losarang		Jalan Raya Indramayu، Indramayu
+-638823	10828812	Masjid Jami Nurul Hikmah		Dasar Sindangkerta. Kec. Lohbener، Indramayu
+-638815	10800241	Masjid Jami' Baitul Mu'minin		Indramayu
+-638796	10839740	Masjid Al-Hidayah Majakerta		Indramayu
+-638663	10830581	Masjid Telukagung		Indramayu
+-638614	10801129	Masjid Baiturrahmatillah		Indramayu
+-638561	10810166	Masjid Nurul Huda		
+-638439	10800530	Masjid Baitul Muminin Penanggul		blok Jl. Penanggul، Indramayu
+-638396	10826412	Masjid Nurul Huda		desa blok, Dongkal، Indramayu
 -638375	10810339			
+-638244	10815177	Masjid Baitul Mustagfirin		Puntang, Losarang، Indramayu
+-638243	10829180	Masjid Nurul Huda Rambatan Kulon Bangkir		Jl Raya Rambatan Kulon، Indramayu
+-638237	10817797	Masjid Miftahul Falah		Ds. Jumbleng, Losarang Indramayu، Indramayu
+-637986	10801173	Masjid Jami Baitul Mustaqim		JL Bongas Sabrang wetan، Indramayu
+-637926	10803751	Masjid Jami' Darul Falah		Jl. Margamulya Bongas، Indramayu
+-637918	10811694	Yayasan Masjid Al Muhajirin		Jalan Karanganyar، Indramayu
+-637916	10834805	Masjid Jam'i Nurul Hidayah		Jl. Revolusi، Indramayu
+-637821	10803432	Masjid Al Anwar Gebangmampang		Indramayu
+-637710	10804894	Masjid Jami Nurul Huda		JL. Tirta Mulya, RT.14/RW.04، Kecamatan Bongas
+-637632	10812606	Masjid At-Taubah		blok cilet، Indramayu
+-637613	10801833	Masjid Miftahul Jannah		Jalan Raya Kertajaya، Bongas
+-637594	10810458	Musholla Al Anwar		Jalan Balai, Wirapanjunan، Wirapanjunan
+-637587	10833170	Masjid Irsyady		Jl. Raya Pekandangan Jaya Km. 5، Indramayu
+-637501	10829424	Masjid Nurul Hidayah Rambatan Wetan		Rambatan wetan samping toko H. Cipto، Indramayu
+-637417	10803457	Masjid Al Bar0kah,Kibuyut		Jalan Kibuyut Desa Kertajaya، Indramayu
+-637403	10836510	Masjid Jami Al-Barokah		Indramayu
+-637367	10811516	Yayasan Masjid Al Muhajirin		blok sukamulya، Indramayu
+-637351	10838628	Masjid Al-Muhajirin		Indramayu
+-637299	10829007	Masjid As Sunnah		Indramayu
+-637243	10832055	Masjid Jami' Baitur Rahiim		Jalan Raya Plumbon، Indramayu
+-637205	10806533	Masjid Jami' Baiturrohim		Desa Curug، Kandanghaur
+-637197	10837157	Masjid Al-Iklas		Indramayu
+-637196	10803442	Masjid Baetul Mu'minin		Kibuyut, Kertajaya، Indramayu
+-637061	10838083	Masjid Baitul Muhajirin		Wisma Jati، Indramayu
+-637027	10828973	Masjid Jami Al-Ikhlas		rambatan kulon، Indramayu
+-636923	10812019	Masjid Baitul Izzah		Indramayu
+-636830	10807736	Musholla Cidongkol		Indramayu
+-636712	10806937	Masjid Jami' Baiturrohim		Desa Curug، Kandanghaur
+-636406	10811392	Masjid Fatimah		Indramayu
+-636132	10805025	Masjid Al Bar0kah,Kibuyut		Jalan Kibuyut Desa Kertajaya، Indramayu
+-635954	10810862	Masjid Nurul Huda Wirapanjunan		Indramayu
+-635885	10832467	Masjid Baiturrahman		Indramayu
+-635790	10822241	masjid al-istiwa		Jl. Raya Tawangsari، Indramayu
 -635762	10837998	Masjid Jami Baiturrohiem		Jl. Raya Balongan KM 7 Indramayu
 -635685	10810855			
+-635654	10832518	Mushola Nurul Iman		pekanganan, J.H nur desa، Indramayu
+-635618	10800581	Masjid At Taqwa Arjasari		Arjasa#i، Indramayu
+-635588	10831628	Masjid Jami AT TAQWA Kenanga		Jl. Pancasila، Indramayu
 -635560	10826607	Masjid Baitul Muttaqim		
 -635481	10838179			
--635449	10836821			
+-635462	10832259	Mushola Nurul Asri		Indramayu
+-635449	10836821	Masjid Al-Mu'awanah		
+-635341	10810590	Masjid Jamie' Al-Karomah		Jalan Tenajar 10، Indramayu
 -635331	10811124			
+-635322	10832312	MI Islamic Centre Indramayu		Jalan Soekarno Hatta 2، Indramayu
+-635290	10832140	Masjid Islamic Center Indramayu		Man Indramayu, Jalan Soekarno Hatta 3، Indramayu
+-635289	10810440	Masjid Darusalam		Jalan Parean 32 RT. 17 RW. 09، Indramayu
 -635279	10824631			
 -635217	10823283			
 -635206	10836580			
--635200	10832281			
+-635200	10832281	Masjid Raya Syekh Abdul Manan Islamic Center		
 -635107	10835525			
 -635106	10836004			
 -635063	10837765	M.T Syarif Hidayatullah		
 -634955	10836055			
--634842	10835431			
+-634951	10833390	Masjid Sabilul Muttaqin Bumi Patra		Komplek Perumahan Pertamina RU-VI Bumi Patra، Indramayu
+-634921	10826649	Masjid Baitul A'la		Langgar Dhuwur، Indramayu
+-634886	10831194	Masjid Al Furqon		Jalan Terusan, Terusan، Indramayu
+-634842	10835431	Masjid Al-Karomat		
+-634830	10810107	Masjid Nurul Huda		Bulak-Ilir، Indramayu
+-634829	10810204	Ngaji Tradisional Terang Bulan Musholla Nurul wafa		Pulo Gosong Parean Ilir Kandanghaur، Indramayu
+-634752	10810278	Mushola Al-Istiqlal		blok karangjanti kec Bulak-Ilir، Indramayu
 -634714	10825982			
+-634707	10832537	Masjid Islamic Center Indramayu		Man Indramayu, Jalan Soekarno Hatta 3، Indramayu
+-634699	10802630	Masjid Jami' AT-TAQWA		Indramayu
+-634571	10809919	Ngaji Tradisional Terang Bulan Musholla Nurul wafa		Pulo Gosong Parean Ilir Kandanghaur، Indramayu
+-634522	10834880	Masjid Jamie As-Shalihin		Jl. Jend. Sudirman No.224، Indramayu
+-634309	10834276	Masjid Assolihin		JL. Singajaya، Indramayu
 -634287	10822712			
--633534	10831877			
+-634258	10832388	Masjid Al Mujahidin		Jl. Kapten Arya No.116، Indramayu
+-634177	10831646	Masjid Baitul Makmur		Jl. Terusan No.49، Indramayu
+-634059	10832948	Masjid Al Maghfiroh		Samping Polsek Kota, Jl. Tj. Pura، Indramayu
+-633968	10832177	Mushola Sabilil Muhtadin		Jl. Manunggal، Indramayu
+-633859	10833861	Masjid Istiqomah		Jl. Istiqomah، Indramayu
+-633845	10833452	Masjid AN NUR		Jalan Olahraga 12، Indramayu
+-633703	10832663	Masjid Saluki		Jl. Kapten Arya No.3، Indramayu
+-633695	10832023	Masjid Pusaka Baiturrahmah		Indramayu
+-633611	10819953	masjid jami' sabilul huda		Kabupaten Indramayu
+-633534	10831877	Masjid Al Bahri		
+-633517	10831296	Masjid Abu Bakar		Indramayu
+-633490	10833698	Masjid Kompleks Dprd Kab. Indramayu		DPRD Kab. Indramayu، Indramayu
 -633460	10808915			
 -633369	10808839			
+-633365	10832169	Masjid Madania		Jalan Singalodra Ds./Kec. Sindang، Indramayu
 -633358	10808647			
+-633348	10833012	Masjid Al-hidayah		Jl. Siapem 1 kel.lemahmekar kec./kab. Indramayu، Indramayu
 -633277	10808073			
+-633232	10833915	Masjid As-syifa Komp. Perum. Cidayu		Margadadi، Indramayu
+-633231	10831848	Masjid Abdurrahman Basuri		Jl. MT Haryono، Indramayu
+-633129	10822688	Masjid Jami Baitul Huda Cemara Wetan		DS Cemara Cantigi Indramayu، Indramayu
 -632859	10808094			
 -632848	10800850			
 -632844	10808545			
--632838	10808370			
+-632838	10808370	Masjid Al-Ikhlas		
+-632830	10832945	MASJID Nashrullah (LDII)		Jl. Pembangunan، Indramayu
 -632772	10808489			
+-632768	10834042	Masjid As-syifa Komp. Perum. Cidayu		Margadadi، Indramayu
+-632743	10818279	Masjid Al Munir		Cemara, Losarang, Cemara، Cemara
+-632695	10831242	Mushola AT TAUHID		Perumahan Mulia Residence, Jl. Wirapati، Indramayu
 -632687	10832199	Masjid Agung Indramayu		
+-632630	10833431	Daarul Muttaqien Mosque		Indramayu
+-632612	10807984	Masjid Al-furqon Kertawinangun		Jl. Raya Kertawinangun No.17، Indramayu
 -632587	10808667			
+-632530	10834505	Masjid Al Muttaqin BDI Indramayu		Perumahan Bumi Dermayu Indah (BDI)، Indramayu
 -632493	10808189	At- Taufiq		
 -632481	10808763			
 -632469	10804920			
@@ -963,7 +1896,17 @@
 -632176	10832336			
 -632132	10800651			
 -632057	10832183			
--631976	10832659			
+-632009	10807160	Masjid Al-Huda		Blok Kebon 1, Eretan Kulon، Indramayu
+-631976	10832659	Masjid Jami Nurul Huda		
 -631975	10805701			
+-631907	10832320	Masjid Muhajirin		Jl. Rasamala Jl. Paoman Asri Raya No.11, RT.04/RW.06، Indramayu
 -631860	10804639			
+-631712	10801125	Musholla Al Muawwanah		Indramayu
+-631681	10806155	Masjid Darussalam Ds. Bugel Kec. Patrol		Jl. Raya Patrol، Indramayu
+-631604	10832016	Masjid Al-Husna		Blok Anjun, Jl. Kopral Yahya، Indramayu
+-631597	10804504	Masjid Al Hikmah		Eretan Kulon، Kabupaten Indramayu
+-631572	10832758	Masjid Jami Nurul Iman Pabean Udik		Jalan Raya Pabean Udik، Indramayu
+-631565	10800945	Masjid Jami Darussalam Bugel Indramayu		Raya bagel، Indramayu
 -631266	10804303	Darussalam		
+-629354	10832079	Musholla Miftahul Huda		Unnamed Road، Kabupaten Indramayu
+-627796	10829568	Masjid Nurul Islam		Jalan Totoran, Sindang, Pagirikan، Totoran

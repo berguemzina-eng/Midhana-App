@@ -1,6 +1,7 @@
 463643	11502447			
 464533	11509795	Masjid Kampong Selangan		
 464904	11505163	Masjid Pengiran Haji Abu Bakar		
+465427	11508638	Masjid Kampung Selangan		Kampung Selangan, Jalan Amo
 465821	11506182	Masjid Rancangan Perumahan Negara Kampung Rataie		
 467248	11504174	Masjid Kampong Belais		
 468540	11502520	Masjid Al-Muhtadeen		
@@ -10,20 +11,28 @@
 470766	11507078	Masjid Utama Mohammad Salleh		
 471468	11511015	Masjid Kampong Batu Apoi		
 472458	11501379	Surau Nurul Ihsan		
-475465	11502003			
+473518	11501662	Surau Batu Empat		1، Limbang
+475465	11502003	Surau Darul Salehin Pelita		
 475590	11500872	Masjid Baitul Iman		
+475673	11500837	Masjid Kg Telahak,limbang		Limbang
+475817	11500639	Masjid Besar Limbang		Jalan Buangsiol، Limbang
 476059	11500814	Surau Darul Ehsan		
 476227	11502207	Surau Al-Muqarrabin		
 476364	11518575	Masjid Kampong Labu Estate		Labu Estate
 476527	11501947	Surau Hospital Limbang		
 476729	11502035			
 477039	11501100	Masjid Baru Limbang		
+477302	11500104	Surau Setia Muafakat Kampung Buangsiol Limbang		Limbang
 477970	11502911	Surau Darul Faizin		
 478695	11501850	Surau Baitur Rahim		
 479148	11500175	Surau Darul Hidayah Kampung Patiambun		
 483832	11544100	surau lakutan		
+485842	11540699	Masjid Baru Lawas		Lawas
 486471	11540126	Masjid Besar Darul Ma'mur Lawas		Jalan Punang، Lawas
-489368	11534928			
+486660	11540208	Masjid Besar Lawas		Lawas
+487562	11522620	Surau Darul Ehsan		Lawas
+488322	11539772	Surau Kampung Serdang		Jalan Kuala Lawas-Feri Kuala Lawas-Merapok، Lawas
+489368	11534928	Masjid Nurul Iman Kampung Punang		
 489709	11521251	Masjid besar Sundar		
 491527	11501347			
 493962	11523471	Masjid Kampung Awat-Awat		
@@ -31,10 +40,13 @@
 495041	11543411	Masjid Datuk Pengiran Haji Matusin Kampung Dato' Kuala Lawas		
 495499	11542387	Masjid Nor Islam		
 495552	11551499	Surau Raudhatus Salihin		Merapok Lawas
+495638	11551387	Kampung Masjid Baru,Merapok,Lawas		Lawas
 495916	11550646	Masjid Sahabat Sindumin		
 496676	11503003	Masjid Hassanal Bolkiah		Jalan A
 496804	11502024	Masjid Kampong Mentiri		Jalan Kota Batu
-498167	11503317			
+497006	11500552	Masjid An Na'im, RPN Kg Panchor, Mengkubau		Jalan Paya Panchor, Rpn Kg Panchor, Mengkubau، Bandar Seri Begawan
+497483	11502808	Masjid Perpindahan Mentiri		Mentiri، Mentiri
+498167	11503317	Masjid Batu Marang		
 498256	11547224			
 499156	11502272	Masjid Kampong Sungai Buloh		Jalan Kota Batu، Kampung Sungai Buloh
 499681	11500342	Masjid Kampong Tanah Jambu		Jalan Masjid Tanah Jambu، Kampung Tanah Jambu

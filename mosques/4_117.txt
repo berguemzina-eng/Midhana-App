@@ -1,10 +1,13 @@
 400330	11703585			
 400396	11703293			
+405339	11767185	Masjid Al Munawir		Tepian, Kecamatan Sembakung, Tj. Harapan, Kec. Nunukan، Nunukan
+406454	11765704	Masjid Miftahul Khair		Jalan Pelabuhan Baru, Binusan, Kec. Nunukan، Nunukan
 406770	11730021			
 407071	11792044	Masjid Al-Ikhlas		
 407147	11781480			
 407451	11780643			
 407862	11772710	Islamic Center Nunukan		
+408540	11770650	Masjid Darusyafa'ah		Nunukan
 408596	11779085			
 408795	11762324	Masjid Babussalam		
 409051	11777902			
@@ -20,24 +23,31 @@
 411974	11763502	Masjid An-Nur		
 412073	11764972	Masjid Uswatun Hasanah		
 412453	11791960	Masjid Babussalam		
-412644	11792431			
+412644	11792431	Masjid Al-Falah		
 412873	11773587	Masjid Darul Muslimin		
 413238	11766060			
 413487	11766285	Masjid Baitul Makmur		
+413572	11766933	Masjid Baitul Izza		Jl. Sungai Sembilan، Nunukan
+413611	11766105	Masjid Al-Azka		masjid AL-AZKA, Jalan borneo 4 No.depan، Nunukan
 413627	11765121	Masjid Al-Aziz		
 413638	11784705	Masjid Nurul Ukhuwah		
 413707	11765722	Masjid Ar-Rahman		
 413923	11764867	Surau Darussholah		
 413935	11765485	Masjid Al-Muqaddis		
+414042	11764155	Masjid Nurul Iman		Jalan Tanjung، Nunukan Barat
+414057	11766484	Masjid Nurul Asyiyah Nunukan		Nunukan
+414101	11764677	Nurul Iman Mosque		Jl. Tanjung، Nunukan
 414142	11791352			
 414191	11765866			
-414197	11764844			
+414197	11764844	Masjid Al-Muttaqin		
 414201	11765271	Masjid Agung Al Mujahidin		
-414220	11791474			
-414271	11765554			
+414220	11791474	Masjid An NUR		
+414271	11765554	Masjid Fastabikul Khairat Jl.pasar Baru Nunukan		
 414296	11791112			
 414309	11772496			
+414312	11766263	Masjid Darul Ihsan		Jl. Manunggal Bhakti، Nunukan
 414487	11765338			
+414504	11765778	Masjid Nurul jannah		Nunukan
 414533	11791243	Mushola Amirul Azzam		
 414705	11790935	Masjid Nurul Huda		
 415152	11770807			
@@ -51,6 +61,7 @@
 416248	11786243	Masjid Al-Aqsha		
 416254	11789321			
 416390	11750730	Masjid Maulana Arsy		
+416484	11789068	Masjid Mukhlisin		Jl. Sultan Hasanuddin، Nunukan
 416578	11745899	Mushollah Al Mukminun		
 417237	11720256			
 417654	11744523			
@@ -61,55 +72,115 @@
 420952	11724298			
 421215	11724112			
 421590	11730779			
+424107	11766383	Masjid Taqwa Kg Wallace Bay		Tawau
 424189	11790329			
+424259	11790225	Masjid Babul Khair		Jalan Tawau Lama, Kampung Titingan Ujung، Tawau
 424321	11789434	Masjid Al-Kauthar Tawau		
-424355	11790631			
+424355	11790631	Masjid Nurul Hidayah Kg. Kuala Monsok, Tambunan		
+424420	11788699	Masjid Nurul Taqwa		Batu 4 Kg Air، Tawau
+424428	11788811	Masjid Al Mukarramah Tg Batu Keramat Tawau		Masjid Al-Mukarramah, Jln Tg Batu Laut، Tawau
 424511	11788773	Masjid Bandar Tawau		
 424556	11794262			
-424570	11791116			
+424570	11791116	Masjid At Taqwa Tawau Lama		
 424589	11794156			
+424593	11793716	Masjid Sirotol Mustaqim Batu 4		Tawau
+424624	11788929	Masjid Hidayatul Iman Kg Merotai		kg merotai besar، Tawau
 424649	11795884			
 424686	11793707			
+424707	11766127	Masjid Taqwa Kg Wallace Bay		Tawau
 424727	11792136			
+424756	11794046	Masjid Al Hidayah Haji Yusuf		Tawau
+424782	11793658	Masjid Nur Estimewa, Kg Kurnia Jaya, Tawau		Tawau
 424786	11792433			
 424815	11793355			
-424828	11790499			
+424817	11788056	Masjid As Salam, Ibu Pejabat Polis Daerah Tawau		Jalan Tanjung Batu، Tawau
+424828	11790499	Masjid Habib Abdul Rahman		
 424890	11793079			
+425000	11789999	Masjid At-Taqwa, Kg Wallace Bay, Pulau Sebatik, Tawau.		Tawau
 425004	11790089			
-425004	11793744			
-425043	11790739			
-425107	11790349			
+425004	11793744	Masjid Hidayah Al-Mustaqim, Kg. Kinabutan Kecil		
+425043	11790739	Masjid Nurul Iman Bt 2 1/2		
+425107	11790349	Masjid Haji Salleh Musleh, Batu 2		
+425217	11793517	Masjid Al-Ikhlas, Kg. Rawa-Rawa		Tawau Sabah، Tawau
 425284	11791305			
 425286	11735600			
-425445	11790695			
+425336	11787778	Masjid As Salam, Ibu Pejabat Polis Daerah Tawau		Jalan Tanjung Batu، Tawau
+425372	11790372	Masjid Nuruttaqwa Saddani		Tawau
+425445	11790695	Masjid Baitulrahman		
 425459	11788810			
+425488	11796230	Masjid Saiyidina Abu Bakar		6 Jalan Tinagat، Tawau
+425516	11791208	Masjid 7RAMD		BATALION KETUJUH REJIMEN ASKAR MELAYU DIRAJA KEM KABOTA 91000 TAWAU SABAH، Tawau
 425603	11795166	Masjid Roudhotul Jannah		
 425615	11788312	Masjid Raya Tawau		
+425646	11792538	Surau Al-Iman		Tawau
+425752	11792541	Masjid Nurul Awal Kg Sungai Apas		Masjid Nurul Awal Kg Sungai Apas، Tawau
+426160	11789326	Masjid An-Nur SMK Tawau		Jalan Guru، Tawau
 426172	11787832	Masjid Al' Aman		
-426242	11789291			
+426242	11789291	Masjid al-Munawwaroh Kg jawa		
 426385	11791803	Masjid Nurul Sa'adah		
+426420	11789268	Masjid al munowarah		Kg jawa، Tawau
 426529	11794261			
 426614	11723469	Masjid Baiturrahman		
-426830	11794203			
+426703	11789773	Masjid Nurussalam Kg Kurnia Jaya		Kg Kurnia Jaya Batu4 Tawau Sabah، Tawau
+426830	11794203	Masjid Raudhatul Salihin		
 426843	11794012			
-426879	11787652			
+426879	11787652	Masjid Babul Khair, Kg. Tanjung Batu Tengah, Tawau		
+426906	11797832	Masjid Ar Raudhah Taman Sri Apas Bt. 8		Tawau
+426926	11795512	Masjid Nurul Jihad Taman Kinabutan Ria Tawau		Tawau
 426985	11789190	Masjid Nurul Taqwa		
+426990	11797754	Masjid Al Muhajirin Inderasabah		2 Jalan Apas، Tawau
+427052	11796664	Masjid Al Muhajirin Inderasabah		2 Jalan Apas، Tawau
 427096	11787304			
+427140	11787128	Masjid Siratul Mustaqim		Kampung Pukat, Tg. Batu Laut، Tawau
 427153	11786958			
 427371	11788356			
-427498	11787649			
-427685	11788332			
+427498	11787649	Masjid Jabal Nur, Kg. Bukit Kukusan		
+427685	11788332	Masjid Al Falah Kampung Sentosa		
+427712	11789143	Musolla Al Mustoffa		SK. Kukusan، Tawau
+427854	11788202	Masjid Quba Taman Wawasan		Km8، Tawau
 427880	11786117			
+427985	11788335	Masjid Al-Amin II Kampis		Jalan Utara Baru، Tawau
+428017	11788062	Masjid Al-Amin II		kampung Pisang, Jalan Utara Baru, Peti Surat 1216، Tawau
+428022	11798068	Masjid Sri Ranggu-Official		Jalan Ranggu، Tawau
 428024	11787023	Masjid Al-Mukarramah		
-428041	11787694			
+428041	11787694	Masjid al Jiddan		
+428220	11787653	Masjid Nurul Ain Taman Ria 9		Taman Ria 9، Tawau
+428343	11788068	Masjid saidina Umar taman king fook		Tawau
 428406	11789134	Masjid Babus Saadah		
 428481	11787463	Masjid Babus Salam		
-428623	11786978			
+428502	11788876	Masjid Al - Falah		Kg Pasir Putih Baru، Tawau
+428623	11786978	Masjid Nurul Huda Sri Menanti Tg Batu Darat		
+428867	11794666	Masjid Al Mustaqim, Kongsi 10		Tawau
+428919	11789264	Masjid Baitulrahman Kg Muhibbah Bal Tawau		Muhibbah Bal، Tawau
 429016	11789316			
+429120	11786089	Masjid Al-Falah, Kg. Baru Pasir Putih		Tawau
+429240	11799755	Masjid Ummu Bariah		Tawau
 429283	11788073	Masjid Nurul Ain		
-429342	11788351			
-430128	11787958			
+429342	11788351	Surau Kompleks Sukan Tawau		
+429445	11798540	Masjid Sri Ranggu		Jalan Mariano، Tawau
+429871	11784518	Masjid Al Muqarrabah		Kg Rancangan Kalabakan، Tawau
+429893	11788732	SAR Masjid Quba Taman Semarak		Lorong 26، Tawau
+430128	11787958	Masjid Taman Wawasan		
+430221	11787690	Masjid At-Taqwa, Kg Wallace Bay, Pulau Sebatik, Tawau.		Tawau
+430505	11787881	Surau Jiran Taman Ria Height		Taman Ria Heights، Tawau
+431468	11784004	Masjid Babut Taqwa, Kg Sg. Imam.		Kg. Sg. Imam, Tawau.، Tawau
 433685	11783107			
+433687	11788673	Masjid PPR Taman Sri Bukit Tawau		Taman Bukit Tawau، Tawau
+437258	11781479	Masjid Daarus Salam, Kg. Melati		Tawau
+437681	11789146	Masjid Rahmah Wal Ghafur PPR Taman Sri Bukit Tawau		MASJID RAHMAH WAL GHAFUR PPR TAMAN SRI BUKIT TAWAU , JALAN MEROTAI 91000 TAWAU.،
+439137	11776730	Surau Hidayaturrahmah		Tawau
+439292	11778962	Masjid Darul Dakwah Merotai Kecil		Peti Surat 135، Tawau
+439498	11776598	Masjid Nurul Huda		Jalan Tanah Merah، Tawau
+440384	11749813	Masjid Kg Kalabakan		Tawau
+440398	11749580	Masjid Muqarrabah,		Pekan Kalabakan، Kalabakan
 441298	11749505			
 441560	11777789	Masjid Hidayatul Iman		
+441961	11777248	Masjid Hidayatul Iman		Kg. Merotai Besar
+442186	11776673	Masjid Ar-Rahmah, Kampung Pangkalan Asli, Merotai Besar		Tawau
+442228	11775562	Masjid Nurul Iman Kampung Kuala Merotai		Tawau
+442710	11777692	Masjid Nurud Dakwah		Tawau
 447559	11765959	Masjid Al Muhajirin		
+451147	11772291	Masjid AL-ABRAR Dumpas		
+451823	11761210	Masjid Al-Fatihah Ladang Keruing		Ladang Keruing، Tawau
+465308	11768555	Masjid Paduka Kaoh KUNAK		Kg. Simpang Gua Madai، Kunak
+477117	11737640	Masjid Al Hijrah Ladang Imbak Kalabakan		Tongod

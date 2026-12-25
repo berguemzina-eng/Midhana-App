@@ -1,37 +1,80 @@
 1406758	12124734	Al-Iman Mosque		Alaminos
+1407062	12114941	Masjid Al ilm		Tanauan
 1408976	12114072			Tanauan
 1416995	12124207	Los Baños Islamic Center		Banahaw Street، Los Baños
 1420062	12101131	Masjid Dar Amanah	مسجد دار أمانة	Silang
 1420590	12116348	Masjid Al-Hidaya		Calamba
 1422924	12117591	Masjid Bilal Ibni Rabbah		Calamba
 1430183	12110926	Masjid Noor		Santa Rosa
+1431370	12108633	Mosque Darrusallam Binan Laguna		De La Paz، Biñan
+1431691	12111253	Musalla Al-Muslimin		public market, along, Dia Leyco Subdivision، Santa Rosa
+1436593	12105217	Masjid Al Jaber		516 Manila S Rd، San Pedro
+1440122	12105016	Masjid Al-Khaaliq Putatan Muntinlupa City		San Guillermo 290، Muntinlupa
+1442007	12104870	Alabang Masjid		Mendiola St، Muntinlupa
 1444256	12145579	Mosque		
 1445099	12100543			
+1445431	12102937	Masjed Al-Fat'h Mosque		teoville 3, Block 2, Lot 57, Virginia Street, Teoville 3 Subdivision, BF Homes, 
+1447476	12119579	Masjid Rajah Solaiman		Sta.Ursula,، Binangonan
 1447533	12119403	Rajah Suleiman Mosque		
+1449347	12128721	Tanay Green Mosque		Brgy, Plaza Aldea, Sitio Pasipit Rd، Tanay
 1449631	12105804	Masjid Bandar		Barira Street، Taguig
 1449706	12105338	Blue Masjid		Mindanao Avenue، Taguig
-1449769	12105791			Matampay Street، Taguig
+1449747	12105241	Condominium Masjid Seminar		Maharlika Condominium, Maharlika Village، Taguig City
+1449769	12105791	Ummat mosque		Matampay Street، Taguig
+1449827	12106075	Sajahatra Mosque & Madrasah Inc.		A. Reyes Street Ext 1، Taguig City
+1449873	12105370	Taguig City Blue Masjid		Taguig City
 1449940	12105258	Al Ikwha Mosque		Pendatun Avenue، Taguig
 1450077	12105318	Dalawis Mosque		
 1450291	12106277	Al-Irshad Mosque		
 1450892	12101183	Muslim Prayer Room		Pasay
+1452302	12105855	Abdurahman masjid		Phase 2, Block 14, Lot 14، Taguig City
+1452670	12107500	Taguig City Blue Masjid		Taguig City
+1453676	12100881	Masjid Tulay Jolo, Sulu		Pasig
 1454022	12110596	Masjidin Nur		C. M. Recto Street
+1454242	12110208	Masjid Yusof Al-Islam		Heaven 7 Street, Earth Road, Barangay Napindan, Taguig City، Taguig City
+1454573	12126984	Masjid Liwanag		C. Bolado Ave 10، Binangonan
 1455423	12108222	Al-noor Mosque		
+1455721	12108991	GRV Royale Masjid		Gardenia St، Pasig
 1456149	12108278			
 1456375	12113512	Masjid Dhun Nurain		Dalanghita Extension Street، Taytay
-1457644	12112066			A. Bonifacio Avenue، Cainta
+1457644	12112066	Cainta Masjid As Sabur and Islamic Dawa’h Center INC.		A. Bonifacio Avenue، Cainta
+1458142	12105276	Masjid Al-Ikhlas		Parklea Center، Mandaluyong
+1458346	12100013	Al Maarif Islamic Center		A. Lake 95، San Juan
+1458494	12105793	Masjid ST.Francis		Bank Dr، Mandaluyong
 1458701	12106520			
+1458872	12111317	Al-Hidayah Mosque Islamic Center		Magiting St، Cainta
 1459495	12113026	Masjid Al-Falah		Leamington، Cainta
+1460170	12105015	Masjid in Greenhills		Greenhills Shopping Center, Greenhills، San Juan
 1460300	12104867	Greenhills Masjid		
+1462255	12102339	Grand Mosque, Abu Dhabi, Uae		Quezon City
+1462584	12124210	Nur Ar-Rayyan Masjid, Madrasah & Learning Center		Rosal Street, Sitio Old Boso-Boso, Barangay san Jose, Antipolo City, Rizal Provi
+1464914	12123666	Nur Ar-Rayyan Masjid, Madrasah & Learning Center		Rosal Street, Sitio Old Boso-Boso, Barangay san Jose, Antipolo City, Rizal Provi
+1465299	12102316	Masjid Al-Burhan		10 Bakawan، Quezon City
+1465690	12115289	Masjid Mohammed		San Mateo
 1465778	12109777	Marikina Grand Mosque		Singkamas Street، Marikina
+1466357	12114532	Masjid Mohammed		San Mateo
 1466601	12105838	Salam Mosque		Quezon City
 1466711	12105847	Al-Abrar Mosque		
 1467913	12108444			
+1467997	12105966	Abdul Aziz Mosque		Quezon City
+1468598	12108804	Masjid Abdul Azis Inc		50 Batasan Hills، Quezon City
 1469876	12108804	Al Mubarak Golden Mosque		Kaunlaran Street، Quezon City
 1470152	12109955	Payatas White Mosque & Cultural Center		San Miguel Street، Quezon City
+1470763	12107580	Masjid Waqf		14 Fortune Street، Quezon City
+1470795	12105794	Abu Daud Mosque		Block 23 - Lot, 72 Dollar، Quezon City
+1471522	12106239	Masjid Dar As Salam		3 Baker، Quezon City
 1471622	12103724	Masjid Abdurrahman		Prinsipe Tupaz
 1475359	12106111	Masjid Noorol Eeman		
+1475673	12102118	Manila Golden Mosque, Quiapo		Caloocan City North
+1475714	12105633	Ebus Masjid		Camarin Rd 3، Caloocan City North
+1476093	12104552	Masjid Al Akhdhar Camarin		1120 Capt. F. S. Samano، Caloocan City North
+1476100	12106599	Ebus Masjid		Camarin Rd 3، Caloocan City North
 1476306	12114899	Raudhatul Salam Mosque		
+1476766	12107021	Masjid As-Siratal Mustaqeem		1966 Santrans St, St. Joseph Ave, Barracks 2, Brgy 186, Tala, North Caloocan، Ca
 1477328	12105486	Masjid Al-Amanah	مسجد الأمانة	
+1478646	12102452	Masjid Harmony		grace vill harmony loma de gato، Marilao
+1478657	12100649	Masjid Harmony		grace vill harmony loma de gato، Marilao
+1478950	12102489	Harmony Mosque		Marilao
 1478959	12105810	Masjid Somel		
 1480881	12106385	Jawaad Musallah		
+1487662	12107291	Ikhlas Mosque		Norzagaray

@@ -1,173 +1,319 @@
 401249	10340656	Surau Kampung Gebeng		
+401320	10315469	Masjid Ar Ridhwan, Ladang Felda Bukit Sagu 4 & 5		Sungai Lembing
+401401	10327610	Masjid Felda Neram 1		Hulu Jabur
 401696	10340402	Surau Ar-Raudhah		
 401726	10340343	Surau Nor Hasmah Al-Firdaus		
 401861	10331368	Surau		
-402758	10337294			
+402758	10337294	Masjid al-Mustaghfirin		
 403912	10339472	Surau At-Taufiq		
 404401	10339393	Masjid Baru Sungai Ular		
 404472	10338537	Surau Pok Long Sohor		
 405241	10339434	Surau Kampung Seberang Sungai Ular		
+407879	10338602	Masjid Kampung Sungai Soi		Kampung Sungai Soi
 410327	10338071	سوراو الرحمن		
 411192	10338028	Masjid Khariah		
 411731	10335954	Surau Al-Amin		
+411965	10323660	Masjid FELDA Neram 1		FELDA Neram 1، Bandi
+412127	10317728	Masjid Felda Cerul		Kemaman
 412176	10338057	Surau Al-Hidayah Cherating		
+412590	10324127	Masjid Bandar Cheneh Baru		Jalan Resak, Bandar Ceneh Baharu، Bandi
 412660	10339187	Musalla Kampung Budaya Cherating		
+412670	10323607	Surau Ar-Ridzuan		Bandar Cheneh Baru، Bandi
+413906	10323559	Surau PKT4		Bandi
 414168	10323858	Surau		
 414848	10340024	Surau Al-Hikmah		
 416121	10340039	Surau Al-Hidayah		
+417216	10340842	Masjid Cendor,kuantan		Sungai Karang
 417264	10340248	Surau Kampung Chendor Baru		
 417364	10340984	Masjid Kampung Chendor		
+417443	10340951	Masjid Qariah Cherating		Sungai Karang
 418279	10343352	Surau Al-Mukmin		
-418547	10341898			
+418547	10341898	Masjid Kampung Paya Berenjut		
 418642	10341286	Surau Taman Banggol Indah		
 418877	10343357	Surau Al-Hadeed Taman Perwaja		
 419412	10343638	Surau		
+419463	10343353	Surau Hamidiah		Jln Geliga Sakti، Cukai
+419750	10343729	Masjid Geliga Kemaman,T'ganu		Cukai
 419962	10341764	Masjid Kampung Mak Lagam		
 419992	10343700	Surau Baiduri		
+420424	10343246	Surau Flat Fikri Cukai Kemaman		7, Jalan Flat Desa Fikri، Cukai
 420503	10343572	Masjid Geliga		
+420566	10342211	Surau Mak Lagam		Kampung Mak Lagam
 420834	10339578	Surau		
 420998	10342572	Surau Taman Dato Ibrahim Fikri		
 421466	10342836	Surau		
 421511	10340260	Masjid Kampung Bukit Mentok		
-421935	10335877			
+421687	10336027	Surau Smny Taman Alam Perdana		Binjai
+421935	10335877	Surau Dato' Haji Mohd Noor		
+421979	10343674	Surau Cikgu Awang		Cukai
+421989	10342290	Surau Haji Mat Jakar		Cukai
 422047	10336684			
 422201	10343691	Surau Haji Muda		
 422340	10336062	Masjid INSPI		
 422405	10341722	Masjid Pengkalan Pandan		
-422637	10338255			
+422588	10343941	Masjid Geliga Kemaman Terengganu		Kampung Geliga، Cukai
+422637	10338255	Masjid Pasir Minal		
 422647	10336250	Masjid Lama Kampung Pengakaln Binjai		
+422757	10336237	Masjid Lama Binjai Kemaman		Binjai
+422851	10342219	Musolla Al-Muqorrobin		SK Pusat Kemaman، Cukai
+422917	10342340	Musolla Haji Mohd Bin Haji Abas		51, Lorong Mak Dayang، Cukai
 422942	10344106	Masjid Kuala Kemaman		
+423029	10336217	Surau Kampung Tok Kapor		NO. 1334, KG TOK KAPOR, Jalan Air Putih، Binjai
 423044	10342814	Masjid Jamek Chukai		
 423051	10341443	Surau Haji Embong		
+423067	10339785	Surau Ar-Rahman, Kg Tempurung		Kg Tempurung، Binjai
+423080	10336752	Masjid Mukin Binjai		Jalan Air Putih، Binjai
+423134	10341082	Surau Taman Sri Jaya		Cukai
+423149	10342656	Surau Yb Hj Hanafiah.		Cukai
 423153	10336831	Masjid Mukim Binjai		
+423183	10340323	surau batu 4 binjai kemaman trg		Binjai
+423213	10337582	surau batu 4 binjai kemaman trg		Binjai
 423217	10342343	Surau Casa Limbung		
+423233	10341730	Surau Jalan Dato		Cukai
+423236	10342662	Surau Kubang Kurus		Jalan Kubang Kurus,، Cukai
+423259	10342096	Surau Kubang Kurus		Jalan Kubang Kurus,، Cukai
+423562	10342192	Surau Haji Awang		Kampung Banggol، Cukai
+423567	10341444	Surau Haji Yaacob		Cukai
 423640	10337726	Surau Taman Seroja 2		
+423744	10340420	Surau An Nur		Cukai
 423803	10342327	Masjid Kampung Tuan		
-423916	10339492			
+423916	10339492	Masjid As Solihin Taman permai jaya chukai		
 423963	10342125	Masjid Sultan Ahmad		
+423991	10340594	Masjid Kg. Air Putih		Air Putih، Cukai
 424018	10340265	Surau		
 424283	10339704	Masjid Batu 2 1/2		
+424305	10329041	Masjid Jambi Kampung Laut, Pasir Gajah Kemaman		Jalan Bunga Derdap، Pasir Semut
 424351	10342332	Surau Kampung Besut		
 424360	10341887	Surau Putih Gong Limau		
-424373	10329601			
+424373	10329601	Masjid Kg. Pasir Gajah, Kemaman		
+424510	10329466	Masjid Jambi Kampung Laut, Pasir Gajah Kemaman		Jalan Bunga Derdap، Pasir Semut
+424513	10329050	Masjid Kg. Pasir Gajah, Kemaman		Pasir Semut
+424527	10341503	Surau Kampung Jabor Kubur		Cukai
 424880	10342643	Surau Bakau Tinggi		
+424907	10342008	Surau Lot 144		Jalan Delima 7، Cukai
+424916	10341133	Masjid Sultan Ahmad, Kemaman, Terengganu		Cukai
+424932	10340005	Masjid Kampung Batu 2 1/2		Kampung Mak Chili، Cukai
+425066	10341699	Surau Haji Yaacob, Gong Pauh Kemaman		kampung gong pauh، Cukai
 425195	10345536	Surau KSB Fasa 2		
 425249	10341339	Surau Kampung Air		
+425517	10340384	Surau As-Soliheen		Lorong Solehah 2c، Cukai
 425772	10342903	Surau Kampung Pengkalan Cicar		
 425856	10346441	Surau KSB Fasa 1		
 425891	10343690	Surau Hijau Bukit Kuang		
 426068	10346650	Surau As-Salam		
-426526	10343305			
+426297	10342526	Masjid Ar-Rahman Bukit Kuang		Teluk Kalong
+426413	10327071	Masjid Seberang Tayor		Kampong Tebak
+426526	10343305	Masjid Bukit Kuang		
+426931	10320970	Masjid Kg. Air Putih		Air Putih، Kemaman
 426933	10325254	Masjid Felda Seberang Tayor		Jalan Masjid، Kemaman
 427888	10326677	Masjid Kampung Batu 14		
 427902	10322706	Masjid Kampung Dadong		
+428013	10323029	Masjid Kampung Dadong		Kampung Dadong
 428019	10339500			
 428483	10347248	Masjid Kampung Telok Kalong		
 429256	10347109	Surau		
+429424	10347445	Masjid Kristal		Teluk Kalong
 430187	10347082	Surau		
+431624	10323827	Masjid Lubuk Lesong		Jalan Masjid, Kampung Lubuk Lesong, 24000 Tebak, Terengganu, Malaysia، Tebak
 432177	10336532	Masjid Kg Ibok		
 432746	10344649	Masjid Kg Bukit Anak Dara		
+432836	10348802	Surau Al-Hidayah		Kijal
 433695	10348095	Masjid Jamek Kijal		
+433702	10347832	Surau Nur Hidayah KBT		Kijal، Kijal
 433755	10348119			
 434931	10347207	Masjid Kampung Titian Berayun		
+435345	10346417	Masjid Titian Berayun Kijal		Tititan Berayun Kijal، Kijal
+435678	10339043	Masjid kampung batu 9 official		Kampung batu 9 ibok، Kemaman
+435934	10346486	Surau Putih		Kijal
+437200	10345580	Surau Putih Kg Meraga Beris Kijal		Kijal
 437447	10345662	Masjid Kampung Meraga Beris		
+437626	10332565	Surau Qamarulmunir		Kemaman
+437673	10331776	Surau Taman Ukhwah Blok G/H Bandar Seri Bandi		Surau Taman Ukhwah Blok G/H ,Bandar Seri Bandi، Kemaman
+437847	10331548	Masjid Seri Bandi, Kemaman		Kemaman
 438025	10340156	Masjid Kampung Payoh		
 438053	10332718			
+438065	10339996	Masjid Kg Payoh		Kemaman
+438308	10331911	Masjid Seri Bandi, Kemaman		Kemaman
+438534	10326331	Masjid Padang Kubu, Kemaman		Masjid Padang Kubu، Tebak
 440353	10344826	Masjid Bukit Kukuran		
-440966	10341310			
+440813	10339797	Surau Kampung Melayu Air Jernih		Surau Kampung Melayu Air Jernih, Kampung Air Jernih, Kemasik، Kemasik
+440815	10325472	Masjid Padang Kubu, Kemaman		Kg Padang Kubu، Tebak
+440966	10341310	Masjid Kampung Semanyor		
 442117	10345225	Masjid Jamek Kemasek		
 442146	10344177			
-442447	10344107			
+442447	10344107	Surau Kampung Baru Kanan Kemasik		
 442454	10345144	Surau Kampung Feri		
 442632	10345285	Masjid Lama		Jalan Penghulu Setapang
 442688	10344530	Surau		
-446594	10343910			
+443324	10321449	Masjid Sungai Mas, Ladang Jernih		Kampong Tebak
+443753	10321529	Masjid Sungai Mas, Ladang Jernih		Kampong Tebak
+446594	10343910	Surau Rantau PETRONAS		
 447231	10340466	Masjid Chabang		
 447846	10343423	Surau Hijau		
+448044	10343471	Surau Kuning		17, Taman Selasih، Kerteh
 448092	10340849	Surau		
 448433	10343974	Surau Biru		
+448450	10340495	Masjid Terapung Kuala Terengganu		Kertih
+449382	10343871	Masjid An Nur Kebloran Kragan		Kerteh
 449565	10343871	Masjid Lama Kampung Baru		
+449861	10343985	Masjid Sultan Mizan, Kerteh		Kerteh
 450134	10344026	Masjid Tengku Mizan Zainal Abidin		
 450388	10343498	Surau Taman Perumahan Panalex		
 450805	10343771	Surau Taman Wan Adnan		
 451400	10344480	Masjid Jamek Kerteh		
 451802	10344815	Surau At Taqwa		
 454273	10345706	Masjid Kg Labohan		
-456381	10330948			
+455512	10340326	Masjid Kampung Batu Putih		
+456381	10330948	Masjid Kerteh 6		
 456771	10339755	Masjid Kampung Batu Putih		
-456975	10332215			
+456785	10332545	Surau Al-Huda, Kampung Semayor		Rasau
+456889	10332525	Masjid Jamek Felda Kerteh 5, Kemaman		Rasau
+456975	10332215	Masjid Jamek Felda Kerteh 5.		
 457445	10332095			
-457648	10330583			
+457648	10330583	Masjid Felda Kertih 1		
 457725	10345066	Surau		
 457878	10332572	Surau		
+458020	10331280	Surau Al Ihsan Ketengah Jaya		Taman Ehsan, Ketengah Jaya، Dungun
+458020	10332660	Masjid Felda Kerteh 4		Kertih
 459065	10344717	Surau		
 459175	10334660	Surau		
 460183	10343377	Surau		
 460653	10344274	Masjid Hadhari		
-461079	10343543			
+460924	10344003	Masjid Jamek Paka, Dungun, Terengganu Darul Iman.		Kuala Paka
+460939	10344477	Masjid Taman Hadhari Paka		taman hadhari paka، Kuala Paka
+461079	10343543	Surau Muhajirin		
+461099	10344489	Masjid Jamek Paka RASMI		Bandar Paka، Kuala Paka
+461287	10343549	Surau Balai Islam TNB		Kuala Paka
 461709	10320452			
 461781	10319773	surau block e taman abadi		
+461802	10344334	Surau Darul Taqwa		Jalan Kemaman - Dungun، Kuala Paka
+461812	10320441	Surau Taman Indah		Taman Indah Bandar Al Muktafi Billah Shah، Hulu Paka
 461861	10319782			
-462101	10321238			
+462031	10343221	Surau Sekolah		Kuala Paka
+462091	10342042	Surau Ar-rayyan		Jalan Santong، Dungun
+462101	10321238	Masjid Sultan Mahmud		
 462401	10338848	Masjid Santong		
+462406	10343064	Masjid Taman Hadhari Paka		taman hadhari paka، Kuala Paka
 462459	10344014	Surau Darus Salam		
+462480	10342578	Surau Al-Hidayah		Jalan Jerangau - Jabor Penghantar 5، Kuala Paka
+462498	10338739	Masjid Jamek Paka RASMI		Bandar Paka، Kuala Paka
 462611	10343070	Surau		
-463029	10343060			
-463564	10343222			
+462831	10343456	Surau Rumah Murah		Kampung Sungai Gapoi Pelangai، Kuala Paka
+462959	10343990	Masjid Paka		Kuala Paka
+463029	10343060	Surau Darul Huda		
+463564	10343222	Surau Hijau Lorong 3 Kampung Limbong		
+463703	10343294	Surau Lorong 3, Kg Limbong, Paka		Kg Limbong, Paka، Kuala Paka
 463725	10341332	Surau		
 463827	10343754	Masjid Jamek Paka		
+464569	10343336	Surau Al-Amin		Kuala Paka
 464782	10334380	Surau R&R Paka Arah Kuala Lumpur		
+465089	10342504	Masjid Tebing Tembah		Dungun
+465197	10342390	Surau Haji Abas		Jalan Kemaman - Dungun، Dungun
+465408	10342281	Masjid Nurul Hidayah Tebing Tembah		Kampung Tebing Tembah, Terengganu، Kuala Paka
 465484	10340820	Masjid Pinang Merah		
+465559	10332217	Masjid Al Azim, Kerteh 2, Trg		Masjid Al-Azim Felda Kerteh 3، Rasau
+465632	10332040	Masjid Al Azim Felda Kerteh 3		Felda Kerteh 3، Rasau
+466505	10341297	Surau Darat Kubur		Kuala Paka
 466777	10340559	Masjid Kampung Nyior		
-467333	10305148			
-468437	10335535			
+466974	10331879	Masjid Al Azim, Kerteh 2, Trg		Masjid Al-Azim Felda Kerteh 3، Rasau
+467333	10305148	Masjid Kampung Jongok Batu		
+467934	10304906	Masjid Kampung Jongok Batu		Kampung Jongok Batu، Pasir Raja
+468437	10335535	Masjid Kampung Durian Mentangau		
 468450	10335320	Masjid Kg Durian Mentangau		
+469469	10339234	Masjid Jamek Paka RASMI		Bandar Paka، Kuala Paka
+470287	10344071	Masjid UiTM Dungun		Masjid, Jalan Lapangan Terbang، Sura
+470545	10340604	Surau al-Mustafa Panchor Kg.Nyior		Dungun
+471208	10339964	Masjid Muhajirin ,batu 7 ,Dungun		Sura
+471729	10342303	Surau Al-Ikhlas, Taman Bersekutu		Sura
+472012	10342699	Surau Padang Pok Teh Awang Sura Hujung		Lot 12504, Jalan Lapangan Terbang، Sura
+472097	10343340	Surau Hj Osman Sura Hujung		Sura
+472383	10308485	Masjid At-Taqwa Kg. Kuala Jengal		Kampung Kuala Jengai، Dungun
 472450	10341644	Surau Nur Hidayah		
+472583	10343288	Surau Jalan Kenanga Dungun		Sura
+472668	10342629	Masjid Baru Sura Tengah		Sura
+472867	10342599	Surau Kilang Padi		10, Jalan Kubur، Sura
+473142	10342450	Masjid Sura, Dungun		Sura
 473271	10342182	Surau As-Solihin		
-473464	10340950			
+473351	10342162	Masjid An-Naim		Sura Jetty,، Sura
+473464	10340950	Masjid Kampung Balai Besar, Dungun, Terengganu		
 473484	10319678			
+473628	10341589	Surau Haji Abdullah Soleh		125, Jalan Balai Besar Kiri 1، Sura
 473836	10342681	Masjid Lama Kampung Sura		
 474141	10332815			
+474358	10340573	Masjid Kampung Balai Besar		Lorong 1 Kiri Jalan Kg Paya، Sura
+474488	10340954	Surau Balai Besar		Jalan Balai Besar، Sura
 474645	10340607	Surau		
+474697	10341787	Surau Jalan Bunga Raya		Jalan Bunga Raya، Sura
 474889	10319336			
 474898	10341214	Surau Saidina Abu Bakar		
+474902	10342256	Surau Jalan Kenanga Dungun		Sura
+475055	10318500	Masjid Bukit Besi		
 475074	10340814	Surau Kubur Gong Pasir		
+475124	10342101	Surau Hajjah Aisyah		Surau Jalan Kenanga,، Kuala Dungun
+475217	10341558	Surau Jalan Kenanga Dungun		Sura
 475294	10340384			
 475385	10318711	Masjid Bukit Besi		
+475425	10341171	Masjid Pak Sabah		Jalan Masjid Pak Sabah، Kuala Dungun
 475449	10342068	Masjid Biru		
 475846	10341818	Surau		
+475948	10341734	مسجد الرضوان برحال		Kuala Dungun
 476104	10338556			
 476144	10338005	Surau Markas		
+476190	10342171	Surau Teluk Lipat, Dungun		Kuala Dungun
+476463	10341351	Surau Kubur, Kg Molek		Jalan Kubur، Kuala Dungun
+476510	10341909	Surau Sheikh Salleh, Kg. Tanah Lot, Dungun		Jalan Yahya Ahmad، Kuala Dungun
+476546	10340579	Surau Haji Wan Ahmad Bukit Chatak II		8 Jalan Nibong Stesen، Kuala Dungun
 476730	10341474	Masjid Tengku Ampuan Intan Zaharah		
+476758	10337096	Surau Haji Zakaria		132، Kuala Dungun
+477021	10342127	Surau Ustaz Weil		Surau Ustaz Ismail، Kuala Dungun
 477137	10341648	Surau Kubur		
-477314	10340689			
+477314	10340689	Masjid Nurul Ehsan		
+477418	10341879	Masjid Sg. Udang Kuala Dungun		Kuala Dungun
 477458	10341982			
+477485	10341080	Surau Tuan Guru Haji Abdul Jalil		Jalan Lembah، Kuala Dungun
+477496	10342149	Masjid Assalikin, Kampung Sungai Udang, Dungun - Laman Rasmi		Kampung Sungai Udang, Dungun، Kuala Dungun
 477571	10342106	Surau		
 477694	10334215	Masjid Kampung Serdang		
+478182	10332451	Masjid Kg. Serdang		Kumpal
+478228	10340227	Masjid Kg. Pulau Serai		Kampung Pulau Serai، Kuala Dungun
+478609	10343082	Masjid Seberang Pintasan Kerajaan		Kuala Dungun
+478780	10339729	Masjid Al Mustaqim		Paya Pelandang، Kuala Dungun
 479154	10339924	Masjid Al-Mustaqim		
+479298	10318886	Surau Bukit Besi		Jalan Jabor - Al Muktafi Billah Shah
 479845	10340560	Surau Haji Jusoh		
+479932	10340699	Surau Ustaz Omar Shukri, Dungun		Jalan Ustaz Omar Shukri, 23000 Dungun, Terengganu، Kuala Dungun
+479999	10324919	Masjid Kg Betong		
 480000	10330811	Surau Kg Bukit Tok Bilal		
 480121	10340347	masjid batu tiong		
 480270	10326844	Surau Kampung Bukit Merah		
+480474	10327982	Masjid Kampung Burung Baru		Jalan Kampung Burung Baru، Kumpal
 480619	10325720	Masjid Kampung Padang Pulut		
+480795	10314809	Masjid Kampung Tepus		Jln Jerangau - Talong، Dungun
 481049	10341943	Surau		
 482005	10330942	Masjid Kg Delong		
 482016	10318037	Masjid Kampung Dendang		
-482197	10340447			
+482197	10340447	Masjid Kampung Baru Kuala Abang		
 482240	10341723	Surau Kertau Pulas		
 483197	10341265	Masjid Kg Kuala Abang		
 483944	10339657	Surau		
 484768	10318617	Surau		
 484783	10318484	Surau		
-487065	10338879			
-488127	10303027			
+484797	10320261	Surau Kg Nerang, Jerangau		
+486527	10339191	Masjid Kg Rantau Abang		Dungun، Kuala Abang
+487065	10338879	Masjid Rantau Abang		
+488127	10303027	Masjid Kampung Peneh		
 488932	10304711	Masjid Kampung Lubuk Periuk		
 490103	10319222			
+490621	10318657	Surau At-Taqwa		Jalan Kubur Lama، Dungun
 490974	10301133	Masjid Kampung Betong		
-492052	10311906			
+492052	10311906	Masjid Felda Jerangau Barat		
+493169	10335367	Surau Kampung Baharu		AH18، Mercang
 493447	10305451	Masjid Kampung Baru Gunung		
 493663	10334970	Masjid Kampung Jambu Bongkok		
+493902	10318373	Masjid Kg Landas		Jalan jerangau jabor
 494342	10306096			
 496279	10304054	Masjid Felda Tersat		
+496423	10304107	Masjid Kampung Felda Tersat		
+496764	10303853	Masjid Kampung Felda Tersat		
 497404	10333174			
 499125	10306621	Masjid Kampung Pengkalan Ajal		

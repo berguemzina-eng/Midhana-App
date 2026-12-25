@@ -26,7 +26,7 @@
 1413889	-1606197			
 1414030	-1607847			
 1414063	-1607469	Mosquée Kanene		
-1414316	-1607071			
+1414316	-1607071	Grande Mosquée Léona Niassène		
 1414389	-1606545			
 1414735	-1663430	Mosquée de Gouyewayou		
 1414783	-1663616	Mosquée de Ngalagne		
@@ -47,6 +47,7 @@
 1415557	-1610059			
 1415663	-1683400	Mosquée de Diamaguène		
 1415712	-1606534			
+1415715	-1606751	Projet de Construction d'une Mosquée à Dialegne Kaolack		Dialegne Kaolack, rue N°2xTally Mariama SARR، Kaolack
 1415852	-1610704			
 1415988	-1603372			
 1416042	-1610371			
@@ -147,6 +148,7 @@
 1442426	-1697176	Mosquée Ndiareme		
 1442482	-1695791	Mosquée Pa Souare		
 1442509	-1698746	Mosquée de Mbour 3	مسجد امبور ٣	
+1442532	-1695915	Mosquée Serigne Cheikh Saliou De Mbour		route de la gar routiere، M'Bour
 1442539	-1698060			
 1442547	-1696711			
 1442582	-1695228			
@@ -178,6 +180,7 @@
 1449290	-1607309			
 1449582	-1606424			
 1449938	-1606753			
+1450204	-1606841	Grande Mosquée De Pakha		001، Gossas
 1452428	-1688708			
 1452704	-1637944	ndioulbeth		
 1453018	-1696392			
@@ -336,13 +339,13 @@
 1477980	-1691023			
 1477980	-1690638			
 1477992	-1655320			
-1478009	-1692571			
+1478009	-1692571	Grande Mosquée de Randoulène Sud		
 1478025	-1690440			
 1478060	-1693707	Mosquée Niakhaté		
 1478120	-1693191			
 1478253	-1691249	Grande Mosquée Diamaguene		
 1478256	-1661207			
-1478304	-1692875			
+1478304	-1692875	Grande Mosquee du Grand Thies		
 1478355	-1690580			
 1478371	-1692641			
 1478445	-1691438	2eme Mosquée Diamaguene		
@@ -367,6 +370,7 @@
 1479853	-1692827			
 1479893	-1668532	Mosquée Thila Ounte		
 1479904	-1693016			
+1479962	-1693571	Mosquée Elhadji Faly Bakhayoko Dirigée par Tasfir Abdourahmane Gaye		thies takhikao près des cimetières، Thiès
 1480097	-1694016	Mosquée Aya Seck		
 1480354	-1693690	HLM Thialy		Thiès
 1480399	-1693964			
@@ -427,6 +431,7 @@
 1495084	-1681391	Khalifa Ababacar Sy		
 1495181	-1681001	mosquée thiande		
 1495211	-1682087	Mosquée de Keur Mass		
+1495231	-1681772	Masjid Rassoul		Tivaouane
 1495258	-1681242	Grande Mosquée de Tivaouane		
 1495299	-1682804	Mosquée de Tamba		
 1495341	-1680607	Mosquée des Cités Serigne Mansour Sy		

@@ -26,8 +26,10 @@
 -509035	3911058	MSIKITI WA SOKONI		
 -508926	3911303	Msikiti wa kwa mwalim ally		
 -508654	3911255	MSIKITI MAMA		
--508528	3909661			
+-508621	3910043	Masjid Tamta		Tanga
+-508528	3909661	Masjid al-Kheir		
 -508501	3909762	TAG TABEMIC		
+-508485	3910402	Masjid Tamta		Tanga
 -508458	3910182	Madrasa		
 -508454	3910301	Abulfadhil Abbas		
 -508440	3909574			
@@ -46,6 +48,7 @@
 -508132	3909450	Masjidu Qubaa		
 -508130	3910254	Sera ndogo madrasa		
 -508102	3910192	Masjid Noor		
+-508027	3909859	Masjid Al Ibadhi		dar es salaam-samora، Tanga
 -508008	3909984	Mosquito		
 -508006	3911136	madrsa irishad		
 -507984	3911006			
@@ -75,6 +78,7 @@
 -507270	3910040	Al Kheir masjid		
 -507261	3910473	Msikiti Wa Imam Ali		
 -507141	3909124	MASJID HIDAYA		
+-507107	3909241	Masjid al-Raudhwat		Tanga
 -507046	3910688	Msikiti wa toyota		
 -506437	3911790	Boraska		
 -506421	3908624	Masjid Taqwa		

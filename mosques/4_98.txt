@@ -2,19 +2,25 @@
 400146	9827160			
 400297	9829376			
 400393	9826989			
+400400	9825594	Masjid Nurul Ihsan Tanjung Lagan		Tangkalagan، Langkat
+400457	9832868	Masjid Nurul Hilal		Jalan Alur Hitam، Babalan
 400578	9829413			
-400603	9829206			
+400603	9829206	Masjid al-Iman Paya Kiri Tengah		
 400720	9830314			
 400762	9829176			
-400799	9826274			
+400781	9829662	Sabilul Mutaqin Mosque		Jl. Lintas Sumatera، Langkat
+400790	9827274	Masjid Silaturahmi		Jl. Medan - Banda Aceh No.66، Langkat
+400799	9826274	Masjid Al Ishlah		
 400815	9829272			
 400845	9828689			
 400882	9828017			
 400921	9827029			
-401051	9827697			
+401051	9827697	Masjid AT TAQWA Alurdua		
 401063	9828943			
+401091	9830240	Masjid Nurul Iman		Gg. Umar، Langkat
 401111	9828471			
-401119	9829221			
+401119	9829221	Masjid Al-Munawarah		
+401212	9821812	Masjid Jamil		Jl. Raya Medan Banda Aceh, Desa P No.km. 91,3، Langkat
 401233	9828995			
 401299	9828631			
 401313	9824913			
@@ -34,12 +40,15 @@
 402694	9829106			
 403067	9818677			
 403598	9817280	Masjid Raya Besitang		
-403633	9817978			
+403633	9817978	Baitul Huda Mosque		
 403694	9818963			
 403723	9817435	Masjid al Jamiaturruhama		
 403825	9843507	Masjid Nurul Iman		
+404128	9816117	Masjid Al Hasanah kampung lalang besitang		Langkat
+404473	9824013	Jamik Mosque		Jl. Pangkalan Susu - Brandan، Berandan Barat
 405248	9835276			
 407125	9812008			
+407747	9811935	Masjid Baitul Mu'minin		Bukit Harapan، Langkat
 408057	9829242			
 408761	9825188			
 408837	9811812	Masjid Baitul Mu'minin		
@@ -48,49 +57,64 @@
 410245	9822215	Masjid Al-Muhajirin		
 410247	9809843			
 410771	9822818			
-411090	9822465			
+411090	9822465	Masjid Taqwa Muhammadiyah		
 411278	9808624			
 411286	9807476			
 411301	9821928			
 411342	9809128			
 411382	9822162	Masjid Amanah		
+411452	9821352	Surau Nurul huda		Langkat
 411661	9821442	Masjid Raya Bitrul Tajriyan		
+412163	9821493	Surau Nurul Hikmah		Jl. Pelabuhan، Langkat
 413136	9806909			
+413427	9825240	Masjid Nurul Bahri		Pangkalan Susu
 415475	9806007	Masjid Nurul Huda		
+420305	9811599	Masjid Air Putih		Besitang
 422848	9806226			
 423023	9805785	Masjid al-Ikhsan		
 423071	9806078			
 425482	9806122			
-426077	9806064			
+426077	9806064	Masjid Jami' Thursina		
 426349	9814277			
 426501	9813302			
 426719	9814759			
 426747	9805985			
 426980	9813895			
+427373	9806774	Masjid Darul Hadits		Aceh Tamiang
 427574	9800236	Masjid Aras Sembilan		
-428111	9805686			
+427846	9806509	Masjid Taqwa Muhammadiyah		Aceh Tamiang
+427945	9806158	Mushollah Muhammadiyah Sriwijaya		Aceh Tamiang
+428111	9805686	Masjid Babut Taqwa		
 428115	9805948			
 428292	9806178			
 428350	9805915			
+428424	9803519	Masjid Darussalam		Pantai Tinjau Sekerak
 428493	9813347			
 428520	9805343			
 428563	9805766	Masjid Jami' al Chairitah		
 428583	9806379			
 428651	9812139	Mesjid An-Nur		
 428699	9814420			
-428705	9805832			
+428705	9805832	Masjid Taqwa Muhammadiyah		
+428775	9805109	Masjid Besar Al-Huda		Jl. Tj. Karang، Aceh Tamiang
+429049	9804024	Musholla Nurhasanah Kampung Bundar		Dusun Bahagia
 429143	9805718			
-429757	9804742			
+429757	9804742	Masjid Syuhada		
 430223	9814222			
 430350	9804289			
 430611	9804777			
+431355	9801512	Masjid Darus Sholihin		Dusun Alur Sali، Aceh Tamiang
 431412	9805725			
 432898	9806650	Masjid Baburrahman		
 433763	9807190	Mesjid Nurut Taqwa Medang Ara		
+435202	9818286	Masjid Al-Fuad		Pekan Seruway، Aceh Tamiang
+435709	9817702	Masjid Al-Muttaqin		Aceh Tamiang
+436136	9809007	Masjid Nurul Iman II		Gg Keramat، Aceh Tamiang
 437185	9809520			
 437898	9812973	Masjid Marlempang		
 441299	9813181	Masjid Paya Rahat		
 442410	9812624	Masjid Kampung Besar		
+444061	9801664	Masjid Nurul Quran		Langsa
 444096	9813618	Masjid Baitul Izzah Telaga Meuku		
 445440	9813372	Masjid Alur Nunang		
 452370	9801669			

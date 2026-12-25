@@ -2,67 +2,142 @@
 -397849	10244351	Masjid Nurul Iman		Gang Masjid، Seluma
 -396863	10229933			
 -396838	10232879			
+-395125	10265665	Masjid At-Taqwa Desa Lubuk Resam		Seluma Utara Desa Lubuk Resam، Tais
 -393443	10229203			
 -392900	10239059	Nurul Huda Dusun III		"Jl. Bengkulu - Tais, Cahaya Negeri, Kec. Sukaraja"، Kabupaten Seluma
+-391989	10236542	Nurul Hidayah Mosque		Sumatera
 -391421	10230892	Masjid Nurul Bahari		
 -390744	10230584	Masjid Pelabuhan		
+-390545	10231989	Masjid Al Muhajirin		Bengkulu
+-390381	10232526	Masjid Al Iman		Bengkulu
 -390328	10230871	Masjid Al Barokah		
 -389378	10232286			
 -389307	10231929			
 -389267	10232082			
--389089	10231634			
+-389089	10231634	Masjid Baitul Makmur		
 -388792	10232319			
 -388725	10230343			
+-388671	10231654	Masjid Al Mubarok Lanal Bengkulu		Kompleks Lanal، Bengkulu
 -388546	10233271	Masjid Hidayatullah		
 -388383	10231918			
 -388210	10231477			
+-388209	10231880	Masjid Muttaqien, Kab. Bengkulu Tengah		Desa Pasar Pedati, Kec. Pondok Kelapa, Kab. Bengkulu Tengah، Bengkulu
+-387873	10231532	Mushola HSO Bengkulu		Jalan IR. Rustandi, kel.Kandang، Bengkulu
 -387446	10231594	Masjid Al Muhajirin		
+-386986	10231998	Masjid Nurul Ikhlas Kandang Mas		Jalan Sumas Raya 14، Bengkulu
+-386894	10235088	Masjid Al Anshar		Jalan Raya Padang Kemiling، Bengkulu
+-386697	10235212	Masjid Al Akbar		Al-Akbar Prumnas Betungan Kota Bengkulu، Bengkulu
+-386645	10235474	Masjid Az-Zalzalah		Bengkulu
+-386485	10234900	Masjid Al-Jabbar		Jl. Air Manna 3 No.272، Bengkulu
+-386330	10231518	Masjid Al-Mushhaf		Bengkulu
+-386303	10232671	Masjid Al Mukhlisin		Jl. Bumi Ayu Raya، Bengkulu
+-386272	10235400	Masjid An-Nur Betungan		Jalan Desa Betungan، Bengkulu
+-385603	10233884	Masjid Al-Mabrur		Jalan Raya Padang Kemiling، Bengkulu
+-385564	10234635	Masjid Abu Bakar Ashidiq Bengkulu		Bengkulu
 -385540	10231201	Masjid Nurul Haq		
 -385425	10230834	Masjid Baitussalam		
+-385296	10276254	Masjid Jamik Nanjungan		Pasemah Air Keruh
+-385095	10231820	Masjid Nurul ikhlas		Jl. RE Martadinata No.2، Bengkulu
+-385037	10232859	Masjid An-Nazar		Bengkulu
+-384949	10233415	Masjid Al-Mu'minin		Jl. Depati Payung Negara، Bengkulu
+-384738	10231073	Masjid Tanzilul Rahmatillah		Jl. Sungai Rupat 2، Bengkulu
 -384643	10235495	Masjid Merah Putih		
+-384602	10233475	Masjid al-Amin		Bengkulu
+-384481	10233483	Masjid Ashobirin		RT.39/RW.09، Bengkulu
+-384360	10234545	Masjid Ar-Rahiim		Jl Terminal Regional Air Sebakul، Bengkulu
 -384303	10232059	Masjid Ar Rahman		
+-384221	10231004	Masjid Al Malik		Jl. Sungai Rupat No.10، Bengkulu
+-384105	10230425	Masjid Nur Qolbi		Komplek Pepabri، Bengkulu
+-383904	10232090	Masjid Al-Ansor		Jl. Raden Fatah No.6، Bengkulu
+-383743	10229833	Masjid Al-Ikhlas		Kel. Lingkar Barat Kec. Gading Cempaka، Bengkulu
+-383567	10232221	Nurul Iman Mosque		Hibrida Ujung، Bengkulu
+-383557	10230559	Masjid Umar		Jalan Camar، Bengkulu
+-383531	10229324	Masjid Nurul Jannah		Jl. Jenggalu 3, RT08/RW03 Kel. Lingkar Barat.، Kecamatan Gading Cempaka
+-383507	10231286	Masjid Asy-Syifa		Bengkulu
+-383494	10230753	Al Istiqomah Mosque		Jl. Gelatik V، Bengkulu
+-383443	10231084	Masjid Al Amin Polda Bengkulu		Jalan Adam Malik 1، Bengkulu
+-383434	10232643	Masjid Al-Faruq		IAIN Bengkulu، Bengkulu
+-383427	10230451	Masjid Umar Bin Khattab		Lk. Barat، Bengkulu
 -383393	10239357			
 -383334	10239199			
+-383240	10234476	Masjid Nurul Falah		Jalan Raden Fatah، Bengkulu
+-383185	10229420	Al Muttahid Mosque		Perum Citra Arka Kapuas, Jl. Kapuas V، Bengkulu
+-383065	10230238	Masjid Abu Bakar		Jalan Mahakam, Jalan Gedang, Gading Cemp، Bengkulu
+-382805	10232217	Masjid Nurul Ikhlas		Bengkulu
+-382765	10230026	Masjid Manbaul Ulum		Jl. KS. Tubun، Bengkulu
+-382753	10230157	Masjid Jamik Babussalam		Jalan P. Natadirdja km 8، Bengkulu
+-382708	10229939	Masjid Al Munawar		Jalan KS Tubun, Jalan Gedang Gading Cempaka, Jalan Gedang, Gading Cemp، Bengkulu
+-382702	10229642	Masjid Nurul Hidayah		Bengkulu
+-382673	10230658	Masjid Nur Iman		Jl. Gedang، Bengkulu
+-382568	10231195	Masjid Al-Mukmin		Jl. Hibrida No.17، Bengkulu
+-382499	10228472	Masjid Al-Ma'wa		Bengkulu
+-382341	10228002	Masjid Al-Hijrah		Bengkulu
+-382252	10230927	Masjid Baitur Rahman		Bengkulu
+-382206	10229881	Masjid Jamik Babussalam		Jalan P. Natadirdja km 8، Bengkulu
+-382148	10227769	Masjid Rahmatullah		Jl. Kuala Lempuing No.10، Bengkulu
 -382113	10228714	Masjid Raya Baitul Izzah		
+-381971	10231769	Masjid al Bayyinah		Bengkulu
+-381825	10230047	Masjid Al Amin		Bengkulu
+-381791	10230211	Masjid Nurul Iman		Jl. Pepaya Lingkar Timur، Bengkulu
 -381754	10247210	Masjid		
 -381748	10228150			
+-381740	10231918	At Taqwa Mosque		Bengkulu
 -381724	10227465	Masjid Sabilil Haq		
 -381709	10227731	Masjid Al Ma'ruf		
 -381693	10230915			
 -381670	10231240	Masjid Al Baroqah		
+-381596	10229925	Masjid Baiturrahman Terminal Panorama		Jl. Semangka Raya، Bengkulu
+-381572	10231355	Masjid Al-Barr		Jalan Timur Indah Raya 8، Bengkulu
+-381551	10227949	Masjid Muhajirin		Jalan Pramuka I, Tanah Patah, Ratu Agung، Bengkulu
+-381539	10229745	Masjid Al-Ikhlas		Jl. Semangka Raya No.51، Bengkulu
 -381528	10228339			
 -381475	10227808	Masjid Khairul Amin		
+-381413	10231557	Masjid Al Kautsar		Dusun Sido Agung, desa Sidomukti, kecamatan Padangjaya, Bengkulu Utara, Bengkulu
 -381332	10228859			
 -381323	10227550	Masjid Al Musyafirin		
+-381254	10228821	Masjid Taqwa		Simpang Padang Harapan، Bengkulu
 -381244	10229629	Masjid Al Huda		
+-381229	10230132	Masjid Al-Mukarramah		Jl. Muhajirin، Bengkulu
 -381169	10226927	Masjid Nurul Huda		
--381049	10227189			
+-381049	10227189	Masjid Ar Rahman		
+-381039	10230320	Masjid Amaliah		Gg. Amaliah 4، Bengkulu
 -380965	10229208			
+-380952	10227547	Masjid Al-Hikmah		Jl. Rafflesia No.184، Bengkulu
 -380883	10228966			
 -380824	10226947			
 -380786	10226648			
--380684	10227837			
+-380684	10227837	Masjid Al-Mukhlisin		
 -380654	10230308	Masjid Syuhada		
 -380554	10226573	Masjid Al-Jihad		
--380542	10229029			
+-380542	10229029	Masjid Al Araaf		
+-380531	10226991	Masjid Ukhuwah		Jalan Cemp. 56، Bengkulu
 -380417	10226292	Masjid Nurul Jannah		
 -380371	10226404	Masjid Al-Furqon		
 -380358	10227470	Masjid Al Khair		Jalan Flamboyan
+-380348	10228817	Masjid Al-Mukhlisin		Jl. Merapi XI No.70، Bengkulu
+-380255	10226936	Masjid Al-Muslimun		Jl. Flamboyan 12 No.38، Bengkulu
+-380242	10227428	Masjid Akbar at Taqwa		Jalan Kenanga، Bengkulu
+-380230	10228703	Masjid Al Huda		Jl. Merapi 12، Bengkulu
 -380224	10225704	Masjid Al Hafizh		
+-380200	10225967	Masjid Nurul Islam		Jl. Ratu Agung No.5، Bengkulu
+-380173	10227690	Masjid Baitul Hikmah		Jl. Karbela Raya No.19, RW.2، Bengkulu
 -380111	10228366	Masjid Al Istiqomah		
+-380110	10228714	Masjid Al Amal		Jl. Merapi 12 No.31, RW.001، Bengkulu
 -380105	10226614	Mushola Muhammadiyah Nurul Iman		
 -380044	10226501	Mushola Rabi'ah Al Adawiyah		
 -380023	10226702			
 -380022	10225904	Masjid Akbar At Taqwa		Jalan Soekarno-Hatta، Bengkulu
--380009	10226172			
+-380009	10226172	Masjid Al-Isra'		
 -379971	10227152	Masjid Al-Muhtadin		
 -379894	10225696			
 -379885	10227667	Masjid Sawah Lebar		
+-379851	10227892	Masjid Al-Mukarramah		Jl. Dempo 7 No.28، Bengkulu
 -379839	10226922			
 -379813	10227509	Masjid Al-Fida'		
 -379780	10225806	Majis Al Muawanah		
 -379770	10226564	Masjid Baiturrahim		
 -379747	10226145			
+-379745	10225394	Masjid al Khalil		Jalan Kerapu، Bengkulu
 -379736	10226853	Masjid Diknas		
 -379728	10226296	Mushola Al Ikhlas		
 -379723	10228306			
@@ -75,41 +150,80 @@
 -379609	10226468	Masjid Muhammadiyah Pasar Minggu lama		
 -379602	10225518	Masjid Al Fajar		
 -379566	10225276	Masjid Baitul Hamdi		
+-379562	10227055	Masjid Pendidikan At Taubah		Jl. Mahoni No.12، Bengkulu
 -379556	10225170	Masjid		
+-379555	10228950	Masjid Al-Hikmah		Jl. Merawan No.14، Bengkulu
+-379542	10225935	Masjid Nurul Iman		Bengkulu
+-379541	10225849	Masjid Baitul Hamdi		Kembang Seri Talang Empat Central Bengkulu Regency، Bengkulu
 -379528	10226219	Masjid Muhajirin Kelurahan Kebun Gran		
 -379519	10226211	Masjid Muhajirin		
+-379493	10227357	Masjid Khalifah		Jl. Cendana، Bengkulu
+-379489	10227894	Masjid Al-Azhar		Jl. Dempo 7 No.28، Bengkulu
 -379428	10227471	Masjid Baitul Atieq		Meranti، Bengkulu
 -379398	10226253	Masjid Nurul Hudha		
+-379391	10225930	Masjid Akbar Anggut		Bengkulu
 -379334	10225418	Masjid Nurul Falah		
 -379329	10225724	Masjid Munawwarah		
+-379254	10226800	Masjid Al-Falah		Jl. K.Z. Abidin No.36، Bengkulu
 -379235	10226213	Masjid Jamik		
+-379230	10226028	Masjid Sakauma		JL Rinjani, Pondok Pesantren Pancasila، Bengkulu
+-379182	10225642	Masjid Muhammadiyah		Desa Bumi Mulya Dusun V, Teras Terujam، Bengkulu
+-379158	10232207	Masjid Nurul Iman		Bengkulu
+-379106	10231801	Masjid Al-Muttaqien		Bengkulu
 -379102	10224815	Mushola		
 -379093	10225708	masjid syuhada		
+-379056	10226930	Masjid Istiqlal		Jl. Belitung No.16b، Bengkulu
+-379024	10226581	Mushola Al-As'ad		Suprapto، Bengkulu
 -379020	10226035	Mushola Siti Fatimatul Zahra		
--378855	10226615			
--378813	10225915			
+-378986	10225765	Masjid Nurul Ikhsan		Pasar Melintang, Teluk Segara، Bengkulu
+-378880	10225216	Masjid At Taubah		Jl. Burniat، Bengkulu
+-378855	10226615	Masjid An Nur		
+-378813	10225915	Masjid Al-Iqro		
 -378811	10225513	mushola jamiatul iqsad		
+-378768	10296095	Masjid Agung Pendopo Lintang		Jl. Kepahiang - Pagar Alam No.14، Empat Lawang
 -378664	10225640			
 -378655	10226877	Masjid Ruhul Islam		Jalan Sumatra
 -378642	10225460	masjid al ikhlas		
--378626	10226318			
+-378626	10226318	Masjid Al-Farabi		
 -378523	10226054	Masjid Batirurrahim		
 -378475	10227604	Masjid Al Azhar		Jalan Irian، Bengkulu
+-378432	10229937	Masjid Baiturrahim		Jl. Irian No.111، Bengkulu
+-378324	10226429	Masjid Baitul Huda		Jalan Nuzirwan Kp. Bali Kec. Tlk. Segara، Bengkulu
+-378178	10226770	Masjid Annur Kp Kelawi.		jln kalimantan,kp klawi، Bengkulu
+-378064	10287464	Masjid Al Barokah		Sikap Dalam
+-377908	10230186	Masjid Babul Khoir		Jl. Korpri Raya No.14, RT.012/RW.003، Bengkulu
+-377900	10231393	Masjid Al' Muhajirin Transos		WR. Supratman، Bengkulu
+-377898	10227234	Masjid Nurul Iman		Jl. Kalimantan No.11، Bengkulu
 -377861	10227455	Masjid Al Fida		
+-377682	10226363	Masjid Mardhatillah		Jl. Enggano، Bengkulu
+-377632	10227511	Masjid Sabilul Jinan		Jalan Merpati 5 21، Bengkulu
+-377586	10226387	Masjid Al-Mujahiddin		Bengkulu
+-377320	10227636	Masjid Nur Iman		Bengkulu
 -377270	10247688	Masjid Lama Kota Niur		
+-376928	10227431	Masjid Umar Bin Khatab Rawa Makmur Permai		Jalan Kalimantan 16، Bengkulu
 -376914	10227162	Masjid Hidayatul Ikhlas		
 -376718	10228064	Masjid Aceh		
 -376696	10228321	Masjid Jihadul Ikhsan At-Toyibbin		
+-376605	10229713	Masjid Nurul Ihsan		Jalan Semarak Raya، Bengkulu
 -376576	10266232	Mushola Muhajirin Sungaijernih		
 -376465	10228331	Masjid Al-Iman	مسجد الإيمان	
--376274	10228117			
+-376441	10229303	Masjid besar Al Barakah		Bengkulu
+-376329	10231052	Masjid Al-Muslimin		Bengkulu
+-376274	10228117	Masjid Al-Hikmah Kandang Limun		
+-376221	10240776	Masjid MUJAHIDIN Desa Kancing		Jalan Nakau-Batas Kota Kepahyang
 -376202	10268036	Masjid At.Taqwa Talangsawah		
+-376124	10228991	Masjid Raudhatul Jannah		Jalan Medan Baru 32، Bengkulu
+-376042	10227749	Masjid Muhammadiyah Kandang Limun		Bengkulu
 -375906	10227595	Masjid Al-Barru UNIB		
 -375886	10264853	Masjid Taqwa Benuanggaling		
+-375785	10279279	Masjid Jamik		Ulu Musi
 -375779	10227357	Mushollah Shelter		
 -375738	10226756	Masjid Darul Ulum Universitas Bengkulu		
 -375735	10264565	Masjid Al.Muhajirin Airselimang		
+-375641	10226120	Masjid At Taqwa		Jalan Raya Pantai Jakat، Bengkulu
+-375631	10229955	Masjid Al Falahul Azhar		Jalan Unib Permai 5 44، Bengkulu
 -375203	10264192	Masjid As Sal Benuanggaling		
+-375201	10227951	Masjid Al-Muttaqin		Jalan Pondok Bulat 13، Bengkulu
 -373950	10266551	Masjid Al.Muhajirin Airran		
 -373823	10272172	Mushola Nurul Iman Muara Langkap		
 -373438	10263614	Masjid Al.Muhajirin Tebat laut		
@@ -118,6 +232,7 @@
 -372948	10271845	Ponpes Al Amin Kembangseri		
 -372211	10260188	Masjid Al.Muhajirin Bayung		
 -372040	10224674	Masjid Muttaqin		
+-371689	10247063	Masjid Al-Hidayah		Jl. Bengkulu - Kepahiang، Bengkulu Tengah
 -371637	10262005	Masjid Al.Muhajirin Talangbabatan		
 -371053	10270602	Masjid Al.Hidayah Talangpito		
 -371029	10252353			
@@ -127,6 +242,7 @@
 -370589	10272648	Masjid Muhajirin Cintandibaru		
 -370517	10269882	Masjid Jami' Keban Agung		
 -370435	10260483	Masjid Baitur Tabapadang		
+-370395	10249625	Masjid Jami'atul Khair		Jl. Bengkulu - Kepahiang، Sumatera
 -370373	10270307	Masjid Muhajirin Kebanagung		
 -370185	10273653	Masjid Darussal Cintamandi		
 -370177	10267116	Masjid Al-Muhajirin Kota Agung		
@@ -144,6 +260,7 @@
 -366807	10261345	Masjid Asy-Syariah Tertik		
 -366602	10262191	Masjid Talang Karet		
 -366557	10262861	Masjid Nurul Iman Tebing Penyamun		
+-366422	10262963	Masjid Nurul Iman		Tebing Penyamun, Tebat Karai، Kepahiang
 -366407	10270875	Masjid Darul Hikmah Batu Belarik		
 -366304	10261170	Masjid Istiqomah Taba Sating		
 -365765	10260793	Masjid Syuhada Tabas Saling		
@@ -153,6 +270,7 @@
 -365362	10257591	Masjid Nurul Huda Tebat monok		
 -365166	10259019	Masjid Istiqomah		
 -365125	10258558	Masjid An Nur		
+-365115	10257867	Masjid Al-Muttaqin		Tapak Gedung, Tebat Karai, Kepahiang Bengkulu، Kepahiang
 -365049	10259740	Masjid Al-Hidayah Permu Bawah		
 -364930	10260048	Masjid Asyuhada Permu		
 -364904	10260375	Masjid Al-Muhajirin Imigrasi Permu		
@@ -163,11 +281,12 @@
 -364631	10257764	Masjid Raya Miftahul Jannah Pasarkepahiang		
 -364577	10258739	Masjid Nurul Huda Pasarkepahiang		
 -364557	10258132	Masjid Ji Pasarujung		
+-364467	10257862	Masjid Al-furqan Pensiunan		Jalan Banteng pensiunan، Kepahiang
 -364411	10259314	Masjid Nurul Ikhsan Westkust		
--364408	10257558			
+-364408	10257558	Masjid Taqwa Muhammadiyah		
 -364392	10257322			
 -364357	10256786	Masjid Al-Falah Dusun Kepahiang		
--364272	10273647			
+-364272	10273647	Masjid Jamik Desa Batu Bandung		
 -364214	10258212	Masjid Nurul Ikhwan DSCN1463		
 -364151	10257441	Masjid Al.Furqon Dusunkepahiang		
 -364086	10261080	Masjid Al-Ikhlas Sukerindu		
@@ -187,6 +306,7 @@
 -362688	10261891	Masjid Nurul Iman Nantiagung		
 -362653	10255627	Masjid Agung Baitul Hikmah		
 -362516	10273532	Masjid Arrahman		
+-362505	10218735	Masjid Al Muttaqin Kerkap		Desa Pasar Kerkap Kecamatan Air Napal Kabupaten Bengkulu Utara، Kerkap
 -362313	10255256	Masjid Taqwa Pelangkian		
 -362265	10261672	Masjid Taqwa Karangtengah		
 -362210	10273322	Masjid Nurul Muslim		
@@ -228,8 +348,11 @@
 -353864	10252290	Masjid Nurul Yaqin Surobaru		
 -353794	10252218	Masjid Mifthahul Jannah Surobaru		
 -353494	10270030	Masjid Nurul Iman		
+-353487	10205988	Masjid Taqwa		Bengkulu Utara
 -353440	10249217	Masjid Muttaqin Tanjung		
 -353430	10250081	Masjid Al.Aqz Airhitam		
+-353368	10204465	Masjid Muhajirin		Lais
+-353145	10204643	Masjid JAMIK Al Akbar		Jl. Beringin Tunggal No.Rt001، Sumatera
 -353046	10270183	Masjid Nurul Iman		
 -352887	10252023	Masjid Al.Falah Punggukmeranti		
 -352715	10251926	Masjid Al-Mutaqin		
@@ -280,6 +403,7 @@
 -349076	10251859	Mushala Nur Syafa		
 -349068	10269908	Masjid Taqwa Sindangjati		
 -349003	10252965	Masjid Al.Fatah Teladan		
+-348967	10251898	Masjid Uswatun Hasanah Air Kuning Lubuk Kembang 003 Curup Utara		Curup utara، Rejang Lebong
 -348966	10263842	Musolah Kem		Jalur TWA Bukit Kaba، Rejang Lebong
 -348854	10251824	Baitul Jannah		
 -348659	10253156	Masjid Al.Hid Teladan		
@@ -349,6 +473,7 @@
 -346391	10253792	Masjid Riyadussolihin		
 -346352	10254049	Masjid Nurul Hidayah		
 -346346	10253400	Masjid Taqwa Pelabuhanbaru		
+-346332	10252971	Masjid Al Muqaddim		Jl. Merdeka No.228، Rejang Lebong
 -346332	10268001	Masjid Baiturahman Beringin Tiga		
 -346328	10252704	Masjid Al.Ikhlas Pasartengah		
 -346317	10252690	Masjid Al Ikhwan		
@@ -391,6 +516,7 @@
 -345615	10255906	Masjid Al.Hikmah Talangulu		
 -345610	10276312	Masjid Al.Huda Apur		
 -345607	10260556	Masjid Nurul Isl Airputih Kalibandung		
+-345501	10270431	Masjid Pelalo		Jalan Lintas Curup-Lubuk Linggau
 -345492	10261464	Masjid Al.Muhajirin Airduku		
 -345482	10259552	Masjid Nuurul Falaah Kampungbaru		
 -345468	10252025	Mushola Nurul Fajri		
@@ -402,8 +528,9 @@
 -345393	10253053	Masjid Al-Amin		
 -345392	10257074	Masjid An Nur		Rejang Lebong
 -345336	10280365	Masjid Nurul IkhsAn.Karangpinang		
+-345328	10263278	Masjid nurul huda		Desa sumber bening، Curup
 -345327	10214358	Gunung Selan		
--345300	10251983			
+-345300	10251983	Masjid Ulil Albab		
 -345254	10271302	Masjid Al Munawwarah		
 -345243	10253352	Masjid Nurul Taqwa		
 -345231	10249953	Masjid Hikmah Baitul AkbarLubukkembang		
@@ -423,15 +550,20 @@
 -344755	10281438	Masjid At.Taqwa Tanjungagung		
 -344716	10273343	Masjid		
 -344634	10271836	Masjid Nurul Falah		
+-344575	10254465	Masjid Pasar Tengah		Rejang Lebong
 -344561	10255801	Masjid Nurul Falah		
 -344558	10250201	Masjid Al.Thoreqat		
 -344545	10243442	Masjid Al.Qudus Tebat pulau		
 -344539	10264151	Mushola Al.Huda Dusun Objek		
 -344506	10272696	Masjid Nurul Mukmin		
+-344439	10251299	Masjid Uswatun Hasanah Air Kuning Lubuk Kembang 003 Curup Utara		Curup utara، Rejang Lebong
 -344421	10255472	Masjid Nurul Falah Dukuulu		
 -344358	10251175	Masjid Taqwa		
 -344240	10252064	Masjid Baitul MuhajirinTasikmalaya		
 -344232	10274405	Masjid Nahdahtul Quraniyah		
+-344029	10219038	Masjid Al-Jihad		Jl. Cut Nyak Dien No.516، Bengkulu Utara
+-344003	10219762	Masjid Agung Baitul Makmur		Jl. KH. Ahmad Dahlan، Bengkulu Utara
+-343986	10218503	Masjid Al - Kautsar		Jl. Ir. Sukarno، Bengkulu Utara
 -343971	10256267	Masjid Taqwa Cawangla		
 -343858	10250945	Masjid Ar.Rijai Tabarenah		
 -343742	10243909	Masjid Nurul Illahi Airpikat		
@@ -442,6 +574,10 @@
 -343407	10243990	Masjid Aswatun Hasanah Airpikat		
 -343332	10275003	Masjid An Nur Hidayah		
 -343313	10211651			
+-343276	10294965	Masjid Al Hijrah Belimbing		Jln.Delima VIII Blok A Delima Perumnas Belimbing Kuranji، Padang
+-343258	10219168	Masjid Muhajirin		Jl. Mayor Salim Batu Bara، Bengkulu Utara
+-343254	10219535	Masjid Taqwa		Jl. Samsul Bahrun No.160، Bengkulu Utara
+-343251	10226720	Masjid Miftahul Khoir Padat Karya		padat karya، Bengkulu
 -343228	10252406	Masjid Nurul Taqwa Tanjungberingin		
 -343184	10297566	Masjid Baitul Makmur Sukari		
 -343180	10295970	Masjid Nurul ImAn.Lubukmumpo		
@@ -455,6 +591,7 @@
 -342735	10247351	Mushola Al.Imron Sukari		
 -342689	10250445	Masjid Nurul Iman Datarantapus		
 -342649	10296720	Masjid Nurul Huda Bedengstasiunsepur		
+-342619	10219080	Masjid Al-Muhajirin		Jl. Mayor Salim Batu Bara No.31، Bengkulu Utara
 -342514	10297294	Masjid Al.Ikhlas Kotapadang		
 -342497	10246326	Masjid Taqwa Pagergunung		
 -342428	10282987	Masjid Jik Jabi		
@@ -533,39 +670,95 @@
 -332120	10282892	Masjid Al-Hikmah		
 -331926	10276491	Masjid Nurul Hidayah BukitbAt.u		
 -331582	10283566	Masjid Ar Rohman		
+-331283	10286590	Masjid Al Kariim		Jl. Bersama، Lubuklinggau
 -331247	10284187	Masjid Al Ikhlas		
+-331164	10286005	Masjid Darul Arkam		Jalan Jenderal Basuki Rachmad 39، Lubuklinggau
 -330887	10284450	Masjid Nurul Falah		
 -330859	10284841	Masjid Al-Muhajirin		Jalan Petanang
+-330573	10284908	Masjid Baiturrahmi		Jl. Garuda، Lubuklinggau
 -330402	10285014	Masjid Al Kautsar		
+-330350	10285191	Masjid Nurul Aman		Lubuklinggau
+-330320	10286359	Masjid Islamic Hujatul		Gg masjid no399 Jl. Patimura No.kel، Lubuklinggau
 -330062	10285617	Masjid Taqwa		
+-330000	10286523	Masjid Nurul Ula		Lubuk Linggau Timur, Kelaurahan. Mesat Jaya، Lubuklinggau
 -329972	10285944	Masjid		
+-329892	10284209	Masjid Baiturrahman		Perumnas Jalan، Lubuklinggau
+-329851	10285812	Mushola Al-Muttaqin		Jl. Kaswari، Lubuklinggau
+-329845	10286118	Masjid Al-Ma'ruf		Lubuklinggau
+-329826	10288628	Masjid Raudhatul Jannah		Kebun NRT, Jl. Fatmawati، Lubuklinggau
+-329719	10292295	Masjid Thoriqul Huda		Jl. Raya No.Rt. 01، Lubuklinggau
 -329691	10286013	Masjid Agung Assalam		
--329647	10285790			
+-329653	10286112	Taman Kurma Masjid Agung As Salam Lubuklinggau		Jl. Garuda، Lubuklinggau
+-329647	10285790	Masjid Taman Islam		
 -329615	10286970	Masjid		
 -329544	10286547	Masjid Agung Al Baari'		
 -329538	10286910	Masjid Al Hasan		
+-329500	10286215	Masjid Raya Lubuklinggau		Jl. Garuda Hitam، Lubuklinggau
+-329496	10285278	Masjid Jihadul Ikhsan		Jalan Tapak Lebar Kelurahan Sidorejo، Lubuklinggau
+-329348	10286033	Masjid Jami' Annur		Gg. Annur، Lubuklinggau
+-329312	10287301	Masjid Al Hidayah		Jl. Wirakarya، Lubuklinggau
+-329272	10286781	Masjid Agung Al Baari		Jalan Yos Sudarso 19، Lubuklinggau
+-329211	10286952	Masjid Nurul Ibadah		Lubuklinggau
+-329134	10288435	Masjid At Tawwab		Jalan Creme Dalam 28، Lubuklinggau
 -329119	10286812	Mushola Maryam		
+-329036	10288020	Masjid Nur Iman		Gg. Penghulu، Lubuklinggau
 -328920	10288174	Masjid Al Iklash		
 -328737	10286377	Masjid Baitul Amin		
+-328518	10290836	Masjid Al-Jihad		Perumnas، Lubuklinggau
 -328501	10288300	Masjid Al Fath		
+-328354	10286101	Masjid agung kota lubuk linggau		JL.Yos Sudarso، Lubuklinggau
+-328347	10288605	Masjid An-Nur Taba Jemekeh		Jl. Yos Sudarso، Lubuklinggau
+-328342	10290208	Masjid Musi Al Muallaf		Lubuklinggau
+-328326	10286510	Masjid Nurul Utama		Lubuklinggau
+-328134	10287465	Masjid Anniyaturohimin		Lubuklinggau
+-328112	10285954	Masjid Nabilah		Jalan Kali Serayu، Lubuklinggau
+-328079	10289368	Masjid Nurul Iman (LDII)		Jl. Yos Sudarso No.71, RT.04، Lubuklinggau
+-328013	10286478	Masjid Baitul Kholiq		Lubuklinggau
+-328001	10291198	Masjid Al-Wasi'i Air Kuti		Jl. Dempo Raya، Lubuklinggau
 -327943	10289202	Masjid Sa]adatul Khoiriyah		
+-327645	10292153	Masjid Hidayatul Akbar		JL. Arjuna, RT No.7، Lubuklinggau
+-327524	10289591	Masjid Al Muhajirin		Jl. Kemang I lorong damai No.rt 6، Lubuklinggau
+-327499	10287473	Masjid Jihadul Khoiriyah		Apur، Lubuklinggau
+-327372	10286188	Masjid Nurul Islam		Lubuklinggau
 -327364	10292973	Masjid Nurul Islam		
 -327261	10292647	Masjid Nurul Iman		
 -327248	10286527	Masjid Al-Mukhlisin		
+-327236	10290542	Masjid Syuhada		Jl. Majapahit No.1، Lubuklinggau
+-327192	10295655	Masjid Hidayatul Falah		Jalan Jenderal Besar H M Soeharto، Lubuklinggau
+-327185	10293360	Mushola Al-Ikhlas		Lorong Al-Ikhlas، Lubuklinggau
+-327140	10287001	Masjid Babussalam		Lubuklinggau
+-327079	10293369	Masjid nurul islam		JL.KENANGA RT:03 KEL.TANAH PERIUK، Lubuklinggau
 -327048	10293483			
+-326938	10291951	Masjid Agung Mura		Jalan Subkoss Garuda, Lubuk Linggau Barat, Marga Rahayu, Lubuk Linggau Sel. II، 
+-326781	10296048	Masjid Al-Falah		Pasar Permiri, Lubuk Linggau Barat II، Lubuklinggau
+-326772	10285920	Masjid Nurul Falah		Jl. Jendral Sudirman، Lubuklinggau
 -326768	10291675	Masjid Baitul Abba		
+-326741	10291437	Masjid baitul Ala Taba Pingin LubukLinggau SUMSEL		Lubuklinggau
+-326723	10286929	Masjid Alidayah Perumdam		Jl. Kemuning komp. Perumdam، Lubuklinggau
+-325783	10294783	Masjid Jami Nurul Iman		Unnamed Road, Tanah Periuk, Lubuk Linggau Sel. II، Air Satan
+-325659	10234776	Masjid Nur Huda		Sumatera
+-325407	10288976	Masjid An Nasir Sohe		Lubuklinggau
+-324662	10293526	Masjid Jami'at Taqwa		Lubuklinggau
 -323957	10236051	Nurul Iman		
+-323941	10285635	Masjid Taqwa		Sumber Agung, Lubuk Linggau Utara I، Lubuklinggau
+-321988	10294304	Masjid Jami Tegalrejo		Desa D، Tugumulyo
 -321818	10232831	Baiturrahman		
+-321319	10232276	masjid al makmur		Jalan Raya، Lebong
 -320341	10231217	Al-Muttaqin		
 -320088	10230840	Al-Hidayah		
 -319825	10294533	Masjid Baitul Hamid		
 -319080	10293231	Masjid Nur Aman		
 -318941	10293133	Masjid Raudhatul Jannah Nawangsasi		
+-318547	10298402	Masjid Jami Al Badar		Jl. H. Zainal Abidin Ning، Tugumulyo
+-318483	10295370	Masjid Jami Al-Huda		Jalan H. Zainal Abidin Ning، Musi Rawas
 -318459	10229614	Masjid Al Jihad		
+-317869	10297263	Masjid Istiqomah		Jalan Haji Zainal Abidin Ning، Musi Rawas
 -317247	10217215	Masjid Al-Ikhlas		
 -316958	10295076	Masjid Al-Hidayah		
+-316362	10295176	Masjid LDII Mataram		Musi Rawas
 -316181	10227571	Masjid Arrahmah		
 -315563	10218188	Masjid Agung Sultan Abdullah		
+-314811	10291329	Masjid Nurul Iman		Musi Rawas
 -314400	10222206	Nurul Falah		
 -314232	10226727	Masjid Mujahidin		
 -314050	10221943	Nurul Iman		
@@ -573,7 +766,19 @@
 -313844	10226485	Masjid Muhajirin		
 -313402	10224522	Masjid Al-Istiqomah		
 -312225	10220044	Al-Istiqomah		
--311989	10219976			
+-312058	10220371	Masjid Al Aman Muara Aman		Jalan Raya، Lebong
+-311989	10219976	Masjid Jamik Al-Azhar		
+-311650	10219920	Masjid Al-Jihad Muhammadiyah		Jl. Kpg. Jawa، Lebong
+-311175	10221124	Masjid Nurul Falah		Sumatera
+-311136	10297778	Masjid Nurul Islam		Purwodadi
 -311045	10219666	Ar-Rahmah		
+-310760	10221743	Masjid Al-Amin Talang Bunut		Sumatera
+-310002	10291723	Masjid Hidayatullah		Jalan Sumber Jaya, Dempo Tengah, Sumber Jaya، Sumber Jaya
+-309865	10297522	Masjid Jami' Jannatul Mustaqim		Musi Rawas
+-309151	10298531	Masjid Nurul Iman		Purwodadi
+-308170	10282397	Masjid Nurul Huda		Musi Rawas
+-307493	10299954	Masjid Jami Sabilil Muttaqin		Megang Sakti
+-305154	10295963	Masjid Al Mutaqin Desa Suka Jaya		Sumber Harta
 -305149	10219544	Masjid Syuhada		
+-303749	10295551	Masjid Nurul Iman Desa Karyadadi-Musi Rawas-Lubuk Linggau		Desa Karyadadi Kec. Purwodadi Kab. Musi Rawas - Lubuklinggau، Lubuklinggau
 -300850	10281883	Msjid Nurul Ikhsan		

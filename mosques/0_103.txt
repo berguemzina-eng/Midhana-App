@@ -5,25 +5,47 @@
 29317	10361422	Masjid Darusallam		
 29344	10361686	Mushollah Almuttaqin		
 29382	10361942	Surau AR RAHMAN		
+29495	10361069	Masjid Al-Fallah		Indragiri Hilir
 29634	10361652	MASJID NURUL JANNAH		
 29638	10360970	Masjid Al-Muhajirin		
 29861	10361121	Masjid Besar Al-Falah		
 30291	10362480	Masjid Nurul Hikmah		
+30364	10360268	Masjid Jami' Al-Irsyad		Indragiri Hilir
 30752	10322246	Masjid Ar-Rahmah		
 30990	10330700	Masjid Darul Muttaqin		
 32879	10320571			
 34283	10318348	Masjid Al-Hidayah		
 36048	10305565	Masjid Al-Jihad		
 39822	10315265	Mesjid Raya Al-Muhajirin		
+42042	10354576	Masjid Al-Iman		Indragiri Hilir
 60586	10307509			
+65473	10346610	Masjid Darul Hikmah		Kundur، Karimun
+65756	10346835	Islamic Center Kundur		JL. KH. Ambok salima, kompleks Islamic Center Kundur - Tanjung batu، Karimun
+65874	10346394	Masjid Besar Nurussalam		Jl. Jend. SUDIRMAN Tanjungbatu Kota, Kec. Kundur, Kab Karimun Provinsi Kepulauan
+66701	10347174	Islamic Center Kundur		JL. KH. Ambok salima, kompleks Islamic Center Kundur - Tanjung batu، Karimun
+66996	10345183	Masjid Al-Ikhlas		Jl. Parit Muda، Karimun
+68491	10343951	Masjid Nurun Nabawi		Km. 5 Tanjung Batu Barar، Karimun
 69812	10351479			
+71102	10348975	Masjid An-Nur		Karimun
+74163	10335432	Masjid Besar Nuruddin Sawang		Karimun
+75346	10370919	Masjid Besar Baiturrahman Moro		Jl. Jend. Sudirman، Moro
+76446	10370593	Surau Al-Furqon		Kampung Rawa - Mangun، Moro
+76782	10349372	Masjid Hidayatul Mukmin		Jl. Hang Jebat، Karimun
+78451	10348331	Masjid Alfurqon		Karimun
+84187	10307681	Masjid Raya Al-Irsyad		Jl. Ahmad Yani Parit lajar laut، Rangsang
 94624	10376493	Masjid Al-kautsar		
 94730	10376548	SURAU AN-NUR		
 95610	10345793	Masjid Nurul Huda		
 96117	10343765	MASJID DARUL YAKIN		
-99106	10343272			
+99106	10343272	Masjid Baitul Karim		
 99235	10343701	Masjid Al Falah kampung Melayu		
 99383	10344188			
-99709	10344024			
-99748	10340002			
-99844	10342188			
+99511	10343246	Masjid An Nur Bukit Senang		Bukit Senang، Karimun
+99524	10340299	Masjid Jami Al Jihad		Jl. Jenderal Ahmad Yani No.6، Karimun
+99570	10344181	Masjid Baitut Taqwa		Karimun
+99668	10341424	Masjid Jami'Nurul Huda		sungai lakam barat..karimun، Karimun
+99709	10344024	Masjid Baiturrahman		
+99728	10342850	Masjid Jabal Nur		Jl. Jabal Nur Jl. Bukit Senang No.64، Karimun
+99748	10340002	Masjid Baitul Hikmah		
+99844	10342188	Masjid Ibadurrahman		
+99947	10341933	Masjid Ath Thoyibah		Karimun

@@ -1,4 +1,5 @@
 5001171	572743	Mosquée Al Imane		Avenue de l'Indépendance، Bastogne
+5001268	572608	مسجد الإيمان		Avenue de l'Indépendance 77، Bastogne
 5050043	509330	El Fath		Rue de la Caserne، Seilles
 5050145	509386	Mosquée El-Fath		Rue de la Caserne، Seilles
 5059053	584607	Mosquée Errhama		Rue du Peignage، Verviers
@@ -44,6 +45,7 @@
 5087293	550860	Diyanet Bilal Habesi Moskee		Nieuwstraat، Bilzen
 5087320	551432	Moskee Al Mouhsinine		
 5087531	526418	Bait-ur-Raheem Mosque		Steenweg، Alken
+5088934	596755	HDV Kuba Moskee		Eikenderweg 79A، Heerlen
 5089241	597667	Moskee Nour		Kempkensweg، Heerlen
 5090433	531402	Sheikh Mansour		
 5092856	553132	Moskee Al Farah-Atouba	مسجد الفرح التوبة	Muggenberg، Genk
@@ -61,4 +63,6 @@
 5098194	504950	Al Nour Moskee		
 5098258	569075	Mohammedi Moskee		Windelsteenstraat
 5098291	568731	El Islaam Moskee		Valkeniersstraat، Maasmechelen
+5098324	581185	Islamitische Stichting Nederland Ihlas		Valderenstraat 111، Geleen
+5098798	569434	Yunus Emre Moskee		Oude Baan 16، Maasmechelen
 5099779	568791	Diyanet Tevhid Moskee		Paul Lambertlaan، Maasmechelen

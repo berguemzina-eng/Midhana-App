@@ -1,5 +1,8 @@
 1906763	7469996			
+1909048	7474282	Damri Masjid		Ahmednagar
+1909292	7473642	Takhti Darvaza Masjid		Ahmednagar
 1909356	7474361	कासिम खानी मशीद		
+1909507	7474010	Badshah Masjid		Ahmednagar
 1909514	7474564	Kali musjid		
 1909527	7474562	KALI		
 1909759	7474190	MOSQUE C		
@@ -11,6 +14,10 @@
 1910088	7474325	Mosque		
 1910331	7473857	Tamboli Masjid		
 1910350	7473859	TAMBOLI		
+1910382	7476036	Damdi Masjid		Mukundnagar، Ahmednagar
+1911024	7475321	Badi Jama Masjid		Ahmednagar
+1915033	7413840	Sunni Shahi Masjid		Rajuri، Junnar
+1918095	7451453	Shaikh Basti Sunni Masjid		Shaikh Basti, Dhawalpuri، Parner
 1938278	7464962	Eidgah Masjid		Rahuri
 1938640	7465236	Ismail Masjid		
 1938664	7464985	Qadriya Masjid		
@@ -18,7 +25,17 @@
 1938743	7465288	Rahuri Markaz		Rahuri
 1939053	7465263	Chishtiya Masjid		
 1939168	7464598	Makka Masjid		Near malharwadi road، rahuri
+1952367	7447350	Songoan Mosque		Ghasgalli، Rahuri
+1957052	7421492	Ahmed Raza Masjid		Kolhewadi Road، Sangamner
+1957059	7420749	Mominpura Markaz Masjid		Sangamner
 1958151	7447238	Loni Masjid		
 1961816	7465989	Masjid		
+1962055	7465647	Jama Masjid		Near western chowk, MH SH 47، Shrirampur
+1962315	7465336	Macca Masjid		Shrirampur
+1962530	7465384	Masjid-E-Musa		Shrirampur
+1963738	7455503	Jama Masjid, Mamdapur		Mamdapur، Rahata
+1976505	7446974	Nurani Masjid		Kankuri Rd، Shirdi
+1976608	7447741	Dwarakamai Mosque		Dwarkamai Mandir Road، Shirdi
 1987768	7447362	Usmaniya Masjid Kopargaon		Kopargaon
 1988134	7447941	Jama Masjid Kopargaon		Kopargaon
+1991907	7470468	Khalid Bin Waleed Mosque		Vaijapur

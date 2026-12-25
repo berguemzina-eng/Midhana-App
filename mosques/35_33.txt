@@ -3,7 +3,10 @@
 3503969	3370529			
 3504027	3370670			
 3506676	3343880	Mosque School		
+3509792	3394379	Harika Mahallesi Camii		Gazimağusa
+3509876	3394382	Harika Neighborhood Mosque		Tarlabaşı Sk، Gazimağusa
 3510013	3371374	Türkmenköy Camii		Türkmenköy
+3510245	3386425	Güvercinlik Camii		Güvercinlik
 3510838	3393645	Ulu Camii		
 3510895	3393224	Zafer Camii		
 3510911	3356441	Dilekkaya Köyü Camii		
@@ -13,6 +16,7 @@
 3512080	3351404	Kırklar		
 3512400	3394049	Buğday Cami		
 3512489	3394268	Lala Mustafa Paşa Camii - St. Nicolas Katedrali		Namik Kemal Meydanı، Gazimağusa
+3512500	3395000	sinan paşa camii		Gazimağusa
 3512918	3307941	Τζαμί Περιστερώνα		Περιστερώνα
 3513039	3392831	Polatpaşa Cami		
 3514420	3389795			
@@ -20,11 +24,12 @@
 3515569	3357078			
 3515835	3370086			
 3515975	3360689			
-3516180	3301518			
+3516180	3301518	Bostancı Camii		
 3516205	3310669	Gayretköy Cami		
 3516668	3300862	Salih Zeki Özkan Cami		
 3516809	3314655	Tζαμί Δένειας		Δένεια
 3516906	3336542	Τζαμί Μπαϊρακτάρη		Λευκωσία - Lefkoşa
+3517096	3336462	Oumari Mosque in Nicosia مسجد العمريه نيقوسيا		TRIKOUPI، Λευκωσία
 3517194	3336558	Ömeriye Mosque		Λευκωσία - Lefkoşa
 3517365	3336311			
 3517417	3305051	Zümrütköy Camii		
@@ -33,13 +38,14 @@
 3517589	3336105	Turunçlu Fethiye Mosque		
 3517652	3336455	Selimiye Camii	مسجد السليمية	
 3517706	3335798	Arabahmet Camii		Λευκωσία - Lefkoşa
-3517706	3336190			
+3517706	3336190	İplik Pazarı Mosque		
 3517716	3375741			
 3517748	3336606	Haydarpaşa Camii		
 3517772	3325272			
 3517773	3336057	Sarayönü Camii		
 3517860	3336624	Yenicami		
 3517869	3336224			
+3517900	3325162	AlaykÖY MehmetÇİK Camİİ		Aydın Sokak، Gönyeli-Alayköy Belediyesi
 3517970	3303607	Akçay Cami		
 3517986	3336450	Akkavuk Masjid		
 3518498	3307562	Eski Cami		
@@ -59,9 +65,10 @@
 3520693	3382583	Atlılar Mosque		
 3520875	3333724	Göçmenköy Nurettin Ersin Paşa Cami		
 3521054	3327640			
+3521066	3327785	Hacı Emine Adil Camii		
 3521147	3337092	KKTC Din İşleri Başkanlığı		
 3521511	3302012	Şeyh Nazım Kıbrısi Cami		
-3521676	3330588			Atatürk Caddesi
+3521676	3330588	Gönyeli Mosque		Atatürk Caddesi
 3521748	3342391	Hala Sultan Camii		Doktor Fazıl Küçük Boulevard، Haspolat
 3521754	3342334	Mosque		
 3521889	3332961	İsmail Safa Camii		
@@ -79,20 +86,23 @@
 3526384	3322256			
 3526401	3348502	Başpınar Yeni Cami		
 3527225	3338988			
-3528619	3389698			
+3528619	3389698	iskele camii		
 3528651	3323830			
 3529668	3326737			
 3530040	3310716			
 3530630	3305543	Tepebaşı Cami		
 3530772	3307478	Çamlıbel Cami		
 3530890	3363379	Tirmen Camii		
+3531743	3334606	Girne Camii		Girne، Ozanköy
 3531827	3335403	Camii		
+3532026	3331866	Selimiye Camii, Lefkosa, KKTC		Girne
 3532758	3367834			
-3532768	3331726			
-3532974	3333497			
+3532768	3331726	NurettİN ErsİN PaŞA Camİİ		
+3532974	3333497	Doğanköy camii Ve külliyesi		
 3533157	3371318			
 3533174	3329419	Zeytinlik Cami		
 3533289	3368802			
+3533329	3331107	Girne Karşıyaka-Vasilya Camii		Karşıyaka Sokak, 99300 Girne, Kıbrıs Türk Yönetimi، Girne
 3533395	3317317	Bașpinar		
 3533556	3332286			
 3533562	3327586			üniversite yolu sokak

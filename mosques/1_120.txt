@@ -1,13 +1,35 @@
-101620	12079496			
+100988	12079524	Masjid Babussalam Di Nopi Tolitoli Sulawesi Tengah		Tolitoli
+101620	12079496	Masjid Babussalam Di Nopi Tolitoli Sulawesi Tengah		
 102745	12080019			
 102759	12080525			
 103382	12081095			
 103454	12081614			
 103870	12080975	Masjid Al Ikhlas		
 103944	12081848	Masjid Agung Tolitoli		
-104076	12081091			
+103964	12081554	Masjid Daarul Arqam		Tolitoli
+103999	12081755	Masjid Raya		Tolitoli
+104076	12081091	Masjid Jami		
+104118	12081275	Masjid Baiturrahim		Jl. Hi. Mochsen Kamp. Kepiting، Tolitoli
 104141	12077339			
+104356	12081313	Masjid Agung Tolitoli		Malosong، Tolitoli
+104413	12082711	Masjid Baiturrahman		Tolitoli
+104414	12081029	Masjid Nurul Bahri		Jln Waani Kampung Pajala، Tolitoli
+104500	12083224	Masjid Al-Ikhlas		Jl. Dai Malambang No.143، Tolitoli
 104622	12081420			
 104718	12081756	Masjid Mujahidin		
+104761	12083367	Masjid Al-Madinah		Jln.durian bombolayang، Tolitoli
+104836	12081516	Masjid Ar-Raudah		Jl. RA.KARTINI KEL.PANASAKAN، Tolitoli
+105053	12081387	Masjid Al-Fattah		Jl. Syarif Mansur No.112، Tolitoli
 105195	12081110			
+105264	12079969	Masjid Babussalam		Tolitoli
 105457	12080548			
+106988	12079956	Masjid kapal pinisi tolitoli		Doyan, Ogomoly\n\n، Tolitoli
+107966	12080337	Masjid Sandana		Jalan Muh. Saleh، Tolitoli
+109257	12083746	Masjid Jami Lakatan		Lakatan Galang، Tolitoli
+109513	12087555	Masjid Babul Jannnah		Kecamatan Galang
+109928	12083878	Masjid Mardhatillah		Pondok Pesantrrn Hidayatullah Dusun Singga Kab. Tolitoli، Kecamatan Galang
+109992	12086900	Pembangunan Masjid An Nuur		Jl. Kinapasan Dusun Lapasan Desa Kinopasan، Kecamatan Galang
+112933	12080360	Masjid Arrahman		Kecamatan Galang
+116177	12080514	Masjid Al Irsyad		Jalan ABD Rahman Blok Jalan ABD Rahman، Kecamatan Galang
+124890	12090063	Masjid At-Taqwa Desa Dungingis		Desa Dungingis Kec. Dako Pemean Kab. Tolitoli، Tolitoli
+133145	12092544	Masjid Nurul Hidayah		Desa Laulalang، Laulalang

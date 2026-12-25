@@ -1,37 +1,184 @@
 500302	11505225	Masjid Rancangan Perumahan Negara Kg Perpindahan Serasa		
 502150	11504448	Kampong Kapok Mosque		Simpang 301-34، Kapok
 502910	11506131	Masjid Setia Ali		
+507242	11554884	Masjid Ar Raudah Ulu Sipitang		Kg Ulu Sipitang، Sipitang
+507462	11554820	Masjid Kg. Pelakat, Sipitang		Kg. Pelakat، Sipitang
+508089	11556268	Surau Haji Abdullah		Kampung Lumut، Sipitang
+508283	11555072	Masjid Imam Haji Hashim		Pekan Sipitang, Sabah، Sipitang
+508347	11559338	Masjid Ar Raudah Ulu Sipitang		Kg Ulu Sipitang، Sipitang
 508534	11555959	Masjid Haji Abdullah		
+508816	11594669	Masjid Jamek Kg. Chinta Mata		Tenom
 509462	11556303			
+510860	11561089	Surau An Nur Kg Sungai Tiga		Jalan Sg. Tiga - Populor، Masapol
+511019	11559182	Masjid Pekan Mesapol, Sipitang		Sipitang
+511847	11559208	Masjid Jamek, Mesapol		Sipitang
+512070	11594115	Surau Al-Falah Tenom		Tenom, Sabah, Malaysia، Tenom
 512187	11595096	Surau Al-Falahq		
 512546	11594423	Masjid Ar Rahman Tenom		
+512553	11563130	Surau Kg. Malalia		Kg، Sipitang
+513067	11594939	Masjid Al Fath Lagud Sebrang Tenom		Lagud Tenom، Tenom
+513837	11594422	Surau Kg. Ulu Uloi, Tenom		Kg. Ulu Uloi، Tenom
 514993	11595095	Masjid Hidayatullah Kallang Tenom		
-521629	11560054			
+517048	11598785	Masjid al-Fath		Tenom
+517794	11558823	Masjid al-Muttaqin		Beaufort
+520731	11563335	Masjid An-Nur		Kampung Laboi
+521091	11596664	Masjid An Nur, Kg. Makaniton, Tenom		Tenom
+521629	11560054	Masjid Nurul Iman Pekan Weston Official		
+523403	11564755	Masjid Wahdatul Ummah, Kg Maraba, Beaufot		Kg maraba,Beaufort، Beaufort
+525010	11523964	Surau At Taqwa PC Methanol		Labuan
 525604	11516921			
-527724	11524668			
+525827	11523609	Surau Rancangan Laut		Jalan Rancha - Rancha، Labuan
+525932	11599857	Masjid ar-Rahim		Jalan Jawa Sumbiling، Tenom
+526328	11523231	Masjid Kampung Ranca-Ranca Darat		Labuan
+526457	11565784	Masjid An-Nur Kampung Bukau		Beaufort
+526663	11567587	Masjid Ar-Raudhah Kg. Lumadan		Kg. Lumadan، Beaufort
+527396	11568410	Masjid Ar-Rauhdah, Kg Lumadan		Kampung Lumadan، Beaufort
+527517	11565603	Masjid An Nur Kg Bukau		Beaufort
+527642	11518784	Masjid Abu Bakar, Kampung Bebuloh, W.p Labuan		Labuan
+527684	11524493	Musalla Mustaqim, SK Kerupang, W.P.Labuan		SK Kerupang, Peti Surat 80277, 87013 Wilayah Persekutuan Labuan، Labuan
+527724	11524668	Masjid Besar Labuan		
 527866	11523984	Masjid Nurul Islam		
-528288	11523364			
+527890	11517378	Surau An-Naim		SM Sains، Labuan
+527893	11524136	Surau Nurul Islam		Labuan
+528025	11517535	Masjid Al-Hikmah Umskal		Masjid Al-Hikmah UMSKAL، Labuan
+528288	11523364	Surau Darussalam		
 528347	11524776	Masjid An'nur		
+528417	11517526	Surau An-Naim		SM Sains، Labuan
 528824	11525425	Prayer Room		
-529316	11520600			
-530507	11537077			
+529072	11519801	Surau Annur Rahim Kg. Sg. Buton		Labuan
+529188	11520847	Surau Syakirin		Unnamed Rd، Labuan
+529305	11520853	Surau Al-Irfan Kolej Matrikulasi Labuan		Labuan
+529316	11520600	Surau Ar Rayyan		
+529383	11520509	Surau As Syakirin		Perumahan Taman Mutiara, Sungai Bedaun، Labuan
+529688	11517662	Masjid Sungai Miri		Labuan
+529756	11517595	Masjid Al-Hijrah, Kg Sg Miri, W P Labuan		Sungai Miri، Labuan
+529846	11520538	Masjid Nurul Iman, Kampung Sungai Bedaun		Labuan
+529866	11525784	Masjid Saad Abi Waqas, Airforce Base Labuan		Labuan
+530053	11523132	Surau Nur Hidayah		kg batu arang، Labuan
+530290	11537382	Masjid Pekan Menumbok		Kuala Penyu
+530464	11518005	Masjid Al-Rahman		Kampung Sungai Lada
+530507	11537077	Masjid Daerah Kecil Menumbok		
+531249	11523960	Masjid Al-Mutakkin		Karupang، Labuan
 531298	11523185	Surau Uwais Al-Qarani Kampung Pantai		
+531361	11522875	Surau Al Marjan		Labuan
+531489	11518475	Masjid Sungai Labu		Kampung Sungai Labu، Labuan
+531526	11523061	Surau Kampung Nagalang		1 Jalan Pantai Avenue، Labuan
+531835	11524723	Masjid Al-Muttakin IOFC		Taman Perumahan IOFC، Labuan
+531913	11522066	Masjid Bukit Kallam		Labuan
+532286	11518696	Masjid Al-Ehsan		703، Labuan
+532306	11521866	Masjid Al-Falah		Labuan
 532577	11523177	Surau Baitul Makmur Kg. Durian Tunjung		
+533003	11523971	Surau Baitul Makmur		Labuan
+533104	11519550	Masjid Jamek Layang-Layang		703، Labuan
 533256	11523439	Masjid Sultan Muhammad V		
 533295	11523769	Surau PPR Batu Arang		
+533326	11556709	Masjid Kampung Kuala Balik		Jalan Bintuka، Beaufort
+533333	11575000	Masjid At,taqwa Rancangan Klias Beaufort		rancangan klias beaufort.، Beaufort
 533443	11572586	Surau As' Saadah		
 533559	11521378	Masjid Al-Ubudiyyah		
+533597	11554666	Masjid Kg. Padas Damit		Beaufort
+533730	11571666	Surau Al-Insyirah		SM Vokasional
+533930	11523174	Surau Ar-Raudhah		Kampung Bukit Kuda، Labuan
 533982	11572688	Surau Al Jami		
+534299	11552682	Surau Ar Rahman Kampung Kukut, Padas Damit		Beaufort
 534474	11573912	Surau Petronas		
+534517	11573288	Masjid Jamek Kg Kebatu/kabidang Beaufort		Kg Kabidang، Beaufort
 534650	11574637	Masjid Daerah Beaufort		
+534673	11524267	Masjid Sirajul Islam Kg Tanjung Aru		Kg Tanjung Aru، Labuan
+534698	11523405	Masjid Jamek Adam		Kampung Lajau
+534961	11559884	Surau Kampung Silaun		Beaufort
+535109	11559942	Masjid Nuryusop Kg.Lawa		Kg.Lawa jalan Bentuka، Beaufort
+535151	11573929	Masjid Cahaya Hikmah		Beaufort
+535191	11572967	Surau Yamin		Kg Bakalau، Beaufort
+535396	11522881	Masjid Nur Iman		Labuan
+535415	11524182	Masjid Tg Aru		Labuan
 535460	11572367	Masjid Akhbar Khan Bingkul		Beaufort Sabah
+535541	11573396	Masjid Jamek Kg Kebatu/kabidang Beaufort		Kg Kabidang، Beaufort
+535721	11523528	Surau Ganggarak Permai		Labuan
+535926	11564691	Masjid Al Muhajirin, Kg. Lupak Poring		Beaufort
+535938	11522651	Masjid Nurul Iman Kg. Ganggarak		Labuan
+536010	11522506	Surau Al-Irfan		Kolej Matrikulasi، Labuan
+536067	11561384	Masjid Kg. Beringin		Jalan Bintuka، Beaufort
+536198	11571976	Masjid Kg Bingkul Beaufort		Beaufort
+536263	11522932	Masjid Nur Iman Kg. Ganggarak		Labuan
+536272	11565775	Masjid Kg Batandok Lubak		Beaufort
+536391	11560973	Masjid Kg Gadong Beaufo		Kg. Gadong، Beaufort
+536851	11564928	Masjid Beaufort		
+536978	11523959	Masjid Al Muzakirullah		Labuan
+536979	11522089	Masjid Al Munawar		Masjid, Jalan Pancur Hitam، Labuan
+537102	11570733	Masjid Kampung Pintas		Jalan Parit Jepun، Beaufort
 537212	11569802	Masjid Datuk Hj. Mohd. Dun Banir		
+537637	11522872	Surau Khalid Al Walid Batu Manikar		Labuan
+538181	11523764	Surau Khalid Al-Walid, Kg. Batu Manikar - Labuan		Kampung Batu Manikar, Labuan, Wilayah Persekutuan, Malaysia، Labuan
+538680	11523721	Surau Khalid Al-Walid		700، Kampung Pohon Batu
+538925	11569775	Masjid Kampung Kukut		Beaufort
+539620	11568712	Masjid Kg Kebatu Kebidang Beaufort		Beaufort
+540099	11537917	Masjid Atiqah Kg Lambidan		Kuala Penyu
 540265	11574754			
+541549	11567959	Masjid Haji Ibrahim		Kampung Takuli، Beaufort
 541618	11575605	Masjid Nur Ehsan		
+542201	11566830	Masjid Al-Iman Kg Melabau		Kampung Melabau,، Kampung Kabatu
+543525	11564327	Masjid Nur Hidayah		Kg. Klias Kecil، Beaufort
+543770	11564062	Masjid Nurhidayah Kg Klias Kecil		Kampung Klias Kecil، Beaufort
+544476	11563174	Masjid Kampung Kota Klias		Kg kota klias، Beaufort
+544697	11562697	Masjid Kg. Kota Klias		Beaufort
+545045	11578625	Masjid Nurul Karim		Jalan Tiong Baru، Membakut
+546667	11578300	Surau Nur Kasih Kg. Kitana		Kg. Kitana, Ulu Bambangan، Membakut
+546933	11579264	Masjid Nurul Huda		membakut,kampung rancangan mawau، Beaufort
+547423	11579836	Masjid Nurul Iman		Beaufort
+547482	11580002	Masjid Pekan Membakut		Beaufort
 547568	11580087	Masjid Cahaya Iman		Membakut
-557151	11559794			
+548406	11552931	Masjid Jami' Kuala Penyu		Kuala Penyu
+549388	11553826	Masjid Daerah Beaufort		Kuala Penyu
+550562	11577154	Masjid Assaadah		Jln Bandau Kuala Penyu، Bongawan
+550565	11576780	Surau Kota Kampung Laut Pimping, Membakut		Kampung Laut Pimping
+550581	11580506	Masjid Jamek Kg. Brunei		Beaufort
+551612	11582825	Surau Nur-Karim		Jalan Jagus
+552643	11569542	Masjid An-Naba		Beaufort
+553141	11586762	Surau Danau Kg Permatang Pauh		GVJ9+G4، Bongawan
+553719	11585461	Masjid Nurul Hidayah Pekan Bongawan		Papar
+554476	11585879	Masjid Nurul Hidayah, Bongawan.		Papar
+554530	11585024	Laman Rasmi Masjid Al-Jemaah		Kampung Biau، Papar
+554533	11585152	Surau Kampung Seladan		Jalan Seladan Biau Bongawan، Papar
+554853	11584924	Surau al-Jemaah		Papar
+554950	11586270	Masjid Nurul Hidayah Pekan Bongawan		Papar
+556132	11558505	Surau as Syifa		Kuala Penyu
+556228	11560149	Masjid Nurhidayah		Kg. Palu-Palu، Kuala Penyu
+557151	11559794	Masjid Daerah Nurul Hayat Kuala Penyu		
+558106	11559872	Masjid Pekan Kuala Penyu		Pekan
+560776	11596109	Masjid Al-Falah		Kg. Pengalat Kecil، Papar
+560776	11596217	Masjid TN. Imam Hj. Mohd Ya'akob Misir		Kampung Beringgis، Papar
+561047	11589346	Surau Nurul Iman, Taman Perapat Kimanis		39, Lorong Perapat Kimanis 3، Papar
+561448	11588988	Masjid Azizurahman Kimanis Official		Kg Baru Jalan Pekan Kimanis\nHighway Papar Bongawan، Papar
+561596	11589507	Masjid Azizurahman		Highway Papar-Beaufort, Kg Baru، Papar
+562092	11590176	Masjid Imam Abdullah		Kg. Brunei Kimanis، Papar
+562278	11590939	Masjid Kampung Brunei Kimanis		Jalan SRK Kimanis، Papar
+562804	11589933	Masjid Imam Abdullah Kg.brunei Mukim Kimanis		Papar
+565048	11595348	Masjid Jamek Hj. Said Derun		Papar
+569148	11592481	Masjid Jamek As Salam		Jalan Masjid، Papar
+569409	11597376	Masjid Papar		Pekan، Papar
+569737	11592300	Surau al-Muktamar		Papar
+569744	11595361	Surau Al-Mustakim Kampung Nagapas		Papar
+572238	11591595	Masjid Kampung Kalanahan		Jalan Kelanahan، Papar
+572506	11592872	Masjid As'sobirin		Jalan Takis Kampung Takis، Papar
+572588	11591644	Masjid Papar		
+572648	11592031	Surau Darul Ulum		Jalan Kampung Berundong، Papar
+573271	11590758	Surau Al Mukhtideen		Papar
+573329	11593425	Surau Al Kautsar Papar		Papar
+573474	11593027	Surau An Nur, IPD Papar		Ibu Pejabat Polis، Papar
+573476	11593701	Surau Nurhidayah Kbs1		Papar
+573557	11593550	Masjid Al Jariah Kampung Buang Sayang		Papar
+573561	11592558	Surau Kg Laut, Papar		Kg laut، Papar
 573741	11592245	Masjid Jamek Kg. Sungai Padang		
 573789	11593178	Masjid Daerah Papar		
+574009	11590589	Surau An-Nur Kampung Padang Pulasan		Jalan Pantai Manis، Papar
+574449	11591777	Masjid Jamek		Kg.Sungai Padang، Papar
 574467	11591157	"Masjid Raudhatul Ilmiah, Kg. Kuala"		
+574670	11591132	Masjid Kg Kuala Papar		Papar، Papar
+574912	11596267	Masjid Raudhatul Ikhwan		33, Lorong Taman Pengalat Besar 8A، Papar
+575149	11594336	Masjid Al-Falah Pengalat Kecil		Kampung Pengalat Kecil، Papar
+575214	11596252	Surau Nur Hidayah		Papar
 575650	11593974	surau kampung bundusan		
 576114	11596153	Masjid Kg. Pengalat Besar		
+576605	11596323	Surau Kampung Sekayan		Jalan Sekayan، Papar
+579526	11599702	Masjid Kg Beringis Papar		Papar

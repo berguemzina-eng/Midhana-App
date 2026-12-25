@@ -69,7 +69,8 @@
 3718105	3321630	Dikbasan Camii		
 3718132	3322669	Ahmet Yesevi Cami		Karaman
 3718142	3321894			
-3718204	3321720			
+3718145	3320622	Pir Ahmed Camii		Karaman Kalesi، Karaman
+3718204	3321720	Külahçılar Camii		
 3718213	3321601	Attariye Camii		
 3718238	3322463	Marangozlar Cami		Karaman
 3718250	3322036	Yunus Emre Camii		
@@ -81,18 +82,19 @@
 3718353	3321602	Yeni Minare Camii		
 3718421	3321815			
 3718434	3322029			
+3718543	3322083	Ahmet Yesevi Ulu Camii		Karaman
 3718556	3322404	Kırmahalle Büyük Cami		Karaman
 3718638	3327143			
 3718688	3321290			
 3718721	3322055	F.Celebi Cami		Karaman
 3718733	3320100			
-3718768	3322400			
+3718768	3322400	Cedid Mahallesi Cedid Camii Karaman		
 3718812	3323847			
 3718827	3323198	Hz. Ebu Bekir Camii		
 3718865	3320704			
 3718880	3321555			
 3718887	3321086			
-3718895	3320001			
+3718895	3320001	Sarıkeçililer CAMİİ		
 3718960	3321925	Hacı Abit Cami		Karaman
 3719077	3322368	Piri Reis Cami		Karaman
 3719171	3321050	Cami		
@@ -112,9 +114,10 @@
 3719674	3322599			
 3719703	3302560			
 3719818	3321918	Cami		
-3719838	3320906			
+3719838	3320906	Selahaddin Eyyubi Camii		
 3719846	3321665			
 3720120	3325315			
+3720135	3325117	Mevlana Camii		Karaman
 3720356	3321604	Cami		
 3720388	3303049	R.Hoca Camii		
 3721294	3330640	Karaman OSB Cami		
@@ -133,6 +136,7 @@
 3728975	3336796	Sudurağı Büyük Camii		Karaman
 3729005	3337413	Bahçelievler Camii		Karaman
 3729176	3305106			
+3729244	3337322	Sudurağı Bahçelievler Camii		Bahçelievler Camii، Karaman
 3731171	3332995	Salur Mahallesi Camii		Karaman
 3731765	3318451			
 3731840	3318566			
@@ -144,6 +148,7 @@
 3732563	3319034			
 3735618	3369083	Ayrandede Camii		Karaman
 3736039	3369039	Ayrancı Merkez Camii		Karaman
+3736058	3368628	Merkez Aşağı Camii		Yeni Mahhel، Ayrancı
 3736209	3364310	Hüyükburun Mahallesi Camii		Karaman
 3737462	3369144	Ulu Mahallesi Camii		Karaman
 3740856	3383863	Ağızboğaz Mahallesi Camii		Karaman
@@ -202,6 +207,7 @@
 3764523	3332360	Hotamış Mahallesi Abdülkadir Geylani Camii		Konya
 3764724	3313490	Büyükaşlama Camii		Konya
 3764856	3344506	Yeniceoba Camii		Konya
+3764997	3375321	Kesmez Köyü Camii		
 3765460	3373571	Kesmez Mahallesi Camii		Konya
 3765854	3381712	Akören Mahallesi Yeni Yerleşim Camii		Konya
 3766250	3394615	Oymalı Mahallesi Örenyayla Cami		
@@ -227,6 +233,7 @@
 3771228	3352889	Göçmenler Cami		Konya
 3771296	3355617	Yeni Mahalle Camii		Konya
 3771300	3354524	Hacı Ömerli Cami		
+3771316	3342529	İbrahim Şinasi Arı Camii		Karapınar - Konya Yolu 5. Km، Konya
 3771371	3353827	Karapınar Merkez Cami		Karapınar/Konya
 3771397	3304385	İsmil Mahallesi Hacı Gani Camii		Konya
 3771451	3354773	Sultan Selim Camii		
@@ -294,6 +301,7 @@
 3788443	3365952	Tilkli Yaylası Camii		
 3788544	3320190	Yenikuyu Camii		Konya
 3788668	3320171	Coka Camii		Konya
+3788925	3380908	Karabaşın Camii		Hankapı mahallesi، Karapınar
 3789490	3376675	Yamaç Mahallesi Eski Camii		Konya
 3789604	3384319	Türbe Camii		Konya
 3789944	3384175	Emrul Gazi Camii		Konya

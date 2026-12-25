@@ -3,6 +3,7 @@
 3807582	2698602	Hacı Sadık Camii		6437.Sokak، İzmir
 3807899	2695815	Cami		
 3808631	2686795	Doğanbey Cami		
+3814628	2682112	Zümrütevler Mosque		Zümrüt Evler، Seferihisar
 3816240	2682657			
 3818131	2683583			
 3819389	2678524	Sığacık Camii		
@@ -27,15 +28,17 @@
 3828367	2637527	Alaçatı Pazaryeri Camii		İzmir
 3828397	2694366			
 3828701	2637317	Süreyya Muzaffer Baskıcı Camii		Atatürk Blv.، İzmir
+3829415	2627936	Kelamı Ertan camii		5. Sk. No:2، Çeşme
 3829667	2684558			
+3829973	2637524	Alaçatı Merkez Camii		Çeşme
 3830728	2669084			
-3830784	2635757			
+3830784	2635757	Zekiye Boyacı Camii		
 3830902	2640931			
 3831015	2695821			
 3831251	2670610			
 3831344	2686130	Kadri Kalkan Cami		Saray Sokak، İzmir
 3831463	2640995			
-3831496	2632040			
+3831496	2632040	Nazım Yazıcılar Camii		
 3831531	2663767	İnovasyon Mescidi		
 3831587	2641758	Cami		
 3831645	2663726	Hazırlık Mescidi		
@@ -44,17 +47,18 @@
 3831796	2663769	Kimya Mescidi		
 3831860	2664307	Rektörlük Mescidi		
 3832057	2664029	Kütüphane Mescidi		
-3832068	2676720			
+3832068	2676720	Fatih İbrahim Bey Camii		
 3832154	2676886	Hacı Turhan Kapan Cami		Kapan Camii Sokak، İzmir
 3832155	2676095	Hamidiye Üzümcü Cami		
 3832190	2630640			
-3832229	2677193			
+3832229	2677193	Kütük Minare Camii		
 3832231	2676676	Tatar Cami		
-3832240	2676813			
+3832240	2676813	Çarşı Hoca Ali Camii		
+3832252	2633075	Yaşar Eskişehirlioğlu Camii		3213. Sk. No:9، Çeşme
 3832365	2663355	Biyoloji Fakültesi Mescidi		
 3832379	2658006			
 3832404	2670948	Torasan Mahallesi Camii		
-3832482	2675306			
+3832482	2675306	Hacı Hasanoğlu Hacı Erdoğan Şener Camii		
 3832500	2663002	Mimarlık mescidi		
 3832923	2674912	Emine-İsmail Mümin Cami		
 3832938	2630684			
@@ -65,14 +69,15 @@
 3834049	2687465	Yelki Yukarı Cami		Atatürk Caddesi، İzmir
 3834143	2687304	Yelki Aşağı Cami		Atatürk Caddesi، İzmir
 3834265	2655302			
-3835065	2630617			
+3835065	2630617	Dalyan Haci Raziye Onur Camii		
 3835398	2679977	Yüce Sahil Camii		
 3835703	2688795	Yukarı Çarşı Merkez Cami		
 3835832	2689067	Aşağı Çarşı Camii		
 3836231	2687406	Atiye-Ali Çiçek Cami		793. Sokak، İzmir
+3836427	2676990	Pier Yahsibey Mosque		İskele Cd.، Urla
 3836503	2670701	Cami		
 3836754	2683842			
-3836828	2683396			
+3836828	2683396	Durlar Camii		
 3837089	2685326	Çamlıçay Cami		5212. Sokak، Izmir
 3837438	2687401	Hacı Yeniler Cami		368. Sokak، İzmir
 3837714	2688297	Murat Eroğlu Camii		Mithatpaşa Caddesi، İzmir
@@ -80,6 +85,7 @@
 3837921	2662780	Gülbahçe karapınar camii		
 3838248	2691840	Güler Cami		17. Sokak، İzmir
 3838334	2647653			
+3839247	2699220	Ugurlu Camii		Huzur Mahallesi Serçe Sokak، Narlıdere
 3839375	2674774	Cami		
 3839591	2699985	Şehitlik Cami		
 3842746	2658341	Balıkova Camii		
@@ -89,7 +95,7 @@
 3851025	2662446			
 3851600	2662440	Mordoğan Mahallesi İskele Camii		
 3851822	2659870	Ayşe Kadın Camii		
-3851902	2662048			
+3851902	2662048	Niyaz Camii		
 3856837	2699741	Günerli Camii		
 3858149	2697451			
 3859281	2638394			
@@ -97,26 +103,33 @@
 3861400	2652351	Ambarseki Camii		
 3862309	2651895	Saip Camii		
 3863507	2650895	Abdullah Ağa Camii		
+3863574	2651025	Karaburun İskele Camii		Karaburun
 3864330	2649521	Karaburun Çullu Camii		
+3864629	2651594	Karaburun İskele Camii		Karaburun
 3865207	2690395			
 3865302	2640123			
 3866101	2644735	Tepeboz Camii		
 3866819	2675198	Fatih Camii		
 3866920	2675234	Kayalar Camii		
 3868991	2690250	Yeniköy Cami		
-3873384	2689773			
+3872513	2698355	Şehitkemal Köyü Camii		Sıla Sk. No:19، Aliağa
+3873384	2689773	Yenifoca Gencerli Mahallesi Camii		
+3873558	2694846	Habaş Camii		Aliağa
 3874097	2683759	Fatih Cami		
 3874668	2691170	Çakmaklı Cami		
 3878351	2695276			
 3878363	2698719			
 3879154	2698088	Aliağa Cami		
 3879285	2696842	Toki Camii		
+3879524	2698439	Çamlıtepe Camii		Aliağa
 3879972	2697897	Aliağa Kültür Merkezi		
 3880070	2697343	Aliağa Çarşı Camii		
 3880249	2696641			
 3880360	2697964	Cami		
+3880542	2697817	Kültür Camii		Kültür Mah، Aliağa
 3881878	2698451	Osmangazi Camisi		
 3892635	2688202			
+3893506	2693560	Yali Mosque		Vali Şentürk Cd.، Dikili
 3893538	2693461	Çandarlı Merkez Cami		
 3893892	2693066			
 3895345	2681433	Denizköy Cami		

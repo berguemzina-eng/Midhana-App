@@ -1,69 +1,225 @@
+2808657	7700380	Jama Masjid		Nuh
+2809358	7700182	Aslam Masjid		Nuh
+2809882	7700135	Juma Masjid		Nuh
+2810144	7700333	Badi Masjid		Nuh
+2810290	7700462	Qureshi Masjid		Nuh
+2822829	7706506	Shahi Jama Masjid		Indri Road، Sohna
+2825352	7785904	Tarinan Masjid		Tarinan Road، Khurja
+2826060	7785192	Kher Khani Masjid		Idgah Road، Khurja
 2832741	7732940	Madrsa Makhzun-ul-uloom Jama Masjid		
+2835310	7754749	Juma Masjid		Greater Noida
+2837616	7728669	Masjid Faizan e Gausia, Faridabad		1029، Faridabad
+2837728	7729798	Nurani Masjid		Hardware Chowk, Rajiv Gandhi Colony، Faridabad
+2837988	7731284	Bata Chowk Masjid		Faridabad
+2838072	7730830	Masjid AC Nagar		Faridabad
+2840308	7784989	Muslim Inter College Masjid		Raja Babu Marg، Bulandshahr
+2840726	7784903	Jama Masjid - Bulandshahr		Upper Fort، Bulandshahr
+2841013	7728275	Delhi Wali Masjid		MDR137، Faridabad
+2841896	7731429	Markaz Masjid		Baba Nagar Road، Faridabad
+2841998	7731382	Markaz Masjid Eidgah		1051، Faridabad
+2842114	7731979	Baba Fareed Masjid		Main Bazaar، Faridabad
+2842305	7707576	Anjuman Jama Masjid		Dharm Marg، Gurugram
+2844337	7753229	Eid Gah Jama Masjid Kasna		Ebony Estate, Phase 4، Greater Noida
 2844655	7702814	Rajiv Chowk Mosque		
-2845923	7702682			
+2844847	7770124	Niyari Wali Masjid		Chasiawara Road، Sikandrabad
+2845028	7769813	Jama Masjid		Jama masjid، Sikandrabad
+2845179	7714474	Madina Masjid		Street No. 2, BC82, Mandi Rd، Delhi
+2845323	7769533	Markaz Wali Masjid		Sikandarabad
+2845923	7702682	Jama Masjid		
+2846670	7703329	Jama Masjid, Gurgaon		Gurugram
+2847278	7750143	Masjid - Knowledge Park		Knowledge Park، Greater Noida
+2847609	7731970	Khudadad Masjid		Faridabad
+2848648	7730449	Khairul Manzil Masjid		mathura road، Faridabad
+2848780	7723048	Noorani Masjid		House no, Block M, 1, Shiv mandir, 394, Gali No. 7، Delhi
+2849091	7718047	Masjid Takyawali		Pipal Drive، Delhi
+2849118	7715921	Char Minar Masjid		Delhi
+2849277	7723242	Chand Masjid Sangam		Chand Masjid,L Ist ,15 Sangam Vihar، Delhi
+2849313	7724203	Masjid Madarsa Ahlesunnat Garib Nawaz		Delhi
+2849363	7723677	Ajmeri Masjid		Delhi
+2849440	7724340	Rabbani Masjid		Block J, 1, Gali Number 4، Delhi
+2849515	7723304	Qadri Masjid		L-, Gali No. 15، Delhi
 2849630	7724844	Gharib Nawaz Masjid		Gharib Nawaz Gali، New Delhi
+2849725	7725265	Ghausiya Rajviya Masjid		G/F, k Block, K-1/183/18-C, Ratiya Marg، Delhi
+2849735	7708175	Madeena Masjid Pandoli		Pandoli، Gurugram
+2849756	7732800	Faisal Masjid		Gali Number 5، Delhi
+2849856	7723166	Firdaus Masjid		A-163, Bandh Rd، Delhi
+2849937	7701813	Sarai Allawardi Masjid		saray. alavardhi, Delhi NCR, Chauma Rd، Gurugram
+2850056	7729240	Badi Masjid Pul Pehladpur		Badi Masjid St، Delhi
 2850132	7730103			
+2850213	7795898	Jama Masjid Sadat Aurangabad		Bulandshahr Sub-District
+2850254	7733468	Madina Masjid		Madina masjid chowk, H- Block Raza,Chaowk, Gali No. 4، Delhi
+2850425	7722682	Saifiyan Masjid Raju Park		C85، Delhi
+2850508	7725295	Masjid Raza-e-Mustafa		H16.no، Delhi
+2850645	7732127	Noori jama masjid		G-6, Saurabh Vihar, Nala Road, Saurabh Vihar, Jaitpur، Delhi
 2850910	7717958	Masjid Dibya Wali		
+2850930	7723672	Choti Masjid		Delhi
+2850940	7733842	Jama masjid 33 foota		33, Futta Jama Masjid Rd، Delhi
+2851033	7723784	Masjid Devband		Tigri, Sangam Vihar، Delhi
+2851063	7733400	G Block Khadda Colony Near Aisha Masjid		G block khadda Colony part 2 jaitpur extension، Delhi
+2851067	7733956	Markaj Dawatu Masjid		House No 753, Block D, Main Kalindi Kunj Road, Jaitpur Extension, Part 2، Delhi
+2851121	7717875	Pare Wali Masjid		Dr Ambedkar Colony, near Nature Bazar، Delhi
+2851125	7747526	Madina Masjid		near by Madina Masjid، Greater Noida
+2851141	7717668	Makdum Sah Masjid		Delhi
+2851168	7733471	Khajoori Masjid		Delhi
+2851211	7733832	Masjid Hanif		Delhi
+2851228	7717839	Pankhe Wali Masjid		Delhi
+2851234	7733924	Quarsi Masjid		Madanpur Khadar Road، Delhi
 2851297	7724384	مسجد بیت الہادی		Institutional Area، Delhi
+2851321	7717863	Auliya Masjid		449, Main Bazar Rd، Delhi
+2851325	7781252	Ballam Wali Masjid		Asfabad Chandpura، Bulandshahr Sub-District
 2851484	7718477	Madhi Masjid		
+2851487	7730278	Sunni Anjuman Islamia Masjid		C-Block، Delhi
 2851520	7722640			
+2851669	7724048	Karbala Masjid & Imambargah Dakshin Puri,new Delhi		Karbala dakshin puri,near sanjay camp New Delhi، Delhi
+2851731	7703724	Chauma Masjid		Palam Vihar Rd، Gurugram
+2851757	7723391	Jama Masjid		Madangir Camp-Block A، Delhi
+2851829	7725198	Rabia Masjid, Jamia Hamdard		Jamia Hamdard، Delhi
 2851919	7718019	Moti Masjid		"Mehrauli, New Delhi"، Delhi
 2851946	7718719	Jamali Kamali Mosque		
 2852025	7718051			
-2852059	7718182			
+2852053	7725737	Al-Madina Jama Masjid		25, Street Number 24، Delhi
+2852059	7718182	Masjid Jamila		
+2852180	7725712	Jamia Arabia Gareeb Nawaz Masjid		Masjid, 911/23, Street Number 22، Delhi
+2852192	7719888	Masjid Madrasa		Mehrauli Badarpur Road، Delhi
+2852324	7715306	Madina Masjid		Delhi
 2852365	7718972	Masjid Haji Ali Jaan		
 2852474	7718514	Quwwatul Islam Masjid	مسجد قوة الإسلام	"Qutub Minar Complex Rd, Seth Sarai, Mehrauli, New Delhi"، Delhi
+2852521	7723935	Aksa Masjid		Delhi
 2852554	7718626	Mughal Mosque		
 2852665	7717675	Mehrauli Shahi Eidgah		
 2852746	7721578	Jama Masjid		
+2852847	7729021	Masjid-Jasola Vihar		Delhi
+2852901	7721006	Badi masjid		3، Delhi
 2852945	7717707	Ashiq Allah Dargah		
+2852949	7721448	Jameela Masjid		7, Gandhi Park Ln، Delhi
 2852959	7725258	Madni Masjid and Dargah		
+2853026	7731780	Mustafa Masjid		Delhi
+2853034	7731046	Muhammadi Masjid		Delhi
 2853100	7721411	Jahanpanah Masjid		
+2853109	7731758	Gosiya Masjid		02, New Delhi Main Rd, D Block, Madanpur Khadar, New Delhi, Delhi 110076, New De
+2853144	7721968	Khirki Masjid New Delhi		No 46, A 107, 46, Khirki Ext Rd, near Khirki Masjid، Delhi
+2853237	7726919	Madina Masjid		Delhi
+2853274	7743480	Chand Masjid		Greater Noida
 2853340	7713705	Sultan Garhi Tomb		
 2853420	7723383	Dargah of Hazrat Jalaluddin Chishti		
+2853681	7738612	Bhangel Mosque		Gejha Road، Noida
 2853771	7719705	Dargah Mir Saheb		
+2853811	7720869	Peepal Wali Masjid		B134، Delhi
+2853844	7713538	Masjid Syed Gauhar Ali Shah Qadeem		Vasant Kunj Rd, near riyan international school، Delhi
 2853896	7721435			
 2853914	7721896	Firoz Manaz Mosque		
+2853925	7720636	Begumpur Mosque		Geetanjali Marg, Malviya Nagar، Delhi
+2853940	7721059	Jamiya Faridia Masjid		Shivalik Road، Delhi
 2853956	7721685	Kali Masjid		
+2854042	7723403	Masjid Moth, GK-2		38-B, DDA Flats, Masjid Moth ( Phase- 1 ), GK- 3, N Delhi-110048.، Delhi
 2854160	7720601	Dargah		
+2854195	7720332	Masjid Kalu Sarai مسجد		T4, masjid, Near, Kalu Sarai، Delhi
+2854207	7723452	35B Masjid Moth Phase 1		Masjid Path Phase 1، Delhi
+2854242	7722551	Purani Masjid		Delhi
 2854315	7726447	Jama Masjid Giri Nagar		
+2854351	7730175	Al-Habib Masjid		Ghanshyam das Birla Marg، Delhi
+2854440	7755572	Pipal Wali Masjid		Mewatiyan، Dadri
+2854445	7730057	Masjid Umar Farooq		F-56, Allama Shibli Nomani Rd، Delhi
+2854592	7738119	Madina Mosque		Goyal Colony, Salarpur Khadar, Sector 102، Noida
 2854634	7730686	mosque		
 2854686	7730305	Tayyab Masjid		
+2854717	7720843	Maqdum Sabhzwari Mosque and Tomb		B26, opposite Panchsheel Club، Delhi
+2854741	7755550	Chand Masjid		Dadri
+2854761	7729939	Masjid Ibne Qaiyem		Delhi
+2854762	7730510	Masjid Umar ibn Khattab		Kalindi Kunj Rd، Delhi
+2854802	7738831	Chand Masjid		SahilKhanhouse, Masjid Wali Gali، Noida
 2854889	7729213	Anusia Mosque		
 2854913	7721162	Siri Fort Masjid		
 2854934	7729219	Vsmania Mosque		
 2854968	7730292	Jama Masjid Shajeen Bagh		"12, Kalindi Kunj Rd, Block B, Jamia Nagar, Jasola, New Delhi, Delhi 110025"
 2854979	7729351	Kahinoor Mosque		
+2855137	7729656	Masjid Fatima-Tuz-Zohra		N-9/C، Delhi
+2855204	7728982	Madarsa Ma Ariful Uloom Jama Masjid Iqra		Delhi
+2855215	7729789	Qadri Masjid		Qadri masjid faiz's home، Delhi
+2855338	7728302	Masjid Bismillah Haji Colony		Delhi
+2855350	7720451	Mosque		Green Park، Delhi
 2855354	7720703	Nili Masjid		
-2855380	7717986			
+2855357	7729899	Noor Masjid || Okhla Jamia Nagar		Kalindi Kunj Rd، Delhi
+2855373	7729177	Masjid Ahad		C35 /A, Okhla Vihar Main Rd، Delhi
+2855380	7717986	Masjid Haji Langa		
+2855393	7729738	Chand Masjid		Delhi
+2855414	7721486	Muhamadi Wali Masjid		Delhi
+2855498	7729508	Char Minar Masjid		Abul Fazal Enclave, Abul Fazal Enclave Road, 4, Hari Kothi Rd، Delhi
+2855514	7728724	Masjid Nabi		C7, 1st Lane Johri Farm، Delhi
+2855518	7717774	Sultani Masjid		Delhi
+2855524	7728985	Jama Masjid Kahkashan		E- 3/2, Okhla Vihar Main Rd، Delhi
+2855528	7728602	Masjid Alishan		Okhla Vihar, E-61/403، Delhi
+2855637	7728892	Babul-ilm masjid		Delhi
+2855640	7728315	Madina Masjid		Lane 8, Ghaffar Manzil Rd، Delhi
+2855678	7729423	Ishaate Islam Masjid		Dawat، Delhi
+2855720	7729509	Irshad Masjid		Delhi
 2855755	7717033	Munir khan tomb		
+2855758	7729262	Masjid Ahle Hadees Complex		Masjid Ahle Hadith, Abul Fazal Enclave Rd، Delhi
+2855799	7734195	Madina Masjid		Block D, Chhalera, Sector 44، Noida
+2855820	7722478	Noori Masjid		Sadiq، Delhi
 2855897	7727158	Masjid e Zakir Bagh ذاکر باغ مسجد		MFH Beg marg، New Delhi
+2855914	7728764	Musa Masjid		Musa Masjid, N، Delhi
+2855989	7729419	Makki Masjid		C-35، Delhi
 2856003	7707168			
+2856062	7729288	Masjid Ramzani		E-44، Delhi
+2856137	7726241	Madina Masjid		Delhi
+2856181	7726815	Masjid		Zakir Bagh Apartment, 17، Delhi
+2856210	7725906	Madina Masjid		Delhi
+2856222	7717158	Shahi Mosque		Delhi
 2856253	7728273	Jamia Masjid		
 2856258	7721796	Moth Ki Masjid		
 2856315	7728814	Chappar Wali Masjid		
+2856324	7729017	Jama Masjid		21/4,Okhla Bazar, Okhla Main Market Rd، Delhi
+2856366	7714951	Shahi Masjid		Muradabad Pahari, D3 St, near Shri Raam School، Delhi
+2856539	7727905	Masjid Abu Bakr, Zakir Nagar West; Gadda Colony		Masjid Abu Baqr As-Siddiq, Ashoka Road، Delhi
 2856625	7728521	Jamia Masjid Batla House		
 2856642	7728890	Khaliullah Masjid		
 2856669	7728262	Rahmani Masjid		
+2856716	7727078	Jummi Masjid Hanifia		C92، Delhi
 2856730	7728720	Masjid Shadab		
 2856741	7728063	Jama Masjid - Zakir Nagar		
+2856766	7729060	Al-Umar Mosque		Delhi
 2856770	7728373	Nooh Masjid		
+2856825	7728909	Khalilullah Masjid		Batla House، Delhi
+2856906	7728062	Raza Mosque		710, Gali Number 18، Delhi
 2856909	7728627	Hari Masjid		"Jogabai Extn, Okhla"، New Delhi
+2856926	7728306	Islah Masjid		Sir Syed Lane، Delhi
+2856996	7727936	Masjid-E- Belal /Khan Bairiya		Khan Bairiya، Delhi
+2857023	7728360	Masjide Mustafa ﷺ		Masjide Mustafa ﷺ S Block joga bai extn. jamia Nagar okhla، Delhi
+2857057	7728089	Moti Mosque		Delhi
+2857058	7728928	Masjid Noor Jahan		M Block, Gali No. 8, 20 Futa Rd، Delhi
+2857096	7727970	Noorani Masjid		Gali Number 39، Delhi
+2857114	7728436	Al Taqwa Masjid		42A, 20 Futa Rd، Delhi
+2857424	7721972	Kareem's Jama Masjid Old Delhi		Delhi
+2857439	7716618	Jumma Masjid Delhi		Delhi
+2857446	7736812	Mosque and Imam Bargah		E Block, Sector 50، Noida
+2857452	7714269	Masjid Basant Vihar Jumma		Juma 2:30 Shankar Vihar, near IGI Airport، Delhi
+2857819	7723383	Defence Colony Masjid		C-92, Chandi Vithi Rd، Delhi
+2857860	7726274	Kilokri Dargah Masjid		Delhi
 2858133	7726087	Dargah		
+2858156	7724772	jama mosque		Masjid Road، New Delhi
 2858215	7724681	Shahi Masjid		
+2858622	7724100	Masjid-Nizamuddin		Lala Lajpat Rai Marg، Delhi
 2858626	7724953	Noor Masjid		
+2858704	7732814	Jamai Masjid Sector 08		Sector 08 Jamia Hanafi Masjid، Noida
 2858786	7724069	Lal Masjid Madrasa Habib		
 2858859	7725329	Hazrat Nizamuddin Railway Station Masjid		
 2858877	7711911			
+2858965	7721206	صفدر جنگ مسجد Safdarjung Mosque		Lodhi Gardens، Delhi
+2858980	7732728	Garib Nawaz Masjid		Vyapar Marg، Noida
 2858988	7708549	Mosque		
 2858994	7724331	Kali Masjid		
+2858996	7724700	Afshar Wala Masjid & Tombs		Delhi
 2859002	7716301	Shahi Masjid		
+2859091	7779411	Jama Masjid		Gulaothi، Bulandshahr Sub-District
 2859126	7724341	Urs Mahal		
 2859138	7724179	Jamaat Khana Masjid		
 2859138	7724198	Nizamuddin Dargah		
 2859173	7724338	Alami Markaz Banglewali masjid		
 2859185	7721955			
+2859191	7730749	Akbari Jama Masjid		Delhi
 2859198	7724288	Markazi Masjid		
+2859219	7724551	Isa Khan's Mosque		Humayun's Tomb complex, Mathura Rd، Delhi
 2859227	7724172	Hazrat Nizam-ud-din		
 2859348	7732694	Jama Masjid Sector 8 noida		
 2859384	7724296			
@@ -73,110 +229,369 @@
 2859663	7729665	Tomb		
 2859748	7712193			
 2859758	7714062	Hazrat Sayyed Gayasuddin Chishta Rahemtullah Alleh		
+2859780	7707420	Masjid Chishtiya		A Block، Delhi
+2860026	7730421	Raza Masjid		349, near Raza masjid، Delhi
+2860238	7724072	Khairul Manzil Masjid		Delhi
+2860253	7723078	Shahi Masjid Pandara road		Pandara Rd، New Delhi
+2860282	7723179	Masjid Nursery		Pandara Road، New Delhi
+2860397	7709581	Firdosh Masjid (Lal Masjid)		Madan Puri, Sagarpur West، Delhi
+2860410	7704702	Jaama Masjid, Chandani Chowk		Delhi
 2860431	7723749	Kaka Nagar Mosque		
+2860431	7733240	Sunni Firdous Masjid		Delhi
+2860480	7722161	Masjid Majeedia		Moti Lal Nehru Marg، New Delhi
+2860495	7722353	Ghaziuddin Masjid		Delhi
+2860530	7730474	Masjid-Block 27 Trilokpuri		Delhi
+2860552	7709082	Noori Masjid		M-20/96، Delhi
 2860749	7723956			
 2860771	7718082	Moluddin Chishti Dargah		
 2860969	7729150			
 2860972	7724482	Qila-i-Khuna Mosque		
+2860980	7731070	Madina Masjid		Madina Masjid Block-06,Trilokpuri Block 6 and 11, Road، Delhi
+2861037	7721203	Sunehari Bagh Masjid		Motilal Nehru Marg، New Delhi
+2861069	7710118	Janakpuri D Block Masjid O Madarsa		Delhi
+2861154	7735342	Madina Masjid		Khoda clony madina masjid ke piche wali gali، Noida
 2861169	7728999	Shahi Masjid		
+2861219	7722517	Shahi Masjid India Gate		Masjid India Gate, Maan Singh Rd، New Delhi
+2861252	7705803	Gulab Rizvi Masjid		D Block, Bhagwati Vihar, Uttam Nagar، Delhi
+2861359	7702037	Gulshan e Mustafa Masjid		Delhi
 2861407	7724078	Matka Peer Dargah		
+2861432	7720873	Ghaziuddin Masjid		Delhi
+2861459	7708118	Madina Mosque		Delhi
+2861530	7735011	Saabri Madina Masjid		Unnamed Road، Noida
+2861546	7703630	Madina Masjid		D-11, Azad Hind Fauj Marg، Delhi
+2861582	7733395	Masjid Imamiya Akbarpura Bahraich		Delhi
 2861683	7701776			
 2861771	7705253			
 2861872	7721015	"Jama Masjid, New Delhi"		
 2861979	7722706	Masjid Kasturba Gandhi Marg		
 2862024	7728576	Fatami Masjid		
+2862084	7732912	Subhania Masjid( Badi Masjid)		Ghazipur Police Station، Delhi
+2862086	7743641	Gao Wali Purani Masjid		Greater Noida
+2862134	7733143	Hadhrat Umar Masjid Almaroof Choti Masjid		Chotti Masjid, Street number 9، Delhi
 2862295	7729337	Masjid Alfatah		
 2862298	7728972	Mohammadi Masjid		
 2862299	7721380			New Delhi
+2862349	7721795	Masjid Western Court		Janpath، New Delhi
 2862386	7729160			
-2862397	7729099			
+2862397	7729099	Chand Masjid		
 2862592	7721122	Dargah Hazrat Baba Rangeele Shah Chisthi Nizami		
 2862595	7723260	Dargah Sharif Hazrat		
+2862706	7724649	Qutab Madaar Masjid		Delhi
+2862831	7721804	Raza Masjid Janpath Lane		Unnamed Road، New Delhi
+2862831	7735089	Ajmeri Masjid		Streer Number 2 Pawan Vihar, Khora Colony, (Sector 62A noida, dist، Noida
 2862849	7724207	Jamiat Ulama-i-Hind		
+2862958	7734647	Ghousia masjid		Sunday Bazar Rd، Noida
+2863024	7734818	Noorani Jama Masjid		Gali Noorani Masjid، Noida
 2863059	7721437	Masjid Irvin Road		
+2863102	7740216	madina masjid		30, 25th Feet Rd, near Madina Masjid، Greater Noida
 2863111	7727222	Ek Minar Masjid		
 2863116	7711073	Peer Baba Ji Dargah		
+2863363	7739521	Ashrafia Masjid		Greater Noida
 2863369	7721659	Masjid Abdus Salam		Panchkuian Road، New Delhi
 2863374	7721629	Dargah Shah Abdul Salam Faridi (RA)		"G Block, Connaught Circus (Indira Chowk), Connaught Place"، New Delhi
 2863380	7721837	Moti Masjid		"Connaught Circus (Indira Chowk), Connaught Place"، New Delhi
-2863522	7722126			
+2863506	7703708	Chandni Masjid		SHOP NO.12, NOORI MASJIDS، Delhi
+2863519	7727377	Masjid Gareeb Nawaz		R248, Ramesh Park Street Number 11، Delhi
+2863522	7722126	Auliya Masjid		
 2863522	7724556	Jami Masjid		
+2863533	7710727	Umidia Masjid		42, near Badi(jama) Masjid، Delhi
+2863676	7720517	Kalali Bagh Masjid		Delhi
 2863699	7721813	Masjid Abdul Ghani		Chelmsford Road
+2863707	7723249	Masjid Takiya Kale Khan		Mirdard Marg، Delhi
+2863747	7727518	Firdaus Masjid		Delhi
+2863836	7727341	Quwwatul Islam Mosque		Mehrauli، Delhi
+2863858	7702840	Aauliya Masjid Mohan Garden		Delhi
+2863878	7727240	Kishan Kunj Masjid		Delhi
+2863884	7704050	Ayesha Masjid		58A، Delhi
+2863959	7721965	Hanafiya Masjid		State Entry Road، Delhi
+2864037	7721690	Masjid-e-Ali and Imambada Husaini		5216, Basant Rd، Delhi
+2864060	7724953	Ghata Masjid		Ghata Masjid Road، Delhi
 2864150	7724039	Masjid Nabi Baqsh		
+2864181	7720373	Imamia Hall Shia Jama Masjid		Panchkuian Rd، New Delhi
 2864184	7719815	Fariha Jame Mosque		
 2864197	7721988			
 2864198	7723190	Faiz Elahi Mosque		
+2864352	7723803	Masjid Dai-Wali		masjid dai wali, 3141, Delhi Gate Bazar، Delhi
+2864355	7729752	Park End Masjid		near Metro Pillar Number 104، Delhi
+2864360	7723260	Umar Faruk Mosque		Delhi
+2864381	7723436	Hauz Wali Masjid		Delhi
+2864408	7728331	Shanullah Masjid		Delhi
+2864428	7735629	Indirapuram Central Mosque		116A، Ghaziabad
 2864454	7723004	Masjid Beri Wali		
 2864483	7723370	Shah Abul Khair Dargah		
 2864495	7723207	Shrine of Turkman Bayabani Masjid		
 2864509	7723070	Hauz Wali Masjid		
+2864510	7721087	Hari Masjid		S5, Rajguru Marg، Delhi
+2864514	7723532	Masjid Quwwat Ul-Islam		Delhi
 2864554	7723137	Amrood wali Masjid		
+2864585	7705219	Noori Masjid		Delhi
 2864591	7723248	Anjuman Masjid		
+2864604	7732020	Madina Masjid		Ghaziabad
+2864619	7723472	Bombay Wali Masjid		Delhi
 2864630	7721537	Firoz Shah's Mosque		
-2864642	7724501			
+2864634	7722425	Masjid Rahmani		1698 AD، Delhi
+2864642	7724501	Ghata Masjid		
 2864686	7723970	Masjid Dai Wali		
+2864689	7728142	Makki Masjid		13, Parwana Rd، Delhi
 2864701	7723800	Masjid Saguwa Wali		
+2864705	7705000	Barkatia Masjid		Shiv Vihar Rd، Delhi
+2864734	7728049	Raza Jama Masjid		Delhi
+2864740	7723252	Ek Burj Wali Masjid		1285, pahari imli New، Delhi
+2864746	7729405	Jama Masjid		Delhi
+2864750	7719600	Masjid Patherwali		1608, 32، Delhi
 2864755	7722523	Masjid Ahle Hadees		
+2864767	7721811	Bandariya wali masjid		Qutab Rd، Delhi
+2864801	7722810	Masjid Rajiya Sultan		Delhi
+2864811	7728016	Ayesha Masjid		Rashid Market Extn, Street No.4، Delhi
 2864814	7723800	Shah Jahani Masjid Pataudi House		
 2864814	7744406			
+2864829	7719667	New Delhi Juma Masjid		Delhi
 2864886	7722596	Oonchi Masjid		
 2864890	7723238	Chatta Sheikh Manglo Masjid		
+2864922	7721584	Jama Masjid Rajai Mohamade		Delhi
 2864941	7723222	Lal Masjid		
+2864948	7722421	Dari Wali Masjid		Lambi Gali، Delhi
 2864975	7722605	Masjid Mubarak Begum		Hauz Kazi Chowk
+2864994	7723457	Urdu Bazar-Jama Masjid		Delhi
+2865000	7724247	Jama Majid Mosque, Old Delhi		Meena Bazaar, Jama Masjid, Chandni Chowk، Delhi
+2865004	7721559	Babri Masjid		Delhi
+2865019	7724054	Sunhari Masjid Red Fort		Delhi
 2865032	7722536	Masjid Badal Beig		
+2865033	7721453	Masjid Kila Kadam		Delhi
 2865046	7723965	Sunehri Masjid		
 2865069	7723347	Jama Masjid	المسجد الجامع	Meena Bazaar، Delhi
-2865094	7723079			
-2865159	7741360			
-2865211	7709633			
+2865094	7723079	Jama Masjid, Chawri Bazar, Dilli 6		
+2865107	7723467	Masjid Maulana Shokat Ali		12, Meena Bazar، Delhi
+2865159	7741360	Noor Masjid		
+2865162	7722038	Masjid Anar Wali		Delhi
+2865186	7723645	Dargah & Masjid Hazrat Shaikh Kalimullah		111, Meena Bazar، Delhi
+2865211	7709633	Jama Masjid Khyala		
+2865217	7722361	Sabz Masjid - سبز مسجد		3571, Lalkuan Bazar Rd، Delhi
+2865225	7723470	Jannat Masjid		Esplande Road, Meena Bazaar, Jama Masjid, Old Delhi، Delhi
+2865251	7722228	Masjid Imli Wali		gali imli wali, rodgran، Delhi
+2865281	7742835	Jama masjid		Sector 5، Ghaziabad
+2865371	7722261	Lal masjid		1899, lal Kuan, near Metro Medicos، Delhi
 2865376	7720564	Idgah		
+2865376	7722644	Masjid Ek Burj Wali		Kucha Rehman Gali، Delhi
+2865383	7723365	Masjid Suraj Wall		Dariba Kalan Rd، Delhi
+2865413	7713345	Masjid		wz house, 73B، Delhi
+2865451	7722584	Hakim Ji Masjid		Gali Qasim Jan، Delhi
+2865463	7720837	Jama Masjid Chitli Qaber		Delhi
+2865463	7720945	Masjid Islamuddin Wali		Nawab Rd، Delhi
 2865516	7720686	Takiya Masjid		
+2865518	7722148	Fateh Puri Masjid, Chandni Chowk,Delhi		Delhi
+2865543	7722728	Masjid Houz Wali		5572, Nai Sarak، Delhi
+2865567	7722071	Masjid Tehwar Khan		Delhi
+2865574	7721359	Masjid		5189 Sadar Thana Road، Delhi
+2865578	7720385	Bag Shidi Gauhar Masjid		Delhi
+2865604	7723643	Jama Majid Mosque, Old Delhi		Meena Bazaar, Jama Masjid, Chandni Chowk، Delhi
 2865606	7723190	Shahi Sunehri Masjid		
+2865639	7721029	Nahab Wali Mosque		Delhi
 2865668	7722263	Fatehpuri Masjid		
+2865672	7720707	Al-Quraish Masjid		alquresh masjid, T 353، Delhi
+2865684	7721580	Chunea Masjid		Qutab Rd، Delhi
 2865684	7722682	Masjid Shahi Bagh Wali		
 2865685	7724314	Moti Masjid		
+2865727	7720966	Badi Masjid		Delhi
 2865850	7722331			
 2865883	7723226	Small Mosque		
 2865973	7709505			
-2865981	7720648			
+2865981	7720648	Darziyan Masjid		
+2865996	7729246	Madni Masjid		Delhi
+2866099	7741925	Bilal Masjid		Laltain Factory, Nier Modern Plastic Factory, Kaial Road, Gaushala Road, Chota K
 2866120	7721131	Masjid Sheikh Gama Wali		
+2866202	7742008	Markaz Masjid and Madrasa		Markaz Masjid Rd، Ghaziabad
+2866237	7721191	Imli wali masjid		Masjid 1110, near Imli Wali Masjid، Delhi
+2866260	7723146	Shia Jama Masjid		2725, Hamilton Rd، Delhi
+2866299	7721070	Habibi Masjid Saf		Delhi
 2866329	7720659	Masjid Jungle Wali		
-2866573	7720829			
-2867132	7716651			
+2866372	7723026	Fakr Ul Masjid		Delhi
+2866448	7722139	Masjid Nawab Syed Ahmed Mirza		3843, Main Rd، Delhi
+2866536	7722607	Baghwali Masjid		785, Nicholson Rd، Delhi
+2866541	7742595	Jamia Masjid Al Raza		Mohalla Ghaziabad Kala Gujran jhelum، Ghaziabad
+2866573	7720829	Masjid pul bangash		
+2866761	7756106	Badi Masjid		MDR 155W، Hapur Sub-District
+2866934	7716865	Furqania Masjid		Delhi
+2866965	7725648	Masjid		Delhi
+2866976	7725524	Buland Masjid		Buland Masjid، Delhi
+2867079	7727697	Sunehri Masjid		Kanti Nagar, Street-6, Neelkanth Mahadev Marg, Kanti Nagar Extension, North Kant
+2867091	7726062	Kadri Mosque		Delhi
+2867093	7711454	Madina Masjid		F-176-177، Delhi
+2867132	7716651	Inderlok Makki Jama Masjid		
+2867159	7725707	Wahid Jama Masjid		1/84، Delhi
 2867189	7716763			
+2867223	7726120	Makka Masjid		Delhi
+2867251	7712240	Noorani Masjid		Delhi
+2867406	7725755	Chand Masjid		Block F, /174, H225, Gali No. 6، Delhi
 2867570	7719764	Shah Wajid Mosque		
+2867585	7741123	Noor-e-Ilahi Masjid		43, Meerut Rd، Ghaziabad
+2867620	7705932	Bilal Masjid - مسجدِ بیلال		Delhi
+2867621	7752283	Masjid E Khaif		Ward No 8، Ghaziabad
+2867686	7726802	Jamia Masjid		Delhi
+2867765	7730338	Peer Wali Masjid		Dilshad Garden Road، Delhi
 2867843	7730412	Dargah Sharif		
-2868222	7733101			
+2867851	7726703	Saeediya Masjid		45, New Silampur Gali، Delhi
+2867870	7752292	Qazi wali masjid		Ghaziabad
+2867879	7752451	Al Quresh Masjid		Ghaziabad Sub-District
+2867894	7727662	Khajur Wali Masjid		Delhi
+2867902	7727052	Madina Masjid		20, Asha Ram Tyagi Marg، Delhi
+2867909	7727454	Masjid Noor Un Nabi		j-123, Main Road Jaffrabad، Delhi
+2867943	7733086	Chand Masjid		Ghaziabad
+2868002	7727525	Firdaus Masjid Welcome Jeans Mkt		Welcome jeans mkt، Delhi
+2868023	7726351	Masjid Hazrat Ameere Hamza (Rz)		Delhi
+2868024	7727208	Mohammadi Masjid		Delhi
+2868063	7726542	Abdullah Masjid		23, S93, Street، Delhi
+2868125	7727406	Masjid and Madrasa Babul Uloom		Idgah Road، Delhi
+2868214	7726359	Usmania Masjid		st no.21-20 usmania masjid 53، Delhi
+2868222	7733101	Jama Masjid		
+2868250	7727796	Waheedan Masjid		Masjid Noorun Nabi Rd، Delhi
+2868319	7733291	Masjid Umar		Ghaziabad
+2868337	7706318	Mustafa Masjid		Shop, Street No. 5، Delhi
+2868348	7751956	Namra Masjid		Henna Colony, near Namra masjid، Ghaziabad
+2868374	7751525	Masjid Takiye Wali		8, Hapur Rd، Ghaziabad
+2868389	7705002	Rahmani Masjid		Delhi
+2868402	7729981	Al Huda Masjid		B73، Delhi
+2868458	7727702	Makki Masjid		Delhi
+2868480	7727343	Aqsa Masjid		New Delhi Khutba-E-Juma- 1:00 PM, A31-29-B5، Delhi
+2868493	7725708	Nur-E-Ilahi Masjid		Delhi
+2868635	7732599	Aulia Masjid		A114، Delhi
+2868670	7732954	Jama Masjid		E block، Delhi
+2868749	7729180	Abdulla Masjid		1449/16, Loni Rd، Delhi
+2868775	7726209	Khaddey Wali Masjid		K-202 4، Delhi
+2868849	7725426	Usmani Masjid		Third Pusta Main Rd، Delhi
+2868854	7726107	Ayesha jama masjid		Gali No. 4، Delhi
+2868869	7704681	Masjid near ibrar bhaiya		New India tailors, B 51، Delhi
+2868939	7735598	Pasonda Road Wali Masjid		Pasonda, Hindon Residential Area، Ghaziabad
+2869144	7725970	Phool Wali Masjid		Delhi
+2869200	7728223	Fatima Masjid		33 Feet Road، Delhi
+2869203	7720654	Masjid		Christian Colony Rd، Delhi
+2869288	7721983	Pathan Wali Masjid		Mahatma Gandhi Rd، Delhi
 2869346	7732730			
+2869462	7727052	Markazi Jama Masjid Ghonda		Gali Number 8، Delhi
+2869464	7735723	Chand masjid		near chand masjid، Ghaziabad
 2869491	7745046	Masjid		"F Block, Sanjay Nagar"، Ghaziabad
+2869526	7731180	Charminar Mosque		Delhi
+2869534	7707094	Bilal masjid E block		Delhi
+2869553	7731268	4 Minar Masjid		Delhi
 2869558	7722025	Akhil Hind Tanzeem Aimma-e-Masjid		
+2869600	7735110	Firdous Masjid		51, Jannaji Masjid Rd، Ghaziabad
+2869622	7745232	Shia Juma Masjid		18، Ghaziabad
+2869640	7727372	Tayyaba Masjid		Gali No 23B, Vijay Park، Delhi
+2869654	7726884	Zakaria Masjid		Veer Abdul Hameed Rd، Delhi
+2869661	7704482	Noori Masjid		Delhi
 2869677	7732087			
+2869724	7708777	Norani Jama Masjid		Delhi
+2869757	7726983	Al-Noor Masjid		Gali Number 20، Delhi
+2869793	7716040	Help Madina Masjid		N20/B/63، Delhi
+2869838	7716913	Qadri Masjid, Joga Bai Extn, Zakir Nagar, Jamia Nagar		Delhi
+2869847	7726767	Noorani Masjid		Gali No. 12-13, Bhajanpura، Delhi
+2870092	7717051	Aqsa Masjid		Delhi
+2870163	7709018	Avantika , Masjid		Delhi
+2870210	7707504	Idgah Masjid		Delhi
+2870212	7745212	Guldhar Masjid		Ghaziabad
 2870297	7709715	Mosque		
+2870363	7708184	G-58 GHAUSIA Masjid		Delhi
+2870454	7730895	Badi Masjid		Delhi
+2870558	7717977	Masjid Nurul Huda		Delhi
+2870576	7703983	Madina Masjid		Agar Nagar Road، Delhi
+2870597	7731575	Saeeda Masjid		B-BLOCK, Gali No. 4، Delhi
+2870602	7704372	Bilal Masjid Road Kirari Suleman Nagar		Delhi
+2870685	7726916	Madarsa Kifayatul Uloom Hussainia Mosque		Gali Ni.-13, Rajeev Gandhi Nagar، Delhi
+2870714	7725548	Ata E Rasool Masjid		Delhi
+2870715	7727410	Firdos Masjid		Firdous Masjid D Block, Gali No. 4, near Nala Road، Delhi
+2870809	7725474	Mushtafa Masjid		Delhi
+2870876	7727248	minara masjid		1927-F، Delhi
+2870951	7709173	Masjid Sam E Reja		Delhi
+2870957	7725003	Raza masjid		D, Block, Gali No. 8، Delhi
+2871017	7727273	Barkati Masjid		Gali Number 21, Gali Number 20، Delhi
+2871120	7765916	Markaj Masjid		Pilkhuwa
+2871161	7726822	Umar Masjid		D block, Gali No. 1، Delhi
+2871217	7765078	Gadi Masjid		Pilkhuwa
 2871272	7717327	Mosque		
+2871295	7727586	Jannati Masjid		Delhi
+2871307	7727345	Mustafabad Noor Masjid		Main 25 Foot Road, Old Mustfabad، Delhi
+2871634	7727773	Raza Masjid		B-Block, Gali No-4/5, Babu Nagar، Delhi
+2871727	7764837	Saife Masjid		Pilkhuwa
+2871741	7727375	Dilshah Masjid		Delhi
+2871997	7722828	Ali Momina Masjid		Delhi
+2872005	7778218	Usman E Ghani Masjid		Hapur
 2872090	7716949			
 2872091	7717064	Madina Masjid		
+2872116	7724677	Nurani Masjid		Delhi
+2872140	7722839	Jamaa Hajrat Asia Lil Blat Masjid		Delhi
 2872189	7717022			
 2872280	7717348			Rana Pratap Road، Delhi
+2872348	7727968	Hazrat Bilal Masjid		Shiv Vihar, Vikas Nagar، Delhi
+2872439	7717036	Moti Masjid		Delhi
+2872575	7721707	Jama Masjid Sangam Vihar		Delhi
 2872610	7717540			
 2872690	7717193	Kushal Road Mosque		
+2872701	7722469	Ameena Masjid		Street Number 9، Delhi
 2872790	7717642			
-2872796	7717081			
+2872796	7717081	Masjid Khwaza Ghareeb Nawaz		
 2872814	7717226			
+2872838	7729270	Jama Masjid		Ghaziabad
+2872895	7706580	Abdullah Masjid Bagowali		Delhi
 2872895	7717339			
 2873088	7716363			
+2873117	7702629	Madina Masjid		C-2 114، Delhi
 2873389	7715726			
+2873413	7706636	Masjid		65، Delhi
 2873453	7716787	Sulemani Masjid		
 2873484	7717131			
+2873582	7724797	Akbari Masjid		Delhi
+2873804	7729070	Arya Nagar Nanhi Jhuma Masjid		Roop، Ghaziabad
 2874034	7716244	Abubakr Jama Masjid		Delhi
+2874201	7718950	Sunni Noori Jama Masjid		Gali Number 5/5، Delhi
+2874256	7729346	Darga Masjid		Ghaziabad
+2874342	7713718	Masjid		Delhi
+2874348	7707862	Batla Masjid		Delhi
+2874383	7726263	Shahjhan Masjid		Rishal Garden, Nithora Road، Ghaziabad
 2874598	7716092	Noori Masjid		
+2874839	7715916	Kadri Masjid		Delhi
+2875009	7729994	Sitara Masjid		Sitara Masjid Rd، Ghaziabad
 2875091	7716854			
+2875165	7714781	Fatima Masjid		6, Main Libaspur Rd، Delhi
+2875236	7728914	Markaj Masjid		Ghaziabad
 2875299	7716319			
+2875413	7717016	Madina Masjid		Delhi
 2875525	7716335	Masjid Hazrat Nizamuddin Auliya		Delhi
 2877018	7718642	Masjid		
+2877347	7711787	Madina Islamia Masjid		Main Block، Delhi
+2877998	7750480	Bilal Masjid		Muradnagar
+2878725	7770549	Eid Gah Masjid Sarawa		Ghaziabad
+2879724	7769311	Madina Masjid		Kilhora-Tyodi Marg, Tauri 7 Biswa، Modinagar Sub-District
+2880601	7705252	Masjid Alahazrat		b block, 575, A Block Rd, near madina masjid، Delhi
+2880810	7708558	Noor Ilahi Masjid		Delhi
+2883116	7734055	Rataul Masjid		Rataul، Khekada
 2883358	7756852	mosque		
+2883970	7710002	Noorani Jama Masjid		Sector-A/10، Delhi
 2886651	7728117	Badi Masjid		Chota Bazar، Khekra
+2887091	7793489	Rihana Masjid		Kithore، Mawana
+2890486	7773856	Ayyubi Masjid		Dhikauli، Ghosipur
+2891875	7797197	Masjid Bondra		Bondra، Mawana
+2892128	7747455	Rajputan Masjid		Rasoolpur Dhaulri، Meerut Sub-District
+2892312	7747520	Rasoolpur Dhaurli Jama Masjid		Rasoolpur Dhaulri، Meerut
+2892774	7772329	Badi Masjid		Budhera Zahid Pur، Meerut
+2895250	7769965	Masjid Habibiya		Dig Ki Kothi, Lisadi Road، Meerut
+2895372	7770767	Kuwa Wali Masjid and Madrasa		Majeed Nagar Pilokhadi Road، Meerut
+2895381	7772493	Masjid Ummul Qura		Shastri Nagar Sector 11 Meerut City، Meerut
+2895481	7771950	Madina Masjid		Jakir Colony، Meerut
+2895659	7770651	Jamia Arabia Madinatul Uloom Masjid		Meerut
+2895698	7772442	Faisal Masjid - فیصل مسجد		Sector 10, Shatri Nager، Meerut
+2895785	7772100	Jkariya Masjid		Ansari Block, Karim Nager، Meerut
+2895965	7772186	Imli Wali Masjid		1064, near Imli Wali Masjid، Meerut
+2896153	7770901	Bilal Masjid		Ahmed، Meerut
 2896398	7772731	Mosque		
-2897526	7770689			
-2897554	7771254			
+2896446	7771333	Aqsa Masjid		Ooncha Peer Rd، Meerut
+2896827	7771067	Ek Minara Masjid		Islamabad، Meerut
+2897119	7782896	Badi Masjid		Syal، Meerut
+2897191	7770980	Shan A Elahi Masjid		Darya Ganj, Mahmud، Meerut
+2897299	7770346	Shah Nathan Masjid		Shohrab Gate، Meerut
+2897526	7770689	Jama Masjid		
+2897554	7771254	Imliyan Masjid		
 2897699	7770977			
 2897862	7767588			
+2898120	7770158	Hauz Wali Masjid		Khair، Meerut
+2898322	7732312	Basoud Jama Masjid		Baghpat
+2899497	7770145	Jama Masjid Abu Lane Meerut		Meerut

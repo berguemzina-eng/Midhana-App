@@ -1,5 +1,8 @@
+-285848	11294833	Masjid Baiturrahim		Jl. H.M. Arsyad، Kalimantan
+-284891	11294962	Masjid Nuruddin Samuda		Jl. Partoe Muksin، Kalimantan
 -284652	11297053	Musholla SMP		Jln. Manunggal IV، Samuda
 -284611	11297202	Masjid Al ikhlas		Jln. H. Umar Hasyim، Samuda
+-284530	11287630	Masjid Darul Ikhsan		Jalan Stasiun Gg Situmeang 64، Medan
 -284451	11297164	Musholla Pinggir sungai		Jln. H. Umar Hasyim، Samuda
 -284352	11296949	Langgar Pink		Jln. Manunggal IV، Samuda
 -284305	11296529	Masjid Kubah Mas		Jln. partoe Mukhsin، Samuda
@@ -12,12 +15,17 @@
 -257085	11295595			
 -256955	11295634	Mushola Riyadhus Shalihin		
 -256606	11294659			
+-256419	11295109	Masjid Nurul Alif		JL H IMBERAN، Kotawaringin Timur
+-256350	11294318	Masjid Hijratul Amin		Sampit
+-256115	11294991	Masjid H Imbran		Jalan H Imbran، Kotawaringin Timur
 -256086	11294903	Musholla Dinas PU		
 -255929	11296233	Assasut Taqwa		
+-255858	11294717	Masjid Teratai 5		Sampit
 -255650	11293857	Mesjid		
 -255557	11294040	Langgar		
 -255503	11296139	Masjid At-Taqwa		Jalan D.I. Panjaitan، Sampit
 -255499	11295154			
+-255388	11294753	Babussalam Mosque		Jl. Manggis V، Kotawaringin Timur
 -255373	11295662	Masjid Nurul Hidayah		Gg.Kelapa، Sampit
 -255346	11296157	Langgar		Gang، Sampit
 -255202	11294758			
@@ -28,10 +36,13 @@
 -254599	11295117			
 -254595	11296150	Musholla Nurul Hikmah		
 -254578	11294173	Masjid Nurul Ikram		Kapten Moelyono
+-254527	11296382	Masjid Jami As-Salam		Jalan Iskandar، Kotawaringin Timur
+-254423	11249561	Masjid Quba		Jl. Jenderal Sudirman، Seruyan
 -254414	11294839			
+-254323	11289106	Masjid Ash-Shiddiq		Sampit
 -254257	11294918			
 -254156	11295762	Mushola		Jl. Melon، sampit
--254053	11295959			
+-254053	11295959	Masjid Al Muslih		
 -253972	11296410	Mesjid		
 -253865	11295295	Masjid Agung Al Falah		Jenderal Ahmad Yani، Sampit
 -253863	11295293	Masjid Al Falah		
@@ -44,20 +55,41 @@
 -253771	11294143	ATM Bank Kalteng		
 -253691	11293557			
 -253659	11293494	Mushola BKK Sampit		
+-253627	11295146	Masjid Jami Noor Agung		Jl. Pemuda، Kotawaringin Timur
 -253548	11291145	Masjid islamic center wahyu alhadi		Jl. Jendreal Sudirman، Sampit
 -253539	11291144	Masjid Agung Wahyu Al Hadi		Jl. Jendral sudirman، Sampit
 -253514	11296420	Istiqlal		Usman Harun، Sampit
 -253501	11293258	Masjid Jami Nur Qolbu		
 -253484	11296049	Masjid Sayyidul Ikhsan		DI Pandjaitan
+-253111	11296502	Masjid Darul Iman		Gg. Darul Iman، Kotawaringin Timur
+-253098	11295317	Masjid Raudhatul Jannah		Jl. Merak No.33، Kotawaringin Timur
 -253029	11295545	Mushola STKIP		
--252938	11295639			
+-252938	11295639	Masjid Nurul Anwar		
+-252924	11288337	Nurul Ikhlas Mosque		Jl. Jenderal Sudirman No.KM 6,6، Kotawaringin Timur
+-252840	11296140	Masjid Fathul Jannah		Gg. Baruna I، Kotawaringin Timur
 -252775	11296575	Langgar Darul khair		
 -252691	11296541	Langgar Nurul Hikam		
 -252649	11294531			
+-252604	11294160	Masjid Nurul Iman		Jalan Tidar 38، Sampit
 -252567	11294543			
 -252536	11293241	Masjid		
+-252439	11295096	Imam As-Syafi'i Mosque		Jalan Kenan Sandan Gg. Simpati DI، Sampit
 -252410	11296670	Mesjid Syuhada		
--251292	11292464			
--250755	11297345			
+-252289	11293643	Masjid Al Firdaus Tidar		Jl. Tidar Raya No.2، Kotawaringin Timur
+-252250	11293929	Masjid Nurul Iman Al Juhari		Jl. Tidar IV، Kotawaringin Timur
+-251777	11293881	Masjid Al Hijrah		Masjid Al Hijrah Perumahan Cipta Karya Millenia، Sampit
+-251714	11296934	Masjid Baiturrahmah		Kotawaringin Timur
+-251710	11294765	Masjid Barokah		Jl. Gn. Slamet No.60، Kotawaringin Timur
+-251292	11292464	Masjid Jami Wongso Dikoro		
+-250755	11297345	Masjid Al Hidayah Baamang Hulu		
+-249650	11285699	Masjid At-Tarbiyah		baamang، Sampit
+-249214	11213426	Masjid Attaqwa		Pembuanghulu
 -249118	11212609			
+-248662	11210565	Masjid Jami At-Taqwa Pembuang Hulu.		Pembuang Hulu، Pembuanghulu
+-240576	11246085	Masjid Nurul Hidayah Telawang		Jl. Jendral Sudirman Km 85، Kotawaringin Timur
+-240440	11298131	Masjid Darussalam		Jl. Cilik Riwut No.Km.16، Kotawaringin Timur
 -234162	11231456			
+-227899	11297953	Masjid Nur Mukmin Jemaras		Jalan Cilik Riwut
+-202869	11279919	Masjid Al Hadi Nur Bahtera		Jalan Kalikasa، Kotawaringin Timur
+-202485	11280218	Masjid Attaqwa Parenggean		jl. pelita، Kotawaringin Timur
+-200731	11280600	Masjid Abu Bakr Ash Shiddiq		Kalimantan

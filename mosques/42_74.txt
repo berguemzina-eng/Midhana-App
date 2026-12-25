@@ -76,9 +76,12 @@
 4287864	7470835			
 4287910	7457264			улица Ала-Арчинская، Bishkek
 4287990	7462522	Мечеть имени Махмуда Кашгари		улица Осмонкул، Bishkek
+4287998	7462232	Turkish Mosque Bishkek		Bishkek
 4288148	7453234			
 4288301	7469819			
 4288313	7466641			
+4288354	7461994	Imam Sarahsi Bishkek Central Mosque		Bishkek
+4288493	7462048	Bişkek Cumhuriyet Merkez İmam Serahsi Camii		Jibek Yolu-Gogol Steeet، Bishkek
 4288572	7461545	Муртаза Али		Усенбаева Алымкула улица
 4288575	7457098			Bishkek
 4288585	7481895			

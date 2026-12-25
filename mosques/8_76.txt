@@ -1,7 +1,12 @@
 837658	7698669	Muhyiddin Juma Masjid		
 837864	7698711			
+838787	7698537	Township Masjid		Vizhinjam Harbour Rd، Neyyattinkara
+838928	7698569	Vizhinjam Mohiyudin Mosque		Vizhinjam، Thiruvananthapuram
+839671	7697327	Kovalam Juma Masjid		Beach Rd، Thiruvananthapuram
 841245	7696604	Panathura Masjid		
+841788	7696978	Paravila Masjid		Vellayani Lake Road، Thiruvananthapuram
 843750	7696543	Juma Masjid ul Asma		Masjid Road، Trivandrum
+844436	7695206	Krimbuvilla Juma Masjid		Krimbuvilla، Thiruvananthapuram
 844817	7694818	Poonthura Puthenpalli		
 845086	7699800	Kurvani Juma Masjid		
 845243	7694775	Cordova Masjid		
@@ -25,17 +30,21 @@
 847150	7697922	Pappanamcode Masjid		Old NH، trivandrum
 847172	7692573	Vallakkadavu Juma Masjid		Vallakkadavu، Trivandrum
 847402	7694750	Central Juma Masjid		Thiruvananthapuram
+847780	7693082	Vallakkadavu Juma Masjid		Vallakadavu Road، Thiruvananthapuram
 847952	7697394	allah		
+848023	7695335	Attakulangara Juma Masjid		Attakulangara، Thiruvananthapuram
 848148	7695211	Chalai Juma Masjid		
 848194	7695177	Karuppattikada Jumua Masjid		
 848259	7695014	Chalai Jama Masjid		
 848292	7696723	Karamana Mosque		
+848808	7695273	Thampanoor Juma Masjid		Thiruvananthapuram
 848893	7695240	Thampanoor Juma Masjid & Musafirkhana		
 849376	7690582	Jama Masjid		
 849659	7695236	Salafi Center Juma Masjid		
 849660	7698504	Thirumala Mosque		
 849792	7694666	Trivandrum Cultural Center Jumua Masjid		
 850100	7698813			
+850157	7699255	Thirumala Juma-Masjid		Mangattukadavu Thirumala Road، Thiruvananthapuram
 850352	7695975	Islamic Study Center Masjid		
 850357	7695056	Palayam Juma Masjid		
 850692	7699919			
@@ -43,14 +52,17 @@
 851146	7697072	Sasthamangalam Juma Masjid		
 851430	7694694	Al Quba Juma Masjid		"Plamood Junction, Charachira road"
 851550	7695949	Syed Usman Memorial Madrassa Juma Masjid		
+851691	7692636	Kumarapuram Juma Masjid		Mosque Lane، Thiruvananthapuram
+851932	7695123	YMR Masjid		Madeena, Kuravankonam YMR Rd، Thiruvananthapuram
 852302	7693138	Masjidu Rahma & Madrasathu Rahma		Chalakuzhy
 852450	7698832	juma masjid		vattitoorkavu، Thiruvananthapuram
 852588	7688287			
-852988	7693647			
+852988	7693647	Kesavadasapuram Mosque		
 853449	7696485	Peroorkada Juma Masjid		Masjid Road
 854171	7696655	Harvipuram Taqwa Masjid		
 854185	7698931	Masjidhun Eeman Mosque		
 854718	7690579			
+854931	7691595	Sreekariyam Juma Masjid		opposite ARTECH Alliance، Thiruvananthapuram
 856500	7688287	Ambalathinkara Juma Masjid		
 856582	7687328	medavathukkal muslim jamaath kazhakuttom town masjid		
 856583	7687347	Medavathkal Muslim Jamaath		
@@ -64,7 +76,7 @@
 857609	7686762	Juma-masjid		
 858007	7686452	KAzhakkutom Masjid		
 858008	7698479	Mosque- Kizhakkela		
-858247	7694747			
+858247	7694747	Vattappara Juma Masjid		
 858282	7686226	Vetturoad Masjid		
 858340	7699564	Thycavu Masjid		
 858352	7692114	Kodalikonam Vaidhyanar Valiyulla Juma Masjid		
@@ -87,6 +99,7 @@
 859905	7684556	Karichara Masjid		chirayinkeezhu-Thiruvananthapuram Road، Trivandrum
 859933	7686961	Kudamuttam Mosque		
 859962	7699628	valicode juma musjid		
+860053	7684207	Hira Masjid and Islamic Centre		Muslim Jama'ath Complex , Karichara، Thiruvananthapuram
 860069	7686150	Masjidul Ijaba		
 860111	7687490	Kudamuttam Mosque Auditorium		
 860150	7687533	Kudamuttam Muslim Jumath Palli		
@@ -97,11 +110,14 @@
 861267	7694017	Vettinad Masjid		Thiruvananthapuram
 861513	7687216	Jannathul Uloom Madrasa		"Thiruvelloor, Keezhavoor P O"، Thiruvananthapuram
 861567	7682890	Veiloor Muslim Jama Ath Murukkumpuzha		chirayinkeezhu-Thiruvananthapuram Road، Thiruvananthapuram
+861654	7685079	Kurakkode Juma Masjid		Thiruvananthapuram
 861673	7680197	Puthukurichy Masjid		
 861853	7686550	Velloor Musilm Juma Masjid		"Koithoorkonam, Mangalapuram Pothencode Road"، Thiruvananthapuram
+861942	7680435	Cheramanthuruthu Juma Masjid		Cheramanthuruthu Rd، Chirayinkeezhu
 862246	7679737	Perumathura City Mosque		
 862248	7690521	Nannatukavu Juma Masjid		
 862281	7679627	Central Jumua Masjid		
+862331	7696787	Irinjayam Masjid		Mukkola - Poovathur - Irinchayam Rd، Nedumangad
 862559	7686783	Koithoorkonam Juma Masjid		
 862575	7684821	Mangalapuram juma masjid		Salem-Kochi-Kanyakumari Road، Trivandrum
 862734	7696254			
@@ -111,10 +127,13 @@
 862940	7695916	Juma Masjid		
 863026	7690269			
 863168	7681546	Perunguzhi Juma Masjid		
+863355	7679357	Madanvila North Mosque		Chirayinkeezhu
 863708	7686212	Kalloor Juma Masjid		Ambalam- Kalloor- Thonnakkal Road، Thiruvananthapuram
 863749	7684571	maqdoomiya masjid		
 863750	7693747	Vembayam Juma Masjid		Vembayam، Thiruvananthapuram
 864142	7679783	Azhoor Muslim Jamath Mosque		
+864382	7691183	Kinattumukku Juma Masjid		Kallattu، Vettinad
+864689	7685817	Vengode Jumia Masjid		Thiruvananthapuram
 864790	7679442	"Moosque, Manjadimoodu"		
 865060	7698811	kalliyode muslim mosque		
 865424	7686763			
@@ -127,16 +146,19 @@
 866840	7679959			
 866874	7683642	Irshadul Islam Masjid		
 867661	7698006			
-867888	7693388			
+867888	7693388	Perumala Mosque		
 867949	7690936			MC Road(SH-1)، Venjaramoodu
 868061	7698795			
-868811	7683564			
+868698	7694711	Pullampara Palam Mosque		Panavoor - Venjaramood Rd، Nedumangad
+868731	7695582	Mamoodu Mosque		Panavoor - Venjaramood Rd، Nedumangad
+868811	7683564	Avanavanchery Mosque		
 868816	7686084	Valakkad Juma Masjid		
 869272	7685585	Kallinmoodu Madrasa		
 869352	7675878	Vakkom Kizhakke Muslim Jama Ath		
 869363	7682042	Attingal Juma Masjid		
 869472	7681679	Jumah Masjid		
 869569	7681631	Salafi Masjid		
+870106	7678217	Mananaku Juma Masjid		Varkala Cherunniyoor Mananakku Road، Chirayinkeezhu
 870384	7690487	Darul-Huda Mosque		
 870503	7683575			
 871040	7683254			
@@ -144,6 +166,9 @@
 871351	7672799	വെട്ടൂർ വടക്കേപ്പള്ളി ജുംആ മസ്ജിദ്		
 871549	7677918	Tharbiyathul Athfal Masjid		Varkala Cherunniyoor Mananakku Road، Varkala
 871594	7672099			
+871649	7672031	Chilakkoor Juma Masjid		Chirayinkeezhu
+871827	7679650	Palamkonam Juma Masjid		Palamkonam, Alamcode Kadakkavoor Anchuthengu Road، Chirayinkeezhu
+872178	7682588	Alamcodejumamasjid		Alamcode، Chirayinkeezhu
 872268	7681240	Alamcode Juma Masjid		
 872435	7671482			
 872469	7674171	Melvettoor juma masjid		
@@ -166,6 +191,7 @@
 875416	7669131			
 875506	7685812	Chemmarathumukku Juma Masjid		
 875852	7672268	Nadayara Juma Masjid		
+876007	7672558	Nadayara Masjid		Nadayara، Chirayinkeezhu
 876054	7698556	MasjidNoor Town Jumua Masjid		
 876260	7679173	Kallambalam mosque		
 876317	7687133			
@@ -185,8 +211,12 @@
 877209	7687875			KILIMAMOOR
 877315	7681468	vandithadam hidayathul islam		
 877441	7680573	Kottarakonam		
+877520	7682841	Kattuchantha Juma Masjid		Chirayinkeezhu
+877649	7671638	Kayalpuram Mosque		Kedakulam Kayelpuram rd، Chirayinkeezhu
 877722	7682915			
+877732	7681779	Madanthapacha Juma Masjid		Ponganadu Pythusserymukku Road، Chirayinkeezhu
 877923	7667858			
+877955	7684587	Ponganadu Juma Masjid		Kilimanoor Madavoor Road، Chirayinkeezhu
 878227	7674722	Palayamkunnu Juma Masjid		
 878255	7684398			
 878473	7668312	Nellettil Muslim Jama-Ath Masjid		
@@ -195,14 +225,17 @@
 878748	7682300	Channarukonam Masjid		
 878757	7693919	Kummil Muslim Jamaath		Kadakkal -Kummil- Kallara Road
 878838	7666819			
+879522	7680030	Maruthikunnu Muslim Juma Masjid		Navaikkulam Pallikkal Road، Chirayinkeezhu
 879560	7666835	"Thekkumbhagam Mosque, Paravoor"		
 879777	7666789			
 880022	7678950	Punnodu Muslim Jama-Ath		
 880527	7678456	Kettidam Mukku Masjid		
 880924	7698359			
 881336	7675854	Parippally Town Juma Masjid		
+881414	7697425	Kizhakkumbhagam Town Masjid		Pangode Kizhakkumbhagam Rd، Kottarakkara
 881838	7685970	Moseq		
 882119	7682177	Madavoor juma masjid		
+882269	7678886	Nettayam Juma Masjid		Nettayam Road، Parippally
 882375	7680988	Muhiyudheen Masjid		Varkala - Parippally - Madathara Road
 882420	7680865	Pallickal Mosque		Varkala - Parippally - Madathara Road
 882475	7675780	Nettayam Juma Masjid		
@@ -219,6 +252,7 @@
 884742	7664340	Ayiramthengu Muslim Jama'ath		
 884755	7695565	Peringadu Juma Masjid		
 884778	7663619	Sharaful Islam Masjid Ammachanmukku		
+884992	7673336	Quadisiyya Islamic Centre		Kollam Sub-District
 885037	7664956			
 885052	7694504	Mukkoodu Jumua Masjid		
 885341	7663902	Koottikada Masjid		
@@ -234,6 +268,7 @@
 886576	7665146	Valiyaveettil Nujumudeen Masjid		
 886685	7667107	juma masjid kottiyam		
 886707	7691011	Vayyanam Thaykkavu		
+886892	7664279	Jama Masjid		Kollam
 886945	7664166	Thattamala Juma Masjid		
 886949	7692096	"Town Masjid, Chunda"		
 887010	7687405	Chadayamangalam Juma Masjid		
@@ -248,6 +283,7 @@
 887601	7661678			
 887602	7662975			
 887642	7661443	Ahmadiyya Masjid		
+887726	7665615	Mylapure Muslim Juma Masjid		Mulluvila Umayanalloor Road، Kollam
 887785	7660958	Pareediya Masjid		
 887873	7660519	Kappalandimukku Masjid		
 887884	7663919	palathara palli		
@@ -256,12 +292,14 @@
 888238	7689306	Manjappara Juma Masjid		
 888267	7657866	Jonakappuram Juma Masjid		
 888398	7659046	Chinnakkada Juma Masjid		
-888398	7667003			
-888406	7659463			
+888398	7667003	Quadisiya Grand Masjid		
+888406	7659463	Pattalathu Palli Mosque		
+888455	7688029	Pavoor Mosque		Kottarakkara
 888466	7658390			
 888469	7658518	Al Islab Masjid		
 888652	7688745	Masjid		
 888658	7670815	Muhyideen Masjid Kundumon		
+888831	7659748	Salafi Juma Masjid Kollam Upasana junction		Kollam-Thirumangalam Highway, NH-208، Kollam
 888855	7663080			
 888865	7671447			
 888917	7660084			
@@ -271,10 +309,12 @@
 889109	7668017	mosque kannanaloor		
 889145	7668070	juma masjid		
 889151	7660200	Kadapppakkada Juma Masjid		
+889222	7657943	Jonakapuram Juma Ath Masjid		Alappuzha Road، Kollam
 889325	7662994			
 889371	7667620	darusallam		
 889608	7691191	Chelappally Juma Masjid		
-889758	7663711			
+889687	7668848	Muttakkavu Juma Masjid		Kollam-Ayoor Rd، Kollam Sub-District
+889758	7663711	Kattavila Masjid		
 890152	7656562	Muthirapparambu Mosque		
 890213	7661743	valliya palli		
 890273	7669061			
@@ -296,12 +336,14 @@
 891435	7663521			
 891652	7689397	Juma Masjid Edamulakkal		
 891709	7663210			
+891736	7689300	Jama Masjid		SH-48، Pathanapuram
 891948	7685696	Pattappally		
 892012	7664263	Najathul Islam Madrasa		
 892069	7667160			
 892184	7673994	Nedumoncavu Mosque		NEDUMANCAVU، Kollam
 892266	7667478			
 892312	7663868	Masjidul Jalaliya		
+892388	7663987	Mekkone Juma Masjid		Kollam Sub-District
 892395	7655730	kavanad masjid		
 892477	7672003			
 892498	7664025	Juma Masjid		
@@ -310,10 +352,12 @@
 892725	7692425	najathul islam masjid kaithadi		
 892772	7663797	Pathayakallu masjid chandanathope		
 892907	7663972	Mamood Juma Masjid Chandanathope		
+893033	7673896	Vakkanadu Muslim Juma Masjid		Odanavattom – Nedumankavu Rd، Kottarakkara
 893093	7674290	Kalachira Oulia Masjid		
 893168	7660006	Neeravil Juma Masjid		
 893180	7660316	Anchalammood Masjid		
 893262	7696500	Pathady Juma Masjid		
+893273	7685254	Juma Masjid		Sh 1, Vayakal، Kottarakkara
 893366	7696197			
 893373	7664907	mamood juma masjid		
 893463	7694996	Yeroor Muslim Juma Masjid		
@@ -321,15 +365,18 @@
 894144	7665710	Kerelapuram Jumah Masjid		
 894236	7695420	Jenmmikkonm Thakhav		
 894403	7659328	Masjid		
+894460	7660431	Karuva Juma Masjid		Karuva Anchalamood، Kollam Sub-District
 895180	7666586	Mannaniya Masjid Fathima		
 895201	7677137	Vilayanthoor Muslim Jamath		Vilangara، Odanavattom
 895434	7688124	Thadicadu Juma Masjid		
 895486	7666173	MASJIDHUL HAMIDHIYA MOSQUE		
+895645	7666759	Elampalloor Juma Masjid		Kollam Elamballoor Road، Kollam Sub-District
 895674	7667178	Town Masjid		
 895737	7666754	Elampalloor Muslim Juma Masjid		
 896786	7683250	Juma Masjid Panavely		
 897039	7669740			
 897221	7653561	Jumma masgid		
+897401	7669833	Nedumpayikulam Masjid		Canal Road، Kottarakkara
 897486	7668207	mulava juma masjid		kundara- chittumala، kollam
 897831	7689005	Venchempu Juma Masjid		
 898007	7685404	muhayideen masjid		
@@ -340,6 +387,7 @@
 898370	7686389	Valiyaditheri Juma Masjid		
 898784	7655889	kottukad jumamasjid		
 898784	7655899	Kottukadu jumamazjid		
+899111	7685088	Thalachira Juma Masjid		Kottarakkara
 899316	7669590	TKM juma masjid		
 899494	7699386	Thajul Islam Jama Ath		Edamon
 899873	7655748	Jilani mazjid chola		

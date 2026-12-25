@@ -25,6 +25,8 @@
 955284	4409194	Mosque		
 955403	4406496			
 955598	4409986	Qudbiga Sh.Nuur		
+955748	4406760	Masjid Al-ansaar		26 June، هرغيسا
+955970	4405052	Masjid biyo dhacay		Masjid biyo dhacay xaafada idaacada\n، هرغيسا
 955995	4411598	Masaajid		
 956021	4406624	Masjid مسجد	مسجد	هرجيسا
 956023	4406977	Masjid مسجد	مسجد	هرجيسا
@@ -32,17 +34,22 @@
 956123	4405652	مسجد		هرجيسا
 956130	4406358	Masjid		
 956142	4412058			
+956151	4407082	Masjid Jaamaca Hargeysa		First street، هرغيسا
+956172	4405418	Masjid Ibraahim dheere		hargeisa، هرغيسا
 956181	4406827	Masjidka Cali Mataan		
 956215	4409294	Masaajidka Tabliiqa		Hargeisa
-956365	4406261			
+956240	4405370	Masjidka Jaamicu Nasrudin		Hargeisa, DAAMI.، هرغيسا
+956365	4406261	Ibrahim Dheere Mosque		
 956414	4410079			
 956552	4404397			
 956868	4403885			
 956904	4404386			
 956960	4413510	masaajid		
+957310	4405743	Masjid Quba		Hargeisa، هرغيسا
 957411	4405635			
 957469	4406809	Kuwaiti Mosque of Hargeisa		
 957514	4403895			Ganad Inbrahim Koodbuur، Hargeisa
 957802	4403816			Ibrahim Koodboor
+958461	4406655	مسجد أبي هريرة		H3M8+RHQ Masjid Abu Hurayrah, Hargeisa، هرغيسا
 968129	4430901	Aw Burkhadle		
 968131	4430888	Aw Barkhadle		

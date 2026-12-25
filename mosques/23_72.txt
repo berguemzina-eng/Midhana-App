@@ -1,26 +1,110 @@
+2300020	7258890	Gaushiya Masjid		Kirti Kunj Society, Shah-e-Alam، Ahmedabad
+2300090	7258697	Malik Alam's Mosque		Ahmedabad
+2300268	7258643	Jama Masjid Ahle Hadith		A-1, Lalbhai Kundiwala Marg، Ahmedabad
+2300679	7261245	Muslim Mosque		Ahmedabad
 2300884	7257579	Baba Lului's Mosque		
 2301044	7256519	Shahi Masjid - Dargah Hazrat Ali Sher Bangali		Shahi Masjid
 2301265	7258230	Hebat Khan ki masijd		
 2301269	7258444	Jambudi Masjid		
 2301277	7257802	Khan Jahan masijd		
+2301312	7260810	Bilal Mosque		Ahmedabad
+2301365	7261068	Bibiji's Masjid		Ahmedabad
+2301380	7258634	Nagina Masjid		Ahmedabad
 2301394	7258431	Hazrat Makhdum Shah Masjid		
+2301401	7257972	Piranepir Mosque		Ahmedabad
 2301549	7258421	Tomb of Sardar Khan		
+2301580	7260734	Hussaini Masjid		Late Shree Kasambhai J Shekh Marg، Ahmedabad
+2301585	7258125	Sunni Mominwad Masjid		Raikhad, Mominwad, near Gayekwad Haveli، Ahmedabad
+2301586	7258337	Mohammed Ali Sunni Masjid		1150 salvi's pole, pagthiya jamalpur, Jamalpur Rd، Ahmedabad
+2301653	7258220	Madina Masjid		1132, 1132، Ahmedabad
+2301668	7258563	Tajpur Sunni Navi Masjid		Late Shree Mohamad Sharif Ajmeri Marg، Ahmedabad
+2301683	7260743	Jamil Masjid		P-1, Rajpur Gomtipur Rd، Ahmedabad
+2301701	7259028	Nagina Masjid		Ahmedabad
 2301786	7258923	Dastur Kahn's Mosque		Astodia، Ahmedabad
+2301790	7263364	Farooqui Masjid		Ahmedabad
+2301864	7256990	Masjid-E-Kuba		Cluster_paldi 1، Ahmedabad
+2302017	7263474	Masjid Umar Bin Khattab		Soni Ni Chawl Rd، Ahmedabad
+2302054	7259689	Mohammed Ghous Mosque		Ahmedabad
+2302083	7260853	Noor Al-Hasan Masjid		Sarangpur Brg، Ahmedabad
+2302106	7262360	Kalandari Masjid		Rangwali Chawl, Taj Mohammad Khan Pathan Rd, near Rakhiyal، Ahmedabad
 2302119	7257988	Dargah		
+2302140	7258503	Mansuri Masjid		Biscuit Gali، Ahmedabad
+2302161	7258620	Alamkhan Chisti Masjid		Khadia Road، Ahmedabad
+2302166	7260064	Teen dhumati Masjid(Ahle sunnat wa jamat)		Sarangpur Brg، Ahmedabad
 2302272	7257896	Ahmed Shah Mosque		
+2302288	7260369	Patrewali Masjid		Anil Starch Mill Rd، Ahmedabad
+2302298	7259585	Rani Ki Masjid		Sarangpur Darwaja Road، Ahmedabad
+2302363	7263012	Aman Masjid		502,, 102/500/502, Taj Mohammad Khan Pathan Rd، Ahmedabad
+2302369	7259973	Siddi Bashir Mosque		Panchkuva Darwaja, Gandhi Rd، Ahmedabad
 2302383	7258695	Jama Masjid		Ahmedabad
-2302467	7258247			
+2302467	7258247	Sunheri Masjid and Tomb		
+2302482	7262784	Momin Masjid		Old، Ahmedabad
+2302514	7260087	Hashmi Masjid, Bhatindi Morh Jammu		Sattelite Colony , Bhatindi Morh، Ahmedabad
+2302637	7260474	Shah Hammad Masjid Saraspur		Baba Market Rd، Ahmedabad
+2302646	7258647	Pir Mohammad Shah Masjid		1194, Biscuit Gali، Ahmedabad
+2302646	7262565	Masjid e Arqam		Gujarat Housing Board, 140/807, Morarji Chowk Rd، Ahmedabad
+2302692	7257775	Al Madina Mosque		Ahmedabad
 2302702	7258101	Sidi Saiyad Mosque		
+2302748	7262791	Arab Masjid		172/1063/64, Om Guru Mandir Rd، Ahmedabad
+2302770	7260120	Sidi Bashir Mosque		Ahmedabad
+2302806	7259573	Allahwali masjid		nr mahalaxmi Petrol pump, 2414/3/B, Relief Rd, nr. zakari masjid، Ahmedabad
+2302848	7263037	Masjid Sabir Shahid R.A.		Malek shaban lake, Lal Bahadur Shastri Rd، Ahmedabad
+2302877	7259737	Jalali masjid Dawoodi bohra Kalupur		22, Chelli gali, opp. Bhanderi Pole Road، Ahmedabad
+2302891	7259967	Amina Masjid		Shop No.668/7, Ashirwad Market, Kalupur Railway Station Rd، Ahmedabad
+2302936	7258721	Shaikh Zahid Masjid		Relief Rd، Ahmedabad
+2302951	7259700	Masjid e Bilal		Ahmedabad
+2303022	7257830	Saiyed Aalam Abubakar Hussaini Masjid		1745, Rustam St، Ahmedabad
+2303042	7259433	Minara Masjid		Mujahid's Pole, Nr, Kalupur Tower، Ahmedabad
 2303047	7259521	Sakar Khan masijd		
+2303178	7258385	Rani Rupamati's Mosque (Sunni)		Mirzapur Rd، Ahmedabad
+2303276	7259495	Hasan Shaheed Masjid		mol ni pole, popatiya vad, 1626، Ahmedabad
+2303331	7260273	Fatima Masjid - Tablighi		Naroda Road، Ahmedabad
+2303344	7258101	Rabbani Masjid		36 TO 39, Old City, Mill Compound، Ahmedabad
+2303370	7259503	Dadamiya Masjid		R Mushalla Ni Pole، Ahmedabad
 2303547	7258713	Sultan Qutbuddin masijd		
+2303558	7258178	Juma Masjid		Maulana Gazanvi Road، Ahmedabad
+2303573	7258025	Afzal Khan Masjid		Afzalkhan street، Ahmedabad
+2303616	7256977	Hazrat Jamaluddin Jummanshah Masjid		Ashram Rd, Opp. Bata Showroom، Ahmedabad
 2303687	7259083	Fateh masjid		
+2303823	7258020	Khwaja Nasiruddin Chishti's Dargah and Mosque		531, Sahapur Darwaja Rd، Ahmedabad
+2303918	7257977	Allha Masjid		Shahpur Road، Ahmedabad
+2304150	7264876	Jama Masjid Jamantola		Ahmedabad
+2304272	7258023	Salyad Alam Mosque		Noor Mohammed Shaik Road، Ahmedabad
+2304693	7259216	Saiyad Samima Khanun Mosque		Ahmedabad
 2304774	7258135	Bibi Achut Kuki masjid		
+2304799	7256887	Sayyed Usman's Mosque		5, 120 Feet Ring Rd، Ahmedabad
+2305000	7258704	Devbandi Akbari Masjid / Qureshiyan Masjid Shahibaug		Charan Singh Guru Singh Mangat Marg، Ahmedabad
+2305130	7258391	Kalandari Masjid		Charansingh Gurusingh Mangat Marg, Near Dudeshwar Water Works، Ahmedabad
 2305262	7258669	Darya Khan tomb		
 2305266	7258678	Dariyakhan Ghummaj		
+2305561	7258253	Achut Bibi's Mosque		Ahmedabad
+2305951	7260245	Mosque of Qutbuddin Ahmad Shah		Ahmedabad
 2306015	7258814	Khan Chishti masijd		
 2306020	7258834	Moinuddin Chisti Mosque		
+2312140	7204895	Paththar Masjid		tower bordibazar، Viramgam
+2321804	7262814	Zakaria Masjid		Gandhinagar
 2322783	7266415	Jumma Masjid		
+2324454	7250221	S T Masjid		Station Road, At-, near Bus Stand، Kalol
+2324896	7249659	Hajrat Gaibansha Mosque		Kalol
+2330242	7233003	Ghanchivad Masjid		Ghanchivas Road, near, Chabutra Chowk Rd، Kadi
 2343398	7239494	Darul Ulm Saiyad Ali Sarkar		Ahmedabad Palanpur State Highway SH41
+2355958	7274906	Garib Navaj Masjid		Vijapur
+2355959	7275145	Kasai Wada Masjid		Vijapur
+2356267	7274407	Kasba Masjid Vijapur		Vijapur
+2356561	7275087	Harshav Peer Masjid		Vijapur
+2356742	7274517	Kasba Masjid Vijapur		Vijapur
 2359114	7238013	Masjid		gaytri sakti pith road
+2359858	7239291	Sunni Nuri Masjid Kasba		24, GJ SH 219، Mehsana
+2360068	7296148	Kasba Khajuri Masjid		Junabazar, near Kasba masjid، Himatnagar
+2360118	7296379	Mustufa Masjid		69, Hajipura Road, near huseni chowk، Himatnagar
+2360130	7296650	Memon Jamah Masjid Memon Nagar 15/A		Memon Jamah Masjid Memon Nagar 15/A، Himatnagar
 2360527	7239601	Masjid		Para Road
+2360540	7295813	Masjid-e-Raza		Masjid-e- Raja Road, Near Matan Market,Himatnagar.pincode-383001.Dist.:Sabarkant
+2360718	7296124	Jumma Masjid		Himatnagar
 2361267	7240282	Aman masjid		Asharam Road
+2361408	7240453	Masjid-E-Raza		Hayat Residency, GJ SH 56A، Mehsana
+2368917	7254393	Hidayat Masjid		GJ SH 218، Visnagar
+2377689	7288706	Makka Masjid		Idar Sub-District
+2378527	7264100	Mansuri Masjid		Vadnagar
+2384578	7211927	Patan Jama Masjid		Bukdi Chowk، Patan
+2388565	7261847	Jama Masjid		Kheralu

@@ -10,13 +10,17 @@
 5247077	-203520	Blackheath Jamia Mosque		Maltmill Lane، Blackheath
 5247093	-203495	Umar Masjid		Long Lane، Blackheath
 5247334	-207547	Mosque & Islamic Centre		
+5247743	-252246	Jamia Masjid Abu-Huraira		Abu-Huraira Masjid, Catherine Grove, Beeston
 5248315	-212332	Jamia Masjid Rizvia		Albion Street، Brierley Hill
 5249144	-200089	Hazrat Sultan Bahu Trust Sandwell (Langley Masjid)		Vicarage Road
 5249550	-208605	Netherton Islamic Trust Masjid		
+5250566	-209459	Queens Cross Mosque		29-30 Queen's Cross، Dudley
 5251241	-207877	Dudley Central Mosque		
+5252067	-200321	West Bromwich Bangladesh Islamic Centre		67 Dartmouth Street، West Bromwich
 5252146	-200266	Markazi Jamia Masjid Gulzar-e-Habib Mosque		
 5252306	-205803	Central Jamia Mosque		
 5252563	-205432	Masjid Shah Jalal		Wellington Road
+5252633	-200723	Yemeni Community Association in Sandwell and Mosque		Greets Green Access Centre, Tildasley St، West Bromwich
 5255277	-201854	Jami Masjie Islam Centre		Wednesbury
 5255329	-201744	Wednesbury Central Mosque		
 5255419	-201500	Madina Education Trust		
@@ -25,12 +29,16 @@
 5256966	-202112	Darus Salam Masjid & Bangladeshi Islamic Centre		
 5257033	-202682	Masjid-E-Umar		Bills Street، Walsall
 5257750	-200660	Minhaj-ul-Quran		Woodwards Road، Walsall
+5258120	-214207	Tayyaba Masjid		1 Humber Rd، Wolverhampton
 5258313	-210155	Baitul Atta Mosque		Willenhall Road، Wolverhampton
-5259359	-214667			Wolverhampton
+5259228	-213831	UKIM Madina Masjid & Islamic Centre		213 New Hampton Rd E، Wolverhampton
+5259359	-214667	Jamia Masjid Bilal		Wolverhampton
 5259539	-215227	"Hussaini Islamic Mission & Ali (AS) Mosque, Shia Muslim Community & Welfare Cen		Newhampton Road West، Wolverhampton
 5259607	-212996	Wolverhampton Central Mosque		
+5269859	-250739	Jamia Masjid Gousia		44 Regent Street، Telford
 5269873	-251716	Telford Central Mosque		Tan Bank، Telford
 5269936	-251148	Telford Central Mosque		Telford
+5270331	-248703	Hadley Mosque Telford		18 Mafeking Rd، Telford
 5270415	-273106	Shrewsbury Muslim Centre		Preston Street، Shrewsbury
 5281264	-212293	Stafford Muslim Prayer Hall		
 5298058	-212141	Gillani Noor Masjid		Chaplin Road، Stoke-on-Trent

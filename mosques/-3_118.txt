@@ -1,9 +1,10 @@
--298553	11885514			
+-298553	11885514	Masjid Nurut Taufiq Deking tahun 2015		
 -298004	11885636			
 -297655	11888955			
 -297001	11886229			
 -296879	11888083			
 -296624	11890034			
+-296561	11886458	Masjid Nurul Hidayah Tanisi		Selatan، Majene
 -296274	11890417			
 -294648	11887039			
 -293393	11887520			
@@ -15,39 +16,42 @@
 -291029	11888598			
 -290495	11888723			
 -289273	11888696			
--288752	11888616			
--287784	11888134			
+-288752	11888616	Masjid Raudatussalihin		
+-287784	11888134	Masjid al Adnan Karanamu		
 -287553	11887968			
 -287266	11887645			
+-286693	11892905	Masjid Nurul Rahman		Desa Dayanginnah, Tapalang، Mamuju
 -286668	11888178			
--286585	11887868			
+-286585	11887868	Masjid Rantedoda		
 -286580	11887342			
--286420	11886837			
+-286420	11886837	Masjid Jami' Nururrahman		
 -286000	11886560			
 -285940	11886508			
 -285748	11886771			
--285703	11886126			
+-285703	11886126	Masjid Besar Nurul Yaqin		
 -285602	11878862			
--285508	11883406			
+-285508	11883406	Masjid Nurul Huda		
 -285506	11879496			
 -285307	11880323			
--285233	11885276			
+-285233	11885276	Masjid Syuhada 45		
 -285229	11882101			
 -285162	11886988			
 -285120	11883321			
 -285059	11881073			
 -285002	11884032			
 -284839	11880920			
--284674	11885794			
+-284674	11885794	Masjid Darul Falah		
 -284477	11884732			
 -284472	11899266			
 -284325	11885196			
 -284008	11886633			
 -283946	11886040			
+-283603	11886096	Masjid Al Amin		Mamuju
 -283189	11885874			
 -282619	11886356			
 -282129	11886295			
 -281131	11887845			
+-281083	11887190	Masjid Babul Yaqin		Tapalang
 -280906	11886724			
 -280670	11876555			
 -279981	11886027			
@@ -76,29 +80,40 @@
 -270216	11892504			
 -269903	11886137	Masjid Jabal Rahmah		
 -269487	11888423			
+-269414	11887798	Masjid Fastabiqul Khairat		Soekarno-Hatta، Mamuju
 -269360	11887543			
 -269260	11888188			
--269227	11887993			
+-269227	11887993	Masjid Al Ihsan WI Mamuju		
 -269135	11886754	Masjid At-Taqwa		
+-269035	11886877	Masjid Babul Hijrah		Mamuju
+-269028	11887551	Masjid Jabal Rahmah		Mamuju
+-268948	11887687	Masjid Al-Ikhlas		Jl. Diponegoro، Mamuju
 -268947	11886545			
 -268922	11888988			
 -268918	11884538			
 -268886	11884924			
 -268875	11887858	Masjid Marmatunnajah		Jl. Musa Karim
 -268859	11886986			
+-268769	11886828	Masjid Mutmainnah Tomakaka		Jl. Jend Sudirman، Mamuju
 -268708	11888697			
--268637	11888282			
--268549	11887834			
+-268637	11888282	Masjid Nurul Hidayah		
+-268549	11887834	Masjid Babul Jannah		
 -268539	11888839			
+-268460	11885841	Masjid Tambayako		Jalan Martadinta، Mamuju
+-268412	11888372	Masjid Ar Rasyidin Abdullah		Jl. Pababari، Mamuju
+-268311	11888989	Masjid Darul Muttaqin		Mamuju
 -268263	11888483	Masjid Babussalam		
+-268256	11890485	Masjid Al-Anwar		Rawa Bunga، Mamuju
+-268211	11891077	Masjid Al Khairat Sangkuriyo		Jl. Tamasapi No.47، Mamuju
 -268196	11887479	Masjid Ar-Rahiem		
--268159	11887239			
+-268159	11887239	Masjid Nurut Takwa		
 -268065	11886701			
 -267980	11888370	Masjid Jami' Nurul Hijrah Axuri		
 -267965	11878393			
 -267936	11889187			
--267930	11888687			
+-267930	11888687	Masjid Al-Amin		
 -267893	11886388			
+-267885	11890878	Masjid Darul Faudzan		Jl. Tamasapi، Mamuju
 -267854	11886508			
 -267845	11888181	Masjid Nurul Iman		
 -267795	11888353			
@@ -106,13 +121,18 @@
 -267594	11888926	Masjid Riyadhus Shalihin		
 -267572	11894698			
 -267499	11888837	Masjid Raya Mamuju		
+-267460	11890185	Masjid Al Iman		Jl. Ir. H. Juanda، Mamuju
+-267442	11884333	Masjid Jabal Nur Puri Mutiara 2		Jl. Abdul Malik Pattana Endeng، Mamuju
+-267416	11891640	Masjid Nurul Qamaria		Mamuju
 -267294	11886647			
+-267252	11889407	Masjid Al-Azis		Jl. Maccirinnae، Mamuju
 -267241	11889624	Masjid Al-Muhajirin		
+-267187	11884952	Masjid Nur Rahma		Mamuju
 -267150	11889265	Masjid Al-Ikhwan		
 -267130	11889010	Masjid Jami Nurul Muttahidah		Mamuju
 -267064	11885274	Masjid Bustanul Jannah		
--266983	11892071			
--266889	11890337			
+-266983	11892071	Masjid Nurul Hidayah Tumuki		
+-266889	11890337	Masjid Nurul Huda Tambi		
 -266821	11889318	Al Quba		
 -266768	11893419			
 -266756	11885278	Masjid Baitul Anwar		
@@ -123,10 +143,12 @@
 -266159	11885412			
 -266048	11892761			
 -265765	11892644			
--265695	11893301			
+-265695	11893301	Masjid Sitti Aisyah		
+-265517	11884271	Masjid Raudhatul ibad		Mamuju
 -265484	11892922			
 -265400	11879938			
 -265364	11893456			
+-265311	11884262	Masjid Ramah Musafir		Mamuju
 -265179	11880315			
 -264760	11893907			
 -264698	11880790			

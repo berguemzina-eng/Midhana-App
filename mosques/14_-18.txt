@@ -12,6 +12,8 @@
 1456645	-1705888	Grande Mosqué de Kiniabour2		
 1456876	-1705864			
 1457795	-1703144			
+1458123	-1703346	Grande Mosquée de Darou Salam Diass		Diass, Darou Salam، M'Bour
+1458940	-1704807	Grande Mosquée de Darou Salam Diass		Diass, Darou Salam، M'Bour
 1458947	-1703982			
 1459632	-1709306			
 1460548	-1707703			
@@ -56,6 +58,7 @@
 1466711	-1743583			
 1466746	-1743483			
 1466817	-1743702			
+1466910	-1739998	Mosquée massalikoul djinane		Dakar Sénégal، Dakar
 1467151	-1742609	Mosquée du Port		
 1467233	-1720352			
 1467304	-1711230			
@@ -81,15 +84,18 @@
 1468234	-1745632			rue GT-65
 1468268	-1713087			
 1468272	-1744707			
-1468282	-1745229			
+1468282	-1745229	Mosquée Diécko		
 1468302	-1712884			
 1468329	-1745079	Diacké Laobé		rue 27 X 18
+1468329	-1744493	Masjid Bilaal Keur Damel		Cité Keur Damel, rue 11، Dakar
 1468360	-1745534	Siege Dahiratoul		
 1468367	-1745459			
+1468380	-1745909	Mosquée masjid al-iman dakar fann ock		fann ock، Dakar
 1468383	-1745647			
 1468390	-1744601			
 1468397	-1745149			
 1468447	-1745324	Mosquee Abdoul Azize Sy Dabakh Medina		
+1468470	-1743560	Daara Xamsadine Fass Mosquée Samba Sow		Fass Delorme villa numéro 13، Dakar
 1468494	-1709814			
 1468499	-1713149			
 1468532	-1745459			
@@ -132,13 +138,17 @@
 1469470	-1744505	Mosquée Abdou Rahman Diop		
 1469479	-1745110			
 1469526	-1723122	Ngoudd		
+1469537	-1744750	Grande Mosquée Massalikoul Jinaan		Colobane، Dakar
+1469586	-1744339	Mosquée Al Fallah de Colobane		rue 14 x Nianghor colobane, Rue 46، Dakar
 1469592	-1744682	Mosquée Colobane		
 1469654	-1722429			
+1469702	-1722993	Grande Mosquée Santa Yalla		Bargny
 1469766	-1744583			
 1469777	-1743436			
 1469802	-1746040	Mosquée du Point E		
+1469814	-1744726	Masjid Nour		Sicap Liberté 3, rond point jet d'eau, derrière la Banque internationale pour le
 1469829	-1723004			
-1469896	-1745528			
+1469896	-1745528	Mosquée Zone B		
 1470029	-1712081			
 1470065	-1744336			
 1470104	-1745117	Mosquée CERID		
@@ -152,9 +162,9 @@
 1470359	-1744823	Mosquée Bopp		
 1470380	-1745320	Mosquée Zone A		
 1470441	-1745619	mosquée NDAW		
-1470468	-1747180			
+1470468	-1747180	Grande Mosquée de Mermoz		
 1470478	-1747966	Mosquée ESEA		
-1470497	-1746478			
+1470497	-1746478	Mosquée de Amitié 3.		
 1470536	-1745724	Mosquée Marché Grand-Dakar		
 1470543	-1742391			
 1470550	-1744876			
@@ -169,6 +179,7 @@
 1470881	-1745543	Mosquée Missirah		
 1470888	-1745240	Mosquée Niary Tally		
 1470896	-1742964			
+1470914	-1747297	Mosquée Mermoz		Rue MZ-80، Dakar
 1470940	-1745684			
 1470944	-1744999			
 1470951	-1745344	Mosquée 2		
@@ -201,6 +212,7 @@
 1471524	-1725893	Grand Mosquée d'Arafat 2		
 1471525	-1727636			
 1471549	-1724985			
+1471555	-1725401	Mosquée Cité Taco Rufisque Nord		Cité Taco Rufisque Nord، Rufisque
 1471575	-1749045	Mosquée de la Divinité		
 1471594	-1744323			
 1471619	-1744836	Grande Mosquée des Toucouleurs		
@@ -211,8 +223,9 @@
 1471714	-1726279			
 1471717	-1725967			
 1471735	-1745676	Mosquée Dieppeul 3		
-1471743	-1746516			
+1471743	-1746516	Mosquée SICAP Sacre Coeur		
 1471750	-1725244			
+1471753	-1727679	Mosquée Cité Taco Rufisque Nord		Cité Taco Rufisque Nord، Rufisque
 1471772	-1744887	Mosquée Roukou Njanguo		
 1471773	-1744886	Mosquée Baba Alpha		
 1471784	-1727300	Diaka Toucouleur		
@@ -226,6 +239,7 @@
 1471985	-1725149			
 1472062	-1726066			
 1472132	-1747291	Mosquée Sacré Cœur VDN		
+1472189	-1746286	Mosquée SICAP Liberte 1		S.I.C.A.P. Liberte 1, Senegal، Dakar
 1472190	-1745201			
 1472218	-1748010	Mosquée Cité Avion		
 1472222	-1746081			
@@ -234,7 +248,7 @@
 1472311	-1748271			
 1472321	-1746892	Mosquée Sac 3		
 1472323	-1744906			
-1472360	-1748979			
+1472360	-1748979	Mosquée De La Divinité		
 1472369	-1706101			
 1472400	-1716637	Mosquée Cité des Fonctionnaires - Diamniadio		
 1472416	-1728213			
@@ -248,6 +262,7 @@
 1472559	-1743929			
 1472572	-1745194	Mosquée de Castor		
 1472579	-1749658			
+1472630	-1746579	mosquée liberté 6 escalier		Rue UB-74، Dakar
 1472654	-1744678			
 1472705	-1742519			
 1472713	-1745733			
@@ -361,6 +376,7 @@
 1473885	-1728189			
 1473892	-1744526	Grande mosquée de Grand-Yoff		
 1473897	-1744664	Mosquée Djiddah		
+1473905	-1728868	Mosquée Rufisque Ouest		Rufisque
 1473911	-1741146	Diouma Hady Niass		
 1473917	-1745538	Mosquée HLM Grand-Yoff 3ème tranche		
 1473948	-1741267			
@@ -429,6 +445,7 @@
 1474519	-1744459	Masjid Rassoul		
 1474520	-1744817			
 1474549	-1713516			
+1474557	-1740642	Mosquee Abdallah Ibn Moubarak		N1، Pikine
 1474565	-1746274			
 1474565	-1729218			
 1474566	-1724017			
@@ -495,7 +512,7 @@
 1475285	-1746178			
 1475285	-1725411			
 1475286	-1725785			
-1475292	-1744711			
+1475292	-1744711	Mosquee U25		
 1475328	-1739664			
 1475344	-1744108			
 1475346	-1746571	Mosquée Apecsy 3		
@@ -550,6 +567,7 @@
 1475760	-1746181			
 1475769	-1748774			
 1475769	-1744983			
+1475773	-1746896	Yoff Layene Mosque		Dakar
 1475783	-1743957			
 1475821	-1744611			
 1475821	-1728047			
@@ -604,7 +622,7 @@
 1476207	-1739418			
 1476225	-1736462			
 1476232	-1730217			
-1476234	-1748099			
+1476234	-1748099	Mosquée Yoff		
 1476241	-1738965			
 1476265	-1743566	Mosquée Ibaadou		
 1476265	-1725558			
@@ -656,7 +674,7 @@
 1476619	-1741693			
 1476624	-1737449			
 1476633	-1737171			
-1476649	-1742282			
+1476649	-1742282	Mosquée Parcelles Assainies 3		
 1476649	-1739495			
 1476650	-1738153			
 1476663	-1735268	Imam Hassane Wade		Avenue Thierno NDIAYE، Yeumbeul Sud
@@ -743,6 +761,7 @@
 1477267	-1727217			
 1477271	-1730686	Mosquée de Darou Rahmane 1		Keur Massar
 1477284	-1733261			
+1477291	-1706126	Mosquée de Thiekene		Unnamed Road، Pout
 1477297	-1739072			
 1477301	-1734843			
 1477306	-1735860			
@@ -766,6 +785,7 @@
 1477471	-1736277	Diouma Al Poulhar		
 1477482	-1728535			
 1477484	-1732377			
+1477495	-1739870	Mosquée Darou Salam		Rue SN-41، Guédiawaye
 1477496	-1737023	Diouma Marche Bou-Bess		
 1477517	-1738517			
 1477524	-1731972			
@@ -834,7 +854,7 @@
 1478253	-1738361			
 1478258	-1730664			
 1478265	-1737940			
-1478273	-1738865			
+1478273	-1738865	Mosquee Hamo 4		
 1478273	-1737707	Mosquée Mouride		
 1478307	-1737451			
 1478319	-1737157			
@@ -909,7 +929,7 @@
 1480208	-1729301	Mosquée Apix		
 1480263	-1727808			
 1480331	-1728241			
-1480339	-1734237			
+1480339	-1734237	Mosquée Malika		
 1480365	-1728657			
 1480396	-1724552	Mosquée Manguier		
 1480396	-1711898			

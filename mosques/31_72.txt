@@ -12,19 +12,30 @@
 3106663	7271166	جامعہ مسجد مبارک اہلحدیث چک نمبر 155 گ ب		
 3109141	7282398			
 3109304	7282676			
+3113053	7266873	Markazi Jamia Masjid Sadiqia Rizvia (Minar-e-Wali)		چک نمبر 298 ج ب، Gojra
+3113201	7221223	جامع مسجد فاروقیہ		jamia masjid farooqia street، Haveli Bahadur Shah
+3114940	7267530	Zikria Mosque		Pakistan
+3115000	7268330	Jammia Masjid Abdullah		Jammia masjid Abdullah usman town gojra، Pakistan
+3115039	7269105	Markaz e Ahl e Sunat Jamia Islamia Shahswaria Mahdi Mohallah Gojra مرکز اہل سنت 		Shahsawar, House No P81/18, Street No # 1, Road, near Underpass، تحصیل گوجرہ
 3116384	7265129			
 3117030	7264255	جامع مسجد	مسجد جامع	
+3120056	7272635	جامع مسجد غوثیہ		چک نمبر 95 ج۔ب گل، Nangal
+3121853	7299646	جامع مسجد دربار والی		تحصیل فیصل آباد صدر
 3125898	7293448	Hafiz Abdullah Mosque		
 3125914	7276601	Araion Wali Masjid		
 3126029	7293546	Masjid Ahlahadith		
 3126242	7293145	Gujjaran Wali Masjid		
 3126255	7293067	Adday Wali Masjid/Madirsa		
 3126444	7232902			
+3127026	7230879	Masjid Haq Nawaz Shaheed		House number, 874 mohalla haq nawaz Shaheed، تحصيل جھنگ
 3127800	7232157	مسجد بلال		
 3132217	7299922	Markazi Jamia Masjid Gulzar E Madinah		Chak 247 RB Miani، فیصل آباد
+3132392	7299970	مرکزی جامع مسجد گلزار مدینہ 247 رب میانی		Main street، Shah Faisalabad
 3132482	7229372	Jamia Masjid		
 3134842	7279856			
 3134962	7279785			
+3136521	7294010	Jamia Masjid Ibrahim		Sidhar
+3156738	7264486	Jamia Masjid Al-Hussain		Jamia Masjid Al-Hussain, Jhang-Chiniot Rd، تحصیل بھوانہ
 3157057	7264887	مسجد بلال		Chiniot Jhang Road
 3170638	7296952	Noor-e-Mehboob		
 3171048	7296838	Taqwa		
@@ -112,6 +123,8 @@
 3176567	7290334	بیت لطیف		ربوہ
 3176734	7290723			ربوہ
 3176947	7290676			ربوہ
+3188849	7241025	جامعہ مسجد حنیفہ فروکہ		نوری گیٹ فروکہ، Farooka
 3189178	7222795	Jarau Kallan Maajid Noor		
+3197484	7261721	Dar Ul Ihsan Mosque		XMWR+RP8, Chak 104 Sb, Sargodha, Pakistan، Sargodha
 3197957	7264224			چک 98
 3199317	7241012			

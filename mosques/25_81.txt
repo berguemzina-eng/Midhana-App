@@ -1,25 +1,78 @@
+2529725	8184541	Choti Masjid		Karma، Karchhana
 2532476	8187126			
 2532664	8187167			
+2534538	8152298	Masjid Imam Asr		Musurfa، Chail
 2537560	8185066	mosque		
+2538032	8175073	Kherwa Jama Masjid		Kherwa, Asrawe، Prayagraj Sub-District
+2538066	8176350	Masjid Bibi Khadija s.a		Azad Nagar, Bibi Khadeeja Road\n، Prayagraj
+2538999	8187722	Madeena Masjid-Shaji Ka Pura		A. D. A. Colony Road، Karchhana
 2539901	8186265	Mosque		
 2540275	8187003	Jama Masjid		Arail Mod، Naini
 2540287	8187166			
+2541244	8187737	Masjid-Karbala		Karchhana
 2541768	8186788			
 2541826	8186948			
 2542041	8181915			
-2542392	8182179			
+2542177	8181771	Abu Bakr Masjid		Kareli Allahabad، Prayagraj
+2542392	8182179	Wasiabad Masjid		
 2542414	8180515	MQ Islamic School Masjid		
 2542474	8180701	Jamia Darussalam		
+2542479	8181438	Wasiabad Masjid		Mirapur Road، Prayagraj
+2542541	8179382	Kutub Minar Mosque		Kasari Marrari، Prayagraj
 2542545	8180737	Makkah Masjid		
+2542583	8183400	Masjid-Dariyabad		Prayagraj
 2542674	8190296			
 2542678	8180738	Abu Hurayrah Masjid		
+2542807	8181305	Ghausiya Mosque		60 Feet Rd، Prayagraj
+2542866	8180544	Muna Masjid Karile		Prayagraj
+2542995	8180696	Hazrat Abu Ayyub Ansari Masjid		60 Feet Rd, near sabji mandi، Prayagraj
 2543182	8182303	Siraj Al-Madina Masjid		
+2543254	8182802	Badi Masjid		Atala، Prayagraj
 2543392	8190119	Jhunsi Eid Gaah		
+2543426	8182072	Bilal Masjid		Gangaganj، Prayagraj
+2543488	8182285	Budha Taziya Masjid		Nurullah Road، Prayagraj
+2543587	8182994	Masjid Bibi Khadija s.a		Azad Nagar, Bibi Khadeeja Road\n، Prayagraj
 2543662	8184099			
-2543811	8183341			
+2543724	8182684	Masjid Qazi Sahab		62/A, Ghari Kala Leader Rd، Prayagraj
+2543811	8183341	Jama Masjid		
+2543830	8184151	Pyari Biwi Ki Masjid		Zero Road، Prayagraj
 2543837	8185769	New Bairhana Mosque		talab nawal rai
+2543878	8183990	Shia Jama Mosque		Mansarover Chauraha، Prayagraj
+2544311	8182624	Abdullah Masjid		Dr Katju Road، Prayagraj
+2544337	8183645	Madina Masjid		next to hotel ashoka, Kamla Nehru Rd Miurabad 211003، Prayagraj
+2544549	8183894	Power House Masjid		Kamala Nehru Road, Lalit Nagar، Prayagraj
+2544852	8177610	Choti Masjid Harwara		Harwara، Prayagraj
 2544891	8183448			
 2545044	8174981			
+2545564	8142397	Masjid Faizan E Madina		Maula Road Azad Nagar, Phatak Road، Manjhanpur Sub-District
 2545640	8186524	haji ali dargaah		
+2545940	8183754	Hari Masjid Allahabad		Prayagraj
+2546079	8162759	Ratgaha Masjid		Ratgaha، Chail
 2546156	8186638	Masjid Hashimpur		
+2547414	8184770	Masjid-Beli Chauraha		Stanley Road، Prayagraj
 2548938	8162718	"Jama Masjid, Saiyed Sarawan"		Shah Safi Road، Kaushambi
+2549321	8186100	Masjid-Teliyar Ganj		Prayagraj
+2555065	8154877	Masjid Moorat Ganj		National Highway 2, Muratganj، Chail
+2559241	8166933	Mansurabad Mosque		Mansurabad، Soraon
+2559664	8114787	Barahata Masjid		Barahata، Khaga
+2560414	8123006	NOORI Masjid		Afzalpur Wari، Sirathu
+2561632	8140021	Jhandapur Masjid		Allahabad Highway, Kanpur, Jhandapur، Sirathu
+2562428	8160148	Bari Masjid		Kunda
+2562753	8161024	Hata Masjid Kaimba		Pratapgarh، Lalgopalganj
+2570238	8125293	Ajhuwa Masjid		Sirathu
+2571787	8151310	Jama Mukhtariya Masjid		Benti Rd، Kunda
+2571973	8151036	Masjid Noor		Kunda
+2572142	8151193	Gausya Masjid Saryu Nagar		Kunda
+2573592	8149818	Barai East Side Masjid		Kunda
+2575021	8199976	Auliya Masjid		Raniganj
+2581923	8136094	Nawabganj Masjid		Kunda
+2583082	8155008	Masjid-e-Bilal Aamipur		गाँव: आमीपुर, ब्लॉक: बाबागंज, तहसील: कुंडा
+2586233	8110379	Sunni Jama Masjid		Imadpur، Khaga
+2586317	8157910	Zama Masjid of Gujwar		Gujwar، Lalganj
+2589213	8173887	Masjid E Fazal		Ansari Road, Babuganj، Lalganj
+2590466	8129272	Jama Masjid Unchahar		Bhitri gaon، Unchahar
+2590932	8129208	Mustafa Masjid		Unchahar
+2592049	8199288	Masjid Gulshane Madina		Paltan Bazar Colony، Pratapgarh
+2592238	8199906	Masjid Aisha		Pratapgarh
+2592515	8199928	Masjid-E-Aoulia		Ajeet Nagar, Sadar Bazar، Pratapgarh
+2593330	8198330	Hata Masjid Kaima		kaimba.kunda.partapgarh.jahanabad.road، Kunda

@@ -32,6 +32,7 @@
 -59960	7308142	Au miskiy		
 -59936	7308303	Medhe miskiy		
 -59723	7308123	Masjidhul Rahman		
+-59678	7322448	Masjidul Abdullah Ibn Ibrahim		Hulhudhoo
 -59622	7308300	Thakurufaanu miskiy		
 -59502	7307971	Elhedidi mosque		
 -59423	7308314	Masjid Abdul Aziz Ibrahim Didi		
@@ -55,5 +56,7 @@
 -29232	7341877			
 -29047	7341905			
 -28992	7341619			
--28744	7341116			
+-28950	7341535	Masjidhul Ghiyaasuddin		Dhadimagu، Fuvahmulah
+-28744	7341116	Masjidhul Ummul Guraa		
 -28384	7341202	Masjid-Al-Aaisha		
+-27854	7341949	Masjidhul Ghiyaasuddin		Dhadimagu، Fuvahmulah

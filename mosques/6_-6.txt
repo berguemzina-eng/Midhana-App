@@ -1,3 +1,5 @@
+613561	-595179	Mosquee An-Nour		Dioulabougou Road، Gagnoa
+614400	-595859	Mosquée-Gagnoa		Gagnoa
 615207	-568975			
 620888	-570136			
 627992	-507443			
@@ -14,6 +16,7 @@
 646684	-511575			
 647365	-570556			
 655969	-501806	Grande mosquée de Toumodi		
+661828	-591069	Mosquée-Djoulabougou		Sinfra
 662107	-591054			
 662109	-591295			
 662324	-591230	Mosquée Baradji		Sinfra
@@ -32,6 +35,7 @@
 680497	-524823	Mosquée El Hadj Lamine Bamba		
 680629	-527972			
 680882	-526477			
+680989	-528044	Mosquée de Koko Bouaflé		01bp358abj01، Yamoussoukro
 681128	-527581	Grande Mosquée de Yamoussoukro		
 681145	-526643			
 681331	-526301	Mosquée Al Nabawie Al Sharif		
@@ -40,4 +44,7 @@
 682725	-549992			
 690886	-546346			
 692812	-550154			
-698786	-574632			
+698786	-574632	Grande Mosquee de Bouafle		
+698950	-575597	Grande Mosquée De Déhita Bouaflé		Bouaflé
+699585	-575198	Grande Mosquée De Déhita Bouaflé		Bouaflé
+699774	-575705	Grande Mosquée De Déhita Bouaflé		Bouaflé

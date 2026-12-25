@@ -1,30 +1,64 @@
 -2051581	5752044			
+-2046758	5758545	An Noor Masjid		La Chapelle Road، Camp Diable
 -2043228	5766330	Plaine Magnien Sunnee Masjid		
+-2042523	5763409	Sunnee Masjid Mare D'Albert		MU, Royal road، Mare D'Albert
 -2042141	5754666	Grand Bois Mosque		
+-2042068	5755072	Grand Bois Jummah Mosque		Royal Road, B88 - Grand Bassin Road، Grand Bois
+-2041630	5760814	New Grove Mosque		New Grove
+-2041239	5770561	Mahebourg Mosque		A12، Mahebourg
+-2041079	5761614	Masjid Faiz-e-Raza		Royal Road, New-Grove، New Grove
 -2041037	5770657	Mosque		
+-2040677	5761341	Masjid Abu Hurayrah		Parasol Lane، New Grove
 -2040444	5760551	Rose Belle Mosque		
+-2040173	5760145	Masjid Baramia		Ah Quet Lane، Rose Belle
+-2040137	5760759	Jummah Masjid Rose Belle		Rose Belle
+-2039952	5759470	Jummah Masjid Rose Belle		Rose Belle
+-2039907	5759282	Marie Jeannie Mosque		Marie Jeannie , Rose Belle، Rose Belle
+-2039104	5758190	Imdaadul Muslimeen Masjid - Union-Park		Royal Road,، Union Park
+-2033140	5747176	Henrietta Islamic Centre		Camp Fidele, Henrietta، Vacoas Phoenix Town
+-2032290	5750985	Dayar e Habib Masjid		Reservoir lane, Camp caval، Curepipe Town
+-2032251	5748488	Glen-Park Sunnee Masjid		B64، Vacoas Phoenix Town
+-2030857	5748243	Masjid Aisha		Quinze Cantons Rd No I، Vacoas Phoenix Town
 -2030674	5752271	Abbe Laval Mosque		
 -2030544	5753049	Din E Muhamad Mosque		
+-2030432	5752798	Masjid Uthmaan bin Affaan		A Tegally Lane، Curepipe Town
 -2030393	5747820	Masjid E Munnawar		
 -2030201	5748513	Anjuman Paray Islam Mosque		Candos Vacoas Road
+-2030159	5752632	Doha Masjid - Mauritius - مسجد الدوحة		Giquel Street, Eau Coulée، Curepipe
 -2029716	5748404	Deen E Islam Masjid		
 -2029392	5751765	Shaikh Syed Abdul Qadir Jilani Musjid		
--2029089	5751300			Royal Road Mesnil
+-2029089	5751300	Hanafee Masjid Mesnil		Royal Road Mesnil
+-2029032	5748280	Bonne Terre Da'wat-ul-haq Masjid		Bonne Terre، Vacoas Phoenix Town
 -2028771	5750845	Fazl Mosque		Royal Road Phoenix
 -2028758	5751922			
 -2028663	5765948			
 -2028657	5751956	An Noor		
--2027603	5753710			
+-2028569	5766157	Anwar-E Qouba Masjid - Petit Paquet		Royal Road Petit Paquet Montagne Blanche، Montagne Blanche
+-2028282	5750720	Masjid Bait Ul Haq		Prof Hassan Raffa Rd\n، Vacoas Phoenix Town
+-2028142	5750867	Masjid		Highlands Branch Rd، Vacoas Phoenix Town
+-2027981	5751895	Ashraful Masjid		Ashraful Masjid, Tout Ct، Vacoas Phoenix Town
+-2027603	5753710	Azmat E Islam Masjid, Hermitage, Mauritius		
 -2027442	5766271			
 -2027433	5750249	Noor-Ul-Haram Masjid		
--2026206	5747771			
+-2027026	5747959	Quatre Bornes Sunni Masjid		Tristan D'Avice Ave، Quatre Bornes Town
+-2026339	5747834	Hidayat-Ul-Islam Mosque (Mauritius)		Avenue Osman، Quatre Bornes Town
+-2026206	5747771	Hidayat ul Islam Masjid		
 -2025350	5746962	Bait-us-Zikr		Dr. Manillal Street، Beau Bassin / Rose Hill
+-2025159	5747589	Masjid Beau Sejour		Pasteur، Beau Bassin Town
+-2024986	5775801	Masjid As-Suffah		Balance Road, Caroline Bel Air Riviere Seche، Bel Air
+-2024954	5768167	Masjid-e-Raza		Camp de Masque Pavé
+-2024926	5748253	Belle Rose Sunnee Mosque		10 avenue kooraram belle rose، Quatre Bornes Town
 -2024889	5747758	Beau-Sejour Mosque		
+-2024612	5759626	Shane Rassool Masjid		Mosque Road, L'Esperance Q.Militaire, Mauritius، Quartier Militaire
 -2024552	5765160			
+-2024531	5765311	Noor Ul Harram Masjid		Royal Road medine, Camp de masque، Medine Camp de Masque
 -2024424	5747518	Darus Salaam Mosque		
+-2024382	5764509	Minhaj Ul Islam Mosque		Post Office, Mont ida، Médine Camp de Masque VCA, East
 -2024311	5747406	Soonnee mosque		Sonee Mosque Street
 -2024151	5745265			
 -2024103	5746450			
+-2023842	5768130	Masjid Ussisa Alat Taqwaa		Peeroo Avenue، Camp de Masque
+-2023689	5747071	Masjid Anwar-e-Islam		6 Wellington St، Beau Bassin Town
 -2023059	5749846	Reduit Mosque		
 -2023036	5747461			Victor Hugo Street، Beau Bassin
 -2022562	5746460	Bayt ul Muqaddas		
@@ -32,16 +66,25 @@
 -2022245	5751768	Tariq Mosque		
 -2021767	5752982	Rizwan Mosque		
 -2021476	5747152	Mare Gravier		
+-2020401	5773391	Masjid e Kartaba		B60، Centre de Flacq
+-2019897	5746621	An-Noor Masjid		Tulip Ave، Beau Bassin / Rose Hill
+-2019201	5749425	Masjid Sayyidinaa Ibrahim Al Khaleel A.S		Ave Cardinal 3، Port Louis
+-2019040	5748560	Masjid Pailles Jamaat ul Islam Society		Avenue Roland Maurel، Port Louis
 -2018081	5746993	Al Ameen Sunni Masjid		Route Royale، Port Louis
+-2018019	5747908	Masjid Camp Chapelon		Port Louis
 -2017986	5747000	Grand Riviere Mosque		
+-2017831	5748289	Jummah Mosque		Royal Rd، Port Louis
 -2017571	5744797	Jama'at Al Quds - Mosque		Trochettias Street، Pointe Aux Sables
+-2017508	5766246	Masjid Ikhwaan ul Muslimeen		Brisee Verdiere
 -2017341	5751971	QADRI RAZVI CENTRAL MOSQUE- EID GAH		
+-2017196	5744758	Masjid Ahmad Razaa Khan R.a		Avenue Peruche 3، Port Louis
 -2017132	5750223	Abdul Qadir Jilani Masjid		
 -2017122	5752198	Masjid al Jabal		
 -2017096	5751762	Masjid Zayd ibn Thaabit		
 -2017083	5749845	Masjid Zeenat ul Islam		
--2016982	5765579			
+-2016982	5765579	Noor E Momeen Masjid,Brisee Verdiere		
 -2016928	5750118	Hospital Masjid		
+-2016927	5752109	Masjid Al-Wãadi Official		5 Alma Street Vallee Pitot، Port Louis
 -2016820	5750613	Masdjid Shan-e-Islam		Labourdonnais Street، Port Louis
 -2016808	5751819	Masjid al Waadi		
 -2016789	5750235	Masjid Cader Wali Shah Nagori		Saint Georges Street، Port-Louis
@@ -49,8 +92,10 @@
 -2016651	5751604	Masjid Al Meezaan		
 -2016598	5749071	Al Madina Mosque		
 -2016587	5751707	Sayyedema Aby Bakr Siddique Masjid		Boulevard Maulana Shah Ahmad Nootani Siddiqui، Port Louis
+-2016442	5749203	Al Aqsa Masjid		pagoda street، Port Louis
 -2016375	5748167			
 -2016310	5750603	Markazi Mosque		Sir Seewoosagur Ramgoolam Street، Port Louis
+-2016281	5751598	Ahle Bait Masjid Mosque		Port Louis
 -2016251	5751229	Masjid As Salaam		
 -2016203	5751871	Masjid Markaz | Musjid-E-Noor		
 -2016185	5751643	Shawkat-E-Islaam Mosque		
@@ -72,10 +117,19 @@
 -2015469	5752911	Masjid Bait-ul-Noor		Bait Ul Noor Street، Port Louis
 -2015397	5751268	Masjid Al Badr		
 -2013971	5751645	Riche Terre Sunnee Surtee Mosque		
+-2013762	5753222	Masjid Saad Ibn Muaz		Le Hochet
 -2013353	5752977			
+-2013056	5754464	Saad Bin Abbi Waqqas Masjid		Terre Rouge
+-2013054	5753340	As-sufa Masjid		Basalt Lane، Le Hochet
+-2012730	5751787	Masjid Anas Bin Maalik R.A		Le Hochet، Terre Rouge
 -2012689	5753365	Bawa Jahangeer Shah		
+-2012680	5754261	Qadri Sunnee Masjid		Qadri masjid lane، Terre Rouge
+-2011748	5769809	Madani Dawat Islamic Center		Royal Road, Plaine des roches، Riviere du Rempart
 -2011141	5756965	Masjid Taibah		
 -2007008	5756780			
 -2006457	5768296			
+-2003711	5765183	Goodlands Jummah Masjid		Mosque Road، Goodlands
+-2002953	5760205	The Vale Jummah Mosque		Mosque Rd، The Vale VCA
+-2002791	5760192	Vale Jamaat-Ul-Muslimeen Masjid		Mosque Rd، The Vale VCA
 -2001837	5757261	Ashaab-Us-Suffah Jamaat Khanna		
 -2001636	5757962	Ronaq-Ul-Islam Sunnee Mosque		Royal Road، Grand Baie

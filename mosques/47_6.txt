@@ -1,14 +1,19 @@
 4714985	699389	Mosquée Nur		Rue de la Clef، Saint-Imier
-4725075	601350			
+4723993	601721	Mosquee Dar Al-Imane		30 Rue de Vignier، Besançon
+4725075	601350	Mosquée de Fontaine-Ecu - Besançon		
+4725319	601595	Mosquée de Fontaine-Ecu - Besançon		21B Rue de Chaillot، Besançon
+4725869	601126	Mosquée As-sounna		Besançon
 4726113	601161	Mosquée Es-Sunna	مسجد السنة	Rue Élisée Reclus، Besançon
-4747777	684056			Rue de Valentigney
+4747777	684056	Mosquée d'Audincourt		Rue de Valentigney
 4749626	679775	Mosquée de Montbéliard		
 4751367	682707	Sultan Ahmet Cami		
+4751884	677851	مسجد ابى بكر الصديق مونبليار		1 Rue Jacques-Frédéric Ferrand، Montbéliard
+4752276	681877	Mosquée Kocatepe		44 Rue de la Libération، Grand-Charmont
 4753851	681268	Mosquée Zaïd		
 4758019	675861			
 4763351	686253	Mosquée Kuba		
 4763527	615801	Mosquée Arrahma		
 4763847	683439	Mosquée du Mont		
-4763863	686829			
+4763863	686829	Grande Mosquée de Belfort		
 4768608	648356			
 4781742	635678	Mosquée de la Paix		

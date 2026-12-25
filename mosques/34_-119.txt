@@ -1,16 +1,39 @@
 3401095	-11825623	Masjid Bilal		
 3401153	-11841025	King Fahad Mosque		
 3401857	-11829244	Masjid Omar ibn Al-Khattab		
+3402370	-11833538	Masjid Abubakr As Siddiq		3611 Crenshaw Blvd، Los Angeles
+3402550	-11832776	Al-Hajj Malik El Shabazz Islamic Center		2914 W Jefferson Blvd، Los Angeles
+3403211	-11831955	Masjid Ibaadillah		2310 W Jefferson Blvd، Los Angeles
+3403664	-11825263	Akber Masjid		1013 San Julian St A، Los Angeles
+3404038	-11825278	Islamic Center Of Downtown La		852 Santee St، Los Angeles
+3404254	-11831190	Masjid Al-Mu'min		1635 S St Andrews Pl، Los Angeles
+3404896	-11829652	Masjid At-Thohir		1200 S Kenmore Ave، Los Angeles
+3405727	-11839706	Islamic Center of Beverly Hills		505 S Beverly Dr، Beverly Hills
 3406641	-11829124	Islamic Center of Southern California		South Vermont Avenue، Los Angeles
 3406864	-11830697	Masjid Al-Falah		South Serrano Avenue
+3409566	-11828614	Hollywood Masjid		4430 Fountain Ave، Los Angeles
+3410391	-11807940	Masjid Jibreel (San Gabriel)		1301 E Las Tunas Dr، San Gabriel
+3410995	-11801460	Islamic Center of Arcadia		4105 E Live Oak Ave E، Arcadia
 3413874	-11824141	Islamic Center of Glendale		South Adams Street، Glendale
+3415588	-11813274	Masjid Al-Taqwa		573 N Lake Ave، Pasadena
+3416312	-11836996	Islamic Center of North Hollywood		5114 Vineland Ave، North Hollywood
+3417340	-11835941	Islamic Center Of North Hollywood		5645 Strohm Ave، North Hollywood
 3417365	-11864369	Dawoodi Bohra Al Masjid Al Ezzi Anjuman-e-Burhanee		
 3417851	-11893342	Islamic Center of Conejo Valley		
+3418337	-11813193	Masjid Al-taqwa		2183 Lake Ave، Altadena
 3418629	-11852972	Islamic Center of Reseda		
+3419455	-11832046	Burbank Islamic Center		418 Andover Dr، Burbank
 3420186	-11852580	MTO Shahmaghsoudi (School of Islamic Sufism)		
+3420273	-11860003	Fatima Islamic Society (SHIA MASJID)		7252 Remmet Ave، Los Angeles
 3421369	-11835975	Islamic Center of Burbank		
 3422360	-11855316	Islamic Center Northridge		
 3422800	-11847470	Imam Bukhari Mosque		Parthenia Street، North Hills
+3422870	-11845054	Imam Bukhari Masjid		8741 Van Nuys Blvd، North Hills
+3425169	-11859700	Al-Islam Masjid		9960 Canoga Ave D-11، Los Angeles
+3426118	-11876115	Masjid Al-Rasool		1206 Erringer Rd، Simi Valley
 3427858	-11851652	Granada Hills Mosque		
+3429384	-11871026	Islamic Center		4343 Township Ave، Simi Valley
+3437943	-11852953	Santa Clarita Masjid		Santa Clarita
 3446209	-11848379	Islamic Center of Santa Clarita Valley		Bouquet Canyon Road، Santa Clarita
 3457972	-11810861	Masjid of Antelope Valley		
+3465649	-11812299	Islamic Center Of North Valley		42554 4th St E، Lancaster

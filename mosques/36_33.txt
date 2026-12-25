@@ -44,6 +44,7 @@
 3630993	3361052	Uşakpınarı Mahallesi Camii		Mersin
 3631351	3353016	Korucuk Mahallesi Camii		Mersin
 3631351	3391351	Mevlana Camii		Mersin
+3631551	3309297	İshaklar Köyü Camii		Mersin
 3632040	3388249	Reşadiye Camii		
 3632124	3326503	Ardıçpınarı Mahallesi Camii		Mersin
 3632900	3389364	Seka Camii		Mersin
@@ -137,11 +138,17 @@
 3663998	3342836	İzmirli Camii		Mersin
 3664192	3337605	Hacıellezli Camii		Mersin
 3664210	3345109	Hacı Mustafa Öcal Camii		Mersin
+3664277	3343553	Mut Yeni Camii		Mut
 3664278	3345684	Yazalanı Mahallesi Camii		Apsut Sokak، Mersin
+3664280	3344172	Manav Hasan Camii		Mut
 3664424	3343632	Laal Paşa Camii		
+3664440	3343942	Laal Paşa Camii Civarı		Mut
+3664640	3343750	Hamam KÖYÜ Camİİ		NO:159، Mut
 3664693	3322367	Tekeli Mahallesi Camii		Mers
 3664764	3344075	Hacıdabak Camii		Mersin
 3664790	3343286	Hamidiye Cami		Mersin
+3664880	3343790	Mut Meydan Camii		Mut
+3665131	3335572	Hamam KÖYÜ Camİİ		NO:159، Mut
 3665155	3342544	Fatih Camii		Mersin
 3665202	3343270	Şehit Eyüp Karaman Camii		Mersin
 3665207	3345301	Muradiye Camii		Mersin

@@ -158,6 +158,7 @@
 3619000	3711679	جامع عمرو بن عبد العزيز		
 3619002	3714494			
 3619020	3714919	جامع حسان بن ثابت		
+3619048	3711547	جامع الطباخ - الأكرمية		الأكرمية، Aleppo
 3619051	3709754	جامع الشيخ عمر	جامع عمر ابن الخطاب	شارع عمر
 3619053	3712700	جامع زينو		
 3619075	3711814	جامع سعد بن الربيع		
@@ -233,6 +234,7 @@
 3619659	3716647	مسجد ألتون باغ		
 3619677	3719358	مسجد علي بن ابي طالب		
 3619689	3719150	ابو بكر الصديق		
+3619690	3716070	Dukaginzâde Mehmet Paşa Camii		Aleppo
 3619697	3715833	جامع السفاحية		
 3619700	3716249	مسجد السلطانية		
 3619707	3710298	مسجد عبدالله بن مبارك		
@@ -289,7 +291,7 @@
 3620117	3716605	جامع الصروي (جامع البياضة)		
 3620132	3718240	Al Anwar Mosque		
 3620132	3718241	جامع الأنوار		
-3620133	3715394			
+3620133	3715394	جامع الرحمة		
 3620135	3715751	auslan dadah		
 3620140	3717248	جامع هارون دادا		
 3620157	3716886	مسجد ديروج		
@@ -329,6 +331,7 @@
 3620419	3716769	جامع الحدادين		
 3620433	3720026	جامع أبو عبيدة بن الجراح		
 3620452	3713245	جامع الدرويش		
+3620454	3710255	مسجد عبدالله بن عباس		Aleppo
 3620458	3718557	مسجد محمد خير عقيل		
 3620475	3714021	جامع زكي باشا		
 3620477	3716100	جامع الزكي		
@@ -371,6 +374,7 @@
 3620946	3718576	جامع عباد الرحمن		
 3620976	3709571			
 3620987	3721710			
+3621005	3709381	حلب - جامع العباس		Aleppo
 3621015	3716703	مسجد البختي		
 3621031	3718572	جامع عجان الحديد		
 3621033	3715811	جامع السيد علي		
@@ -406,6 +410,7 @@
 3621626	3713826	جامع الرحمن		طلعة السريان
 3621631	3719192	جامع خالد ابن الوليد		
 3621655	3716758			
+3621659	3713391	جامع		حلب
 3621678	3712869	جامع الروضة		
 3621685	3716600			
 3621690	3720195			
@@ -584,6 +589,7 @@
 3652366	3793581	جامع الفتح		
 3652418	3795022	مسجد الخير		
 3652518	3707695			
+3652626	3795328	منبج جامع العلائي		Manbij
 3652751	3796120	مسجد		
 3652818	3795254	المسجد الكبير		
 3652896	3731361			
@@ -592,6 +598,7 @@
 3653422	3796491	مسجد الصحابة		
 3653559	3726648			
 3653633	3726874			
+3653678	3794588	جامع الرحمن منبج		السرب خلف شارع الثلاثين القادم من دوار الهرم \nمقابل مدرسة الحمدانية، Manbij
 3654201	3732480			
 3654464	3733830			
 3655497	3737827	مسجد عمر بن الخطاب		غرور
@@ -631,6 +638,7 @@
 3669401	3752296	Aşağı Beylerbeyi Mahallesi Camii		Kilis
 3669530	3727156	Yavuzlu Mahallesi Camii		Kilis
 3669541	3712553	Şeyh Muhammed Mansur Camii		Kilis
+3670324	3710928	مسجد مستشفى كيليس الدولة		Kilis
 3670632	3712597	Hacı Mehmet Kazancıoğlu Camii		Kilis
 3670679	3715391	Küçük Sanayi Sitesi Camii		Kilis
 3670817	3711112	Hacı Mehmet Fahrettin Ballıoğlu Camii		Kilis
@@ -638,6 +646,7 @@
 3670908	3710011	Şükrü Karapınar Camii		Kilis
 3671075	3714714	Abdülhamid Han Camii		Kilis
 3671103	3712299	Yavuz Sultan Selim Camii		Kilis
+3671110	3713845	Sağıroğlu Camii		Kilis
 3671147	3708952	Muhammed Bedevi Camii		Kilis
 3671148	3710482	Selma Solmaz Camii		Kilis
 3671149	3711812	Özbek Camii		
@@ -646,9 +655,11 @@
 3671311	3711823	Şeyh Ahmet Camii		
 3671351	3713091	Hacı Salih Cami		Kilis
 3671353	3711515	Ulu Camii		
+3671387	3712098	Pirlioglu Mosque		Nahaslı Çeşme Sk.، Kilis
 3671427	3711068	Zeytinli Camii		Kilis
 3671427	3711651	Muallak Camii		
 3671432	3711872	Cüneyne Camii		
+3671438	3710104	Hamidiye Camii		Istiklal Cd، Kilis
 3671470	3713940	Beşevler Mehmet Recep Akis Camii		
 3671479	3711443	Canbolat Paşa Tekke Camii		
 3671496	3712040	Kör İmam Camii		Kilis
@@ -667,15 +678,18 @@
 3671808	3712060	Muradiye Camii		Kilis
 3671821	3713039	Asri Mezarlık Camii		Kilis Asri Mezarlığı، Kilis
 3671884	3711779	Akcurun Camii		
+3671908	3711618	Kesik Minare Camii		Kesik Minare Sk. No:15، Kilis
 3671948	3710978	Şakir Atik Camii		Kilis
 3672033	3721625	Hacı Arif Bayram Cami		Kilis Organize Sanayi Bölgesi، Kilis
 3672035	3711987	Ferahiye Camii		Kilis
 3672125	3710196	Tutluk Camii		Kilis
+3672199	3711363	Musalla Camii		Kilis
 3672212	3732738	Bozcayazı Mahallesi Camii		Kilis
 3672257	3712300	Şurahbil Bin Hasene Camii		
 3672279	3738424	Erikliyayla Mahallesi Camii		Kilis
 3672298	3712673	Bilal Habeş Camii		Kilis
 3672329	3709878	Ekrem Çetin Camii		Kilis
+3672341	3710748	Musalla Camii		Kilis
 3672561	3711323	Fatih Camii		Kilis
 3672565	3710361	Hacı Nurettin Acembaba Camii		Kilis
 3672697	3759056	Dereküçük Karacaviran Mahallesi Camii		Gaziantep
@@ -765,6 +779,7 @@
 3691521	3718183			
 3691526	3702995	Koçyağız Mahallesi Camii		Kilis
 3691665	3792477	Eceler Mahallesi Camii		Gaziantep
+3691670	3716670	Boyacı Mahmut Ziylan Camii		Şahintepe Mahallesi Elmas Kent Beyaz Evler Sitesi Arası، Şahinbey
 3691855	3774958	Yağmuralan Mahallesi Camii		Gaziantep
 3691859	3738983			
 3691941	3724042			
@@ -818,5 +833,6 @@
 3699637	3779535			
 3699641	3739130	Rabia Camii		Gaziantep
 3699663	3795458	Kemaliye Camii		Gaziantep
+3699676	3779170	Bilal I Habes Camii Nizip		Nizip
 3699677	3725373			
 3699835	3779754			

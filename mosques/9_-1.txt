@@ -88,12 +88,15 @@
 939148	-84070			
 939154	-81336			
 939183	-84461			
+939199	-88408	Dungu-Kukuo Central Mosque		Dungu-Kukuo Ave، Tamale
+939294	-88499	Masjid Al Emaan		Dungu-kukuo west street، Tamale
 939402	-86037			
 939421	-82237			
 939445	-92951			
 939449	-80773			
 939497	-93251			
 939542	-84563	Mallam Basha's Mosque		
+939661	-85668	Lamakara Central Mosque		Techiman Rd، Tamale
 939734	-86717			
 939747	-91112			
 939755	-82914			
@@ -163,6 +166,7 @@
 941093	-94454			
 941109	-87719			
 941133	-84607			
+941198	-81346	Masjidul Qudwah		Waterson Residential Area، Tamale
 941204	-86230			
 941209	-91325			
 941235	-91788			
@@ -174,6 +178,7 @@
 941481	-84737			
 941536	-91457			
 941560	-87990			
+941606	-85886	Masjid Assalaam		Studium street\n، Tamale
 941682	-84580			
 941707	-91981			
 941739	-88065			
@@ -249,6 +254,7 @@
 944623	-82988	Tuunaayili mosque		
 944640	-86247			
 944832	-84498			
+944958	-85522	Jisonayili Central Mosque		
 945022	-76325			
 945077	-89071			
 945092	-863			

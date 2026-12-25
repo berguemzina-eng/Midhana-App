@@ -1,3 +1,4 @@
+1060640	7599525	Munnavir Masjid		Chavakkad
 1065374	7599418	Thekke Punnayur jumma masjidmu		
 1067925	7599185	Korothayil Juma Masjid		
 1069057	7599089	Kothodu Juma Masjid		Mavinchuvadu
@@ -9,6 +10,8 @@
 1070261	7598518	puthanpally jaram		
 1070270	7598510	puthanpally		
 1070374	7595818			
+1071243	7594627	Ajmer Masjid		Ponnani
+1071256	7597760	Juma Masjid Eramangalam		Guruvayoor Althara Ponnani Road، Ponnani
 1071413	7594547	Badar Masjid		
 1072875	7594814			
 1072981	7599778	Mookkuthala Juma Masjid Salafi		
@@ -32,7 +35,7 @@
 1075315	7592976	Hidayathool Muslim Madrassa		
 1075365	7594738	"Maramuttam Juma Masjidh, purangu"		
 1075371	7592963	Rahmathlalam Masjid		
-1075537	7593021			
+1075537	7593021	Palli Padi Masjid		
 1075668	7592811	Salafi Juma Masjid		Ponnani
 1076121	7592417	Hillar Juma Masjid		
 1076480	7592529	Salafi Masjid(MES Ponnani)		Ponnani-Chavakkad-Kodungallur Highway، Ponnani(MES campus)
@@ -54,6 +57,7 @@
 1078196	7593253	Avaranpalli Juma Masjid		
 1078358	7593851	Punnathiruthi Masjid		
 1078455	7594499	Vedham Palli Juma Masjid		Ponnani Junction، Ponnani
+1078577	7599013	Thattanpadi Masjid		Palakkad - Ponnani Rd، Ponnani
 1078766	7597680	Valiya Palam Juma Masjid		
 1078844	7596309	Biyyam Mujahid Masjid		
 1078861	7596665	Biyyam Juma Masjid		
@@ -62,22 +66,28 @@
 1080868	7596615	MASJID		
 1081037	7590745	hamsath juma masjid		
 1081041	7590764	Juma masjid		
+1081565	7596380	Naripparamb Juma Masjid		Ponnani
 1081953	7596549	Nariparambu Masjid		
 1082498	7598554	Kadanchery Juma Masjid		
 1082613	7599774			
 1082666	7599352	Parappuram Juma Masjid		
+1083109	7596900	Matthur Masjid		Ponnani
 1083419	7594808	Padiyath kulangara masjid		
 1083518	7599459			
 1083919	7594672	Kurikkalpadi Masjid		
 1084480	7590080			
 1084841	7599986	"Juma Masjid, Kadakassery"		Kadakassery، Thavanur
 1085795	7595432	Palothuparambu Juma Masjid		
+1085932	7592597	Annassery Juma Masjid		Alathiyoor Pallikkadavu Road، Tirur
 1086623	7591334	puthichira jmua masjid		vettom-cheerp road، TIRUR
 1086712	7596804	"Mubarak Juma Masjid Codacal, Ajithappadi"		
+1087432	7593235	Parassery Masjid		Tirur Chemmaravattom Road، Tirur
 1088064	7589699	Muslim mosque		
 1088101	7590994	BAVUTHANGADI MASJID		
 1088301	7593062	BP Angadi Jaram		Tirur - Chamravattom، B P Angadi
 1088304	7593718	Thaikavu Mosque		Tirur-Kuttippuram Road، BP Angadi
+1088360	7597218	North Pallar Sunni Juma Masjid		Tirur
+1088460	7593082	BP Angadi Juma Masjid		Tirur Kuttippuram Road، Tirur
 1088513	7598860			
 1088654	7599166			
 1088694	7590796	ARAFA JUMA MASJID		
@@ -85,11 +95,17 @@
 1088772	7598872			
 1088840	7595173	vegaloor jumua masjid		
 1089009	7599197			
+1089074	7589378	Kanjira Kutti Masjid		Tippu Sulthan Rd، Tirur
+1089436	7597463	Alloor Juma Masjid		Tirur
 1089752	7592711			
 1089879	7591919	thekanara juma masgid		
 1089879	7591925	Masjid Bilal Ibn Rabah		
 1090051	7590630	Kottekad Ju'ma masjid		
+1090274	7588790	Velappuram Masjid		Paravanna، Tirur
+1090407	7589602	Masjiduthouheed Murivazhikkal		Murivazhikkal, Paravanna، Tirur
 1090443	7591912	Masjidul Hidayath		
+1090504	7594471	Pullur Mosque		Tirur Kuttikkalathani Road، Tirur
+1090548	7598795	Kandampara Juma Masjid		Tirur
 1090649	7590147	Masjidul Huda		Pachattiri، Tirur
 1090794	7591227			
 1090900	7592031	SUNNI MASJID		
@@ -99,6 +115,7 @@
 1091019	7597404	Karuvathkunn Juma Masjid		
 1091234	7593645	ezhur juma masjid		
 1091235	7599626	Ananthavur Juma Musjid		
+1091336	7592611	Korangath Juma Masjid		Tirur
 1091343	7592106	Salafi Juma Masjid		
 1091400	7591880	Masjid		
 1091445	7591586	mes mosqu		
@@ -120,11 +137,13 @@
 1092373	7595054	Vaniyannoor Mayinanghadi Jumua Masjid		Vaniyannoor
 1092415	7593063	Masjid		
 1092441	7595568	Muslim Mosq		Iringavoor، Tirur
+1092480	7593242	Kott Juma Masjid		Kadungattukundu Panampalan Road، Tirur
 1092636	7592549	Masjid		
 1092727	7593130	Masjidul noor		Tirur - Malappuram - Manjeri Road، Payyanangadi
 1093099	7596438	Parayil Juma Masjid		"CHERAVANNUR, THURAKKALPADI"
 1093236	7594861	Parappoothadam Jumua Masjid Plot		Cheriyamundam، Tirur
 1093472	7593533	Juma masjod		
+1093612	7597627	Bafakhy Masjid		Valavannur, Kalpakanchery، Tirur
 1093622	7593625	Thalakkadathur salafi mosque		Tirur - Malappuram - Manjeri Road، thalakkadathur
 1093860	7591163	Juma masjid		
 1093925	7591928	Juma Masjid		
@@ -132,6 +151,7 @@
 1093957	7598004	Mambra Maqam		
 1093957	7598356			
 1093987	7597436	Kadngathukundu Mahallu Jumah Masjid		
+1094024	7588061	Kaladu Juma Masjid Puthiya Kadappuram		Tippu Sulthan Road, Puthiya Kadappuram، Tirur
 1094029	7597509	Ansar Masjid		
 1094030	7597728	Town Sunni Masjid		
 1094093	7591057	Masjid		
@@ -142,7 +162,9 @@
 1094584	7599252	Paramkulam juma majsidh		
 1094648	7594143	Paraala palli		ovungal، Thalakkadathur
 1094679	7594162	makkam		Tirur - Malappuram - Manjeri Road، Thalakkadathur
+1094925	7592077	Pakara Juma Masjid		Pakara
 1095016	7599561			
+1095022	7593227	Areekad Chola Mosque		Tirur
 1095154	7591090	Tanalur Town Sunnni Masjid		
 1095184	7589958			
 1095224	7598442	Kavappura Jumamasjid		
@@ -159,18 +181,23 @@
 1096255	7597562	Sunni Masjid		
 1096307	7592341	CP Nagar Masjid		
 1096419	7592798	Vellachal Town Masjid		
+1096455	7598280	Kundanchina Juma Masjid		Tirur
 1096498	7588417	salafi masjid		
 1096519	7588583			
+1096537	7587298	Edakadappuram Juma Masjid		Tippu Sulthan Road, Tanur، Tirur
 1096705	7596098	Kuttippala Juma masjid		
 1096787	7590709	Masjid		
 1096787	7597673	Salafi Masjid		
+1096799	7599159	Variyath Masjid		Randathani Kurukathani Road, Variyath، Tirur
 1096824	7597535	Kurukathani Sunni Juma Masjid		
 1097310	7592422	Churangara Sunni Masjid		
 1097350	7595978			Kuttippala Kozhichena Road
+1097612	7597085	Masjid Rahmaniya		Masjid Rahmaniyya, Klari Po, Panikkarpadi Nilaparamba، Tirur
 1097647	7590524	Masjid		
 1097858	7598014	Kuruka Juma Masjid		kuruka-kadungathukund road
 1098144	7597127	Popular store klari moochikkal		
 1098226	7597921	klarisouth mosque		
+1098287	7598941	Juma Masjid		Kalluvettupara، Tirurangadi
 1098564	7589514	"Town Juma Masjid, Kannanthali"		Kannanthali، Tanur
 1098736	7597654	Masjidul Huda		
 1098939	7597801	Masjid		

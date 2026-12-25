@@ -5,11 +5,15 @@
 5041112	439346	Mosquée Mevlana Camii		
 5041221	439781	Al Aadin Cami		Rue de la Providence
 5041430	444456	Charleroi Milli Görüş camii- Beaux-arts		
+5041447	439107	Mevlana Camii		Rue de Trazegnies 22، Charleroi
 5041842	444559	Mosquée Sakina		
 5042006	444660	Mosquée Diyanet et centre culturel et sportif		
 5042092	445231	Al-Hidaya	مسجد الهداية شارلروا	
 5042637	455393	Mosquée Saint‑Soufi‑Ayasofya (Millî Görüş)		
+5042731	459223	Mosquée El Guraba - El Guraba Camii - مسجد الغرباء		Rue Lambot 168، Aiseau-Presles
+5042877	442644	Mosquée Arrahma Marchiennes-au-pont		Rue De Chatelet، Charleroi
 5043014	447376	Mosquée At-Touba		
+5043506	454650	Diyanet Farciennes Imami Azam Camii		Rue du Monciat 106، Farciennes
 5043664	452795	Mosquée Assakina		Rue du Wainage، Farciennes
 5045948	433739	Mosquée Assalam		
 5046549	487471	Centre Culturel Albanais « Haxhi Zeka » de Namur		
@@ -22,6 +26,7 @@
 5049362	422700	Mosquée Ennasr		
 5050199	423379	Sultan Eyüp		
 5060164	432765	Masjid As Selam	مسجد السلام	
+5064278	455839	Mosquée Assalam de Court-Saint-Etienne		Avenue des Combattants 169A، Court-Saint-Étienne
 5067020	461950	Centre Culturel Islamique d’Ottignies Louvain-la-Neuve		Avenue Georges Lemaître
 5068395	420291	Mosquée de Tubize		Rue des Frères Lefort
 5071290	460058	Mosquée de Wavre		Rue Provinciale
@@ -30,9 +35,11 @@
 5078545	432908	Bait-ul-Mujeeb		
 5078849	427976	Al Ansar-moskee		
 5079661	432090	Masjid As-Sabirin		
+5080313	494625	Moskee Asalam Al madina		Beauduinstraat 138، Tienen
 5080777	431645	Masjid Al Karam		
 5080891	493632	Arrahma		
 5082124	429434	Mosquée Al Ahibba		
+5082460	402580	Arrahma Mosque		Edingsesteenweg, 9402، Ninove
 5082509	433132	Masjid Ibn Massoud		
 5082684	433021	Masjid Al Hikma		
 5083106	437352	Mosquée El Mouhagirine		
@@ -48,6 +55,7 @@
 5084155	434201	Masjid Al Jadid		
 5084252	433350	Masjid Assounnah		
 5084302	431274	Mosquée El Ghofrane		
+5084333	433763	Mosquée assounna		Rue Bissé 16، Anderlecht
 5084344	438779	Grande mosquée de Bruxelles - Grote Moskee van Brussel		
 5084552	433331	Mosquée Al Fath		
 5084616	434221	Masjid Al Abidin		
@@ -90,6 +98,7 @@
 5086878	437528	Xhamia e Besimit		
 5086909	436880	Mosquée Kouba		
 5086976	436042	Mosquée Arrahma		
+5086995	436189	Balkan Camii Brüksel		Avenue de la Reine 164، Bruxelles
 5087038	429033	Mosquée Al-Inâba		
 5087111	430036	Masjid Malik bin Anas		
 5087143	437716	I Romani Dzamija Ebu Hurejra		
@@ -103,11 +112,15 @@
 5088158	470369	IMSAL		
 5088167	434679	Mosquée Raja		Rue de Ter Plast - Terplaststraat
 5088235	446739	Al Islah Moskee		Hoogstraat
+5088354	471901	مسجد السلام - AlSalam moskee - مزگەوتی ئاشتی		Diestsesteenweg 72C، Leuven
 5088471	469502	Moskee Al Fath		Penitentienenstraat، Leuven
 5088808	446653	BIF Zaventem Camii		Diegemstraat
 5088915	438509	Masjid Ar Rayane		
 5089348	470456	Al Ihsaan Moskee		Kolonel Begaultlaan، Leuven
 5089520	443483	Masjid Youssef		
+5090956	435310	Strombeek-Bever Hicret Camii		Devillegasstraat، Grimbergen
 5093421	442640	Annasr		Mechelsesteenweg
 5093567	442630	Rahman Camii		Cyriel Buyssestraat
 5094050	404410	Moskee Aalst (Masjid El-Muslimeen)		
+5098393	483150	Moskee Al Salam		Cmt Aarschot, Sasstraat 23، Aarschot
+5098740	482685	Moskee Al Salam		Cmt Aarschot, Sasstraat 23، Aarschot

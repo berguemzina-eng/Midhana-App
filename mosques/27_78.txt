@@ -2,8 +2,20 @@
 2710986	7858742	Masjid		
 2713770	7856558	Saiyad Baba		
 2714374	7800907	masjid		
+2714429	7841064	Mohammadi Masjid		243/1324, Masroor Ganj Rd، Firozabad
+2714915	7837983	Masjid Labour Colony		Labour Colony، Firozabad
+2714972	7840598	Sabri Masjid		Ward No.69، Firozabad
+2714986	7806322	Faizan E Madina Masjid		Taj Nagari 2, Tajganj، Agra
+2715061	7839725	Jama Masjid Firozabad		Sadar Bazaar Rd، Firozabad
+2715074	7840793	Masjid Ghalib Nagar		Raahi، Firozabad
+2715232	7804282	Badi Masjid		pakki sarai، Agra
 2715910	7803649	Minar wali Masjid		
+2716383	7800395	Namner Masjid		Chavani Road,Namner Road Opp.Pratap Pura، Agra
+2716765	7803738	Mosque of Diwanji Begum		Dr Shyamlal Marg، Agra
 2716784	7801556	Mosque		
+2716868	7803875	Masjid Barah Khamba		Purani Mandi, Tajganj، Agra
+2716955	7800465	Eidgah Masjid		Ajmer Rd، Agra
+2717068	7804034	Fatehpuri Masjid		Siraj Dokadia Rd، Agra
 2717501	7804070	Taj Mahal Masjid	مسجد تاج محل	
 2717629	7801197	Purani Masjid		
 2717691	7804839	Hazrat Ahmad Shah Bukhari Rahmatullah Aleh Dargah		Near Secret Temple Taj View، "Agra, Uttar Pradesh"
@@ -12,22 +24,75 @@
 2717942	7802259	Nagina Masjid		
 2718010	7800408			
 2718034	7802171	Moti Masjid		
+2718047	7801657	Masjid-Bijli Ghar		Gwalior Road، Agra
+2718100	7800950	Masjid Abdullah		Agra
 2718204	7801615	Jama Masjid		Jana Masjid Road
+2718265	7800602	Mosque		Agra
 2718560	7800130	"Masjid, Nagar Pracharni"		
+2718628	7801502	Mosque		1/89, Johari Bazar Rd، Agra
 2718919	7803089	masjid		
+2719050	7802528	Masjid Kaserat Bazar Agra		masjid kaserat bazar ( kaserat bazar ) Agra، Agra
+2719726	7801595	Masjid-Peer Kalyani		Gadhapura Road، Agra
 2720735	7803053	Lal Masjid		
 2720773	7804374	4 Shayad		
 2721214	7800504	mazaar-e-muqaddas shaheed-e-saalis		
 2721232	7800480	Qazi Nurullah Shustari		Agra
 2721233	7800469	Mazaar Shaheed-E-Salis		"Dayal Bagh Road , New Agra"، Agra
+2721529	7823777	Pachori Mosque		Saraswat Enclave, Railway Station Road، Tundla
+2722577	7811782	Jama Masjid		Near Red Fort، Agra
 2723043	7804881			
 2731986	7866572	Masjid		
+2735264	7820255	Usman Ali Jama Masjid Barhan Agra		Barhan، Agra
+2762927	7887013	Jama Masjid		Jama masjid Mohalla، Patiyali
+2773134	7894542	Masjid Quba		Patiyali
+2773757	7894250	Masjid E Mohammadi		Mohallah Imam Bakhsh, Salafi Masjid Road، Patiyali
+2775145	7894698	Samaspur Masjid		Shamaspur، Ganj Dundwara
+2781140	7864755	Jama Masjid		Sh 33، Kasganj
+2782477	7866983	Bhitauna Masjid		Bhitauna، Kasganj
+2786770	7806455	Wajid Masjid		Mullapura, Bhujpura، Aligarh
+2786959	7805538	Ali Masjid		64/2, Ashiq Ali Rd، Aligarh
+2787436	7806619	Pili Kothi Masjid		Aligarh
+2787675	7807585	Hathras Adda Masjid		Aligarh
+2787775	7806839	Takiye Wali Masjid		Aligarh
+2787905	7806242	Kureshiyaan Masjid		Aligarh
 2787954	7806657	Jama Masjid		Near Aligarh National Hospital، "Aligarh, Uttar Pradesh"
+2787967	7806814	Shishe Wali Masjid		Aligarh
+2788000	7808000	Bilaali Masjid		Gol market, Hamdard nagar A، Aligarh
+2788208	7804839	Ek Minar Masjid		Aligarh
+2788381	7805387	Lal Masjid		लाल मस्जिद, खैर रोड، Aligarh
+2788539	7807192	Moti Masjid		Mamu Bhanja Road، Aligarh
+2789013	7806541	Shivpuri Masjid		Aligarh
+2789211	7806789	Sarai Rehman Badi Masjid		Aligarh
 2789330	7807237	DARGAH BABA GURJAR MIYA		
 2789340	7807229	BARCHI BAHADUR GRAVE		
+2789384	7808099	Chatari Masjid		Marris Rd، Aligarh
+2789675	7808817	Islamabad Masjid		Aligarh
 2789739	7807236	MOSQUE DARGAH HAZRAT MASOOM MIYAN RAHMATULLAH TALA ALIAH		
 2789741	7807204	DARGAH HAZRAT MASOOM MOSQUE		
 2789773	7807257	MAHMOUD MOSQUE		
+2789948	7808114	Masjid Rahat Kada		Iqbal Bagh, 761/1, Diggi Rd, behind Musharraf Manzil, near Women's College، Alig
+2790389	7808700	Noor Manzil Masjid		Noor Manzil, Dodhpur Road, Amir Nishan، Aligarh
 2790624	7808102	Al City Masjid		Dodhour Road، Aligarh
 2790745	7807203	Jama Masjid		
+2790819	7809160	Husaini Masjid		4/970, 4/273, Kela Nagar، Aligarh
+2790928	7809099	Masjid Zohra Bagh		4/228, Zohra Bagh Rd، Aligarh
+2791000	7808091	Sir Syed Masjid		Aligarh Muslim University Complex، Aligarh
+2791149	7806110	Alam Bagh Masjid		Aligarh
+2791154	7808705	Badi Masjid SS Nagar (Masjid Anwar)		Aligarh
+2791195	7806554	Bhamola Mosque		Bhamola Alam، Aligarh
+2791238	7808184	MM Hall Mosque		Aligarh
+2791545	7809636	Hamza Colony Masjid		Aligarh
+2791626	7809218	Masjid Khairul Bashar		Aligarh
+2791648	7806631	Raza Masjid		20 Gali No 1، Aligarh
+2791757	7809551	Masjid Ayesha		Aligarh
+2792336	7808053	Faiz E Aam Masjid		Aligarh
+2792476	7807728	Big Masjid		Aligarh
 2792585	7807651			
+2792853	7808028	Noor Muhammadi Masjid		hamdard Nagar - A، Aligarh
+2793145	7807046	Nizzamuddin Masjid		Patwari Colony, Patwari Ka، Aligarh
+2793217	7808158	Masjid nabi kareem		Aligarh
+2793253	7807160	Madina Masjid		Street Number 9، Aligarh
+2793329	7807637	Rabiya Masjid		Gali Number 3، Aligarh
+2793399	7807498	Usmania Masjid		Aligarh
+2793558	7808451	Haji Tahir Masjid		Aligarh
+2793645	7808078	Masjid E Albarkaat		Anupshahr Road، Aligarh

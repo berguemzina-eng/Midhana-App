@@ -1,32 +1,52 @@
 -683887	10588375	Mushola		
--683577	10588699			
+-683625	10588027	Masjid Cikiruhwetan		Jalan Raya Muara Binuangeun، Lebak
+-683577	10588699	Masjid Daarul Muttaqien		
+-681873	10584136	Musholah Cilukut		Kp. Cilukut rt/rw - 01/05, Desa, Ko cilukut، Pandeglang
 -681506	10548583			
 -680688	10550195			
+-680618	10586375	Masjid Jami Nurul Huda		Pandeglang
+-680282	10591026	Masjid Jami Nurul Ikhlas		Lebak
 -680123	10550387	Masjid Jami Nurul Huda		
 -679962	10550666	Mushola Nurul Amal		
+-679961	10593548	Masjid Baiturohim		Jl. Raya Binuangeun-Malingping، Lebak
 -678723	10550766			
 -677712	10550761			
+-677581	10585268	Masjid Baiturrahman		Kp.Batujaya No.Des، Pandeglang
 -676725	10550628			
+-675486	10584229	Masjid Jami Nurul Falah Cileungsir		Kp. Cileungsir Ds Sukamulya Cikeusik، Sumurbatu
 -673791	10551276	Masjid Al Ikhlas		
--672984	10552686			
+-673103	10592133	Masjid Jami Baitul Muslimin Parungsari		Kp. Parungsari Rt/Rw. 002/002 Ds. Parungsari، Malingping
+-672984	10552686	Masjid Al-Muttaqin - Cipining		
+-672849	10587165	Masjid Besar at Taqwa		Jalan Raya Cikeusik، Pandeglang
+-672412	10566999	Masjid Al-Muawanah - Ciburial		Ciburial
+-672347	10566743	Masjid Jami Al-Mubarok		Unnamed Road، Pandeglang
 -671412	10554739			
 -670655	10554286			
+-670586	10571507	Masjid At-Taqwa Cibaliung		RT.001/RW.003، Pandeglang
 -670253	10571636			
+-668445	10556729	Masjid Nurul Iman		Jl. Taman Nasional Ujung Kulon، Pandeglang
 -668303	10557101			
+-668071	10597279	Masjid Jamie Darul Hikmah		kp. Pasar baru, kerta, banjarsari, lebak, banten، Kecamatan Banjarsari
 -667250	10557710			
+-667110	10584809	Masjid Leuwibalang		Unnamed Road، Pandeglang
 -665878	10560331			
+-664964	10588097	Masjid Cikawung		Kp cikawung kidul, RT.002/RW.006، Pandeglang
 -664638	10561216	Masjid kampung Cisaat barat		
 -664422	10561757	Masjid campaka barat		
 -664402	10562297	Masjid Nurul Palah		
 -663619	10560978	Al Iklas		
 -663356	10562137	Bani Anwar		
 -663209	10561325	Baiturrohman		
+-662290	10598387	Masjid Al-Ikhlas		Lebak
+-662005	10566872	Masjid Ci Geulis Barat		Desa.Karang bolong, barat، Pandeglang
+-661910	10598249	Masjid Jami Nahjilqowim		Lebak
 -661001	10562053	Al-Jannah		
 -660327	10564528	Solahuddin		
 -660261	10562345	Nurul Firdaus		
 -660021	10562317	Roudhotussolihin		
 -659923	10562843	Al-Barokah		
 -659765	10563059	Majlis Ta'Lim Al-Muttaqin		
+-659717	10590314	Masjid Agung Al-Falah DUKUH Pasanggrahan		Kotadukuh، Pandeglang
 -659703	10563343	Nurul Fallah		
 -659551	10563143	Miftahussurur		
 -657700	10563818	Mushola Al Amin		Pandeglang
@@ -34,6 +54,12 @@
 -656693	10562556	Nurul Huda		
 -656412	10561869	Rudotul Ikhsan		
 -656407	10563202	Masjid Baiturohman		
+-656165	10579603	Masjid Bojen Jengkol		Pandeglang
+-656047	10575703	Masjid Agung Baiturrahim Sobang		jalan lingkar kecamatan sobang، Pandeglang
+-654651	10582469	Mushola Sukajaya - Seuseupan		kp Sukajaya، Pandeglang
+-654579	10582013	Masjid Nuruttaqwa		Pandeglang
+-654414	10582871	Mushola Sukamulya - Seuseupan		Pandeglang
+-654387	10584956	Masjid Ar-Raudhah Rancajaya		Pandeglang
 -654098	10564372			
 -653841	10579866			
 -653427	10577942			
@@ -42,22 +68,47 @@
 -652796	10568247			
 -652726	10574797			
 -652594	10575690			
+-652542	10596460	Masjid Supakalas		kp supakalas، Pandeglang
 -651761	10581870			
+-651424	10581522	Musholla Amani		Jl. Raya Tlk. Lada، Pandeglang
+-651299	10567729	Masjid Nur Asyifa		Jl. Raya Tj. Lesung، Pandeglang
 -650970	10593628			
 -650630	10582208			
 -650622	10581384			
 -650538	10597066			
 -650472	10578785			
+-650193	10595841	Masjid Nurul Huda		Karoya, Picung، Pandeglang
+-650149	10598442	Masjid Darussunnah PICUNG		Cijolang، Pandeglang
+-649939	10589276	Mushola Kimiskam		kimiskamTurus, Indonesia، Pandeglang
+-649655	10583406	Masjid Nurul Hayat		Pandeglang
+-649397	10595139	Masjid Kampung Nambo Pasir		Jl. Raya Kadubera، Pandeglang
+-649395	10579354	Masjid Baiturrohman Neglasari		Pandeglang
 -648731	10580213			
+-647581	10591302	Masjid Al-Barokah Pasir Apus Desa Pasirpanjang		Pandeglang
+-647089	10599960	Masjid Al-Hidayah		Pandeglang
+-645724	10598650	Masjid Al-Hijrah Dahu		Dahu Mekarsari Bojong، Pandeglang
+-644633	10585216	Masjid Jami Al-Akahfi		Pandeglang
+-644627	10599641	Masjid Jami An-Nur		Jl. Raya Malingping، Pandeglang
 -643433	10585701	Masjid Nurul-Huda Pagelaran		
+-642536	10593847	Masjid Jami At - Taqwa		Jl. Raya Kadubera، Pandeglang
 -642354	10598782			
+-642111	10594389	Masjid Al-Ikhlash		Kp Mulyasari No.Ds، Pandeglang
 -640558	10588416	Masjid Jami Baitul Muttaqin		
+-640329	10582783	Masjid Al-Barokah		Jalan PLTU Labuan، Pandeglang
+-640202	10599243	Masjid Al Abror Dukuh Mukid		Pandeglang
+-640104	10599453	Masjid Baitul Muksinin		Kp. Kebonpinang Ds. Saketi Kec. Saketi، Pandeglang
+-640025	10584640	Masjid Pasir Tengah Bama		Pandeglang
+-639963	10596213	Masjid Al-Mubarokah		Jl. Raya Labuan - Pandeglang No.10، Pandeglang
+-639909	10588774	Masjid Raudhatul Jannah		Pandeglang
+-639638	10588435	Masjid Cirumput Cikedal		Pandeglang
 -639538	10583369			
 -639512	10595282	Masjid Jami Al-Ikhlas		Pandeglang
 -639465	10588046	Majelis Taklim Kadu Kolecer		
 -639445	10588033	Masjid Kadu Kolecer		
 -639429	10586322	Masjid Al-Ikhlas Kp. Cireundeu		
 -639429	10591479			
+-639424	10594168	Masjid Jami Miftahul Jannah		Jalan Raya Labuan، Pandeglang
+-639380	10589899	Masjid Raya Ciparasi		Pandeglang
 -639155	10595557			
 -639125	10586468	Masjid Al-Jihad Kaduoncog		
 -639095	10586945	Musholla Kadubadak		
@@ -74,26 +125,35 @@
 -638811	10587311	Masjid Al-Ikhlas Kaduhappa		
 -638710	10595598			
 -638495	10587089	Masjid Jerenong		
+-638475	10593936	Masjid As-Sholihin Kananga		Pandeglang
 -638436	10590813			
 -638304	10590817			
+-638292	10583598	Masjid Al-Ikhlas		Pandeglang
 -638215	10590978			
 -638202	10587533			
 -638096	10594084			
+-638061	10582693	Masjid Jami' Al-Istianah		Pandeglang
+-637876	10591409	Masjid Mujahidin		Jl. Ciputri، Pandeglang
 -637858	10589989			
 -637669	10582720	Mushala At Taubah		
 -637595	10592271			
 -637493	10591802			
 -637373	10591790			
+-637324	10582619	Masjid Al Mustaghfirin		Pandeglang
+-637312	10591969	Masjid Agung Menes		Jl. Perintis Kemerdekaan No.02، Pandeglang
 -637284	10589737			
 -637276	10591535			
 -637234	10582770	Masjid Al Ittihad		
+-637220	10583205	Masjid Al-Muhajirin		Citanggok, Caringin, Labuan، Pandeglang
 -637188	10589507			
 -636894	10588822			
+-636829	10588558	Mushola Al Istiqomah PBI Cening		Jl. Raya Cening، Pandeglang
+-636753	10589059	Masjid Cening		Jl. Raya Cening No.16، Pandeglang
 -636712	10593468			
--636671	10582419			
--636412	10589878			
+-636671	10582419	Masjid Teluk Labuan		
+-636412	10589878	Masjid Jami Al Ikhlas Kp. Nanggung		
 -636250	10599970			
--636051	10590324			
+-636051	10590324	Masjid Al Jannah		
 -635903	10593128			
 -635811	10591824			
 -635783	10591499			
@@ -113,10 +173,13 @@
 -633882	10593814			
 -633861	10593354			
 -633692	10593148			
+-632997	10583353	Masjid Caringin		Jl. Raya Labuan - Carita، Pandeglang
 -632987	10594152			
 -632968	10592982			
+-631869	10583930	Masjid Al Mukhlisin		Pandeglang
 -631578	10584090	Masjid Jami Al Khusaeni Carita		
 -630553	10584449	Masjid At-Taqwa Cangkara		
+-629965	10596890	Masjid Jami Baitul Mutaqin		kp. ciporokoy، Pandeglang
 -629762	10599464			
 -629377	10583849			
 -629235	10599616			
@@ -126,19 +189,25 @@
 -627730	10598781			
 -623305	10583181	Masjid Al Mughfiroh		
 -623098	10583149	Masjid Al Munawaroh		
+-622763	10596301	Masjid Karenceng		Serang
 -622336	10594436			
--621881	10594389			
+-622089	10594677	Masjid Kampung Parigi		Serang
+-621881	10594389	Masjid Citaman		
 -621787	10594975			
 -621703	10594786			
 -621456	10585924			
+-621436	10595163	Masjid Darul Ahkam		Jln. KH. Suhaemi Darul Ahkam Kp. Sawah, Ds، Serang
+-621333	10595518	Masjid Jami Al Husna		Kampung Pasar Sore, Citasuk, Padarincang، Serang
 -621037	10590909			
 -620911	10583412	Masjid Jami' Nur Abdillah		"Serang, Anyer"
+-620734	10592469	Masjid Nurul Huda		Serang
 -620517	10584876			
 -620217	10586482			
 -620210	10584554			
 -620195	10586575			
 -620026	10584289			
 -619980	10589500	Masjid Abdul Malik		
+-619897	10589439	Masjid Tholibah NFBS		Bantarwaru
 -619851	10589764	Masjid Al Khairiyah		
 -619422	10589845			
 -619400	10584327			
@@ -152,16 +221,21 @@
 -615329	10591980			
 -614235	10591029			
 -614163	10591489			
+-614055	10586416	Masjid Al-Muin		Jl. Raya Palka، Serang
 -613876	10591202			
 -613476	10590403			
 -613455	10586514	Masjid Jami Al Muqorrobin		
 -613052	10586515	Masjid Raya Cinangka		
+-612476	10589619	Masjid Ar-Ridho		Jl. Makam KH. Syam'un'، Serang
 -611812	10587898			
 -611807	10589590			
+-611796	10598846	Mushola Baituttaqwa		Serang
 -611618	10587445	Masjid Tawakkal 'Ala Allah		
--611391	10587812			
+-611430	10587972	Masjid Al-Kautsar		Cinangka، Serang
+-611391	10587812	Masjid Al-Ikhlas		
 -611276	10589610			
 -611103	10588378			
+-610561	10598120	Masjid al Furqon. Kp.kadutukon		Serang
 -609685	10596645			
 -609568	10596540			
 -609565	10597012			
@@ -171,6 +245,7 @@
 -609475	10596866			
 -609457	10597054			
 -609409	10596992			
+-609369	10588182	Masjid al-Muqarrabin		Serang
 -609328	10597008			
 -609218	10597035			
 -609125	10588386			
@@ -202,13 +277,15 @@
 -606236	10590190	Musholla AL Hikmah		Kampung Samboja RT.02/01
 -605652	10594625			
 -605627	10593198	Masjid Alhamdulillah		
+-605552	10591860	Masjid Al-Hikmah		Gudang Areng, Anyer - Banten Indonesia 42466، Serang Kabupaten
 -605403	10594158	Masjid Alfurqon		
 -605312	10598393	MASJID AL IKHLAS		
 -605294	10592250	At Taubah		
+-605244	10592403	Mushola Baituttaqwa		Kp. Pakojan، Serang Kabupaten
 -605156	10595051	Masjid Nurul Hidayah		
 -605154	10598521	MASJID BAITUL MUTTAQIN		
 -605063	10595126	Musholla Nurul Iman		
--605052	10592408			
+-605052	10592408	Masjid Almuqorrobain		
 -604924	10595126	Masjid Nurul Yaqin		
 -604724	10594886	Masjid Nurul Huda		
 -604705	10593176	Masjid Nurul Amal		
@@ -234,13 +311,16 @@
 -603671	10597696	MASJID AL IKHLAS		
 -603575	10599888	MASJID RAUDHATUL HIDAYAH		
 -603476	10597333	MASJID JAMI'UL FATAH		
+-603456	10593839	Masjid Al-Asri		Jl. Brigadir Jenderal Katamso No.40، Cilegon
 -603424	10599287	MASJID SOBONG		
 -603389	10596526	Masjid Al-Abror Link Cilurah		
 -603382	10597595	MASJID AL MUHAJIRIN		
 -603364	10599757	MASJID KARANGJETAK KIDUL		
+-603348	10593812	Masjid Al Fathe Asahimas Chemical		Cilegon
 -603222	10599474	MASJID NURUL IMAN		
 -603215	10597507	MASJID AL FAIZIN		
 -603091	10597124	Masjid Serang Ilir		Jalan Lingkar Selatan، Cilegon
+-603051	10596629	Masjid Terapung Banten		Anyer، Cilegon
 -603034	10599744	MASJID KARANGJETAK LOR		
 -602907	10596930	MAJID AL KAUTSAR		
 -602871	10596603	MASJID AL JABARIYAH		
@@ -248,6 +328,7 @@
 -602765	10597001	MUSHOLA NURUL MUTTAQIN		
 -602676	10596860	MASJID BAITURROHMAN		
 -602674	10594963	Masjid Ar-Rahman Rombongan		
+-602638	10596436	Masjid Jami al Abror		Cilegon
 -602609	10599726	MASJID AS SAFINAH		
 -602592	10598617	MUSHOLAH		
 -602538	10599129	Masjid Baiturrahim		
@@ -271,6 +352,9 @@
 -601559	10598292	MUSHOLAH		
 -601553	10598510	Masjid Ar Rahman		
 -601502	10599450	Mushola Al Furqon		
+-601480	10598877	Mushola Al ikhlas		Jl. Sunan Bonang No.46، Cilegon
+-601448	10595735	Masjid Al Bahr		PT. Krakatau Bandar Samudera، Cilegon
 -601334	10598785	Mushola Baitul Mutaqien		
 -601238	10598374	Mushola At Taqwa		
+-601228	10598730	Mushola Al-Hikmah		Jalan Sunan Bonang, RT. 04/01, Link. Penauan, Kelurahan Kubangsari, Kecamatan Ci
 -601134	10598944	Masjid Al Fattah		

@@ -1,19 +1,32 @@
 5561564	-449948	Ayrshire Central Masjid		Hill Street، Kilmarnock
 5563944	-481109	AFECC Ardrossan		Ardrossan
 5576969	-433665	East Renfrewshire Islamic Centre		Ayr Road، Glasgow
+5577161	-415368	East Kilbride Islamic Centre		4 Alison Lea، Glasgow
+5577232	-403678	Hamilton Mosque		10 Avon St، Hamilton
 5579500	-427272	Clarkston Community Centre		Stamperland Gardens، Glasgow
+5582097	-417450	Faizan E Ali Masjid Cambuslang		28 Somervell Street، Glasgow
 5582565	-428260	Tantallon Road Mosque		Tantallon Road، Glasgow
+5583366	-425909	Al-Hoda Islamic Centre		65 Albert Rd، Glasgow
+5583398	-426150	Mosque Khizra		69 Albert Rd، Glasgow
 5583473	-426272	AFECC Glasgow		Dixon Avenue، Glasgow
+5583625	-424880	Darbar E Hussain Islamic Centre		Glasgow
+5583688	-426189	Madni Masjid		0/1, 196 Langside Rd، Glasgow
 5583937	-427367	Zia Ul Quran Centre		Kenmure Street، Glasgow
 5584013	-427843	Madrasa Taleem ul Islam		
 5584049	-426052	Khazra Central Mosque		
 5584178	-417773	Al-Tawheed Mosque		Braidfauld Street، Glasgow
-5584262	-426997			Glasgow
+5584262	-426997	Masjid Noor Glasgow		Glasgow
+5584452	-443472	Paisley Central Mosque		22 Wellmeadow St، Paisley
+5584570	-428915	Masjid Al Haram Makkah		Glasgow
 5585069	-429918	Ibrahim Masjid		Paisley Road West، Glasgow
 5585244	-425095	Glasgow Central Mosque		Mosque Avenue، Glasgow
 5585345	-426111			
+5585396	-419726	Al-Huda Islamic Centre Glasgow		1181 Duke St، Glasgow
 5586130	-400508	Islamic Society of Airdrie & Coatbridge		Quarry Street، Coatbridge
 5586601	-429003	Bait-Ur-Rahman Mosque		Haugh Road، Glasgow
+5586761	-440244	Masjid Darul Quran Islamic Centre		218 Paisley Rd، Renfrew
+5586942	-427329	Shia Asna Ashri Islamic Centre		19 Ashley St، Glasgow
 5587147	-427189	Al Furqan Mosque		Carrington Street، Glasgow
 5588222	-436373	Masjid Umar		Burnham Road، Glasgow
+5590112	-440834	Central Masjid Abu Bakr		55 Dumbarton Rd، Clydebank
 5595876	-401204	Islamic Education Trust Cumbernauld		Craighalbert Way، Cumbernauld

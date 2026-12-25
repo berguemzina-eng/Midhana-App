@@ -2,17 +2,27 @@
 4200395	2095685	Арабати баба-теќе		Љуботенска، Tetovo
 4200492	2062610			
 4200573	2096676	Шарена Џамија		Браќа Миладинови، Tetovo
-4200846	2096790			
-4200931	2096185			
+4200624	2096978	Bunte Moschee		Тетово
+4200846	2096790	Xhamia Gam Gam		
+4200931	2096185	Xhamia “ MUHAREMÇE “ Tetovë		
+4200997	2096328	Xhamia E Madhe		Gjoce Stojcheski 37، Тетово
 4201050	2041830			
+4201096	2097340	Xhamia "Eski"		Probishtipska، Тетово
+4201147	2096916	(Saat Camii) (Clock Mosque) XHAMIA E SAATIT		Clock Mosque، Тетово
 4201168	2039816			
+4201213	2094411	Xhamia e Gajres		Гајре
 4201299	2056186			
 4201331	2088565	Џамија Попова Шапка		
 4201366	2058747	Xhamia Hoxhës		
+4201386	2097453	Xhamia e Tabhanes		Mirce Acev Tetova، Тетово
 4201627	2066102	Xhami		
 4201715	2036301			
+4202039	2097934	Xhamia e Re - Drenovec		Саво Тасески 83، Тетово
+4202206	2098576	Old Mosque Drenovec		R1203 45، Тетово
+4202515	2094375	Banja e Tetovës - Xhamia e Banjës		Tetovo، Tetovo
 4202684	2054963			
 4202846	2064559	Xhamia e fshatit Mlikë		Muljovci، Dragash
+4203242	2099787	Xhamia e Xhepçishtit		Auto Elektrik Champion, Џепчиште 203، Тетово
 4203574	2041915			
 4203989	2043491			
 4204293	2062941			
@@ -27,10 +37,11 @@
 4206225	2065365	Hysen HOXHA		
 4206301	2065522			
 4206604	2059509			
+4206733	2002173	Xhamia Fushë Arrëz		Xhamia Fushe Arrez , Puke، Pukë
 4206963	2066030			
 4207221	2044225			
 4207244	2060617			
-4207353	2041932			
+4207353	2041932	Xhamia Kukës		
 4207693	2042648	Xhamia e Re		
 4207786	2070516			
 4207791	2047064			
@@ -38,19 +49,20 @@
 4207975	2068501			
 4207989	2030739			
 4208472	2061861			
-4209179	2061431			
+4209179	2061431	Džamija "Mehale-i kebir" Gornja Rapča		
 4209227	2069761			
 4209727	2064634			
 4209916	2071645			
 4210091	2023252			
 4210253	2069002			
+4210434	2003700	Xhamia Kryezi		Fshati Kryezi Puke، Pukë
 4210826	2072596	"Xhamia ""Mehmet Kukliu"""		Luftëtarët e Lirisë، Brodosane
 4210889	2072006	"Xhamia ""Rexhep Ismaili"""		
 4211044	2049646			
 4211137	2027357			
 4211647	2068321			
 4211966	2051707			
-4212706	2069705			
+4212706	2069705	Xhamia e Brrutit të Madh		
 4212823	2069946			
 4212841	2071266			
 4212905	2075560			
@@ -85,6 +97,7 @@
 4220061	2072749	Xhamia e Dëshmorëve dhe Martirëve		Bashkim Sukaj
 4220208	2073320	Xhamia		
 4220322	2070852	Xhamia Pamvarsia		
+4220343	2072737	Xhamia Ebu Bekri r.a. - Prizren		Prizren
 4220359	2071809			
 4220616	2073422			
 4220831	2073788			
@@ -104,20 +117,25 @@
 4221210	2074523	Xhamia e Maksut Pashes		
 4221283	2074987			
 4221329	2073418			
+4221390	2073970	Nova Dzamija-Xhamia e Re		Lubizhde، Prizren
 4221392	2074163	Mosque Katip Sinan Qelebi		Adem Jashari، Prizren
 4221451	2074751			Yunus Emre
+4221505	2073305	Emin Pasha Mosque		Prizren
 4221539	2074440	Xhamia e Terxhymen Iskenderit (Dragoman)		
 4221842	2077255			
 4222020	2071258			
 4222039	2073320	Xhamia Antalia		
+4222283	2074138	Džamija Uhud-Prizren		Ersan Mazreku، Prizren
 4222593	2072496			
 4222821	2071927			
 4222958	2081046			
-4223316	2071703			
+4223104	2076064	Xhamia Aliu r.a		Rr. Driton Ferati, Bushatlint Nr.262، Prizren
+4223316	2071703	Xhamia Deshmoret e Arbanes		
 4223323	2061216			
+4223475	2073690	Xhamia Ymer Prizreni		81 Agim Shala، Prizren
 4223569	2045841			
 4223636	2065987			
-4223778	2077069			
+4223778	2077069	Nova Dzamija-Xhamia e Re		
 4224170	2068146			
 4224588	2037460			
 4224599	2065502			
@@ -143,7 +161,7 @@
 4230745	2070742			
 4231024	2047795			Sylë Gutaj
 4231953	2063875			
-4232086	2071971			
+4232086	2071971	Mamuşa Yeni Camii		
 4232526	2069632	Xhamija Reti e Poshtme / Donje Retimlje		Shtabi
 4232659	2092137	Xhamia Vraniq		
 4233084	2072775	Mamuşa Merkez Camii		Saat Kulesi Sokak، Mamuşa
@@ -160,21 +178,23 @@
 4235508	2007894			
 4235666	2059553	Xhamia e Fshatit		18 Korriku، Fortesë\Bellacërkë
 4235849	2075970			
+4235860	2082500	Xhamia e Samadraxhës		Samdraxh، Suharekë
 4235896	2082685	Xhamia e Bardhe		Brigada 123، Suharekë
 4235928	2092394			
 4235979	2033343			Gani Sadrija
-4236009	2066152			
+4236009	2066152	Xhamia e re Brestovc		
 4236357	2074039	Xhamija		Nexhmedin Hoti، Samadrexhë
+4236578	2041706	Xhamia e Hadumit		Hysni Dubrava، Gjakova
 4236964	2071657	Xhamia e Opterushes		
 4236976	2042025	Tyrbja e Tahir Efendisë		
 4237144	2043011			
 4237146	2035180	Tyrbja e Dervish Danës		
 4237463	2043370	Xhamia e Kusarve		
-4237509	2042553			
+4237509	2042553	Xhamia Mulla jusuf		
 4237521	2044203	Teqja e Sheh Shefqetit		
 4237639	2043787	Teqe		
 4237672	2043666	Tyrbe		
-4237675	2042800			Faik Pruthi
+4237675	2042800	Xhamia e Fetah Agës		Faik Pruthi
 4237703	2043195	Xhamia e Mahmut Pashës		
 4237733	2043358	Teqja Helvetiane e Sheh Halitit		
 4237737	2043476	Xhamia e Sefes		
@@ -207,13 +227,14 @@
 4240163	2065621	Shejh Iljaz Rifai Masjid		Shejh Ilijazi، Rahovec
 4240270	2065572	Xhamia e Kasumit		
 4240289	2065640	Xhamia e Sokolit		
+4240290	2041802	Xhamia Dardani		VillA Smajl Kuqi، Gjakovë
 4240302	2016722	Xhamia e Tropojës		
 4240662	2028385			Sadri Neziri
 4240977	2065334	Xhamia e Ef. Sylejman Kollari		Bedri Bugari
 4241053	2019287			
 4241065	2053878	Xhamia Ratkoc		
 4241493	2093170			
-4241602	2057412			
+4241602	2057412	Xhamia Vrajak		
 4241612	2013577			
 4241840	2079828			
 4242240	2075250			
@@ -222,9 +243,11 @@
 4243837	2031160			
 4243882	2060814			
 4243920	2027046			
+4244173	2083309	Xhamia e Temeqinës		Malishevë, Kosovë، Suharekë
 4244245	2044801			
 4244734	2069747			
 4244899	2072921			
+4245143	2058993	Xhamia Pastasel		Pastasel, 17 Dëshmorëve، Rahovec
 4245733	2081496	Xhamia e fshatit Bellanicë		
 4245766	2097796			
 4246097	2052477	Xhamia e fshatit Qifllak		
@@ -236,19 +259,22 @@
 4247578	2027683	Xhamia e Junikut		Junik
 4247676	2028343	Xhamia		
 4247877	2028279	Xhamia e Qokut		
+4247886	2082404	Xhamia e Fshatit Senik		Kosovo
 4248178	2027923	Tyrbe		
 4248323	2069423	"Xhamia e fshatit ""Gurbardh"""		
 4248380	2074621	Xhamia		
 4248429	2027786	Teqja e Sheh Gjaferit		Junik
+4248785	2093093	Xhamia "Fëmijët e Mahmud Sherif " Krojmir		Lipjan
 4250192	2091635	Xhamia Dëshmorët e Shalës		
 4250746	2031838	Xhamia e Prilepit		
 4251504	2029063			
 4252030	2073407			
 4253399	2031765			Sadri Vishaj
 4253645	2075427			
-4253712	2029244			
-4254172	2028629			
+4253712	2029244	Xhamia Deçan		
+4254172	2028629	"Xhamia e re" Deçan		
 4254519	2083259	Džamija Orlate		
+4254718	2089105	Xhamia “Kishnarekë”		Rr.Beqir Bajraktari، Glogovac
 4254890	2071821			
 4255020	2088610	Xhamia		
 4255776	2076875			
@@ -274,18 +300,21 @@
 4265618	2028993	Xhamia e Gjylfatynit		Peje
 4265650	2084680			
 4265690	2028457	Xhamia e Kuqe		
+4265795	2028861	Xhamia Kuqe		Naim Frasheri، Peje
 4265821	2033612	Xhamia e Qyshkit		
 4265822	2030099	Xhamia e Teftedarit		
 4265828	2029727	Mosque		Lidhja e Pejës، Pejë
 4265870	2029690	Xhamia Haxhi Beut		
 4265971	2027969	Xhamia Sahat Kulla		Lekë Dukagjini، Pejë
 4265994	2099221			
-4266019	2030013			
+4266019	2030013	Kurshunlu Mosque		
 4266034	2028370	Mosque		
 4266040	2029455	Çarshi Xhamia		
+4266084	2028876	Carshi Xhamia		Mehmet Akif Peja، Pejë
 4266140	2029253	Xhamia paminare (Mesxhidi i Madh)	المسجد الكبير	Uesli Klark
 4266189	2028502			
-4266486	2091396			
+4266486	2091396	Xhamia e Gllanasellës, Drenas		
+4267742	2090365	Xhamia e Gllanasellës, Drenas		Drenas
 4268294	2031897	Xhamia Nur e Arbreshitm		R-101ës، Pejë
 4268296	2031897	Xhamia Nur e Arbreshit		
 4268596	2077122	Muharrem Ahmeti		
@@ -298,11 +327,12 @@
 4273350	2077833	Xhamia e Llaushës		
 4274820	2079518	Xhamia e Skënderajit		
 4275317	2099469	Xhamia e Mihaliqit		
+4275993	2079113	Xhamia e Haxhilereve		Skënderaj
 4276710	2038823	Xhamia e fshatit Studenicë		Xhemë Gorqaj، Studenicë
 4276978	2093917	"Xhamia ""NUR"""		Ramadan Haziri، Kollë
 4277165	2040402	Xhamia e fshatit Vrellë		Muharrem Vuthaj، Vrellë
 4277218	2097180	Xhamia e Reznikut		Qamil Hasan Haziri، Reznik
-4278010	2048830			Zahir Pajaziti، Istog
+4278010	2048830	Xhamia e re		Zahir Pajaziti، Istog
 4278089	2048396	Xhamia		Bajram Gashi، Istog
 4278499	2060690	xhami		17 Shkurti/Februar، Istog
 4278572	2096161			
@@ -317,6 +347,8 @@
 4282034	2096767	Xhamia Karamanli		
 4282086	2096378	Xhamia Gazi Ali Beg		Bislim Bajgora، Vushtrri
 4282237	2096540	Xhamia e Qytetit		Hasan Prishtina، Vushtrri
+4282310	2096750	Xhamia "Haxhi Xhemë Zariqi" Vushtrri		Haxhi Zeka، Vushtrri
+4282599	2096077	Xhamia Haxhi Ahmet Zariqi		Rruga Adnan Shyti، Vushtrri
 4283103	2098593	Xhamia Begaj		Fitim Krasniqi، Vushtrri
 4283119	2097463	Xhamia		Mirusha، Vushtrri
 4283274	2022216	Džamija Balotići		
@@ -333,7 +365,9 @@
 4284369	2079801			
 4284451	2016676	Džamija Sultan Murat II		
 4284485	2016965	Kučanska džamija		
+4284494	2078614	Xhamia "Mulla Bajram ef. Avdiu" Broboniq		Broboniq، Mitrovica
 4284747	2094298	Xhamia Dobërllugës		
+4284869	2078964	Xhamia "Mulla Bajram ef. Avdiu" Broboniq		Broboniq، Mitrovica
 4284986	2013937	Džamija Kurpejovići		
 4285052	2012498	Džamija Seošnica		
 4285746	2083281			
@@ -346,16 +380,20 @@
 4286676	2018268	Džamija Grahovo		
 4286878	2086768	Xhamia		
 4286983	2013789	Džamija Donja Lovnica		
-4287334	2079699			
+4287036	2089329	Xhamia Frashër		Mitrovicë، Mitrovicë Jugore
+4287334	2079699	Xhamia e Koshtovës		
 4287475	2085086	Xhamia e Tavnikut		Xhevat Jusufi، Mitrovice
 4287526	2010480	Džamija Honsiće		
 4287529	2014330	Džamija Klanac		
+4287579	2083716	Xhamia Frashër		Mitrovicë، Mitrovicë Jugore
 4287614	2025312	Džamija Besnik		
+4287805	2079337	Xhamia e Koshtovës		Mitrovica
 4287817	2082852	Xhamia e Fshatit Gushavc		Kolasinska، Mitrovice
 4288005	2095671	Xhamia e Pasomës		Shemsi Sadiku، Pasomë
 4288325	2087055	Xhamia e Bajrit		
 4288401	2086501	Xhamia e Haxhi Veselit		Ukshin Kovacica، mITROvicë
-4288642	2085923			
+4288535	2086931	Xhamia Frashër		Mitrovicë، Mitrovicë Jugore
+4288642	2085923	Xhamia Fidanishte		
 4288653	2084865			
 4288665	2086740	Bajram Pasha Isa Beg		Bulevardi Mbretëresha Teutë، Mitrovicë
 4288763	2021307	Dćamija Remzo Čolović		
@@ -374,7 +412,7 @@
 4291058	2023158	Džamija Crnokrpe		
 4291148	2089971			
 4291357	2028983	Džamija Malindubrava		
-4291441	2087338			
+4291441	2087338	Xhamia e Fshatit Kelmend		
 4291762	2030978	Džamija Gornja Crnča		
 4291788	2004756	Džamija Murovac		
 4291923	2034452			Шпиљани
@@ -394,15 +432,15 @@
 4297381	2021700			Долово
 4297639	2047992	Џамија Језгровиће		
 4297912	2036356			Жупа
-4298367	2032159			Титоградска
+4298367	2032159	Džamija Na Kleču		Титоградска
 4298429	2044715			
-4298484	2033912			Светозара Марковића، Tutin
+4298484	2033912	Sultan Fatih džamija		Светозара Марковића، Tutin
 4298707	2032754			Годовски пут
 4298880	2034274			Богољуба Чукића
 4298960	2035076			Улица пет
 4299104	2033450			Суља Хамзагића
 4299146	2032656			
 4299247	2090468			
-4299347	2032874			
+4299347	2032874	Džamija Validejn		
 4299562	2013540			Ђерекаре
 4299764	2032778	Џамија Веље Поље		

@@ -176,6 +176,7 @@
 3749378	3402164	Bozkurtlar Camii		Konya
 3749404	3409182	Aksu Camii		Konya
 3749406	3403271	Hz. Ebubekir Sıddık Cami		Konya
+3749480	3404444	Sümer Camii		Ereğli
 3749675	3404881	Mevlana Camii		Konya
 3749826	3406593	Sulu Camii		Konya
 3749837	3402852	Tekbir Camii		Konya
@@ -299,6 +300,7 @@
 3761014	3497715	Zafer Sabancı Camii		Mersin
 3761397	3400814	Pınarözü Mahallesi Camii		Konya
 3761527	3492141	Yağlıtaş Cami		
+3762087	3426926	Çakmak Mahallesi Camii		Konyaereglisi
 3762272	3428736	Çakmak Mahallesi Camii		Konya
 3762500	3408810	Çiller Mahallesi Camii		Konya
 3762653	3497167	Aşçıbekirli Mahallesi Camii		Adana
@@ -341,10 +343,11 @@
 3786753	3433522	Hamzalı Cami		
 3786835	3461261	Kaynarca Köyü Camii		
 3787056	3434009	Türkmen Cami		
-3787511	3455268			
+3787511	3455268	Acigol Mosque		
 3787593	3456197			
 3788151	3455741			
 3788617	3456448			
+3788683	3455531	Bor Ulu Camii		Bor
 3789045	3456299			
 3789255	3456336	Recep Ağa Camii		
 3789345	3456080	Sokullu Mehmet Paşa Camii		
@@ -358,6 +361,7 @@
 3790437	3464296			
 3790566	3456603			Niğde
 3790865	3441629			
+3791222	3456270	Ramazan İri Camii		Mehmetçik Mahallesi، Bor
 3791376	3457146			
 3791473	3456325			
 3791786	3457348			
@@ -375,9 +379,10 @@
 3795657	3467241	Ahmet Yesevi Camii		
 3795737	3468363			
 3796075	3468104			
-3796083	3467711			
+3796083	3467711	kendirli camii		
 3796123	3470347	Hz. Hasan Cami		
 3796150	3465825			
+3796192	3467363	Niğde Rahman Camii		Niğde
 3796378	3469842	Nar Mahallesi Camii		
 3796469	3467538	Kıble Camii		Nalbantlar Sokak، Niğde
 3796495	3469327	Dedelibağ Camii		
@@ -392,12 +397,14 @@
 3796796	3468929	Rahman Camii		
 3796815	3467778	Kığılı Camii		
 3796828	3462132			
-3796854	3464837			
+3796854	3464837	El Kuddüs Camii		
 3796928	3459032			
+3796957	3468082	Niğde Dışarı Camii		Niğde
 3797162	3467935	Paşa Camii		Paşakapı Caddesi، Niğde Merkez
-3797200	3464323			
+3797200	3464323	Kardeşler Camii		
 3797375	3462154	Yeni Cami		
 3797477	3468701	Talayhan Camii		Niğde
+3797672	3465116	Kumluca Koyu Mosque		Niğde
 3797907	3468631	Emine Hatun Camii		Niğde
 3798019	3468250	Çınarlı Yağdan Camii		Recep Tayyip Erdoğan Bulvarı، Niğde
 3798154	3437669	Toki Camii		
@@ -410,9 +417,11 @@
 3798550	3469073	Hacı Arif Tuncel Camii		Niğde
 3798680	3455421			
 3798748	3475241			
-3799015	3437315			
+3799015	3437315	Istiklal Mosque		
 3799022	3476969			
+3799032	3469462	Hacı Şerife Pelit Camii		Niğde
 3799037	3469869	Hacı Şerife Pelit Cami		
+3799052	3469238	Muradiye Camii		Niğde
 3799062	3467778	Murat Erdem Camii		Niğde
 3799092	3476586	Hüdaverdü Baba Cami		
 3799162	3443590			

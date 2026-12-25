@@ -17,7 +17,7 @@
 43059	12818913			
 53849	12868544			
 55085	12861788			
-58991	12851637			
+58991	12851637	Masjid Raya Al-Jihad Bicoli		
 59136	12851396			
 59144	12851300			
 59232	12851033	mesjid raya desa kasuba		
@@ -31,14 +31,16 @@
 62923	12842527	Masjid Baru Desa Gotowasi		
 63071	12843622	Masjid Baitussalam Desa Loleolamo		
 63173	12842477	mesjid desa gotowasi		
-68793	12828802			
+68793	12828802	Masjid Raya Iqra Maba		
 69368	12827767	Musallah		
 69418	12829482	Mesjid Al-Ikhlas		
 69609	12829332	Musholah		
 70261	12828923	Masjid maba sangaji		
 82342	12824178	Mesjid		
 82635	12824133	Mesjid		
+87593	12828707	Masjid Desa Buli Karya		Buli Karya، Halmahera Timur
 87687	12828844			
+88870	12829821	Masjid Al-Muhajirin Antam		Halmahera Timur
 91701	12837117			
 96937	12846151			
 97151	12851955			

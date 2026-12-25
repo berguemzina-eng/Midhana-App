@@ -1,13 +1,23 @@
 3102490	7568716	Maseet Baba Roshan Shah		
+3102495	7577910	Sunni Sabri Jama Masjid		Nur Mahal Road، Phillaur
+3114250	7587432	Shahi Masjid Dhandwar		Shahi Masjid St، Phillaur
 3119806	7574105	Darbar Naugajja peer rutbe Shah ji		Villages Link Road، Bhanoki
 3121293	7544588	Yahar Wli		
 3121430	7542376	Khanga Dargah		
 3121495	7519398			
 3122181	7576995			
 3124895	7506337			
+3128963	7562736	Station Masjid		20, Kasturba Nagar، Jalandhar
+3129361	7565440	Masjid Elahi Shah		NH-1 Service Road، Jalandhar
+3131421	7555063	Shahi Masjid Dhandwar		Shahi Masjid Street، Jalandhar
 3131856	7553584	مسجد بشیر		Jalandhar
+3132246	7556051	Masjid Bilaal		129 Basti Sheikh Road, Ambedkar Chowk، Jalandhar
+3133244	7557267	Imam Nasir Masjid		Gur Mandi، Jalandhar
+3136462	7563724	Masjid		Jalandhar-I Sub-District
+3136900	7538100	Mosquée maure de Kapurthala		Kapurthala
 3136987	7538082	Moorish Mosque		
 3145528	7522492	Dawat-ul-Haq Madrasa		
+3152244	7570443	Dhamuli Mosque		Jalandhar
 3153790	7525179			
 3153821	7591035	مکان چلہ کشی		Bank Bazar، Hoshiarpur
 3179870	7537670	مسجد مہدی		Kahlwan
@@ -17,6 +27,7 @@
 3180905	7537639	Tahir Mosque		
 3181485	7538518	مسجد انوار		Civil Line Road، Qadian
 3181584	7537758	مسجد ناصر آباد		Qadian
+3181777	7539188	Mubarak Mosque, Qadian		Qadian
 3181782	7537612	مسجد فضل		Qadian
 3181835	7537708	مسجد مبارک		Qadian
 3181889	7537652	مسجد اقصیٰ	مسجد الأقصى	Qadian

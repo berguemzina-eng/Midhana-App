@@ -18,18 +18,22 @@
 4032271	4977975	Rəsul Allah Məscidi \ \ Sədərək Bazarı		
 4032273	4977975	Bazar Mascidi		
 4033172	4973674	Lökbatan Cümə Məscidi		
+4033290	4981977	Bibiheybət Məscidi / Bibi-Heybat Mosque		Bakı
 4034735	4981134	Məscid		
 4035065	4981294	Məscid		
 4035861	4982788	Şəhidlər Məscidi		
+4036026	4983317	Bakü Şehitlik Camii		Bakı
 4036472	4983533	Seyid Murtuza Məscidi		
 4036539	4983467	Məhəmməd Məscidi		
 4036540	4983565	Cümə Məscidi		
 4036586	4983643			
+4036607	4983304	Gilahli Mosque in Sheki		Bakı
 4036616	4983449	Bəylər Məscidi \ İçəri Şəhər		
 4036869	4980907	Hacı Cavad məscidi		Mətbuat prospekti
 4036942	4982631			
 4037210	4982868	Təzəpir Məscidi		
 4037250	4983256	Qasım Bəy Məscidi		
+4037287	4982535	Hacı Cavad Məscidi | Haji Jawad Mosque		Çingiz Mustafayev Küçəsi 58، Bakı
 4037412	4983194	Xanım Zəhra Məscidi		
 4037474	4968420	Rəsulullah Məscidi		
 4037544	4983662	Kərbəla Abdulla məscidi		
@@ -71,6 +75,7 @@
 4044188	4983081	Məscid		Biləcəri
 4044437	4995223	Sabunçu Məscidi		Zərdabi küç.
 4044753	4975618	Xırdalan Cümə Məscidi		
+4044913	4975060	Fatimeye Zəhra Məscidi مسجد فاطمة الزهراء		Heydər Əliyev Beynaxalq Hava Limanı، Abşeron
 4045598	4997992	Xəlifə Əli Məscidi		
 4045758	4972292	AAAF Park Məscidi		
 4045783	4998243	Qurban Məscidi		

@@ -7,8 +7,10 @@
 1614273	7693749	Jamiya Masjid		
 1615275	7652546	Masjid -e- Umar Bin		
 1616081	7652020	Fatima Masjid		
+1616829	7652741	Masjid-e-Aliya		SH 19، Lingsugur
 1619138	7666548	Masjid		
 1619987	7666136	Masjid		
+1621195	7637516	Jamiya Masjid		main raod rodalbanda camp، Lingsugur
 1621214	7656416	Jamia Masjid		
 1621396	7674996	Wandali Camp Rahmaniya Masjid		
 1623209	7671519	Jamiya Masjid		
@@ -25,11 +27,13 @@
 1636279	7616225	Jamiya Masjid		
 1636552	7678500	Masjid-e-farooq		
 1645005	7640773	Jamia Masjid		
+1647313	7631098	Satao Saheed Jama Masjid		Muddebihal Sub-District
 1647378	7630850	Bilal Masjid		
 1650432	7691300			
 1650517	7691121			
 1651076	7693331	Masjid		
 1652196	7669577	Alamgiri Masjid		
+1653090	7676892	Shaik Masjid		Shorapur
 1653145	7677291	Makkah Masjid		
 1653148	7677547	Ayesha Masjid		
 1653185	7676977	Masjid-e-rahman		
@@ -66,9 +70,11 @@
 1670542	7684526	Ismail Dargha		
 1672510	7674330	Masjid-e-ilahi		
 1672714	7691004	Mustafa Masjid		
+1673335	7674578	Dakni Masjid		Gogi Village Road، Shahpur
 1673562	7674241	Jamia Masjid		
 1673600	7674340	Dargha		
 1673678	7674756	Anwari Mustaf Darga		
+1673724	7674314	Masjid E Quba		Quba Colony، Shahpur
 1674674	7643600	Jamiya Masjid Honnalli		
 1676554	7615066	Masjid E Abubakar Siddiq		
 1680260	7677537			

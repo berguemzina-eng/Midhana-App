@@ -1,4 +1,5 @@
 3700340	3662340			
+3700383	3670689	Karapolat Camii İnşaatı		Karapolat No:9، Islahiye
 3700507	3656175			
 3700686	3629713	Olukbaşı Yaylası Camii		Osmaniye
 3700713	3697404	Bozkaya Mahallesi Camii		Kilis
@@ -17,7 +18,7 @@
 3702489	3664034	Hacı Ali Öztürk OPET AŞ Cami		
 3702692	3663281	Cahit Köse Camisi		
 3702796	3601756	Dutlupınar Mahallesi Camii		Adana
-3702851	3664429			
+3702851	3664429	Mehmet Evren Camii		
 3703582	3659518			
 3704215	3624849	Dereobası Mahallesi Camii		Osmaniye
 3704407	3622624	Sunar-Nuri ÇOMU Camii		
@@ -28,6 +29,7 @@
 3705115	3617434	Çamlıkevler Cami		
 3705124	3627051	Nur Camii		Osmaniye
 3705184	3620140	Akyar Mahallesi Camii		Osmaniye
+3705242	3627686	Karaçay Yeşil Camii		Osmaniye
 3705310	3624880	MİMAR SİNAN CAMİİ		
 3705365	3626384	Fetih Camii		Osmaniye
 3705386	3609522	Türkmen Beldesi Camii		Osmaniye
@@ -39,6 +41,7 @@
 3705561	3602323	Azizli Mahallesi Camii		Adana
 3705652	3615578	Kışla Camii		
 3705658	3671875			
+3705686	3615482	Toprakkale Kışla Camii		Toprakkale
 3705703	3626776	Sancaklı Camii		
 3705704	3616513	Gazi Osman Paşa Camii		
 3705742	3624604	Reşadiye Camii		Osmaniye
@@ -57,6 +60,7 @@
 3706544	3621261	OSMANİYE CEBELİBEREKET ŞEHİTLİK CAMİİ		
 3706549	3621338	OSMANİYE CEBELİBEREKET ŞEHİTLİK CAMİİ		OSMANİYE
 3706554	3622157	Şirinevler Mahallesi Camii		Osmaniye
+3706557	3626375	Osmaniye Cumhuriyet Camii		Gebeli̇ Caddesi̇، Osmaniye
 3706660	3614151	Dağıstan Mahallesi Camii		Osmaniye
 3706678	3625533	Hacı Osmanlı Cami		
 3706681	3625103	Akşamsettin Cami		
@@ -64,12 +68,14 @@
 3706687	3625730	İmam Hatip ( Tatbikat) Camii		
 3706709	3623966	Güvenç Camii		Osmaniye
 3706948	3626290	Mehmet Akif Camii		Osmaniye
+3707001	3622955	Imam-i Gazali Mosque		14006. Sk. No:4، Osmaniye
 3707051	3624616	Alibeyli Camii		Osmaniye
 3707081	3623498	Şehit İsmet Bal Camii		Osmaniye
 3707200	3637723	Karataş Mahallesi Aşağıbahçe Camii		Osmaniye
 3707207	3613227	Göçmenler Mahallesi Camii		Osmaniye
 3707215	3627055	Selimiye Camii		Osmaniye
 3707295	3622303	Hicret Camii		Osmaniye
+3707306	3625101	Envar-ul Hamit Camii		Cevdet Sunay Cd. No:57، Osmaniye
 3707329	3626440	Fatih Camii		
 3707381	3624896	Zafer Camii		
 3707438	3625976	Kurtuluş Cami		
@@ -143,11 +149,13 @@
 3716513	3684332			
 3716630	3639028			
 3716635	3670960			
+3717031	3692393	Sakçagözü Mah. Kurtuluş CAMİİ		kurtuluş mah. sakçagözü NURDAĞI، Nurdağı
 3717379	3692540			
 3717433	3693561			
 3717510	3674755			
 3717620	3608526	Sakarcalık Mahallesi Camii		Osmaniye
 3717725	3673469			
+3717768	3672730	Fatih Millet Camii		Nurdağı
 3717775	3663519	Zafer Camii		Osmaniye
 3717811	3664097	Kızlaç Merkez Camiİ		
 3717890	3673926			
@@ -170,6 +178,7 @@
 3719414	3659701	Aslanlı Mahallesi Camii		Osmaniye
 3719477	3657079	İskanevleri Camii		Osmaniye
 3719502	3652899	Nohut Mahallesi Camii		Osmaniye
+3719522	3656578	Appak Dede Camiisi		Bahçe
 3719623	3643592	Yarbaşı Camii		Osmaniye
 3719635	3696338			
 3719674	3657656	Kale Camii		Osmaniye
@@ -219,6 +228,7 @@
 3723707	3657993	Çamalağı Mahallesi Camii		Osmaniye
 3723799	3645113	Veysel Karani Camii		
 3723861	3636326	Höbür Camii		Osmaniye
+3723916	3675753	Yeşilyurt camii		Kahramanmaraş
 3723933	3697957			
 3724018	3643040	Osmanlı Camii		Osmaniye
 3724041	3645398	Hacılar Camii		Osmaniye
@@ -226,6 +236,7 @@
 3724055	3643609	Kutsal Camii		Osmaniye
 3724083	3641780	Çiflik Mahallesi Camii		Osmaniye
 3724228	3684950			
+3724369	3646155	Ukkaşe Camii		Düziçi
 3724410	3643877	Hz. Ebubekir Camii		Osmaniye
 3724444	3644907	İmamı Azam Camii		Osmaniye
 3724486	3646538	Boğaziçi Camii		Osmaniye
@@ -348,9 +359,10 @@
 3738548	3684989			
 3738618	3607274	Ahmet Yüksel Camii		Osmaniye
 3738779	3644574			
-3738809	3684729			
+3738809	3684729	Türkoğlu Ulu Camii		
 3738917	3669607			
 3739214	3685312			
+3739399	3685773	Fatih Sultan Mehmet Han Camii		Çağlayan Sk. No:2، Türkoğlu
 3739445	3609006	Şabablı Mahallesi Camii		Osmaniye
 3739520	3624684			
 3739535	3600111	Kızılömerli Mahallesi		Osmaniye
@@ -376,6 +388,7 @@
 3742302	3617525			
 3742608	3681990			
 3743371	3671798			
+3743725	3605978	Alibeyli Camii		Sumbas
 3744102	3672704	Mustafa Doğan Camii		
 3744380	3632295			
 3744602	3615840	Karakütük Mahallesi Camii		Osmaniye
@@ -412,7 +425,9 @@
 3750594	3689323			
 3750648	3697135			
 3750761	3618860	Koçlu Mahallesi Camii		Osmaniye
+3750879	3697128	Ferhuş Camii		Karacasu Ferhuş، Kahramanmaraş
 3750888	3694063			
+3751000	3690128	Malik Ejder Camii ve Türbesi		Onikişubat
 3751075	3682587			
 3751238	3698321			
 3751414	3692765			
@@ -424,7 +439,7 @@
 3752140	3691978			
 3752370	3679084			
 3752389	3699806			
-3752482	3679887			
+3752482	3679887	Veysel Karani Camii		
 3752647	3676313			
 3752758	3669951			
 3752776	3637121			
@@ -437,6 +452,7 @@
 3753482	3675614			
 3753638	3663042			
 3753640	3675305			
+3753853	3697903	Kahramanmaraş Dsi Camii		DSİ Erkenez، Dulkadiroğlu
 3754057	3652938			
 3754110	3692397			
 3754129	3678906			
@@ -472,11 +488,13 @@
 3756280	3694092			
 3756365	3600671	Taşköprü Mahallesi Camii		Osmaniye
 3756408	3692012	Hz. Ömer Camii		
-3756431	3691667			
+3756431	3691667	Kahramanmaraş Çarşı Camii		
+3756545	3679763	Kahramanmaraş Cüceli köyü Bilali Habeşi camii		Kahramanmaras
 3756593	3688448			
+3756610	3696064	Sanayi Camii		Dulkadiroğlu
 3756819	3690899	Rahmet Cami		
 3756831	3668803			
-3756846	3693752			
+3756846	3693752	M.Dokumacı Camii		
 3756871	3695366			
 3756955	3692427	Hz. Osman Camii		Kahramanmaraş
 3757000	3635832			
@@ -489,15 +507,16 @@
 3757161	3692587	Fatma Gölcü Cami		Kahramanmaraş
 3757169	3689947			
 3757176	3689378			
-3757177	3696340			
+3757177	3696340	Küba Camii		
 3757198	3674471			
 3757208	3620918	Yoğunoluk Mahallesi Camii		Osmaniye
-3757216	3694864			
+3757216	3694864	Karamaraş Camii		
 3757248	3690838	Güllü Hoca Cami		
 3757260	3690261			
 3757271	3693103	Şıh Mat Yusuf Cami		Kahramanmaraş
 3757272	3695437			
 3757322	3693721	Yavuz Selim Cami		Kahramanmaraş
+3757379	3694430	Şeyh Muhammed El Faruki Camii		Dulkadiroğlu
 3757403	3690467	Halil Çavuş Cami		
 3757444	3695991			
 3757457	3693449	Veysel Karani Camii		Kahramanmaraş
@@ -505,8 +524,9 @@
 3757496	3694664			
 3757505	3690921			
 3757507	3689937	Molla Gürani Cami		
-3757511	3692735			
-3757513	3695293			
+3757511	3692735	Erzurumluoğlu Camii		
+3757513	3695293	Merve Camii		
+3757560	3685884	Boğaziçi Konutları Boğaziçi Camii		Onikişubat
 3757578	3666772			
 3757584	3695696			
 3757598	3696216	Şehy Edepali Cami		
@@ -522,6 +542,7 @@
 3757755	3695051			
 3757769	3689637			
 3757770	3691702			
+3757808	3688251	Gülderen Ahmet Bodur Camii		1 96022. Sk.، Onikişubat
 3757809	3695339			
 3757841	3679495			
 3757852	3691514			
@@ -536,35 +557,38 @@
 3758037	3691864			
 3758067	3692441	Şazibey Camii		
 3758074	3693315			
+3758101	3692593	Adana Sabanci Merkez Camii		Ceyhan، Dulkadiroğlu
 3758115	3690949	Addulhamit Han Camii		Kahramanmaraş
 3758129	3697305			
 3758136	3696224			
+3758145	3692845	Çınarlı Camii		Dulkadiroğlu
 3758150	3691428			
 3758152	3693167			
 3758160	3687417	Rahman Camii		
 3758181	3692640	Arasa Cami		
-3758187	3689877			
+3758187	3689877	Berat Camii		
 3758194	3693983			
 3758204	3687959			
-3758205	3694785			
+3758205	3694785	Mevlana Camii		
 3758239	3692960			
 3758274	3698684	Mehmed Zahid Kotku Cami		Kahramanmaraş
 3758295	3685129			
-3758295	3695750			
+3758295	3695750	Arslanbey Camii		
 3758307	3688673			
-3758322	3686833			
+3758322	3686833	Fatma Balci Mosque		
 3758340	3693084	Şekerli Cami		
 3758344	3692719	Saraçhane Cami		
 3758357	3692848	Hatuniye Cami		
 3758379	3694332	Haznedarlı Cami		
-3758399	3692040			
+3758399	3692040	Kirikkane Camİİ		
 3758403	3693230	Nuh Cami		
 3758412	3693341	Kazancı Cami		
+3758420	3688689	Hamidiye Camii		Tekerek Yolu Üzeri Hamidiye Sitesi YANI...، Kahramanmaraş
 3758431	3686063			
 3758438	3698175	Doğukent Cami		Kahramanmaraş
 3758448	3693722	Duraklı Cami		
 3758452	3692705	Ulu Camii		Kahramanmaraş
-3758462	3691164			
+3758462	3691164	Elife Hatun Camii		
 3758462	3694822			
 3758494	3692785	Büyüksu Cami		
 3758495	3692910	Nakıp Cami		
@@ -576,17 +600,20 @@
 3758644	3687916	İshakoğlu Camii		
 3758647	3694159			
 3758653	3689128	Mahmut Esad Coşan Camii		
-3758664	3693512			
+3758664	3693512	Kahramanmaraş Kümbet Camii		
 3758666	3687478	Ravza Camii		
 3758672	3681341	KSÜ Merkez Camii		
 3758701	3690658			
 3758724	3692311			
+3758727	3691790	Devecili Camii		Kazım Karabekir Cd. No:10، Onikişubat
 3758734	3693083	Çukuroba Cami		
 3758754	3686486			
+3758765	3692733	Bektutiye Camii		Uzunoluk Cad، Dulkadiroğlu
 3758768	3689938			
 3758781	3685813			
+3758806	3693410	Şeyh Müslim Camii		Dulkadiroğlu
 3758810	3683002	Ali Özge Camii		
-3758822	3693157			
+3758822	3693157	Kahramanmaraş Abdülhamid Han Camii		
 3758835	3694794			
 3758839	3691988			
 3758848	3692962	Keşif Efendi (Çerkez Hoca) Cami		
@@ -595,7 +622,8 @@
 3758919	3684197	Bekir Sıttık Dokumacı Camii		
 3758929	3689267			
 3758933	3693257	Çiçekli Cami		
-3758937	3688218			
+3758935	3694559	Derdiment dede camii		12024. Sk. No:2، Dulkadiroğlu
+3758937	3688218	Zekeriya Tanrıverdi Camii		
 3758943	3691047			
 3759002	3692515	Beyazıtlı Cami		
 3759012	3692762	Restebaiye Camii		
@@ -603,14 +631,14 @@
 3759093	3692623	Hacı Veli Bey Cami		
 3759113	3687157	Hacı Hasan Gezginç		
 3759134	3688585	Hz. Hamza Camii		
-3759143	3689706			
+3759143	3689706	Selahaddin Eyyubi Camii		
 3759168	3690391			
 3759198	3695701			
 3759199	3606247	Çiçeklidere Köyü Camii		
 3759229	3691475			
 3759269	3692767			
 3759275	3690771			
-3759280	3689155			
+3759280	3689155	Habibi Neccar Camii		
 3759300	3686363			medine cami
 3759309	3693955			
 3759347	3691009			
@@ -620,12 +648,12 @@
 3759466	3689601	E.Mustafa Sabancı		
 3759496	3685971			
 3759498	3692211			
-3759517	3685432			
+3759517	3685432	Hacı Ömer Dokumacı Camii		
 3759518	3696115			
 3759544	3686610			
 3759554	3683676			
 3759571	3691857	Hz.Ebubekir Camii		
-3759574	3690381			
+3759574	3690381	Saçaklızade Camii		
 3759590	3687328			
 3759632	3683097			
 3759688	3691184			
@@ -635,6 +663,8 @@
 3759785	3689861	Harun Ceyhan Cami		
 3759806	3688845	Vehbi Aslantürk Camii		
 3759860	3682258			
+3759911	3685871	Süleyman Şah Camii		Onikişubat
+3759924	3676899	Organize Sanayi Bölgesi Camii		Organize sanayi، Onikişubat
 3759926	3684543			
 3760060	3688631	Bölükemini Hacı Hanifi Camii		
 3760074	3687273			
@@ -643,6 +673,7 @@
 3760236	3698730			
 3760269	3673148			
 3760401	3648464			
+3760611	3682633	Gedemen Camii		Kazma Cd. No:25، Onikişubat
 3760773	3678938	Ali Maçiçek Camii		
 3760804	3626023			
 3760821	3668946			
@@ -656,6 +687,7 @@
 3762084	3638194			
 3762185	3672334			
 3762498	3672688			
+3762893	3693876	Isadivanlı - Uyuzpınarı Camii		Marasch
 3762912	3635055			
 3762930	3692107			
 3763050	3672391			
@@ -668,6 +700,7 @@
 3767727	3602578	Akçalıuşağı Camii		Adana
 3768169	3691789			
 3768455	3648544			
+3769631	3699158	Budaklı Topallar Gülnaz Hatun Camii		Kahramanmaraş
 3770426	3611327	Sarnıç Camii		Göller Yaylası، Adana
 3770724	3611695	Göller Yaylası Uzunkuyu Camii		Adana
 3771316	3611795	Çatalgöl Camii		Akçalıuşağı، Adana
@@ -698,7 +731,7 @@
 3787648	3683166			
 3787862	3694186			
 3788151	3661950			
-3788342	3662404			
+3788342	3662404	Tekir Darendeliler Camii		
 3788844	3662668			
 3789225	3662065			
 3790325	3661233			
@@ -708,6 +741,7 @@
 3792130	3646673			
 3792668	3647786			
 3793156	3648336			
+3793621	3603552	Mahmutlu Köyü Yeni Camii		Mahmutlu Köyü Yolu، Adana
 3794318	3643881			
 3795248	3695682			
 3795896	3657789			
@@ -715,4 +749,5 @@
 3797240	3627714			
 3797527	3607967	Fatih Camii		Adana
 3798275	3608768	Fatih Camii		Adana
+3798571	3608922	Saimbeyli Merkez Camii		Saimbeyli
 3799031	3609042	Yeşilbağlar Merkez Camii		Yeşilbağlar، Adana

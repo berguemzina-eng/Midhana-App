@@ -1,8 +1,13 @@
-5103036	866635			Schulstraße، Allendorf (Eder)
+5103036	866635	Selimiye Merkez Camii		Schulstraße، Allendorf (Eder)
+5112230	806800	Yesil Moschee Lennestadt		Von-Stephan-Straße 2، Lennestadt
 5112343	806537	Ditib Lennestadt		Karl-Knoche-Straße، Lennestadt
+5125574	817222	DITIB Yavuz-Sultan-Selim-Moschee		Hauptstraße 29، Eslohe (Sauerland)
 5127602	888352	Bayazit Moschee DITIB		Gabelsberger Straße، Korbach
 5135376	828287	Fatih Moschee		
 5135376	834277	IGMG OG Meschede		
+5139808	856812	Fatih Camii		Nikolaistr. 11، Brilon
+5148330	813333	Musholla Al-Hikmah Cimpas Cimaranten Kuningan Jabar		Möhnesee
+5156593	810916	DITIB Mimar Sinan Moschee		Brunowall 32A، Soest
 5167656	834308	Mevlana Moschee		Mühlenstraße، Lippstadt
 5168279	832682	Arabischer Verein Lippstadt eV		
 5170427	873789	Islamisches Zentrum Paderborn		Benediktinerstraße، Paderborn
@@ -14,10 +19,14 @@
 5182770	813920			
 5185250	848331	Hz. Ali Camii Verl		Reckerdamm، Verl
 5185929	828596			Egerstraße، Rheda-Wiedenbrück
-5187267	894828			
+5187267	894828	Türkisch-Islamische Moschee Gemeinschaft		
 5191233	874016	Ulu Camii - Augustdorf		Kirchweg، Augustdorf
+5191660	839074	Selimiye Mosque		Lützowstraße، Gütersloh
 5194304	886638	Islamisches Kommunikationszentrum Detmold e.V.		Industriestraße، Detmold
 5194594	887960	Merkez Camii		Lemgoer Straße، Detmold
+5194964	857786	Xhamia Shqiptare "Amaneti" Sennestadt		Vennhofallee 89، Bielefeld
+5195751	859027	Ditib Sennestadt Beyazıt Camii		Rheinallee 119، Bielefeld
+5196025	858538	DITIB Bielefeld Central Mosque		Industriestraße 40، Bielefeld
 5196698	821407			
 5196969	824566	Ditib		
 5198012	851721	Vatan-Moschee		Windelsbleicher Straße، Bielefeld

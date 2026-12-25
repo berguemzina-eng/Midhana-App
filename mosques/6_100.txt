@@ -1,53 +1,85 @@
+600000	10035001	Masjid Terapung Kangkong		Kangkong
+600100	10048121	Masjid Taman Hajjah Halimah		Cabang 3 Batu Jong، Padang Pusing
 600112	10048249			
+600141	10046944	Masjid Paya Rawa		Jalan Masjid Paya Rawa
 600143	10034394	Masjid Al Furqan		
-600154	10047741			
-600392	10040612			
-600623	10071768			
-600987	10045039			
+600154	10047741	Surau AL Mustaqim Taman Setia		
+600268	10071957	Masjid Al-barakah Felda Lubuk Merbau		Tekai
+600380	10034396	Masjid Terapung Kangkong		Kangkong
+600392	10040612	Masjid Pulai		
+600623	10071768	Masjid Al-barakah Felda Lubuk Merbau		
+600850	10072669	Surau Al Merbawi		Tekai
+600987	10045039	Masjid Mukim Bukit Raya Dalam		
+601065	10052549	Masjid Kampung Sawa Kecil, Padang Pusing, Pendang Kedah		Padang Pusing
 601105	10041944	Surau Kampung Dalam Baroh		
 601136	10038588	Masjid At-Taqwa		
 601301	10035707	Masjid Selarong Panjang		
-601576	10034009			
+601576	10034009	Masjid Alor Pulai		
 601618	10047925	Masjid Sultanah Haminah		
+601667	10039999	Masjid Lahar Budi		Tokai
 601949	10058525	Surau Al-Ikhlas		
-602224	10050577			
+602088	10081704	Masjid Nurul Iman (Gulau)		Kariah Kampung, Mukim، Sok
+602224	10050577	Masjid Kariah Guar Kepayang		
+602329	10039097	Masjid Arruhama'a Kampung Kepala Parit		Masjid Arruhama'a، Bukit Raya
+602516	10040090	Masjid Arruhama'a Kampung Kepala Parit		Masjid Arruhama'a، Bukit Raya
 602658	10050305	Surau Kampung Kedah		
+602692	10040475	Masjid Al-Syakirin		Tokai، Pendang
 602838	10041070	Masjid As Syakirin		
+602845	10043410	Masjid Nursalam		K130، Bukit Raya
 602927	10042870			
+602936	10044574	Masjid Hasani Kg Rambai Tokai		Pendang
 602977	10048239	Masjid Tanah Merah		"Tanah Merah, Pendang"
 603066	10045708	Masjid Hasani		
 603162	10061281	Masjid Khalid Al-Walid		
 603270	10037827	Masjid Al-'Ala		
 603543	10051524	Masjid Kariah Guar Kepayang		
-603816	10053863			
+603759	10047575	Masjid Kg Rambai		Pendang
+603816	10053863	Masjid Nurul Ihsan		
 604115	10038062			
 604132	10038734	Masjid Arruhamaa'		
+604211	10080533	Surau Kampung Pinang		K13، Sik
 604379	10037441			
 604419	10050174	Masjid Kampung Jelutong		
 604475	10043889	Masjid Haji Abu Bakar	مسجد حاج ابوبكر	
+604649	10032835	Masjid as-Sa'adah Kampung Tebengau		Tebengau
 604789	10033012	Masjid As Saadah		
 604972	10077589	Masjid Ah-madiah		
 605106	10037179	Surau Batu 5 Kampung Kebun Pinang		Jalan Sungai Korok، Alor Setar
+605109	10059242	Masjid Muhammadi Kampung Pulau Tengah		Pendang
 605128	10047924	Masjid Al-Huda		
 605430	10039860			
 605524	10037333	Surau Taman Desa Kamela		
-605529	10045376			
+605529	10045376	Masjid KAMPUNG KUAR PENDANG		
 605645	10037072	Masjid Kampung Kebun Pinang		
+605843	10033392	Surau Kg Pergam		Kampung Pergam، Alor Setar
+606098	10032621	Masjid Solihin		Kg Alor Ibus، Tebengau
+606196	10041525	Masjid An-Nur Tok Keling, Pendang, Kedah.		Tok Keling، Derga
+606523	10041582	Surau RnR Gurun Arah Utara		
 606550	10036668	Musolla Al Hidayah		
 606554	10032255	Masjid As-Salihin		
 606586	10053823	Masjid Ubudiyah		
+606696	10050437	Masjid Hamidi Manjalara		Penyarom
 606912	10043917	Masjid Tunku Abdul Malik	مسجد تنكو عبد المالك	
+606960	10058469	Surau Kampung Bendang Petani		
 607029	10036072	Surau Nurul Islam Kg Alor Terong		
+607044	10057031	Surau Kampung Ga		Jalan Kampung Lubok Batu-Kampung Ga
+607060	10035635	Surau Kampung Teluk Bagan		Jalan Kampung Teluk Bagan، Alor Setar
 607094	10034617	Masjid Aishah		
 607217	10035509	Masjid Al-Irshad Telok Bagan		
+607277	10042030	Masjid Alor Kandai		Alor Kandai، Tajar
+607352	10036147	Masjid Al Irsyad, Kg Teluk Bagan		Jalan Teluk Bagan, 05400 Alor Setar, Kedah, Malaysia، Alor Setar
 607724	10036319	Masjid Tandop		
+607740	10042227	Masjid Alor Kandai		Alor Kandai، Alor Setar
 607910	10052895	Masjid Kampung Kubang Pisang		
 608047	10035921	Surau Al Muqarrabin		
+608102	10036140	Surau		Alor Star Mall، Alor Setar
 608128	10044888			
 608178	10037450			
 608199	10033163	Surau Al Aisyah		
+608285	10036166	Masjid Tandop		Tandop، Alor Setar
 608288	10047358	Masjid Kampung Alor Pak Ngah		
 608488	10037036	مدرسة التحاديه		
+608513	10036263	Masjid Kebun Pinang		Alor Setar
 608535	10030639	Masjid Alwahdatul Islamiah		
 608570	10055288	Masjid Jamek Sultan Abdul Halim		
 608605	10036616	Surau Taman Budiman		
@@ -56,7 +88,10 @@
 608870	10045717	Surau Al Najjah		
 608892	10044103	Surau Haji Hamid		
 608996	10039224	Masjid Al-Islah		Alor Setar
+609004	10051804	Masjid Kariah Kuala Lanjut		Unnamed Road، Pokok Sena
+609010	10037869	Surau Taman Tunku Yaakob		Taman Tunku Yaakob، Alor Star
 609138	10037522			
+609175	10038281	Surau As-Solihin		Jalan Kilang Tebu، Alor Setar
 609190	10035940	Masjid Nur Zaharah Al-Makmur		
 609194	10038429	Masjid As-sholihin		Jalan Alor Mengkudu
 609231	10030286	Surau Yusuf At-Taubah		Jalan Seri Marina 5
@@ -64,7 +99,7 @@
 609351	10057003	Masjid Tok Moreh		kampung perupok
 609456	10032513	Surau Al Shariff		
 609480	10035731			
-609514	10031802			
+609514	10031802	Masjid Al-Huda		
 609522	10036792	مسجد الإتفاقية (غير جامع)		
 609529	10034361	Masjidussalam		
 609545	10033487	Masjid Telok Chengai		
@@ -72,6 +107,7 @@
 609749	10035326	Masjid Aman		
 609752	10036722	Madrasatul It-tihad		Alor Setar
 609760	10036196	Surau Maten		
+609810	10036317	Masjid Jamie' Taman Semilang,Sbrg Jaya		Alor Setar
 609813	10083502	Masjid Al-Syahidin		
 609829	10037460	Surau Al Husna		
 609844	10030031	Masjid Tunku Abdul Rahman Putra Al-Haj		
@@ -79,74 +115,123 @@
 610031	10029029			
 610032	10045201	Masjid Al-Huda Kariah Alor Senibong		
 610181	10037405			
+610222	10029887	Surau Al Ittihadiah		20, Jalan Dermaga Jaya 3، Kuala Kedah
 610242	10034707	Surau Ittifaq		
 610306	10039759	Masjid Az-Zakiah		
+610325	10028892	Surau Al-Hidayah, Rumah Murah Tok Pasai		Rumah Murah Tok Pasai، Kuala Kedah
 610383	10036605	Surau Al Najjah		
-610429	10035773			
+610429	10035773	Masjid Ghairu Jame' Taman Sultan Badlishah		
 610433	10028877	Surau Al Hidayah		
 610505	10041122	Masjid Tok Temenggong		
+610533	10035216	Masjid Ehsan		Tongkang Yard، Alor Setar
 610570	10029282	Masjid Putera Pekan Kuala Kedah		
 610599	10029151	Masjid India Kuala Kedah		
 610606	10036217	Masjid Al-Ghufran Akar Peluru		
+610640	10058138	Surau An-Nur, Kampung Petai Kudung		Kampung Petai Kudung، Sik
 610708	10036341			
 610721	10047608	Masjid Jamek Kampung Tengah		
 610757	10031083	Surau As-Saadah		
 610792	10035163	Masjid An-Najjah		
 610859	10029529	Masjid Tengku Ahmad Tajuddin		
+610890	10029642	Kg Masjid Lama,Kuala Kedah		Iorong 6، Kuala Kedah
 610923	10034422	Surau Taman Setia		
+610961	10039718	Masjid Gerigis		Alor Setar
 611005	10054405	Surau Al-Islah		
+611028	10036053	Surau Madrasatul Huda, Lorong Nyior Setali		36, Lorong Nyior Setali، Alor Setar
+611034	10035675	Masjid Ehsan		Tongkang Yard، Alor Setar
+611067	10030569	Surau Kampung Sematang Pinang		Kuala Kedah
 611139	10039451	Surau		
+611153	10029510	Masjid al ilmiah kuala kedah		Kuala Kedah
 611165	10044637	Surau Al-Fitrah		
 611236	10037469	Masjid Al-Aziz Tanjung Bendahara		
 611267	10028789	Masjid Al-Makrufi Seberang Kota		Jalan KN 2
 611306	10059841	Masjid Al-Abror		
+611452	10031220	Masjid Ittifaqiyah		Kg Kubang Pangas Kubang Rotan Kedah، Mergong
 611462	10039183	Surau Al-Istiqamah		
+611500	10049709	Masjid Jamek Kampung Tengah		Tualang
 611518	10035996	Masjid Al-Ali	مسجد العالي	
 611537	10038865	Masjid Ar-Rahman		
+611551	10034193	Surau Hajjah Tunku Dakiah, Taman Sri Indah		Alor Setar
 611597	10035493	Masjid Al-Ihsan		
 611641	10039526			
+611667	10036700	Masjid Al-Ariffin - Ghairu Jame’		Kampung Pengapit Batu، Alor Setar
+611713	10047546	Surau Al Maarif, Kg Tualang		Tualang
 611729	10039158	Surau Al-Mukhlisin		
 611731	10051425	Masjid Jame' Al-Islah		
 611733	10036489	Masjid Nagore Alor Setar		
 611749	10041613	Masjid Assalam Alor Semela	مسجد السلام الور سملا	
 611895	10037712	Surau Ar-Rashid		
+611902	10040150	Surau Al Ittihad		Jalan Seraya 2/1، Alor Setar
 611906	10036997	Pusat Dakwah Islam Negeri Kedah		
+611959	10037938	Tanah Perkuburan Masjid Derga		Alor Setar
+611973	10037144	Surau Aisyah IPD Kota Setar		Alor Setar
+612000	10034869	Masjid Ampang Jajar		Alor Setar
 612026	10036510	Masjid Zahir		Jalan Kampung Perak
 612026	10038020	Masjid Irfan Derga		
+612053	10046719	Masjid Al-Akhyar		masjid Al-Akhyar simpang tiga cik mat zain(kg kelut) mk tualang 06400 pokok sena
+612057	10040523	Masjid Al-Ariffin		KM 5, Jalan Datuk Kumbar، Alor Star
+612096	10036465	Masjid Al Aqla		6 Jalan Kampung Perak، Alor Setar
+612108	10039019	Masjid Al-Ikhlas		Alor Setar
+612112	10039577	Masjid At Taqwa Taman PKNK Alor Setar		Masjid At Taqwa, Taman PKNK، Alor Setar
 612147	10029020	Surau Al Mustofa Telok Talipon		Jalan Telok Talipon
 612190	10035525	Masjid Kampung Berjaya		
 612207	10039534	Masjid Mohamad Iskandar Mas Tempawan		Jalan Datuk Kumbar، Alor Setar
+612231	10037959	Surau Raudhatul Barakah, Menara Zakat, Alor Setar		menara zakat، Alor Setar
+612272	10038806	Masjid Al Hanat, Taman Shahab		Taman Shahab، Alor Star
+612324	10036217	Masjid Al-Mahmudi Kariah Padang Lalang		Jalan Putra, Alor Janggus، Alor Setar
 612337	10043078	Masjid Nurul Iman		
 612363	10035002	Masjid Al Hasanah		
+612401	10049780	Masjid Kampong Kolam, Tualang		Pokok Sena
 612416	10038239	Surau Al-Shariff		
+612422	10033729	Masjid Ittifaqiyah		Kg Kubang Pangas Kubang Rotan Kedah، Mergong
 612438	10036849	Surau		
+612448	10042918	Masjid Kg Padang Petani		Kg Padang Petani، Kampong Padang Petani
 612463	10038781	Masjid Al-hasanat		
+612465	10035191	Surau Sri Jembal		Alor Setar
+612499	10032966	Surau Kampung Batin		Alor Setar
+612504	10038924	Masjid Darul Muhammadi Kg. Kerkau		Kg. Kerkau.، Alor Setar
 612514	10039146	Masjid Al-hidayah		
+612567	10034436	Surau Kampung Mempelam		Sultanah Bahiyah Hwy، Alor Setar
 612630	10036637	Surau Aman Central		
 612665	10034813	Surau Taman Rakyat		
 612760	10037273	Masjid Al-muttaqin Taman Jayakami		
 612873	10037919			
 612891	10038923			
+612955	10041428	Masjid Kampung Limbong		Alor Setar
 613013	10037177	Masjid Jamek Nur Fadzilat IPK Kedah		
+613015	10037447	Surau Al-Ihsan		Alor Setar
 613019	10037598	Masjid Al Rahman		
+613038	10051136	Surau Raudhatu ASsolihin		Pokok Sena
 613065	10041953	Masjid Limbong		
 613068	10039014	Surau Ibrahimiah		
 613080	10045254	Masjid Al Huda		
 613085	10038269			
-613102	10061214			
+613102	10061214	Masjid Kg. Baru		
 613135	10033925	Surau		
 613235	10038751	Masjid Albukhary		
 613282	10035284	Masjid Kampung Gunung Sali		
-613427	10037436			
+613333	10067277	Kampung Masjid Lama Naka		
+613411	10037679	Masjid Umar Abdul Aziz		Masjid Umar Abdul Aziz Kampung Telaga Batu,Mukim Naga, 06000 Jitra, Kedah، Alor 
+613427	10037436	Surau Al-Iman		
 613480	10039598	Surau Taman Rajawali Indah		Jalan Rajawali 4، Alor Setar
+613480	10046764	Masjid Sultan Abdul Halim Mu'adzam Shah		Pokok Sena
+613485	10034689	Surau Kampung Padang Perak		Alor Setar
 613512	10037027	Surau Taman Merdeka		
 613545	10038245	Masjid At-Taqwa		
+613552	10055621	Masjid Kg Bukit Lada		Kg. Bukit Lada، Pokok Sena
+613578	10039059	Surau Penjara alor setar		Alor Setar
+613629	10037844	Surau Jabatan Pendidikan Negeri Kedah		JABATAN PENDIDIKAN NEGERI KEDAH, KOMPLEKS PENDIDIKAN, DARULAMAN, Jalan Stadium، 
+613708	10037080	Masjid At-Taqwa		Selarong Batang، Alor Setar
 613720	10061274	Surau Baitul Hidayah		
 613794	10036501	مسجد الإصلاح مسجد غير الجامع		
 613803	10033903	Masjid Ubudiyyah		
 613843	10038762	Surau Darussyifa		
+613889	10066833	Masjid Daerah		Pekan، Tekai
 613930	10038574	Surau Taman Rakyat		
+613992	10038874	Live Masjid Sultanah Bahiyah 1		Jalan Sultanah Bahiyah، Alor Setar
 614029	10040903	Surau Al-Hidayah		
+614039	10035915	Surau Taman Wira Mergong		Jalan Sepat، Alor Setar
+614045	10066544	Masjid Sementara Al-Hidayah, Pekan Naka		261, 175، Tekai
 614073	10036869	Masjid Al-Hussain	مسجد الحسین	
 614079	10060131	Masjid Kampung Bukit		Jalan Naka
 614123	10049757	Masjid Al-Akhyar		
@@ -154,24 +239,36 @@
 614134	10030694	Masjid Nurul Ihsan		
 614203	10035681	Masjid Ar-Rahmah		
 614227	10042950	Surau Tanjung Inggeris		
-614297	10039506			
+614244	10053328	Surau Kampung Tuba		Surau Kampung Tuba، Pokok Sena
+614297	10039506	Masjid Taman Seri Permai		
+614299	10039404	Surau Nur Hidayah Kg Hutan Pulai		3 Jalan Langgar، Alor Setar
+614302	10035831	Masjid Al Islah Ngulang Perlis		Alor Setar
+614314	10038922	Masjid Assolihin Taman Muhibbah		Taman Muhibbah، Alor Setar
 614332	10037991	Masjid Sultanah Bahiyah		
 614340	10035580	Surau		
 614341	10035953	Surau Taman Selera Mergong		
+614349	10039047	Masjid As-Solihin		Taman Muhibbah، Alor Star
+614402	10034921	Surau Taman Mergong Indah		76, Jalan Bawal 2/1، Alor Setar
 614421	10035876			
 614422	10038553	Masjid Rafeah Taman Uda		
 614424	10036526	سوراو التقوى تامن ڤندن		
 614447	10038911			
 614455	10043172	Surau Sekolah		
 614544	10034549	Surau An Naim		
+614645	10035716	Surau Al Falah		Alor Setar
 614768	10039572	Surau		
 614806	10042085	Masjid Nurul Ehsan		
 614954	10043155	Masjid Tunku Kulthum		
+614996	10061354	Surau Kg Pondok Lama		K8، Pokok Sena
 614997	10041171	Masjid Al-Badar		
 615103	10055658	Masjid Al Kauthar		
+615129	10042857	Masjid Nurul Ihsan Jalan Langgar		Langgar
 615144	10054426			
 615165	10045522	Masjid Al Maarif		
+615200	10042503	Masjid Nurul Ihsan Official		25 Jalan Langgar-Simpang Bukit Pinang، Langgar
 615336	10037784	Surau Al-Falah		
+615568	10054147	Masjid An Nur Kg Baru		Jalan Naka، Gajah Mati
+615578	10054248	Surau Kampung Baru		Batu 14, Jalan، Gajah Mati
 615615	10031899	Sural Al-Insyirah		
 615772	10036858	Masjid Alor Merah		
 615808	10042468	Masjid Al-Ehsan		
@@ -179,216 +276,491 @@
 615944	10036727	Masjid Lutfi		
 616007	10040507			
 616026	10033046			
+616055	10047595	Masjid Fathul Arifin		Jabi
+616118	10070412	Masjid Al-Mubarak		Kampung Masjid Lama، Kuala Nerang
 616196	10040169	Masjid Hutan Kampung		
 616222	10039440	Surau An-Nur		
+616252	10050306	Surau Al-Mahabbah		Jalan Angsana، Jabi
 616326	10052731	Masjid Al Huda		
+616381	10045863	Masjid Kampung Baru Telaga Mas		Mukim Telaga Mas، Kota Setar
 616388	10030973	Masjid Al-Mahmudi		
+616519	10036738	Masjid Alor Merah Rasmi		Masjid Ar-Rahman Alor Merah، Alor Setar
 616544	10043975	Masjid Jamek Nurul Iman		
+616578	10045317	Masjid Telaga Mas		Lot 725، Telaga Mas
 616587	10037327	Surau Al-Ikhwan		
 616608	10050938	Masjid Bandar Baru Pokok Sena		
+616616	10049557	Masjid Pokok Sena		Jabi
 616661	10040198	Surau Al-Muttaqin		
 616746	10036886	Masjid Syed Mohamed Albukhary		
 616845	10036580	Masjid Halim Shah		
+616860	10051758	Masjid An-Nur Pokok Sena		Pokok Sena، Jabi
 616958	10046154	Masjid Kampung Baru Telaga Mas		Pokok Sena
+617009	10052500	Masjid An-Nur Pokok Sena		Pokok Sena، Jabi
 617020	10039277	Surau Seberang Alor		
+617087	10030611	Masjid Jamek Kubang Jawi		Padang Lalang, Kedah, Malaysia، Padang Lalang
 617208	10040502	Surau Kampung Bohor		
 617245	10052415	Masjid Sungai Durian		
 617286	10036970	Masjid Taman Berlian		
-617504	10030045			
-617632	10036503			
+617504	10030045	Masjid Kubang Siam		
+617572	10032162	Surau Al Ikhlas Kg. Parit Buaya		Alor Setar
+617632	10036503	Masjid Asma Kg Chegar		
 617768	10041363	Surau Nurul Jannah		
 617840	10036959	Masjid Chegar		
 617852	10037184	Masjid Tunku Intaz Safinaz		Alor Setar
 617977	10042438	Masjid Nurul Huda		
+618024	10037267	Masjid Bukhari Pantai Johor		Pantai Johor، Anak Bukit
 618055	10034972	Masjid Hidayatul Salihin		
+618078	10037122	Surau Lebai Teh kg pulau Kerengga		Anak Bukit, Kedah, Malaysia، Anak Bukit
+618114	10036774	Masjid Al		Kampung Alor Madi, Anak Bukit، Anak Bukit
 618167	10034880	Masjid Mahmudiah (masjid lama)		
 618246	10053079	Surau Al-Fatanah		
 618280	10031291	Masjid Sematang Gunong		
 618311	10036746	Masjid Taman Aman		
 618572	10037268	Masjid Alor Madi		
 618820	10042044	Masjid As-Syakirin		
+618851	10037806	Surau Lorong Haji Hussain		Anak Bukit
+618907	10038072	Surau Ittifaqiyah		Taman Indah، Anak Bukit
 618947	10033802	Masjid Nurul Iman		
+618977	10064374	Masjid Tandop Besar		Belimbing Kanan
 619023	10068559	Masjid Kampung Datuk		
-619120	10035700			
+619052	10054319	Masjid Kg Minangkabau		Jalan Kampung Minangkabau، Gajah Mati
+619120	10035700	Masjid Alor Melintang		
+619174	10054659	Masjid Muassasah Darul Ulum - MDU		23 JALAN KUALA NERANG Kampung Bukit Larek, 06300 Kuala Nerang, Kedah، Gajah Mati
+619208	10037775	Surau Alor Madi Anak Bukit		Kampung Alor Madi، Anak Bukit
 619218	10028739	Masjid Manarul Ikhsan		
 619257	10054630	Masjid Al Ihsan		
+619433	10038422	Masjid Jami'ul Khir Kg Tong Pelu		Titi Gajah
+619603	10029519	Masjid Al-Ma'arif		Padang Hang
 619634	10038481	Masjid Tuan Hussin		
+619814	10043226	Surau Nurul Hikmah		Bukit Pinang
 619832	10042074	Masjid Al-Hidayah		
 620057	10031817	Masjid Kampung Hutan		
 620092	10029830	Masjid Al-Ma'arif		
 620257	10039911	Masjid Al-Kausar		
+620263	10039995	Masjid Alkhauthar Titi Baru Titi Besi		Kepala Batas، Titi Gajah
 620420	10041373	Masjid Jame' Al Shahab		
 620427	10039278	Masjid Alor Ganu		
 620450	10040667	سوراوالفلاح		
 620468	10042803	Masjid Bukit Tinggi		
+620514	10031122	Masjid Kampung Hutan		Alor Setar
+620524	10041430	Masjid NURUL IMAN		Jalan Bukit Tinggi, Kepala Batas، Bukit Tinggi
 620572	10064917	Masjid Kampung Lubuk Perong		
+620641	10050201	Masjid Kg. Kedundong, Pokok Sena, Kedah		Pokok Sena
 620786	10045037	Masjid Zaitun		
 620950	10050896	Masjid Kampung Panchor		
-621068	10053706			
+621068	10053706	Masjid Bukit Tembaga		
 621140	10047531	Masjid Jamek Raudhatus Solihin		
+621175	10043710	Masjid Al-Husna		Pelubang
+621543	10039766	Surau Taman Naga Emas		K122، Naga
+621554	10044337	Masjid Kg Pelubang		Mukim pelubang، Pelubang
+621580	10026532	Masjid Al-Taqwa Kg Jerlun		
+621658	10039786	Masjid Jamek As-Shahab, Kepala Batas		Naga
 621668	10047306	Masjid Lama Kampung Bukit		
 621679	10039079	Masjid Sultan Ridjaluddin Muhammad Shah		
-621710	10057247			
+621698	10030995	Masjid Kampung Teluk Junus		Kampong Megat Diwa
+621710	10057247	Masjid PPSK Felcra Bukit Tampoi		
+621756	10035802	Masjid Kampung Kota Rentang		
+621936	10043800	Masjid Kampung Pelubang		Kampung Pelubang، Jitra
 622099	10057660	Masjid Al Ikram		
+622215	10023409	Surau Al Mustaqim Kg Kuala Tunjang		Kg Kuala Tunjang، Ayer Hitam
 622215	10045750	Masjid Jamek Ar-Rahman		
-622749	10071324			
+622223	10060179	Masjid Al Falah, Kampung Bukit Nambua, Kuala Nerang		
+622520	10036777	Surau Kampung Padang Gelam		Jalan Titi Besi-Kampung Padang Gelam
+622749	10071324	Masjid Jami'ul Khair, Tong Pelu		
+622810	10032488	Surau KG Matang Kong		Naga
 622828	10045141	Surau Banai		
+622949	10070742	Masjid Kg Surau Pedu		Padang Terap Kiri، Kuala Nerang
 623024	10041906	Masjid Muadzam	مسجد معظم	
-623190	10067174			
+623190	10067174	Masjid Kampung Musa		
 623299	10029336	Masjid Ahmadiah		
 623541	10031018	Masjid Alor Biak		
+623545	10042574	Masjid Al Muttaqin Bandar Darulaman		Taman Mahsuri، Naga
+623584	10042945	Surau Taman Mahsuri		Naga
+623594	10040153	Masjid Tuan Guru Haji Salleh		Naga
+623602	10044523	Surau Al-Barokah		Lot 964, Kampung Pancur، Pelubang
 623631	10042418	Masjid Al-Muttaqin		
-623638	10041781			
+623638	10041781	Surau As-Syakirin		
+623678	10059395	Masjid Pulau Kijang, Kuala Nerang		Belimbing Kanan
+623707	10042366	Masjid Mustaqim Bandar Darulaman Jitra		Naga
+623719	10032076	Masjid Sayyidina Uthman, Alor Biak		Kampung Sg Korok, Alor Biak، Naga
 623765	10059349	Masjid Tengku Sharafuddin Badlishah		
 623790	10032203			Jalan Sungai Korok
 623886	10033659	Umar Abdul Aziz Mosque		
+623949	10062963	Masjid Kampung Barokas		Lot 1572، Belimbing Kanan
+623978	10052470	Surau Kuala Tekai Pedu		KAMPUNG KUALA TEKAI، Kuala Nerang
+623980	10042280	Surau Taman Siswa		1, Jalan Taman Siswa، Naga
 624002	10062615	Masjid Salamah Kampung Barohkas		
 624092	10044045	Masjid Al-Muhsinin Darulaman Heights		
+624156	10043255	Masjid An Nur IPDA		IPGM Kampus Darulaman, Jitra، Bandar Darulaman
 624214	10042253	Surau Al Falah		
 624246	10054415			
 624289	10038210	Masjid Al Muhsinin		
 624332	10024302	Masjid An-Najah		
-624495	10043101			
+624495	10043101	Persatuan Sahabat Masjid Annur		
+624548	10048556	Masjid Ar-Ridzuan Kampung Empa		Masjid Ar-Ridzuan، Derang
 624603	10060276			
 624716	10059745			
 624727	10027618	Surau Kampung Permatang Bonglai Kecil		
+624761	10068064	Masjid Padang Setol		Mukim، Kuala Nerang
 624900	10059594	Surau Taman Belimbing Indah		
+625000	10060001	Masjid Jamek Istiklal Kariah Pulau Kijang		KM 31,Jalan Kuala Nerang Kedah، Belimbing Kanan
 625006	10041951	Masjid Al-Fateh Tanjung Pauh		
 625029	10025943	Masjid Al Huda		
 625043	10048424	Masjid Kariah Wang Tepus		
 625086	10045079	Surau As-Siddiqin		
+625127	10060667	Surau al-Hidayah		Smkdsa، Belimbing Kanan
+625166	10043568	Surau Tol Jitra		Jitra
+625193	10060779	Surau Taman Sentosa		K11، Belimbing Kanan
 625221	10059592	Surau PPR Taman Meranti		
 625273	10060317	Surau Fathurrahman		
 625303	10032117	Masjid Salahuddin Al-Ayyubi		
 625309	10041265	Surau Nurus Solihin		
+625357	10041551	Surau Al Kauthar		Jalan Kubang Lembu، Jitra
 625502	10042634	Masjid India Muslim Sheikh Abdul Jalil WA		
+625560	10025496	Surau Matang Mahang		Kampong Lubok Ayer
 625579	10060982			
+625677	10061225	Masjid Kuala Nerang		Belimbing Kanan
 625735	10042584	Surau		
 625783	10061159	Masjid Mu'adzam Shah		
+625885	10042163	Surau Nur Ehsan		Jitra
 625910	10041568	Surau Nurul Iman		
 625927	10045458	Masjid Taman Tunku Sarina		
+625977	10028333	Masjid Al Akhyar Kampung Permatang Bonglai Besar		kg permatang bonglai besar ayer hitam، Tunjang
+626006	10022807	Masjid Ar-Rahman		
+626118	10036050	Masjid Pulau Timbul		
+626218	10036384	Masjid Kg Pulau Timbul.Jitra		Jitra
 626269	10061260			
-626273	10061464			
+626273	10061464	Masjid Kuala Nerang		
+626334	10041911	Surau An-Nur Taman Angsana		Taman Angsana، Jitra
+626538	10022430	Surau Kampung Matang Kerengga		Sanglang
 626625	10041792			
 626630	10045122	Surau		
+626765	10041493	Masjid Al-Aqla', Jitra		Jitra
 626813	10041312	Masjid Al-A'la		
-627003	10038473			
+626898	10043983	Surau Nur Muhammadi		51, K271، Jitra
+626966	10019724	Masjid Kuala Sanglang		80، Simpang Empat
+626976	10042361	Surau Al Fateh Taman Belimbing Jitra		Taman Belimbing، Jitra
+627003	10038473	masjid Kariah Pulau Pisang		
+627263	10044863	Surau AlFateh Taman Belimbing, Jitra Kedah		Lot 196 Taman Belimbing Jitra، Malau
+627283	10025699	Surau Kampung Matang Bongor		Jln Kampung Matang Bongor، Kampung Matang Paku
+627395	10041127	Surau Al-Muhajirin		Dataran Penjaja، Temin
+627409	10042576	Surau Al Imtiyaz ,Taman Gemilang, Jitra		JALAN GEMILANG 10, \nTAMAN GEMILANG، Jitra
+627435	10030064	Masjid Pida 4 Tunjang		Pida 4, Jalan Ayer Hitam Kedah، Ayer Hitam
+627526	10041603	Masjid Al Hidayah		Jitra
+627532	10042876	Surau Al Ikhlas		Jalan Cermai 4، Jitra
 627744	10039859	Masjid Kariah Pulau Ketam		
 627770	10030183	Masjid Ar Rahman		
 627794	10044776	Surau Kampung Malau		
+627796	10041264	Surau Al Falah		Jalan Hospital, Jalan TS 3/1، Jitra
+627923	10064870	Masjid Aisyah, Kariah Kg Tanjung Kanan		Kampung Tanjung Kiri
+627947	10041789	Masjid Batu 13. Jitra		Jitra
+627989	10054695	Masjid Kampung Tengah Mukim Kurung Hitam, Kedah		
+628069	10044131	Surau Kampung Kandis		Malau
+628185	10019993	Masjid Simpang Sanglang		
 628221	10021870	Masjid Al-Abrar		
+628364	10043072	Surau Kampung Bata		Jitra
 628509	10064348	Masjid Kampung Tanjung Kiri		
 628525	10041977	Masjid Sharifah Fatimah		Jalan Changlun
 628591	10035758	Masjid Al-Hashim		
-628726	10037439			
+628639	10025952	Masjid Khariah Lana Bulu		Kampong Lana Bulu
+628726	10037439	Masjid Jamek Pekan Tunjang		
+628816	10018609	Masjid Darussalam Padang Keria, Perlis.		KAMPUNG PADANG KERIA، Simpang Empat
+628844	10040913	Masjid Kg Teluk Malik		Gelong
+628855	10060077	Masjid Ubaidillah Bendang Raja Kuala Nerang		1, Batu 26 1, 2, Jalan Pedu، Kampong Padang Lanjut
+628928	10029121	Surau K Pida 5		Padang Perahu
+628945	10041097	Surau Al Ikhlas		Gelong
 629040	10044408	Masjid Malau		
+629064	10018137	Masjid Padang Keria		Padang Keria sanglang، Perlis
+629088	10041326	Surau Al Husna		Jalan Hospital Daerah، Gelong
+629106	10065907	Masjid Kg Padang Gelanggang		Kampung Padang Gelanggang, Mukim Padang Terap Kanan، Padang Terap
+629223	10022942	Masjid Kg. Batas Bengkok		Sanglang
 629304	10032553	Masjid Pida 2		
+629335	10054064	Surau Kampung Dalam		K16، Kampung Tradisi Paya Pahlawan
+629365	10044577	Masjid Abu Bakar Malau		Kampong Malau
+629509	10036859	Masjid Kampung Pulau Pisang		Tunjang
 629926	10042219	Surau		
 629939	10036183	Masjid Umar Al-Khattab		
+629947	10041467	Surau MRSM Kubang Pasu		MRSM Kubang Pasu، Gelong
 629965	10040016	Masjid Kariah Gelong		
+630101	10041875	Surau MRSM Kubang Pasu		MRSM Kubang Pasu، Gelong
+630251	10020797	Masjid Al-Maghfirah		Simpang Empat
+630368	10036100	Masjid Padang Limau, Tunjang		Tunjang
+631009	10024584	Masjid Al Falah Batu 6 Jalan Sanglang		Masjid Batu 6 Jalan Sanglang، Sanglang
 631096	10024572	Masjid Al-Falah		
+631206	10052765	Masjid Kampung Perik		K16، Kurong Hitam
 631236	10036525	Masjid Haji Ismail		
+631261	10036330	Masjid Haji Ismail Batu 18		Kampung Padang Perahu، Jitra
 631306	10052791			
+631319	10030238	Masjid Al-Rahmah		Kampung Manggol Bongor
+631755	10017935	Masjid Dato Jaafar Hassan		Simpang Empat
 631804	10044128	Surau Kampung Kubu		
+631896	10066814	Masjid At-Tarmizi		Jln Padang Sanai، Padang Terap Kiri
+631954	10058749	Masjid Al-Halimi		Kampung Labi Mukim Tualak، Kuala Nerang
+632314	10022890	MASJID NURUL YAQIN (Kg. Chantek Bangun)		125 A, Jalan Tok Pulau، Simpang Ampat
+632550	10033284	Masjid Al-Ikhlas		K106، Jitra
+632566	10035638	Masjid Megat Dewa		Kg. Megat Dewa
+632763	10021452	Masjid Al Makmur		522, Jalan Bongor Kudong، Simpang Empat
+632835	10033334	Masjid Kg Megat Dewa, Kodiang, Kedah		
 632875	10036685	Masjid Kampung Imam		
 632953	10042383	Masjid Jahra		
+632956	10024638	Masjid Nurul Yaqin		Kampung Chantek Bangun
+633028	10019624	Masjid Al Furqan		Kampung Bunga Emas، Simpang Empat
 633102	10043080			
 633272	10044435			
+633333	10018301	Musolla Al Iman		SK DATO AHMAD MUSA، Simpang Empat
+633379	10044285	Masjid Mukim Binjal		
 633389	10044555	Masjid Abu Ubaidah Binjal		
 633494	10030394	Masjid Pida 4		
+633532	10016409	MASJID AMEER FAWWAZ (Kg. Sungai Baru)		Simpang Empat
+633600	10016357	Masjid Jamek Sungai Baru		Simpang Empat
 634101	10027264	Masjid Al-Ehsan		
+634251	10037696	Surau Kampung Alor Tok Chik		Kampung Imam
 634301	10035446	Masjid Al Islah		
+634318	10068694	Masjid Kampung Padang Sanai		Batang Tunggang Kiri
+634333	10022207	Masjid Al-Azhar, Kampung Tebuk		Kampung Tebok، Simpang Empat
+634384	10023908	Masjid Sematang Serdang		Perlis
 634424	10019072	Masjid Putra Simpang Empat PERLIS		
+634517	10021500	Masjid Al-Azhar Kampung Tebok		Kampung Tebok، Simpang Empat
+634968	10028103	Masjid Jamek Pekan Kodiang		Kodiang
 635258	10034302	Masjid Arrahman		
+635514	10017513	Masjid Kampung Sungai Bugis		Jalan Kampung Sungai Bugis، Kampung Sungai Berembang
 635676	10014796	Masjid Al I'lmi		
+635710	10024802	Masjid Babul Ibadah, Kampung Chemumar		Kurong Anai
 635765	10042268	Masjid Bani Hashim		
+636030	10032554	Masjid Nurussalam, Siputeh		Kampung Siputeh, Padang Sera.، Ah
+636214	10041177	Masjid Kampung Cherok Mokkan		Kampung Cherok Mokkan, Guar Napai، Jitra
+636224	10041669	Masjid Al-Amin Kariah Kg. Cherok Mokkan		Kampung Cherok Mokkan، Husba
+636356	10025432	Masjid Nurus Salam		Arau
+636527	10022495	Masjid Nurul Muttaqin Kg Che Ok		142, Jalan Tengku Budriah، Simpang Empat
 636649	10029696	Masjid Muhammadiah		
-637368	10043485			
-637593	10032126			
+636703	10022551	Masjid Che Ok		Simpang Empat
+636728	10025735	Masjid Nurus Salam, Kariah Behor Mentalon		R149، Arau
+636773	10025806	Masjid Nurus Salam		Arau
+637149	10018304	Masjid Al Hidayah		Jalan Kangar، Kampung Kenangan
+637368	10043485	Masjid Kampung Kubang Pasu		
+637593	10032126	Masjid Al-Barakah		
 637695	10033850			
+637730	10023756	Masjid Ibni Tamiyyah Tambun Tulang		Kurong Anai
 637850	10023750			
+637999	10017907	kg behor mali,jln behor masjid,kuala perlis,perlis.		Kayang
 638273	10024540	Alibinabitalib		
+638309	10024632	Masjid Ibnu Taimiyyah		Kurong Anai
+638550	10015093	MASJID AL-FIRDAUS (Pdg. Besar Selatan)		242, Jalan Kuala Perlis-sungai Bahru، Kuala Perlis
+638834	10020605	Masjid Uthman Al Affan		Kampung Surau، Utan Aji
+638845	10017601	kg behor mali,jln behor masjid,kuala perlis,perlis.		Kayang
+638963	10022414	Masjid Kg Long Boh		Arau
+639184	10020618	Masjid Kampung Surau		Utan Aji
+639272	10019675	Masjid Jamek Kampung Binjal		Utan Aji
+639358	10030518	Masjid Ar-Raudhah Kariah Pida 4 Pering		kampung pida 4 lama, jalan sanglang 06100 kodiang، Kodiang
 639423	10016651	Masjid Batu 5		
+639490	10019389	Masjid Uthman Al Affan		Kampung Surau، Utan Aji
+639511	10016678	Masjid Tuanku Syed Faizuddin Putra Jamalulail		
 639520	10030457	Masjid Jamek Pekan Kodiang		
-639597	10014509			
+639597	10014509	Surau Ibnu Khaldun		
 639605	10032016			
+639692	10019639	Masjid Sentua, Utan Aji		Utan Aji
 639733	10012691	Masjid Al Hussain		
+639820	10045002	Masjid Kampung Darat		Mukim Temin، Kampong Darat
+639881	10033411	Masjid Al Ridzwaniah		No 9, Km 4, Jalan Changlun، Kepelu
+639929	10013648	Masjid Terapung Al-Hussain, Kuala Perlis		Kuala Perlis
+640322	10017056	Surau Kampung Utan Ibus		Jalan Kampung Utan Ibus، Perlis
 640345	10013023			
+640372	10032243	Surau Pak Lang 'Id		Kampung Hutan Palas، Kodiang
+640398	10019936	Masjid Al-Furqan Kampung Sentua, Utan Aji		f401, R1، Utan Aji
 640414	10028905	Masjid Al Barakah		
 640422	10013587			
-640688	10013196			
+640565	10030063	Masjid Al-Ikram, Kampung Sena, Arau, Perlis		Kampung Sena، Perlis
+640577	10013205	Masjid Seberang Ramai Kuala Perlis		Kuala Perlis
+640688	10013196	Masjid Saidina Abu Bakar As-Siddiq		
 640815	10018280	Masjid Al Mustaqim		
+641240	10031243	Masjid Al Ikram Kg Sena		Kg Sena، Kodiang
 641352	10022615	Masjid At Taqwa Alor Redis		
-641390	10038622			
+641390	10038622	Masjid Felda Batu 8		
+641441	10015275	Masjid Al-Mukminin Kota Kayang		02000 Kangar, Perlis، Kuala Perlis
+641771	10025558	Masjid Ali-Imran Kg Ulu Pauh		Kuala Perlis-Changlun Highway, 02600 Arau, Perlis, Malaysia، Arau
+641780	10013663	Masjid Abu Bakar As-Siddiq Seberang Ramai		Jalan Kampung Wai, 02000 Kuala Perlis, Perlis, Malaysia، Kuala Perlis
+641822	10020135	Masjid Saidina Umar Al-Khattab, Guar Syed Alwi		Utan Aji
 641981	10017168			
 642190	10042805	Masjid Changlun		
+642352	10019913	Surau Taman Kemajuan		Utan Aji
 642391	10040711			
-642626	10018368			
+642460	10044807	Masjid Jamek Al Hidayah Kg Bendang Cherok		Kampung Baru
+642479	10041829	Masjid Khulafa' Ar-Rasyidin @ KMK		Temin
+642561	10057355	Masjid Tanjung Kiri		JALAN PADANG SANAI KEDAH، Padang Terap
+642626	10018368	Masjid Al A'la		
+642641	10040898	Masjid Saiyidina Abu Bakar As-Siddiq Changlun		Kampung Lembah Palas, Changlun, Kedah، Changlun
+642666	10014368	Masjid Saidina Abu Bakar As-Siddiq		Masjid Saidina Abu Bakar As-Siddiq، Kuala Perlis
+642739	10027591	Masjid Arau		Jalan Besar Arau، Arau
 642802	10021704	Masjid Darul Ibadah		
+642999	10020198	Surau Al-Muhajirin		Taman Sri Melor، Utan Aji
 643008	10027030	Masjid Negeri Arau		
+643177	10027058	Surau UniMAP, Pauh Putra		Kampus Alam Pauh Putra, Universiti Malaysia Perlis,، Kurong Anai
 643185	10046042	Masjid Al-Ihsan Kampung Changkat Setol		
+643250	10043204	Surau Al Muhajirin, Pasar Malam Changlun		Temin
+643275	10043521	Surau Al-Falah		Temin
+643321	10019250	Surau Taman Bukit Kaya		Lorong Gagak، Kangar
+643380	10027684	Surau Kampung Kebun		Arau
 643402	10043322	Surau Alhuda		
-643500	10029755			
+643440	10042127	Surau Taman Mahogany		Lot 2746, Jalan Mahogany 1، Sungai Laka
+643451	10042990	Masjid Ihya Ulumuddin		Temin
+643500	10029755	Masjid Al-Mursyid Pekan Pauh, Guring		
 643676	10021577	Surau		
-644048	10015655			
+643737	10027914	Masjid Matrikulasi Perlis		Kolej Matrikulasi، Arau
+643908	10044120	Surau As-Syakirin		Taman Keruing, Changloon,، Temin
+643914	10027441	Surau Al-Muttahidah		10, Jalan Teja 5، Arau
+643990	10020364	Surau An Nur		Jalan Dahlia 8، Sena
+644012	10019418	Pusat Tarbiyah Surau Hj Abdul Kg. Batu 2 Lama		Kampung Batu 2 Lama، Padang Pauh
+644025	10043324	Masjid Kariah Kampung Tradisi		Temin
+644047	10052808	Masjid Bukit Kachi, UUM		Temin
+644048	10015655	Masjid Nurul Hikmah Wang Bintong		
+644051	10017904	Surau Al-Hidayah		1, Jalan Raja Syed Saffi، Wang Bintong
 644057	10045025	Surau Ar-Rahman		
+644060	10016146	Masjid Kampung Wang Besar		Wang Bintong
+644084	10017352	Surau Belanga Pudak		Wang Bintong
 644086	10019793	Masjid Alwi		
 644115	10018967	Surau		
-644177	10040936			
+644151	10022344	Masjid Al Abrar		Kubang Gajah، Sena
+644177	10040936	Masjid Abidin		
+644207	10041158	Kampung Masjid Titi Kerbau,changloon		
 644367	10028082	Masjid Al Falah		
 644422	10047628	Surau al-Badrul Munir		
+644457	10018692	Masjid Al-Arifin Padang Katong		Taman Desa Katong 2، Kangar
+644479	10020457	Masjid Negeri Arau Perlis		Jalan besar، Sena
+644483	10020831	Masjid al hasan jejawi dalam		kampung jejawi dalam، Arau
 644546	10023553	Masjid Muhammadi Sungai Adam		
-644587	10025268			
+644569	10020016	Masjid Al Ittifaqiah		Kangar
+644580	10023428	Masjid Jejawi		Jejawi
+644587	10025268	Masjid Al-Abrar,		
+644620	10043945	Surau Al-Ikhwan, Taman Jelutong Changlun		Taman Jelutong,، Changlun
+644627	10021464	MASJID TUN ABDUL RAZAK (Repoh, Kangar)		Masjid Tun Abdul Razak، Sena
+644667	10022047	Surau Tanjung Gorah		Sena
 644725	10027963	Masjid An-Nur UiTM Perlis		
+644737	10040603	Kg Masjid / Kg Titi Kerbau, Changlun		Changlun
 644748	10043992	Masjid Kariah Kampung Tradisi		
+644818	10051423	Surau Perumahan Kakitangan UUM Sintok		Sintok
+644857	10050974	Masjid Sultan Badlishah UUM Official		Universiti Utara Malaysia, Temin, Kedah, Malaysia، Temin
 644946	10026769	Masjid Muhammadiah Kampung Guar Gajah		
+644999	10042896	Surau Batu 25		Bukakayuhitan، Bukit Kayu Hitam
 645039	10040414			
-645074	10017731			
-645094	10023164			
+645074	10017731	Masjid Al-Istiqamah Bintong		
+645094	10023164	Masjid al hasan jejawi dalam		
+645122	10020406	Surau Taman Guru Jaya		Jalan Cergas 3، Sena
+645149	10026028	Masjid Nurul Mukminin Kampung Alor Ara		Jln Alor Ara Barat، Sungai Adam
+645169	10018953	Surau		2, Jalan Kangar، Kechor
+645180	10027976	Masjid Uitm Arau		Arau
 645234	10033280	Masjid Ali Imran		
+645298	10019807	Masjid Kangar		Sena
 645299	10020710	Masjid Tuanku Syed Putra Jamalullail		Jalan Kangar Padang Besar
-645361	10016368			
-645833	10019349			
-645836	10021893			
+645361	10016368	MASJID DARUL ULUM (Wang Ulu, Bintong)		
+645487	10029581	Masjid Al-Masyhoor		Masjid Al-Masyhoor، Padang Siding
+645813	10034394	Surau kolej kediaman Bumita C		Padang Siding
+645833	10019349	Masjid Al Muqarrabin		
+645836	10021893	Masjid Al-Amin		
+645885	10035686	Surau PFi2		Kolej Kediaman Tun Abdul Razak، Padang Siding
+646188	10020863	Masjid Al-Ghufran Batu 2 Lama		Masjid Al-Ghufran Batu 2 Lama, KM 4.6 Jalan Kaki Bukit، Sena
+646213	10016533	Masjid Wang Ulu		Wang Bintong
 646213	10049927	Masjid Sultan Badlishah		
-647320	10021218			
-647321	10022961			
+646325	10017889	Masjid Nurul Iman Kurong Batang, Jalan Kurong Batang, Kg Nesam, Kangar		Wang Bintong
+646440	10023656	Surau Al-Ikhwan SK Oran		Jalan Mata Ayer، Jejawi
+646456	10027623	Masjid Assobirin Gial Perlis		Arau
+646457	10020368	Masjid Nurul Hamim Kechor		Kangar
+646463	10025462	Masjid As Syakirin		Ngolang
+646758	10029199	Masjid Nur Alsaadah		Perlis
+646801	10029114	Masjid Kg Banggol Sena, Padang Siding, Mata Ayer, Perlis Indera Kayangan		Perlis
+646885	10026747	Masjid As-Sobirin Kampung Gial		MASJID AS SOBIRIN KAMPUNG GIAL، Oran
+647320	10021218	Masjid Al Ghufran Batu Dua Lama		
+647321	10022961	Masjid Nur Said Santan		
+647602	10026073	Masjid Al Munawwarah		Oran
+647757	10017977	Masjid Nurul Iman		Kurong Batang
 647875	10026591			
+647925	10050922	Surau Laluan C		Temin
+648133	10025509	Masjid Mata Ayer		Jalan mata ayer - chuping، Kangar
+648138	10024804	Masjid Al Islah Ngulang		Kampung Ngulang، Kangar
+648292	10020332	Masjid Matin, Jln Sg Bt Pahat, Kangar Perlis		kampung padang machang، Abi
+648412	10018176	Masjid Nurul Iman Kariah KRG Batang		Kurong Batang
 648469	10030792	Masjid Al Hakam		
 648492	10021493	Masjid Sirajuddin		
 648753	10028657	Masjid Al Rashid		
+648808	10019778	Masjid Al-Imarah		Lot 140, Jalan Abi Batas Paip، Abi
+648828	10027300	Surau Kg. Balik Guar		Mata Ayer
+649185	10023656	Masjid Al Saadah,Kg Baroh,Perlis		Jalan santan، Padang Pauh
+649211	10026647	Masjid Kampung Bawah Bukit		Chuping
+649316	10024672	Masjid Ibnu Sina, Kg Perawah, Bukit Ketri, Perlis		Chuping
 649396	10026641	Masjid Assalihiin		
+649451	10033909	Masjid Nurul Huda		Sekolah Rendah Agama Felda Chuping, Jalan Chuping، Padang Siding
 649507	10068940	มัสยิดบ้านประกอบตก		
-649663	10047201			
+649559	10024602	Masjid Ali bin Abi Talib Perlis		BATU 2 PERAWAH, JALAN DATO KAYAMAN، Kangar
+649663	10047201	Masjid Felda Bukit Tangga		
+649716	10026661	Masjid As-Solihin, Kg Balik Bukit, Perlis		Chuping
+649787	10022295	Masjid Paya, Beseri, Perlis		Padang Pauh
 649893	10042371			
+650053	10022027	Masjid Al-Kauthar		533 Km 7.6, Jalan Kaki Bukit, Jalan Paya Kampung Besar، Padang Pauh
+650091	10022295	Masjid Al Kauthar Kg Paya		Paya
+650357	10042367	Masjid Bandar Baru		Bukit Kayu Hitam
 650511	10042050	Masjid Bukit Kayu Hitam		
-650733	10018012			
-651002	10020923			
+650733	10018012	Masjid Ar-Raudhah		
+650832	10018085	Masjid Ar Raudhah Kariah Sungai Batu Pahat		Masjid Ar Raudhah Sungai Batu Pahat، Sena
+650836	10024076	Masjid Al Ghofur		Kg. Padang Lati، Perlis
+650863	10025228	Masjid Al-Ghofur		Jalan Santan، Chuping
+651002	10020923	Masjid As-Sakinah		
 651391	10069642			
+651446	10024663	Masjid Jamek, Beseri Perlis		Beseri
+651534	10025128	Masjid Mahmudiah		Bukit Keteri، Chuping
+651658	10051936	Masjid Hidayatul Muttaqin		สะเดา، Sadao District
+651778	10025188	Masjid Assobirin Gial Perlis		Arau
+652002	10025863	Masjid Al Muhammadiah		Bukit Keteri، Chuping
+652080	10021091	Masjid Jannatul Naim Beseri Sungai Paya		Beseri Sungai Paya، Beseri
+652247	10023065	Surau Al-Musafirin		Beseri
+652294	10021849	Masjid Jannatul Naim		Lorong BD 10، Kangar
 652323	10042171	มัสยิด		
+652899	10021357	Masjid al-Rahman Kampung Belukar		kampung belukar jalan padang melangit، Beseri
 653238	10022829			
 653272	10048691			
+653308	10021439	Masjid Kampung Belukar		Kampung belukar، Kangar
 653421	10049821			
 653597	10005448			
+653646	10022282	Surau Kampung Bulat Batu		Beseri
+653675	10022871	Masjid Ar-Rahman, Kg Belukar		Beseri
 653932	10005099			
+653981	10022807	MASJID AL-HAKIM (Masjid Kampung Batu Hampar)		Beseri
+654629	10021063	Masjid As-Sakinah Padang Melangit Perlis		KM9 Jalan Padang Melangit, 02400 Beseri, Perlis، Kangar
 654707	10048685	มัสยิดหัวควน		
-655572	10022837			
+654816	10028864	Masjid Al-Husna		Kampung Batu Bertangkup، Chuping
+654864	10022577	Surau Kg. Padang Malau		Batu 8, Jalan kaki Bukit, Beseri
+655164	10028448	Surau Tengku Amir Shah		R122، Chuping
+655221	10028152	Masjid Ibnu Sina, Kg Perawah, Bukit Ketri, Perlis		Jalan Datok Kayaman، Chuping
+655572	10022837	Masjid Jamek Beseri		
+655968	10023190	Masjid Jamek, Beseri Perlis		Beseri
+656372	10020698	Surau Kg Guar Jentik		Beseri
 657303	10041108			
+657502	10088454	Masjid Jama-atulkhairiah มัสยิดยามาอาตุลค็อยรียะห์		ม.3 ต.ทุ่งพอ อ.สะบ้าย้อย، Amphoe Saba Yoi
 658972	10080992			
+659447	10021687	Masjid Al Mubarak		Titi Tinggi
 661503	10006624	Masjid Mambang		
+661823	10025845	Surau Darul Iman Bukit Chabang		KAMPUNG BARU BUKIT CHABANG، Kangar
 661926	10053721			
 662536	10099946			
 663274	10020984	Masjid Jabal Al-A'ala		
 663423	10026031			
-664314	10029783			
-664883	10022676			
+664314	10029783	Masjid Al Mustaqim		
+664340	10027567	Surau Kampung Sena Dalam		Padang Besar
+664420	10020902	Masjid Nurul Iman		Titi Tinggi
+664883	10022676	Masjid Nurul Naim		
+664906	10025681	Masjid Al-Nur		Km28، Padang Besar
+665002	10025777	Surau Al-Kauthar Taman Padang Besar Indah		Taman Padang Besar Indah، Padang Besar
 665252	10031351	Masjid Solahuddin Al-Ayyubi		
+665586	10028351	Masjid Osmaniah		Masjid Osmaniah, Batu 20, Jalan، Padang Besar
+665689	10027451	Surau Al-Kauthar Taman Padang Besar Indah		Taman Padang Besar Indah، Padang Besar
 666038	10032476			
+666039	10032012	Masjid Ahmad Padang Besar		29, 7، Padang Besar
+666566	10028086	Masjid Al Huda		Felda Mata Ayer, Perlis، Padang Besar
+666776	10031681	มัสยิดมูซาฟีรีน ปาดังเบซาร์ Masjid Musafirean Padang Besar		สะเดา
 667430	10031992	มัสยิดดารุลมูญาฮิดีน		
-667892	10018695			
+667892	10018695	Masjid Nurul Husna Wang Kelian		
 668901	10048098			
 669642	10008305			
 669664	10044763			
+670220	10017337	Masjid Kiyamiddeen:มัสยิดกียามิดดีน		ถนนหมายเลข 4184
 670506	10006554	Misbahuddin Mosque		
 670506	10044400	Masjid Klang Prik Sadao		
 670560	10005215			
@@ -399,6 +771,7 @@
 672040	10005619			
 673629	10025021			
 673719	10007372			
+673952	10015687	Masjid Kiyamiddeen:มัสยิดกียามิดดีน		ถนนหมายเลข 4184
 674506	10009824			
 674758	10007745			
 675278	10009970			
@@ -419,8 +792,10 @@
 684571	10013724			
 685658	10015038			
 690098	10012863			
+690221	10091020	มัสยิดดารุลอามาน บ้านกรงอิตำ Masjid Darul A Man		หาดใหญ่-ปัตตานี، หาดใหญ่
 694224	10013308			
 694883	10082939			
 698091	10026142			
 699252	10029604			
 699677	10043319			Khuan Lang Mosque
+699830	10047961	Masjid Hatyai Songkla		Hat Yai

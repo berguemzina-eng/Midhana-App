@@ -1,12 +1,36 @@
+2600009	8772876	Sirajee Jama Masjid		Sirajee Road Tola- Rahat Baliya - Village - Rangamati Post- Talbari, District، A
+2601048	8758997	Madni Masjid Bhuna		Ward no 11, Purab tola، Jokihat
+2606353	8798325	Quadri Jama Masjid Goharrah		Goalpokhar-II
+2607149	8702502	Jama Masjid Baghaily		JAMA MASJID، Kumarkhand
+2608269	8766129	Madni Masjid Bhuna		MADNI MASJID BHUNA ABDUL AHAD WARD NO 11 PURAB TOLA BHUNA، Araria
+2610390	8794539	Kishanganj Line Masjid		Kishanganj
+2610586	8794593	Shia Masjid		Qutubganj Haat, Churipatti Rd، Kishanganj
 2610926	8794758	Masjid-e-Umar		Kishanganj
+2611106	8794303	Iqubal Colony Masjid		Paschimpali, Iqubal Colony، Kishanganj
+2611566	8793321	Jama Masjid Umar-e-Farooque		MOHRA HAT، Kishanganj
+2613054	8747368	Rahmanya mosque		Araria
+2613265	8745810	Masjid-e-Kuba		Bhagat Singh Rd، Araria
+2613302	8746885	Jama Masjid Araria		Hatiya Bazar Road Araria، Araria
+2614993	8785641	Jama Masjid Burhimari		Budhimaari - Alta Village Rd، Kochadhamin
+2615049	8700571	Jamia Masjid		East, SH 91، Chhatapur
+2618325	8739254	Jama Masjid Doria Sonapur		Araria
+2618617	8777623	Jama Masjid Sontha Markaz		Kochadhamin
 2621655	8789858	Banktoli Mosque		
 2623639	8790355	Jama Masjid Rashid Pur Altabari		PO- Gangi Hat، Kishanganj
 2624010	8790558	Jama Masjid Darnia Hat		Janta - Rashid Pur Altabari - Lohagara Rd، Kishanganj
 2626339	8783541	Darul Uloom Mosque		Darul Uloom Rd، Kishanganj
+2626835	8719834	Jama Masjid Khabdah		Rahimpur Khabdah Ward No 16 Narpatganj Araria Bihar India، Narpatganj
+2627343	8717867	Jama Masjid Rahimpur Khabdah जामा मस्जिद रहीमपुर खाब्दह		Rahimpur Khabdah post Kanhaily Narpatganj Araria Bihar، Narpatganj
+2628361	8720348	Madeena Masjid مدینہ مسجد		Parwaha
+2629713	8729962	Shia Jama Masjid		mir kachari، Forbesganj
+2629949	8726879	Jama Masjid Pokhar Basti W No.15 Forbesganj		Pokhar Basti Ward No 15، Forbesganj
+2639215	8723521	Jama Masjid, Ghuskipatti, Rahmanganj-02		Jogbani
+2639746	8726242	Choti masjid		Choti Masjid، Forbesganj
 2640062	8726882	Jame Masjid Mustafae		
 2640208	8727084	"Ashrafia Jama Masjid, Rani"		
 2640358	8726984	Jama Masjid Rani		
 2641102	8755282			
+2641146	8739772	Markaz Masjid Garaiya		Garaiya Lailokhar، Kursakatta
 2641172	8755099	Ayusha Masjid		
 2641226	8726820	Madarsa Anwarul Islam & Masjid		
 2642471	8726923	Hanafi Jame Masjid		
@@ -24,6 +48,8 @@
 2646246	8755259			
 2646351	8755083	Masjid		
 2646465	8755191			
+2647522	8703783	Masjid-e-Tauheed Nizam Chowk		Hedolwa - Bhawanipur Rd، Basantpur
+2647582	8704059	Jama Masjid Bhagwanpur		Nizam Chowk، Basantpur
 2648313	8727475	Jame Masjid Kanchanbari		
 2649927	8724404	Jama Masjid		
 2650263	8724692			

@@ -7,6 +7,7 @@
 -853556	11396693	Masjid Nurul Huda		
 -853159	11387943	Masjid Nurul Huda		
 -852919	11397919	Masjid Nurul Hikmah		
+-852651	11399105	Masjid Nurul Hikmah Sumber Wungu		Desa Sarongan RT.02 / RW.06, Kec. Pesanggaran, Pesanggaran، Banyuwangi
 -847844	11371701			
 -846928	11373989			
 -846311	11375781			
@@ -14,35 +15,42 @@
 -843205	11358182			
 -842435	11361846			
 -841683	11357870			
--841468	11359621			
+-841468	11359621	Masjid Sananil Huda		
 -841045	11372668			
 -841041	11374216			
 -841024	11365947			
 -840849	11360322			
 -840625	11373966			
 -840564	11372493			
+-840475	11358317	Masjid Curah Rejo		Jember
+-840313	11359538	Masjid Baiturrahman		bregoh، Jember
 -840184	11371313			
--840075	11373641			
+-840075	11373641	Masjid Jami Inayatur Rohman		
+-839883	11358627	Masjid Al Huda Krajan Kidul Sumberejo		Jember
 -839623	11373244			
 -839592	11374235			
 -839319	11359738			
+-839282	11358517	Masjid Al Islah		Jl. Ambulu - Watu Ulo، Jember
 -839011	11354421			
 -839005	11367217			
 -838559	11368317			
 -838400	11355344			
 -838288	11368381			
 -838214	11355038			
+-838067	11360956	Masjid Rahmatullah		Tegalrejo, Sabrang، Jember
 -837924	11399276			
 -837868	11378707			
 -837839	11355133			
+-837641	11360194	Masjid Baitul Hakim		Dusun Krajan RT:001 RW::011، Jember
 -837504	11366151			
+-837500	11347199	Masjid Nurul Hidayah		Jember
 -837464	11371690			
 -837292	11378977			
 -837288	11364662			
 -837244	11347302			
 -837198	11360355			
 -837179	11347711	Masjid Al-Hikmah		
--837106	11354408			
+-837106	11354408	Masjid Darul Muttaqien		
 -837092	11364869			
 -836981	11355106			
 -836947	11341420	Masjid Jami' Darul Muttaqin		
@@ -50,15 +58,21 @@
 -836895	11364969			
 -836893	11364417			
 -836884	11346453	Masjid Nurul Ikhsan		
+-836863	11348412	Masjid Jami' al-Ikhlas - Grujugan Puger Wetan		Jember
 -836829	11340164			
 -836794	11379752			
 -836788	11346943	Masjid Mujahidin		
 -836748	11340634			
+-836746	11363448	Masjid An nur		Jember
 -836736	11364775			
 -836687	11367126			
 -836646	11344068	Masjid Baitul Hidayah		
+-836626	11364960	Desa Sidodadi Masjid Al Huda		Sidodadi Tempurejo Jember Jawa Timur، Jember
 -836622	11375921			
 -836569	11338086			
+-836508	11361819	Masjid Al-Munawarah		Andongsarikrajan، Jember
+-836462	11353545	Masjid Al Mubarok		Kesilir Tegalbanteng، Jember
+-836459	11365383	Desa Sidodadi Masjid Al Huda		Sidodadi Tempurejo Jember Jawa Timur، Jember
 -836457	11341516	Masjid Al-Ishlah		
 -836443	11375546			
 -836437	11364625			
@@ -68,10 +82,13 @@
 -836238	11343038	Masjid Nurul Yaqin		
 -836227	11376387			
 -836197	11374720			
--836173	11375075			
+-836173	11351518	Masjid Al-Hasyimi dan PP Al-Ittihad		Dusun Kepel Desa Ampel Kec. Wuluhan، Wuluhan
+-836173	11375075	Masjid Jami' Curahtakir		
 -836094	11375839			
 -836078	11346043	Masjid Attaqwa		
+-836074	11345622	Masjid Darussalam Mojomulyo		Jl. pasar manyuk Mojomulyo Puger، Jember
 -836052	11375776			
+-836028	11363167	Masjid Al-Ikhlas		Jalan K.H Agus Salim Gg2,، Jember
 -835872	11338450			
 -835838	11345262	Masjid Al Ikhlas		
 -835802	11338025			
@@ -82,75 +99,122 @@
 -835548	11345852	Masjid Al Muhajirin		
 -835534	11339439			
 -835531	11344668	Masjid Daarul Muttaqin		
+-835512	11353576	Masjid Mambaul Hikam		Jl. Puger - Wuluhan، Jember
+-835460	11353987	Musholla Nurul Muttaqien		Ampel, Wuluhan, Jember، Jember
 -835422	11374178			
 -835258	11375200			
 -835223	11375026			
 -835206	11341731	Masjid Darul Muttaqin		
 -835193	11338905			
+-835168	11347118	Masjid Nurul Huda		Jember
 -835149	11375193			
 -835090	11337782			
 -835028	11355681			
--834973	11343835			
+-834973	11343835	Masjid Darusalam		
+-834963	11360080	Masjid Ambulu		Depan alun alun ambulu، Jember
 -834877	11394637			
+-834871	11361112	Masjid Al-Amien		Jl. Kota Blater، Jember
+-834850	11354208	Masjid PPHM		Jember
+-834781	11361333	Mushola Baik		Jember
 -834609	11342951	Masjid Baitul Muhtadin		
 -834477	11360502	Masjid Baitunna'im		
+-834446	11336162	Masjid Baitus Salam		Kencong
 -834333	11339886			
+-834322	11361074	Masjid Nurul Amin		Jl. Pendidikan No.28، Jember
 -834270	11339272			
 -834254	11360698			
 -834220	11371117			
 -834194	11375484			
 -834105	11342290	Masjid jamik darul Muttaqien		
+-834096	11350133	Masjid Subulun Najah		Jember
 -834086	11342212			
+-833988	11360290	masjid nurul iman		Jalan Kamboja Tutul، Jember
+-833976	11337420	Masjid Darusalam		Kantor Desa، Jember
 -833869	11382652			
+-833768	11354984	Masjid Baitul Muttaqien		Jalan Pahlawan Wuluhan، Jember
+-833687	11360443	Masjid Thoriqul Huda		Jember
+-833679	11354982	Masjid Besar Baitul Muttaqin		Purwojati، Jember
 -833623	11341766	Masjid Jamik Ar Ridlo		
+-833552	11355350	Masjid Al-Amin Wuluhan Dukuh Dempok		Wr. Soepratman, Jln، Jember
+-833512	11356540	Masjid Al Muqaddimah		Jember
 -833487	11338512			
 -833415	11382948			
+-833377	11360255	Masjid Al Muta'allimin		Sumberan - Karanganyar، Jember
 -833367	11343009	MASJID BADRUL MULTAZAM		
 -833354	11336994			
+-833315	11366802	Masjid Nahdlatul Mubtadi'in		Jember
 -833309	11336213			
 -833307	11347147	Masjid At-Taufiq		
--833286	11351092			
+-833286	11351092	Masjid Baitul Ihsan		
+-833218	11355240	Masjid Waqof Miftahul Jannah		Jember
 -832879	11397608			
 -832816	11341337			
 -832815	11396428			
+-832799	11366914	Masjid Baitul Amin		Jl. Ps. Lerok No.20، Jember
 -832690	11342091			
+-832686	11354675	Masjid Rahmad		Jl. Pahlawan No.187، Jember
 -832665	11382209			
 -832509	11334259			
 -832431	11333948			
 -832389	11335105			
--832293	11339567			
+-832293	11339567	Masjid Nur Yasin		
 -832204	11382064			
 -832155	11381550			
 -832142	11336019			
 -832010	11347555			
+-831984	11352972	Masjid Syuhada Tamansari		Tamansari، Jember
 -831966	11341786			
--831524	11347863			
+-831714	11341821	Masjid An Nur		Jl. Garuda، Jember
+-831685	11364095	Masjid Baitul Muttaqin		Jember
+-831524	11347863	Masjid Al-Hidayah		
 -831469	11354603			
 -831463	11338748			
+-831333	11341618	Masjid Besar AL-ASy'ARI, Gumuk Mas, Jember		Gumuk Mas، Jember
 -831283	11340985			
 -831180	11354917			
+-831111	11345632	Masjid Sony Al'Huda		Jl. Panjaitan، Jember
 -831105	11347269			
 -831037	11348022			
+-830966	11346389	Masjid Al Amin		Jalan Wijaya Kusuma، Jember
+-830907	11345991	Musholla Balai Desa Mlokorejo		Jl. Balung Gumukmas، Jember
 -830836	11337970			
+-830816	11354859	Masjid Assalam		Jember Tamansari Wuluhan، Jember
+-830773	11349976	Masjid Irsyadul Falah Jambearum Puger		Jalan Kenanga Dusun Krajan Desa Jambearum Kecamatan Puger، Jember
 -830752	11334832			
+-830700	11340215	Masjid Imamuddin		Jl. R.A. Kartini، Jember
 -830690	11332920			
--830573	11343048			
+-830611	11354848	Mushola Al-Karomah		Tamansari Krajan، Jember
+-830580	11353464	Masjid Darul Islami		Dsn Taman Rejo DS Taman Sari، Wuluhan
+-830573	11343048	Masjid Baitul Karim		
 -830566	11335030			
+-830525	11344493	Mushola Mardlotillah		Bagorejo,puger,jember، Jember
+-830501	11346397	Masjid Jami' KH. Abdullah Yaqien		Jember
 -830417	11331954			
 -830300	11344363			
 -830273	11344144			
 -830263	11361959	Masjid Al-Falah		
 -830234	11363870	Masjid Al-Awwabin		
+-830226	11361454	Masjid Al Iskandariyah		Kertonegoro، Jember
 -830213	11346772			
--830047	11333392			
+-830185	11361222	Masjid Baitus Sowan		Kertonegoro، Jember
+-830047	11333392	Masjid Sunan Ampel		
+-830001	11361110	Masjid Al Irsyad		Jember
+-829972	11393951	Masjid Baitul Aminin		Jalan Isak Sujono, Kalibaru Manis، Banyuwangi
 -829958	11354919			
+-829921	11399738	Masjid Al-Ikhlas		Jl. Jember، Banyuwangi
+-829675	11362433	Masjid Babussalam		Jember
+-829659	11361876	Masjid Attohiri		Jember
 -829590	11333030			
+-829516	11397150	Masjid Baitul Mutaqien		Banyuwangi
 -829469	11303884	Masjid Al Madani		
 -829425	11335984			
+-829400	11398743	Masjid Jami' Baiturrohim Rogojampi		Rogojampi، Banyuwangi
 -829374	11351809			
 -829280	11338151			
 -829280	11339043			
+-829222	11398644	Yayasan Masjid Besar Ar Raudlah		Jalan H. Randim No 22, Kalibaru، Banyuwangi
 -829186	11351776			
+-829029	11398717	Masjid besar ar-raudlah kalibaru		Jl. H. Randim 22، Banyuwangi
 -828986	11362514	Masjid Baiturrohim		
 -828983	11339093			
 -828950	11332590			
@@ -160,51 +224,81 @@
 -828819	11364129	Masjid Miftahul Falah		
 -828780	11330384			
 -828685	11333624			
--828597	11337266			
+-828597	11337266	Masjid Nurul Huda Ponjen Kencong		
 -828542	11353254			
 -828509	11339107			
+-828499	11351838	Masjid Al Kautsar		Jember
+-828436	11338171	Masjid Jami Al Fattah		Jl. R.A. Kartini No.245، Jember
+-828362	11397478	Yayasan Masjid Besar Ar Raudlah		Jalan H. Randim No 22, Kalibaru، Banyuwangi
+-828213	11333041	Masjid al Mujahidin		Kencong
+-828193	11333675	Masjid Assholihin		Jl. KH Hasyim No.03، Jember
 -828155	11306698	mushollah		
 -827998	11372855			
 -827982	11328082	Masjid Al Mujahidin		
 -827945	11306682	Masjid Dampar		
--827832	11394232			
+-827832	11394232	Masjid Baitul Amal		
 -827828	11340708	Masjid Baiturrohman		Jalan Untung Suropati
 -827803	11331345			
 -827791	11372157			
 -827773	11305263	mushollah		
+-827716	11337553	Masjid Al Muttaqin		Jember
 -827638	11334448			
 -827623	11353519	Masjid Jamik Balung		
--827446	11336909			
+-827446	11336909	Masjid Besar Al Falah Kencong		
+-827417	11374094	Masjid Al Jauhar		Jl. Dr. Subandi، Jember
 -827337	11333624			
+-827302	11394810	Jami' Al-Akbar Mosque		Jalan Raya Glenmore، Kalibaru
 -827258	11381399			
+-827218	11388158	Masjid Baitur Rohman		Jatirejo, Sidodadi, Tempurejo, Sidodadi، Jember
 -827210	11372933			
 -827184	11327962	Masjid Al Hilal		
 -827154	11364544	Masjid Nurul Falah		
+-826971	11370380	Masjid al Hidayah Kawang Rejo		Jember
 -826959	11311836	Masjid At Taqwa		
 -826908	11335138			
 -826870	11308411	Masjid Baitun Ni'mah		
 -826846	11364911	Masjid Al Mukhsin		
+-826840	11346114	Masjid Darul Muhtadin		Jl. Kartini، Jember
+-826833	11334177	Masjid Al Karim Kecik		Jember
 -826794	11337497			
+-826763	11364742	Masjid NURULFALAH, Bringin Lawang, Wonojati, Jenggawah		Bringin Lawang, Wonojati, Jenggawah، Jember
 -826709	11364922	Masjid Hidayatullah		
 -826667	11333884			
+-826645	11342063	Masjid Al Falah		Dusun Banjarsari, Desa, RT.004/RW.004، Jember
 -826552	11327946	Masjid Darussalam		
--826508	11374747			
+-826508	11374747	Masjid Nur Rochman		
+-826373	11347025	Masjid An-Naja		Jember
+-826358	11366840	Masjid Baiturrohman Gayasan B		Jember
+-826299	11335008	Masjid Al-Furqon		Jl. Lumajang - Jember No.16، Jember
 -826229	11370039			
 -826202	11375460			
--826172	11333545			
+-826172	11333545	Masjid Walisongo Jombang		
+-826157	11312552	Masjid Miftahul Jannah LTM NU Bago		Unnamed Road، Lumajang
+-826135	11344746	Masjid Baitul Ridlo		Jl. Pahlawan No.85، Jember
 -826026	11371878			
+-826015	11373239	Masjid Darul Ulum Mumbulsari		Jember
 -826006	11383227			
 -825988	11365008	Masjid Raudlotul Jannah		
+-825919	11356582	Masjid Darus Sholihin		Jember
+-825874	11343058	Masjid Darul Muta'allimin Gunungsari		Jember
+-825869	11350484	Masjid Riyadlus Sholihin		Desa Karangsemanding، Jember
 -825828	11327083	Masjid Baiturrohman		
+-825818	11321012	Masjid Tunjungan		Lumajang
 -825811	11374614			
--825774	11334076			
--825746	11385623			
+-825774	11334076	Masjid Walisongo Jombang		
+-825746	11385623	Masjid Jamik Nurul Hidayah Sukmoilang Pace Silo		
 -825694	11306455	Masjid Nurul Huda		
+-825676	11368419	Masjid Baiturrohim		Jl. Dusun Babatan، Jember
 -825618	11374587			
 -825609	11334571			
+-825505	11332002	Masjid Al-Kautsar		Lumajang
+-825497	11317914	Masjid Darul Falah		Lumajang
+-825424	11333235	Masjid besar Al-Huda Jombang Jember		Kec Jombang، Jember
 -825406	11333598			
+-825344	11318597	Masjid Nurus Sholah Pandanarum		Masjid Nurus Sholah، Lumajang
 -825330	11375482			
--825314	11397860			
+-825314	11397860	Masjid Darut Taqwa		
+-825305	11334164	Masjid Ulul Azmi		Jalan KH Wahid Hasyim 35، Jombang
 -825297	11383730			
 -825256	11381482			
 -825251	11305389			
@@ -217,16 +311,20 @@
 -824983	11382496			
 -824981	11392255			
 -824960	11382099			
--824872	11370941			
+-824942	11357954	Masjid Hubbul Quran		Unnamed Road, RT.012/RW.003، Jember
+-824904	11334190	Musholla Sunan Ampel Krajan Ii Jombang Jember Jatim		Jalan Ir. Juanda 31 Krajan II Jombang Jember، Jember
+-824872	11370941	Masjid Lengkong		
 -824821	11333993			
 -824761	11376579			
 -824717	11379503			
 -824692	11336348			
 -824655	11370133			
 -824619	11383915			
+-824372	11331737	Masjid AT-TAQWA, Padomasan, Jombang		Padomasan, Jombang، Lumajang
 -824371	11381922			
 -824350	11382417			
 -824299	11365437	Masjid		
+-824226	11358118	Masjid Jamik Baitudz Dzakirin		Jember
 -824213	11307198	Masjid Al Kautsar		
 -824209	11371529			
 -824172	11308589			
@@ -236,6 +334,7 @@
 -823988	11314707	Masjid Al Mujahidin		
 -823972	11381336			
 -823875	11371273			
+-823819	11357188	Masjid Jami' Wasilatunnajah		Jember
 -823781	11384154			
 -823777	11308826			
 -823749	11312181			
@@ -246,20 +345,31 @@
 -823643	11309485			
 -823634	11309725	Masjid Roudhotul Huda		
 -823629	11365432	Masjid Baitul Ijabah		
--823575	11334936			
--823542	11328368			
+-823587	11365574	Masjid Al Mubarok		Gumuk Segawe، Jember
+-823580	11360380	Masjid Curah Banteng		Jember
+-823575	11334936	Masjid Darul Falah		
+-823542	11328368	Masjid Munder		
 -823541	11382450			
 -823516	11387495			
 -823468	11331103	Masjid Istiqomah		
--823427	11337839			
+-823427	11337839	Masjid Nurul Huda		
 -823396	11334896			
+-823388	11318744	Masjid Nurul Kalam		Unnamed Rd, Pulo, Tempeh، Lumajang
 -823372	11382511			
+-823361	11343542	Masjid Al Iklas Gadingrejo		Jl. Raya Semboro، Jember
+-823361	11363313	Masjid Al-Husna		Jember
 -823328	11311803	Masjid Baitul Amin		
 -823324	11308174			
+-823242	11351569	Masjid Baitul Izzah		Jember
 -823120	11391808			
+-823104	11328490	Masjid Nurul Fu'ad		Lumajang
 -823033	11376309			
+-822969	11327001	Masjid Baitul Hikmah LTM NU		Jl. Raya Karanganyar، Lumajang
 -822967	11325849	Masjid Darul Falah		
--822909	11338135			
+-822966	11331119	Masjid Nurul Qodim		Jl. Mayjen Sukartiyo No.256، Lumajang
+-822954	11331686	Masjid Al Falah Padomasan		Jember
+-822954	11358094	Masjid Multazam		Jalan Raya Rambipuji-Balung، Jember
+-822909	11338135	Masjid Al Iklhas Wringin Agung		
 -822841	11370137			
 -822819	11390154			
 -822780	11390752			
@@ -268,6 +378,9 @@
 -822704	11386437			
 -822696	11324959	Masjid Nurul Huda		
 -822682	11390212			
+-822679	11326100	Masjid Agung AL IKHLAS		Lumajang
+-822625	11330918	Masjid Nurul Qodim		Jln. Sukartiyo، Lumajang
+-822614	11335579	Musholla Darul Ihksan		Unnamed Road، Jember
 -822614	11361426			
 -822602	11340998			
 -822584	11391268			
@@ -275,10 +388,13 @@
 -822512	11312567	Masjid Baitur Rohman		
 -822449	11392010			
 -822408	11321369	Masjid Kunir Kidul		
+-822389	11352927	Masjid Baiturrohim		Jl. Balung No.115، Jember
+-822386	11315335	Masjid Jami Al-Falah Lempeni		Jl. Raya Pasirian No.43 RW 11، Lumajang
 -822336	11390001			
 -822290	11370151			
 -822278	11385148			
 -822224	11383787			
+-822222	11343871	Masjid Jami' Baitunnaim		Jl. Raya Semboro، Jember
 -822210	11387764			
 -822184	11391744			
 -822182	11387686			
@@ -286,60 +402,86 @@
 -822135	11317791	Masjid Baiturohmah		
 -821930	11381390			
 -821914	11365588	Masjid Baitul Ghufron		
+-821896	11344008	Masjid At Taqwa		Jl. Mawar No.15، Jember
 -821835	11385093			
 -821800	11371846			
 -821781	11321303	Masjid Kunir		
 -821751	11338729			
+-821745	11344524	Masjid Riyadhul Muttaqiin		Jalan Melati 39، Jember
 -821687	11374538			
+-821686	11344283	Mushola Al Fattah		Jl Anggrek,rt3rw1، Jember
+-821586	11359766	Masjid Al Hidayah		Jalan Airlangga 8، Jember
 -821555	11385328			
 -821498	11340877			
 -821474	11386631			
 -821461	11367684	Masjid		
+-821456	11311253	Masjid Besar Nurul Huda		National Rte 3 No.218، Lumajang
 -821400	11362525			
--821337	11372271			
+-821337	11372271	Masjid Tassdiqul Jamaah		
 -821288	11366953	Masjid		
 -821282	11369152			
+-821195	11318332	Masjid Ar-Rahmah		Jalan Pb. Sudirman، Lumajang
 -821178	11339149			
+-821166	11317773	Masjid Al-Falaah LTM NU,Tempeh Kidul		Jalan Ir.H.Juanda No.13 Dusun Krajan, RT.03/RW.01، Lumajang
 -821155	11392533			
+-821115	11369384	Masjid Al Baitul Muhibbin		Jalan Basuki Rahmat، Jember
+-821106	11313216	Masjid Nurul Huda Tegir Pasirian		Tegir، Kecamatan Pasirian
 -821095	11389267			
 -821089	11385737			
 -821044	11392926			
+-821036	11317021	Masjid Al-Istiqlal		Jl. Raya Tempeh No.235، Lumajang
 -821027	11392715			
 -821007	11370562			
+-821004	11366506	Masjid Baitul Amanah Darul Ulum		Jalan M. H. Thamrin، Jember
 -820999	11313771	Masjid Miftahul Jannah		
 -820970	11373914			
 -820967	11381222			
+-820933	11309804	Masjid Jami' Al - Muhtadin		Jl. Raya Jend Sudirman، Lumajang
 -820904	11365628	Masjid Baiturrohman		
+-820904	11368948	Masjid Abdillah Rabbani Residence		Pakem، Kecamatan Kaliwates
 -820896	11385924			
 -820892	11390265			
--820856	11360668			
+-820856	11360668	Masjid Besar Ash-Shirothol Mustaqim		
 -820788	11370069			
 -820772	11311666	Masjid Raya Ar-Rahmah		
+-820764	11342479	Masjid Al Amin		Jember
 -820759	11389256			
 -820672	11370096			
 -820671	11320035	Masjid Kaliwungu		
--820671	11368152			
+-820671	11368152	Masjid At-Taqwa		
+-820659	11373072	Masjid Nahdhotul Akbar		Jl. Yos Sudarso، Kabupaten Jember
 -820654	11383057			
 -820650	11389712			
 -820633	11317453	Masjid Darul Salam		
 -820625	11386922			
 -820623	11364449			
+-820612	11323539	Masjid Nurul Huda		Jl. Kecubung، Lumajang
 -820603	11375863			
 -820594	11312630	Masjid Hidayatul Karomah LTM - NU Tegir		"Jl. Tegir RT 01/RW01, Kebonan, Kec. Pasirian"، Kabupaten Lumajang
+-820579	11358649	Masjid Al-Baiturrohman		Jember
 -820540	11361784			
 -820516	11374275			
+-820513	11358307	Masjid Darussalam PTPN		Jember
 -820512	11365568	Masjid Annur		
+-820463	11316590	Masjid Al-Ishlah		Lumajang
+-820453	11368311	Masjid Sukri Adenan		Perumahan Taman Anggrek Regency، Jember
+-820424	11353009	Masjid Al-Furqon		Jl. Rambutan، Jember
 -820419	11339643			
 -820417	11382699			
 -820402	11386455			
 -820359	11379836			
+-820357	11361264	Masjid Al Hikmah Rambigundam		Jember
+-820354	11357325	Masjid Baiturrahman Paguan Petung Bangsalsari Jember		Baiturrahman Paguan Petung BANGSALSARI، Jember
 -820335	11371339			
 -820302	11389460			
+-820300	11361643	Masjid Baitul Mukhlisiin		Jember
 -820298	11352475	ROUDLOTUS SYUHADA		
 -820264	11376702			
 -820237	11310414	Masjid Baitur Rohman		
 -820206	11339769			
 -820180	11375991			
+-820159	11353609	Masjid Jami An Nur		Jl. KH Agus Salim، Jember
+-820119	11354808	Masjid Roudhotul Muttaqin		Jl. Raya Lumajang - Jember، Jember
 -820110	11373876			
 -820071	11313204	Mushola		
 -820058	11362398	Nurul Hikmah		
@@ -348,33 +490,44 @@
 -820022	11373416			
 -820003	11313135	Masjid Al Hikmah		
 -819955	11378750			
--819954	11364113			
+-819954	11364113	Masjid Baiturrohman		
 -819928	11374485			
 -819920	11313085	Musholla		
 -819915	11321861	Masjid Jami Al Hikmah		
+-819899	11335727	Masjid Raudlatul Muhibbin		Jember
 -819875	11379777			
+-819872	11368561	Masjid Al-Ishlah		Jl. Moh. Yamin Lingk، Jember
+-819863	11369595	Masjid Nurul Falah		Perumahan Pondok Gede, Jl. Basuki Rahmat A-31، Jember
 -819860	11313020	Mushola		
+-819853	11353048	Masjid baitul mazni		Jl. Semeru No.26، Jember
 -819836	11383542			
+-819823	11363008	Masjid Al-Hikmah		Jl. Dharmawangsa، Jember
 -819761	11313048	Masjid Pesantren TAMASYA		
 -819746	11388503			
--819739	11368434			
+-819741	11316230	Masjid Assasuttaqwa		Jl. Kapten Jama'ari No.16، Lumajang
+-819739	11368434	Masjid Baitul Muttaqin		
 -819722	11361598			
 -819695	11364240			
 -819664	11379582			
+-819650	11371317	Masjid Al Karomah		Jl. Letjend Sutoyo Perumahan Kramat 1 Kranjingan Sumbersari، Jember
 -819647	11379773			
 -819645	11308292	Masjid Al Ikhwan		
 -819609	11365413	Masjid Darul Muttaqin		
 -819595	11390051			
+-819584	11363866	Masjid Muhajirin		Jalan Brawijaya 67B، Jember
 -819578	11383129			
 -819566	11365038	Masjid At Taqwa		
 -819558	11389704			
 -819545	11381357			
+-819526	11361749	Masjid Baitul Huda		Dukuhsia Rambigundam, Rambipuji, Rambigundam، Jember
 -819502	11300020	Masjid Nurul Jadid		
 -819500	11374681			
 -819487	11340394			
+-819481	11372686	Masjid Al-Ahmad		Jl. Piere Tendean No.127، Jember
 -819480	11380393			
 -819469	11307436	Masjid Nurul Hasan		
 -819446	11365629	Masjid Sunan Ampel		
+-819445	11365281	Masjid Jami Al Fallah		Jalan Oto Iskandar Dinata 175، Jember
 -819443	11364419			
 -819439	11382490			
 -819429	11371977			
@@ -383,6 +536,7 @@
 -819338	11388717			
 -819336	11386745			
 -819335	11380226			
+-819332	11313535	Masjid Ar Rahmah Pasirian		Jl. Raya Embong Miring, Pasirian، Lumajang
 -819320	11389580			
 -819316	11368549			
 -819314	11379116			
@@ -392,77 +546,110 @@
 -819257	11306500			
 -819257	11388514			
 -819229	11331686			
--819209	11317816			
+-819217	11371114	Masjid Al-Hidayah		Jalan Letjen Sutoyo, Kebonsari، Jember
+-819209	11317816	Masjid Jami' Al-Barokah LTM NU		
 -819155	11376206			
+-819153	11369737	Masjid Baitun Nur		PT PLN ULTG JEMBER, Jl. Teuku Umar No.41، Jember
 -819141	11385557			
 -819109	11385808			
 -819100	11365086	Masjid Al Falah		Jalan Kauman
+-819093	11367879	Masjid Nurussholin Tegal Besar Jember		Jember
+-819080	11300276	Masjid Besar Baiturrahman Pronojiwo		Jalan Raya Pronojiwo، Lumajang
+-819079	11370281	Masjid Salahudin Al Ayubi Yon Armed 8		Jl. Letjen S.Parman، Jember
 -819053	11376963			
 -819052	11390051			
 -819049	11386820			
 -819040	11385432			
 -819032	11383238			
 -819026	11379786			
--818995	11388451			
+-818995	11388451	Masjid Baiturri'ayah		
 -818990	11373669			
+-818974	11349648	Masjid Wali Songo Al-Qodiri		Jember
 -818951	11382423			
 -818946	11306502			
 -818946	11371362	Mushola Al Ikhlas		Perumahan Permata Permai، Jember
 -818946	11382325			
 -818941	11384524			
 -818925	11377901			
+-818912	11369004	Masjid Miftahul Khoir		Jl. Teuku Umar، Jember
 -818912	11385964			
+-818910	11370490	Masjid Al-Ikhlas		Lingkungan Sumberdand, Kebonsari، Jember
 -818883	11380973			
+-818878	11367400	Masjid Nurul Iman		Jalan Raden Patah, Kebondalem, Kepatihan، Jember
 -818875	11365462	Masjid		
 -818869	11383161			
 -818863	11384621			
+-818862	11349230	Masjid Safinatul Jannah		Klatakan، Jember
 -818855	11371214	Musholla Sakura		Perum. D'Kebonsari Village، Jember
 -818847	11388556			
 -818835	11374212			
 -818828	11368682			
+-818782	11372478	Masjid Baittul Muttaqin		Jl. Sriwijaya 5، Jember
 -818778	11373896			
 -818768	11375962			
 -818764	11374591	Nushola Nurul Jannah		
 -818738	11304742	Masjid Al Amin		
 -818736	11379837			
--818729	11369875			
+-818729	11369875	Masjid Miftahul Hidayah		
+-818721	11387875	Masjid Baitul Mu'minin		Jalan Sempolan - Banyuwangi, Sumber Jati, Silo، Jember
 -818700	11379482			
 -818668	11372151			
--818665	11373108			
+-818665	11373108	Masjid Jami Al Muttaqiin		
 -818639	11382045			
--818628	11374610			
+-818628	11374610	Masjid Besar Al Istiqomah		
 -818626	11300284			
 -818621	11366257	Masjid Sabilillah		Jalan Hayam Wuruk
 -818591	11376204			
--818587	11373913			
+-818587	11373913	Masjid Nurul Huda		
 -818581	11366617	Masjid Muhammad Cheng Hoo Jember		
 -818574	11384047			
 -818545	11375392			
--818525	11370724			
+-818529	11301331	Musholah Arya Blitar		Desa Supiturang, Kec. Pronojiwo، Supiturang
+-818525	11370724	Masjid Al Hikmah		
 -818519	11385352			
 -818516	11380363			
+-818514	11307420	Masjid Besar Al Mujahidin LTM NU		Lumajang
+-818511	11366802	Mushola Al'hidayah Sempusari Jember		Jember
+-818486	11372135	Masjid Miftahul Jannah		Jl. Sriwijaya، Jember
+-818481	11338384	Masjid Darut Taqwa		Jember
 -818448	11388516			
+-818429	11387264	Masjid Istikmal Sumberjati		Jember
 -818425	11367552	Surau Gautsil Amin		
+-818424	11368198	Masjid Al Kaff Gebang Jember		Jember
+-818410	11370174	Masjid Baiturrohim		Gg. 10، Jember
 -818409	11379770			
+-818401	11376702	Masjid Al-Kautsar		Jember
 -818398	11375754			
+-818397	11369033	Masjid Sunan Nur Talangsari Jember		Jember
 -818389	11318116	Musholla Al-Qadr		Lumajang
 -818343	11390319			
+-818327	11338036	Masjid Rhoudhotul Jannah		Unnamed Road، Jember
+-818323	11364903	Masjid Baitul Iman BMP		Jember
 -818294	11370346			
 -818271	11365489	Masjid Nurul Falah		Jalan Lumba-lumba، Jember
+-818260	11387056	Masjid Al Mukhlishin Sempolan		Jember
 -818259	11380370			
+-818229	11370892	Masjid Raudhatul Jannah		Jl. Pajajaran Jl. Pajajaran 7، Jember
 -818217	11383260			
 -818206	11384789			
+-818199	11371767	Masjid Nurul Quro		Jalan S.Parman Sumbersari، Jember
 -818197	11381805			
 -818159	11386588			
--818081	11385867			
+-818148	11338308	Masjid Nurul Hidayah		Jl. Gajahmada No.1111، Jember
+-818104	11365672	Masjid Bustanus Sholihin		Jl. Lumba-Lumba 4، Jember
+-818081	11385867	Masjid Asasul Muttaqin		
 -818081	11385999			
 -818072	11316441	Masjid Al Falah		
+-818049	11370119	Masjid Al Ahqof		Jl. Letjen Suprapto IV Blok Sinta No.163، Jember
+-818049	11371569	Masjid Babussalam		Jl. Karimata No.12، Jember
 -818006	11380816			
+-818002	11386517	Masjid Miftahul Huda		Jember
 -817983	11314467	Masjid Riyadus Sholihin		
 -817963	11377212			
 -817962	11315238	Masjid Jamik Nurul Huda		
+-817953	11367774	Masjid Jami Alun_alun Kota Jember.		Jalan Gajah Mada، Jember
 -817951	11370865			
--817951	11372412			
+-817951	11372412	Masjid Nurul Yakin		
 -817946	11377681			
 -817914	11383117			
 -817885	11321854	Masjid Sabulus Salam		
@@ -471,76 +658,118 @@
 -817805	11315767			
 -817800	11368131	Masjid Raudhatul Muchlisin		Jl. Gajah Mada
 -817783	11376394			
+-817780	11371789	Masjid ar-Ruhama		Jl. Rotawu، Jember
 -817778	11378950			
--817764	11370431			
+-817777	11369328	Masjid Al-Muttaqiin		Jl. KH Shiddiq Lingkungan Talangsari No.15، Jember
+-817764	11370431	Masjid Al Ikhlas I		
 -817750	11378407			
 -817749	11372451			
 -817748	11388906			
 -817735	11389996			
+-817690	11370007	Masjid Nurush Shalihin		Jl. KH Wachid Hasyim، Jember
 -817673	11380137			
 -817660	11387785			
+-817645	11369107	Masjid Al Ghofilin Jember		Jalan HOS Cokroaminoto 10، Jember
 -817606	11302869	Masjid Nurul Huda		
 -817580	11328171	Masjid Al Hilal		
+-817558	11369540	Masjid Al-Ikhwan		Jl. Trunojoyo، Jember
+-817477	11336461	Masjid Baitut Taqwa		Unnamed Road، Lumajang
+-817462	11371735	Masjid Al-Qalam Universitas Muhammadiyah Jember		Universitas Muhammadiyah، Jember
 -817457	11375171			
--817455	11382905			
+-817455	11382905	Masjid BAITURRAcHMAN, Sumber Kejayan, Mayang, Jember		
 -817438	11377006			
 -817435	11381868			
--817382	11379432			
+-817424	11369289	Masjid Al Hoirot		Jalan HOS Cokroaminoto، Jember
+-817413	11371374	Masjid Villa Bukit Cemara		Villa bukit cemara، Jember
+-817400	11369958	Masjid Al-Muttaqin Kebonsari		Jember
+-817382	11379432	Masjid Al Baitul Ma'mun		
 -817372	11388931			
 -817359	11368866	Masjid Al Huda		Jl. Gajah Mada
 -817348	11381885			
 -817334	11377530			
+-817319	11369794	Masjid Az-Zahra		Jl. Diponegoro No.87، Jember
+-817312	11342297	Masjid Rowotengu Sidomulyo		Unnamed Road، Jember
 -817301	11383961			
 -817296	11373951			
+-817295	11347314	Masjid Al-Mustaqim		Jl. Achmad Yani، Jember
+-817286	11369101	Masjid Raudhatul Muchlisin Jember		Jalan Gajah Mada، Jember
 -817286	11383034			
+-817241	11360610	Masjid Baitul Gufron		Jember
+-817215	11370041	Masjid Al Yasin		Watu Kebo Andongsari, Ambulu, Kepatihan، Jember
+-817215	11372092	Masjid Baitul Muslimin		Jl. Karimata No.86، Jember
 -817190	11300952			
 -817171	11387778			
 -817167	11385022			
 -817152	11385101			
+-817149	11371435	Masjid Nurrohman		Jl. Jawa II E No.16، Jember
 -817131	11385972			
 -817101	11390981			
+-817073	11371215	Masjid At Taqwa		Jalan Ronggolawe، Jember
+-817066	11369674	Masjid Roudlotul Muhlisin II		Jember
 -817061	11385957			
 -817052	11380012			
 -817045	11388535			
+-817034	11342883	Masjid At Taqwa		Jl. Masjid At-Taqwa، Jember
 -817010	11378339			
+-817008	11373203	Masjid Al Ikhlas		Perum Puri Bunga Nirwana، Kecamatan Sumbersari
+-816988	11350056	Masjid Baitur Rohman Selodakon		Jl. Karya Budi، Jember
+-816970	11369946	Masjid Jami Al Baitul Amien		Jalan Sultan Agung Jember Lor Patrang Tegal Rejo Jemberlor Jember، Jember
 -816969	11386936			
+-816929	11371358	Masjid ArRahmah Leces		Jember
+-816923	11371541	Masjid Baitul Muttaqin		Jalan Jawa 68، Jember
 -816880	11369401	Masjid Baitur Roja		
+-816880	11370863	Masjid Al-Mujahidin		Jl. Bengawan Solo No.10، Jember
 -816856	11312488	Masjid Al Makmur		
 -816845	11370059	Masjid Al Amin		
 -816840	11353291			
 -816820	11301269			
 -816777	11377426			
 -816764	11390141			
+-816641	11360664	Masjid Baitul Amin		Masjid Baitul Amin, Jln، Jember
 -816636	11382733			
 -816626	11390446			
 -816587	11321439	Masjid Grati		
 -816579	11373589			
--816578	11372277			
+-816578	11372277	Masjid Syuhada’		
 -816549	11378155			
 -816548	11385386			
 -816516	11375161			
+-816498	11345315	Masjid BAITUSSHOBIRIN (LDII)		Jl. Sawo No.22, RT.002/RW.006، Jember
 -816477	11372035			
 -816442	11370402			
 -816436	11384140			
 -816409	11371526	Masjid Al-Hikmah Universitas Jember		Jl. Kalimantan، Jember
 -816409	11382093			
+-816348	11372629	Masjid Nurul Aflah		Jl. Kaliurang، Jember
 -816342	11344830	Masjid Riyahus Sholihin		
+-816342	11367984	Masjid Nurul Imam		Jember
 -816326	11380241			
+-816322	11373360	Masjid Baitur Rohman		Jl. Koptu Berlian، Jember
 -816295	11369284			
 -816292	11369415			
 -816247	11382848			
+-816246	11345081	Masjid Jami' Darul Muttaqin Tanggul		tanggul jember، Jember
 -816191	11387714			
 -816118	11388879			
 -816111	11371363	Masjid Sunan Kalijaga		
+-816111	11372820	Masjid Raudhatul Jannah		Jember
 -816095	11382889			
 -816074	11381012			
+-816066	11370627	Masjid Al Iman		Jalan Nusa Indah VII، Jember
+-816059	11370824	Masjid An Nuur		Masjid An Nuur, Jl. PB Sudirman Gg. 1 No.10، Jember
+-816030	11368894	Masjid Al Qadiri		Gebang Poreng، Jember
 -816020	11387602			
 -816016	11384542			
 -816014	11372172	Masjid Raya Al-Istiqomah Politeknik Negeri Jember		
 -815994	11384018			
 -815955	11390986			
 -815896	11377815			
+-815895	11372192	Masjid Batu Raden		Jalan Mastrip، Jember
+-815890	11369226	Masjid Wali Songo Al Qodiri		Jl. Manggar No.139A، Jember
+-815874	11359196	Masjid Quba Banjarsari		Jember
 -815868	11388661			
+-815855	11371037	Al Muhyiddin Mosque		Jl. PB Sudirman No.8، Jember
+-815801	11370876	Masjid Baitul Muslim		Jl. Belimbing، Jember
 -815737	11374844			
 -815718	11382888			
 -815718	11388152			
@@ -548,6 +777,8 @@
 -815686	11376292			
 -815685	11322167	Masjid Darul Nikmah		
 -815678	11389443	Masjid Quwatul Islam		
+-815635	11371538	Masjid Baitul Hamdi		Jalan Danau Toba 15، Jember
+-815634	11344070	Masjid An-Nur		Jember
 -815616	11379549			
 -815590	11320008	Masjid Kebonsari		
 -815575	11301783			
@@ -555,8 +786,14 @@
 -815503	11380594			
 -815495	11389438			
 -815492	11379190			
+-815486	11367849	Masjid Nurul Karomah		Jl. Kasuari 1 No.51، Jember
+-815483	11378963	Masjid Shirotol Mustaqim		Krajan - Jatian - Pakusari، Jember
 -815478	11384735			
 -815464	11378614			
+-815463	11372587	Masjid Rahmania		Jl. Tawang Mangu No.68، Jember
+-815461	11373164	Masjid Hubbul Wathon		Perum Green Tegal Gede Residence, Blok G، Jember
+-815419	11370276	Masjid.nurul Hasanah Kreongan Jember		Jember
+-815352	11363857	Yayasan Masjid An - Nur Serut Panti Jember		Jalan A Yani 1، Jember
 -815352	11381682			
 -815350	11308139			
 -815340	11372308			
@@ -565,10 +802,15 @@
 -815287	11379820	Masjid Al-Amin		
 -815273	11376524			
 -815254	11382989			
+-815219	11371502	Masjid Darusy Syifa		Jl. Nanas، Jember
+-815195	11324434	Masjid Tukum		Lumajang
+-815191	11324599	Masjid Riyadlotul Muttaqin		Lumajang
 -815186	11321818	Masjid Jami Al Syafiiyah		
+-815183	11374245	Masjid Nurul Jannah		Jember
 -815164	11386166			
 -815162	11378362			
 -815154	11384002			
+-815105	11369247	Masjid Baitul Ikhlas		Jl. Manyar، Jember
 -815057	11371857	Al Mubaroq		
 -815054	11320284			
 -815043	11379626			
@@ -578,19 +820,23 @@
 -814988	11386586			
 -814957	11371855	Masid Pesona Alhabsy		
 -814953	11372911			
+-814910	11370573	Masjid Nur Inka Brigif 9		Jalan Dr. Subandi، Jember
 -814904	11379171			
 -814861	11376369			
 -814850	11389909			
 -814842	11388342			
 -814841	11387542			
+-814832	11320114	Mushola Tarwiyah		Jl. Mulyorejo، Lumajang
 -814789	11378481			
 -814706	11387808			
 -814684	11371701	Masjid Khusnul Khotimah		
 -814665	11375367			
+-814643	11372266	Masjid Al Manshurin		Jalan Kayu 8 Bl C/17، Jember
 -814559	11369886			
 -814542	11383675			
 -814510	11371417			
 -814491	11372678			
+-814490	11374127	Masjid Al-Bilal		Jember
 -814479	11322160	Masjid Al Fauzan		
 -814468	11373994			
 -814462	11371865	Masjid Al Hidayah		
@@ -605,32 +851,45 @@
 -814342	11388388			
 -814326	11379490			
 -814320	11389050			
+-814315	11327843	Masjid Jami Sabilil Huda		Lumajang
+-814294	11304273	Masjid Jami An Nur Penanggal		Jl. Raya Penanggal، Candipuro
 -814285	11371928			
 -814277	11369878			
 -814212	11383640			
 -814160	11320236	Masjid Al Kautsar		
+-814140	11325134	Masjid Babur Rochman		Galingan, RT.1 rw9، Lumajang
 -814134	11389759			
 -814121	11378018			
 -814099	11376785			
+-814054	11322460	Masjid Al-Hidayah		Keningar Sari Argosari, Senduro, Jogotrunan, Lumajang، Lumajang
 -814048	11370813			
+-813970	11367837	Masjid Al Husein		Jember
 -813952	11323210			
 -813924	11382130			
 -813898	11380741			
+-813872	11321931	Masjid Jami' Nurul Alawiyyah		Jl. Kol. Suruji Barat، Lumajang
 -813862	11389378			
 -813847	11387742			
+-813839	11327066	Masjid Baiturrahman		Lumajang
+-813837	11362038	Masjid Al Ikhlas Glundengan Suci		Jember
 -813833	11386678			
+-813817	11318726	Masjid Alimun Syarif		srebet purwosono، Lumajang
 -813816	11375549			
 -813808	11376231			
+-813792	11323194	Masjid Al		Jalan Bengawan Solo Jogotrunan Kec. Lumajang، Lumajang
 -813779	11371502			
 -813776	11382896			
 -813768	11320921	Masjid Darussalam		
 -813719	11377279			
 -813707	11385835			
+-813705	11321076	Musholla Al Ikhlas		Jl. Flamboyan، Lumajang
 -813700	11361664			
 -813699	11390245			
+-813693	11373616	Masjid Bani Toyyib		Jember
 -813674	11378811			
 -813671	11377700			
 -813660	11386953			
+-813604	11387176	Masjid Nurul Amin Pandian Sukosari		Jl.cumedak، Jember
 -813603	11382049			
 -813593	11382442			
 -813577	11366119			
@@ -647,9 +906,11 @@
 -813439	11370080	Masjid Nurul Huda		
 -813376	11381962			
 -813372	11380046			
+-813338	11321964	Masjid Roudotul Jannah, Gedangmas - Randuagung		Lumajang
 -813326	11375176			
 -813321	11387968			
 -813315	11321500	Masjid Al Awabin		
+-813266	11373274	Masjid Al Muttaqin		Jalan Himalaya، Jember
 -813261	11300340			
 -813217	11376204			
 -813188	11362258			
@@ -657,25 +918,33 @@
 -813171	11370954			
 -813099	11379279			
 -813082	11323036	Musholla Al Khoir Jogoyudan		
+-813080	11394764	Masjid Asy Syuhada		Ledokombo
 -813065	11376768			
 -813047	11321778	Masjid Al-Huda		Jl. Dewi Sartika، Lumajang
 -813047	11375218			
 -813045	11390639			
+-813007	11321703	Masjid Alhuda Lumajang		Jalan Dewi Sartika 2، Lumajang
 -812995	11386693			
 -812973	11380859	Masjid Al Barokah		
 -812967	11391601			
 -812944	11382007			
 -812925	11379018			
+-812906	11334109	Masjid An Nur Pondoksari Kaliboto Kidul		Pondoksari، Kecamatan Jatiroto
 -812872	11317485	Masjid Darun Naja		
+-812853	11322812	Masjid Ar-Rahman Official Media		Jalan Kyai Ghozali Gg V Rogotrunan، Lumajang
 -812838	11385079			
 -812837	11332681	Masjid Al Huda		
+-812832	11318967	Masjid Baitul Karim		Lumajang
 -812797	11380875	Masjid Al Mujtahidin		
+-812791	11374408	Masjid Al Hidayah Baratan Jember		Jalan Rasamala Baratan Jember، Jember
 -812787	11383168			
 -812779	11336116			
 -812765	11323491	Masjid Al-Hikmah MTSN 1		
+-812749	11322718	Masjid Al-Khoirot		Jl. Kyai Ghozali No.39، Lumajang
 -812661	11372384			
 -812660	11382785			
 -812638	11377513			
+-812597	11321381	Masjid Al-Itqon		Gg. Masjid، Lumajang
 -812591	11322590	Masjid An Nur		
 -812589	11370992			
 -812567	11321941	Masjid Al-Azhar		Jl. Cokroaminoto، Lumajang
@@ -687,10 +956,12 @@
 -812516	11373089			
 -812484	11380850			
 -812468	11382392			
+-812452	11320121	Masjid BaiturRahmah		Jl. Wilis، Lumajang
 -812435	11388248			
 -812393	11374952			
 -812373	11376010			
 -812348	11385404			
+-812344	11343256	Masjid Bangkalan		Jember
 -812324	11376378			
 -812316	11380827			
 -812257	11336259			
@@ -698,11 +969,13 @@
 -812250	11375742			
 -812242	11369734			
 -812242	11376557			
+-812242	11390598	Masjid Nurul Iman		Ledokombo
 -812238	11377056			
 -812229	11383473			
+-812205	11323796	Masjid Roudlotul Jannah		Lumajang
 -812200	11323219	Masjid Al Kautsar		
 -812198	11374548			
--812172	11336539			
+-812172	11336539	Masjid Jami An-Nuur		
 -812169	11336355			
 -812166	11380593			
 -812122	11377185			
@@ -724,8 +997,10 @@
 -811802	11383581			
 -811798	11377073			
 -811785	11363920			
+-811761	11307298	Pertelon Pasrepan Pinggire Masjid Nurul Iman Desa Pasrujambe		Jl.Gula Kelapa, Dusun Pasrepan, Desa Pasrujambe، Lumajang
 -811760	11391076			
 -811733	11391883			
+-811720	11335499	Masjid Baitul Muttohirin		Jatiroto
 -811696	11386311			
 -811680	11373053			
 -811664	11391680			
@@ -733,14 +1008,17 @@
 -811599	11390484			
 -811594	11373984			
 -811554	11376296			
+-811516	11386537	Masjid Darul Borokah		Unnamed Road، Jember
 -811508	11390738			
 -811503	11386366			
+-811477	11343127	Masjid SBC tengah		Jember
 -811448	11304681	Masjid Pak Siti		
 -811403	11380879			
 -811314	11322997	Masjid Darul Falah		
 -811303	11391433			
 -811278	11373979			
 -811266	11384448			
+-811238	11334875	Masjid An-Nur		Kaliboto Lor، Lumajang
 -811218	11381118			
 -811172	11375115			
 -811166	11392749			
@@ -754,8 +1032,10 @@
 -811081	11372794			
 -811080	11383215			
 -811066	11376402			
--811061	11388056			
+-811061	11337023	Masjid Jami' Nurul Huda		Jalan Panglima Besar Sudirman، Jember
+-811061	11388056	Masjid Nurul Islam Desa Slateng .Sbr Lucu		
 -811048	11387688			
+-811047	11336621	Masjid Nurul Hasan		Jl. Raya Sembon Jatiroto، Lumajang
 -811002	11325108			
 -811000	11370071			
 -810930	11327739			
@@ -776,8 +1056,11 @@
 -810599	11365905			
 -810593	11321926			
 -810537	11376155			
+-810534	11323234	Masjid Babussalam		Jalan Srikaya, Sukodono, Kutorenon، Lumajang
+-810472	11324607	Masjid Darul Ishlah LTM NU		Lumajang
 -810460	11374039			
 -810459	11382983			
+-810440	11322199	Kajian Sunnah Masjid Al-Hidayah		Jl. Gatot Subroto 220 lumajang، Lumajang
 -810440	11377618			
 -810432	11380697			
 -810403	11310612	Masjid Nurul Huda		
@@ -785,13 +1068,17 @@
 -810381	11371789			
 -810367	11382126			
 -810317	11322739	Masjid Istiqomah		
--810288	11375492			
+-810313	11389390	Masjid Baiturrahman		Jember
+-810288	11375492	Masjid Jami' Baital Makmur		
 -810284	11370845			
+-810279	11323510	Masjid Al-Muhajirin		Unnamed Road، Lumajang
 -810256	11382435			
 -810255	11378378			
 -810246	11365608			
 -810232	11383808			
+-810221	11322482	Masjid Al Hidayah Lumajang		Jalan Jenderal Gatot Subroto 211، Lumajang
 -810221	11382971			
+-810191	11306868	Masjid Blok Kunir		Lumajang
 -810182	11381510			
 -810179	11389521			
 -810175	11369952			
@@ -814,6 +1101,7 @@
 -809987	11366549			
 -809978	11377369			
 -809969	11366102			
+-809935	11309294	Masjid Umar Bin Khatab (Pimpinan Cabang Muhammadiyah Senduro)		Lumajang
 -809913	11391869			
 -809908	11370446			
 -809875	11376551			
@@ -829,6 +1117,7 @@
 -809683	11384920			
 -809668	11384375			
 -809632	11388787			
+-809620	11323447	Masjid As Salam		Jl. Soekarno Hatta، Lumajang
 -809610	11377869			
 -809604	11383680			
 -809579	11373226			
@@ -842,11 +1131,14 @@
 -809386	11314361	Masjid Darul Salam		
 -809367	11375584	Masjid Al Ikhlas		
 -809366	11387257			
+-809345	11326199	Masjid Al Kautsar		Banyuputih Lor, Randuagung، Lumajang
 -809304	11390171			
 -809290	11389763			
 -809281	11380246			
+-809266	11308952	Masjid Madaniyah		Lumajang
 -809184	11377922			
 -809162	11380691			
+-809153	11324995	Masjid Nurus Salam		Bondoyudo, Sukodono، Lumajang
 -809098	11380923			
 -809064	11378505			
 -809064	11379826			
@@ -854,6 +1146,7 @@
 -809052	11373172			
 -809047	11377262			
 -809001	11340735			
+-808989	11330370	Masjid Nurus Shobah - Klompangan, Randuagung lumajang		Randuagung، Lumajang
 -808988	11374946			
 -808959	11385078			
 -808955	11386385			
@@ -861,37 +1154,46 @@
 -808935	11315126	Masjid Baitul Makmur		
 -808932	11387521			
 -808931	11324744	Masjid Jami Arrahmah		
--808924	11370525			
+-808924	11370525	Masjid Nurus Sa'adah Gading		
 -808869	11377511			
 -808850	11381567			
 -808848	11382685			
 -808815	11381998			
 -808800	11379329			
 -808793	11375532			
+-808781	11375651	Musholla Nurul Hikmah		Krajan, Mangli، Jember
 -808771	11381237			
 -808759	11307525			
 -808755	11379992			
 -808755	11383046			
 -808754	11308602	Masjid Al U'la		
 -808741	11382415			
+-808691	11323740	Masjid Darussalam		Jalan Soekarno Hatta، Lumajang
 -808631	11379071			
 -808619	11386472			
 -808528	11384901			
+-808490	11330790	Masjid Jami' Baitussalam, Kalidilem - Randuagung		Kalidilem, Randuagung، Lumajang
 -808465	11372573			
 -808457	11386153			
+-808453	11309253	Musholla Nurul Hudda		Pandansari Jawa Timur، Lumajang
 -808402	11375854			
 -808341	11381160			
 -808328	11306943	Masjid Baitut Taqwa		
 -808325	11382289			
+-808304	11383243	Masjid At Tuqo		Jl. Trunojoyo No.72، Jember
 -808252	11375781			
+-808223	11323046	Masjid Al Mujtahidin LTM NU		Perum Biting blok A2-6، Lumajang
+-808191	11311590	Masjid Nurul Hidayah		Lumajang
+-808175	11383163	Masjid Al Falah		Jl. Trunojoyo، Jember
 -808153	11381525			
 -808142	11374842			
+-808137	11330560	Masjid Nurus Shobah - Klompangan, Randuagung lumajang		Randuagung، Lumajang
 -808132	11369235			
 -808054	11383857			
 -808036	11388712			
 -808019	11386170			
 -808011	11385964			
--807988	11380487			
+-807988	11380487	Masjid Nurul Hikmah Duklengkong		
 -807974	11383473			
 -807961	11377605			
 -807952	11375496			
@@ -912,6 +1214,7 @@
 -807556	11390432			
 -807541	11388672			
 -807537	11374971			
+-807534	11382521	Masjid Nurul Hidayah		Jember
 -807505	11381608			
 -807484	11383378			
 -807473	11382881			
@@ -937,16 +1240,20 @@
 -807189	11379076			
 -807175	11392627			
 -807162	11331958	Masjid Baitul Muttaqin Gedangmas		Gedangmas، Lumajang
+-807134	11333419	Masjid Jami Al-Huda		Jl. Tunjung، Lumajang
 -807091	11389890			
 -807077	11386407			
 -807069	11325216	Masjid Darul Muknah		
 -807064	11371656			
 -807040	11379753			
--806999	11330048			
+-806999	11330048	Masjid Besar Nurul Huda		
 -806986	11385376			
+-806959	11330988	Masjid Istiqlal Timur Pasar Randuagung		Jl. Raya Randuagung No.4954، Lumajang
 -806918	11388219			
 -806907	11385880			
 -806902	11385361			
+-806893	11383205	Masjid Pinus Raya		Jember
+-806889	11319122	Musholla Nurul Falah		Lumajang
 -806885	11382380			
 -806864	11380398			
 -806837	11381659			
@@ -974,15 +1281,19 @@
 -806267	11381638			
 -806256	11394453			
 -806227	11374129			
+-806205	11375439	Masjid Baitul Muttaqin		Jl jawa، Jember
+-806174	11338584	Musolla Nurul Mukhlisin		Jl. PTPN XII Gn. Gambir Jatikoong، Jember
 -806174	11387292			
 -806085	11380997			
 -806063	11389731			
+-806055	11306523	Masjid Nurul Falah		Unnamed Rd، Lumajang
 -806023	11322394	Masjid dan Pesantren Nurul Huda		
 -806003	11383241			
 -805963	11374511			
 -805901	11376980			
 -805884	11376585			
 -805864	11387390			
+-805848	11329424	masjid baitul arqom		krajan، Lumajang
 -805844	11382824			
 -805778	11325299	Masjid Baitul Jannah		
 -805771	11379394			
@@ -990,16 +1301,19 @@
 -805690	11383435			
 -805658	11327328	Masjid Jami Darur Rohmah		
 -805652	11374780			
+-805630	11333617	Masjid Jami Babussalam		dusun kalijeruk، Lumajang
 -805620	11373804			
 -805553	11388594			
 -805533	11386358			
 -805533	11389341			
 -805521	11380374			
 -805518	11387235			
+-805517	11384482	Masjid Al-Baitul Anwar		Jember
 -805506	11377200	Masjid Al Barokah		
 -805423	11374387			
 -805421	11378231			
 -805415	11382953			
+-805384	11378147	Masjid Mahfilud Duror		Jember
 -805376	11375117			
 -805323	11378093			
 -805320	11388903			
@@ -1050,6 +1364,7 @@
 -804230	11379773			
 -804229	11394644			
 -804214	11377341			
+-804157	11378300	Masjid Abu Bakar Ash-Shiddiq		Jl. Jember. Desa Sugerlor Kec. Maesan، Bondowoso
 -804153	11383176			
 -804152	11382437			
 -804122	11305652			
@@ -1059,7 +1374,9 @@
 -804051	11313675	Masjid Baitul Muttaqin		
 -804023	11384864			
 -804016	11377699			
+-804014	11323380	Masjid Sholiha		Plawangan، Lumajang
 -804013	11383697			
+-803994	11326833	Masjid Jami' "Miftahul Jannah" Desa Pejarakan - Randuagung		Randuagung
 -803887	11374111			
 -803842	11381651			
 -803836	11313405			
@@ -1083,7 +1400,7 @@
 -803338	11374758			
 -803333	11373794			
 -803330	11374696			
--803320	11376934			
+-803320	11376934	Masjid Darul Muwahhidin		
 -803318	11380364			
 -803292	11382292			
 -803282	11372705			
@@ -1126,7 +1443,7 @@
 -801764	11376916			
 -801757	11324832	Masjid Riyadus Sholihin		
 -801734	11379485			
--801694	11382548			
+-801694	11382548	Masjid Nurur Rahman		
 -801692	11376464			
 -801676	11377852			
 -801650	11383297			
@@ -1165,6 +1482,7 @@
 -800362	11377610			
 -800328	11397311			
 -800266	11390358			
+-800171	11364388	Masjid Al Muttaqin		Kemiri Krajan, Panti، Jember
 -800083	11377536			
 -800052	11378366			
 -800040	11395848			

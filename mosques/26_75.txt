@@ -1,13 +1,88 @@
 2606051	7501279	Hazrat Khwaja Fakhruddin Chishti Dargah		Sarwar
 2606061	7500686	Gormiya Masjid		sarwar
 2606227	7501323	Mominan Masjid		Dargah Road، Sarwar
+2616116	7578539	Shahi Jami Masjid		Jama Masjid، Tonk
+2667264	7536133	Markaj Masjid		Mozmabad Gadoata Road, Mozamabad، Dudu (HQ. Mauzamabad)
+2679409	7563741	Kalwara Jama Masjid		Daulatpura
+2680973	7579093	Tybah Masjid		Jaipur
+2681119	7578567	Kagzi Jama Masjid		Malpura gate, 4, Bajar, near Jama masjid، Jaipur
+2681231	7578363	Masjid Sipahiyan		Radha Ballabh Marg، Jaipur
+2681649	7577378	Station Wali Masjid		Railway station, near sabir colony, Dada Bari Rd، Jaipur
+2681836	7578586	Jama Masjid Jaipur		Jaipur
 2683360	7583190	HANUMAN TEMPLE		
 2684319	7581772	nurani masjid		
+2684810	7586478	Nurani Masjid Patiya		JNU Hospital Rd، Jaipur
+2685741	7589055	Noorani Masjid		Jaipur
+2686472	7586559	Moti Masjid		Jaipur
+2686559	7585721	Kho Nagoriyan Jama Masjid		jagatpura road، Jaipur
+2686902	7575797	Masjid Mansarovar		Jaipur
+2687398	7586766	Rizwa Masjid		Jaipur
+2687516	7587875	Madina Masjid		52 Ghati Karolan، Jaipur
+2687567	7586734	Aksa Masjid		70 Ghati Karolan، Jaipur
+2688047	7586972	Rasheed Masjid		B57، Jaipur
+2688615	7579324	Kidwai Nagar Mosque		Jaipur
+2688640	7579448	Masjid Qidwai Nagar		Jaipur
 2689789	7581895			
+2690302	7584541	Mosque Ghat Ki Guni		Jaipur
+2690886	7584797	Noorani Masjid		Amagard sakti colony، Jaipur
+2691037	7583734	Miskinshah Masjid		Ghat Gate, Agra Road، Jaipur
+2691273	7582441	Qureshiyaan Masjid		Jaipur
+2691342	7578047	Fatehpuri Masjid		C-62, Rai Colony, Ganpati، Jaipur
+2691405	7583564	Julahon ki Masjid		Julahon ki masjid, Ghat Darwaza Bazar Rd, Balji Ki Kothi Ka Rasta، Jaipur
+2691612	7584348	Badi Masjid		Paharganj Road، Jaipur
+2691626	7583340	Behlol Khan Masjid		Ghat Gate Bazaar Road، Jaipur
+2691665	7579910	Noorine Masjid		Church Road، Jaipur
+2691675	7583625	Gulzar Masjid		Jaipur
+2691680	7584459	Rahmaniya Masjid		Surajpol Mandi Road، Jaipur
+2691700	7580532	Nawab Kallan Khan Mosque		Mi Road، Jaipur
+2691724	7578240	Masjid		Jaipur
+2691843	7581717	Sambhariyan Mosque		Modikhana، Jaipur
+2692084	7581029	Masjid Niyariyan ( Nagine Walo Ki Masjid)		Kalyan Ji Ka Rasta، Jaipur
+2692086	7583055	Masjid Bisatiyan		641, MOHALLA BISATIYAN، Jaipur
+2692154	7583291	Choti Rehmani Masjid		Ramganj Bazar Road، Jaipur
 2692170	7582615	Jama Masjid		
+2692291	7578170	Masjid Railway Loco Colony		Jaipur
+2692291	7580868	Jali Wali Masjid		Topkhane Ka Rasta، Jaipur
+2692303	7580722	Badi Masjid Jalupura		Jalupura، Jaipur
+2692384	7580913	EK Minar Ki Masjid		4001 Topkhane Ka Rasta, Chandpole, Pink City، Jaipur
 2692444	7582082	Iswari Minar Swarga Sali		
+2692497	7583474	Masjid Mominan		3862، Jaipur
+2692577	7582732	Jama Masjid		Tulsi Marg، Jaipur
+2692638	7581245	Masjid a Jarahan		786 kasaio ki gali bagru walon ka rasta chandpol bazar jaipur, Bagru Walo Ka Ras
+2692801	7583310	Sunahri Masjid		3108، Jaipur
+2692824	7584282	Masjid Firdos		Mohalla dakotan، Jaipur
+2692868	7584745	Madina Masjid		25، Jaipur
+2693093	7583292	Shai Jama Masjid		277 Char Darwaja, Chokdi Gangapol، Jaipur
+2693131	7584117	Imamchok Masjid		Jaipur
+2693139	7581631	Khairadiyo Ki Masjid		3358, Govind Rao Ji Ka Rasta, near 5th crossing، Jaipur
 2693187	7583602	Nalbandan Masjid		"Char Darwaja, Chokdi Gangapol"، Jaipur
+2693451	7580362	Shahi Masjid		kabristan nahri naka، Jaipur
+2693547	7580826	Madina Masjid Nahari Ka Naka		Gali No.6, Madina Masjid Rd، Jaipur
+2693560	7584815	Aksa Masjid		Jaipur
+2693706	7582170	PATHANO KI MASJID		Pathano ka chowk , Near pathano ki masjid, brahmpuri, jaipur,302002، Jaipur
+2693798	7580655	Sayad Mira Ali Datar Chilla Mubarak Barkatati Masjid		C-57, Sati Colony, Nahari Ka Naka، Jaipur
 2694612	7580671	Bilal Masjid		
 2694755	7574970	Madina Masjid		
+2694807	7580163	Aksh Masjid		Jaipur
 2694810	7580494	Firdaus Masjid		Jaipur
+2694811	7584481	Karbala Masjid		Jaipur
+2694816	7579980	Nure Islam Masjid		Shastri، Jaipur
+2694896	7575286	Makka Masjid		Factory Area Rd، Jaipur
+2694930	7573708	Rahmaniya Jama Masjid		141, Sanjay Nagar Rd، Jaipur
+2694990	7584284	Noor Masjid		Jaipur
 2695013	7574909	Masjid e Ilahi		
+2695094	7580524	Aayesha Masjid		Sanjay Nagar Rd، Jaipur
+2695104	7574329	Al Huda Masjid		189, Gosai Marg، Jaipur
+2695113	7580405	Bhatta Basti Mosque		Jaipur
+2695304	7579931	Nurani Masjid		Jaipur
+2695331	7580581	Shahid Masjid		Jaipur
+2695359	7580396	Khadde Wali Masjid		B-226, New Sanjay Nagar Rd، Jaipur
+2695512	7580125	Imam Ahmad Raza Masjid		Jaipur
+2696154	7586974	Masjid Abubakar		2، Jaipur
+2696321	7587465	Jamia Mosque		Jaipur
+2696975	7589413	Tahira Masjid		Jaipur
+2698355	7586016	Makka masjid		so, gulam Husain makka masjid, Amjad pathan, Handi Pura Rd، Jaipur
+2698839	7585913	Nagina Masjid		Amer Road، Jaipur
+2698898	7585623	Akbar Masjid		Jaipur
+2699049	7586162	Markazi umer jamiya masjid khaipora		umer MOHALA، Jaipur
+2699830	7587698	Masjid Akshay		Jaipur

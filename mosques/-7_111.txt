@@ -1,15 +1,37 @@
+-699752	11188275	Musholla Nurul Muttaqin		Parengan
+-699686	11143284	Masjid Hasanul Huda		Blora
+-699594	11178619	Masjid Nurul Huda		Jl. Panglima Sudirman، Tuban
 -699592	11149709	MASJID BAITUR RAHIM		
+-699481	11176018	Masjid Nurul Huda		Singgahan
+-699305	11131361	Masjid al-Badar Ngawen Blora Jawa Tengah		Jalan Raya Japah 6، Blora
+-699054	11106717	Masjid Al Fatah Blimbing Dokoro Wirosari		Dusun Blimbing Dokoro، Wirosari
+-698453	11140971	Masjid Al Misbah		Jl. Karang Taruna، Blora
 -698256	11171624	Masjid Desa Ngrojo		
+-697946	11142108	Masjid An-Nur		Jl. Cendana No.38, RT.1/RW.2، Blora
+-697923	11146221	Masjid Al Ma'sum		Blora
+-697890	11141502	Masjid Al Karomah		Jl. Cendana No.26، Blora
+-697747	11141058	Mushola At-Kautsar		Jalan Halmahera، Blora
+-697701	11133694	Masjid Walisongo		Blora
+-697666	11114639	Masjid Jami' Al Mustaqim		Blora
+-697617	11149280	Masjid Al-Mukhtar		Jl. Nasional Blora - Cepu، Blora
+-697484	11115254	Masjid Dukuh Ngrandu		Todanan
 -697380	11171173	Musholla At-Taubah		
+-697310	11178720	Masjid Mulyoagung Singgahan		Tuban
+-697281	11143042	Masjid Sunan Ampel Bangkle		Gg. Sadewa, RT.04/RW.03، Blora
 -697275	11171457			
+-697229	11145921	Masjid al-Azhar		Blora
 -697203	11170927			
 -697199	11171570			
+-697142	11140998	Masjid Darussalam		Jalan Nusantara, Belakang KPU، Blora
 -697142	11171505			
 -697132	11171072			
+-697127	11147491	Masjid Miftahul Jannah		Blora
 -697063	11171133			
 -697031	11171612			
 -697021	11171229			
 -697020	11171351	Musholla Ash-Shoba		
+-696979	11112456	Masjid Ledok Prigi		Blora
+-696955	11142464	Masjid At-Taqwa		Jl. Rajawali، Blora
 -696938	11171490	Masjid Al-Falah Bangilan		Jalan Raya Bangilan
 -696890	11171033			
 -696889	11141225	MASJID BAITUNNUR		
@@ -18,40 +40,124 @@
 -696808	11141366	Mushola		
 -696794	11170810			
 -696794	11170907			
+-696732	11156991	Masjid Dk. Talun Ds. Ketringan		Jiken
+-696657	11174493	Masjid Manalul Huda		Jl. KH. Syarbini، Tuban
 -696650	11171427			
 -696617	11170999	Masjid Keramat Dopyak Bangilan		Jalan Stasiun
+-696586	11167065	Masjid Dukuh Banaran		Bangilan
+-696572	11155952	Musholla Thoriqul Jannah		Desa، Blora
 -696570	11171250			Jalan Stasiun
 -696550	11171153			
 -696503	11171387			
 -696469	11171596			
 -696414	11171125	Musholla Nur Huda		Jalan Karang Tengah
+-696332	11143076	Masjid Nurul Falah		Jl. Perkutut، Blora
+-696331	11178422	Masjid Al-Mubarok		Jl. Basuki Rahmat، Tuban
+-696325	11143402	Masjid Jami' Al-Huda		Jl. Bayangkara Utara، Blora
 -696293	11171306	Masjid Misbah		Gang Masjid Misbah
 -696284	11170992	Masjid Nur Hikmah		
+-696257	11190262	Masjid Al Barokah Sumurgung		Tuban
 -696196	11171114			
 -696131	11171128			
 -696028	11171530	Musholla An-Nur		Jalan Raya Bangilan
+-696018	11141404	Masjid Karangjati		Blora
+-695899	11132598	Masjid Al Hadi		Jalan Pengkolrejo, Japah, Pengkolrejo، Blora
+-695853	11102859	Masjid Al-Ikhlas		sumber، Kayen
 -695746	11170669	Masjid Baitul Muttaqin		Jalan K.H. Misbah
+-695717	11171094	Bekam Gg Musholla		Jl. Raya Sidodadi، Tuban
+-695633	11185387	Musholla Miftahul Jannah		Montong
+-695597	11189778	Masjid Nurul Huda Desa Pakel Kec.Montong,Kab.Tuban		Jl.Raya Pakel - Montong Desa Pakel، Tuban
 -695522	11170478			Jalan K.H. Misbah
+-695474	11103932	Masjid Baitul Muttaqin		Jalan Kayen، Pati
+-695437	11115015	Masjid Jami'atul Mustaqim		RT.06 RW.01، Blora
+-695363	11141099	Masjid Miftakhul Karim		Jl. Kalisangku، Blora
+-695109	11132376	Masjid Nurul Iman		dk، Blora
+-695094	11141781	Masjid At Taqwa		Jalan Jenderal Sudirman 128، Blora
+-695037	11172485	Masjid Hubbul Iman Dsn.Ngantingan		Tuban
+-694975	11141663	Masjid Al Falah		Jalan Tambakrejo, RT. 02 RW. 11، Blora
+-694687	11119574	Masjid Al Mubarok		lokasiku، Blora
+-694671	11107175	Masjid Al Huda		Pati
+-694254	11129225	Masjid Nurul Huda		Jl. Raya Japah، Blora
+-694249	11136832	Masjid Baitul Karim		Jalan Greneng, Tunjungan, Area Sawah Dan Kebun, Kalangan، Blora
+-694104	11128825	Masjid Nur Hidayah		Ds. Beganjing, Kec. Japah Kab. Blora، Blora
+-693888	11117986	Masjid Al Hikmah		Blora
 -693820	11150742			
+-693632	11138575	Masjid Baiturrohman		JL Sambongrejo, Tunjungan، Blora
+-693410	11196790	Masjid Nurul Huda Becok		Becok
 -693392	11147889			
+-693227	11187687	Masjid Hargoretno 2		Hargoretno2، Tuban
+-692777	11113363	Masjid Al Ikhlas Mlaten		Jalan، Blora
+-692767	11107574	Masjid Nurul Falah		Tambakromo
+-692725	11198663	Masjid Al-Amin		Jl.masjid al amin، Tuban
+-692216	11162919	Masjid As-Syakim		Tuban
 -692211	11150625			Kabupaten Blora
+-692016	11102621	Masjid Al Muttaqin		Jl. Lkr. Krukuk، Kayen
+-691807	11162746	Mushola Al Hidayah		Sidomukti Kenduruan Tuban Jawa Timur، Tuban
+-691687	11163007	Masjid Besar Al Ikhlas		Jl. Raya Jetis، Tuban
+-691050	11143961	Masjid Istikmal		Jl. Rembang - Blora، Blora
 -690844	11160917			
+-690775	11102537	Masjid Agung Brati		Pati
+-690594	11138626	Masjid Baitur Nur		JL. Kedungrejo, Banjarejo، Blora
+-689870	11101441	Masjid Baiturrohim II		Unnamed Road، Pati
+-689702	11164825	Musholla Al Hidayah Laut		Jl Blora Jatirrogo, Laut Wotsogo، Kecamatan Jatirogo
+-689621	11146822	Masjid Darussalam Plantungan		Blora
+-689464	11167221	Masjid Haji Soedirman		Tuban
+-689253	11188585	Masjid SABILILLAH		Jalan Raya Kerek، Tuban
+-689131	11188581	Masjid Sabillilah Kerek		Jalan Raya Kerek، Tuban
+-689036	11100817	Masjid Baitur Rahim Jabung		Pati
+-689029	11187782	Masjid Nurrohmat		Jalan Raya Gaji، Tuban
+-688941	11198878	Masjid Jami Desa Kapu		RT.2/RW.01، Tuban
+-688744	11165649	Masjid Besar Ar-Rohmah Jatirogo		Jatirogo، Tuban
+-688741	11165820	Masjid Rahmat Latsari Tuban		Masjid Rahmat, Jalan Diponegoro 84، Tuban
+-688641	11102801	Masjid Baitur Rohim Mangunrekso		Jalan Tambakromo Kayen، Pati
+-688525	11197810	Masjid Al Amanah		Tuban
+-688333	11198299	Masjid Husnul Khotimah Mu		Tuban
+-688165	11165987	Masjid Baitussholah		Tuban
+-688121	11104378	Mushola Darul Falah		Pati
+-687982	11199319	Masjid Almuhsinin Pangklangan Mandirejo Tuban		Tuban
+-687918	11198449	Masjid Husnul Khotimah Mu		Tuban
 -687617	11158629	Masjid Jami Baitusshomad Desa Mrayun		
+-687578	11157739	Masjid Baiturrahman Ngablak		Rembang
+-687576	11198618	Masjid Al Mughni		Tuban
+-687477	11104609	Masjid Baitussallam tambakromo		Jalan tambakromo kayen، Pati
 -687459	11157459			
+-687403	11197258	Masjid Al-Istiqomah Tuwiri Kulon Merakurak		Tuban
+-687309	11100121	Masjid Baiturrahim		Jl. Adil، Pati
 -687130	11165399	Musholla Ar-Rohmah		
+-686911	11178146	Masjid Desa Dikir		Dikir
+-686897	11171764	Masjid Desa Sekaran		Jatirogo
 -686883	11165519			
--686795	11121515			
+-686795	11121515	Masjid Jami' Syafa'at Koro		
+-686688	11122472	Masjid Nurul Huda		Jalan، Blora
 -686658	11165537			Gang Teratai
 -686647	11165370	Masjid Sunan Kalijogo		Gang Gelombang Cinta
+-686611	11105685	Masjid Al Ikhlas		Karangwono, Tambak Kromo, Jurug, Karangwono، Pati
+-686592	11193906	Masjid Jami' Temandang Merakurak		Merakurak
+-686432	11193914	Masjid Al-Mushthofa		Jl. Merakurak، Temandang
+-686407	11122629	Masjid Miftahul Ulum		Blora
+-686405	11102847	Masjid Gading Baru		Pati
+-686382	11160805	Musholla Al-Mishron		Rembang
 -686376	11165126	Musholla Baitul Jannah		
--686209	11160364			
+-686209	11160364	Masjid ARROHMAN Sale		
+-686197	11198421	Masjid Desa Sumber		Merakurak
 -686172	11191342	Masjid Al-Hijrah		
 -686170	11165512	Musholla At-Taubah		Gang Karang Pandak
+-686151	11111007	Masjid Baitul Mukhlisin		Pati
 -686074	11165734			
+-685970	11108978	Masjid Al Mauidhoh		JL Kropak, Kecamatan Winong، Pati
+-685876	11104835	Masjid Annur		Pati
+-685749	11163042	Masjid jami Arrohman		Tuban
+-685636	11100197	Masjid Ali Murtadho		Unnamed Road، Pati
+-685376	11156313	Masjid Al AZHAR		Desa Sale Kec.Sale Kab.Rembang Rt 03, Rw 01، Rembang
 -685295	11150645			
+-685188	11104852	Masjid Jami Kedalingan		Pati
+-684831	11132343	Masjid Miftahul Huda		JL. Sendangmulyo, Bulu، Rembang
+-684812	11105534	Masjid Nurul Iman		Pati
+-684714	11126897	Masjid Baitur Rohman		Sumber
 -684597	11129666			
 -684558	11180011	Musholla Nurul Jadid Dampung		
 -684496	11179920			Jalan Masjid Lama
+-684494	11117499	Masjid Al Ishlah		JL. Pucakwangi Todanan, Km 1, RT 3 RW 1, Sambirowo, Pucakwangi، Pati
 -684464	11180080			Jalan Dampung
 -684433	11179802	Masjid Al-Ghofur Dampung		Jalan Masjid Baru
 -684428	11180020			Jalan Dampung
@@ -59,16 +165,37 @@
 -684350	11139951	Masjid At-Taqwa		Rembang
 -684264	11102113	Mushola Nurul Huda		pati
 -684161	11102142	Mushola Al-Iklas		
+-684135	11106693	Masjid Agung Pondok		Pati
 -684014	11102500	MASJID DESA BOGOTANJUNG		
+-683999	11100877	Masjid Baitush Shohih		karaban, rt. 5 rw. 3، Pati
 -683973	11135646			
+-683899	11101878	Masjid Al Hidayah		Jalan Desa Bogotanjung, Kecamatan Gabus, Bogorame, Bogotanjung، Pati
 -683866	11125301	Masjid At Taqwa		
--683617	11117157			
+-683825	11100494	Masjid Baiturrahim		Gabus، Gabus
+-683742	11154380	Masjid Ds.Tengger		Sale
+-683740	11111302	Masjid Miftahul Huda		Pati
+-683674	11101229	Masjid Desa Karaban		Jl. Pati-Kayen، Pati
+-683617	11117157	Masjid Besar Nurul Huda Pucakwangi		
 -683358	11153522			
+-683325	11199721	masjid syuhada		Tuban
+-683278	11103697	Masjid Baitul Muttaqin I		Pati
 -683177	11198689			
+-683131	11136749	Musholla Al Ittikhad		Rembang
+-683114	11105162	Masjid Baiturrahman		Jl. Gabus، Pati
 -682926	11199624			
+-682865	11101780	Masjid Baitul Muttaqin Timur		Jalan، Pati
+-682823	11101669	Masjid Jami' Baitul Muttaqin		Pati
+-682611	11108759	Masjid Darul Falah		Winong
+-682064	11121655	Masjid Roudhotul Khoiriyah		Pati
+-682063	11105274	Masjid Darussalam Jogan Tambahmulyo		Dk. Jogan Ds. Tambahmulyo Kec. Gabus، Pati
+-681636	11176968	Masjid Karangrejo		Tuban
+-681613	11103413	Masjid Al Ittihad		JL Desa Mojolawaran, Kecamatan Gabus، Pati
+-681567	11170444	Masjid ngemplak		Bancar
 -681425	11184368			
+-681386	11140908	Masjid Pomahan		Sulang
 -681383	11142393			
 -681355	11188436	Masjid Raudhatul Jannah		
+-681353	11109239	Masjid Nurul Iman		Jalan Raya Sukolilo، Pati
 -681316	11143006			
 -681315	11189064			Jalan Raya Tambakboyo - Kerek
 -681206	11142824			
@@ -82,17 +209,35 @@
 -680767	11188912			Gang Mangga
 -680747	11188778			Jalan Maulana Ishaq
 -680708	11188990	Masjid Al-Kubro Merkawang		Jalan Maulana Ishaq
+-680612	11110183	Masjid Besar Yamp Winong		Pati
+-680596	11116882	Masjid Agung Dukuh Soko.masjid An-Nur		Dk.soko Ds.sokopuluhan Kec.Pucakwangi Kab.pati Jawa Tengah، Pati
 -680563	11137936	Masjid Besar Baiturrahman Sulang		
 -680542	11146343			
 -680459	11150636			
+-680391	11104346	Masjid Al Iman		Pati
+-680325	11108282	Masjid Jami' Attaqwa Tawangrejo		Winong
+-680244	11184406	Masjid Besar Nurul Islam		Meeting room, Kecamatan، Tuban
+-680241	11185012	Masjid Jami Nurul Iman		Jalan Raya Sobontoro, Kenanti, Tambakboyo، Tuban
+-680224	11169538	Masjid Sarigede		Jl. Raya Bulu، Tuban
+-680145	11183266	Masjid Nurul Qoryah		Tuban
+-680109	11186147	Masjid baitul jannah		jalan، Tuban
 -679933	11173242			
+-679776	11149455	Masjid Al Falah		Jl Ukir Rt/rw:01/02 Gambiran Pamotan Rembang، Pamotan
 -679665	11125627			
+-679665	11187983	Masjid Al Huda		Jalan Raya Sokorejo، Tambakboyo
 -679634	11175239			
 -679531	11174174	Daarut Thulab		Desa Jombok
+-679294	11171555	Masjid Dusun Ngelom		Siding
 -679293	11151906			
+-679259	11189053	Masjid Miftakhunnuri		Jl. Raya Socorejo، Tuban
+-679111	11116370	Masjid Sentul Jatisari		Jl. Raya Pucakwangi، Jakenan
+-679106	11107069	Masjid Baitussalam		Unnamed Road، Pati
 -678890	11178397			
--678757	11145492			
+-678757	11145492	Masjid Ngemplak Rejo		
 -678731	11179083	Musholla Al-Abbasy		Jalan Raya Semarang - Tuban
+-678556	11153728	Masjid At-Taqwa		Kedungngumpul, Pacing، Karas
+-678552	11144761	Masjid Al-Amin Joho-Pamotan		Unnamed Road، Rembang
+-678532	11108387	Masjid Jami' Assa'adah		Pati
 -678513	11172513			
 -678505	11157368			
 -678462	11178425			Jalan Raya Semarang - Tuban
@@ -100,12 +245,16 @@
 -678305	11178133	Masjid Jami' At-Taubah Bancar		Jalan Raya Semarang - Tuban
 -678288	11178193			
 -678260	11177741	Musholla Nurul Iman		Jalan Raya Semarang - Tuban
+-678258	11159948	Masjid Jami Al Asyhad Lodan Kulon		PT. Jara Silica, Jln. Pasir Putih، Rembang
 -678243	11177527			
 -678211	11177805			
 -678197	11177158	TPQ Ar-Rohmah		
+-678153	11163939	Masjid Raudhatul Muttaqin		Jl. Sampung، Rembang
 -678151	11178454			
 -678130	11177272	Masjid Ar-Rohmah		Jalan Raya Semarang - Tuban
 -678109	11178334			
+-678095	11155427	Masjid Al Munsyarif		Rembang
+-678062	11159656	Masjid Baiturrohman		Sarang
 -678044	11125648	SMAN 1 SUMBER		
 -677962	11172709			
 -677869	11125590	Al-Ikhlas		
@@ -113,34 +262,52 @@
 -677837	11125470	Al-Mukmin		
 -677836	11138252			
 -677830	11172557			
+-677663	11171188	Masjid Mbah Guru		Tuban
+-677658	11151351	Masjid Maslaqut Taqwa		Rembang
 -677656	11121692	Masjid Baitussalam		
 -677633	11114163			
 -677629	11125747	Nur rohmat		
 -677608	11123799	Masjid At Taqwa		
 -677599	11121365	Mushalla		
--677539	11151781			
+-677548	11137463	Masjid Al Ikhlas Dukuh Kapasan Desa Glebeg		Rembang
+-677539	11151781	Masjid Baiturrahman Islamic Center Sukoharjo Pamotan		
 -677532	11141709	Masjid Al Maghfur		Rembang
+-677339	11172540	Masjid Sabiilul Muttaqin		Desa Banjarjo Kec Bancar Kab Tuban، Tuban
 -677328	11122278	Masjid Miftahul Jannah		
 -677275	11117143			
--677264	11173660			
+-677264	11173660	Masjid An Nur Bulu Pantura		
 -677223	11172613			
 -677216	11172288			
+-677201	11171830	Masjid Baitur Rohman		Tuban
+-677200	11194896	Masjid Ar Rahmat		Jenu
+-677069	11125269	Masjid Baitul Muqoddas		Rembang
+-677064	11100304	Masjid Baitul Ulum		Jalan Koripandriyo, Gabus, Sawah, Margorejo, Kec. Pati، Pati
+-677048	11105289	Masjid Baitul Khaliq		Jalan Pati-Gabus، Pati
 -676919	11171556	Masjid Baitul 'Atiq		
 -676816	11129028	Masjid Agung Grawan		
 -676815	11129102	Masjid Arrohman		
+-676779	11157672	Masjid Syatho Sedan		SEDAN RT 01 RW 04(BELAKANG MASJID SYATHO، Rembang
 -676742	11100661	Masjid		
 -676705	11129096	Masjid Al Karomah		
+-676582	11157510	Musholla Bait Al-Ridwan Sedan		Kedungdowo، Kecamatan Sedan
 -676552	11135233	Masjid Nurul Huda		
+-676547	11148959	Masjid Besar Al-Amin Pamotan		Jl. Jatirogo، Rembang
+-676497	11136966	Masjid Jami' Landoh		Rembang
 -676494	11100199			
 -676462	11135777	Masjid Bogorame		
 -676394	11131841	Masjid		
+-676384	11111457	Masjid At Taqwa Tambahmulyo		Jalan، Pati
 -676344	11131353	Mushola		
+-676287	11161231	Masjid Baitul Mu'minin		Rembang
 -676273	11131452	Masjid		
 -676265	11125642			
+-676202	11148682	Masjid At Taqwa Lengkong		Lengkong, Sidorejo، Rembang
 -676169	11116383	Masjid Besar Jakenan		
 -676137	11134944	Masjid		
+-676131	11101498	Masjid Al Abror IPHI		Pati
 -676103	11152776			
 -676041	11131834	Masjid		
+-676015	11104213	Masjid Nurul Iman		Jl. Abiyoso، Pati
 -676012	11135476	Masjid Jami Ar Rohman		
 -675994	11129689	Masjid Al-Barokah		
 -675920	11132517	Masjid Al Falah		
@@ -149,87 +316,143 @@
 -675761	11104715			
 -675731	11169589	Musholla		
 -675717	11130484	Masjid		
--675694	11104899			
+-675711	11112918	Masjid Baitul Haq		Gangmalang, Sembaturagung, Jakenan، Pati
+-675694	11104899	Masjid Baitussalam Semampir		
+-675689	11101894	Masjid Jabal Khoir		Jl. Raya Kudus - Pati No.7، Pati
+-675681	11148728	Masjid Baiturrohim		Rembang
 -675672	11133165			
+-675653	11113619	Masjid Sembaturagung		Pati
+-675626	11122588	Masjid Nurul Huda		Pati
+-675615	11143343	Masjid Roudhotul Mubtadiin		Gegersimo, RT. 3 RW. 3, Pamotan, Kebun & Sawah, Gegersimo، Rembang
 -675577	11101114	Masjid Baitul Muttaqin Sukoharjo		
 -675576	11155370			
+-675576	11166151	Masjid Baitul Manan		Banowan Sarang Rembang Jateng.، Rembang
+-675508	11106667	Mushola Al-Amin		Pati
 -675455	11130483	Masjid		
 -675393	11101038	Masjid Baitussalam Sukoharjo		
--675365	11103918			
+-675365	11103918	Masjid Agung Baitunnur		
+-675359	11102808	Masjid Baitussalam		Jl. RonggoWarsito No.69، Pati
+-675358	11121526	Masjid Jami' Alfalah		Jaken
 -675332	11131220	Masjid Al Ikhlas		
 -675329	11131225	Masjid		
 -675303	11134415	Masjid Al Mubaroq Kebonagung		
+-675294	11102500	Masjid YAMP Baitul Qodir		Puri, Pati Jawa Tengah، Pati
 -675279	11133463	Masjid Jami'ul Muttaqin		
 -675185	11129850	Masjid Roudloh		
 -675142	11130644	Masjid Pentil Gunungsari		
 -675141	11130648	Masjid		
+-675057	11122331	Masjid Baitul izza		Pati
+-675021	11105679	Masjid Geritan		Jalan Juana، Pati
 -675012	11114754			
 -674977	11135301	Masjid		
 -674974	11145001	Masjid Al Istiqomah Japerejo		
+-674968	11104994	Masjid Baitur Rohman Klegen Kalidoro Pati		Jalan Kelud Kalidoro، Pati
+-674935	11105241	Masjid Nurul Huda Desa Sarirejo		Desa Sarirejo، Pati
+-674932	11163326	Masjid An Nur		Lambang, Dadapmulyo، Dadapmulyo
+-674915	11103359	Masjid Nurul Iman		Jl. Tentara Pelajar 44، Pati
+-674907	11102708	Masjid Bakorwil		Jalan P. Sudirman، Pati
+-674883	11104234	Masjid Yaummi Fatimah		Jalan P. Diponegoro 155، Pati
 -674850	11140935			
+-674848	11103783	Masjid Baitun Nur		Pati
 -674848	11130168	Masjid		
 -674835	11106053			
 -674818	11130731	Masjid		
 -674769	11153465			
+-674736	11104287	Masjid YAMP Ya Ummi Fatimah		Jl. P. diponegoro no.155، Pati
+-674720	11105120	Musholla Alamin		Pati
 -674698	11102475	Masjid Jami' Nurul Huda		
 -674698	11156339			
+-674697	11104122	Masjid Moch. Dahlan		Jl. Dr. Susanto، Pati
+-674677	11103885	Masjid Djauharotul Imamah		Jl. Penjawi Gg. II، Pati
+-674643	11111583	Musholla Al-Ikhsan		Pati
 -674606	11132664	Masjid Setro		
 -674606	11136106	masjid		
 -674605	11132666	Masjid		
 -674603	11134545	Masjid Al Falah		
 -674589	11135504	Masjid		
+-674563	11103682	Musholla Al-Ikhlas		Pati
+-674559	11161720	Masjid Al-ittihad Gunungmulyo		Jln.Soepardi، Rembang
+-674535	11119173	Masjid Fathul Huda Ds. Sukoagung		Batangan
 -674494	11129596	Mushola		
 -674420	11129037	Masjid		
 -674384	11129162	Mushola		
 -674362	11129020	Mushola		
+-674358	11102001	Masjid Miftachussalam		Jalan Perumahan Sekarkurung 3، Pati
 -674357	11135959	Masjid Al Hidayah		
+-674342	11104273	Masjid Nurul Islam		Pati
+-674324	11167535	Jama'ah Masjid Jami' MIS Sarang Rembang		Karangmangu Sarang، Rembang
 -674306	11129800	Mushola Al - Hikmah		
 -674301	11134184	Masjid Al Huda Mbagel		
+-674298	11162309	Masjid Baitul Muttaqin		Rembang
+-674250	11102500	masjid al muqorobin		Pati
+-674242	11103874	Masjid Baiturrahim		Jl. Penjawi No.1702، Pati
 -674230	11123745			
 -674219	11129776	Musholla Al-Fattah		
 -674196	11117270			
 -674189	11103327			
+-674188	11167602	Masjid Ashogir Karang Mangu		Rembang
 -674157	11129628	Masjid		
 -674154	11129628	Masjid Al Huda Kuangsan		
 -674134	11136841	Masjid Darus Sholihin		
 -674098	11128990	Mushola		
+-674049	11103711	Masjid Al-Muttaqin (LDII)		Jl. Sunan Kalijaga، Pati
 -674040	11103271			
+-674001	11103407	Musholla Al Ikhlas Pati		Jl. Sentono, Rt. 08/ Rw. 2 Dk. Jambean Ds. Sidokerto، Pati
+-673976	11103033	Masjid Jami' Baiturrohim		Jl. A. Yani No.20، Pati
 -673972	11102943	Masjid Baiturrohim		
+-673937	11167213	Musholla Al-Hasani		Bajingjowo، Rembang
+-673933	11167104	Masjid Insi Wal Jinni		Rembang
+-673858	11101636	Masjid Al Ishlah Tambaharjo Pati		Pati
 -673851	11131699	Masjid		
 -673834	11102258	Masjid Graha Jaya Kusuma		
--673829	11104363			
+-673829	11104363	Masjid Asy Syifa		
+-673822	11167226	Masjid Roudlotul Mallachin		Rembang
 -673811	11130753	Masjid		
 -673810	11130751	Masjid Al Mubarok		
 -673740	11102933			
+-673735	11101371	Masjid Al Muhajirin		Perumahan Rendole Indah، Pati
 -673734	11133785	Masjid Fathul Hidayah		
 -673731	11102517	Masjid Al Azhar Pati		
+-673717	11113416	Masjid Indonesia Sejomulyo		Jl.Gadungan RT.8 RW.1 Ds.Sejomulyo, Juwana، Pati
 -673628	11129531	Mushola		
--673479	11104591			
+-673595	11143804	Masjid LDII		Jalan Gerdu, Karanganyarsurakarta، Jeruk
+-673548	11166785	Masjid Jami Sarang		Jalur pantura semarang-surabaya، Rembang
+-673523	11103096	Masjid Nurul Iman		Pati
+-673512	11101581	Masjid Jami al-Maghfiroh		Pati
+-673479	11104591	Masjid Diponegoro		
 -673465	11129256	Masjid		
 -673463	11129252	Masjid desa Pengkol		
 -673443	11138189	Masjid Al Khoir		
 -673438	11137903	Masjid Al Hidayah		
 -673356	11144047			
 -673335	11134429	Masjid Al Muhajirin		
+-673296	11116571	Masjid Jami Baitul Falah		Desa Ketip, Juwana، Pati
 -673288	11104756			
+-673279	11166493	Masjid Al Amin Kesambi		Rembang
 -673268	11144254			
 -673241	11133028	Masjid Baiturrokhim Bangker		
 -673216	11135622	Masjid Permata Iman		
 -673191	11127150	masjid		
+-673145	11110018	Masjid Guyangan Purworejo		Jalan Glonggong Guyangan، Pati
 -673138	11136946	Masjid Al Marzuqi		
 -673091	11127116	masjid		
 -673032	11131862	Masjid		
+-673025	11114306	Masjid Al Hidayah		Pati
 -673016	11134179	Masjid Baiturrohim		
 -673013	11106356	Musholla Nurul Falah		
+-672962	11154332	Masjid An Nur		Jalan Sambong, Sedan، Sambong
 -672860	11105845	Masjid Baiturrohim		
+-672847	11146636	Masjid Al Huda		Rembang
 -672805	11134666	Masjid Mutiara Megah Asri		
 -672793	11114367	Masjid Jepuro		Jalan Jepuro، Juwana
 -672791	11135121	Masjid Mashlahatul Ummah		
 -672754	11128852	Mushola		
+-672725	11165876	Masjid Gondan		gondan rojo kalipang sarang، Rembang
 -672723	11132837	Masjid Baiturrahim Jeruk		
 -672721	11132842	Masjid		
 -672684	11129317	Mushola		
 -672676	11140632	Masjid Al Munawwar		
+-672669	11159682	Masjid Nurul Aziz		Jalan Gagakan Menoro، Mojokerto
 -672635	11129460	Mushola Al Iman		
 -672622	11133146	Masjid Ar Rahman		
 -672573	11135989	Masjid Baitul Atiq		
@@ -237,23 +460,35 @@
 -672553	11132670	Mushola		
 -672519	11128892	Mushola		
 -672445	11129315	Musholla		
+-672419	11122785	Masjid Al Firman Darussalam		Pati
 -672389	11140557	Masjid Baitur Rohman Garang		
 -672357	11132687	Mushola		
 -672348	11131701	Mushola		
 -672338	11148240			
+-672333	11163475	Masjid Chilyatularifin		Gondanrojo, Kalipang, Sarang, Gondangkrojo, Kalipang، Sumbermulyo
 -672318	11129357	Masjid		
+-672307	11165181	Masjid Abu Bakar		RT.01/RW.04، Rembang
 -672300	11128898	Mushola		
+-672271	11165298	Masjid Mbah Dahlan Waridjo		Gondanrojo - Kalipang، Rembang
 -672258	11120066			
+-672170	11105550	Masjid Jami Tambaharjo		Pati
 -672158	11140002	Masjid Al Irsyad		
 -672100	11136046	Mushola Darul Fallah		
 -672082	11114800	Masjid Al Hatta		Jalan Demakan BR IV/I Juwana، Juwana
+-672062	11152520	Masjid Al Ihsan		Jalan Kumbo, Sedan, Kalisuko, Kumbo، Rembang
 -671976	11136683	Masjid Al Husna		
 -671952	11123492			
 -671952	11141448	Masjid Al-Fattah Kasreman		
 -671934	11129381	Mushola		
 -671884	11114560	Masjid Besar Almukaromah Juwana		Jalan Raya Pati - Juwana، Juwana
 -671844	11137467	Masjid Al Falah		
+-671770	11164451	Masjid Jami' Wali Belitung		RT.01/RW.01، Rembang
+-671768	11145290	Masjid An Nur		Jalan Pohlandak, Pancur, Pohlandak، Rembang
+-671732	11114330	masjid agung kota juwana		Juwana، Pati
 -671730	11132435	Masjid		
+-671690	11115158	Masjid Baitul Muttaqin		JL Desa Bumirejo, Kecamatan Juwana، Pati
+-671672	11118358	Masjid Jami' Al-Barokah Raci		Jl. Sawahan Tengah، Pati
+-671610	11105736	Masjid Al Falah Kinyan Ngepungrojo Pati		Dkh. Kinyan Ds. Ngepungrojo، Pati
 -671591	11133211	Mushola		
 -671586	11129413	Masjid Karangsekar		
 -671585	11129413	Masjid		
@@ -262,22 +497,28 @@
 -671533	11139716	Masjid Baitussalam Jambangan		
 -671530	11123440			
 -671512	11129656	Mushola		
+-671512	11134486	Masjid Nurshokim		Jalan Jatigenuk, Sumber, Kedungdoro, Leteh, Kec. Rembang، Rembang
+-671482	11133836	Masjid Madina Asri		Jolotundo, Lasem, Kebun, Jolotundo، Rembang
 -671439	11132389	Tempat Umum		
 -671422	11133105	Mushola		
+-671331	11115631	Masjid Jami Miftahul Jannah		Jl. Bumirejo، Pati
 -671328	11132222	Mushola		
 -671326	11132462	Mushola		
+-671312	11116385	Masjidil Aqsho Sunan Ngerang		Jalan Raya Pati-Rembang, Trimulyo، Pati
 -671309	11127240	Masjid		
 -671257	11129354	Mushola		
 -671251	11133153	Mushola		
 -671249	11132695	Mushola		
 -671232	11136390	Masjid Darul Maghfiroh		
 -671224	11126923	Mushola		
+-671191	11163474	Masjid Chalimatus Ikhlash		Tanjung, Tanjungan، Rembang
 -671183	11158359			
 -671165	11101786			
 -671164	11136689	Masjid Baitul Muttaqin		
 -671153	11104446	masjid grobog		
 -671139	11136402	Mushola Perum GAS		
 -671118	11136502	Mushola Al Iman		
+-671091	11119370	Masjid Lengkong		Jalan Raya Pati Rembang, Desa Lengkong Kec. Batangan، Pati
 -671088	11126579	Masjid Al Amin		
 -671049	11129797	Masjid Nurul Huda Karang udi		
 -671049	11129802	Masjid		
@@ -288,11 +529,15 @@
 -671004	11126342	Mushola		
 -670996	11156256			
 -670968	11128167	Masjid		
+-670954	11135542	Masjid Umar al-Faruq		Jalan Pahlawan، Rembang
 -670952	11121308	Masjid baitul muhtadin		
+-670935	11113635	Masjid Baitul kholid		Jl. Merpati، Pati
 -670928	11125704	Masjid		
 -670924	11126778	Masjid Al Mubarok		
 -670916	11101467	Musholla Baitul Hidayah		
 -670902	11132732	Mushola		
+-670901	11123016	Masjid Nurul Iman		Jalan Raya Juwana - Rembang KM. 10, Batangan، Pati
+-670860	11115450	Masjid Sunan Kalijaga		Pati
 -670856	11126954	Mushola		
 -670851	11130033	Mushola		
 -670840	11132572	Masjid		
@@ -301,18 +546,26 @@
 -670814	11130742	Masjid Al Muhtadi Bogoharjo		
 -670807	11101600	Masjid Besar Al-Muttaqin Tlogowungu		Pati
 -670762	11105140			
+-670752	11121222	Masjid Al Muwakhidin Lengkong		Batangan
 -670726	11130639	Masjid		
+-670717	11115394	Masjid Jami' Baitul Iman		Masjid Jami Baitul Iman, Jl. Hang Tuah، Pati
 -670677	11136973	Masjid Al Huda		
+-670673	11133305	Masjid Al-Mujtahidin Grajen		Rembang
+-670650	11114169	Musholla Darul Muttaqin		Pati
 -670649	11101459			
 -670649	11130976	Mushola		
 -670643	11101374			
 -670639	11133088	Mushola		
 -670621	11135012	musola		gatot subroto، rembang
+-670619	11123840	Masjid Baitul Muttaqiin		Jl. Raya Pati-Rembang، Rembang
+-670572	11135343	Masjid An Nur Kasingan		Jalan Jenderal Sudirman 37-39، Rembang
 -670562	11134774	Masjid Agung Rembang		
+-670536	11162887	Masjid An Nur		Kebloran، Rembang
 -670507	11106063	Masjid Al-Barokah		
 -670488	11133073	Masjid		
 -670485	11131480	Masjid		
--670440	11162980			
+-670468	11124176	Masjid Ar Rohman		RT.03/RW.01، Rembang
+-670440	11162980	Masjid Al-Istiqomah		
 -670380	11102087			
 -670378	11132369	Mushola		
 -670337	11104251	Masjid Jami' Assa'addah		
@@ -320,18 +573,21 @@
 -670302	11132583	Masjid		
 -670283	11132286	Masjid		
 -670253	11133552	Mushola		
+-670231	11112125	Masjid Al Munawwar		Jl. Mangkudipuro، Pati
 -670230	11131994	Masjid		
--670212	11162682			
+-670212	11162682	masjid syech ghozali,rembang		
 -670196	11132846	Masjid		
 -670179	11101450	Masjid Al-Fatah		
 -670176	11131376	Mushola		
 -670094	11162436			
 -670072	11132593	Mushola		
 -670056	11131424	Mushola		
+-670001	11143120	Masjid Al Barokah		Jalan Dorokandang, Lasem, Dorokandang, Kec. Rembang، Babagan
 -669977	11139547	Masjid		
 -669958	11132678	Masjid		
 -669951	11132169	Mushola		
 -669950	11133810	Mushola		
+-669930	11106747	Masjid ALmuttaqin Pancasila Sakti		Mbubrahan Sukoharjo، Pati
 -669912	11131099	Masjid		
 -669908	11131847	Masjid		
 -669835	11132114	Masjid		
@@ -341,39 +597,110 @@
 -669810	11130787	Mushola		
 -669776	11131476	Masjid		
 -669774	11139627	Mushola Mbah Ujod		
--669767	11162158			
+-669767	11162158	Masjid Al Islah Kragan Rembang Jateng		
 -669759	11102369			
 -669751	11139730	Masjid Baiturrohman Tritunggal		
+-669662	11161355	Masjid Asy Syuhada		Tegalmulyo، Rembang
 -669660	11146046	Masjid Al Khithoh		
+-669604	11140537	masjid agung lasem		jl.raya lasem - surabaya، Rembang
+-669565	11141281	Masjid Nurul Fatah		Godo, Punjulharjo, Jetakbelah, Punjulharjo, Kec. Rembang، Rembang
+-669556	11146411	Masjid Al Ma'shum		Jalan Kajar, Lasem, Tulis، Rembang
+-669547	11144156	Pendopo Tejokusumo Masjid Jami' Lawang Songo Lasem		Jl. Raya Nasional Jl. Mbah Sambu Lasem Rembang Jawa Tengah، Rembang
 -669474	11108506	Masjid Baitul Muhtadin		
 -669447	11130134	Masjid		
+-669406	11107456	Masjid Jami Baiturahman		Jontro, Wedariyaksa، Pati
 -669336	11144312	Masjid Tiban Bean Wetan		
 -669255	11126723	Masjid		
 -669219	11141236	Masjid Nurul Fatah		
+-669208	11158100	Masjid Bustanul Arifin		Rembang
 -669124	11143497	Musholla Al-Huda		
 -669092	11129609	Masjid		
+-668897	11161156	Masjid Besar Al-Ishlah Kragan		Jl. Raya Kragan, Kragan, Kabupaten Rembang, Jawa Tengah 59273، Rembang
 -668814	11141216			
 -668657	11142430	Masjid Baitul Istiqomah		
+-668557	11158344	Masjid Jami' Baitur Rahman		Rembang
+-668392	11110368	Baitul Huda Mosque		Jl. Juwana-Jetak-Wedarijaksa، Pati
+-668290	11146086	Masjid LDII Baitul Haq		Rembang
+-668222	11160329	Masjid Besar Al-Ishlah Kragan		Jl. Raya Kragan, Kragan, Kabupaten Rembang, Jawa Tengah 59273، Rembang
+-667980	11111653	Masjid Al-Mukhtarul Muayyad		Pati
 -667978	11142898			
--667929	11106040			
+-667959	11108360	IRAMA Ikatan Remaja Aktif Masjid Al Mabrur Pagerharjo		Masjid Al Mabrur, Ds. Pagerharjo RT 03/III Kec. Wedarijaksa Kab. Pati، Pati
+-667929	11106040	Masjid Jami' Al Firdaus		
 -667891	11107221	Masjid Al-Mubarok		
+-667762	11158749	Masjid Baitul Khoir		Sawah, Mojokerto، Narukan
+-667505	11105666	Masjid Jamik Al-Firdaus Desa Suwaduk		Desa Suwaduk Kec. Wedarijaksa Kab. Pati، Pati
+-667495	11159388	Masjid Jami Al-Utsman		Rembang
+-667398	11110408	Masjid al-Barokah Pg.Trangkil		Ds. Trangkil، Pati
 -667391	11159052			
+-667268	11159067	Masjid al-Hikmah		Jalan Pandangan Kulon، Rembang
+-667009	11110392	Masjid Jami' BAITURRAHMAN		Jl. Juwana - Tayu، Pati
 -666999	11156265			
+-666844	11158524	Masjid al-Hikmah		Jalan Pandangan Kulon، Rembang
+-666498	11146592	Masjid Sunan Bonang		Gg. Sunan Bonang No.Km5، Rembang
 -666268	11150286			
 -666183	11107465	Masjid Al-Barokah		
+-665886	11106039	Masjid Al-Fitroh		Pati
+-665726	11104980	Masjid Al Huda		Pati
+-665679	11109937	Masjid Jami Al-Idris		Guyangan, Trangkil، Pati
+-665673	11102983	Mushola Al Karim		Bagangan Rt 02, RW.02، Tlogowungu
+-665584	11157698	Masjid Sumur Tawang Kragan Rembang		Sumur Tawang Kragan، Kragan
 -665515	11100844			
 -665335	11114356			
--665307	11150357			
+-665331	11109626	Musholla Nurul Huda		Jl. Desa Kertomulyo No.4/1، Pati
+-665315	11106190	Masjid Besar AT-TAQWA		Ketanen, Trangkil، Pati
+-665307	11150357	Masjid Nur Ihsanudin		
+-665118	11109439	Masjid Sabilal Muttaqin		Kertomulyo RT. 1 RW. 1 Trangkil، Pati
 -664899	11154831			
+-664880	11108690	Masjid Baiturrahim Tlutup		Tlutup, Trangkil، Pati
 -664791	11146763			
 -664681	11103516			
+-664310	11106209	Masjid Almutaqin Pohbangu		Pati
 -663793	11102830			
+-663558	11102861	Masjid Galombo Lorkali		RT.22/RW.06، Pati
 -663460	11102666			
 -663380	11149972	Masjid Jami' Baiturrahman		
 -663136	11149969	Masjid Al-Mujahidin		
--662216	11102707			
+-662791	11104613	Masjid Al-Muttaqien Sidomukti		jln Ranten 02، Margoyoso
+-662782	11101065	Masjid Baiturrohman Ngembe		Suwatu Tlogowungu Pati، Tlogowungu
+-662216	11102707	Masjid Kedung Panjang		
+-661588	11105338	Masjid Al-Aqsho Ngemplak Kidul		Pati
+-661134	11100275	Masjid al-Fudlola Tegalarum		Pati
+-661078	11106806	Masjid Al-Muttaqin Bulumanis Kidul		Pati
+-661049	11106255	Masjid Muhajirin		Pati
+-660851	11106520	Masjid An Nur Cebolek Kidul		Jl. Juwana - Tayu، Pati
+-660665	11105859	Masjid Jamik Kajen Margoyoso Pati		Jalan Kh. Ahmad Mutamakkin، Pati
+-660471	11105276	Masjid Jami' Kajen		Pati
+-660424	11103958	Masjid Darussalam		Margoyoso
+-659663	11106628	Masjid Baitul Muttaqin		Jl. Juwana - Tayu، Pati
+-659519	11106290	Masjid Al-Bashor Waturoyo		Waturoyo - Margoyoso Gang Buyut Mas I Desa Waturoyo Kec. Margoyoso Kab. Pati، Pa
+-659279	11104353	Qubah masjid		Jalan.Pati-Purwodadi، Pati
+-657936	11106053	Masjid Bani Baitul Jannah		Pati
 -656617	11101366			
--656611	11103918			
+-656611	11103918	Masjid at taqwa		
+-656566	11103590	Masjid jami' pondowan		Pondowan - Tayu، Pati
+-655609	11100108	Masjid Besar Darussalam Gunungwungkal - MBDG		Jl. Raya Gunungwungkal-Tayu Km 1، Pati
+-655360	11105534	Musholla Al-Mujahidin		Jl. Juwana - Tayu، Pati
+-654163	11102199	Masjid Al Ittihad Kedungbang		Pati
+-654078	11105209	Masjid Alun" Tayu		POLSEK Tayu, Jalan R A Kartini 03، Pati
+-654051	11100394	Masjid Darul Muttaqin		Pati
+-653789	11105388	Masjid Baitus Salam		Pati
 -653425	11102532			
+-653409	11103412	mushola AL AMIN		minajaya,ds, Jl. Pantai، Pati
+-653379	11103519	Masjid Salman al-Farisi		Pati
+-652353	11102137	Masjid Baitul Muttaqin		Pati
+-651144	11104099	Masjid Kali Kalong		Pati
+-650669	11104311	Masjid Al Ilham Bakalan Dukuhseti Pati		Desa Bakalan Dukuhseti Pati، Pati
+-650181	11104265	Masjid Al Ilham		Pati
 -649565	11102843			
 -648989	11102854			
+-648860	11103766	Masjid Baiturrahman		Pati
+-648682	11102855	Musholla Al Muttaqin Cepoko		Cepoko, RT.005/RW.005، Pati
+-648413	11103801	Masjid Baiturrohim Alasdowo		Jl. Tayu - Puncel No.5، Pati
+-647067	11103943	Musholla Al Muttaqin jambean Alasdowo		Pati
+-646988	11103686	Masjid Jami'atul Wathon Alasdowo		Jl. Tayu - Puncel، Pati
+-645977	11103838	Masjid Jami' Darussalam Dukuhseti		Jalan Dukuhseti-Banyutowo، Pati
+-645719	11102900	Masjid Darul Islah		Jl. Tayu - Puncel No.KM. 10، Pati
+-645506	11102735	Masjid Darul Huda Kembang Kidul		Jl. Mbah Rukin، Pati
+-644804	11102518	Musholla Al - Hasan		Jl. Tayu - Puncel، Pati
+-644652	11103661	Masjid Slempung		Pati
+-644567	11102221	Masjid Sabilal Huda		Jl. Tayu - Puncel No.Km. 11 5، Pati

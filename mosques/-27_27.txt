@@ -1,5 +1,8 @@
 -2671713	2705643			
+-2667419	2793185	Vereeniging Jumu'ah Masjid		corner Voortrekker Street and Merriman Avenue, above the shops., Voortrekker St،
 -2656607	2794118	Musjid Noor		Bilal Drive، Vereeniging
+-2656302	2795195	Masjid-ut-Taqwa		23 Ghazali Dr، Vereeniging
+-2649947	2783969	Palm Springs Masjid		3638 Fir Rd، Stretford
 -2639183	2784544			
 -2638497	2785404	Masjid Abdullah Bin Masood		
 -2638474	2786478	Masjid Bilal		
@@ -8,6 +11,7 @@
 -2638118	2784301	Sham-Ul Islam Trust		Peacock Street، Lenasia South
 -2636380	2790395			Pennyroyal Crescent، Zakariyya Park
 -2635900	2789748			
+-2635502	2740086	Masjid		Emerald St، Carletonville
 -2634335	2786017	Masjid Siddique		Volta Street، Lenasia
 -2634206	2786362	Al Tawheed Islamic Centre		
 -2633549	2787096	Masjid Safiyah		
@@ -16,8 +20,10 @@
 -2633312	2785709	Masjid Muawiyah		Calcutta Crescent
 -2633185	2783391	Saaberie Chishty Masjid		Oak Avenue، Lenasia
 -2633152	2787458	Masjid Hamzah		
--2632951	2784891			
+-2632961	2782675	Saabrie Chistie Masjid		Ext. 6، Johannesburg
+-2632951	2784891	Masjid Sulaimaniya		
 -2632863	2785822	Jamia Razvia Masjid		
+-2632706	2783988	Masjid Noor		16 Petrea St، Johannesburg
 -2632683	2783069	Banglawali Masjid		
 -2632391	2785870	Omar Farouk Masjid		Protea Avenue
 -2632385	2784665	Masjid Bilaal		
@@ -25,6 +31,7 @@
 -2632082	2786254	Musallah Khadija		Khayam Crescent
 -2631938	2782713	Masjid Al Muhajireen wal Ansaar		
 -2631895	2783544	Rainbow Masjid		Swan Street، Lenasia
+-2631835	2784178	Al Tawheed Islamic Centre		31 Protea Ave، Johannesburg
 -2631714	2782755	Jamia Masjid		Gemsbok Street، Lenasia
 -2631712	2785790	Masjid Shaikh Abdul Qadir Jilani		Athimsa Crescent، Lenasia
 -2631686	2784907	Shanul Islam Masjid		
@@ -38,15 +45,28 @@
 -2630917	2782587	Musjid Sheikh Zakariyyah		Nirvana Service Road، Lenasia
 -2630818	2782811	Lenasia Eidgah		
 -2630670	2783305	Masjid Al-Fatah		Nirvana Service Road، Lenasia
+-2629869	2791887	Green Mosque		Kareesberg St، Johannesburg
 -2629624	2790682			
 -2629287	2787600			
+-2628164	2788925	Kliptown Mosque		Plot 57, 232 Beacon Rd، Johannesburg
 -2626626	2799558	Masjid Quba Ridgeway		Riverside Drive، johannesburg
+-2624154	2792906	Orlando East Mosque		2159 Mofutsanyana St، Soweto
+-2621658	2797411	Riverlea Gabieboela Islamic Association Masjid		809 Jukskei Dr، Johannesburg
 -2621286	2797647	Masjid-Al-Rahman		
--2619480	2799751			
+-2620153	2791683	Fleurhof Jaame Masjid		7 Ketel Ave، Roodepoort
+-2619506	2799032	Masjid Muaaz bin Jabal		114 Jamestown Ave، Johannesburg
+-2619480	2799751	Masjidul Islam		
 -2619054	2795666	Bosmont Masjid		Langeberg Avenue
+-2618668	2796574	Newclare Masjid		1 Dowling Ave، Randburg
+-2618402	2797478	Westbury Jumuah Masjid		Florida St، Johannesburg
 -2618141	2794073	Maraisburg Masjid		7th Street
+-2618114	2791556	Masjid Al-Aashiqeen		Roodepoort
 -2617346	2791189	Florida Masjid		4th Avenue، Florida
 -2617062	2774834	Masjid-e-Taqwa		
 -2616904	2775915	Azaadville Jameea Masjid		
 -2616637	2775249	Masjid Ansaar		
+-2616558	2788667	Newclare Juma Masjid		Roodepoort
+-2616440	2775923	Azaadville Jameeah Masjid		Chandi Chock Dr، Krugersdorp
 -2614347	2798178	Northcliff Jummah Musjid		Salerno Road، Randburg
+-2613188	2796520	Al Qadr Masjid		49 Mountainview Drive، Randburg
+-2611888	2792581	Weltevreden Park Musalla		96 Kastaiing St، Roodepoort

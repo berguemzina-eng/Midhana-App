@@ -1,11 +1,17 @@
 3205728	7350116	جامعہ مسجد ٹھٹھہ گاہرہ		
+3205950	7367031	Riyaad-Ul-Janah Masjid		Sargodha Road، Hafizabad
 3206353	7352618	جامعہ مسجد بہارِ مدینہ سندھواں تارڑ		
 3206668	7350218	جامعہ مسجد ریاض الجنت عزیزیہ فتح پور		
+3206670	7368330	Riyaad-Ul-Janah Masjid		Sargodha Road، Hafizabad
+3206822	7367897	Jamia Masjid Makki		تحصیل حافظ آباد
+3207010	7367766	Masjid Anwar e Mujaded		Hussain pura، Hafizabad
+3207214	7368698	Masjid e Ovais		Dera Sabri Fazal Karimi, Qila Ram Kaur، Pakistan
 3208187	7350537	جامعہ مسجد ماہنیانوالہ		
 3209515	7351024	مسجد حسن آباد		
 3209626	7351126	جامعہ مسجد حسن آباد		
 3209644	7353044	جامعہ مسجد صدیقیہ علی آباد		
 3209707	7352770	جامعہ مسجد علی آباد		
+3209828	7316895	Masjid Al-Wahhab		https://goo.gl/maps/TZ73XUnhP9Hug5zz7، Gujranwala
 3209904	7353176	مسجد علی آباد		
 3211331	7352304	جامعہ مسجد ٹھٹھہ چھینہ		
 3224084	7362767	Jamia Masjid Ya Rasool Allah		
@@ -14,21 +20,36 @@
 3231089	7318506			
 3231170	7318652			
 3231219	7318543			
+3231298	7345296	جامعہ قادریہ اشرفیہ چک شہباز منڈی بہاؤالدین		Chak Shahbaz , Tehseel Phalia, District Mandi Baha Uddin, Puniab , PK، Phalia
 3231449	7318508			
 3234975	7316573	Jamia Masjid Rehmania		31 Chak Road
+3235563	7301240	Noori Masjid Phularwan		Railway Road، تحصیل بھلوال
 3236788	7314707	Eid Gah Miana Gondal		Eid Gah Road Miana Gondal
 3239335	7373157			
 3239403	7373175			
 3240089	7397440	جامع مسجد	مسجد جامع	
 3242618	7322540	SADIQUE-E- AQBAR MOSQUE KNOW AS FAISAL MASJID		"DAFFAR,PUNJAB,PAKISTAN"
+3243007	7357759	مرکزی جامع مسجد پھالیہ		Pakistan
+3243068	7358107	Masjid Anwar Madina Al-Ma'roof Masjidullah Data		Helan road، Pakistan
+3243411	7357553	Minhaj-ul-Quran Islamic Center		Nehar Rd، Pakistan
 3243600	7357165	masjid noor e madina		
 3246344	7377356	Jamia Masjid - Khalil Shah		Dera Warriachan، Ada Pahrianwali
 3247855	7393730	Jamia Mosque Ishra		
+3248330	7376670	Jamiah Masjid Ghagokiجامع مسجد گھگوکی		Ghagoki گھگوکی، Pahrianwali
+3248625	7389896	Jamia Masjid Anware Madina		تحصیل گجرات
 3250175	7342073	"Darbar Mohammad Jalal-ud-Din Shah, Bhikhi Sharif"		
+3250263	7377223	Al Habib Islamic Center		near Pahrianwali، تحصیل پھالیہ
+3251699	7385703	Masjid Pak Vigha Shareef		Masjid, PAK VIGHA, Keranwala Saidan, JamoBola - Kiranwala Rd، تحصیل گجرات
 3255553	7314430	Gulzar-e-Saidan		
+3258208	7349178	جامع مسجد ہجویری محلہ رحمان پورا		street no 04 mohalla Rehman pura mandi bahauddin، Mandi Bahauddin
+3258330	7305000	مسجد عثما نیہ ہر ن پور		Pind Dadan Khan
+3258542	7304322	Jamia Masjid Amir E Hamza		Pind Dadan Khan
+3258686	7348997	Markazi Jamia Masjid		Railway Rd, beside the door of Masjid، تحصیل منڈی بہاؤالدین
 3258699	7349613			
 3261173	7398491	Jamia Masjid Kalasa		Daira Ch Amir Kalasa Road، Gujrat
+3263562	7300925	Noorani Jamia Masjid		Noorani Jamia Masjid, New Modern Colony Rd، تحصیل پنڈ دادن خان
 3264558	7300786			
+3264720	7372834	Jamia Masjid Al		Off Kharian Dinga Rd، تحصیل کھاریاں
 3265535	7398547	Busal Sharif Dargah		
 3265767	7327682	SHRINE OF SYED SHAIR ALI SHAH KIRMANI		DARBAR STREET، PINANWAL
 3268366	7335335	Jamiya Masjid Chakri		
@@ -36,20 +57,33 @@
 3268625	7334721	Gulzar-e-Madina		
 3268733	7334516	Masjid-e-Bilal		
 3268734	7334518	Musjid-e-Bilal		
+3268890	7396110	Jamia Masjid Al-Siddiq MinhajulQuran LalaMusa		Sialvi Chowk، Lala Musa
+3268949	7396220	Jamia Masjid Usmaaniaجامعہ مسجد عثمانیہ		تحصیل کھاریاں
 3269916	7377795	Jamia Masjid		
 3269934	7395001	Lala Musa Station Masjid		
+3270197	7395220	Jamia masjid railway road Lalamusa		Railway road، Lala Musa
+3270221	7395417	Markzi Jamai Masjid Lalamusa		Lala Musa
+3270364	7396010	Qutbi jamia masjid		Mohala Qalai garan، Lala Musa
 3270384	7395580			
 3270585	7395734	عید گاہ مسجد		
+3271696	7393865	Jamia Masjid e Ibraheem		near jamia masjid، تحصیل کھاریاں
 3275931	7398092	Muhammadi Masjid		Kharian
 3276422	7397809	مسجد ابراہیم بٹوڑ		Kharian
 3277018	7346473	انوار مدینہ		
 3277084	7348712			
 3277141	7348853			
 3277225	7311866	Masjid-e-Bilal		Mahinwal
+3277535	7383971	شمالی جامع مسجد منڈیر		شمالی جامع مسجد، تحصیل کھاریاں
+3278055	7384290	جامع مسجد الفرقان منڈیر		جامع مسجد الفرقان،، تحصیل کھاریاں
+3278330	7345000	Jamia Masjid Naka Kalan		
 3279042	7308656			
 3279332	7388361			
 3279689	7389688			
+3279809	7395806	Makki Masjid		Kotla road، تحصیل کھاریاں
+3280121	7394712	جامع مسجدبلال ملکہ		Bhagwal
 3280398	7389770	مسجد نور		
+3281272	7386674	Jamia Masjid Alamgiri جامع مسجد عالمگیری		Motii Buzar Jamia Majid Alamgiri، Pakistan
+3281449	7386357	Shireen Masjid Kharian		Main bazar kharian، Pakistan
 3281613	7395799	مسجد فیضان عشق رسول ﷺ اینڈ مدرستہ المدینہ دعوت اسلامی بھگوال		near M 12 Motorway Flyover Bhagwal، Bhagwal
 3281747	7394656	Jamia Masjid Ghousia		
 3281802	7395626	مکی مسجد		
@@ -62,19 +96,32 @@
 3282483	7395413	مسجد عباس رضی اللہ تعالٰی عنہ		Pakistan، Bhagwal
 3282646	7393169			
 3282685	7396056	نور مسجد		
+3283262	7393432	Jamia Masjid Hassnain Karimain		un-named Street، تحصیل کھاریاں
 3283628	7394681	مسجد ابو خادم گولڑہ ہاشم		
 3283850	7395499	مسجد سیدنا حضرت علی المرتضٰی گولڑہ ہاشم		
 3285007	7390297			
+3285266	7397813	جامع مسجدبلال ملکہ		Bhagwal
 3287420	7377612			
 3287892	7377409	Jamia Masji-e-Bilal		
+3288228	7357737	مسجد حسین ابن علی		Janjeel، Jhelum
 3289303	7376635	Peer Multani Mosque		
 3289513	7376447	Mosque Abu Talib		
+3290082	7375187	Mohallah Shahi Jamia Masjid		hill park، Sarai Alamgir
+3291739	7369383	CMH Mosque		تحصیل جہلم
+3292774	7373055	Jamia Masjid Khansama		Khansaman Mohallah Rd، تحصیل جہلم
+3292866	7373036	جامع مسجد بلال		Jhelum
+3292990	7373315	Jamia Masjid Gumbad Wali		تحصیل جہلم
 3293287	7372900	Muslim mosque		
+3293291	7373221	Eid-Gah Masjid		Baba Mehdi Shah Rd، تحصیل جہلم
+3293659	7371592	جامع مسجد توحید اھل حدیث جی ٹی روڈ جہلم		Jhelum
 3293760	7372427	Masjid QAIMDIN		
 3293940	7373531			
 3294035	7373433	bilal masjid		
 3294242	7371947	"Jamia Masjid Ghousia, Near Govt School"		
+3294259	7372427	Jamia Masjid Muhammadi Ahl E Hadees		11 A Major Akram Shaheed Rd, near Muhammadi Chowk، تحصیل جہلم
+3294472	7371323	Masjid Ghosia		Service Road West، تحصیل جہلم
 3294584	7374475			
+3294755	7371301	Jamia Masjid Noor		p.b d.khan.haranpur، تحصیل جہلم
 3295553	7371863			
 3296172	7357495	Eid Gah		
 3296369	7357555			
@@ -82,8 +129,10 @@
 3296626	7357788			
 3296655	7357864			
 3296667	7356980	Badshahi Masjid		
+3296743	7374998	Jamia Masjid Kolpur		Jhelum
 3296813	7357603			
 3296836	7357874			
+3297573	7368530	Masjid e Nasr - مسجد نصر		Qazi Abad,، Jhelum
 3298616	7367825	Masjid Nasar		گرینڈ ٹرنک روڈ
 3299189	7367371	Ghosiya Mosque		Bala Gujran
 3299661	7366568	Masjid Ali		گرینڈ ٹرنک روڈ، Jhelum

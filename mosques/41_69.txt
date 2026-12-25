@@ -68,6 +68,7 @@
 4124041	6932909			
 4124046	6917161	Bo'ta-buva jome masjidi		
 4124158	6924944	Nurul Islom jome’ masjidi		
+4124185	6925122	Qum Ariq Mosque		Qum Ariq، Toshkent tumani
 4124349	6920042	jom'e masjid		
 4124398	6935952	jom'e masjid		
 4124408	6935965	Алибек жоме масжиди		
@@ -91,17 +92,20 @@
 4126472	6917388	TINCHLIK jome masjidi		
 4126479	6917379	jom'e masjid		
 4126508	6919561	Oltinxontora Masjid		Tokzor 2nd passage
+4126554	6924498	Usmon bin Maz'un Masjidi		Little Ring Road، Toshkent
 4126648	6922839	Yakkasaroy jom'e masjidi		Yakkasaroy ko'chasi، Tashkent
 4126714	6919564	Qatortol ​Masjid		
 4126791	6913853	Umir jome’ masjidi		
 4126926	6929198	Ал-Бадр жомеъ масжиди		
 4126939	6935544	HOLID IBN VALID jom`e masjidi		
 4127503	6916911	Abdulloh ibn Mas`ud jome` masjidi		
+4127649	6921568	katta qozirobob masjidi		Toshkent
 4127683	6979455	Odil ota jome’ masjidi		
 4127710	6930930	Islom-ota jome masjidi		
 4127747	6903421	Anas ibn Malik jome’ masjidi		
 4127747	6921519	Qozirobod		Chilonzor ko'chasi
 4127939	6937979	Dorul Islom jome' masjidi		Ilgʻor shoh koʻchasi
+4127964	6920270	Hazrati Imom Jome Masjidi		Uzbekistan، Toshkent
 4127992	6923325	Мечет Рахимжан-ата		Саади Сиражиддинова، Ташкент
 4128194	6936469	Go‘zal jome’ masjidi		
 4128422	6932743	Ахмад Яссавий жоме масжиди		Xavast 3-tor koʻchasi
@@ -124,8 +128,10 @@
 4129677	6936400	Abu Ali ibn Tolib		
 4129808	6916516	Азиз Ота		Somoniy koʻchasi
 4129813	6916506	jom'e masjid		
+4129839	6928061	Hazrati Imom Jome Masjidi		Uzbekistan، Toshkent
 4129930	6974029	Fayzulloxon boy jome’ masjidi		
 4129988	6967995	Bobo mochin jome’ masjidi		
+4130191	6914879	Masjid Said Vaqqos Ota		Cemetery، Toshkent
 4130234	6911078	Imom A’zam jome’ masjidi		
 4130255	6913274	Ammor ibn Yosir jome’ masjidi		
 4130369	6917052	jom'e masjid		
@@ -175,6 +181,7 @@
 4132372	6923751	Juma mosque		
 4132375	6923714	Ходжа Ахрор Вали		
 4132391	6935818	Олитин тепа		Avayhon ko'chasi، Mirzo Ulug‘bek tumani
+4132476	6926387	Teleshayaku Mosque Tashkent, Uzbekistan		Toshkent
 4132525	6922058	jom'e masjid		
 4132765	6935135	jom'e masjid		
 4132772	6935148	Олтин тепа Масжиди		
@@ -197,10 +204,12 @@
 4133232	6923468	Hofiz Kuhaki masjid		
 4133399	6915420			
 4133399	6922687	SAFABOY OTA jom`e masjidi		
+4133440	6935467	Oltin Tepa Jome Masjidi		Qorasu، Toshkent
 4133442	6945048			
 4133549	6927524	Минор		
 4133627	6925877	Kox Ota jome' masjidi		Kox ota koʻchasi
 4133640	6911681	Abu Bakr Siddiq jome’ masjidi		
+4133649	6921489	Chigatay Mosque		Toshkent
 4133672	6911678	Abu Bakr Siddiq jom'e masjidi		
 4133675	6923990	Tilla Shayx		Qorasaroy ko'chasi
 4133696	6923894	Baroqxon madrasasi		Zarqaynar koʻchasi
@@ -212,6 +221,7 @@
 4133761	6920104	OQ-TUNUKA jom`e masjidi		
 4133804	6916853	jom'e masjid		
 4133818	6923808	Kaffol Shoshiy maqbarasi		Zarqaynar 18-chi berk ko'cha
+4133877	6929667	Badamzar Mosque		Бадамзар، Toshkent
 4133891	6922759	Ibroximboy va Orifjonboy		Hurriyat ko'cha
 4133910	6919612	jom'e masjid		
 4133974	6929191	jom'e masjid		
@@ -222,6 +232,7 @@
 4134432	6919734	ESHON-BOBOXON jom`e masjidi		
 4134452	6925196	Mevazor jome masjidi		
 4134550	6925819	Iskandarxo`ja masjd		Ahmad Donish ko'chasi
+4134595	6921810	Chigatay Mosque		Toshkent
 4134778	6935947	Shayx Ziyovuddin jom'e masjidi		Temur Malik ko'chasi
 4134799	6918441	DORUSSALOM jom`e masjidi		
 4134824	6922875	Islomobod		Sagʻbon koʻchasi
@@ -242,6 +253,7 @@
 4135747	6929126	jom'e masjid		
 4135749	6929122	Юнусабадский Мечеть		
 4135777	6955232	Omilxon eshon jome’ masjidi		
+4135955	6923458	Kukaldosh Masjid-Madrasasi | Мечеть-Медресе Кукалдош		Chorsu، Toshkent
 4135967	6934576	Xoji Turob o‘g‘li Abdulloh jome’ masjidi		Мусамухамедова улица
 4135972	6935540	Yalang'och ota jome' masjidi		
 4136031	6919442	AHMADJON QORI jom`e masjidi		

@@ -1,146 +1,332 @@
+-99396	10977059	Masjid Nurul Jannah Teluk Nipah		jl.KARYA MAKMUR teluk Nipah، Teluk Batang
+-97653	10975745	Masjid Al Akbar		Teluk Batang
+-94418	10979805	Masjid Sirajul Islam		Teluk Batang
+-86132	10983237	Masjid Baiturrahman		Jl. Rahadi Oesman، Kayong Utara
 -69503	10925887	surau babul jannah		gg famili، kubu raya
 -49294	10996107			
+-48973	10937714	Masjid Al-Falah Kubu		Kubu Raya
 -48851	10995816			
+-48313	10938396	Masjid Besar Khairussa'adah Kubu		Kubu
+-44740	10935467	Masjid Baiturrahman		Kubu
+-44098	10934641	Masjid Nur Hidayah Gedung Baru		Dusun Purwodadi RT.004 RW.004 TR.2, Blok C، Kubu
+-26659	10956046	masjidshirotulmustaqim		Relokasi Zakia, Desa Permata Jaya, Kecamatan Sungai Raya, Kabupaten Kubu Raya, P
+-25168	10936964	Masjid Besar Arief Jannah		Pasar Lama، Kubu Raya
+-24630	10937257	Masjid Baitul Karim		Rasau Jaya Satu Rasau Jaya، Kubu Raya
+-23892	10920572	Masjid Jami'atul Khair		Jalan Sui Nipah، Kubu Raya
+-19854	10940094	Masjid Ashqaf Indonesia		Jl. Sultan Agung, Kuala Dua, Kec. Sungai Raya, Kabupaten Kubu Raya، Kubu Raya
+-18355	10940324	Masjid Nurul Wahid		Kubu Raya
+-17829	10944358	Masjid Al-Iman		Masjid Al-Iman، Kubu Raya
+-17794	10941159	Masjid Al Barokah		Kubu Raya
+-16956	10941691	Masjid Arif Jannah Rasau Jaya		Kubu Raya
+-15704	10941725	Masjid Nurul Muslimin		Jalan Rasau Jaya، Kubu Raya
+-15427	10941746	Masjid Jama'atus Shalihin		Jl. Rasau Jaya، Kubu Raya
 -15419	10940020	Masjid Istiqbal		
+-14660	10940433	Masjid Baitussalam		Lanud Supadio، Kubu Raya
+-14446	10939432	Masjid Nurul Huda		Sungai Raya
+-14334	10941172	Masjid Baitul Haq		Jl. Sungai Durian Laut، Kubu Raya
 -14270	10941225	Surau Al Musyawarah		DUSUN MERDEKA DESA LIMBUNG، KAB.KUBU RAYA
 -14214	10941009	MASJID AWWALLUDIN		Jalan Adisucipto، Kubu Raya
 -13808	10941369			
+-13681	10940993	Masjid Jami Nurul Muslimin		Jl. Adi Sucipto No.Km. 15.8، Kubu Raya
 -12871	10937912	SURAU NUR IKHLAS		Jl. Wonodadi 2، Kubu Raya
 -12782	10940372	Masjid AL ISRA		Jalan Ahmad Yani 2، Kubu Raya
+-12548	10924409	Masjid Alhamdulillah		Jalan Parit Jawi Desa Punggur Besar Kec. Sui Kakap Kab. Kubu Raya Kal-bar، Kubu 
+-12012	10939697	Masjid Nurul Falah		Jl. Ahmad Yani II، Kubu Raya
+-12003	10939993	Masjid nurul falah		Jl.soekarno-hatta (ayani 2)، Kuburaya
 -11518	10939508	Surau Nurul Iman		
+-11106	10940889	Masjid Al-Fatwa		Jl. Adi Sucipto No.Km. 12, RW.9، Kubu Raya
 -10944	10940175			
+-10794	10938995	Mushola Al Hakim Sci Ptk		PT. SUCOFINDO PONTIANAK، Kecamatan Sungai Raya
 -10752	10933436			
--10669	10942085			
+-10669	10942085	Masjid Al-Anshor		
 -10569	10939779			
+-10272	10935169	Masjid Nurhidayatullah Korpri		Kopleks Korpri Sungai Raya Dalam Pontianak Kal-bar، Kubu Raya
+-10270	10939049	Masjid Nurussalam Teluk Nangka		Dusun Sida Mulya Desa Teluk Nangka Kecamatan Kubu Kabupaten Kubu Raya Kalimantan
 -10130	10939733	Masjid Al-Muhajirin		Jalan Adisucipto، Pontianak
+-10074	10937759	Masjid Babussalam		Komplek Duta Bandara، Kubu Raya
+-10061	10938313	Masjid Abu Bakar Assiddiq		Jalan Jend. A. Yani، Kubu Raya
+-10023	10934158	Masjid Al Kahfi		Jalan Sungai Raya Dalam، Kubu Raya
 -10006	10939437			
+-9992	10936662	Islamic Center Nur Al Mu'min Kubu Raya		Jln Parit H Mukhsin 2 , Gg Al Mu'min، Kubu Raya
+-9979	10940221	Masjid Nurfitra		Kubu Raya
 -9561	10943605			
--8482	10935219			
+-9425	10937602	Masjid NurHidayah		Jl.Arteri supadio ( Gg.puskesmas)، Kubu Raya
+-9060	10936366	Masjid At-Taqwa		Kubu Raya
+-9035	10935258	Masjid An-Nur Mawar Indah		Kubu Raya
+-8919	10939245	Masjid Darussalam		Kampung Banjar Baru Jl. Adi Sucipto No.9, RW.4، Kubu Raya
+-8886	10937148	Masjid NurHidayah		Jl.Arteri supadio ( Gg.puskesmas)، Kubu Raya
+-8759	10936977	Masjid At Tanwir Al Kazhim		Jl. Arteri Supadio (A.Yani 2)، Kubu Raya
+-8482	10935219	Masjid Darunnajah		
 -8414	10935609			
+-8344	10940522	Masjid Jami' Nuruddinil Islam		Jl. Tj. Raya II، Kubu Raya
+-8240	10935945	Masjid Nurul Jannah		Tanjung Pura Permai، Kubu Raya
+-8152	10935410	Saudara Seiman Masjid Kapal Munzalan		Sungai Raya Dalam, Masjid Kapal Munzalan Gg. Imanuddin، Pontianak
 -8137	10936096	Masjid Al Jihad		
--8103	10935006			
--8029	10934719			
+-8103	10935006	Masjid Al-Muhsinin PH Husin 2		
+-8029	10934719	Surau Hibatullah		
+-7928	10934773	Masjid Ar-Rahmah		Puri Akcaya 3 2، Pontianak
+-7918	10938466	Masjid Al-Wusta		Jl. Adi Sucipto، Kubu Raya
 -7827	10929754			
+-7801	10939968	Masjid Nurul Jannah		Prt. Pak Reweng, Jalan, Jalan Prt. Pak Reweng، Kubu Raya
+-7728	10935682	Masjid Nurul Sabilil Hidayah		Parit Cik Minah Jeruju, Sungai Kakap، Kubu Raya
 -7408	10935740	Surau Al Ikhwan		
+-7344	10935046	Masjid Quba		Jl. Parit H. Husin II، Pontianak
+-7248	10939334	Masjid Al Amin		Kapur, Raya River، Kubu Raya
 -7224	10935945	Ikhwanul Mukminin		
+-7197	10929570	Masjid MIFTAHUL JANNAH PERINTIS		Kubu Raya
 -7196	10936791			
+-7068	10934167	Masjid Al Mubarok		Jl. Sepakat II، Pontianak
+-6932	10930270	Masjid Kubah Merah		Jalan Perdamaian, Komp.ari Karya Indah IV Kota Baru Ujung Pontianak، Pontianak
+-6900	10938787	Miftahul Jannah Mosque		Jl. Tj. Raya II، Kubu Raya
+-6890	10939393	Masjid Nurul Amanah		Jl. Raya Desa Kapur، Kubu Raya
+-6864	10939662	Masjid Jami'		Jl. Kota Raya، Kubu Raya
 -6827	10930436			
+-6813	10936234	Masjid Munzalan Mubarakan 2		Sui Raya Dalam، Pontianak
+-6796	10935406	Masjid Ramadhan		Jl. Parit H. Husin II، Pontianak
 -6773	10936135			
+-6754	10929832	Masjid Al Miftahul Jannah		Jl. Swadaya، Kubu Raya
+-6644	10922485	Masjid Nur Ilahi		Kubu Raya
+-6571	10936372	Masjid Al-Mu'minun		Gg. Raya III، Pontianak
+-6440	10935728	Masjid Baitul Hasib		Jl. Jenderal Ahmad Yani، Pontianak
+-6371	10930045	Masjid Darussalam		Jl. Karya Tani Desa Sungai Kakap Kecamatan Sungai Kakap Kabupaten Kubu Raya، Kub
+-6332	10930386	Masjid Maa'shabirin		Jalan Perdamaian، Pontianak
+-6330	10934923	Masjid Mariatul Jannah		Komplek, Villa Sepakat, Jl. Sepakat II No.Kel، Pontianak
+-6318	10936394	Masjid Asy Syifa		Jl. DR. Soedarso، Pontianak
 -6293	10935440	Perdagangan		
+-6129	10935827	Masjid Quba		Jalan PH Husin II, PONTIANAK, Indonesia، Pontianak
+-6118	10932157	Masjid Nurul Hasanah		Jl. Purnama II، Pontianak
 -6114	10935744	1		
 -6109	10934356			
+-6092	10933437	Masjid Ummul Ummah		Komplek Bali Agung 3, Jl. Perdana، Pontianak
+-6072	10935015	Masjid Babul Islam		Pontianak
 -6065	10937871	Masjid Hudarrahman		
 -6033	10917482	Masjid Baiturrahmat Sungai Kakap		
 -6000	10934333	Mushola At-Tarbawi		
--5990	10930677			
+-5990	10930677	Masjid Al Asyraf		
+-5923	10938857	Surau al-Amin		Pontianak
+-5915	10930990	Surau Tajul Amin		Gang Nirbaya 8a، Pontianak
 -5908	10935189	Majid Muhammadiyah Pontianak		
 -5879	10918078	Masjid Baburrahman		
 -5834	10935142	Al-Azhar		
+-5832	10925682	Surau al-Mubarakah		jalan mohd Salleh، Kubu Raya
+-5800	10930297	Surau Al-Muhajirin		Komplek Bali Asri Jl. Ampera No.1، Pontianak
+-5797	10933695	Masjid Al Muhajirin		Komplek Bali Agung 2, Jl. Perdana، Pontianak
+-5797	10936431	Masjid Nurul Yaqin		Jalan Adi، Pontianak
 -5791	10935223			
+-5766	10930057	Masjid Hidayatullah		Jl. Karya Sosial No.1، Kubu Raya
+-5726	10932314	Masjid Al Jariyah		Jl. Wono Baru No.14، Pontianak
 -5724	10917736	Masjid Darussalam		
 -5707	10934619	Mushola Istiqomah		
+-5609	10931327	Masjid Al-Ikhwan Jln Kesehatan Kota Baru		Jalan Kesehatan Kota Baru، Pontianak
+-5590	10919724	Masjid Besar Baiturrahim Sungai Kakap		Jl. Raya Sungai Kakap، Kubu Raya
 -5585	10938214	Masjid Kayu As-Syukur		
+-5546	10935793	Ar-Raudhah Mosque		Jalan Abdurrachman Saleh, Pontianak Tenggara، Pontianak
+-5466	10931579	Masjid Ma'ash-Shabirin		Jl. Perdamaian، Pontianak
+-5465	10933292	Masjid Raya Mujahidin		Jalan Ahmad Yani، Pontianak
 -5462	10934730	Masjid Polnep		
+-5461	10930604	Masjid Al Ilham IKIP PGRI Pontianak		Jl. Ilham، Pontianak
+-5420	10921299	Musholla Vastabiqul Khoirot		Jl. Tani Jaya II Parit Solo Desa Parit Keladi، Kubu Raya
+-5382	10933868	Masjid Al-Akbar		Gg. Karya Baru III، Pontianak
 -5338	10938166	Masjid Al-Ikhlas		
 -5336	10936794			
 -5327	10935035	Masjid Al-Muhtaddin		
 -5299	10936334			
 -5285	10937438	Masjid Attaqwa		
--5221	10930064			
+-5221	10930064	Masjid Sulthan Annashira		
+-5213	10934367	Masjid Ismuhu Yahya Pontianak		Komplek Ismuhu Yahya Jl. Parit Nomor Dua، Pontianak
 -5168	10936666			
 -5156	10932601			
 -5124	10936277			
 -5099	10937674	Masjid Annubuwah		
 -5088	10929807			
--4959	10932586			
+-5059	10934757	Masjid Nurul Wahdah		Jl. Media Jl. Jenderal Ahmad Yani، Pontianak
+-5056	10931241	Masjid Syuhada		Gg. H. Nawawi Jl. Danau Sentarum No.67، Pontianak
+-5024	10932146	Masjid Miftahuddin		Jl. Karna Sosial No.34، Pontianak
+-4963	10931702	Dewan Masjid Indonesia Kalimantan Barat		Pontianak
+-4959	10932586	Masjid Al-Ikhlash		
 -4859	10936601	Masjid Al-Falah		
+-4846	10929670	Masjid Allah		Jalan Panglima aim Pontianak timur، Pontianak
+-4841	10930811	Masjid Maulidiyah		Jl. Danau Sentarum، Pontianak
 -4840	10935629	Masjid Besar Islamiyah		Jalan Imam Bonjol، Pontianak
+-4816	10930293	Masjid Haqqul Yakin		Jalan Sentarum Sejahtera No.3، Pontianak
 -4770	10936468	Masjid Baitussalam		
 -4764	10934472	Masjid Nurul Haq Kejaksaan Tingi Kalbar		
+-4757	10933319	Masjid Al-Jamaah		Jl. Surya No.1، Pontianak
+-4743	10934949	Masjid Nurul Yaqin		Jl. Tanjung Harapan، Pontianak
+-4727	10938255	Masjid Maqamin Amin		Komp. Zaujati Residence 1, Jl. Padat Karya, Kec. Pontianak Timur, Kel، Kubu Raya
 -4612	10932658			
--4596	10936726			
+-4596	10936726	Masjid Nurul Ihsan		
+-4581	10931673	Masjid Baitul Iman		Gg. Karya 3 Jl. Dr. Sutomo No.47A، Pontianak
 -4558	10936303	Masjid Al-Huda		
--4446	10936030			
+-4518	10931257	Masjid Ibadurrahman		Gg. Raden Sutarlian، Pontianak
+-4480	10935293	Masjid Raudhatul Jannah		Jl. Imam Bonjol No.21، Pontianak
+-4475	10927773	Masjid Naqsyabandi		Jalan Raya، Kubu Raya
+-4446	10936030	Masjid As Su'ada		
+-4405	10936479	Masjid As Shalihin		Gg. Al Huda No.2، Pontianak
 -4398	10932711			
--4392	10935588			
+-4392	10935588	Masjid Baitul Makmur		
+-4386	10932497	Masjid Hidayatullah Pontianak		Jalan Karna Sosial 1، Pontianak
+-4379	10932169	Masjid At-Tin		Jl. Danau Sentarum GG. Danau indah، Pontianak
+-4324	10934493	Masjid As-Salam		Masjid As Salam, Jl. Budi Karya، Pontianak
+-4321	10933076	Masjid Asshabirin		Jl. Moh. Sohor، Pontianak
 -4320	10935323			
 -4282	10935849			
 -4278	10931259	Masjid Al-Hadi		
+-4259	10929192	Masjid Al-Barokah		Jl. Ampera، Pontianak
 -4246	10932933	Masjid SMAN 1 Pontianak		
--4168	10936323			
+-4183	10933556	ATM Beras Masjid Raya Mujahidin		Jl. Ahmad Yani, Pontianak - Kalbar، Pontianak
+-4168	10936323	Masjid Al-Karim		
 -4167	10935695			
--4150	10935144			
+-4154	10931824	Masjid Baitul Ikhwan		Jl. Pangeran Natakusuma Gg. Siliwangi No.12A، Pontianak
+-4150	10935144	Masjid Al-Ijtihad		
 -4147	10933635	Mujahiddin		
+-4106	10934911	Masjid Adz Dzikraa		Jl. Imam Bonjol No.373، Pontianak
 -4105	10934333			
 -4059	10935606			
--4035	10934767			
+-4035	10934767	Surau Nurul Huda		
 -4017	10935719			
+-4013	10933708	Masjid Agung Pontianak		Jalan Ahmad Yani، Pontianak
 -4005	10931423			
 -3991	10933023	Masjid Polresta Pontianak		
--3922	10931098			
+-3968	10934078	Masjid Syekh Abdur Rani Mahmud		Jl. Letjend Suprapto No.16، Pontianak
+-3937	10932874	Masjid Al Jihad - Pontianak		Jl. Gusti Johan Idrus No.12، Pontianak
+-3922	10931098	Masjid Al Muwafaqah		
 -3916	10935450			
--3869	10934790			
+-3869	10934790	Masjid Darussalam Al Arif		
 -3865	10935597			
 -3858	10932969			
--3771	10932636			
--3677	10935735			
+-3818	10928745	Masjid Nurul Huda		Jl. Ampera، Pontianak
+-3771	10932636	Masjid Al Mujahid		
+-3756	10931674	Masjid Dzakirin		Jl. Pangeran Natakusuma، Pontianak
+-3749	10936254	Masjid Al-Ishlah		Komp. Cendana Permai، Pontianak
+-3702	10935373	Masjid Al-Muhsinin		Gg. 3, RT.02/RW.07، Pontianak
+-3677	10935735	Masjid Al-Maghfirah		
+-3626	10930457	Musholla Al-Imam Asyafi'i		Gg. Silva Jaya No.22، Pontianak
 -3623	10933962	Mushola Ulul Albab SMA 3		
 -3615	10935207			
+-3568	10930806	Masjid Fastabiqul Khairaat		Jl. Dr. Wahidin. S، Pontianak
 -3561	10932548			
--3516	10935601			
+-3558	10935285	Haruniyah masjid		Pontianak
+-3516	10935601	Masjid Ikhwanul Muslimin		
 -3506	10935147			
 -3501	10934891	Masjid		
 -3475	10935354			
+-3428	10937901	Masjid Babul Jannah		Jl. Sungai Sekayam Raya Jl. Perumnas IV No.8، Pontianak
+-3399	10932332	Masjid Khoirul Ihsan		Jl. Putri Candramidi، Pontianak
+-3380	10932222	Masjid Kapal Munzalan Al Husni		Jalan Sintang-Pontianak KM 11, Desa Balai Agung, Dusun Nenak، Pontianak
+-3368	10931678	Masjid Al-Mukhlisin		Jl. HM Suwignyo، Pontianak
+-3329	10937395	Masjid Darussalam		Jl. Tani، Pontianak
 -3325	10935271			
--3321	10932124			
+-3321	10932124	Masjid At-Taqwa Polri		
+-3319	10933473	Masjid Istiqamah		Jl. Gusti Sulung Lelanang، Pontianak
+-3314	10929202	Masjid Assalam Pal V		Jl. Husein Hamzah No.2A، Pontianak
 -3304	10935068			
 -3296	10936150			
+-3289	10934486	Baitul Makmur Mosque		Jalan Ketapang 80، Pontianak
 -3247	10929936			
 -3202	10932173			
+-3187	10931724	Masjid Al Muqorrobun		Gg. HM Suwignyo I، Pontianak
 -3136	10935722			
 -3090	10936554			
+-3065	10936931	Masjid Arrafi'ul A'laa		Jl. HM Rasuna Said No.84، Pontianak
+-3044	10932972	Masjid Nurul Hidayah		Jalan KHA Dahlan، Pontianak
+-3033	10932555	Masjid At-Taqwa Polri		Jalan.Alianyang، Pontianak
 -3026	10931018	Masjid At-Taqwa		Gang Margodadirejo I Dalem، Pontianak
 -3026	10931019	AT-TAQWA		Gg.Margodadirejo 2B، Pontianak
 -3026	10931019	At-Taqwa		Gg.Margodadirejo 2B، Pontianak
+-3019	10930174	Surau Abdurrahman		Jalan Ujung Pandang A/5، Pontianak
 -2998	10935013	Al-Badar		
+-2974	10932112	Masjid Nursalim		Jl. Gusti Hamzah No.25، Pontianak
 -2954	10936515			
 -2953	10930519	Masjid Al Hikmah		Jalan Dr Wahidin Sudirohusodo، Pontianak
--2951	10931594			
+-2951	10931594	Masjid As Sirath		
+-2941	10932666	Masjid An Ni'mah		Jl. Karimun No.42، Pontianak
+-2865	10931595	Masjid Baiturrahman		Jalan HM.Suwignyo, Sungai Jawi، Pontianak
 -2820	10934169			
 -2802	10929449			
 -2776	10936122			
+-2768	10930822	Nurul Hidayah Mosque		Komplek Batara Indah 1 Blok D، Pontianak
+-2761	10933276	Masjid Attawwabin		Jl. Hos Cokroaminoto، Pontianak
+-2760	10937476	Masjid Arafiul a'la Perum 3		Jl. Rasuna Said، Pontianak
+-2753	10931272	Masjid An Nur		Jalan HM Suwignyo, Gg. Margodadirejo، Pontianak
+-2739	10938033	Masjid Taman Yasmin III Darussalam		Jl. Ya' M. Sabran No.23، Kubu Raya
 -2695	10936618			
+-2681	10932351	Masjid Al Fajar		Jl. Putri Dara Hitam No.17 B، Pontianak
 -2677	10934767	Masjid Jami' Sulthan Syarif Abdurrahman		Jalan Tanjung Raya 1
 -2665	10929907	Masjid Atthayibah		
+-2664	10931082	Masjid Al-Qodri		Gg. Margodadirejo 2 Jl. H. Rais A. Rachman، Pontianak
 -2635	10929129			
--2436	10931760			
--2436	10932912			
+-2554	10937015	Masjid Nurussalam		Jl. Ya' M. Sabran، Pontianak
+-2546	10936562	Masjid Nurrahman		Jl. Ya' M. Sabran، Pontianak
+-2436	10929564	Masjid Nurul Jannah		Jl. Karet No.1، Pontianak
+-2436	10931760	Masjid Mabrur		
+-2436	10932912	Masjid Sirajul Islam		
 -2412	10937508			
--2384	10933473			
+-2391	10934834	Surau Fathul Qorib		Pontianak
+-2384	10933473	Masjid Al-Manar		
+-2371	10935069	Musholla Al Anjab		Jalan Tritura، Pontianak
 -2338	10930865	Masjid Baturrahim		Jalan H.Rais A.Rachman
--2277	10931433			
--2039	10932140			
+-2336	10932331	Masjid Baiturrahmah		Jl. Prof. DR. Hamka، Pontianak
+-2314	10933774	Masjid Al Khalifah		Jl. Zainuddin، Pontianak
+-2277	10931433	Masjid Shakirin Sungai Jawi Pnk Kalbar		
+-2202	10933193	Masjid Babussalam		Gg. Merak، Pontianak
+-2188	10932552	Masjid Muwahidin		Jalan Kyai Haji Wahid Hasyim, Sungai Jawi، Pontianak
+-2063	10933846	Masjid Nurul Jannah		Jalan Karet، Pontianak
+-2039	10932140	Masjid Al-Ihsan		
+-2026	10931016	Masjid Baitul Jumaah		Gg. Maria 1 Jl. H. Rais A. Rachman، Pontianak
+-2026	10933768	Masjid Jami Al Almalu Pelabuhan		Pontianak
+-2009	10930473	Masjid Saiful Islam		Jl. Tabrani Ahmad No.2، Pontianak
 -1974	10934252	Musholla Ferry Pasar Siantan		
--1893	10934812			
--1872	10932645			
+-1958	10933501	Masjid Taqwa Mariana		Jl. Pak Kasih No.38، Pontianak
+-1939	10933279	Masjid Al-Ilham		Jl. Lembah Murai، Pontianak
+-1893	10934812	Masjid Jami' At-Taqwa		
+-1872	10932645	Masjid Agung Alfalah		
 -1871	10930791	Masjid Darul Muttaqien		Jalan Tabrani Ahmad
+-1858	10935195	Surau Nurul Hudri		Jl. Gusti Situt Mahmud، Pontianak
+-1849	10932140	Masjid Al Ma'idah		Gg. Selamat 1 Jl. H. Rais A. Rachman، Pontianak
 -1845	10929568			
 -1839	10940769	Masjid Jami' Sirojul Mu'minin		
 -1717	10935389			
 -1661	10936026			
--1562	10936405			
+-1618	10935619	Masjid Qadar Islam		Pontianak
+-1579	10934315	Masjid Al-Anwar		Jl. Parwasal، Pontianak
+-1563	10932364	Surau Nur Hidayatullah		Gg. Gn. Sahari، Pontianak
+-1563	10936189	Surau Babul Ulum		Jl. Gusti Situt Mahmud No.19A، Pontianak
+-1562	10936405	Masjid Baburrahman		
+-1500	10936478	Masjid Nurul Fathonah		Jl. Selat panjang، Pontianak
+-1460	10930887	Masjid Jannatun Na'im		Jl. Tebu Gg. Lestari، Pontianak
+-1352	10928774	Surau Al-Barokah		Jl. Pembangunan Gg. Berkah Pontianak، Pontianak
 -1324	10932046			
--1301	10935930			
+-1320	10929779	Masjid Al Mustaqim		Gg.Mustaqim 1 Jl. Karet، Pontianak
+-1316	10930776	Masjid Al Mujahidin		Jalan Srikaya Sei Jawi Luar, Sungai Jawi Luar, Pontianak Bar، Pontianak
+-1311	10931780	Masjid Al-Ikhwan		Komp. Pemda, Jl. Apel، Pontianak
+-1303	10930897	Masjid AL-A' Raaf Saigon		JL.Padat Karya Komp.Multi Residen 1 / Komp.Saigon Indah Lestari Kelurahan Saigon
+-1301	10935930	Masjid Nurul Fajri		
+-1288	10931439	Masjid Azzakiyah		Jalan Apel، Pontianak
+-1262	10934980	Masjid Jami'atul Muslimin		Gg. Masjid jami'atul Muslimin، Pontianak
+-1257	10933693	Masjid Agung AL-ISRA' Pontianak (siantan)		Pontianak
+-1225	10932298	Masjid Sirajulmunir Pontianak		Jalan Yos Sudarso 130، Pontianak
+-1204	10931286	Masjid Ainalyaqin		Jl. Sawo، Pontianak
+-1198	10928558	Masjid Al-Ihsan		Kubu Raya
 -1125	10932405			
--1036	10930947			
+-1057	10934260	Masjid Al Aqso		Pontianak
+-1036	10930947	Masjid At-Taqwa		
+-981	10929961	Masjid Sabilul Jannah		Gg. Matan 3 Dan 4، Pontianak
 -946	10936030			
 -921	10934745			
 -826	10931187	Masjid Al-Murshalaat		
 -823	10929601	MASJID NURUL HAMID		
+-819	10936333	Masjid Nurul Hidayatullah		Jl. 28 Oktober، Pontianak
 -700	10930380	Masjid Al-Amin		Jalan Mat Sainin
--669	10935552			
+-669	10935552	Masjid Addawatul Islamiah		
+-663	10935817	Masjid Al Mubin Bal-Kar II		Jalan pangeran paduka، Pontianak
+-612	10928901	Masjid Nurul Iman		Jl. Komodor Yos Sudarso Jl. Pembangunan Nipah Kuning، Pontianak
+-605	10928712	Masjid Jami'atul Iman		Jl. Komodor Yos Sudarso، Pontianak
 -603	10931635			
+-520	10930132	Masjid Baitul Iman		Jalan Komyos Soedarso، Pontianak
+-502	10925175	Masjid Jami' Fathul Jannah		Jl. Pemuda، Kubu Raya
 -315	10937258			
 -314	10934788			
 -298	10933432	Masjid Al Ihsan		
+-269	10935641	Masjid Raudhatul Jannah		Jl. Parit Pangeran، Pontianak
 -124	10928893	Masjid Nurul Jannah Tps		

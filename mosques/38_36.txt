@@ -56,7 +56,7 @@
 3823849	3690258	Cami		
 3823933	3693602			
 3824040	3691614	Cami		
-3824106	3693084			
+3824106	3693084	Afşin Merkez Camii		
 3824121	3690885	Ersegunbey Cami		
 3824196	3691846			
 3824239	3689413			
@@ -75,6 +75,7 @@
 3825877	3621388	Kızıltepe Cami		
 3825888	3692086	Cami		
 3825951	3691068			
+3826073	3622035	Tufanbeyli İstiklal Camii		toros caddesi، Tufanbeyli
 3826329	3622466	Tufanpaşa Cami		
 3826333	3622066	Ulu Camii		
 3826416	3691560			
@@ -274,6 +275,7 @@
 3875682	3636558	Küçükpotuklu Camii		Kayseri
 3875753	3601519	Ağcalı Camii		Kayseri
 3875859	3653787	Yukarıborandere Camii		Kayseri
+3875919	3646432	Pınarbaşı Camii		
 3876785	3614041	Panlı Camii		Kayseri
 3877291	3645135	Karaboğaz Camii		Kayseri
 3877614	3651078	Aşağıborandere Camii		Kayseri

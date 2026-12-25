@@ -19,6 +19,7 @@
 3221007	7141219	Jamia Masjid Chak No 16 ML		
 3221479	7146896	Masjid AlZaman		
 3225749	7115845	Mazar Shah Eisa		
+3225811	7141973	Jamia Masjid Farooqia 10ML Piplan		Piplan
 3227605	7148625	Jamia Masjid Ghousia		
 3228134	7137597	Jamia Masjid College Wali		
 3228777	7137360	TMA Masjid		
@@ -28,14 +29,17 @@
 3229712	7119866	Gulzar E Madina Masjid		
 3229765	7148186	مسجد بلال		
 3230463	7143545	Jamia Masjid Aolkhan Wala		
+3230643	7137467	Jamia Malik Fateh Sher جامعہ مسجد ملکاں والی		محلہ ملکاں والا، Jal
 3230779	7137221	Jamia Masjid Sofi M Sher Wali.Jal Fateh Sher Abad		
 3232527	7167683	Jamia Masjid Khichi		
 3232629	7159531	Village Mosque		
 3233542	7163498	Jamia Masjid Gulzar E Madina		
+3233584	7189299	جامعہ مسجدقباء میانہ ڈیرہ		Warcha More Near OCL School، Warcha
 3233885	7188090	Jamia Hanfia Masjid		Sargodha-Mianwali Road
 3235504	7141215	Chah Hamid Mosque		
 3236683	7140459	Sulmaniya Masjid		
 3236909	7140485	Janda Waly Masjid		
+3236952	7153138	Masjid Dhoona Wali		Mianwali
 3241682	7169582	Kot Wali Masjid		
 3241758	7169576	Muhajireen Masjid		
 3241853	7145847			
@@ -56,8 +60,10 @@
 3254535	7192892	Jamia Masjid PAF Base Sakesar		
 3256847	7152387	Noorani Masjid		
 3257002	7152221	Rehmania Mosque		
+3257398	7151819	Jamia Masjid Madrassa Makhdoom Haji Sahib		Masjid Maqdoom Haji Shab, Muncipal Rd Zada, Terri Khel Rd، تحصیل میانوالی
 3257427	7154522	انوار مدینہ	أنور المدينة	
 3257430	7154506	فیضانِ مدینہ	فيضان المدينة	
+3257880	7152604	Moti masjid		house No. A/147, mohla moti masjid، تحصیل میانوالی
 3258865	7157310	مسجد بلال		
 3258874	7154128	Govt Central Model Masjid		
 3259219	7154302	Nahar Colony Masjid		

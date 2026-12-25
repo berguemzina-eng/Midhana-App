@@ -1,6 +1,76 @@
+2900173	7700960	Idgah Colony Masjid		Idgah Colony Rd، Sonipat
 2902346	7768717	Eidgah		Meerut Cantt
+2903198	7766665	Badi Masjid		832/1, Nangla Tashi Rd، Meerut
+2906532	7729092	Jama Masjid Hilwari		Baraut-Hilwari Road، Baraut Sub-District
+2909348	7740357	Badi Masjid		Main Market Rd، Baraut Sub-District
+2909906	7725636	Phoons Wali Masjid Baraut		Main Bazar، Baraut
+2909980	7792067	Makki Masjid		Mawana
+2909992	7726063	Foos Wali Masjid		Baraut
+2910161	7726825	Phoons Wali Masjid Baraut		Main Bazar، Baraut
+2910261	7792006	Masjid Rangrezyan		Mawana
+2910375	7792076	Qureshiyaan Masjid		122، Mawana
+2914147	7761509	Asha Masjid		Sardhana
+2914517	7761984	Ansar Nagar Masjid		Sardhana
+2914664	7760742	Madena Masjid		Sardhana
+2914799	7761271	Masjid Oqba		Mohalla Jogiyan، Sardhana
 2914961	7760494	Maqbara		
 2914966	7760427	Mosque		
+2916724	7740287	Badi Masjid		Palra، Baraut Sub-District
+2916900	7703195	Garhi Kalan Masjid		Grand Trunk Road، Ganaur Sub-District
+2924806	7730845	Muslim Inter College Mosque		Baraut Sub-District
+2927978	7773504	Charminar Masjid		Gt Road، Khatauli
+2928214	7747847	Masjid Noorani		Budhana
+2928791	7747648	Jama Masjid Imli Wali		11/79، Budhana
+2928901	7747649	Kuba Masjid		Chota Bazar Road، Budhana
+2931041	7721414	Gangeru Mosque		Gangeru، Kairana Sub-District
+2932086	7726954	Jama Masjid		Kairana Sub-District
+2932539	7726790	جامعہ درالعلوم امدادیہ کاندھلہ		Malak Pur Road، Kairana Sub-District
+2932959	7726360	جامعہ درالعلوم امدادیہ کاندھلہ		Malak Pur Road، Kairana Sub-District
+2934505	7790426	Jama Masjid		Jatwara، Morana
 2937318	7791719	Qabristan		
+2938995	7721221	Makki Masjid		Jahanpur، Kairana
+2939006	7792623	Shia Jama Masjid Kakrouli		shia jama masjid garhi, Shukratal Rd، Jansath
+2939535	7720184	Jama Masjid		Allkalan Colony، Kairana
+2944585	7730182	masjid Eidgah wali		SH 57، Shamli
+2944615	7769244	Jama Masjid Sujroo		Muzaffarnagar
+2945668	7780647	Islamia Masjid		Bhandura، Muzaffarnagar
+2946729	7769149	Fakkar Shah Wali Mosque		Muzaffarnagar
+2947803	7722403	Masjid Gogawan		Gogawan، Kairana Sub-District
+2948171	7769069	Jama Masjid Muhammadi		Shahbuddinpur Road، Muzaffarnagar
+2948446	7740447	Masjid Beriyan		Bantikhera، Shamli Sub-District
+2959542	7774978	Jama Masjid		Unnamed Road، Muzaffarnagar Sub-District
+2964288	7731264	Hashmi Masjid		Garhi Abdulla، Shamli Sub-District
+2968174	7768077	Darul Uloom Zakariyya Masjid		Teachers Colony، Deoband
+2968969	7767244	Masjid Ansariyan		Near Best Electronics, Pathanpura Mohallah، Deoband
+2969151	7767458	Shahi jama Masjid qila deoband		Tehsil Rd، Deoband
+2969519	7767786	Safaid Masjid		Matkota، Deoband
+2969603	7767625	Chatta Masjid		Deoband
+2969746	7767734	Madani Masjid		Deoband
+2969831	7767683	Masjid-E-Rashidiya Deoband		Deoband Saharanpur، Deoband
+2969842	7767533	Rashid Mosque		Deoband
+2970001	7767390	Mohammadi Masjid		Indra Park, Matkota، Deoband
+2970005	7767067	Masjid E Anwar Shah		Deoband
+2977948	7725988	Lal Masjid		Nakur
+2978668	7787980	Jama Masjid Malanpura		Roorkee Sub-District
+2978847	7787991	Haidari Masjid		Main Bazaar Manglor Road، Roorkee Sub-District
+2978919	7788094	Shia Jama Masjid		Roorkee Sub-District
+2981414	7771460	Bachiti Jama Masjid		Deoband
+2983992	7788251	South Civil Lines Mosque		Mohammed Pur، Roorkee
+2984379	7789737	Masjid Milap Nagar		Roorkee
+2985574	7785771	Masjid-Rahimpur		Roorkee Sub-District
 2986169	7789794	IIT Roorkee Masjid		
+2987437	7750409	Gado Ki Masjid		Mohanpur Gada، Rampur Maniharam
+2987745	7788935	Jama Masjid		Soth Mohalla، Roorkee
+2987885	7788028	Masjid E Qabristan		Civil Hospital Road، Roorkee
+2988777	7787256	Masjid-Rampur		Roorkee
+2990079	7797010	Masjid Badhedi Rajputan		NH-58، Roorkee Sub-District
+2993559	7775675	Hazrat Balal Masjid		Roorkee
+2993811	7775552	Takiya Masjid		Roorkee Sub-District
 2995507	7753046	Peer Ki Mazar		
+2996301	7741159	Ayesha Masjid		Gangoh Road, Manakmau، Saharanpur
+2997282	7754585	Jama Masjid Saharanpur جامع مسجد سہارنپور		Naya Bazar, Subhash Nagar، Saharanpur
+2997901	7755817	Chappar Wali Masjid		8، Saharanpur
+2998900	7754505	Fatima Masjid		Saharanpur
+2999336	7754214	Noor Masjid		Saharanpur
+2999486	7754330	Muzaffari Masjid		Saharanpur
+2999603	7754483	Ilahi Masjid		Saharanpur

@@ -17,17 +17,24 @@
 1619046	7734780	Masjid-e-Aqsa		
 1619049	7734130	Ｍasjid e Waheedi		
 1619419	7732524	Jamiya Masjid Rampur		
+1620015	7735962	Masjid-e-Rehmania		Jhaniya mohalla, Shashi Mahal Talkies Rd، Raichur
 1620075	7735603	Masjid E Mohammadi		
 1620218	7735654	Masjid E Khuni		
 1620278	7736078	Bahauddin Masjid		
+1620314	7735265	Masjid-E-Ek Minar		Raichur
 1620315	7735423	Noorani Masjid		
+1620315	7735839	Shahi Jamia Masjid Raichur شاہی جامع مسجد رائچور		Sharoff bazaar, Netaji Road، Raichur
 1620343	7734972	Jama Masjid		
+1620465	7734864	Hazara Baig Masjid		2-6-46, Tippu Sultan Rd، Raichur
 1620640	7734838	Moti Masjid		
 1620688	7736518	Madina Masjid		
+1620724	7735501	Loharwadi Masjid		Sath Kacheri Road، Raichur
 1620874	7734500	Fatima Masjid		
+1621082	7733551	Masjid E Bandanawaz		1-11-118/16/2,, 1-11-118/16/2, P V Nagar، Raichur
 1622065	7736992	Mecca Masjid		
 1622376	7735886	Masjid-e-Noor		
 1623629	7779712	Noori Masjid		
+1623761	7778484	madina masjid gadwal		madina masjid, behind water tank, momin street, gadwal، Gadwal
 1623825	7779372	Jamia Masjid		
 1625040	7736252	Jamia Masjid		
 1626728	7735445	Macca Masjid		
@@ -53,7 +60,9 @@
 1638738	7793577	Hazrath Wahed Shah Qadri Shaheb Dargha		Kothakota
 1643717	7718533	JAMIYA MASJID KODAL		kodal، kodal
 1647802	7716384	Jaamia Masjid		
+1650435	7750641	Masjid-E-Rahmaniya		Makthal
 1651285	7702102	Masjid		
+1651752	7732938	Jamia Masjid		Near Moulali Masjid, Kadechur، Yadgir Sub-District
 1653451	7704211	Masjid		
 1653682	7702014	Masjid		
 1655761	7702803	Masjid		
@@ -66,20 +75,30 @@
 1665015	7703850	Darga Hazarat Syed Sha Fatheulla Qhadri Kurkunda		
 1667607	7706494	Masjid		
 1672339	7706791	Masjid E Bhahoddin		
+1673037	7799127	Masjid E Rayeesa		Mahbubnagar
+1673596	7799266	Mohammadi Amena Gol Masjid		Palamoor Mahboobnagar Telangana 509001 Republic of, Old Palamoor, Mahbubnagar, T
+1674239	7798201	Masjid All Bamajboor		Mahbubnagar
 1674262	7798913	Jamia Masjid		
 1674290	7712523	Eidgah		
+1674408	7798461	Madina Masjid		Madina masjid, 8-64/65, Old Hospital Rd, near sbi mainnbranch، Mahbubnagar
 1674414	7798999	Rehmania Masjid		
 1674533	7798609	Masjid E Baba Miyan		
+1674536	7798092	Mecca Masjid		Mahbubnagar
 1674552	7798347	Ali Masjid		
 1674634	7713127	Masjid		
 1674657	7799386	Ansar Masjid		
 1674767	7798485	Masjid E Munawara		
 1674810	7713059	Masjid E Bilal		
+1674811	7749243	Madina Masjid		Narayanpet
 1674986	7712661	Masjid E Hamza		
+1675106	7749290	Lal Masjid		H. No:3-4-61,Near lal masjid Dargah road Baherpet، Narayanpet
 1675331	7713830			
+1675472	7799147	Boyapally Gate Masjid		Mahbubnagar
 1676373	7713369	Masjid E Ilahi		
+1676405	7713028	Gareeb Nawaz Masjid		Yadgir
 1676809	7713239	Darga		
 1676855	7713167	Bukhari Masjid		
 1677022	7714369	Masjide Haqqani		
 1680524	7792810	Darga Hanwada		
 1686498	7738804	Masjid E Shahabuddin ( Ahle Sunnat O Jamat ) Gurmitkal		
+1698285	7746199	Jamia Masjid Medak.		Hyderabad-Bijapur Highway, Sedam Taluka, kalaburagi, Dist، Sedam taluku

@@ -4,11 +4,13 @@
 611164	12437371	Pinol Mosque		
 611733	12432101	Masjid Fatima and Ali Albanna Yarhamahumullah		
 611891	12433850	Masjid Akhmad		
+611924	12434067	Malisbong Mosque		Sarangani-Sultan Kudarat Coastal Rd، Palimbang
 611965	12433663	Marhoman Mosque		
 611968	12433675	Masjidil Bin Rabah		
 611997	12431926	Abu Bakar Assidiq		
 612002	12434681	Kuwait Barangay Kraan		
 612010	12435169	Tacbil Masjid		
+612029	12433535	Kraan Mosque		Sarangani-Sultan Kudarat Coastal Rd، Palimbang
 612102	12436367	Masjid Sitio Pusaka Da'Wa		
 612155	12433202	Masjid Al-Rahbah		
 612208	12436259	Masjid Aziza A. Ali		
@@ -112,6 +114,7 @@
 633900	12410303	Balinwang Mosque		
 634503	12412227	Masjid Batang Baglas		
 638036	12408317	Masjid Norul Islam		
+639486	12489890	Saravia Mosque		Marbel-Makar Rd، Koronadal
 639611	12406675			
 649023	12483785	Koronadal Grand Mosque		Emilio F. Aguinaldo Street
 663315	12459560			Sampaguita Street، Isulan
@@ -120,6 +123,7 @@
 671840	12479754	Datu Abubakar Paglas Mosque		
 672022	12492443			Datu Paglas
 672067	12479585	Datu Samad Mangelen Mosque		
+672452	12482465	Pink Mosque of Buluan		Buluan
 672846	12491530			Datu Paglas
 673642	12484806			Pandag
 676835	12488128			Datu Paglas
@@ -128,6 +132,7 @@
 678098	12477913			Singapore Street، Paglat
 678107	12478549	Masjid		Cotabato Street، Paglat
 678381	12477981	Dimapawa Masjid		Texas Street، Paglat
+680500	12473453	Project mosque		Kaladturan general sk pendatun maguindanao، Tacurong
 683437	12445573			
 683923	12467301			
 685171	12442942			
@@ -135,7 +140,9 @@
 686792	12442830			
 687820	12460256			
 688378	12442116			
+688997	12443296	Abdulkarim Datuali Mosque		Brgy. Meta, Datu Unsay, Maguindanao Del Sur.، Maganoy
 689429	12430872	Masjid (IHH)		
+692675	12441502	The Pink Mosque, Datu Saudi, Maguindanao		
 692775	12441511	Masjid Dimaukom		Salbu-Pagatin Road، Datu Saudi-Ampatuan
 693178	12432048			
 694248	12446928			
@@ -144,6 +151,7 @@
 696204	12468730			
 697351	12442104			
 697783	12438437			
+698159	12432909	Masjid Al-Jamaah Padian Tambunan 1, Talayan Maguindanao		Tambunan talayan maguindanao Philippines، Cotabato City
 698212	12436029			
-698325	12435424			
+698325	12435424	Masjid Talayan		
 698621	12435111			

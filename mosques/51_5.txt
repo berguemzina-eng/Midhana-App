@@ -4,6 +4,7 @@
 5102264	539897	Marokkaanse El Mouslimeen moskee		Elzenstraat
 5102340	539624	Turkse Diyanet Yesil moskee		Saviostraat
 5103885	571381	Al Forkan moskee		Europalaan، Dilsen-Stokkem
+5103960	530208	Islamitisch Informatiecentrum		Waterleidingstraat 1/6، Heusden-Zolder
 5104329	530664	Sultan Ahmet moskee		Pastoor Paquaylaan، Heusden-Zolder
 5104815	532226	Marokaanse Touba moskee		Pastoor Paquaylaan، Heusden-Zolder
 5104920	527722	Marokaanse Tawheed moskee		Laan op Heusden، Beringen
@@ -18,12 +19,16 @@
 5111902	564295	Diyanet Osmanli Moskee		Opitterkiezel، Bree
 5112198	526110	Diyanet Selimiye moskee		Generaal de Krahestraat، Leopoldsburg
 5112308	536847	Turkse Diyanet Rahmet Moskee		Hasseltsebaan، Hechtel-Eksel
+5117801	599930	Islamitisch Cultureel Centrum Nur		Scheidingsweg 14، Roermond
 5117937	510540	Ayasofya		
+5118716	512039	Mol Ayasofya Camii		Molenstraat 11، Mol
+5119410	512836	Mosque Ensar		Ginderbuiten 49، Mol
 5122145	528608	Lommelse Cultuur- en Moskeevereniging		Tapuitstraat، Lommel
 5122167	529773	Moskee Lommel - Al Furqan	مسجد الفرقان لومل	Balendijk
 5122537	530818	Diyanet Selmiye Moskee		Vreyshorring، Lommel
 5122807	547616	Turkse Diyanet Mimar Sinan Moskee		Jos Verlindenstraat
 5123003	545470	Tauhid moskee		Kolonies
+5124448	552717	Moskee Arrahmaan Hamont-Achel		Hees 5، Hamont-Achel
 5124599	570114	Al Mohsinin		
 5125253	569888	Turkse Moskee		
 5125915	571601	Stichting Islamitische Moskee		
@@ -31,30 +36,52 @@
 5132716	598625	Helden Anadolu Kultureel Centrum		Ruijsstraat، Panningen
 5141965	544337	Anwar-e-Medina		
 5143811	546959	Fatih moskee		
+5143910	551584	Mevlana Moskee Eindhoven		Jan van Riebeecklaan 2، Eindhoven
+5143920	545842	Moskee Ehli-Beyt Camii		Strijpsestraat 67، Eindhoven
 5143990	551247	Mevlana Moskee		
+5144021	543967	Islamitisch Cultureel Centrum DIN		Hugo de Grootplein 47B، Eindhoven
+5144964	547209	Afghaanse Islamitische & Culturele Stichting Eindhoven		Van Gentstraat 17، Eindhoven
 5145002	547540	Arrahmaan		
 5145341	546919	Al-Fourqaan moskee		
 5147694	566795	Fatih Cemii		Molenstraat، Helmond
 5147710	565751	Al Fadjr		
+5148275	566206	Islamitische Centrum Helmond		Blinkertsestraat 6، Helmond
 5150537	539055	Mescid-I Kuba		
 5152219	599185	Stichting Islamitisch Centrum Venray		
 5152853	597433	Haci Bayram		Eindstraat، Venray
 5156483	507994	El-Feth Moskee		
 5156574	506453	Süleymaniye-moskee		
+5157044	507884	Sultanahmet Moskee		Smidspad 6، Tilburg
+5158544	509190	Moskee El-Sunnah		Benatzkystraat 14، Tilburg
+5159085	533265	Moskee Al Fath Boxtel 🕌		Hoogheem 483، Boxtel
+5160770	554762	selimiye camii		Evertsenstraat، Veghel
+5160806	554627	Selimiye Moskee		Evertsenstraat 5، Veghel
 5161659	553869	An-Nour Moskee		Beatrixsingel، Veghel
+5161839	554169	Selimiye Camii		Mr. Van Coothstraat 1، Veghel
 5165818	560772	Yıldırım Beyazit Uden		
 5166197	562653	Süleymaniye		
 5168382	507029	Abdulkadir		
+5168600	532556	Islamitisch Cultureel Centrum Behar		Jacob Catsstraat 15، 's-Hertogenbosch
 5168824	513415	Haci Bayram Veli Moskee		
 5169017	505015	An-Nur		
 5169361	530197	Al Taqwa		
+5169456	526912	Orhan Gazi Moskee		Zandveldstraat 3، 's-Hertogenbosch
+5169487	528803	HDV Orhan Gazi Camii		Schutskampstraat 9، 's-Hertogenbosch
 5169840	530001	Arrahma Moskee		
+5172263	513681	Yunus Emre Moskee		Julianastraat 6، Oudheusden
 5173182	586763	Moskee Annour		
 5174286	587120	Ahmet Yesevi Moskee		
 5175089	550753	Moskee Ümmet Camii		
+5176583	551515	Ulu Moskee Oss		Watertorenstraat 1، Oss
+5176917	551976	Masjid Bilal		Verlengde Torenstraat 1A، Oss
+5177072	553885	Milli Gorus Mescidi Cuma Moskee		Industriepark Oost 5، Oss
 5180496	524488	Ennasser		
+5180637	524964	Moskee Ennasser		Zaltbommel
+5180671	525665	Moskee Ennasser		Zaltbommel
 5181616	584466			
+5181822	588505	Mosque - Museum Orientalis		Heilig Land Stichting
 5182083	586313	Moslimgebedsruimte		
+5182958	586868	Eyüp Sultan moskee		Nijmegen
 5183708	583555	Abibakr		
 5184091	585540	Eyüp Sultan Moskee		
 5184198	584474	Abibakr Moskee		Pastoor Zegersstraat
@@ -67,7 +94,9 @@
 5194445	520905	Imami Azam Cami Moskee		
 5194672	523616	Taqwa Moskee		
 5195071	589755	ICC Nour Al Houda		Groningensingel، Arnhem
+5195819	522587	Moskee Al-Taqwa		Ridderstraat 19، Culemborg
 5196105	556569	Moskee Assalaam		
+5196267	565699	Mosque Wageningen		Nude 28d، Wageningen
 5196284	565247	Moskee Wageningen		
 5196386	591242	Islamitisch Centrum		Fluitekruidstraat، Arnhem
 5196643	591785	Firdaus Moskee		Zuringstraat، Arnhem

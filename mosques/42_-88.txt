@@ -4,8 +4,10 @@
 4201015	-8768986	Rahmat E Alam Foundation		North Western Avenue، Chicago
 4201627	-8768980	Mehdavia Islamic Center of Chicago		North Western Avenue، Chicago
 4203005	-8773014	Masjid-E-Suffah		Karlov Avenue، Skokie
+4203331	-8773489	Kaleemullah Masjid		4255 Main St، Skokie
 4203386	-8775730	Masjid As-Sunnah		Main Street، Skokie
 4203773	-8777097	Muslim Community Center		Menard Avenue، Morton Grove
+4203967	-8788863	Des Plaines Downtown Masjid		733 Lee St، Des Plaines
 4204550	-8786093	Islamic Cultural Center of Des Plaines		Potter Road، Des Plaines
 4205538	-8769995	Dar-us-Sunnah Masjid and Community Center		Brown Avenue، Evanston
 4205792	-8781460	Ismaili Jamatkhana Center		Shermer Road، Glenview
@@ -16,4 +18,7 @@
 4258169	-8791414	American Albanian Islamic Center of Wisconsin		88th Avenue، Kenosha
 4274221	-8778578	Racine Islamic Center		High Street، Racine
 4291300	-8787344	Masjid al-Huda South Milwaukee		16th Avenue، South Milwaukee
+4295253	-8796906	Masjid Al-Huda		5075 S 43rd St، Greenfield
 4295892	-8792992	Islamic Society of Milwaukee		South 13th Street، Milwaukee
+4296476	-8791004	Burmese Islamic Center of Milwaukee		4379 S Howell Ave #14، Milwaukee
+4298819	-8793321	Masjid mubarak		1575 W Oklahoma Ave، Milwaukee

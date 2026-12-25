@@ -1,13 +1,22 @@
+100745	9950471	Masjid Raya al-Istiqomah Huraba,Sumatra Utara		Mandailing Natal
+101655	9949255	Masjid Baiturrohman Desa Hutapuli		Jl.Medan-Padang,Hutapuli,Siabu,Mandailing Natal 22976، Mandailing Natal
 103100	9948358			
+103513	9944659	Masjid Nur Ala Nur Panyabungan		Jl. Medan - Padang Panyabungan Kota - Mandailing Natal 22976، Siabu
 103660	9948183			
 103958	9948036	Masjid Raya al-Abror		
 104181	9948096			
 104321	9947840	Mesjid Al Ihsan		
 104397	9986988			
 104577	9987951			
+104892	9964764	Masjid Baitu al-Mannan - Ds Subulussalam Kec Ulu Barumun		Sibuhuan
+104998	9976042	Masjid Agung Al-Munawwaroh		Padang Lawas
+105060	9975093	Masjid Raudhatul Jannah		Padang Lawas
+105251	9972692	Masjid Nurul Iman		Jl. Prof. H.M Yamin SH lingk II، Padang Lawas
 105298	9973017			
 105403	9979039			
 106609	9971181			
+107252	9946597	Masjid Nurul Falah		Jl. Trans Sumatera Bukittinggi - Padang Sidempuan، Mandailing Natal
+111791	9961366	Masjid Al Ikhlas		Padang Lawas
 111839	9944592			
 112186	9944525			
 113986	9943048			
@@ -32,10 +41,14 @@
 121045	9936952	Masjid Nurul Huda		
 123012	9938067			
 124591	9937799			
+125584	9933858	Masjid Syuhada		Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.16، Tapanuli Selatan
+125726	9933878	Masjid Baitur Rahman		Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.16، Tapanuli Selatan
+127563	9933365	Masjid Baharuddin		Jalan Mandailing، Tapanuli Selatan
 132048	9931669			
 132604	9931087	Masjid Besar Al'Munawwar		
+132657	9965456	Masjid Raya Sitada Tada		
 132739	9932702			
-132886	9930670			
+132886	9930670	Masjid Kurnia		
 133009	9930782	Masjid al-'Ibad		
 133070	9930573			
 133074	9931059			
@@ -47,65 +60,92 @@
 133387	9930458	Masjid ar-Rohim		
 134234	9930003			
 134490	9929608			
+134503	9929798	Masjid al-Barokah Pondok Haji		Padangsidimpuan
 134878	9929522			
 135151	9930916			
-135735	9928986			
+135648	9930218	Masjid Nurul Islam		Jl. H. Dahlan Lubis، Padangsidimpuan
+135735	9928986	Masjid Al Ikhlas Lingkungan I Padangmatinggi		
 136260	9928726	Al-Hidayah		
+136349	9926485	Masjid Daarul Hijrah		Padangsidimpuan
 136427	9927576			
 136429	9925139			
 136451	9925598			
-136531	9926954			
-136543	9927071			
+136531	9926954	Masjid Al-Huda		
+136543	9927071	Masjid Darul Falah		
+136598	9926237	Masjid Babussalam		Kayuombun، Padangsidimpuan
+136618	9928319	Masjid Al-Barkah		Jl. Imam Bonjol No.210، Padangsidimpuan
 136708	9927255	Raya		
+136879	9928374	Masjid al-Muqorrobin		Padangsidimpuan
 136958	9927856	Nurual Huda Aktampang		
+136993	9928419	Masjid al-Muhajirin		Padangsidimpuan
 137236	9923415			
+137287	9927892	Masjid Hidayaturrohman		Jl. Bengkel، Padangsidimpuan
 137301	9927649	Ali Mukhtar		
+137320	9930959	Masjid 'Ibadurrahman		Jalan Ujung Gurap Kelurahan Batunadua Julu، Padangsidempuan
 137378	9927057	Agung Al-Abror		
 137440	9926865			
+137510	9927493	Masjid Taqwa Muhammadiyah Siborang		Pasar Siborang، Padangsidimpuan
+137524	9927138	Masjid Raya Padang Sidempuan		Jalan Sultan Hasanuddin، Padangsidimpuan
 137648	9926615			
 137661	9926857	Masjid Al Jihad		Jalan Slamet Riyadi، Padang Sidempuan
 137680	9927031			
+137732	9927779	Masjid Raya Jihad		Jl. Teuku Umar Gang Mesjid Raya Jihad، Padangsidimpuan
+137760	9927137	Masjid Nurul Huda Tornado		Kampung Teleng, Link II Tornado Kota، Padangsidimpuan
 137909	9926851	Mesjid Syeh Maulana Islam		
 138218	9921435			
+138265	9927373	Masjid Al		Lingkar IV Silandit Sitamiang Padang Sidempuan Selatan، Padangsidimpuan
+138293	9927467	Masjid Jami' Kampung Marancar Padangsidimpuan		Jalan Kh Ahmad Dahlan، Padangsidimpuan
+138316	9926666	Masjid raya Al Ikhlas Samora		Jl. Sudirman ex-Merdeka، Padangsidimpuan
+138483	9927480	Masjid Nurul Iman		Jl. Sisingamangaraja Kampung Sawah، Padangsidimpuan
 138494	9926124			
 138655	9926759	Masjid Raya Nurul Majid		
 138673	9926927	Masjid Taqwa Muhammadiyah		
 138728	9926206			
-138768	9926500			
+138768	9926500	Masjid Al-Ikhlas		
 138806	9925877			
 138829	9926271	Masjid Taqwa Muhammadiyah		
 138921	9925112	Al-Ihsan		
 139035	9902077			
 139238	9926606			
 139568	9930353			
+139590	9926951	Masjid Al Ubudiyah Sitataring		Jl. Sutan Moh. Arif، Padangsidimpuan
 139645	9927913	Mesjid Al-Harpan		
 139799	9930163			
 139807	9933072			
 139866	9942910			
+139887	9927598	Masjid Jami Al Irwan		Jl. Raja Inal Siregar، Padangsidimpuan
+139918	9924597	Masjid Al-Hidayah		Jl. Sudirman، Padangsidimpuan
 140032	9930117			
 140097	9930384			
 140211	9927951			
+140238	9977811	Masjid Raya Baiturrahman		Padang Lawas
 140267	9923735	Islam		
 140423	9927935			
 140441	9927870			
 140592	9928142			
+140667	9928093	Masjid at-Taqwa Muhajirin		Jalan Raja Inal Siregar، Padangsidimpuan
 140759	9927966			
+140915	9924281	Masjid At-Taubah		Padangsidimpuan
 141117	9928315			
+141360	9928465	Masjid Raya Padang Sidempuan		Jalan Sultan Hasanuddin، Padangsidimpuan
 141602	9928560			
-142850	9900878			
+142850	9900878	Masjid Baiturrahman Desa Bandar Tarutung		
+142891	9917062	Masjid Assyuhada Sitinjak		Tapanuli Selatan
 142905	9929364	Masjid Assyuhada		
 142949	9927468			
 143722	9914931			
 143881	9927767			
-144036	9914080			
+144036	9914080	Masjid Raya Panobasan		
 144037	9914424	Masjid Nurul Huda		
 144118	9914281			
-144401	9926608			
+144401	9926608	Masjid Nurul Iman		
+145403	9953683	Masjid Raya Aek Bayur		Padang Lawas Utara
+145483	9984029	Masjid Al Hasanah		Padang Lawas
 145588	9912910			
 145794	9912793			
 145993	9931892	Masjid al-Salah		
 146222	9926165			
-146340	9932008			
+146340	9932008	Masjid Raya Baburrahmat		
 146517	9932027			
 146552	9926841			
 146591	9931758			
@@ -121,9 +161,15 @@
 147174	9932327	Masjid Luhur		
 147489	9906064			
 147582	9930926			
+147749	9945593	Masjid Nidaul Akmal		Padang Lawas Utara
+147797	9907773	Masjid Al-Ikhlas		Dusun Setia Negara، Tapanuli Selatan
 147799	9929447			
 149003	9928306			
+150489	9962479	Masjid Al-Falah		Jl. Kota Pinang Gunung Tua, Ps. Gn. Tua, Simpang, Jl. Portibi، Padang Lawas Utar
 150715	9962424	Masjid Raya Gunung Tua		
+151325	9962502	Masjid Al-mukhlisin		Jalan Kota Pinang - Gunung Tua 77، Padang Lawas Utara
+151490	9962952	Masjid Al Ubudiyah		Padang Lawas Utara
+151973	9930338	Masjid Agung Syahrun Nur		Jl. Tarutung - Padang Sidempuan No.6، Tapanuli Selatan
 152004	9920056			
 152852	9918518			
 153439	9919077			
@@ -132,9 +178,14 @@
 157790	9928631			
 157895	9929029			
 158771	9929063			
+159161	9994844	Masjid Jami'at Taqwa		Batang Pane I, Kec. Halongonan Timur, Kab. Padang Lawas Utara، Padang Lawas Utar
 159199	9930950			
 159487	9920608			
 159886	9930244			
+160125	9927385	Masjid al-Munawir		Pasar Belakang، Tapanuli Selatan
+160322	9927787	Masjid Taqwa Muhammadiyah Pasar Sipirok		Pasar Sipirok Sipirok، Tapanuli Selatan
+160364	9927074	Masjid Sri Alam Dunia Sipirok Godang		Bagas Godang, Kel.Sipirok Godang، Tapanuli Selatan
+160637	9926995	Masjid Taqwa		Tapanuli Selatan
 160723	9925925			
 160911	9919832			
 161007	9926278			
@@ -149,13 +200,16 @@
 161882	9926408			
 163796	9930328			
 163863	9930758			
+164005	9989222	Masjid Huta Puli Sihopuk Baru		Langgapayung
 164611	9918439			
-166695	9916747			
+166695	9916747	Masjid Al Huda Simajambu		
 167712	9931579			
 167718	9916476			
+168062	9930067	Masjid Al_Muhtadin		Jln Simangambat, Lumban Lobu, Kel Arse Nauli Kec Arse, Tapanuli Selatan, Indones
 168545	9931266			
 168655	9916137			
 170264	9932690			
+173231	9991696	Masjid Rantau Jior		Labuhanbatu Selatan
 175748	9913854	Masjid Arrahman		
 176078	9913648			
 176532	9913358			
@@ -168,5 +222,8 @@
 180963	9934144			
 185436	9935399			
 189396	9904193			
+190313	9983934	Masjid Nurul Iman		Dusun Jawa Maju, Desa Kampung Dalam, Kecamatan Bilah Hulu, Kabupaten Labuhanbatu
 190790	9902506			
+191212	9983966	Masjid Nurusshobirin		Dusun Jawa A, Desa Kampung Dalam, Kecamatan Bilah Hulu, Kabupaten Labuhanbatu, S
 191715	9903625			
+192317	9985947	Masjid Jati		Jati-Jati, Dusun Bandar Slamat, Kampung Dalam, Bilah Hulu, Labuhanbatu, Sumatera

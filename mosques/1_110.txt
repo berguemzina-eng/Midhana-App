@@ -1,112 +1,338 @@
+102780	11035097	Masjid Darul Iman		Kpg Darul Iman، Kampung Darul Iman
 104105	11077469	Masjid Nurhidayah		
+104912	11075533	Masjid Jamek Kampung Melayu Balai Ringin		Kampung Melayu Balai Ringin، Serian
 106528	11065140	Masjid Kampung Sri Menanti		
 106901	11091056	Masjid Raudhatul Jannah		
 110804	11033796	Surau		
+111065	11051160	Masjid Darul Takwa Kpg Melayu Tebakang		Kampung Tebakang Melayu، Serian
 111298	11033215	Masjid Al Falah		
+113688	11099429	Masjid Al Falah		94800, Unnamed، Pantu
 115768	11055939	"Surau Darul Munawwar, Kampung Bunga Siantan"		serian
 115960	11056944	Darul Makmur Mosque		Jalan Sri Aman-Serian، Serian
+116482	11056769	Masjid Mithatul Jannah Muara Mongkos		Serian
+116572	11056573	Masjid Darul Hafsah Serian Sarawak		24 Jalan Kuching-Serian، Serian
+117273	11057328	Masjid Kampung Sungai Bandung		Masjid، Serian
+117645	11056384	Masjid Darul Takwa Kpg Melayu Tebakang		Kampung Tebakang Melayu، Serian
+119260	11056188	Masjid Nurul Ehsan		Serian
+120985	11092480	Masjid Al-Hijrah, Simunjan		
+123859	11069276	Surau Darul Madinah		Simunjan
+123907	11070207	Kg Perentah Masjid Gedong		Serian
+124183	11069374	Surau Darul Islam		Simunjan
+124191	11068524	Surau Darul Ibadah		Unnamed Road, 94700 Simunjan، Gedong
+124267	11068750	Surau Nurul Hidayah Kampung Lalang Hilir		Simunjan
+124579	11068971	Masjid Al Kawthar Gedong		Simunjan
+124594	11067583	Masjid Darul Iman Kampung Gumpey		Simunjan
+126800	11046295	masjid kpg panchor		Serian
+126902	11046219	Masjid Darul Hafsah		Serian
+128111	11053797	Masjid Darul Sholihin		Kampung Sg. Bandong
+131192	11055392	Masjid Darul Rahnah KRP Serian		Kampung Rimba Padi, Jalan Ensengei, 94700 Serian, Sarawak، Serian
 134603	11041109	Masjid		
 136694	11031326	Masjid PULAPOL Kuching		
 137166	11032838	Surau As-Syafie PPBK		
+137292	11053274	Masjid Medarasatul Ehsan Kpg Nakong		Kampung Nakong,Kota Samarahan، Kota Samarahan
+137305	11039004	Surau Nur Bakti Dakwah		Kuching
 137360	11032987	Surau Ar-Raudhah		
+137731	11053153	Masjid Kampung Nakong		Kampung Nakong,Kota Samarahan، Kota Samarahan
 137731	11075299			
 138207	11076198	Masjid Darul Hijrah		Jalan Kampung Hijrah، Simunjan
+138588	11032056	Surau Ar Rahim Block Asajaya-Serikin		Siburan
 138751	11076414	Surau Taman Hijrah		Kampung Hijrah، Simunjan
+139193	11075659	Surau Darussalihin Kampung Nanas		226, Q157، Simunjan
 139210	11074983	Masjid Al-Ansari		
 139286	11034528			
+139374	11074960	Masjid Daerah Simunjan		Simunjan
+140254	11027180	Masjid Darul Salihin Landeh		Jalan Landeh، Siburan
+140770	11016640	Surau Darul Mustaqim, taman mutiara		Bau
+140980	11029382	Masjid Al-Muhajirin Kampung Paya Mebi		Kpg Paya Mebi, Jalan Landeh، Siburan
 141172	11032475	Masjid Darul Iman		
 141430	11040878	Masjid Al-Muhaimin		
-141432	11015499			
+141432	11015499	Masjid Darul Aman		
+141617	11015446	Surau Al-Falah		Pedaun Bawah، Bau
+142274	11052139	Masjid Darul Islam Wal Muslimin		Kampung Niup 94300 Kota Samarahan، Kuching
 142387	11029389	Surau		
+142885	11020461	Masjid Al-Falah Kampung Pedaun Bawah		Masjid Al-Falah Kampung Pedaun Bawah Jalan Bidi , Krokong، Bau
+143696	11049641	Surau Darul Ukhwah Taman Sri Tuang		Kota Samarahan
+143778	11036316	Masjid Darul Ibadah		442, Jln Datuk Mohammad Musa، Kota Samarahan
+144037	11040491	Surau Darul Iman, Taman Samarindah		Kota Samarahan
 144177	11045896	Masjid Darul Ibadah Kpg Meranek		
+144340	11037132	Masjid Ar-Riyadh Taman Samarindah - MARTS		8 Lorong Desa Ilmu 22، Kota Samarahan
 144430	11045639	Surau Usraff Kolej Rafflesia		Lorong Desa Ilmu 22H، Kota Samarahan
 144463	11038444	Masjid Darul Malihah Kampung Bukit Berangan		Jalan Datuk Mohamad Musa، Kota Samarahan
 144548	11040509	"Surau Darul Iman, Taman Samarindah, Kota Samarahan"		
 144811	11032624	Masjid Solahuddin Al-Ayubbi		
 144892	11046331	Pusat Islam IPGKTAR		
+144933	11046169	Masjid Desa Ilmu		Kota Samarahan
 144941	11044606	Masjid Al-Qurawiyyin Universiti Teknologi Mara Sarawak Kampus Samarahan 1		UiTM Sarawak Kampus Samarahan 1، Kota Samarahan
+144967	11028049	Masjid Darul Ehsan Kampung Haji Baki.		15 Jalan Batu Kitang، Kuching
 145025	11071465	مسجد دار الهدايه		
 145059	11042976	Surau Al-Ghazali		
 145103	11041064	Masjid Ar-Riyadh		
 145173	11045197	Masjid Taman Desa Ilmu		Lorong Desa Ilmu 22، Kota Samarahan
+145424	11041076	Surau Oxford Park Avenue		Oxford Park Avenue (PPAM), Jalan Datuk Muhammad musa، Kota Samarahan
+145435	11047192	Masjid Darul Ikhlas		Kota Samarahan
+145450	11028111	Masjid Nurul Ashikin		Kuching
 145542	11042342			
+145576	11032100	Surau Al-Muhajirin		Kem Penrissen، Kota Samarahan
+145578	11028410	Masjid Nur Hidayah		kampong Batu Kitang Jaya، Kuching
 145746	11049510	Masjid Darul Taqwa		
+145906	11036401	Surau Darul Taqwa		Kpg Stakan Melayu، Kuching
 145988	11045157	Masjid PPPU		
+146463	11049777	Masjid Darul Salam Baru		b3, Lorong 13، Kota Samarahan
+146500	11049456	Surau Darul Ukhuwah		Kota Samarahan
+146504	11043169	Masjid UNIMAS		Pusat Pengajian Islam UNIMAS، Kota Samarahan
+146524	11049152	Surau Baitulrahman lot fasa 2		Kota Samarahan
 146690	11048180	Masjid Al-Muttaqin		
 146824	11043535	"SUBUR, BRC"		
+146958	11032181	Darul Ehsan Mosque		Kampung Hj. Baki, Jalan Batu Kilang, 93250 Kuching, Sarawak، Kuching
 147076	11075576			
 147097	11043497	Pusat Islam Tun Abang Salahuddin		
+147113	11032815	Masjid Darul Ehsan Kampung Jawa Semenggok		KAMPUNG JAWA SEMENGGOK JALAN KUCHING SERIAN، Kuching
 147308	11075882			
+147320	11042989	Masjid UNIMAS		Pusat Pengajian Islam UNIMAS، Kota Samarahan
+147326	11049188	Masjid Darul Salam, Kpg Tanjung Bundong		Jalan Kampung Bundong، Kota Samarahan
+147545	11032303	Masjid Nabawi, Madinah Al Munawarah		Kuching
 147604	11033670	Masjid As-Syuhada'		
+147619	11032136	Masjid As-Syuhada'		Kem Semenggo، Kuching
 147732	11033997	Surau Balai Polis Kota Sentosa		
+148341	11031532	Surau		148 Lorong 10، Kuching
+148409	11072368	Masjid Darul Rahman		Kampung Rangawan
+148512	11032507	Surau At Tarbiyah		Kuching
+148735	11034187	Surau Kuching International Airport		Kuching
+148978	11050655	Masjid Darul Naim		Kota Samarahan
 149465	11017463	Surau Nurul Hidayah Singai		
+149558	11041745	Masjid IPGKTAR		
 149573	11040942	Surau An Nur ILP Kota Samarahan		"Surau An Nur, Institut Latihan Perindustrian,"، Kota Samarahan
+149881	11030925	Masjid Darus Sakinah		2971, Lor Desa Wira 17A6، Kuching
+150003	11035171	Masjid Nur Hidayah		No. 88, Lorong Cemerlang 7, Jalan Lapangan Terbang، Kuching
 150155	11026850	Masjid Darul Muttaqin		
-150778	11093645			
+150188	11037895	Surau Al-Mukhlis		Kuching
+150392	11030394	Surau Darus Saadah		Lorong 11, Jalan Batu Kawa، Kuching
+150670	11026706	Masjid Darul Muttaqin Kampung Rantau Panjang		Kpg Rantau Panjang, jalan Batu Kawa، Kuching
+150778	11093645	Masjid Al-Muflihin		
+150857	11093218	Masjid Al Muflihin Sebuyau - Official		Masjid Al Muflihin Sebuyau، Sebuyau
 150895	11036019	Masjid Darul Barakah		
+151138	11033073	Masjid Bakti Nur Islam, Kampung Burung Lilin		96 Jalan Arang، Kuching
+151171	11074094	Surau Sri Muara		Jalan Kampung Ulu Pendam، Asajaya
+151236	11073869	Masjid DPH Abdul Rahman Yaakup		Q142، Asajaya
+151376	11033872	Masjid Negeri @ Kuching		Kuching
 151596	11031479	Masjid Darul Ibadah Batu Kawa		"Jalan Batu Kawa, Taman Seri Emas"، Kuching
-151740	11038288			
+151679	11074058	Masjid Darul Iman Sadong Jaya		Q142، Asajaya
+151740	11038288	Surau Darul Ilmi		
+151833	11029028	Surau Al-Tawahhud		Surau Al - Tawahhud, Kampung Rimba Segedup, Jalan Batu Kawa، Kuching
 151895	11031716	Masjid Darul Ibadah		
+151966	11093726	Surau Darul Ihsan		Simunjan
+152131	11029082	Masjid Darul Aqsa, Kampung Segedup		Mesjid Darul Aqsa، Kuching
+152317	11038302	Masjid Al-Mujahidin		Kompleks Perumahan PDRM Tabuan Jaya, Lorong Wira & Jalan Setia Raja، Kuching
+152389	11073299	Masjid Silaturrahim		Asajaya
 152525	11029428	Masjid Khalid Ibnu Walid		
+152525	11031723	Surau Darul Rahman		1495, Lorong 28a، Kuching
+152622	11071129	Masjid Al-Bugisiah, Kg. Pelandok Ulu		Asajaya
 152791	11072858	Masjid Darul Makmur	مسجد دار المعمور	
+152807	11033692	Musollah		Kuching
 152893	11034741	Masjid Al-Muallimin		
+152922	11029778	Masjid Khalid Ibnu Walid		Ibu Pejabat Briged Sarawak PGA
 153117	11037526	Masjid Wan Alwi		
+153194	11035414	Surau Pusat Penerangan Islam		KCLD, Block, 10, Jalan Ong Tiang Swee، Kuching
+153205	11071905	Masjid Al-Bugisiah, Kg. Pelandok Ulu		Asajaya
 153479	11035786	Masjid Darul Ittihaad		
+153643	11047799	Masjid Darul Ehsan		Kota Samarahan
+153755	11038647	Masjid Darul Saadah		Kampung Tabuan Hilir، Kuching
+153806	11066372	Masjid Al-Azhar		Kampung Semera, Jalan Asajaya - Sadong Jaya، Sadong Jaya
+153871	11037598	Masjid Darul Falah		256, Foochow Rd Number 1، Kuching
+153880	11035428	Musolla IIC		Islamic Information Centre، Kuching
+153919	11037119	Masjid Darul Falah, Kg. Tabuan Haji Drahman, Kuching.		1, Lorong Foochow 1y، Kuching
+153948	11038387	Surau Darussalam		Kampung, Tabuan Lot, No 576، Kuching
+153974	11037965	Surau Darul Hasanah		Kuching
+154005	11039017	Masjid Darul Hajat		Lrg Kampung Tabuan Hilir، Kuching
+154089	11061217	Masjid An Najah Asajaya		Q142، Asajaya
 154205	11040846	"Surau Darul Taqwa, Kampung Pinggan Jaya"		
 154241	11061531			
+154295	11030904	Masjid Darul Istiqlaal		93150 Kuching, Sarawak، Kuching
+154406	11035867	Darul Ibadah Musholla		23, Jalan Mendu، Kuching
+154416	11052100	Masjid Darul Rahmah		Asajaya, Samarahan، Asajaya
+154615	11051861	Masjid An-Najah Asajaya		Jalan Kota Samarahan - Sadong Jaya، Asajaya
+154727	11051913	Masjid Darul Rahmah		Kampung Tambirat، Asajaya
+154782	11036099	Darul Akhirat Mosque		Lot 80, Jalan Lumba Kuda، Kuching
+154790	11024058	Surau Darul Ibadah		Lor 13E، Kuching
 154814	11039839	Masjid Darul Musyaraffah Kpg Muhibbah Seberang Pending		
+154835	11038728	Masjid Darussaadah, Kpg Tabuan Melayu		Kuching
+154871	11033971	Surau Darul Ibadah		Lot 153, 9A, Section 20, Jalan Badruddin، Kuching
+154940	11038064	Surau Darul Hassan		Jalan Sungai Apong، Kuching
+154959	11053365	Masjid Daaru As Solihin		Kampung Sambir
+155000	11033299	Masjid Darul Hana		Kuching
+155067	11067127	Surau Darul Makmur		Asajaya
 155209	11039025	Surau Darul Abrar		
 155211	11032403	Masjid Darul Ibadah		
+155320	11024883	Masjid Darul Furqan Taman Malihah		Kuching
+155359	11033696	Masjid Pink Kuching		Kuching
+155368	11031158	Surau Darul Naim		Jln Kampung Gita Baru، Kuching
+155374	11031402	Surau Darul Fadzillah		Lor Mawar 8D5، Kuching
+155374	11033514	Surau wisma satok		1, Jalan Satok، Kuching
+155389	11032948	Surau Satok Parade		Jalan Rubber Road West, Sin Yen Garden، Kuching
 155673	11033430	Masjid Darul Ihsan		
+155693	11031640	Surau Al-Fitrah		Taman Fitrah، Kuching
 155703	11032782	Surau Darul Qarar		
+155737	11029243	Surau Ar-Rahman		100, Jalan Taman Sri Matang، Kuching
+155772	11034001	Masjid Jamek, Kuching		Kuching
 155794	11037566	Surau Darul Taqwa		
+155818	11034396	Surau Plaza Merdeka		Plaza Merdeka، Kuching
+155825	11033801	Kampung Masjid		jalan datuk ajibah abol، Kuching
 155879	11034059	Masjid Bandaraya Kuching		
+155898	11034150	Kuching Mosque		Jalan Market، Kuching
+155903	11037082	Surau Nurul Hilal		Lrg, 7A, Jln Kampung Gersik، Kuching
+155911	11031892	Surau Mahmudi		Km 4, Q309، Kuching
 155931	11033476	Surau Bandarsah		Jalan Datuk Ajibah Abol، Kuching
+155951	11036535	Surau Hayatuddin Kampung Semarang		Jalan Petanak، Kuching
+156022	11035170	Surau Raudzatussalihin		Jln Kampung Gersik، Kuching
+156028	11034287	Masjid Terapung Kuching		Kuching
 156033	11037865	Masjid Darul Islam Bintawa Hilir		
 156051	11031448	Masjid At-Taqwa		Jalan Pinang Jawa، Kuching
 156060	11035797	Surau Al Kornia		
-156075	11035358			
+156075	11035358	Masjid Hidayatul Rahman Kampung Gersik , Kuching		
+156078	11031767	Masjid Darul Halim KPG Temenggong		Kampung Temenggong, jalan matang، Kuching
+156078	11036055	Surau Hayatul Islam		29, Jln Kampung Gersik، Kuching
+156085	11033459	Sarawak State Masjid		Masjid Bandaraya Kuching Jalan Datuk Ajibah Abol، Kuching
+156086	11035566	Surau Darul Muttaqin		Kuching
 156104	11034354	Masjid India Bandar Kuching		
 156109	11060296	Masjid Darul Ehsan Kampung Serpan Laut		Access Road to Kampung Serpan، Asajaya
 156258	11033084	Surau Darul Uyuun		
+156267	11033773	Surau Darul Ehsan		Hidroponic, fresh vegetables, seed,tanah semai, 17A, Jln Merdeka, Kampung Sinjan
 156271	11033285	Masjid Darul Farhanah		
+156293	11031277	Masjid Gita, Jalan Matang, Kuching		Kuching
+156310	11032015	Surau Al-Hidayah		Jalan Duranta، Kuching
+156346	11034363	Surau Nurul Muslimin		Kampung Sungai Bedil Besar, Jalan Kapitan Nandak، Kuching
 156352	11036493	Masjid Darul Hana		Jalan Tun Salahuddin، Kuching
 156417	11032205	Masjid Darul Husni Warrahmah		Jalan Gamelan، Kuching
+156433	11033997	Surau Darul Falah, Kg. Tupong Ulu		Jalan Merdeka, Kampung Tupong Ulu، Kuching
 156555	11033277	Surau Nurul Islam		
+156577	11033595	Surau Darul Aman Kampung Tupong Batu		Lorong Astana 11، Kuching
+156606	11033363	MASJID DARUL FARHANNA. Jln Patinggi Ali, Kpg No 4.		Kuching
+156610	11034069	Masjid Darul Naim		Jalan Hashim Jaafar, Kampung Lintang، Kuching
+156629	11024311	Surau Nur Hidayah		Lor Sungai Tengah 1، Kuching
 156682	11033135	Masjid Darul Hana Patingan		Jalan Muhibbah، Kuching
+156762	11034081	Darul Naim Mosque (Town Mosque)		Lot 262, Jalan Hashim Jaafar، Kuching
+156778	11032618	Surau Darul Hijrah Kampung Tupong Jaya		289, Jln Merdeka، Kuching
 156798	11023945	Masjid Baitul Rahim		
 156816	11036821	Surau Darul Hijrah		
+156887	11030688	Surau Damai Beach Resort		Damai Beach Resort، Kuching
+156951	11034477	Surau Darul Muhasibin		Lorong Petra 1، Kuching
+157006	11029630	Surau Al-Ansar		Lor Taman Yen Yen 2A4، Kuching
+157017	11033263	Masjid Darul Abrar		5, Lorong Merdeka 19، Kuching
 157038	11030450	Surau		
+157050	11030928	Surau Al-Baqiatus Solehat		Kuarters Bomba، Kuching
+157051	11034228	Surau Darul Ibadat		Jalan Astana، Kuching
+157053	11024277	Masjid Baitul Rahim, Kampung Kolong Dua		Kuching
+157130	11032738	Surau Darul Falah		Lorong Astana 1، Kuching
+157135	11031164	Surau Darul Rahman		Jalan Bunga Kemuning، Kuching
+157157	11032189	Surau Pengiran Haji Jaya		Lor Menggris 1، Kuching
+157196	11026826	Surau Baitul Makmur Matang		Kuching
 157233	11027148	Masjid NurSaadah Taman Heng Guan Kuching		Jalan Matang، Taman Heng Guan Kuching
 157241	11033799	Masjid Darul Abidin		
+157242	11031822	Masjid Al Quddus tmn Sriwangi		Kuching
+157390	11030753	Surau Al Baqiatus Solehat		32, Jalan Anggerik، Kuching
+157464	11032918	Surau Darul Sakinah		Jalan Astana، Kuching
+157470	11033621	Masjid Darul Abidin Kpg Malaysia Jaya		Kpg Malaysia Jaya, Jalan Astana، Kuching
+157531	11031583	Surau Darul Ikhlas, Rpr Taman Sri Wangi, Kuching		Surau Darul Ikhlas, RPR Taman Sri Wangi، Kuching
+157553	11042762	Masjid Darul Abidin		Jln Kampung Tanjong Bako، Kuching
+157568	11035941	Masjid Darul Huda Kpg Siol Kandis		Kampung Siol Kandis، Kuching
+157585	11033994	Masjid Al-Firdaus		Lot 2256, Jalan Astana، Kuching
+157610	11056026	Masjid Darul Huda		Kampong Sebandi، Asajaya
+157627	11035312	Surau Al-Falah, Kolej Abdillah		Lorong Siol Kandis 1, Petra Jaya، Kuching
+157758	11035862	Surau Darul Huda		Jalan Siol Kandis، Kuching
 157776	11035335			
+157860	11028241	Surau As Syakirin		Unnamed Road، Kuching
 157905	11037803	Masjid Demak Jaya		
+157920	11033874	Surau Sri Bahagia		Kuching
+157945	11036409	Darul Hasanah Mosque (Town Mosque)		Lorong Sourabaya Indah 1A، Kuching
+157949	11037085	Surau Nur Addin		Kuching
 157989	11030586	Surau		
+158005	11034804	Masjid Raya Jami' Kuching		Kuching
 158073	11031075			
-158078	11029751			
+158078	11029751	Masjid Al-Abyad		
+158109	11034437	Masjid Jamek,Petrajaya Kuching		Petrajaya, Kuching، Kuching
+158137	11032064	Masjid Al-Ghazali		Jalan Depo، Kuching
 158151	11034318	Masjid Jamek Negeri Sarawak		
 158154	11030788	Surau		
+158161	11038524	Khairul Amal Musholla		Jalan Sunan Ampel، Kuching
+158235	11039806	Surau Nur Addin		Medan Hamidah, Off Jalan Bako, Petra Jaya، Kuching
+158260	11031305	Masjid Darul Muttaqin		Depo Link، Kuching
+158406	11032796	Surau Darul Iman		Semerah Padi، Kuching
+158469	11035747	Surau Darul Hana		Kuching
+158546	11032310	Masjid Darul Husnul Khatimah		Jalan Cenderawasih، Kuching
+158621	11044032	Masjid Kampung Sejingkat		Kuching
+158653	11031624	Surau Darul Ikhwan		Jalan Bangau، Kuching
+158673	11023780	Surau An-Nur Taman Palma Indah, Matang		Taman Palma Indah، Kuching
+158756	11041673	Masjid Mutiara Iman TSJ II, Demak Laut, Kuching, Sarawak		Lot 2022 & 2985, Lor Demak Sepakat Jaya 2A, Taman Sepakat Jaya, Demak Laut, 9305
 158918	11031847	Surau		
+159106	11043314	Masjid Darul Ehsan Kpg Sejingkat		Jalan Bako، Kuching
+159154	11042730	Masjid Darul Iman Kampung Senari~		Kuching
 159301	11032586	Masjid Darul Ibadah		
-159887	11033797			
+159411	11022589	Masjid Darus Salam Kampung Matang		Batu 10, Q309، Kuching
+159638	11022327	Masjid Nur Sa'adah		6 Jalan Matang، Kuching
+159642	11033749	Surau Darul Falah		Surau Darul Falah, Jalan Temenggong Haji Gobil, Kg. Semariang Baru, Fasa 3، Kuch
+159728	11033138	Surau Darul Amin Kampung Semariang Fasa 2		Jalan Bentara، Kuching
+159814	11041020	Surau Taman Sepakat Jaya (RPR Demak Laut)		Kuching
+159843	11033375	Surau Nur Hidayah		Lorong Bentara 7، Kuching
+159887	11033797	Surau Darul Hamra		
+160235	11034035	Surau Telekom Kuching		Kuching
 160391	11034422	Masjid Ikhwanul Islam		
+160412	11032806	Masjid Nurul Khair		Masjid Nurul Khair KASBA، Kuching
 160429	11034014	Surau		
+160587	11043108	Surau Al Hidayah Pkdl		Komplek Perumahan Kastam Demak Laut، Kuching
+160795	11032738	Surau Nur at Taubah		Jalan Semariang Batu، Kuching
+160835	11033524	Surau Telekom Kuching		Kuching
+161348	11022890	Masjid Nur Sa'adah		Jalan Matang، Kuching
 161657	11034808	Masjid As-Syakirin		
 161794	11034054	Surau		
+161999	11033627	Surau TVET MARA Kuching		TVETMARA KUCHING، Kuching
+162033	11033865	Masjid at-Taqwa SMKA TUNAZ		Masjid At-Taqwa SMKA TUNAZ، Kuching
 162039	11034586	Surau		
+162040	11045157	Masjid Darul Iman Kampung Senari~		Kuching
+162915	11021481	Masjid Darul Halim Kampung Temenggong		Jalan Telaga Air، Kuching
+162979	11034089	Surau Al Kautha		3241, Lor Cahya Indah 5A، Kuching
+163130	11018873	Masjid Politeknik Kuching		Kuching
 163137	11019063	Masjid Al-Muhandisin		
+163239	11033908	Masjid Darul Hijrah		Jln Cahya Damai، Kuching
+163348	11033038	Masjid Darul Akmal Samariang Aman		Kuching
+163350	11033832	Surau Darul Hijrah Bandar Baru Samariang		Kuching
+163362	11046110	Nur Hidayatis Salam Mosque		Jalan Bako، Kuching
 163536	11019244	Surau 'Ibadurrahman		
+163597	11033813	Surau Saidinar Umar, Fasa 2, Taman Intan, Bandar Baru Samariang, Petra Jaya 9305		Bandar Baru Samariang، Kuching
+164010	11033844	Surau Darul Ikhtiar		3072, Lor Somah 1A3، Kuching
+164059	11033395	Surau Wakaf Taman Indah		Jalan Cahya Mata، Kuching
 164106	11034638	Masjid Ar Rahman Kuching Family Park		
+164386	11033615	Surau Jamek Darul Ibadah		Lot 2908, Jalan Sultan Tengah، Kuching
+164497	11019765	Masjid Darul Hasanah		Q501, Kampung Selang Ulu، Kuching
+164551	11034039	Surau Jamek Darul Ibadah Rampangi Fasa 2		Lot 2908 Kampung Rampangi Fasa 2, Jalan Sultan Tengah، Kuching
+164554	11047507	Masjid Darul Naim		Kompleks Maritim Tun Abang Salahuddin، Kuching
 164646	11048416			
+164798	11048029	Surau Imanuddin, Bako Lot, Kuching		Kuching
 164853	11047582	Masjid Darul Naim KOMTAS Muara Tebas		
+164934	11047575	Masjid Darul Naim		Kompleks Maritim Tun Abang Salahuddin، Kuching
+164957	11043011	Surau Darul Rahmat		Kampung Bako Hilir, Kuching, Sarawak، Kuching
 164970	11048256	Masjid Darul Ikhwan		
 164976	11033340	Masjid Darus Salam		
+165307	11020090	Surau Darul Taqwa		Jalan Telaga Air، Kuching
 165625	11044355	Surau Taman Mesra Bako		
+165700	11044260	Masjid Al Hidayah		Kpg bako، Kuching
+165897	11043851	Nurul Salihin Mosque		Jalan Kampung Bako، Kuching
+166116	11043449	Masjid Imaduddin SPS Kampung Bako		Jalan Haruan, Kampung Bako Indah، Kuching
+166196	11042970	SURAU DARUL Rahmat		KAMPUNG BAKO HILIR، Kuching
+166208	11043490	Masjid Imanuddin		Kuching
+166306	11031313	Surau Al-Mulk		Kuching
 166622	11042920	Masjid Al-Hidayah Kampung Bako		
 167231	11020948	Masjid Darul Salihin		
 167283	11020829			
 167376	11031989	Surau Haji Mahdi		Jalan Surau Haji Mahdi، Kuching
 167531	11032126	Masjid Al-Khadra		Lorong Pasir Pandak 19، Kuching
+167953	11035310	Surau Ar-Rahman		Jalan Zamrud، Kuching
+168065	11034249	Surau Darul Ilmi		Kuching
+169116	11001564	Masjid Darul Ibadah		Kampung Sampadi، Lundu
+169512	11008045	Surau Kampung Sungai Cina Sampadi		Lundu
+169918	11031255	Masjid Darul Rahman		Q308، Kuching
 170107	11036784	Masjid Darul Muttaqin		
+170460	11035460	Surau Darul Asyiqin		Q100-2، Kuching
+171168	11032272	Masjid NurulAmani Santubong.		Kuching
+171709	11032100	Masjid Santubong		Kuching
 172196	11031715	Masjid Nurir Rahmani		
 172442	11031923			

@@ -1,4 +1,6 @@
+-384898	12673632	Masjid Istiqlal		Buru Selatan
 -384871	12670748			
+-384540	12671538	Masjid Al-Iklas Namrole		Desa Elfule، Buru Selatan
 -379029	12654356	Masjid Nurul Akbar desa nalbessy		
 -378927	12654513	Musholla		
 -378885	12654817			
@@ -7,6 +9,7 @@
 -348187	12692540	Masjid Baiturrahman		
 -320819	12601787			
 -312259	12688254			
+-310934	12628235	Masjid Tanjung Karang		Jl. Propinsi، Buru
 -309817	12631472	masjid / surau		
 -308716	12683954			
 -305972	12673482	Masjid At-Taqwa		

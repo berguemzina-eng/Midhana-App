@@ -7,14 +7,17 @@
 3802989	2708177	Cami		
 3803001	2799426			
 3804600	2719026	Cami		
+3804937	2705622	Özdere Ortamahalle Merkez Camii		Menderes
 3805760	2789857			
 3806145	2780092			
+3806564	2770308	Hisarlık Camii		Çukurköy Yol Üstü Küme Evleri، Tire
 3806672	2788999			
 3806801	2776611			
 3806876	2756659			
 3807004	2790226			
 3807064	2721164	Cami		
 3807417	2701887	Gümüldür Merkez Camii		
+3807902	2773846	Şeyh Camii		Tire
 3808206	2773620	Narin Camii		
 3808212	2774904	Ebubekir Ağa Mescidi		
 3808256	2735568			
@@ -23,23 +26,29 @@
 3808382	2774111	Doğan Bey Camii		
 3808408	2774391	Molla Çelebi Camii		
 3808417	2772771	Yeniceköy Camii		
+3808467	2773289	Karahasan Camii		Yanık Konak Sk. No:35، Tire
 3808526	2773167	"Alaybey Camii, Tire"		
 3808533	2773602	Gazazhane Camii		
 3808561	2773641	Yeni Cami		
 3808578	2774297			
 3808613	2772336			
+3808636	2773532	İsmail Ağa Camii		Uzun Çarşı Sk. No:2، Tire
+3808646	2773371	Yeşil İmaret Camii		Tire
+3808701	2773139	Gürcü Melek Camii		Tire
+3808720	2773460	Seyh Husamettin Camii		Gümüş Pala Cd. No:30، Tire
 3808741	2789144			
 3808768	2774448			
-3808797	2773388			
+3808797	2773388	Leyse Camii		
 3808801	2701401			
 3808849	2774235			
+3808941	2772227	Yavukluoğlu Camii		Tire
 3808964	2722752			
 3808968	2795564			
 3809276	2773489			
 3809365	2748299			
 3809366	2790485			
-3809538	2772626			
-3809686	2771732			
+3809538	2772626	İmam Hatip Camii		
+3809686	2771732	İbni melek camii		
 3810386	2743227			
 3810610	2743706			
 3811242	2799531			
@@ -58,17 +67,19 @@
 3814256	2716701			
 3814467	2736559	Cami		
 3814480	2740456			
-3814902	2736390			
+3814902	2736390	Merkez Aziz Davutlu Camii		
 3814950	2734775			
+3815003	2788770	Kızılcahavlu Mahallesi Camii		Kızılcahavlu Yolu، Tire
 3815010	2717890			
-3815096	2737316			
+3815096	2737316	Ethem Oruç Camii		
 3815284	2736683			
-3815289	2737781			
+3815289	2737781	Hicret Camii		
 3815307	2735081	Cami		
+3815524	2736039	Merkez Ertuğrul Camii		Torbalı
 3816086	2735974			
 3816121	2734845	Cami		
 3816520	2737155	Cami		
-3816526	2750128			
+3816526	2750128	Çırpi Mahallesi Camii		
 3816971	2746914			
 3817000	2735191	Cami		
 3817096	2757093			
@@ -84,10 +95,12 @@
 3818407	2749367			
 3818703	2719083	Cami		
 3819072	2785698			
-3819319	2755566			
+3819319	2755566	Canlı Camii		
 3819364	2760565			
+3819456	2788952	Ödemiş Yeniköy Aşağı Camii		Ilkkursun
 3819503	2720306			
 3819516	2775070			
+3819679	2723528	Pancar Köyü Camii		Torbalı
 3819870	2771510			
 3820083	2757998			
 3820289	2781799			
@@ -102,7 +115,9 @@
 3821686	2764278	Mustafa Elmas Camii		
 3821765	2765667			
 3821770	2744915			
+3821847	2730996	Yazıbaşı Mevlana Camii		Torbalı
 3821866	2797012			
+3821932	2796841	Ödemiş Sanayi Sitesi camii		Ödemiş
 3822068	2760780			
 3822106	2764533	Hacı Mehmet Tuzcuoğlu Camii		
 3822342	2713514			
@@ -115,33 +130,39 @@
 3822418	2765150	Hacı Kemal Camii		
 3822418	2797333			
 3822433	2764758	Hacı Sinan Camii		
+3822450	2731224	Torbalı Yazibaşi Hani Baba Camii		Istiklal Mah. Dadas Sok.، Torbalı
 3822652	2764639	Darulkurra Camii		
 3822668	2796385			
 3822777	2795742			
 3822779	2785161			
 3822800	2796858	Hacı Abdi Ağa Camii		
 3822800	2796970	Ödemiş Ulu Camii		
+3822815	2797405	Aydınoğlu Mehmet Bey Camii, Birgi		Ödemiş
 3822899	2783501			
+3822905	2796928	Merkez Gürcüzade Camii 1881 Yapılış Tarihi		Ödemiş
+3822911	2799765	Mavidere Mahallesi Kozağaç Camii		Mavidere Mahallesi Kozağaç Camii، Ödemiş
 3822970	2796739	Hacı Hasan Camii		
 3823000	2798054	Çamlık Camii		
+3823060	2797170	Aydınoğlu Mehmet Bey Camii, Birgi		Ödemiş
 3823106	2796459			
-3823205	2735234			
+3823205	2735234	Çapak Köy Camii		
 3823215	2797288			
 3823303	2797766			
-3823325	2714404			
+3823325	2714404	Altintepe Mahallesi Gul Camii		
 3823572	2798201			
-3823614	2799290			
+3823614	2799290	Şeker Camii		
 3823719	2731439	Cami		
-3823750	2726153			
+3823750	2726153	Siteler Camii Ayrancılar		
 3823835	2739502			
 3823882	2732037			
 3823918	2728102	Cami		
-3823958	2727442			
+3823958	2727442	Ayrancilar Fatih Camii		
 3824019	2722404	Cami		
+3824051	2713399	Cüneytbey Camii		Cüneytbey Mah، Menderes
 3824055	2775544			
 3824067	2729313			
-3824067	2739066			
-3824204	2728237			
+3824067	2739066	Karakuyu Merkez Camii		
+3824204	2728237	Ayrancılar Yunus Emre Camii		
 3824309	2794914			
 3824322	2763799			
 3824349	2747263			
@@ -161,18 +182,19 @@
 3824972	2713420	Cüneyt Bey Camii		
 3825048	2712322			
 3825082	2726804			
+3825156	2713425	Merkez Çarşı Camii		Sarıçay Sk. 2 B، Menderes
 3825328	2712934			
 3825417	2792736			
-3825620	2714689			
+3825620	2714689	Mehmet Mumcu Imam Hatip Ortaokulu Uygulama Camii		
 3825666	2799790			
 3825691	2784169			
 3825724	2788903			
 3825808	2713518	Cami		
 3825932	2706973			
-3826097	2712754			
+3826097	2712754	Hacı Ramazan Büküşoğlu Camii		
 3826099	2714396			
 3826559	2724875			
-3826574	2714461			
+3826574	2714461	Mestanlı Camii		
 3826598	2736933			
 3826601	2724200	Cami		
 3826784	2728287	Yoğurtçular Camii		6441. Sokak، İzmir
@@ -185,6 +207,7 @@
 3828031	2744079			
 3828127	2728825			
 3828254	2771222			
+3828355	2738181	Çakırbeyli Camii		Oğuzlar Cd. No:2، Torbalı
 3828712	2728248			
 3828781	2712587	Cami		
 3829071	2751891			
@@ -201,6 +224,7 @@
 3830764	2726458			
 3830949	2714286	Mehmet Mumcu Mescidi		
 3830952	2728126			
+3831161	2713884	Mina Camii Karabağlar İzmir		Gaziemir
 3831352	2712767	Cami		
 3831472	2723642			
 3831484	2745965			
@@ -209,7 +233,8 @@
 3831833	2731825	Cami		
 3831881	2706091	Hacı İbrahim Yıldırım Cami		
 3832052	2712673	Merkez Camii		
-3832159	2712177			
+3832145	2712016	Mosque Cuma, Baku		Gaziemir
+3832159	2712177	Ahmet Eroğlu Camii		
 3832165	2753674			
 3832263	2779308			
 3832544	2713500	Gaziemir Yeni Camii (Emirsultan Camii)		
@@ -218,7 +243,7 @@
 3833328	2739288	Aşağı Vişneli Köyü Camii		
 3833696	2757221			
 3833720	2710473			
-3833798	2712071			
+3833798	2712071	Esbaş Camii		
 3833872	2745522	Dereköy Camiİ		
 3833895	2783096			
 3834139	2739753	Vişneli Köyü Yukarı Mah. Camii		
@@ -228,31 +253,34 @@
 3834814	2781061			
 3834924	2709698	Uzundere Cemevi		
 3834989	2722406			
-3835008	2713594			
-3835247	2712479			
-3835511	2712868			
+3835008	2713594	Muhammediye Camii Kuran Kursu		
+3835247	2712479	Eyüp El Ensar Camii		
+3835422	2723157	Buca Kaynaklar Köyü Camii		Buca
+3835511	2712868	Aktepe Camii		
 3835540	2708109			
 3835555	2713754			
+3835630	2712736	Eyüp El Ensar Camii		Gaziemir
+3835650	2714131	Zikirtepe Camii		677/5. Sk. No:39، Buca
 3835694	2782833			
 3835734	2781825			
-3835839	2714984			
+3835839	2714984	Mustafa Kemal Mahallesi Camii		
 3835915	2710292			
-3836013	2714590			
+3836013	2714590	Hacı Bayram Veli Camii		
 3836052	2714260	Cami		
 3836078	2708722			
 3836148	2709517			
-3836169	2713033			
+3836169	2713033	Emrez Camii		
 3836245	2712447	Bilal-i Habeşi Cami		5060، izmir
 3836269	2709943			
 3836290	2712804	Lalepaşa Camii		Sırrı Atalay Sokağı، izmir
 3836319	2728433			
-3836342	2714783			
+3836342	2714783	Sultan Fatih Camii		
 3836381	2712037	Sefatepe Merkez Camii		5038، izmir
-3836388	2709179			
+3836388	2709179	Cennetçeşme Güzel İzmir Camii		
 3836407	2710396			
 3836441	2715429	Nenehatun Camii		
 3836455	2727201			
-3836504	2709983			
+3836504	2709983	Eskiizmir Mehdiyye Camii		
 3836549	2712638	Yeşil Çamlık Cami		5076، izmir
 3836605	2711920	Abdi İpekçi Camii		3724، izmir
 3836716	2717151	Hz. Hamza Camii		
@@ -260,7 +288,7 @@
 3836726	2709647			
 3836745	2719892	DEÜ Hacı Mehmet Tekinalp Camii		
 3836792	2713683			
-3836799	2714940			
+3836799	2714940	Yeşilbağlar Camii		
 3836826	2712117	E. Camlık Süleymaniye Cami		4967، izmir
 3836828	2709960			
 3836836	2717509	Buca Şah Kalender Cemevi		
@@ -268,9 +296,10 @@
 3836905	2718430	Buca Koop Cami		
 3836919	2712435	Mevlana Cami		5003 sokak، izmir
 3836932	2719287	Kuruçeşme Merkez Camii		
-3836953	2714465			
+3836953	2714465	Beyazıt Camii		
 3836968	2715346	Yeşil Bağlar Veysel Karani Cami		
 3836978	2712945	Sinan Cami		4232، izmir
+3837009	2710187	Murat Kuyusu Camii		Karabağlar
 3837020	2716438	Abil Efendi Camii		
 3837066	2713767	Recep Fidan Camii		645، izmir
 3837094	2720496	Tınaztepe Mescidi		
@@ -283,59 +312,76 @@
 3837367	2713358	Yunusemre Cami		4158، İzmir
 3837508	2711137	Esma-ül Hüsna Camii		
 3837526	2717148			
-3837528	2711922			
-3837562	2718597			
+3837528	2711922	Durmuş Akkuş Camii		
+3837562	2718597	Abdülkadir Geylani Camii		
 3837604	2710730	Yıkık Camii		
+3837617	2710568	Kaliforniya Merkez Camii		Karabağlar
 3837679	2714633			
 3837706	2710208			
 3837857	2724029	Gökdere Mahallesi Kültür ve Cemevi		
-3837907	2713588			
+3837907	2713588	Kaymakkuyu Camii		
 3837913	2711502			
-3837915	2711973			
+3837915	2711973	Aktaş Camii		
 3837960	2718076	Cami		
 3837962	2716160	Baltalılar Cami		
-3838018	2714475			
-3838099	2717647			
+3837996	2712988	Fatih Camii		Karabağlar
+3838018	2714475	Buca Muftulugu Pinarlar Mevlana Camii		
+3838099	2717647	Buca Üçkuyular Yeşil Camii		
 3838103	2716874	Zeytintepe Camii		
 3838123	2710049			
+3838142	2711169	Eskiizmir Ulu Camii		Karabağlar
 3838196	2712260	Abdullah Gül Özkan Camii		
-3838241	2711587			
-3838308	2711123			
+3838241	2711587	Karabağlar Sevgi Camii		
+3838242	2712643	Yeşilkaya Camii		5662. Sk. No:27/A، Karabağlar
+3838308	2711123	Karabağlar Müftülüğü Durmuş Akkuş Yeşiltepe Merkez Camii		
 3838323	2710279			
+3838333	2705802	Balcova Merkez Yukari Carsi Camii		Balçova
 3838370	2709656			
 3838392	2713312	Mustafa Kahya Camii		
 3838409	2706095	Tatbikat Cami		
+3838411	2714122	Akincilar Camii		Buca
 3838413	2713667	Bilali Habeşi Cami		
 3838494	2715644			
+3838513	2717930	Buca Yerli Camii		Buca
 3838535	2749853	Yukarıkızılca Cami		
 3838558	2717364	Muradiye Camii		
 3838567	2718415	Fethiye Camii		
+3838573	2718995	Adatepe Camii		2/10. Sk. No:3، Buca
+3838601	2712255	Bozyaka Yavuz Selim Camii		Karabağlar
 3838625	2716215	Mescit		
-3838636	2714376			
+3838636	2714376	Hacı Ahmet Susuzlu Camii		
 3838656	2710223	Yadigar Camii		
+3838676	2711378	Karabaglar Müftülüğü Türk Kizilayi Refet Bele Mahallesi Camii		9131/22. Sk. No:1، Karabağlar
+3838723	2705351	Carullah Bin Süleyman Camii		Emre Mh.، Balçova
+3838783	2713620	Halil İbrahim Camii		5908. Sk.، Karabağlar
 3838854	2708956			
 3838858	2713160	Cennetoğlu Cami		Şht. Er Hüseyin Kaya Sk.، İzmir
 3838860	2717742			
 3838907	2705276			
 3838908	2716384	Baha Yörük Camii		
-3838916	2711915			
+3838916	2711915	Bozyaka Şerefiye Camii		
+3838941	2702332	Kutlu Yalvac Camii		Adalar Sk.، Narlıdere
 3838952	2701730	Atatürk Mahallesi Çınar Cami		
 3838972	2715135	Avni Naili Limboz Camii		
-3839007	2708026			
-3839010	2712679			
+3839007	2708026	Poligon Muammer Akar Camii		
+3839010	2712679	Zincirlikuyu Camii		
 3839074	2704410	Uğur Cami		İzmir
-3839180	2717227			
-3839188	2705054			
+3839180	2717227	Yeni Camii		
+3839188	2705054	Beyaz Camii		
+3839211	2702232	Yeniköy Camii		Yeni Cami Sk. No:15، Narlıdere
+3839215	2701793	Narlıdere Müfttülüğü Merkez Camii		Merkez CAMİİ، Gaziemir
 3839258	2718060	Eyüp Sultan Camii		
 3839338	2707617	H. Arif Küçükdoğan Camii		
-3839348	2711900			
+3839348	2711900	Kavaklı Pınar Camii		
 3839353	2709990	Akevler Makbule-Durmuş Akkuş Camii		
 3839381	2718692	Akşemsettin Camii		
 3839404	2705708			
 3839407	2706920	Yumurtacı Ahmet Akdeniz Üçkuyular Cami		
+3839411	2701331	Narlıdere Müfttülüğü Merkez Camii		Merkez CAMİİ، Gaziemir
 3839414	2710679	Güven Camii		
-3839418	2711352			
-3839445	2714522			
+3839418	2711352	Yeşilyurt Merkez Camii		
+3839445	2701140	Narlıdere Müftülüğü Merkez Camii		Mithatpaşa Cd. No:144، Narlıdere
+3839445	2714522	Şirinyer Merkez Camii		
 3839449	2716722	Hüdaverdi H. Yaşar Ceylan Camii		
 3839493	2711000	Yeşilyurt Ulu Camii		
 3839535	2709704	İlahiyat Fakültesi Hacı Fatma Tatari Camii		
@@ -345,15 +391,20 @@
 3839677	2715363	Laleli Camii		
 3839680	2712771	Kilimcitepe camii		
 3839741	2707948	Güzelyalı Yeni Camii		
+3839748	2719634	Yavuz Sultan Selim Camii		Buca
 3839759	2711397			
-3839759	2713354			
+3839759	2713354	Yağhaneler Süleymaniye Camii		
 3839888	2718063	Afetevleri Camii		
 3839931	2710662			
 3839951	2714733	Yeniyol Camii		
+3839953	2720650	Toki Camii		1266. Sk.، Buca
 3839988	2712065	Helâlpara Camii		
 3839997	2713124	Çinili Camii		
 3840015	2712856	Sabit Bey Camii		
+3840032	2705021	Bahçelerarası Mosque		Balçova
+3840047	2716190	Sirinyayla Camii		859. Sk. 10 B، Buca
 3840058	2795244			
+3840147	2717079	Kırcaalı Camii		924. Sk. 26-1، Buca
 3840156	2745164			
 3840193	2715647	Çamlık Camii		
 3840227	2751501	Aşağı Kızılca Yeni Camii		
@@ -367,21 +418,27 @@
 3840482	2711987	Bahçelievler Camii		İzmir
 3840554	2711363	Murat Reis Camii		
 3840559	2713901			
+3840582	2712652	Küçük İhsaniye Camii		Atilla Mahallesi, 464 Sk. No: 54/A, 524. Sk. No:10، Konak
 3840613	2753211	Cami		
 3840623	2714022			
 3840631	2712836	Arap Camii		
-3840634	2716603			
+3840634	2716603	Ufuk Camii		
 3840650	2715482	Gürçeşme Yeni Camii		
+3840691	2716476	Ferahli Esentepe Ozmen Camii		Buca
 3840692	2714853	Gürçeşme İmaret Camii		
 3840718	2710684	Hamidiye Camii		
-3840735	2758572			
+3840735	2758572	Ören 75.Yıl Mahallesi Çarşı Camii Kemalpaşa		
+3840738	2713220	Horasanlı Camii		Konak
 3840760	2716028	Gürçeşme Güzel İzmir Camii		
+3840779	2718265	Gültepe Çınartepe Camii		Konak
 3840856	2712913	Eşrefpaşa Camii		
 3840883	2715080	Kayasuyu Camii		
-3840963	2717585			
+3840963	2717585	Toros Muradiye Camii		
 3840997	2712233	Karataş Hacı Cevat Başcı Camii		İzmir
 3841063	2713460	Yapıcıoğlu Camii		
-3841094	2717288			
+3841079	2712366	Karataş Hacı Cevat Başcı Camii Şerifi		Konak
+3841094	2717288	Mareşal Fevzi Çakmak Camii		
+3841131	2712508	Nurkamer Camii		Halil Rıfat Paşa Cd. No:113، Konak
 3841162	2712696	Akarcalı Camii		
 3841167	2716541	Ferahlı Camii		
 3841179	2712787	Fatih Camii		
@@ -391,6 +448,8 @@
 3841309	2761185	Yiğitler Aşağı Cami		
 3841315	2712462	Selimiye Camii		
 3841320	2715853	İstikbal Ulu Camii		
+3841329	2763596	Bağyurdu Dibektaşı Camii		Kemalpaşa
+3841330	2713707	Dolaplıkuyu Camii		743. Sk. 42 A، Konak
 3841339	2713266	Kılcı Mescidi		
 3841363	2712946	Damlacık Camii		
 3841365	2714299	Kadifekale Hava Şehitleri Camii		
@@ -401,18 +460,24 @@
 3841463	2763633	Bağyurdu Çarşı Camii		
 3841484	2717348	Gültepe Orta Çarşı Camii		
 3841518	2713436	Naturzade Camii		
+3841553	2714229	Kireçlikaya Camii		984. Sk. No:14، Konak
+3841558	2716882	Sinan Camii		Konak
 3841558	2719686	Mezarlık Cami		
-3841581	2715206			
+3841581	2715206	Gayretiye Camii		
 3841585	2713923	Piyaleoğlu Camii		
 3841592	2724068	Dökümcüler Sanayi Sitesi Camii		
+3841597	2713361	Kahraman Mescid Camii		839. Sk. No:58، Konak
 3841656	2766346			
 3841659	2717798			
 3841666	2717366	Gültepe Merkez Camii		
-3841672	2716527			
+3841672	2716527	Levent Camii Kuran Kursu		
 3841673	2713090	Hacı Mahmut Camii		İzmir
+3841698	2720364	Izmir Altindag Tarihi Köy Camii		Bornova
 3841699	2713246	Salepçioğlu Camii		
 3841713	2718101			
 3841746	2716331			
+3841774	2714733	Muradiye Camii		Hacıali Efendi Cad، Konak
+3841818	2715258	Kocakapı Zümrüt Camii		1106. Sk. 4 A، Konak
 3841827	2714015	Namazgah Camii		
 3841848	2713347	Başdurak Camii		
 3841850	2743631	Çelebiyaka Cami		
@@ -426,6 +491,7 @@
 3841932	2714307	Şeyh Mustafa Camii		
 3842000	2713488	Kestanepazarı Camii		
 3842030	2715158	1. Aziziye Camii		1101. Sokak، İzmir
+3842048	2713797	Hasan Hoca Camii		Anafartalar Cd. No:499، Konak
 3842049	2714253	Mumyakmaz Camii		
 3842050	2714118	Hatuniye Camii		
 3842054	2713125	Katipzade Mescidi		855. Sokak، İzmir
@@ -437,56 +503,71 @@
 3842149	2713359	Hisar Camii		İzmir
 3842182	2714378	Basmane Çorakkapı Camii		
 3842214	2718370	Tekstilciler Camii		
+3842247	2720239	Fatih Camii		4378. Sk. No:16، Bornova
 3842276	2715756	Tepecik Merkez Cami		
-3842305	2719527			
-3842307	2717319			
+3842305	2719527	Kandere Yunus Emre Camii		
+3842307	2717319	Mehmet Akif Ersoy Camii		
 3842330	2743074	Rabia Hatun Camii		
 3842331	2712892	Mescit		
+3842368	2714281	Yıl Osmanlı Camii		Konak
+3842459	2723027	Işıkkent Camii		6029. Sk. No:1 D:1، Bornova
 3842467	2741584	Çarşı Camii		
 3842501	2719192			
 3842606	2742687	Cami		
 3842626	2716155			
-3842649	2720434			
+3842632	2717074	İnşaatçılar Sitesi Camii		1202/5. Sk. gıda Çarşısı، Konak
+3842649	2720434	Mescidi Aksa Camii		
+3842651	2726421	Karaali Camii		7004. Sk.، Bornova
 3842682	2741301			
 3842685	2715046	Kahramanlar Camii		
+3842747	2727514	Pınarbaşı Esenyayla Ehlibeyt Camii		Bornova
 3842793	2719286	Koşukavak Camii		
 3842850	2714432			
 3842863	2741872			
 3842866	2719958			
-3842887	2726673			
+3842887	2726673	Pınarbaşı Yıkık Minare Camii		
+3842937	2715377	T.C. Konak Muftulugu Kahramanlar Kurucay Camii		1547. Sk. No:2، Konak
+3842942	2741945	Kemalpaşa ibrahim hakkı hz. camii		Kemalpaşa
 3842955	2723971			
 3842961	2719371	Sütçü Hacı Hasan Camii		
+3842966	2726607	Sütçüler Merkez Camii		Kemalpaşa, İzmir، Bornova
 3842988	2727195			
+3842989	2722828	Niyazi Zarife Ersoy Camii		Alp Cd. No:3، Bornova
 3842994	2717974	1. Sanayi Sitesi Camisi		
 3843005	2783446			
+3843042	2721398	Izmir Otogar Camii		Bornova
 3843046	2719029	Güreler Camii		
 3843063	2741054	Kübra Hatun Camii		Şehit Er İsa Türkmen Caddesi
 3843078	2720757	Halife Ömer Camii		
+3843105	2716363	Halkapınar Yeni Mahalle Camii		Halkapınar Mh, 1204/3. Sk. No:22/A، Konak
 3843111	2717455	Ağaç Sanayi Camii		
 3843132	2741316	Ravza Cami		
-3843393	2716960			
+3843353	2740758	Fahri Seher Kocaman Şehitler Camii		Kemalpaşa
+3843356	2718507	Gaziosmanpaşa Camii		5412. Sokak 7/2، Bornova
+3843393	2716960	T.C. Konak Müftülüğü Eski Otagar Camii		
 3843394	2714424	Alsancak Hocazade Cami		
-3843397	2720054			
+3843397	2720054	Kuba Camii		
 3843405	2768612	Gökçeyurt köyü Camii		
 3843506	2719154			
 3843679	2725715	Cami		
-3843709	2718791			
-3843895	2727968			
+3843709	2718791	Barbaros Camii		
+3843858	2715386	Umurbey Camii		Şehitler Cd. No:73، Konak
+3843895	2727968	Muhammed Behaeddin Buhara Camii		
 3843946	2744927	Yeni Mezarlık (Şebahattin Beşer) Cami		
 3843950	2717660			
 3843972	2718945	Yıldırım Beyazıt Cami		İzmir
 3843993	2719966			
 3844006	2784705			
 3844009	2718069	Mersinli Merkez Camii		
-3844019	2720699			
+3844019	2720699	Yeşilova Ulu Camii		
 3844048	2766651			
-3844062	2719461			
+3844062	2719461	Birlik Mosque		
 3844166	2786333			
 3844168	2722841	Yavuz Sultan Cami		
-3844248	2720699			
+3844248	2720699	YeŞİLova EhlİBeyt Camİİ		
 3844323	2717641	Nevvar Salih İşgören Ulu Camii		
 3844330	2796568			
-3844407	2720949			
+3844407	2720949	Sultan Suleyman Mosque		
 3844529	2791726			
 3844531	2720269	Emre Cami		
 3844558	2723418			
@@ -498,8 +579,10 @@
 3844737	2718310			
 3844777	2723385	Hasanağa Camii		
 3844907	2731617			
+3844943	2718336	Camii		Ege Sun Plaza plaza، Bayraklı
 3845063	2723910	Üniversite Camii		1700 Sk، İzmir
 3845106	2725853	Hurdacılar Sitesi Cami		
+3845184	2725079	Doğanlar Merkez Camii		1454. Sk. No:1، Bornova
 3845379	2727305			
 3845420	2717774	Gündoğdu Camii		
 3845510	2719371	Narlıkuyu Camisi		
@@ -508,14 +591,14 @@
 3845569	2711825	M. Kemalpaşa Camii		
 3845632	2719841	Özkanlar Camii		266. Sokak، İzmir
 3845669	2709900	Karşıyaka Bostanlı Camii		
-3845714	2718400			
+3845714	2718400	Manavkuyu Camii		
 3845724	2773874			
 3845795	2717833	Altınyol Serhat Camii		
 3845869	2743670			
 3845923	2710894	Mevlana Camii		1824. Sokak، İzmir
 3846019	2712317	Alaybey Camii		
 3846025	2770985			
-3846059	2722977			
+3846059	2722977	Bilal Saygili Camii ve Kulliyesi		
 3846082	2745128	Cami		
 3846088	2711657	Hacı Osman Paşa Camii		
 3846106	2749977			
@@ -531,11 +614,13 @@
 3846287	2709743	Hacı Mustafa Gültekin Camii		İzmir
 3846310	2718402			
 3846314	2708515	Beşikçioğlu Camii		
+3846323	2722583	Mevlana Mah. Universite Camii		Bornova
 3846382	2710556	Goncalar Camii		
 3846409	2719644			
 3846422	2712218	Gülbahçe Camii		
 3846512	2716367	Pınar Cami		
 3846581	2716535	Bayraklı Merkez Camii		İzmir
+3846649	2722054	Küçük Camii		11. Sk. No:4، Bornova
 3846681	2713691	İğdeli Cami		
 3846701	2711596	Soğukkuyu Camii		
 3846723	2712934	Fevzipaşa Cami		
@@ -544,13 +629,15 @@
 3846766	2717312			
 3846768	2709972	Demirköprü Camii		Şht. Pyd. Turabi Karagöz Sokağı، İzmir
 3846774	2722660	Gaziler Camii		
+3846792	2717061	Bayraklı Çiçek Mahallesi Camii Şerif-I		Bayraklı
+3846877	2712210	Gümüşpala Sancak Camii		Karşıyaka
 3846906	2722340	Yıkık Minare Camii		
 3846917	2722943	Ali Rıza Güven Cami		
 3846930	2776055			
 3846963	2713476	Gümüşpala Merkez Cami		
 3847006	2712703	Emek Mahallesi Merkez Camii		
 3847033	2709373	Şemikler Camii		
-3847036	2712221			
+3847036	2712221	Emek Çamlık Camii		
 3847036	2721739	Şehitler Camii		
 3847038	2718335			
 3847047	2781980			
@@ -559,13 +646,16 @@
 3847093	2716582			
 3847097	2713811	Çubukçular Cami		
 3847117	2746149	Sütçüler Yukarı Mahalle Camii		
-3847149	2713474			
-3847149	2716019			
+3847149	2713474	Ulutepe Camii		
+3847149	2716019	Altintepe Camii Kuran Kursu		
+3847157	2718692	Hacı Osman Balcı Camii		596. Sk No:3، Bayraklı
+3847178	2711794	Soğukkuyu Merkez Camii		1830/2. Sokak 2/1، Karşıyaka
 3847239	2713275			
 3847246	2719317	Çukurbahçe Camii		
 3847273	2709968	Çamlık Camii		
 3847273	2710937	Enver Zahara Yeşil Camii		İzmir
 3847294	2725114			
+3847307	2719042	Osmangazi Bornova Çukur Camii		Bayraklı
 3847311	2713968	Sancak Camii		
 3847312	2724398	Cami		
 3847319	2712962			
@@ -575,9 +665,10 @@
 3847364	2711920			
 3847434	2706861	Memur Kardeşler Camii		
 3847449	2716069			
-3847483	2718089			
+3847483	2718089	Çukurbahçe CAMİİ Bornova İzmir		
 3847522	2713654	Anadolu Cami		
 3847525	2716441			
+3847536	2711094	Dinleten Camii		1847. Sk. No:43، Karşıyaka
 3847539	2716655	Yeşil Ulu Cami		
 3847556	2714119	Ayan Mustafa Cami		
 3847559	2719167			
@@ -589,36 +680,38 @@
 3847659	2712501	Imam-ı Gazeli Cami		
 3847660	2708475	Fatih Camii		
 3847744	2717440			
-3847752	2719725			
+3847752	2719725	T.C. Bornova Müftülüğü Merve Camii		
 3847760	2721774	Gayrettepe Camii		
 3847782	2721206	Esentepe Camii		
-3847854	2712774			
+3847854	2712774	Yamanlar Muhammed Ali Camii'		
 3847887	2713506	Bilal-i Habeşi Cami		
 3847914	2711653	İzzet Erişen Cami		
+3848006	2711051	Hülya Karaer Camii		Karşıyaka
 3848030	2735817	Ulucak Mahallesi Çarşı Cami		
 3848148	2721059	Aksa Camii		
 3848163	2721586	Huzur Camii		
 3848201	2709707	Cami		
-3848202	2719362			
+3848202	2719362	Hacı Uslu Camii		
 3848210	2770616	Cami		
 3848382	2720106	Barbaros Hayrettin Cami		
 3848390	2712184	Deliklikaya Cami		
 3848400	2716047	Bayraklı TOKİ Camii		
 3848429	2708835			
 3848466	2712995	Günhan Cami		
+3848550	2794358	Ahmetli Dereköy Matdere Camii		manisa ahmetli dereköy matdere، Ahmetli
 3848558	2770187			
-3848577	2710519			
+3848577	2710519	Örnekköy Dizdar Camii		
 3848594	2772116			
 3848597	2714066			
-3848643	2713910			
+3848643	2713910	Sultan Eyüp Camii		
 3848681	2721609	Nebevi Cami		
 3848741	2708353	Sosyal Konutlar Yeşil Cami		
 3848758	2710048			
 3848801	2778614			
 3848819	2769759	Hasan Durmakoş Camii		
-3848821	2706434			
+3848821	2706434	İstasyon Altı Camii		
 3848854	2784126			
-3848869	2773195			
+3848869	2773195	Mevlana Camii		
 3848871	2739154	Kuyucak Köyü Cami		
 3848901	2770777			
 3848904	2718725	Laka Mahallesi Camii		
@@ -627,37 +720,44 @@
 3848959	2778552			
 3848989	2769865	Hacı Ramazan Camii		
 3849006	2710566	Hacı Ali Gültekin Camii		
-3849059	2711415			
+3849059	2711415	15 Temmuz Şehitler Camii		
 3849081	2778948	Cami		
+3849099	2713915	Şirin Camii		7399/11. Sk. No:6، Bayraklı
 3849105	2771706	Cami		
 3849107	2708422	Cami		
 3849115	2721558	Mehmet Akif Cami		
 3849140	2707360	Cami		
-3849140	2711668			
+3849140	2711668	Eser Camii		
 3849169	2703960	AOSB Camii		
 3849192	2706615	Şuhutlu Camii		
 3849204	2770688			
-3849245	2773654			
-3849278	2753639			
-3849279	2706702			
+3849237	2770450	Şehitler Camii		Turgutlu, Manisa, Türkiye، Turgutlu
+3849245	2773654	Hz. Ebubekir Camii		
+3849278	2753639	Sancaklı iğdecik camii		
+3849279	2706702	Şirintepe Mahallesi Nureddin Camii		
 3849318	2706257	Çiğli Çarşı Camii		
 3849326	2789620			
 3849348	2776449	Cami		
+3849370	2770567	Derbent Ramis Hoca Camii		Turgutlu
 3849390	2715404	Doğançay Camii		İzmir
 3849393	2771206	Cami		
 3849412	2787334	Süleyman Suat Camii (Yukarı Mahalle Camiisi)		
-3849432	2707280			
-3849440	2770286			
+3849432	2707280	Şirintepe Camii		
+3849440	2770286	Niyazibey Camii		
 3849445	2772495			
 3849459	2707998	Burak Camii		
-3849489	2768853			
-3849490	2705718			
+3849489	2768853	Hal Camii		
+3849490	2705718	Mustafa Yazgan Camii		
 3849544	2771857			
 3849561	2709552	Körfezköy Camii		
 3849570	2776334	Cami		
 3849646	2706301	Çay Mahalle Camii		
+3849667	2770770	Çakıcı Camii		Piyaleoğlu Cd.، Turgutlu
+3849755	2706688	Orta Mahalle Camii		8055/1. Sk. 60-2، Çiğli
 3849760	2787059	Gökkaya Camii		
-3849821	2705250			
+3849766	2771661	Urganlı İstasyon Camii		Atatürk Mah، Turgutlu
+3849821	2705250	Tuzcuoğlu Camii		
+3849822	2770056	Tugutlu Merkez Pazar Camii		Turgutlu
 3849863	2737815	Cami		
 3849913	2772405			
 3849936	2708663	Evka-2 Merkez Camii		
@@ -665,7 +765,9 @@
 3849962	2770972	Pazar Camii		
 3850055	2705777			
 3850066	2721669	Eğridere Camii		
-3850113	2707495			
+3850113	2707495	Esentepe Camii		
+3850144	2707089	Yaka Mahallesi Camii		8175. Sk. 13 B، Çiğli
+3850185	2771302	Limoncu Camii		Turgutlu
 3850279	2769406			
 3850343	2770011			
 3850349	2783836			
@@ -676,10 +778,12 @@
 3850560	2769777			
 3850564	2704637	Cemevi		
 3850572	2771512			
+3850587	2770435	Gar Camii		Turgutlu
 3850595	2705712	Hacı Alaattin Top Camii		
 3850660	2706285	Egekent Camisi		
 3850735	2770392			
 3850812	2797985			
+3850896	2793681	Ahmetli Barbaros Camii		Barbaros Mah، Ahmetli
 3850911	2769243			
 3851009	2753881			
 3851013	2793557			
@@ -694,30 +798,33 @@
 3851194	2703238	Mescit		
 3851216	2771154			
 3851353	2704033	Balatçık Camii		
-3851515	2793679			
+3851515	2793679	Hıfzı Bey Camii		
+3851539	2722061	Camici Koyu Mosque		Çağla Sk. No:32 D:1، Bornova
+3851722	2723927	Kayadibi Village Mosque		Kayadibi Cd. No:17، Bornova
 3851860	2706255	Atatürk Mh. Kuba Mescidi		
 3851884	2715355			
 3851896	2745343	Beşpınar Köyü Camii		
 3851928	2793058			
 3851937	2705639	700. Yıl Osmanlı Camii		
 3851969	2793638			
+3851971	2703991	Dokuz Eylül Camii		1107. Sk. No:1، Çiğli
 3852108	2793763			
-3852126	2783713			
+3852126	2783713	Urganlı Çarşı Camii		
 3852393	2704424	Mevlana Cami		
-3852428	2783413			
+3852428	2783413	Urganlı Aşagi Alaiyeli Camii		
 3852638	2797980			
 3852997	2756520			
 3853244	2705220			
 3853320	2729222			
 3853983	2787932			
-3853990	2704426			
+3853990	2704426	Menemen Belediyesi Uluköy Camii		
 3854401	2703841			
 3854447	2789632			
 3854722	2725077			
 3854773	2798870			
 3854967	2748605	Zeki Bayar Camii		
-3855441	2704773			
-3855559	2756038			
+3855441	2704773	Egekent 2 Fatih Sultan Mehmet Camii		
+3855559	2756038	Fevzipaşa Camii		
 3855579	2744530	Spil Dağı Milli Parkı Camii		
 3856109	2795895			
 3856262	2706560			
@@ -736,15 +843,18 @@
 3858513	2740408	Küba Camii		
 3858700	2708241	Gölcük Mahallesi İsmail Katmerci Merkez Camii		
 3858930	2798790			
+3859006	2707498	Irmak Mahallesi Dere Camii		Dr. Burhan Özfatura Cd. No:7، Menemen
 3859256	2787206			
-3859602	2707846			
+3859602	2707846	Kazım Karabekir Camii		
 3859856	2706165	Atatürk Mahallesi Cami		
 3860068	2707546	Bahçeli Evler Camii		
 3860123	2708076	Safa Cami		
 3860169	2708806	Cami		
 3860303	2706865	Safa Camii		İzmir
+3860344	2707525	Esatpaşa Bahçelievler Camii		Menemen
 3860383	2709193			
 3860510	2759884			
+3860604	2706912	Çerkez Camii		Cezayir Sk. 35 B، Menemen
 3860608	2741913	Lale Paşa Camii		Manisa
 3860667	2747367	Cami		
 3860669	2707384	Yeni Cami		
@@ -752,21 +862,25 @@
 3860701	2742214	İvaz Paşa Camii		
 3860702	2738641			Manisa
 3860712	2787102			
+3860768	2706894	Çınarlı Camii		Çınarlı Sk. No:13، Menemen
 3860776	2708118	Erginler Camii		
 3860813	2743010	Ulu Camii		Manisa
 3860818	2706447	Cami		
 3860843	2741924	Hacı Yahya Camii		
 3860864	2742024	Karaköy Attar Hoca Camii		
 3860869	2706599	Mehmetpaşa Camii		İzmir
+3860874	2741065	Manisa Hafta Sultan Camii		Yunusemre
 3860889	2742675	Ali Bey Camii		
 3860910	2716206			
 3860912	2743330	Göktaşlı Camii		
+3860950	2741779	Karakoy Haci Yahya Camii		Izmir Caddesi، Manisa
 3860985	2742900	Muradiye Cami		
 3860995	2741521	Şeyh Fenari Camii		
+3861003	2742640	İlyas Bey Camii		Şehzadeler
 3861014	2742354	İbrahim Çelebi Camii		
 3861021	2707391	Kasımpaşa Garaj Camii		İzmir
 3861027	2709405	Cami		
-3861036	2741068			
+3861036	2741068	Manisa Merkez Akmescit Camii		
 3861082	2742724	Sultan Camii		Şehzadeler/Manisa
 3861114	2743294	Çeşnigir Cami		
 3861130	2742017			
@@ -776,11 +890,13 @@
 3861285	2743415	Hatuniye Cami		
 3861289	2746428	Cami		
 3861290	2743709	Nişancı Paşa Cami		
+3861318	2742999	Hıfzıbey Camii		Ltb Manisa, İzmir Caddesi 9A، Şehzadeler
 3861376	2742341	Kısık Cami		Manisa
 3861415	2743895	Alaybey Camii		
 3861456	2741776	Malta Cami		Manisa
 3861495	2740373	Saruhanbey Camii		
 3861514	2743761			
+3861535	2735929	Osb Camii		Organize Sanayi Bölgesi، Yunusemre
 3861545	2741295	Cami		
 3861555	2745895	Cami		
 3861578	2742795	Yarhasanlar Camii		
@@ -793,6 +909,7 @@
 3861737	2736576	MOSB Camii		
 3861749	2744019	Cami		
 3861783	2739331	Cami		
+3861807	2740897	Hıfzıbey Camii		Ltb Manisa, İzmir Caddesi 9A، Şehzadeler
 3861823	2737701	Cami		
 3861827	2740758			
 3861905	2745133	Cami		
@@ -800,15 +917,17 @@
 3861936	2732366	Cami		
 3861936	2739809	Cami		
 3861946	2746545			
-3861959	2745828			
+3861959	2745828	Akpınar Camii		
+3861965	2745429	Kirtik Camii		Şehzadeler
 3862051	2743636	İstasyon Yiğitbaş Camii		
 3862067	2744859	Cami		
 3862095	2714698			
 3862105	2746200			
 3862168	2713681			
 3862177	2745498			
+3862180	2740302	Manisa Yunus Emre Laleli Camii.		Yunusemre
 3862208	2743075			
-3862249	2742031			
+3862249	2742031	Barbaros Mahallesi Aliağa Camiin		
 3862302	2741481			
 3862305	2740705	Altınçukuru Cami		
 3862343	2746118			
@@ -818,7 +937,7 @@
 3862463	2739393	Cami		
 3862489	2704396	Maltepe Yolu Cami		
 3862530	2741483			
-3862633	2737575			
+3862633	2737575	Ayakkabıcılar Camii		
 3862680	2739782			
 3862698	2714905			
 3862876	2727156	Yukarı Cami		
@@ -835,6 +954,7 @@
 3863538	2739134	Cami		
 3863739	2727908	Akgedik Camii		
 3863803	2737068			
+3863897	2781938	Yukarı Camii		Saruhanlı
 3863981	2712588			
 3864068	2792798			
 3864074	2711663	Haykıran Cami		
@@ -848,23 +968,27 @@
 3865272	2733256			
 3865477	2708148	Yanıkköy Cami		
 3865771	2734707			
-3865859	2733811			
+3865859	2733811	Muradiye çarşı camii		
 3865871	2763782			
 3866174	2744480			
 3866248	2721591			
-3866290	2777747			
+3866290	2777747	Heybeli Camii		
 3866518	2702540	Buruncuk Cami		
 3866745	2724535			
 3866977	2747316	Cami		
-3867134	2774567			
+3867134	2774567	Bedeller köyü Camii		
 3867139	2729161	Cami		
+3867393	2701778	Turkelli Tas Camii Demir Erkek Yatili Kuran Kursu		Menemen
 3867900	2799735			
 3867978	2751709	Cami		
 3868068	2758229			
 3868076	2731006	Üniversite Camii		
+3868267	2758299	Çamlıca Camii		Mütevelli Kasabası، Saruhanlı
 3868301	2772183	Alibeyli Camii		
 3868431	2748833			
 3868479	2767883			
+3868607	2703189	Türkelli Merkez Yeni Camii		Menemen
+3869374	2700724	Helvacı Köyü Taş Camii		Aliağa
 3869608	2711804	Çukurköy Mahallesi Camii		
 3869775	2787063			
 3869968	2702258	Helvacı Camii		
@@ -889,9 +1013,11 @@
 3873311	2747785			
 3873404	2755918	Göçmen Cami		
 3873437	2738795			
-3873470	2757075			
+3873470	2757075	Çarşı Camii		
+3873481	2755977	Çarşı Camii		Saruhanlı
 3873498	2757519			
 3873594	2755214	Cami		
+3873938	2757237	Istasyon Camii Saruhanlı		Saruhanlı İstasyon Mahallesi، Saruhanlı
 3873950	2787854			
 3874260	2739082			
 3874446	2772755			
@@ -901,7 +1027,7 @@
 3874701	2782537			
 3874726	2739456			
 3874924	2739439			
-3875050	2735186			
+3875050	2735186	SÜMbÜLtepe Camİİ		
 3875092	2760241	Hacırahmanlı Çarşı Camii		
 3875272	2721443			
 3875538	2755059			
@@ -920,12 +1046,14 @@
 3877527	2734328			
 3878111	2742532	Sarıbeyler Camii		
 3878246	2764812			
+3878268	2726337	Tarihi Yuntdağ Yenice Mah Camii		45110, Manisa, Türkiye، Yunusemre
 3878512	2741209			
 3879248	2744601			
 3879264	2756797			
 3879476	2736094			
 3879500	2790669			
 3879575	2707267			
+3879588	2707145	Aliağa Karaköy Köyü Camii		Aliağa
 3879855	2746892			
 3879870	2762956			
 3880133	2775181			
@@ -942,6 +1070,7 @@
 3884233	2711839			
 3884287	2714439	Cami		
 3884315	2727708			
+3884414	2727731	Maldan Yeni Camii		Muradiye
 3884446	2786597			
 3884502	2797733			
 3884534	2727910			
@@ -970,30 +1099,35 @@
 3888176	2788981			
 3888231	2759734			
 3888348	2792000			
+3888467	2776104	Şeyhisa CAMİİ Akhisar		ŞEYHİSA MAHALLESİ، Akhisar
 3888515	2706636	Yenişakran Merkez Camii		
 3888635	2777014			
 3888768	2728026			
 3888781	2767454			
 3888867	2768382			
-3888943	2706316			
+3888943	2706316	Yenişakran Hacı Bahriye Ergil Camii		
+3889109	2777461	Şeyhisa CAMİİ Akhisar		ŞEYHİSA MAHALLESİ، Akhisar
 3889272	2778139			
+3889321	2780083	Şahin Hoca Camii		Akhisar
 3889370	2706555	Bölük Camii		
 3889480	2796328			
 3889518	2794818			
-3889616	2779617			
+3889616	2779617	Hilaliye Külliyesi Şahin Hoca Camii		
 3890050	2784783	TOKİ Cami		
 3890386	2782271	Hisar Camii		
-3890516	2784345			
+3890516	2784345	Hz. Osman Camii		
 3890581	2784763			
 3890647	2731970			
 3890675	2782927	Akabe Camii		
 3890695	2719854	Atçılar Camii		
+3890903	2783876	Marangozlar Camii		Akhisar
 3890931	2782603	Vahdet Camii		
 3890971	2782179			
 3891159	2782954	İnciler Camiİ		
 3891175	2782094			
 3891225	2731008			
 3891230	2784192			
+3891341	2781614	Gölet camii		538. Sk. No:75، Akhisar
 3891369	2797165			
 3891519	2783720	Sultan Camii		
 3891570	2734325			
@@ -1018,13 +1152,15 @@
 3892720	2705265	Reşadiye İskele Camii		
 3892796	2784712			
 3892942	2783758			
-3893033	2783212			
+3893008	2784260	Nur Camii ve Kuran Kursu Yaptırma ve Yaşatma Derneği		279. Sokak، Akhisar
+3893033	2783212	Aksa camii		
 3893130	2795539			
 3893171	2784541			
 3893197	2785226			
 3893249	2783989	Çiçekli camii		
 3893473	2790141			
 3893512	2783056			
+3893554	2784803	Hayber Camii		382. Sk. No:95 D:9، Akhisar
 3893776	2783898			
 3893850	2785320			
 3894053	2711847	Örlemiş Köyü Camii		
@@ -1032,10 +1168,11 @@
 3894354	2704875	Kazıkbağlar Camii		1. Kümeevler Sokağı، İzmir
 3894449	2783751			
 3894948	2776626			
+3896116	2782113	Medar Merkez Camii		Akhisar
 3896125	2734933			
 3896137	2781557			
 3896150	2789892			
-3896346	2790339			
+3896346	2790339	Çamönü merkez camii		
 3896646	2763391			
 3896706	2752027			
 3896761	2707152	Küçük Cami		Mustafa Yazıcı Sokağı، i
@@ -1044,4 +1181,5 @@
 3898951	2798865			
 3899072	2787269			
 3899085	2767798			
+3899355	2706490	Tekkedere Köyü Camii		İzmir
 3899600	2731615			

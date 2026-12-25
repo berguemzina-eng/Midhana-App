@@ -1,3 +1,8 @@
+-98918	12034003	Masjid Jami At-Taqwa		Parigi Moutong
+-97644	12031705	Masjid Nurul Iman		Parigi Moutong
+-94012	12027759	Masjid Tindaki		Parigi
+-93457	12020351	Masjid Darut Tauhid Kampal		Jalan Parigi 9، Parigi Moutong
+-93347	12022403	Masjid Nurul Iman		Parigi Moutong
 -88765	12020837	Masjid Al Irsyad		
 -88688	12021972	Masjid urul Da'wah		
 -87479	12021245	Mushola		
@@ -8,8 +13,11 @@
 -86752	12021193	Masjid Nurul Islam		
 -86002	12020896	Masjid At Taqmin		
 -85686	12020221	Masjid Al Huda		
+-82976	12017755	masjid almunawarrah		Jl. Trans Sulawesi، Parigi Moutong
 -81562	12018024	Masjid Al Hidayah		
+-81549	12016457	Musholah Ulil Albab		Jl. Magau Janggo، Parigi Moutong
 -81539	12017230	Masjid Jami Masigi		Parigi Moutong
+-81436	12017774	Musholah Uswatun Hasanah		Parigi Moutong
 -81324	12017464	Masjid An Nuur		
 -81282	12017776	Masjid Darussalam		
 -81271	12017267			
@@ -17,6 +25,7 @@
 -81131	12016929	Masjid Al Syamri		
 -81103	12016729	Masjid Al Iqtida		
 -81043	12017825	Masjid Al Muhajirin		
+-81034	12016584	Musholla RS. Anuntaloko, Parigi		Jl. Sis Al Jufrie، Parigi Moutong
 -80995	12017862	MASJID BAABUSSALAM		Parigi Moutong
 -80900	12017653	Masjid At Taqwa		
 -80845	12017241	Masjid Masigi		
@@ -28,8 +37,16 @@
 -80537	12017554	MASJID ARRAHMAN		
 -80421	12017689	Masjid Nurul Bahri		
 -80104	12017438			
+-80030	12016886	Masjid Daarut Tauhid		Parigi Moutong
+-80021	12016556	Masjid Al-Ittihad		Jl. Trans Sulawesi، Parigi Moutong
+-78935	12015719	Masjid Amalia		Jl. Trans Sulawesi No.127، Parigi Moutong
 -77918	12012453	Masjid Al-Huda		
 -77590	12014206	Masjid Al Fathu		Parigi Moutong
 -77530	12012531	Masjid Qaribon		
 -77332	12013196	Masjid Al Ikhlas		
 -76885	12012760	Masjid Nurul Falah		Parigi Moutong
+-74015	12010785	Masjid Ash-Shobirin Kayu Bura		Jl. Trans Sulawesi No.222، Parigi Moutong
+-72072	12000803	Masjid Al-Amaliyah		Donggala
+-71956	12009989	Masjid Jami Al-Falah		Jl. Trans Sulawesi، Parigi Moutong
+-71155	12008153	Masjid Nurul Gufran		Jl. Parigi - Palu No.16، Parigi Moutong
+-46827	12006275	Masjid Ar Rahma		Paranggi Sulawesi Tengah Indonesia، Parigi Moutong

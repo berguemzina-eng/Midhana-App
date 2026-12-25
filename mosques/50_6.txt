@@ -4,6 +4,7 @@
 5065322	680349	Deutsch-Arabischer Verein Euskirchen e. V.		An der Vogelrute، Euskirchen
 5065989	678124	Türkisch-Islamische Gemeinde zu Euskirchen		Kommerner Straße، Euskirchen
 5066039	679245	Islamischer Bildungsverein und As-Salâm-Moschee Euskirchen		Kölner Straße، Euskirchen
+5069308	664757	Xhamia Abdush Qizmolli e.V		Bachstraße 6، Zülpich
 5076840	611491	Türkischer Integrations- und Bildungsverein Aachen e.V.		Robert-Koch-Straße، Aachen
 5077252	612600	Islamische Gemeinschaft		
 5077302	622687	Diyanet		
@@ -16,11 +17,15 @@
 5077997	622439	Millî Görüş		
 5078300	621777	Integrations-und Bildungsverein in Stolberg e.V.		Schneidmühle، Stolberg (Rhld.)
 5078425	615436	Bosnische Moschee Aachen (Dzemat Aachen)		Josefstraße، Aachen
+5078559	610034	Moschee Al Ihssan Aachen		Grüner Weg 11a، Aachen
 5079111	611407	Mansoor Moschee		Feldstraße، Aachen
 5080003	648744	Rruga Ne Islam		Bonner Straße، Düren
 5080726	650129	Hicret Moschee		
 5080730	649961	Dürener Moschee		Kölner Landstraße، Düren
 5080932	647387	Fatih Moschee		Veldener Straße، Düren
+5081239	648197	Islamischer Bildungsverein und Moschee		Schulstraße 51، Düren
+5081806	647601	Masjid Assalam		Bretzelnweg 10، Düren
+5082197	680953	DITIB Erftstadt Camii (Moschee)		Klosengartenstraße 88، Erftstadt
 5083004	696567	Mimar Sinan Moschee		Hubertusstraße، Wesseling
 5083200	612418	Suffa		Morsbacher Straße، Würselen
 5083358	692068	Islamisches Gemeindezentrum Brühl e.V. (Brühler Moschee)		Bergerstraße، Brühl
@@ -37,11 +42,14 @@
 5090097	668296	DITIB Türkisch Islamische Gemeinde zu Sindorf e.V.		Bodelschwinghstraße، Kerpen
 5090880	616867	Fatih Camii - Moschee		Herzogenrather Weg، Baesweiler
 5091001	680423	Türkisch-Islamische Gemeinde zu Frechen e.V.		Alte Straße، Frechen
+5091655	614316	Moschee Übach-Palenberg		Grüner Weg 23، Übach-Palenberg
 5091689	671625	Deutsch-Arabischet Kulturverein Horrem		
 5091869	696286	Veysel-Karani-Moschee		
 5092073	694114	Abubakr Moschee		Höninger Weg، Köln
 5092334	695512	Hoca Ahmet Yesevi Moschee		Kartäuserwall، Köln
 5092458	619955	Hos Geldiniz		Wolfsgasse، Baesweiler
+5092787	693891	Barbaros Moschee		Kyffhäuserstr. 26، Köln
+5092982	620491	Mosquée Abou Bakr Sadik		Am Bauhof 8، Baesweiler
 5093224	699630	Taqiyyu'd-Din al-Hilali Moschee		
 5093435	697283	Moschee Deutz		
 5093531	669646	Bergheimer Moschee		Fischbachstraße، Bergheim

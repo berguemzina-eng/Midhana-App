@@ -1,13 +1,22 @@
+4904839	659725	Mosquée Mohsinine Faulquemont		4 Rue Émile Houpert، Faulquemont
+4910027	622241	Grande Mosquée de Metz		12 Bd Dominique François Arago، Metz
+4911066	686513	Mosquée El Hijra de Farébersviller		Farébersviller
+4911176	617712	Bismillah Masjid		Akhtar Colony، Metz
+4911636	622876	Mosquée de Borny		55 Boulevard d'Alsace، Metz
 4911740	686725	Mosquée El Hijra		
 4911838	618912	Mosquée de Metz CIMG		
-4912011	621349			
+4912011	621349	Diyanet Camii		
 4912021	618326	Mosquée de la Paix		
 4913097	676915	Mosquée Tabligh	مسجد التبليغ	
 4914753	616208	Mosquée Clémence de Woippy		
-4916983	693976			
+4916983	693976	Mosquée Annasr		
 4917185	693312			
 4917396	694116	Ar-Rahma		
 4917835	647431	Mosquée de Boulay		Rue du Général de Rascas
+4918185	689014	Masjid Alkabir de Forbach		208 Rue Nationale، Forbach
+4918445	689046	Mosquée Selimiye Camii		14a Rue des Moulins، Forbach
+4919981	615745	Grande Mosquée de Maizieres-lès-Metz		25c Rue de Verdun، Maizières-lès-Metz
+4921902	681917	Kocatepe Mosque		Mittelstraße 1، Völklingen
 4922574	601595	Association Salama		
 4923517	697606	Moschee der DITIB Merkez Camii Saarbrücken		Goebenstraße، Saarbrücken
 4923742	696780	Bilal Moschee		
@@ -15,19 +24,24 @@
 4924608	694387	Islamische Gemeinde Saarland		
 4924658	683825	Selimiye Moschee		Schaffhauser Straße، Völklingen
 4924900	690464	IGMG Ulu Camii		Theodor-Körner-Straße، Völklingen
-4925112	685691			Moltkestraße، Völklingen
-4932876	613478			
+4925112	685691	Völklingen Moschee		Moltkestraße، Völklingen
+4930815	610316	Mosquée de Fameck		Rue du Général Henry، Fameck
+4932543	604941	Mosquée Okba Ibn Nafaa		157 Rue de Verdun، Hayange
+4932876	613478	Mosquée Bilal de Florange		
 4932979	674696	Alsahraa Versammlung e.V.	جامع الزهراء	Thirionstraße، Saarlouis
 4934626	618497			
 4935280	672843	Muslimische Gemeinde Saarlouis (MGS) e.V.		Marktstraße، Dillingen/Saar
 4935541	672509	DITIB Türkisch-Islamische Gemeinde e. V.		Gathmannstraße، Dillingen/Saar
 4937062	615174			
 4943987	685757	Mevlana Camii		Zerrstraße، Schmelz
+4944489	664077	Islamschule Moschee		Josefstraße 79، Merzig
 4959684	613479	Le Juste Milieu		
 4962429	603756	Centre Culturel Islamique		
 4970365	657952	Haci Bayram Camii		Dammstraße، Konz
 4970825	658760	Albukhary Moschee		Brunostraße، Konz
+4974804	610380	Masjid Hamza Ben Abd El mottalib ,مسجد حمزة بن عبد المطلب بوسعادة		Cité 20 Aout، Mersch
 4975005	662473	Islamisches Kulturzentrum Trier e.V.		Luxemburger Straße، Trier
+4975913	611735	Masjid Hamza Ben Abd El mottalib ,مسجد حمزة بن عبد المطلب بوسعادة		Cité 20 Aout، Mersch
 4976571	664786	Imam Husain Verein e.V.	جمعية الإمام الحسين	
 4987138	615890	Centre culturel islamique Nordstadt		
 4996857	652420	Bitburger Moschee		Auf dem Stock، Bitburg

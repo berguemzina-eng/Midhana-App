@@ -1,3 +1,7 @@
+958160	828705	Sahaabah Mosque Kafanchan.		Anguwan Rumada، Kafanchan
+958310	828957	Kafanchan Central Mosque		Sokoto Rd، Kafanchan
+958559	829052	Central Mosque Kafan		Kafanchan
+984870	890119	Masjidu Ihya'issunnah		Jos Plateau State، Jos
 989237	888824	Jan block		
 990753	889332	Mosque		
 990811	889488	Mosque		
@@ -61,6 +65,7 @@
 992104	889558	Akhbar Ud -deen society of Nigeria		dilimi street jos، Jos
 992235	889578	Massallaci Yan Gwan gwan		yan gwan gwan، Jos
 992240	888730	Central Mosque		
+992244	889182	Yantaya Mosque Jos		Jos
 992248	890382	Massallacin Sule Fanta		Dutse uku
 992306	889768	Massallaci kufar gidan Alhaji yahaya deen		corona Nassarawa
 992339	890404	Massallacin Mallam Ibrahim		Yan karya street
@@ -74,6 +79,7 @@
 992870	890151	Sheikh Dahiru Usman Bauchi Mosque		Duwala Nassarawa jos North
 992921	890249	Massallaci mai Allo		Duwala junction nassarawa
 992958	888812	Ali Kazaure Mosque		Zaria Bypass، Jos
+992959	888705	Central Mosque Jos		Masallacin Juma'a Street, Jos، Jos
 993868	889325	Massallacin kosai uku		Yan zuma، Jos
 993972	889254	Massallacin Da'ira Rafin yan kuza		Angwan rogo، Jos
 994057	889155	Massallacin Alhaji Misiya		Angwan rogo
@@ -122,6 +128,7 @@
 995551	887670	Massallacin Mallam Umar		febuna، Jos
 995580	887699	Massallacin Alhaji Nazeero		febuna، Jos
 995590	887719	Massallacin Prof. Umar		febuna، Jos
+995642	889202	Masjidu Abuhuraira		Jos
 995644	887632	Massallacin Sani Hadith		febuna
 995689	887748	Massallacin Mallam Sagir		febuna، Jos
 995760	887788	Massallacin Alhaji Bala		ubiel، Jos

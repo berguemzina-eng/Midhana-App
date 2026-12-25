@@ -1,4 +1,4 @@
--699996	11038750			Semarang
+-699996	11038750	Masjid & Pondok Ldii Simongan Semarang		Semarang
 -699995	11038372	Musala Miftakhul Huda		Semarang
 -699995	11044567	Masjid Al-Ikhsan		Semarang
 -699994	11044218	Masjid Al - Mubarak		Semarang
@@ -20,6 +20,7 @@
 -699945	11041586	Masjid Baiturrochim		Semarang
 -699944	11039096	Musala Al Muttaqin		Semarang
 -699941	11042727	Musala Al-Haromain		Semarang
+-699938	11030412	Masjid Attasyrif Warrohman		Semarang Kota
 -699933	11042050	Masjid Miftahul Huda		Semarang
 -699931	11046947	Masjid Ali Usman		Semarang
 -699927	11039219	Masjid Ar Ridho		Semarang
@@ -59,8 +60,10 @@
 -699858	11033238	Musala Baitul Al Latif		Semarang
 -699856	11043809	Musala Al-Barokah		Semarang
 -699852	11045600			Semarang
+-699851	11035899	Masjid Baitul Huda		Jl. Raya Klampisan، Semarang Kota
 -699849	11033739	Musala Darul Huda		Semarang
 -699847	11040608	Masjid Al Ikhlas		Semarang
+-699846	11067619	Masjid Baitur Rosyidin		Grobogan
 -699843	11047678	Musala Al Hidayah		Semarang
 -699836	11033452	Masjid Miftahul Jannah		Semarang
 -699836	11043935	Masjid An - Nur		Semarang
@@ -70,7 +73,9 @@
 -699832	11043115	Masjid Al Amien		Semarang
 -699830	11047457	Musala Ar-Rachmat		Semarang
 -699826	11034621	Musala Baitus Syukur		Semarang
+-699822	11044614	Masjid Taqwa Halmahera		Jalan Taman Maluku، Semarang Kota
 -699821	11037596	Musala Al Hudha		Semarang
+-699821	11042916	Masjid Al-Bahri Pip Semarang		Jl. Singosari Raya، Semarang Kota
 -699812	11045726	Masjid Jami Baitul Muttaqin		Semarang
 -699808	11034339	Musala Nurul Qolbi		Semarang
 -699808	11039971	Masjid Al Muttaqin		Semarang
@@ -81,6 +86,7 @@
 -699794	11034106	Masjid Al-Mukhtarom		Semarang
 -699794	11043056	Masjid Ar Rohman		Semarang
 -699793	11037449	Musala Al Aziz		Semarang
+-699790	11007214	Masjid An Nur		Krajan ,Sidomukti, Weleri, Jawa Tengah, Indonesia، Kendal
 -699789	11041142	Musala An Nafi		Semarang
 -699785	11047174	Masjid Nurul Ikhlas		Semarang
 -699784	11036492	Masjid Jami' Al - Fatah		Semarang
@@ -90,6 +96,7 @@
 -699774	11035494	Musala Al Ikhlas		Semarang
 -699773	11032238	Masjid Baitussalam		Semarang
 -699772	11034883	Musala		Semarang
+-699768	11033566	Musholla Al Anwar Bringin Semarang		Jl. Beringin Rejo, Barat, Bringin, Kec. Ngaliyan, Kota Semarang, Jawa Tengah، Ke
 -699763	11048646	Musala Darul Ihman		Semarang
 -699761	11048295	Masjid Nurut Tawabbin		Semarang
 -699753	11035563	Musala At Taqwa		Semarang
@@ -107,10 +114,13 @@
 -699735	11035123	Masjid At Taqwa		Semarang
 -699735	11037542	Musala Al Barokah		Semarang
 -699729	11032842	Musala		Semarang
+-699729	11058548	Masjid Baitul Muttaqien		Demak
 -699727	11034122	Musala Al Ihsan		Semarang
 -699721	11034691	Musala		Semarang
 -699719	11044876	Masjid Al-Ikhlas		Semarang
 -699715	11034264	Masjid Baitul Muttaqin		Semarang
+-699712	11040244	Masjid Al Iman		Jl.TAMPOMAS UTARA I، Semarang
+-699711	11039594	Masjid Agung Jawa Tengah - Semarang		Semarang
 -699711	11040413	Masjid At-Taubah		Semarang
 -699706	11047245	Masjid Madyo Mangunkarso		Semarang
 -699705	11043167	Masjid Ad Tahir Noeri		Semarang
@@ -121,6 +131,7 @@
 -699695	11037667	Mushala		Semarang
 -699694	11043548	Masjid Al-Ikhlas		Semarang
 -699693	11037433	Masjid Miftahul Huda		Semarang
+-699692	11049402	Masjid Jami' Ismail Godo		perbatasan dengan semarang dan, Masjid ini berada di rt 12 rw 2. kampung Godo. d
 -699690	11038878			Semarang
 -699689	11036749	Musala Al-Hidayah		Semarang
 -699688	11045921	Musala Al Ma'Arif		Semarang
@@ -136,6 +147,7 @@
 -699658	11047611	Musala Baitul Rosyid		Semarang
 -699657	11033337	Musala Al Firdaus		Semarang
 -699656	11047956	Musala As Salaam		Semarang
+-699655	11038008	Masjid Islamic Centre		Jalan Abdul Rahman Saleh 285، Semarang
 -699653	11032422	Masjid Nurul Hidayah		Semarang
 -699652	11042323	Masjid Jami' Al Istiqomah Kusumawardani		Semarang
 -699649	11034783	Musala Ar - Rahman		Semarang
@@ -152,6 +164,7 @@
 -699615	11038614	Musala Al Hikmah		Semarang
 -699612	11045748	Musala		Semarang
 -699608	11036722	Musala Al - Huda		Semarang
+-699607	11040985	Masjid Affa Ulya Estetika		Jl. Letnan Jenderal S. Parman No.2b، Semarang Kota
 -699606	11033230	Musala Baitus Salam		Semarang
 -699606	11047208	Masjid Baitul Muttaqin		Semarang
 -699596	11042789	Masjid Diponegoro		Semarang
@@ -163,6 +176,7 @@
 -699577	11039748	Musala Al Hidayah		Semarang
 -699575	11039558	Musala Assajdah		Semarang
 -699574	11048117	Musala An Nur		Semarang
+-699573	11042868	Masjid Diponegoro Undip		Jalan Atmodirono 11، Semarang
 -699568	11034539	Musala Al-Ikhlas		Semarang
 -699566	11045280	Masjid Sabilul Muttaqin		Semarang
 -699565	11032227	Masjid Al Ishlah		Semarang
@@ -177,10 +191,12 @@
 -699544	11044524	Masjid Al - Muhtadun		Semarang
 -699541	11033238	Musala Al-Muttaqin		Semarang
 -699538	11033156	Musala Al Mubaroq		Semarang
+-699525	11039879	Masjid Agung Jawa Tengah - Semarang		Semarang
 -699524	11047487	Musala Al Barokah		Semarang
 -699523	11032772	Musala Al Hidayah		Semarang
 -699517	11040534	Masjid Nurul Askar		Semarang
 -699516	11013194			
+-699515	11054160	Masjid Ngaluran		Jl. Raya Ngaluran No.16، Demak
 -699513	11042136	Masjid Al Furqon		Semarang
 -699512	11041216	Masjid Al Falah		Semarang
 -699510	11038341	Masjid As Salam		Semarang
@@ -197,10 +213,12 @@
 -699486	11046588	Masjid Nurul Huda		Semarang
 -699484	11040156	Masjid At Taubah		Semarang
 -699481	11037709	Mushala		Semarang
--699481	11046465			Semarang
+-699481	11046465	Masjid Daarus Salam		Semarang
 -699480	11042520	Masjid Baitul Ilmi		Semarang
 -699472	11044771	Musala Daarunnajah		Semarang
 -699470	11039478	Masjid Al Istiqomah		Semarang
+-699464	11009251	Masjid At-Taqwa Tejorejo		Patembon, Tejorejo، Kendal
+-699461	11040450	Masjid Baitul Amin		Jalan Gisik Sari II 18، Semarang Kota
 -699457	11036795	Musala Al-Ikhlas		Semarang
 -699449	11034275	Musala Al-Falaah		Semarang
 -699447	11038467	Musala Baitussalam		Semarang
@@ -214,6 +232,7 @@
 -699433	11045022	Musala Nurul Huda		Semarang
 -699429	11039895	Musala Al Hidayah		Semarang
 -699426	11046364	Masjid An Nur		Semarang
+-699419	11042170	Masjid Al Kautsar		Kantor Telkom, Jl. Pahlawan No.10 lt 1، Semarang Kota
 -699417	11041889	Masjid At Taqwa		Semarang
 -699411	11047297	Musala Al Ikhlas		Semarang
 -699409	11039588	Masjid Al Iman		Semarang
@@ -225,6 +244,7 @@
 -699397	11046135	Musala Al Barokah		Semarang
 -699392	11034689	Masjid Nurul Iman		Semarang
 -699392	11040366	Masjid Nurul Huda		Semarang
+-699389	11043452	Masjid SMA Islam Sultan Agung Semarang		Jalan Mataram 657، Semarang Kota
 -699386	11049700	Musala		Semarang
 -699381	11039283	Musala Baitul Hakim		Semarang
 -699381	11040027	Musala Assalam		Semarang
@@ -232,6 +252,7 @@
 -699380	11037425	Musala At Taqwa		Semarang
 -699378	11045382	Musala Nurul Qomar		Semarang
 -699378	11048258	Musala Al Muhajirin		Semarang
+-699375	11041296	Masjid Al-Istiqomah		Jalan Gergaji 4، Semarang Kota
 -699374	11032082	Masjid Al-Jihad		Semarang
 -699372	11036279	Masjid Al - Ichsan		Semarang
 -699368	11033261	Musala As-Syafa'at		Semarang
@@ -300,6 +321,7 @@
 -699213	11032540	Musala At-Tin		Semarang
 -699211	11038853	Musala Assalam		Semarang
 -699207	11036697	Musala Al Istiqomah		Semarang
+-699206	11039742	Masjid LDII Baiturrosyidin Bongsari		Semarang Kota
 -699202	11039949	Masjid Jami At Taqwa		Semarang
 -699202	11041535	Masjid As Salam		Semarang
 -699196	11042882	Masjid Al Furqon		Semarang
@@ -311,6 +333,7 @@
 -699178	11038922	Masjid Al Hidayah		Semarang
 -699178	11047635	Masjid Nurul Qomar		Semarang
 -699176	11034325	Musala Min Fadli Robbi		Semarang
+-699172	11065638	Mushola Al-Amin Klatak		Gang Ruwet Wetan Lapangan، Grobogan
 -699168	11038374	Masjid Al Huda		Semarang
 -699168	11040393	Masjid Nurul Iman		Semarang
 -699168	11044725	Masjid Jami Roudlotul muhtadin		Semarang
@@ -325,12 +348,17 @@
 -699149	11045097	Masjid Baitul Mubarak		Semarang
 -699149	11046139	Musala Darul Iman		Semarang
 -699147	11035973	Musala An - Nur		Semarang
+-699145	11057193	Masjid Baitur Rohim		Sidokumpul, Guntur، Demak
 -699134	11048608	Musala		Semarang
 -699133	11032682	Musala Nur Falakh		Semarang
 -699133	11049121	Musala Al-Istiqomah		Semarang
 -699132	11009854			
+-699129	11034861	Musholla FEBI UIN Walisongo		Semarang Kota
+-699127	11084782	Masjid Salangamer		Pati
+-699124	11042073	Masjid Al-Adab		Jl. Simpang Lima، Semarang Kota
 -699123	11032789	Musala Al-Badar		Semarang
 -699123	11043110	Masjid Jami' Al Fatah		Semarang
+-699123	11044803	Masjid Agung Jawa Tengah		Jalan Gajah Raya، Semarang
 -699122	11047295	Musala Nurul Qomar		Semarang
 -699121	11037625	Masjid Nurul Hidayah		Semarang
 -699119	11036186	Musala Al - Jannah		Semarang
@@ -339,12 +367,14 @@
 -699112	11045602	Musala Al Muhsin		Semarang
 -699112	11047867	Musala		Semarang
 -699110	11044247	Musala Al - Fadilla		Semarang
+-699109	11041619	Masjid Sunan Pandanaran		Jalan Mugas Dalam II 4، Semarang Kota
 -699108	11044481	Masjid Al - Hikmah		Semarang
 -699104	11037094	Musala As Salam		Semarang
 -699100	11035122	Musala Raudlatut Jannah		Semarang
 -699092	11047734	Musala At Taubah		Semarang
 -699086	11032476	Musala		Semarang
 -699086	11036836	Musala An - Nur		Semarang
+-699084	11083543	Masjid Dk Ngandong		Pati
 -699082	11040718	Masjid Sehati		Semarang
 -699082	11046747	Musala Istiqlal		Semarang
 -699081	11032326	Masjid Al-Ikhlas		Semarang
@@ -362,6 +392,7 @@
 -699050	11044623	Musala Miftakhul Hidayah		Semarang
 -699048	11039327	Masjid Darussalam		Semarang
 -699047	11036719	Musala Al Ikhlas		Semarang
+-699047	11046382	Masjid al amin dalam kajian mualaf semarang		Jl. Graha Mukti Raya No.336، Semarang Kota
 -699046	11031497	Musala Darul Muttaqin		Semarang
 -699042	11044189	Masjid Miftahul Jannah		Semarang
 -699041	11036606	Musala Al Hikmah		Semarang
@@ -370,6 +401,7 @@
 -699035	11048715	Musala Baiturrahmah		Semarang
 -699032	11038702	Masjid Baiturrochim		Semarang
 -699031	11048063	Masjid Jami Nurul Huda		Semarang
+-699024	11007375	Masjid Al-Ikhlas		Kendal
 -699023	11049547	Musala		Semarang
 -699020	11050116			Semarang
 -699018	11049080	Musala		Semarang
@@ -398,6 +430,8 @@
 -698979	11034957	Musala Baitur Ridwan		Semarang
 -698976	11039022	Masjid At Taqwa		Semarang
 -698975	11047850	Masjid Miftakhul Ibad		Semarang
+-698973	11017155	Masjid Sumbersari		Unnamed Road، Kendal
+-698970	11042298	Masjid Raya Semarang		Semarang
 -698966	11036294	Masjid Sirojuddin		Semarang
 -698963	11031717	Musala Nurul Huda		Semarang
 -698961	11037680	Masjid Baitul Huda		Semarang
@@ -447,6 +481,7 @@
 -698860	11032364	Musala At-Taubah		Semarang
 -698858	11043307	Musala Dharma Bhakti Al-Ikhlas		Semarang
 -698857	11035029	Musala Baburrahmah		Semarang
+-698856	11008995	Masjid Al-Muttaqin		Jl. Masjid Al Muttaqien Traju Manggungsari، Kendal
 -698851	11036516	Musala Al Falah		Semarang
 -698847	11045430	Musala Al Hadi		Semarang
 -698845	11041616	Musala Mugas		Semarang
@@ -459,9 +494,11 @@
 -698829	11038662	Masjid Baitul Huda		Semarang
 -698829	11048719	Musala		Semarang
 -698822	11036757	Masjid Jami' Nurul Islam		Semarang
+-698815	11036640	Musholla Al Falah		Jl. Siliwangi No.576، Semarang Kota
 -698815	11044517	Musala An - Nur		Semarang
 -698815	11044877	Masjid Miftakhul Huda		Semarang
 -698814	11036095	Musala Al Ikhlas		Semarang
+-698813	11042460	Musholla Al Hidayah		Jalan Kalilangse، Semarang
 -698808	11035789	Musala Al Azhar		Semarang
 -698807	11035484	Masjid Al-Mubarok		Semarang
 -698807	11049598	Musala		Semarang
@@ -491,6 +528,7 @@
 -698755	11044674	Musala Al - Falaq		Semarang
 -698752	11040860	Musala		Semarang
 -698747	11036055	Musala Nurul Huda		Semarang
+-698743	11034222	Masjid Nurul Falaah		ngaliyan، Semarang
 -698738	11042536	Masjid Al Hidayah		Semarang
 -698735	11033121	Musala Miftakhul Iman		Semarang
 -698734	11016871	MABES NIHADLUL FATA		
@@ -526,6 +564,7 @@
 -698653	11037960	Masjid Jami' Baiturrahmah		Semarang
 -698653	11044299	Masjid Al - Ikhlas		Semarang
 -698652	11045798	Masjid Al Ikhlas		Semarang
+-698650	11043941	Masjid Taqwa Al Mukarramah		Jalan Medoho 7، Semarang
 -698646	11039207	Musala Al Ikhlas		Semarang
 -698645	11036754	Masjid Jami Al Muawanah		Semarang
 -698645	11042840			Semarang
@@ -547,6 +586,7 @@
 -698623	11035115	Masjid Al Barokah		Semarang
 -698622	11049731	Masjid Syuhad' Penggaron		Semarang
 -698618	11033742	Musala		Semarang
+-698617	11041376	Masjid Al-Fitri		Aston Inn, Jl. Pandanaran No.40 Lantai 5، Semarang Kota
 -698614	11049824			Semarang
 -698613	11036143	Masjid Jami Baiturrohim		Semarang
 -698608	11041667	Musala Baitussalam		Semarang
@@ -555,6 +595,7 @@
 -698601	11048330	Musala Baiturrahim		Semarang
 -698600	11041470	Masjid Al-Ikhlas		Semarang
 -698598	11048630	Musala Al-Muhajirin		Jalan Bayu Prasetya Selatan IV (Perum. Griya Buana Bangetayu)، Semarang
+-698597	11046051	Masjid Al-Wali		Ketileng، Semarang
 -698596	11033908	Musala Gudang Bulog		Semarang
 -698596	11035573	Musala Nurul Falah		Semarang
 -698595	11033411	Musala Al Falah		Semarang
@@ -582,6 +623,7 @@
 -698543	11034494	Musala		Semarang
 -698542	11036264	Musala Al Zahra		Semarang
 -698540	11038518	Masjid Al Fikri		Semarang
+-698533	11040225	Masjid Jabalul Khoir Purwodadi		Simpang Lima Purwodadi، Semarang Kota
 -698533	11050135	Musala		Semarang
 -698527	11047006	Mushala Al Haq		Semarang
 -698525	11046580	Masjid Baitul Husnal		Semarang
@@ -596,6 +638,7 @@
 -698501	11037609	Masjid Al Hikmah		Semarang
 -698500	11035999	Masjid Al Jannah		Semarang
 -698499	11035904	Musala Darussalam		Semarang
+-698493	11010388	Masjid Sabilun Najah		Cepiring, Cepiring، Kendal
 -698489	11048914	Masjid I'tikaf Baiturrahim		Semarang
 -698488	11039637	Masjid Nurussalam		Semarang
 -698482	11040667	Musala		Semarang
@@ -607,6 +650,7 @@
 -698465	11046607	Musala		Semarang
 -698464	11032380	Musala Al Muhajirin		Semarang
 -698462	11041359	Masjid Al-Muhsin		Semarang
+-698461	11044691	Menara Resto Masjid Agung Semarang		Jalan Gajah Raya، Semarang
 -698460	11042506	Musala Al Barokah		Semarang
 -698458	11048167	Musala Al-Furqon		Semarang
 -698456	11033106	Musala Al-Fattah		Semarang
@@ -644,10 +688,13 @@
 -698386	11033250	Musala An-Nur		Semarang
 -698384	11047075	Musala Ar Rahman		Semarang
 -698382	11035593	Musala Nurul Hidayah		Semarang
+-698381	11036662	Masjid Baituttaqwa Krapyak		Jl. Kurantil I No.142، Semarang Kota
 -698380	11040292	Musala Nurul Ikhlas		Semarang
+-698379	11049921	Mushola Baitus Salam - Arimbas		Penggaron Lor RT:01 RW:01 Genuk Semarang، Semarang
 -698373	11038336	Masjid Al-Ikhlas Pomdam IV Diponegoro		
 -698370	11046775	Musala Al Ihsan		Semarang
 -698369	11033909	Musala		Semarang
+-698368	11007095	Masjid Dayaan Weleri		Kendal
 -698363	11044559	Masjid Agung Jawa Tengah		Semarang
 -698361	11046651	Musala Al Ma'ruf		Semarang
 -698356	11040328	Musala Al Fattah		Semarang
@@ -657,6 +704,7 @@
 -698350	11033535	Musala Al Mu'in		Semarang
 -698347	11037662	Masjid Jami Al Hikmah		Semarang
 -698345	11047887	Musala Al-firdaus		Semarang
+-698338	11043329	Masjid AL-FALAH		Jl. Karang Wulan Timur 27، Semarang
 -698333	11036368	Musala Baitul Makmur		Semarang
 -698330	11048583	Masjid Jami' Baitussodiq		Semarang
 -698329	11035111	Musala At-Taqwa		Semarang
@@ -690,20 +738,24 @@
 -698255	11046704	Masjid (dalam pembangunan)		Semarang
 -698255	11049435	Musala Baitul Makmur		Semarang
 -698249	11048933	Musala Darussalam		Semarang
--698247	11040884			Semarang
+-698247	11040884	Masjid Baitul Ilmi		Semarang
 -698242	11045554	Masjid Al Husna		Semarang
+-698241	11085404	Musholla Al Ikhlas		Sukolilo
 -698237	11041832	Musala Al Hikmah		Semarang
 -698234	11042459	Masjid Al Djalal		Semarang
 -698233	11033542	Musala Al Amin		Semarang
 -698228	11049220	Musala		Semarang
 -698227	11038985	Musala Nurush Shobah		Semarang
 -698227	11045853	Masjid Al Huda		Semarang
+-698226	11006735	Masjid An Nur		Kebonsari, RT.01 RW.10, Penyangkringan Weleri, Krajan, Penyangkringan، Kendal
+-698224	11007746	Masjid Ar Rahma		Jalan Lingkar Selatan Bumiayu Weleri، Kendal
 -698223	11045289	Masjid Baitul Rasyid		Semarang
 -698219	11040071	Masjid Nurul Islam		Semarang
 -698216	11036889	Masjid Al Muhajirin		Semarang
 -698215	11046336	Masjid Miftahul Huda		Semarang
 -698214	11031910	Musala At-Taqwa		Semarang
 -698213	11047940	Musala Attaqwa		Semarang
+-698210	11015272	Masjid Baitul Rohim		Desa Margomulyo، Kendal
 -698209	11042839	Masjid Baitunna'im		Semarang
 -698209	11043023	Musala At-Taqwa		Semarang
 -698199	11039703	Masjid Baitul Atiq		Semarang
@@ -714,6 +766,7 @@
 -698184	11044020	Masjid Alhikmah Kridangga		Semarang
 -698182	11044965	Musala Al-Huda		Semarang
 -698178	11042002	Masjid An Nuur		Semarang
+-698174	11034396	Masjid Al Mulani		Jalan Tapak Raya، Semarang
 -698172	11036755	Masjid Baitussalam		Semarang
 -698172	11040286	Masjid Al Hurru Wattaqwa		Semarang
 -698172	11046501	Masjid Al Ikhlas Kawung		Semarang
@@ -735,7 +788,7 @@
 -698132	11049064	Musala Al-Mustajabah		Semarang
 -698130	11041432	Musala		Semarang
 -698129	11031681	Musala Nurul Huda		Semarang
--698128	11046213			Semarang
+-698128	11046213	Masjid Baitun Hikmah		Semarang
 -698126	11035357			Semarang
 -698125	11039016	Masjid Baitul Muttaqin		Semarang
 -698124	11048791	Musala		Semarang
@@ -744,10 +797,12 @@
 -698110	11040512	Masjid Annur		Semarang
 -698110	11045594	Masjid Sunan Kalijaga		Semarang
 -698109	11042962	Musala Al Ikhlas		Semarang
+-698107	11007334	Masjid Tempel		Kendal
 -698105	11058118			
 -698101	11049970	Musala		Semarang
 -698098	11039044	Musala Baitul Huda		Semarang
 -698098	11040786	Masjid Al-Ichsan		Semarang
+-698094	11043962	Mushola AT TAQWA		Semarang Kota
 -698087	11045018	Musala		Semarang
 -698086	11047356	Musala Nurul Muqorrobin		Semarang
 -698085	11048122	Musala Darunnajah		Semarang
@@ -785,8 +840,10 @@
 -698009	11047902	Musala		Semarang
 -698006	11044960	Musala Nurudh Dholam		Semarang
 -698005	11040061	Masjid At Ta'lim		Semarang
+-698000	11023435	Masjid Al-Huda Gelung		Jalan Tol Pejagan-Pemalang، Kendal
 -697994	11033341	Masjid Baitul Muttaqin		Semarang
 -697990	11041757	Masjid Al-Riyad		Semarang
+-697987	11039494	Masjid Jami Syafaah		Semarang
 -697986	11036590			Semarang
 -697985	11042862	Masjid Jami Al Jihad		Semarang
 -697982	11039235	Masjid Nurul Huda		Semarang
@@ -807,6 +864,7 @@
 -697926	11048600	Musala Al-Islah		Semarang
 -697924	11039836	Masjid Syahidin		Semarang
 -697922	11045638	Masjid Al Mawaddah		Semarang
+-697920	11041327	Masjid At-Taqwa		Jl. Sekayu Kramat Jati، Semarang Kota
 -697916	11040414	Masjid Al-Anam		Semarang
 -697916	11049241	Musala		Semarang
 -697915	11045231	Masjid Roudlotul Ikhlas		Semarang
@@ -820,6 +878,7 @@
 -697897	11037659	Masjid At Taqwa		Semarang
 -697893	11044984	Masjid Roudlotul Muttaqin		Semarang
 -697892	11050061	Musala		Semarang
+-697891	11006949	Masjid Nida'us Salam		Penyangkringan، Kendal
 -697882	11042031	Musala Baitussalam		Semarang
 -697881	11047133	Masjid Miftahul Jannah		Semarang
 -697880	11044822	Masjid Nurul Iman		Semarang
@@ -874,7 +933,7 @@
 -697777	11046924	Musala		Semarang
 -697773	11046255	Masjid As-Salam		Semarang
 -697769	11033057	Musala Al-Ikhlas		Semarang
--697765	11046582			Semarang
+-697765	11046582	Masjid Baitul Mu'minin		Semarang
 -697760	11029413	Masjid Baitussalam		Semarang
 -697760	11031631	Masjid Hidayatullah		Semarang
 -697760	11047890	Musala		Semarang
@@ -902,8 +961,10 @@
 -697704	11043785	Musala Nurul Haq		Semarang
 -697701	11037616			
 -697698	11040271	Masjid Assalaam		Semarang
+-697698	11041619	Masjid Al-Mutaqiin		Jl. Pemuda No.93، Semarang Kota
 -697697	11047304	Musala At-Taubat		Semarang
 -697696	11046529	Musala		Semarang
+-697689	11011308	Masjid Miftahul Jannah		Gubuksari, Rowosari, Dawung, Pagerdawung، Kendal
 -697689	11047993	Musala An-Nur		Semarang
 -697684	11043882	Musala Assa'adah		Semarang
 -697683	11030591	Musala Baitul Ikhsan		Semarang
@@ -912,6 +973,7 @@
 -697670	11050435	Musala		Semarang
 -697668	11029281	Musala At-Taubah		Semarang
 -697668	11043660	Musala Darul Aulad		Semarang
+-697667	11038876	Masjid Al Muttaqin		Jl. Anjasmoro Tengah IV، Semarang Kota
 -697667	11039763	Masjid Al Ma'dan		Semarang
 -697666	11032619	Musala		Semarang
 -697665	11030286	Musala Al-Muflikhun		Semarang
@@ -943,10 +1005,12 @@
 -697602	11033722			Semarang
 -697601	11031713	Musala Baitul Ma'Wa		Semarang
 -697600	11043007	Masjid At-Taqwa		Semarang
+-697598	11059204	Masjid Jami Baitul Izzah		Demak
 -697597	11047482	Masjid Hidayatut Taaibin		Semarang
 -697592	11032747	Musala Al Ikhlas		Semarang
 -697590	11043682	Musala Nurulhidayah		Semarang
 -697590	11044037	Musala At-Tiin		Semarang
+-697587	11047084	Mushola As-Salam		Semarang Kota
 -697587	11049784	Musala Baitussalam		Semarang
 -697585	11040663	Masjid Baiturrachim		Semarang
 -697574	11048257	Musala Assulam		Semarang
@@ -963,14 +1027,17 @@
 -697559	11031770	Masjid Baitul Istiqomah		Semarang
 -697558	11045099	Musala		Semarang
 -697557	11030451	Musala Al-Furqon		Semarang
+-697557	11044588	Pandan sari - Masjid agung jw tengah		Semarang
 -697557	11045828	Masjid Jami' Al Manan		Semarang
 -697555	11038979	Musala Al Ihsan		Semarang
 -697552	11046710	Masjid Al-Mujahidin		Semarang
 -697546	11040436	Masjid Annur		Semarang
 -697546	11044368	Masjid Nurul Ikhlas		Semarang
+-697544	11026492	Masjid Baittul Mutaqin		Kaliwungu
 -697544	11029881	Masjid Baitul Mustaqiem		Semarang
 -697544	11041226	Masjid Al Ikhlash		Semarang
 -697543	11043236	Musala		Semarang
+-697543	11048122	Masjid Ikhwanul Asy'ariyah		Jl. Wolter Monginsidi No.99، Semarang Kota
 -697542	11040315	Musala Nurul Iman		Semarang
 -697540	11043045	Mushalla Al-Fattaah		Semarang
 -697539	11042191	Musala Ar-Ridwan		Semarang
@@ -979,6 +1046,7 @@
 -697532	11029999	Musala Annur		Semarang
 -697531	11045946	Masjid Al Huda		Semarang
 -697530	11046858	Musala		Semarang
+-697530	11071078	Masjid Baitul Mukminin		Logantung, Soko Kidul، Babad
 -697529	11033539			Semarang
 -697525	11040058	Masjid Ar Ridlo		Semarang
 -697521	11030071	Musala		Semarang
@@ -990,6 +1058,7 @@
 -697516	11045374	Masjid Baitul Muttaqin		Semarang
 -697515	11033677			Semarang
 -697513	11039446	Masjid Al Muttaqin		Semarang
+-697511	11047033	Mushola baitussadah		Jl. Bugen Utara، Semarang Kota
 -697510	11045586	Masjid Al-Maimuunah		Semarang
 -697507	11048775	Musala		Semarang
 -697506	11029815	Musala Nur Amal		Semarang
@@ -1010,6 +1079,7 @@
 -697454	11044754			Semarang
 -697451	11040781	Masjid At Taqwa		Semarang
 -697448	11031832	Masjid Ar Raudloh		Semarang
+-697446	11005116	Mushola Baitul Muslimin		Kendal
 -697446	11040504	Musala SD Negeri Bulu Lor		Semarang
 -697445	11045759	Musala Al Muhajirin		Semarang
 -697443	11034375	Musala Al Muqarabi		Semarang
@@ -1022,9 +1092,11 @@
 -697423	11030480	Masjid Al-Muhajirin		Semarang
 -697422	11033815			Semarang
 -697419	11048634	Musala Baitul Makmur		Semarang
+-697418	11024911	Masjid Al-Istiqomah		Jl. Raya Nolokerto - Kaliwungu - Kendal، Kendal
 -697417	11033207	Musala Baitul Taqwa		Semarang
 -697414	11042130	Musala Al-Amin		Semarang
 -697414	11049804			Semarang
+-697414	11053942	Masjid Bulusari		Demak
 -697407	11050247	Musala		Semarang
 -697399	11046857	Musala		Semarang
 -697398	11045162	Musala		Semarang
@@ -1036,9 +1108,11 @@
 -697389	11047008	Musala Darul Islam		Semarang
 -697386	11039257			Semarang
 -697385	11042355	Musala As-Sajidin		Semarang
+-697384	11006715	Masjid An Nur Weleri		Kendal
 -697383	11039622	Musala Al Hikmah		Semarang
 -697383	11047761	Musala Hidayatul Hasanah		Semarang
 -697382	11041884	Musala Al Ghofur		Semarang
+-697381	11041204	Masjid Nurus Salam		Jalan Satriyan, Plumbon, Suruh, Plombokan، Semarang
 -697376	11029325	Musala Al-Ma'wa		Semarang
 -697376	11045191	Musala Al Barokah		Semarang
 -697375	11044869	Musala Fatihul Hidayah		Semarang
@@ -1053,8 +1127,10 @@
 -697349	11042526	Musala Kyai Damar		Semarang
 -697347	11046062	Musala Daarul Hikmah		Semarang
 -697345	11044567	Musala Al - Chazanah		Semarang
+-697344	11006511	Musholla Subulus Salam		Jalan Weleri-Batang 7، Kendal
 -697342	11037964			
 -697340	11049896			Semarang
+-697339	11006195	Musholla Nurul Jadid		Jalan، Kendal
 -697339	11029446	Musala Al-Fadlan		Semarang
 -697339	11040713	Masjid Al Istiqomah		Semarang
 -697338	11049549	Masjid Jami' Baitul Mannah		Semarang
@@ -1062,6 +1138,7 @@
 -697334	11042629	Musala Attaqwa		Semarang
 -697332	11030725	Musala Baitul Mustaqim		Semarang
 -697332	11043054	Musala Nurul Huda		Semarang
+-697331	11003784	Masjid Jam' Al Huda Kutosari Batang		Batang
 -697329	11048616	Masjid Al-Hikmah		Semarang
 -697328	11042984	Musala Langgar Pekojan		Semarang
 -697328	11043164	Musala		Semarang
@@ -1098,10 +1175,11 @@
 -697264	11041842	Masjid Nurul Ikhlas		Semarang
 -697263	11042764	Masjid Baitussalam		Semarang
 -697263	11045203	Masjid Al-Fattah		Semarang
+-697262	11002813	Masjid Jami' Al-Awwabin		Jl. Pantura No.17، Batang
 -697260	11050264	Musala		Semarang
 -697257	11047212	Musala Nurul Hidayah		Semarang
 -697253	11043298	Musala Nurul Iman		Semarang
--697251	11039166			Semarang
+-697251	11039166	Masjid Nurul Hasan Tawang Rajegwesi		Semarang
 -697249	11043736	Masjid Al-Hidayah		Semarang
 -697248	11029169	Musala Nurul Iman		Semarang
 -697247	11041933	Musala Darutta'awun		Semarang
@@ -1112,10 +1190,13 @@
 -697242	11042263	Sarana Peribadatan Masjid Agung Semarang		Jalan Kauman، jl bangunharjo no 108d
 -697242	11047051	Musala		Semarang
 -697241	11030878	Musala		Semarang
+-697240	11029386	Masjid Al-Haibah		Jl. Jend. Urip Sumoharjo، Semarang Kota
 -697240	11048805	Musala		Semarang
 -697238	11031986	Musala Al Huda		Semarang
 -697238	11044681	Musala Nurul Salam		Semarang
 -697238	11046044	Masjid Nurul Hidayah		Semarang
+-697236	11040594	Musholla Al Istiqamah		Jalan Banowati Tengah، Semarang
+-697236	11040701	Masjid Al Hidayah Semarang		Jalan Mustokowen 1، Semarang
 -697236	11044433	Masjid At -Taqwa		Semarang
 -697234	11030629	Musala Al Muttaqin		Semarang
 -697234	11039080	Masjid Baiturrohim		Semarang
@@ -1123,7 +1204,7 @@
 -697229	11034458	Musala Al Muttaqin		Semarang
 -697223	11030239	Musala		Semarang
 -697222	11039859	Musala Al Hikmah		Semarang
--697220	11061460			
+-697220	11061460	Masjid Baitul Hikmah		
 -697217	11038753	Masjid Al Maghfur		Semarang
 -697216	11039704	Musala Darussalam		Semarang
 -697215	11038980	Masjid Al Huda		Semarang
@@ -1131,18 +1212,21 @@
 -697214	11043191	Musala Al-Amin		Semarang
 -697211	11030396	Musala An Nur		Semarang
 -697210	11049846	Musala		Semarang
+-697209	11025471	Mushola Darul Hijroh		Perum Griya Kertomulyo Asri No.B11, RT.6/RW.6، Kendal
 -697209	11030013	Musala An Nur		Semarang
 -697209	11039579	Masjid Nurul Falah		Semarang
 -697208	11029713	Musholla Baitul Ghofur		
 -697208	11041893	Musala Al Kautsar		Semarang
 -697206	11025628			
 -697199	11047564	Masjid Baitus Salam		Semarang
+-697198	11002542	Masjid Al-Munawwir		Jalan Gringsing، Batang
 -697197	11030463	Musala Nurul Falah		Semarang
 -697188	11042728			Semarang
 -697186	11045921	Masjid Al-Amin		Semarang
 -697185	11043034	Musala Nur Huda		Semarang
 -697185	11045584	Masjid Baitul Jannah		Semarang
 -697184	11043355	Masjid Al- Ikhlas		Semarang
+-697182	11006284	Masjid An_Nur Weleri		jl.Dr sutomo، Kendal
 -697181	11046223	Masjid Al-Barakah		Semarang
 -697180	11044453	Musala Al - Mubarokah		Semarang
 -697180	11049551	Masjid Al-Barokah		Semarang
@@ -1150,11 +1234,13 @@
 -697177	11030202	Musala At Taqwa		Semarang
 -697174	11031307	Musala Al Hikmah		Semarang
 -697173	11031962	Musala An Nur		Semarang
+-697173	11077652	Mushola Al-Hisyam		Desa Jenengan Ŕt03/01، Klambu
 -697172	11044703	Musala Al - Ma'ruf		Semarang
 -697171	11040948	Masjid Al Hikmah		Semarang
 -697169	11046546	Masjid Al-Hikmah		Semarang
 -697168	11041534	Masjid Baitul Muslimin		Semarang
 -697168	11046762	Masjid Darussalam		Semarang
+-697162	11006589	Masjid Jami' Darul Muttaqin		Jl. Raya Utama Barat No.282، Kendal
 -697159	11039335	Mushala Mangsahuda		Semarang
 -697159	11043201	Masjid Kp.Utri		Semarang
 -697159	11048172	Musala		Semarang
@@ -1164,6 +1250,7 @@
 -697151	11044652	Musala Al - Hidayah		Semarang
 -697151	11047878	Musala		Semarang
 -697149	11040251	Masjid Al Ikhlas		Semarang
+-697146	11075024	Masjid Al-Muttaqiin		Dukuh.Peluk، Demak
 -697145	11046882	Musala		Semarang
 -697137	11046015	Musala Al Ikhlas		Semarang
 -697136	11039155			Semarang
@@ -1186,6 +1273,8 @@
 -697083	11041396	Masjid Mujahidin		Semarang
 -697076	11030420	Musala Baiturahman		Semarang
 -697073	11039457	Masjid Miftahul Uluum		Semarang
+-697072	11008704	Masjid " AR-RAHMAH " Ngasinan - Weleri		Kendal
+-697072	11022788	Masjid Plantaran		Jalan Srogo، Kendal
 -697071	11048126	Musala Baitul Muhtaj		Semarang
 -697070	11030767	Musala Ar Rohman		Semarang
 -697070	11047346	Musala		Semarang
@@ -1195,19 +1284,23 @@
 -697065	11048243	Musala		Semarang
 -697062	11044228	Masjid Al-Azhar		Semarang
 -697059	11030854	Musala		Semarang
+-697059	11061921	Masjid Annur putitsn		Demak
 -697047	11039631	Masjid Al Madani		Semarang
 -697046	11039237	Musala Al Amin		Semarang
 -697045	11039990	Musala Al Inabah		Semarang
 -697040	11033460	Musala		Semarang
 -697040	11044704	Musala Nurul Iman		Semarang
 -697040	11045818	Masjid Al Hidayah		Semarang
+-697039	11018763	Musholla Miftahul Falah		Kendal
 -697039	11047881	Musala Baitus Sa'adatidaroini		Semarang
 -697036	11045595	Musala Al Wahab		Semarang
+-697029	11006139	Masjid Al Huda Muhammadiyah		Jl. Raya Utama Tengah No.345، Kendal
 -697028	11047618	Masjid Al-Istiqomah		Semarang
 -697028	11048470	Musala		Semarang
 -697025	11045520	Musala Nurul Ikhlas		Semarang
 -697021	11040348	Masjid Al iman		Semarang
 -697016	11029797	Musala An Nur		Semarang
+-697015	11094125	Masjid Soko		Grobogan
 -697011	11044665	Masjid Assahadatain		Semarang
 -697009	11041742	Musala Al Ikhlas		Semarang
 -697003	11049573	Masjid Al-Muhajirin		Semarang
@@ -1224,6 +1317,7 @@
 -696976	11049950	Musala		Semarang
 -696974	11044458	Masjid Nurul Falah		Semarang
 -696972	11048070	Musala Nuruttaqin		Semarang
+-696971	11042284	Masjid Shalahuddin KPP Semarang Timur		Semarang
 -696969	11045437	Musala Barokah Istiqomah		Semarang
 -696968	11030004	Musala Darun Najwa		Semarang
 -696967	11029592	Musala Safinatul Khoirot		Semarang
@@ -1237,6 +1331,7 @@
 -696933	11048307	Musala Al-Barokah		Semarang
 -696932	11041129	Masjid Jami' Hasanuddin		Semarang
 -696930	11045677	Musala		Semarang
+-696929	11001905	Masjid Al-Munawwir		Jalan Gringsing، Batang
 -696928	11042110	Masjid Al Ridho		Semarang
 -696924	11042904	Masjid At-Taqwa		Semarang
 -696923	11049360	Musala Al-Husna		Semarang
@@ -1257,16 +1352,19 @@
 -696878	11047381	Musala		Semarang
 -696878	11049050	Musala Al-Amin		Semarang
 -696876	11048301	musala		Semarang
+-696875	11004559	Masjid Baitussalam		JL. Dales, Bawang، Batang
 -696874	11044809	Musala Roudlotul Jannah		Semarang
 -696872	11029862	Musala Al Muttaqin		Semarang
 -696871	11043269	Masjid Madrodussalikin		Semarang
+-696869	11008834	Masjid Baiturrohman		Ngasinan II, Ngasinan، Kendal
 -696867	11041365	Musala At Taawun		Semarang
 -696861	11041024	Mushola LDII		Semarang
 -696860	11028768	Musala Sabilunnajah		Semarang
 -696853	11041035	Musala LDII		Semarang
 -696852	11029371	Musala Baitussalam		Semarang
 -696852	11040498	Masjid Al Muttaqin		Semarang
--696846	11025495			
+-696846	11025495	Masjid Jabal Nur		
+-696842	11009837	Masjid Al Ittiba		Caruban، Kendal
 -696839	11045590	Musala Roudlotul Jannah		Semarang
 -696834	11049404	Musala Al-Mubawaroh		Semarang
 -696832	11041754	Musala Al-Ikhlas		Semarang
@@ -1286,6 +1384,8 @@
 -696795	11040704	Musala As-Salam		Semarang
 -696794	11029875	Musala Nu Islam Nusantara		Semarang
 -696791	11044980	Masjid Al-Birru		Semarang
+-696788	11006216	Masjid Miftahul Huda		Limbangan, RT.04 RW.02, Karangdowo Weleri, Sawah، Kendal
+-696788	11023596	Masjid Plantaran		Jalan Srogo، Kendal
 -696782	11044791	Musala Al - Munir		Semarang
 -696777	11039285	Masjid Nasima		Semarang
 -696774	11045776	Masjid Nurul Iman		Semarang
@@ -1295,6 +1395,7 @@
 -696757	11042137	Musala Nurul Iman		Semarang
 -696754	11042049	Musala Al Marwah		Semarang
 -696753	11029979	Musala Al Muhlisin		Semarang
+-696752	11063205	Masjid Jami' Annur Tunjungharjo		Tunjungharjo، Tegowanu
 -696749	11046244	Masjid Al-Muhajirin		Semarang
 -696747	11030518	Musala Raudhatul Jannah		Semarang
 -696747	11040648	Musala		Semarang
@@ -1302,6 +1403,7 @@
 -696743	11047801	Masjid Ma'had Ta'zhimus Sunnah		Semarang
 -696740	11023401	MASJID AL MUTTAQIN		
 -696731	11045967	Musala		Semarang
+-696724	11015135	Masjid Al Muttaqin		Kendal
 -696720	11045589	Musala Nur Hidayah		Semarang
 -696719	11041405	Musala Al Falah		Semarang
 -696719	11043478	Musala Baitul Huda		Semarang
@@ -1316,6 +1418,7 @@
 -696693	11041687	Musala Barokah		Semarang
 -696693	11046080	Musala Manbaur Rizqiyah		Semarang
 -696689	11044791	Musala Thoriqul Jannah		Semarang
+-696689	11057030	Masjid Baitut Taqwa Tangkis		Tangkis, Guntur، Demak
 -696686	11029070	Musala Baitul Hikmah		Semarang
 -696685	11040513	Musala Al Huda		Semarang
 -696685	11046705	Masjid Al-Falah		Semarang
@@ -1344,6 +1447,7 @@
 -696630	11042231	Masjid Menara		Semarang
 -696627	11041625	Masjid Kyai Sholeh Darat		Semarang
 -696626	11048062	Musala Nurul Hikmah		Semarang
+-696619	11063815	Musolla Al Huda		Demak
 -696613	11049680			Semarang
 -696610	11047648	Musala		Semarang
 -696609	11042286	Musala Nimatul Toyibin		Semarang
@@ -1367,12 +1471,14 @@
 -696562	11042454	Musala Al Hikmah		Semarang
 -696559	11044905	Musala Baiturrochim		Semarang
 -696556	11043717	Musala Al-Khairat		Semarang
+-696553	11027377	Masjid Jami' Baitul Makmur		Jalan Raya Timur، Kendal
 -696553	11046511	Masjid Jami' Al-Ikhlas		Semarang
 -696552	11040890	Masjid Al Falah		Semarang
 -696552	11046520	Masjid		Jalan Padi Utara Raya
 -696543	11047155	Musala Nurul Mujahadah		Semarang
 -696542	11043269	Musala		Semarang
 -696542	11044187	Musala Al-Islah		Semarang
+-696513	11051807	Masjid Nurussalam		Jalan، Demak
 -696508	11045495	Musala		Semarang
 -696506	11045338	Masjid Nurul Ikhsan		Semarang
 -696499	11043290	Musala Al-Fatah		Semarang
@@ -1382,6 +1488,7 @@
 -696490	11043348	Musala Baitul Makmur		Semarang
 -696477	11041955	Masjid Baitul Makmur		Semarang
 -696473	11049148	Masjid Al-Hikmah		Semarang
+-696468	11016359	Masjid Nurul Yaqin		Kendal
 -696463	11043205	Musala		Semarang
 -696453	11032714	Masjid Istiqomah		Semarang
 -696448	11037430	Masjid Baitusslam		Halte Bus Bandara BRT Trans Semarang، Semarang
@@ -1390,16 +1497,20 @@
 -696443	11047375	Musala Baitur Rohmah		Semarang
 -696442	11041614	Masjid At Taqwa		Semarang
 -696433	11041424	Musala Al-Istiqomah		Semarang
+-696433	11046525	Masjid At-Taqwa		Jalan Sekayu Raya, Sekayu، Semarang
 -696432	11049453	Musala		Semarang
+-696429	11075086	Masjid Baitul Mubarok		gendok balerejo 3، Demak
 -696428	11042083	Musala Al Husainiyah		Semarang
 -696426	11046660	Musala		Semarang
 -696416	11046393	Musala Annur		Semarang
 -696415	11041816	Masjid Al Ikhsan		Semarang
+-696414	11039223	Masjid Ibadurrahman - Semarang Indah		Jl. Madukoro, Perum. Semarang Indah Blok. C/X/1, Kel. Tawangsari, Kec. Semarang 
 -696411	11044782	Musala Baitul Huda		Semarang
 -696410	11048238	Masjid Jami' Al-Hidayah		Semarang
 -696407	11043055	Masjid Az Zahra		Semarang
--696403	11015016			
+-696403	11015016	Masjid Agung Nurut Taqwa Penanggulan,pegandon,kendal		
 -696403	11049627	Musala Baitussalam		Semarang
+-696400	11006535	MASJID Jami' Baitussalam Tegalrejo Penaruban		Kendal
 -696397	11044120	Masjid Jami' Nurul Huda		Semarang
 -696394	11047561	Masjid Jam' Fadlilatuzzaman		Semarang
 -696393	11042023	Musala An Nur		Semarang
@@ -1411,11 +1522,13 @@
 -696379	11050007	Musala		Semarang
 -696370	11048864			Semarang
 -696367	11043871	Masjid Al Imam		Semarang
+-696359	11050932	Masjid Baitussalam Dukuhan		Jl. Dukuhan، Demak
 -696356	11046904	Masjid Baitul Quddus		Semarang
 -696351	11044870	Masjid Az - Zawiyah		Semarang
 -696333	11044647	Masjid Baitul Magfiroh		Semarang
 -696325	11039620	Masjid At Taqwa		Semarang
 -696322	11041535	Masjid Asy Syifa		Semarang
+-696321	11012875	Masjid Darussalam Gebang		Jl. Kyai Gebang، Kendal
 -696320	11047329	Mushola Al-Ikhlas		Semarang
 -696317	11030289	Musala		Semarang
 -696317	11040332	Masjid An Nur		Semarang
@@ -1432,7 +1545,7 @@
 -696266	11003790			
 -696264	11041777	Masjid Jami' Nurul Hikmah		Semarang
 -696264	11042318	Masjid Baitul Makmur		Semarang
--696264	11049850			Semarang
+-696264	11049850	Masjid Nurul Muminin		Semarang
 -696253	11019118	Mushola Baitussyakirin		
 -696250	11047961	Musala Al-Ikhlas		Semarang
 -696246	11044948	Masjid Al - Mabrur		Semarang
@@ -1443,10 +1556,15 @@
 -696227	11047682	Musala		Semarang
 -696213	11042065	Masjid Mutaqqin		Semarang
 -696204	11047030	Musala Baitul Hikmah		Semarang
+-696203	11003035	Masjid Nurul Huda		Batang
+-696203	11085210	Masjid Godongan		RT./03/RW./05، Pati
 -696199	11044392	Masjid Baitul Hidayah		Semarang
 -696195	11049799	Musala Darussalam		Semarang
 -696194	11044552	Masjid Baitut Taqwa		Semarang
+-696190	11085879	Masjid Baitussalam		Dukuh، Pati
+-696185	11025280	Masjid Agung Kaliwungu		Kendal
 -696185	11054391			
+-696180	11018088	Masjid Bait-ul Haq		Kendal
 -696179	11049525	Musala Nurul Falah		Semarang
 -696177	11038579			
 -696176	11030338	Musala		Semarang
@@ -1458,12 +1576,14 @@
 -696161	11040302	Masjid Istiqomah		Semarang
 -696155	11044926	Musala Baiturrochim		Semarang
 -696153	11041882	Musala Darussalam		Semarang
--696152	11020736			
--696140	11025209			
+-696152	11008250	Masjid Jami' Baitus Sholikhin		Raya Montong Sari No.50a، Kendal
+-696152	11020736	Masjid Jami Baitussalam		
+-696140	11025209	Masjid Al-Muttaqin		
 -696138	11042944	Musala Baiturrohman		Semarang
 -696136	11047424	Musala Sirojul Muttaqin		Semarang
 -696136	11071387			
 -696127	11044702	Masjid Darul Muttaqin		Semarang
+-696117	11026447	Masjid Darrul Muttaqin		Kuwayuhan، Kendal
 -696113	11041811	Musala Nur Hidayah		Semarang
 -696108	11044156	Masjid Jami' Baitul Hidayah		Semarang
 -696096	11042834	Musala Al Hikmah		Semarang
@@ -1475,11 +1595,13 @@
 -696076	11041617	Masjid Al Huda		Semarang
 -696069	11047782	Mushola Al-Hidayah		Semarang
 -696066	11048116	Musala		Semarang
+-696055	11006408	Masjid Santren, Pucuksari		Kendal
 -696054	11042012	Musala Nurul Fattah		Semarang
 -696045	11030285	Musala Nurul Huda		Semarang
 -696034	11048031	Musala Nurul Hidayah		Semarang
 -696034	11049803	Musala		Semarang
 -696029	11044048	Musala Al-Ikhlas		Semarang
+-696028	11037859	Masjid Agung Semarang		Semarang
 -696025	11042943	Musala		Semarang
 -696024	11042336	Musala Baitus Salam		Semarang
 -696024	11049141	Musala		Semarang
@@ -1487,6 +1609,7 @@
 -696013	11043741	Mushola Arrohman		Jalan Purnasari Raya I، Semarang
 -696005	11041944	Musala Muqorrobin		Semarang
 -695998	11044399	Masjid Nurul Iman		Semarang
+-695987	11038799	Mushola Al-Bahr		PRPP، Semarang Kota
 -695976	11044465	Musala At - Taubah		Semarang
 -695974	11042523	Masjid Nurul Karomah		Semarang
 -695968	11048073	Musala Miftahul Huda		Semarang
@@ -1494,6 +1617,7 @@
 -695956	11050015	Masjid Nurussalam		Semarang
 -695951	11047888	Musala Baitul Muslim		Semarang
 -695951	11049430	Masjid Jami' Nurul Hasan		Semarang
+-695949	11003944	Masjid Al Mubarok Desa Lebo		Batang
 -695943	11048298	Musala Al-Ikhlas		Semarang
 -695942	11048161	Musala Al-Hikmah		Semarang
 -695940	11041443	Musala Nurul Iman		Semarang
@@ -1531,13 +1655,14 @@
 -695812	11041411	Masjid Rodlotul Mutaqin		Semarang
 -695809	11042700	Musala At Taqwa		Semarang
 -695806	11049990	Musala Sohibul Kahfi		Semarang
--695801	11001498			
+-695801	11001498	Masjid Sabiilul Istiqomah		
 -695801	11044328	Masjid Charul Hidayah		Semarang
 -695800	11050120	Musala		Semarang
 -695798	11041752	Musala Al Mabrur		Semarang
 -695792	11041467	Musala Roudlotul Jannah		Semarang
 -695789	11041541	Musala Nahdlatul Mujahidin		Semarang
 -695774	11043689	Musholla An-Nuur		Jalan Purnasari VI، Semarang
+-695765	11011489	Masjid Jami Al Mubarok		Bandingan Poncorejo-Gemuh، Kendal
 -695764	11041303	Musala Bahrul Mutaqin		Semarang
 -695764	11047945	Musala Nurul Iman		Semarang
 -695763	11041763	Musala Ar Rohmah		Semarang
@@ -1560,6 +1685,7 @@
 -695690	11031419	Musala Miftahul Husda		Semarang
 -695686	11042628	Musala Hidayatur Rohman		Semarang
 -695685	11048128			Semarang
+-695675	11005711	Mushola Ar Rohmat		Jl. KH. Abdul Wahab, RT.02/RW.02، Kendal
 -695675	11041568	Masjid Baitullah Al Madinah		Semarang
 -695675	11044688	Musala Baitul Ma'mur		Semarang
 -695672	11046971	Masjid Jami Al-Fatah		Semarang
@@ -1573,8 +1699,12 @@
 -695639	11042358	Masjid Nurul Bahari		Semarang
 -695637	11024466			
 -695637	11044040	Musala Istiqomah		Semarang
--695631	11050691			Semarang
+-695631	11050691	Masjid Jami Sambiroto Kudu		Semarang
+-695630	11066855	Musholla Roudhotul Ihsan		Demak
+-695630	11070766	Masjid At Taqwa		Botosengon, Dempet، Demak
 -695629	11042651	Masjid Jami' Al Mi'raj		Semarang
+-695626	11093007	Masjid Doplang		Pati
+-695622	11008583	Masjid Ar Rahmah RS Islam Kendal		Kendal
 -695622	11044792	Musala Darussalam		Semarang
 -695619	11047974	Musala Darul Aqidah		Semarang
 -695618	11045575			Semarang
@@ -1590,6 +1720,7 @@
 -695561	11046110	Masjid Hamidun Kosim RSI Sultan Agung		Jalan Kaligawe Raya، Semarang
 -695561	11049121	Musala		Semarang
 -695559	11050420	Musala Al-Ikhlas		Semarang
+-695556	11069765	Masjid Baitul Mustaqin Kecamatan Dempet Kab.demak		Masjid Al Mutaqin، Demak
 -695543	11041846	Masjid Baitul Sukun		Semarang
 -695537	11043049	Musala Baitul Muslimin		Semarang
 -695523	11048388	Musala		Semarang
@@ -1600,6 +1731,7 @@
 -695502	11046795	Musala		Semarang
 -695499	11049750			
 -695498	11049033	Masjid Al-Huda		Semarang
+-695496	11024583	Masjid Agung Kaliwungu		Kendal
 -695496	11031589	Musala		Semarang
 -695491	11044349	Musala Al - Rizal		Semarang
 -695489	11018728	Mushola Baitul Hikmah		
@@ -1621,11 +1753,13 @@
 -695407	11050780	Musala At-Taqwa		Semarang
 -695400	11031843	Musala		Semarang
 -695399	11005673	Masjid Baitut Taqwa		
+-695398	11058857	Masjid Jami Roudhotul Mustqim		RT.04/RW.02، Demak
 -695395	11047613	Masjid Jami' At-Taqwa		Semarang
 -695383	11045025	Masjid Jami' Al - Ittihad		Semarang
 -695378	11048214	Musala		Semarang
 -695372	11043824	Musala Nurul Hidayah		Semarang
 -695366	11031729	Musala		Semarang
+-695363	11047524	Masjid Agung,Demak		Semarang
 -695345	11043619	Musala		Semarang
 -695342	11045155	Masjid Jami Syekh Jumadil Kubro		Semarang
 -695338	11050662	Musala Baitunnajan		Semarang
@@ -1633,28 +1767,38 @@
 -695331	11019141	Masjid Nurul Huda Putatgede		
 -695316	11031834	Musala Raudotul Jannah		Semarang
 -695307	11047056	Musala		Semarang
+-695294	11092771	Masjid KECEH		Pati
+-695278	11023749	Masjid Jami' Baitussyukur		jalan kauman no 5 Rt 2 Rw 3 kumpulrejo, Jl. Kauman No. 5, RT. 02 / RW. 03, Kumpu
 -695275	11043875	Masjid Baitul Huda		Semarang
+-695266	11043066	Masjid Nurul Barqi		Jl. Coaster، Semarang Kota
 -695251	11045195	Musala		Semarang
 -695240	11047914	Masjid Jami' Al-Falah		Semarang
 -695234	11041766	Masjid Baitul Mustaqim		Semarang
+-695227	11023449	Masjid Baitul Munir		Jl. Raya Kaliwungu No.59، Kendal
 -695221	11043838	Musala Nurul Ilham		Semarang
 -695213	11046217			
 -695202	11047718			
 -695198	11050691	Musala		Semarang
+-695189	11048087	Masjid al-Islah		Semarang
 -695179	11047017	Musala		Semarang
 -695173	11045154	Musala Baitussalam		Semarang
 -695173	11054578			
 -695169	11047129	Musala		Semarang
+-695160	11020752	Masjid Al-Muqarrabin		Jl. Purnalaya، Kendal
+-695157	11063058	Masjid Dusun Tempel		Guntur
 -695133	11030680	Masjid Nur Hidayah		Semarang
 -695123	11008941			
 -695123	11010337	Masjid Al Mutaqiem		Jl. Raya Batang-Kendal، kendal
+-695123	11019347	Masjid Baiturrohim		Kendal
 -695114	11047867	Musala		Semarang
 -695110	11018791	Mushola Baitul Ihsan		
 -695106	11026327			
+-695096	11061199	Masjid Al Mi'ad		Masjid Al Miad Donorejo, Lengkong Kulon، Demak
 -695066	11043860	Masjid Jami' Roudhotul Mutaqin		Semarang
 -695063	11018253	Mushola Nurul Huda		
 -695056	11047966	Musala Baitul Fath		Semarang
 -695045	11048140	Musala		Semarang
+-695031	11023260	Masjid Al-Muttaqin		Jl. Raya Kaliwungu No.59، Kendal
 -695028	11043724	Musala Sabiul Naja		Semarang
 -695023	11019034	Mushola Baiturrohim		
 -695008	11076905			
@@ -1665,24 +1809,30 @@
 -694944	11048016	Musala Nurul Huda		Semarang
 -694928	11047085	Masjid Jami' Khoirul Amal		Semarang
 -694925	11043850	Musala Miftahul Kulum		Semarang
+-694902	11005393	Masjid Al Ihsan		Kendal
 -694897	11018871	Mushola Baitul Amin		
 -694892	11018277	Mushola Miftahul Huda		
 -694889	11048144	Musala Nurul Ikhsan		Semarang
+-694888	11051878	Masjid Jami' Al Mujahidin Sayung		Demak
+-694859	11014186	Masjid Hidayatul Ibad		Kendal
 -694851	11043777	Masjid Jami' Sholaha Tambak Mulyo		Semarang
 -694841	11049165	Musala		Semarang
 -694808	11042760	Masjid Jannatul Firdaus		Semarang
 -694806	11044091			
 -694771	11085686			
 -694761	11018141	Masjid Bulugede		Jalan Desa Bulugede، Bulugede
+-694719	11051328	Masjid Darussalam Sayung		Demak
 -694679	11043596	Musala Al Hidayah		Semarang
 -694669	11025064			
 -694658	11043729	Musala Baitul Mukhlisin		Semarang
 -694628	11010810			Jl. Raya Batang-Kendal، kendal
 -694627	11018562	Mushola Baitul Huda		
+-694627	11078677	Masjid Al Mubarok		Area Sawah, Lambangan، Kudus
 -694625	11049218			
 -694619	11043911	Masjid Baitus Salam		
 -694566	11043583	Musala Nurul Furqon		Semarang
 -694549	11022538	masjid muhammadyah		
+-694545	11073500	Masjid Baitul Falah		Slamet, Cangkring, Kunir، Gempoldenok
 -694530	11043665	Masjid Al Itikaf		Semarang
 -694520	11025141			
 -694512	11061739	Mushola Al-Hikma		
@@ -1690,158 +1840,407 @@
 -694464	11043845	Musala Baitul Hidayah		Semarang
 -694460	11049530			
 -694450	11049040			
+-694432	11004126	Masjid Fatma Zahro		Gg. Anom، Batang
+-694428	11020061	Masjid Nurul Huda Trompo		Kendal
 -694424	11043651	Musala Nurul Hikmah		Semarang
 -694417	11049295			
+-694394	11012436	Musholla Baiturrahman johorejo		Kendal
 -694378	11049505			
+-694367	11080036	Mushola Almuttaqin		Dk، Kudus
 -694338	11027203	Masjid Roudlotul Muttaqin Mororejo		
 -694337	11022010			
--694324	11061885			
+-694324	11061885	Masjid Ar-Rahmah Grogol		
 -694323	11061694			
 -694283	11025349			
+-694240	11049265	Masjid Jami' Uswatun Hasanah		Rw 6، Demak
 -694227	11025273			
 -694222	11027482	Musholla Baitul Karomah		
 -694216	11061256			
 -694212	11048944			
 -694206	11050394			
+-694205	11014261	Masjid Baitur Rahman Penjalin		Unnamed Road، Kendal
+-694184	11050623	Masjid Jami'		Masjid Jami' (Purwosari)، Demak
 -694155	11049270			
 -694146	11049136			
 -694042	11050272			
 -694005	11027809	Musholla Baiturrahmah		
+-693993	11007290	Masjid Al Ibrohim		Kendal
+-693987	11025294	Masjid Baiturrohim		kendal، Kendal
 -693982	11077279			
--693813	11012463			
--693668	11091462			
+-693978	11012402	Masjid Sirojul Islah Truko		Kendal
+-693966	11048679	Masjid Baitul Huda		Sriwulan, Sayung، Demak
+-693959	11056853	Masjid Kedunguter		Demak
+-693913	11091615	Masjid Besar Baitul Yaqin Sukolilo-Pati		jl pati Purwodadi Km 27 sukolilo، Pati
+-693850	11061652	Masjid Baitul Mukminin		Klampismalang, Grogol, Central Karang، Demak
+-693813	11012463	Masjid Qofa Tlahab		
+-693812	11013122	Masjid Malik Ibrahim		JL. Desa Truko Kangkung, RT. 03/03, Kangkung، Kendal
+-693755	11021302	Masjid Ketapang		Ketapang krajan، Kendal
+-693734	11012219	Masjid Qoswa Tlahab Kidul		Gang Masjid No.03, RT.02، Kendal
+-693719	11013136	Masjid At-Tuqo		Raya Karangsono No.22، Kendal
+-693676	11073975	Masjid Baitul Izzah		Kramat, Dempet, Area Sawah، Gempoldenok
+-693668	11091462	Masjid Besar Baitul Yaqin Sukolilo-Pati		
+-693663	11010928	Masjid Nurul Huda		Kendal
+-693538	11004539	Masjid Riyadhotul Muttaqin		Jl. Jatipurwo No.2، Kendal
 -693490	11056279			
 -693425	11061269			
+-693392	11075835	Masjid Al Mujahidin		Demak
+-693372	11019770	Masjid Nurul Huda		Kendal
 -693361	11051343			
 -693341	11051274			
+-693223	11004951	Masjid Baitul Muttaqin		Tegalrejo, Rowosari, Krajan، Kendal
+-693221	11015894	Masjid At-Taqwa		Perumahan Patebon Indah، Kendal
+-693169	11017425	Masjid Hidayatul Mubtadin		Boyo Gunung, Patebon، Kendal
 -693166	11021527			
 -693139	11029558	MASJID BAITURRIDLO		
 -693122	11089846			
 -693120	11020188	Musholla		
 -693107	11029699	Masjid AT TAQWA Mororejo		
 -693057	11020290	Musholla		
+-693056	11053772	Masjid Al Ikhlas Onggorawe		Demak
 -692998	11020096	Mushola		
--692917	11082742			
+-692935	11079041	Masjid Bairaturahhim Kalirejo Undaan Kudus		Jalan Babalan، Kudus
+-692917	11082742	Masjid Al Ikhlas		
 -692903	11091681			
 -692902	11005524			
+-692860	11007346	Masjid Baitussalam Balun-Kebonsari		Mbalun Kebonsari، Weleri
 -692843	11065654			
+-692843	11075796	Masjid Jami' Baitul Muttaqin		Wedean, Harjowinangun، Wilalung
+-692827	11016629	masjid baittul izzah		Jln KH Abu Bakar,Kebonharjo,Patebon، Kendal
+-692826	11016766	Masjid Fastabikhul Khoirot		Kendal
 -692789	11030135	Musholla Al Ikhlas Pantai Ngebum		
 -692778	11055258	Masjid Jami' At Taqwa Batu		
 -692739	11082942			
+-692735	11010546	Mushola Baitul Izzah		Kaliyoso, Kendal Semarang Indonesia، Kendal
+-692714	11014439	Masjid Al-Muttaqin		Jalur Pantura No.28, Karangayu, Cepiring، Kendal
+-692689	11061626	Musholla Al Istiqomah		Ds Tlogopandan Kelurahan Karangrejo Kecamatan Wonosalam Kabupaten Demak، Kecamat
+-692650	11010387	Masjid Aqrobuddin		Kendal
+-692635	11015589	Masjid Baitus Salam		Jl. Pantura No.107، Kendal
+-692632	11012068	Masjid Baitussalam		Kendal
 -692626	11009158			
+-692600	11093609	Masjid Baitunnuruddin Gadudero Sukolilo Pati		Jalan Raya Sukolilo، Sukolilo
+-692575	11083029	Mushola Baitul Huda		Gang 3 25، Kudus
+-692541	11069021	Masjid Baitul Manan		Demak
 -692517	11056437	Masjid		
+-692507	11015681	Masjid Sabilun Najah		Cepiring, Cepiring، Kendal
 -692434	11009860			
+-692402	11013947	Masjid Nurul Huda		Jl. Melati، Kendal
+-692296	11020029	Masjid Mujahidin Kendal		Jalan Pemuda Pegulon، Kendal
+-692261	11018121	Masjid At Taqwa SMAN 1 Kendal		Jalan Raya Soekarno Hatta، Kendal
 -692201	11020734	Mushola		
+-692195	11004990	Masjid Miftahussalam		Kendal
 -692194	11023179			
 -692133	11020836	Mushola		
 -692128	11091461			
 -692047	11020293	Masjid Agung Kendal		
 -692024	11004768			
--691931	11059498			
+-691931	11059498	Masjid buyaran		
 -691871	11005326			
 -691869	11059823			
 -691840	11006965			
+-691839	11071514	Masjid Darussalam		Jatisono, Gajah, Jatisono، Demak
 -691836	11004878			
+-691819	11018761	Masjid Islamic Centre		Kendal
 -691784	11005144			
 -691746	11007002			
+-691709	11090779	Masjid Agung At Taqwa		Jl. Utama Baturejo Wotan، Pati
 -691707	11004982			
+-691691	11012332	Masjid Besar H Malik Ibrahim		Kendal
+-691675	11079579	Masjid Jami Baiturrahim		Gg 9، Kudus
 -691659	11097397	Musholla Nurul Huda Jimbaran		gasong، Pati
+-691623	11013577	Masjid Darussalam Tanjung Mojo Kec.Kangkung Kendal		Tanjung Mojo Kangkung Kendal، Kendal
+-691542	11019620	Masjid Baitun Nikmah		Jl. Griya Praja Mukti Blk. E, RT.1/RW.7، Kendal
+-691521	11017412	Masjid Nurul Hidayah Kumpulrejo Wetan		Kumpulrejo-Magersari، Kendal
+-691475	11085789	Masjid LDII Al-Fatach Galiran		Pati
 -691329	11066131	Masjid Bahrul Huda Pronolelo		
+-691294	11078347	Masjid Jami' Baiturrohim		Jl. Karanganyar-Demak، Demak
+-691282	11072308	Masjid Baitul Mu'minin Soko		Soko.Gedangalas Gajah، Demak
 -691272	11073389	Masjid Baiturrohman Dk. Bogo Sambiroto		Sambiroto
+-691263	11099422	Musholla Al Istiqomah		Pati
+-691237	11009673	Masjid Al-Barokah		n.sebeo No.ds, RT.01/RW.04، Kendal
+-691223	11066702	Masjid Nurul Huda		Perum Wijaya Kusuma II، Demak
+-691196	11097230	Masjid Baitul Muttaqin		Jimbaran, Kayen، Pati
 -691150	11073899	Masjid Baitussalam		gedangalas-wilalung، Sambiroto
+-691023	11061655	Masjid Darussalam		Masjid Darussalam (Katonsari)، Demak
+-690915	11058789	Masjid Baitul Muttaqin		Demak
+-690890	11096038	Masjid Darrul Muttaqin		Pati
 -690760	11058114			
--690754	11006285			
+-690754	11006285	Masjid Jami' Baitul Makmur		
+-690744	11065054	Masjid Agung Demak		Demak Bintoro، Demak
+-690652	11015982	Masjid Baitul Izzah		Kalirandu Gede، Kendal
+-690630	11094806	Masjid Jami Baitul Mumin		Jalan Cengkalsewu، Pati
+-690610	11015072	Masjid Al Hikmah Sidomulyo		Kendal
+-690557	11082116	Masjid Baitun Naim		Jalan Karang Rowo, RT. 1/1، Kudus
+-690525	11011591	Masjid Dukuh Clumprit		Kendal
+-690520	11057787	Masjid Babul Jannah		Jalan Rejosari, Karang Tengah, Babadan, Rejosari, Kec. Demak، Demak
+-690432	11062987	Masjid Al-Ikhlas		Demak
+-690377	11095132	Masjid Tambiran		Pati
+-690295	11097700	Masjid Jami Bukung		Pati
 -690253	11057445			
+-690239	11060244	Masjid Jami Al Firdaus		Jl. Desa Kali Kondang، Demak
 -690201	11056946			
--690198	11015985			
+-690198	11015985	Masjid Roudlotut Taqwa		
+-690144	11064613	Masjid Al Azhar Jungpasir		Demak
+-690093	11016010	Masjid As - Su'ada'		Juwiring - Cepiring، Kendal
+-689992	11015721	Masjid Agung Juwiring		Kendal
+-689838	11068958	Masjid Baitul Makmur I		Karang Panggang, Mrisen، Demak
 -689831	11069905			
 -689818	11099110			
+-689791	11064737	Wisata Religi Masjid Agung Demak Dan Makam Para Wali		Bintoro, Kec. Demak, Kabupaten Demak، Demak
+-689694	11064844	Masjid Sunan Kalijaga		Depan masjid dan makam sunan Kalijaga، Demak
+-689658	11063464	Masjid Baiturrahman dukuh pongangan		Jl purworejo bonang demak، Demak
+-689651	11018095	Masjid Wonosari		Kendal
+-689567	11063221	Masjid Al-Ikhlas		Jalan Bhayangkara Baru, Genggongan, Mangunjiwan, Kec. Demak، Demak
+-689469	11063861	Masjid Kudus		Demak، Semarang
 -689459	11063735	Masjid Agung Demak		
 -689425	11098488	Masjid Jami' Baitul Isti'anah		Kayen، Kayen
+-689367	11018679	Masjid Nurus Salam Sumur Binangun		Kendal
 -689260	11063738	Masjid		
+-689246	11064407	Masjid Jami' Bintoro		Jl. Sunan Kalijaga No.5، Demak
 -688825	11088469			
+-688807	11099012	Masjid Roudlotul Huda		Pati
 -688740	11088477			
 -688661	11081149	Masjid Jami' Assuada' Undaan Tengah		Gang 8 Undaan Tengah
 -688658	11087737			
 -688655	11085611			
+-688626	11065999	Masjid Baiturrohim Desa Mranak		Jl. Raya Demak - Kudus No.24، Demak
 -688522	11065337			
+-688513	11063642	Masjid Baiturrahim		Jetak، Demak
+-688494	11097148	Masjid Nurul Hikmah		JL Desa Trimulyo, Kecamatan Kayen، Pati
+-688480	11064576	Masjid AL BAROKAH		Jalan Jambu، Demak
+-688449	11057881	Masjid Muad Ibnu Jabal		Unnamed Rd، Bonang
+-688286	11099216	Masjid Yaumi Fatimah Kayen		SPBU Jatiroto Kayen، Kecamatan Kayen
 -688229	11062873	Masjid/Mushola		
 -688203	11081456	Musholla Miftahul Khoir		
+-688140	11016567	Masjid Baitul Muttaqin		Koro Welang Anyar, Cepiring, Korowelang Anyar، Kendal
+-688140	11067999	Masjid Al-Huda Bolo		Demak
+-688085	11073225	Masjid Jami' Baitul Mu'minin Boyolali-Demak		desa Boyolali kc,gajah Kb,demak، Demak
 -688082	11069525			
+-688015	11081467	Masjid Jami' Nu Baitussalam		Jl. Kudus-Purwodadi KM.09 Desa Undaan Lor gang 03 RT.03 RW.01 Kecamatan Undaan K
 -688004	11069423			
+-687973	11064014	Masjid Jami' Al-Amin		Demak
 -687931	11058249	Masjid Baitul Muttaqin		
+-687923	11065087	MASJID Al Awwabin (LDII)		Demak
 -687883	11069745	Masjid Jami' Al-Khurriyyah		
 -687863	11057995	Musholla Al Irsyad		
+-687733	11063926	Masjid Betokan		Demak
 -687593	11079435			
+-687560	11080424	Masjid Baitul Falah		Unnamed Road، Karanganyar
 -687324	11020317	Masjid Jami' Nurul Yaqin		
+-687234	11088414	Musholla Thoriqul Huda		Jl. Wotan-Jongso، Sukolilo
 -687164	11088236	MASJID DARUSSALAM		
+-687050	11082092	Masjid Jami' Nu Baitussalam Kauman Undaan Lor kudus		Desa Undaan Lor Kauman Undaan Kudus، Kudus
+-687042	11073497	Masjid Al-Muttaqin		Jl. Raya Demak - Kudus No.43، Demak
+-687033	11073011	Masjid Manbaul Huda		Jalan Kalitekuk, RT.04/RW.01، Demak
 -687009	11078643			
 -686860	11054348			
+-686783	11061109	Masjid Jatimulyo		Demak
+-686745	11075835	Masjid Baitul Huda Sari Kaloran		Demak
+-686565	11058002	Masjid Nurul Hudatil Asyhar		Unnamed Road، Demak
 -686466	11081858	MASJID BAITURRAHMAN		
+-686349	11077171	Masjid Jami Baiturrahman		Desa Cangkring Karanganyar، Demak
+-686333	11082925	Masjid Jami' Baiturrohman		Desa Wates Gg. 5، Kudus
+-686273	11017161	Masjid Nurul Hikmah		Unnamed Road، Kendal
 -686224	11053358			
 -686169	11053152	Musholla Al-Istiqomah		
 -686059	11080790			
 -685978	11080933			
+-685839	11060341	Masjid Baiturrahman		Panjunan, RT.03/RW.01، Demak
+-685838	11083401	Masjid At Taqwa		Jalan Kudus-Purwodadi، Kudus
 -685747	11070457	Mushalla		
 -685726	11078753			
+-685546	11079436	Masjid Al Busyro 1		Demak
+-685527	11059579	Masjid Jami' Annur		Demak
 -685446	11056066			
 -685392	11055928			
+-685383	11059521	Masjid Jami' Sullamul Huda		Demak
+-685213	11084638	Masjid Nurul Mujahidin		Area Sawah, Tanjung Karang, Jati، Kudus
+-685189	11068066	Masjid Al Edris		Desa، Demak
 -685131	11056140			
+-685021	11082270	Masjid Al-Fataa Ketanjung		Ketanjung، Demak
 -684679	11081381			
+-684427	11090335	Masjid Jami' Attaqwa		Kudus
 -684386	11082032	Masjid Dk. Gendok		
--684272	11080967			
+-684374	11082540	Masjid Jami' Darussalam		Jl. Lkr. Tim. Kudus No.168، Kudus
+-684360	11071362	Masjid Al Masyhur		Demak
+-684356	11089960	Musholla Maslakul Huda		Unnamed Road، Kudus
+-684350	11071970	Masjid Nurul Huda		Ngelo Wetan, Mijen، Demak
+-684338	11086916	Masjid Jamiil Islam Payaman		RW.05، Kudus
+-684272	11080967	Masjid Baitur Rohim		
 -684230	11081677	MASJID JATI		
 -684046	11081894	mushola		
+-684010	11086064	Masjid Baitul Muttaqin		Kudus
+-683927	11089004	Masjid Jami‘ Suryawiyyah		Kudus
+-683920	11099208	Musholla Al-Ikhlas - Pak Arwani		Gabus
+-683889	11083539	Masjid Jami' Al-Karim		Kudus
 -683776	11079486			
 -683683	11079312			
+-683626	11089478	Musholla Miftahul Jannah		jl.mejobo temulus mejobo kidul Rt05, RW.4، Kudus
 -683604	11067053	Masjid Agung Turi Rejo		
+-683459	11090041	Masjid Nurul Ibaad		Kudus
+-683352	11082949	Masjid Baitul Muttaqin		Gg. Abiyoso، Kudus
+-683349	11063284	Masjid Mujahidin		Demak
+-683289	11084208	Masjid At Taqwa		Loram Kulon، Kudus
+-683228	11082593	Masjid Ldii Kudus		Kudus
+-683180	11086077	Mushola Babul Hidayah		jepang pakis krajan kidul Rt 03/05، Kudus
+-683166	11067200	Masjid Baitul Muttaqin Turi Rejo		Desa Turi Rejo، Demak
+-683151	11079691	Masjid Jami' Baiturrahman		Desa kedungwaru kidul، Demak
+-683148	11084315	Pelataran Masjid Wali Loram Kulon		Jl. Masjid At-Taqwa Jalan، Kudus
+-683129	11086291	Masjid Al-Arif		Gg. Rindu، Kudus
+-683120	11083735	Masjid Jami Baitul Muminin		Jl. Sentot Prawirodirjo، Kudus
+-683108	11087202	Masjid Roudhotul Jannah مسجدروضةالجنة		Kudus
+-683095	11082628	Mushola Baitul Iman		Gg. Gatut Koco، Kudus
+-683076	11055309	Masjid Baitul Atiq		Morodemak, Bonang، Demak
+-683074	11084757	Masjid Al-Huda		Kudus
+-683042	11069582	Masjid NU Al-Ihsan BM		Demak
 -683020	11087478	musholla hasan mangli		
--682938	11089392			
+-683010	11055900	Masjid Jami Al-Ittihad		Jl. Demak - Bonang، Demak
+-682981	11089109	Masjid Besar Al Mawa Mejobo		Jl. Mejobo Kidul، Kudus
+-682938	11089392	Masjid Nurul Huda		
+-682864	11093042	Masjid Jami' Baitur Rohmah		Kudus
+-682850	11059325	Masjid Al-Istiqomah		Jl. Raya Serangan، Demak
+-682828	11087003	Masjid Jami' Wali Al-Ma'mur		Jl. Suryo Kusumo، Kudus
+-682793	11084287	Masjid At Taqwa		Loram Kulon، Kudus
 -682775	11083046	Masjid At Taqwa		Kudus
+-682771	11085225	Masjid Husnul Hamidiyah		Kudus
+-682766	11088063	Masjid Jami' Al-Ridlo		rt:04/12، Kudus
+-682750	11093599	Masjid H Hariyanto		Kudus
 -682727	11082471	MUSHOLA AL ANWAR		
--682542	11085017			
+-682673	11082692	Masjid Jami' Al Fatah		Kulonkali, Jati Kulon، Kudus
+-682658	11084595	Masjid An-Nur		Jl. Karang Rejo, RT.03/RW.01، Kudus
+-682612	11084023	Masjid Baiturrochim		Gg. Karang Manggis 2، Kudus
+-682542	11085017	Al-Falah Jami' Mosque		
+-682528	11086681	Masjid Al-Amin مسجدالامين		Gang Al-Amin، Kudus
+-682504	11082784	Musolla Darussalam		RW 5, jati kulon, kudus، Kudus
+-682468	11090255	Masjid Baitul Muttaqin Hadiwarno		Kudus
 -682405	11081209			Jalan Lingkar Barat Kudus، Kudus
+-682355	11083533	Masjid JHK Kudus		Jalan R. Agil Kusumadya, Getas, Getas Pejaten، Kudus
+-682345	11085188	Musholla Darul Asyiqin		Jalan Pattimura 01، Kudus
 -682229	11085475			
--681993	11090382			
+-682229	11092992	Masjid Jami Al Abroor		Kudus
+-682058	11092394	Masjid BaitulMukminin		Bulungcangkring، Kudus
+-682004	11084702	Masjid Al-Muhajirin		Rt. 001/003 dukuh Mbagusan، Kudus
+-681993	11090382	Masjid Nurul Iman		
+-681949	11094642	Masjid Jami' Baiturrohim Sidomulyo		RT.03/RW.02، Kudus
+-681919	11089050	Masjid Jami Golantepus		Jl. Jend. Sudirman Golantepus Mejobo، Kudus
+-681904	11083298	Masjid Jami' Al Mujahidin		Kudus
 -681876	11079108			
+-681835	11081805	Masjid Baitul Makmur Pasuruhan Lor		Jalan Pasuruhan Lor 1، Kudus
+-681807	11078271	Masjid Attaqwa Kedungwaru Lor		Kedungwaru Lor، Demak
 -681790	11086644	Mushola		
 -681783	11086812	Masjid Al Muttaqin		
+-681709	11087797	Masjid Al-Mubarok		Jl. Lingkar Timur، Kudus
+-681669	11084779	Musholla Miftahul Huda		Kudus
+-681625	11081901	Masjid Darul Muttaqien		Kudus
+-681625	11083197	Masjid Istiqlal Ploso		Jl. Mayor H. Basuno، Kudus
+-681551	11092949	Masjid Darul Iman		Kudus
+-681550	11085600	Musholla Sabilul Khairat		Jl. Cut Nyak Din، Kudus
+-681535	11082131	Musholla Al-Ikhlas		Jl. Pasuruhan Lor No.I, RT.1/RW.10، Kudus
+-681477	11084789	Masjid Jami Al-Iman		Jl. Gor، Kudus
+-681469	11085625	Masjid An Nur		Jl. Raden Ayu Mlati No.25، Kudus
+-681403	11084070	Masjid Jami Al-Urwatil Wutsqo		Gg. K.H. Busyiri، Kudus
+-681396	11082710	Masjid Sekaran		Gg. Sekaran، Kudus
+-681352	11091911	Musholla Nur Huda (Jekulo Kidul)		Kudus
+-681330	11091588	Musholla Baitur Ridwan		Jalan Pandean - Pantura، Kudus
+-681258	11057292	Masjid Agung AL Falah Wedung		Kauman، Demak
+-681243	11091772	Masjid Baitul Hannan		Kudus
+-681241	11084515	Masjid Kradenan		Kudus
+-681165	11083598	Masjid Tegal Arum Sunggingan Kudus		Jln. Gang Tegal Arum 02، Kudus
+-681155	11091688	Mushollah Baitur Ridwan (Mbah Ridlwan)		Sebelahan denganTPQ Baitur Ridwan، Kudus
+-681098	11083389	Kyai Telingsing Mosque		Gg. K.H Daulat No.150a، Kudus
 -681028	11082319	Masjid At Taqwa		Jl. Ganesha III A، Kudus
+-680961	11084827	Masjid Al Muttaqin		GG، Kudus
 -680944	11082720	Masjid Jami Sawahan		
+-680933	11087340	Masjid Baiturrozaq		Dukuh Krasak Tumpangkrasak Jati Kudus، Kudus
 -680921	11083694			
--680816	11083682			
+-680825	11083509	Masjid Jumutan		Demangan, Kudus City، Kudus
+-680816	11083682	Masjid Baitul Muttaqin		
+-680788	11082436	Masjid Al-Ikhsan		Jalan Lkr. Utara, Bacin، Kudus
+-680786	11083906	Masjid Annur		Jl. Kyai H. Wahid Hasyim No.2، Kudus
+-680779	11092406	Masjid Baitul Hikmah		masjid baitul hikmah, krajan، Kudus
+-680775	11078391	Masjid Al-Muslimun		Jl. Serang Lusi، Demak
+-680740	11084718	Masjid Jami Nur Nganguk Wali		Jalan Tanjung Nganguk Kramat Kec. Kota Kudus، Kudus
+-680728	11084854	Darussalam Mosque		Jalan Kudus - Pati، Kudus
 -680717	11084111	Masjid Agung Kudus		
 -680686	11090717			
+-680656	11057959	Masjid Baitul Tawabin		Ketapang, Wedung, Betahwalang، Demak
+-680651	11091619	Masjid Besar Al Munawwaroh Jekulo		Jalan Raya Pantura، Kudus
+-680651	11097137	Masjid Rohmatul Muttaqin		Kudus
+-680633	11083073	Masjid Al Mu'ammar Janggalan		Jl. Sunan Kudus Gg. Jenggolo 1 No.4، Kudus
+-680615	11083845	Masjid Srengatan		Jl. Sunan Kudus No.85، Kudus
 -680572	11084456			
 -680561	11083967			
+-680557	11083497	Masjid Jagalan Langgardalem		Gg. Masjid Jagalan، Kudus
 -680550	11076892			
--680455	11084008			
+-680549	11091834	Masjid Jekulo Kauman		Jalan Sewonegoro، Kudus
+-680455	11084008	Masjid Al Mubarok		
+-680454	11083651	Masjid Jami Kaujon		Jl. KH. Turaichan Adjhuri No.151، Kudus
 -680433	11084612	Masjid Al Karomah		
 -680433	11086767	Mesjid Daruut Taqwa		
 -680421	11083286	Masjid Al-Aqsa		
 -680421	11085187	Masjid Ma'aka		
 -680408	11082834	Masjid Al Mujahidin		
+-680385	11085373	Masjid Al Ma'roef		Jl. Jend. Sudirman، Kudus
+-680380	11090615	Masjid Baital Makmur		Kudus
+-680376	11084432	Masjid Kerjanan		Barongan، Kudus
 -680354	11086078	Masjid Jami' Al-Athas PG Rendeng		
 -680349	11072703	Masjid Putih <ijen		
+-680343	11089248	Masjid Arraudloh Pp Darussalam Sumbertimur		Sumbertimur Rt9 Rw5 Hadipolo Jekulo، Kudus
+-680335	11092793	Masjid Al-Quds		Area Polres Kudus، Kudus
+-680290	11083219	Masjid Betekan		Kudus
+-680289	11083338	Masjid an-Nur Puspitan		Kudus
+-680282	11083642	Masjid Kalinyamatan		Kudus
+-680281	11083755	Masjid Pagongan Kidul		Jalan KH Turaichan Adjhuri، Kudus
+-680265	11085680	Masjid At Taqwa		Loram Kulon، Kudus
+-680245	11092276	Masjid Jami' Roudlotul Jannah		Klaling Kauman Kec Jekulo، Kudus
 -680241	11084812	Masjid Al Furqon		
+-680156	11090414	Masjid Babul Magfiroh		Hadipolo، Kudus
+-680140	11084769	Masjid Al Ittihad		Jalan Jenderal Sudirman Barongan Kec. Kota Kudus، Kudus
 -680114	11082412			
+-680087	11082198	Masjid Jami Nurul Haq		Jl. Raya Kudus - Jepara No.374، Kudus
+-680057	11084676	Masjid Baitul Muttaqin		Jl. Sosrokartono No.7، Kudus
 -680054	11086777	Mesjid Baiturrohim		
+-680026	11083807	Masjid Pagongan Lor		Pejaten, Kajeksan, Kudus City، Kudus
+-680021	11083917	Masjid Baitussalam		Kudus
+-680000	11083299	Masjid Jami' Baitus Salam		Peganjaran, Bae Rt 1 / Rw 5، Kudus
 -680000	11084879	Masjid Al Hudri		
+-679929	11060687	Masjid Al Hikmah		Buko, Wedung، Demak
+-679878	11064600	Mushola Baiturrohman		Demak
+-679858	11083115	Masjid Damaran		Kudus
+-679851	11081232	Masjid Darul Mutaqin		Jalan Garung Lor,, Kendungdowo, Garung Lor، Kudus
+-679815	11064454	Masjid Baiturrohman		Demak
+-679742	11061275	Masjid Al-Falah Wedung		jl. Raya Kauman Wedung، Demak
 -679716	11060639			
 -679712	11060992			
--679683	11070085			
+-679705	11083618	Masjid Baiturahman Kajan		Kajan, Gg. Juwet No.rt02, RT.02 rw03/RW.03، Kudus
+-679683	11070085	Masjid Nurul Ulum		
+-679627	11083006	Masjid Muhajirin		Gendang Sewu, Bakalankrapyak، Kudus
 -679602	11069885	Mushola		
 -679595	11090164			
--679580	11060957			
--679569	11061077			
+-679580	11060957	Masjid Nurul Huda Sabetan Barat		
+-679578	11079069	Masjid Besar Darussalam		Kudus
+-679569	11061077	Masjid Darussalam Kauman Wedung		
 -679567	11070365			
+-679534	11083518	Masjid Al Taqwa		Pejaten, Krandon, Kudus City، Kudus
+-679526	11083171	Masjid Agung Sunan Kudus - Maqom Sunan Kudus		Kudus
 -679484	11094542			
--679390	11099213			
+-679474	11096741	Masjid Jami' At-Taqwa		Jl. Raya Kudus - Pati، Kudus
+-679449	11081679	Masjid Darul Muminin		Kudus
+-679411	11087815	Masjid, Islamic centre		Jalan Stain، Kudus
+-679390	11099213	Masjid Al Hidayah		
 -679333	11083247	Masjid Al Falah		
+-679322	11082298	Masjid Jami' Ar Rohman		Jl. Arif Rahman Hakim، Kudus
+-679262	11071266	Masjid Al-Istiqomah		Jalan Raya، Jepara
+-679262	11083918	Musholla Al-Istiqomah		Kudus
 -679230	11072482	Masjid Jami' Mujahidin		Jl. Demak-Welahan، Demak
+-679225	11079765	Masjid Jami' Mbah Buwat Baiturrahman		Kudus
+-679178	11078986	Masjid Al Iklas		Kudus
+-679120	11084187	Masjid al Kholid		Kudus
 -679062	11071538	Mushollah Umum		
+-679028	11066783	Masjid Baitur Rohman		Pasir, Mijen, Pasir، Demak
 -678951	11071587	Masjid Busyrolatif		
+-678941	11082557	Masjid Al Firdaus		Desa Gribig, Kecamatan Gebog، Kudus
 -678925	11075478			
+-678911	11099310	Mushola Al-Ikhlas Rt 01/Rw01		Sukokulon rt 01/01، Pati
 -678878	11071670	Musholla Umum		
 -678867	11070996	Mushollah Umum		
 -678844	11071521	Mushollah Umum		
@@ -1849,95 +2248,195 @@
 -678795	11071359	Mushollah Umum		
 -678780	11079339	Masjid Al Athas		
 -678766	11071218	Masjid Umum		
+-678703	11072264	Masjid Jami Nurul Falah		Jl. Gedang Morosebo No.18، Jepara
 -678638	11093854			
+-678626	11084219	Masjid jami' Roudhotus Solihinمسجد جامع روضة الصالحين		peganjaran kec Bae kabupaten kudus، Kudus
+-678623	11066062	Masjid Jami' Baitul Muttaqin		Demak
+-678553	11090684	Masjid Jami' Al Muqorrobin		Jl. Masjid Al Muqorrobin، Kudus
 -678545	11071164	Mushollah Umum		
+-678451	11066048	Musholla Ma'badul Muslimin		Jl. Pemuda، Demak
 -678403	11086466	Masjid Darul Ilmi UMK		
 -678350	11070977	Mushollah Al-Ikhlas		
+-678342	11065853	Musholla Mambaul Huda		Demak
+-678323	11086716	Masjid Nurul Mubin Gilang		Jalan Lingkar Utara, Pondok, Bae, Kayuapu Kulon, Gondangmanis، Kudus
 -678297	11071191	Mushollah Arrohmah		
 -678245	11072334	Musholla		
 -678168	11071985	Musholla		
 -678124	11071852			
+-678118	11084658	Masjid Baitul Muhtadin Panjang RW 3		Ds. Panjang Kulon Kali Rt 03 Rw 03، Kudus
 -678114	11071768	Masjid At-Taqwa		
 -678096	11071567			
+-678086	11086580	Masjid Al Muhajirin		Perum Muria indah، Kudus
+-678034	11089922	Masjid DARUSSALAM ngampon hadipolo		Jl. Ngampon، Kudus
 -678033	11071181	Mushollah Umum		
 -678003	11072452	Musholla Darul Muttaqin		
 -677967	11071921	Musholla Umum		
 -677963	11071337	Mushollah Umum		
 -677936	11072200	Masjid Welahan		
 -677935	11076211	Masjid Baitul Muttaqin		
+-677907	11085529	Musholla Thoriq Hidayatullah		Jambean، Kudus
+-677898	11058121	Masjid Jami'		Wedung
 -677879	11071668	Musholla Umum		
 -677846	11072607	Musholla Bedayun		
+-677772	11077325	Masjid Baitul Mukminin Desa Gamong Kaliwungu Kudus		Kudus
 -677766	11072700	Musholla Baitul Khoir		
 -677756	11071735	Musholla Umum		
+-677722	11099980	Masjid Miftahul Falah		Ngawen Margorejo Pati، Pati
 -677718	11071276	Masjid Jami'		
+-677594	11081432	Masjid Jami' Baitul Adhim		Dk. Ngaringan, RT.07/RW.03، Kudus
 -677509	11072808	Masjid Jami' Syawariqul Anwar		
+-677493	11082900	Masjid Busyro Al Latief		KARANGMALANG GEBOG KUDUS، Kudus
 -677476	11076332	Masjid An Nur		
+-677468	11084819	Masjid Jami' At-Taqwa		Jl. Ngasinan Raya I، Kudus
+-677453	11068098	Masjid Nurul Iman At-taqwa		Krajan, Rejosari
+-677450	11072558	Masjid Jami' Baitul Alimin		Kp. Bogoran RT. 02/04 Desa Kalipucang Wetan، Jepara
+-677430	11079501	Masjid Al-Husna		Dk. Gerung، Kudus
+-677369	11082189	Musholla Al-Muttaqin		Jl. Santren Pedak، Kudus
+-677348	11077312	Masjid Jami Darussalam Sidorekso		Kudus
 -677307	11071628			
+-677297	11081651	Masjid Baitul Fattah		Grobog, Klumpit، Kudus
 -677268	11063149			
+-677252	11081934	Masjid Baitur Rohim Santren		Jl. Santren Klumpit، Kudus
 -677237	11089870	DARUL MUQMININ		
 -677231	11072898	Musholla		
+-677199	11077902	Masjid Jami Darul Falah		Djrakah Sidorekso Kaliwungu، Kudus
+-677103	11083427	Masjid Uswatun Khasanah		Kudus
+-677100	11072439	Masjid Jami Nurul Ula		Jl. Raya Welahan، Jepara
 -677097	11073011	Masjid Jami' Al Ma'ruf		
+-677018	11082426	Masjid Baitul Muttaqin		Jl. Pedak Klumpit، Kudus
+-676998	11087256	Masjid Jami' Al-Mujahidin		Kudus
+-676979	11080446	Masjid Baitul Izzah		RT.9/RW.6، Kudus
+-676786	11079469	Masjid Jami' Al Aziz		Kudus
 -676759	11084862	Masjid Baiturrohim		
+-676689	11081062	Masjid Baitul Muttaqin		kauman Rt.02/Rw07,، Kudus
 -676682	11072754			
+-676676	11073714	Masjid Jami' Baitul Muttaqin		Paren, Mayong، Jepara
+-676669	11085371	Musholla Rapi Bae Krajan		Gg. Merah Putih Jl. Raya Kudus - Colo No.Km. 05، Kudus
 -676595	11067071			
+-676539	11085848	Masjid Menara Iman Kudus		Belakang Unit Produksi PDAM, Jl. Menara Iman, RT.02/RW.001، Kudus
+-676415	11075729	Masjid Jami Al Mannan		Dukuh، Jepara
+-676373	11085368	Musholla Al-Qudsiy Bae Krajan		RT.03/RW.01، Kudus
+-676356	11091470	Masjid Baitul Muqoddas		Jalan Tenggeles 7، Kudus
+-676246	11078376	Masjid Jami' Baiturrohman		Kudus
 -676243	11081230	Masjid Roudhotul'amilin		
 -676231	11081087	Masjid Al-Falah		
+-676208	11080628	Masjid Daarul Muttaqin		RT 03 Rw03، Jepara
 -676162	11081077	Masjid Baitussalam		
+-676153	11084195	Masjid Taqwa		Jl. Bae-Besito، Kudus
 -676039	11084052	Masjid Al-Falah		
+-675822	11071076	Masjid Sidiq Al-Khasan		Sidigede, Welahan، Jepara
+-675812	11081303	Masjid Attuqo Jetis		Kudus
+-675766	11066541	Mushola Al Muhtadin		Jalan Raya Jungpasir، Demak
 -675759	11076649			
--675508	11078516			
+-675662	11082235	Masjid As Syarif ll		Kudus
+-675645	11066444	Masjid Al Azhar Jungpasir		Ds.Jungpasir kec. Wedung، Demak
+-675508	11078516	Masjid Jami' Baitul Ma'mur		
 -675286	11084173	Masjid Hidayatul Abidin		
+-675277	11075535	Masjid Jami' Baitul Aminin		Jl. Pesantren No.161، Jepara
+-675185	11081621	Masjid Jami' Salak Padurenan		Kudus
 -675098	11075971			
 -674980	11075675	Masjid At Taqwa		
 -674814	11081096			
+-674813	11084546	MasjidBaiturrouf		Kudus
+-674787	11094877	Masjid Jami' Darussalam Sukobubuk		Margorejo
 -674777	11079338			
 -674606	11070706	masjid kauman		
 -674591	11072387	Masjid Baiturrahim		Jalan Welahan، Jepara
+-674578	11071352	Masjid Jami' Darussalam		Jepara
 -674552	11080050			
+-674502	11077753	Masjid Baiturrahim Gemiring Kidul		Jepara
+-674475	11075887	Masjid Jami Al-Hikmah		Jalan Raya Kudus-Jepara 6، Jepara
+-674303	11078371	Masjid Tunjung Sari		Jl. Tunjung Sari، Jepara
+-674276	11095376	Masjid Jami' Al Ikhlash Sukobubuk		Pati
+-674130	11095009	Masjid Al-Musthofa		Margorejo
+-674124	11084702	Masjid Al-Hidayah dukuh Teloyo		Jalan Jurang، Kudus
 -674075	11070936	mushola pak tayik		
+-674029	11071096	Masjid Baitur Rouf		Jepara
 -674004	11070751	mushola		
+-674000	11074664	Masjid Abdul Aziz		Jalan Raya Jepara - Kudus
+-673992	11090712	Masjid Darul Khidmah		Jalan Raya Colo 7، Kudus
+-673989	11086177	Musholla Faidlurrohman (Langgar Kaji Katsur)		Cendono, RT.05/RW.03، Kudus
+-673966	11089987	Masjid Jami' Baitul Makmur Kepangen		Kudus
 -673960	11072304	Masjid Baiturrahman 1		Jalan Welahan، Jepara
 -673915	11070876	mushola al amin		
+-673835	11091090	Darussalam Mosque		Jl.kudus-gembong Km 1 Kandangmas Dawe Kudus، Kudus
 -673796	11070820	pondok		
 -673786	11070943	masjid al ikhlas		
+-673747	11084218	Masjid Besar Darussalam		Jl. Rahtawu Raya، Kudus
 -673728	11082052			
+-673721	11071418	Masjid Jami' Annur		Brantaksekarjati, RT.01/RW.01، Jepara
 -673684	11071940	Baiturrahman 2		
+-673592	11084879	Masjid Darul Falah		Jalan Jurang، Kudus
+-673558	11072469	Masjid At Taqwa Bakalan		Gg.Masjid At-Taqwa Bakalan، Jepara
+-673532	11086942	Masjid Nurul Falah		Gg. Masjid Nurul Falan، Kudus
 -673510	11071106			
+-673509	11080924	Masjid Baitul Muqorrobin		Jalan، Jepara
 -673389	11071314			
 -673360	11082981			
 -673349	11095271			
+-673331	11072189	Masjid Jami' Baiturrahman I		Mulyoharjo II, Mulyoharjo, Jepara Sub-District، Jepara
+-673187	11071815	Mushola Al Falah Kriyan		Jepara
+-673149	11086492	Masjid Jami' Darussalam		Dk، Kudus
+-673125	11072261	Masjid al-Makmur		Jepara
+-673124	11071046	Masjid At-Taqwa		Jl. Raya Sendang، Jepara
+-673121	11071994	Musholla Al-Mujahidin		Jepara
+-673104	11072665	Masjid Taqwa Kriyan Kalinyamat		Jalan Raya Kudus-Jepara 1، Jepara
 -673066	11080054			
 -673056	11084478	Masjid Taqwa		
+-672994	11072202	Masjid Taqwa Kriyan Kalinyamat		Jl. Raya Jepara - Kudus 16 No.24، Jepara
 -672983	11071488			
 -672889	11084623	Masjid Al-Muttaqin		
--672876	11095112			
+-672876	11095112	Masjid Nurul Huda		
+-672869	11072363	Masjid Alfalah margoyoso		Jalan raya MARGOYOSO - BANYUPUTIH، Jepara
 -672840	11071696	Masjid Baiturrahmah		Jepara
--672677	11085850			
+-672821	11070900	Masjid Jami' Annur Sendang		Jepara
+-672704	11088039	Masjid Jami' Roudlotul Jannah		Kudus
+-672692	11094846	Musholla Al-Amin		Pati
+-672677	11085850	Masjid Jami' Manarul Huda		
+-672664	11069138	Masjid At Taqwa		Jalan Sendang, Sendang، Jepara
+-672589	11072420	Masjid Baiturrohim		Jepara
+-672555	11071275	Masjid Nurul Iman Sendang		Sendang, kalinyamatan, Jepara، Jepara
+-672533	11087319	Masjid Jami' Roudlotus Sholihin		Piji Wetan RT. 05/03، Kudus
 -672464	11095052			
 -672450	11083935			
 -672254	11077916			
+-672186	11084755	Masjid Sukun		Kudus
 -671901	11066392	Mushola Baitur Rohim		Tedunan
+-671830	11071555	Masjid At Taqwa		Krasak Pecangaan، Jepara
 -671827	11087858			
 -671777	11066356	Pondok Putri Az-Zahroh		Gang Az-Zahroh، Tedunan
 -671775	11066260	Masjid Baitun Nur		Tedunan
+-671759	11073557	Masjid At-Taqwa Pendosawalan		RT.01/RW.01، Jepara
 -671730	11083468			
 -671702	11066075	Musholla Baitul Huda		
+-671481	11085907	Masjid Nurul Khalimi		Kudus
+-671475	11065289	Masjid Baiturrohman		bhhyhuFhhKarangaji، Jepara
 -671463	11082949			
+-671300	11071064	Musholla Baitul Hikmah		Jepara
 -671254	11092444			
--671249	11094440			
+-671249	11094440	Masjid Baiturrochim Bergat Gembong		
 -671146	11076568	Masjid Baiturrohman		
+-671102	11069395	Masjid Roudlotul Mushollin		Jepara
+-671098	11063409	Jl. Masjid Annur Kedungkarang		Jalan Tedunan، Demak
 -671057	11074090			
 -671005	11083338			
 -670984	11094287			
+-670706	11095421	Masjid Nurul Huda		Pati
 -670632	11076461	Masjid Baitussalam		
 -670595	11071362	Masjid Baitussalam		
--670523	11099224			
+-670590	11090554	Darul Abidin Mosque		Kudus
+-670523	11099224	Masjid Baitul Ma'mur		
 -670442	11097963			
 -670245	11082218			
+-670229	11089399	Masjid Al Karomah		Jalan Krajan Tergo, Dawe, Cranggang، Kudus
 -670175	11082574			
+-670137	11089467	Masjid At Taqwa		Jalan Cranggang Kulon, Dawe, Cranggang، Kudus
 -670133	11097548			
+-670132	11089598	Masjid Miftahul Huda		Tawangrejo, Ternadi، Kudus
+-669930	11087888	Masjid Babul Huda		Kudus
 -669833	11082217			
 -669734	11066804	Musholla Yai Sholeh		
+-669707	11070924	Masjid Baiturrahman Pecangaan Kulon		Jalan Pemuda 4، Jepara
 -669496	11076175	Masjid Baiturrohim		
 -669487	11066820	Musholla PonPes		
 -669403	11066992	Masjid Muhammadiyah		
@@ -1945,67 +2444,109 @@
 -669366	11066928	Musholla		
 -669359	11067035	Masjid Al Muttaqin		
 -669335	11072215	Masjid Baiturrohin		Pulodarat Pecangaan، Jepara
+-669146	11069721	Masjid Datuk Ampel		Jl. Masjid Datuk Ampel Troso، Jepara
 -669086	11070660	Masjid Besar Walisongo		
+-668956	11065039	Masjid Baiturrohman		Desa Surodadi، Jepara
 -668912	11067179	Masjid Baitur Rohman		
 -668727	11066968	Musholla Sulamul Huda		
 -668711	11066830	Musholla Bpk. Sumarjum		
 -668701	11067060	Musholla Safinatul Mu'tadi		
 -668668	11067317	Musholla Al Hidayah		
 -668557	11067076	Musholla Yai Sukamto		
+-668538	11070768	Mushola Annur		Jepara
 -668484	11067042	Musholla Nurul Qomar		
 -668412	11083957			
+-668405	11069311	Masjid Baitul Muttaqin Mayong		Jalan Bugel 1، Jepara
+-668275	11070921	Masjid Jami' Al Muttaqin		Jl. Raya Jepara - Kudus، Jepara
 -668116	11076671	Masjid Pancur		
 -668049	11090034	Masjid Baitussalam Kuwukan		Kudus
+-668009	11069360	Musholla Al Falah Troso		Jl. Baleg Cemara No.KM 1، Jepara
+-667900	11082544	Masjid Jami' Baitul Jalal		KLEMBAH, Bulu Wetan, Bategede، Jepara
 -667760	11092076			
--667734	11098215			
+-667734	11098215	Masjid Ds Guwo		
+-667727	11069818	Masjid Baitussalam		Troso, RT. 4, RW. 6، Jepara
 -667568	11096993			
 -667485	11076094	Masjid Baitul Mukmin		
 -667483	11083983	Masjid Baitul Huda		Jepara
+-667358	11075287	Masjid Jami' Baitussalam		Jl. Raguklampitan - Pancur، Jepara
 -667331	11083152	Masjid Baiturrahman		Jepara
+-667282	11075542	Mushola Nurul Huda Rajekwesi		Jepara
 -667268	11076905	Masjid Pancur		
 -667250	11075422	Masjid Al Haramain		
+-667222	11071142	Nurul Muhajirin Mosque		Jl. Raya Rengging, Pecangaan، Jepara
 -667216	11095839			
+-667060	11090387	Masjid Assalam		Kudus
+-666955	11066586	Masjid Besar Baitul Muttaqin Bugel Jepara		Jalan Bugel، Jepara
+-666812	11075729	Masjid Al Anshor		Jalan Raya mayong-batealit, RT.3/RW.1، Jepara
 -666808	11070244	Masjid		
+-666713	11071263	Masjid Datuk Ampel		Jl. Masjid Datuk Ampel Troso، Jepara
+-666612	11089909	Masjid Sunan Muria		Kudus
 -666378	11077098			
+-666043	11066693	Masjid Jami' Darul Hakim Menganti		Jl. Raya Jepara-Bugel، Jepara
 -666009	11071152	masjid al khoir		
 -665899	11086737	Masjid At Taqwa		
 -665883	11069728	Masjid Kosari		
 -665842	11086506	Mushola Al Huda		
 -665783	11086697	Masjid An Nur		
 -665601	11086279	Masjid Jami' Baitul Muttaqin		
+-665478	11077918	Masjid Al-Muhtar		Jl. Tamansari, Pancur Singkil, RT.36/RW.07، Jepara
+-665360	11066615	Masjid Jami Datuk Singaraja		Jepara
 -665288	11094970			
 -665260	11069936	Musholla		
 -665168	11070952	Masjid Jami' Al Istibhal		
 -665143	11070168	Masjid		
 -665129	11096861			
+-665007	11068185	Masjid Baitur Rohman		Jalan Sukosono، Jepara
+-664938	11078922	Masjid al-Akrom		Jepara
+-664826	11066653	Masjid Rau		Jepara
 -664821	11099870			
 -664777	11070200	Musholla		
+-664751	11099750	Masjid Darul Falah		Pati
+-664742	11071096	Masjid Al-Muqorobin		Jalan Sentono Sukodono، Jepara
+-664577	11072078	Masjid Jami' Darussalam		Jepara
+-664518	11087387	Masjid Baitul Muttaqin		Jambu, Rahtawu، Kudus
+-664467	11071124	Masjid Jami Nurul Amin		Jalan Jend. Hugeng Imam Santoso، Jepara
 -664433	11070327	Masjid		
+-664420	11070232	Masjid Baitul Hidayatit Taqwa		Jalan Petekeyan Janggelan 4، Jepara
 -664404	11098728	Masjid Jami Baitul Makmur		
 -664267	11097441	Baitul Muttaqien Dk. Semar Desa Tajungsari		
 -664231	11076448	Masjid Baiturrahman		
 -664206	11080875			
+-663889	11064987	Masjid Mororejo		Jalan Semat, Semat، Jepara
+-663861	11070161	Masjid Baitul Muttaqin		Jalan Sultan Hadlirin، Jepara
 -663770	11070042	Musholla		
 -663640	11070729	Masjid Al Ikhsan		
 -663632	11078665			
 -663597	11095404			
 -663485	11074172	masjid darut taqwa		
+-663454	11066316	Masjid Baiturrohim		JL Petekeyan, RT 16 RW 4, Tahunan، Jepara
 -663253	11069094	Masjid Al A'la		
 -663251	11069085	Masjid		
+-663164	11071453	Masjid Miftahul Falah		Bawu، Jepara
 -663158	11075457	Masjid Baitussalam		
 -663115	11068807	Musholla		
 -663111	11068857	Gedung Fatayat		
 -663061	11079345			
+-663022	11070506	Masjid Al Mizan GTI		Jepara
 -663013	11078209	Masjid Arrohim		
+-663002	11095634	Masjid At-taubah santi		Dk. Santi, 1, RW.5، Pati
 -662998	11068992	PonPes		
 -662947	11073076	MASJID		
 -662937	11072234	Musholla		
 -662899	11072637	Masjid Jami' ROUDLOTUL MU'MININ		
+-662710	11098555	Masjid Baitun Nur Gerot Cabak		Desa Cabak 03/02, Kec. Tlogowungu Kab. Pati، Pati
+-662680	11069962	Masjid Tahunan Jepara		Jepara
+-662679	11075835	Masjid Jami' Baiturrohman Nggesing		Jepara
+-662603	11075063	Masjid Bantrung		Bantrung Sendang، Jepara
 -662594	11068535	Musholla		
+-662570	11066245	Masjid Zainul Huda Mantingan Jepara		Mantingan Ngebong، Jepara
 -662566	11069222			
+-662548	11071165	Masjid Al-Mujahidin		Jl. Taman Siswa، Jepara
 -662510	11064030	Masjid Al Ma'wa		Jepara
 -662396	11069278	Masjid		
 -662336	11069026	Musholla		
+-662311	11071815	Masjid Baitus Salam Bawu Bantenan		Bantenan, RT.12/RW.03، Jepara
+-662304	11098920	Masjid Baiturrohman		Tlogowungu
 -662242	11069636			
 -662207	11068838	Masjid Tendok		
 -662100	11069566	Musholla		
@@ -2042,12 +2583,14 @@
 -661321	11066990	Musholla		
 -661320	11069491	Masjid		
 -661309	11066573	Musholla		
+-661298	11068670	Masjid Baitus Sholikhin		Jepara
 -661209	11068299	Musholla Nurul Huda		
 -661132	11067215	Masjid		
 -661125	11067748	Musholla		
 -661079	11067437	Masjid Khoirul Huda		
 -661059	11068819			
 -661026	11067990	Masjid Al Hikmah		
+-661022	11066501	Masjid Jami' Al Muttaqin - Krapyak		Jl. Ratu Kalinyamat، Jepara
 -661011	11066929	Musholla Bustanul		
 -660953	11067121	Musholla		
 -660951	11074890	Mushalla		
@@ -2056,13 +2599,17 @@
 -660890	11067555	Musholla Mbregut		
 -660861	11067296	Musholla		
 -660857	11067184	Musholla		
+-660790	11066747	Masjid Ar Rohmah		Jalan Potroyudan, RT 1 RW 5، Jepara
 -660782	11068195	Musholla Ar Rohmat		
 -660781	11067111	Musholla		
 -660773	11066909	Musholla		
 -660769	11069736	Musholla		
+-660739	11065762	Masjid Mantingan		Jalan Raya Sultan Mantingan، Jepara
 -660698	11069494	Masjid		
+-660693	11098950	Masjid Baitul Izzah		Gunungwungkal
 -660622	11066216	Musholla Randu Kuning		
 -660622	11073985	Mushalla Sabilul Birri		
+-660582	11068098	Masjid Darus Sa'adah Jrakah Sari		Wahid Hasyim، Jepara
 -660489	11069035	Musholla		
 -660412	11066024	Masjid Karang Bagusan		
 -660376	11067021	Masjid Mbahlem		
@@ -2074,6 +2621,7 @@
 -659935	11065812	Masjid		
 -659927	11067281	Masjid Al Huda		
 -659882	11066533	Musholla Al Manur		
+-659749	11066073	Masjid At Taqwa		Jl. AR. Hakim، Jepara
 -659711	11065832	Masjid Baitul Muqarrabin Demaan		
 -659654	11066592	Mushola		
 -659640	11067100	Mushalla Al Ikhlas		
@@ -2083,46 +2631,63 @@
 -659563	11067555	Masjid Maqom Sari		
 -659558	11067359	Masjid Jami' An Nur Saripan		
 -659554	11065619			
+-659501	11065722	Masjid Jami' Al-Muqorrobin		Jepara
 -659457	11066693			
+-659451	11066500	Masjid Jami' Nurul Amaliyah		Jalan HOS Cokroaminoto، Jepara
 -659444	11067068	Musholla Nurul Iman		
 -659403	11067496	Mushola Al Kautsar		
+-659373	11066842	Masjid Baitul Amal		Jalan Kartini 3، Jepara
 -659324	11067597	Masjid Busyolatif		
 -659300	11065988	Masjid At-Taqwa		
+-659287	11068296	Masjid Saripan		Jepara
 -659271	11067058			
 -659251	11067348	Ponpes Fadlu Robbi		
 -659156	11066271	Masjid Darussalam		
+-659107	11067301	Masjid Syofiur Rohman Pengkol		Jepara
 -659099	11066668	Masjid Agung Jepara		
 -659009	11067016	Masjid Ar-Rohman		
 -658979	11065967	Masjid Baitul Izzah		Jalan Mt Haryono، Jepara
 -658979	11066829	Mushola		
 -658935	11066881	Musholla Perhutani		
 -658915	11066787			
+-658902	11064740	Masjid Baitur Ridlo-Pantai Kartini		Jepara
+-658882	11078304	Masjid Baitul Muminin Kenanom		Jepara
+-658858	11066275	Musholla Ruko Ex Terminal Lama		Komplek Ruko Terminal Lama، Jepara
 -658794	11066021			
 -658691	11066331	Masjid Sirojul Wahhaj		
 -658651	11066578	Musholla Pinggir Kali		
 -658595	11066353	Masjid Ujung Batu		
--658523	11065567			
+-658523	11065567	Masjid Jami' Al-Ridlo		
 -658216	11068185	Musholla Al-Barokah		
 -658207	11067914	Masjid Nurul Iman		
+-658112	11069814	Masjid Baitul Muttaqqin Kuwasen		Kuwasen RT 13/04، Jepara
 -657901	11067812	Mushalla Al Mizan		
 -657832	11096667			
 -657772	11068221	Masjid Syifaul Janan		
 -657599	11071451	Mushalla Al Ikhlas		
 -657164	11068550	Masjid Baitussalam		
 -657151	11096787			
+-657097	11075339	Masjid Ar Rohman		GUYANGAN RT 04/10 BANGSRI، Jepara
+-656998	11069805	Masjid Baitul Muttaqin		Jl. Jepara-Lebak No.148، Jepara
+-656782	11098672	Masjid Darussalam Gunungwungkal		Pati
 -656776	11098028			
 -656707	11068874	Masjid Baitul Muttaqin		
 -656690	11079423			
+-656686	11094176	Masjid Beru		Pati
+-656601	11072041	Masjid Hidayaturrohman		Jepara
 -656385	11084240	Mushalla		
 -656361	11084147			
+-656247	11098785	Masjid Besar Darussalam		Gunungwungkal، Pati, Jawa Tengah
 -655990	11086264			
 -655893	11072548	Mushalla		
--655860	11098278			
+-655860	11098278	Masjid Bancak		
 -655842	11084186	Mushalla Al Barokah		
 -655825	11082354	Masjid Baitul Amin		
 -655823	11072563	Masjid Nurul Huda		Jepara
 -655698	11069172	Masjid Baiturrahim		
 -655508	11083435	Mushalla		
+-655498	11081641	Masjid Al-Karomah		RT 01 RW 08 DESA SRIKANDANG، Kecamatan Bangsri
+-655488	11072095	Masjid Jami Ngranggan		Jalan Slagi، Jepara
 -655460	11080969	Mushalla Nurul Iman		
 -655427	11078912			
 -655397	11083304	Nasjid Baitul Mukminin		
@@ -2130,22 +2695,26 @@
 -655110	11083959	Masjid Darul Ulum		
 -655057	11082455			
 -655014	11080869	Masjid Darul Hikmah		
+-655000	11071178	Masjid jami baiturridho		jalan kiyai sulaiman,sinanggul sidang,mlonggo,jepara,RT41/RW08، Jepara
 -654997	11083865	Mushalla		
+-654979	11075391	Musholla Jerakah Wangi Al-Barokah		Jalan Raya Guyangan-Bangsri 9، Jepara
 -654951	11090079			
 -654942	11082977	Mushalla		
 -654818	11083746	Mushalla		
 -654802	11083663	Masjid Baitussalam		
+-654798	11078275	Masjid Wali Tengguli		Jalan Masjid Wali, RT.06/RW.07، Jepara
 -654796	11080883	Mushalla Darunnajah		
 -654777	11069636	Masjid Maftahul Falah Suwawal		
 -654741	11083475	Mushalla		
 -654659	11082880	Masjid At Taqwa		
 -654651	11085737			
--654633	11098549			
+-654633	11098549	Masjid Dukoh		
 -654627	11082958	Masjid Tasyahhud		
 -654598	11082680	Mushalla		
 -654594	11070636	Ponpes Miftahul Ulum		
 -654573	11070654	Masjid Ahbabul Muhsinin		
 -654415	11083622	Mushalla		
+-654365	11073489	Masjid Darussaadah		Jepara
 -654352	11085551	Masjid At Taqwa Sumanding		
 -654341	11084239	Mushalla		
 -654310	11069499	Masjid Roudlotul Jannah		
@@ -2154,18 +2723,21 @@
 -654205	11082883	Mushalla		
 -654142	11084574			
 -654085	11082633	Mushalla		
+-654063	11070926	Masjid Yamp		Sinanggul, Mlonggo, Rw2, Sinanggul، Jepara
 -653998	11085042	Mushalla Al Muttaqin		
 -653991	11082810	Mushalla Al Muttaqin		
 -653979	11084027	Mushalla		
 -653969	11069605	Masjid Maftahul Falah/Pancasila		
+-653936	11073289	Masjid Al Hidayah		JL Jambu, RT 3 RW 2, Mlonggo، Jepara
 -653874	11089326			
 -653847	11083018	Mushalla		
 -653832	11084410	Masjid Baiturrahim		
 -653803	11077130	Masjid Besar Darussalam		
+-653746	11071021	Masjid Al Makmur (Mbah Sahil Nawawi)		Jl. K.H. Nawawi No.KM 1 5, RT.05/RW.01، Jepara
 -653721	11082371	Mushalla		
 -653662	11075344	Masjid Jami' Baiturrahim		
 -653657	11082946	Masjid At Taqwa		
--653569	11094034			
+-653569	11094034	Masjid Jami' An Nuur		
 -653528	11077142	Mushalla		
 -653527	11077138	Mushalla Al Muttaqin		
 -653504	11074176	Masjid Baitul Mujtahidin		
@@ -2181,15 +2753,17 @@
 -653256	11078002	Masjid Al Ikhlas Montro		
 -653245	11069860	Masjid Baitul Muttaqin		
 -653225	11078992	Masjid Mujahidin		
--653186	11093694			
+-653186	11093694	Masjid Al Imam Bukhori		
 -653181	11085036	Mushalla		
 -653160	11082046	Mushalla		
 -653129	11085617			
 -653109	11081949	Mushalla		
 -653030	11083329	Masjid Nurul Yaqin		
 -653030	11084728	Mushalla Nurul Huda		
+-652979	11093150	Masjid Baitul Maghfiroh		Jl. Raya Tayu-Jepara No.112، Cluwak
 -652969	11074471	Masjid Al Ma'hadul Mu'minin		Jl. Jepara-Bangsri
 -652934	11075514	Masjid Baiturrohman		
+-652914	11084636	Masjid Al Islah Randusari		Jepara
 -652912	11085599	Mushalla Al Amin		
 -652892	11070253	Masjid Baiturrahman		
 -652845	11072485	Masjid Roudlotul Falah		
@@ -2204,9 +2778,12 @@
 -652421	11083102	Mushalla Nurul Huda		
 -652381	11080923	Mushalla		
 -652374	11080139	Mushalla Nurul Huda		
+-652337	11070515	Masjid Al Ikhlas Jambu Mlonggo		Jepara
 -652287	11084485	Masjid At Taqwa		
+-652108	11091428	Masjid Agung Al-Islah Jl.Raya Kelet		Jl.Raya Kelet، Pati
 -652098	11081672	Mushalla An Nur		
 -652096	11076569	Mushalla Nurul Huda		
+-652095	11088763	Masjid Darun Naim		Jl. Raya Tuaji، Jepara
 -652055	11083774	Mushalla		
 -652021	11083463	Mushalla		
 -652000	11079690	Masjid Al Khairat		
@@ -2214,22 +2791,27 @@
 -651955	11083145	Masjid Al Muttaqin		
 -651929	11077514			
 -651922	11077802	Al Jauharah		Jl. Bangsri-Kelet، Jepara
+-651908	11071070	Masjid Baitul Mukminin		Jalan Serobyong, RT 3 RW 6, Rw3، Jepara
 -651899	11076795	Masjid Besar An Nuur		
 -651889	11080580			
--651874	11084365			
+-651874	11084365	Masjid Nurut Taqwa		
 -651829	11081534	Masjid Arrohmah		
 -651786	11084652			
 -651736	11077685	Mushalla Al Qodiriyah		
 -651729	11078503	Masjid Jami' Al Maghfur		
 -651707	11076630	Masjid Al Hikmah		
+-651686	11076887	Masjid Kyai Asy'ari Kedungleper		Ampenan، Jepara
 -651600	11077970	Masjid Baiturrahman		
 -651585	11082809	Masjid Al Fitroh		
 -651584	11081361	Masjid Baitur Rohman		
 -651522	11081134	Mushalla		
 -651455	11070624	Masjid Baitul Mukminin		
 -651408	11075948	Masjid At Taqwa		Jepara
+-651368	11071052	Musholla Darul Ulum		Jl. Tuk Wali, RT.05/RW.01، Jepara
+-651340	11089285	Masjid Baitul Jannah Klepu		Jepara
 -651266	11081100	Mushalla Wali Songo		
 -651219	11076145	Masjid Jami' Al Istiqomah		
+-651198	11098869	Masjid Baitul Hadi		Pati
 -651185	11077291	Mushalla Baiturrahim		
 -651102	11080809	Mushalla		
 -651084	11081028	Mushalla		
@@ -2240,28 +2822,47 @@
 -650856	11080692	Masjid Al Ikhlas Tretes		
 -650855	11079678	Masjid Sabilul Muttaqin		Jl. Segawe-Sidorejo، Jepara
 -650496	11080442	Mushalla Al Ikhlas		
+-650487	11089562	Masjid Roudhotul Muttaqin		Klepu, Rt. 14, RW. 01, Keling، Jepara
 -650453	11080261	Masjid Baturrahman		
 -650449	11080266	Masjid Baiturrahman		
+-650157	11068963	Masjid At-Taufiq Amtsilati		pailus، Jepara
+-650052	11091869	Masjid Darunnaim Tenggeran		desa mojo, RT.02/RW.03، Cluwak
 -649950	11090426	Masjid Jami' Al Ishlah		Jepara
+-649867	11096489	Masjid An Nur		Cluwak
 -649864	11071397	Masjid Darussalam		
 -649782	11078279	Masjid Al Muttaqin		
 -649746	11077886	Masjid Al Iman		
 -649713	11090140	Masjid Al Falah		
+-649561	11079137	Jami Masjid Al-Hidayah		Jepara
+-648726	11083502	Musholla Sebagor Dermolo		Jepara
 -648610	11091482			
 -648492	11089104	Masjid Al Amin		Jepara
 -648292	11072085	Masjid Al Yaqin		
 -648163	11086496	Masjid Jami' Baitul Makmur		Jl. Bangsri-Kelet، Jepara
--647994	11092297			
+-647994	11092297	Masjid Nurussalam Blingoh		
 -647979	11099875	Masjid Al-Ikhlas		
+-647950	11086050	Masjid An Nur 2		RT.04 RW.III, Rw. 03, Sendang، Jepara
+-647568	11090652	Musholla Tarbiyatul Athfal Drojo Krajan		Drojo RT.7 / RW.7 Tulakan Donorojo Jepara، Kecamatan Donorojo
 -647504	11081892	Masjid At Taqwa		Jepara
+-647499	11096693	Masjid Darussalam		Pati
+-647154	11093191	Masjid Jami Al-Ikhlas Jugo		Jl. Masjid Al Ikhlas Jalan، Jepara
 -647079	11088567			Jepara
 -646977	11074522	Masjid Baitul Huda		
 -646753	11088652			
--646669	11088671			
+-646669	11088671	Masjid Roudlotul Jannah		
 -646662	11074306	Mushalla Al Falah		
 -646631	11077837	Masjid Timbul		Jepara
 -646615	11073510	Masjid Jami' Baitussalam		
 -646550	11077704	musholla timbul		
 -646428	11077581	Mushola Timbul		Jalan Timbul، Jepara
+-646149	11076695	Masjid Shirotul Huda		Bangsri
+-645973	11087815	Masjid Thoriqul Jannah		Jalan Raya Tulakan 1، Jepara
 -645586	11079982	mushola al Hidayah		
+-645559	11074496	Mushola Al-Amin		Jepara
+-645345	11074571	Masjid Jami' Thuubaa		Jepara
+-644523	11098511	Masjid Al-Asyhar		Pati
+-644149	11084347	Masjid Jami'		Jalan Untung Suropati, Tegalrejo, Pekalongan Bar، Jepara
 -643878	11095623			
+-643659	11088952	Masjid Jami Al Ikhlas Banyumanis		Jepara
+-642707	11095985	Masjid Baiturrohman		Karangsari, RT.02/RW.1، Jepara
+-641740	11094500	Masjid Annur Kalitowo		Jepara

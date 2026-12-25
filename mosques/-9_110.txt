@@ -5,13 +5,16 @@
 -818117	11068283			
 -817690	11067953			
 -816735	11077014			
+-816397	11084788	Masjid Al-Fattah		Jl. Karang Gupito No.12، Wonogiri
 -816357	11097741	Masjid An-Nur Pule		
+-815670	11092350	Masjid Mutaqin Klepu Krajan		Pacitan
 -815660	11077074	Masjid Alfurqon		
 -815506	11075668			
 -815409	11076957			
 -815272	11071508	Musola Baitul Hidayah		
 -815209	11067651	Masjid Ar Rahmah		Gunungkidul
 -815148	11070980	Masjid Al-Mujahidin		
+-815067	11092159	Masjid Nur Hidayah		Wonogiri
 -814969	11077587	Masjid Al-Bilal		
 -814942	11070923	MUSALA DARUSSALAM		
 -814861	11073733			
@@ -25,6 +28,9 @@
 -813948	11076129	Masjid Al Furqon Gangsalan Lor		Gangsalan Lor RT 22 RW 06 Nglindur، Gunungkidul
 -813727	11057853			
 -813615	11056627			
+-812793	11063799	Masjid Al fath		Tepus
+-812761	11071348	Masjid Al Jihad		Botodayakan
+-812741	11054951	Masjid Al Hikmah Pantai Baron		Gunung Kidul
 -812662	11077335			
 -812506	11078396			
 -812393	11076022	Masjid An Nur Ngepoh		
@@ -36,19 +42,22 @@
 -811253	11077546			
 -811171	11077070			
 -811128	11078304	MIFTAHUL IMAN		
--810882	11075729			
+-810882	11075729	Masjid Baabul Jannah		
 -810469	11077476	Masjid As Shomad		
 -810353	11081626			
 -810159	11077854			
+-809934	11062865	Masjid Al Azhar Bintaos		Bintaos، Gunung Kidul
+-809666	11060865	Masjid Darusallam Walikangin		Ngestirejo
 -809566	11079610	Masjid Al Mustaqim		
 -809552	11080706	Masjid Al-Mu'min		
 -809510	11099305			
 -809472	11077413			
 -809341	11077275			
+-809249	11068249	Masjid Al-Ashry		Bolang, RT.05/RW.06، Giripanggung
 -809111	11078548			
 -808965	11055444	Masjid Al-Ghoits		
 -808353	11076806			
--808272	11076377			
+-808272	11076377	Masjid Jami'		
 -808250	11077659	Masjid Al Munawaroh Saban		
 -808210	11077317	Masjid Baitul Hikmah		
 -808087	11076420			
@@ -62,31 +71,51 @@
 -807376	11079088			
 -807151	11067642	Masjid Al-Amin		
 -807106	11075306			
+-807103	11066872	Masjid Nurul Iman		Gunung Kidul
 -807043	11075779	Masjid Moroseneng		
 -807033	11076789			
+-806935	11057586	Masjid Al Mukmin Glagah		Jalan Baron KM/9، Gunung Kidul
+-806907	11046280	Masjid Al Amin		Krambilsawit
 -806353	11081614			
 -806343	11094279			
+-806225	11065834	Masjid Al Ihsan		Gunung Kidul
+-805550	11081084	Masjid Al-Fattah		Unnamed Road Dusun، Wonogiri
+-805512	11080679	Masjid Nur Iman		Jalan Raya Pracimantoro، Wonogiri
+-804927	11098978	Masjid Ar-Rohman Pager Gunung		Pideksa
 -804370	11081364	Masjid Al-Huda Sawahan		
+-803959	11043299	Masjid Adam		Legundi - Saptosari، Girimulyo
+-803813	11048885	Masjid Nurul Huda		Gunung Kidul
 -803585	11039843	Masjid Al Munawaroh		
 -803511	11041056	Masjid Baitussalam		
 -803386	11040602	Masjid Baiturrahim		
+-803283	11037003	Masjid Baiturrohman		Gunung Kidul
 -802981	11038160	Masjid Al-Muttaqin Dulisen		
 -802909	11040369	Masjid As-Salam		
+-802905	11038194	Masjid Al-Amni		Dusun Gabung, Giricahyo، Purwosari
 -802884	11037757	Masjid Al-Ikhlas Gelang		
+-802864	11093906	Masjid Tangkluk		Jalan Baturetno-Solo، Wonogiri
+-802795	11089509	Masjid Al Mustaqim		Jl. Asem Gede Platarejo Rt 02 Rw 04 Platarejo، Wonogiri
 -802717	11037620	Masjid Baitussalam Tlogowarak		
 -802603	11037932	Masjid Baiturrohman Tekik		
--802599	11093795			
+-802599	11093795	Mujahidin Mosque		
+-802410	11079099	Masjid Al Huda		Jl. Goa Putri Kencana، Wonogiri
 -802314	11033505	Mushola Parangtritis II		
 -802257	11033276	Mushola Parangtritis I		
 -802226	11032786			
 -802115	11032456	Masjid Parangkusumo		
--801901	11073861			
+-801901	11073861	Masjid Miftakhul Firdaus Bedoyo		
+-801896	11066718	Masjid Ashobirin		Gunung Kidul
 -801625	11032408			
 -801538	11041814	Masjid Jenderal Soedirman		
 -801404	11058748			
 -801284	11031996	Masjid Jami Maulana Maghribi		Jalan Parangtritis
--801266	11029295			
+-801266	11029295	Masjid Nurul Bihaar		
 -801247	11056168			
+-800873	11054565	Masjid Thoyibah Mulusan		Mulusan، Gunung Kidul
+-800825	11034332	Masjid Nurul Huda		Jalan Panggang-Parangtritis، Girijati
 -800821	11029641	"Masjid Al-Furqon, Dusun Bungkus, Parangtritis"		
+-800523	11050272	Masjid Baiturahim II Paliyan,Gunung Kidul		Paliyan,GK، Gunung Kidul
+-800392	11071535	Masjid Al-Arif		Jalan Wonosari-Pracimantoro، Ponjong
 -800303	11026646			
+-800240	11030201	Masjid Al Furqon		Dusun IV, Bungkus, Parangtritis, Kretek، Bantul
 -800117	11031570			

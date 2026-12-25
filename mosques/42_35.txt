@@ -1,13 +1,17 @@
 4200569	3510363			
-4200578	3508592			
+4200576	3507758	Osmaniye Köyü Camii		Sinop
+4200578	3508592	Fatih Sultan Mehmet Camii		
 4200640	3502895			
 4201669	3512191	Yıldırım Camii		
 4201674	3504243	İpekçi Mah. Cami		
 4201885	3517744			
+4201906	3513143	Evler Hüseyin Atılır Camii		Gelincik Mah، Sinop
 4202127	3516352	Zeytinlik Camii		
 4202189	3513451			
 4202441	3514832	Deniz Şehitleri Hacı Ömer Cami		
 4202504	3514946	Saray Camii		
+4202555	3516203	Seyyid Bilal Camii		Sinop
+4202557	3514412	Mehmet Aga Camii		Cumhuriyet Cd. Cami No:7، Sinop
 4202650	3514828	Alaeddin Camii		
 4202663	3515022	Meydankapı Cami		
 4202772	3514822	Hasan Acun Cami		

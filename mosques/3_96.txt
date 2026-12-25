@@ -1,5 +1,6 @@
 355416	9699523	MESJID		
 355707	9699413	MESJID		
+356865	9696613	Masjid Gampong Blang Poroh		Aceh Selatan
 357392	9697588			
 357460	9697932	MESJID		
 358371	9693688	Mesjid Ujung Tanah		
@@ -7,6 +8,7 @@
 358725	9693204	Mesjid At-Taqwa Ladang Tuha I		
 358889	9693424	Mesjid Jamid Ladang Tuha I		
 359027	9692302	TPA		
+359208	9695975	Masjid Pante Geulima		pante geulima، Pidie Jaya
 359288	9694374	Mesjid Gelanggang Batee		
 359315	9692559	DAYAH		
 359375	9692562	mesjid an-najah		
@@ -49,6 +51,7 @@
 361410	9694113	Mushalla		
 361470	9693963	Mesjid Jamik Gampong		
 361528	9693920	Mushalla		
+361563	9693710	Masjid at-Taqwa Desa Kedai		Aceh Barat Daya
 361637	9693254	Mesjid Al-Ikhlas		
 361661	9693489	Mesjid Jamik Manggeno		
 361745	9693948	Mesjid Syaikuna		
@@ -351,3 +354,6 @@
 395300	9666497	MESJID BAITUL SALAMAH		
 396080	9665723	Mushalla		
 396124	9664918			
+398458	9650721	Masjid desa Blang Baroe		Darul Makmur
+398961	9651198	Masjid Jami' Nurul Iman		Nagan Raya
+399939	9630969	Masjid Al-Muttaqin Official		Gampong Padang Panyang Kecamatan Kuala Pesisir Kabupaten Nagan Raya، Jeuram

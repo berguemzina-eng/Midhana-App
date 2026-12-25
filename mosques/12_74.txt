@@ -2,70 +2,127 @@
 1247855	7499391	Hydrose Masjid Padinhar		
 1248450	7498926	Malik Deenar Juma Masjid		Thalangara
 1249017	7498860	Theruvath juma masjid		Theruvath، Kasaragod
+1249496	7499986	Chemnad Juma Masjid		SH57، Kasaragod
 1249663	7498608	Khizar Juma Masjid		
 1249884	7498348	HYDROS JUMA MASJID		Pallam - Nellikkunnu - Kadappuram Road، Kasargod
 1249921	7498682	Masjidul Hasanathul Jariya		
 1250049	7497898	NELLIKUNNU JUMA MASJID		
 1250164	7499057	Mubarak Masjid		
+1250388	7499379	Salafi Masjid		Kasaragod
 1250690	7499536	Ansar Masjid		
 1250752	7499342	Masjid Sunni Centre		
 1250876	7499458	Juma Masjid		
 1250903	7497188	Aboobacker Siddeque Juma Masjid		
 1251083	7499700	Nullipadi Masjid		Near
 1251086	7499704	nullipadi masjid		PMS Road، Kasargod
+1251152	7499761	BADAR JUMA Masjid Uliyathadukka		ULIYATHADUKKA، Kasaragod
+1251380	7498781	Choori Old Juma Masjid		Izzath Nagar Choori، Kasaragod
 1251586	7497840	Adkathabail Juma Masjid		
 1251748	7499297	masjid		
 1251828	7499075	Hydrose Juma Masjid		
 1251890	7499383	Masjidul Huda	مسجد الهدى	
+1252275	7497156	Eriyal Juma Masjid		eriyal po kudlu 671124، Kasaragod Sub-District
 1255541	7496698	Muhiyudheen Juma Masjid		
+1256004	7498635	Maipady Juma masjid		Maipady P O, Vidyanagar – Maipady – Seethangoly Rd، Kasaragod Sub-District
 1256930	7495205	Salafi Masjid		"Mogral, Kumbala"
+1257164	7498037	Kannur Juma Masjid		Kasaragod Sub-District
 1259839	7493868	Arikady Kadavath juma masjid		kumbala
+1260092	7497230	Muliyadkam Juma Masjid		Kumbala
+1261299	7493594	Kumbol Thangal Makham Masjid		Papam Koya Nagar, Kumbol, Arikady, Kasargode، Kasaragod Sub-District
+1261645	7494322	Khilar Masjid		Kasaragod Sub-District
+1261698	7492960	Shiriya Juma Masjid		Kasaragod Sub-District
+1261762	7493232	Olayam Juma Masjid		Darga Shareef Road، Kasaragod Sub-District
+1261767	7493785	Kumbol Thangal Makham Masjid		Papam Koya Nagar, Kumbol, Arikady, Kasargode، Kasaragod Sub-District
 1263544	7493129			
+1263828	7492434	Badriya Juma Masjid		NH 66، Kasaragod Sub-District
+1264549	7492475	Mallangai Juma Masjid		NH 66، Kasaragod Sub-District
+1265061	7492871	Cherugoli Old Juma Masjid		Cherugoli
+1265213	7491486	Peringady Juma Masjid		Peringady، Kasaragod Sub-District
 1265744	7496356	"Juma Masjid, Kokkachal"		
+1266268	7492004	Mannamkuzhy Juma Masjid		Kaikamba Bayaar Road، Bantwal
 1267454	7498841	kondalakkad		
 1267611	7498888	ahdal nagar masjid		
+1268381	7490506	Kunnil Muhiyadeen Juma Masjid		Manjeswaram
 1268418	7498487	paivalike Juma masjid		
 1268550	7497925	Kodiadka salafi masjid		
+1268592	7498307	Paivalika Juma Masjid		Kasaragod Sub-District
 1268715	7498555	paivalike masjid		
 1268915	7497663			
+1271109	7499812	Chippar Juma Masjid		Maskumari Kurudappadavu Road، Manjeswaram
+1271543	7488891	Muhiyaddin Juma Masjid		Kasaragod Sub-District
 1272440	7492309	Kadambar Juma Masjid		
+1272699	7488688	Kunnil Juma Masjid		Kjm Road، Kasaragod Sub-District
+1272824	7488411	Karoda Masjid		Kochi Panvel Highway، Kasaragod Sub-District
+1273537	7487897	Udyawar Juma Masjid		Udyawar Juma Masjid Road، Kasaragod Sub-District
+1273640	7488491	Hanafi Jamia Masjid Uppala		NH17، Kasaragod Sub-District
 1274877	7488206	Masjidunnoor		
 1275168	7488246	Kukkaja Jumma Masjid		
 1276230	7487217	Bilal Sunni Muslims Juma Masjid		
 1277135	7486755	Juma Masjid		
 1277356	7487518	Falah Masjid		
+1277519	7486523	Rahmania Masjid		Mangaluru Sub-District
+1278742	7489921	Kinnya Jumma Masjid		Kalkatta
+1278957	7495067	Padikkal Masjid		Mudipu - Manjanady Road، Ullala taluk
+1279909	7490691	Mangala Nagara Jumma Masjid		Mangaluru Sub-District
 1280073	7499088	Juma Masjid Parappu		
+1280712	7495406	Nooraniya Juma Masjid		Mangalore Mudipu Bakrabail Road، Bantwal
 1280776	7487850	Yenepoya Masjid		
 1280867	7493368	Campus Mosque		
+1280907	7489621	Manarul Huda Masjid		Mangaluru Sub-District
 1280953	7487876	Zulekha Girls Masjid		
+1281073	7484116	Mukkacherry Mosque		Mangaluru Sub-District
 1281547	7487119	Badriya Juma Masjid		
+1281815	7486520	Chembu Gudde Masjid		University Road، Mangaluru Sub-District
 1281926	7496297	Tjm Masjid Madyanadka		
+1281949	7484578	Mohiuddin Juma Masjid		Vidyaranyanagar، Mangaluru Sub-District
+1281978	7484734	Ullal Juma Masjid		Ullal Darga Rd، Mangaluru Sub-District
+1282049	7493373	Pajeer Masjid		Near Grama Panchayath, Mudipu Road، Mangaluru Sub-District
 1282093	7485895	Masjid Al Hidaya Juma		
 1282370	7489503	Badriya Juma Masjid Belma Dota		
+1282502	7485968	Kallapu Juma Masjid		Kochi Panvel Highway، Mangaluru Sub-District
+1282613	7485458	Margathale Masjid		Margathale road، Mangaluru Sub-District
+1282847	7483689	Masjid Al Adhkar, Kotepura(Salafi)		main road kotepura ullal، Mangaluru Sub-District
+1283121	7483669	Kotepura Juma Masjid		Kotepura Rd، Mangaluru Sub-District
 1284762	7484033	Bolar Mosque		
+1286100	7482490	Bengare Masjid		Mangaluru
 1286162	7482154	Masjid		
+1286272	7483573	Ibrahim Khaleel Masjid Mangalore		Mangaluru
+1286479	7483261	Zeenath Baksh Juma Masjid		Mangaluru
+1286589	7483459	Asasul Islam Masjid		Beebli Alabi Road، Mangaluru
 1286613	7490751	badriya juma masjid		Netravati bridge - Kannur Bypass Road (Proposed)، mangalore
-1286653	7484478			
+1286653	7484478	Noor Masjid		
+1286683	7486378	Pumpwell Masjid		Suvarna Road، Mangaluru
 1286772	7490860	Manala masjid		
 1286864	7490712	Salafi masjid		Ganada bettu road، mangalore
 1286963	7496899	Badria Jama Masjid		
 1286982	7490659	badriya hayatul islam madrasa		
 1287042	7483191	Kandath Palli Jumma Masjid		
+1287045	7499722	Valavoor Jumma Masjid		Bantwal
 1287133	7488680	Rahman Masjid Padil Alape		
+1287169	7483051	Salafi Masjid, Kudroli		Tippu Sulthan Nagar, Karbala Road, Kudroli, Mangaluru- 575003، Mangaluru
 1287185	7484514	Idgah Mosque		
+1287256	7483474	Shah Meer Syed Ali Masjid		Car Street, near New Chitra theatre، Mangaluru
+1287294	7484119	Yenepoya Masjid		Mangaluru
 1287327	7496916	Masjidul Qiler Perimar		
 1287355	7483067	Muhyuddin Juma Masjid		
+1287458	7495964	Masjid Birrul Walidain		Mangalore، Bantwal
 1287617	7482969	Nadupalli Jumma Masjid		
 1287773	7482933	Jamma Masjid		
 1290446	7483422	Masjid Al Amin		
 1291105	7496723	Madeena Jumma Masjid Kalai		
 1291297	7490016	Hayatul Islam Badriya Masjid Kattapuni		
+1291791	7490236	Jumma Masjid		SH 66، Mangaluru
+1292345	7484865	Shanthinagar Juma Masjid		Mangaluru
+1292635	7485192	Shanthinagar Juma Masjid		Mangaluru
 1292658	7485855	Kavoor Jumma Masjid		
 1293158	7495325	Baba Fakrudding Juma Masjid Polali & Baba Fakruddin Kadeem Maqbara		
+1293193	7483807	Kulur Juma Masjid		Panjimogaru
 1294321	7493205	Jumma Masjid		
 1296078	7494307	Masjid Ayesha Gurukambla		
 1296158	7482123	Masjid		
 1296239	7484476	"New Juma Masjid, Pudiyo Palli"		
+1296376	7484058	Jokatte Old Masjid		Mangaluru
+1296513	7484672	Edga Jumma Masjid		Kodikere Road، Mangaluru
 1297352	7489630	Masjidurrahman Juma Masjid Souharda Nagar Kolambe Bajpe		
 1298065	7481696	Kana		
 1298304	7495642	Hayathul Islam Masjid Gandhinagar		

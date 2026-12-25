@@ -1,30 +1,48 @@
+-799968	11167130	Masjid Al Amin		Jalan Prambon, Tugu, Krajan, Prambon, Kec. Trenggalek، Prambon
 -799872	11145345			
 -799812	11145394			
+-799664	11186203	Masjid Al Amin Dusun Wotgalih Desa Nglutung Kc Sendang		Dusun Wotgalih Ds Nglutung Kc Sendang، Kalangbret
+-799639	11192646	Masjid Darussalam Banyuurip Ngantru		Tulungagung
+-799523	11167557	Masjid Nur Rohman		Prambon, Tugu, Krajan، Prambon
 -799516	11146191			
+-799498	11195217	Mushola Al-Irsyad		Tulungagung
 -799491	11126352	Masjid Besar Baitussalam		
+-799486	11199412	Masjid Baiturrohim Nglungur		Jawa
 -799416	11105655	Baitul Hidayah Mosque		Danupranoto، Belang City
 -799244	11147397			
+-799197	11148048	Masjid Kepek		Ponorogo
+-799178	11149293	Masjid Baiturrohman Wringinanom		Jl. Nambang Tengah 01, RT./RW:03، Ponorogo
 -798921	11153875			
 -798905	11145535			
 -798905	11162205			
+-798891	11149546	Masjid Baitussallam		Ponorogo
+-798819	11185226	Masjid Baiturrohim		Kedungwaru
 -798809	11153686			
 -798696	11147697			
 -798658	11170878			
 -798625	11190779	Masjid An-Nuur Sukorejo		"Jl. Sumber Biru, Sukorejo, Karangrejo, Tulungagung"، Tulungagung
 -798578	11157401			
+-798563	11100600	Masjid Al-faalah Batuwarno		Jalan Raya Batuwarno-Baturetno 1، Wonogiri
+-798506	11187564	Masjid Khoirul Anam		Dono, Sendang, Kauman, Kec. Tulungagung، Tulungagung
 -798497	11148870			
 -798483	11153951			
+-798440	11193959	Mushola Baitul Amal		Tulungagung
 -798424	11140680			
 -798295	11157474			
 -798287	11153657			
 -798244	11145502			
 -798238	11153938			
 -798189	11126942			
+-798093	11193172	Masjid Ngasbuntung		Tulungagung
 -798033	11154077			
+-798011	11142839	Masjid Al Jama'ah Nailan		Jl. Raya Pacitan Dukuh Dongko Desa Nailan Kec. Slahung، Ponorogo
 -798000	11153828			
 -797901	11157379			
+-797840	11148169	Masjid Darul Iman		Jl. Anila، Ponorogo
 -797782	11153974			
+-797749	11148523	Masjid Shubulul Huda		Ponorogo
 -797742	11158428			
+-797734	11151849	Mushola Al - Hasan		2GF9+3C6, Jl. Raya Maguwan, RT.02/RW.01, Krajan, Maguwan, Kec. Sambit, Kabupaten
 -797720	11153383			
 -797691	11152820			
 -797662	11157795			
@@ -32,20 +50,28 @@
 -797583	11158014			
 -797491	11145979			
 -797441	11158693			
+-797406	11152377	Masjid Raudlatul Jannah		Ponorogo
 -797324	11142842			
 -797258	11164581			
+-797245	11157077	Masjid LDII Sawoo		Ponorogo
 -797169	11156211			
 -797146	11153468			
 -796957	11145724			
--796884	11156015			
+-796884	11156015	Masjid arrahmah		
 -796877	11153273			
+-796836	11102464	Masjid Arrohman		Jalan Kamboja، Wonogiri
+-796614	11142989	Mushola Sabiluljannah		Jl. Sido Dadi، Ponorogo
+-796578	11192395	Masjid Al-Hasan		Jl. Jeli No.99، Tulungagung
 -796488	11130775			
+-796468	11142764	Masjid AR-Rahmah		Ponorogo
 -796450	11147900			
 -796346	11153834			
 -796149	11161188			
 -796147	11154379			
 -796126	11152397			
+-796073	11143583	Masjid Daarul Ihsan		Ponorogo
 -796064	11151903			
+-796061	11145890	Mushola Bustanul Hidayah		Ponorogo
 -796031	11146797			
 -795933	11134375			
 -795909	11137347			
@@ -53,53 +79,95 @@
 -795802	11144245			
 -795796	11106775			
 -795787	11154649			
+-795777	11143247	Masjid Al-Hidayah		Ponorogo
 -795746	11152269			
+-795729	11188413	Baitur Rohman Mosque		Picisan, Sendang، Tulungagung
 -795710	11143061			
 -795682	11152149			
 -795675	11106421			
+-795647	11151032	Masjid Ali Adam Banaran Coper		Jalan Sambi Mlapak، Ponorogo
 -795614	11151388			
 -795599	11151782			
 -795592	11153598			
 -795576	11135497			
+-795497	11107691	Masjid Al-Ikhlas		Dusun Koripan Desa Wiroko، Wonogiri
+-795416	11104417	Masjid Al Hidayah		Jalan Manyaran, Purno Kidul, Pulutan Wetan، Tirtomoyo
 -795324	11146565			
+-795302	11150753	Masjid Coper Al-Iska'		Coper Jetis، Ponorogo
 -795190	11153085			
+-794970	11183854	Masjid Al Ihklas		Tulungagung
 -794948	11155831			
+-794925	11106026	Masjid Nurul Huda sidowayah sidorejo tirtomoyo		jln sidowayah tirtomoyo، Wonogiri
+-794901	11149967	Masjid Jami Mojomati		Jaw Mojomatia Timur، Ponorogo
 -794897	11163273			
 -794894	11156258			
+-794862	11108997	Masjid Nurul Huda Jaten Girirejo Tirtomoyo		Jaten.Girirejo.Tirtomoyo.Wonogiri، Wonogiri
 -794851	11155502			
+-794826	11105745	Masjid Besar An Nur Tirtomoyo		Naiban Rt 01/10 Kelurahan، Wonogiri
 -794772	11144976			
+-794748	11196302	Masjid Jami' Nurusobah		Purwodadi، Kediri
+-794712	11148837	Masjid Al-Barokah		Jl. S. Sukowati Desa Kutu Wetan Kec. Jetis، Ponorogo
+-794711	11144055	Mushola Thoriqul Husna		JL AGUNG KARANGMOJO BALONG PONOROGO، Ponorogo
+-794705	11149244	Mushola Baitul Istiqomah		Jl. Pohsari، Ponorogo
 -794615	11195263			
+-794519	11103678	Masjid Jamiush Sholihun		Nguntoronadi Tirtomoyo، Wonogiri
 -794445	11156328			
+-794309	11183154	Masjid Besar Al-Huda		Desa Sendang، Tulungagung
+-794274	11102470	Masjid Brangkal		Wonogiri
+-794266	11194072	Masjid Al Hikmah		Kediri Kabupaten
 -794263	11157354			
+-794152	11148801	Musholla Nurul Hidayah		RT.03/RW02/RW.Dsn. Tamanasri، Ponorogo
 -794139	11149278			
+-794000	11148195	Masjid Muhammadiyah Tegalarum		Kutu Kulon، Ponorogo
+-793882	11148626	Masjid Al-Ikhlas Karanggebang		Karanggebang، Ponorogo
 -793856	11146794			
 -793817	11118437			
 -793764	11171075			
 -793761	11153863			
 -793535	11153172			
+-793464	11198733	Masjid Al-Ikhlas Tales Setono Ngadiluwih		Kediri Kabupaten
+-793315	11147813	Musholla Hidayatulloh Ngotok Jintap Jetis		Jl. K. Jayaniman Jintap Jetis Ponorogo، Ponorogo
+-793265	11148029	Masjid Baiturohmah Jintap		Bu tin kepala hd، Ponorogo
 -793203	11143660			
 -793194	11163703			
+-793141	11148291	Masjid Besar Tegalsari		Wisata Masjid Kuno KH. Imam Besari، Tegalsari, Ponorogo
 -793115	11147596			
+-793088	11151865	Masjid Nedo Besari Siwalan Mlarak Ponorogo		Siwalan Mlarak، Ponorogo
+-793082	11150807	Masjid Gontor		Gontor، Ponorogo
 -793054	11147393			
+-793051	11147900	Masjid Baiturrohman Setono		Ponorogo
+-793043	11152101	Masjid Balai Desa Siwalan		Ponorogo
 -793038	11165164			
 -793021	11149952	Masjid Satelit		"Gontor, Mlarak, Ponorogo"
+-793019	11197272	Masjid PG Ngadiredjo		Jawa
 -793018	11149422	Masjid Nido Besari		"Gandu, Mlarak, Ponorogo"
 -793001	11153970			
 -792998	11147241			
 -792994	11152005			
+-792958	11112283	Masjid Nurul Huda Sidowayah		Sidowayah RT 01 RW 09، Kecamatan Tirtomoyo
 -792916	11149560	Masjid Baitur Rohmah		Jalan Wora-wari، "Gandu, Mlarak, Ponorogo"
 -792896	11147686			
+-792874	11154430	Masjid Hidayatullah Tugu		Ds. Tugu RT. 02، Ponorogo
+-792868	11153017	Masjid Awwalul Huda		Kedalon، Ponorogo
+-792838	11149693	Mushola Darussholihin		Pundungroto Gontor-Ponorogo Jln. Jakarta 05. Rt:1 Rw:2، Ponorogo
+-792831	11147266	Masjid Al-Akbar		Ponorogo
 -792822	11149920	Masjid Pusaka		"Gontor, Mlarak, Ponorogo"
 -792812	11149807	Masjid Jami' Pondok Modern Darussalam Gontor		"Gontor, Mlarak, Ponorogo"
 -792768	11166664			
+-792766	11148190	Masjid Al Mu'min Nglawu		Jl. Puntodewo No.3, RT.01/RW.02، Ponorogo
 -792750	11165139			
 -792744	11163782			
 -792743	11147366			
 -792631	11166658			
 -792604	11166569			
+-792498	11143926	Masjid Darul Istiqomah		Jl. Sadewo، Ponorogo
 -792417	11154013			
 -792417	11197525	Masjid Husnul Khotimah		
+-792393	11165412	Masjid Bustanul Jinan		Stumbal, Sooko، Ponorogo
+-792369	11146810	Musholla Al Hidayah		Turi I, ds، Ponorogo
 -792364	11155283			
+-792347	11148527	Masjid Al Muhtarom		Jl. Werkudoro No.64، Ponorogo
+-792318	11146905	Masjid Muhammadiyah Baitul Makmur Josari		Jalan Jendral Sudirman، Ponorogo
 -792312	11149378	Masjid Al-Qosim		
 -792299	11152787			
 -792297	11170179			
@@ -108,11 +176,16 @@
 -792258	11153455			
 -792253	11147440			
 -792246	11165736			
+-792192	11149783	Masjid Al-Ikhtiar		Ponorogo
 -792182	11161334			
+-792181	11196847	Masjid Seketi		Kediri Kabupaten
 -792173	11147625			
 -792160	11149584	Masjid An-Nur		
 -792141	11164700			
+-792100	11197907	Mushola Al Firdaus		Gg. Puspo Yono, RT.01/RW.03، Kediri Kabupaten
+-792035	11151582	Masjid Al Karim		Jalan Mlarak Pulung، Ponorogo
 -791840	11164576			
+-791835	11147271	Musholla Ash Shiraat		Ponorogo
 -791794	11166720			
 -791788	11148033			
 -791783	11164029			
@@ -123,177 +196,445 @@
 -791519	11154196			
 -791454	11194304	Masjid PP Al Ma'ruf		Juranguluh Kedawung Mojo Kediri
 -791373	11165493			
+-791365	11198278	Masjid Al Khoirot		Jalan Raya Batu Kras، Kediri
 -791320	11166876			
 -791302	11147121			
 -791251	11166805			
 -791248	11148932	Masjid Al Muttaqien		Jalan Sunan Kalijaga، Ponorogo
+-791225	11153051	Masjid Nurul Islam		Jl. Mlarak Pulung، Ponorogo
 -791134	11164982			
 -791086	11168791			
 -791078	11148747	Masjid Ribaathu Adnin		Jalan Sultan Trenggono، Ponorogo
 -791029	11138586			
 -791012	11154117			
+-791009	11166058	Masjid Baitus Salaam		Ponorogo
+-790959	11195532	Masjid Al-Huda		Kediri Kabupaten
+-790943	11148613	Masjid Besar ISID Gontor		Siman، Ponorogo
 -790901	11110997	Masjid Al-Fatah		
 -790875	11111770	Masjid Al Huda		
+-790634	11194604	Masjid al huda		Dsn. Talang Ds. Kraton Kec. Mojo Kab. Kediri، Ploso 1
 -790630	11198579	Masjid Wakaf Dzikrullah		
+-790588	11145727	Masjid Jami' Gontor 2		Ponorogo
+-790575	11195869	musholla Al-Furqon		Unnamed Road، Kediri Kabupaten
+-790351	11145911	Masjid Gontor		Ponorogo
 -790296	11149047	Masjid Jami' Universitas Darussalam Gontor		"jln. Raya Siman,"، Ponorogo
+-790158	11198885	mushola Al Hidayah Gg Buntu		Rt 01/01 Ngadiluwih، Kediri
+-790131	11198798	Musholla Al Hidayah		Gg. Buntu، Kediri Kabupaten
 -790093	11103644			
+-790037	11146880	Masjid Al Hikmah		Jl. Wibisono Jl. Sanan، Ponorogo
+-789873	11140516	Masjid Jami' Nurul Huda Nongkodono		Ponorogo
+-789783	11199319	Masjid Baitul Muti		Jl. Jendral Sudirman No.82، Kediri Kabupaten
+-789654	11138097	Mushola Sunan Ngudung		Bureng، Ponorogo
+-789490	11199192	Masjid Besar Daarul Jalaal Ngadiluwih		Kediri
+-789425	11196651	Masjid Miftahul Huda		Jl. Melati، Kediri Kabupaten
 -789280	11107819			
+-789189	11124165	Masjid Attaqwa		Jalan Gondopolo, Kismantoro، Wonogiri
+-789087	11196839	Masjid Nurul Hidayah		Jl. Raya Mojo No.17، Kediri Kabupaten
+-789022	11145993	Masjid Asy Syifa		RSUD Dr. Hardjono، Ponorogo
+-788925	11198457	Masjid Sunan Kudus		Ngadiloyo Ngadiluwih، Kediri Kabupaten
+-788884	11125609	Masjid Kyai Tanen		Jl. Raya Purwantoro - Kismantoro، Wonogiri
+-788865	11104681	Masjid Nur Khasani		Wonogiri
+-788856	11147906	Masjid Almusthofa		jalan sooko limo، Ponorogo
+-788822	11135777	Masjid Baitul Mustaqim Desa Tanjung Rejo		jl kyai Hasan Minhadj rt/rw 04/01 desa Tanjung rejo kec Badegan، Ponorogo
+-788664	11199761	Masjid Darul Ulum		Jl. Mangga، Kediri Kabupaten
 -788532	11106610			
+-788517	11151063	Masjid Darul Hikmah Puthuk		Puthuk Pijeran، Ponorogo
+-788388	11149075	Masjid Betri		Jalan masjid Betri، Ponorogo
+-788368	11146820	Masjid Multazam		Ponorogo
+-787988	11146517	Masjid I'anatul Muslimin Krandegan Kepatihan Ponorogo		Jl. Ontoseno No.18, RT.03/RW.06، Ponorogo
+-787946	11147701	Masjid Al - Barokah		JL Sedap Malam kidul kali Purbosuman، Ponorogo
+-787844	11141325	Masjid Al Muttaqin		Desa، Ponorogo
+-787843	11165467	Masjid Darul Huda Dsn Ngradi		Ponorogo
 -787829	11199982	Masjid Baiturrahman		
--787407	11146588			
+-787695	11161182	Masjid Al Qudus		Bedrug, RT. 1/1, Pulung، Ponorogo
+-787667	11147367	Masjid Istiqomah		Jl. Banowati No.19, RT. 01/01، Ponorogo
+-787539	11149443	Masjid Nurul Ihsan		Jl. Sanan Patihan Kidul، Ponorogo
+-787420	11145806	Musholla Maskanussalam		Jl. Kokrosono No.59، Ponorogo
+-787407	11146588	Masjid Wali Barokah		
+-787336	11133195	Masjid Besar Badegan		Jalan Simpang Tiga، Ponorogo
 -787334	11147553			
+-787311	11197798	Masjid Baiturrahman		Kediri Kabupaten
+-787301	11146466	Masjid As-Sakinah		54، Ponorogo
+-787232	11147364	Masjid Sarah Al Khusnun		Jl. Dewi Kunti No.15، Ponorogo
+-787193	11145348	Masjid Hanadi Arab		TKIT 1 Qurrota A'yun Ponorogo، Ponorogo
+-787139	11147186	Masjid Thoiful muslim Bulu lor		tr04.RW 01.ds.bulu lor jambon ponorogo، Ponorogo
 -787123	11146026	Masjid Agung		
+-787025	11149287	Masjid Ibadurrahman		Jl. Letjend Suprapto No.1، Ponorogo
+-786952	11147478	Masjid Baiturrohman Setono Jetis Ponorogo		Setono,Tegal Sari,Jetis، Ponorogo
+-786905	11146987	Masjid Darul Hikmah		Jl. Soekarno Hatta، Ponorogo
+-786897	11145251	Masjid Jame Al-Mukarrom, Kauman, Somoroto, Ponorogo.		Jalan Raden Patah 11، Ponorogo
+-786893	11147150	Masjid Darusy Syifa		Jl. Dr. Sutomo No.18، Ponorogo
+-786864	11146642	Masjid Husnul Khotimah		Jalan Bhayangkara 2، Ponorogo
+-786813	11138509	Masjid Al Husaini		Genting, Menang, Kec. Jambon، Ponorogo
+-786773	11144535	Mushola Baiturridho		Gandukepuh, Sukorejo، Ponorogo
+-786748	11146602	Masjid Al Barokah		Jalan Sunan Kudus Ds Cekok Babadan، Ponorogo
 -786747	11199187	Masjid Jami' Al Hamied		
+-786741	11147857	Masjid Surya Mabrur		Jl. Anggrek، Ponorogo
+-786733	11147353	Masjid Nur Iman		Jl. Argopuro No.21A، Ponorogo
+-786730	11118521	Masjid Baitul Antiq		Wonogiri
+-786715	11146719	Masjid Uswatun Khasanah		Jalan Bhayangkara, Komplek Mapolres, Banyudono, Kec. Ponorogo، Ponorogo
+-786714	11139651	Musholla Koramil Kauman		Ponorogo
 -786688	11139915	Masjid darussholihin		
+-786667	11145000	Masjid Thoiful muslim Bulu lor		tr04.RW 01.ds.bulu lor jambon ponorogo، Ponorogo
+-786656	11145752	Masjid Jami' Nurul Huda		Jl. Astrokoro No.37، Ponorogo
+-786620	11146356	Masjid Al-Bashiroh		Jl. Banda No.35، Ponorogo
+-786599	11198117	Mushola Darunnajah Mondo		Jl. Raya Mondo No.278، Kediri Kabupaten
+-786593	11142621	Masjid Ibrahim		Jl. Raya، Ponorogo
+-786541	11143756	Masjid Al-Mina		Jl. Hayam Wuruk، Ponorogo
 -786541	11147179			
+-786541	11199944	Mushola Al Abror		Jalan Desa Wonorejo 3، Kediri Kabupaten
 -786474	11199521	Mushola Al-Faruq		Badal Pandean، Kediri
--786454	11149476			
+-786454	11149476	Masjid Al-Manar		
 -786438	11199582	Mushola Al- Barokah		Badal Pandean، Kediri
+-786375	11147463	Masjid NU Ponorogo		Jalan Raya Sultan Agung 83، Ponorogo
+-786369	11106554	Masjid Ar Rasyid		Dusun Kajang Rt.01، Wonogiri
+-786360	11147183	Masjid KH Ahmad Dahlan Nologaten		Jl. Kh. Ahmad Dahlan No.51c، Ponorogo
 -786355	11149376	Mushola Al-kautsar		
+-786179	11148001	Masjid Darul Arqam		Jl. Cinde Wilis No.16، Ponorogo
 -786124	11199408	Masjid Al-Ma'ruf Badal Pandean		"Badal Pandean, Ngadiluwih"، Kediri
+-786109	11147267	Masjid Baitul Mukhlisin		Jl. Lawu No.28، Ponorogo
 -785962	11112438	Masjid Hidayatul Muklisin		
+-785959	11147823	Masjid Rabi'ah Al-'Adawiyyah		Jl. Batoro Katong No.33، Ponorogo
+-785923	11149308	Masjid Nahdlatul Ummah		Jalan Letjen Suprapto، Ponorogo
+-785879	11140540	Masjid Adz - Dzikro		Jl. Raya Sampung، Ponorogo
+-785859	11146479	Masjid Al-Ikhlas		Jalan Kalimantan 62، Ponorogo
+-785833	11147417	Masjid Darussalam		jalan sekar jagad kelurahan cokromenggalan، Ponorogo
+-785813	11148515	Masjid Kyai Ageng Besari		Jalan Barong, Babadan، Ponorogo
+-785778	11112051	Masjid Al-Muhajirin		Tanggung, RT. 03/04, Desa Sumberejo, Tanggung، Sugihan
+-785762	11152795	Masjid Asyamsu		dukuh krajan desa، Ponorogo
+-785756	11117744	Masjid al-Ikhlas Desa Pule		Jatisrono
+-785749	11150302	Masjid An-Nuur		Jl. Singajaya No.49A، Ponorogo
+-785721	11150429	Masjid An Nuur Singosaren		Jl. Singajaya 49، Ponorogo
+-785605	11148437	Masjid Baitut Thoharoh		Jl. Batoro Katong Gg. II، Ponorogo
+-785598	11149689	Masjid Baitul Muttaqin		Jalan Singajaya، Ponorogo
+-785578	11114863	Masjid Al Hidayah		kopen، Wonogiri
+-785555	11148277	Masjid Al Furqon Kaliombo		Ponorogo
+-785516	11149167	Masjid Jami' Kauman Kota Lama		Ponorogo
+-785499	11198694	Masjid Ussisa 'Ala Taqwa		Wonorejo, Sidomulyo، Kediri Kabupaten
+-785489	11149601	Masjid Nurussalam		Jl. Raden Katong No.3a، Ponorogo
+-785476	11149417	Masjid Nur Hasan		Jl. Brigjend Katamso Gg. I No.8، Ponorogo
+-785391	11148173	Masjid At Thoyib		Jl. Teuku Umar، Ponorogo
+-785359	11147093	Islamic Center Ponorogo		Jl. Soekarno Hatta No.83، Ponorogo
+-785193	11148349	Masjid Baitul Mukarromah		Dusun Sidomulyo, Cekok, Babadan، Ponorogo
+-785091	11150143	Masjid Al-Ma'ruf		Plampitan - Setono - Jenangan - Ponorogo، Ponorogo
+-785091	11193420	Masjid Darunnajah Gebang Selopanggung		Kediri Kabupaten
+-785042	11149603	Masjid Jami' Bathoro Katong		Jl. Raden Katong No.01، Ponorogo
+-785006	11198918	Masjid Al-Mukhtar		Jl. Raya Sidomulyo No.16، Kediri Kabupaten
+-784888	11147374	Masjid Al Mubaroq		Jalan Soekarno Hatta، Ponorogo
+-784885	11146749	Masjid Nurul Hasan		Jalan Let. Jenderal S. Parmin, Indonesia، Ponorogo
+-784875	11110972	Masjid Al-Khasan		Tanduran, Jatisari, Jatisrono، Wonogiri
+-784843	11143034	Masjid Al Ikhlas Lengkong		Jl. Mukhiyar, RT 02, RW 01, Dukuh Mranggen، Ponorogo
+-784840	11148222	Masjid Abdul Qodir		Jl. May.Jend. Sutoyo S، Ponorogo
+-784746	11199026	Masjid Gapuk		Kediri
 -784727	11126155	Masjid Al-Barokah		
+-784567	11135942	Masjid Baitul Huda Tamansari		Carang Rejo, Sampung، Ponorogo
+-784495	11160596	mushola darul hikmah		Jl. Pasir Luhur، Ponorogo
+-784490	11125779	Masjid Agung Purwantoro		Wonogiri
+-784437	11145153	masjid Al Burhani		Mangkujayan-Beduri، Ponorogo
+-784387	11149302	Masjid Al Jariyah		Jl. Parang Ukel، Ponorogo
+-784381	11112606	Masjid Tarmidziyah		Ngembung, RT. 01/02, Desa Gondangsari, Sendangrejo, Gondangsari، Jatisari
+-784208	11149006	Masjid kawak irodahan		Jl. Mursid No.96، Ponorogo
+-784165	11152193	Masjid ANNUR Plalangan		Unnamed Road، Ponorogo
+-784158	11199380	Masjid Al Muttohar		Jl. Raya Sidomulyo No.23a، Kediri Kota
+-784063	11112742	Masjid Citra Suhada		Sendangrejo, RT. 01/01, Desa Gondangsari, Jengkolan, Gondangsari، Wonogiri
 -783930	11129161	Mushola Nurul Qolbi Plosorejo		Jl.Wisata Air Terjun Sanginan، Wonogiri
 -783928	11131011			
+-783860	11158608	Masjid Al Amin		Semambu، Ponorogo
+-783855	11138792	masjid darul falah		Jl. Demang Donorejo، Ponorogo
+-783843	11198428	Mushola Al Hikmah		Sidomulyo, Semen، Kediri Kota
 -783814	11123493	Masjid Al Ikhlas		
+-783807	11147340	Masjid KH Abdul Hadi		Jl. KH. Abdul Hadi، Ponorogo
+-783731	11147038	Mushola Baitul Muttaqin		Ponorogo
+-783640	11148733	Masjid Shiraathal Mustaqim		Ponorogo
+-783621	11113755	Masjid Al-Barokah		Sabuk, RT. 05/04, Desa Gunungsari, Balokrejo، Wonogiri
+-783599	11148985	Musholla NU Al-Istad		Jalan Seloaji, Jambean, Cekok, Babadan، Ponorogo
+-783579	11146478	Masjid Istiqlal		Jl. Puspodimejo No.38، Ponorogo
+-783566	11199416	Masjid Jabang		Kediri، Kediri
 -783498	11195327	Masjid Al-Ittihad		
+-783444	11112534	Masjid AL-AZHAR		Jalan Jatisrono - Jatiroto، Wonogiri
+-783416	11199438	Masjid Al-Arofah		Jl. Raung No.100، Kediri Kota
 -783267	11140434			
+-783209	11199969	Masjid Mujahidin		Kediri Kota
 -783058	11126729	Masjid Baitun Nashir		
 -783019	11198532			
+-782967	11109795	Masjid al-Amanah		Wonogiri
+-782966	11159023	Musholla Baitul Maqdis Thug Gedangan		Jl. Raya Thug Gedangan، Ponorogo
+-782922	11146228	Masjid Syuhada		Ngunut II, Babadan، Ponorogo
+-782894	11197847	Masjid Besar Assholihin		Jl. Argowilis، Kediri Kabupaten
+-782837	11117406	Masjid Ar-Rahman		Slogohimo، Wonogiri
+-782816	11199648	Masjid Al Hidayah Muning		Jl. Raung No.5، Kediri Kota
+-782779	11199071	Masjid Ash Shofaa		Jl. Semeru No.212، Kediri Kota
+-782679	11111437	Masjid Baitus Salam		Dsn. Mojosari, RT. 01/05, Desa Watangsono, Sambilor, Watangsono، Wonogiri
+-782633	11113472	Masjid Baitun Nashir		Jl. Raya Wonogiri- Ponorogo No.16، Wonogiri
+-782631	11111954	Masjid Al-Mujahiddin		Jalan Raya Kosambi، Wonogiri
 -782601	11112790	Masjid Nurul Huda Jatisrono		
 -782507	11128861	Masjid Baitul Hikmah		
+-782436	11198603	Masjid Al-Ula		Jl. Dr. Sahardjo No.47، Kediri Kota
+-782375	11108465	Masjid Nurul Ilmi		Jatinom, Rt. 06 Rw. 02، Wonogiri
+-782370	11149972	Masjid Umar Shodiq Babadan		Jl. KH Umar Shodiq، Ponorogo
+-782357	11114152	Masjid Al Hidayah		JL. Ngadipiro، Wonogiri
+-782348	11154044	Masjid Besar At-Taqwa Jenangan		Jalan Raya Jenangan Ngebel، Ponorogo
 -782264	11103774	Masjid An-Nur		
 -782243	11158594			
 -782188	11104681			
+-782144	11199565	Masjid Al Barokah		Jl. Siti Inggil، Kediri Kota
+-782130	11144434	Masjid Abdul Jawahir Purwosari		Dkh. Purwosari, Ds. Gelanglor، Kecamatan Sukorejo
+-782117	11112730	Masjid Ar Rohman		Jalan Jatirejo, Jatisrono, Jatinom، Wonogiri
 -782116	11113077	Nurul Ilmi Jatinom		
--781945	11198920			
+-782048	11145001	Masjid Al-Mujahidin		Jl. Sidomapan، Ponorogo
+-782035	11156166	Masjid Jami' Umar Shodiq Tanjungsari		Jl. Umar Shadiq، Ponorogo
+-782031	11155070	Masjid Baitul Amin		Tanjungsari, Jenangan، Ponorogo
+-781982	11153182	Masjid JAMI PANJENG		Jl. Pahlawan، Ponorogo
+-781945	11198920	Masjid Al Hasan		
+-781913	11151067	Mushola Sabilil Muttaqin		Ponorogo
+-781804	11153251	Musholla Subulul Muttaqin		Ponorogo
 -781792	11199812			
+-781790	11128467	Tiban Mosque Bakalan		Wonogiri
+-781774	11102956	Masjid Aadil Muhammad		Jl. Ngadirojo، Kecamatan Ngadirojo
+-781754	11113599	Masjid Baitul Muttaqin (LDII)		Joho, RT.16/RW.04، Wonogiri
+-781747	11198135	Masjid Al Falah Wilis Indah Kediri		Perumahan Wilis Indah I, Jalan Wilis Madya، Kediri
+-781733	11101550	Masjid Al Hikmah Tukluk		Tukluk, RT.004/RW.15، Wonogiri
+-781687	11149113	Masjid Al Hasan Ngrambang		Jl. Masjid No.7، Ponorogo
+-781615	11198170	Masjid Jami' Al-Mukhlisuun		Perumahan Jl. Wilis Indah 2، Kediri Kota
+-781605	11100838	Masjid Muslimin		Jalan abiyoso samping sritex arena، Wonogiri
+-781427	11152265	Masjid Surotul Izzah		Ponorogo
+-781369	11198318	Masjid Al Falah Wilis Indah Kediri		Perumahan Wilis Indah I, Jalan Wilis Madya، Kediri
+-781354	11198993	Masjid Al-Ahmad		Kediri Kota
 -781182	11199919	Masjid Al-Anwar		
--781102	11199876			
--780958	11150631			
+-781102	11199876	Masjid Asy Syuhada		
+-781101	11198869	Masjid Baitussalam		Jl. Mastrip No.38، Kediri Kota
+-780958	11150631	Masjid Baitul Islam		
+-780751	11138166	Masjid Baitul Mu'minin		Sampung Kel., Sampung, Ponorogo, Indonesia، Ponorogo
+-780694	11152444	Masjid Sifa'ul Qulub		Ponorogo
 -780665	11151197			
+-780602	11146954	Masjid Baitul Muttaqin		Lembah، Ponorogo
+-780557	11140781	Mushola Ziyadatul Ihsan Mlancar		Jl. Mlancar, Mlancar، Ponorogo
+-780470	11131461	Masjid Arrohman Pohijo		Dukuh Pohijo Ds. Pohijo Kec. Sampung، Ponorogo
 -780426	11199986			
 -780343	11197551			
--779830	11151457			
+-780240	11199612	Masjid Al Misbah Kedungsentul		Jl. Kh. Misbakhul Munir، Kediri Kota
+-780209	11128262	Masjid Baitul Mu'minin Puhpelem		Wonogiri
+-780198	11103938	Masjid Arrohman		Jalan Geneng, Waleng, Girimarto, Waleng، Wonogiri
+-780160	11111877	Masjid Ldii Tandan		Wonogiri
+-780030	11199964	Masjid Baitul Jannah		Jl. Supit Urang Selatan No.19، Kediri Kota
+-779973	11127860	Masjid An Nur		Jalan Kerjo RT.03 / RW.02، Puhpelem
+-779952	11145931	Masjid Al-Istiqomah		Sukosari, Babadan، Ponorogo
+-779867	11114893	Masjid Baiturrahim		Gulun, Tawangrejo, Kec. Jatipurno, Kabupaten Wonogiri, Jawa Tengah 57693، Kecama
+-779830	11151457	Masjid At-Taqwa Mlilir		
+-779804	11145744	mushola AL AS' ARI		no 63491, Jl. H. Irsyad No.32، Ponorogo
+-779776	11128667	Masjid Baitul Rohman		Jl. Karang Asem، Wonogiri
+-779628	11145326	Masjid Darut Taqwa		Jl. Raya Ponorogo، Ponorogo
 -779625	11151360			
+-779554	11144447	Masjid Al-Makali		Jl. Raya Danyang No.16، Ponorogo
+-779552	11144924	Masjid Imam Puro		Selatan Pasar Danyang، Ponorogo
+-779407	11192120	Masjid Al Ikhlas Sumberbendo		Kediri Kabupaten
+-779388	11152861	Masjid Agung Noor Makkah		Jl. Durenan، Madiun
+-779384	11119706	Masjid Al Ubadi		Jalan Mojodipo, Randusari, Sokoboyo، Domas
 -779204	11151416	Masjid Nurul Iman		
 -779082	11115045			
+-779043	11116940	Nurul Huda Mosque		Jl. Nusa Indah، Wonogiri
+-779019	11151852	Masjid Nur Multaqo		Jl. Hasanuddin، Madiun
+-779004	11197462	Masjid Hidayatul Hidayah		Kasian، Kediri Kabupaten
 -778992	11199486			
 -778964	11163506	Masjid Sabilil Muttaqien		
+-778961	11199844	Mushola Al-Chusna		Jl. Ngampel Raya No.24، Kediri Kota
 -778906	11108253	Masjid As-Salam Gondangmanis		Wonogiri
 -778882	11151444	Masjid Baitul Hasan		
 -778641	11151003			
 -778610	11151509	Musholla		
+-778428	11119201	Mushola Smp N 2 Slogohimo		Wonogiri
+-778381	11112100	Masjid Baitul Atieq (LDII)		Wonogiri
 -778296	11151414	Masjid		
+-778280	11158903	Masjid Almuslimun Tamanan		Madiun
+-778197	11196716	Masjid Sholahuddin Al Ayubi		Kradenan, Manyaran، Jatirejo
+-778180	11147339	Masjid Karanggayam		Ponorogo
 -778078	11151954			
+-778010	11199917	Masjid At Taqwa		Jl. Sersan Bahrun No.63، Kediri Kota
+-777987	11152926	Masjid Sabilish Solihin		RT. 22/2, Dolopo، Madiun
 -777892	11170067			
+-777872	11145287	Mushola At-TAQWA		Datengan Tambakmas Kebonsari Madiun، Ponorogo
 -777872	11199698	Masjid Al-Anwar		
 -777801	11196181	Masjid Darussalam		
 -777679	11197233	Masjid Al-Hidayah Manyaran		
+-777573	11152492	Masjid Darul Farihin		Madiun
+-777488	11153758	Masjid Fathul Muttaqiin Jalas		RT/RW 09/01 Desa Glonggong، Kecamatan Dolopo
 -777456	11198082	Masjid Hasan Alwi		
+-777409	11199904	Masjid Nur Hikmah		No Jl. Gunung Agung No.225، Kediri Kota
 -777317	11198508	Masjid Al-Ukhuwwah		
+-777269	11101268	Masjid AL MUJAHIDIN Santen Kasihan		Santen، Wonogiri
 -777215	11197795	Masjid 'Aaliman		
 -777151	11152218	Masjid Ngrawan		
 -776886	11198116	Masjid Ar-Rohmaan		
+-776558	11198378	Masjid al-Ibrahim Bakalan		Kediri
+-776515	11199001	Masjid Al-hilal Kediri		Jln. Lumpang Kenteng، Kediri
+-776484	11119726	Masjid Al-Barokah		Wonogiri
+-776432	11176286	Masjid Aulia Kyai Ageng Ngaliman		Jl. Sedudo، Nganjuk
 -776339	11197618	Masjid Islamic Centre Kediri		
 -776338	11106948	Masjid Nurussalam		"Jl. Pelang, Giriwarno, Kec. Girimarto, Kabupaten Wonogiri, Jawa Tengah"، Wonogi
 -776299	11197810	Masjid Nurul Mannan		
+-776255	11150105	Masjid At-Takwa Ngendot		Madiun
+-776175	11149697	masjid smpn 1 kebonsari		Madiun
 -775996	11169999			
 -775939	11152691			
 -775925	11106990			"Jl. Nusa Indah, Giriwarno, Girimarto"، Wonogiri
 -775870	11152578			
+-775856	11121750	Masjid Al-Mu'min Nawit		Unnamed Road, Dusun nawit، Wonogiri
 -775826	11152305			
+-775768	11185937	Masjid Pogoh-Bajulan		Nganjuk
+-775742	11153777	Masjid AT-TAQWA Candimulyo		RT.02/RW.01، Madiun
 -775737	11107776			"Jl. Nusa Indah, Giriwarno, Girimarto"، Wonogiri
+-775731	11121185	Masjid AL-FATAH Dali, Geneng, Bulukerto		Unnamed Road، Wonogiri
 -775728	11152695	Masjid istiqomah Dolopo		
+-775688	11199101	Masjid As-Satar		Jalan Masjid As-satar No.83, RT.04/RW.02، Kediri Kabupaten
+-775422	11110261	Masjid Baitul Izzah		Jalan Gandon Sanan, Girimarto, Sanan، Wonogiri
 -775358	11197279	Masjid Nashir Al Malish		Jalan Raya Nganjuk - Kediri، Kabupaten Kediri
+-775320	11135709	Masjid Nurul Huda Pragak		Jl. parang lembeyan، Magetan
+-775291	11121152	Masjid AL-barokah Banaran		Unnamed Road، Wonogiri
 -775246	11101430			
 -775235	11197293	Masjid AT-TAQWA		Jalan Raya Nganjuk - Kediri، Kabupaten Kediri
+-775146	11102036	Masjid Syuhada		Dk, Jl. Raya Jatipuro - Jatiyoso، Karanganyar
+-774977	11197200	Masjid Wonoasri		Kediri
 -774888	11178531	Mesjid Pesantren Kedunglo		
 -774826	11102997	Masjid LDII Al-Fath		
+-774816	11150237	Masjid Kyai Imam Muhammad		Buluh Krandegan، Madiun
+-774740	11143365	Masjid Shodiqul Akbar		Kedungpanji, Lembeyan، Magetan
 -774737	11132673			
 -774714	11103305	Masjid Al-Ihsan		
 -774692	11103683	Masjid Al-Amin		
+-774643	11132870	Masjid Attaqwa Parang		Jl. Raya Parang-Poncol No.18، Magetan
+-774558	11196393	Masjid Fatchul Falah Gringging		Jl. Madura No.13، Kediri Kabupaten
 -774543	11103914	Masjid Al-Hidayah		
+-774522	11197380	Masjid At-Tamsir		Sumberagung RT 01/02,، Kediri Kabupaten
 -774500	11102264	Masjid Nur Salim Baqois		
 -774497	11104035	Masjid Al-Ikhlas		
+-774474	11134760	Masjid Al-Falaq		Parang، Magetan
+-774393	11195938	Masjid Jami Grogol		Jl. Raya Gringging Dsn Ringinrejo No.266، Kediri Kabupaten
 -774362	11102451	Masjid Al-Muttaqin		
 -774287	11103550	Masjid Al-Ikhlas		
+-774273	11196323	Masjid An Nur		Gg. 5 No.2، Kediri Kabupaten
+-774247	11100968	Masjid SMK Negeri Jatipuro		SMKN، Karanganyar
+-774204	11195675	Masjid Darul Ulum		Bulusari, Tarokan, Kediri، Kediri Kabupaten
+-774094	11100732	Masjid Al-Ikhlas Dusun Brenggolo		Karanganyar
+-774068	11148030	Masjid AL Munaa Setemon		Dsn setemon No.Rt 38/04، Madiun
 -773930	11103243	Masjid Al Muqorobbin		
+-773863	11137000	Masjid Al-Barokah		Unnamed Road، Magetan
 -773686	11107372			
 -773670	11103962	Masjid Darul Fikri		
+-773665	11195068	Masjid Al-Munshorifiyah		dusun pohpengker kelurahan bulusari kecamatan tarokan kabupaten kediri provinsi 
 -773622	11105065	Masjid Nur Hidayah		
 -773527	11104769	Masjid Ash-Shobirin		
+-773526	11199491	Masjid Nurul Huda Gambyok		Unnamed Road، Nganjuk
+-773469	11176733	Masjid Roudlotussalikin		dusun sembung RT/RW : 01/28\n، Nganjuk
+-773390	11199060	Musholla An Nur Gambyok		Jl. Keramat Raya، Kediri Kabupaten
+-773381	11145525	Masjid Al-Asnawi		Dukuh Dosaren RT 11 RW 02 Desa Semen، Kecamatan Nguntoronadi
+-773353	11196088	Mushola Al Hidayah		Jl. Angling Dharma، Kediri Kabupaten
 -773315	11105887	Masjid Al-Barokah		
 -773285	11104260	Masjid Ar-Rohman		
 -773227	11105285	Masjid NU		
+-773115	11145126	Masjid Ar-Rohman		Takeran
 -773092	11105455	Masjid Nglebak		
+-773078	11124152	Masjid Al Istiqomah		Gonggang, Poncol، Magetan
 -772950	11108131	Masjid Shama Abdullah Dakhlil		Jalan Dusun Mloko، Kabupaten Karanganyar
 -772938	11123014			
+-772936	11155544	Masjid al-Falah Purwojati		Desa Kepet Kecamatan Dagangan Kab Madiun Jawa Timur، Ketandan
+-772700	11177230	Masjid Agung Ngaliman		Masjid Agung Ngaliman، Nganjuk
 -772642	11153357			
+-772574	11123045	Mushola Kh Imam Sayuti		rt 12 RW 02 Kopen Gonggang Poncol magetan، Kecamatan Poncol
 -772515	11105307	Masjid Al-Huda		
 -772454	11109856	Masjid Al-Musthofa		
+-772442	11102178	Masjid Agung Goro-المسجد الكبير		Unnamed Road، Karanganyar
 -772430	11150515			
+-772378	11104143	Masjid Darussalam		Karanganyar
 -772354	11124944			
+-772349	11177332	Masjid Al Rois		Jl. Sedudo No.15، Nganjuk
 -772236	11111224			
+-772209	11101846	533. Masjid Hasna' - مسجد حسناء (حفظها الله)		Karanganyar
+-772117	11194807	Masjid Al-Hidayah		Jl. Sendang، Kediri Kabupaten
 -772090	11111760			
 -772084	11103422			
 -772063	11109863	Masjid Al-Huda		
--771956	11150654			
--771951	11168854			
+-771956	11150654	Masjid Besar Fatma Zahro		
+-771951	11168854	Masjid Besar Baitul Muttaqin		
 -771944	11110374	Masjid Dusun Sekandang		
 -771807	11110893	Mushola Dusun Sekandang		
 -771757	11168209			
+-771751	11147552	Mushola An Nur		Desa Rejosari, RT/RW.034/007 Kebonsari Madiun، Magetan
 -771679	11112325	Masjid Kalimo		
+-771657	11147239	Masjid Al-Ghozali ngujur		Jl. Sunan Bonang، Madiun
 -771570	11112581	Masjid Al-Mukmin		
+-771509	11164830	Masjid Nurul Jannah		Kembang Kuning Bolo, Kare، Madiun
 -771500	11108221	Masjid Raden Mas Said		
+-771427	11178010	Masjid Sabilul Jannah		Nganjuk
 -771216	11113252	Masjid Dusun Gondang		
 -771208	11151350			
 -771175	11112376	Mushola Dukuh Genengan		
 -771174	11111004	Masjid Al-Ikhlas		
 -771153	11112978	Mushola Gondang		
+-771075	11146377	Masjid Nurul Huda		Kenongomulyo RT 4 RW 1، Purworejo
 -771056	11110246	Masjid Al Mujahidin		
 -771045	11153720			
 -770976	11112928	Majis At-Taqwa		
 -770887	11110556	Masjid Dusun Jetis		
+-770867	11153620	Masjid Jami Terowongan		Jl. Raya Ponorogo، Madiun
+-770845	11143627	Masjid Nurul Islam		Magetan
+-770821	11179181	Masjid Nurul Yaqin		Jalan Raya Sedudo، Nganjuk
 -770811	11112974	Masjid Al Hikmah Blanten		
+-770782	11169025	Masjid Amirul Hakim		Jl. Gamarang- madiun، Madiun
 -770651	11156205			
 -770627	11154225			
 -770597	11112504	Masjid LDII Nur Huda		
 -770562	11110758	Masjid Dusun Paingan		
 -770555	11111295	Masjid Dukuh Tangkluk		
+-770514	11100091	Masjid Yamp - Jumapolo		Jumapolo, Jumapolo، Karanganyar
 -770501	11111930			
+-770486	11142332	Masjid Al-Falaah Dungan		Dusun Dungan Desa Tulung RT/RW. 01/06، Magetan
 -770470	11112445	Masjid As Salam		
 -770450	11111753	Mushola Jatirejo		
+-770444	11195314	Masjid Al Mukhtar		Tarokan
 -770435	11168363			
--770377	11153689			
+-770377	11153689	Masjid Baitul Rahman		
+-770372	11134594	Masjid Jami' Desa Joketro		Magetan
 -770313	11157048			
 -770266	11156491			
 -770173	11171697			
+-770170	11197241	Masjid Wali Mbah Khan		Jl. Raya Kerep، Kediri Kabupaten
+-770162	11155782	Musholla Al-Muchlishin		Jl. Pahlawan No.138، Madiun
 -770090	11111613	Masjid Sholih Zamil As Sulaim		
+-770078	11156582	Masjid Kyai Arruman		Madiun
 -770076	11125019	Masjid Baiturrohim		
 -770075	11155181			
 -770070	11166288			
+-770044	11153525	Masjid Al Scadew		Jalan Raya Madiun-Ponorogo، Madiun
 -770030	11152081			
 -769997	11155577	Masjid At Taqwa		
 -769989	11195447	Masjid Baiturrahman		
+-769981	11156010	Keluarga Besar Jama'ah Masjid Al Huda - Beketok, Dagangan, Kab. Madiun		8J84+596, Beketok, Banjarsari Kulon, Kec. Dagangan, Kabupaten Madiun, Jawa Timur
 -769914	11148487			
 -769885	11165992			
+-769874	11150979	Masjid Tanbihul Ghafilin Sambirejo		Madiun
 -769850	11107820			
 -769847	11124052			
 -769810	11168144			
 -769790	11111101	Masjid Baitullah		Selangkah، Karanganyar
+-769785	11154841	Masjid Nurul Iman		Madiun
 -769728	11111605	Masjid Pomahan		Karanganyar
 -769721	11112910	Masjid Al-Huda		
 -769719	11112733	Masjid Nurotul Aini		
 -769715	11113617	Masjid Dusun Puntuksari		
 -769705	11124036	Masjid Al Fauziah		
+-769695	11153733	Masjid Al Scadew		Jalan Raya Madiun-Ponorogo، Madiun
 -769669	11158589			
 -769634	11111333	Masjid Mukmin		Pencil
 -769631	11111783	Masjid Beruk Kulon		Karanganyar
+-769631	11125812	Masjid Baitul Iqror		Jl. Babar Poncol، Magetan
 -769603	11124032	Masjid Agung Nur Huda		
+-769596	11141040	Masjid Baitul Muslimin		Banjar Rejo, Kawedanan، Magetan
 -769588	11158203			
 -769583	11111501	Masjid Selowok		Karanganyar
+-769580	11144097	Masjid Al Hasan		Magetan
+-769575	11163404	Masjid Kidul		rt 7 rw 01 kec، Madiun
 -769567	11112285	Masjid Beruk Wetan		Karanganyar
+-769546	11155289	Masjid Kyai Agen Muhammad Bin Umar		Ds.Banjarsari kulon، Madiun
 -769544	11123880	Musala Baitul Hikmah		
 -769487	11123985	Masjid Baitul Nasrullah		
 -769330	11112677	Masjid Baiturrahman		Karanganyar
@@ -305,17 +646,21 @@
 -768999	11141574	Masjid At-Taqwa - PG Redjosarie		
 -768980	11103357			
 -768912	11133817			
+-768861	11190843	Masjid Baitur Rohim		Beji Mlandangan, Pace، Nganjuk
 -768860	11186348	Masjid Baitul Mujiat		
 -768857	11134028			
+-768781	11125970	Masjid Baitul Mustofa		Magetan
 -768780	11186461	Mushola Al-Mubarok		
 -768776	11134351			
 -768734	11133788			
+-768732	11124194	Masjid LDII Ainun Jariyah Klaten		Dk. Klaten Ds.Puntukdoro Plaosan، Magetan
 -768729	11161300			
 -768724	11145199	Masjid Yasin Al-Falah		
 -768697	11126066			
 -768608	11124495	Masjid LDII Al Mashurin		
 -768587	11160366			
 -768570	11133909			
+-768566	11153619	Mushola Al Mukhlisin Fikrul Akbar		Madiun
 -768562	11131804			
 -768550	11160246	Masjid Al Mujahidin		
 -768536	11127833			
@@ -326,14 +671,23 @@
 -768463	11160596			
 -768451	11127673			
 -768429	11142710	Masjid Jami'al-Quddus		
--768383	11132721			
+-768423	11191742	Masjid Al Ghofar		Jalan Raya Kediri - Pace، Nganjuk
+-768396	11149653	Masjid Desa Tawangrejo		Takeran
+-768383	11132721	Masjid Al-Fattah		
+-768358	11125284	Masjid Besar Al Huda		Jl. Raya Sarangan، Magetan
+-768333	11145000	Masjid Al Aqsho Klaten		Klaten, Jawa Tengah، Magetan
 -768313	11134887			
+-768310	11143250	Masjid Nurul Qolbi		Unnamed Road، Magetan
 -768276	11124888			
 -768266	11122862			
+-768244	11146701	Musholla Al Muttaqien		Jl. Rogo Jati 1، Magetan
 -768234	11135109			
+-768187	11142609	Masjid Sabilil Marzuqin		Magetan
 -768172	11147698	Masjid Baitush Solikhin		
 -768165	11133960			
+-768156	11142448	Masjid al Kudus		Magetan
 -768146	11104734	Masjid LDII Toriqul Jannah Tangkluk		Jl. Jumantono - Jumantoro، Karanganyar
+-768131	11141536	Masjid Gede Al Ikhlas		Unnamed Road، Magetan
 -768113	11133412			
 -768111	11133746			
 -768078	11133939			
@@ -344,183 +698,371 @@
 -768030	11147477	Mushola Darul Ulum		
 -768018	11133422			
 -767965	11129105			
--767964	11133584			
+-767964	11133584	Masjid Baitul Maghfiroh		
 -767959	11133968			
 -767956	11133810			
 -767931	11146896	Masjid Daarul Quddus		
 -767928	11128846			
 -767905	11129420			
--767861	11133882			
+-767873	11191903	Masjid Al-Ghoffar		Jl. Raya Kediri - Nganjuk No.70، Nganjuk
+-767861	11133882	Masjid Al-Asy'ari		
 -767840	11133667			
 -767794	11129381			
 -767785	11133751			
+-767741	11142686	Masjid al Kudus		Magetan
+-767728	11196223	Masjid Al-Amin		Nganjuk
 -767723	11124355			
+-767711	11133920	Masjid Naafi Ngariboyo		Ngariboyo، Magetan
 -767707	11120928	Baiturrohim		
 -767685	11105382	Masjid Al Falah		"Jl. Banaran, Gemantar, Jumantono"، Karanganyar
 -767678	11132060			
 -767677	11130322			
+-767663	11159428	Masjid Baitul Muttaqien		Watu Tumpeng، Madiun
 -767659	11132374			
 -767655	11129187			
 -767639	11132473			
 -767638	11131864			
 -767635	11104694	Masjid Al Faruq		"Jl. Gemantar, Jumantono"، Karanganyar
--767620	11131208			
+-767635	11183339	Masjid Jami' Al-Muhtar		Nganjuk
+-767620	11131208	Masjid Al Ahmadi		
 -767620	11132560			
 -767607	11130384			
 -767568	11132033			
 -767546	11129111	Masjid Baiturrohim		
 -767520	11109462			
 -767508	11130037			
+-767507	11125119	Masjid Pesantren Al Ikhlash Putra		Lingkungan Kauman, RT.31/RW.05، Magetan
 -767491	11132534			
 -767484	11132433			
 -767477	11102981	Masjid An Nuur		"Jl. Gemantar, Jumantono"، Karanganyar
 -767470	11130248			
+-767462	11122336	Masjid Baitul Makmur		Jl. Cemoro Sewu، Magetan
 -767442	11134669			
 -767417	11132608			
 -767405	11129412			
 -767371	11135577			
 -767353	11129248			
 -767348	11132000			
+-767326	11199718	Masjid Baiturrohman		Kandangan Sugiharto Prambon، Nganjuk
 -767323	11134844			
--767312	11134557			
+-767312	11134557	Masjid Ath-Thohirin		
 -767303	11104954	Masjid Nur Hasan (LDII)		"Jl. Sekluwih, Tunggulrejo, Jumantono"، Karanganyar
+-767303	11184702	Masjid Agung Sabilul Huda		Nganjuk
 -767302	11132488			
+-767281	11140701	Masjid Jami' Darunnur		Magetan
 -767274	11132042			
+-767238	11185853	Mushola Kanigoro		Nganjuk
 -767212	11128992	Musholla Darul Arqom		
+-767185	11112817	Masjid Yusuf Salman		Karanganyar
 -767164	11104630	Masjid Al Huda		"Jl. Sekluwih, Tunggulrejo, Kec. Jumantono"، Karanganyar
 -767145	11129267	Musholla		
+-767129	11186077	Masjid Poleng		Nganjuk
 -767115	11135154			
+-767082	11148875	Masjid Al Hikmah		Sumbermulyo, Jomblang، Magetan
+-767081	11140262	Masjid Mustopo		Magetan
+-767076	11192408	Masjid Sari Mulyo - Putuk Babadan Pace Nganjuk Jawa Timur Indonesia		Nganjuk
+-767048	11147888	Masjid Al Islah		Magetan
 -767025	11105079	Masjid Salim Mansyur Al Asyiss		Jl. Matesih - Jatiyoso، Karanganyar
 -767019	11135213			
 -767018	11183285			
+-767008	11111203	Masjid Jami Al-Huda		Jalan Tawangmangu-Matesih، Karanganyar
+-767004	11108477	Masjid Darussalam		Pancot, Kalisoro، Karanganyar
+-766973	11133977	Masjid AS-SILMI		babadan ngariboyo، Magetan
 -766939	11186718	Masjid Sukri Imam Puro		Dsn.Krajan Ds.Mlilir، nganjuk
+-766910	11178586	masjid NURUL HUDA juwet		Dsn juwet Ds prof، Nganjuk
 -766876	11137180			
 -766852	11137396			
+-766832	11111907	Masjid At Taqwa		Jalan Raya، Karanganyar
 -766800	11137145			
+-766744	11178154	Masjid Al Mu'alimin		Nganjuk
 -766734	11104558	Masjid Munanur		"Jl. Tawun, Tunggulrejo"، Karanganyar
+-766734	11126309	Masjid Adh-Dhuha		No, Jl. Raya, Sarangan, No، Magetan
+-766706	11112704	Masjid Ar Rohman Bener		Jl. Bener، Karanganyar
 -766697	11136604			
+-766686	11107127	Masjid Nglobang		Jl. Nglobang، Karanganyar
+-766675	11154391	Masjid Baitul Karim		Krangkeng Sidorejo, Wungu، Madiun
+-766670	11152612	Masjid Baitul Mutaqin		Jalan Ponco Taruno، Madiun
 -766642	11136827			
+-766638	11155605	Masjid Al Khoir		Jl. Gn. Kendil، Madiun
+-766559	11138175	Masjid Al Ikhlas		Magetan
+-766553	11116232	Masjid Al-Furqon		Jl. Lawu، Karanganyar
+-766518	11112885	Masjid Al Iman		Nano, Tawangmangu، Karanganyar
 -766498	11157998			
+-766484	11112986	Masjid Argomedjono		Ngunut Tawangmangu, Ngunut, Tawangmangu، Karanganyar
 -766473	11131336			
+-766466	11119123	Masjid An Nur		Jalan Thamrin 18، Magetan
+-766461	11131787	Masjid Baiturrohim		Jl. Karya Dharma No.138، Magetan
+-766376	11150210	Masjid Babul Firdaus		Likasan, Madigondo، Madiun
 -766330	11118673	Musholla Al-Ikhlas		
 -766325	11131202			
 -766304	11111515			
+-766291	11151021	Masjid Baitul Hakim		Ngresep Banjarsari, Degangan، Madiun
+-766229	11114582	Mushola An-Nur Tawangmangu		Jalan Solo- Tawangmangu، Karanganyar
 -766223	11142272	Masjid aldarumi		
 -766178	11131183			
+-766155	11198698	Masjid Baiturrofi Lobedug		Nganjuk
+-766132	11115374	Masjid Khamiyatul Mustajabah		Jalan Raya Matesih، Karanganyar
 -766127	11153688	Mushola Nurul Yaqin		
+-766100	11127874	Masjid Ittibaus Sunnah		Plaosan، Magetan
+-766090	11100744	Masjid Al Hidayah		Tebuireng-Genengan-Jumantono، Karanganyar
 -766079	11131544	Masjid Al Fath		
+-766073	11148418	Mushola Al Iman (Langgar Abang)		ds buku rt 10 rw 03، Kecamatan Jiwan
 -766072	11131547	Masjid Al-Fath		
+-766072	11152501	Masjid Baitul Muttaqin		Madiun
+-766032	11186121	Masjid Al-Mubaraak		Berbek، Nganjuk
+-766026	11153231	Masjid Taubatul Qomariyah		Jalan Kapten Tendean, Taman، Madiun
 -766022	11107428			
 -766011	11186537	Masjid Al Mubarok		
+-765999	11127599	Masjid Akhlakul Karimah		Jl. Raya Sarangan No.25، Magetan
+-765905	11111576	Masjid Luhur LDII Somokado		RT.o2/RW.4، Karanganyar
+-765896	11139916	Masjid Jami Al-Muslim		Magetan
 -765891	11131788	Masjid Al Ikhsan		
 -765866	11133348	Masjid At Taqwa		
+-765825	11152760	Islamic Center Gontor		Madiun
+-765801	11132388	Masjid Baitul Hakim Muroatuddin		Jl. Imam Bonjol No.43، Magetan
 -765761	11151924			
 -765718	11132003	Masjid Sari Baitullah		
+-765688	11151969	Masjid Baitur Rohim		Jalan Condong، Madiun
 -765653	11151423	Masjid Kuncen		
+-765646	11151531	Masjid Nur Hidayatullah Kuncen		Jalan Masjid Raya، Madiun
+-765640	11152880	Masjid Baitussilaturrahim		Madiun
 -765618	11104314			
 -765611	11132719	MASJID AGUNG BAITUSSALAM MAGETAN		Jalan Basuki Rahmat Barat، Magetan
 -765583	11138988	Musholla Baitul Jannah		
+-765554	11187837	Masjid Tiban Berbek		Jl. May Jend. Supeno، Nganjuk
+-765545	11133537	Masjid Nurul Iman		Jl. Melati No.13، Magetan
 -765543	11133378			
+-765538	11193018	Masjid Mulyosari		Kecubung Pace، Nganjuk
 -765524	11139097	Musholla		
 -765500	11133118	Masjid Al Barokah		
 -765489	11148050			
 -765438	11135933			
+-765427	11153037	Masjid Al Muhtadin		Jl. Bayangkara، Madiun
+-765424	11137637	Masjid Baitul Farroh		Jl. Kyai، Magetan
+-765409	11131991	Masjid al Aqsho, KPR Selosari Magetan		selosari، Magetan
+-765404	11152092	Mushola Al Hadi		Jl. Jolo Rante No.2d، Madiun
+-765401	11151532	Masjid Baitul Amal		Jalan Tilem Sari Josenan, Taman، Madiun
+-765356	11152822	Masjid Al Kamal		Jalan Taman Raya, Taman، Madiun
 -765344	11195626	"Masjid Baiturrahim, Al-Jama'ah"		jln.lurah soerodarmo
 -765331	11140228			
+-765315	11194142	Masjid An-Nur Al-Ghozali		Nganjuk
+-765299	11129627	Masjid Jami' Alhidayah		Jl. Raya Sarangan Sidorejo، Magetan
 -765284	11151529			
 -765216	11151903			
+-765199	11131931	Masjid Atmo Sulaiman		Jalan Diponegoro، Magetan
+-765177	11132493	Masjid Al Hikmah		Jalan Bangka، Magetan
+-765139	11132136	Masjid Al-Hasan		Jl. Timor No.1، Magetan
+-765088	11152785	Masjid Al Muhajirin		Jl. Taman Asri VIII No.133، Madiun
+-765052	11192425	Masjid Al Mustofa		Watukandang Joho, Pace، Nganjuk
 -765046	11104502	Masjid Al Munawar		Jl. Matesih - Tegalgede، Karanganyar
 -765035	11103681			
 -764977	11134201			
 -764956	11152478			
 -764946	11104379	Masjid SMK Negeri Matesih		
+-764923	11131990	Masjid Baiturrohmah		Jl. Sulawesi، Magetan
 -764884	11153503			
--764880	11151932			
+-764880	11151932	Masjid Darussalam		
+-764840	11132604	Masjid Kubah Songo		Jalan Mt Haryono 7، Magetan
+-764833	11110255	Masjid Al Hikmah		Watusambung, Plumbon، Karanganyar
 -764829	11103211			
+-764824	11104788	Masjid Nurrochman Matesih		Matesih، Karanganyar
 -764765	11197975	Mushola Al Istiqomah		"South side, Wates, Tanjunganom, Nganjuk Regency, East Java 64482"، Nganjuk
+-764761	11103083	Masjid Al Ikhlas		Ngledok, Ngargoyoso، Karanganyar
 -764693	11189338	Masjid Al Anwar		Jalan Raya Nganjuk - Kediri، Nganjuk
+-764662	11132792	Masjid Al-Muhajirin		Jl.Sawo، Magetan
+-764634	11193124	Masjid Al Amal		Jl. Jurusan Kenep No.97، Nganjuk
 -764630	11198455	Masjid Attaqwa		"Wates, Kec. Tanjunganom, Kabupaten Nganjuk, Jawa Timur 64483"، Kabupaten Nganju
+-764581	11154162	Masjid Sabilil Muttaqiin		Jl. Mancung Sari No.10، Madiun
+-764554	11151299	Masjid Baitul Jannah		JL. Wader, Mangunharjo، Madiun
 -764542	11104551	Masjid At-Taqwa Kauman		
 -764498	11198051	Masjid Mubarok Desa Wates		"Wates, Kec. Tanjunganom, kab Nganjuk, Jawa Timur 64483"، Kabupaten Nganjuk
 -764481	11102820			
 -764444	11189067	Mushola Al Adni		Jl. Suprapto، Nganjuk
+-764438	11151666	Masjid Al Baidlo		Jl. Maleo No.86، Madiun
 -764420	11198313	Mushola Al Hidayah		"east side, Pulorejo, Wates, Tanjunganom, Nganjuk Regency, East Java 64482"، Nga
+-764376	11103983	Masjid Al Barokah		Pulerejo, Matesih، Karanganyar
 -764277	11104721	Masjid Nurul Iman		
+-764263	11152189	Masjid Al Baidlo		Jalan Maleo 86، Madiun
 -764222	11154893	Serambi Masjid Al - Mujahidin		
 -764219	11154881	Masjid Al - Mujahidin		
+-764198	11153173	Masjid Ar Rowiyah		Jalan Rawa Bhakti 62، Madiun Kota
 -764179	11136063			
 -764179	11151333			
+-764172	11199007	Masjid Darul Muawanah		Rumah, Jl. Majapahit، Nganjuk
+-764160	11143430	Masjid Desa Carikan		Magetan
+-764058	11154340	Masjid Al Ghifari		Jl. Mego Manis IIIB، Madiun
+-764039	11132907	Masjid Islamic Center Al Khair Al Islamy		Jl. Mayjend Sungkono No.16، Magetan
+-764018	11154909	Masjid Sabilil Mutaqin		Jalan Muncung Sari, RT 2 RW 1، Madiun
+-764002	11133147	Masjid Al-Hidayah		Jl. Tripandita Jl. Gitadini No.4، Magetan
+-763982	11193825	Masjid Al-Hidayah Kepanjen Pace		Nganjuk
+-763965	11152351	Masjid Besar Kuno Taman Kota Madiun		Jalan Kemiri 38، Madiun Kota
+-763964	11135581	Masjid Shirathal Mustaqim		Magetan
+-763950	11101131	Masjid Baiturrahman		Karanganyar
+-763909	11152636	Masjid Darul Ulum		Jalan Blimbing, RT. 06، Madiun
+-763853	11153778	Al-Ikhlas Mosque		Madiun
 -763813	11153506	Masjid Baiturrohmah		Jalan Margobawero XIII
+-763795	11151527	Masjid Siti Maryam		Jl. Cendrawasih No.46، Madiun Kota
+-763786	11153281	Masjid Samsul Huda		Jl. Mardi Karya، Madiun
 -763722	11103502	Masjid Al Mutaqin		
+-763702	11186674	Masjid Nur Yasin		Nganjuk
 -763688	11110223			
+-763686	11152207	Masjid & Makam Kuno Taman Madiun		Taman، Madiun
+-763664	11154812	Masjid Baitul Kariim		Jl. Tanjung Raya No.16، Madiun
 -763630	11135940			
 -763612	11153508			
 -763595	11154141			
 -763502	11152345			
 -763492	11154924	Masjid Nurul Iman		
 -763484	11153193			
+-763455	11113398	Masjid Tambak Berjo Ngargoyoso Karanganyar		Karanganyar
 -763437	11188994			
+-763422	11153461	Masjid Al Mujahadah		Jl. Joiranan No.21، Madiun Kota
 -763388	11103620	Masjid Jamilun Plosolor		
 -763388	11154235			
 -763374	11154069	Masjid Mujahiddin		Jalan AURI
+-763341	11156893	Masjid Mojorayung		Jalan Mojorayung، Madiun Kabupaten
 -763331	11188972	Masjid Darun Najah		
--763283	11153205			
+-763310	11153376	Masjid Sayyidina Ali		Jl. Ranumenggalan II، Madiun
+-763293	11142822	Masjid Baitul Muttaqin		Jl. Duren، Magetan
+-763283	11153205	Mushola Sabilissolihin		
 -763240	11104492			
 -763226	11153284			
 -763218	11189028			
+-763173	11152805	Masjid As Salafiyah Tukbuntung		63116, Jl. Panglima Sudirman No.8، Madiun
+-763171	11151199	Mushola Al Hidayah		Gg. Klampok، Madiun
+-763147	11151304	Masjid Jami Abdurahman Madiun		Jalan Mayjen Sungkono 22، Madiun
 -763144	11156368			
+-763107	11197849	Masjid Jami Al Mustaqim		Unnamed Road، Nganjuk
 -763102	11148506			
 -763090	11136986	Bani Solan Mosque		Magetan
+-763088	11129582	Masjid Baitus Suyuthi		Magetan
 -763086	11189147	Masjid Al-Falah		
+-763081	11101650	Masjid At Taqwa		Jetis, RT 4 RW 6، Karanganyar
+-763031	11154620	Masjid Al-Mubarok Kampir		Kampir, Kanigoro، Madiun
 -763004	11154233			
+-762957	11151382	Masjid Darul Muttaqin		Jalan Sidoluhur, Kertoharjo، Madiun
+-762950	11153385	Masjid An Nur		JL. Nusa Penida, Kertoharjo، Madiun
 -762925	11151546	Masjid Agung Baitul Hakim Kota Madiun		
+-762911	11109158	Masjid Assalam Gedangan		Jl. Karangpandan-Tawangmangu، Karanganyar
+-762900	11149393	Musholla Imam Mukibat		Manca'an، Madiun
 -762870	11189137	Musholla Baitul Rohim		
--762852	11153921			
+-762854	11151090	Masjid Mambaul Ulum		Desa Bacem, Kebonsari، Madiun
+-762852	11153921	Masjid At Taqwa		
+-762848	11151367	Masjid Baitul Mutaqqien		Jalan Nanas، Madiun
 -762847	11153117	Masjid Al-Jalil		
 -762826	11113083			
 -762777	11152303			
+-762767	11151437	Masjid Al Jayadi		Ketandan, RT. 12/2, Degangan, Pangongangan، Madiun
+-762748	11152451	Masjid Asy Syifa RSUD dr Soedono Madiun		Jl. Sumbawa، Madiun
+-762741	11109835	Masjid Bilal		Pakel - Gerdu - Karangpandan، Karanganyar
 -762739	11189293	Musholla Roudlotul Muhajirin		
 -762719	11189533	Masjid Baitul Ishlah		
+-762684	11137743	Masjid Desa Bulu Miftahul Jannah		Magetan
 -762680	11153618			
+-762678	11154314	Masjid Syuhada		Jalan Ronggo Toh Joyo Kertoharjo Kanigoro Kec. Madiun، Madiun
+-762674	11151495	Masjid Baitus Sholikin		Jalan Dieng، Madiun
 -762669	11152171	Masjid Nurul Abror		
 -762627	11150340			
 -762617	11149341			
+-762609	11108432	Masjid Imtaq Isy Karima		Gedangan, 1, RT./RW/RW.3، Karanganyar
 -762606	11153016	Masjid Al-Hikmah		Jalan Krisno
+-762573	11189658	Masjid Baitussalam		Jalan Anjuk Ladang، Nganjuk
+-762569	11108772	Masjid Al Fatih AAIIBS		Karanganyar
+-762548	11151945	Masjid Sun City		Madiun, Jalan Pahlawan 38، Madiun
 -762495	11152125	masjid az-Zahroh		
+-762467	11108601	Masjid Bilal Bin Rabah		Jalan Raya Lawu 25، Karanganyar
+-762454	11124593	Masjid Baitul Amal		Sempu RT 02 RW 03 Desa Sukowidi Kecamatan Panekan Kabupaten Magetan، Magetan
 -762429	11189779	Musholla Al-Ikhlas		
--762391	11148983			
+-762391	11148983	Masjid Besar Al-Huda Jiwan		
 -762390	11138013	Masjid Jami Al-Iman		
 -762340	11107111	Masjid Al Hadi Tegalsari		
 -762323	11150022			
+-762265	11106269	Surau Haqqul Amin Karangpandan		Jalan Raya Matesih-Karanganyar، Karanganyar
+-762251	11151359	Masjid Wali Songo		Jalan Desa Madiun 13، Madiun
+-762191	11195857	Masjid Mujiburrohman		Nganjuk
 -762177	11153009	Masjid Mambaul Hikmah		Trengguli، Madiun
--762150	11153475			
+-762171	11147470	Masjid Dalilul Hikmah Kincang Wetan		Jalan mawar Kincang، Madiun
+-762163	11151653	Masjid An Nur		JL. Wirabumi, Mangunharjo، Madiun
+-762152	11154382	Musholla Uzlifatul Jannah		Jalan Pilang Utama, Pilangbango، Madiun
+-762150	11153475	Masjid Sun City		
 -762146	11152378	Islamic Center Madiun		Jalan Sumatra، Madiun Lor
+-762131	11189853	Masjid Baitul Kariim		Jl. Bromo، Nganjuk
+-762097	11102408	Masjid Al Furqon		Bangsri, Kr. Pandan، Karanganyar
+-762052	11153426	Masjid Al-Fattah Sukolilo		Jalan Melati 21، Madiun
+-762031	11189819	Masjid Nurul Iman SMA Negeri 2 Nganjuk		Jalan Anjuk Ladang 9، Nganjuk
+-762029	11152099	Masjid AL-Muklisiin Jln. Pahlawan Madiun		Jalan Pahlawan 28، Madiun
+-762014	11110957	Masjid Syaikh Jabir		Jl. Karangpandan-Ngargoyoso No.Km.5، Karanganyar
+-761996	11153629	Masjid Suhud Rohman		Jl. Aneka Sari، Madiun
+-761950	11113129	Masjid LDII Baitul Mustaqim		Munggur, Girimulyo، Kecamatan Ngargoyoso
 -761908	11178693			
+-761873	11101419	Masjid Al- Ghifari		Jl. Lawu، Karanganyar
 -761873	11147385			
+-761858	11152529	Masjid Sun City		Madiun, Jalan Pahlawan 38، Madiun
 -761851	11148832			
+-761840	11109466	Masjid Jami Arrahman		Jalan Karang Pandan-Ngargoyoso، Karanganyar
 -761837	11100921	Masjid Al Ikhlas		
+-761743	11193188	Masjid Suhulul Huda		Jl. Wilis No.Ds، Nganjuk
 -761738	11101199	Masjid Al Muthmainnah		
+-761722	11147196	mushola baitul hasanah		Jl. Brawijaya, RT.08/RW.02، Madiun
+-761713	11146661	Masjid Ibadurrohman		Magetan
+-761583	11152582	Masjid Fathun Nashri		Madiun
+-761569	11153545	Masjid Zubarul Hadiid		Jl. Basuki Rahmat No. 5، Madiun
+-761568	11106387	Masjid An Nur		Jl. Lawu No.km 27، Karanganyar
+-761535	11147684	Masjid al-Qibtiyah		Madiun
+-761517	11135832	Masjid Jami Al Hidayah		Jl. Gajah Mada، Magetan
+-761498	11189630	Masjid Baitul Matin		Jalan Letnan Jenderal MT Haryono, Ploso, Kecamatan Nganjuk، Nganjuk
+-761457	11154227	Masjid Nurul Iman		Jalan Gegono Mulya، Madiun
+-761454	11173753	Masjid hidayatul ulama		Jl. Janoko، Madiun Kabupaten
+-761423	11190616	Masjid Al Huda Tegal Rejo		Jalan Imam Bonjol، Nganjuk
 -761408	11188270			
+-761401	11157381	Masjid Al Awwabin		Dempelan، Kecamatan Madiun
+-761385	11147492	Masjid Baitul Mustajab		Madiun
 -761367	11106529	Masjid Smankrap		
+-761353	11196674	Masjid Al Ijabah		Nganjuk
+-761351	11189944	Masjid At-Taqwa		Nganjuk
+-761293	11153436	Masjid Zubarul Hadiid		no, Jl. Basuki Rahmad No.5، Madiun
+-761257	11151841	Masjid Syifaul Jinan		Madiun
+-761217	11106392	Masjid Fatima		Milir, Karang Pandan, Geneng، Karanganyar
+-761160	11139181	Masjid Al Muhajirin Wal Anshor		Jl. R. Wijaya, RT.01/RW.03، Magetan
+-761131	11142471	Masjid Nur Ukhuwwah		Jl. Dr. Panjaitan، Magetan
 -761125	11106354	Al-Barokah		
+-761069	11157319	Masjid Jadidul Akbar Gempol		Jalan Dara Dk. Gempol Ds. Nglambangan RT. 15 RW. O2، Madiun
+-761061	11190614	Masjid Baitus Syifa'		Payaman، Nganjuk
 -761031	11107080			
+-761016	11125806	Masjid Baitul Hidayah		Ngiliran, Panekan، Magetan
+-760960	11189879	Masjid Baitus Sholihin		Jl. Mayjend Di Panjaitan No.66، Nganjuk
+-760881	11190804	Masjid Baitul Fitri		Jl. Wilis No.25 a، Nganjuk
 -760875	11151086	Masjid Ashumul Khair		
+-760854	11128736	Masjid Al-Ukhuwwah Panger		Magetan
 -760781	11152504	Masjid Muhammadiyah		
 -760771	11107659	Masjid Babul Janah		
+-760762	11198147	Masjid Kedung Bengkah		Kedung Bengkah، Nganjuk
+-760760	11153001	Masjid al-Kautsar		Madiun
 -760743	11151764	Masjid Ar Rohmah		
+-760726	11190444	Masjid Al Fauzi		Jl. Yos Sudarso، Nganjuk
 -760680	11190289	Musholla Al Iklhas		
 -760636	11151597			Ring Road Barat، Madiun
+-760628	11190677	Masjid Nurul Iman		Jl. Veteran، Nganjuk
 -760624	11155666			
 -760608	11152071	Mushola Ngegong		
+-760563	11199705	Masjid Besar Nurul Huda Tanjunganom		Tanjunganom، Nganjuk
+-760559	11179279	Masjid Al-Azhar Ngadipiro		Masjid Al-azhar، Nganjuk
 -760524	11189271			
 -760521	11189613			
 -760481	11151972	Mushola An Nur		
+-760472	11110406	Masjid Al Hikmah Ngrayung		Ngrayung, Sambirejo، Salam
 -760459	11106590			
+-760447	11154864	Masjid Al Imamiyah		Jl. Jenggolo Sari، Madiun
 -760429	11106989	Masjid Al Hidayah		
 -760393	11151847	Masjid Al Mulk		
--760360	11189289			
--760282	11111928			
+-760364	11196643	Masjid Al Dzaly Sukomoro Nganjuk		Nganjuk
+-760360	11189289	Masjid Jami' Nurul Iman		
+-760331	11144614	Masjid Bani Solan		Jalan Raya Maospati 1، Magetan
+-760302	11190804	Masjid Salim Mubarak Assulthon		Jl. Mastrip No.1, RT.05/RW.03، Nganjuk
+-760294	11195882	Masjid Al Dzaly Sukomoro Nganjuk		Nganjuk
+-760282	11111928	Masjid Al Hikmah		
 -760262	11190011	Masjid Agung Baitussalam Kabupaten Nganjuk		
+-760258	11144414	Masjid Al Ukhuwah, Komplek TNI AU Maospati, Magetan		Magetan
 -760224	11152354			
 -760126	11190922			
 -760089	11189872			
@@ -528,53 +1070,102 @@
 -760059	11106829	Masjid Krajan		
 -760050	11192800	Masjid dan TPQ Al-Ikhlas gerung		Jalan SOENARYO، Kabupaten Nganjuk
 -760048	11189717			
+-760032	11187427	Masjid Al Hikmah Buduran		Unnamed Road، Nganjuk
 -759996	11189238			
+-759981	11191586	Masjid Baitussalam		Jl. Panglima Sudirman No.187، Nganjuk
 -759959	11106908	Masjid Al-Hawyy		
--759897	11190262			
+-759898	11192168	Masjid Al Ikhlas		no Jl. Ciliwung No.2, RT.04/RW.01، Nganjuk
+-759897	11190262	Masjid Al-Muttaqien		
 -759876	11106526	Masjid Dayu		
+-759866	11191522	Musholla Baitul Amin		Nganjuk
+-759854	11191054	Masjid Al Falah		Batu, Sawahan، Nganjuk
+-759828	11143428	Musholla Al Muslim		Magetan
+-759799	11189410	Masjid Al Amal 2		Kedung Banteng Bogo Nganjuk Sub-District، Nganjuk
+-759731	11191640	Masjid Al-Fatawi		Jalan Brantas X Lingk. Jombok, Werungotok، Nganjuk
 -759727	11106691	Mushola Al-Thalhah		
+-759671	11142668	Masjid Al - Furqon SMAN 1 Maospati		Maospati، Magetan
+-759622	11144367	Masjid Al-Baroya		Kraton, Maospati، Magetan
+-759622	11190772	Masjid Nurul Huda		Nganjuk
+-759598	11158858	Masjid Baitur Rahman Sirapan		Madiun
 -759579	11189711			
+-759494	11190453	Masjid Roudlotul Jannah		Jl. Barito، Nganjuk
+-759476	11107189	Masjid Jami Ibrahim		Karanganyar
 -759470	11189440			
 -759465	11106432	Masjid Al-Barokah		
+-759459	11143236	Masjid Riyadlul Jannah		Jalan Galunggung,Maospati, Magetan, Jawa Timur 63392، Magetan
+-759377	11145648	Masjid Umar Ibnul Khattab Ngujung		Ngujung, RT.08/RW.03، Magetan
 -759347	11106165	Masjid Al-Ikhlas		
 -759341	11106951	Masjid Al Maming		
 -759288	11160504			
 -759229	11167690			
 -759214	11106291			
+-759195	11131442	Masjid Darus Su'ada Az Zahro		Unnamed Road، Magetan
 -759182	11189255			
+-759119	11139294	Masjid Mekkah		saji، Magetan
 -759062	11189084			
+-759056	11140750	Masjid Baitus Sholihin		Magetan
 -758983	11158714			
 -758952	11138623			
+-758940	11139423	Masjid Al Faiz		Jl. Temboro - Selawe No.184، Magetan
 -758929	11160605			
 -758927	11102760			
+-758911	11141030	Masjid Prambanan, Yogyakarta		Jalan Yogya-solo، Magetan
 -758904	11156588			
+-758883	11188919	Masjid Al-Hidayah		Sanggrahan, Kedondong، Nganjuk
+-758864	11140078	Masjid Nurul Huda		Magetan
 -758838	11150170			
+-758807	11162637	Mushola Donggong		Unnamed Road، Madiun
+-758778	11139849	Masjid Al Amanah Temboro		Masjid Al Amanah، Magetan
+-758725	11188359	Masjid Al-Hidayah		Barat madjid alhidayah، Nganjuk
 -758667	11160694			
+-758633	11139574	Masjid al Madinah		Jalan Madiah، Magetan
+-758633	11139791	Masjid Al Huda Temboro		Magetan
+-758586	11190704	Masjid Al Maseh		Jl. Serayu No.63, RT.004/RW.005، Nganjuk
+-758585	11169230	Masjid Baitul Hidayah		Madiun
+-758536	11187714	Masjid Ash Shobirin		Ds Guyangan، Nganjuk
 -758491	11154018	Masjid Ar-Rahman		
+-758491	11190022	Masjid Baitul Mustaqim		Nganjuk
+-758471	11189168	Masjid Nur Hasan		Jl. Bengawan Solo 3، Nganjuk
 -758377	11154699			
 -758196	11101697			
 -758104	11174841			
 -758036	11167512			
 -758015	11174892			
+-758011	11138549	Masjid Mina		Magetan
+-757973	11160126	Masjid Nurul Iman		Madiun
 -757970	11140630			
 -757939	11158432			
+-757916	11111164	Masjid Assalam		Ngargoyoso, Ngargoyoso، Karanganyar
 -757899	11174775			
 -757882	11140614			
+-757836	11186970	Masjid SMKN 2 Bagor		desa selorejo، Nganjuk
 -757771	11174726			
+-757756	11154386	Masjid Baiturrahim		Jalan Tiron، Madiun
 -757754	11174650			
 -757738	11104115			
--757690	11162120			
+-757690	11162120	Masjid Baitul Makmur		
+-757678	11190414	Masjid Darussalam Jegles Begadung Nganjuk		Nganjuk
+-757670	11132307	Masjid Jami' Fathul Huda		Jawa
 -757670	11140609			
 -757664	11101645			
+-757604	11167825	Masjid Al Amin		Sawahan Sidodadi, Majeyan، Madiun
+-757517	11167716	Masjid Al Muflikun		Patihan, Majeyan، Madiun
 -757508	11162262	masjid raudhatul muttaqin		
 -757503	11107862	Tempat Ibadah		ngargoyoso - kemuning، Karanganyar
--757459	11162733			
+-757474	11167805	Masjid Al Ikhlas		Sidodadi Kauman, Majeyan, Klecorejo، Madiun
+-757459	11162733	Masjid Al-Basmalah		
 -757434	11151510			
--757388	11128807			
+-757402	11139911	Masjid. DARUL FALAH		Magetan
+-757388	11128807	Masjid Jami' Al Ittihaad Wonorejo Kendal		
 -757124	11165250	Masjid Jami' Al-Muttaqin		
 -757120	11167461			
+-757053	11187920	Masjid Al-Ikhlas Jawar		dusun Jawar, Desa Gemenggeng, kec. Bagor، Nganjuk
 -757049	11162612			
--756722	11167159			
+-756979	11127327	Mushola Al - Iman Manden		Jawa
+-756975	11185281	Musholla Al Ikhlas		Jalan Raya، Nganjuk
+-756828	11184880	Masjid Al Qomer		Ds Petak Bagor، Nganjuk
+-756729	11129165	Masjid Besar Darussalam		Kendal Ngawi، Ngawi
+-756722	11167159	Masjid Jami' Ki Ageng Anom Besari		
 -756682	11165538	Musholla Wal'ikrom		"Dusun Sumberjo, Kaliabu"
 -756672	11161416			
 -756669	11128785			
@@ -588,31 +1179,47 @@
 -756454	11140851	Al Mujaddid		Jalan Desa Geplak، Magetan
 -756412	11129376			
 -756409	11153631	"Masjid Jami' Sulaiman (PP,Thoriqoh Naqsabandiah Kholidiyyah)"		"Jl. Kyai Moh. Sulaiman Lebakayu, Sawahan"، Kab Madiun
+-756389	11142484	Masjid Al Fatah		Manisrejo، Magetan
+-756376	11140193	Masjid Nglengki		Magetan
+-756268	11166660	Masjid Ar Rahmat		Jl. Mawar No.3، Madiun
+-756198	11182388	Masjid At Taqwa		Jl. Bagor-Madiun، Nganjuk
 -756196	11116139	Masjid Al Falah		
 -756176	11115986	Masjid Al Hidayah		
 -756173	11123093			
 -756166	11163833			
+-756149	11143239	Masjid Baitur Rohman		Patihan, Karangrejo، Magetan
+-756144	11167960	Masjid Al Hikmah		Togaten Sidodadi, Majeyan، Kaligunting
+-756079	11100093	Masjid Al-Iman Mojoroto		Pojok, Mojogedang، Karanganyar
 -756067	11141380			
 -756030	11102585	Masjid Aisyah		
--755965	11180515			
+-755988	11116104	Masjid Nurul Iman		Jawa
+-755965	11180515	Masjid Wilangan		
 -755957	11177487			
 -755949	11102995	Masjid Baiturrahman		
+-755949	11186983	Masjid Baitul Muminin		Jl. Widas، Nganjuk
 -755940	11163524			
 -755901	11112294			
+-755889	11116064	Masjid Baitul Jannah		Jawa
 -755799	11118313			
--755780	11118124			
+-755799	11163593	Masjid Sabiilul Hudaa		Madiun
+-755780	11118124	Masjid Bustanul Makmur		
 -755765	11155432	Masjid Nurul Iman		
 -755743	11180202			
 -755715	11102514			
 -755691	11173699			
 -755644	11186182	Masjid Jami' Rohmatulloh		
 -755640	11155633			
+-755636	11173502	Masjid Asmanniyyah		RT.08 RW.02 Dsn.Kampung Baru Kec.Saradan Kab.Madiun، Madiun
 -755619	11163581			
+-755606	11144520	Masjid Baitus Saadah		Magetan
 -755589	11156353	"Masjid Baitul Muchlisin, Dusun Kembangan, Desa Garon"		"Jalan Dusun Kembangan, Garon"
--755560	11158650			
+-755560	11158650	Masjid Jami' Baiturrohman Balerejo		
+-755437	11129639	Masjid Darul Iman		Bandem Kendal, Kendal، Ngawi
 -755405	11154471	Masjid Al-Ikhlas Desa Bagi		
+-755398	11155577	Masjid Jami' Caruban		Panglima Sudirman، Madiun
 -755377	11175008			
 -755376	11165045	Masjid Misbakhul Huda		
+-755317	11145056	Masjid ash shoobiriin (kubah ijo)		Karangsono RT 02/ RW 01 barat magetan، Magetan
 -755274	11176078			
 -755247	11174022	MASJID ARROHMAN		
 -755247	11174022	Masjid Arrohman		
@@ -628,24 +1235,29 @@
 -755115	11155849	"Masjid Jami Al-Mujahidin, Dusun Plumpung"		
 -755106	11156403	"Masjid Darussalam, Dusun Mlaten, Desa Glonggong"		
 -755093	11163018			
+-755071	11128520	Masjid Baitul Muslimin		Ngawi
 -755051	11173259			
 -755050	11165530			
 -755048	11165863	musholla		
 -755048	11173450			
 -755042	11158497			
 -755035	11164340			
+-755025	11118201	Masjid Ldii al-Mansyurin		Ngawi
 -755018	11166062	at dimyati		Imam Bonjol، caruban
 -755015	11169147			
 -755013	11118385			
 -755012	11163204			
 -755011	11164822	Masjid At-Taubah		
 -755007	11166286			
+-754994	11172152	Masjid At Taqwa		Jl. Nasional 15 No.884، Madiun
 -754975	11168846			
 -754967	11165629			
--754961	11164091			
+-754961	11164091	Masjid Baitur Rachman		
 -754945	11165355	Masjid Baitussholihin		
--754927	11167408			
+-754932	11167088	Masjid Al Muhajirin Robahan		Jl. Kalimas، Madiun
+-754927	11167408	Hayatul Fikri Mosque		
 -754918	11168554			
+-754900	11154333	Masjid Baitul Muttaqin		Sawahan, Sawahan، Madiun
 -754894	11118123			
 -754893	11118450			
 -754892	11164673			
@@ -655,11 +1267,13 @@
 -754847	11171008			
 -754844	11164493			
 -754822	11183295			
+-754820	11145502	Masjid Baitus Sa'adah Mangge		Dusun Mangge, Kelurahan Mangge, Kecamatan Barat، Magetan
 -754819	11166083	Masjid Al Arifiyah		
 -754726	11165383			
 -754713	11117779			
 -754697	11118454			
 -754689	11159318			
+-754666	11139858	Masjid Jami Imaduddin Sumursongo		RT.01/RW.01، Magetan
 -754648	11165724			
 -754643	11166196			
 -754641	11166597			
@@ -669,20 +1283,26 @@
 -754594	11173429			
 -754581	11166878			
 -754544	11150793			
+-754524	11166438	Masjid Imadul Wahid		Porong, Mejayan, Pereng، Madiun
 -754517	11165597			
 -754511	11168037			
+-754502	11113302	Masjid Berjo Jenawi		Jl. Berjo، Karanganyar
 -754495	11159290			
 -754473	11173627			
 -754470	11169457			
 -754442	11166087			
 -754427	11106302			
 -754390	11165636			
+-754375	11165913	Masjid Al ikhlas Bangunsari Caruban		Jalan pandan Bangunsari Mejayan kabupaten madiun، Madiun Kabupaten
 -754370	11150686			
 -754353	11169447			
 -754296	11118013			
 -754288	11166347			
+-754238	11106161	Masjid Dk Brangkal		Brangkal, Kerjo, Brangkal، Karanganyar
+-754215	11166158	Islamic Center Darussalam		Jl. Diponegoro No.37، Madiun Kabupaten
+-754188	11136726	Masjid Baitur Rohman		Ngawi
 -754187	11165096	Masjid Quba Kabupaten Madiun		
--754184	11165983			
+-754184	11165983	Al falah Mosque		
 -754155	11169228			
 -754134	11166503			
 -754132	11118409			
@@ -699,22 +1319,31 @@
 -753895	11165464	Masjid Agung Al-Basyariah		"Jl. Ahmad Yani No.77, Kedondong, Bangunsari, Kec. Mejayan, Kabupaten Madiun, Ja
 -753830	11168165			
 -753813	11168538			
--753652	11166910			
+-753743	11195060	Masjid Baiturrohman		Dusun Pulo Ds Campur Kec Gondang، Nganjuk
+-753683	11165280	Masjid At Taqwa		Madiun
+-753652	11166910	Musholla Miftahul Ulum		
+-753637	11106216	Masjid Al Hadi Prayan		Jl. Kerjokra، Karanganyar
 -753607	11154211	Musholla		
 -753598	11152050			
 -753572	11168485			
+-753547	11168327	Masjid Jami' Al-Badar		Madiun
 -753478	11148548			
+-753474	11182996	Masjid Baitul Muttaqin		Kedungrejo Bandungan, Saradan, Kedungrejo, Bandungan، Bandungan
 -753447	11154586	Masjid Al Falah		
 -753439	11151017			
 -753385	11106341			
 -753352	11165888			
+-753260	11142110	Masjid Baiturrohman		Magetan
 -753252	11119990	Masjid Darussalam		"Ngrambe, Ngawi"
 -753237	11148602			
 -753214	11154478			
 -753159	11165954			
+-753104	11101064	masjid Al-Aroof		Karanganyar
 -753092	11164385			
 -753059	11155461	Masjid Al-Falah		
+-753029	11184202	Masjid Al Falaq		Nganjuk
 -753025	11115750			
+-752972	11172100	Mushola Al Ikhlas		Broewok Ds. Klumutan, Kec. Saradan - Madiun، Madiun
 -752884	11151231			
 -752840	11154084	Masjid Nurul Huda		
 -752840	11171503			
@@ -722,14 +1351,20 @@
 -752801	11170716			
 -752797	11154966			
 -752785	11171883			
+-752782	11190656	Masjid Nur Muklishin		Desa Talang Kecamatan Rejoso، Nganjuk
 -752776	11171277			
+-752695	11118820	Masjid Al-Mu'min		plegungan، Jawa
+-752669	11190138	Masjid Besar Al-Huda		Jalan Nganjuk- Rejoso، Nganjuk
 -752648	11164440			
 -752645	11178049			
+-752629	11129118	Masjid Sabilil Muttaqin Jogorogo		Jalan sadewa
+-752515	11124600	Masjid Nur Annisa		Jl. Ngrambe - Jogorogo، Jawa
 -752509	11153622	Musholla		
 -752499	11120350	Masjid Al Barokah Tawangrejo		"Ngrambe, Ngawi"
 -752491	11164209			
 -752465	11172012			
 -752463	11153113			
+-752447	11193941	Masjid Arrahmat		Nganjuk
 -752441	11124821	Masjid Agung Ar-rahman Jogorogo		
 -752419	11153767	Masjid Jami' Al-Amin		
 -752293	11114421			
@@ -746,6 +1381,7 @@
 -752120	11170444			
 -752102	11170153			
 -752094	11170060			
+-752063	11106197	Masjid An Nur		Sumberejo,, Krempan, Waru، Karanganyar
 -752025	11102960	Masjid Al-Mu'min		
 -752025	11151507			
 -752016	11120415	Masjid Al Hasbi Wakah		Jalan Ngrambe - Tawangrejo، "Ngrambe, Ngawi"
@@ -768,6 +1404,8 @@
 -751761	11153815	Musholla		
 -751757	11103879	Masjid Keder		
 -751754	11168859			
+-751734	11139761	Masjid Nurul Huda Tegal Sari		Jawa
+-751730	11125779	Masjid Jami' Assyafi'iah Jogorogo		Ngawi
 -751718	11109602			
 -751699	11152793			
 -751678	11168448			
@@ -786,22 +1424,27 @@
 -751528	11102440	Masjid DARUL FALAH		
 -751465	11101595	Masjid Annur Karangpelem		
 -751430	11167721			
+-751402	11195867	Mushola Al-Ikhlas		Gampeng، Nganjuk
 -751385	11167372			
+-751352	11125768	Masjid Jami' Baitul Muttaqien		F7P5+H3V, Jl. Raya Kedunggalar, Dawung Rejo, Dawung, Kec. Jogorogo, Kabupaten Ng
 -751350	11170035			
 -751315	11142428			
 -751314	11167010			
 -751301	11178568			
+-751298	11169502	Masjid Baitul Muhtadin		Sumberejo, Saradan, Sumberejo II, Sambirejo, Saradan، Madiun Kabupaten
 -751296	11116333	Masjid Jami' Al Hijroh		
 -751284	11151327			
 -751283	11120041			
--751270	11152394			
+-751270	11152394	Masjid Baitul Muqorrobin		
 -751263	11151873			
+-751224	11195739	Masjid Fathul Huda		Jl. Ke Ngluyu، Nganjuk
 -751223	11120507	Masjid Baitul Muttaqin Ngrambe		Ngrambe
 -751223	11152563			
 -751212	11169705			
 -751211	11102890	Mushola MIF TAKHUL HUDA		
 -751190	11151661			
 -751167	11103046	"Masjid Al Mubarok, Ringindadi, Jenggrik, Kedawung, Sragen"		
+-751120	11190900	Masjid Rejoso		Rejoso
 -751118	11102271	Masjid Al Fattah Combongan		
 -751101	11151492			
 -751094	11142604			
@@ -814,16 +1457,19 @@
 -750964	11178700			
 -750945	11142886	Masjid Baitul Mustaqid		
 -750943	11147463			
+-750934	11149198	Masjid Baitul Ulum		Jawa
 -750892	11116354	Masjid Jami' An Nur		
 -750875	11155759			
 -750855	11151862			
 -750853	11154905	Musholla Baitussalam		
 -750830	11146971			
+-750804	11150507	Masjid Baitul Ulum		Desa Gambuh Purwosari, Kwadungan، Ngawi
 -750790	11155801			
 -750778	11153147			
 -750758	11116316			
 -750739	11103617	Masjid/Mushollah		
 -750739	11147416			
+-750731	11100266	Masjid Tanjung		Sragen
 -750729	11117063			
 -750718	11101572	Masjid Al Mujahidin		
 -750716	11151023			
@@ -833,11 +1479,15 @@
 -750636	11146835			
 -750633	11120545			
 -750626	11102380	MASJID BAITUL MAKMUR		
+-750593	11149155	Musholla Bahrul Ulum		Jawa
 -750570	11121886	Masjid Nurul Iman Bedali		
--750547	11170093			
+-750566	11116496	Masjid Janatul Koifin		Ngawi
+-750547	11170093	Masjid Tulung		
 -750511	11102202	Mushola Pilang Sarirejo		
+-750475	11146899	Masjid Jami' Himmatul Hidayah		Ngawi
 -750469	11170194			
 -750466	11150874			
+-750459	11152595	Masjid Nurul Islam		Jalan Pleset, Pangkur, Ngampon, Pleset، Gandri
 -750449	11170060			
 -750425	11151066			
 -750407	11154596			
@@ -862,20 +1512,20 @@
 -750217	11168045			
 -750216	11169588			
 -750211	11168413			
--750202	11168517			
+-750202	11168517	MASJID MIFTAHUL HUDA DUREN		
 -750181	11167929			
 -750179	11169200			
 -750149	11155034			
 -750148	11151077	Musholla Al-HIkmah		
 -750119	11154787			
--750069	11150748			
+-750069	11150748	Masjid Jami' Baitul Hakim		
 -750045	11115959	Masjid At Taqwa		Sine
 -750036	11150662			
 -749997	11166900			
 -749993	11153222	Musholla Baitul Mu'min		
 -749940	11170091			
 -749927	11169102			
--749923	11155238			
+-749923	11155238	Masjid Al Hasani		
 -749917	11166420			
 -749915	11169500			
 -749902	11153598	Musholla Nurul Huda		
@@ -883,12 +1533,14 @@
 -749883	11162776			
 -749821	11150631			
 -749806	11103082	Mushola Al ikhlas gendol RT 8		
+-749799	11100549	Masjid Al Ihsan		Mlokolegi، Sragen
 -749788	11155911			
 -749758	11122423			
 -749752	11112871	Mushola Al-Hikmah		
--749752	11141974			
+-749752	11141974	Masjid Tambakromo		
 -749748	11150526			
 -749746	11169223			
+-749730	11146715	Masjid Jami' Baitul Muttaqin		Jawa
 -749706	11154839			
 -749697	11169304			
 -749634	11171116			
@@ -899,6 +1551,7 @@
 -749535	11120675			
 -749508	11155123			
 -749485	11112732	MASJID AT TAQWA		MASJID AT TAQWA
+-749477	11130715	Masjid Al Islah Gentong Paron Ngawi		Jl. Raya Gentong، Ngawi
 -749449	11118328			
 -749437	11153626			
 -749420	11146149			
@@ -912,9 +1565,11 @@
 -749332	11150479	Masjid Sunan Ampel		
 -749323	11156414			
 -749318	11145973			
+-749317	11131678	Masjid Dawungan		Dsn Dawungan, Desa، Ngawi
 -749307	11150849	Masjid Miftahul Muqorrobin		
 -749279	11122283	Masjid Fatkhul Huda Dawung		
 -749278	11155238			
+-749269	11108487	Masjid At Taqwa Sambirejo		Sragen
 -749253	11115714			
 -749245	11156785			
 -749208	11115357	Masjid Al Muttaqin		
@@ -926,7 +1581,9 @@
 -749123	11113646	Masjiid Al Ikhlas Gamping		
 -749118	11100652	Masjid Al Ikhlas		
 -749101	11100794	Masjid AN-Nur		
+-749096	11168668	Masjid Baitus Syuhada		Duren, RT. 10/2, Pilangkenoeng, Duren، Dawuhan
 -749086	11100536	Mushola Dk. Sumberwungu		
+-749071	11140499	Masjid Baitul Muttaqqin		Jl. Satriyan No.II، Ngawi
 -749015	11150425			
 -748997	11154760			
 -748996	11111724	Masjid Raya Desa Sambi		
@@ -937,14 +1594,16 @@
 -748894	11101699	masjid Nur Khasanah		
 -748893	11153667			
 -748885	11102764	Mushollah		
+-748884	11138158	Masjid Al Mustofa		Ngawi
 -748879	11116161	Masjid Nurul Huda		
 -748854	11157774			
 -748850	11153468			
 -748837	11166275			
 -748788	11115504	Masjid At Taqwa		
--748785	11153377			
+-748785	11153377	Masjid Al Fajar		
 -748757	11155143			
 -748739	11113841	Masjid Nuruddin Ngrejeng		
+-748707	11116637	Masjid ALFATAH DADAPAN		Jalan Raya Sine 1، Ngawi
 -748666	11150737			
 -748627	11102860	Masjid/Mushollah Al - Auhaly		
 -748609	11157217			
@@ -955,14 +1614,17 @@
 -748560	11155341			
 -748539	11101346	masjid baitul mutaqin		
 -748533	11149294			
+-748520	11147235	Masjid Kendung		Kwadungan
+-748504	11149602	Masjid Jami' Baitul Iman		Wage, Purwosari، Kwadungan
 -748486	11155866			
 -748458	11121385	Masjid Baitul Muhtadin Pucangan		Jalan Abdul Ghoni، "Ngrambe, Ngawi"
 -748444	11101330	Masjid Sholikin Babadan		
 -748419	11155769			
 -748404	11155829			
+-748399	11105942	Masjid Srimulyo Al Mujahidin		Sragen
 -748395	11115172	Masjid An Nur		
 -748355	11132268	Masjid Al Islam Pehnangka		
--748350	11149242			
+-748350	11149242	Masjid Mushodoqin		
 -748345	11103112	Masjid Al-Hikmah		
 -748325	11155309	Masjid Nurul Jannah		
 -748317	11150851			
@@ -977,6 +1639,7 @@
 -748172	11157061			
 -748161	11112316	Masjid AL MUKMIN		
 -748135	11156844			
+-748129	11132491	Masjid Pentuk		Jawa
 -748103	11147399			
 -748085	11112607	Masjid Al-ISTIQOMAH Jatisar		
 -748064	11156012			
@@ -989,6 +1652,7 @@
 -747993	11101362	MASJID BAITULMU'MIN		
 -747979	11155441	Musholla		
 -747959	11100804	Masjid Al amin		
+-747959	11136377	Masjid Nur Iman		Dusun Teguhan Kecamatan Paron، Ngawi
 -747953	11116630	Masjid Al Muttaqin		
 -747937	11157759			
 -747912	11101340	Masjid Al Hidayah Isabah		
@@ -1005,10 +1669,13 @@
 -747770	11163537			
 -747768	11180058			
 -747758	11147446			
+-747752	11135987	Mushola Al Irsyad		Dsn. Semen Ds. Semen Rt. 003 Rw. 007 Kec. Paron Kab. Ngawi، Ngawi
 -747746	11114318	Masjid Abid Abdullah al Aufy wa Shalihah Jabir al Aufy Ngawi		
 -747726	11156492			
+-747725	11121104	Masjid An Nur Ngompak		Ngawi
 -747712	11121361	Masjid Nurul Huda		Jalan Lokawiratama، "Ngrambe, Ngawi"
 -747707	11156232	Musholla		
+-747669	11135891	Masjid Semen		Ngawi
 -747641	11112149	MASJID SHOLIH NASIR AL MANSUR		
 -747609	11112584	MASJID DAARUL ALFALAQ		
 -747594	11103362	Masjid Darrusalam Dulang		
@@ -1020,7 +1687,7 @@
 -747494	11156128			
 -747467	11158291			
 -747454	11113074	Musholla Ar- Ridho		
--747446	11164152			
+-747446	11164152	Masjid Baitul Falah		
 -747420	11102394	Masjid Darussalam Mungguran		
 -747420	11102905	Masjid Khairul Hidayah Wonokerso		
 -747401	11111966	Masjid AT-TAQWA		
@@ -1043,15 +1710,17 @@
 -747100	11107834	Raudhotul Tholibin		
 -747088	11107879	Masjid Al Fatah		
 -747067	11100542	Masjid/Mushollah		
+-747067	11105532	Masjid Al-Hidayah Krandegan		Sragen
 -747058	11108108	Masjid Nurul Fikri		
 -747054	11107792	Majid Al Ikhlas		
 -747037	11149021			
 -747025	11107985	Raudhotul Tholibin		
 -747010	11148645			
+-747000	11108781	Masjid An Nur		Seblabur RT 24, Blimbing, Sambirejo, Sragen، Sragen
 -746992	11107952	Masjid Al - Ikhlas		
 -746969	11175344			
 -746967	11156253			
--746961	11175094			
+-746961	11175094	Masjid al Amin		
 -746951	11108044	Masjid AT TAUBAH		
 -746943	11159490			
 -746891	11112542	Masjid Al Amin Plosorejo		
@@ -1062,12 +1731,15 @@
 -746760	11108386	Masjid AL-HIDAYAH Cekel		
 -746755	11149175			
 -746716	11140371			
+-746698	11141393	Masjid Al-Muhtadien		Ngawi
+-746689	11151057	Masjid Baitul Abidin		Jalan Raya Pangkur 31، Ngawi
 -746628	11143239	Masjid Baitullah		
 -746622	11146377			
 -746597	11156312			
 -746569	11144404			
 -746567	11156833			
 -746564	11112485	masjid sabbilul huda		
+-746497	11100948	Masjid Klimput		Toko biru Klimput rt 02, Plosokerep, Karangmalang، Sragen
 -746497	11119533	Masjid Al Manar Nglencong Sine		
 -746448	11100733	Mushalla Kedungmiri		
 -746399	11100689	masjid al - mutaqin		
@@ -1080,10 +1752,12 @@
 -746285	11112384	Masjid Al Falah		Masjid Al Falah
 -746282	11100826	Mushola Nurul Hidayah Rt 07 Pungkruk		
 -746255	11157826			
+-746177	11102885	Masjid Baiturrochmah		Jalan Sumeini، Sragen
 -746166	11108233	Masjid Baitun Nuur		
 -746125	11111824	Masjid Pahiyangan		Masjid Pahiyangan
 -746107	11101368	Masjid Shifa Qulbi		
 -746075	11149510			
+-746061	11134752	Masjid Darussalam		Ngawi
 -746029	11157550			
 -746026	11141832	Masjid Taqwa		Jalan Poros، Paron
 -746017	11157483			
@@ -1091,6 +1765,7 @@
 -745934	11149754			
 -745926	11150117			
 -745872	11100793	MASJID AL IKHLAS		
+-745823	11158264	Masjid Tsamrotul Huda		Legundi, Karangjati، Ngawi
 -745681	11164149			
 -745668	11160489	Masjid Agung Karangjati		
 -745576	11100680	Mushola Suwarno		
@@ -1103,7 +1778,7 @@
 -745511	11112913	Masjid Plumutan		
 -745500	11150200			
 -745483	11159455			
--745478	11145910			
+-745478	11145910	Masjid Al-Hasan Dempel		
 -745457	11112930	Mushola Al Hudha		
 -745445	11154869			
 -745439	11100565	Masjid Al Kahfi		
@@ -1114,10 +1789,12 @@
 -745352	11145997			
 -745312	11146150			
 -745310	11154626			
+-745284	11103142	Masjid Al Hikmah		Margo Asri, Puro, Karangmalang, Karang Malang, Puro, Kec. Sragen، Sragen
 -745263	11154134			
 -745248	11157630			
 -745236	11142428			
 -745205	11146131			
+-745146	11103492	Masjid Taubah		Plumbungan، Sragen
 -745136	11100098	v		
 -745135	11102327	Masjid Al Huda		
 -745120	11157442			
@@ -1126,24 +1803,28 @@
 -745079	11146709			
 -745057	11103223	Masjid Al-Rohmat		
 -745048	11100163	PonPes Qoryatussalam		
+-745029	11136440	Masjid Al Manar		Dsn Bungur، Jambangan
 -745023	11142375			
 -745018	11157105			
 -745001	11102292	Masjid Al-Ikhlas		
 -744999	11157733			
+-744991	11135371	Masjid Miftakhul Huda		winong، Ngawi
 -744968	11144107			
 -744962	11159860			
--744955	11144198			
+-744955	11144198	Masjid Baitul Amin Gunting		
 -744939	11154054			
+-744938	11127953	Masjid Syaikhul Ishaq		Gadon, Tempursari، Ngawi
 -744922	11103588	Masjid Al Hikmah		
 -744861	11101697			
 -744859	11158079			
+-744841	11122611	Masjid Darul Falah		Ngrambe
 -744820	11143340			
 -744800	11102187			
--744791	11145718			
+-744791	11145718	Masjid Agung Dempel		
 -744783	11102121	Masjid Al Ikhlas		
 -744774	11156981			
 -744772	11157156			
--744767	11157679			
+-744767	11157679	Masjid Jami' Al Abror		
 -744750	11102478	Masjid Griya Tamansari		
 -744741	11157917	Musholla Baitul Khasanah		
 -744738	11154285			
@@ -1153,6 +1834,8 @@
 -744663	11154146			
 -744646	11143059			
 -744631	11101571			
+-744596	11178119	Masjid Baiturrohman		Unnamed Road، Sekar
+-744593	11137868	Masjid Al Ikhlas		JL Dusun Sambirejo, Paron، Ngawi
 -744576	11107151	Masjid At-Taqwa		
 -744551	11155752			
 -744529	11156028			
@@ -1160,9 +1843,12 @@
 -744487	11147057			
 -744473	11154980			
 -744424	11157704			
+-744420	11110374	Masjid Baitut Taqwa		Bakungan، Sragen
+-744418	11135773	Masjid Nurul Huda		Gandu، Ngawi
 -744417	11156954			
 -744416	11101829	Masjid		
--744413	11155291			
+-744413	11155291	Masjid Jami' At-Taqwa		
+-744399	11100474	Masjid Turi		Sragen
 -744388	11112379	Masjid at- Taqwa		
 -744377	11145960			
 -744374	11160296			
@@ -1173,8 +1859,10 @@
 -744310	11155904			
 -744268	11146930			
 -744241	11157722			
+-744216	11101989	Masjid Baitul Muttaqim		Sragen
 -744215	11146045			
 -744168	11160356			
+-744137	11138691	Masjid Alqosos 77		Jl. Raya Paron No.10، Ngawi
 -744114	11145740			
 -744106	11101139	Masjid Kalibening		
 -744092	11155817			
@@ -1184,6 +1872,8 @@
 -743967	11146426			
 -743953	11112190	Masjid Lauhin Naja		
 -743934	11157952	Masjid Sunan Ampel		
+-743872	11102203	Masjid AsSakinah		Sragen
+-743868	11196581	Masjid NU Sunan AMPEL Gampeng		Nganjuk
 -743850	11143897			
 -743844	11112304	Masjid Tambak Boyo		
 -743833	11145511			
@@ -1197,44 +1887,65 @@
 -743702	11149408			
 -743691	11151290			
 -743671	11149689			
+-743655	11128468	Musholla As-Salam		Tegalrejo Jatigembol، Kecamatan Kedunggalar
 -743636	11112559	Masjid Purwantoro		
 -743628	11112257	Masjid Baiturrohman		
 -743616	11112776	Masjid Al Amin Hadimulyo…		
+-743602	11103493	Masjid Taubah		Plumbungan، Sragen
 -743591	11157815	Masjid Al Fatah Mojo		
 -743571	11145808			
 -743544	11145512			
+-743524	11101769	Masjid BAITUSSALAM		Jl. Wibisono no.4 Mojo wetan RT 002rw 003، Sragen
 -743499	11107115	mushola hana basyr		
 -743497	11107108	Masjid Hana Basyir Assalam Kedung Panas		
+-743471	11108649	Masjid Al Huda Ceme		Sragen
 -743441	11145178			
 -743408	11100109	Masjid Darussalam		
+-743385	11125925	Masjid Al-Islam		RT.2/RW.2، Jawa
 -743375	11149185			
 -743363	11145277			
+-743341	11105943	Masjid Tawwab		Sragen
 -743295	11104209	Masjid At-Taqwa Plumbungan Indah		
 -743255	11150462			
+-743219	11102388	Masjid Al Ikhlas		Taman Asri, Jl. Veteran، Sragen
 -743208	11144119			
 -743207	11100703	Masjid Al - Kautsar		
 -743200	11157868	Masjid Al Jamiah Krompol		
 -743182	11107162	Masjid alkarim		
+-743177	11152566	Masjid Al-Amin		Jalan Raya Ngawi-Caruban، Ngawi
 -743173	11156349			
+-743153	11101492	Masjid Al-Barokah		Mojo Kulon No.Rt 01/07، Sragen
+-743117	11100488	Mushola SPBU Sine		JL. Raya Sragen , Sine , Sragen , Sragen , Jawa Tengah، Sragen
+-743114	11103434	Masjid An-Nur Darussalam Teguhjajar		Jl. Sambirejo - Sambi No.71، Sragen
 -743096	11160683			
+-743087	11102705	Masjid Syuhada Polres		Polres sragen، Sragen
 -743081	11100662	GBI Baitania		
+-743067	11143819	Masjid Ar-Rahmah		Jl. Putat Gg. II, RT.05/RW.02، Ngawi
 -743018	11151397			
+-742986	11103999	Masjid Siti Walidah		Griya Ahmad Dahlan، Plumbungan, Kecamatan Karangmalang
 -742986	11152091			
 -742965	11145282			
+-742940	11102149	Masjid Al-Huda Krikilan		Kebyanan 3, Krikilan، Sragen
 -742939	11190804			
 -742904	11144020			
+-742895	11101419	Masjid LDII Miftahul Jannah		Danukusuman Laweyan، Sragen
 -742871	11160900			
 -742863	11101728	Masjid Raya Al Falah Sragen		Jalan Sukowati، Sragen
+-742821	11101601	Masjid At-Taqwa		margorejo Rt 39 , Rt 04 , Desa Puro ,Kec Karangmaang، Sragen
+-742779	11137722	Masjid Sirojulanam		Jl. Pahlawan Timur No.2, RT.04/RW.02، Jawa
 -742770	11102195	Masjid Ittihad		
 -742768	11158053			
+-742753	11108025	Masjid Baitul Ilmi Cengkong		Sragen
 -742739	11112003	Masjid Ngelo		
+-742711	11151859	Masjid Al-Huda Ngawi		Ngawi
 -742628	11159128			
 -742592	11100139	Masjid Al Munajah		
--742583	11142742			
+-742583	11142742	Masjid Lintang Songo		
 -742577	11154019			
 -742568	11161041			
 -742523	11156434			
 -742521	11160767			
+-742496	11102676	Masjid Besar Kauman Sragen		Kauman، Sragen
 -742464	11190376			
 -742463	11111727	Masjid Nurul Huda		
 -742458	11103938	Masjid Sultan Agung		Jl. Cendrawasih، Sragen
@@ -1244,51 +1955,80 @@
 -742397	11151751			
 -742396	11154572			
 -742354	11158343	Musholla		
+-742350	11143185	Masjid Baiturrahman		Jl. Baitul Rahman، Ngawi
 -742329	11157772			
 -742326	11112124			
 -742326	11152997			
 -742321	11112258	Musholla Al-Ikhlas		Musholla Al-Ikhlas
 -742313	11159795	Musholla		
 -742255	11112136	Musholla Pondok		Musholla Pondok
+-742242	11130218	Masjid Miftahul Huda		Kedunggalar
 -742234	11146666			
 -742233	11158851	Musholla		
 -742219	11107415	Masjid baitussalam wonotolo		
 -742199	11156661			
 -742183	11152550			
+-742181	11143104	Musholla Riyadlus Sholikhin		Jalan Manyar 7، Ngawi
+-742180	11136369	Mushola Nurul Iman		Ngawi
 -742170	11153379			
+-742142	11102145	Masjid Al Muslim		Jl. Barito, Cantel Wetan, RT.01/RW.XI، Sragen
+-742141	11100375	Masjid Al Mukaromah		Basan Sambi, Sambirejo, Sine, Kec. Sragen، Sragen
+-742122	11103649	Masjid Ar Rahman		Gudang Kapuk, Sragen Wetan، Sragen
 -742115	11111860	Musholla Ngelo		Musholla Ngelo
 -742103	11146439			
 -742099	11152901			
 -742095	11158021			
 -742083	11144139	Masjiid An Noor		
+-742063	11102340	Masjid Mangundimejan		Jalan Batanghari Sumengko، Sragen
 -742040	11103719	Masjid Al Huda (LDII)		Sragen
 -742023	11158901	Masjid Desa Bringin		
+-742021	11100758	Masjid Al-Mustaqim		Jalan Rambutan، Sragen
 -742020	11107053	Abdullah Aly At Tamimy		
+-742016	11101181	Masjid Al-Hidayah		Jalan Mayor Suharto 7، Sragen
 -742013	11160714	Musholla		
 -742011	11111998	Mushola ASSALAM		Mushola ASSALAM
 -741951	11157604			
+-741948	11103914	Masjid Asy Syifa RSSP		Sragen
+-741917	11133044	Masjid Nurul Huda		Jl. Raya Sendangrejo، Ngawi
+-741913	11144362	Masjid Nurul Huda		Ngawi
+-741907	11145739	Masjid Al Aqso		Urung-urung Kedunggalar, Kedung Gelar، Ngawi
 -741889	11107304	Masjid Miftahul Jannah		
 -741857	11111728	Mushola Marsohusodo		Mushola Marsohusodo
+-741853	11144793	Masjid Nurul Jadid		Ngawi
 -741803	11153795			
 -741796	11106997	Mushola Al-Ikhlas		
+-741782	11144240	Masjid Imam Al Wadi'i		Jl. Ahmad Yani، Ngawi
 -741778	11150026	Masjid Kasreman		
+-741735	11102547	Masjid Mangundimejan		Jalan Batanghari Sumengko، Sragen
 -741726	11150262			
 -741697	11141789			
+-741608	11104182	Al Muqorrobin Mosque		Jl. Maospati - Solo No.568، Sragen
 -741573	11131181	Masjid Darussalam Kedunggalar		
 -741569	11102321	Masjid Baiturrohim		
+-741562	11130890	Masjid Lili Shodiqin		Pulorejo, Kedunggalar Kabupaten Ngawi Jawa Timur 63354، Ngawi
 -741546	11111764	Masjid Ageng Ismail Padas		
+-741534	11122527	Masjid Agung		Walikukun, Widodaran، Ngawi
 -741492	11100207	Masjid At Taqwa		
 -741479	11150655			
 -741466	11112093	Masjid Al Iktifak Tempursari Barat		
 -741461	11100238	Masjid Al Mu'min		
+-741453	11144656	Masjid Baitunnasuha		Jl. Branjangan,RT 3 RW 1، Ngawi
 -741379	11111724	Mushola SABILILAH		
+-741337	11143643	Masjid Al-Hasyir		Ngawi
+-741321	11133730	Masjid Hidayatus Sholihin		Wonorejo
+-741309	11134262	Masjid Baiturrohim Pudak		Kedunggalar
 -741300	11106908	Masjid Thoriqul Jannah		
 -741285	11149516			
 -741272	11112032	Mushola Tambaksari		
 -741184	11111948	Masjid Amir Hidayah		
+-741177	11143833	Masjid Baitur Rohman		Desa Beran 2, Paron, Ngawi، Ngawi
+-741168	11144395	Masjid Alhidayah		Jl. K.H. Ahmad Dahlan، Ngawi
+-741145	11143114	Masjid		Jl. Panjaitan No.15، Ngawi
 -741126	11141897			
 -741124	11111226	Mushola An Nur (Mbah Dul)		
+-741099	11142892	Masjid Nurul Iman		Jalan Panjaitan، Ngawi
 -741073	11112759			
+-741062	11143884	Masjid Al-Ukhuwwah		Gg. Bratang II، Ngawi
 -741025	11107276	masjid kedungrancang muqorrobin		
 -741011	11112064	Mushola Ismanuddin		
 -741009	11112346	Masjid Jami' Tempursari Tambakboyo Mantingan Ngawi		
@@ -1296,19 +2036,28 @@
 -741002	11112173	Mushola Al BAROKAH		
 -740892	11150211			
 -740874	11111311	Masjid Annur		
+-740867	11142312	Masjid Jami' At-Taqwa		Ketanggi Ngawi، Ngawi
 -740862	11106934	Masjid Al-fatah		
+-740858	11143789	Masjid Miftahul Jannah selopuro pitu ngawi		gempo rapah lelopuro kec pitu, Ngawi، Ngawi
 -740856	11111819	Masjid Ar-Rahmah		
 -740826	11112088	Musholla An-Nur		
 -740811	11112561	Masjid AL AMIEN TEMPURSARI TIMUR		
+-740799	11105239	Masjid Bazis		Jl. Raya Timur Pilang Sari، Sragen
 -740796	11138210			
+-740783	11108112	Masjid Al Karomah		Sragen
+-740779	11145412	Mushola Sentono Mulyo		Jalan Supriyadi، Ngawi
+-740772	11145757	Masjid An-Noor		Ngawi
 -740727	11111765	Masjid Al Istiqomah		
 -740698	11110553	Masjid Al-Baihaqi		
+-740688	11103724	Masjid Al Mukminun		Jalan Sragen 1، Sragen
 -740674	11100222	Masjid Al Ikhlas - Brangkal		
 -740668	11144610	Masjid Lestari Terntrem		
+-740652	11105393	Masjid Al Baihaqi		Jalan Raya Sukowati، Sragen
 -740625	11111078	Masjid Teladan Gondang		
+-740596	11146060	Masjid Al Amin		Jalan Mastrip No.20، Ngawi
 -740574	11111654	Musholla Al-Ishlah		
 -740524	11100097	Masjid Mujahidin		
--740511	11142234			
+-740511	11142234	Masjid Al-Muttaqien		
 -740483	11111614	Masjid Mujahidin		Jl. Raya Gondang، Gondang Sragen
 -740476	11141124	Masjid Jami Al-Ikhlas Watualang		Jalan Mantri، Ngawi
 -740424	11100372	Masjid Al Amin Ngangin		
@@ -1317,7 +2066,9 @@
 -740400	11112719	Masjid At Taqwa Plumbon		
 -740385	11140991			
 -740304	11111814	Masjid Badrul Munir		
+-740284	11142953	Masjid Jami Baiturrohman Ngronggi Grudo		Jl. Harjono No.Ngronggi، Ngawi
 -740282	11144313	Masjid Nasional Baiturrahman Ngawi		
+-740268	11143356	Masjid Baitul Ichsan		Jl. Moh. Duryat، Ngawi
 -740267	11111544	SMP Unggulan An Najah Gondang		Jl. Gondang Tani Utara، Sragen
 -740267	11148338			
 -740266	11111255	Masjid Al-Ikhlas Gondang		
@@ -1325,6 +2076,8 @@
 -740254	11122336	Masjid Besar Ash Sholihin		
 -740236	11107423	Masjid Desa Getas		
 -740223	11101749	Musholla Almubarok		
+-740115	11139854	Masjid Baitul Muttaqin		Ngawi
+-740095	11123003	Masjid Jami Baitur Rahman		Jl. Sri Mulyo، Ngawi
 -740016	11107182	Masjid Murong		
 -739995	11150559			
 -739982	11147816			
@@ -1334,8 +2087,14 @@
 -739894	11140772			
 -739867	11100369	Masjid Jami'ah Salam		
 -739863	11111477	Masjid Al-Ikhlas Gondang Kalang		
+-739842	11144470	Masjid Darul Jannah		Jl. Dr. Soetomo No.32، Ngawi
+-739765	11138786	Masjid Baithul Hikmah		Jalan Raya Ngawi-Solo KM/4، Ngawi
 -739762	11150680			
+-739736	11111423	Masjid LDII Baitul A'la Gondangkalang 2		Jl. Telaga Tirta، Sragen
 -739707	11112632	Mushola Al IKHLAS		
+-739640	11137953	Masjid Al hidayah		Jawa
+-739609	11133866	Musholla SPBU Sidowayah		Ngawi، Ngawi
+-739606	11145035	Masjid Jami Sosrohadisewoyo		Jalan Monginsidi, Kelurahan Pelem, Kecamatan Ngawi, Kabupaten Ngawi, Jawa Timur،
 -739600	11119571			
 -739542	11112722	Masjid Al Falah		
 -739537	11136165	Masjid Baitursidin		
@@ -1343,36 +2102,50 @@
 -739509	11112978	Masjid LDII TERMAS		
 -739497	11100108	Masjid Al Jihad Pandak		
 -739484	11144923	Masjid Ar Royyan		
+-739425	11144578	Masjid Al Mu'min		Gg. Sikatan No.Sidomakmur، Ngawi
 -739362	11111814	Masjid Al-Ikhlas Celep		
 -739342	11112959	Masjid Buyun 2		
 -739337	11105264			
 -739320	11144237			
 -739296	11122254	Masjid Al Hidayah Walikukun		Walikukun
 -739284	11145249	Masjid Al Amin		
+-739219	11102116	Masjid Al Wihdah		Jl. Dukuh Cumpleng Desa Tangkil, RT.03/RW15، Sragen
 -739194	11113027	Masjid LDII Kedungnolo 1		
 -739188	11144726			
+-739124	11128367	Masjid Nurul Iman		pelanglor rt 05/01، Jawa
 -739116	11135866			
 -739090	11148991			
 -738998	11111778	Masjid Al Falah		
 -738987	11136680	Al-Hidayah		
 -738913	11144178	Al-Amin		
 -738849	11136390	Al-Fattah		
+-738822	11165916	Masjid Al-Ikhlas Kejuron		Sekar
 -738818	11146051	mushola		
+-738779	11148380	Masjid Al-Ikhsan Baitulloh		Mencon desa tawun kab. ngawi، Kasreman
 -738743	11114853	Mushola Ar-Rohim		
+-738709	11104683	Masjid AN-NUR		Baok، Sragen
 -738668	11144997	musholah		
 -738659	11113383	masjid Al HUDA Klinge		
 -738655	11113875	TEMULUS Mantingan		
 -738605	11114929	Mushola Al-Muttaqien		
+-738529	11136030	Masjid Baitussalam Kawu		Ngawi
 -738526	11112905	Masjid AR-ROHMAN		
 -738517	11113993	Mushola Al-Amin		
 -738496	11145850			
+-738473	11107954	Masjid Al-karomah		Sragen
 -738458	11112002	Masjid Baiturohman Gringging		
 -738367	11112096	Mushola Nurul Iman		
+-738328	11167103	Masjid Nurul Huda Kaliklampok		Dusun Kaliklampok Desa Bobol
+-738305	11107390	Masjid Nurul Huda		Sragen » Ngawi، Sragen
+-738273	11115933	Masjid Suhada'		Bangsri, Mantingan، Jawa
+-738271	11147369	Masjid Baitut Taqwa		Dusun Ngandong, Desa Karangtengah Prandon, Kecamatan Ngawi، Kabupaten Ngawi
 -738192	11144569	At-Fattah		
 -738172	11151734			
 -738141	11122374	At Taqwa		Jl Raya Gendingan-Ngrambe
+-738124	11114922	Masjid Al Ikhsan		Jawa
 -738117	11146413	Masjid baitul muslimin		
 -738074	11112385	Mushola al barokah		
+-737950	11107896	Masjid Baiturrohman		Sragen
 -737950	11113841	Masjid Jami Ad-Dimyathi		
 -737930	11100924	Masjid Jami' Mujahidin		
 -737918	11121331	Mushola		
@@ -1383,30 +2156,52 @@
 -737790	11121930			
 -737756	11113926	Masjid Nurusyafaah		
 -737743	11121739	Mushola		
+-737655	11137450	Masjid Baitul Hadi		Ngawi
+-737594	11106847	Masjid Al Kahfi		Lemah Abang, Sambung Macan، Bedoro
 -737578	11121448			
 -737543	11113986	Mushola Al-Huda		
+-737531	11108530	Masjid Al Mujahidin		Bulu Karanganyar, Sambung Macan، Sragen
 -737498	11122290	SMPN 2 Widodaren		
+-737461	11110516	Masjid Nurul Iman		Jalan Raya Timur 45، Sragen
 -737424	11122655			
 -737324	11114353	Masjid dan TPA/ TPQ Al Hidayah		
 -737319	11121866	At Tauhid		Jl. MT Haryono
+-737238	11143719	Masjid Miftahul Jannah selopuro pitu ngawi		gempo rapah lelopuro kec pitu, Ngawi، Ngawi
 -737185	11129777	Al-Ikhlas		
 -737143	11102347	Masjid Agung Baitul Muttaqiin		
 -737131	11129630	Toko Serbaguna		
--737084	11117667			
+-737084	11117667	Masjid Mahronnisa		
 -736947	11114346	Mushola Al-Fattah		
+-736920	11117065	Masjid An-Nur		Jl. Ahmad Yani، Ngawi
 -736834	11135351			
+-736712	11116379	Masjid Al-Amin		Jalan Raya Ngawi-Solo، Ngawi
 -736669	11101223	'Masjid Nurul Huda' ngeluk kedungupit sragen		
+-736663	11118566	Masjid Ibrahim Al Mathrud		Jalan Mantingan-sine. 0، Ngawi
 -736650	11118414			
 -736601	11113444	Masjid Ribath Nurul Anwar		
+-736586	11114595	Masjid Baitussalam, Sengon, Mantingan		Ngawi
+-736560	11116055	Masjid Ibrahim Al Mathrud		Jalan Mantingan-sine. 0 KM, desa sengon, kecamatan Mantingan, Ngawi، Ngawi
+-736535	11111488	PAC SB.Macan,Banyurip, Sragen Masjid LDII Baitul A'la Gondangkalang 2		Jl.Desa Banyurip,Gondangkalang Rt03/Rw01,Sambungmacan,، Sragen
 -736527	11135389	Mushola		
+-736459	11112978	Masjid Dasar Taqwa		Banaran, Sambung Macan, Dusun II، Sragen
+-736428	11113792	Masjid Dasar Taqwa		Ngawi
 -736387	11114138	Masjid LDII Banaran Sambungmacan Sragen		
 -736378	11114283	Masjid Jami' AT TAQWA		
 -736366	11114856	Masjid Besar Arrohman		
+-736226	11113725	Masjid Besar Baiturrahman		Jalan Raya Timur KM 8.44، Sragen
 -735918	11114481	Masjid Al Hidayah Tambak		
+-735830	11110908	Masjid Al Islam		Sragen
+-735789	11104604	Masjid Al - Ikhlas Nglaran		Sragen
+-735762	11107106	Masjid Al Hidayah Klunggean		Plumbon, Sambung Macan، Sragen
+-735741	11110008	Masjid Al-Hidayah		Sragen
+-735679	11113923	Masjid Baitul Hikmah		Sragen
+-735169	11110372	Masjid AL ISLAM Pangle		Sragen
 -735152	11190684	Mushola Tempuran		
+-735117	11104459	MASJID BAITUL AWWALIN macanmati		Sragen
 -735024	11191309	Mushola Baiturrohman		
 -734986	11190953	Mushola Al-Mubarok		
 -734963	11190007	Masjid AL HIDAYAH		
+-734887	11115819	Masjid Miftahul Jannah		Trangil, Ngledok، Jawa
 -734764	11191150	Mushola Darun Najah		
 -734544	11192150	Mushola Papringan Grasak		
 -734408	11191165	Masjid Al-Amin		
@@ -1416,36 +2211,55 @@
 -733971	11191034	MUSHOLLA		
 -733918	11192411	Masjid Baitul Abbror		
 -733884	11192221	Mushola Al-Hidayah		
+-733812	11109022	Masjid At Taqwa		Tampungan Mlale, Kali Jambe، Sragen
 -733525	11191412	Mushola Nurul Iman Temayang		
 -733420	11107050	Masjid Walisongo Japoh		
 -733416	11191611	"Masjid "" Al - Hidayah """		
 -733382	11105780	Masjid Baitussalam Tangen		
 -733327	11106819	Masjid Solihin		
 -733295	11192366	Mushola DAARUL QORROR		
+-733100	11148317	Musholla Muhammad		Margomulyo
+-733041	11180289	Masjid Asyuhada Bubulan		Unnamed Rd، Bubulan
 -733021	11192080	Mushola Darussalam		
 -732956	11106055	Mujahidin		
+-732710	11101064	Masjid Al Barokah		Sragen
 -732603	11191901	Mushola Sabilil Muttaqin		
+-732565	11180014	Masjid Arrahman Pradok		Bojonegoro
 -732502	11192039	Masjid Jami' Pandantoyo Temayang		
 -732496	11191832	Mushola Al-Ishab		
 -732335	11191877	mushola darul falaq		
 -732216	11192042	Mushola Al Ikhlas		
+-731946	11195818	Masjid Nurul Hadi Alasgung		Bojonegoro
+-731713	11105146	Masjid Al Hadi Mangir		Mangir, Dukuh، Sragen
+-731469	11195744	Masjid Siwalan		Sugihwaras
 -731424	11191910	Masjid Jami' An Nidhom		
+-731344	11190294	Masjid Miftahul Jannah		Bojonegoro
+-731072	11106535	Masjid Hidayattuloh Bayanan Ngepringan Sragen		Jln Bayanan lintas timur jekawal Galeh، Sragen
 -730924	11192193	Musholla DARUSSALAM		
 -730823	11192141	Masjid Jami' Baiturrohman Ngujung		
 -730760	11192015	Mushola Al-Amin RT.9 Ngujung		
 -730756	11106891	MUSHOLA KEDUNGRINGIN RT 06		Jl. Ngepringan-Bago Km. 01، Sragen
 -730175	11106403	Masjid Pungkruk		Pungkruk RT 04، Sragen
 -729951	11192229	masjid all iklas glagahan		
+-729711	11195444	Masjid An Nuur Sugihwaras		RT.32/RW.03، Bojonegoro
+-729546	11192689	Masjid Baiturrahim Panemon		Desa panemon kec sugihwaras، Bojonegoro
+-729540	11190211	Masjid Darussalam		Dk، Bojonegoro
 -729142	11191926	"Masjid "" Al - Hidayah """		
 -728948	11191990	Mushola Nurul Iman		
+-728779	11108090	Masjid AT-TAQWA		Sragen
 -728664	11191748	Mushola Al - Huda		
 -728652	11192328	"Masjid desa pancur brangetan,temayang,bojonegoro"		
 -728629	11191909	Taman Pendidikan Alquran (TPA/TPQ) Al Islah		
 -728433	11190998	Masjid Al Ittihad		
 -728386	11193181	MUSOLA BUYA MUHAMMAD JAMIL		
+-728363	11172453	Masjid Al Irsyad		Bojonegoro
+-728313	11104681	YouTube Masjid Baitussalam Tangen		Sragen
 -728272	11189761	Mushola		
+-728144	11124963	Masjid LDII		Blora
 -728113	11189760	Masjid DARUSSALLAM		
+-728098	11195414	Masjid Jami'atul Muttaqiin Balongrejo Sugihwaras		Sugihwaras
 -727968	11191395	Mushola Baiturrohim		
+-727953	11118140	Masjid Dusun Suren		Jawa
 -727881	11191471	MASJID LDII KALI CILIK		
 -727744	11191477	MASJID AROHMAD		
 -727732	11191867	MUSHOLA AL MUKHSIN		
@@ -1458,6 +2272,7 @@
 -727295	11195074	Masjid		
 -727275	11192990	At-taqwa		
 -727153	11190822	Mushola Baiturrohim		
+-727105	11195794	Musholla Darussalam		Jalan Bratang I F 1، Surabaya
 -727062	11191107	Musholla Al-mustaqim		
 -727053	11191671	Masjid Darul Ulum		
 -727008	11191888	Musholla Al Amaliah		
@@ -1465,6 +2280,7 @@
 -726901	11193601	Masjid Safinatussalam		
 -726854	11190700	Masjid Roudhotul Muttaqin Brumbung		
 -726735	11187306	Mushola		
+-726683	11101839	Masjid Nurul Mubin		Sragen
 -726671	11195044	Masjid Jami' Darussalam (bahrul)		
 -726547	11193703	Masjid Baiturrahman		
 -726541	11193771	Masjid Al-Muttaqin		
@@ -1474,18 +2290,27 @@
 -726304	11187085	Masjid Al-Quba		
 -726254	11187337			
 -726134	11187212			
+-725999	11159853	Mushola Al Hidayah Dusun Gebang		Bojonegoro
 -725621	11195219	Masjid Baiturrahman		
+-725589	11152695	Masjid At-Taqwa		Jalan A. R. Hakim No.302، Bojonegoro
 -725587	11195030	Mushola Anawawi		
+-725469	11104487	Masjid Baiturrohman		Grobogan
+-725442	11185104	Masjid Al-Falah		Jalan Raya Dander، Bojonegoro
+-725438	11153105	Masjid Jami' Baitussalam		Bojonegoro
 -725404	11193397	Masjid As-syakur Desa Semenkidul		
+-725058	11184145	Mushola Wasilatul Mutaqin Kluwih Sendangrejo		Gg. Ploso Kerep, Kluwih, Sendangrejo, Kec. Dander, Kabupaten Bojonegoro, Jawa Ti
 -724981	11197515	Masjid Al-Huda		
 -724953	11195825	Masjid Darul Amin		
 -724951	11197339	Mushola Al-ikhlas		
 -724798	11197005	Masjid khusnul khotimah		
+-724762	11182445	Masjid Al-Ichsan PP. Abu Dzarrin Al Ridlwan		Sumberwuluh، Bojonegoro
+-724738	11145547	Masjid Besar Baitun Nai‘im		Jl. Raya Menden-Randublatung، Blora
 -724733	11197060	Masjid Al-Muttaqin		
 -724687	11193696	MASJID ATTAQWA Dusun Kedungdowo		
 -724625	11145579	Baitunnaim		
 -724623	11197024	MASJID BAHRUL ULUM (LDII)		
 -724354	11197009	Masjid Al fallah		
+-724330	11148386	Masjid Jugo		Dusun Jugo Desa Medalem Kec.Kradenan Kab.Blora JATENG، Bojonegoro
 -724316	11195427	"Mesjid Duyungan, Sukosewu"		
 -724270	11190992	Masjid Desa Sumberejo Kidul		
 -724261	11197308	Mushola Al Barokah		
@@ -1496,21 +2321,30 @@
 -724105	11194150	Masjid An Nur Sepat Mojoroto		
 -724010	11191065	musola nurul huda		
 -723958	11191044	Mushola al-falaq		
+-723817	11143932	Masjid Al-Marzuqi		Jl. Randublatung - Menden، Blora
+-723711	11154419	Musholla Al Baitun Nur		Ngori, Tanggungan، Bojonegoro
 -723702	11197798	Masjid Al Islah (LDII)		
 -723690	11197663	Masjid Baitul A'la (LDII)		
 -723681	11186804	Masjid Darussalam Ngrawan		
+-723680	11185551	Masjid Al-Birru Pertiwi		Jalan Raya Bojonegoro-Dander km 10، Bojonegoro
 -723645	11191230	Mushola baiturohman		
 -723600	11194072	Masjid Arrohman Dk.grabagan Ds.sidobandung		
 -723571	11194061	Musholla Al khoi		
+-723488	11143291	Masjid Jami' Baitul Muttaqin Bapangan		Dusun Bapangan RT 05/RW 03، Blora
 -723487	11191401	Mushola Miftahul Huda		
 -723422	11190448	Masjid Sembungrejo		
 -723288	11191333	Madin al-Irsyad		
+-723271	11187228	Masjid Nurul Ikhlas		RT.18/RW.02، Bojonegoro
 -723121	11191388	Masjid Desa sidorejo		
 -722877	11195927	Masjid AL ABROR		
 -722760	11196908	Musholla MIFTAHUL HUDA KENEP		
 -722710	11196712	jamiatul mudzakirin desa kenep		
+-722704	11146970	Masjid Rahmat Mojorembun		Unnamed Road، Blora
 -722663	11196981	Musholla Al Mujahiddin Desa Kenep		
 -722641	11186764	Musholla hidayatul qur'an		
+-722633	11185011	Masjid Serambi Rosul		Dander
+-722490	11145840	Masjid Sabilul Muttaqin Semut		Jalan Raya Menden KM 2.6، Blora
+-722423	11175852	Masjid Al-Fatah		Bojonegoro
 -722423	11198275	Musholla Darun Najah RT. 01 Sambikerep		
 -722371	11198229	"MUSHOLLA ""DARUL HUDA"" RT. 02 SAMBIKEREP BULAKLO"		
 -722332	11198566	Masjid At-Taqwa		
@@ -1540,117 +2374,204 @@
 -721581	11193770	Masjid At Taqwa		
 -721546	11184649	Mushola an nur		
 -721481	11195145	masjid Al Muslimun		
+-721456	11195737	Masjid Desa kemamang		Bojonegoro
 -721433	11193434	Masjid Sabilul Rohman Ngadiluhur		
 -721376	11192529	Al Is'af Sidodadi		
+-721346	11100947	Masjid Baitul Muslimin Karanganyar		Grobogan
 -721240	11197977	MUSHOLLA AL JAUHAL		
+-721145	11100042	Musholla Assalam		Grobogan
 -721049	11192464	Masjid Al-Barokah		
 -720911	11195163	Masjid Jetis		
 -720866	11198495	mesjid		
 -720710	11193233			
 -720679	11193385			
 -720638	11193153			
+-720522	11150979	Masjid Al Huda		Jalan Jimbung, Kedung Tuban, Kemantren، Blora
 -720488	11192582	Musholla Al Murni		
--720331	11188306			
+-720331	11188306	Masjid Tapelan		
+-720304	11188998	Masjid as su'ada		Bojonegoro
 -720302	11192535	Masjid Sunan Kalijogo		
 -720296	11192521	Masjid Sunan Kalijaga		
+-720261	11139134	Masjid Al Husna Randublatung		Blora
 -720146	11193516	MUSHOLA AL MAIMUNAH		
+-720069	11155222	Masjid Miftahul Jannah		Blora
 -720027	11192743			
 -719938	11198517	Mesjid		
+-719934	11149567	Masjid Jami Al Hadi		Blora
 -719656	11189083			
 -719634	11193278	masjid Al Muslimun		
+-719590	11139369	Masjid Al Huda Wulung		Jalan Diponegoro, Wulung, Randublatung، Blora
+-719425	11128657	Masjid Al-Ikhlas Bantengan		Doplang Jati، Blora
+-719376	11186879	Masjid Muhajirin Ngumpakdalem		Bojonegoro
+-719361	11151885	Mushola Tanduran		Blora
+-719345	11197134	Masjid Nurus Sholihin		Jl. Banaran، Bojonegoro
 -719290	11192340	Masjid Jami Nurussholihin		
+-719209	11139535	Masjid Fatimah Az-Zahra		Blora
 -719113	11106993			
+-719097	11176000	Masjid Asy-Syakur		Jl. KH. ABD. Syakur Raya, Jl. Raya Ngasem - Kalitidu No.183، Bojonegoro
 -719022	11193750			
 -719020	11195238	Musholla Nurussoleh		
+-718976	11186434	Al-Istiqomah Mosque		Jalan KH R. M. Rosyid 16، Bojonegoro
 -718949	11159366	Masjid Miftahul Huda		
 -718909	11191968	Masjid idul adha		Jl.tugu payung
+-718880	11144505	Masjid Jami Darussalam		Blora
 -718872	11192860	Mushola Sama_rodhi		
 -718822	11187549	Masjid An Nur		
--718798	11197231			
+-718798	11197231	Masjid Sabillul Mutaqin Margomulyo		
 -718791	11182163			
 -718720	11198650	Masjid Kedungwaru		
 -718609	11189658	musholla		
 -718606	11182571			
 -718570	11195354	MASJID AL JABBAR		
 -718452	11159860			
+-718414	11130055	Masjid Al Hidayah		Blora
 -718401	11166212			
+-718398	11149648	Masjid Sabilul Mutaqin		Desa Tanjung، Blora
+-718365	11186517	Jami' Assalafiyah Mosque		Jl. KH. R. Moh. Rosyid No.86، Bojonegoro
+-718299	11198380	Mushola Gampeng		Gampeng rt 27، Bojonegoro
+-718282	11153188	Masjid Jami Atut Taqwa		Klangen, Kedung Tuban, Cabean، Blora
 -718232	11167860			
+-718223	11149892	Masjid Subulul Huda		Blora
 -718211	11160931			
+-717997	11145895	Masjid Al Anwar		Jalan Raya Pasar Kedungtuban، Blora
 -717942	11180100			
+-717820	11121777	Masjid Al-Fatah Sulursari		Jalan Gatot Subroto، Grobogan
+-717812	11199985	Masjid At-Taqwa		Bojonegoro
 -717679	11189514	Langgar Baiturahman Kalianyar		
 -717670	11189626	Langgar Nur Rahman		
+-717600	11190629	Masjid SMT		Bojonegoro
+-717578	11187838	Masjid Ibnu Abbas Bojonegoro		Bojonegoro
+-717556	11155563	Masjid Ma'rifatul Huda		Jl. Cabean No.07/01، Blora
 -717553	11111691	"Mushola Buthak, Pakis"		
 -717538	11189724	Masjid Kalianyar		
--717341	11187442			
+-717484	11195748	Masjid Barokatul Mahmud		Balen
+-717359	11107825	Masjid Mojolasan		Grobogan
+-717341	11187442	Masjid Al Fatah		
+-717320	11189918	Masjid Nur Rusdi		Jl. Ahmad Yani No.11، Bojonegoro
 -717309	11185058	Majlis Ibadur Rohman Al Hasani		
 -717248	11111448	Mushola Mbah moden		
+-717247	11187703	Masjid Al Mubarok		Bojonegoro
 -717203	11171579	Masjid Mujahidin		
 -717176	11199992	Masjid Wali Songo		
+-717129	11188017	Masjid Ulul Albab		Monginsidi، Bojonegoro
 -717071	11185091	Masjid Baiturrohman		
+-717066	11150120	Masjid Al Huda		Blora
+-717048	11186790	Masjid Baitun Najah		Bojonegoro
 -716924	11193888	Musholla Al-Muttaqin		
+-716903	11166192	Mushola Korgan Kunfayakun		RW.Dsn. Korgan، Bojonegoro
+-716881	11175916	Masjid Baiturrohman		Jl. Raya Ngasem - Kalitidu No.99، Bojonegoro
+-716838	11157817	Masjid Al Mujahidin		Jalan Aryo Jipang Lor 3، Blora
 -716788	11188122			
+-716702	11186150	Masjid Adnan Al Ikhlas		Jl. Raya Cepu No.45، Bojonegoro
 -716680	11162500	Masjid Jami		
 -716669	11195925	Masjid Sabilul Muttaqien Mundu		
 -716652	11170275			
+-716616	11189324	Masjid Daarus Sulkhan		Bojonegoro
 -716607	11187672	Masjid Islamic Center Bojonegoro		Jalan Panglima Polim
--716579	11186929			
+-716579	11186929	Masjid Asma'ul Husna		
 -716576	11194029	Musholla Al-Huda Dkh Jati		
 -716575	11188971	Masjid Baabus Shofa		
+-716574	11189816	Masjid Rajekwesi Bojonegoro		Jalan Cendekia 3، Bojonegoro
+-716539	11177942	Mushola Sabilul Khoir		jl.baru No.Rt 35 /36، Ngasem
+-716518	11188303	Masjid Al-Mukhlishin		Jl. Monginsidi No.68، Bojonegoro
 -716517	11187285	Ketua RT 005		
+-716504	11178058	Masjid Nurul Hakim		Ngasem
+-716491	11100163	Masjid Al Aqsho		Teguhan، Grobogan
 -716491	11165181			
 -716486	11187641	Nurul Iman		
 -716470	11187387	Masjid As-Sulthon		
 -716466	11193358	Masjid Miftahul Khoirot Bogo		
 -716450	11187212	Mushola An-Nur		
+-716391	11188437	Masjid Al Mukhlisin Sukorejo Bojonegoro		Bojonegoro
+-716366	11150719	Masjid Al Muttaqin Fisabilillah		Jalan Raya Cepu-Randublatung KM/12، Blora
+-716352	11178950	Musolla Annur Srawun		Jl. Crabak، Bojonegoro
 -716341	11114031	Masjid Darus Salam		grobogan
 -716315	11186349	Masjid Jami' Al-Barokah Tulungrejo		
+-716291	11189072	Masjid Al-Islah		Jl. Basuki Rahmat No.21، Bojonegoro
 -716272	11196749	Masjid Al - Muhtadin Kedungdowo		
 -716228	11193901	Masjid Roudlotus Sholihin Mulyoagung		
 -716200	11185908	Masjid Al Hidayah		
--716155	11189347			
+-716187	11178842	Masjid Babussalam Srawun		Jl. Crabak، Bojonegoro
+-716168	11156378	Masjid Al-Ikhlas		Blora
+-716155	11189347	Masjid al Maun		
 -716152	11185262	Musholla Kaboel Oemar		
 -716144	11186524	Mushola As-Syahid		
 -716113	11180040			
 -716111	11197991			
 -716070	11185383	Masjid Al Baqo		
+-716069	11104621	Masjid Baitul Rohman		Grobogan
+-716059	11105112	Masjid Sabilal Muhtadin kayen pojok		Kayen، Grobogan
+-716053	11188286	Masjid As-Salam		Jl. Gajah Mada Komp. Masjid As-Salam No.186، Bojonegoro
 -716035	11166293			
--715893	11163023			
+-715963	11161428	Masjid Mc Mashuri Siroj		Bojonegoro
+-715950	11104300	Masjid Agung Baiturrohim		Dusun Gade, RT.002/RW.003، Grobogan
+-715939	11187113	Masjid At-Taqwa		Jalan Rajekwesi 67، Bojonegoro
+-715927	11192841	Mushola Al-Hadi		Gg. Modin No.06/01، Bojonegoro
+-715893	11163023	Masjid Al Muntaha		
+-715836	11187894	Masjid An Nurr		Jalan Untung Suropati 34، Bojonegoro
 -715830	11194261	Musholla Al-Azhar		
+-715780	11107359	Musholla Muawanah		Waduk Sidorejo Grobogan، Kecamatan Pulokulon
 -715764	11189890	Mushola		
+-715751	11149187	Masjid At-Taqwa		Blora
 -715726	11114384	Musholla DarusSa'adatain		Grobogan
+-715701	11159106	Masjid Jami Al Mujahidin		Jl. Aryo Jipang، Blora
 -715698	11198630	MUSHOLLA		
+-715697	11153922	Masjid Al Muttaqin Fisabilillah		Jalan Randublatung 6، Blora
+-715694	11161703	Masjid Besar Darul Muttaqin		Jl. Bojonegoro - Ngawi No.129، Bojonegoro
+-715675	11162339	Masjid Taqwa		Jl. Surabaya No.36، Bojonegoro
+-715668	11189311	Masjid At-Taqwa		Gg. Ma'ruf، Bojonegoro
 -715668	11198719	MUSHOLLA		
+-715667	11100958	IRMAS Ikatan Remaja Masjid Al-Kahfi Senggot		Dsn. Senggot, Ds. Jambon 01/10, Kec. Pulokulon، Grobogan
+-715662	11187426	Masjid Al Qosim GPA		Perumahan Griya Permata Ade Irma, Blok Utama, Kelurahan Klangon , Kecamatan Bojo
+-715656	11162600	Masjid Tawaqal LDII		Bojonegoro
 -715651	11193816			
 -715601	11198549	MASJID DESA SARANGAN		
+-715588	11152534	Masjid Jami' Ngasahan		Jalan Raya Cepu-Randublatung، Kedungtuban
 -715514	11198666	Musholla		
 -715510	11193142			
 -715499	11187495	"Masjid LDII ""Baitul Muttaqin"""		
 -715494	11194083			
+-715463	11161331	Masjid Ad-Dakwah		Jalan Diponegoro، Bojonegoro
 -715448	11198604	MUSHOLLA		
 -715443	11188407	Masjid Al Falah		Jalan Dr. Wahidin Sudirohusodo
 -715382	11159620			
 -715379	11180732			
+-715372	11189330	Mushola Nuur Yaasiin		Nur Yasin, Jl. Pemuda Timur Jl. Basuki Rahmat Gg. Masjid، Bojonegoro
 -715360	11199894	MASJID AL MUJAHIDIN		
 -715330	11188903	Masjid Al Hidayah		
--715308	11189637			
+-715308	11189637	Masjid Ar Rochman		
 -715285	11158372			
 -715285	11187886	Masjid Abdulloh Faqih		
 -715284	11184441	Masjid LDII MORI		
+-715284	11187392	Masjid Al Ikhlas Polres Bojonegoro		Bojonegoro
+-715274	11157861	Musholla An-Nuur		Gg. Abimanyu No.12، Blora
 -715263	11180562			
 -715259	11186946	Musholla Taufikurrahman		
+-715243	11188800	Masjid At Taqwa		Jl. Teuku Umar No.48، Bojonegoro
 -715231	11198675	MUSHOLLA		
+-715207	11188002	Masjid Al-Furqon		Jl. Panglima Sudirman No.26، Bojonegoro
 -715191	11194560			
 -715188	11198518	MUSHOLLA		
+-715177	11158762	Masjid An Nur		JL Balun Sawahan Lor 1, Cepu, Jl. Taman Siswa No.11، Blora
+-715162	11189433	Mushola Al Mabrur		Gg. Balong، Bojonegoro
 -715088	11161097			
 -715080	11183458			
--715061	11160550			
+-715061	11160550	Masjid Jami Nurul Iman		
 -715046	11194277			
+-715038	11161951	Masjid Hajjah Roro Rasminie		Jl. Rajawali، Bojonegoro
 -715031	11194343	Masjid Roudhotul Muttaqin		
+-715000	11186700	Masjid Jami' As - Syafi'iyah Patoman		Kanor، Bojonegoro
 -714986	11188241	Masjid Al Abidin		
+-714949	11187910	Masjid Agung Darussalam Bojonegoro		Jl. Hasyim Asyari، Bojonegoro
 -714931	11194634	Mushola rt 1 Raudotul Huda		Mulyorejo
 -714898	11158847			
+-714898	11187726	Musholla An Nur Kauman		Jl. KH. Ahmad Dahlan Gg. Langgar، Bojonegoro
 -714874	11194407			
+-714872	11114079	Masjid Baitul Istiqmal Desa Kradenan		Grobogan
+-714857	11158157	Masjid Bina Patra, Nglajo-Cepu		Nglajo، Blora
+-714857	11188886	Musholla Baitut Ta'aruf		Jl. Tri Tunggal No.12، Bojonegoro
 -714820	11159388	Masjid Ketapang Selatan		Jl. Ketapang Selatan
+-714796	11159510	Masjid Al Mujahidin		Jalan Balun Graha Permai, Cepu، Blora
 -714788	11194815	Masjid Roudlotul mujahidin		Sekaran - kedungdowo
 -714674	11158828			
 -714652	11184074	Masjid Al-Muttaqin		
@@ -1662,9 +2583,12 @@
 -714483	11197529	musholla		
 -714480	11197557	masjid desa		
 -714456	11192948			
+-714422	11159141	Masjid Asy Syifaa'		V, Jl. Diponegoro، Blora
 -714391	11194945	Musholla Manarul Huda		
 -714383	11194889	Mushola Nurul Murthado		
+-714375	11157987	Masjid Bina Patra, Nglajo-Cepu		Nglajo، Blora
 -714341	11198282			
+-714317	11159545	Masjid Jami' Kota Cepu		JL. Cepu, Cepu، Blora
 -714255	11190176	Masjid Baitur Rahmat		
 -714169	11185565	Mushola		
 -714094	11189581	ASSALAM		
@@ -1673,18 +2597,24 @@
 -714024	11195014	Musholla At-Taqwa		Sekaran Mulyorejo
 -713995	11185141	Masjid Ar Rahman		
 -713984	11196622	MASJIDMjd.Baitur Rohman Sarirejo		
+-713973	11152593	Masjid Al Fatah		Pilang, Nglandeyan، Blora
 -713955	11192658	Mushola		
 -713939	11191151	Masjid Al-Rohman		
 -713923	11195093	Musholla Al Muhyidin		Sekaran Mulyorejo
+-713832	11171941	Masjid At Thohiyah Dusun Jaji Desa Cengungklung Kec. Gayam		Dusun Jaji Desa Cengungklung Kec. Gayam، Bojonegoro
 -713827	11191451	LPK Indobank D/A SMK Kesehatan Bojonegoro		
 -713823	11195210	Mushola Al ihsan		
+-713814	11159441	Masjid Ar Rohmah		Jl. Turibang, Sarirejo، Blora
 -713810	11192938	Masjid Al Mukhlisin Kalirejo		
 -713773	11185387	Masjid LDII Nurul Fattah		
 -713753	11191680	Musholla Almuttaqin		
+-713722	11171378	Masjid Al-Falah		Jalan، Bojonegoro
 -713670	11195185	Mushola Al barokah		
 -713654	11195396	Masjid Muttaqin		
 -713653	11191044	Masjid Darul Falah		
 -713624	11195718	Mushola Hidayatul Sibyan		Mulyorejo
+-713604	11158698	Masjid Al Mujahidin		Jalan Nglajuk Pilang, Cepu, Komp. Pertamina, Karangboyo، Blora
+-713588	11188009	Masjid An Nuur		Bojonegoro
 -713573	11193442	Masjid Masjid DARUL IHSAN		
 -713571	11192999	Mushola		
 -713566	11197275	Mushola Al Amin		
@@ -1692,27 +2622,43 @@
 -713531	11191225	MUSHOLLA AL-IKHLAS		
 -713514	11195114	Mushola Nurul Falah		
 -713475	11195355	Mushola Al Mushiran		
+-713471	11113897	Masjid Jabal Rochmah (Kuwu)		Kalisari، Grobogan
 -713450	11195202	Mushola Al Muslih		
 -713410	11180619	Masjid Al-Fattah		Jalan Kampung Baru
+-713362	11100478	Masjid Baiturrahman		Grobogan
 -713358	11183315	Mushola Al-muttaba		
+-713352	11113892	Masjid Jabal rochmah LDII		Grobogan
+-713332	11110648	Masjid Baiturrohman		Jalan Raya Tuko
+-713262	11117789	Masjid Plosorejo		Grobogan
+-713195	11157888	Masjid Al Barokah		JL. Karangboyo, RT. 02 RW. 02, Cepu، Blora
 -713172	11196465	Masjid Assyukur		
 -713164	11173791	Masjid Al Jami Sumengko		
+-713163	11109068	Masjid Baitut Taqwa Tuko Jawa Tengah		Jl Raya Tuko-Wirosari، Grobogan
+-713118	11162379	Masjid Roro Rasmini		Jalan Batokan, Kasiman, Sendangiwak، Batokan
 -713089	11193022	Masjid Baiturrahim		
 -712974	11198671			
+-712948	11187740	Masjid Desa Sendangrejo		Bojonegoro
+-712871	11176244	Masjid Besar Baiturrohim		Jl. Bojonegoro - Ngawi No.256، Bojonegoro
 -712831	11190397	Musholla Al Huda Joklitik		
 -712819	11194196	Mushola		
 -712805	11190533	Mushola Al-Hikmah		
 -712804	11190454	Masjid Al-Barokah		
+-712774	11199702	Masjid Baitul Qudus Kabalan		Jalan Poros Desa Kabalan-Canga'an، Kecamatan Kanor
+-712709	11105752	Masjid Baitul Muttaqin Panunggalan		Jalan Raya، Grobogan
 -712701	11194718	mushola		
 -712667	11193332	MUSHOLA NURIL ISLAM		
 -712648	11198711	Mushola AL-AZHAR		
 -712466	11193595	Masjid Al Hidayah		
+-712449	11175236	Masjid Jami' Al Muttaqin		Unnamed Road، Bojonegoro
+-712386	11112833	Masjid An Nur		Kompleks Pasar Kuwu، Grobogan
 -712361	11193803	Musola Al Fausan		
 -712354	11199103	MASJID AL IHSAN		
 -712298	11199548			
 -712272	11198837	Musholla Nurul Ulum Kenongosari		
 -712258	11193575	Mushola Krajan		
+-712170	11157814	Musholla Baitul Anwar		Perum Cepu Asri,Jln. Kenanga ,Desa. Pojokwatu, Kecamatan. Sambong, Kabupaten Blo
 -712102	11199088	Mushola Jami'atul Muslimin		
+-712059	11157240	Masjid Nurul Huda		Jalan Balun Srikaton Lor 7، Blora
 -711898	11196626	mushola		
 -711888	11196844	Masjid At Taqwa		
 -711814	11196627	mushola		
@@ -1722,9 +2668,11 @@
 -711728	11180852	Musholla Asyamsuriyah		
 -711728	11196527	mushola		
 -711696	11180624	Musholla Nurussholah		
--711670	11194379			
+-711670	11194379	Masjid Baiturohim Soko		
 -711649	11181111	Musholla Mansyaul Huda		
 -711640	11181199	Musholla Hidayatul Muslimin		
+-711618	11114037	Masjid Baitul Ghofur		Wonosemi- Banjardowo، Grobogan
+-711564	11177976	masjid desa pilang sari		Kalitidu
 -711559	11180846	Musholla SD Negeri		
 -711533	11180527	Musholla Al Hikmah		
 -711528	11180402	Mushola Hidayatul Mubtadin		
@@ -1744,12 +2692,14 @@
 -711277	11180426	Mushola Al-Mubarok		
 -711274	11196178	mushola		
 -711264	11180728	Musholla Attaukhid		
+-711249	11194828	Masjid Baitul Atiq		Jl. Raya Soko، Tuban
 -711234	11180426	Musholla Al Qudsyah		
 -711202	11196288	Masjid Jami'atul Muslimin		
 -711186	11198166	Masjid		
 -711177	11199883	Masjid Baitur rohman		
 -711174	11196997	Masjid Jami'ul Mukhlasin-Delik Rahayu Soko Tuban		
 -711128	11180964	Musholla Bahrul Ulum		
+-711085	11179962	Musholla Darussalam		Trucuk
 -711073	11180665	Musholla Nurul Barokah		
 -711020	11197429	MASJID AT-TAQWA DUSUN NGGANDU DESA RAHAYU		
 -711015	11198786	Musholla Thoriiqul Huda		
@@ -1759,11 +2709,14 @@
 -710903	11196147	mushola		
 -710845	11196283	Masjid Sabilulmuttaqin Badegan		
 -710845	11199648	Mushola		
+-710833	11173007	Al-Abror Mosque		Jl. Damai، Bojonegoro
 -710830	11196463	"Masjid LDII ""Baitul Muttaqin"""		
+-710817	11101739	Masjid Nurudin Tengger		Grobogan
 -710702	11195237	Masjid LDII Soko		Jalan Raya Soko - Rengel
 -710686	11195496			
 -710684	11195410	Masjid At-Taqwa		
 -710679	11195621			
+-710645	11101491	Mushola Al-Badri		Grobogan
 -710615	11196306	mushola		
 -710611	11197612	Masjid Baitul Anwar		
 -710534	11195334	Masjid Baitul Muttaqin Rekul		
@@ -1773,42 +2726,65 @@
 -710411	11195373			
 -710407	11195296			
 -710363	11194548			
+-710305	11124409	Masjid Nurul Hidayah		Blora
 -710298	11195417			Gang Anyar
 -710286	11195239			
 -710283	11197382	Musholla		
+-710274	11111758	Masjid Al-Halim		Grobogan
 -710239	11197449	MUSOLA NURUL JADID		
 -710229	11197238	Mushola		
 -710169	11197279	Masjid Miftahul Huda		
 -710108	11195822	Mushola Al Muhajirin		
+-710041	11170399	Masjid Baitul Mu'minin		Malo
 -710024	11196078	mushola		
 -710006	11195983	Mushola Al Arif		
+-709990	11101163	Masjid An Nur Ngrampaan Selo		Grobogan
+-709957	11168909	Masjid As Sholihin Rendeng		Bojonegoro
 -709862	11195855	mushola		
 -709815	11195907	Mushola Al Fatah		
 -709760	11198093	Masjid Roudlotul Jannah		
+-709722	11192323	Masjid Jami' Almuharor		Tuban
 -709567	11198123	Masjid Baitul Muttaqin		
+-709564	11138867	Masjid Al Qomar		Jatisari, Banjarejo, Temanjang، Blora
 -709516	11196205	Masjid Baiturrahman		
 -709240	11196582	Mushola		
 -709173	11197746	Mushola		
+-709046	11127576	Masjid At Taqwa		JL. Kemiri, Kunduran، Blora
 -709021	11197532	Masjid Baiturrohman		
+-709000	11113785	Masjid Agung Al-Mutamakkin		Grobogan
 -708985	11196718	Mushola		
 -708976	11196854	Mushola		
+-708957	11103755	Masjid Al-Munawaroh		Grobogan
 -708929	11197296	mushola		
 -708852	11197316	Musholla al muhajirin		
 -708753	11196961	Masjid At-Taqwa		
 -708674	11196465	Mushola Alh Hidayah		
+-708614	11100360	Masjid Jami' Baiturrahman Tawangharjo		Jalan Raya Purwodadi-Blora، Grobogan
 -708557	11114495	Masjid Baiturrohim		
 -708470	11196018	Mushola		
+-708269	11108221	Masjid Darusyafaah		Ds. Kliling Rt:003/003 Kel. Kunden Kec. Wirosari, Purwodadi, Jl. Bantolo Mulyo I
+-708203	11108870	Masjid Miftahul Huda		Grobogan
+-708131	11109248	Masjid Sidratul Muntaha		Jl. Untung Suropati No.05/05، Grobogan
+-708108	11191498	Masjid Darun Naja		Desa Cekalang Soko، Tuban
+-707966	11107754	Masjid Kranggan Wirosari		Jalan Purwodadi-Blora، Grobogan
+-707852	11119367	Masjid Dumpil		Kalangdosari, Ngaringan، Grobogan
 -707679	11194627	Masjid Darul Mutaqien		
 -707473	11196424	MASJID AL - ISLAH DS. NGURUAN		
+-707448	11127254	Masjid Panggang		Blora
+-707437	11108769	Masjid Besar Darul Muttaqin Kauman		Kauman RT 02 RW 07 Wirosari، Grobogan
 -707393	11197802	Masjid Baitu Rohman I		
 -707391	11197964	Pondok Pesantren Putra Al Ishlah		
 -707359	11197941	Taman Pendidikan Al-Qur'an (TPQ) Ath-Tholibin		
+-707355	11100185	Masjid Palang Lor		Grobogan
 -707353	11198098	Masjid Al Asyhar		
+-707309	11168903	Masjid Kawengan		Kasiman
 -707133	11198162	Musholla Maibit		
 -707126	11197864	Masjid Miftahul Ulum		
 -707112	11198048	Mushola		
 -707087	11197612	Masjid Desa Pekuwon		
+-707079	11109299	Masjid Jami-Darul Fitroh		Jalan Diponegoro، Grobogan
 -707032	11198367	Mushola		
+-706951	11123509	Masjid Baitussalam		Unnamed Road، Blora
 -706931	11199001	Mushola		
 -706880	11199150	Musholla Nurul Hidayah		
 -706800	11197794	Musola Nurul Huda		
@@ -1816,4 +2792,43 @@
 -706736	11199477	Masjid Baitul Mutaqin Lohgawe		
 -706675	11199350	Musholla Nurul Qoryah		
 -706614	11199485	Musholla Darussalam		
+-706583	11115388	Masjid DARUL MUJAHIDDIN Desa Pendem		Grobogan
+-706491	11116660	Masjid Baitussalam Dawung		dusun dawung desa pendem kecamatan ngaringan، Grobogan
+-706460	11181125	Masjid Darul Muttaqin		Jl. Arepastel Raya، Tuban
+-706272	11144127	Masjid Al-Barokah		Talok, Gedangdowo، Blora
+-706055	11126967	Masjid Al Amiin		Tawangsari, Tawangrejo، Blora
+-705377	11109499	Masjid Jami al Barokah Tambakrejo		Grobogan
+-705197	11123904	Masjid Jagong		Blora
+-705086	11123627	Masjid MIS Anam		Blora
+-704574	11109471	Mushola Mbah Asraf		Krajan, RT.08/RW.04، Grobogan
+-704463	11136772	Masjid Al Hikmah		Jalan Tambak Lulang, Wungu, Banjarejo, Sawah, Mojowetan، Blora
+-704451	11109541	Mushola Mbah JamiL		Gg. Krajan, RT.08/RW.04، Grobogan
+-704297	11109650	Musholla Miftahul Jannah		Jl. Diponegoro، Grobogan
+-704238	11132914	Masjid Baitusy Syukur		Sumberejo, Banjarejo, Area Sawah، Blora
+-703993	11139133	Mushola Al-Huda		Kedung Kenongo, RT.4/RW.5، Blora
+-703604	11187776	Masjid At-Taqwa Gebalan		Gebalan, Jawa Timur Indonesia، Tuban
+-703509	11134547	Masjid Baitun Nur		Jalan Banjarejo، Blora
+-702997	11170656	Masjid Jami Hidayatul Muttaqien		Sarang Kaligede Senori، Senori
+-702742	11178532	Masjid Jami' Darussalam - Saringembat		Jl.RA. Kartini, Saringembat، Tuban
+-702708	11174281	Masjid Baitussalam		Jalan Kyai Djoenet، Senori
+-702632	11177784	Masjid Al Hikmah		PP. Al Hikmah, JL، Tuban
+-702437	11198553	Musholla NURUL HIDAYAH		Tuban
+-702273	11131721	Masjid Baitullah		Jalan Sendangrejo, Ngawen, Area Sawah, Sendangrejo، Blora
+-702243	11173106	Masjid An-Nisa Wanglukulon		Tuban
+-702181	11120828	Masjid Baitussalam Jowan		Unnamed Road، Grobogan
+-702021	11133836	mushola nglempung		Unnamed Road، Blora
+-701664	11172372	Masjid Raudlatus Sholihin		Jl. K. Djoned No. 62، Tuban
 -701591	11143678			
+-701435	11177039	Masjid Nurul Huda Majol		Singgahan
+-701272	11191606	Masjid Baiturrohman		Jl. Raya Maindu - Bringin، Montong
+-701244	11135112	masjid banjarasem		Blora
+-701179	11150526	Masjid Nurul Huda		Dk، Blora
+-701092	11172987	Masjid Sendang Senori		Karanganyar rt 04 rw 04 Sendang Senori Tuhan, Gg. Jambu، Tuban
+-701003	11111729	Masjid Baitul Karim Sarip		Grobogan
+-700935	11179230	Masjid jami' Al-Barmawy Kedungjambe		RT/RW: 05/04 Desa. Kedungjambe، Tuban
+-700572	11140744	Masjid Al-Irsyad		Mbadong, Gedongsari,Banjarejo,Blora,Jateng, Indonesia، Blora
+-700542	11178664	Masjid Darul Muttaqin		Tuban
+-700531	11190379	Masjid Al-Hidayah Bringin		Tuban
+-700512	11151180	Masjid Besar Baitus Salam		Jl. Masjid No.14، Blora
+-700511	11131098	Masjid Kauman		Blora
+-700094	11132278	Masjid Nurjanah		Blora

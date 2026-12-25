@@ -4,8 +4,10 @@
 4807967	873444	Moschee		
 4814681	879406	Yunus Emre Camii Moschee		Wiesenstraße، Wehingen
 4816559	862979	DITIB-Moschee Rottweil		Bahnhofstraße، Rottweil
+4821070	875809	Türkisch Islam. Kulturverein Fetih Camii D.I.T.I.B		Dorfgasse 18، Schömberg
+4822975	839368	DITIB Schramberg Camii		Gewerbepark H.A.U. 1، Schramberg
 4827954	884736	Moschee		
-4828128	808077			Schleifmattstraße، Haslach im Kinzigtal
+4828128	808077	Dittib Haslach Moschee		Schleifmattstraße، Haslach im Kinzigtal
 4829842	887052			Hölzlestraße، Balingen
 4835583	897395	DITIB Hechingen - Süleymaniye Camii		Gammertinger Straße
 4836724	863873			
@@ -26,13 +28,18 @@
 4872772	814642	Fatih-Camii		Vimbucher Straße، Baden-Baden
 4873334	873773	DITIB Calw-Hirsau		Am Tälesbach، Calw
 4875672	887401	Quamar Moschee		Eisenbahnstraße، Weil der Stadt
-4881968	830186			Mercedesstraße، Gaggenau
+4875697	886758	Ayasofya Camii		Siemens Straße، Weil der Stadt
+4876465	893350	DITIB Sancak Moschee Renningen		Malmsheimer Str. 3، Renningen
+4881968	830186	DITIB Sultan-Ahmed-Moschee		Mercedesstraße، Gaggenau
 4885068	820604	zbki Rastatt		
 4885547	822092	DiTiB		Industriestraße، Rastatt
 4885944	821614	Mevlana		Rauentaler Straße، Rastatt
+4888964	869608	IGMG Ayasofya Camii Ortsverein Pforzheim		Jörg-Ratgeb-Straße 35، Pforzheim
+4889035	867938	Salam Moschee		Habermehlstraße 78، Pforzheim
 4889931	872659	Fatih-Moschee		Eutinger Straße، Pforzheim
 4890070	865717	Bait-ul-Baqi Moschee		Hirschenäckerstraße، Pforzheim
 4894222	840410	DITIB Ettlingen		Rheinstraße، Ettlingen
+4895487	886544	IGMG Ortsverein Mühlacker El-Aksa Moschee		Kißlingweg 52، Mühlacker
 4896493	833536	Albanisch-islamisches Zentrum		Herrenalber Straße، Rheinstetten
 4897626	818215	AIFML		Rue de la Chapelle، Lauterbourg
 4899503	879561	Mimar Sinan Camii Moschee		Talweg، Maulbronn

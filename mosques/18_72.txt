@@ -1,25 +1,48 @@
-1834705	7294289			
+1834705	7294289	Masjid e Quba Vihoor		
+1838216	7294493	Masjid Walwatti		Chambar Wada، Murud Janjira
+1838431	7293943	Usroli Masjid		Raigad, Aadhad، Murud Janjira
+1843614	7298883	Kokan Masjid		SH-60، Roha
+1864862	7287330	Madina Masjid		Market Road، Alibag
 1872529	7289492			
+1887189	7294116	Shaiyad Mohaddin Masjid		Karanja Road، Navi Mumbai
+1888125	7293884	Jama Masjid		Pirwad Road، Navi Mumbai
 1892957	7283169	Allana Center Masjid		
+1893553	7283428	Kalaigar Masjid		No:52, Maruti Cross Ln، Mumbai
+1893655	7283641	Kawa khana masjid		Karachiwala Building، Mumbai
 1894208	7282725	Syed Qadar Shah Vali		
 1894274	7282727	Gol Masjid		
 1894821	7283351	Abdus Salam Masjid		
+1894836	7283674	Masjid Sabu Siddique		Masjid, Carnal Bridge Road, Masjid Bunder West, Chhatrapati Shivaji Terminus Are
+1894888	7283434	Kasai Mohalla Masjid		270, Nagdevi St، Mumbai
 1894905	7283224	Juma Masjid		Janjiker Street، Mumbai
+1895082	7283687	Taiyebi Masjid		Taiyebi Kazi Syed Street, Vadgadi, Masjid Bandar West، Mumbai
+1895100	7282139	Gulab Shah Baba Hazrat Sayed Haji Vliya Masjid		Gulab Shah Baba Hazrat Sayed Haji Vliya Dr Babasaheb Jaykar Marg, Thakurdwar, Ka
+1895127	7283430	Mohammadi Masjid, Mumbai (Dawoodi Bohra)		74, Mohammed Ali Rd, above Safeer Hotel، Mumbai
+1895164	7283239	Najmi Masjid		Abdul Rehman St، Mumbai
 1895206	7281875	"Dawoodi Masjid, Charni Road"		
+1895220	7283892	Pooja bhanja,masjid bandar		Masjid Bandar، Mumbai
+1895270	7283583	Masjid Bunder Cha Morya		51, Dariyasthan St، Mumbai
+1895311	7279883	Taheri Masjid		Mumbai
 1895328	7283464	Zakaria Masjid		
+1895344	7283290	Nakhuda Mohalla Masjid		Mumbai
 1895438	7283103	Khatri Masjid		
 1895446	7283501			
 1895447	7283172	Hamidiya Masjid		
 1895450	7283325	Minara Masjid		
+1895453	7281769	Masjid		Tata Rd No 2، Mumbai
 1895457	7283626	Khoja Sunnat Jamat Masjid		Mumbai
 1895466	7283373	Masjid		
+1895515	7283692	Khoja Shia Isna Ashari Jama Masjid		Hazrat Abbas Rd، Mumbai
 1895532	7283104	Kazi Masjid		
 1895533	7283310	Chuna Bhatti Markaz Masjid		Mumbai
+1895590	7284153	Sunni Madina Masjid Mahda		3B Building, Ground Floor, Mahda Colony, Ghorab Dev, Byculla East, Mumbai 33، Mu
+1895595	7283435	Garib Nawaz Masjid		Zakeria Masjid St، Mumbai
 1895657	7283638	Khoja Jama Masjid		
 1895688	7283183	Nawab Masjid		
 1895715	7283276	Murgimohalla Masjid		
 1895730	7283646	Sayyed Ashiq Shah Bukhari Dargah Masjid		
 1895747	7283657	Masjid		
+1895809	7284059	Wadi Bundar Sunni Masjid		Sardar Vallabhbhai Patel Road, Mazgaon، Mumbai
 1895834	7283536	Noor Masjid		Mumbai
 1895842	7283083	Raza Jame Masjid		
 1895854	7283617	Shaafi Masjid		Mumbai
@@ -29,14 +52,19 @@
 1895937	7282807	Dhakhni Mohalla Masjid		
 1895979	7283298	Piru Lane Masjid		
 1896043	7283444	Imamiya Masjid		
+1896048	7283689	Hazrat Peer Sayad Hussain Ali Shah Qadri Masjid		Samanthbhai Nanji Marg, Umerkhadi، Mumbai
+1896086	7282477	Musjid Gali Masjid		Chor Bazaar, Kamathipura، Mumbai
 1896144	7283633	ali masjid		A N Surve Marg (Umerkhadi Road)، Mumbai
+1896162	7282830	Namazi Masjid - Tablighi		145, Maulana Shaukat Ali Road، Mumbai
 1896172	7281676	GrantRoad Masjid		
 1896197	7282476	Ashrafi Jama Masjid		
 1896200	7283095	Temkar Street Masjid		
+1896238	7283550	Deeniyat Maktab Jamal Masjid		Sharia Building, 1, Ramchandra Bhatt Marg، Mumbai
 1896239	7282534	Haji Karim Shah Dargah		
 1896246	7282482	Chhota Sonapur Masjid		Mumbai
 1896262	7283141	Rasool Masjid		Shaik Burhan Kamruddin Street، Mumbai
 1896266	7282925	Badi masjid		Vasil Khan Marg (Tank Street)، Mumbai
+1896266	7283765	Noor Baug Sunni Masjid		Ramchandra Bhatt Marg، Mumbai
 1896316	7282334	Arab Lane Masjid		Mumbai
 1896333	7283057	Huzaria Street Masjid		B Virani Marg (Hazaria Street)، Mumbai
 1896339	7283009	Chowki Mohalla Masjid		Undria Street، Mumbai
@@ -46,14 +74,39 @@
 1896422	7282933	Masjid		
 1896464	7283997	mosque		
 1896488	7283086	Sangtarash Masjid		Dimtimakar Road، Mumbai
+1896522	7284411	Dargah Masjid		Barister Road, Mazgaon، Mumbai
 1896526	7283178	Dawni Masjid		
+1896701	7282357	Mangli Kandori Masjid		Mangli Kandoori Masjid behind city Center Mumbai, RS Nimkar Marg، Mumbai
+1896807	7282521	Jama Masjid		Bellasis Road, Kamathipura، Mumbai
+1896900	7284524	Mazgaon Masjid		Dock Yard Road, Mazgaon، Mumbai
+1896960	7282582	Haleema Masjid		97/G, RB Hote Moreland Rd، Mumbai
+1896995	7282839	Husami Masjid		Madanpura، Mumbai
+1897151	7282690	Delhi Jaama Masjid		Mumbai
 1897169	7282353	احمدیہ مسجد		YMCA Road، Mumbai Central
+1897181	7282782	Sunni Badi Masjid		Maulana Azad Road، Mumbai
+1897209	7284342	Hatemi Masjid, Mumbai (Dawoodi Bohra)		Mathar Pakhadi Rd، Mumbai
+1897243	7283005	Huda Masjid		2nd Sankli Street، Mumbai
 1897335	7283934	Hasnabad Dargah		
+1897361	7282795	Arab Masjid		Maulana Azad Rd, near Jhula Maidan, opp. Salvation Army، Mumbai
+1897438	7282854	Noori Masjid		Noori Lucky Compound, Byculla West، Mumbai
+1897442	7282440	Madina Masjid !		Mumbai
+1897497	7283363	Moti Masjid		Ambedkar Road, Byculla، Mumbai
 1897527	7284256	Narialwadi Kabristan Masjid		Mumbai
+1897573	7283193	Chisti Hindustani Masjid		NM Joshi Marg، Mumbai
+1897579	7284071	Jamali Masjid		S Champsi Marg, Byculla، Mumbai
+1897610	7282747	Jama Masjid Ahle Hadith		Essjay House, F.M 1, Maulana Azad Rd، Mumbai
+1897626	7283809	Mustafa Bazar Masjid		Sant Savata Mali Marg، Mumbai
+1897908	7282924	Madina Masjid		Nm Joshi Road, Satrasta, Byculla West، Mumbai
+1897974	7284219	Sunni Hari Masjid		1, Ghodapdeo Cross Rd، Mumbai
 1898115	7282142	Racecourse Masjid		
+1898246	7283916	Sunni Madina Masjid Mahda		3B Building, Ground Floor, Mahda Colony, Ghorab Dev, Byculla East, Mumbai 33، Mu
 1898275	7280888	Haji Ali		
 1898275	7280888	haji ali		Haji Ali Causeway، Mumbai
 1898282	7280899	हाजी अली दर्गा		
+1898488	7283558	Nawab Ayaz Ali Masjid		Dr Babasaheb Ambedkar Rd، Mumbai
 1898742	7281146	Maa Hajjani Masjid and Dargah		
-1899325	7283125			
+1898767	7281538	Masjid Madarasa Ghosia		Dr Annie Besant Road، Mumbai
+1898775	7283558	Sunni Khairuddin Masjid		Vishnu Ganesh Pingle Marg، Mumbai
+1899105	7284858	Hashmi Masjid		Tj Road, Sewri O/S، Mumbai
+1899325	7283125	Bawla Masjid		
 1899974	7291270	Pir Pau Dargah		

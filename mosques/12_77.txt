@@ -1,106 +1,200 @@
+1206631	7744364	Soha Jaamiya Masjid		SH-79، Kollegal
+1208685	7730393	Hanur Masjid		SH 79، Kollegal
 1229227	7717029	Darga Hazarat Mardane Gaib		
 1230165	7715924			
 1252765	7778729	Hazrath Yaarab Dargah		
-1258732	7765463			
+1254939	7742315	Jamia Masjid Kanakapura		Ramanagara Rd، Kanakapura
+1255081	7741775	Farooqia Masjid		Kanakapura
+1255828	7741203	Fatima masjid(Mosque)		Kanakapura
+1258672	7796391	Masjid E Ebrahim		Rayakottai Main Road، Denkanikottai
+1258732	7765463	Jamia Masjid		
+1261073	7752425	Maralawadi Masjid		Dhodda Maralawadi، Kanakapura
 1265714	7721714			
+1269342	7781764	Kurubatti Masjid		Hosur Sub-District
+1271007	7729152	Masjid E Aamir Kaleemi		2nd Block, Muduwadi Road, Yarab Nagara, Akkur، Ramanagara
+1271387	7728753	Noorani Mosque		Ramanagara
 1271627	7727518			
+1272226	7728796	Tippu Masjid		Ramanagara
+1273142	7783316	Madinah Masjid		Near Jafferer Street, Old Krishnagiri Road، Hosur
+1273320	7782765	Masjid E Jadeed		Mg Road Opposite Jamiya Masjid Post, Off Road، Hosur
+1274606	7781385	Makkah Masjid		Hosur
 1274737	7758781	Hazrath Khwaja Roshan Shah Wali Dargah		
 1277597	7777763	Khabrastan Masjid		
 1278925	7774041	Masjid -E- Umar		
+1280122	7750791	Masjid-e-Noorani		Kanakapura Main Rd، Bengaluru
+1280188	7739384	Moosa Haroon Masjid		Bidadi
+1280532	7797297	Jamia Masjid Berigai		Berigai، Hosur Sub-District
+1282585	7768342	Masjid E-Nooraini		Bengaluru
 1283116	7765491	Masjid-E-Abubakr		Shikaripalaya Main Road
-1284842	7767203			
+1283386	7765549	Shikari Palya Mosque		Gollahalli Main Road، Bengaluru
+1283419	7765471	Al falah trust Jamia masjid shikaripalya		Shikaripalya Main Rd، Bengaluru
+1283599	7765385	Makkah Masjid		Makkah Masjid Road، Bengaluru
+1284842	7767203	Masjid Maimun O Shams		
 1285476	7759109	Burhani Masjid		
 1285834	7753069	Masjid-e-Kauser		
+1286253	7756433	Mecca Masjid		Amruth Nagar Main Road, Royal Park Residency Layout 2, Jp Nagar 9th Phase, Jp، B
 1286998	7756582			
+1287062	7755991	Masjid e Abuhurera		Bengaluru
+1287197	7763708	Masjid O Madrasa Saad RA		6th Cross, B Block, Subhash Nagar, Aecs C Block, Begur، Bengaluru
+1287236	7746196	Kambipura Masjid		Bengaluru
 1287306	7756637	Tipu Sultan Masjid		
+1287406	7762569	Begur Mosque		No 1294/5, Begur Road, Devarachikkanahalli Classic Paradise Layout, Devarachikka
 1287415	7759489	Islamia Institue Masjid		
 1287508	7756107	Avalahalli Masjid		
 1287602	7767059	Masjid-e-Alhadi		
+1287719	7757081	Madeena masjid 🕌		443, Hari J P Nagar post، Bengaluru
 1288428	7777612	Mazar E Hazart Mohammed		
+1288989	7758970	Masjid E Umme Kulsum		376, 4th Cross Rd، Bengaluru
 1289002	7760045	Jamia Masjid		Arekere Main Road، Bangalore
 1289165	7745716			
+1289474	7765140	Mosque Sommadundrapalya		Bengaluru
+1289533	7748492	Macca Masjid		Chattupalya, Kengeri, Hobli، Bengaluru
+1289767	7764162	Masjid e Mohammadi		12, 2nd Cross Rd، Bengaluru
+1289904	7758866	Rizwan Masjid		22nd Main Road، Bengaluru
+1290107	7766207	Masjid E Usman E Ghani		117, Orchids School Road، Bengaluru
+1290131	7763626	Macca Masjid		Bengaluru
+1290193	7762186	Jama Masjid		Bengaluru
 1290243	7756886	Masjid e Faiz		
 1290320	7756972	Masjid e Usman		
+1290337	7763450	Khaja Masjid		Bengaluru
 1290347	7756763	Masjid e Abu Bakr		
+1290442	7762620	Jamiya Masjid Ahle Sunnath Ul Jama’at, Bommanahalli.		Begur Road, Bommanahalli.، Bengaluru
+1290454	7763660	Ayisha Masjid		Ayisha Masjid Road، Bengaluru
 1290456	7756943	Masjid e Umar		
 1290552	7762735	Bommanahalli Mosque		
 1290586	7756961	Noorani Masjid		
 1290613	7761129	Kerala Mosque		
+1290624	7764512	Markaz Juma Masjid		Bengaluru
 1290625	7760978	Madinanagar Mosque		
+1290747	7763200	Madeena Masjid		Madina Masjid Rd، Bengaluru
 1290803	7761356	Masjid Quba		
+1290821	7750941	Baitussalam Masjid Islamabad		Near Garden City Phase 7, Bahria Town، Bengaluru
 1290843	7756888			
 1290907	7757123	Jamia Masjid		
-1291071	7748382			
+1290975	7765033	Masjid-E-Hussainia		Bengaluru
+1291056	7756974	Masjid UL Taqwa		No 248, Umar Bagh, 100Ft Road, Jp، Bengaluru
+1291071	7748382	Jamia Masjid		
 1291097	7757166	Masjid At-Tawheed Ahle Hadees		
+1291105	7756215	Masjid E Minhaj		158, 3rd Main، Bengaluru
 1291206	7757883	Masjid-e-Mohammadia		
-1291227	7759378			
+1291227	7759378	Bismillah Masjid		
 1291272	7756583	Mosque		
 1291451	7729638			
+1291506	7756528	Jama Masjid		Kadirenahalli Road، Bengaluru
+1291545	7757080	Masjid E Allahu Akbar		303، Bengaluru
+1291581	7757189	Ilaahi Masjid		Bengaluru
+1291683	7756771	Yarub Nagar Masjid		Bengaluru
+1291687	7760675	Masjid e Rasoolullah		43 3rd Cross Road، Bengaluru
+1291696	7760026	Masjid-e-Eidgah Bilal		Bannerghatta road، Bengaluru
 1291708	7760573	Kerala Mosque		
-1292038	7759401			
+1291760	7756600	Noorani Masjid		34th Cross Road، Bengaluru
+1291776	7759609	Masjid E Abul Khasim		28th Main Road, East End Main Road, Corporation Colony, 9th Block, Jayanagar، Be
+1291934	7761353	Masjid Umar Farooq		Bengaluru
+1291957	7757248	Madeena Masjid		389، Bengaluru
+1292021	7760463	Mukarram Masjid		Bengaluru
+1292038	7759401	Masjid E Noorani Complex		
 1292040	7762013	Jamia Masjid		
 1292044	7760873	Madeena Masjid		
+1292062	7759060	Masjid-e-Islamia		Tilak Nagar, Jayanagar 4th 'T' Block,، Bengaluru
 1292086	7759902	Masjid-e-eidgah Bilal		Bangalore
-1292086	7759967			
+1292086	7759967	Masjid E Bilal Madina Nagar		
+1292086	7761378	Masjid E Khaif		11th Cross Rd، Bengaluru
 1292101	7760153	Masjid Salafia		
+1292249	7757072	Masjid-e-Khudadad		#122, 2nd Stage، Bengaluru
+1292252	7760491	Masjid-e-Ar-Rahman		Madar, E Cross Rd، Bengaluru
+1292269	7760615	Masjid-E-Madrasa Aboobakar Siddiq		E Cross Road، Bengaluru
+1292302	7760215	Masjid-E-Shabab Ul Islam		New Gurappana Palya 3rd Main Rd، Bengaluru
 1292353	7764968	Masjid-E-Noorani		
 1292393	7765137			
 1292413	7760434	Masjid e Munawara		7th Cross Road، Bangalore
 1292494	7761836	Masjid-e-Noor		Bangalore
+1292576	7760419	Masjid Noor Fathima Bismillah Nagar		1, 34, 1st Main Rd، Bengaluru
+1292729	7760247	Bismillah Masjid		1219/4D, Masjid Road, Bannerghatta Rd، Bengaluru
 1292776	7758438	Idgah Masjid		
-1292783	7759381			
+1292783	7759381	Tilaknagar Mosque		
 1292884	7759714	Masjid-e-Husna		"SR Krishnappa Garden, Hombegowda Nagar,"، Bengaluru
 1292886	7759554			
 1293105	7767821	Masjid E Bilal		Bangalore
-1293185	7759888			
+1293185	7759888	Madina Masjid		
 1293318	7757947	Masjid-e-Ammar		
 1293330	7759120	Masjid Umar Farooq (Byrasandra)		
 1293539	7758279			
 1293563	7761577	Masjid-e-Mamoor		
-1294038	7757905			
+1293912	7760195	Madni Masjid		6th Cross Road، Bengaluru
+1293956	7760789	Aghaiya Makkah Sunni Masjid		Nanjaoppa Layout، Bengaluru
+1294038	7757905	Jamia Masjid Islamabad		
 1294156	7774675	Jamia Masjid		
+1294202	7747411	Masjid E Ali		Ualla Rd، Bengaluru
 1294209	7774412	Eidgah		
 1294275	7775542	Darul Uloom Sabeelul Ansar		Muthkur Road، Bangalore
 1294295	7759273	Masjid Abu Bakr (RAA)		
+1294456	7747346	Himadali Masjid		Bengaluru
 1294463	7759453	Masjid-e-ateeq		
 1294508	7759037	Masjid e Inayat		
+1294574	7752369	Masjid Umar Farooq		No C-89, 4th Main Road, Metro Layout, Nayandahalli، Bengaluru
 1294713	7760218	Masjid-e-Aala		Bannerghatta Road
 1294742	7759156			
+1294908	7752691	Masjid e Siddique		Gangagondana Halli Rd، Bengaluru
+1294925	7752805	Masjid E Husain Mohammed Abbas		8 & 9, 3rd Cross Gangondanahalli، Bengaluru
 1294971	7761287			
 1295037	7759295	Ahmadiyya Masjid		3rd Cross Road
+1295045	7761097	Masjid E Imam Al Gayem		4th Cross St، Bengaluru
 1295100	7761886			
+1295108	7761273	Madrasa and Masjid e Khateejatul Kubra		No 6, South Cross Street, Neelasandra، Bengaluru
+1295166	7752476	Madeena Masjid		I/1/20, 10th Cross Rd، Bengaluru
+1295218	7752736	Masjid Ul Ansaar Ahle Hadees		14th Cross Rd، Bengaluru
+1295246	7755118	Masjid E Siddiqiya		Mysore Road, Anche Palya, Kastruba، Bengaluru
+1295306	7752506	Makkah Masjid		Mecca Mosque Building, 139, 6th Cross Rd, 5th main, Ahmed Nagar, BDA Layout, Gan
 1295325	7758738	Dargah Hazrat Atulla Shah		
+1295333	7761203	Masjid E Akbari		Masjid E Akbari, Masjid Street, Neelasandra، Bengaluru
 1295338	7758680	Al-Ameen Mosque		
 1295339	7754246	Roshan Mosque		
+1295348	7761385	Masjid E Ghouse E Azaam		Ground Floor, East Street Cross, Mg Garden, Neelasandra، Bengaluru
+1295392	7761301	Madeena Masjid		South Cross Street Neelasandra، Bengaluru
 1295433	7752565			
 1295434	7757554	Masjid E A'ala		
 1295438	7752377	Masjid A Qamar		
 1295442	7762371	Masjid E Mairaj		
+1295457	7758778	Masjid-e-Meraj		Bada Makan, Siddaiah Rd، Bengaluru
 1295459	7758246	Masjid-e-Abul Qasim		
-1295507	7761450			
-1295604	7761192			
+1295490	7761338	Masjid e Taha Ahle sunnat Wal jamat		44/4, 3rd Cross Rd, Bazaar St، Bengaluru
+1295496	7761720	Masjid E Furqan Ahle Hadees		East Road, Rose Garden, Austin Town Layout, Austin Town, Neelasandra، Bengaluru
+1295507	7761450	Makkah Masjid		
+1295604	7761192	Masjid E Yousuf		
+1295637	7757673	Qutbi Masjid, Bangalore (Dawoodi Bohra)		32، Bengaluru
 1295667	7760068	Masjid-e-Khizar		
+1295682	7769836	Marathahalli Masjid		Hal Airport Road، Bengaluru
 1295701	7761225	Akbari Eidgah		
+1295724	7759998	Noor Mosque		Bengaluru
 1295744	7754187	Masjid e Hira		Mysore Road
+1295808	7757578	Masjid e Khadeejatul Kubra		Fort F St، Bengaluru
 1295895	7765559	Murugeshpalya Jama Masjid		
 1295923	7760155	Masjid-e-Bilal		
+1295932	7754252	Tippu Masjid Masjid-e-Hazrat Tippu Shaheed		14, 3rd Main Rd، Bengaluru
+1295932	7754865	Masjid e Ayesha Siddiqa		Old Guddadahalli Rd، Bengaluru
+1295939	7758059	Masjid		Bengaluru
 1295970	7755496	Mysore Road Eidgha		Mysore Road
 1296005	7755392			
 1296024	7766276	Shahi Masjid		"Old Township HAL Colony, Sudhama Nagar"، Bengaluru
 1296061	7755654	Masjid e Khabristan		Mysore Road
+1296067	7754235	Masjid E Khudadad		81, 1st Main Rd, near Kudarathu Masjid Sharmana Graden، Bengaluru
 1296069	7754552	Masjid e Amiri Kalimi		Pipeline Road
-1296072	7754648			Pipeline Road
-1296088	7768223			GM Palya Main Road
+1296072	7754648	Old Guddadahalli Masjid		Pipeline Road
+1296088	7768223	Eid Gah Masjid		GM Palya Main Road
 1296098	7754997	Masjid e Alquba		vinayaka nagar old gudahalli
+1296114	7754863	Masjid e Ghosiya		6th Cross Rd، Bengaluru
 1296133	7758202			
 1296175	7758099			
 1296188	7755097	Masjid e Mecca		Hosahalli Main Road
-1296190	7766997			
+1296190	7766997	Jamia Masjid		
+1296203	7754319	Masjid-E-Tippu Shamanna Nagar		Masjid-E-Tippu, Shamanna Nagar، Bengaluru
 1296229	7755375			Hosahalli Main Road
 1296248	7757865			
 1296263	7754854	Masjid e Towheed		Hosahalli Main Road
 1296285	7755072	Masjid e Riyazul Jinna		Hosahalli Main Road
+1296291	7754613	Arfath Masjid		Bengaluru
 1296298	7760368	Masjid E Rasheediya		
+1296311	7756776	Barline Masjid		Bengaluru
 1296313	7754974	Masjid e Rahmaniya		Hosahalli Main Road
 1296313	7759417	Masjid-e-Rahimia		1st Main Road، Bengaluru
 1296327	7761225	Masjid e Munnawara		
@@ -108,23 +202,35 @@
 1296366	7760647	Masjid i Askari		
 1296402	7757857	Jamia Masjid		
 1296416	7760570			
+1296452	7757203	Masjid-e-Lababeen		Jamate lababeeb masjid, Mysore Rd، Bengaluru
 1296457	7757717	Dargha Hazrath Mir Bahadur Sha Al Maroof Syed Pacha Shaheed		"Avenue Rd, City Market, Old Tharagupet, Dodpete, Nagarathpete"، Bengaluru
 1296489	7755038	Masjid e Mamooriya		Hosahalli Main Road
 1296511	7764902	Masjid-E-Farooqi		
 1296533	7757734	Dargah Hazrath Syed Mahamood Sha Khadri R-A		
-1296539	7757125			
+1296539	7757125	Masjid Jolly Moholla		
 1296545	7758553			
 1296554	7755476	Masjid e Umre Faroq		
 1296567	7755154	Masjid e Nooraniya		7th Main Road
 1296578	7760545	Richmond Town Mosque		Richmond Road
 1296629	7756993			
+1296664	7755076	Masjid-E-Alqasim		9th Cross Rd، Bengaluru
 1296691	7758549	Hazrat Hamid Shah Dargah		
+1296694	7757387	Masjid-E-Nalbanwadi		168, AS Char St، Bengaluru
 1296859	7757487	Masjid Sir Khazi Saheb		
+1296867	7760898	Masjid Umar E Farooq		Commissariat Rd، Bengaluru
+1296903	7762545	Masjid E Abrar		1/1, 3rd Cross Rd، Bengaluru
 1296916	7774952	Jamma Masjid		
+1296956	7752833	Masjid-E-Mohammadiya		87, 3rd Cross Rd، Bengaluru
 1297104	7763405	Madina Masjid		
+1297141	7759600	Masjid Mosque Prayer Hall		Ub City, Parking Area, At Corner, Grant Road, Kg Halli, D Souza Layout، Bengalur
 1297274	7754771	Masjid E Jamia		Pipeline Road
+1297311	7760712	Fifth Avenue Masjid		119, Brigade Rd، Bengaluru
 1297318	7757138	Hazrat Tawakkal Shah Mastan Soharwardy Rehmatullah Dargah		"Akkipete Main Road, O.T.C. Road Chickpete, Upparpete, Cottonpete"، Bengaluru
+1297424	7775615	Masjid E Rahmaniya		Vijayanagara, Whitefield، Bengaluru
+1297441	7762316	Markhins Masjid		2, B5 St، Bengaluru
 1297499	7762398	Halasur Jamia Masjid		
+1297566	7757632	Hanafi Masjid Majestic (Hussain Masjid)		6th Main Road، Bengaluru
+1297567	7755846	Masjid		1, Magadi Main Rd, near Anjan Theater، Bengaluru
 1297643	7757589	Hazrat Sued Adam Shah Qadri		
 1297807	7763113	Masjid-E-Mohammadi		
 1297907	7761598	Masjid Al Noor		
@@ -136,23 +242,41 @@
 1298298	7760717	Masjid E Lababeen		
 1298315	7758774	Dargah Hazrath Syedanna Yaqeen Shah		
 1298340	7760095	Masjid-E-Ahle Hadees Choti Charminar		
-1298353	7757451			
+1298353	7757451	Old Sawar Lane Masjid		
 1298356	7760642	Masjid-e-Beoparian		
+1298426	7771965	ITPL Masjid		Masjid Rd، Bengaluru
 1298461	7761239	Sabari Ayappan Bhajana Sabha		
+1298495	7759920	Modi Masjid		120 Chick Bazaar Road، Bengaluru
+1298515	7760675	Hari Masjid		Jumma Masjid Road, Shivaji Nagar، Bengaluru
+1298516	7760301	Green Masjid		Chandni Chowk Road، Bengaluru
+1298548	7760136	Masjid-e-Ayesha, Bangalore		Thimmiah Road Cross, near Bangalore Medicals, Shivajinagar، Bengaluru
 1298556	7759858	Abdul Gafoor Masjid		
-1298578	7760555			
-1298728	7760182			
+1298578	7760555	Charminar Masjid		
+1298702	7760613	Markazi Masjid Charminar Karnatak		#17, Charminar Masjid Road, ShivajiNagar Bangalore 560051، Bengaluru
+1298712	7760704	Lal Masjid		385 Jumma Masjid Road، Bengaluru
+1298728	7760182	Pension Mohalla Masjid		
+1298742	7760281	Masjid-O-Madrasa-E-Umar Farooq		31, 12th E St Rd، Bengaluru
+1298802	7761201	Mohalla Baidwadi Masjid		Bengaluru
 1298846	7755801	Masoodhi		
 1298883	7760362			
 1298889	7760662			
 1298985	7760111	Dargah Hazrath Kampalposh		
-1299013	7766304			
+1299013	7766304	Masjid E Mina		
 1299098	7760550	Madina Masjid		
 1299180	7771649	Hoodi Mosque		Hoodi Main Road، "Hoodi, Mahadevapura, Bangalore"
 1299261	7760936	Masjid-ur-Rahmah		
 1299267	7759273	Al Quba Masjid		Bengaluru
 1299479	7760232	Masjid-E-Khadria		Millers Road
+1299505	7761083	Nimra Masjid		Masjid Nimra, Saunders Rd، Bengaluru
 1299543	7771555	Masjid-e-Madina		
+1299563	7756855	Masjid E Auliya		3 2nd Cross Road، Bengaluru
 1299635	7776415	Haji Sir Ismail Sait Masjid		
+1299671	7771968	Bilal Masjid		31، Bengaluru
+1299688	7778531	Masjid E Al Kareem		Appajipura، Hoskote
+1299773	7752680	Masjid E Aqsa مسجدِ اقصیٰ		1st Cross Rd، Bengaluru
+1299779	7770707	Noorani Masjid		Bengaluru
 1299825	7776492	Masjid Noorun Ala Noor		Kadugodi
+1299843	7761302	Masjid Osmania		16, Robertson Rd، Bengaluru
+1299925	7753129	Masjid E Elahi		77, 2nd Main Rd، Bengaluru
 1299926	7767586			
+1299961	7758168	Madrasa-E-Qadria Jamia Masjid		Bengaluru

@@ -1,27 +1,38 @@
 -184613	3677932			
 -184139	3679030	Kajiado Jamia Mosque		
 -177966	3682146	Umma Mosque		
+-148465	3695629	Masjid Ameer		Kajiado
 -142653	3668621			
 -140279	3681049			
 -139185	3693645	Redir Saad Jamia mosque		Mombasa Road، Mlolongo
+-139071	3677031	Masjid Alhuda Mosque		Nairobi
+-136918	3693342	Syokimau Jamia Mosque		Machakos
 -136334	3665679	Ngong Mosque		Forest Line -Ngong Road، Ngong
 -136333	3665686	NGONG MOSQUE		
+-135981	3665620	Jamia Mosque Bul Bul		Ngong 111، Kajiado
 -133869	3673935	Al-Anwaar Mosque		Langata Road
 -133562	3667483	Embulbul mosque		Embulbul
+-133143	3692409	Biafra Estate Masjid Nairobi		Biafra, Eastleigh، Nairobi
+-132961	3693243	Umoja Mosque		Umoja innercore, opposite Stage C، Nairobi
 -132611	3683277			
+-132568	3683550	Madina Mosque		Madina Estate، Nairobi
 -132425	3682203	Masjid Bukhari		
 -132353	3682437	Memon Mosque		
 -132087	3688663	Taqwa Mosque		
 -131961	3682957	Masjid Salaam		
+-131684	3671520	Adams Masjid & Islamic Center 2021		Adams Arcade، Nairobi
+-131677	3683301	Masjid Salaam - South C		Mugoya Stage، Nairobi
 -131520	3689636	Fedha Mosque		
 -131482	3679188	lindi mosque		
 -131478	3688285	Al-Huda Mosque kwa Njenga		
 -131465	3679187	Lindi Mosque		
+-131395	3682303	Masjid Hanbal Media		Makkah Estate, South C، Nairobi
 -131369	3681175			
 -131298	3679513	Laini Saba Mosque		
 -131250	3684965			
 -131214	3682400	Masjid Noor South C		
 -131177	3679059	Kambi Muru Mosque		
+-131160	3682273	South C Mosque		Muhoho Ave، Nairobi
 -131128	3686466	Kingstone Mosque		
 -131122	3687073	masjidnuur_lungalunga		
 -131120	3687070	Lunga Lunga Mosque		
@@ -40,28 +51,58 @@
 -130586	3690276			
 -130298	3680206	Madina Centre Mosque Nairobi		Mbagathi Way، Nairobi
 -130030	3678109	Adams's Arcade Mosque		Ngong Road، Nairobi
+-129814	3680017	Adams Masjid & Islamic Centre		ngong road، Nairobi
 -129641	3690821	Masjid Noor (Mosque)		--، Nairobi
+-129509	3680688	Madina Mosque Kamangu		Nairobi
 -129415	3689432	Donholm Mosque		Greenfields Phase 2، Nairobi
 -129239	3679892	Hurlingham Mosque		Woodlands Road، Nairobi
 -129179	3690337	Taqwa mosque		
 -128966	3674956			
+-128728	3684991	Al-Rahma Mosque		Mohammed Yusuf Haji Ave، Nairobi
+-128723	3685227	Biafra Estate Masjid Nairobi		Biafra, Eastleigh، Nairobi
+-128646	3683195	Landhies Mosque		Nairobi
+-128575	3684544	Pumwani Riyadha Mosque		Lamu Road, P. O Box No. 38714، Nairobi
 -128551	3677981	DAR UL ARQAM MOSQUE		
+-128489	3683307	Jamia Mosque Railway Landhies		Landhies Rd، Nairobi
 -128347	3682076	Jamia Mosque		Banda Street، Nairobi
+-128333	3676670	Masjid Al Ameen		Mukunga Road، Nairobi
 -128318	3682135	SYED ABDULLAH SHAH		
+-128252	3689576	Umoja Mosque		Umoja innercore, opposite Stage C، Nairobi
 -128147	3682162	Khoja Mosque		
 -127985	3674166	Masjid Noor Riruta		
 -127930	3684037	Starehe Boys Centre Mosque		General Waruingi Street، Nairobi
--127595	3676861			
+-127925	3684733	BBS Mosque		Gen waruinge Road، Nairobi
+-127920	3690625	Masimba Mosque		Shujaa Mall، Nairobi
+-127878	3671717	Waithaka Mosque		Nairobi
+-127599	3678868	Masjidul Ibraheem,kandara Road		Nairobi
+-127595	3676861	Jaffery Islamic Centre		
+-127526	3685120	Masjid 8th Street Eastleigh		8th Street، Nairobi
+-127443	3684529	Masjid Al Hidaya - Eastleigh Jam Street		Muratina Street - Eastleigh، Nairobi
+-127412	3685027	Masjidul Abubakar 6th Street		Sixth St، Nairobi
+-127396	3683202	Parkroad Sunni Mosque		Along Park Road, Kinsasha Road Junction، Nairobi
+-127373	3684579	Alhidaya mosque		Kipande Athumani St، Nairobi
+-127228	3685210	Masjid Sharif Abdinur		Galole Rd، Nairobi
+-127193	3699827	Ruai Mosque		Kangundo Rd، Nairobi
+-127160	3684129	Masjid Al Ameen		Mukunga Road، Nairobi
+-127150	3684945	Almujtama Islamic Centre, Eastleigh , Nairobi.		8901-00100 Nairobi، Nairobi
+-126925	3684407	Masjid Taqwa		Muratina St، Nairobi
 -126873	3683220	Ahmadiyya Mosque		
 -126826	3684558			
+-126701	3684078	Pangani Mosque		8، Nairobi
+-126648	3681668	Parklands Mosque And Madrassa Society		Nairobi Parklands Mosque, Address، Nairobi
 -126513	3684793	Main prayer hall		
 -126293	3681887	Masjid AlJumairah		Batubatu Gardens، Parklands/Highridge ward
 -126199	3685655	Mathare Mosque		
 -126175	3684209	Muthaiga Mosque And Madrasah		Murang'a Road، Nairobi
+-126173	3680377	Masjid Salaam - South C		Mugoya Stage، Nairobi
+-126157	3679706	Westlands Mosque		Al Rabita Mosque, Waiyaki Wy، Nairobi
+-126058	3682547	Parklands Ismaili Jamatkana Mosque		Fifth Parklands Ave، Nairobi
 -125898	3683019	City Park Estate Mosque		
+-125881	3682703	Masjid Salaam - South C		Mugoya Stage، Nairobi
 -125815	3686949	ZAmzam Madrassa Centre		
 -125660	3681109	Parklands Mosque		
 -125567	3687544	Madarasatu Umar Alfaruk Mosque		
+-125555	3687827	Huruma Mosque		15 Huruma Rd، Nairobi
 -125362	3687491	Masjidulaqsa Islamic Centre		
 -125267	3689053			
 -125241	3686539	N.Y.S and Mosque		
@@ -74,9 +115,12 @@
 -124085	3688543	Daarusalam mosque and madrasa		
 -124040	3689448			
 -123502	3690667	raima		
+-121687	3666313	Masjid Aisha Sigona		Zambezi, on Nairobi Nakuru Highwayp، Nakuru
 -121579	3681937	Runda Mosque and Community Centre		
+-120556	3689484	Taqwa mosque Zimmerman		Kamiti Rd، Nairobi
 -119767	3692176	Kahawa Baracks		
 -119766	3692173	Kahawa Barracks Mosque		Thika Road، Nairobi
+-118497	3690703	Runda Islamic Centre		Northern Bypass, Runda، Nairobi
 -118479	3692790	KU Mosque		
 -117907	3689259	Kamiti Mosque		
 -115532	3695891	Ruiru Mosque		Thika Road، Ruiru

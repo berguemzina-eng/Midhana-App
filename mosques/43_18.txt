@@ -1,3 +1,4 @@
+4300524	1836127	Bajramovića džamija, Orahovice, Općina Bileća		Orahovice، Bileca
 4300983	1801061	Džamija Dlanac		
 4304915	1804046			
 4312656	1851632	Džamija Fazlagića Kula		
@@ -40,13 +41,17 @@
 4364234	1891321	Džamija Bogušići		
 4364451	1886385			
 4364875	1839520	Džamija Godinja		
+4365111	1896339	Džamija Bacci		Gorazde
 4365198	1896370	Džamija Mufid Sokolović		31. Drinske udarne brigade، Goražde
 4365639	1835715			
 4365706	1897269	Džamija Bare		Bolnička، Goražde
 4366357	1844551	Džamija Trnovo		Trnovskog bataljona، Trnovo
+4366428	1896860	Sinan-Begova Džamija, Goražde		Pobarnik 32 A، Goražde
 4366590	1897738	Kayseri džamija		Ibrahima Čelika، Goražde
 4366680	1822762	Džamija Umoljani		
+4366693	1897355	Kayseri Camii		Goražde
 4366695	1897150	Džamija Stara čaršija		Šukrije Kukavice، Goražde
+4366922	1897830	Sinan-Begova Džamija, Goražde		Pobarnik 32 A، Goražde
 4366977	1802403	Džamija Džepi		
 4367259	1898027	Mekteb Obarak		Murisa Živojevića، Goražde
 4367603	1877462			
@@ -70,8 +75,9 @@
 4378567	1816614	Glavno šehidsko mezarje Pazarić		
 4378595	1816634	Glavna džamija Pazarić		Bjelašnička، Pazarić
 4378628	1814781	Džamija Pazarić		
+4378686	1815081	Džemat Pazarić - Nova džamija		Karaosmanovići 1، Hadžići
 4378995	1813530			
-4379531	1831866			Šehitluci، Hrasnica
+4379531	1831866	Džemat "Nova džamija" Hrasnica		Šehitluci، Hrasnica
 4379545	1831076			
 4380213	1830176	Džamija Kovači		
 4380885	1832818	Džamija Hipodrom		
@@ -80,7 +86,7 @@
 4381103	1831539	Ali begova		
 4381333	1863825	Džamija Podvitez		
 4381611	1820861			
-4381713	1831341			Huseina Đoze
+4381713	1831341	Dzamija Sokolovic Kolonija Cami		Huseina Đoze
 4381757	1834076			
 4382114	1831016			
 4382147	1832265	Butmirska džamija		
@@ -91,12 +97,14 @@
 4382914	1835203	Džamija Dobrinja 3B		
 4382987	1821404	Džemat Donji Hadžići		
 4383156	1834160	Džamija Dobrinjskih gazija		
-4383178	1832755			
+4383178	1832755	Džamija Kasindolska		
 4383242	1829908	Džamija Ilidža		
-4383338	1827024			
+4383249	1833230	Careva Sultan Fatihova Džamija		Sarajevo
+4383272	1829197	Dzamija Majke Sabrije (Mosque of mother Dabrija)		Vreoca 50، Sarajevo
+4383338	1827024	Džamija Vrelo Bosne		
 4383519	1889830			
 4383699	1834891	Džamija Al-Walidein-Gazzaz		
-4383777	1829939			
+4383777	1829939	Džamija Otes		
 4383973	1834324	Džamija Kralj Fahd		
 4383990	1835619	Džamija Šehadet		
 4384114	1835156	Bosanska džamija		
@@ -121,6 +129,7 @@
 4385117	1837338	Kuvajtska džamija		Bulevar Meše Selimovića، Sarajevo
 4385121	1842625	Džamija Sinan Halife Voloder		
 4385198	1843293	Huremusa		
+4385237	1839659	Džemat Grbavica I (Jordanska džamija)		Grbavička bb، Sarajevo
 4385239	1839785	Jordanska džamija		
 4385264	1841496	Džamija Hadži Turhan		Soukbunar
 4385266	1842593	Džamija Gazgani hadži Ali		
@@ -139,6 +148,7 @@
 4385527	1842091	Džamija Hasan Čoban Zade		
 4385546	1842509	Džamija Mjedenica		Mjedenica، Sarajevo
 4385572	1842948	Džamija Čokadži Hadži Sulejmana		
+4385610	1842040	Cobanija mosque		Sarajevo
 4385611	1843621	Jakub-pašina džamija		
 4385641	1834866			Mahmuta Bušatlije
 4385671	1843795	Džamija Čeljigovići		
@@ -148,7 +158,9 @@
 4385743	1843067	Careva džamija		
 4385795	1841276	Alipašina džamija		
 4385843	1843100	Tabački mesdžid		
+4385846	1841696	Masjid / Mesdžid ARIA		Trg djece Sarajeva 1، Sarajevo
 4385850	1843477	Hadžijska džamija		Veliki Alifakovac
+4385855	1824975	Dzamija Ibrahim Bukvic		Rogačići 191، Ilidža
 4385855	1834338			
 4385876	1833288	Briješće		
 4385889	1842710	Džamija Ferhadija		
@@ -174,6 +186,7 @@
 4386204	1843370	Džamija Peltek Husamedin		Džinina
 4386208	1844434	Carina		
 4386229	1841632	Džamija Kulin H. Bali		
+4386238	1836942	Džamija Hatidže r.a.		Safeta Isovića 22، Sarajevo
 4386249	1843163	Naksibendi tekija potok		
 4386253	1842726			
 4386257	1844210	Džamija Sinan vojvoda Hatun		
@@ -221,6 +234,7 @@
 4387280	1832045			
 4387415	1841261	Džamija Jezero		
 4387457	1894089			
+4387509	1842706	Dzamija Sedrenik		Sedrenik -kod Ambulante، Sarajevo
 4387626	1845318	Džamija Hladivode		
 4387651	1842081			
 4387735	1839843			
@@ -234,6 +248,7 @@
 4389289	1837817	Džamija Ugorsko		
 4389607	1838692	Džamija Orahov brijeg		
 4389969	1834934	Džamija Vogošća		
+4390190	1834810	Plava Dzamija		Vogošća
 4390927	1835763	Džamija Blagovac		Blagovac 3، Blagovac
 4390966	1841044	Džamija Nahorevo		
 4391919	1831467			
@@ -243,8 +258,11 @@
 4394833	1826496	Džamija Stari Ilijaš		
 4395669	1829367	Džamija Misoča		
 4396026	1826792	Džamija Ilijaš		
+4396239	1818023	Beš Šerefe Džamija Buci		Buci bb، Visoko
 4396373	1803141			
+4396670	1805310	Dzamija Gromiljak		Gromiljak
 4396766	1805457			
+4396822	1806162	Dzamija Gromiljak		Gromiljak
 4396870	1884882			
 4397031	1827694	Džamija Mrakovo		
 4397092	1819150			
@@ -257,8 +275,9 @@
 4398746	1817757	Hadži Muruvetova džamija - Kraljevac		
 4398764	1817949	Hadži Hasanova džamija		
 4398887	1818002	Alaudinova džamija		
+4398942	1817802	Šadrvanska džamija		Visoko, Federacija Bosne i Hercegovine, Bosna i Hercegovina، Visoko
 4398949	1817624	Džamija Rosulje		
 4398967	1820207			
 4399027	1827335			
-4399067	1817956			
+4399067	1817956	Džamija Donja Mahala		
 4399987	1866592			

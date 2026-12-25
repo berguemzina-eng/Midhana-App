@@ -1,4 +1,4 @@
-5201547	555437			
+5201547	555437	Stichting Moskee Nasser Veenendaal		
 5202325	505751	Taoba		
 5202581	556698	Íhlas Camíí		
 5202749	554911	Nasser		
@@ -16,6 +16,7 @@
 5209196	510428	Ulu Moskee		Moskeeplein، Utrecht
 5209644	508989	Moskee Assoenna		Justus van Maurikstraat، Utrecht
 5209772	511505	El Fath		Bemuurde Weerd Oostzijde، Utrecht
+5210294	508546	Türk moskee		Tractieweg 210، Utrecht
 5210383	524795	Eyup Sultan Moskee Zeist		
 5210423	509772	Mili Görüş Utrecht Mescid-i Aksa		Royaards van den Hamkade، Utrecht
 5210448	509695	Sultan Ahmet		Royaards van den Hamkade، Utrecht
@@ -26,6 +27,7 @@
 5211617	511083	Anwar-E-Quba		
 5211649	507856	ICCU		De Bazelstraat، Utrecht
 5211791	512763	Bilal Moskee		Moldaudreef، Utrecht
+5212068	509178	Islamitisch Centrum Imam Maalik		Orinocodreef 17، Utrecht
 5212318	518069	Moskee Arrahman		Tweelingen، Bilthoven
 5213004	556895	HDV Barneveld Ulu Camil		
 5213826	558334	Moskee An-Noer	مسجد النور	Achterdorpstraat، Barneveld
@@ -33,28 +35,36 @@
 5215495	540856	Rahman		
 5216177	539207	Mevlana Moskee		Van Galenstraat، Amersfoort
 5216536	540162	Moskee El Fath		Zangvogelweg، Amersfoort
+5217099	529336	Moskee Attaouhid Soest		Weegbreestraat 209، Soest
 5217447	527840	Fatih Moskee		Verbindingsweg
 5217682	529903	Stichting Islamitisch Centrum Soest		
+5217971	530092	Soest Huzur Camii		Dalweg 75، Soest
 5220617	530029	Islamitische Stichting Baarn		
+5220702	596329	Assoenna Moskee Apeldoorn		Tenderlaan 2، Apeldoorn
 5221063	597131	Eyup Sultan Moskee		
 5221231	549900	Yunus Emre Moskee		
 5221690	549680	Masjid Ennour		Tolhuislaan، Nijkerk
 5222400	520100	Centrum Al-Amal		Minckelersstraat، Hilversum
+5222405	517671	IGMG Hilversum Centrum Moskee		Herenstraat 8، Hilversum
 5222855	518192	Mevlana moskee		Geuzenweg، Hilversum
 5223101	518024	Moskee Al Fath		
 5224531	535979	ISN Haci Bayram Moskee		Bikkersweg، Bunschoten-Spakenburg
+5227548	516613	Moskee Bussum		Havenstraat 182, 184، Bussum
 5228177	595783	Sultan Ahmet Moskee		
 5229544	525815	HDV Selimiye Camii Moskee		
 5229650	525302	Stichting Moskee An-Nasr		
-5230973	503648			Papelaan، Weesp
+5229884	514757	Moskee As-Salaam		Kolonel Verveerstraat 76، Naarden
+5230790	503898	Mimar Sinan Mosque Weesp		Achtergracht 7، Weesp
+5230973	503648	Weesp Milli Görüş Alaaddin Camii		Papelaan، Weesp
 5231425	503441	Assoenat Moskee		
 5233681	522157	Attaouba Moskee		Schoolstraat، Almere
 5234164	564157	El Mohsinine		
 5234423	564382	Mehmet Akif Moskee		
+5234826	515447	Moskee Arrahma		570 Beneluxlaan، Almere
 5234934	516147	Baitul Afiyat Moskee		Siliciumstraat، Almere
 5237152	519452	Sultan Ahmet Moskee		
 5237442	579723	Bait-un-Noor		Groenelaantje، Nunspeet
-5237749	527032			
+5237749	527032	Moskee Ar-Raza		
 5238048	522143	Abou Bakr Assadik		
 5240715	531266	Moskee Omar Ibn Al Khattab		
 5245287	568780	Mimar Sinan		
@@ -63,8 +73,10 @@
 5252278	547836	Osmanli Camii		
 5252480	547936	El Imaan		
 5252502	571365	El Haak		
+5256171	591047	Nebi Moskee Kampen		Bolwerk 12، Kampen
 5264842	506212	Al Fath		Johannes Poststraat
 5265039	505884	Abdulkadir Geylani		Vredehofstraat
+5271035	574608	Yunus Emre Moskee		Harmen Visserplein 3، Emmeloord
 5271354	527540	Alaaddin Mosque		Tureluurshof، Enkhuizen
 5271474	574652	Assalaam Moskee		
 5276301	510090	Fatih Moskee Medemblik		

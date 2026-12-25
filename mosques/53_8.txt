@@ -1,15 +1,23 @@
 5301730	878078	Nasir-Moschee		Marie-Curie-Straße، Stuhr
 5303699	863818	Mevlana Moschee		Breslauer Straße، Delmenhorst
 5304491	864221	Merkez Camii		Bienenschauer، Delmenhorst
+5304918	882194	Hicret Moschee		Hinterm Sielhof، Bremen
+5304924	865755	Yeni Camii		Delmenhorst
+5305166	881820	Bilal-Habashi-Moschee		Kornstraße 571، Bremen
+5305265	864575	Yeni Camii		Delmenhorst
 5305504	873808	Ayasofya Camii		
 5305812	888524	Kûba Camii		
 5306004	892993	Osterholz Camii		Soltend، Bremen
 5306359	894849	Mescidi Aksa Camii		
 5306505	879459	Hicret Moschee		Kantstraße، Bremen
 5306526	877926	Abu Bakr Moschee		Duckwitzstraße، Bremen
+5306815	887131	Al-Fadilah Moschee		Stresemannstraße 74، Bremen
 5307178	883648	Süleymaniye Camii		
 5307233	895056	Merkez Camii		
+5307458	879116	Daawa Moschee		Hohentorstraße 71، Bremen
+5307923	877745	Islamisches Zentrum Bremen		Woltmershauser Str. 61-63، Bremen
 5307975	881583	Rahma Moschee		
+5308488	876060	Mushola Al Azhar		Woltmerhauser Straße، Bremen
 5308584	880350	Islamisches Kulturzentrum		
 5308963	878597	Said'i Kurdi Moschee		Hansestraße، Bremen
 5309473	880035	Camii Girisi		
@@ -29,8 +37,10 @@
 5318456	861193	Eyüp Sultan Bahçe Moschee		Hammersbecker Straße
 5318846	855630	Selimiye Moschee		Kreinsloger، Bremen
 5321859	879322			Winkelstraße، Osterholz-Scharmbeck
+5322309	878425	Hilal Camii		An d. Handloge 21، Osterholz-Scharmbeck
 5349572	848442	Selimiye Camii Nordenham		
 5351548	852054	Islamische Gemeinschaft Milli Görüş		Niedersachsenstraße، Nordenham
+5351609	810265	Ditib Wilhelmshaven Camii		Admiral-Klatt-Straße 51، Wilhelmshaven
 5352096	810963	Al Khair Moschee		Börsenstraße، Wilhelmshaven
 5352478	860033	Selimiye Camii Bremerhaven		Lübecker Straße، Bremerhaven
 5352667	858849	YENI Fatih Camii Bremerhaven		Georg-Seebeck-Straße، Bremerhaven

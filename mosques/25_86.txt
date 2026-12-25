@@ -1,10 +1,69 @@
+2500039	8657001	Rahmaniya Masjid		Sangrampur
+2506046	8691316	Jama Masjid		Dumrama، Amarpur
+2508317	8690929	Uttar Mohalla Masjid		Amarpur
+2509480	8652121	Masjid Faizunnabi		Munger
+2513208	8667886	Jama Masjid		AT+PO-Lakhanpur, Via-Asarganj, SH 22، Sultanganj
+2515490	8664821	Madarpur Masjid		Madarpur, Makwa، Asarganj
+2516174	8664927	Bishanpur Masjid		Bishanpur، Asarganj
+2519124	8662743	Gorho Sharif Masjid		Munger
+2523319	8695782	Idgah Masjid		Bhagalpur
+2523709	8694591	Kabeerpur Jama Masjid		Bhagalpur
+2523916	8692412	Madninagar Masjid		Bhagalpur
+2524031	8697517	Mojahidpur Jama Masjid		Jama Masjid، Bhagalpur
+2524167	8696817	Tatarpur Jama Masjid		Tatarpur Road، Bhagalpur
 2524402	8696880			
 2524553	8695032	jumma mosque		
+2524608	8697832	Jama masjid barari bgp		Jama masjid road barari، Bhagalpur
 2524745	8694898	jama masjid sahibganj		
+2524774	8699099	Bhikhanpur Jama Masjid		Bhagalpur
+2524911	8693728	Narga Jama Masjid		Narga Bazar، Bhagalpur
 2524998	8697592	dargah Shahbaaz rahmattullah aleh		
+2525938	8699753	Jama Masjid		Masjid Lane، Bhagalpur
 2530878	8648488	Idgaah		Idgah Road، Jamalpur
 2531580	8649230	Station Masjid		Station Road، Jamalpur
+2536549	8647312	Puraini Masjid		Jamia Rahmani، Munger
+2536557	8648767	Masjid Usmaan Bin Affan Banaudha		Banaudha\n، Munger
+2537424	8650344	Masjid Ali		Munger
+2537712	8647759	Masjid Murgiyachak		MurgiyaChak، Munger
 2537866	8693495	Hazrat Mangan Shah Dargah		Near Kanya Uchh Vidyalaya، "Bihpur, Bihar"
+2537986	8647178	Jama Masjid Munger		Topkhana Bazar Rd، Munger
+2538330	8646671	Masjid Usmaan Bin Affan Banaudha		Banaudha\n، Munger
+2539692	8686172	Jama Masjid Narayanpur		Salarpur-Narayanpur Bandh Rd، Narayanpur
+2539727	8694790	Sunni Jame Masjid		Bihpur
+2540096	8694267	امام احمدرضا سُنّی جامع ہِردیچک اولیاءآباد جھنڈاپور تھانہ بیہ پور بھاگلپور		Hirdichak ward no 03 Auliyabad jhandapur bihpur bhagalpur، Bihpur
+2540960	8616112	Khatopur masjid		Khatopur Road، Begusarai
+2541222	8632367	Masjid Sultania Purani Masjid		Balia - Samastipur - Munger Ghat Rd، Balia
+2541306	8632602	New Masjid Lakhminia		Balia - Samastipur - Munger Ghat Rd، Balia
+2541503	8632753	Abu Bakr Masjid Lakhminia		Balia - Samastipur - Munger Ghat Rd، Balia
+2541676	8613055	Jama Masjid		Makhsaspur، Begusarai
+2541870	8631329	Jama Masjid Ballia		Balia - Samastipur - Munger Ghat Rd، Balia
+2542121	8606033	Rupaspur Masjid		Barauni
+2542538	8604403	Shahi Mosque		Chowk، Barauni
 2542820	8611277			Begusarai
+2542969	8629331	Qusba Masjid		Balia
+2543818	8603600	Township Mosque		Papraur، Barauni
+2543871	8629877	Hussaina Masjid		
+2546443	8662164	Madina Masjid Salimnagar		Salimnagar Rd، Gogri
+2547539	8611932	Karichak Masjid		Begusarai Sub-District
+2547732	8637214	Sadpur jama masjid		Sadpur - Sanha Rd، Sahebpur Kamal
+2549901	8636861	Jalkoura Jama Masjid		Jalkoura Jama Masjid (pakartall)، Khagaria Sub-District
+2550263	8636647	Jalkoura Choti Masjid		Khagaria Sub-District
+2550716	8638473	Ismail Pur Mosque		Khagaria Sub-District
+2552205	8646481	Masjid-e-Faridi		Bachhauta Rd، Khagaria
+2559904	8625396	Madina Masjid Makkhachak		State Highway 55A، Bakhri
+2565751	8694783	Jama Masjid Rahta		SH 58، Kishanganj
+2568810	8664399	Madni Masjid Kusmi		Kusmhi, Ranginiya Banma Itahri road,Simri Bakhtiyarpur، Banma Itahri
+2569807	8687803	Jama Masjid Khokhsi		Khokhsi، Gwalpara
+2571066	8632411	Jama masjid bardauni		Bithan
+2572785	8659792	Ranibagh Masjid		Simri Bakhtiarpur
+2574982	8602704	Rosera Jama Masjid		Sihma To Rosera Ghat Road, Amari، Rosera
+2587127	8658340	Mustafa Nagar Masjid		Batraha Mustafa Nagar Road, Shardha، Saharsa
+2587553	8658650	Jama Masjid		Meer Tola Rd، Saharsa
 2590462	8678204	Madni Jama Musjid		
 2592374	8679303	Jama Masjid		Madhepura Road
+2594745	8624981	Jama Masjid		Mohalla Shaikhpura, Vishnupur - Biraul - Hanti Rd، Biraul
+2595397	8615227	Saho Jama Masjid		Biraul
+2595486	8635942	Bilal Masjid Khaisa		Village khaisa ps+ps jamalpur darbhanga، Kiratpur
+2598116	8646193	Jama Masjid Fequrahi		masjid Rd، Nauhatta
+2598711	8646432	Jama Masjid Majhaul		Masjid Rd، Nauhatta
+2598938	8646614	Masjid Kumhrauli		Nauhatta

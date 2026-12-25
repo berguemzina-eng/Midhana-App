@@ -17,6 +17,8 @@
 701932	12440259			
 702389	12431516			
 702523	12449618			Midsayap-Dulawan-Makar Road، Datu Piang
+702791	12432093	Datu Nur Holy Mosque		Datu Odin Sinsuat
+703044	12449683	Masjid Zaideen		Datu Piang, Maguindanao، Datu Piang
 703222	12431487			
 704436	12439626			
 704772	12439439			
@@ -25,32 +27,63 @@
 705425	12469306			
 705571	12467888			Davao-Cotabato National Highway
 707355	12466971	CFCST Batulawan Masjid		
-707528	12494930			Davao-Cotabato National Highway
+707528	12494930	Patadon Grand Mosque		Davao-Cotabato National Highway
 707763	12474894			Davao-Cotabato National Highway، Datu Montawal
 707773	12467500	Masjid A'leya		
-711184	12480974			
+708194	12493130	Manubuan Mosque		Davao-Cotabato Rd، Matalam
+711184	12480974	Kayaga Mosque		
 711312	12460197			
 712161	12472116			Balabak
 713278	12470649			
+715687	12422906	Masjid Al-Nasser Abpi		Muslim Village، Cotabato City
+715804	12422808	ABPI Masjid		Datu Odin Sinsuat
 716150	12436351			
+716161	12421497	Masjid Al-nasser Abpi		Datu Odin Sinsuat
+717085	12479936	General Luna Mosque		Bukidnon-Cotabato Rd، Carmen
 717557	12469014			
+717796	12421935	Masjid Al-nasser Abpi		Datu Odin Sinsuat
+718210	12418502	Masjid Al-nasser Abpi		Datu Odin Sinsuat
 718284	12452906	Pob. 7 Mosque		
 718652	12422703			Sinsuat Avenue، Cotabato City
+719039	12422054	Grand Mosque, Tamontaka, Cotabato City		Cotabato City
+719096	12424092	Masjidil Uhud		Bliss Project, Notre Dame Village، Cotabato City
 719421	12423697			Cotabato City
 719721	12423616	Mosque		
+719817	12420446	Masjid Al-Ihsan		kalangana II pimbagelan، Cotabato City
+719890	12423856	Alnor Mosque		Cotabato City
 719963	12424329			
+719981	12423882	Masjid Al-nasser Abpi		Datu Odin Sinsuat
 720006	12424635	Mosque		
 720049	12417763			
 720237	12416522	Sultan Haji Hassanal Bolkiah Masjid		Cotabato City
+720246	12416610	Kalanganan 2 Brunei Grand Mosque		Cotabato City
+720262	12424452	Masjid Sema		Cotabato City
+720362	12424802	Masjid Al-Oraifi		Krislamville, RH-6، Cotabato City
+720624	12424903	Al Mubarak Mosque, Santos Street, Cotabato City		18 Santos Street، Cotabato City
 720682	12425366			
-721224	12424763			Cotabato
+720763	12424711	Masjid Andig		Purok Masaya, 1st Street، Cotabato City
+720885	12423357	Masjid Al-Hidayah. Cotabato City.		Catalina Austria St. RH X.، Cotabato City
+721224	12424763	Burhan Mosque		Cotabato
+721234	12425489	Masjid Maulana		Shariff kabunsuan، Cotabato City
+721322	12425088	Masjid Chio Sampulna		De Mazenod Avenue، Cotabato City
+721413	12425222	Atty. Armando U. Lauban Mosque		3rd St، Cotabato City
+721640	12425201	Masjid Al-Oraifi		Krislamville, RH-6، Cotabato City
+721667	12425000	Abpi Mosque Magelco		Magelco، Cotabato City
+721686	12423761	Engr. Manalindo Mandi Masjid		Al-ittihad Street, Bagua 2,، Cotabato City
 721791	12424023			Sousa Avenue
-721817	12425237			
+721817	12425237	Al-Salamah Masjid		
+721833	12424685	Abpi Mosque Magelco		Magelco، Cotabato City
+722077	12424397	Grand Mosque.cotabato City		Cotabato City
+722146	12423959	Ibadhur Rahman Mosque		Bagua 2, Cotabato City, BARMM Philippines، Cotabato City
 722407	12423483	Mosque		
 722463	12467806			
+722674	12423850	Masjid Alkawthar		luna's Compound, Brgy. Bagua Uno، General Santos City
+722766	12424983	Grand Mosque.cotabato City		Cotabato City
 722853	12423784	Al-Khairat Mosque		
 723889	12426476	Masjid Annoor		
+724252	12421935	Sultan Hadji Hassanal Bolkiah Grand Mosque		Kalanganan 2، Cotabato City
 724315	12426784	Markazul Aytam Masjid		
+725755	12478957	Kitulaan Mosque		Bukidnon-Cotabato Rd، Carmen
 727941	12430822			
 729964	12480675			
 730040	12481153			
@@ -63,6 +96,9 @@
 737405	12441339			Pigkawayan
 737686	12426287	Pacoma Mosque		
 738595	12426030			Narciso Ramos Highway، Parang
+740831	12483725	Cadiis Mosque		Bukidnon-Cotabato Rd، Carmen
+742409	12486866	Tambad Mosque		Carmen
+743078	12487842	Omonay Mosque		Bukidnon-Cotabato Rd، Carmen
 747067	12435708			
 750664	12412813	Balabagan Grand Mosque		Balabagan
 751629	12432104	Sitio Cagarawan Masjid		
@@ -354,7 +390,7 @@
 788943	12436867			Maguing
 789032	12409299			Madalum
 789102	12432580			
-789111	12439013			
+789111	12439013	Masjid Sarip Amer Asarun		
 789116	12433939			
 789190	12437828			Maguing
 789235	12433828			
@@ -439,6 +475,7 @@
 797231	12406986			
 797246	12407159			
 797341	12436959	Green Mosque		
+797374	12426930	Tuca Kialdan Masjid		Tuca Kialdan, MARANTAO، Marawi City
 797480	12434566			
 797545	12434271			Ditsa-an Ramain
 797716	12440334			
@@ -467,13 +504,14 @@
 799247	12438243			
 799421	12431370			
 799426	12439517			
-799621	12425647			
+799621	12425647	Fail Khair Masjid		
 799626	12429398	Masjid Al-Daawa Al Islamia		Gomisa Avenue
 799638	12440721			
 799645	12431478			Marawi
 799670	12435314			
 799697	12431067			
 799699	12431706			Marawi
+799711	12429207	Islamic Center Mosque		Marawi City
 799733	12434626			
 799742	12441393			
 799786	12431568			Marawi

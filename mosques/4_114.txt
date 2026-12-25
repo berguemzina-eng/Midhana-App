@@ -1,63 +1,96 @@
 404262	11480800	Surau Al Hidayah Mulu		
 417794	11431567	masjid AS salam marudi		
+417947	11430638	Surau Al-Taqwa		Jln Dato Tunku Abdul Rahman، Marudi
+418262	11432154	Surau Kpg Narum		Marudi
+418573	11432205	Surau Nur Ihsan Kampung Pemindahan Marudi		Jalan Muhibbah, Kampung Pemindahan,، Marudi
 430654	11402392	Masjid Darul Hana		
+431136	11402699	Surau Darul Ibadah		Penjara Pusat، Miri
 431822	11400769	Surau Al-Anbiyaa		
 431904	11403063	Surau Darul Islam		Jalan Bintulu-Miri، Miri
+440211	11400471	Surau Nurul Hidayah		Jalan Ngo King Hi، Miri
 440406	11400252	Surau Hidayatullah		Jalan Kampung Lereng Bukit، Miri
+440998	11401621	Masjid An Nur Kpg Pujut Tanjung Batu		Jln Tanjung Batu 2، Miri
+441850	11446502	Masjid Mukim Labi, Belait		Labi
 441884	11401621	Surau		
+442597	11402261	Masjid Nurul Jamilun Subhi Kpg Pujut Adong		Miri
 442752	11400542	Masjid Darul Ehsan		Jalan Piasau Jaya 1F، Miri
 442900	11402101	Surau Darul Husna		
 443241	11401307			
 444418	11400592	Surau Darul Hijrah		Jalan Piaau Utara 1F، Miri
 444589	11401997	Surau Al-Hidayah Tab Cinaq		Jalan Pujut 5D، Miri
 445122	11404386	Surau Al-Jawahir		
+445251	11400986	Surau Darul Rahman		Jln Palma Edar، Miri
 445591	11404972			
+445972	11401546	Surau Al-Jariah		Jln Pujut 9، Miri
+446055	11403101	Surau Al-Ummah		Miri
 446064	11400235	Surau		
 446590	11402949	Masjid Al-Ummah		
 446928	11400953	Masjid An-Naim Lutong		
 447353	11403670	Masjid Ar'Rayyan Permyjaya	مسجد الريان ڤرماي جاي	Jalan Dato Permaisuri 1A، Miri
 447806	11404127	Surau Al-Muhajir		Jalan Dato Permaisuri 1، Miri
+447970	11402270	Masjid Al Ummah		Tudan Fasa 4، Miri
+448095	11403065	Surau Darul Taqwa Miri		Lor Mulia 5، Miri
 448170	11404993	Surau		
 448278	11405029	Surau		
+448281	11400413	MCOT SURAU		Miri
 448512	11401374			
+448539	11400391	Bekas Surau Darul Ikhlas Miri		Jln Senadin، Miri
 448549	11403121	Masjid Darul Iman		Lorong Mulia 13A-2، Miri
 448558	11401205	Surau		
+448710	11401372	Surau Al-Islah SMK Pujut Miri		Miri
 449239	11404457	"Surau Al-Kausar, ILP Miri"		
 449882	11401667	Surau Abu Bakar Assidiq		
+449978	11401659	Masjid Abu Bakar As Siddiq Desa Senadin Miri		Lorong Desa Senadin 2C، Miri
 451465	11401830	Azman Islamic Centre		
+452359	11454993	Masjid Bukit Sawat, Kg Bukit Sawat		Belait
 455052	11400661	Surau		
 458276	11407404	Surau CIQ Sungai Tujoh		
+458333	11418301	Masjid Kampung Sungai Teraban		Kuala Belait
+458345	11409989	Masjid Kg Sg. Teraban		
+458499	11417693	Masjid Kampung Sungai Teraban		Kuala Belait
 458522	11419050	Masjid Mohammad Jamalul Alam		
+458612	11426505	Masjid Seria,		Seria
 458630	11423244	Masjid Kampong Pandan		
 458658	11417151	Masjid Kampong Sungai Teraban		
 459792	11471979	Kampong Masjid Benutan Mosque		Jalan Benutan Keranching
-460035	11432798			
+460035	11432798	Masjid STKRJ LG3 Seria		
 461553	11433351	Masjid Setia Ali		
 464820	11485285			
+465392	11496712	Masjid Darul Taqwa		
 465594	11443649	"Masjid Zainab, Lumut"		
 465743	11472565	Masjid Kampong Menengah		Menengah
 465874	11495391	Masjid Darul Taqwa		
 467018	11481181	Surau Darul Hikmah		
 467667	11498230			
 467775	11449605	Masjid Kampong Sungai Liang		
+468114	11471494	Masjid Kg Lamunin		Tutong، Tutong
 469282	11472335	Masjid Kampong Lamunin		
 469525	11498278	دايڠ حاجه راويه		
 472164	11466722	Masjid Kampong Penapar		
 472168	11499111			
+472857	11456751	Masjid Kg Telisai		Lebuhraya Muara Tutong، Kampong Telisai
 473261	11465256	Masjid Kampong Bukit Udal		Kampong Bukit Udal
 473429	11460515	Masjid Kampong Perpindahan Bukit Beruang		
 473521	11456405	Masjid Kampong Telisai		
+473691	11483471	Masjid Kampung Ipai		Sarawak، Kampung Ipai Baru
 473794	11460882			
 473814	11481028	Surau		
 474181	11461741	Masjid Lama Bukit Beruang		
-475194	11473858			
+474569	11473824	Masjid Kampong Kiudang		
+474751	11457095	Masjid Kampong Danau		Kampong Danau، Mukim Telisai
+474937	11466453	Masjid Tanjong Maya		Kg Tanjong Maya، Tanjong Maya
+475194	11473858	Masjid Pengiran Muda Abdul Wakeel		
 476149	11458657	Masjid Kampong Danau		
 476427	11466211	Masjid Kg. Lubok Pulau		
+476463	11466406	Masjid Kpg Lubok Pulau Tutong		Lubok Tanjong Maya
 476695	11480993	Surau		
+476791	11466434	Masjid Kpg Lubok Pulau Tutong		Lubok Tanjong Maya
+476829	11482333	Masjid Kampung Limau Manis		Limau Manis، Pangkalan Batu
 476899	11482438	Masjid Kampong Limau Manis		Jalan Junjongan، Kampong Limau Manis
 476950	11493580	Masjid Kg.Gadong		
 477821	11465306			
 478163	11499791	Surau Syurfatul Jannah		
+478314	11475661	Masjid Kampong Birau		Jalan Lamunin، Bandar Seri Begawan
 479031	11461894	Masjid Kampong Penabai		
 479557	11490999	Masjid Al-kurnia		
 479905	11482782	Kampong Pengkalan Batu Mosque		
@@ -67,44 +100,63 @@
 480492	11476457	Masjid Pengiran Anak Isteri Pengiran Anak Sarah		
 480505	11464514	بالي عبادة كمفوڠ سڠكاري		
 480647	11466207	Hassanal Bolkiah Mosque		
+480931	11485379	Masjid Kg Junjongan		Kg Junjongan، Pangkalan Batu
 481056	11485433	Masjid As-Salaam		Kampong Junjongan
-481374	11464951			
+481374	11464951	Pengiran Anak Haji Mohammed Alam Mosque		
 481556	11474852	Masjid Kampong Sinaut		
 481600	11472629	Masjid Haji Abdul Azim		
 481656	11466278			
 481698	11465612			
 481838	11469343	Masjid Kampong Keriam		Jalan Tutong
+481949	11491262	Masjid Kg Lumapas		Kg Lumapas، Lumapas
 481994	11466391			
 482006	11481579	Masjid Jefri Bolkiah		Jalan Kecil Perkuburan Lintang، Kampong Batong
 482322	11494777	Masjid Kampong Kasat		
 482343	11490729	Masjid Kampong Lumapas		Jalan Junjongan، Kampong Lumapas
-482869	11472748			
+482869	11472748	Masjid Ar-Rahim Kampong Bukit Panggal		
 482951	11484538	Masjid Kampong Masin		
 483401	11497536	Masjid Kampong Putat		
 483542	11467367	Masjid Kampong Penanjong		
+483682	11467633	Masjid Kg. Penanjong Tutong		Kg Penanjong، Pekan Tutong
 484315	11479394			
+484357	11479507	Masjid Kg Kupang		Keriam
 484743	11487100	Masjid Kampong Bengkurong		
+484802	11470055	Surau Al-Hikmah		Keriam
 485166	11482325	Masjid Pehin Khatib Abdullah	مسجد ڤيهين خطيب عبدالله	
+485171	11488985	Kg Bunut Mosque, Bandar Seri Begawan, Brunei Darussalam		Bandar Seri Begawan
 485263	11488653	Masjid Kampong Bunut	مسجد کمڤوڠ بونوت	
 485280	11495547	Masjid Yayasan Sultan Haji Hassanal Bolkiah		
 486107	11486285	Masjid Duli Raja Isteri Pengiran Anak Damit		Jalan Bebatik Kilanas
 486384	11484526	Masjid Pengiran Muda Abdul Mateen		
 486782	11481421	Masjid Paduka Seri Begawan Sultan Omar Ali Saifuddien		
 487029	11486285	Masjid Kampong Kilanas		
-487257	11495437			
+487192	11484678	Masjid Sengkurong		Sengkurong
+487257	11495437	Masjid Kampong Pintu Malim.		
+487274	11484660	Surau Kg Mulaut		Sengkurong
 487311	11494502	Masjid Perdana Wangsa Haji Mohammad		Jalan Tarap Bau، Tarap Bau
+487600	11495420	Malim Albab Mosque		Pintu Malim، Bandar Seri Begawan
+487677	11486018	Masjid Kg.kilanas		kg kilanas، Bandar Seri Begawan
 487983	11494415	Masjid Al-Muhtadee Billah		
 488146	11487568	Masjid Jubli Perak Sultan Haji Hassanal Bolkiah		
 488274	11493275	Masjid Duli Pengiran Muda Mahkota Pengiran Muda Haji Al-Muhtadee Billah		
+488499	11480347	Masjid PeKA		Kampung Kulapis، Sengkurong
 488606	11497313	Masjid Kampong Pelambayan		
 488693	11494448	Musholla Haji Abas Sulaiman		
 488771	11490068	Masjid Kampong Beribi		Jalan Bunga Jasmin
 488834	11484201	Masjid Sultan Sharif Ali		
+488914	11494289	Al-Muhtadee Billah Mosque		Kg Sg Kebun، Bandar Seri Begawan
 488942	11493920	Masjid Omar 'Ali Saifuddien		Jalan Masjid Omar Ali Saifuddien، Bandar Seri Begawan
+489030	11484943	Masjid Tanjong Bunut		Sengkurong
 489129	11493165			
+489187	11494537	Jame Asr Hassanil Bolkiah Mosque, Bandar Seri Begawan, Brunei		Sultan Hassanal Bolkiah Hwy, Kampung Kiarong، Bandar Seri Begawan
+489189	11491055	Masjid Kampung Beribi		Bandar Seri Begawan
 489269	11485382	Masjid Ar-Rahman	مسجد الرحمن	
+489306	11493500	Surau RIPAS		Bandar Seri Begawan
+489344	11491291	Surau Balai Polis Diraja Brunei, Jabatan Perkhidmatan Awan		Kiarong، Bandar Seri Begawan
 489798	11492191	Jame'Asr Hassanil Bolkiah Mosque		
+489842	11492476	Jami Asr Hassanal Bolkiah Mosque, Kiulap		Bandar Seri Begawan
 489858	11484850	Balai Ibadat Perumahan Baitul Mal		
+489995	11492281	Jame Asr Mosque, Brunei Darussalam		Bandar Seri Begawan
 490018	11489564	Balai Ibadat Kampong Mata-Mata		
 490046	11488810	Masjid Kampong Perpindahan Mata-Mata		Jalan Seri Setia Satu
 490116	11490136	Balai Ibadat Persekutuan Pengakap		
@@ -112,11 +164,16 @@
 490131	11491343	Surau Asrama Putera		
 490214	11492884	Surau		
 490469	11491874	Surau Pasar Pelbagai Barangan Gadong		
+490505	11491365	Surau, UNISSA		Bandar Seri Begawan
 490534	11497961	Masjid Kampong Belimbing		Jalan Subok
+490559	11491701	Surau The Mall Gadong		The Mall، Bandar Seri Begawan
+490673	11491568	Jame’ Asr Hassanil Bolkiah Mosque		Bandar Seri Begawan
 490699	11490366	Surau Polis Gadong		
 490841	11499900	Masjid Serdang		
+490978	11492486	Masjid Jamie Omar Alie Syaefuddien		Bandar Seri Begawan
 491809	11493601	Masjid Ash-Shaliheen		Jalan Perdana Menteri، bandar seri begawan
 492170	11488971	Masjid Pengiran Muda 'Abdul Malik		
+492468	11493227	Surau Bomba Dan Penyelamat		FR HQ، Bandar Seri Begawan
 492711	11493516			
 493158	11493188	Masjid Sufri Bolkiah		Jalan Dato Haji Ahmad
 493329	11495163	Masjid Kampong Pulaie		Jalan Pulaie
@@ -125,11 +182,18 @@
 493542	11483676			
 493690	11483377	Surau		
 493913	11484274	Masjid Al-Ameerah Al-Hajjah Maryam		
+493967	11493996	Masjid Ash Shalihin		Bandar Seri Begawan
 494042	11493911			
-494057	11483614			
+494057	11483614	Surau Jerudong Park		
 494396	11493386	Surau Lapangan Terbang Antarabangsa Brunei Darussalam		
 494504	11494488	Masjid Mohammed Bolkiah		
+494649	11495511	Surau MTSSR by Krul Hr		172 Jalan Muara، Bandar Seri Begawan
+494662	11482697	Masjid Jerudong		Brunei Muara، Sengkurong
+495000	11485001	Masjid Jerudong		Brunei Muara، Sengkurong
 495001	11483082			
+495096	11491907	Surau Al-Barakah		Rimba Hwy، Bandar Seri Begawan
+495111	11490687	Surau Tentera Udara Di Raja Brunei		Kg Rimba، Bandar Seri Begawan
+495114	11492018	Surau Tentera Udara Di Raja Brunei		Kg Rimba، Bandar Seri Begawan
 495418	11495507	Masjid Suri Seri Begawan Raja Pengiran Anak Damit		
 496477	11497646	Masjid Kampong Sungai Hanching		
 496867	11494475	Masjid Lambak		

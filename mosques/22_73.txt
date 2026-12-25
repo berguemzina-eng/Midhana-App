@@ -1,9 +1,57 @@
+2205159	7312016	Jumma Masjid Karjan		Karjan
+2213487	7342432	Talavpura Masjid		Dabhoi
+2213745	7341768	Hazrat Mahmudmiya Roshanmiya Yadullahi Masjid		Dabhoi
+2213929	7342016	Jama Masjid		Dabhoi
+2228618	7314469	Moti Masjid		Nr، Vadodara
+2228732	7315130	Ajmeri Masjid		Tandalja Rd، Vadodara
+2228763	7315291	Chistiya Masjid		Vadodara
+2229430	7321534	Sheikh Harun Pir Badi Masjid		Wadi Moti Voharawad، Vadodara
+2229612	7321389	Badi Masjid, Baroda		Vadodara
+2229735	7321287	Sulaimani Masjid		Vadodara
+2229738	7321069	Taj Masjid		Vadodara
+2229884	7320383	Akbari Masjid		8, Rajmahal Rd، Vadodara
+2229910	7320628	Zakariya Masjid		Lehripura New Rd، Vadodara
 2229947	7319590	Khane Rafaiya Masjid		
 2229947	7321040	Jumma Masjid		
+2230006	7321391	Nagina Masjid		Panigate Rd، Vadodara
+2230007	7321520	Panigate Darwaja Wali Masjid		Darwaja Wali Masjid, 3, Panigate Rd، Vadodara
 2230105	7322615	Masjid E Raza		
+2230125	7321441	Limwali Masjid		Bhadra Kacheri Rd، Vadodara
+2230349	7321051	Champaner Darwaja Masjid		Vadodara
+2230491	7321217	Minara Masjid		B-364، Vadodara
 2230522	7321329	HAZRAT JORAVER PEER DARGAH [VAZAHAT HUSSAIN BAWA SAHEB]		hazrat Joraver peer Dargah sharif marg، vadodara
-2230602	7318077			
+2230602	7318077	Muraad Shaheed Masjid		
+2230644	7323707	Masjid E Ibrahim		Ajwa Road, Rampark Society, Bapod، Vadodara
+2230757	7323471	Taiyebi Masjid		Taiyebi Park Society, behind Ajwa Rd، Vadodara
+2230983	7323302	Sunni Gaushiya Masjid		b, 44, Bahar Colony Rd، Vadodara
+2231280	7323538	Burhani Masjid		Bahar Colony, Sayaji Park Society، Vadodara
 2232226	7319023	Nani Masjid		"Abbas Tyabji Rd, Umang Society, Jayesh Colony, Fatehgunj"، Vadodara
 2232280	7318964	Badi Masjid		"Abbas Tyabji Rd, Jayesh Colony, Fatehgunj"، Vadodara
-2248183	7319682			
+2237255	7322013	Masjid E Imam Ahemad Raza		Dena village Vadodara، Baroda
+2238028	7300473	Al Fazal Masjid		Anklav
+2243939	7333327	Jumma Masjid		Halol - Vadodara Rd، Vaghodia
+2248183	7319682	Shahi Jama Masjid		
+2248376	7353208	Sahar Ki Masjid		Halol
+2248590	7353710	Kevada Masjid, Champaner		Halol
+2248902	7351493	Cenotaph of Kevada Masjid		Halol
+2248922	7353369	Kevada Masjid, Champaner		Halol
+2249406	7352996	Nagina Masjid		Halol Taluka
+2251806	7312632	Nagina Masjid		Savli
+2253983	7321843	Sunni Madina Masjid - Gothda		SH 63، Savli
+2254556	7306707	Sarsa Mosque		Anand Sub-District
+2260454	7346193	Jumma Masjid Kalol		Kalol
+2276453	7361498	Fatema Masjid		23, Lilesra Rd، Godhra
+2276724	7360073	Masjid e Aqsa		vejalpur road, Saatpul Rd، Godhra
+2276874	7360973	Jamali Masjid		Godhra
+2277065	7360104	Masjid Zakariya		Godhra
+2277295	7361341	Al Masjid Ul Burhani		Godhra
+2277353	7360549	Rabbani Masjid		UMARJI COMPLEX, 7/927, Vejalpur Rd, near RABBANI MASJID، Godhra
+2277425	7361733	Nagina Masjid		B/h. Police Chowki No.1,، Godhra
 2277433	7361610	Imam Khan Masjid		"Saraf Bazar Road, Nr. Police Chowki No. 1"، Godhra
+2277453	7361178	Rani Masjid		Molana Azad Rd, near Rani masjid، Godhra
+2277613	7361298	Jahur Pura Jumma Masjid		Godhra
+2277688	7360091	Masjid MIM		Signal Faliya, Dakor Rd، Godhra
+2295077	7363103	Gajnavi Masjid		Station Road، Shehera
+2295601	7333456	Madina Masjid		Vijay Cinema RD، Balasinor
+2295884	7333200	Jumma Masjid		Balasinor
+2295890	7333389	Talav Darwaja Masjid		Balasinor

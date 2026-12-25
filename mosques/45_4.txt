@@ -1,8 +1,12 @@
 4525345	467036	Mosquée du Zodiaque		
+4537053	478965	CIMG Péage Hicret Camii		73 Rue du Bois Pilon، Le Péage-de-Roussillon
 4537563	480403	El-Hidaya		
 4538859	431779	Lieu de culte		
+4541800	438789	Mosquée - Mémorient		31 Rue du Mont، Saint-Étienne
+4541938	439302	Mosquée Al Houda Saint Etienne		21 Rue Joseph Pupier، Saint-Étienne
 4542505	438308			Rue de la Vierge
 4542724	438362	Mosquée Bilal		
+4542831	441518	Mosquée Montchovet		85 Rue le Corbusier، Saint-Étienne
 4543498	438233			
 4543506	437553	Mosquée El-Fattah		Rue Calixte Ploton، Saint-Etienne
 4544016	437730			
@@ -12,6 +16,9 @@
 4547147	440332	Mosquée de Montreynaud		Saint-Étienne
 4547209	450531	Mosquée Attaqwa de Saint-Chamond		Rue de Saint-Étienne، Saint-Chamond
 4547926	452130	Mosquée de la communauté islamique Millî Görüş		
+4552071	459795	Mosquée Attawba		26 Bd des Provinces، Rive-de-Gier
+4552488	427765	Mosquée d'Andrézieux-Bouthéon		26 Rue Edouard Branly، Andrézieux-Bouthéon
+4552772	461269	Mosquée Salam		26 Rue Claude Drivon، Rive-de-Gier
 4552876	487432	Mosquee Hamza		
 4554256	486069	Mosquée Tawba		
 4559151	407251	Association culturelle turque		Rue de Saint-Anthème، Monbrison
@@ -21,6 +28,8 @@
 4567054	486250			
 4568646	493620	Grande Mosquée de Saint-Priest		Rue des Lys
 4569106	487396	Bilal		
+4569216	486370	Mosquée clochettes		rue de la rochette، Saint-Fons
+4569249	481079	Grande Mosquée de Saint-Genis-Laval		1 Chem. des Platanes، Saint-Genis-Laval
 4569371	493224	Mosquée Ennour	مسجد النور	
 4569605	487746	"A.U.M.I ""Nour"""		
 4569697	490070	Mosquée Sunna		
@@ -34,12 +43,17 @@
 4572799	488601	Mosquée El-Houda		Rue Jules Froment، Lyon
 4572817	491469	Mosquée Omar		
 4573053	487679	Mosquée Ahl Al Hadith		
+4573544	483788	Mosquée de Gerland		64 rue Clément Marot، Lyon
 4573684	489013	Mosquée Badr Eddine		
+4573914	484273	Mosquée Imam Malik de Gerland		8 /10 Rue Paul Massimi، Lyon
+4574252	482387	Mosquée Perrache - Confluence		63 rue Delandine، Lyon
 4574578	485020	Mosquée El Oulfa		
 4574731	492244	Mosquée de Bron		
 4575278	484492	Mosquée Mosaab Ibn Umaïr	مسجد مصعب ابن عمير	
 4575525	486684	Mosquée Es-salem		
+4575596	493810	Mosquee DITIB Lyon		72 Rue Paul et Marc Barbezat، Décines-Charpieu
 4575625	481220	Mosquée El Houda		
+4575698	484345	Mosquée Abou Bakr		Rue Gutenberg، Lyon
 4576077	492925	Amicale des Algériens de France		
 4576885	487519	Mosquée Errahma		
 4577116	490851	Mosquée Bendida		
@@ -49,7 +63,7 @@
 4577535	492625	mosquée		
 4577891	488928	Mosquée Othmane		
 4577994	491091	Grande mosquée de Vaulx-en-Velin		
-4578053	490580			
+4578053	490580	Grande Mosquée de Vaulx-en-Velin		
 4578829	479277	Mosquée Et-Tawba		
 4578880	485410	As Sakina		
 4581283	489804	Mosquée de Rillieux-la-Pape		Montée Castellane

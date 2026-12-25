@@ -1,16 +1,33 @@
+3912	11147335	Masjid As-Sajadah		Jl. As-Sajadah 1، Sintang
+4106	11147026	Masjid Ikhwanul Muslimin		Jl. BTN Cipta Mandiri 2، Sintang
 4889	11147141	Masjid Sudirman		
+5367	11148195	Masjid Baiturrahman		Jl. Pertamina، Sintang
+5760	11164085	Masjid Al Ittihad		Jl. Nanga Jetak، Sintang
+5970	11149521	Masjid Daarul Faizin		Jl. Stadion، Sintang
 5993	11147703	Surau Ash Shiffa		
 6150	11196950			
 6214	11102083	Nurul Sa'adah		
+6379	11151309	Masjid Darul Ulum		Sintang
 6394	11148638	Masjid Al Amin		
+6442	11148930	Masjid Al Amin		Jalan Lintas Melawi، Sintang
+6460	11151215	Masjid At taqwa Sungai Sawak		SUNGAI SAWAK، Sintang
+6481	11149495	Masjid Shirathul Jannah		Jl. Bhayangkara No.1، Sintang
+6888	11146739	Masjid Abu Bakar Markaz Al Islami		Sintang
 7032	11147806	Masjid Al-Karisar		
 7053	11148192	Surau Al-Mujib		
 7130	11149237	Surau Al-Fajar		
+7206	11146893	Masjid Shofiyah		Jl. Transito 2، Sintang
 7323	11148522	Surau		
+7435	11150720	Masjid Al Fajri		Jalan Dokter Wahidin, Sintang, Sungai Ana, Kec. Sintang، Sintang
 7620	11149209	Masjid Suhada1		
 7673	11148518	Masjid Al-Hikmah		
 7965	11143068	Masjid Mathali Ul Huda		
+8037	11150651	Masjid Darul Muttaqin		Jl. Alambana Wanawai، Sintang
+8180	11146979	Masjid Thoriqul Jannah		Jl. Pangsuma، Sintang
+8235	11148972	Masjid Jami' Sultan Nata		Jl. Bintara، Sintang
 8250	11147767	Masjid Ar Naazhirin		
+8704	11150462	Masjid Miftahul Jannah		Jl. Mensiku Jaya، Sintang
+9562	11155881	Masjid Al Mufidah		Jalan Husni Thamrin, Tanjung Puri, Tj. Puri, Kec. Sintang، Sintang
 10375	11106683	Masjid Al-Ikhlas		
 12935	11124145	masjid Sirajudin Belitang Dua		
 13409	11123696	Masjid Ar Rohman		
@@ -22,6 +39,9 @@
 20190	11150183			
 24350	11178929			
 26226	11178369			
+28686	11183920	Masjid Darul Mutaqin Sp1 Silat		Dusun Pelangi 03 Desa Sungai Sena Kecamatan Silat Hilir، Silat
+33782	11185989	Masjid Nurusalam Sp1		Setunggul
+34549	11185297	Masjid Darul Mutaqin		Dusun Pelangi 3، Silat Hilir
 74539	11196237			
 87238	11184513			
 96343	11189875			

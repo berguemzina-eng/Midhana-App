@@ -1,9 +1,13 @@
 3100994	7301499	دربار عالیہ وڑائچاں شریف چک نمبر 443 گ ب تحصیل سمندری ضلع فیصل آباد پاکستان		
 3101048	7301524	Darbar Warraich Shareef		Samundri
+3101670	7385000	Jamia Masjid Maryam Majeed جامع مسجد مریم مجید		Khajoor wala Bazar، Pattoki
+3102115	7312653	جامع مسجد غوثیہ محلہ ممتاز آباد تاندلیانوالہ		06، Tandlianwala
 3102135	7301642	جامعہ مسجد چک ۴۴۳ گ ب واڑآئچاں		
 3102214	7301906	مسجد چک ۴۴۳ گ ب واڑآئچاں		
+3103092	7313197	Jamia Masjid Shukat E Islam and Madrisa Anwar Ul Farid		Laari Adda Tandlianwala، Tandlianwala
 3107698	7358369			
 3108109	7365684	Megha Mosque 🕌		میگھا
+3108263	7395945	Jamia Masjid Huzoor Khwaja Ghareeb Nawaz		jamia masjid Hazoor khwaja Ghareeb Nawaz, Chisht Nagar Changa Manga، Changa Mang
 3113314	7346449	Darbar Sheikh Balawal		
 3115889	7340134			
 3116031	7329870			
@@ -14,6 +18,7 @@
 3118915	7340212			
 3119206	7339318			
 3120398	7348781			
+3124098	7303711	Jamia Masjid Quba		
 3124763	7399649			
 3125385	7305139			Nawan Pind، فیصل آباد
 3125392	7305370	Jamiya Muhammadi Masjid		Nawan Pind، فیصل آباد
@@ -21,20 +26,26 @@
 3125612	7305252			
 3126617	7314504	جماعت80 گ ب		
 3132044	7300035	Jamia Masjid Farooqia		
+3132194	7341146	Masjid Faizan E Hamza		Defance View Jaranwala، Jaranwala
 3133405	7304423	Islamia Mosque		Hari Singh Road، فیصل آباد
 3133466	7341860	مسجد مہتاب		جڑانوالہ
 3133696	7361983			
 3133779	7361849			
 3134056	7307803	Ibrahimi Masjid		فیصل آباد
+3134363	7306448	Jamia Masjid Ali Al-Murtazaجامع مسجد علی المرتضی		Masjid, Ali Road، Four Seasons Housing
+3135350	7342155	Minhaj Ul Quran Islamic center Jarranwala		Minhaj Ul Quran Islamic Center، تحصیل جڑانوالہ
+3136158	7314546	الحجت ٹرسٹ غازی جامع مسجد		P-82, Fatima (A.S) Street, Kareem Garden, Wali Block, Satiyana Road, Faisalabad،
 3136276	7306263	Masjid Al Harmain		Rana Aslam Road، فیصل آباد
 3136580	7302089	Jamia Masjid Ghosia Rizwia		Risalewala Road، فیصل آباد
 3136756	7306548	Asghari Rizvi Mosque Madrasah Amna Tul Banat		Alfalah Road، فیصل آباد
 3136791	7302217	جامع مسجد	مسجد جامع	Risalewala Road، فیصل آباد
+3136898	7308313	جامع مسجد بہار محمدی		Street 5، تحصیل فیصل آباد شہر
 3137087	7306552	Jamia Mosque Siddiqia Peoples Town		فیصل آباد
 3137144	7303387	Markazi Jama Masjid Gulshan e Iqbal		Boulevard Road، فیصل آباد
 3137209	7307304	مسجد بلال		Samundari Road، فیصل آباد
 3137234	7308224	Jamia Masjid Muqadis Ahle Hadith		SandhuTown Road، فیصل آباد
 3137312	7312470	Mian Masjid Tech Town		
+3137337	7308387	Taj Dare-Madina Masjid Iron Market		D type Gole Chok Near iron Market، Faisalabad
 3137340	7306537	Fatima Mosque		Street 1، فیصل آباد
 3137347	7307954	Yara Ghar Masjid		SandhuTown Road، فیصل آباد
 3137476	7306827	Namra Mosque		Street No. 3 Satellite Town
@@ -52,34 +63,48 @@
 3138461	7306584	Gosia Masjid		Sana Ullah Road، فیصل آباد
 3138466	7307872			
 3138508	7307995	Jamia Masjid Ghosia		
+3138572	7308667	Jamia Masjid Gulzar e Madina Ahl e sunnat wal jamaat zulifqar colony		Jamia Masjid Madni Zulifqar Colony، Faisalabad
+3138652	7311898	Jamia Masjid Iffat		تحصیل فیصل آباد شہر
+3138668	7307674	Jamiah Masjid Rehmaan جامعہ مسجد رحمان		Ghausia Chownk, F block.\nAllama Iqbal Colony, Samundari Road.\n، Faisalabad
 3138686	7306729	مدنی مسجد		
 3138699	7306752	Madni Masjid		D Type Colony Road، فیصل آباد
 3138810	7307994	Jamia Masjid Umer		H Block، faisalabad
+3138833	7320256	جامعہ مسجد محمدیہ رضویہ مکو آنہ		Faisalabad
 3138900	7365823			
+3138906	7308991	Masjid-e-Zainab Imambargah Dar-e-Aoun o Muhammad Siddiqia Mill Colony		Raja Ghulam Rasool Nagar St#06 Pc#02، Faisalabad
 3138951	7306346	Saddiqia Masjid		D Type Colony Road، فیصل آباد
 3138975	7307852	Jamia Masjid Hazoori		
 3139015	7306019	College Mosque		College Road، فیصل آباد
+3139054	7313070	جامعہ اسلامیہ محمدیہ		ستیانہ روڈ نزد مچھلی فارم فیصل آباد، Faisalabad
+3139119	7320017	Jamia Masjid Ghosia street 1, Makkuana		st#1، تحصیل فیصل آباد صدر
 3139212	7309226	Usmania Majid		
 3139234	7306413	کالج مسجد		کالج روڈ، فیصل آباد
 3139359	7307005	Masjid Quba Ahl e Hadees		College Road، فیصل آباد
 3139376	7307148	بغدادی مسجد		کالج روڈ، فیصل آباد
 3139590	7310109	Jamia Masjid Sabria		Main Blvd، فیصل آباد
 3139611	7309128	Al Masoom Masjid		
+3139646	7312322	Jamie Masjid Hussain		Street no 01، Faisalabad
 3139693	7309195	Noorani Masjid		
+3139724	7310749	Muhammadi Masjid Muhammadabad		Muhammadi Masjid Muhammadabad، Faisalabad
 3139732	7309330	Rasoolia Masjid		
+3139753	7310266	Makki masjid garden colony		تحصیل فیصل آباد شہر
 3139773	7309570	Qadria Masjid		
 3139860	7309628			
+3139884	7301666	Masjid Raza-e-Habib		Chak no 220 RB Baboo Wala Jhang Road
 3139949	7309551			
 3139949	7310129	Jamia Masjid Aqsa Ahl Hadees		Main Blvd، فیصل آباد
 3139980	7309207	Usmania Masjid		
 3140211	7311119	Masjid Khizra		Imam Hussain Road، فیصل آباد
 3140243	7310206			
+3140326	7303936	Masjid Zakariyya		D block Gulfishan colony
 3140377	7310887	Bustan e Zahra Imam Bargah		Imam Hussain Road، فیصل آباد
 3140402	7309746			
 3140427	7307312	Jamia Masjid Akbari Rizvi		Dijkot Road، فیصل آباد
 3140447	7313461	Lal Masjid		Jaranwala Road، فیصل آباد
 3140480	7307806	مسجد بلال		Fatima Jinnah Road، فیصل آباد
 3140505	7310720	Judi Masjid		Main Blvd، فیصل آباد
+3140519	7303580	Norani Masjid Shadab Colony		Main road shadab colony، Faisalabad
+3140615	7306810	مرکزی سنی رضوی جامع مسجد و آستانہ عالیہ محدث اعظم پاکستان		Jhang Bazar، Faisalabad
 3140637	7307276	Mubarik Masjid		Dijkot Road، فیصل آباد
 3140655	7304079	Minhaj ul Quran		Gulfishan Colony Road، فیصل آباد
 3140667	7307685	Sonahri Masjid		Nishtar Road، فیصل آباد
@@ -100,6 +125,8 @@
 3141199	7306763	Jama Masjid Purani Sabzi Mandi		Old Grand Market Road، فیصل آباد
 3141236	7311703	Jamia Masjid Kohinoor		Jaranwala Road، فیصل آباد
 3141246	7304824	Ayesha Sardar Masjid		Liaqat Town
+3141268	7304994	Ayesha Jamiya Masjid		Liaqatabad #2 Street #7 FAISALABAD، Faisalabad
+3141271	7307521	Faisal Masjid Faisalabad		Faisal Market, Dijkot Rd، تحصیل فیصل آباد شہر
 3141377	7307442	Jamay Masjid Jhang Bazar Chowk		Dijkot Road، فیصل آباد
 3141384	7304079	Al Kareem Mosque		
 3141474	7307092	Masjid Qadria		
@@ -110,28 +137,42 @@
 3141579	7307521	Markazi Sunni Rizvi Jammia Masjid		Jhang Bazar، فیصل آباد
 3141617	7307183	Markazi Imam Bargah		Imam Bargah Road، فیصل آباد
 3141630	7309148	Jama Masjid Akbar		GTS Chowk، فیصل آباد
+3141647	7306066	Naseem E Madina Masjid		Plot 239، تحصیل فیصل آباد شہر
 3141662	7312179	جامع مسجد	مسجد جامع	شفیق روڈ، فیصل آباد
+3141670	7308330	Jamia Masjid Arfia Minhaj Ul Quran Ghousia Town		Jamia Masjid Arifia Minhaj-Ul-Quran, Ghousia Town, Faisalabad، Shah Faisalabad
 3141725	7312131			فیصل آباد
 3141790	7306901	GC University Mosque		Bakar Mandi link Road، فیصل آباد
 3141903	7305945	فاروقی مسجد		فیصل آباد
 3141935	7313630	Fatima u Zahra		Street 4-B، فیصل آباد
 3141943	7308730	جامع مسجد	مسجد جامع	M A Jinnah Raod، فیصل آباد
+3141981	7307978	Markazi Jamia Masjid (Katchery Bazaar) Faisalabad		تحصیل فیصل آباد شہر
 3142009	7308255	تحصیل ولی مسجد		سرکلر روڈ، فیصل آباد
 3142013	7307375	Goal Masjid		Narwala Road، فیصل آباد
+3142017	7306689	Masjid Abutrub		612 Jinnah Colony، Faisalabad
 3142021	7305971	جامع مسجد		فیصل آباد
 3142022	7304328	Jamia Masjid Bukhari Shah Ilyas Park		Bakar Mandi Road، فیصل آباد
 3142054	7307054	Ayesha Masjid Jinnah Colony		Outer Ring، فیصل آباد
 3142106	7306249	Jama Masjid Baghdadi Gulberg		Gulberg Thana Road، فیصل آباد
 3142113	7307630	Thana Kotwali Masjid		Kotwali Road، فیصل آباد
 3142126	7308276	تحصیل مسجد		فیصل آباد
+3142159	7306860	Masjid Abuturab Jinah Colony		Faisalabad
 3142223	7311890	فیضانِ مدینہ		فیصل آباد
+3142224	7311629	Masjid Abu Huraira		Susan Road، تحصیل فیصل آباد شہر
 3142242	7311871	Faizan E Madina		Susan Road، فیصل آباد
 3142367	7305640	Jamal e Medina		Gulberg Road، فیصل آباد
+3142398	7307557	Muhammadi Masjid		Main Bazar, Chak 204 RB, East Canal Road، Faisalabad
+3142417	7305996	Jamia Masjid Gulzar-e-Madina		Muhammad pura، Faisalabad
+3142426	7316305	Jamea Masjid Fatima Tu Zahra 208 Rb Faisalabad		CHAK Number 208 RB، Faisalabad
+3142473	7310839	Muhammadi Jamia Masjid		50، Faisalabad
+3142522	7314771	Jamia Masjid Bilal		
 3142587	7312445	Masjid Quba		Akram Shaheed Road، فیصل آباد
 3142720	7312909	Jamia Masjid Tauheed		Imran Road
+3142727	7308796	Masjid Thandi Khoowali		Masjid Thandi Khoowali، Pakistan
 3142734	7387904			
 3142790	7308465	Jinnah Masjid		Club Road، فیصل آباد
 3142829	7313027	Al-Madina Quran Academy		Imran Road
+3142876	7310558	جامع مسجد خدیجہ		Faisalabad
+3142889	7305434	Noorani Masjid Raja Colony		Faisalabad
 3142941	7387721			
 3142955	7311870	Masjid Habiba Hanfia		West Canal Road، فیصل آباد
 3142963	7311326	ALLAH WALI MASJID		
@@ -140,16 +181,25 @@
 3143032	7313048	Maryam Masjid		
 3143098	7311527	Rasool Masjid		Rasool Masjid Road، فیصل آباد
 3143206	7308309	مسجد بلال		Bilal Road، فیصل آباد
+3143222	7305276	Jamia Masjid Hanfia		تحصیل فیصل آباد شہر
+3143321	7302732	Jamia Masjid Al Huda		Garden Town.، Faisalabad
 3143350	7355072			
 3143373	7309291			Faisalabad - Sargodha Road، فیصل آباد
 3143450	7354989			
+3143482	7309549	توحیدیہ مسجد ہجویری ٹا ؤن		جعفری چوک نزد ملت روڈ، Faisalabad
 3143501	7312809	Jamia Masjid Khurshid Ismail		East Canal Road، فیصل آباد
+3143608	7304174	مرکز اہلسنت مرکزی جامعہ مسجد غوثیہ صابریہ		Haji Saddique Rd، تحصیل فیصل آباد شہر
+3143657	7310242	Jamia Masjid Usmania		Chibban Rd، تحصیل فیصل آباد شہر
 3143778	7303820	Anwari Masjid		578 A block G M Abad، فیصل آباد
 3143808	7308305	Jamia Masjid DPS		
+3143812	7304755	Goal Jamia Masjid Ghulam Muhammad Abad Faisalabad		Faisalabad
+3143973	7309592	Jamia Masjid Abu Hurairah FSD		Jamia Masjid Abu Hurairah, Block G Gulistan Colony, Faisalabad، Faisalabad
 3144122	7304476	Goal Masjid		Main Roundabout، فیصل آباد
 3144191	7351857			
 3144279	7310674	Masjid Niaz		Tahir Road، فیصل آباد
 3144333	7309965	Main Masjid		Raja Road، فیصل آباد
+3144570	7309533	Ayesha Masjid		Millat Road Faisalabad، Faisalabad
+3144862	7315190	Masjid Um Ul Qura		Canal Road Raza Town، Faisalabad
 3144882	7309467	Bahar e Madina Mosque		
 3144912	7316840			
 3144997	7331904			
@@ -157,7 +207,9 @@
 3145052	7309309	Crescent Mill Mosque		
 3145054	7356470			
 3145069	7311223	Jamia Masjid Alfalah		Lahore Sheikhupura Faisalabad Road، فیصل آباد
+3145321	7310749	جامع مسجد الکبیر		Jamia Salfia Rd، تحصیل فیصل آباد شہر
 3145542	7308654	PMC Hostel Mosque		Faisalabad - Sargodha Road، فیصل آباد
+3145691	7315847	Grand Mosque Quba		Street، تحصیل فیصل آباد شہر
 3145916	7350150			
 3145949	7314818	Government Boys High School Masjid		Faisalabad-Sheikhupura-Lahore Road، فیصل آباد
 3145950	7316846	Marabah Jamia Masjid		West Canal Road، فیصل آباد
@@ -166,13 +218,18 @@
 3146126	7318794	Jamia Masjid Hanfia		East Canal Road، فیصل آباد
 3146261	7318934	Madni Masjid Gattwala		East Canal Road، فیصل آباد
 3146320	7314754	University Masjid		
+3146437	7306833	Tableegi Markz Ismail Masjid		Faisalabad
+3146460	7306964	Masjid Ismaeel Tablighi Markaz		Masjid, Masjid Ismail Rd، تحصیل فیصل آباد شہر
 3146774	7325458	University Mosque		
 3146915	7320646	Jamia Mashid Allah Wali 199 RB Fakharabad		Faisalabad-Sheikhupura-Lahore Road، فیصل آباد
 3147212	7329969			
 3147275	7345939			
 3147321	7368242			
 3147342	7370005			
+3147404	7313955	Jamia Masjid Faizan-e-Taiba		تحصیل فیصل آباد شہر
+3147657	7308281	Norani Masjid Ali Town		Norani Masjid Rd، تحصیل فیصل آباد شہر
 3148195	7359523	آدهن		
+3148333	7306414	Jamia Masjid Arfia Minhaj Ul Quran Ghousia Town		Jamia Masjid Arifia Minhaj-Ul-Quran, Ghousia Town, Faisalabad، Shah Faisalabad
 3148512	7328922			
 3148602	7371147			
 3148995	7324967	masjid		
@@ -181,6 +238,7 @@
 3149145	7350155			
 3149295	7310368	Jamia Masjid Khizra		Millat Road، فیصل آباد
 3149369	7311543	جامع مسجد	مسجد جامع	
+3149611	7310747	Jamia Masjid Al-Syeda Al-Aminah		Millat Rd، تحصیل فیصل آباد صدر
 3149842	7363769	جامع مسجد		
 3149956	7321645	جامع مسجد	مسجد جامع	West Canal Expressway، فیصل آباد
 3150297	7333168	masjid		
@@ -220,10 +278,12 @@
 3157159	7348728	Jamia muhammadia ahle hadis		
 3157238	7348405			
 3157597	7348286			
+3157760	7358993	Bulleh Shah Masjid		Kanwanwali Chak No. 166, Tehsil Shahkot District Nankana Sahib، Kanwanwali
 3157814	7348065			
 3158381	7351923			
 3158406	7353512			
 3158776	7354459	Suraj Masjid		
+3158894	7359813	Sunni Razvi Markazi Jamia Masjid		Allama Muhammad Shafi Chowk، تحصيل شاہ کوٹ
 3159261	7380242			
 3159363	7384437			
 3159822	7385112			
@@ -241,6 +301,7 @@
 3169205	7323488			
 3169301	7323276			
 3170081	7357913			
+3170326	7396663	Ali Masjid Sheikhupura		Imam Bargah Bait ul Huzzan Mahalah Jahangirabad, Islahudin Road Sheighupura Paki
 3170975	7399992	Dar-ul-Uloom Zia-ul-Quran		Sheikhupura - Sargodha Road، Sheikhupura
 3171068	7399493	Habib Colony Masjid		Gujranwala-Shaikupura Road، Sheikhupura
 3171103	7398525	Gala Mandi Masjid		Sheikhupura - Sargodha Road، Sheikhupura
@@ -251,12 +312,15 @@
 3171297	7396910	مسجد		شامی روڈ، شیخوپورہ
 3171326	7399276			Sheikhupura - Sargodha Road، Sheikhupura
 3171391	7399652	Norani Lasani Masjid		Gujranwala-Shaikupura Road، Sheikhupura
+3171525	7337710	Jamia Masjid Sangla Hill		تحصيل سانگلہ ہل
 3171775	7395355	Jama Masjid Raza		Sheikhupura - Sargodha Road، Sheikhupura
+3171889	7396947	Bait ul Mukarram Jamiah Masjid and Madrisat ul Madina		Malik Anwar Rd، تحصیل شیخوپورہ
 3171935	7300741			
 3171976	7394955			Sheikhupura - Sargodha Road، Sheikhupura
 3172412	7353282			
 3172659	7353400			
 3172945	7308629	Masjid		
+3175687	7383513	جامع مسجد بلال		جامع مسجد بلال, مریدکے روڈ، تحصیل شیخوپورہ
 3178322	7343680	Masjid Marh Balochan Station		
 3181765	7391645	Masjid Waris Shah		
 3181862	7391504	Sher Khan Masjid		
@@ -269,3 +333,4 @@
 3194694	7306723	ریحان مسجد		وحید ریحان روڈ، چھنی تاجہ ریحان
 3196715	7311295	مسجد سیال موڑ موٹروے سروس ایریا ساؤتھ		
 3197189	7311331	مسجد سیال موڑ موٹروے سروس ایریا نارتھ		
+3197958	7359985	Jamia Masjid Noorani		Mohalla Islamabad، Kaleke

@@ -1,30 +1,60 @@
+4000301	-7487088	Al-Nasr Mosque		500 Bridge St، Willingboro
+4001361	-7473269	Masjid Shuhada		2648 Route 206، Mt Holly
 4001370	-7493980	Bait Al Qayem Mosque		Conrow Road، Delran
+4001376	-7421735	Masjid Bilal		1733 Lakewood Rd U.S. 9 N، Toms River
+4002168	-7489516	Hamidiye Mosque		411 Beverly Rancocas Rd، Willingboro
+4003809	-7424379	Islamic Center of Ocean County		2116 Whitesville Rd، Toms River
 4006173	-7484797	Mosque		
+4009166	-7497828	Bensalem Jame Masjid		3560 Woodhaven Rd، Philadelphia
+4012538	-7490332	Faith Unity Islamic Center		5961 Bensalem Blvd، Bensalem
+4013693	-7473077	Alkhairia Islamic Center		200 S 2nd St، Fieldsboro
 4020759	-7482538	Masjid Mosque		
 4021583	-7401222	Islamic Center of Asbury Park		
+4022165	-7402483	Masjidul Bayaan		612 Ridge Ave، Asbury Park
 4022479	-7474307	Masjidut Taqwa		East State Street، Trenton
+4022557	-7474180	Masjid Taqwa /TCLC		1001 E State St، Trenton
 4022793	-7477929	Istijabah Masjid		Montgomery Place، Trenton
 4022878	-7475854	Masjid As Saffat		Oxford Street، Trenton
 4023445	-7475643	Masjid Al Uthaymeen		East Paul Avenue، Trenton
+4024824	-7478619	Islamic Center of Ewing		685 Parkway Ave، Ewing Twp
 4025605	-7427948	Dibra Community Center of New Jersey		
+4026991	-7479971	Islamic Center Of Ewing		Ewing Twp
+4034658	-7443356	Monroe Islamic Center		200 Buckelew Ave، Jamesburg
+4037008	-7414960	Masjid Al Aman		496 Red Hill Rd، Middletown
 4038418	-7434289	Bait-ul-Hadi Mosque		South Street، Old Bridge
 4038783	-7457114	Islamic Society of Central Jersey		US-1، Monmouth Junction
 4041467	-7444370	Al-Masjid al-Zainee		Dunhams Corner Rd، East Brunswick Township
+4041530	-7441052	Islamic Center of East Brunswick		402 New Brunswick Ave، East Brunswick
+4045080	-7423888	Islamic Center of Old Bridge		205 State Route 35، Keyport
+4045138	-7438281	Islamic Center of South River at Darul Arqam		8 Thomas St، South River
 4045764	-7430381	Masjid Sadar & Community Center		Ernston Road، Parlin
 4046154	-7447754	New Brunswick Islamic Center		Livingston Avenue، North Brunswick Township
+4049278	-7446904	Muhammad Mosque #85		610 Hamilton St، Somerset
+4050804	-7486232	Islamic Center of Hunterdon County		1 E Main St، Flemington
+4051344	-7485825	Islamic Center of Hunterdon County		1 E Main St، Flemington
 4052959	-7446852	Muslim Center of Middlesex		
 4052986	-7431522	Muslim Community of New Jersey (MCNJ)		South 2nd Street، Fords
 4053097	-7451425	Masjid-e-Ali	مسجد علي	Cedar Grove Lane، Somerset
 4055134	-7443325	Iqra Academy		
 4056633	-7438843	Masjid Al-Wali		
+4057069	-7422528	Masjid Qubaa		70 Essex St، Carteret
 4058253	-7421508	Masjid Al-Islam		Roosevelt Avenue، Carteret
+4060077	-7400075	Masjid Noor Ul Quran		2030 Bath Ave، New York
 4060234	-7400270	MAS Youth Center		Bath Avenue، Brooklyn
+4060356	-7400598	Zia-Ul-Karam Islamic Center		1808 Bath Ave، New York
+4060501	-7400757	Zia-ul- Karan Islamic Center		1723 Bath Ave، Brooklyn
+4060654	-7443269	Masjidullah Plainfield		321 Grant Ave، Plainfield
 4060968	-7414740	Masjid Al-Wadood		
+4061012	-7400175	Masjid Bait ul Karam Brooklyn - ZUFNA, Inc		8140 New Utrecht Ave، Brooklyn
 4061119	-7408745	Muslim Majlis of Staten Island		
 4061641	-7462707	Al Falah Islamic Center		
+4061747	-7408358	Masjid Ramatillah (Nigerian Muslims Community of Staten Island, Inc)		36 Hardy Street، Staten Island
 4061814	-7402929	Bay Ridge Islamic Center		5th Avenue
+4062333	-7403000	Masjid Al-Rahman		333 86th St، New York
+4062350	-7416735	Al Noorani Islamic Center		625 South Ave، New York
 4063049	-7402835	South Brooklyn Islamic Center		
 4063049	-7402195	Bakhit Islamic Center		
+4063051	-7427085	Al Mustafa Masjid		700 W St Georges Ave، Linden
 4063373	-7402069	Islamic Society of Bayridge		
 4063475	-7408608	Albanian Islamic Cultural Center		Victory Boulevard
 4063522	-7407639	Staten Island Islamic Masjid		
@@ -34,29 +64,78 @@
 4063801	-7416193	Noor Al-Islam Society		
 4063981	-7407760	Masjid Al-Ihsan		
 4064248	-7400191	Al - Mustafa Islamic Center		8th Avenue
+4064391	-7425795	Masjid Ibn Taymiyah		635 E St Georges Ave، Roselle
 4064581	-7401717	MCC Brooklyn		3rd Avenue
 4064596	-7401683	MCC Muslim Womens Center		
+4066243	-7411181	Bayonne Masjid and Community Center		109 E 24th St، Bayonne
+4066257	-7421485	Masjid Al-Hadi		9 Broad St، Elizabeth
 4067284	-7424425	Muslim Community Center of Union County (MCCUC)		Magie Avenue، Elizabeth
+4067659	-7421466	Masjid Darul Islam		602-616 Salem Ave، Elizabeth
+4069728	-7409308	Masjid Bilal		24 Martin Luther King Dr، Jersey City
+4070069	-7428664	Islamic Center Of Union County		2372 Morris Ave، Union
+4070102	-7409029	Masjid Bilal		24 Martin Luther King Dr، Jersey City
+4070722	-7421768	Masjid Baytul Khaliq		214 Chancellor Ave، Newark
 4070819	-7400507	Masjid Manhattan		Cliff Street، New York
-4071841	-7404325			
+4070914	-7408114	Masjid Muhammad		297 Martin Luther King Dr، Jersey City
+4070938	-7400702	مسجد العياش		123 William St، New York
+4071070	-7422422	Masjid Ibrahim		392 Chancellor Ave، Newark
+4071238	-7420442	United Muslim Inc./Masjid Ash-Shifaa		922 Bergen St، Newark
+4071686	-7406931	Islamic Center of Jersey City		17 Park St، Jersey City
+4071750	-7407296	Masjid Al-Iman		598 Communipaw Ave، Jersey City
+4071841	-7404325	Sunni Rizvi Jamia Masjid		
 4072276	-7406008	Muslim Federation of NJ		Montgomery Street، Jersey City
-4072975	-7421292			
+4072323	-7420872	Masjid Fallahee		675 Clinton Ave، Newark
+4072824	-7418002	Masjid Rahmah		483 Washington St، Newark
+4072975	-7421292	Masjid Al-Haqq		
+4073036	-7418229	Masjid Rahmah		657 Dr Martin Luther King Jr Blvd، Newark
 4073160	-7406638	Masjid Al-Salam Islamic Education and Information Center		John F. Kennedy Boulevard
+4073175	-7414046	Muhammad Mosque No. 25		498 Ferry St، Newark
+4073187	-7400060	Islamic Center of NYC		350 6th Ave، New York
 4073318	-7407178	Al-Tawheed Islamic Center		West Side Avenue، Jersey City
 4073485	-7417379	Islamic Center of Newark		
+4073921	-7423506	Masjid Bani Adam		656 Sanford Ave، Newark
+4073922	-7419432	Masjid Muhammad		257 South Orange Ave، Newark
+4074526	-7415784	Islamic Center of Harrison		301 Jersey St، Harrison
+4074777	-7419120	Masjid Taqwa Community Center Of New Jersey		Newark
+4074925	-7405505	Al-Hoda Islamic Center		3424 John F. Kennedy Blvd، Jersey City
 4075857	-7418922	NIA Masjid & Community Center		Roseville Avenue، Newark
-4076519	-7419538			North 18th Street، East Orange
+4076519	-7419538	Masjid Ashabul Yameen		North 18th Street، East Orange
+4076522	-7420634	Islamic Center of America-NJ		215 N Oraton Pkwy، East Orange
+4076622	-7499287	Islamic Center of Warren County		38 Kinnaman Ave، Washington
 4078125	-7402347	North Hudson Islamic Educational Center		Cottage Place، Union City
 4080952	-7421261	Masjid Al-Wadud		Bloomfield Avenue، Montclair
+4082441	-7421029	Islamic Center of Essex County		153 Park St، Montclair
 4083575	-7424704	Islamic Center of Verona		Grove Avenue، Verona
+4083799	-7427413	Islamic Center of Essex County		266 Bloomfield Ave، Caldwell
 4085735	-7477018	Islamic Society of North Jersey		US Hwy 46 W، Hackettstown
+4085973	-7417012	Islamic Center of Passaic County		259 Pershing Rd، Clifton
+4085976	-7435766	Islamic Center of Lake Hiawatha		280 US-46 #292، Parsippany-Troy Hills Twp
 4086642	-7404112			
+4086738	-7441521	Parsippany Masjid & Islamic Center		39 Littleton Rd، Parsippany
 4086957	-7411006	Albanian American Islamic Center		
 4087164	-7400139	Dar-ul-Islah		
+4087496	-7414220	Clifton Blue Mosque		392 Clifton Ave، Clifton
+4088085	-7438249	Islamic Center of Lake Hiawatha		63 N Beverwyck Rd، Lake Hiawatha
+4088444	-7404570	Bergen County Islamic Center		78 Trinity Pl، Hackensack
+4088618	-7404483	Bergen County Islamic Center - BCIC		Hackensack
+4088899	-7454984	Islamic Center Of Morris Count Y		235 E McFarlan St، Dover
+4089095	-7415277	Omar Mosque		501 Getty Ave، Paterson
+4089244	-7414003	مسجد الاقصى		Clifton
 4089263	-7414201	Ulu Cami		Knickerbocker Avenue، Paterson
+4089380	-7451985	Islamic Center of Morris County		1 Mannino Dr، Rockaway
+4089571	-7416320	Mevlana Mosque		291 Sussex St، Paterson
+4089697	-7415843	Omar Mosque		297 Getty Ave، Paterson
 4089954	-7440821	Jam E-Masjid Islamic Center		
+4090038	-7412617	Mosque Boshniak American Community Center		1 Locust St، Elmwood Park
 4090640	-7441062	Birch Street Masjid		
+4090956	-7416282	Muslim Mosque Inc		32 Chestnut St، Paterson
+4091744	-7418572	Masjid Adam		340 Totowa Ave، Paterson
 4091760	-7414014	Islamic Center of Passaic County		Derrom Avenue، Paterson
 4091852	-7417410	Masjid Jalalabad		Van Houten Street، Paterson
+4091882	-7416428	Masjid Salahuddin		247 Broadway، Paterson
+4091940	-7417174	Masjid Ansar As-Sunnah		63 Washington St، Paterson
+4092157	-7418438	Masjid Al-Ferdous		438 Union Ave، Paterson
+4093028	-7416022	Masjid Ansar As-Sunnah		456 River St، Paterson
+4093241	-7417517	Islamic Center of Passaic County		190 Haledon Ave، Prospect Park
 4093830	-7420133	Masjid Al-Nasr		Oldham Road، Wayne
 4096290	-7405905	Muslim Community Center of Paramus		

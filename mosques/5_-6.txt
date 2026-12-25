@@ -2,8 +2,11 @@
 524691	-500299			
 552968	-524240	Mosquée Amina Planic		
 553167	-524308			
-583242	-536167			
-583431	-535992			
+583242	-536167	Mosque		
+583431	-535992	Mosquee Nasseremamy Diaby à Divo. Côté d'ivoire		
 583656	-536225			
+583874	-568091	Mosquée 1-Lakota		Rue Lakota Bamenadou، Lakota
+583972	-536000	Mosquee Nasseremamy Diaby à Divo. Côté d'ivoire		Djoulaboukou، Divo
 584953	-568277			
+585368	-568401	Mosquée 1-Lakota		Rue Lakota Bamenadou، Lakota
 592789	-501878			

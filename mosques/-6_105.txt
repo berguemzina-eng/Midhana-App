@@ -1,10 +1,14 @@
+-599611	10598997	Masjid Al Ukhuwwah		PT. Krakatau Posco، Cilegon
 -599551	10598340	Masjid As-Sulthon		
 -597894	10599751			
 -597700	10599854	Masjid Baitul Mukmin LCI		
 -595562	10585235	Masjid Al Muhajirin		Kabupaten Serang
 -593683	10550810	Masjid Jami Al-Iman		
+-593148	10599785	Masjid Rihlatul Qudsiyah Pelabuhan Merak		Jalan Raya Pelabuhan merak، Cilegon
 -592973	10599861	Masjid Al Islah		
 -592439	10599544	Masjid Al Muttaqien		
+-586902	10575581	Masjid Pelabuhan Bakauheni		Lampung Selatan
+-586270	10575405	Masjid Jami' Nurul Iman		E Shore Trans Sumatera Hwy، Lampung Selatan
 -583812	10563722			
 -583710	10563342			
 -583696	10563484			
@@ -18,47 +22,72 @@
 -581945	10568754	Masjid Al Ikhsan		
 -581847	10559622			
 -580680	10577982	Masjid Nurul Falah		
--579878	10558617			
+-579892	10578589	Masjid Nurul Huda		Mekar Jaya، Lampung Selatan
+-579878	10558617	Masjid Al Ikhlas		
 -578536	10558432	Masjid Manarul Islam		
 -577978	10558179			
 -576934	10558676	Masjid Nurohhman		
 -576640	10558838	Masjid Nurul Iman		
+-576412	10558885	Masjid Nurussalam Pauh Saka		Lampung Selatan
 -576396	10579028	Masjid Nurul Hidayah		
 -576335	10558776	Masjid Nurul Fallah		
+-576327	10568672	Masjid Nurul Falah		Desa Banjar Masin Kec Penengahan، Lampung Selatan
 -576126	10579045	Masjid Agung Nurul Iman		
 -576030	10558713	Masjid Nurohman		
+-575919	10563239	Masjid Al Hidayah		KT Guring, Raja Basa, Padan، Palembapang
+-575892	10563335	Masjid Al Amin		Merak Belatung, Raja Basa, Padan، Palembapang
+-575767	10563652	Masjid Baitul Rohman		Hargo Pancuran, Raja Basa, Padan، Palembapang
 -575568	10558605			
+-575491	10563111	Masjid Miftahul Falah		Way Muli, Raja Basa, Lampung Selatan
 -575419	10561219			
 -574954	10561142			
+-574910	10568636	Mushola Al-Ikhlas		Jalan SMPN 1، Lampung Selatan
 -574193	10560001			
 -574144	10559179	Masjid Nurul Iman		
 -574062	10558998			
+-574046	10579501	Masjid Nurul Huda		Lampung Selatan
 -574021	10567858	Masjid Jami Pasuruan		
 -574003	10559228			
 -573972	10559156			
 -573833	10559271			
 -573574	10559082			
 -573522	10566160	Mesjid Qoulul Haq		
+-573515	10559405	Masjid Ketang		Ketang W Urang, Kalianda، Lampung Selatan
 -573488	10566728	Musholla Miftahul Jannah		Gang Yeye، Batako
 -573487	10566728	Miftahul Jannah		
+-573479	10562128	Masjid Syafirul Yahya Kecapi Kalianda		Gg. Belerang Simpur No.93، Lampung Selatan
+-573425	10559338	Masjid Darussalam		Jalan Mangku Bumi Kelurahan Wayurang، Lampung Selatan
+-573221	10559010	Masjid Besar Nurul Amal		Jl. Kusuma Bangsa، Lampung Selatan
 -573054	10558972			
+-572943	10559718	Masjid. Atauhid		Jl. Way Ketunjung، Lampung Selatan
 -572782	10558941	Masjid Al Mukhlisin		
 -572581	10566753	Masjid al-Hikmah		
 -572549	10566873	Masjid al-Hikmah		
+-572486	10559355	Masjid Bani' Hasan		Jl. Raden Intan، Lampung Selatan
 -572357	10559113	Masjid Gedung Dakwah Muhammadiyah		
+-572185	10561304	Masjid Hidayatul Muslimin		Jalan Raya Lintas Timur Sumatera
+-572156	10559190	Masjid Agung Kalianda, Lampung Selatan		Lampung Selatan
+-572144	10566015	Masjid Al Ikhlas Dusun II Kayubi Belambangan		Jalan Raya Palas، Lampung Selatan
+-571714	10558875	Masjid Al-Falah		Jalan Kesuma Bangsa Wayurang، Lampung Selatan
 -571694	10558693	Mesjid Agung Kalianda		
 -571041	10568631	SDN 3 Kuripan		
 -571001	10568625	Masjid 8		
+-570282	10558115	Masjid Nurul Huda		Ragom Mufakat II Blok D No. 15، Lampung Selatan
 -570236	10567259	Masjid Al-Istiqomah		
 -570024	10568695	Masjid		
 -569501	10571800	Masjid Nurul Iman		
+-569191	10558179	Masjid As Salam Kalianda		serambi sumatera kalianda، Lampung Selatan
 -567829	10568971	Masjid AL-MUSTOFA		
 -567820	10557954			
+-567454	10578089	Masjid Al Aslam		E Shore Trans Sumatera Hwy No.15، Lampung Selatan
+-567333	10558833	Masjid Baitunnur		Jl. Lubuk Kamal، Lampung Selatan
 -566320	10570167	Masjid Nurul Iman		
+-565700	10567729	Masjid Jami Nurul Yaqin		Lampung Selatan
 -565593	10569908	Masjid 12		
 -565283	10558430	Masjid al-Hikmah		
 -565252	10558494	Masjid al-Hikmah		
 -565225	10567867	Masjid Besar Baitul Hidayah		
+-565015	10562489	Masjid An-Ni'mah Kalirejo Palas		Dusun Kaliliak 1 Desa Kalirejo Kec. Palas Kab. Lampung Selatan، Lampung Selatan
 -564783	10576568	Masjid Al Ikhlas		
 -564493	10578073	Musholla Sa'adatud Daroin		
 -564136	10577885	Masjid 15		
@@ -75,6 +104,7 @@
 -563123	10572364	Masjid Jami Al-Ikhlas		
 -563119	10575523	Masjid Jami baiturahman		
 -563096	10573344	Musolah Nurul Iman		
+-563089	10552962	Masjid Al Amin Munjuk Sempurna		Lampung Selatan
 -563040	10577986	Masjid Nurul Islam		
 -562877	10572298	Masjid 11		
 -562813	10578529	Masjid/Mushollah		
@@ -106,27 +136,39 @@
 -561029	10509157	Almunawwaroh		
 -560823	10579304	Masjid/Mushollah 4		
 -560812	10567982	Mesjid Alfalah		
+-560762	10553486	Masjid Nurul Huda Sidowaluyo		Sidowaluyo Kec. Sidomulyo Lampung Selatan، Lampung Selatan
 -560730	10570701	Masjid Al Ikhlas		
 -560568	10569813	Masjid Nurul Huda		
 -560344	10569988	masjid / mushola 19		
+-560321	10550820	Mushola Al Anwar		Lampung Selatan
 -560098	10578670	Masjid Al Iman		
 -559902	10569668	masjid / mushola 20		
 -559819	10578975	Musholla Babussalam		
+-559752	10551342	Masjid Raudlatul Jannah		Jln Jenderal Sudirman، Lampung Selatan
 -559728	10577928	Mushola 3		
 -559483	10579011	Mushola 5		
+-559201	10551660	Masjid Al Iman Sidodadi		Jl.Karya 1 Rt/Rw.003/005 Dusun Pati، Lampung Selatan
 -559084	10578943	Mushola Banihidayah		
+-558974	10551982	Masjid Taqwa		Lampung Selatan
 -558790	10577792	Tirto Waluyo		
+-558783	10552376	Musholla Baitul Muttaqien		Jl. Raya Sidomulyo - Way Panji Desa Sidorejo Kec.Sidomulyo Lampung Selatan، Lamp
 -558761	10578906	Musholla Baitul Mu'min		
 -558642	10564270			
 -558556	10551874	Masjid Agung Sidomulyo		
+-558401	10552599	Masjid RBU Darussalam		Jl. Nusa Indah، Lampung Selatan
 -558377	10578855	Masjid Jami' Nurul Yaqin		
+-558312	10552196	Masjid Agung Almuhajirin		JL. Slamet Riyadi، Lampung Selatan
 -558283	10577670	mushola 4		
+-558204	10549260	Masjid Nurul Bayan		Lampung Selatan
 -557928	10581482	Masjid Kuala Jaya		
+-557888	10552877	Masjid Baitussalam		Jl. Sidomulyo، Lampung Selatan
 -557789	10578769	Musholla Al-Iklas		
 -557716	10577538	Masjid Lakar jaya		
 -557647	10577917	Masjid Miftahul Hidayah		
+-557532	10541826	Masjid Menyingok		Lampung Selatan
 -557049	10564769	Musola Baiturrahman		
 -556897	10564290	Mushollah Almustarsyiddin		
+-556887	10548338	Masjid Al Iman		Jl. Lintas Sumatera No.18، Lampung Selatan
 -556786	10577779	Masjid Besar		
 -556732	10564215	musholla DARUNNAJAH		
 -556709	10577383	masjid 1		
@@ -142,24 +184,30 @@
 -555970	10573168	Musshola attaubah		
 -555791	10578128	Musholla Baitul Muslim Purnajaya 2		
 -555757	10557231			
+-555712	10537390	Masjid At Tarham		Lampung Selatan
 -555642	10573129	Musholah uswatun hasanah		
+-555641	10525484	Masjid Apung Ringgung		Lepas Pantai Sari Ringgung, Hanura, Padang Cermin، Pesawaran
 -555629	10560924	masjid / mushola 22		
 -555592	10564775	Masjid Baitussalam		
 -555530	10577315	Masjid BAITUR ROHIM		
 -555504	10562368	MASJID AT-TAUBAT		
 -555498	10561319	Masjid Trimomukti		
 -555327	10561107	Masjid Trimomukti		
+-555285	10546831	Masjid Nurul Iman		Lampung Selatan
 -555257	10561651	masjid / mushola 21		
 -555182	10578200	Masjid		
 -555161	10561354	masjid / mushola		
 -555048	10560527	Mushola Trimomukti		
 -555007	10578571	Masjid		
+-554870	10505827	Masjid Induk Gunung Rejo		Way Ratai، Pesawaran
 -554848	10561568	masjid / mushola		
 -554668	10560602	Mushola Bumijaya		
 -554474	10577301	Musholla Miftahul Falakh		
 -554409	10557426	Masjid Nurul Yaqin Sidoluhur		
 -554398	10557885	Musholla al Baroqah		
 -554315	10558422	Musholla Nurul Iman Sidoluhur		
+-553787	10541395	Masjid Nurul Hidayah		Lampung Selatan
+-553657	10560194	Masjid Baitul Makmur		Jl. Sriwijaya Bumijaya، Lampung Selatan
 -553520	10523953	Mushola Nurul Iman		
 -553401	10524157	Mushola Nurul Falah		
 -553311	10523739	Masjid Jami' Baitul Iqror Hanura		
@@ -171,8 +219,11 @@
 -552931	10522358			
 -552803	10551186			
 -552792	10523871	Mushola Al-Ikhsan		
+-552657	10578156	Masjid At-Taqwa		Lampung Timur
 -552406	10523743	Masjid Ash-Shobirin		
 -552402	10550326			
+-552344	10535114	Masjid An-Nur		Jl. Lintas Sumatera No.640، Lampung Selatan
+-552342	10578137	Masjid Jami’ Baiturrohman		Jl. Ps. Semarang Baru، Lampung Timur
 -552331	10561828	Masjid Almuhajirin		
 -552254	10561584	masjid / mushola		
 -551936	10523755	Masjid Hidayatus Shohibin		
@@ -183,6 +234,7 @@
 -551703	10552148	Masjid al-Hikmah		
 -551644	10572632	Masjid Darussalam		
 -551592	10524097	Masjid Hidayatul Iman		
+-551494	10534635	Masjid Mataram		Bandar Lampung
 -551293	10561595	masjid / mushola		
 -551249	10524708	Mushola Rumdis Hurun		
 -551076	10546610			
@@ -204,7 +256,7 @@
 -549916	10533170	Masjid Al-Hikmah		
 -549796	10524803	MASJID NURUL ISLAM		PESAWARAN
 -549663	10533170			
--549640	10532954			
+-549640	10532954	Masjid Jami Nurul Hidayah		
 -549559	10561306	Musholah Rohul Ulum		
 -549539	10532912			
 -549530	10533209	Mushola pondok pesantren assalfiyah 2		
@@ -220,14 +272,21 @@
 -549093	10572718			
 -548975	10533316			
 -548861	10573088			
+-548817	10525184	Masjid Nurul iman Ppi Lempasing		Pesawaran
 -548804	10542787			
 -548628	10573700			
+-548617	10578397	Masjid Baiturrohman Pasir Sakti		Lampung Timur
 -548490	10532568	Masjid Agung Al Muhajirin		
+-548243	10532245	Masjid Nurul Amal		Jalan Selat Malaka 4 5، Bandar Lampung
 -548028	10532524	Masjid Nurul Fuad		
+-548000	10552571	Masjid Baitul Maghfur		Lampung Selatan
 -547991	10573534			
 -547769	10560245	Masjid Al Islah		
+-547681	10532463	Masjid Nurul Amin		Jl. Tlk. Semangka 1 No.30، Bandar Lampung
 -547662	10563671	Masjid Agung Baiturrohim		
+-547527	10532219	Masjid Jami Nurussaadah		Jl. Yos Sudarso، Bandar Lampung
 -547390	10524293	Masjid Nurul Iman		
+-547378	10554688	Masjid Miftahul Janah		Lampung Selatan
 -547375	10524687	Mushola Al Hidayah		
 -547354	10560299	masjid / mushola		
 -547317	10563421	masjid / mushola		
@@ -237,20 +296,33 @@
 -547167	10564319	masjid / mushola		
 -547016	10564028	masjid / mushola		
 -546973	10550638			
+-546830	10532195	Masjid Jami Nurul Iman		Kelurahan Pidada 1 Panjang، Bandar Lampung
 -546770	10564829	Madrasah Diniyah I'ANATUS SIBYAN		
+-546699	10500895	Masjid Albarokah Tanjungsari		Jl. San Murja، Pesawaran Regency
 -546690	10524407	Masjid Nurul Iman		
+-546411	10500115	Masjid Jami Rohdatul Jannah		Pesawaran
 -546408	10524488	Mushola Hj. Irma		
 -546369	10573312			
 -546368	10524772	Masjid Jami Atul Islamiyah		
 -546294	10573563			
 -546268	10524985	Mushola nurul Huda		
+-546254	10524640	Masjid Kota Karang		Gang Abu Manaf 1 2، Bandar Lampung
+-546220	10531974	Masjid Nurul Takwa Pidada Rajawali		Rajawali Pidada، Bandar Lampung
 -546203	10525090	Masjid		
+-546178	10531673	Masjid Al-Amin pidada panjang Bandar Lampung		Jalan Yos Sudarso 3، Bandar Lampung
+-546139	10531929	Masjid Nurul Taqwa		Gg. Rajawali، Bandar Lampung
 -546121	10552764			
 -545987	10561437	Masjid Babussalam		
+-545982	10571262	Masjid Al-Khairiyah		Belimbing Sari, Jabung، Gunung Mekar
 -545965	10561782	Musholla Miftahul Hidayah		
 -545962	10525119	Masjid Miftanul Jannah		
+-545957	10525571	Masjid Annur Sinar Laut		Bandar Lampung
 -545911	10562027	Mushola Baitul jannah		
+-545899	10538426	Mushola Baiturrohman		Lampung Selatan
+-545856	10567142	Masjid Al-Jihad		Jalan Raya Way Mili-Jabung، Lampung Timur
+-545458	10526014	MASJID Nurul Huda		Jl Teluk Bone، Bandar Lampung
 -545420	10525449	Masjid Baitul Mua'wwanah		Jalan Kelurahan، Kota Bandar Lampung
+-545408	10526141	Masjid Al Muhajirin		Jl. Tlk. Bone Sukabanjar Teluk Betung Utara No.89، Bandar Lampung
 -545401	10525566	Musholla Al-Ikhlas		Jalan Laksamana R.E. Martadinata، Kota Bandar Lampung
 -545398	10525906	Masjid As Shonad		
 -545372	10525747	Masjid Jami Assyuhada		
@@ -258,15 +330,36 @@
 -545281	10524956	Mushola Raudhatul jannah		
 -545244	10525148	Masjid Al-Karomatul Hasannah		
 -545232	10525268	Langgar Tubagus Yahya		
+-545196	10530680	Masjid Jaami Al Mabrur		Jl. Yos Sudarso No.07، Bandar Lampung
 -545180	10525627	Masjid Baitul Qoror		
+-545155	10526853	Nurul Huda Mosque		Jl. Ikan Bawal، Bandar Lampung
 -545121	10525641	Masjid Al Aziziyah		
+-545089	10526598	Masjid Assa'aadah Kelurahan Kangkung.		Jln. Ikan Mas Gg Mansyur Kel. Kangkung Kec Bumi Waras.، Bandar Lampung
+-545030	10526304	Masjid Jami' Al Anwar		Jalan Laksamana Malahayati 100، Bandar Lampung
+-544820	10525652	Masjid Darul Fallah Kali Santer		Gg. Kujang، Bandar Lampung
 -544790	10525439	Masjid		
+-544788	10524916	Masjid Nurul Islam Tanjung Jati		Jl. DR. Setia Budi، Bandar Lampung
+-544729	10526932	Masjid Al-Ikhlas		Jl. Laksamana Malahayati No.144، Bandar Lampung
+-544633	10527973	Masjid Al-Khoiriyah		Jl. Ikan Julung No.20، Bandar Lampung
+-544587	10526652	Masjid Darus Muhlisin		Jl. Ikan Layur No.26B، Bandar Lampung
+-544566	10525244	Masjid Quba		Jl. DR. Setia Budi No.94، Bandar Lampung
+-544507	10527273	Masjid Khilafatul Muslimin (Khilafah/kekhalifahan)		Jl. W. R. Supratman، Bandar Lampung
+-544500	10524635	Masjid Baitul Jannah Citra Garden		Jl. Citra Garden، Bandar Lampung
+-544427	10526279	Masjid Polda Lampung		Komplek Kantor Polda Lampung، Bandar Lampung
 -544395	10526975	MAsjid Al Waton		
+-544336	10528825	Masjid Jami' Nurul Yaqin		Jl. Yos Sudarso، Bandar Lampung
+-544328	10529301	Masjid Sunan Kalijaga		Jl. Gatot Subroto، Bandar Lampung
+-544316	10528931	Masjid Sunan Kalijaga		Jalan Gatot Subroto, Sukaraja، Bandar Lampung
 -544304	10527340	Masjid Jami Tholaal Badru		
 -544280	10526206	musholla fathul mubin		
 -544248	10527275	Mushola Istiqomah		
+-544243	10528708	Mushollah Nurul Islam		Jl. Sanar Sukaraja، Bandar Lampung
 -544234	10525372			
+-544223	10526352	Masjid Solihin		Jl. Gn. T. Perahu No.18، Bandar Lampung
+-544172	10525783	Masjid At-Tanwir		Kantor Gubernur Lampung، Bandar Lampung
+-544153	10531216	Masjid Nurul Huda Sukamaju		Jalan Ir Sutami 22، Bandar Lampung
 -544116	10527483	Mushola Al-Amin		
+-544104	10524171	Masjid Al-Fajar		Jl. DR. Setia Budi No.20، Bandar Lampung
 -544091	10525447	Mushola Bahrul Ulum		
 -544083	10527133	Masjid Anni'Mah		
 -544041	10526502	Masjid Al Masyhoer		
@@ -274,31 +367,58 @@
 -543995	10527142	Masjid Jami Arruhamaa		
 -543964	10526730	Masjid Salim Batubara		
 -543961	10527526	Mushola Darul Iman		
+-543954	10525421	Masjid Khairul Falah		Jl. Basuki Rahmat No.18, RT.06، Bandar Lampung
 -543929	10526278	Masjid Nurul Falah		
+-543906	10525254	Musholla Al Muhajirin		Jl. Basuki Rahmat No.25، Bandar Lampung
 -543904	10525815	Masjid Nurul Fatah		
+-543878	10532777	Masjid Al-Huda		Jalan Bima Sakti، Bandar Lampung
+-543871	10523991	Masjid Murrotal Haq		Perumahan Kampoeng Al Hanif Jl. Minak Pengantin Sukarame II Kecamatan Teluk Betu
+-543861	10529124	Masjid Nurul Huda		Jalan Reksobandung,, Labuhan Ratu، Bandar Lampung
+-543857	10527636	Masjid Baitul Muhtadin		Jl. Slamet Riyadi IV No.66، Bandar Lampung
 -543774	10541056	Masjid Nurul Falah		
 -543771	10525653	Musholla Al Munawaroh		
 -543757	10525280	Mushola Raudhatul Jannah		
+-543694	10528524	Masjid Al Amanah		Jalan Dr. Susilo 2، Bandar Lampung
 -543688	10528817	Masjid Posek		
--543577	10526767			
+-543658	10532735	Masjid Al-Hassanah		Jl. Wala Abadi No.10، Bandar Lampung
+-543577	10526767	Masjid Roudhatul Jannah		
 -543561	10525545	Masjid Jami Baburrahman		
+-543515	10525304	Masjid Jami Hidayatullah		Jl. Basuki Rahmat No.58، Bandar Lampung
 -543491	10528248	Masjid Jami Nurul Yaqin		
+-543442	10526721	Masjid Nurussalam		Jl. Dr. Ciptomangunkusumo، Bandar Lampung
 -543440	10527695	Masjid Baitulrahman		
 -543372	10527314			
 -543113	10541396	Masjid Nurul Iman		
+-543078	10524785	Masjid Nurul Mubin		Jalan P. Emir M Nur Gg. Camar Jalan P. Emir M. Noer، Bandar Lampung
+-542995	10527264	Jami' Arruhamaa' Mosque		Jalan Dokter Susilo No.66، Bandar Lampung
 -542985	10529036	Mushola Ar Rahman		Jl. Balok، Bandar Lampung
+-542961	10526649	Masjid Jami' Al-Muballigh		Jalan Dokter Susilo No.20، Bandar Lampung
 -542931	10526002	Al Furqon		
+-542923	10525362	Masjid Al Oesman		Jl. Rasuna Said No.40، Bandar Lampung
+-542883	10526112	Jum'at Mubarakah - Masjid Jami Al Furqan		Bandar Lampung
+-542878	10526535	Mushola Al-Islah		Jalan Dr Susilo 41، Bandar Lampung
 -542854	10529131	Masjid Nurul Islam		Jalan Balok، Bandar Lampung
+-542824	10527674	Masjid Tawakal		Jalan Unglen 3، Bandar Lampung
 -542682	10527047	Masjid Al Muslimin		Bandarlampung
 -542649	10541847	Majis Rokhmatul Huda		
 -542617	10539994	Masjid al-Hikmah		
+-542582	10524448	Masjid Nurul Ibad		Kampung Maja Baru Jl. H. Umar No.48، Bandar Lampung
+-542530	10525340	Masjid almuawanah mubarokah		Jalan M.H.thamrin، Bandar Lampung
+-542504	10524961	Masjid Al Muttaqin		Jl. Raden Saleh، Bandar Lampung
+-542496	10542388	Masjid Al-Hidayah		Lampung Selatan
+-542494	10526552	Masjid Al Amin		Jl. Cendana، Bandar Lampung
 -542485	10525787	Masjid As Satar		
 -542470	10525588	Masjid Ar Rohmah		
 -542470	10539918	Masjid al-Hikmah		
+-542425	10527550	Masjid Jami' Al-Ma'arij		Gg. Alma Arit، Bandar Lampung
 -542412	10525109	Masjid An Nikmah		
 -542325	10525993			
+-542285	10528322	Masjid Misbahul Iman		Jl. Meranti Gn. No.1، Bandar Lampung
+-542283	10526536	Masjid Al Mansyur		Jalan Jenderal Sudirman, Bandarlampung، Bandar Lampung
 -542272	10527138	Masjid Babul Khoir		Gatot Soebroto
 -542256	10522272			
+-542237	10523053	Masjid Nurul Islam		Bandar Lampung
+-542235	10530640	Masjid Nurul Amal		Way Gubak، Panjang
 -542221	10527313	Masjid Al-Yaqin		
 -542204	10525416	Masjid Bhayangkara		
 -542203	10525169	Masjid Syuhada		
@@ -306,8 +426,16 @@
 -542174	10526852	Masjid Al Mujahidin		
 -542169	10525647	Masjid Sunan Ampel		
 -542150	10525994	Masjid Raya Lampung Al Bakrie		
+-542150	10580119	Masjid Baitul Makmur		Jln Lintas Timur Sumatra Desa Karya Makmur Labuhan Maringgai Lampung Timur، Lamp
+-542146	10527916	Masjid Jamiatulfityan		Jl. Jati Gg. Bungur No.1، Bandar Lampung
+-542123	10524477	Masjid Baitul Musarrofah		Jl. Chairil Anwar No.1، Bandar Lampung
 -542035	10540512	Masjid NurulHuda		
+-542032	10541879	Masjid At Taqwa		Masjid Taqwa Tanjunbintang Dekat Pasar Tanjungbintang، Lampung Selatan
 -542012	10526301	Masjid Robiatul Azis		Karel Satsuit Tubun، Bandar Lampung
+-542006	10524350	Musholla Al-Mukarromah		Jl. Chairil Anwar، Bandar Lampung
+-541969	10524859	Masjid Al-Muwahhidin		Jl. Way Madang Jl. Cut Nyak Dien، Bandar Lampung
+-541954	10527245	Nurul Hidayah Mosque		Gg. Madlias Jl. Perintis Kemerdekaan No.1، Bandar Lampung
+-541930	10525846	Masjid taqwa kota Metro		Jl.Ar.Prawiranegara، Bandar Lampung
 -541916	10526103	Masjid Al-Mutaqin		
 -541906	10533597	Masjid Nurul Muttaqin		
 -541873	10526893	Mushola Nurul Yaqin		
@@ -317,21 +445,32 @@
 -541827	10526269	Masjid Ahmad Sarbini		
 -541826	10533041	Mushola Darussalam		
 -541781	10527545	Masjid Al Ikhsan		
+-541747	10525586	Masjid Nurul Huda		Gg. Kenari No.12، Bandar Lampung
 -541747	10532621	Masjid Jami Al Muflihin		
+-541731	10526176	Yayasan Masjid Robiatul Aziz		Jalan HOS Cokroaminoto 75، Bandar Lampung
 -541730	10539975	Mushola Nurul Iman		
 -541725	10526322	Mushola Miftaul Jannah		
+-541720	10525251	Masjid Al Muawwanah		Jl. Maulana Yusuf، Bandar Lampung
 -541704	10526482	Mushola Al Ikhlas		
 -541673	10526092			
 -541660	10526751	Masjid Jami Sidratul Muntaha		
 -541656	10578272	Masjid		
 -541634	10527192	Masjid As Solihin		
 -541623	10526352	Mushola Al Hidayah		
+-541618	10542508	masjid nurul fallah		Lampung Selatan
+-541614	10524715	Masjid Hidayatul Abror		Gg. Hidayat Jl. Cut Nyak Dien، Bandar Lampung
 -541559	10526290	Musho;a Inayah		
+-541540	10525770	Masjid Al Yaqin, Jalan Raden Intan, Bandar Lampung.		Jalan Raden Intan 125، Bandar Lampung
+-541520	10525087	Masjid Thoriqussalam		Jl. Raden Fattah، Bandar Lampung
+-541512	10507291	Masjid Nurhidayah		Pesawaran
 -541507	10525209	Mushola		
 -541498	10526620	Musho;a Darusalam		
 -541494	10539459	Masjid Al Mukaromah		
 -541478	10534692	Masjid Nurul Ikhlas		
+-541470	10525374	Masjid Baitul Rahmah Kaliawi		Bandar Lampung
+-541464	10519306	Masjid Fajar Ikhlas		Kampung Baru، Bandar Lampung
 -541456	10524639	Masjid Muwahidin		
+-541421	10528413	Masjid al-Amin		Jalan Cempaka Putih، Bandar Lampung
 -541418	10526857	Masjid Al Manaar		
 -541407	10532181			
 -541393	10525073	Mushola Min Nabalah		
@@ -340,26 +479,45 @@
 -541337	10525192	Mushola Nur Khasanah		
 -541326	10527113	Masjid Darul Islam		
 -541272	10539216	Masjid		
+-541252	10526572	Musholla Darul Arqom		Gg. Puter Jl. Adi Sucipto No.7، Bandar Lampung
+-541248	10526025	Masjid Banten Girang		Jl. Pemuda، Bandar Lampung
 -541238	10526777	Masjid Al Mukaromah		Gajah Mada، Bandar Lampung
+-541230	10526207	Masjid Jabal Nur, Kp. Umbul Kapuk		Jl. Kamboja Gg. Karya Bakti I No. 10 Kel. Kebon Jeruk، Bandar Lampung
 -541212	10527288	Masjid Jami Al-Islah		
 -541210	10525105	Masjid Jami Subu Salam		
 -541201	10525219			
 -541190	10524520	Masjid Hidayatul Salam		
+-541181	10524907	Musholla Saadatul Iman		Jl. H. Agus Salim No.132، Bandar Lampung
 -541179	10527985			
+-541161	10524155	Masjid Jami'ussalam Kelapa Tiga Permai		Bandar Lampung
 -541152	10526013	Masjid Al-Abror		
 -541119	10539674	Masjid Jami Al Amin		
 -541116	10539010	Masjid Nurul Iman		
 -541098	10526587	Masjid Jami Al-Istiqomah		
+-541095	10526154	Musholla Darul Anshor		Bandar Lampung
 -541058	10526972	Masjid Jami Al-Huda		
+-541033	10524461	Masjid Darul Ihkwan		Jl. Sisingamangaraja، Bandar Lampung
 -541020	10524805	Masjid Jami Nurul Khoir		
+-540960	10527873	Masjid Baitul Ghofur		Gg. Kimas Calang، Bandar Lampung
 -540946	10526456	Masjid An Nur		
+-540937	10525627	Masjid Al-Iman		Jl. Imam Bonjol No.58، Bandar Lampung
 -540913	10525039			
+-540874	10527087	Masjid Ukhuwatul Islamiyah		Gg. Mulya Jaya Jl. P. Antasari، Bandar Lampung
 -540868	10525868	Masjid Taqwa		
+-540857	10527625	Masjid Al Muhajirin		Jl. Pulau Kelagian، Bandar Lampung
 -540816	10528104			
 -540814	10527297	Masjid Al Hidayah		Pangeran Antasari، bandar lampung
--540789	10527849			
+-540789	10527849	Masjid Jami Darul Muslimin		
+-540773	10526228	Musholla Nurul Iman		Jl. Sadewo Atas No.18، Bandar Lampung
 -540764	10529612	Masjid Arrahman		
+-540763	10519688	Mushola Miftahul Jannah		Bandar Lampung
 -540763	10538986	Masjid Al Amin		
+-540756	10523743	Masjid AL-JANNAH		Gg. Lisna، Bandar Lampung
+-540748	10527075	Masjid Al Ihsan		Jl. Mekar Sari، Bandar Lampung
+-540731	10526633	Masjid Al-Muahhadah		Jl. Romo Wijoyo No.90، Bandar Lampung
+-540724	10502374	Masjid Darussolihin Pertanen GUYUBAN		Jl. Raya Pertanian، Pesawaran
+-540710	10522827	Masjid Ar-Rahmah		Gg. Terong B، Bandar Lampung
+-540702	10522540	Masjid Al Hidayah - Susunan Baru		Jl. Sultan Badaruddin II Jl. Labu No.LK No.2، Bandar Lampung
 -540694	10524923	Masjid Falahuddin		
 -540689	10523976	Masjid Nurul Huda		
 -540665	10530190	Masjid Nur Hasanah		
@@ -371,145 +529,277 @@
 -540612	10526692	MAsjid Al		
 -540589	10527445	Mushola		
 -540584	10530963	Masjid Baitul Rahman		
+-540563	10527951	Masjid Nurul Falah		Sinar Banten Tanjung Baru، Bandar Lampung
+-540562	10524178	Masjid Lapangan Tembak Hi Pria Ismail		Gg. Lapangan Tembak Jl. Sisingamangaraja، Bandar Lampung
 -540511	10528592	Masjid Nurul Hidayah		
+-540500	10523753	Masjid Fastabiqul Khoirot		G. Air, Jl. Singosari, RT.2/RW.2، Bandar Lampung
 -540475	10539043	Mushola Al Barokah		
+-540468	10526048	Masjid Jami' Nurul Huda		Jl. Hanoman، Bandar Lampung
+-540365	10523286	Masjid Nurul Huda		Jl. Sultan Badaruddin II، Bandar Lampung
 -540338	10520210	Mesjid Al Huda		
 -540334	10519752			
--540331	10525867			
+-540331	10525867	Masjid Al-Mulk		
 -540317	10539039	Mushola At-Taqwa		
 -540315	10525028	Masjid Jami Mujahidin		Jalan Imam Bonjol
 -540310	10505870	Masjid Markaz Latifah Binti Sholeh		
+-540293	10529843	Masjid Assalaam		Jl. P. Bangka، Bandar Lampung
+-540287	10528606	Masjid Darul Muslihin		Jl. Ridwan Rais Gg. Ainan، Bandar Lampung
 -540276	10519523			
 -540272	10535366	Masjid Al-Ikhsan		
--540268	10529204			
+-540268	10529204	Masjid Al Hidayah		
 -540252	10527381	Masjid Nur Sa id		
 -540249	10520383			
+-540240	10524935	Masjid Al Istiqomah		Jl. Imam Bonjol، Bandar Lampung
+-540239	10528311	Masjid Nurul Iman		Jl. P. Antasari No.137، Bandar Lampung
 -540234	10505929	Masjid Maitul Hadi		
 -540214	10521429			
--540183	10524550			
+-540183	10524550	Masjid Baiturrahmah		
+-540145	10520521	Masjid La Tansa		Jl. Kenari No.20، Bandar Lampung
+-540121	10522949	Masjid Jami' Al Bayan Bilabong Jaya		Bandar Lampung
+-540106	10529823	Masjid An Nida		Bandar Lampung
+-540102	10532298	Masjid At Taqwa		griya abdi negara، Bandar Lampung
+-540098	10531310	Masjid Besar Baiturrohaman		Jalan P Tirtayasa 19، Bandar Lampung
 -540097	10526051	Masjid Babussalaam		Jl. Teuku Umar، Bandar Lampung
 -540095	10525821	Masjid Jami Asy-syifa		
 -540062	10525470	Masjid Assyuhada		
+-540053	10524715	Masjid Ar Royyan		Jl. Imam Bonjol No.03، Bandar Lampung
 -540048	10519218			
 -540034	10538846			
+-540007	10526747	Masjid AT-Taubah		Bandar Lampung
+-540001	10525640	Masjid Sunan Kalijaga		Jl. Sam Ratulangi Gg. Satria، Bandar Lampung
 -539998	10524917	Masjid Nurul Yaqin		
 -539974	10521469			
 -539954	10531553			
 -539943	10531765			
 -539941	10525375	Masjid LDII		
 -539931	10524351	Masjid Thoriqul Khoir		Jl. Imam Bonjol، Bandar Lampung
+-539924	10526329	Masjid At Tauhid		Jl. Pajajaran، Bandar Lampung
+-539898	10523381	Masjid Al-Hidayah		Jl. Sultan Badarudin Jl. Gn. Agung No.24، Bandar Lampung
+-539893	10523156	Masjid Al-Ikhlas		Jl. Darussalam، Bandar Lampung
+-539841	10520898	Masjid Al Muhajirin		Perumahan Wismamas, Jl. Teuku Cik Ditiro، Bandar Lampung
+-539744	10525669	Masjid Jami' Babul Jannah		Jalan P.Morotai Gg. Masjid، Bandar Lampung
 -539742	10520190			
 -539735	10519249			
 -539710	10524720	Masjid Nurul Falah		Jl. H. Abdul Mutholib، Bandar Lampung
+-539705	10528510	Masjid al-Ahmad		Bandar Lampung
 -539703	10525466	Masjid Jami Taufikqurrahman		
--539679	10520562			
+-539697	10527819	Masjid Nurul Ichsan		Jalan P.Morotai, Gg M. Saleh, Jaga Baya 3، Bandar Lampung
+-539696	10525792	Masjid Al-Muslimin		Jl. Badak Gang Muslim، Bandar Lampung
+-539679	10520562	Masjid Baiturrahim		
+-539679	10526310	Masjid Al Firdaus		JL. D Jepara, No. 31, Bandarlampung، Bandar Lampung
 -539669	10528989	Masjid Baitul Mukmin		
+-539665	10526034	Masjid Miftahul Khairat		Jl. Badak، Bandar Lampung
 -539654	10529033	Masjid An-Nur		
 -539653	10526666	Masjid Al-Barokah		
+-539647	10532162	Masjid Jami' Abdullah Al Minhali		Jl. Pulau Singkep، Bandar Lampung
+-539632	10528787	Masjid Al Iman		Jl. Pangeran Antasari Gg. Waru II No.Kel، Bandar Lampung
 -539631	10520729			
+-539629	10521936	Masjid Al Hamas		Jl. Sejahtera No.23، Bandar Lampung
+-539620	10531013	Masjid Baitullah		Bandar Lampung
 -539613	10521238			
--539603	10520059			
+-539603	10520059	Masjid Jami Al-Isro		
+-539577	10519743	Masjid Babussalam		Jl. Eforbia Raya bawah، Bandar Lampung
 -539564	10525089	Masjid Darussalam		
+-539559	10529913	Masjid Baiturahman, Jl. Pulau Damar Sukarame Bandar Lampung		Jl Pulau Damar Sukarame, Bandar Lampung، Bandar Lampung
+-539531	10531501	Nurul Iman Mosque		Gg. Masjid No.6، Bandar Lampung
 -539529	10520273	Masjid Ar-Rasyid		Jalan Merak، "Kemiling, Bandar Lampung"
 -539527	10527696	Mushola NUrul Jannah		
 -539523	10527097	Mushola Al-Ikhlas		
 -539516	10523684	Masjid Istiqomah		Jalan Mangkubumi
+-539514	10507652	Masjid Nurus Sholih		Pesawaran
 -539478	10521926			
+-539477	10538989	Masjid Al-Inabah		Jl. Raya Way Galih, Way Galih, Kec. Tj. Bintang, Kabupaten Lampung Selatan, Lamp
+-539456	10525558	Masjid Alfitrah B. Lampung		Gang Harimau 5، Bandar Lampung
 -539441	10525696	Masjid Al-Hikmah		
 -539440	10538083	Masjid Al-Munawaroh		
--539419	10519871			
+-539428	10530957	Masjid Al-Ikhwan		Jl. Pulau Singkep، Bandar Lampung
+-539419	10519871	Masjid Al Ikhlas		
 -539418	10526663	Miftahul Jannah		Gg. Masjid، Bandar Lampung
--539389	10525891			
+-539407	10519111	Masjid Thariqul Ibad		Bandar Lampung
+-539389	10525891	Masjid Al Awwal		
 -539384	10526263	Masjid Darusalam		
--539344	10526090			
+-539360	10526950	Masjid Ldii Gunung Sulah		Bandar Lampung
+-539347	10530449	Masjid Al-Ikhlas		Jalan P. Singkep Gang Terusan Nias No.3, RT.LK 1/RW.03، Bandar Lampung
+-539344	10526090	Masjid Lailatul Qodar		
 -539342	10527502	Mushola An-Nur		
 -539319	10525787	Masjid Lailatul Qodr		
+-539312	10527055	Masjid Miftahul Islam		Gg. Saburai No.34، Bandar Lampung
+-539301	10526723	Masjid Mu'allimin		Jalan Sasonoloyo No. 01 LK. 3, Gang Pengging, Kelurahan Gunung Sulah, Kecamatan 
 -539275	10508254	Masjid Al- Mutaqin		
+-539269	10524809	Masjid Al Mu’min Segala Mider		Gang Sawo 5، Bandar Lampung
 -539267	10524962	Masjid Nurul Huda		
+-539248	10522961	Masjid Jami Nurul Iman		Jl. Pagar Alam، Bandar Lampung
+-539241	10524519	Masjid Al Musa		Jalan Mata Intan, Segala Mider, Tj. Karang Bar، Bandar Lampung
+-539208	10530385	Musholla Khairul Makmur		Perumahan Indah Sejahtera No.2، Bandar Lampung
+-539204	10523548	Masjid Nurul Huda		Jl. Pagar Alam No.219، Bandar Lampung
 -539194	10527478	MAsjid Baitulrahma		
 -539191	10523031	masjid babul ilmi		
+-539183	10520548	Masjid Darusalam Sinar Banten		Jl. Marga، Bandar Lampung
+-539172	10523262	Masjid Al Ikhlas		Jl. Pagar Alam No.48, RT.05/RW.Lk 1، Bandar Lampung
 -539139	10526445	Masjid Jami AL- Muhajirin		
 -539104	10527151	Masjid miftahul huda		
--539094	10527607			
+-539094	10527607	Masjid Al Musytasyfa		
+-539034	10531408	Masjid Bahtera Makmur		Perumahan BIS, Sukarame, Bandar Lampung، Bandar Lampung
+-539008	10530736	Masjid Al-Ikhlas		Perum Griya Sukarame Blok F & G، Bandar Lampung
 -539001	10529591			
+-538985	10523030	Masjid Al Jihad		Perumahan Gunter, JL. Pagar Alam, Tanjung Enim, JL. Pagar Alam, Tanjung Enim، Ba
+-538982	10524169	Masjid Baiturrahim		Jl. Pangeran Menang No.46، Bandar Lampung
+-538968	10523268	Masjid Baitul Hidayah		Jalan PURNAWIRAWAN, Tanjung Karang Barat، Bandar Lampung
+-538960	10528907	Masjid Al-Halim		Jl. Bintara II No.5، Bandar Lampung
+-538945	10522668	Masjid Al Hikmah		Jl. Purnawirawan 1، Bandar Lampung
+-538932	10530419	Ar Ridho Mosque		Jl. Murai Perumahan Griya Blok A، Bandar Lampung
+-538923	10525521	Masjid Bahrul Hidayah		Jl. Tupai Gg. Aren No.Lk 3، Bandar Lampung
 -538885	10508556	Masjid Al-Ikhlas		
+-538855	10528393	Masjid Assalam		Jl. Giam، Bandar Lampung
+-538843	10523206	Masjid An-Nur		Jl. Purnawirawan، Bandar Lampung
 -538831	10501914	Masjid Al-Ikhlas		
 -538806	10527886	masjid AL-Ihsan		
 -538798	10527632	masjid nurul yaqin		
 -538792	10501613	Masjid Al-Ikhlas		
+-538783	10529652	Masjid Jami' Al Mu'min		Jalan Pulau Sangiang، Bandar Lampung
 -538767	10508913	Masjid Al-Ikhlas		
+-538750	10526876	Masjid Ash-Sholaah		Gg. Sungai 6 Jl. Urip Sumoharjo No.4، Bandar Lampung
+-538742	10530938	Masjid BAITUSSALAM		Jl. Pulau Sebesi، Bandar Lampung
+-538735	10531241	Masjid Al-Kautsar		Best Meat Permata Biru Bandar Lampung - Lampung، Bandar Lampung
 -538709	10526685	Masjid Al Falah		
 -538681	10526443	Masjid Tawakal		
 -538661	10501763	Masjid Nurul Iman		
 -538660	10529189	Masjid Al Huda		
+-538646	10529434	Masjid Al Awwabin		Gg. Kaswadi، Bandar Lampung
 -538592	10526778	Mushola Nurul Islam		
 -538591	10527158	masjid AL- Wustqo		
+-538588	10525800	Masjid Darul Iman		Jl. Kelinci No.7a، Bandar Lampung
 -538587	10522091	Masjid Baitul Jannah		
 -538552	10527644	Masjid Darul Yakin		
--538536	10523922			
+-538536	10523922	Masjid Baitussalam		
+-538507	10527290	Masjid Jami'ul Ikhlas		Jalan Pulau Sanama 6، Bandar Lampung
+-538466	10525747	Masjid Jami Asy Syuhada		Jl. Wolter Monginsidi No. 50، Bandar Lampung
 -538427	10522970	Musolla Al Muhajirin		
 -538421	10524916	Masjid Al Muawwanah		
 -538420	10501986	Masjid Darul Ulum		
 -538409	10527034	Musholla An Nur		
--538372	10526893			
+-538372	10526893	Masjid Al Ikhlas		
 -538367	10525890	Masjid Al-Hikmah		
 -538351	10501534	Masjid Nurul Iman		
 -538338	10510729	Masjid Al-Hikmah		
+-538323	10529831	Masjid Al-Anhaar		Jl. Endro Suratmin، Bandar Lampung
+-538322	10526191	Masjid Baitun Nabat		Jl. Teuku Umar No.37e، Bandar Lampung
+-538286	10524400	Masjid Fatimah Azzahro Palapa 10		Jl. Sukardi Hamdani Palapa 10 No.Raya، Bandar Lampung
 -538285	10526738	Nurul Yaqin		
--538251	10525745			
+-538258	10526591	Masjid Al Falah Kubah Lima		Jl. Raden Saleh، Bandar Lampung
+-538252	10529596	Masjid Al Hidayah		Jalan Pulau Seribu A, Way Dadi, Sukarame، Bandar Lampung
+-538251	10525745	Masjid Asmaul Yusuf Teknokrat		
+-538247	10523341	Masjid An-Nur		Jl. Purnawirawan Raya No.75، Bandar Lampung
 -538206	10509286	Masjid Nurul Galah Sidowaras		
 -538195	10501402	Masjid An Nur		
+-538161	10524181	Masjid Al Iman		Jl. Swadaya X No.11، Bandar Lampung
+-538134	10530135	Masjid Safinatul Ulum		Jalan Let. Kol Endro Suratmin، Bandar Lampung
+-538119	10529449	Masjid Al-Ikhlas		Jl. Pembangunan No.A2، Bandar Lampung
 -538096	10527451	Masjid Ad-Du'a		
 -538081	10510639	Islamic Center Pesawaran		
 -538077	10528776	Masjid Al Anshar		
+-538004	10524753	Masjid Jagabaya 3		Bandar Lampung، Bandar Lampung
 -537991	10501612	Mushola Al Mutaqin		
+-537989	10528651	Masjid Al-Fuqron		Jl. Kesuma Bangsa، Bandar Lampung
+-537983	10510857	Masjid Jami' Nurul Huda		Pesawaran
+-537981	10523178	Masjid Baitul Makmur		Jl. Purnawirawan 7، Bandar Lampung
+-537969	10529276	Masjid As Salam Bandar Lampung		Psht Bandar Lampung, Jalan Durian 8، Bandar Lampung
 -537960	10502376	Masjid Nurul Iman		
+-537952	10524153	Masjid Baburrahman		Jl. Purnawirawan Raya No.115، Bandar Lampung
+-537951	10526891	Masjid Muhammad Nur		Bandar Lampung
+-537947	10521151	Masjid Jami Al-Anshor		Jl. Bukit Kemiling Permai Raya، Bandar Lampung
 -537944	10509520	Masjid Jami Al Magfiroh		
 -537936	10512318	Masjid Taqwa Kebagusan		
 -537934	10511248	Masjid Al-Ikhlas		
+-537917	10526028	Masjid Mu'awanah		Jl. Sultan Agung، Bandar Lampung
 -537885	10527276	masjid AL-Bushro		"Jalan Gunung Kelud Raya, Way Halim, Perumnas Way Halim, Way Halim, Kota Bandar 
+-537867	10523949	Masjid Nurul Iman		Jalan Sisingamangaraja, Gedong Air, Tj. Karang Bar، Bandar Lampung
+-537864	10527037	Masjid Baitun Nur		Jl. Moh. Nur II، Bandar Lampung
+-537861	10525420	Sentra Masjid Official		Jalan Dempo 20، Bandar Lampung
 -537858	10502406	Mushola Al-Hidayah		
+-537858	10522224	Masjid AR-ROYYAN		Gg. Way Lalaan، Bandar Lampung
 -537850	10501405	Masjid Ath-Thaharah		
+-537841	10525579	Masjid Al Ikhlas Pelita		Jl. Pelita I No.26، Bandar Lampung
+-537814	10525222	Masjid Al-Ihsan		Komp. Muhammadiyah، Bandar Lampung
 -537808	10527779	Masjid Daarul Ukhuwah		
--537761	10526415			
+-537798	10529302	Masjid Darussallam		Jalan Ryacudu Gg. Darussallam, Way Dadi، Bandar Lampung
+-537768	10527328	TPA Musholla Al-Bushro Agung		Jl. Gn. Agung Raya، Bandar Lampung
+-537761	10526415	Masjid Darul Akhiroh		
+-537753	10524068	Masjid Baitul Hikmah		Jl. Cengkeh No.37، Bandar Lampung
 -537731	10527442	masjid AL- Muhajirin		"Jalan Gunung Rajabasa, Way Halim, Perumnas Way Halim, Way Halim, Kota Bandar La
+-537722	10521161	Masjid Al-Barokah		Bandar Lampung
 -537713	10503274	Masjid Rodiatul Jannah		
+-537698	10524981	Masjid Baitul 'Ilmi		Jl. ZA. Pagar Alam، Bandar Lampung
 -537678	10509864	Mushola Khidmatul Ummah		
 -537658	10509656	Mushola Nurul Iman		
 -537658	10527166	pariaman center		"Jl. Klp. No.2, Sepang Jaya, Kedaton, Kota Bandar Lampung, Lampung 35141"
+-537640	10574741	Masjid Nurul Huda Sumber Hadi		Dusun II Rt 05 Rw 03 Desa Sumberhadi Kecamatan Melinting Kabupaten Lampung Timur
+-537635	10524631	Masjid Riyadhul Jannah		Jalan Purnawirawan، Bandar Lampung
+-537610	10527699	Masjid Al-Iman		Jl. Gn. Dieng، Bandar Lampung
 -537610	10528429	Masjid Al Hikmah		
 -537596	10501521	Masjid At-Taqwa		
 -537577	10519524			
+-537562	10510159	Masjid Al-Muttaqin Bangun Sari		Bangun Sari, Bagelen 5, Gedung Tataan، Pesawaran
+-537559	10527504	Masjid Annur Perumnas Way Halim		Jalan Kopi Selatan 1 2، Bandar Lampung
+-537545	10523528	Masjid Al-Muhajirin Abdul Kadir		Bandar Lampung
+-537487	10580634	Masjid Baitul Mutaqin		Jalan Lintas Timur، Lampung Timur
 -537478	10508656	Masjid Nurul Islam		
 -537467	10501825	Mushola Nurul Islam		
 -537451	10501536	Mushola Nurul Fatah		
+-537442	10521143	Masjid Ar-Rahman		Jalan Bukit Kemiling Permai، Bandar Lampung
+-537433	10524502	Masjid Al-Hayah		Jl. ZA. Pagar Alam No.7، Bandar Lampung
 -537431	10513141	Mushola Fathurrahman		
+-537428	10521893	Masjid Nurul Ikhlas		Jl. Kepayang، Bandar Lampung
+-537419	10526937	Masjid Al Kautsar		Jl. Kayu Manis، Bandar Lampung
 -537418	10523838	Masjid Pondok Pesantren Darul Fatah		Bandar Lampung
 -537399	10522535	Masjod Ornamen As Salam		
+-537379	10524680	Masjid Al-Azhar BDL		Jalan Sukardi Hamdani، Bandar Lampung
 -537365	10527360	Masjid At Taqwa		
+-537339	10529623	Masjid Al Falah Korpri		Jalan Mayjen Ryacudu 5، Bandar Lampung
+-537318	10522925	Masjid Baitul Jannah		Jl. Pramuka Kemiling، Bandar Lampung
 -537305	10508238	Mushola At Taqwa		
 -537292	10522730	Masjid Al Hijri		
 -537243	10522833	Masjid Babussalam		
+-537238	10525937	Masjid Nurul Huda		Jalan Nusantara No.7 RT.04 Lingk.01, Labuhan Ratu, Labuhan Ratu Raya، Bandar Lam
+-537237	10530840	Masjid Nurul Yaqin		Jl. Pangeran Senopati Raya، Bandar Lampung
 -537210	10525352	Masjid Nurul Yaqin		
+-537200	10521210	Masjid At Taqwa Kemiling		Perumahan Jl. Bukit Kemiling Permai Raya، Bandar Lampung
 -537196	10519260	Masjid Al-Mujahadah		
 -537175	10507219	Masjid Taqwa		
+-537169	10523322	Masjid Hafshatul Iman		Jalan Nunyai، Bandar Lampung
 -537128	10525619	Masjid Al-Amin		
 -537127	10513061	Masjid Al-Amin		
+-537124	10530561	Masjid Jami Al-Mukhlisin		Jl. Pembangunan، Bandar Lampung
 -537079	10525216	Masjid Miftahus Salam		
+-537071	10505696	Masjid Hidayatulloh		wonokarto,gadingrejo,pringsewu,lampung، Pringsewu
+-537060	10521526	Masjid Ar-Raudah		Bandar Lampung
+-537053	10526482	Masjid Al amanah		Perum Jl. Sultan H.، Bandar Lampung
+-537043	10525072	Musholla Al-Huda Kampung Baru - Lebak Pasir		Jalan Bumi Manti 4 2، Bandar Lampung
+-536989	10506578	Masjid Al Muttaqin		Pringsewu
 -536983	10522905	Masjid Al Falah		
 -536980	10522896	Mosque		
+-536951	10526859	Masjid Jami' Ar-Ridho		Jl. Sultan H.، Bandar Lampung
+-536942	10522573	Masjid Darussalam		Pemuka, Jl. Kav. Raya No.19, RT.05/RW.LK I، Bandar Lampung
 -536926	10517413	Masjid Al Hidayah		
+-536897	10521656	Masjid Al-Fatih		Lampung Selatan
 -536886	10517289	Mushola Miftahul Janah		
 -536810	10523809	Masjid At Tajriyah		
 -536808	10524261	Al Wasi'i		
+-536763	10525907	Masjid Al Haq		Jl. Raja Ratu No.27، Bandar Lampung
 -536737	10523933	Masjid Raudhatul Ilmi		
 -536731	10517938	Masjid Al Araaf		
+-536723	10505977	Masjid Al Aqsha		Jl. Tegalsari Gg. Sengon, Wonodadi Utara Kecamatan Gadingrejo, Kabupaten Pringse
 -536711	10516766	Masjid Al-Jami		
 -536708	10518950	Masjid Jami Nurul Iman		
 -536690	10529307	Masjid Al Hikmah GMZ		
+-536688	10522514	Masjid Baiturrahmah		Bandar Lampung
 -536676	10515997	Masjid Bernung		
 -536641	10529950	Masjid baiturohim		
+-536601	10522693	Masjid Al-Hidayah		Jalan Komplek Pemuka، Bandar Lampung
 -536599	10524531	Mushola Ulul Albab		
+-536595	10530533	Masjid Rachmat Hidayat		Jl. Nangka I No.3b، Bandar Lampung
+-536569	10529362	Mushola Miftahussallam		Jl. Raden Saleh No.121، Lampung Selatan
+-536493	10521461	Musholla Nurul Hikmah		Lampung Selatan
 -536483	10500197	Masjid Al-Hikmah		
 -536478	10524761	Masjid Jami Ar Raudhoh		
 -536455	10527565	Masjid		
@@ -518,38 +808,73 @@
 -536416	10518858	Masjid Diniyah		
 -536395	10518560	Masjid Imanuddin		
 -536387	10529614	Masjid Miftahul Huda		
+-536386	10528896	Masjid Al Ikhlas, tanah merah, Jl. Sinar Harapan dusun 1a.		Jalan Pulau Harapan 1a، Bandar Lampung
 -536383	10525656	Masjid Nurul Iman		
+-536361	10527953	Masjid Al Hikmah		Jl. Ratu Dibalau No.194، Bandar Lampung
 -536346	10500412	Masjid Rayan Mujahid		
+-536344	10525372	Masjid Al Ikhlas Panca Bakti		Jalan Wijaya Kusuma, Gang Tanjung, Kelurahan Labuhan ratu Raya, Kelurahan Labuha
+-536339	10526461	Masjid Syarief Hizbulloh - Labda Bandar Lampung		Jl. Bumi Jaya، Bandar Lampung
+-536290	10523773	Masjid Kampus Al Kautsar Lampung		Jl. Soekarno Hatta, (Depan Islamic Centre) Kecamatan Rajabasa، Bandar Lampung
 -536285	10522842	Masjid Nurul Huda		
+-536273	10530063	Masjid Al Mukhlisin		Jalan Untung Surapati، Bandar Lampung
+-536272	10528936	Masjid Khairunnas		Jl. Pulau Damar، Bandar Lampung
 -536263	10524252	Masjid Al-Fattah		
+-536257	10523528	Masjid Baitul Iman		Jl. Kapten Abdul Haq Gang Banten، Bandar Lampung
+-536256	10522331	Roudhotul Jannah Mosque		Jl. Raden Gunawan، Lampung Selatan
+-536177	10528517	Masjid Al-Falaah		Jalan Bunga Raflesia 5 6، Bandar Lampung
+-536135	10527001	Masjid An-Nahl		Unnamed Road، Bandar Lampung
 -536132	10530685	Masjid Al-Walidain		Pangeran Senopati Raya، Bandar Lampung
 -536093	10525751	Masjid Toledo		
+-536080	10521341	Masjid Markas Dakwah Daerah		Al Qirom Kebun Bibit، Lampung Selatan
 -536066	10500497	Masjid Hudallil Mutaqin		
 -536044	10520588	Masjid Ar-rachmat		
+-536025	10525093	Masjid Nurul Yaqin		JL. Bumi Nanti I Kp. Baru raya، Bandar Lampung
 -535973	10527573			
+-535938	10523853	Masjid Raya Nurul Ulum		Hajj Dormitory of Lampung, Jl. Soekarno - Hatta No.8، Bandar Lampung
+-535937	10518703	Masjid Raudhatul Jannah		Jl. Srimulyo، Pesawaran
 -535930	10523043	Masjid Alrahman		
 -535905	10531261	Masjid Baitul Ilmi ITERA		
 -535886	10530493	masjid biru		
 -535878	10526046	Mushola Baiti Janati 90		
 -535799	10526081	Masjid Nurul Huda		
+-535778	10525574	Masjid Jami Baiturrahmah		Jl. Flamboyan Raya No.12، Bandar Lampung
 -535771	10531609	Mushola		
+-535761	10524030	Masjid Hidayatul Anwar		Jl. Hi. Khomarudin Gg. Hi. Ismail 2 No.58 Kel، Bandar Lampung
 -535747	10528708	Masjid Abdurrahman Ibnu Auf		
 -535744	10528709	Masjid Abdul Rahman Ibnu Auf		
+-535726	10529362	Masjid Al Abror Wayhuwi		Gg. Madrasah 6 No.6، Lampung Selatan
 -535683	10531873	Masjid At Tanwir		
 -535680	10531874	masjid at tanwir		
 -535678	10528605	Masjid Nurul Iman		
 -535650	10581641			
--535627	10527975			
+-535627	10527975	Masjid Baiturrahman		
 -535599	10526238	Mushola Ar Rum		
 -535581	10579466			
+-535576	10506133	Masjid At-TAQWA		Pringsewu
+-535516	10527650	Masjid Al-Ikhlas		Jl. M.Yunus، Bandar Lampung
+-535474	10524675	Masjid Ldii Jl Padat Karya Lingsuh Raja Basa		Bandar Lampung
+-535473	10527040	Mushola JATAH PESAT		Jl. Turi Raya Jl. Kelapa Warna No.7، Bandar Lampung
 -535465	10526267	Masjid Al Ridwan		
+-535463	10522208	Nurul Hidayah Mosque		Jl. Sebiay، Lampung Selatan
+-535415	10521229	Mushola Siti Aisyah		Jl. Melati 1، Lampung Selatan
+-535403	10524046	Masjid Miftahul Jannah Rajabasa Raya		Jl. Bhayangkara، Bandar Lampung
+-535369	10523731	Masjid Mardhotillah		Perum Glora Persada, Jl. H. Komarudin، Bandar Lampung
 -535317	10525987			
+-535222	10525601	Masjid Al-Amin		Bandar Lampung
+-535197	10527874	Musholla Al-Mukmin		Jalan Bahuga 1، Kecamatan Tanjung Senang
 -535179	10580941			
+-535140	10524901	Masjid Nurul Ikhlas		Jl. Padat Karya، Bandar Lampung
+-535083	10502935	Musholah Almaghfiroh		Jl. Kediri Raya، Pringsewu
 -535079	10526411	Masjid Al-Huda		
 -535067	10579816			
--535004	10529184			
+-535004	10529184	Masjid Jami Al Hidayah		
+-534946	10506718	Masjid Baiturrohman Tegalsari		Pesawaran
+-534943	10523593	Masjid Ulul Albab		jl. cendana batara nila، Lampung Selatan
+-534906	10525993	Masjid Al-Barokah		Jl. Karya Abadi، Bandar Lampung
 -534837	10580295			
+-534788	10503355	Masjid Al-Ikhlas		Jalan Mataram 15، Pringsewu
 -534691	10579851			
+-534659	10525777	GgMasjidAbdurrahman		Jl. Karya Bakti gg masjid، Bandar Lampung
 -534605	10523563	Masjid Agung An-Nuur Sinar Jati		
 -534515	10500534	Masjid Darrussalam Pemda		Jalan Raya Pemda Pringsewu
 -534511	10529574	Masjid Al Maarif		
@@ -559,207 +884,334 @@
 -534408	10526912	Masjid Baitul Makmur		
 -534287	10529523	Mushola Darul Amanah		
 -534172	10528955			
+-534108	10528314	Masjid An Nur		Jl. Cendana No.2، Lampung Selatan
 -533987	10579998			
 -533918	10529206			
+-533888	10503915	Masjid Al-Ikhlas		Jalan Mataram 15، Pringsewu
+-533693	10524706	Masjid Nurul Ihsan Candimas		Masjid Nurul Ihsan, Candi Mas, Natar, South Lampung Regency, Lampung، Lampung Se
 -533592	10528146			
+-533533	10521221	Masjid Syuhada'		Teuku Umar، Lampung Selatan
 -533520	10580482			
 -533508	10524062			
--533391	10524714			
+-533391	10524714	Masjid Nurul Huda		
 -533378	10529263	Masjid Al Ikhlas		
 -533157	10528137	Masjid Darusalam		
+-532990	10527866	Al Kautsar Mosque		Unnamed Road، Lampung Selatan
 -532875	10528344	Masjid Ra Basyid		
+-532805	10520546	Masjid An-Nur		Natar
+-532754	10524931	Masjid Baitul Muttaqien		Lampung Selatan
 -532600	10529008	Mushola Nurul Iman		
 -532538	10528354			
+-532531	10520144	Masjid Ar Rahman Natar		Jalan Raya Natar، Lampung Selatan
 -532409	10517057	Masjid An-Nubuwwah		
 -532205	10528629	Masjid Al Falah		
 -532073	10538832	Mushola Nurul Qodiri		
 -531931	10538426	Masjid Miftanul Jannah		
 -531915	10526538	Masjid al-Hikmah		
 -531843	10526596	Masjid al-Hikmah		
+-531725	10527485	Masjid Asmaul Husna, Ponpes Yambu'ul 'Ulum		Lampung Selatan
+-531708	10529656	Mushola Al Istiqomah		Lampung Selatan
 -531674	10519838	Masjid Al Ikhlas		
 -531650	10520154	Masjid Baburahman		
 -531616	10528530	Masjid Nurul Hikmah		
 -531607	10520255	Masjid		
 -531564	10538510	Mushola Al-Hidayah		
 -531560	10538081	Mushola Al-Huda		
+-531386	10519577	Masjid Ar Ridho		Jalan Raya Natar، Lampung Selatan
 -531310	10538359	Masjid An Nur		
+-531291	10519680	Masjid An' Nur Hawa		Jl. Sitara Tanjung Seneng, Desa Merak Batin, Kel Muara Putih، Lampung Selatan
+-531208	10574243	Masjid Agung Bandar Sribhawono		Lampung Timur
 -531157	10538742	Mushola Sulamul		
 -531141	10538596	Mushola nurul Huda		
 -531007	10573717	Masjid Darul Ulum		
+-530884	10551173	Masjid Hidayatulloh		Jl. Ir. Sutami No.KM.33، Lampung Timur
 -530668	10529024	MAsjid Al-Ikhlas		
 -530586	10528837	Mushola Slanik		
+-530460	10554437	Masjid Al Huda		Jalan Ir Sutami، Lampung Timur
+-530395	10549926	Masjid Hidayatul Mujtami'in		Jl. Desa Gn. Agung، Lampung Timur
+-530167	10576740	Masjid Baitul Muttaqin		KODE POS, Jl. Raya Lintas Pantai Timur Sumatera Dusun IX Panca Marga، Lampung Ti
+-530102	10522430	Masjid Jami' Nurul Irsyad		Jl. Kaliasin III، Lampung Selatan
+-530043	10518531	Masjid Annur Sidoharjo		Jl. Negaratu، Lampung Selatan
+-530039	10515403	Masjid Nurul Huda		Jl. Raya Titirante، Lampung Selatan
+-529966	10560822	Masjid Al Istiqomah		Jalan Ir Sutami، Lampung Timur
+-529962	10574380	Masjid Miftahul Huda		Jalan Raya Sribawono، Lampung Timur
+-529949	10576368	Mushola Nurul Jannah		Lampung Timur
+-529941	10574281	Masjid Taqwa Muhammadiyah		Lampung Timur
+-529864	10556161	Masjid Baiturrahman		Lampung Timur
+-529770	10576276	Masjid Darul Ulum		Jalan Lintas Timur Bakaheuni، Lampung Timur
+-529747	10561594	Masjid Baitunnur		Jalan Ir Sutami 16، Lampung Timur
+-529688	10575120	Masjid Al Huda		Jl. Lintas Sribhawono Panjang، Lampung Timur
+-529617	10563162	Masjid Nurul Iman		Sidorejo Lamtim، Lampung Timur
 -529610	10529595	Mushola Al-Amin		
+-529435	10561828	Musholla Baitul Muttaqin		Sidorejo, RW.plong 9، Lampung Timur
+-529080	10519141	Masjid Baitullrahman		Jalan PTPN 7 Rejo Sari، Lampung Selatan
+-528928	10578323	Masjid Baitussolihin Lampung Timur		Mandala Sari، Lampung Timur
+-528024	10537633	Masjid Darul Muttaqin		Jl. Raya Sumber Jaya، Lampung Selatan
 -527449	10578907	mushola		Lampung Timur
 -527441	10579271			Lampung Timur
 -527246	10578692			Lampung Timur
+-527110	10522163	Masjid Nurul Islam		Lampung Selatan
+-527092	10518642	Masjid Nur Taqwa		Jl. Lintas Sumatera No.456، Lampung Selatan
 -526819	10580364			Lampung Timur
+-526651	10519177	Masjid Almunawwarah Rajawali		Lampung Selatan
+-526381	10518624	Masjid Baabusalam		Jl. Branti Raya، Lampung Selatan
+-526189	10571497	Masjid Al-Istiqomah Desa Sadar Sriwijaya		Desa Sadar Sriwijaya Bandar Sribawono، Mataram-baru
 -526032	10529803	Mushola Al-Huda		
 -525816	10586230	Pondok Baroka Ilahi		Lampung Timur
 -525516	10585747	Al fatah		Lampung Timur
+-525393	10551600	Masjid Nurul Iman Merandung Jaya		Gang Darussalam، Gedung
 -525306	10584562			Lampung Timur
 -525217	10581722	masjid jami		Lampung Timur
 -525199	10578823			Lampung Timur
 -524766	10579204			Lampung Timur
+-524622	10517808	Darul Mubtadi'in Mosque		Ds.Sinar Branti, Desa Brantiraya, Kecamatan Natar، Lampung Selatan
 -524534	10579513			Lampung Timur
+-524504	10550867	Masjid Darussalam Simpang Agung		Jl. Raya Ps. Mengandung Sari No.22، Lampung Timur
 -523844	10521288			
 -523788	10530141	Masjid Nurul Huda		
 -523219	10517409	Masjid Raudhatul Jannah		
 -523063	10530745	Masjid Al-Huda Sukadamai		
 -523021	10530987	Masjid An Nur		
 -522988	10517829	Masjid Miftahul Huda		
+-522924	10574487	Masjid NU Miftahul 'Ulum Danau Lab.Ratu Danau		Jln. Danau Indah, Dusun 3(Danau), Labuhan Ratu Danau Way Jepara Lampung Timur، L
 -522805	10531083	Masjid Al-Falah		
 -522761	10517268	Masjid Al-Hidayah		
 -522422	10531491	Masjid Ponpes Al Islah		
 -522387	10531325	Masjid Darul Iman		
 -522250	10531397	Masjid At Tris		
+-522199	10521218	Masjid Jami Al Falah		Jalan Inpres Jaya Sari، Natar
+-522096	10531921	Mushola Al-Falah		Jl. Raya Sukadamai No.16، Lampung Selatan
+-522046	10578747	Masjid Mbah Nawir		Lampung Timur
+-522031	10522755	Masjid Al Iman Margaraya		Jl. Margaraya Satu، Lampung Selatan
 -521787	10531525	Mushola Asolihin		
 -521294	10531415	Mushola Al-Ikhlas Umbul Jambu		
 -521051	10517366	Masjid Nurul Islam		
 -520871	10532401	Mushola Asajin		
+-520832	10507889	Masjid Ahlis Dinaka		Bangun Sari Pesawaran، Pesawaran
+-520818	10571445	Masjid Agung Baiturrohiem Way Jepara		Lampung Timur
 -520638	10517422	Masjid Al-Ishlah		
 -520530	10532211	Mushola Nurul Hasanah		
 -520519	10517983			
 -520451	10531902	Mushola Al Ikhlas		
+-520445	10508273	Masjid Ar Ridho Srirejeki		Pesawaran
 -520065	10517544	Masjid Al-Istiqomah		
 -519967	10531799	Masjid Al-Mubaroq		
+-519719	10576700	Masjid Braja Harjosari		Lampung Timur
 -519692	10517739	Masjid Al-Fallah		
 -519638	10568182	masjid al khoriyah		Lampung Timur
 -519242	10575332	Masjid Al Mujahidin Braja Harjosari		
+-519167	10517833	Masjid Jamie An-Nasihah		Pertigaan tegineneng، Pesawaran
 -519135	10568255	Mushola		Lampung Timur
 -519023	10531835	Mushola SMPN 1 Kibang		
 -518987	10568869	mushola		Lampung Timur
+-518867	10506178	Masjid Baiturrohman Panggung Asri Barat		Margorejo، Pesawaran
 -518860	10531648	Mushola Al-Ikhlas		
+-518859	10568813	Masjid Baiturrohman Braja fajar		Braja Fajar, way jepara, Lampung Timur، Lampung Timur
 -518818	10569292	mushola		Lampung Timur
 -518793	10531922	Mushola Al-Sobirin		
 -518783	10569153	Nurul Iman		Lampung Timur
 -518698	10570070	masjid mambaul huda		Lampung Timur
 -518676	10578105	Masjid Al Huda		
 -518662	10569282	musola baitul		Lampung Timur
+-518647	10505812	Masjid Jami' Qomarul Hidayah Margorejo		Margorejo، Pesawaran
 -518621	10526655	Masjid Nurul Huda Waytuba		
 -518585	10531537	mushola Al Furqon		
 -518580	10576151	Masjid Al Jamiah		
 -518387	10517648	Masjid Marga Taqwa		
 -518208	10524812	Masjid Al-Hidayah Jelujur		
 -518208	10531434	masjid Nurul Islam		
+-518205	10517838	Masjid Gedung Gumanti		Jalan Lintas Sumatera-Tegineneng، Pesawaran
+-517932	10519234	Masjid Purworejo 2		Pesawaran
+-517817	10570207	Masjid Sunan Kali Jogo		Lampung Timur
 -517812	10576329	Masjid Al- Jamiatul Muslimin		
--517728	10573796			
+-517728	10573796	Masjid Jami' Uswatun Hasanah		
 -517607	10527283	Masjid Fathkul Hadi		
 -517575	10518192	Masjid An-Nur		
+-517546	10570087	Masjid Muslimin		Jl. Pramuka I, 34196، Lampung Timur
 -517519	10570438	Masjid Baiturrohiem		
+-517429	10521575	Masjid Nurul Iman Rajabungsu		JL. Raya Metro, RT. 07 RW. 03, Tegineneng, Pesawaran، Pesawaran
 -517239	10518300			
+-517201	10570212	Masjid Al-Baroqah		I، Lampung Timur
 -517039	10522185			
 -516862	10571109	Musholla Al Mutaqin		
 -516783	10525160	Musholla Al-Islam		
+-516756	10563920	Masjid Darul Huda		Lampung Timur
 -516752	10524323	Masjid Al Ikhlas		
 -516663	10570952	Masjid LDII Mafatikhul Huda		
+-516651	10570505	Masjid NU Miftahul 'Ulum Danau Lab.Ratu Danau		Jln. Danau Indah, Dusun 3(Danau), Labuhan Ratu Danau Way Jepara Lampung Timur، L
 -516605	10524966	Masjid Nurul Huda		
 -516587	10524003	Masjid Al-Hikmah		
 -516581	10524405	Masjid Nurul Huda		
 -516577	10522823	Mushola Al-Iksan		
 -516559	10576548	Masjid Braja Yekti 3 Banyumas		
+-516553	10570534	Masjid Jami Nurul Iman		E Shore Trans Sumatera Hwy، Lampung Timur
 -516519	10575869	Masjid Darul Mukaromah		
 -516491	10524688	Mushola Al Munawaroh		
 -516445	10575029	Musholla Nurul Iman		
 -516352	10522255	Masjid Al-Ikhlas		
 -516310	10523276	Masjid Al-Ikhlas Widoro Kandang		
 -516263	10525573	Masjid Al-Qomar		
+-516194	10570453	Masjid Syuhada		Lampung Timur
+-516179	10517992	Masjid Baitul Mukmin		Pesawaran
+-516161	10550797	Masjid NURUL IMAN		Lampung Timur
 -516099	10524404	Mushola Al-Amin		
 -515868	10527013	Masjid Al Waqi'ah Depok Rejo		
 -515729	10575371	Masjid Al Munawaroh		
+-515727	10518034	Masjid Nurul Ikhlas		Pesawaran
+-515695	10530190	Masjid muttaqien		Jl. Dewi Sartika، Metro
 -515590	10522945	Masjid At-Taqwa		
+-515555	10531985	Musholla Al Barokah		Jl.madukoro 24p Rt12 Rw04 kel.Tejosari Metro Timur، Metro
 -515532	10522828	Mushola Al-Jihad		
+-515486	10534379	Masjid Nurul Iman		NAMPIREJO، Lampung Timur
 -515459	10523514	Masjid Samsul Huda		
 -515415	10523146	Masjid An-Nur		
 -515411	10523069	Mushola Nurul Hidayah		
 -515357	10522824	Mushola Al-Ikhlas		
 -515343	10518017	Masjid Nurul Amal		
+-515226	10550327	Masjid Istiqomah		Jl. Hargomulyo، Lampung Timur
+-515159	10544489	Masjid Jami' Darul Amien		Desa Sukoharjo 58 Blitar, Kecamatan Sekampung، Lampung Timur
 -515118	10523870	Masjid		
 -515096	10523885	Masjid Al istiqomah		
 -514995	10518319	Mushola Al Azhar		
 -514962	10522680	Masjid Nurul Huda		
 -514769	10518377	Masjid Nurul Hasanah		
+-514699	10529223	Masjid Nurul Iman Margorejo		Metro
 -514670	10527799			
 -514524	10525691	Masjid Ainul Yaqin		
 -514487	10527238	Mushola Nurul Hidayah		
+-514483	10531950	Masjid Jamiatul Muslimin		Jalan Tejosari 18، Metro
+-514468	10530676	Masjid Nurhidayah margorejo		JALAN BUDI UTOMO MARGOREJO METRO SELATAN KOTA METRO، Metro
+-514392	10503322	Masjid Agung Jami Al-Mutaqin		Jalan Bangun Rejo-Lampung Tengah، Lampung Tengah
 -514362	10522927	Masjid Riyadlul Jannah		
 -514334	10526345	Masjid Babussalam		
 -514249	10527052	Mushola Nurul Amin		
 -514238	10524407	Masjid Baiturrohman		
 -514208	10527211	Masjid Al-Hikmah		
+-514147	10543890	Masjid Jami' Taqwa Sukoharjo		Sukoharjo 58 Polos Rt/Rw:004/001، Lampung Timur
+-514117	10549272	Masjid Jami' Taqwa Sukoharjo		Sukoharjo 58 Polos Rt/Rw:004/001، Lampung Timur
 -514050	10518633	Masjid Nurul Iman		
+-513997	10503535	Masjid Attaubah Bangungun Rejo		Lampung Tengah
+-513988	10526987	Masjid Nurul Falah		Jl. Jendral Sudirman، Lampung Tengah
+-513988	10530933	Masjid Abdulloh Ali Al Muthowwa'		Jl. Wana Bakti 3، Metro
 -513916	10524538	Masjid Syekh Abu Kholid		
+-513829	10502392	Masjid AT TAQWA Sidoluhur		Lampung Tengah
 -513825	10525053	Masjid Asolichin		
 -513761	10524367	Masjid Baitul Izza (LDII)		
+-513750	10542492	Masjid Babussalam Sekampung		Sekampung Giriklopomulyo 57a، Lampung Timur
 -513748	10527007	Mushola Syamsuri Islam		
 -513662	10518764	Masjid Darul Ibaad		
 -513619	10524874	Masjid Ummul Quro		
+-513561	10529796	Masjid Baiturrohman I		Jl. Yos Sudarso، Metro
+-513547	10531197	Mushola AL ADLU		Jl. Sultan Sahrir No.12، Metro
 -513538	10515435			
 -513533	10520815			
 -513385	10525737	Masjid Al-Ikhlas		
 -513376	10519060	Masjid Nurul Huda		
 -513366	10523811	Mushola Nurussalam		
 -513359	10524632	Mushola Miftahul Hidayah		
+-513354	10529390	Masjid At-Tibyan Roudlatul Quran		Metro
+-513336	10543385	Masjid raya sekampung		Lampung Timur
+-513294	10533610	Masjid Mambaul Ihsan		Jalan Merdeka، Lampung Timur
 -513255	10515505			
 -513252	10519013	Masjid At Tohir		
 -513013	10527226	Musholla Alfurqon		
 -513003	10520274			
 -512997	10515407			
+-512996	10529931	Masjid Nurul Ihsan		Jl. Yos Sudarso، Metro
+-512976	10530778	Masjid An Nuur Metro Regency		Jl. Metro Regency، Metro
 -512952	10526135	Masjid Baitussalam		
 -512948	10525540	Masjid Darussalam		
 -512940	10527278	Mushola Raudhatul Jannah		
 -512935	10521339			
 -512826	10527708	Masjid Al-muttaqin		
+-512763	10538026	Mushola Al Mumin		Jl. Risma Masnuhi، Lampung Timur
+-512743	10530566	Masjid Ar Raafi' Metro Pusat		Jalan Reformasi 4، Metro
+-512722	10531805	Masjid Nurul Huda		24Btejo agung، Metro
 -512653	10527444	Masjid Miftahul Jannah		
 -512498	10527623	Musholla Al-Jihad		
 -512475	10526262	Mushola Al-Huda		
 -512369	10521452			
 -512352	10527476	Masjid Jami' Baiturrahman		
 -512343	10523000	Masjid Al Azhari Ds 17 Polos		
+-512340	10536246	Masjid Nurul Iman		Jl. Harjo Sudarmo، Lampung Timur
 -512337	10526579	Majelis Taklim (MT) Jami'		
--512260	10531703			
+-512260	10531703	Masjid Khoirul Huda		
+-512218	10531039	Masjid Baitul 'Izzah Kota Metro		Gang wedusan، Metro
+-512181	10530569	Masjid Ukhuwatul Ummah		Jl. Dahlia، Metro
 -512168	10523283	Mushola Al-Hadi		
+-512157	10532259	Masjid Nurul Iman		Jl. Ahmad Yani No.165، Metro
+-512112	10529169	Masjid Nurul Iman		Jl. Jendral Sudirman، Metro
 -512107	10526809	Musholla Baiturrahman		
+-512106	10547704	Masjid jami' istiqomah		Lampung Timur
 -512097	10524730	Mushola Al-Amin		
+-512032	10531461	Masjid Al-Ikhlas		Jl. Samping Koramil، Metro
+-512007	10531207	Masjid Nur Rahman		Gg. Masjid، Metro
+-511978	10532449	Masjid Baiturozaq		Jl. Ki Hajar Dewantara No.2، Metro
+-511828	10531254	Masjid Baitul 'Izzah Kota Metro		Gang wedusan، Metro
 -511796	10525296	Masjid Darul Istiqomah		
 -511784	10540829	MUSHOLA AL-GHIFARI		
 -511776	10524374	Mushola Al-Ikhlas		
+-511740	10567527	Masjid al munawaroh		E Shore Trans Sumatera Hwy No.17، Lampung Timur
 -511706	10519289	Masjid Nurul Islam		
+-511644	10530069	Masjid Babul Jannah		Wonokerto, Sekampung, Lampung Timur, Imopuro، Metro
+-511618	10531366	Masjid Agung Al Huda		I nomor 25, Jl. Kerinci، Metro
 -511594	10531050			
+-511562	10530010	Masjid Riyadatul Muttaqin		Nampirejo, Batanghari, Lampung Timur، Metro
+-511527	10529833	Masjid Jami Al-Muttaqiin		Jalan Wijaya Kusuma 15، Metro
 -511526	10519271	Mushola Nurul Iman		
+-511524	10532236	Nurul Amin Mosque		Jl. Gn. Lawu No.47، Metro
+-511509	10530805	Spot Black Horse, Masjid Taqwa Kota Metro		taman merdeka، Metro
 -511473	10530683	Masjid Agung Taqwa Metro		
 -511460	10524313	Mushola Miftahul Hudah		
+-511451	10530145	Masjid Darul Yakin		Tegal Yoso, Purbolinggo, Imopuro, Metro, Lampung Timur، Metro
+-511423	10530564	Masjid Miftahul Huda		Sribawono, Bandar Sribhawono, Imopuro, Metro, Lampung Timur، Metro
 -511393	10540877	MASJID ISTIQOMAH		
+-511364	10534476	Masjid Al Qomariyah, Jl. Harjo Sudarmo		Jl. Harjo Sudarmo، Lampung Timur
 -511360	10525477	Masjid		
 -511353	10519188	Masjid Al Choiriyah		
 -511329	10503398	Masjid Darunnajah		
 -511326	10525486	Masjid Nurul Yaqin		
 -511325	10525486	Masjid An-Nur		
 -511309	10525476	Masjid Umul Quro		
+-511277	10506251	Masjid Nurul Iman Kedokan		Jalan Raya Bangun Rejo-Kalirejo، Lampung Tengah
+-511274	10530838	Masjid Sakinah		Polres، Metro
 -511269	10540674			
+-511198	10530964	Mushola Al Muhibah Baru		Metro
 -511182	10524158	Masjid Amalul Khoirot 19 Polos		
 -511179	10502315			
 -511176	10502963			
 -511156	10530736	Masjid Al Mujahidin		Jalan Diponegoro، Metro
+-511149	10530224	Masjid Al Jihad		Jl. Cut Nyak Dien No.58، Metro
+-511139	10562537	Mushola Al-Amin Sp 4 Pakuan Aji		E Shore Trans Sumatera Hwy No.16، Lampung Timur
 -511127	10527159	Masjid Al-Amiroh Haya binti Al Hussein		
 -511095	10528738	Masjid Ad-Da'wah		
 -511051	10528376	Masjid Al-Ikhlas		
 -511009	10503578			
 -510928	10528814	Mushola Darussalam		
+-510903	10532798	Masjid Al Mujahidin		Jl. AH Nasution No.215، Metro
+-510835	10533065	Masjid Al-Hikmah		Jalan AH Nasution 222، Metro
 -510799	10503145	Masjid Agung Al-HUDA		
 -510798	10503545	Masjid Al-Hidayah		
 -510794	10528362	Masjid Al-Kautsar LDII		
 -510773	10503347	Mushola Babussalam		
+-510772	10530093	Masjid Al Kirom		Jalan Poksai 8، Metro
 -510750	10527136	Masjid Jami' Ath-Thohirin		
 -510689	10526858	Masjid Al Muttaqiin		
 -510675	10528216	Mushola Al Hidayah		
 -510670	10524702	Masjid Baitul Makmur (LDII)		
+-510663	10565927	Masjid Khoirunnasi Al Amin		Desa Rajabasalama، Lampung Timur
+-510621	10529462	Masjid Al-Awwal		Jl. Veteran، Metro
+-510457	10531006	Masjid Nurul Iklas		Jl. Buay Buay Subing، Metro
 -510447	10550695	Mushola Wasiatul Jannah		
 -510292	10529780			
 -510262	10550870	Mushola Al Mukri		
 -510197	10518918	Masjid BaitullRohim		
 -510183	10524641	Mushola Ka'bah Babussalam ( KBS)		
+-510080	10530084	Masjid Nurus Sholihin		Metro
+-510065	10530334	Masjid Nurul Iman		Jl. Diponegoro، Metro
 -510012	10526024	Masjid		
 -510005	10550917	Masjid Lempuyang Wangi		
+-509996	10532449	Masjid Sabilil Mustaqim		Jalan Kedondong Yosomulyo Metro Pusat، Metro
 -509920	10526532	Masjid Ahmad Abdul Ghani Al		
 -509840	10519115	Masjid Nurul Hidayah		
 -509819	10523689	Masjid Al-Ikhlas		
@@ -768,6 +1220,7 @@
 -509797	10518894	Mushola Al-Amiin		
 -509716	10550961	Mushola Al Ikhlas Rohimi		
 -509535	10519108	Masjid Al-Muhtadin		
+-509446	10530369	Masjid Adz Dzikir		Jl. Banteng No.47، Metro
 -509432	10524774	Musholla Baitul Mustaqiim Untoro		
 -509339	10527037	Mushola Nurul Iman		
 -509229	10551256	Masjid An Nur Misbahul Anwar		
@@ -777,10 +1230,13 @@
 -508912	10531186	Musholla At-Taubah		Kelelawar I، Metro
 -508879	10529427	Musholla Al-Jihad		Jalan RA Kartini
 -508735	10526591	Masjid Nurul Huda		
+-508699	10533268	Musholla Al Mutmainnah		Jl. Mawar Timur No.22، Metro
+-508493	10535501	Masjid Babussalam Pekalongan		Lampung Timur
 -508483	10525892	Mushola At-taufiq		
 -508282	10526022	Mushola Al Munawaroh		
 -507930	10526062	Masjid Al-Muttaqien		
 -507888	10519693	Masjid Baitul Rahmah		
+-507881	10553433	Masjid Nurul Iman		Lampung Timur
 -507831	10551833	MasjidAl Huda		
 -507812	10530906			
 -507677	10526256	Mushola Fafirulloh		
@@ -788,10 +1244,13 @@
 -507475	10525686	Mushola Al-Annur		
 -507431	10524948	Mushola Al-Kautsar		
 -507414	10524438	Mushola Al-Amin		
+-507401	10513722	Masjid Baiturrahman		Lampung Tengah
 -507379	10525053	Masjid Markhamah (LDII)		
 -507317	10552577	Masjid Al-Jidayah		
 -507282	10537605	Masjid Al Istiqomah		
 -507277	10524653	Masjid Al-Athar		
+-507228	10524783	Masjid Al Athhar		Central Study Islamic Kampung Pujoasri، Lampung Tengah
+-507220	10501204	Masjid Nurussalam Karang Tanjung		Lampung Tengah
 -507217	10525385	Masjid Khoirul Amal		
 -507210	10525774	Masjid LDII Miftahul Jannah Pujo Basuki		
 -507047	10524753	Mushola		
@@ -799,7 +1258,9 @@
 -506900	10537973	Mushola Baitullah		
 -506827	10548736	Masjid NurulIman		
 -506744	10524708	Mushola Nurul Huda		
+-506663	10537852	Masjid Al-Jami'ah		DUSUN 1 RT 011 RW 005 DESA TULUSREJO KECAMATAN PEKALONGAN KABUPATEN LAMPUNG TIMU
 -506576	10538366	Masjid Babul Jannah		
+-506434	10500157	Masjid Baiturrahman		Kota Baru Kec. Padang Ratu Lamteng، Lampung Tengah
 -506431	10525576	Mushola Baiturrohman		
 -506415	10539059	Masjid Nurul Iman		
 -506304	10550141	Musholla Al-Ikhlas		
@@ -811,6 +1272,7 @@
 -505924	10527517			
 -505890	10545549	Masjid Sukacari Isem		
 -505834	10540519	Masjid LDII Siraman		
+-505762	10506915	Masjid Al Mujahid		Masjid Al Mujahid, Marga jaya، Lampung Tengah
 -505690	10553034	Masjid As-Salam		
 -505643	10540495	Masjid Al-Ikhlas		
 -505194	10540576	Masjid Al-Jihad		
@@ -820,6 +1282,7 @@
 -504884	10543944	Masjid Gunung 3		
 -504747	10540580	Masjid Nurul Huda		
 -504726	10552602			
+-504539	10527513	Masjid An Nur		Jl. Pattimura، Lampung Tengah
 -504489	10543032	Masjid Al-Ikhlas		
 -504295	10552552	Mushola Al Mujahadah		
 -504243	10540165	Masjid Baitulrahman		
@@ -827,14 +1290,22 @@
 -504003	10552240	Mushola Matlaul Anwar		
 -503948	10539921	Masjid Al Mukminin		
 -503937	10552550	Masjid Jami Al-Falah		
--503893	10527459			
+-503893	10527459	Masjid Taqwa		
+-503817	10521130	Masjid Nurul Hidayah		Terbanggi Subing, Gotong Royong، Sidowaras
 -503026	10500499	Masjid Jami'Baiturrahim		
+-502695	10544550	Masjid Jami'ut Taqwa		Lampung Timur
+-502249	10502319	Masjid Nurul Iman Negara Bumi Udik		Jalan Raya Padang Ratu
+-502134	10502967	Masjid Agung Negara Aji Tua		Lampung Tengah
+-502045	10525869	Masjid Babussalam		dusun 7 astomulyo punggur، Lampung Tengah
 -502033	10520520	Mushola Muzdhalifah		
--501995	10553594			
+-501995	10553594	Islamic Centre East Lampung Mosque		
 -501887	10534174			
 -501815	10520482	Mushola An Nur		
 -501406	10530896	Masjid At-Taqwa		
+-501239	10520198	Masjid Srikston		Lampung Tengah
 -500980	10531016	MUshola At-Taqwa		
+-500808	10506149	Masjid Nurul Falah		Jl. Raya Padang Ratu، Lampung Tengah
 -500476	10531282	Masjid Baitulrohim		
 -500405	10515169	Masjid Istiqomah		
 -500341	10520781	Masjid Al-Ikhlas		
+-500114	10510809	Masjid Nurul Iman		Jl. Raya Padang Ratu، Lampung Tengah

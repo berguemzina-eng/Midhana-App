@@ -1,21 +1,36 @@
--99803	13402880			
+-99803	13402880	Masjid An-nur Pulmon Maruni		
+-94003	13400698	Masjid Al-Fatah		Manokwari
+-93011	13402700	Masjid Al-Ikhsan Arfai		Manokwari
 -92867	13403363			
+-92788	13401473	Masjid Rahmatan Lil Alamin Manokwari		Jln.trans Andai Manokwari، Manokwari
 -91561	13403691	Masjid Babusalam		
--88790	13404552			
+-88790	13404552	Masjid Al Kautsar		
+-88479	13403905	Masjid Asy Syahadah		Manokwari
 -87340	13406711			
 -87268	13407955	Polres Manokwari		
--87120	13408130			
--86813	13404827			
+-87120	13408130	Masjid Al Muttaqin		
+-86848	13404940	Masjid Nurul Jihad, Wosi, Manokwari		Manokwari
+-86828	13406701	Masjid Fasarkan TNI AL Manokwari ( Papua Barat )		Manokwari
+-86813	13404827	Madinah Mosque		
 -86812	13406592	Ridwan nul Bahri		
 -86740	13405286	MASJID AL HAKIM		
+-86735	13405204	Masjid Nurul Jihad, Wosi, Manokwari		Manokwari
 -86527	13405526	Masjid At Taqwa		
 -86511	13404730	MASJID AL FALAH		
--86427	13406419			
+-86427	13406419	Masjid Al-Ishlah		
 -86380	13407772	masjid baiturrahman		
+-86178	13407242	Masjid Jami Merdeka		jl. Bandung، Manokwari
 -86074	13406553	YAPIS		
+-86017	13405198	Masjid An-Nur		Jl Pertanian Lorong Masjid An Nur، Manokwari
+-86000	13407116	Masjid Alhasanah Borobudur 2		Manokwari
+-85937	13406010	Masjid Darussalam Palapa Reremi		Reremi Pemda، Manokwari
 -85930	13407039	Masjid AL- HIjrah Terapung		
+-85710	13405361	TPQ Musholla Al Djafar		Jl. Swapen Perkebunan، Manokwari
+-85316	13405660	Masjid Nurul Fatah Manokwari		Kompleks manorian, reremi permai, Manokwari Barat, Kabupaten Manokwari، Manokwar
+-85155	13406545	Masjid Nurul Hasanah		Manokwari
 -84522	13405107	Mesjid Nurul Falah		
 -84161	13406375	Masjid Darul Ulum		
 -84141	13405369	Mesjid Baitul Makmur		
+-84118	13405817	Masjid Baitul Makmur		Amban West Manokwari، Manokwari
 -83903	13405504			
 -83679	13406536			

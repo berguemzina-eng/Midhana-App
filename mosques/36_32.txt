@@ -48,10 +48,11 @@
 3612202	3258560	Koyak Camii		Mersin
 3612340	3284984	Hacı Ahmet Camii		Güzeller Sokak، Mersin
 3612488	3295077	Manastır Yenice Camii		Mersin
-3612912	3248480			
+3612912	3248480	Zeytinada Merkez Camii		
 3613587	3288708	Hacı Adıgüzeller Camii		Mersin
 3613601	3286087	Kadılar Camii		Kadılar Sokak، Mersin
 3613826	3294651	Kötekler Mahallesi Camii		Mersin
+3614139	3246846	Zeytinada Ortaseyfe Camii		Zeytinada Mahallesi، Gazipaşa
 3614160	3289113	Efeler Camii		Mersin
 3614455	3254654			
 3614760	3293633	Karcı Osman Camii		Mersin
@@ -120,7 +121,8 @@
 3636228	3252742			
 3636357	3229190			
 3636580	3224805	Cami		
-3638140	3222151			
+3637088	3221801	Sucati camii		Uğrak Köyü Yolu، Antalya
+3638140	3222151	Aksu Camii		
 3638386	3232301			
 3638449	3219124	Cami		
 3638758	3219504			
@@ -136,7 +138,7 @@
 3642511	3291028	Demiroluk Camii		Mersin
 3642622	3222609			
 3642644	3219478			
-3642701	3218647			
+3642701	3218647	Yeni Damlar Camii		
 3642728	3216924			
 3642732	3219175			
 3642820	3252256			
@@ -152,11 +154,13 @@
 3645691	3255896	Örücü Oluk Cami		
 3645714	3235850			
 3645975	3223609	Mehmet Erdinc Camii		
-3646065	3212493			
+3646065	3212493	Alanya Kargicak Camii		
 3646253	3215128	Cami		
 3646716	3234410			
+3646937	3211720	Kargicak Fatih Sultan Mehmet Camii		Alanya
 3647218	3212754	Fatih Sultan Mehmet Camii		Antalya
 3647389	3211419			
+3647574	3211124	Alanya Yeni Camii		Alanya
 3647600	3230428	Cami		
 3648151	3239351			
 3648315	3210367	Mahmutlar Merkez Camii		
@@ -181,7 +185,7 @@
 3651254	3206939	Fatih Camii		
 3651318	3295467			
 3651517	3210583			
-3651582	3231989			
+3651582	3231989	Sapadere Mahallesi Cinaliler Camii		
 3651681	3208050			
 3652204	3247512			
 3652251	3205792	Cami		
@@ -200,7 +204,7 @@
 3654094	3205741			
 3654271	3204461			
 3654293	3200071	Yeni Camii		Antalya
-3654294	3202216			
+3654294	3202216	Gümüşdere Camii		
 3654369	3204758			
 3654389	3201376			
 3654400	3202437	Muhammet Müftüoğlu Camii		Alanya/Antalya
@@ -214,18 +218,21 @@
 3654642	3200720			
 3654738	3224048			
 3654793	3200106	Nezahat Tokuş Cami		Alanya/Antalya
+3654843	3201465	Mollaosman Mosque		Alanya
 3654940	3203014			
 3655011	3201371	Hasan Ve Memnune Alaydın Camii		Antalya
 3655016	3205900			
 3655025	3200313	Ali İmam Cami		Alanya/Antalya
+3655072	3204070	Hacıbaba Camii		Alanya
 3655092	3219573	Cami		
-3655116	3201924			
+3655116	3201924	Giritlioglu Mustafa Uguz Camii		
 3655156	3200104	Hacımemişler Camii		Alanya/Antalya
-3655166	3205400			
+3655166	3205400	Müderisler Camii		
 3655187	3241951			
 3655194	3202380			
 3655201	3204861			
 3655203	3200679	Hacet Cami		Alanya/Antalya
+3655250	3200250	Kayabaşi mh şehitler camii		Kayabaşi mh şehitler Sokak، Alanya
 3655344	3255495	Dumlugöze Mahallesi Camii		Karaman
 3655374	3201406	Cami		
 3655414	3200927			
@@ -234,9 +241,10 @@
 3655616	3200708	Küçük Hasbahçe Cami		Alanya/Antalya
 3655709	3206447	Oba Merkez Camii		Çarşamba Cd.، Antalya
 3655803	3200201			
+3655812	3200063	Gürses Camii		Alanya
 3655881	3200443			
 3655982	3202338			
-3656002	3217079			
+3656002	3217079	Bıçakçı Mahallesi Camii		
 3656337	3205017			
 3656460	3206760	Cami		
 3656711	3283921			
@@ -281,7 +289,7 @@
 3667305	3200714			
 3667398	3281517	Hamidiye Camii		Karaman
 3667913	3262256	Adiller Aşağı Camii		Karaman
-3667972	3280804			
+3667972	3280804	Güneyyurt Abdüllatif Camiin		
 3668075	3262577	Hacı İsmail Ağa Camii		Karaman
 3668146	3280745			
 3668828	3231451	Gökbel Camii		
@@ -338,6 +346,7 @@
 3692648	3254735	Ilıcapınar Mahallesi Boğaziçi Cami		Konya
 3693110	3254800	Ilıcapınar Mahallesi Mevlana Cami		Konya
 3693374	3254508	Ilıcapınar Mahallesi Miraç Camii		Konya
+3693716	3254094	Ilıcapınar fatih camii		Ilıcapınar mahallesi ılıcapınar caddesi no 54 Taşkent، Taşkent
 3693730	3253982	Ilıcapınar Mahallesi Fatih Camii		Konya
 3694195	3253193	Ilıcapınar Mahallesi Ali Kalfa Camii		Konya
 3694371	3231626	Söğüt Mahallesi Yayla Cami		

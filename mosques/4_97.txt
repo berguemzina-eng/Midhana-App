@@ -1,23 +1,70 @@
 400063	9734271	MESJID		
+401727	9726778	Masjid Asal Nurul Ulla		Gayo Lues
+401796	9728014	Masjid Jami Nurussalam Kutapanjang		Jl. H. Djaka، Gayo Lues
 401798	9729240			
+405694	9706918	Masjid Darul Makmur		Terangon
+405849	9707190	Masjid Al Huda Makmur Jaya		Terangon
+423125	9792172	Masjid Taqwa Muhammadiyah		Dusun Cempaka، Aceh Tamiang
 429434	9715666			
 435103	9776172	Masjid Simpang Jernih		
+445892	9796914	Masjid Kampus Az-Zawiyah		Langsa
+445958	9798643	Masjid Darussalam		Langsa
+446178	9796684	Masjid Al-Iftah		JL Sidodadi, Langsa Timur، Langsa
+446187	9798072	Masjid Baitul Izzah		Gg. Bakti، Langsa
+446340	9796311	Masjid Al Iklas		Pondok pabrik kebun lama، Langsa
+446361	9797432	Masjid Al-Istiqamah		Jl A Yani، Langsa
+446376	9797038	Masjid Quba Sidorejo		Jl A Yani، Langsa
+446829	9794155	Masjid Al-Falah		Jalan Lilawangsa, Geudubang، Langsa
 446977	9797130	Masjid Raya Kota Langsa		
-447011	9796483			
+447011	9796483	Masjid Taqwa Muhammadiyah		
 447080	9797739	Masjid Nurul Ikhlas		
 447110	9796816			
-448140	9797454			
+447203	9798206	Masjid Jami' Nurul Iman (Ujong Blang)		Gp. Alue Beurawe Langsa Kota، Langsa
+447253	9798117	Masjid Gp. Alur Berawe		Alur Berawe، Langsa
+447409	9795493	Masjid Rahmah		Paya Bujok Tunong، Langsa
+447508	9797341	Masjid Syuhada Gampong Meutia		JL، Langsa
+447784	9797975	Masjid Darul Muttaqin		Langsa
+447933	9794429	Masjid Baburrahmah		JL Karang Anyar، Langsa
+448140	9797454	Masjid Taqwa		
 448588	9793312			
 448961	9795541	Mesjid Baiturrahim		
+449434	9795792	Dayah Bustanul Huda Islamic Centre		Jalan Islamic Centre، Langsa
+449472	9795553	Islamic Center Langsa		Jl Islamic Center، Langsa
+449978	9795985	Masjid Al-Muttaqien		GAMPONG SERAMBI INDAH, KEC. LANGSA BARAT، Langsa
+449991	9795489	Masjid Syukur		Gp Birem Puntong، Langsa
+466337	9787289	Masjid Babul Istiqamah		Sungai Simpang, Kecamatan Sungai Raya، Idi
+467305	9791560	Masjid Baitul Hikmah		Jalan Medan - Banda Aceh Desa Labuhan Keude Kecamatan Sungai Raya، Aceh Timur
+470371	9790564	Masjid Alue Lhok		Peureulak Timur
+471999	9790295	Masjid Baitul A'la		Peureulak Timur
+477971	9780616	masjid desa TAMPAK		Ranto Peureulak
+478903	9789073	Masjid Baitul Akram		Desa، Aceh Timur
+479828	9781107	Masjid Al Abrar		Aceh Timur
+480817	9789324	Masjid Zadul Muad		Jl. Medan - Banda Aceh، Aceh Timur
+480827	9779845	Masjid Tajul Ula		Ranto Peureulak، Aceh Timur
+480931	9789231	Masjid Baitun Nasihin		Peureulak, Teupeun، Aceh Timur
+483553	9788438	Masjid Manzilul Minan		Komplek Dayah Amal, Gampong Beusa, Peureulak Barat، Aceh Timur
+485304	9786723	Masjid Baitul Makbud		Aceh Timur
+486863	9785342	Masjid Raya Baitul Yakin Aluebu Tuha		Jl. Medan - Banda Aceh، Peureulak Barat
 491339	9737922	Mushala Simpang Peut		
 491705	9737398	Masjid Raya Nurul Iman		
 492068	9737564			
 492104	9779569			
+492420	9773083	Masjid Babul Jannah Buket Teukuh		Jl. Keude Geurubak، Idi Tunong
+492796	9779142	Masjid Babussu'adah Peudawa Puntong		PP، Idi Timur
+494382	9777701	Masjid Syuhada		Jl. Medan - Banda Aceh، Aceh Timur
+494555	9736196	Masjid Batu 12 Baitul Ridha		Batu XII، Aceh Utara
+494706	9777406	Masjid Agung Darushshalihin Aceh Timur		Aceh Timur
+494896	9777315	Masjid Agung Darussalihin		JL.Banda Aceh-Medan,Sp Kuala Idi,Aceh Timur، Aceh Timur
 494901	9776716	meunasah		Jalan tgk nyak meunasah، gampong aceh
+495000	9776669	Masjid babul jannah kuala idi		blang geulumpang kuala idi، Aceh Timur
 495399	9718306	Masjid		
+495609	9776660	Masjid An-Nur		Aceh Timur
 495655	9718923	mushola		
+496183	9731441	Masjid Baitus Shalihin		Cot Girek
 496214	9720936	Masjid Baitul Khawas Alue Ubay		
+497992	9712454	Masjid Madinatul Abrar Gampong Beuringen Meurah Mulia Aceh Utara		Jl.Putroe Beutong، Lhoksukon
 498135	9722573	Mesjid Baitul Sa'adah Mtg Payang		
+498152	9723135	Masjid Baitul Ma'bud		Paya Bakong
 498747	9723026	Meunasah Desa Blang Gunci		
 498985	9711539	Masjid AL ANSHAR Kecamatan Gereudong Pase		
 499019	9724118	Meunasah Gampong Blang Sialet		

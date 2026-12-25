@@ -7,15 +7,17 @@
 4405142	1744494	Džamija princeze Dževhere		
 4405589	1745020	Sultan Ahmedova džamija		
 4405736	1740249	Džamija Poriče		
+4406376	1745377	Džamija Voznik		Voznik V، Bugojno
 4406566	1746326			
 4406692	1793861			
-4407077	1743484			
+4407077	1743484	Džamija u Karadžama		
 4409453	1737947	Malkoč Alaj Begova Džamija		
 4409644	1737396	Handan-begova džamija		
-4409823	1787724			
+4409823	1787724	Sulejman-begova dzamija		
 4409914	1738207	Džamija Hasana Kafije Prusćaka		
 4410912	1742020			
 4411793	1798388			
+4412059	1782080	Džamija Gornja Rovna		Općina Busovača
 4412088	1747000			
 4412545	1742745			
 4412551	1794300			
@@ -24,16 +26,22 @@
 4413587	1789795	Džamija Merdani		
 4413828	1799386			
 4413930	1740561			
+4414139	1741150	Plava džamija (Baš džamija)		14. Septembra، Donji Vakuf
+4414269	1739712	Džemat Baš džamija		14.septembar bb، Donji Vakuf
 4414360	1739781	Mehmed Čelebi Duzića džamija		
+4414398	1766843	Džamija Trenica		Trenica Bb، Novi Travnik
 4414439	1783940	Džamija Ahmići		
 4414554	1739294	Baš-džamija		
 4414556	1740064			
+4414586	1740348	Džemat Baš džamija		14.septembar bb، Donji Vakuf
 4414703	1784303	Džamija		
 4415161	1797068	Gorička džamija		Gorica
+4415403	1778486	Džamija "Novo Naselje" Vitez		325. brdske brigade bb، Vitez
 4415520	1796165	Janjička džamija		Janjići
 4415598	1778946	Ahmed-agina džamija		
 4415602	1778937	Ahmed-begova džamija		
 4415610	1778318	"Džamija ""Novo naselje"" - u izgradnji"		
+4416102	1797232	Džamija Putovići		Putovaćki put، Zenica
 4416605	1784910	Vrhovačka džamija		
 4416769	1785131	Džamija Vrhovine		
 4416785	1765130	Džamija		
@@ -48,26 +56,32 @@
 4419047	1794519	Džamija Lukovo polje		
 4419093	1792297			
 4419107	1777126	Džamija Sadovače		
+4419252	1795776	Dzamija Klopče-Zenica		Hadzije Mazica put ,Klopce، Zenica
 4419450	1793217	Bijela džamija		
 4419497	1789251	Temporary mosque		
-4419510	1741980			
+4419510	1741980	Džamija Oborci		
 4419600	1791690	Sejmenska džamija		Zenica
 4419673	1795501			
+4419765	1791227	Džemat Lokvine - stara džamija		Habiba Čupovića br. 5، Zenica
 4419796	1790974	Potočka džamija		Zenica
 4419851	1791754	Jalijska Džamija		Jalijski put، Zenica
 4419929	1791274	Sultan Ahmedova džamija		Zenica
 4419958	1790766	Kočevska džamija		
 4420145	1787098			
 4420151	1792504	Ensar Džamija		I Zeničke brigade، Zenica
+4420257	1792685	Džemat Babina Rijeka - Ensar džamija		Ensar-džamija, Babina Rijeka، Zenica
+4420437	1785384	Džemat Lokvine - stara džamija		Habiba Čupovića br. 5، Zenica
 4420514	1785734			
 4420722	1790821	"Džamija ""Bosna"""		
 4420725	1741868			
 4420861	1793038	Džamija Talami		Ilirski put، Zenica
 4421044	1791498	Džamija Blatuša		
+4421251	1768517	Dzamija Turbe		
 4421458	1786329			
 4421605	1785735			
 4421746	1768897	Džamija		
 4422022	1791639	Džamija Pehare		
+4422076	1766715	Džamija Ilovača		Travnik
 4422239	1791960	Džamija Šehida		
 4422391	1797106			
 4422526	1766771	Konaturska džamija		
@@ -96,7 +110,7 @@
 4424150	1768540			
 4424442	1759454			
 4424926	1704133			
-4425413	1773272			
+4425413	1773272	Džamija Maline		
 4425702	1789237	Džamija Donja Vraca		
 4426140	1795522	Mesdžid Jezero		
 4426475	1749814			
@@ -108,7 +122,7 @@
 4427261	1771110			
 4427263	1746407			
 4428163	1791532			
-4428198	1771384			
+4428198	1771384	Džamija Dub		
 4428818	1709781			
 4428876	1792100			
 4428985	1712709	Džamija		
@@ -119,11 +133,11 @@
 4430762	1708952			
 4431583	1752606	Džamija Mudrike		
 4432958	1784439			
-4432963	1785892			
+4432963	1785892	Džamija As Sahabah		
 4433000	1749255			
 4433028	1791975			
 4433052	1785240			
-4433053	1772897			
+4433053	1772897	Džamija Gluha Bukovica-stranica džemata		
 4433086	1732941			
 4433194	1784680			
 4433347	1789567			
@@ -170,9 +184,9 @@
 4458729	1782812			
 4458745	1742663			
 4459098	1749792			
-4459232	1784248			
+4459232	1784248	Džamija Barići		
 4459585	1748388			
-4459794	1742894			
+4459794	1742894	Džamija Hanifići		
 4459812	1797604	Džamija Kotlanice- Dolac		Kotlanice، Tešanj
 4460121	1732055			
 4460700	1746283			
@@ -202,7 +216,8 @@
 4463758	1796982	Islamski centar		
 4464724	1780102			
 4464776	1726444			
-4465269	1796127			
+4465007	1794656	Džamija Mračaj		Mračaj، Jelah
+4465269	1796127	Džamija Sulejmanija		
 4465661	1799263	Džamija Ljetinić		
 4467744	1726325			
 4467769	1792547			
@@ -227,7 +242,7 @@
 4476741	1718729	Ferhadija		
 4476996	1717897	Talih / Hadži Osmanbega džamija		
 4477000	1718194	Arnaudija		
-4486793	1766186			
+4486793	1766186	Prnjavor Gradska Džamija		
 4486872	1760844			
 4487380	1755308	Ferhat-Pašina džamija		
 4487656	1753756			

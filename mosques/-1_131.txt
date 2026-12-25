@@ -1,50 +1,76 @@
 -99543	13134594	Mesjid Nurul Huda		Jalan Tuturuga، Sorong
+-99161	13131922	Masjid Al-Mudjahidin		Sorong
+-98227	13135296	Masjid Al-Ikhtiar		Tugu Merah Aimas، Sorong
 -97997	13130832			
 -97884	13130495			
 -96738	13107192			
+-96321	13133309	Masjid Tufatur Rahmah		Jl. Mangga No.Kelurahan، Sorong
+-96138	13133105	Masjid At Taqwa		Jl. Pepaya، Sorong
+-96131	13132667	Masjid Al-Mu'izz		Perumahan Cendrawasih Jl. Durian No.G.P، Sorong
+-96101	13132496	Masjid Baiturrahim Malawili Aimas		Jl. Nangka، Sorong
+-95855	13132510	Masjid Al Falah Malawili		Jl. Petro Cina Malawili، Sorong
+-95764	13132932	Masjid Baiturrohman		Bar.، Sorong
+-95696	13130733	Masjid Al-Muttaqin Kabupaten Sorong		Jalan Buncis kelurahan Malawele Distrik Aimas، Sorong
+-95515	13132333	Masjid Al-Amin		Jl. Cempedak، Sorong
+-95353	13130468	Masjid Nurul Hidayah		Sorong
+-94604	13128513	Masjid Al Jabal		Sorong
 -92421	13111761			
 -91573	13133088	Masjid Jabal Nur		
 -91491	13132181	Mushola		
 -91310	13133313	Masjid Baitturahman		
 -91236	13132487	Masjid Jabal Rahma		
 -91017	13132482	Masjid Baldatun Toyiba		
+-90797	13131219	Masjid Al Musthofa Putra Residents		Jl Malibela Perumahan Putra Residents، Sorong
+-90638	13131518	Masjid Al Musthofa Putra Residents		Jl Malibela Perumahan Putra Residents، Sorong
 -90497	13132546			
 -90223	13130349			
 -90210	13132884	Masjid Azzikra		
+-90164	13132299	Masjid Nurul Qur’an		Jl. Warmasen KM.13، Sorong
+-90086	13133486	Masjid Al Muhaimin		Km 12 masuk, Jl. Teminabuan Jl. Sadewa VI، Sorong
 -90082	13132686	Masjid Al Hakim		
 -90076	13133398			
 -89949	13131931	Masjid Al Ihsan		
+-89806	13133176	Masjid Al Hidayah		Jl. Dorowati، Sorong
 -89791	13134793			
 -89783	13132732	Mushola Al-Kausar Harapan Indah		
 -89660	13132968	Masjid Masmansyur		
 -89583	13132802	Masjid Al-Fitrah KPR Mahkota		
 -89540	13132450	Mushola Harapan Indah		
+-89507	13131197	Masjid Nur-Ilham		Jl. Kanal Victory، Sorong
 -89501	13133123			
 -89490	13132504	Masjid Al-Ikhlas Harapan Indah		
+-89480	13132624	Masjid Al-Hikmah		Jalan Anggrek Raya، Sorong
 -89418	13131863	Masjid Al-Ikhlas Perumnas		
+-89394	13132400	Masjid Al Islah		Jl. Flamboyan 3، Sorong
 -89332	13130691	Baitu Assaadah		
 -89237	13130064	Ar Rahman		
+-89227	13130843	Masjid Nurul Huda BTN		Sorong
 -89211	13130528	Daruussalam		
 -89153	13132013	Mushola Baitul Hikmah KPR PDAM		
 -89116	13130148	Babuh Jannah		
 -89098	13132706	Masjid Baitusalam		
 -89051	13127769	Masjid Al Iklas		
+-88970	13127314	Masjid Al Fitrah		Jalan Jenderal Sudirman Remu Sel. Sorong Manoi، Sorong
 -88963	13123426	Masjid Jami Dum		
--88955	13128888			
+-88955	13128888	Masjid Babussalam		
 -88944	13130020	Istiqomah		
 -88921	13127791	Masjid Kejaksaan		
 -88913	13131365			
 -88831	13130464	Masjid Al Fatah		
+-88828	13133346	Pembangunan Masjid As Salam		jl. suteja، Sorong
 -88827	13129555	Masjid Raudah		
 -88826	13128187	Masjid Al Azhar		
 -88826	13128645	Masjid Quba		
--88824	13131555			
+-88824	13131555	Masjid Al Aqsho		
+-88785	13132327	Masjid miftahul jannah,jln ponconoko,klawuyuk,kota sorong,papua barat daya		Gg. Ponconoko، Sorong
 -88772	13132237	Masjid Baituhrahman		
 -88757	13128878	Masjid Al Hikma		
 -88734	13124019	Masjid Mistahuljana/Tk Alhairat Doom		
 -88720	13131124	Masjid Al Ma'arif		
--88675	13126646			
+-88677	13130918	Masjid Riyadhul Muttaqin		Bar.، Sorong
+-88675	13126646	Masjid Nurul Bahri		
 -88633	13131852			
+-88602	13124012	Masjid Miftahul Jannah Pulau Dom		Sorong
 -88579	13128382	Masjid AT-Taqwa		
 -88505	13131985	Masjid An Nuur		
 -88499	13126971	Miftahul Rahmah		
@@ -52,6 +78,7 @@
 -88392	13120267	Masjid Al Jihad		
 -88352	13126423	Al Muhajirin		
 -88352	13128027			
+-88351	13127485	Masjid An Nur Lanal Sorong		Sorong
 -88335	13128466	Masjid Al Asar		
 -88218	13129342			
 -88205	13128201	Masjid Raya Al_Akbar		
@@ -59,9 +86,13 @@
 -88168	13132261	Masjid Miftahul Jannah		
 -88163	13132383	Mushallah Raodatul Jannah		
 -88157	13126814	Masjid Al Jihad		
+-88147	13132113	Masjid Minhajjurosyidin		Sorong
 -88136	13129037	Masjid Al- Amin		
+-88121	13126299	Najamul Huda Mosque		Sorong
+-88117	13131501	Masjid Baiturrobbani		Jl. Handayani، Sorong
 -88099	13132241			
 -88083	13130531			
+-88072	13129266	Masjid Baitul Inayah		Bar، Sorong
 -88057	13131669			
 -88021	13131993	Masjid Fasta Baikulkhairat		
 -88010	13130160	Masjid Baitussalam		
@@ -70,7 +101,7 @@
 -87994	13132877	Masjid Rahmatullah		
 -87974	13129875	Masjid Miftahul Jannah		
 -87936	13128568			
--87905	13130970			
+-87905	13130970	Masjid Al-Manar		
 -87877	13125906	Alfatah		
 -87871	13129452	Masjid Al Huriah		
 -87853	13128581	Mushola Almunawarah		
@@ -82,18 +113,25 @@
 -87715	13129923			
 -87645	13129612	Masjid Al Huriah		
 -87607	13133520	Masjid Daarul Atsar Al Islamy		
+-87551	13128747	Masjid Al Mujahidin		Sorong
 -87547	13125931	Masjid Albitrul		
 -87436	13131170			
 -87323	13130993	Mushola		
 -87238	13124800	Masjid Nurul Bahar		
+-87205	13125413	Masjid Al Muhajirin		Klasegun, Segun, Klabala, Kec. Sorong، Sorong
 -86848	13125380	Masjid Al Falah		
 -86832	13124919	Masjid Nurul Yakim		
+-86517	13124943	Masjid Baitul Hajar		Bar، Sorong
 -86354	13125000	Mujtahidin		
+-86162	13125005	Mushola Baitul Atiq		Sorong
 -85397	13124598	Masjid Jabal Nur		
 -85178	13125134	Mushola Kokoda		
+-84914	13125082	Masjid As Salam		Sorong
 -84638	13125131	Masjid Nurul Hikmah		
 -84632	13125654	Mushola Kampung Salak		
 -83881	13121809	Masjid Al Akbar		
+-82769	13123255	Masjid Nurul Salam		Sorong
+-82164	13124459	Masjid Al Muhajirin		Jl. Obed Mubalus RT 01 RW 04، Sorong
 -82146	13124565	Mushola		
 -81392	13126020	Gereja GKI Paulus Saoka		
 -81318	13126607	GKI Paulus		

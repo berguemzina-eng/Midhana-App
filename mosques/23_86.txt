@@ -1,18 +1,77 @@
+2309308	8621716	Balarampur Badi Masjid		Mosjid Road، Balarampur
+2321922	8699211	Nutangram Jama Masjid		Natungram، Bankura-I Sub-District
+2325126	8698896	Jalhari Jama Masjid		Bankura-I Sub-District
+2331588	8637468	Katin Masjid		Ketika، Purulia-II
+2332683	8636879	Police Line Mosque		1, SC Sen Rd، Purulia-II
+2332918	8636488	Doctor Danga Masjid		Muchipara، Purulia-II
 2349928	8667873	JAMA MASJID ADRA		
+2360285	8615444	Qadri Masjid		Narayanpur، Chas Sub-District
+2363632	8609689	Jama Masjid Hesabatu		Siwandih، Bokaro Steel City
+2363998	8612796	Ukrid Masjid		Bokaro Steel City
+2364028	8610165	Garib Nawaz Masjid		Bokaro Steel City
+2364505	8617395	Raza Masjid		Bada Imambara Road, Sultan Nagar Chas Rd، Chas
+2364586	8609057	Purani Masjid		Bokaro Steel City
 2365190	8616693	madina majid		11، Bokaro steel city
+2365719	8616695	Jama Masjid		Main Rd، Chas
+2366642	8630919	Noori Masjid Chandaha		Chandaha، Chandankiyari
+2366868	8695383	Rahmat Nagar Jama Masjid		Jama Masjid، Asansol
+2367184	8694358	Jama Masjid		Asansol
+2367219	8604883	Balidih Masjid		Jaridih
+2367740	8697027	Islampur Masjid		Asansol
+2368172	8696896	Hutton Road Masjid		Hutton Rd، Asansol
+2368356	8697944	Botal Masjid		Samiran Roy Road، Asansol
 2368481	8697494	Choti Masjid		
 2368542	8697279	Badi Masjid		
 2368558	8697279	Jama Masjid		
+2368919	8698877	Iqra Masjid		Mistry Para Rd، Asansol
+2369283	8697488	Masjid E Raza		KT Rd، Asansol
+2369388	8697230	Jahangiri Mohalla Masjid		KT Rd, near rahmaniya high school، Asansol
+2369391	8696648	Loco Masjid		Asansol
+2369743	8641341	New Masjid Manjhi Basti		Jamadoba
+2369926	8697271	Masjid-e-Zikra		OK Rd، Asansol
+2369984	8696957	Madina Masjid Babu Talab		Asansol
+2371228	8611616	Maheshpur Masjid		Chas
 2371317	8688932	Gharib Nawaz masjid		Nabinagar Road، Neamatpur
 2371335	8688759	Gousia Masjid		Nabinagar Road، Neamatpur
+2371414	8640245	Haidri Masjid		Jamadoba، Jamadoba
 2371426	8688358	New Eidgah		Neamatpur
 2371552	8688404	Madarsa Hanfih Tajwid ul Quran		Grand Trunk Road، Neamatpur
 2371602	8688435	Baitul Aman Masjid		Grand Trunk Road، Neamatpur
 2371656	8688305	Jama Masjid		Grand Trunk Road، Neamatpur
 2371706	8688384	Imam Bada		Islamia School Road، Neamatpur
+2371712	8640054	Jama Masjid		Jamadoba، Jamadoba
 2371839	8688344	Old Eidgah		Qabaristan Road، Neamatpur
+2371910	8605440	Tupkadih Mosque		Jaridih
+2373254	8628252	Murlidi Masjid		Murulidi، Baghmara-cum-Katras
+2373787	8641363	Masjid E Belal		Poddar، Jharia
+2373790	8641273	Noori Masjid		Shop No K32, Dhanbad - Sindri Rd, near Noori Masjid، Jharia
+2374240	8641393	Jama Masjid Jharia		Jharia
+2374404	8679325	Taldanga Masjid		Grand Trunk Road، Chirkunda
+2374711	8640836	Madina Masjid		Jharia
 2375066	8639096	BNR Mosque		BNR Subhan Store Road، Jharia
+2375072	8626594	Mahuda Masjid		near NH32 Radhanagar bazaar، Baghmara-cum-Katras
 2375087	8639249	Simlabahal Basti Mosque		"Simlabahal Basti, Jharia"، Jharia
+2377996	8637708	Gausiya Jama Masjid		no-4,, Kendua Pool، Dhanbad-cum-Kenduadih-cum-Jagt
+2379037	8642632	Jama Masjid		Dhanbad
 2379206	8641973	Kabaripatti Mosque		
 2379375	8643052	Masjid		
-2380100	8640457			
+2379607	8641419	Noori Masjid		330, Iqra Rd, near Noori Masjid، Dhanbad
+2379826	8630379	Jama Masjid		Baghmara-cum-Katras
+2379950	8640807	Faizane Madina Masjid		Wassepur، Dhanbad
+2380000	8629028	Jama Masjid Chhatabad		Dhanbad Chhatabad Rd، Baghmara-cum-Katras
+2380100	8640457	Khairun Nisha Masjid		
+2380267	8661216	Kharkabad Masjid		Grand Trunk Road، Gobindpur
+2380350	8640807	Muhammadi Masjid Ahle Hadees		By Pass Road P.O 'B' Polytechnic Dhanbad, Near Dhanbad City School، Dhanbad
+2383763	8642008	Kurmidih Masjid		Dhanbad
+2384900	8625048	Matari Jama Masjid		Matari، Topchanchi
+2385675	8649627	Masjid Asanbani		Asanbani، Gobindpur
+2386844	8615007	Hariharpur Jama Masjid		Topchanchi
+2387858	8686599	Jama Masjid		SH-15، Jamtara
+2388317	8617298	Jama Masjid Bhuianchitro		Bhuianchitro، Topchanchi
+2389454	8688158	Bagjori Masjid		Bagjuri، Mihijam
+2390564	8619365	Topchanchi Jama Masjid		Topchanchi - Gomoh Rd، Topchanchi
+2390775	8611664	Jama Masjid Thakurchak		Thakurchak، Dumri
+2394288	8607098	Hussaini Masjid		Karmatungri، Dumri
+2395073	8673402	Jama Masjid Chengaidih		Chengaidi، Jamtara
+2396745	8606010	Raza Jama Masjid Badki Tand		Rangamati، Dumri
+2398902	8602771	Jama masjid isri basti		Dumri

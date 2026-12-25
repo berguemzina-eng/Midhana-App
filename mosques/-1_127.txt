@@ -12,20 +12,23 @@
 -68730	12730156			
 -68328	12779139			
 -68157	12779222			
+-66794	12747842	Masjid Nurul Iman		Halmahera Selatan
 -66386	12726385	Mosallah		
 -66375	12726389	mesjid Al Muhajirin		Kabupaten Halmahera Selatan
 -65577	12748068			
 -65269	12749069	Masjid Almakiyah		
--65140	12748430			
+-65252	12750407	Masjid Raya Halmahera Selatan		Jln. Karet Putih Sebelah Timur kantor DPRD Kab Halmahera Selatan Provinsi Maluku
+-65140	12748430	Masjid An-Nur Mandaong		
 -65135	12748762	Masjid Ar-Raiyah		
 -64974	12748662			
+-64972	12749696	Masjid Raya Halmahera Selatan		Jln. Karet Putih Sebelah Timur kantor DPRD Kab Halmahera Selatan Provinsi Maluku
 -64965	12749176			
 -64785	12748680			
 -64627	12749062	Mushollah Al Hasan		
 -64524	12749779			
 -64450	12748617			
 -64391	12748803			
--64224	12748957			
+-64224	12748957	Masjid Al-Kautsar		
 -64058	12749973			
 -63863	12750160			
 -63844	12748087			
@@ -33,8 +36,10 @@
 -63688	12748348			
 -63671	12799442			
 -63232	12752219			
+-63060	12748140	Masjid Al Muhajirin Labuha		Halmahera Selatan
 -62832	12755128			
 -62798	12747769			
+-62571	12747524	Masjid Baiturahman		Halmahera Selatan
 -62444	12747699	Masjid Kesultanan Bacan		
 -62185	12739774	Masjid 2		
 -62065	12739508	Masjid 1		

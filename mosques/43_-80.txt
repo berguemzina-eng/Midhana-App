@@ -1,8 +1,11 @@
 4303263	-7910608	Islamic Society of Niagara Peninsula		Lyons Creek Road
+4307341	-7995091	Caledonia Islamic Center		29 Caithness St E 2nd floor، Haldimand
 4307374	-7910692	The Peace Mosque		Caledonia Street، Niagara Falls
 4309401	-7908484	As-Salaam Alaykum Masjid Aisha		Stanley Avenue، Niagara Falls
+4310156	-7903985	Masjid Tawba		1737 Pierce Ave، Niagara Falls
 4316633	-7924065	Masjid an-Noor		
 4319557	-7982054	Hamilton Mountain Masjid		Stone Church Road East
+4320421	-7984958	Hamilton Islamic Centre		1308 Upper Gage Ave، Hamilton
 4322963	-7979572	Baitun Nur Mosque		King Street East، Hamilton
 4324315	-7978889	Ebu Bekir Islamic Centre		Parkdale Avenue North، Hamilton
 4324650	-7977416	Umar Mosque		Rennie Street
@@ -10,9 +13,15 @@
 4326103	-7987559	Hamilton Downtown Mosque		York Boulevard
 4345702	-7980203	Muslim Association of Milton		Regional Road 25، Oakville
 4347962	-7984986	Mosque		
+4348776	-7975362	Alfalah Islamic Center		391 Burnhamthorpe Rd W، Oakville
+4350242	-7988113	Masjid Khadijah		290 Bronte St. S، Milton
 4350391	-7973750	Al Falah Mosque		
+4350395	-7973616	Al Falah Islamic Centre		391 Burnhamthorpe Rd E، Oakville
 4350624	-7969583	Masjid Noor-ul-Haram		9th Line، Oavkville
+4350885	-7986338	Milton Masjid		511 Ontario St S، Milton
 4351779	-7989723	Imam Bukhari Centre		Steeles Avenue East، Milton
+4351996	-7987193	Masjid Khadijah (mosque)		100 Nipissing Rd #7، Milton
+4352002	-7987429	Masjid Khadija		100 Nipissing Rd #7, Milton, ON L9T 5B2, Canada، Milton
 4352027	-7965033	Isna Canada		South Sheridan Way، Mississauga
 4352855	-7968094	Islamic Community Centre of Ontario (ICCO) MAC Masjid/Mosque		Dunwin Drive، Mississauga
 4353532	-7972306	Muslim Neighbour Nexus		Odyssey Drive، Mississauga
@@ -21,22 +30,35 @@
 4357356	-7959530	Masjid Rahmatul-lil-Alameen		North Service Road، Mississauga
 4357511	-7964666	Muslim Welfare Center (Masjid and Food Bank)		
 4358096	-7976190	Winston Churchill Mosque		
+4358233	-7974299	ICNA Ar-Rehman Islamic Center		6120 Montevideo Rd، Mississauga
 4358708	-7967592	Masjid Al Farooq		Eglinton Avenue West، Mississauga
+4358927	-7971742	Qasimul Uloom Islamic Center		51 Queen Street North، Mississauga
+4358998	-7972338	Qasimul Uloom Islamic Centre		Streetsville Plaza, 51 Queen St N، Mississauga
+4359114	-7963549	Al-Eman Islamic Centre of Canada		265 Enfield Pl #100d، Mississauga
+4359167	-7963330	Makka Islamic Centre		3606 Hurontario St، Mississauga
+4359504	-7975547	Rowdah Centre (Meadowvale Musalla)		6900 Millcreek Drive، Mississauga
 4360007	-7959308	966 ICNA Masjid		Dundas Street East، Mississauga
+4360091	-7951762	Mosque of Jerrahi Dervishes		270 Birmingham St، Toronto
 4360348	-7950425	Bosnian Islamic Centre		Birmingham Street
 4360718	-7973106	Anjuman-e-Fakhri Dawoodi Bohra Jamaat		Argentia Road
 4360865	-7973367	Masjid Riyad Ul Jannah		Campobello Road، Mississauga
 4361298	-7974910	Meadowvale Ismaili Centre		Financial Drive، Mississauga
+4361614	-7958189	Aalulbayt Mosque		1606 Sedlescomb Dr، Mississauga
 4362078	-7955001	Bosnian Islamic Association Gazi Husrev-Beg		North Queen Street، Etobicoke
+4362481	-7965861	Dar Al-Tawheed Islamic Centre		5550 McAdam Rd، Mississauga
 4362491	-7966595	Al Huda Institute Canada		McAdam Road، Mississauga
 4362501	-7963193	Bab ul Ilm - Bani Hashim Society		
 4362505	-7958719	Masjid Adam		Bloor Street، Mississauga
+4363036	-7962872	Alzahra Islamic Centre		5100 Maingate Dr، Mississauga
 4363227	-7965787	Jame Masjid		Coopers Avenue
 4363323	-7963249	Anatolia Islamic Centre		Maingate Drive، Mississauga
+4363725	-7972042	Masjid E aqsa Brampton		Mississauga
 4363737	-7963695	Baitul Hamd Mosque		Matheson Boulevard East، Mississauga
 4364141	-7943210	Hamza Mosque		Queen Street West
 4364969	-7966277	Canadian Islamic Union		Tomken Road
 4365048	-7970857	Sayeda Khadija Centre		Edwards Boulevard، Mississauga
+4365138	-7973540	Masjid Ibrahim		499 Ray Lawson Blvd، Brampton
+4365139	-7937432	Masjid Toronto		86 Adelaide St E، Toronto
 4365332	-7945448	Jami Mosque		Boustead Avenue، Toronto
 4365538	-7938589	Masjid Toronto		Dundas Street West
 4365733	-7936532	Masjid Omar Bin Khatab		
@@ -44,64 +66,110 @@
 4365987	-7936634	Masjidur Rahmah		
 4366003	-7948085	Albanian Mosque - Albanian Muslim Society of Toronto		Annette Street، Toronto
 4366026	-7936369	Regent Park Islamic Resource Center		
+4366593	-7938522	Toronto Islamic Centre		575 Yonge St، Toronto
 4366741	-7971160	Masumeen Islamic Centre		Kennedy Road South، Brampton
 4366766	-7934040	https://papemosque.ca/		Pape Avenue
 4367027	-7931967	Faith Mosque		
+4367047	-7964709	BHIC - Bab Ul Hawaij Islamic Centre		1893 Bonhill Rd، Mississauga
 4367251	-7938746	Toronto Islamic Centre (TIC) & Community Services		Yonge Street
+4367487	-7980572	Yaseen Musalla		9715 James Potter Rd، Brampton
 4367667	-7981957	Mount Pleasant Islamic Center		Salvation Road، Brampton
+4367818	-7972803	Masjid-E-Aqsa		30 Rambler Dr، Brampton
+4368014	-7979388	Makki Masjid		7097 Airport Rd، Brampton
 4368041	-7933607	Madina Masjid		
 4368095	-7933124	Masjid Mosque		
 4368331	-7948096	The Reign of Islamic Da'Wah		
+4368719	-7973846	Masjid Sirat Al Mustaqim		105 Kennedy Rd S، Brampton
+4368874	-7930036	Danforth Islamic Centre -DIC		2624 Danforth Ave، Toronto
 4368966	-7947194	Masjid El Noor		Scott Road، Toronto
+4369006	-7927223	Gawsul Azam Sunni Masjid		250 Warden Ave، Toronto
+4369079	-7929077	Danforth Islamic Centre		3018a Danforth Ave، Toronto
 4369163	-7928751	Baitul Aman Masjid		Danforth Avenue، Toronto
 4369209	-7969624	Islamic Forum of Canada		
 4369392	-7927776	Baitul Mukarram Islamic Society		Danforth Avenue، Scarborough
+4369565	-7929129	9 Crescent Place Musallah		9 Crescent Pl، Toronto
 4369796	-7945146	Al Qalam Islamic Community Center		Dufferin Street
+4370103	-7951689	Ar-Rowda Masjid		40 S Station St، Toronto
 4370185	-7980468	Brampton Islamic Center		Lowry Drive، Brampton
+4370236	-7952304	Ibn Umar Islamic Centre		2107 Weston Rd، Toronto
+4370271	-7952406	Bin Abbas Mosque		2125 Weston Rd، Toronto
+4370350	-7934035	65 Musalla		65 Thorncliffe Park Dr #1، Toronto
 4370639	-7964449	Malton Masjid		Airport Road، Mississauga
 4370682	-7947592	Al-Hikmah Centre Inc		Colville Road، North York
 4370752	-7963109	Malton Islamic Centre		Professional Court، Mississauga
+4370760	-7939066	مسجد تورونتو Masjid Toronto		Toronto
 4370791	-7953227	Towfiq Islamic Centre		
+4370873	-7956869	Khalid Bin Al-Walid Mosque		16 Bethridge Rd، Toronto
 4370879	-7934006	Don Mills Jamatkhana		Overlea Boulevard، East York
 4371114	-7929511	Islamic Research Center of Canada Inc.		Stamford Square North، Toronto
 4371177	-7968906	Naqshbandi Sufi Toronto		East Drive
 4371335	-7956851	Dar Al-Hijrah Islamic Center		Kipling Avenue، Etobicoke
+4371349	-7930690	Masjid AL Noor Center of Canada		1450 O'Connor Dr Unit 3، Toronto
 4371490	-7956921	Ummah Nabawiah Masjid		Kipling Avenue
+4371590	-7980074	Masjid Mubarak		10534 Hurontario St، Brampton
+4371617	-7982314	NICE North-Valley Islamic Centre		423 Wanless Dr، Brampton
 4371691	-7980094	Mubarak Mosque		Hurontario Street، Brampton
+4371781	-7931408	Masjid Al-Rasool Al-Adham		120 Bermondsey Rd، Toronto
 4371797	-7951598	Toronto and Region Islamic Congregation		Beverly Hills Drive، Toronto
+4371834	-7932895	Darul Khair Islamic Centre		35 St Dennis Dr Unit 133، Toronto
 4371882	-7924025	Baitul Jannah Islamic Center		
 4372030	-7930817	Afghan-Canadian Islamic Community		Hobson Avenue، North York
 4372156	-7930903			
 4372165	-7969053	Jame Makki Masjid Brampton		Torbram Road، Brampton
 4372386	-7933344	Ismaili Centre Toronto		Wynford Drive، North York
+4372768	-7947530	Mevlana Masjid		951 Wilson Ave، Toronto
 4373087	-7926600	Salaheddin Islamic Centre		Kennedy Road
 4373315	-7958824	Jannatul Ferdous Mosque		Martin Grove Road، Etobicoke
+4373567	-7928036	Masjid Al-Hidaya		1100 Birchmount Rd، Toronto
 4373583	-7960082	Rexdale Jame Masjid		Westmore Drive، Etobicoke
 4373735	-7959121	Baitul Wahid		Finch Avenue West، Etobicoke
 4373748	-7976951	Jamiat-Ul-Ansar of Brampton		Great Lakes Drive، Brampton
+4373878	-7932093	Al Ansar Islamic Center		43 Railside Rd، Toronto
+4373886	-7921607	Masjid Al Dhiyaa		3545 Kingston Rd، Toronto
+4374015	-7923368	Masjid Subhan Scarborough		2956 Eglinton Ave E، Toronto
+4374065	-7953576	Talimul Islam Masjid		86 Rivalda Rd، Toronto
 4374283	-7960636	Canadian Islamic Civic Academy		
+4374324	-7930235	The Quran & Sunnah Society of Canada Masjid		1865 Lawrence Ave E، Toronto
+4374352	-7921845	Gawsul Azom Islamic Centre		3214 Eglinton Ave E، Toronto
+4374406	-7921700	Mecca Islamic Center		3234 Eglinton Ave E، Toronto
 4374435	-7921994	Masjid Bilal		
 4374482	-7927256	Al-Huda Islamic Centre		Toronto
 4375148	-7926216	Scarborough Muslim Association - Jame Abu Bakr Siddique Masjid		Lawrence Avenue East، Toronto
+4375827	-7955740	Toryork Islamic Centre		175 Toryork Dr #54، Toronto
 4375903	-7948700	Imdadul Islamic Jamat		Le Page Court، Toronto
 4376022	-7922054	Jaame Masjid Scarborough		Lawrence Avenue East، Toronto
+4376393	-7948285	Süleymaniye Mosque Finch		1183 Finch Ave W، Toronto
 4377023	-7928066	Masjid Huzaifah		Progress Avenue، Scarborough
+4377177	-7966156	Brampton and Regional Islamic Centre		4525 Ebenezer Rd #3، Brampton
 4377299	-7933458	Abu Huraria Centre		
+4377424	-7947300	Anatolia Islamic Centre		73 Alness St، Toronto
 4377435	-7918425	Spiritual Society Canada		
+4377518	-7917748	Masjid Syyadina Omar Farookh		4640 Kingston Rd، Toronto
 4377642	-7923022	Masjid Al Jannah		Ellesmere Road
+4378169	-7917284	Baitul 'Afiyat Mosque		255 Old Kingston Rd، Toronto
 4379456	-7913847	Usman Gousi Mosque		Kirkdene Drive، Toronto
 4379802	-7924167	Islamic Foundation of Toronto		Nugget Avenue، Toronto
+4380222	-7953244	Toronto Masjid of God		161 Pennsylvania Ave #2، Vaughan
+4380245	-7915265	Masjid Zakariya		11140 Sheppard Ave E، Toronto
+4380388	-7929013	Masjid Qurtabah		4140 Finch Ave E، Toronto
+4380908	-7919950	Afzal Musalla		33 Casebridge Ct، Toronto
 4381117	-7940013	Imam Mahdi Islamic Centre		Bayview Avenue، Thornhill
 4381692	-7925975	Ismaili Jamatkhana Scarborough		Toronto
 4381876	-7922984	Islamic Institute of Toronto		Neilson Road، Toronto
 4382968	-7953288	Islamic Society of Vaughan		Jane Street، Vaughan
 4384186	-7926452	Jam'e Masjid Markham		Denison Street، Markham
 4384929	-7940748	Dawoodi Bohra Al Masjid Al Saifee Anjuman-e-Burhani		
+4385090	-7902253	Masjid Al-Aqsaa		43 Station St، Ajax
 4385154	-7902323	Sayyidah Zainab		
 4385350	-7907640	Pickering Islamic Centre		
 4385355	-7951268	Masjid Vaughan		Keele Street، Maple
+4385564	-7904877	Masjid Subhan		465 Kingston Rd W، Ajax
 4386485	-7954299	Baitul Islam Mosque		Jane Street، Vaughan
+4387670	-7942582	Al Nadwa Islamic Center		10 Newkirk Rd، Richmond Hill
+4387827	-7973907	Bolton Masjid		8 Nancy St، Caledon
 4390522	-7926399	Masjid Darul Iman		Castlemore Avenue، Markham
 4392070	-7932603	al-Hussain Foundation Centre		Kennedy Road، Markham
 4392626	-7904203	Baitul Mahdi Mosque		Salem Road، Locust Hill
+4392663	-7904048	Durham Mosque Baitul Mahdi		3485 Salem Rd، Pickering
 4393669	-7940699	Islamic Society of York Region		
+4399415	-7945953	Alabrar Muslim Association (Masjid Alabrar)		155 Edward St، Aurora

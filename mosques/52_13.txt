@@ -1,11 +1,14 @@
 5239786	1306480	Mescid Al Farouq		Am Kanal، Potsdam
 5242479	1340255	Islamisches Imam Hassan Werk e.V.	مسجد عمل الإسلامي الإمام الحسن	Im Lesachtal، Berlin
 5242994	1346489			
+5244096	1345974	Aziziye Mosque		Möwenweg 36-40، Berlin
 5244858	1338454	Islamische Gemeinde Mariendorf e.V.		
 5245753	1339505	Ibrahim-al-Khalil-Moschee		
 5246423	1346542	al-Nur Moschee		Haberstraße، Berlin
 5246534	1337720	Al Torath e.V. Moschee und Islamisches Kulturzentrum		
 5246562	1343214	Mimar Sinan Camii		Hermannstraße
+5246663	1343271	Isa Beu Moschee		Silbersteinstraße 60، Berlin
+5246682	1343404	Mizgefta Mezopotamya Moschee		Silbersteinstraße 52، Berlin
 5247159	1342939	Neukölln Camii		Hermannstraße، Berlin
 5247160	1333683	Valide Sultan Camii		
 5247186	1344567	Gazi Osman Pasa Moschee eV		Schöneweider Straße، Berlin
@@ -18,10 +21,16 @@
 5248172	1342906	Imam Riza Moschee		Reuterstraße، Berlin
 5248274	1343174	Xhamia Isa Beuy Moschee		Karl-Marx-Straße، Berlin
 5248299	1345240	Al-Torath e.V.	مسجد التوراث	Harzer Straße، Berlin
+5248368	1338914	Almanya Berlin Şehitlik Camii		Berlin
 5248605	1342738	Hamidiye Camii		Sonnenallee، Berlin
 5248751	1331154	Wilmersdorfer Moschee		
+5248759	1340943	Saleemia Mosque		Brunowstrasse 61، Berlin
 5248798	1335878	Emir Sultan		
+5248851	1338914	Orhan Gazi Moschee – DİTİB Berlin		Nostitzstraße 30، Berlin
+5248970	1342576	Bilvanis Dosteli e.V Moschee		Hobrechtstraße 64، Berlin
 5249051	1342403	Muradiye Camii - Türkisch-Islamischer Kulturverein e.V.		Kottbusser Damm، Berlin
+5249084	1339056	Hasan Basri Camii		Riemannstraße 26، Berlin
+5249086	1342138	Vakif Moschee e.V.		Boppstraße 4، Berlin
 5249173	1336911	Ditib Anadolu Camii		Katzlerstraße
 5249651	1338509	Orhan Gazi Camii		Obentrautstraße، Berlin
 5249813	1340128	Inssan-Moschee		
@@ -30,29 +39,42 @@
 5249881	1342683	Omar-Ibn-Al-Khattab-Moschee	مسجد عمر بن الخطاب	Wiener Straße، Berlin
 5249946	1342019	Mevlana-Moschee		Skalitzer Straße، Berlin
 5250002	1344341	Deutsch-libanesische Al-Balagh e.V.	مسجد البلاغ الألمانية لبناني	Falckensteinstraße، Berlin
+5250015	1342193	Ertuğrul Gazi Camii		Berlin
 5250048	1336083	Semerkant Moschee		Kurfürstenstraße
+5250060	1339890	Almanya Berlin Şehitlik Camii		Berlin
 5250082	1341840	Islamisches Kulturzentrum der Bosniaken in Berlin		
 5251543	1328731	Seituna Moschee		Sophie-Charlotten-Straße
 5251606	1329417	Osman Gazi Camii		Nehringstraße، Berlin
 5251928	1329077	Ensar Camii		
 5252404	1335188	Mabet Camii - Moschee		Alt-Moabit
+5252406	1324325	Al-Imām Al-Ajurry Moschee		Murellenweg 1، Berlin
 5252471	1331323	Moschee Al-Salam		Goslarer Platz
+5252500	1334945	Ibn Rushd Goethe Moschee		Alt-Moabit 25، Berlin
+5252605	1333552	Ibn Rushd-Goethe Moschee		Ottostraße 16، Berlin
 5252658	1318383	Markaz Rasulallah e.V.	مسجد مركز رسول الله	Seeburger Straße، Berlin
+5252669	1331736	Al Ansar Moschee		Klarenbachstraße 1، Berlin
 5252846	1319394	Büyük Camii		Seeburger Straße، Berlin
 5252987	1333381	Pak Muhammad Jama Moschee Berlin		
 5253149	1334249	Ayasofya Moschee		
 5253290	1335194	Indonesisches Weisheits- & Kulturzentrum		Feldzeugmeisterstraße، Berlin
 5253478	1335878	Sultan Ahmed Camii		
 5253762	1326705	Kocatepe Moschee		Grammestraße، Berlin
+5253764	1318699	Xhamia Shqiptare "Jakup Asipi"- Berlin		Albanische Moschee Jakup Asipi، Berlin
 5253914	1338871	Ashab-i Kehf Camii		Jasmunder Straße
+5253926	1317844	Xhamia Shqiptare "Jakup Asipi"- Berlin		Albanische Moschee Jakup Asipi، Berlin
 5254158	1334505	Mescid-Gebetsraum		
 5254362	1336632	Eyüp Sultan Moschee		
+5254404	1336777	Beyazid Camii		Lindower Straße 18، Berlin
 5254653	1334948	Al Firdaus Moschee		Brüsseler Straße، Berlin
 5254860	1336567	Tevhid mescidi		Adolfstraße، Berlin
 5254872	1320238	Spandau Yeni Camii		Lynarstraße، Berlin
+5254879	1336929	Yunus Emre Camii		Reinickendorfer Straße 38، Berlin
 5254893	1336016	Mehmed Zahid Kotku Tekkesi		Turiner Straße
 5255091	1336802	Ikra Bashkimi		Reinickendorfer Straße
+5255186	1334991	Minhaj-ul-Quran International Moschee		Müllerstraße 47A، Berlin
 5255192	1338280	Al-Iman-Moschee		Badstraße، Berlin
+5255206	1337899	Al Ummah Mosque		Buttmannstraße 17، Berlin
+5255322	1341589	Mescidi Aksa Moschee		Soldiner Str. 72، Berlin
 5255412	1338556	Akşemseddin Camii		Bellermannstraße، Berlin
 5255446	1334445	Sülemaniye Camii		Müllerstraße، Berlin
 5255876	1337465	Interkulturelles Zentrum für Dialog und Bildung e.V.	المركز الثقافي للحوار والتاهيل	Drontheimer Straße، Berlin
@@ -61,6 +83,7 @@
 5255967	1338213	Mescidi Aksa Camii		Soldiner Straße، Berlin
 5256208	1338139	İmam Cafer Sadık Camii	مسجد امام جعفر صادق	Koloniestraße، Berlin
 5256233	1336365	Ditib Koca Sinan Camii		Holländerstraße
+5256409	1331758	Islamische Moschee und Gemeindezentrum des Ahmadiyya- Muslim Jamaats		Meteorstraße 52، Berlin
 5256436	1337023	Turgut Alp Camii		
 5257239	1343041	Khadija Moschee		Tiniusstraße، Berlin
 5258698	1329349	Tegel Selimiye Camii		Trettachzeile، Berlin

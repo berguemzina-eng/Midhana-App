@@ -54,6 +54,7 @@
 1257527	-791652	Mosquée Zavia		
 1257542	-792470			
 1257565	-796990			Misiri da، Bamako
+1257825	-798697	Mosquée De Kalaban aci		Almeria، Bamako
 1257892	-786172			
 1257927	-792864			
 1257942	-778124			
@@ -87,7 +88,7 @@
 1258746	-783660			
 1258775	-795227			
 1258799	-776676			
-1258896	-794436			
+1258896	-794436	Mosquée de Masdjid Nour Faladie Carefour		
 1259023	-798829	MOSQUÉE HABIB LAH		
 1259092	-798579			Goudron ba da، Bamako
 1259098	-794711			
@@ -101,6 +102,7 @@
 1259407	-796342			
 1259414	-797732	Mosquée Abdoul Wahab D		Bamako
 1259455	-795057	Mosquée de Faladié		
+1259577	-798396	Mosquée Sunite De Daoudabougou		Bamako
 1259589	-797679	Mosque koda		Rue dramane coulibaly، Bamako
 1259604	-792198	Mosquée Oudou Koné de 700 logements		
 1259653	-798968			Bamako
@@ -181,6 +183,7 @@
 1263217	-791379	Mosqué sema Missabougou		
 1264153	-797226			
 1264221	-799849	Yacouba Guidon		
+1264302	-799827	Mosquée de Halimatou DIABY مسجد حليمة ديابي		bamako، Bamako
 1264325	-796867			
 1264384	-797398	MOSQUÉE SANS FIL		
 1264424	-799323			
@@ -194,7 +197,9 @@
 1265067	-795131	Mosquée Ousmane Madjid		
 1265228	-797313	Mosquée de Bakaribougou		
 1265657	-795740			
+1265764	-798041	Mosquée Tawhid		Hippodrome، Bamako
 1265834	-792952	Mosquée AMUPI		
+1265944	-797171	Mosquée Al Firdaws banconi plateau		223banconi plateau، Bamako
 1265981	-793376			
 1266008	-795890			
 1266208	-769610			
@@ -216,7 +221,7 @@
 1267016	-797474			
 1267073	-796340			
 1267090	-795986			
-1267117	-796606			
+1267117	-796606	Mosquée Al Firdaws banconi plateau		
 1267170	-793493			
 1267208	-791503			
 1267230	-793167			
@@ -255,6 +260,7 @@
 1269397	-796278			Banconi Djanguinebougou، Bamako
 1269635	-780423			
 1269829	-796736			
+1270097	-791234	Grand Mosquée De Bamako		1411 S Forks Ave، Kati
 1270098	-794685	Mosquée		
 1270213	-785119			
 1270577	-796932			

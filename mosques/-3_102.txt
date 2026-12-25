@@ -2,6 +2,10 @@
 -273992	10288806	Masjid Nurul Hidayah		
 -273721	10289915	Musholla Al-Hidayah		
 -271943	10291154	Masjid Al-Karimah		
+-271793	10291302	Masjid Istiqomah		Jalan Lintas Sumatera، Musi Rawas Utara
+-271717	10291088	Masjid Jamik		Musi Rawas Utara
+-271006	10291051	Masjid Asy Syuhada		Jln. Lintas Sumatera KM 75، Musi Rawas Utara
+-270189	10299146	Masjid Nurul Huda		Karang Dapo
 -266986	10285912	Masjid Al-Barokah		
 -265408	10289579	Masjid Al-Barokah		
 -262766	10280522	Masjid Taqwa		
@@ -9,19 +13,27 @@
 -254850	10272223	Nurul Huda		
 -250785	10271453			
 -250485	10270374			
--250232	10271043			
+-250232	10271043	Masjid Raya Muhajirin		
 -250227	10271340			
--250015	10271015			
+-250015	10271015	Masjid Al-Aula		
+-249931	10267867	Masjid Nurul Iman		Singkut
 -249586	10271226			
 -249081	10271378			
+-246594	10294823	Masjid Nurul Muhajirin		Nibung
+-244327	10276970	Masjid Taqwa Muhammadiyah, Pematang Kolim		Pematang Kolim Singkut 7، Sarolangun
 -244091	10273836	Masjid Nurul Huda		
+-240443	10257882	Masjid Benso ,Pemuncak		Benso، Sarolangun
 -238977	10270374			
+-238051	10269549	Masjid Al-Hidayah Pelawan		Sarolangun
 -237986	10270835	Al-Istiqomah		
+-237754	10269255	Masjid Nurul Wathon		Sarolangun
 -237284	10271605	Asma'ul Husna 99		
 -235483	10272214	Masjid Al-Falah		
 -234879	10272646	Nurul Huda		
 -234435	10273330	Mushola Al-Ikhlash		
 -233890	10273420	Nurul Jami'		
+-232746	10273719	Masjid Al Aman Sarolangun		Jl. Lintas Sumatera، Sarolangun
+-230780	10272028	Masjid Istiqomah Kampung Mesjid		Sarolangun
 -230761	10266671	Masjid Al-Hidayah		
 -230610	10269025	Masjid Al-Hasanah		
 -230583	10272598	Masjid Jami' Baiturrahman		
@@ -32,11 +44,15 @@
 -230242	10269914	Musholla Nurul Ikhsan		
 -230227	10264691	Masjid Al-Ma'mur		
 -230175	10270338	Masjid Agung As-Sulthon		
+-229861	10272117	Masjid Sirojul Huda		Sarolangun
+-229766	10272527	Masjid Baiturrahman Sukasari		Unnamed Road، Sarolangun
 -229617	10271827	Masjid Al-Hidayah		
 -229553	10264095	Jami'atul Muslimin		
 -229531	10273366	Masjid Baitul Amanah		
 -229182	10262990	Jami'atul Ihsan		
 -228769	10273717	Langgar Baitussalam		
+-228704	10271987	Masjid Sirojus Sa'adah		Jl. Masjid Sirojus Sa'adah No.RT 10، Sarolangun
+-228594	10271115	Masjid Nurul Ikhlas		Sarolangun
 -228131	10260198	Thoriqul Jannah		
 -227212	10259112	Masjid Al-khoiriah		
 -226865	10274307	At-Taqwa		
@@ -46,8 +62,14 @@
 -225827	10274914			
 -225491	10275390	Masjid Raudotussolihin		
 -225255	10252233	Baitul Ikhlas		
+-224066	10238089	Masjid Tsanaul Huda		Pamenang Selatan
+-223504	10238274	Mushola Alhijrah		Pamenang Selatan
 -220161	10279387	Masjid Karang Mendapo		
 -219313	10248870	Masjid Jami'atut Taqwa		
+-218706	10234382	Masjid Babussalam		Renah Pamenang
+-218660	10233805	Masjid Darut Taqwa A2		Dusun Rejo Mulyo, Desa Bukit Bungkul، Pamenang
+-217449	10249203	Masjid Jamiul Aqwa		Pamenang
+-217014	10241602	Masjid Syuhada		Merangin
 -216145	10279593	Masjid Almuttaqin		
 -215528	10207277	Masjid Baiturrahim		
 -215178	10209275	Masjid Al-Ikhsan		
@@ -62,6 +84,7 @@
 -212984	10285315	Masjid Al Abror		
 -212806	10219646	Masjid Baitul Zikro		
 -212508	10240512	Masjid Al Muhajirin		
+-212260	10240857	Mushola Miftahul Fallah		jalan panca usaha. rt 015 rw007.blk mts pinmer، Merangin
 -212035	10240645	Masjid Al Hidayah		
 -211751	10286077	Musholla Darussalam		
 -211718	10202294	Musholla Baiturrahman		
@@ -70,30 +93,41 @@
 -210923	10250804	Masjid Nurul Huda		
 -210911	10286434	Masjid An-Nur		
 -210340	10286582	Masjid At-Taqwa		
--210264	10224353			
+-210264	10224353	Masjid al Muhajirin Kungkai		
 -209168	10225211	Masjid As-Salamah		
 -208773	10225535	Masjid Nurul Iman		
 -208545	10226298	Nurul Ikhlas		
 -208223	10287660	Musholla Al-Ikhlas		
+-208053	10226477	Masjid Agung Al Jihad		Jalan Lintas Banko-Kerinci، Merangin
 -207620	10227260	Mushalla Amirul Mu'minin		
 -207615	10228731	Masjid Agung Baitul Makmur		
 -207522	10227507	Masjid Raya Al-Istiqomah		
 -207293	10246695	Nurul Hasanah		
 -207249	10240565	Raudhatul Falah		
 -207176	10243940	Jami’atul Ikhlas		
+-207107	10227110	Masjid Attanwir Muhammadiyah		Jalan Rosmawar Pasar Rakyat Kelurahan Pematang Kandis Kecamatan Bangko Kabupaten
+-207011	10228233	Masjid An Nur Bangko Tinggi		masjid annur، Merangin
 -206613	10229817	Masjid Al-Hikmah		
+-206574	10222009	Masjid Muhajirin,Pasar Lubuk Gaung,Pelangki,Bangko,Jambi		Pasar Lubuk Gaung، Bangko
 -206539	10230533	Mushalla Al-Muhajirin		
+-206453	10226517	Masjid Al Kautsar		Merangin
 -206415	10238744	Masjid Muhajirin		
 -206293	10227121	Masjid Baitussalam		
+-206220	10228013	Masjid Nurul Huda		Jl. Kapten Pattimura No.14، Merangin
+-206188	10227232	Masjid At-Taubah		Merangin
+-206006	10227097	Masjid Al Mukhlisin		Merangin
 -205931	10237560	At-Taqwa		
 -205881	10222480	Masjid Al-Mujahiddin		
+-205864	10227359	Masjid Al-Hidayah Pancasila Bangko		Jalan Sultan Hasanuddin 41، Merangin
 -205817	10294602	Masjid Nurul Huda		
 -205382	10233024	Al-Furqon		
 -205352	10227777	Masjid Al-Muhajirin		
 -204799	10225305	Masjid Nurul Jannah		
 -204541	10242432	Istiqomah		
+-204420	10227728	Masjid Al Mukarromah		Jalan Lintas Sumatera Bangko-Muara Bungo، Merangin
 -203887	10296428	Masjid Al-Ikhlas		
--203597	10296356			
+-203597	10296356	Masjid Raya Nurussaadah		
 -203436	10296659	Masjid Al-Hidayah		
 -203231	10297736	Al-Kautsar		
+-202980	10211342	Mushola ASWAJA		Nalo Tantan
 -200432	10298805	Masjid Tommy Nuraida		

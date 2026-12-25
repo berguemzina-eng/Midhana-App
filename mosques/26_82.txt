@@ -1,12 +1,63 @@
-2627495	8247062			
+2600146	8266027	New Masjid Dhandwara		Dhandwara Khurd، Shahganj
+2600809	8298475	Jama Masjid		Khodadpur، Nizamabad
+2602581	8292307	Siddique Masjid.		Saraimir Station Rd، Nizamabad
+2602684	8291925	Minara Masjid Sarai		Chak Kamaluddin، Nizamabad
+2602804	8255219	Qasmi Masjid		223102, Naya Bazar-Sureri Road، Shahganj
+2603255	8297369	Darul Uloom Mosque		Darululoom Road, Mohazzabpur, Chak Miyan، Nizamabad
+2605282	8269115	Bhadi Mosque		Shahganj
+2607339	8214121	Rasoolpur Masjid		Gauhani، Badlapur
+2607801	8284606	Masjid Bakshpur		Bakshpur, Tehsil, Phoolpur، Phulpur
+2609001	8287487	Norani Masjid Chamawan		Chamawan, Pholpur، Phulpur
+2611312	8275372	Saidpur Masjid		godhana، Phulpur
+2613145	8281233	Shahi Jama Masjid Mahul		Phulpur
+2613410	8222895	Rayeen Nagar Madena Masjid		Lucknow - Varanasi Road, Lambhua، Lambhua
+2613741	8222705	Lambhua Masjid		Lambhua
+2622379	8293658	Sarain Jama Masjid		Sarain، Burhanpur
+2622520	8201300	Lauhar Masjid		Sultanpur
+2625232	8204306	Amhat Shiya Jama Masjid		Sultanpur
+2625487	8206532	Basheer Nager Masjid		Mahuariya، Sultanpur
+2625614	8205891	Masjid Nassarganj		Bahadurpur Rd، Sultanpur
+2625795	8207374	Marqaz Mosque		Qasmi Book Depot، Sultanpur
+2627495	8247062	Dostpur Masjid		
+2630654	8210295	Masjid Angnakol		Jaisinghpur
+2631526	8274011	Jama Masjid		Madarsa Karamatiya، Jalalpur
 2635462	8284813	Amola Mosque		
+2642095	8253992	Mosque Shahzadpur		Akbarpur
+2643007	8253273	Meeranpur Mosque		Sh 5, Meerah Pur Deada، Akbarpur
 2643522	8277134	Shrine Syed Makhdoom Ashraf Jahangir Samnani		
+2643935	8256850	اجمیری جامع مسجد Ajmeri Jama Masjid		Akbarpur
+2650022	8284684	Musepur Kalan Masjid		Musepur، Katokhar
 2651054	8282349	Mosque		
 2651406	8282363	Eidgaah		
+2654149	8265412	Badi Masjid		Sakrawal Goth، Tanda
+2654177	8269212	Jama Masjid Mubarakpur		Rasoolpur، Tanda
+2654352	8265321	Masjid Bade Hafiz		Dalal Tola، Tanda
+2655275	8266299	Masjid Hayatganj		Mahatma Gandhi Marg، Tanda
+2655528	8265345	Ilahibagh Masjid		SH 5، Tanda
+2655639	8265093	Aliganj Masjid		Mahatma Gandhi Marg، Tanda
 2661861	8250844	Eidgah		
 2661939	8251560	Lachmanpur Mosque		
+2664397	8211957	Masjid Ala Noor		Sohawal
+2669767	8203728	Masjid Daulatpur		Sohawal
+2675337	8202839	Madina Masjid		Sohawal
+2676610	8213715	Mosque Ghosiyana		Naka To Modaha Parikrma Marg, Ram، Faizabad
 2677289	8214555	Masjid Fatehganj Chauraha		
+2677680	8214751	Masjid Bilal		Maqbara Fatehganj Road, Subhash، Faizabad
+2677834	8215028	Moti Masjid		Faizabad
 2677993	8215746	Imambada Gulab Bari		
+2678028	8215001	Markazi Jama Masjid Tatshah		Faizabad
 2678143	8214914	Chowk Masjid		
 2678186	8214924	Gusl-Khana-Shia Masjid		
 2678196	8214834	Masjid Sarai		
+2678384	8213900	Niyawa Mosque		Dr Surendra Nath Agrahari Marg، Faizabad
+2678526	8215363	Dugana Masjid		Naughada, Gudri Bazar، Faizabad
+2679433	8273632	Jama Masjid Pakka Bazaar		Ahamad، Basti
+2679485	8246416	jama Masjid		old tahsil harraiya 10, NH28، Harraiya
+2679606	8219421	Babri Masjid		Sai، Ayodhya
+2679923	8283546	Belal Mosque		Basti
+2680841	8282220	Batela Masjid		Kadar Khas، Basti
+2681319	8275970	Masjid E Gausia		Mohalla Pathan Tola, Post Purani، Basti
+2682426	8219883	MasjidAyodhya		Ayodhya، Faizabad
+2686025	8286655	Jama Masjid		Saitwalia، Khalilabad
+2693408	8250569	Badi Masjid		Bhataha Jungle، Mankapur
+2694296	8284275	Choti Masjid		Rauna، Khalilabad

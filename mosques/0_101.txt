@@ -1,178 +1,330 @@
+817	10120175	Masjid Besar Al Mizan		Jln. Lintas Pekanbaru-Taluk Kuantan Lipat Kain، Lipatkain
+1525	10120283	Masjid Raya Baitul Ihsan		Jalan، Kampar
 16042	10124262	MDTA NURUL HIJRAH		Talang Tansi، Pekanbaru
+17940	10134478	Masjid Al Mukhlisin		Jl. Raya Simalinyang، Simalinyang
+19319	10199329	Masjid Darussalam		Jl. Cendana، Pangkalan Kuras
+21974	10130331	Masjid At Taufiq		Kampar Kiri Tengah
+22975	10126537	Masjid Jami An-Nur Binabaru		Kampar
+23108	10126128	Masjid Jami An-Nur Binabaru		Kampar
+23446	10137626	Masjid Uswatun Hasanah		Kampar Kiri Hilir
+24460	10172552	Masjid Al Ihksan		Langgam
 25232	10171677			
+26958	10106184	Masjid Al-Muhsinin Salo		Bangkinang, Kampar, Indonesia، Kampar
+27209	10196563	Masjid Radhiyatul Jannah		Pangkalan Kuras
+27592	10133746	Masjid Istiqomah		Jl. Poros Desa Sialang Kubang، Perhentian Raja
+30209	10138749	Masjid Al-Jami'ah		Perhentian Raja
 31442	10102059			
+32030	10141582	Masjid An Nizham		Jl. Raya Pekanbaru - Sungai Pagar No.16، Perhentian Raja
 32849	10101659	Masjid Al-Ikhlas		
 33141	10101880	Masjid Al-Muttaqin		
+33309	10102703	Masjid Baitur Ridho		Jl. Ridho No.2، Kampar
 33355	10103147			
 33373	10100520	Masjid Baitul Makmur Stanum		
 33493	10103146	Musholla STIE		
-33584	10101427			
+33584	10101427	Masjid Arafah		
 33638	10102741	Masojik Dopan ESEMPE DUO		
 33744	10102177			
 33769	10102367	Masjid Babussalam		
+33783	10120332	Islamic Center Kab.Kampar		Jl. Prof. M. Yamin، Bangkinang
 33837	10103632			
 33839	10103833			
 33872	10102618	Masjid Al-Amal		
 34031	10142221	Masjid Raya Lubuk Sakat		"Lubuk Sakat, Perhentian Raja"، Kampar
 34070	10103055	Masjid At-Taubah Bangkinang		Jl. Jenderal Sudirman، Bangkinang Kota
+34119	10102591	Masjid Nurul Iman		Kampar
 34122	10102242	Musholla MDA HR Subrantas		
 34146	10101991	Masjid Al-Hidayah		
+34191	10102443	Masjid al- Furqan		Kampar
+34265	10101806	Islamic Centre		Jl. Prof. M. Yamin, SH، Bangkinang
 34317	10101922	Masjid Islamic Centre Kabupaten Kampar		Bangkinang
 34342	10102407			
+34432	10101646	Masjid Arrahman Pendopo		Jl. Sungai Kampar، Kampar
 34474	10102747			
+34489	10102141	Mushola Ubudiyyah		Jln Prof. M Yamin, Sh، Kampar
 34491	10112808			
 34499	10102365	Masjid Raya Muhammadiyah Bangkinang		
+34621	10111200	Masjid Muhajirin		Kampar
 34676	10102739	Masjid Al-Kiram Bangkinang		
 34723	10103199	Masjid Istiqomah		"Jl. Prof. M. Yamin, SH"
 34729	10112656	Masojik Jodoh tompek bacewek wang nyosowan		
 34774	10113067			
+34775	10103868	Masjid al-Munawwaroh		Kampar
 34803	10103527	Mushollah Mualimin Bangkinang		
+34852	10119271	Masjid Al Furqon		Pasar، Kampar
+34874	10159302	Masjid Raya Ittihadul Ummah		Jalan Kopkar Raya, Pandau Jaya، Buluh Nipis
 34908	10101968	mesjid miftahul jannah		
+34916	10186687	Masjid Al Mubarokah		RAPP. PT، Pelalawan
 34929	10112756			
+35013	10102738	Masjid Baiturrahman		Kampar
+35069	10102874	Masjid al-Muttaqin		Kampar
 35116	10113638	Masjid Jami' Istiqlal		
+35193	10119171	Masjid Nurul Iman		Tim.، Kampar
 35245	10113765	Masjid Adat Bersejarah Jami'		
 35248	10112889	Mushola Amal Ikhlas		Kabupaten Kampar
+35261	10121488	Masjid Al-Muttaqin Jawi Jawi		Dusun Jawi Jawi، Kampa
+35335	10109406	Masjid Al-Muhajirin Air Tiris		Jl. Raya Pekanbaru - Bangkinang No.16، Kampar
 35350	10112750	Masjid At-Toyyibah		
+35365	10110033	Masjid Raya Air Tiris		Air Tiris، Kampar
 35369	10111859	"Masjid Jami'atul Huda, Pulau Jambu"		
+35411	10119449	Masjid As Saadah		Kampar
 35429	10121344	mesjid al-hidayah teratak padang		
 35493	10106455			
+35500	10121912	Masjid Ar-Rahmah Kampar		Jl.Pekanbaru - Bangkinang
 35601	10122653	masjid ar rahma		
 35649	10112709	Masjid Al-Hidayah		Kabupaten Kampar
-35741	10104896			
+35715	10124413	Masjid Al-Ikhlas		Jl. Tambang - Terantang، Tambang
+35741	10104896	Masjid Baitussalam		
 35799	10114175	Masjid Babussalam		
 35838	10112624	Surau Raudatul Jannah		Gg. SUBILAH SEWONG، Kabupaten Kampar
 35864	10123403	Masjid Ubudiyah		
 35893	10106373			
+35901	10122518	Masjid Raya Nurul Huda		Tambang
 35921	10112945	Surau Al-Ikhlas		Gang Damai، Kabupaten Kampar
 35946	10107390	Surau Al-ikhlas		Jalan Simpang Ubi، Simpang Kubu
 35978	10112768	Masjid At-Taqwa		Jalan Masjid Taqwa، Kabupaten Kampar
 35978	10112768	Mesjid At-Taqwa		Jalan Masjid Taqwa، Kabupaten Kampar
-36018	10191154			
+36018	10191154	Masjid Nurul Iman		
 36025	10123638	Surau Sarikatul Ubudiyah		
+36096	10108433	Masjid Ittihadul Muslimin Tg. Indah		Jl. T.G. Indah، Kampar
 36110	10111358			
 36200	10112959	Masjid Zaid bin Arqam		Jalan Transmigrasi، Kabupaten Kampar
 36213	10113336	Masjid Baiturrahman		
 36397	10113390	Musholla Al Fattah 2		
+36473	10106165	Masjid Muhajirin Batu Belah		Bangkinang
+36884	10105878	Masjid Muhajirin Batu Belah		Bangkinang
+36983	10157629	Masjid Raya Ittihadul Ummah Pandau		Riau
+36992	10105172	Masjid Sungai Tonang		Bangkinang
 37067	10148032	Masjid Raya Nurul Islam		
 37313	10109393	Masjid Jami' Air Tiris		
+37654	10185298	Masjid al-Karim		Jalan Lintas Timur Kerinci، Pelalawan
+37839	10185738	Masjid al-Karim		Jalan Lintas Timur Kerinci، Pelalawan
+38247	10185849	Masjid Jami		Pelalawan
+38336	10182726	Islamic Center Pangkalan Kerinci		Pelalawan
 38352	10183031	MASJID ULUL AZMI PEMDA PELALAWAN		
 38433	10124783	Masjid Bahrun Fiil Jannah		
 38433	10184147	Masjid Raya Kerinci		
+38469	10185690	Masjid Sa'ad bin Abi Waqqosh		Jalan Lintas Timur 22، Pelalawan
+38533	10184397	Masjid Ahlussunahwaljamaah		Jl. Seminai، Pelalawan
+38572	10143275	Masjid Raya Kampung Pinang		Kampar
+38612	10144097	Masjid Al Khairat		Gang Mesjid
+38695	10185847	Masjid baiturrahman		Jl. Melur، Pelalawan
+38814	10112360	Masjid Al-Huda		Simpang Petai, Rumbio Jaya، Bangkinang
 38906	10185291	Masjid Nur Jannah		
 39034	10125124	Masjid Bilal Bin Rabah		
-39515	10184373			
+39186	10143246	Masjid Raya Teratak Buluh		Jl. Raya Pekanbaru - Sungai Pagar، Kampar
+39333	10186062	Musholla Babul Jannah		JL.KESUMA GG.PANCASILA RT.006/RW.005 LALANG, PKL، Pelalawan
+39407	10185604	Masjid Al Jihad		Jalan Beringin، Pelalawan
+39515	10184373	Masjid Muhammad Yunus		
+39583	10186798	Masjid Jannatul Firdaus		Pelalawan
+39943	10185424	Masjid Baiturrahim		Pelalawan
+39951	10185789	Masjid Agung Ulul Azmi Kabupaten Pelalawan		Pangkalan Kerinci، Pelalawan
+40055	10185616	Masjid Baitul Makmur, Pangkalan Bunut, Pelalawan, Riau		Pelalawan
 40176	10185713	Masjid Besar At-Muttaqin		
+40213	10136978	Masjid Zulkifli		Kampar
 40316	10125641	Masjid Al-Ikhlas		
+40316	10186453	Masjid Al-Bayan		Gg. Al-Bayan No.1، Pelalawan
 40465	10140068	Masjid Al-Ghazali		
+40606	10186372	Masjid Besar Raya Al-muttaqin		CV24+PV7, Pangkalan Kerinci Kota, Pangkalan Kerinci, Pangkalan Kerinci Kota, Kec
+40723	10186094	Masjid Al-Ikhlas		Pelalawan
+40745	10185833	Masjid Darul Ikhsan Pangkalan Kerinci		Komp Bumi Lago Permai Pkl.Kerinci، Pelalawan
+40822	10179523	Islamic Center Pangkalan Kerinci		Pelalawan
 41091	10104652	Masjid Al-Hikmah		
 41124	10140309	Masjid SMAN Plus Propinsi Riau		
 41125	10105006	Masjid Al-Hikmah		
+41176	10186150	Masjid arraudah		Jl. Karya، Pelalawan
+41193	10185809	Masjid Agung Ulul Azmi Pangkalan Kerinci		Komplek Perkantoran Bhakti Praja Pangkalan Kerinci، Pelalawan
 41255	10142912	Musholla SMA		
 41314	10142561	Masjid Al-Azim		
 41329	10146141	Musholla Al Mubaroqah		
 41345	10138883	Masjid Raya Kubang		Jl. Kubang Raya، Pekanbaru
 41363	10137499			
+41468	10141299	Masjid Darul Huda		Kampar
+41518	10135728	Masjid Al Fath		Tanjung kudu، Tambang
 41534	10146307	Masjid Nurul Amin		
+41712	10137951	Masjid Al Muttaqin		Jalan Rawa Indah، Pekanbaru
+41712	10186105	Masjid Al-Muhajirin Bli Rapp		Komplek Perumahan RAPP (RUKAN)، Pelalawan
+41736	10143871	Masjid Baiturrahman		Unnamed Road، Siak Hulu
 41736	10145427			
+41792	10142744	Masjid Nurul Farhan		Jl. Anggrek I، Kampar
+41795	10144996	Masjid Darul Ihsan		Perumahan Tiara Permai، Kampar
 41808	10145777	Masjid Syuhada		
 41818	10143450	Masjid Raya Kubang		
-41998	10146085			
+41913	10142360	Masjid Nurul Huda		Kampar
+41913	10145383	Masjid Darussalam Pandau Permai		Jl. Suryan Raya No.B11 No. 10، Kampar
+41972	10137337	Musholla Nur Hidayah		Perumahan Jl. Griya Kencana، Kampar
+41998	10146085	Masjid Raya Ittihadul Ummah		
 42039	10142115	Masjid Madinatul Qur'an		
 42122	10142433	Surau Tuo		
 42300	10143398	Mesjid Nurul Yakin		
 42329	10141236	Masjid Ar-Rahman		
+42356	10136623	Masjid Al Muhajirin		Jl. Suka Jadi، Kampar
 42360	10146526	Masjid Al-Muhajirin		
 42379	10145899			
+42392	10164030	Masjid Raya Sikijang		Pelalawan
 42395	10142340	Mushala Nur Adillah		
 42408	10148868	Masjid Fastabiqul Khairat		
+42433	10182899	Masjid Raya Al Muhajirin		Jalan Hang Tuah، Pelalawan
+42459	10129169	Masjid Al-Huda		Kampar
 42459	10137484	Masjid Haqqul Yaqin		"Jl. Tuah Karya No.Desa, Tarai Bangun"
 42477	10188013	Masjid At-Taqwa		
 42493	10145945	Masjid Al Mukhlisin		
 42505	10183658			
 42515	10141477	Masjid Abbasiyah		
+42519	10148875	Musholla Al-Jihad		perum Aulia Artha, Jl.pasir putih,desa baru، Kampar
 42525	10143637	Masjid Al-Amin		
+42528	10145175	Masjid Ar Rahim Dusun 4		Jl. Gading Marpoyan Raya، Kampar
+42563	10144316	Masjid al Mukarromah		Pekanbaru
 42582	10137985	Masjid Nur Alia		
+42584	10146696	Masjid Siratul Jannah		Jalan Lembah Damai، Kampar
 42643	10147949	Masjid AL-HIKMAH		Jl. Rejeki، Kampar
+42696	10142223	Masjid Baiturrahman		Jalan Baru Taman Arengka Indah, Soekarno Hatta، Kampar
 42701	10136818	Mushalla Baiturrahman		
 42720	10142338	Mushalla Ar-Rahim		
+42739	10149302	Masjid Al Huda		Jl. Pasir Putih، Kampar
 42775	10137771	Halba		
+42805	10142564	Masjid Nurul Nikmat		Jalan Baru 2، Pekanbaru
 42806	10143241	Masjid Jihadurrahman		
-42835	10147391			
+42835	10147391	Masjid Nurul Huda		
 42857	10137587			
+42868	10145133	Masjid Raya Purnama Ar-Rahman		Jl. Purnama, RT.02/RW.18، Kampar
 42887	10138410	An Nur		
 42913	10136808	Masjid Uswatun Hasanah		Jl sukajaya
+42965	10145535	Musholla As Syuhada		Jl. Muslimin Ujung، Kampar
 43032	10138075	Mesjid		
 43071	10130305	Masjid Al-Muhajirin		
-43135	10137646			
+43080	10138480	Al-Muqorribin Mosque		Jalan Suka Karya Tarai Bangun، Pekanbaru
+43101	10138139	Masjid Agung Darul Hikmah		Jl. Suka Karya، Kampar
+43135	10137646	Masjid Al-Mawaddah		
+43170	10139497	Masjid Hindun		Jl. Raflesia, Tarai Bangun, Tambang، Pekanbaru
 43173	10138918	Mushola Perumahan Kalimasa Permai		
 43212	10143376	Masjid Baiturrahman		
-43278	10147224			
+43242	10140278	Masjid Al-Hidayah		Jl. Cipta Karya Ujung، Pekanbaru
+43277	10140919	Masjid an Nur Permata Bening		Pekanbaru
+43278	10147224	Masjid Al Fatih		
+43294	10146310	Masjid baiturrahman diperum wira bima permai		jln pasir putih pandau kecamatan siak hulu kabupaden kampar، Kampar
+43337	10136768	Masjid Miftahul Jannah		Jl. Suka Makmur، Kampar
 43384	10146426			Jl. Raya Pasir Putih، Kampar
 43388	10142869	Masjid Nurul Iman		
+43415	10145792	Masjid Fastabikul Khairat		Jl. Amal Jl. Pasir Putih، Kampar
 43422	10138473	LAILATUL QADAR		
 43474	10137733	Darul Hikmah		
 43485	10143427	Masjid Paripurna Al-Ikhwan		
+43514	10139979	Masjid Baitul Alim		Jl. Cipta Karya، Pekanbaru
+43529	10138037	Mushola Al-Makmur		Kampar
+43530	10144428	Masjid Shobirin		Jl. Alamanda 1، Pekanbaru
+43545	10139462	Masjid Baitul Amal		Jl. Cipta Karya Panam Pekanbaru، Pekanbaru
+43557	10138429	Musolla Ali Bin Abi Tholib		Kampar
+43579	10143697	At Taqwa Sidomulyo Residence Mosque		Jl. Intan No.27، Pekanbaru
 43585	10138283	Nurul Huda		
+43610	10144748	Masjid Al-Huda		Jl. Al - Huda، Pekanbaru
+43643	10143441	Masjid Muhajirin		Perumahan Griya Sido Mulyo Perma, Jl. Nuri VII، Pekanbaru
 43655	10138501	Mesjid Raya		
 43673	10143892	Masjid Aulia		Jl. Melati blok G، Pekanbaru
 43686	10184829			
+43708	10146011	Masjid Al Hayah		Taman Duta Mas، Pekanbaru
+43716	10147289	Musholla Habibullah		Jl. Karya IV Jl Musholla Habibullah perumahan Panorama Siak Hulu blok F+، Kampar
+43716	10148199	Masjid baitur rahman di perumahan peputra wira bima permai		di perumahan peputra wira bima permai، Kampar
 43729	10147062	Masjid Rahmatullah		Kampar
 43795	10141336	Masjid Al-Muhajirin		
 43805	10139267	Musholla Al-Madani		
 43825	10138462	Mushalla		
+43829	10144838	Masjid Baitus Sakinah		Perum Cendana Harapan Raya, Pekanbaru، Pekanbaru
 43846	10143955	Mushalla Muhajirin		
 43861	10143024	Masjid Al-Amin		
+43925	10144750	Masjid Raya Sholihin		Pekanbaru
+43956	10145171	Masjid As-Shodiqin		Jl. Pasir Putih No.1، Pekanbaru
+43981	10138488	Masjid Ibadurrahman		Jl. Suka Karya، Pekanbaru
 43991	10136906			
 43991	10143254	Masjid Al-Ihsan		
 43994	10144236	Mesjid Ar-rahman		Jl. Kuansing، Pekanbaru
-44009	10145904			
+44009	10145904	Masjid Al-Mujahidin		
+44012	10146301	Masjid Nurul Iman		Pekanbaru
+44053	10139517	Masjid Al Firdaus		SDIT AZIZIYAH, Jl. Cipta Karya, Gg. Bahagia Belakang Perumahan Citra Permata, RW
+44078	10145017	Masjid Ali bin Abi Thalib		Jlpasir putih، Pekanbaru
 44101	10145983			
 44135	10139057	Masjid Gufron		
 44175	10136186	Masjid Amal Mulia		
 44184	10143120	Mesjid Al iqra'		Jl. Provinsi، Pekanbaru
-44185	10146158			
+44185	10146158	Masjid Al Ihsan		
+44216	10162140	Masjid Nurul Huda		Bandar Sei Kijang
 44259	10141798	rumah bangkit		
 44266	10144846	Masjid Rahmatullah		Jalan Kartama، Pekanbaru
 44267	10144845	Mesjid ramatullah		Jl.Kartama، Pekanbaru
 44271	10143868	Masjid Baitul Muttaqin		
 44275	10142835	Mesjid Thariqah Jannah		Jl. Sidodadi RT 3 RW 10، Pekanbaru
+44279	10102519	Masjid Abdurrahman bin Auf		Bangkinang
 44286	10142954	Mushalla At-Taubah		
 44303	10136228	Mushola Az Zikra		
 44309	10136566			
 44330	10142201	al jamiah		
 44331	10144402	Mesjid Iqrar		
 44344	10142193	mesjid aljamiah		
+44351	10138596	Masjid Arrahnat Sukakaryasialangmunggu		Jl.Sukakarya RT04/RW27 sialangmunggu، Pekanbaru
+44356	10143906	Musholla Mutiara Islami		Jalan Kartama، Pekanbaru
+44361	10144265	Musholla Baitul Mulk		Jl. Kartama، Pekanbaru
+44372	10132957	Masjid Al-Muhsinin		RT.02/RW.02، Kampar
 44393	10141823	Masjid Al-Jihat		
 44414	10142304	Mesjid Miftahul Hidayah		Jl. Handayani No.26، Pekanbaru
+44436	10133620	Masjid Annas		Perumahan Berlian Kuok Jalan Raya Pekanbaru Bangkinang Km 18 Desa Rimbo Panjang،
+44477	10139695	Masjid dzikrullah		Jl. Pendidikan، Pekanbaru
+44488	10138306	Musholla AL MUNIR		Jl. Suka Karya Gg. Cemara، Pekanbaru
+44527	10141537	Masjid Ubay Bin Ka'ab		Komplek SD IT An Najiyah, Jl. Muhajirin, RT.1/RW.9، Pekanbaru
+44532	10146400	Masjid Al-Furqan		Jl. Karya Bersama No.26، Pekanbaru
 44550	10143892	Mesjid Baiturrahman		Jl. Suhada No.197 RT 5 RW 6، Pekanbaru
+44562	10147474	Masjid Alhijrah GTU Pekanbaru		Jalan Labersa Perumahan Griya Tika Utama، Kampar
+44585	10138411	Masjid Al-Fajri		Perumahan Kampung Dalam Lestari، Pekanbaru
 44590	10138141	Al-Wihdah Islamic Center		"Tuah Karya, Tampan,"
 44633	10144950	Mesjid An-Naba		Jl. Amanah، Pekanbaru
 44649	10142619	Mesjid Nurul Ihsan		Jl. Impres، Pekanbaru
 44659	10137844	Baiturrahim		
-44701	10145461			
+44684	10141609	Musholla Al-Hidayah		Jl. Pahlawan No.93، Pekanbaru
+44701	10145461	Masjid AL MUNAWWARAH		
+44730	10146547	Masjid Said Faraj An Nayifah		Jl. Air Dingin Ujung، Pekanbaru
 44742	10138601	Masjid Taqwa		
 44764	10139863	Masjid Tauhid		
 44765	10142226	Musholla Nurul Yaqin		
+44776	10139553	Masjid Tauhid Pku		Jl.Pendidikan, Purwodadi, Panam، Pekanbaru
 44779	10143295	Mushalla		
+44833	10145924	Masjid Ar-Raudhah		Jl. Mushalla Al-Raudah، Pekanbaru
+44846	10135392	Masjid Ar Raziq		Tambang
 44860	10141218	Masjid Arafah		Pekanbaru
 44870	10136304			
+44876	10145123	Mosque Al-Husna Marpoyan		Jl. Kampus UIR No.Depan، Pekanbaru
 44899	10138484	Masjid Baiturrahman		
+44931	10146590	Surau Assaiqi Sya'ban		Jl. Putra Panca No.25، Pekanbaru
+44973	10147134	Musholla Al Jannah		Perum Nuansa Tama Raya 1، Pekanbaru
 44988	10137845	Masjid Ruhul Jadid		"Perumahan Riau Indah Lestari Blok D 12, Jalan Taman Karya,"، Pekanbaru
+44990	10138800	Masjid An-nadziroh		Prumahan Karya Pesona Mandiri، Pekanbaru
 45027	10141893	Muslimin		
+45071	10145439	Masjid At Taqwa		Jalan Air Dingin, Simpang Tiga, Bukit Raya، Pekanbaru
 45076	10141286	Masjid Asy-Syuhada		Pekanbaru
 45087	10142409	Mesjid Raudhatul Jannah		Jl. Impres No.2، Pekanbaru
 45095	10138965	Mushallah Ar-Rahman		
+45110	10140469	Masjid Nurussalam Palm Regensi		Gg. Masjid Nurussalam No.14، Pekanbaru
+45136	10139624	Masjid Al Madani		Jl. Dwi Tunggal، Pekanbaru
+45139	10147763	Musholla Jannatun Na'im		Pekanbaru
 45152	10143917			
 45189	10139426	Musholla Nurhasanah		
+45203	10140844	Masjid As Salam		Jl. Melur، Pekanbaru
+45252	10136179	Masjid Thoriq Al-Jannah		Pekanbaru
+45261	10136899	Masjid RAYA Al Ikhlas		jl. kubang raya، Pekanbaru
+45262	10134655	Masjid At Taqwa		Jl. Raya Pekanbaru - Sungai Pagar، Kampar
+45280	10139615	Masjid Al Muhajirin		Bar، Pekanbaru
+45281	10138611	Masjid Syukran		Jalan Suka Karya، Pekanbaru
 45292	10137608	mesjid hidayah		
+45294	10139256	Yayasan Islamic Centre Nurul Jannah Pekanbaru		Jl. Cipta Karya Gg. Masjid Nurul Jannah، Pekanbaru
+45300	10145575	Masjid Baitul Hikmah		Jl. Klp. Sawit، Pekanbaru
+45304	10146915	Masjid Nurul Jamaah		Pekanbaru
 45307	10146672	Masjid Muslimin		
 45335	10140911	Masjid Nur Ikhlas		
 45365	10138341			
 45378	10140013	Masjid Al Anshor		Jalan Eka Tunggal، Pekanbaru
+45388	10137328	Masjid Miftahul Jannah		Jalan Karya IV، Pekanbaru
 45403	10139236	Masjid Nurul Jannah		
 45414	10140184	Mesjid Al-Jami'ah		
 45424	10141793			
 45465	10146763	Masjid Amaliyah		
+45473	10135672	Masjid Miftahunnimah		Perum Darco Lestari, Jl. Manunggal، Kampar
 45483	10136852	Masjid Al-Ikhlas		
 45507	10136633	Masjid Khairul-Anam		
 45509	10142167	Masjid Raya Al-Fuqon Beringin Indah		Jalan Surian، Pekanbaru
@@ -181,40 +333,56 @@
 45557	10141448			
 45564	10140285	Masjid Babul Iman		Jalan Purwodadi، Pekanbaru
 45577	10138765	Mesjid Al-ihlas		
+45600	10137703	Masjid Al Iman		Jalan Taman Karya، Pekanbaru
 45610	10143623			
+45635	10146746	Masjid Al Ikhlas		JL. tengku Mahmud (Palas Kanan)، Pekanbaru
 45637	10135511	Al-Munazirin		
+45666	10139748	Masjid Al Nasmar		Gg. Penerbit، Pekanbaru
 45673	10140920	Darul Aman Mosque		
 45674	10138898	Musholla Babul Kahirat		
 45676	10135663			
 45682	10137818	Musholla Ruhul Ibadah		Jalan Taman Karya، Kota Pekanbaru
+45699	10134342	Masjid AL Khairat		Kampar
 45730	10135870	Masjid Bani Ali Al-Izhar		
+45732	10138781	Masjid Ibadurrahman UAS		Jalan suka karya Kualu panam، Pekanbaru
+45764	10139507	Masjid Almujahadah		jl.cipta karya, perum.graha bintungan، Pekanbaru
 45795	10138079	MASJID NURUL FALLAH 2		
 45802	10146184	Masjid Al-Muhajirin		
 45807	10140673	Musholla Ukhuwatun		
 45839	10134792	al-huda		
+45855	10138851	Masjid Baitul A'la		Gg. Buntu Indah، Pekanbaru
+45862	10136804	Masjid As Sajadah		Jl. Kubang Raya، Pekanbaru
 45879	10138097	Al-Munadzirin		Jalan Swa Karya، Pekanbaru
 45883	10135598			
 45901	10142492	Mesjid Al-Manar		Jalan Impres Perumahan Bumi Sari، Pekanbaru
+45917	10137525	Masjid Al - Muhajirin		Perum Tampan permai, Jl. Taman Karya Jl. Paku، Pekanbaru
 45926	10150813	Mushola Al-Hanif		
 45936	10140525	Mesjid Al-Mutmainnah		
+46002	10151953	Masjid Al-Mukminin		Jalan Seroja, Kulim, Tenayan Raya، Pekanbaru
 46014	10136297	Masjid Al-Fathul		
 46028	10140240	Masjid Bundar		
+46033	10142074	Masjid Istiqlal		Jl. Pala III, Beringin Indah، Pekanbaru
+46045	10139359	Masjid Nur Ilahi		Jl. Cipta Karya Gg. Hidayah 2، Pekanbaru
 46053	10135330	Masjid Nurul Huda Mustamindo		
 46076	10145768	Mesjid		
 46081	10150021	Mushalla Al-Muhtadin		
 46085	10134848	mesjid ar-rahman		
 46107	10141896	Musholla		
+46121	10135925	Masjid Al-Amin		Kampus UIN Sultan Syarif Kasim Riau، Pekanbaru
 46128	10141069	Masjid Nurul Fajar		
 46156	10140360	mesjid Al muhajirin		
-46163	10139014			
-46194	10145928			
+46163	10139014	Masjid Jabal Rizqy		
+46194	10145928	Masjid Nurul Hidayah		
+46209	10145273	Masjid Baiturrahmat		Jl. Kaharuddin Nst، Pekanbaru
 46256	10141915			
 46259	10137724	Mesjid Baitulmesjid		pekanbaru
 46272	10138339	Masjid Al-Mukhsinin		
 46335	10138671	Masjid At-Tin		
 46338	10140729	Masjid Darussalam		Jalan HR Soebrantas
 46361	10137431	Mesjid Ikhlas		Jalan Ikhlas، Pekanbaru
+46362	10138872	Masjid Bustanul Haqiqin		Jl. Haqiqin Kel. Sialangmunggu Kec. Tampan، Pekanbaru
 46362	10148671	Masjid Almh Haya Mazid Samah Thahailah Al Muthairi		
+46368	10141856	Masjidpediaofficial		Jalan Soekarno Hatta 2، Pekanbaru
 46369	10139022	Masjid Al-Fitrah		Pekanbaru
 46370	10145696	Al-Marzuqin		Jalan Tengku Bey، Pekanbaru
 46375	10139578	Mushola Al-Hidayah		
@@ -223,13 +391,16 @@
 46410	10151005	Masjid Mahabbah		
 46424	10142501	Masjid Lillah		Jl. Adi Sucipto No.15، Pekanbaru
 46431	10135092	mushalla paradise		
+46441	10138644	Masjid Darussalam		Jalan HR Subrantas, Indonesia، Pekanbaru
 46444	10140121	Masjid Al-Huda Pekanbaru		
 46447	10139721	Masjid Nurul Huda		Jalan HR Soebrantas
+46464	10138467	Masjid Al Fitrah Awal Bross Panam		BRP, Panam، Pekanbaru
 46475	10150431	Mushalla Arrafah		
 46477	10144984	Mesjid Bandara SSK II		
 46492	10150282	Masjid Husnul Khatimah		
 46512	10145894	Ash-Shobirin		Jalan Tengku Bey، Pekanbaru
 46517	10134579	Surau Balenggek		
+46517	10146483	Masjid Raudhatul Ma'ruf		Jalan Rantau 24، Pekanbaru
 46517	10150553	Mushalla Ahlul Jannah		
 46520	10150343	Mushalla Al-Islah		
 46551	10151924	Masjid Nurul Ikhlas		
@@ -239,20 +410,32 @@
 46594	10135530	Mesjid Al-Jami'ah UIN SUSKA Riau		Jalan UIN SUSKA RIAU
 46611	10137165	Darul Jannah		Jalan Merpati Sakti، Pekanbaru
 46612	10137165	Masjid Darul Jannah		
+46628	10143504	Masjid Nurul Amal		Jl. Nurul Amal، Pekanbaru
 46630	10138708	Masjid Abu Ad Darda'		
 46638	10137136	Masjid As-Shohwah		Jalan Merpati Sakti، Pekanbaru
+46639	10150687	Masjid Nurul Hafsah RW 10 Kel. Mentangor		Jalan Lintas Timur KM/13، Pekanbaru
+46644	10139861	Masjid Nurul Ikhlas		Jl. Angkasa No.23، Pekanbaru
+46660	10142673	Mushola Al Ihsan		Jl. Karet، Pekanbaru
 46663	10143072	Masjid Al-Ikhlas		
+46667	10144839	Masjid At-Taqwa Simpang Tiga		Jalan Kayu Jati Simpang Tiga Bukit Raya Pekanbaru Riau، Pekanbaru
 46702	10143315	Mesjid Istiqomah		
-46734	10138627			Jalan Manyar Sakti Panam
+46734	10138627	Masjid Darul Hikmah		Jalan Manyar Sakti Panam
+46737	10141817	Masjid Baitul Makmur		Jalan Soekarno Hatta، Pekanbaru
+46779	10142345	Masjid Nurul Iman Regional III PTPN IV		Jalan Rambutan 43، Pekanbaru
 46784	10150529			
+46790	10138847	Masjid Jami' Abu Darda'		Masjid Abu Ad Darda، Pekanbaru
+46815	10137454	Mushola Al Muhtadin		Unnamed Road، Pekanbaru
 46818	10145555	Masjid Al-Ikhlas		
 46822	10139144	Masjid Baiturrahim		
+46835	10151967	Musholla Jabal Nur		Perum. Mangga Raya No.2، Pekanbaru
 46844	10140403	Masjid Alqodariyah		
 46846	10147585	Masjid Al-Ghaffar		
-46866	10139719			
+46866	10139719	Masjid Al-Muhajirin		
 46887	10136292	Masjid Buluh Cina		Jalan masuk UIN SUSKA RIAU via Gg. Buluh Cina
 46906	10136324	Mesjid Darul Hikmah		Jl. Buluh Cina، Pekanbaru
+46907	10140755	Masjid Zaid Bin Tsabit		Delima, Kel. Tobekgodang, Kec، Pekanbaru
 46915	10138841	Masjid Baitul Muttaqin Merak Sakti		
+46915	10141032	Masjid Nurul Falah		Pekanbaru
 46919	10136324	Mesjid Buluh Cina		jl. buluh cina، Pekanbaru
 46919	10136721	mesjid al fajar		Gg.Alfajar، Pekanbaru
 46921	10136710	mesjid al-fajar		
@@ -262,8 +445,11 @@
 46960	10151347	Masjid Al-Ikhwan		
 46975	10137273	Mushollah Ar-Rahman		
 46980	10150993	Masjid Nurul Jannah		
+46985	10134840	Masjid Miftahul Jannah		Perum Griya Firdaus Permai Jl. Garuda Sakti Gg. Sepakat No.ujung، Tuah Madani
 46992	10141428			
+46997	10142626	Masjid Al Mukmin		Jalan Rambutan، Pekanbaru
 47006	10141922	Mesjid Arrosyidin		Jl. Soekarno Hatta، Pekanbaru
+47009	10155727	Masjid Imam An Nawawi		Jl. Lintas Sumatera No.KM.19، Pekanbaru
 47012	10149413	Masjid Al-Arif		
 47017	10146066	Masjid Abu Bakar		
 47023	10146504	Masjid Jamiatusshalihin		
@@ -272,18 +458,24 @@
 47061	10149692	Masjid Baiturrahman		
 47062	10138681	Masjid Siratul Jannah		
 47078	10139118	Masjid Al-Mukminin		
+47082	10153262	Nurul Amal Mosque		jl lintas timur، Pekanbaru
 47095	10138677	mesjid abdurrahman bin auf		pekanbaru
 47096	10142647	Mesjid PTPN V		Jl. Rambutan، pekanbaru
+47115	10150797	Masjid Taufil Walhidayah		Jalan Berdikari، Pekanbaru
 47120	10138046	Masjid Arfa'unnas		
 47128	10147210	Masjid Shiraatal Mustaqim		
 47143	10151484	Masjid Nurul Hafsah		
 47166	10136630	Mushalla Alhamdulillah		
 47167	10150580	Mushalla Baiturrahman		
 47181	10136141	Nur Ikhlas		
+47188	10148851	Masjid Al-Jamil		Pematang Kapau
 47196	10136336	Masjid Al-Faizin		Gang sepakat
 47200	10148503	Masjid Al-Ubaidah LDII		
 47201	10151128	Mushalla At-Taqwa		
 47209	10148170	Masjid Nurul Jannah		
+47241	10137238	Masjid Al-Ma'arij		Jl. Merpati Sakti No.17، Pekanbaru
+47251	10152491	Masjid Darul Jabbar		Jl Amal، Pekanbaru
+47251	10154333	Masjid Al bukhori		Jalan Omega، Pekanbaru
 47252	10147474	Masjid Baitul Ihsan		
 47255	10146365	Masjid Mujahidin		
 47261	10136862	Masjid Alhamdulillah		
@@ -302,16 +494,18 @@
 47363	10141787	Masjid Al-Ikhlas		
 47382	10148221			
 47385	10139609	Mushola SMK Taruna		
+47386	10149699	Masjid Baiturrahman		Jalan Daru Daru Raya 16، Pekanbaru
 47392	10139656	Mesjid Dinas PU		
-47405	10150028			
+47405	10150028	Masjid Nurul Hidayah		
 47410	10150417	Masjid Al-Ikhlas		
 47418	10138058	Mushola Nurul Imamah FKIP		
 47428	10142310			
 47429	10140012	Musola		
-47458	10139770			
+47458	10139770	Masjid Al-Kautsar		
 47464	10149024	Masjid Miftahul Huda		
 47478	10137640	Musholah		
 47484	10151278	Masjid Al-Hidayah		
+47492	10136267	Masjid Darul Iman		Gang Melur Panam.، Pekanbaru
 47513	10150780	Masjid Al-Ittihad		
 47516	10141417	Masjid Perum Pemda		
 47572	10138098	Musholla Rektorat UNRI		
@@ -327,11 +521,13 @@
 47687	10151372	Masjid Al-Husni		
 47702	10140633	Masjid Al-Ikhlas		Jalan Delima، Pekanbaru
 47722	10144291	Mesjid Al-ikhlas		Jl. Kaswari، Pekanbaru
-47722	10145281			SPBU Jalan Arifin Achmad
+47722	10145281	Masjid Ibadurrohman		SPBU Jalan Arifin Achmad
 47725	10152623	Mushala Jabal Nur		
 47745	10148343			
 47766	10142608			
+47782	10149696	Masjid darul uswah		Jl daru daru، Pekanbaru
 47784	10151089	Masjid Al-Muttaqin		
+47785	10140519	Masjid Umar Bin Khattab		Jl. Delima Gg. Delima XII No.12، Pekanbaru
 47793	10136497	musholla griya taman anggrek		
 47800	10149612	Masjid Nurul Huda		
 47802	10136604	masjid ubudiyah;SPBU KM 2		Garuda Sakti، Pekanbaru
@@ -341,6 +537,10 @@
 47827	10140919	Amal Maghfirah		
 47841	10151569	Musala Jannatun Na'im		
 47870	10137146	Musholah		
+47871	10139608	Masjid Baiturrahman		Perum Griya, Jl. Rajawali Sakti، Pekanbaru
+47874	10151842	Masjid Tarbiyah Islamiyah		Jl. Tarikat Kelurahan Mentangor، Pekanbaru
+47889	10148698	Masjid Al-Mukminin.Kulim-Pku		Jalan Seroja-Kulim Pekanbaru، Pekanbaru
+47894	10143707	Masjid Nurul Ihsan Irkab		Jl. Irkab No.a5، Pekanbaru
 47903	10142515	Ar-Raudah		Jl. Bakti، pekanbaru
 47906	10140294	Masjid Yasin Al- Munatsir		
 47943	10146268	Masjid Sidratul Muntaha		
@@ -349,19 +549,38 @@
 47965	10150206	Masjid Darul Jannah		
 47975	10152840	Masjid Al-Bachtiar		
 47978	10137583	Musholla Al Jazari		Jl. Bangau Sakti، Pekanbaru
-48000	10136248			
+47983	10150987	Masjid Ar-Raudah		Jl.Sepakat، Pekanbaru
+48000	10136248	Masjid Al-Mu'minin		
+48004	10143449	Masjid Guru Official		Jalan Arifin Ahmad، Pekanbaru
 48041	10149080	Mushola Al-Hidayah		
+48049	10135471	Masjid Al-Jihad		Jl. Surya Garuda Sakti، Pekanbaru
+48051	10142500	Masjid Baitul Rahman H		Jalan Bakti، Pekanbaru
 48066	10149284	Masjid El Medina		
 48072	10141321	Al-Jihad		
+48085	10139732	Masjid Muhajirin		Jalan Rajawali Sakti, Simpang Baru, Tampan, Simpang Baru، Pekanbaru
+48087	10137148	Masjid Wahdatul Ummah		Jl. Kamboja، Pekanbaru
+48089	10139464	Masjid Al Hidayah Tampan		Jl. SM Amin Arengka 2 No.58، Pekanbaru
 48094	10142111	Masjid Al'iman		Jl. Bakti، Pekanbaru
 48107	10149414	Masjid Abu Bakar		
+48111	10145283	Masjid Al-Muraqabah		Jk Jenderal Sudirman، Pekanbaru
+48115	10143149	Masjid Fastabilqul Khairat		Jl. Karya Bakti، Pekanbaru
+48119	10135308	Masjid Baburrahmah		Perum Garuda Permai, Kel Airputih RW 05، Pekanbaru
+48130	10142028	Masjid Al-Wahidin		Jalan Selada، Pekanbaru
 48163	10141601	Masque Wahidin		
 48163	10145908	Ar Rahmad		
+48169	10151939	Masjid Nurul Hijrah		Jalan Lintas Timur 22، Pekanbaru
 48174	10150490	Mushola Al-Mujahiddin		
-48200	10140644			Jalan Permadani، Pekanbaru
+48189	10142426	Masjid At Tabrani		Jalan Bakti I 5، Pekanbaru
+48195	10145572	Masjid Al Ikhlas Dinas ESDM Prov. Riau		Jl. Jend. Sudirman، Pekanbaru
+48200	10140644	Masjid Al Hijrah		Jalan Permadani، Pekanbaru
 48209	10136027	Mesjid Miftahul Jannah		
+48211	10151498	Masjid Darul Jannah		Jalan Kenanga ujung Tenayan Raya Pekanbaru, Riau، Pekanbaru
+48225	10143115	Musholla Addin		perum Dwi Tunggal arifin No, Jl. Arifin Ahmad Blk. A، Pekanbaru
+48235	10147018	Masjid Al Munawwarah Jl Garuda Tangkerang		Jl Garuda Tangkerang Tengah، Pekanbaru
 48237	10136694	Mesjid al-'adli		
+48243	10150819	Masjid Ar-Rahman		Jl. Bukit Rahayu، Pekanbaru
 48245	10146842	masjid As Salam		
+48253	10152416	Musholla Nur Aisyah		Jl.budi luhur GG musholla, Kel mentangor، Pekanbaru
 48262	10146579	Mushola		
 48274	10142642	Masjid Al Muhajirin		
 48315	10149006	Masjid Al-Mukarramah		
@@ -369,16 +588,29 @@
 48335	10135418	Masjid Baitull Jannah		Jalan Uka
 48346	10150393	Masjid Jami'atun Najah		
 48365	10140356			
+48374	10143837	Musholla Baiturrahman		Jl. Bumi Paus Permai No.4، Pekanbaru
+48375	10146490	Masjid Nurul Iman Al Islam		Jalan Merak Utama 10، Pekanbaru
 48414	10150947	Mesjid Ar- Rahman		JL. Bukit Rahayu، Pekanbaru
 48452	10143272	Fatimah		
+48477	10136042	Masjid al-Muhajirin		Pekanbaru
 48478	10136284	mesjid al karim		
+48497	10135316	Masjid Riyadhul Jannah		Pekanbaru
 48497	10148585	Masjid Nurul Iman		
 48505	10143735	Masjid Amal Khairat		Jl. Paus RT 03 RW 13، Pekanbaru
+48525	10151220	Musholla At Tawun		Perum Bukit Mutiara, Permai I، Pekanbaru
 48558	10149332	Masjid Darun Na'im		
 48560	10136169	musholla		
 48577	10140730	Masjid Baitul Arsy		
+48586	10141213	Masjid Al-Ukhuwah		Gg. Pgri، Pekanbaru
+48610	10145137	Masjid Amaliyah		Jl. H. Mustafa Yamin، Pekanbaru
+48611	10146339	Masjid Syifaunnas		Jl. Bakti Sari No.01، Pekanbaru
+48624	10149467	Masjid Al-Islamiyah		Jl. H. Imam Munandar، Pekanbaru
 48625	10144162	Masjid Shiratal Mustaqim		Jl. Garuda Ujung، Pekanbaru
+48647	10137167	Masjid Ikhwatul Muslimin		Pekanbaru
 48651	10146549	MESJID NURUL IMAN		
+48666	10148228	Masjid Darun Nur Jl Keliling		Pekanbaru
+48674	10150594	Masjid Al Jami'ah - Jalan Singgalang		Jl. Singgalang، Pekanbaru
+48685	10151925	Masjid Al-Mustaqim		Jl. Lintas Sumatera No.km12، Pekanbaru
 48694	10149132	Masjid As-Suwailim		
 48711	10138271	Mesjid Darel Mutsaqoffin		
 48752	10143808	Masjid Fatimah		Komplek Paus Flower Residence، Pekanbaru
@@ -387,10 +619,12 @@
 48763	10143570	Al-Azhar		
 48792	10149428	Masjid Al-Fatihah		
 48800	10148802	Masjid Awaludin		
+48822	10140562	Masjid TAQWA MUHAMMADIYAH		Jl. Srikandi، Pekanbaru
 48829	10135514	Mesjid Al Huda		
 48834	10137124	Masjid Baitul 'Alim		
 48834	10148592	Masjid Nurul Islam		
 48878	10151656	Mushalla As Sakinah		
+48890	10140950	Masjid Raya Arafah PKDP		Jl. Swadaya، Pekanbaru
 48926	10144635	Mesjid Asy-Syakirin		Jl. Asy-syakirin RT 03 RW 08 Tangkerang Tengah، Pekanbaru
 48931	10143598	Masjid Al-Azhar		Jalan Paus Ujung Gg. Al-Azhar، Pekanbaru
 48937	10145769	Mesjid Raya Nurussalam		
@@ -403,13 +637,17 @@
 49010	10148114	Masjid Al-Munawwarah		
 49041	10142108	Masjid Al-Hidayah		
 49068	10140124	Musholla Darul Jannah		
-49071	10140848			
+49071	10140848	Masjid An-Najah		
 49071	10149226	Masjid Al-Mustaqim		
+49073	10149059	Musholla Baitul Amanah		Perum.Bukit Barisan Blok B، Pekanbaru
 49076	10144176	Mesjid Darussalam		"Jalan Katio Ujung, Gg. Kubu indah Tangkerang tengah"، Pekanbaru
+49093	10144635	Masjid Asy-Syakirin		Jalan Asy-Syakirin, Tengkerang Tengah، Pekanbaru
+49098	10145060	Masjid Nurul Ikhlas		Jl. Merak No.63a، Pekanbaru
 49102	10150306	Masjid Ubudiyah		
 49126	10148927	Masjid Al-Aqsha		
 49146	10145391	masjid nurul jamaah		
 49157	10140276	Musholla Raudhatul Muslimin		
+49175	10134241	Masjid Hajjah Rosna		Jalan Perumahan Citra Pesona 1F/6، Kampar
 49183	10145416	Al-Furqan		
 49188	10143213	Masjid Nurul Yaqin Muhammadiyah		Jalan Duyung، Pekanbaru
 49190	10143907	Masjid Al-Ikhlas		Jalan Paus Indah II، Pekanbaru
@@ -418,78 +656,132 @@
 49222	10142265	Masjid Nurul Jannah		
 49226	10146213	Masjid Al ikhwan		
 49248	10148696	Mushola SMAN 10		
-49249	10145626			
+49249	10145626	Masjid Baitul Makmur		
 49252	10148023	Masjid Nurul Ikhwan		
 49261	10144424			
+49263	10139702	Masjid Al Jasar		Jl. Rajawali Sakti Ujung No.10، Pekanbaru
+49274	10133992	Masjid Nurul Komar		Jl. Karosin، Pekanbaru
+49280	10146777	Masjid Khairul Bariyyah		Jalan Tanjung, RW 6، Pekanbaru
 49284	10142570	Masjid An-Naas		
 49284	10148511	Masjid Raudhatus Sholihin		Jl. Bukit Barisan
 49287	10145328			
+49299	10135161	Masjid Baiturrahman		Jalan Garuda Sakti، Pekanbaru
+49331	10140697	Masjid Raudhatul Muhibbin - Pekanbaru		Jalan Srikandi، Pekanbaru
 49336	10148687	Mushola SMPN 9		
 49345	10148813	Masjid Uswatun Hasanah		
 49353	10146717	Nurul Iman		Jl. Tanjung، Pekanbaru
 49361	10145982	Mushalla Rahmatu		
+49366	10137021	Masjid Nurul Hidayah		Jl. Kayu Ulin Jl. Kayu Putih، Pekanbaru
+49366	10143836	masjid dakwah rumbai		Jl. Paus، Pekanbaru
 49384	10142736	Masjid Nuruzzakirin		Jl. Gulama، Pekanbaru
-49384	10144799			
-49397	10143633			
+49384	10144799	Masjid Ijtihadul Muslimin		
+49397	10143633	Masjid Nurul Yaqin		
 49422	10145052	Al-Ihsan		Jalan Sari Kencana، Pekanbaru
+49457	10147343	Masjid Rahmatullah		Jalan Bakti, Tengkerang Labuai, Bukit Raya، Pekanbaru
+49465	10146513	Masjid Al-Muhsinin		Jl. Cemara، Pekanbaru
 49499	10143166	Masjid Al-Aqsa		Jl. Duyung، pekanbaru
 49510	10144521	Al-Munawwarah		Jl. Garuda، Pekanbaru
+49549	10145598	Masjid Daarul Abrar DPRD Prov. Riau		Jl. Mekar Sari، Pekanbaru
 49557	10148285	Mushola Ar-Rahman		
 49574	10145314	Al Muqaddis		"Jl. Merpati No.8, Tangkerang Tengah"، pekanbaru
 49581	10145860	Nurul Hidayah		Jalan Surabaya
+49583	10150336	Masjid Nurul Fitrah		Pekanbaru
 49584	10145864	MESJID NURUL HIDAYAH		
 49614	10142110	Mushola Nurul Hasanah		
 49624	10146897	Masjid Al-Firdaus		Jl. Firdaus II
 49627	10144852	Al-Muhajirin		Jl. Neraca No.1 Tangkerang Tengah، Pekanbaru
+49649	10144228	Masjid Al-Kautsar		Jl. Neraca No.74، Pekanbaru
 49650	10143302	Nurul Muhsinin		Jl. Ikan Mas، Pekanbaru
+49651	10145526	Masjid Darul Akbar		Pekanbaru
 49674	10142959	Al-Iklas		
 49688	10151177			
+49705	10145671	Mushola Al Husna RS Awal Bros		Pekanbaru
+49724	10149797	Musholla Baitul Fajar		Jl. Barau Barau، Pekanbaru
+49728	10148210	Masjid Babbul Hasanah		Pekanbaru
+49744	10144331	Masjid Al Khairat		Jl. Bandeng، Pekanbaru
+49767	10149129	Masjid Al-Jami At Urrahmah		Jl. Merpati No.7، Pekanbaru
 49792	10146487	Masjid Al-Muhajirin		
-49794	10143707			
+49794	10143707	Masjid Al Khairat Munawwarah		
 49796	10148104	Mushola SM		
+49797	10154713	Masjid al Barokah		Pekanbaru
+49798	10145880	Masjid Nurul Hikmah		Jl. Surabaya No.54، Pekanbaru
 49821	10145367	Quba		Jalan Puyuh Mas، Pekanbaru
 49825	10142701	Masjid Tawakkal		Jl. Todak، Pekanbaru
 49835	10142149	Masjid Darul Amal		
+49843	10147337	Masjid Al Fattah		Gg. Al Fattah Jl. Klp. Gading، Pekanbaru
+49858	10144962	Masjid Al-A'raaf		Pekanbaru
+49882	10136379	Masjid Arfa'unnas		UNRI، Pekanbaru
 49885	10144536	Masjid Istiqomah		Jalan Garuda، Pekanbaru
 49921	10147603	Tsamaratul Iman		
 49934	10145806	Masjid Ar-Rahman		Jl. H. Imam Munandar
 49941	10145246	Nurul Falah 2		Jalan Cenderawasih، Pekanbaru
+49949	10146503	Masjid Nurul Islam		Pekanbaru
+49951	10147105	Masjid Masyithah		Pekanbaru
 49959	10145122	Mushallah At-Tamim		Gang Gagak، Pekanbaru
+49994	10148421	Masjid Al-Jabbar		Jl. Kamboja Indah، Pekanbaru
+50008	10142050	Divisi Muamalah Raudhatul Jannah Islamic Center		Jalan Tuanku Tambusai, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru، Peka
 50015	10144670	Ibadah		Jalan Kereta Api، Pekanbaru
 50020	10143415	Nurul Hasanah		Jl. Tiram، Pekanbaru
 50021	10143414	Masjid Nurul Hasanah		
+50030	10137349	Masjid Raya Sultan Iskandarmuda		Jl. Air Hitam Labuh Baru Barat، Pekanbaru
+50048	10150164	Masjid Nurul Hijrah		Jl. Melati No.Kel، Pekanbaru
 50059	10146286	Masjid Raudhatul Amilin		
 50061	10139453	Masjid Umar Ibn Khattab		
 50062	10146281	Raidatul Amilin		Jalan bengkuli
 50066	10143929	Al-Khairat		"Jl. Paus No.155, Tengkerang Tengah"، Pekanbaru
 50066	10143929	masjid al-khairat		
+50069	10143163	Masjid Paripurna Al-Manar Pekanbaru		Jalan Duyung 11، Pekanbaru
 50069	10146754	Masjid Luhur Miftahul Huda		
 50075	10139745	Masjid As-Shofa		
 50078	10147118	Masjid Ar-Raudhah		
+50108	10147543	Masjid Luhur		Jalan H Imam Munandar 239، Pekanbaru
+50111	10140127	Masjid Utsman Bin Affan		Jl. Ash-Shofa، Pekanbaru
 50114	10145582	MESJID NURUL JANNAH		
+50123	10138904	Masjid Al Aziz		Terminal AKAP Bandarraya، Pekanbaru
 50124	10141566	An-Namira		
 50136	10145080	Nurul Yakin		Jalan Cenderawasih، Pekanbaru
-50156	10145869			
+50156	10145869	Masjid Nurul Hijrah		
 50174	10147695	Masjid Al-Ikhlas		
+50241	10146749	Masjid Al-Anshar		Jl. Kandis Gg. Irmala No.42، Pekanbaru
 50246	10138458	Mesjid Al-Hikmah		
+50253	10146053	Masjid_Almuhsinin		Utara Coffeeshop Workspace, Jalan Lembaga Pemasyarakatan 1D، Pekanbaru
+50256	10133911	Masjid Darussalam Desa Karya Indah		Jl. Garuda Sakti، Kampar
 50271	10137162	MUSHOLLA ASSAKINAH		
+50273	10142570	Divisi Muamalah Raudhatul Jannah Islamic Center		Jl. Tuanku Tambusai, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru, Riau، 
 50273	10142992	Masjid As-Sakinah		
+50275	10135650	Masjid Fastabiqul Khairat		Perumahan BSD Perdana, Jalan Beringin, Karya Indah، Pekanbaru
 50291	10144100	Baiturrahman		Jl. Bawal Kel. Wonorejo، Pekanbaru
+50303	10143184	Masjid Nurul Haq		Jalan Duyung، Pekanbaru
+50305	10145000	Masjid Siti Maryam		Jalan Pinang 7، Pekanbaru
 50310	10144662	Masjid Al-Mujahadah		
+50314	10150713	Masjid Nurul Ikhlas		Pekanbaru
+50330	10145673	Masjid Shiratul Jannah		Jalan Pandan 2، Pekanbaru
+50336	10144381	Masjid Al Insan Taqwa		Jl. Tunas Karya Gg. Taqwa 3، Pekanbaru
 50337	10149789			
+50349	10147149	Masjid Paripurna An-Najah		Jl. Sakuntala No.25، Pekanbaru
 50364	10145901	MESJID NURUL IKHLAS		
+50380	10139412	Masjid al Hidayah		Jalan Mr Sm Amin، Pekanbaru
 50383	10142517	Masjid Raudhatul Jannah		
 50386	10144260	Mushalla Al-Misbah		
-50444	10145357			
+50399	10142957	Divisi Muamalah Raudhatul Jannah Islamic Center		Jl. Tuanku Tambusai, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru, Riau، 
+50406	10147670	Masjid al-Amin		Jalan Hang Tuah، Pekanbaru
+50407	10136031	Masjid Paripurna Az-Zikra		Jalan Beringin Kelurahan Sungaisibam، Pekanbaru
+50439	10141198	Jabal Rahmah Mosque		Jl. Bundo Kandung No.03 Blok H، Pekanbaru
+50444	10145357	Masjid Assa'adah		
 50458	10145141	Mesjid Islammiyah		Jl. Sukajadi، Pekanbaru
 50461	10142374	Amal Mulia		
+50461	10152782	Masjid Nurhidayah		Jl. Badak Ujung، Pekanbaru
+50498	10150036	Masjid Darussalam		Jl. Hangtuah No.122، Pekanbaru
 50555	10143775	Al Mubin		Jl. Paus no. 2، Pekanbaru
+50556	10135650	Masjid Fastabiqul Khairat		Jl. Beringin Perumahan Jl. Bsd Perdana، Pekanbaru
 50583	10142931	Amal Ikhlas		
+50596	10146017	Masjid Darul Hikmah		Jl. Rukun No.23، Pekanbaru
 50608	10144463	Masjid Ar-Ridho		
 50628	10144051	Masjid Al Mubarokah Komplek Sutiono I		
 50648	10150658	Masjid Al-Amin		
 50666	10144699	Masjid Al-Mustaqim		
 50680	10151508	Jami'Atus Salam		
+50682	10150896	Masjid Ar Rahman		Jl. Hang Tuah Ujung No.Kel، Pekanbaru
 50702	10144966	Miftaul Jannah		Jl. Cempedak 1، Pekanbaru
 50708	10144277	Masjid Al-Mi'ad		
 50716	10146712	Mejsi As- Sakinah		
@@ -506,16 +798,20 @@
 50827	10144499	Masjid Tasyakkur		Jl. Taskurun Gg. Belimbing، Pekanbaru
 50846	10145338	Masjid Al Iman Cinta Raja		
 50850	10142954			
+50867	10140914	Masjid Al-Husna		Jl. Gabus No.15، Pekanbaru
 50889	10143321	Ryadusalihin		
 50901	10146816	MESJID JABAL RAHMAH		
-50906	10146500			
+50906	10146500	Masjid Riyadhul Jannah		
+50908	10148946	Masjid an Nasirin		Pekanbaru
 50919	10144851			
+50921	10133133	Masjid Ungu Km. 7		Kampar
 50929	10145748	Masjid At-Taufik		
 50956	10149394	Masjid Al Kahfi		
 50967	10143744	Masjid Al-Jami'ah		Jalan Balam
 51000	10140343	MASJID DARUL FITRI		
 51001	10145345	Mushalla Assamakiyah		
 51004	10141685	AL-Abrar		
+51014	10149164	Masjid Ar-Ruhama		Pekanbaru
 51031	10143658	Musala Mardhatillah		
 51039	10141460	MUSHOLLA AL MUTASHIN		
 51057	10142522	Baitul Amaan		
@@ -525,19 +821,26 @@
 51104	10144312	Rahmad		
 51109	10142100			
 51111	10143219	Da'watul Islam		
+51113	10143388	Masjid Utsman Bin Affan		Jl. Rajawali No.56، Pekanbaru
 51131	10145274	Masjid Miftahul Ulum		
+51160	10145136	Musholla Balai Desa Simpang Empat		Jalan Enggano، Pekanbaru
+51176	10141542	Masjid Al-Husna		JL.Gabus، Pekanbaru
 51180	10151450	Masjid Az-Zahidin		
-51183	10152345			
+51183	10152345	Masjid Istiqomah		
 51184	10148383			
 51186	10140865	MASJID ASY SYUHADA		
 51192	10146029	Masjid Ar Rahman		
+51218	10142684	Masjid Al-Jauhar		Perumahan Mutiara Garuda Sakti Kelurahan, Jalan UKA, Simpang Baru, Tampan، Pekan
 51226	10144566	Ar-Rahim		
 51236	10141273	Masjid Nurul Huda		
 51252	10139723	MASJID AL HALIM FASTA BIQUL KHAIRAT		
 51256	10144723	MasjidNur Salim		
+51270	10139233	Musholla Al Hidayah		Pekanbaru
 51273	10144077	Amilin		
+51275	10142920	Masjid Abu Bakar Ash-Shiddiq		Jalan Palapa Kelurahan Labuh Baru Timur Kecamatan Payung Sekaki، Pekanbaru
 51290	10144334	Nurul Iman Al-Akhirat		
 51292	10145503	Akramunnas		Jalan Ronggo Warsito، Pekanbaru
+51312	10142020	Masjid As Sajadah		Jalan Arengka Gg Muhajirin، Pekanbaru
 51321	10143722	Al-Fida'		Jalan KH Ahmad Dahlan، pekanbaru
 51326	10146307	Nurul Huda		Jalan Ronggo Warsito، Pekanbaru
 51369	10153529	Masjid Agung Al-Firdaus		Pekanbaru
@@ -545,51 +848,70 @@
 51385	10140590	MUSHOLLA NURUL ISLAM		
 51404	10148938	Masjid Ar Rahim		
 51410	10144914	Masjid Al-Falah		Jalan Seberut، Pekanbaru
+51437	10146577	Masjid Muawwanah		Jl.Thamrin، Pekanbaru
 51460	10145306			
+51464	10147369	Masjid Al Huda Cendana		Jl. Cendana No.22، Pekanbaru
 51471	10144553	Mushalla		
 51471	10145649	Mushalla		
 51481	10143297	Bainatul Mukminin		
 51530	10141848	Al-Fajar		Jl. Fajar، Pekanbaru
 51549	10144300	Al-Khairat		Jl. Mangga
+51564	10141216	Masjid Al-Azhar		Jl. Sepakat، Pekanbaru
+51567	10142918	Masjid Raya Pasar Palapa		Gg. Palapa I، Pekanbaru
 51575	10142615	Al Mukhlisin		
 51578	10146142	Mesjid Al Mukminin		
 51604	10143834	Baitul Makmur		
+51613	10144225	Masjid Al-'Adli Polda Riau		Pekanbaru
 51624	10142214	Al Kautsar		
 51641	10132961	Mesjid Darussalam		
 51660	10142062			
-51666	10142475			
+51666	10142475	Masjid Baiturrahman		
+51666	10148358	Masjid Nurul Islam		Jalan Kulim, Kp. Baru، Pekanbaru
+51673	10141229	Musholla Hidayatullah		Jalan Darma Bakti, Labuh Baru Bar، Pekanbaru
+51687	10149603	Masjid Nurul Ibadah		Jalan Indra Puri، Pekanbaru
 51695	10143658			
 51698	10143193	Darul Jannah		
 51700	10145957	Mesjid Muawwanah		
 51719	10140220	MASJID AL YUSRO		Jalan Dharma Bakti، pekanbaru
-51722	10144397			
+51722	10144397	Masjid Fastabiqul Khairat		
 51734	10148001	Al - Ikhlas		
-51742	10140816			Jl Dharma Bakti
+51742	10140816	Masjid Baiturrahim		Jl Dharma Bakti
+51771	10139662	Masjid At-Thoyyibah		Jl. Dharma Bakti Ujung، Pekanbaru
 51779	10144035	Amal Ikhlas		
 51793	10147200			
 51821	10143853	Al-Khairun		
 51825	10144558	Masjid Ktr. Gubernur		
-51849	10141894			Gang Irham، Pekanbaru
+51849	10141894	Masjid Raya Irham		Gang Irham، Pekanbaru
 51867	10143443	Al-Fitra		
+51869	10143713	Musholla Babussalam		Jalan Serayu Sukajadi، Pekanbaru
 51881	10146283	Masjid Al istiqlal		
 51899	10147474			
+51924	10133347	Musholla Al-Hidayah		Gang Herbal, Jl. Kijang Putih، Kampar
 51933	10145947	Mesjid Al-Munawarrah		
+51941	10147592	Masjid Al-Arasy		Jalan Utama 68، Pekanbaru
 51982	10147875			
 51992	10145117	Masjid Al Hikmah		Jalan Bima، Pekanbaru
 51994	10144891	Masjid Muthmainnah Polda Riau		
 52010	10144146	Masjid Al-Mukhlisin		
 52015	10144574	Masjid Muslimin		Jl. Muslimin
+52039	10148400	Masjid Nurul Falah		JL. Indah Sari، Pekanbaru
+52056	10147452	Masjid Baitul Malik		Jl. Budi Rahayu، Pekanbaru
 52077	10140650	Nurul Yakin		
-52090	10143875			Jalan KH Ahmad Dahlan
+52078	10141638	Masjid LDII Luhur H Dasiran		Jl. Rose Ujung No.354, RT.003/RW.005، Pekanbaru
+52090	10143875	Masjid Al-Ikhlas		Jalan KH Ahmad Dahlan
 52116	10142596	Al Furqaan		
+52116	10146231	Masjid Al Mu'kminin		Jalan Thamrin Ujung 94، Pekanbaru
 52134	10143206	Masjid Baitul Jalal		
-52177	10147216			
+52177	10147216	Masjid Nurul Hasanah		
 52188	10144508	Masjid Baitul Hikmah Tanah Datar		
+52218	10144981	Masjid Syuhada		Gg. Syuhada، Pekanbaru
 52257	10143485	Jami' Muamalah		
 52266	10147471			
 52273	10143085	Baitul Izzah		
 52282	10145384	Masjid Amal Jariyah		Jalan Diponegoro III، Pekanbaru
 52311	10142392	Al Mujahidin		
+52339	10148003	Masjid Raya An Nur Provinsi Riau		Pekanbaru
+52371	10147881	Masjid Nurul Iman		Jl. Hangtuah No.190، Pekanbaru
 52382	10144173	Masjid Paripurna Al-Jami'		
 52399	10145687	Masjid Al Mukhlish		"Jl. Dr. Sutomo, Ke Asrama Pancasila"، Pekanbaru
 52441	10144539	As salam		Jalan Pangeran Hidayat، Kampung Dalam
@@ -599,84 +921,139 @@
 52482	10144014	Masjid Al Ihsan		
 52506	10144857	Darul Amal		
 52518	10146119	Masjid Jami'Atuzzahidan		Jalan Hang Tuah
+52532	10146404	Masjid Amaliyah		Jalan Hangtuah, Sekip، Pekanbaru
+52544	10144988	Masjid Agung An-Nur Pekanbaru		Jalan Hangtuah Ujung, Sumahilang, Pekanbaru Kota, Kota Pekanbaru، Pekanbaru
+52546	10144093	Masjid Hikmah		Jalan Melati 65، Pekanbaru
 52571	10144461	Masjid Al-Israr		
+52574	10142554	Masjid Al Furqaan Muhammadiyah		Jalan Bintara 3، Pekanbaru
 52615	10144816	Nurul Hidayah Sumahilang		
+52615	10147298	Masjid Asy Syukri Tenayan Raya		Jl. Hangtuah، Pekanbaru
 52634	10143393	Al Jihad		
+52646	10145168	Masjid Raya An-Nur Provinsi Riau		Jalan Hangtuah، Pekanbaru
 52659	10145086	Masjid Raya An-Nur		
+52661	10144677	Masjid Al Ibadah		Jalan Jenderal Sudirman، Pekanbaru
 52661	10145631			
 52667	10145080	Mesjid Agung An-Nur		
+52669	10141812	Masjid Darussalam		Gg. Pgri، Pekanbaru
 52702	10143198	Musholla Al-Yaqin		
 52706	10144889	Masjid Gunung Merah		
+52728	10148969	Masjid Nurul Ummi		Jl. Wira Puri، Pekanbaru
 52737	10144014	Masjid Ad-Dakwah		
 52743	10144458	Masjid Al-Irsyad		
+52748	10143700	Musholla Spiritual Company WS Melati Pekanbaru		Jl. Melati No.49، Pekanbaru
 52755	10146057	Mesjid Al-Muttaqin		Jalan Indra
+52759	10144608	Masjid Paripurna Al-Irsyad		Agushalim, Jalan Bambu Kuning 1، Pekanbaru
 52760	10143120	Baitul Muttaqin		
-52762	10142589			
+52762	10142589	Masjid Istiqlal		
+52769	10143827	Masjid Surya		Jl. Melati Jl. Cemp. Gg. Surya، Pekanbaru
 52777	10147865	Masjid Babus Shabar		Jl. Tunas Jaya، Pekanbaru
+52802	10142285	Masjid Babussalam		Jl. Lily Ujung No.10، Pekanbaru
 52860	10143598	Mukhlishin		
+52874	10145263	Masjid Al-Iman		Pekanbaru
+52912	10146375	Masjid Al-Huda		Jl. Lokomotif، Pekanbaru
 52927	10144980	Musholla Al Maghfirah		
-52948	10147358			
+52948	10147358	Masjid Alhamdulillah		
 52958	10144131	Masjid Istiqomah		
 52958	10144536	Masjid At-Taqwa		
 52972	10143659	Imam Bonjol		
 53033	10144349	Masjid Ash-Shalihin		
+53038	10144656	Musholla Gunung Merah		Jalan KH Wahid Hasyim, Indonesia، Pekanbaru
 53068	10145847	Mesjid Nurul Islam		
 53073	10143973	Masjid Al Khasyiin		
+53073	10148038	Masjid Al-Firdaus Pekanbaru Riau		Jalan Firdaus 4، Pekanbaru
+53109	10143285	Musholla Imanuddin		Jl. Melur Gg. Sarinah No.5, RT.001/RW.009، Pekanbaru
+53113	10144923	Masjid Nurul Iman		belakang Mall, Jl. Tamtama، Pekanbaru
+53120	10148194	Masjid Sabilul Jannah		Jalan Ramah Kasih، Pekanbaru
+53125	10145320	Musholla Al-Husna		Jl. Sultan Syarif Qasim No.144، Pekanbaru
 53127	10142619	Darussalam		
+53158	10144576	Musholla Al-Anshoriyah		Jl. Nilam No.32، Pekanbaru
 53222	10141453	MASJID AL MAGHFIRAH		
+53228	10147759	Musholla Raudhatul Jannah		Jl. Satria, Gg. Keluarga Jl. Bambu Kuning، Pekanbaru
 53234	10140669	MUSHOLLA NURUL IMAN		
 53266	10144390	Masjid Tafakkur		Jalan Bangka، Pekanbaru
 53270	10143860	Masjid Al-Azhar Padang Terubuk		
 53274	10146269	Mesjid Al-Makmur		
-53296	10143490			
+53294	10144240	Musholla Mujahiddin		Jalan Jendral Ahmad Yani, Padang Terubuk, Pekanbaru Kota، Pekanbaru
+53296	10143490	Masjid Tauhid		
 53333	10141937	MASJID AL IKHLAS		
-53345	10147543			
+53345	10147543	Masjid Al-Mu'aawanah		
+53346	10145006	Musholla Ar Raudhah		Jl. Teuku Umar No.21a، Pekanbaru
 53349	10144592	Mesjid Al Washliyah		
+53361	10147067	Masjid Ubudiyah		Jl. Satria No.1, RW.03، Pekanbaru
+53380	10142976	Masjid Istikhorah		Jl.Riau / Geliga Kel.Padangterubuk Kec.Senapelan، Pekanbaru
 53385	10145609	Masjid Abidin		Jalan Dr. Sutomo، Pekanbaru
 53391	10149883			
 53400	10144932	Mesjid Nurul Yaqin		
+53404	10141135	Masjid Al Anshor		Pekanbaru
+53442	10146113	Masjid Al Makmur		Jalan Kuantan V gg.Al Makmur، Pekanbaru
+53463	10143925	Musholla Al-Fitrah		Jl. Riau No.27, RT.02، Pekanbaru
+53478	10145876	Masjid Al Khoir		Jl. Kampar No.II، Pekanbaru
+53501	10143488	Masjid Senapelan		Jl. Riau No.89، Pekanbaru
 53520	10145156	Nurul Ikhlas		Pekanbaru
 53527	10144824	Mesjid Al-Ibadah		
 53550	10142494	Darul Akbar		
 53560	10144177	Masjid Al-Mukarramah		
+53577	10143060	Masjid Darul Akbar		Jalan Riau 18، Pekanbaru
+53578	10146227	Masjid Al-Mukmin		Jl. Kuantan V، Pekanbaru
 53596	10146420	Masjid Assyuhada		
 53601	10143954	Mesjid Ldii Jl. Riau		
+53626	10142859	Masjid Al-Fatah		Pekanbaru
 53657	10141094	MASJID BAITUL MAQDIS		
 53707	10144512			
 53773	10142198	Al-Huda		Jl. Kayu Manis، pekanbaru
+53773	10148553	Masjid Ammar Bin Yasir MABY		Jl Tenayan Jaya Kel. Bambu Kuning Kota Pekanbaru Propinsi Riau، Pekanbaru
 53776	10144785	Mesjid Al-Ishlah		
 53778	10145634	Al-Anshor		Jalan Dr. Sutomo
+53781	10148232	Masjid Ar Raudhah		Jl. Karyabakti، Pekanbaru
 53787	10145799	Mesjid Al-Ikhsan		"Jalan Rokan, Gg Ikhlas"
 53791	10144214	Masjid Raya Senapelan Kota Pekanbaru		Jalan Senapelan، Pekanbaru
 53794	10143990	Surau Al Irhaash		
+53802	10143231	Masjid Nurul Jannah		Jl. Jati No.41، Pekanbaru
 53809	10141771	Raudhatul Zikri		pekanbaru
 53816	10141956	Al-Ghulam		Jl. Sempurna، pekanbaru
+53820	10144576	Masjid Rahmat Ilahi		Jalan Haji Sulaiman, Kp. Dalam، Pekanbaru
 53873	10143035			
 53885	10143320	MASJID AL GHUFRON		
 53899	10143748	Mushalla Al-Amin		
 53919	10140725	Masjid Al-Muthmainah		
+53925	10146452	Masjid Nurul Iman Jl. Proyek Baru Sumber Sari		Jl. Sumber Sari No.57، Pekanbaru
 53976	10145186			
+54003	10144273	Masjid Al-Huda		Jl. Perdagangan No.29، Pekanbaru
 54029	10142404	Al Jamik		
 54048	10142464	Al Jamiatul Mahmudah		
-54093	10146192			
+54081	10148405	Masjid Paripurna Al-Anshor		jalan Tenayan Jaya، Pekanbaru
+54090	10143954	Masjid Al-furqon		Jalan Masjid Al-furqon، Pekanbaru
+54093	10146192	Masjid Al-Fajariyah		
+54108	10145603	Masjid Al-Mubarokah		Jl. Tanjung Datuk، Pekanbaru
 54110	10141776	Masjid Nurul Yaqin 2		Jalan hangtuah، Pekanbaru
 54112	10142025	Masjid Baitussalam		
 54115	10141362	Masjid Baiturrahman		
 54120	10146647			
+54176	10142219	Musholla baitul izzah		Jl. Kayu Mas No.40، Pekanbaru
+54209	10146727	Masjid Arafah		JALAN..SUMBERSARI، Pekanbaru
+54241	10148541	Masjid Ammar Bin Yasir MABY		Jl Tenayan Jaya Kel. Bambu Kuning Kota Pekanbaru Propinsi Riau، Pekanbaru
 54256	10139556	Masjid An-Nasr		
-54314	10143216			
+54314	10143216	Masjid Nurul Iman		
 54315	10143772	Musholla Miftahul Jannah		
 54363	10142317	MASJID NURUL AMAL		Jalan Nurul Amal، Pekanbaru
 54426	10141263	MASJID SABILUL JANNAH		"Gg. Damai, Tampan, Payung Sekaki"، Pekanbaru
 54432	10143845	Masjid Mukminin		
+54446	10146494	Masjid Arafah		JALAN..SUMBERSARI، Pekanbaru
 54495	10143288	Masjid Al-Uzlah		
+54547	10145380	Masjid Nurul Huda		Jalan Pesisir No.Ujung, RW.09، Pekanbaru
 54668	10143347	Mushalla Baitul Muqoddis		
+54679	10140292	Masjid Riyadhul Jannah		Pekanbaru
 54897	10143396	Musholla Al-Maghfirah		
 55010	10142414	Masjid Baiturrahman		
 55114	10146143	Masjid Al-Hidayah Sei Duku		
+55156	10146487	Masjid Miftahul Jannah		Jalan Feluk Elok، Pekanbaru
+55205	10142673	Musholla al-Muamana		Pekanbaru
+55312	10140038	Masjid Raya Provinsi Riau		Pekanbaru
+55546	10107625	Masjid H.Idrus Alwi		Tapung
 55752	10142689	Masjid Nurul Jannah		
 55859	10143378	Masjid Al Ihsan		Yos Sudarso Rumbai، Rumbai
-55935	10144946			
+55916	10145325	Masjid Istiqomah		Jalan sembilang، Pekanbaru
+55935	10144946	Masjid Paripurna Istiqamah		
 55945	10142792	Masjid Nurul HaQ		
 56065	10144148	Masjid		Jl. Kayangan / Sekolah، Rumbai
 56101	10142700			
@@ -689,40 +1066,74 @@
 56315	10143426	Masjid AL-BAYAN		
 56327	10142019	Masjid Nurul Ukhuwah		
 56349	10145030	Masjid Al-Mizan		
+56351	10144728	Masjid Hudallinnas		Jalan Griya Indah Limbungan Baru, Rumbai Pesisir، Pekanbaru
 56374	10147368	Musholla Nur Arrasyid		
+56375	10142780	Masjid Baitul Muttaqin		Jalan Berdikari، Pekanbaru
+56484	10146058	Masjid Al Muhtadin		Pekanbaru
 56491	10143114	Taufiq Walhidayah		
 56498	10145326	Masjid Al-Ikhlas		
 56503	10145190	Mushola An-Nur		
+56504	10148303	Masjid Al-Wathan		Jl. Pembina، Pekanbaru
 56522	10142333	Mushollla al-Furqon		Jl. Sayur Sari، Pekanbaru
 56544	10141478	Masjid Nurul Ilmi		
+56560	10139294	Masjid Ibnu Sabil		Pekanbaru
+56568	10143149	Masjid Jami' Al Badr		Jl Berdikari Umban Sari Kecamatan Rumbai، Pekanbaru
+56610	10144162	Masjid Baitul Makmur		Pekanbaru
 56692	10142629	Mesjid Baitul Muktamar		
+56693	10143578	Masjid At Taubah		Jl. Harapan No.100c، Pekanbaru
 56706	10145499	Masjid Al-Muttaqin		
+56710	10147775	Masjid "Al - Kautsar " RW 10 Lembah Sari Rumbai Pesisir		Jalan Pembina 45، Pekanbaru
 56724	10147060	Habibullah		
 56745	10144630	Masjid Baitul Amal		Jl. Harapan / Kurnia، Pekanbaru
 56764	10144969	Mesjid Nurul Amal		
 56810	10146497	Masjid Iqro Faturrahman		
 56898	10142925			
 56900	10142853	Mesjid Al-Mizan		Jl. Patimura (Paus) Rumbai، rumbai
+56931	10143755	Masjid Da'wah Rumbai Pesisir		Jl. Paus Rumbai، Pekanbaru
 56939	10146381	Masjid Asy Syakuur		Jalan Limbungan، Pekanbaru
 56989	10161517	Surau		
-57040	10144889			
+57040	10144889	Masjid Nurul Islah		
 57067	10144495	Masjid Dakwah Rumbai		Pekanbaru
 57081	10153931	Masjid Raya Paripurna Al-Ihsan		
 57089	10142604	Musholla		
 57132	10145649	Masjid Al-Fithrah		Jl. Pramuka
 57137	10145275	Masjid Akhlaqul Karimah		Jl. Pramuka
 57155	10142758	Mushalla SMAN 3		
+57225	10147297	Masjid An-Nur Yahya		Pekanbaru
 57364	10144599	Mushalla Nurul Yakin		Chevron Rumbai، Pekanbaru
 57402	10143696	Masjid Al-Ittihad Rumbai		
 57414	10141856	mesjid Al-muhajirin		Jl. Umban Sari
 57503	10144541	Mesjid Raya Al-khairat		Chevron Rumbai، Pekanbaru
+57515	10145330	Masjid Khairul amal		Jl. Suka Indah، Pekanbaru
 57524	10142672	Masjid Al-Fatah Unilak		
+57596	10139545	Masjid Nurul Ilmi		Pekanbaru
+57950	10140405	Masjid Al-Hijrah		Jl. Palas Mekar، Pekanbaru
+58000	10140601	Masjid Nur Syamsudin		Jl. Gurindam XII No.8، Pekanbaru
+58331	10141937	Masjid Ash-Shiddiq		Jl. Geso X، Pekanbaru
+58350	10139744	Masjid Al Jihad		Jl. Siak 2، Pekanbaru
 58819	10141723	Masjid Aliyah Syifa		
+59028	10165627	Masjid Baitul Makmur		Tualang
+59456	10180404	Masjid Sultan Abdul Djalil Rachmadsyah		Siak، Siak
+59553	10103176	Masjid Raya Tapung, Kab. Kampar, Riau		Riau، Petapahan
+59768	10139697	Masjid Paripurna Babussalam Agrowisata		Jl. Sri Palas، Pekanbaru
+60327	10102165	Masjid Raya Tapung		Jl. Raya Petapahan - Bangkinang، Kampar
+60363	10141024	Masjid Al-Akram		Jl. Sri Indra، Pekanbaru
+60468	10180373	Masjid Nurul Iman		Jalan Pertamina Lubuk Dalam Lubuk Dalam Siak، Siak
+60572	10102396	Mushola Ar Rafiq		Jl. Lintas Petapahan - Gelombang Flamboyan، Tapung
 60645	10102725			
 60908	10164638			
 61340	10103334	masjid SPBU		
-62600	10138799			
+61408	10139715	Masjid Abu Hurairah		Jl. Tengku Maharatu no 27، Pekanbaru
+61718	10138922	Masjid Baitul Ismail		Maharani, Jl. Tengku Maharani، Pekanbaru
+61959	10139329	Masjid Paripurna Tajul Islam		Pekanbaru
+62046	10139590	Masjid Assajadah		Pekanbaru
+62073	10142156	Masjid Paripurna Istiqomah		Jl. Yos Sudarso No.KM.15، Pekanbaru
+62585	10139591	Masjid Darul Hasanah		Jalan Tengku Kasim Perkasa، Pekanbaru
+62600	10138799	Masjid Al Ikhlas		
+62628	10142413	masjid ibadurrahman		Jalan Yos Sudarso KM/15، Pekanbaru
+62818	10108193	Masjid Jami Baitul Abror		Jl. Raya Flamboyan No.07، Kampar
 63557	10164811			
+64354	10143221	Masjid Jami' Al Badr - Rumbai, Pekanbaru		Jalan Yos Sudarso 102، Pekanbaru
 64402	10171012	Surau		
 64421	10170107	Surau		
 64495	10162049	Masjid Jami' Darussalam		
@@ -730,15 +1141,57 @@
 64876	10139389	Masjid Sabilussalam		
 64893	10162300	Masjid Safinatul Hidayah		
 65073	10161987	Mushola Hidayah		
-65160	10199366			
+65160	10199366	Masjid Al Munawwarah		
 65312	10199777			
 65504	10161915			
 65545	10162509	Masjid Ittihadul Muslimin		
 65663	10162623	Mushala Al-Ikhlas		
+65664	10142174	Surau Syekh Burhanudin		Pekanbaru
+65960	10162820	Masjid Nurul Yaqin		Tualang
+66084	10142292	Masjid Nurul Fajar & IRMANUFA		Pekanbaru
 66380	10184934	Masjid Baitul Mujahidin		
+66382	10141802	Masjid Ar-Ridwan		Jl. Ikan Parang No.KM 22، Pekanbaru
 66430	10183904	Masjid At-Taqwa		
+66581	10159590	Masjid At Taqwa		JL. Amd Psr, 80، Siak
+66674	10158916	Masjid Baiturrahman JmI		Jl Mawar No.37، Siak
+66835	10160737	Masjid AT TAQWA Perawang		Kilo 4 Perawang، Siak
+66881	10158997	Masjid Al Hasanah		Jl. Moh. Ali، Siak
+67008	10160930	Masjid Jami' Al Huda		Jalan Raya Km 4، Siak
+67058	10159459	Masjid Al Jihad Siak		Jl. Garuda Kel. Kp. Rempak Kec. Siak، Siak
 67065	10161058	Mesjid Ikpp		
+67282	10158963	Masjid Raudhatul Jannah		Perumahan BTN TPI، Siak
+67542	10159830	Masjid Al Hidayah Jl. Indah Kasih		Jl. Indah Kasih، Perawang
+67551	10159978	Masjid Alhidayatul Muttaqin		Jl. Indah Kasih، Siak
+67572	10159703	Masjid Al Hidayah		Jl. M. Yamin Gg. Perkutut، Siak
+67876	10143713	Masjid Al-Hidayah Kantor Gubernur Riau		JL.Cut Nyak din، Pekanbaru
+68442	10160065	Masjid An Nahl		Mess Bunut IKPP
+68676	10158855	Masjid Raudhatul Ibadah, Perum Cendrawasih Permai		Perum Btn Cendrawasih Permai Perawang، Siak
+69060	10144012	Masjid Rahmat		Asian Highway No.25، Siak
+69427	10156987	Masjid Besar Baitur Ridha		Jl. Raya Minas، Siak
+70625	10144189	Masjid Al-Fatah Minas		Jl. Yos Sudarso KM 30 Camp Chevron, Kel. Minas Barat, Kab. Siak, Prov. Riau، Min
+71043	10146765	Masjid Al-Mukminin		Siak
+71621	10149735	Masjid Nurul Iman		Jl. Raya Minas - Perawang، Minas
+71718	10190789	Masjid Al-Muhajirin		Dayun
+72313	10181346	Masjid Raya Royatul Iman		Jl. Buatan - Lubuk Dalam، Siak
 73829	10139460			
+74096	10117980	Masjid Raya Tapung Hilir		Tapung Hilir
+74156	10145320	Masjid Besar Nurul Huda Minas		Jl,yos sudarso، Siak
 74494	10181723	Assa Adah		
+74733	10120414	Masjid Al Ikhlas		Kampar
 74955	10145181	Masjid Al-Fatah		
+76937	10123986	Masjid Nurul Huda		Tapung Hilir
+78584	10139532	Masjid al-Hijrah		Bts. Cabdin Bengkalis-Kandis، Minas
+83379	10133676	Masjid Nurul Islam		Jalan Raya Duri - Pekanbaru Km. 51، Minas
+86371	10174731	Masjid Al Munawaroh		dusun tepian cina، Sungai Mandau
+88149	10124873	Masjid Al-Amin		Jl. Duri - Minas No.KM 71، Siak
+88938	10124047	Masjid Al-Muhajirin		Siak
+89036	10124220	Masjid Amrullah Kandis		Jalan Setia Amanah No.Kel، Siak
+89162	10124371	Masjid Nurul Hijrah		Duri - Kandis Jl. Lintas Sumatera، Siak
+89621	10123930	Masjid Imam Asy Syafii Kandis		Jl Lintas Pekanbaru - duri Km 73 Kandis - Siak، Siak
+89846	10123441	Masjid Al Muqorrobin		Jalan Lintas Timur 88، Pekanbaru
 89853	10125539	Mushalla Al Islah		
+90394	10123698	Masjid Al-Ikhlas		Kp Jawa Simp Belutu Kandis، Siak
+92053	10123552	Masjid Raya Sultan Assyaidis Syarif Kasim Abdul Jalil Syaifuddin Kandis		Lintas Pekanbaru - Duri, Km. 75 Kandis، Siak
+95251	10124722	Masjid Almuqorrobin Lorong Bakti Pasar Minggu		Lorong bakti Pasar minggu kandis، Siak
+95779	10124647	Masjid Almuqorrobin Lorong Bakti Pasar Minggu		Lorong bakti Pasar minggu kandis، Siak
+96092	10125005	Masjid Almuqorrobin Lorong Bakti Pasar Minggu		Lorong bakti Pasar minggu kandis، Siak

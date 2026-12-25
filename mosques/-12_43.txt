@@ -1,3 +1,4 @@
+-1192489	4349202	Mosquee de Chidini		Chindini
 -1191920	4347133	Mosquée de vendredi		Simamboini
 -1188688	4350638	الجامع الكبير مالي		مالي
 -1187888	4342092			avenue Fundi Kassim Youssoufa، دوموني Domoni
@@ -18,6 +19,7 @@
 -1184212	4329043			
 -1182622	4329397	Grande Mosquée de Chouani المسجد الأعظم في شواني	المسجد الأعظم في شواني	
 -1182396	4329459	Mosquée centre		
+-1181855	4339854	Grande Mosquée de Douniani		Cartier Mramboini، Douniani
 -1181260	4326821	Mosquée des femmes		
 -1181250	4326813	Mosquée des hommes		
 -1181184	4326836			
@@ -75,11 +77,12 @@
 -1171766	4327565	Mosquée Chotro		
 -1171739	4324585			
 -1171727	4324509	mosquée de soifa		moroni
+-1171681	4324269	Masjid Soifa		Moroni Hamramba، Moroni
 -1171342	4327472	Mosquée Mze Hassani Mmadi		
 -1170614	4325082	Grande Mosquée الجامع الكبير	الجامع الكبير	
 -1170539	4325118	Mosquée de Chadhuli		
 -1170373	4325157	Ancienne Mosquée du Vendredi مسجد الجمعة القديم	مسجد الجمعة القديم	Place Badjanani ساحة باجاناني
--1170237	4325209			Mvouvou-djou، Moroni
+-1170237	4325209	Mosquee M'ssihiri Wa Mtsangani Moroni		Mvouvou-djou، Moroni
 -1170113	4342166	Idjinkoudzi		
 -1170070	4325439			
 -1170050	4325256			
@@ -200,6 +203,7 @@
 -1150375	4338580	Mosqué		Mbéni
 -1150343	4339912	Grand Mosq		
 -1149089	4327850	Mosquée de Domoni مسجد دوموني	مسجد دوموني	
+-1148752	4328692	Mosquee de Domoni Adjou		Domoni Adjou
 -1147674	4339319	Mosquée Zawiyani		mdjini، Itsandzeni
 -1147655	4339264	Mosquée Femme		Djoumoimdji، Itsandzeni
 -1147651	4339333	Mosquée Ibrahim		Mdjini، Itsandzeni
@@ -208,8 +212,10 @@
 -1147477	4339390	Mosquée Brakani		Barakani، Itsandzeni
 -1147453	4339221			Lorouvou، Itsandzeni
 -1147201	4339529	Mosquée Igoma		NAOUNI، Itsandzeni
+-1147040	4338734	Grande Mosquee de Gnadomboeni		Mouadja
 -1140564	4334809	Mosquée de vendredi		KOUA
 -1140536	4334688			
 -1140534	4334777	Mosquée wahari		Mra wahari
 -1140511	4334852	mosquée		Kopvé، KOUA
+-1138864	4329301	Mosqueee de Mitsamiouli		Mitsamiouli
 -1137058	4336355	Mosquée Chiounda		Bangoua Kouni

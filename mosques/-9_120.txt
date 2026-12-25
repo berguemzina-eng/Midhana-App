@@ -4,13 +4,22 @@
 -887230	12029493			
 -887009	12028783			
 -884628	12085690	Masjid		
+-882922	12080142	Masjid Baburrahman Waelengga		Jalan Raya Ruteng-Bajawa، Manggarai Timur
 -881723	12037496	Musholla		
+-881612	12061619	Masjid Kampung Baru		Manggarai Timur
+-881587	12060833	Masjid Nurul Jihad		Ranaloba Manggarai Timur Sita Mborong، Manggarai Timur
+-879090	12097274	Masjid al-Ghurraba		Ngada
 -878833	12097168	Masjid AL Ghuraba Baiturrahman		
 -878831	12097168	Masjid Ghuroba		
+-877762	12013117	Masjid Raya Nangalili		Manggarai Barat
+-870923	12016612	Masjid Al-Muhajjirin Lembor		Manggarai Barat
 -861354	12005810	Masjid Bambor		
 -861228	12004323	Masjid Rangga watu		
+-861107	12046793	Masjid Al-Muttaqin Tureng		Tureng، Manggarai
 -860939	12046533	Masjid Jihadul Ukhro		
 -860818	12047205	Masjid Cunca Lawar		
+-860797	12047417	Masjid Agung Baiturrahman Kabupaten Manggarai		Jl. Adi Sucipto، Manggarai
+-860425	12029495	Masjid Jami' Nurul Haq Reban Tebu		Gelong Kel., Kec. Lelak, Manggarai, Indonesia، Ndoso
 -859438	12005075	Masjid Muntung		
 -858451	12004653	Masjid Ndewel		
 -857436	12003447	Masjid Kondas		Simpang Golo Menes-Kondas، Kondas
@@ -20,8 +29,10 @@
 -838376	12002689			
 -838124	12006253			
 -835066	12012488			
+-834691	12076110	Masjid Nurul Yaqin		Manggarai Timur
 -834545	12014818			
 -834440	12048122	Masjid Nur Yas		
+-834142	12076190	Masjid Nurul Barokah		Manggarai Timur
 -833930	12013063			
 -832973	12047906	Masjid Baiturrahman Batok		
 -831331	12047015			

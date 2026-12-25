@@ -6,14 +6,14 @@
 3624885	3000619			
 3625104	3003967			
 3625701	3000326			
-3625759	3001023			
+3625759	3001023	Kayaaltı camii		
 3626409	3000773			
 3626664	3000107	Mazılca Camii		
 3627380	3005086	İskele Camii		
 3627899	3041006	Karaöz Camii		
 3627972	3000005			
 3629180	3034472	Yalı Camii		
-3629182	3014770			
+3629182	3014770	Eroglu Nuri Camii		
 3629322	3014012			
 3629329	3038681			
 3629476	3013534	Boldağ Camii		
@@ -23,8 +23,9 @@
 3630046	3014274	Sanayi Camii		
 3630404	3014546			
 3630714	3031740			
-3630829	3014801			
-3631078	3015766			
+3630829	3014801	Ömer Özulutaş Camii		
+3630897	3016192	Sahilkent Kum Mah Camii		Sahilkent، Finike
+3631078	3015766	Sahilkent Kum Mah Camii		
 3631165	3032086			
 3631288	3016854			
 3631432	3034718			
@@ -42,6 +43,7 @@
 3632894	3022316			
 3633005	3027986			
 3633031	3043230			
+3633056	3043666	Merkez Camii Adrasan		Adrasan Merkez، Kumluca
 3633088	3021152			
 3633433	3026710			
 3633504	3022529			
@@ -52,13 +54,13 @@
 3633960	3013962	Bağyaka Camii		
 3634131	3025121			
 3634169	3021297			
-3634255	3020489			
+3634255	3020489	Sahilkent Orta Mahalle Camii		
 3634324	3018419			
 3634521	3028285	Kumluca Sanayi Camii		
 3634537	3015525			
 3634550	3023368			
 3634588	3014116			
-3634623	3012382			
+3634623	3012382	Yeşilyurt Orta Mahalle Camii		
 3634801	3012956			
 3634824	3012100			
 3635104	3013563			
@@ -66,15 +68,17 @@
 3635706	3028231			
 3635866	3020717			
 3636162	3030005	Gücük Camii		
+3636196	3028420	Mustafa Karataş Camii		Kumluca
 3636292	3034493			
 3636382	3024768			
 3636402	3028621			
 3636479	3029722	Büyük Kumluca Camii		
-3636669	3013855			
+3636669	3013855	Turunçova Mahallesi Çavdır Yeni camii		
 3636742	3028532	Yeni Camii		
 3636758	3027379			
 3636882	3028892	Eski Camii		
 3636953	3021256			
+3637217	3028968	Kumluca Kır Camii		Kumluca
 3637300	3030254			
 3637338	3028404	Hacı Salih Gürkan Camii		
 3637395	3026880			
@@ -95,7 +99,7 @@
 3642338	3042640			
 3642774	3028646			
 3644937	3032985			
-3645494	3043190			
+3645494	3043190	Ulupınar camii		
 3646458	3029346			
 3646558	3012392			
 3646949	3023256			
@@ -123,14 +127,15 @@
 3657586	3053689	İmam Azam Camii		
 3657624	3054568	Sanayi Cami		
 3657894	3052751			
-3658532	3053628			
-3659102	3052396			
+3658532	3053628	İmam Hatip Camii		
+3659102	3052396	Aslanbucak camii		
 3659269	3052760			
 3659863	3056248	Kemer Merkez Camii		
 3660188	3055666	Huzur Cami		
 3660225	3054083	Karakoyunlu Hasan Ece Cami		
+3660291	3055862	Huzur Mosque		489. Sk. No:925، Kemer
 3661486	3044626			
-3661963	3055368			
+3661963	3055368	Gül Camii		
 3665020	3053698			
 3665663	3045756			
 3666075	3042944			
@@ -146,6 +151,7 @@
 3671842	3055657			
 3672279	3036860			
 3672385	3056182	Beldibi Sahil Camii		
+3673894	3056167	Mustafa Çelik Camii		Beldibi، Antalya
 3673920	3055688			
 3673970	3044896			
 3675793	3000840			
@@ -155,9 +161,10 @@
 3679103	3043566			
 3679974	3003953			
 3680110	3003644	Cami		
+3680465	3044376	Beldibi SAHİL CAMİİ		Kemer
 3682373	3055620			
 3682385	3048356			
-3682656	3000895			
+3682656	3000895	Çukurelma Camii		
 3683975	3033320			
 3684153	3007437			
 3684175	3033471			
@@ -167,9 +174,11 @@
 3684872	3052633			
 3684955	3060917			
 3684960	3076629	Hacı Mehmet Kök Camii		Antalya
-3685013	3059565			
+3685013	3059565	Hurma Yukarı Camii		
+3685126	3062251	Sultan Ahmed Mosque Istanbul		Konyaaltı
 3685249	3078205			
 3685270	3061564	Hacı Malike Mehmet Bileydi Cami		
+3685282	3077543	Hacı Ümmahan Ünal Camii		2071. Sk. No:14، Muratpaşa
 3685361	3075148	H Mehmet Tetik Camii 1992		
 3685380	3076678	Hacı Saniye Kök Camii		
 3685417	3060184	Hacı Kemal Istıl Camii		
@@ -179,7 +188,7 @@
 3685548	3074707			
 3685578	3078942	Yıdırım Beyazıt Camii		Antalya
 3685587	3041462			
-3685655	3075925			
+3685655	3075925	Nurettin-Sevim Divarci Fener Camii		
 3685791	3088122	Develili İbrahim Buğday Camii		Antalya
 3685830	3061236	Cemile Yusuf Delialioğlu Camii		
 3685848	3040528			
@@ -189,13 +198,13 @@
 3685991	3075614	Camii		
 3686019	3074554	Hacı Çalık Camii		Antalya
 3686028	3002544	Cami		
-3686109	3062569			
+3686109	3062569	Sezerler Camii		
 3686115	3059960	Hurma Merkez Camii		
 3686162	3063326	Konyaaltı Cemevi		308 Sokak، Antalya
-3686186	3080118			
+3686186	3080118	Haci Sefik Cetin Camii		
 3686238	3054145			
-3686308	3073533			
-3686337	3079659			
+3686308	3073533	Seyyid Halid Göyük Camii		
+3686337	3079659	Münire Sürücü Camii		
 3686357	3083044			Antalya
 3686580	3073587	İhsaniye Camii		Antalya
 3686592	3040493			
@@ -215,7 +224,7 @@
 3687218	3072514	Hasan Efendi Camii		Antalya
 3687222	3071825	Mehmet Çiçek Camii		Antalya
 3687243	3078789	Camii		
-3687341	3057079			
+3687341	3057079	T.C Konyaaltı İlçesi Çakırlar Zümrüt Mahallesi Zümrüt Camii		
 3687366	3063713			
 3687379	3006150			
 3687403	3055504			
@@ -223,11 +232,12 @@
 3687465	3015262	Cami		
 3687467	3065629	15 Temmuz Şehitler Camii		Antalya
 3687506	3015052			
-3687514	3091252			
+3687514	3091252	Kundu Mahallesi Camii		
 3687553	3045923	Geyikbayırı Köyü Camii		
 3687581	3073576			
 3687606	3062877			
 3687683	3083155			
+3687691	3073500	yolcular camii		Perge Blv. No:92، Muratpaşa
 3687708	3073022	Erzincanlı Recep Çil Camii		Antalya
 3687722	3065101	Arapsuyu Merkez Cami		
 3687739	3077009	Camii		
@@ -236,6 +246,7 @@
 3687864	3091342			
 3687904	3076365	Camii		
 3687927	3038392			
+3688074	3072309	Gebizli Camii		Muratpaşa
 3688113	3086475			
 3688145	3095342	Camii		
 3688158	3072941	Türbeli Mezarlık Camii		Antalya
@@ -252,7 +263,7 @@
 3688461	3071843	Demircikara Cami		
 3688482	3070318	İskele Camii		Antalya
 3688517	3076307	Camii		
-3688528	3083554			
+3688528	3083554	Ermenek İbn-i Sina Camii		
 3688543	3070927	Karakaş Camii		
 3688576	3072670	Hacı Dudu Mehmet Gebizli Camii		
 3688604	3081405	Camii		
@@ -267,7 +278,7 @@
 3688773	3069033	Hacı Sait Camii		Antalya
 3688784	3074897	Camii		
 3688798	3070552	Ayanağa Camii		
-3688803	3071036			
+3688803	3071036	Karaömerali Camii		
 3688826	3070403	Musellim Camii		
 3688829	3072579	Hacı Mehmet Durmaz Camii		Antalya
 3688838	3070633	Balbey Camii		
@@ -277,18 +288,20 @@
 3688960	3062997	Şehit Muhammet Oğuz Kılınç Cami		Antalya
 3688987	3074300			
 3689004	3071046	Camii		
-3689047	3070692			
+3689047	3070692	Kesikminare Camii 1700		
 3689073	3070904	Arapmescit camii		Antalya
 3689101	3068802	Uğurlu Camii		Antalya
-3689132	3057565			
+3689132	3057565	Konyaaltı Müftülüğü Bahtılı Sekçi Camii		
 3689132	3068093	Fatih Camii		Antalya
 3689146	3070260	Muratpaşa Camii		Antalya
 3689171	3086959			
 3689186	3072671	Zincirlikuyu Camii		Antalya
+3689253	3070133	Antalya Muratpaşa Camii		61. Sokak 2، Muratpaşa
 3689279	3069171	Özsoy Camii		Antalya
 3689287	3073406	Hamidiye Camii		Antalya
 3689294	3066804	Meltem Camii		
 3689317	3062992	H. Mehmet Aktaş Camii		Antalya
+3689327	3066671	Yarbascandir Camii		Muratpaşa
 3689360	3068853	Hüdaverdi Camii		Antalya
 3689383	3054668			
 3689439	3070202	Şarampol Camii		Antalya
@@ -305,6 +318,7 @@
 3689769	3074833	Camii		
 3689788	3081852	Camii		
 3689796	3071203			
+3689835	3071418	istanbul eyüp sultan camii		Muratpaşa
 3689845	3069713	Gocmenevleri Camii		
 3689899	3068024	Soğuksu Cami		Antalya
 3689905	3072574	Gebizliler Camii		Antalya
@@ -344,7 +358,7 @@
 3690817	3071102	Şehadet Cami		Antalya
 3690910	3070870	Aydınlık Camii		Antalya
 3690920	3099549	Camii		
-3690952	3057653			
+3690952	3057653	Mehmet Kılıç Mosque		
 3690960	3001780	Cami		
 3690975	3072956	Bağsaray Camii		Antalya
 3691029	3069307	Yükseliş Camiİ		Antalya
@@ -362,7 +376,7 @@
 3691270	3090965	Camii		
 3691272	3063762	Emir Sultan Cami		Antalya
 3691297	3065445	Ahatlı Fatih Cami		Antalya
-3691349	3067380			
+3691349	3067380	Dokuma Fabrikası Camii		
 3691415	3071700	Camii		
 3691447	3073625	Demirgül Camii		Antalya
 3691495	3064737	Şeyh Şamil Camii		Antalya
@@ -374,6 +388,7 @@
 3691744	3067872	Veysel Karani Camii		Şehit Uzman Çavuş Fırat Yıldırım Sokak، Antalya
 3691753	3070500	Ören Şehir Camii		Antalya
 3691773	3072599	Yunus Emre Camii		Antalya
+3691866	3067035	Antalya Camii Ve İslam Eserleri Müzesi Şantiyesi		Kepez
 3691877	3068373	Süleymaniye Camii		
 3691946	3067552	Akdeniz Cami		Antalya
 3691954	3086510			
@@ -385,8 +400,10 @@
 3692141	3070715	Alanyalı Camii		
 3692142	3073222			
 3692226	3066612	Mescit		
+3692229	3069138	Ahiler Camii		Kepez
 3692263	3072355	Birlik Camii		Antalya
-3692313	3074489			
+3692280	3067360	Dağınıkevler Yeşil Camii		Dumlupınar Bul، Kepez
+3692313	3074489	Antalya Toptancilar Hal Camii		
 3692316	3069623	Eyüp Sultan Camii		
 3692366	3063860	Akdeniz Sanayi Cami		Antalya
 3692423	3071449			
@@ -399,8 +416,10 @@
 3692518	3067926	Erenler Camii		Antalya
 3692533	3066934	Başaran Camii		
 3692553	3078473	Camii		
+3692557	3070884	Çelebi Sultan Mehmet Camii ve Külliyesi		Yeni Mahalle Seyhan Cad. Kepez، Kepez
 3692642	3074540	Beşkonak Camii		Antalya
 3692740	3074104			
+3692748	3083956	Hacıaliler Merkez Camii		Hacıaliler Mahallesi، Aksu
 3692803	3070007	Yavuz Sultan Selim Camii		Antalya
 3692810	3076298	Camii		
 3692814	3067749	Tezler Camii		Antalya
@@ -417,6 +436,7 @@
 3693198	3064579			
 3693218	3069399	Camii		
 3693239	3064191			
+3693247	3096917	Yukarikocayatak Yeni Camii		Serik
 3693254	3073125			
 3693288	3063404			
 3693293	3071679			
@@ -428,37 +448,40 @@
 3693564	3071068	Abdurrahman Gazi Camii		Antalya
 3693609	3066744	Hacı Mehmet Nizam Camii		
 3693620	3066369	Ali Cengiz Camii		Antalya
-3693631	3074225			
-3693660	3072401			
+3693631	3074225	Kepez Kuzeyyaka Mah. Andurrahmangazi Camii		
+3693660	3072401	Mustafa Koç Camii		
 3693674	3065716	Bayram Coşkun Camii		4959. Sokak، Antalya
 3693698	3098290	Camii		
+3693713	3065062	Kazım Karabekir Camii		Kepez
 3693802	3080888	Camii		
 3693858	3099847			
 3693910	3071550	Camii		
 3694004	3066705	Selimiye Camii		
-3694186	3072385			
+3694142	3065163	Kazım Karabekir Camii		3364. Sk. No:2، Kepez
+3694186	3072385	Habipler Mahallesi Sütçüler Camii		
 3694250	3089777	Camii		
 3694273	3070321			
 3694314	3067960	Hacı Ali Uyaroğlu Camii		
 3694322	3064737	Hacı Ali Alkan Camii		
 3694329	3082283	Camii		
 3694351	3097360			
-3694376	3073449			
+3694376	3073449	Ergenekon Camii		
 3694377	3074530			
 3694452	3081277	Camii		
 3694458	3076500			
 3694560	3070789	Baba Yusuf Camii		Antalya
-3694587	3085160			
+3694587	3085160	Calkaya Mahallesi Merkez Camii Antalya		
 3694642	3065262	Ahmet Yesevi Camii		
 3694725	3033797	Mescid		"Yazır, Güzle Köyü Yolu"، Korkuteli
 3694756	3066173	Camii		
 3694831	3084814			
 3694844	3071462			
 3694846	3064798	Camii		
-3694871	3077744			
+3694871	3077744	Altınova Hacı Ali Camii		
 3694951	3073764			
 3694963	3075957			
 3694985	3074592			
+3695006	3070292	Hz.Osman Camii		Kepez
 3695099	3071934	Hz. İbrahim Cami		
 3695119	3095906			
 3695152	3005943	Cami		
@@ -472,15 +495,15 @@
 3695626	3071675	Varsak Mahallesi Hacı Erkan Cami		Antalya
 3695701	3077078			
 3695706	3072505			
-3695783	3076242			
+3695783	3076242	Varsak Mehmet AkİF Ersoy Camİİ		
 3695874	3085322			
 3695942	3060328	Cami		
-3695943	3078012			
+3695943	3078012	Hz. Ali mosque		
 3695977	3083834	Camii		
 3696327	3074898			
 3696340	3078983			
 3696461	3090201			
-3696479	3082790			
+3696479	3082790	Gönül Camii		
 3696598	3072968			
 3696602	3070827	Camii		
 3696604	3071490	Camii		
@@ -494,14 +517,15 @@
 3697520	3070321	Camii		
 3697592	3065186			
 3697692	3060734			
-3697814	3073025			
+3697814	3073025	Gümüşköy Camii		
 3697829	3078298	Camii		
 3697958	3013101			
 3697998	3073648			
 3698002	3071387	Nur Yıl Camii		Antalya
+3698010	3071136	Varsak Demirel Mahalle Camii		Kepez
 3698102	3057195			
 3698266	3094703	Camii		
-3698299	3076208			
+3698299	3076208	Tosunlar Köyü Camii		
 3698344	3060668			
 3698430	3085520			
 3698451	3074448			
@@ -511,7 +535,7 @@
 3698880	3070460			
 3698921	3072418	Camii		
 3698926	3061690			
-3698978	3073124			
+3698978	3073124	Varsak Esentepe filiz camii Antalya		
 3698984	3071589	Yeni Camii		Antalya
 3699021	3093923			
 3699025	3076125	Camii		
@@ -522,4 +546,4 @@
 3699694	3089968	Camii		
 3699821	3078102			
 3699909	3085666			
-3699922	3075718			
+3699922	3075718	Korahmetler Camii		

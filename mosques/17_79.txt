@@ -1,6 +1,14 @@
+1704731	7927174	Masjid E Osmania		Manyamchelka Road، Nalgonda
+1705084	7925701	Jam e Masjid		Munnegode Road، Nalgonda
 1705335	7926575	Masjid E Awwal Talluq Dari		
 1705357	7927506	Masjid E Ansar		
+1705474	7927433	Masjid E Noor		Nalgonda
 1705723	7926022	Dargah hazrath shah Lateefullah qadri RH		
+1705918	7926797	Madeena Masjid		Madeena Masjid، Nalgonda
+1706848	7926353	Darul Uloom Masjid		Nalgonda
+1707913	7928906	Aalamgir Masjid		National Highway 565، Nalgonda
+1713641	7962270	Markaz Masjid Aqsa		76 3-6-76, Mro Office Road, Barlapenta Bazaar، Suryapet
+1713816	7962880	Masjid E Arifa		1-9-16، Suryapet
 1717811	7960662	Masjid		
 1763040	7940682			
 1764423	7904618	Jamia Masjid		
@@ -10,16 +18,28 @@
 1768874	7937069	eeravennu masijid		
 1770709	7961015	Aalamgeer Masjid		
 1772305	7915388	mosque		
+1772743	7915339	Ek Minar Makkah Masjid		Jangaon-Chitakodur Rd، Jangaon
 1772829	7972513	"Khankha e Mohammadi, Kalleda"		
+1772843	7915174	Masjid-e-Rahimiya		Jangaon
+1772932	7919335	Masjid E Saleem		Yashwanthapoor، Jangaon
 1778815	7903390	Madina Masjid		
 1779456	7976297			Chinta nekkonda، Warangal
+1781881	7974147	Madina Masjid		Enugal، Enugallu
+1786857	7928854	Masjid Thatikonda		Gaddawada, Thatikonda، Ghanpur
 1787519	7954556			
+1792357	7958633	Masjid Al Kausar		SH 8، Warangal
+1792861	7958796	Masjid-E-Al-Nasar		Khila Warangal mandal
 1793488	7985941			
 1795697	7960135	Masjid		
+1795881	7959172	Ursu Mosque E Ravbani Rah Ursu Darga		No 18-3-170، Warangal
+1796657	7950648	Masjid-e-Rehmatiya		Hanamkonda
 1797551	7950821	Jama Masjid		
 1797734	7953271	Afzaliya Mosque		
+1798478	7959660	Masjid -E- Hidayath Ali Shah R.H.		Moula - Ali Street، Warangal
 1798531	7959921	masjid kausar		
 1798652	7960209	ahle hadees masjid		
+1798688	7960849	Masjid E Osman		Tilak Rd، Warangal
+1798740	7954766	Masjid E Aqsa		Basith Nagar, Revenue Colony, Prakashreddypet، Hanamkonda
 1798775	7959139	Eidgah		
 1798787	7959386	Madina masjud		
 1799120	7960806	Masjid Zia		

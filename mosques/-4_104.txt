@@ -1,14 +1,31 @@
 -399955	10492994			
--397323	10498754			
+-397323	10498754	MASJID JAMI' NURUL HUDA pasar dabuk		
+-397173	10478672	Masjid Al Iklas, Melati Jaya		Semendawai Timur
 -396894	10498912			
+-396483	10477178	Masjid Nurul Iman		Semendawai Timur
+-396286	10483530	Masjid Jami'ul Muslimin		Desa Bawang Tikar Kecamatan Semendawai Timur Kabupaten OKU Timur، Palembang
+-396068	10431631	Masjid Al-Ikhlas		Desa Durian Kec Peninjauan OKU Sum-Sel.، Durian
+-395566	10499545	Masjid Miftakhul Jannah		Blok F، Ogan Komering Ilir
+-395094	10448937	Masjid Al Iklas Pematang Jati Mendayun		Madang Suku I
 -394671	10412355	Masjid Darussalam		Jalan Raya Prabumulih - Baturaja
+-394520	10498923	Masjid Nurul Huda		Lempuing
+-393223	10483677	Masjid Al-amin. Karang Anyar. Semendawai Timur, Oku T		Semendawai Timur
 -393100	10499523			
+-391000	10495163	Masjid Darunnajah		Lempuing
+-390243	10493082	Masjid Sumber Agung 4		Jl. A Hanapiah، Lempuing
 -388231	10410588	Masjid Al Mujahirin		Jalan Raya Prabumulih - Baturaja
+-387983	10491380	Masjid Sumber Agung 3		Lempuing
+-387971	10489413	Masjid AL-FALAH Bumi Agung V		Lempuing
+-386962	10438175	Masjid Muawanah Peninjauan		Desa Peninjauan، Peninjawan
 -386278	10410835	Masjid At-Taqwa		Jl. Prabu Menang - Sumber Asri
+-386239	10488402	Masjid AT TAQWA Lempuing		Tugu Mulyo Ds. I, Lempuing, Ogan Komering Ilir، Ogan Komering Ilir
 -386122	10409814	Masjid Al Amin		
 -385896	10405251	Masjid Nurul Iman		
 -385503	10410449	Masjid Al Amin		
+-382760	10491538	Masjid Jami' alhasanah		jln.Mekar jaya، Kayuagung
+-382647	10433932	Masjid Al Huda		Peninjauan
 -382521	10415145	Masjid Rahmah		Jalan Raya Prabumulih - Baturaja
+-382368	10490438	Masjid Sabilil Muttaqin		Lempuing
 -382143	10415554	Musholla Al-Ikhlas		Jalan Raya Prabumulih - Baturaja
 -381819	10426315			
 -381787	10417097	Masjid Al Barokah		Jalan Raya Prabumulih - Baturaja
@@ -17,7 +34,10 @@
 -381341	10427440			
 -381113	10413206	Masjid Nurul Iman		
 -380937	10461793			
+-380733	10489589	Masjid Nurul Islam		Lempuing
 -380289	10489754	Masjid Darul Barokah		
+-379419	10489951	Masjid Ldii Palembang Oki		Jalan Lintas Timur
+-379250	10491969	Masjid Sabilil Muttaqien Lubuk Makmur		Lempuing Jaya
 -379136	10417494	Masjid Al-Hikmah		Jalan Raya Prabumulih - Baturaja
 -378519	10489610	Masjid Pondok Pesantren As-Shiddiqiyah		
 -378515	10489746	Masjid Al Hikmah		
@@ -26,15 +46,20 @@
 -378015	10489864	Masjid Nurul Iman		
 -377241	10416723	Masjid Baitul Mubaroq		Jl. Karang Mulia - PPKR
 -377051	10418009	Masjid Nurul Azhar		Jalan Raya Prabumulih - Baturaja
+-376893	10464227	Masjid Babussalam		Batas Cabdin-Simpang Kepuh، Cempaka
 -376261	10418331	Masjid Karang Agung		Jalan Raya Prabumulih - Baturaja
 -375103	10417408	Masjid Jami' Al-Muhajirin		
 -374713	10416598	Masjid LDII Karang Sari		
+-374707	10453909	Masjid Darussalam		Desa، Muara Kuang
+-373955	10470244	Masjid Nurul Iman		Cempaka
 -373902	10421358	Masjid Jauharul Anwar		Jalan Raya Prabumulih - Baturaja
 -372408	10455626	"Masjid Al Falah Desa Kuang Anyar, Muara Kuang, Ogan Ilir, Sumatera Selatan"		
 -372407	10425788	Masjid Al-Ikhlas Desa Menanti		
 -369429	10446874	Masjid Jamiatul Muamallah		
 -368565	10432291	Masjid AL FALAH Lubai		Jl. Beringin - Pagar Gunung
+-368363	10444865	Masjid Sayyid An-Nur		Rambang Kuang
 -368267	10477932			
+-366659	10456769	Masjid At Taqwa Muara Kuang		Muara Kuang
 -366564	10457128	"Masjid Al Husain Tabang Ilir, Muara Kuang, Ogan Ilir, Sumatera Selatan"		
 -366547	10457279	Masjid Jami' Tanabang Ulu		
 -366374	10457144	"Masjid Al Barokah LDII, Ogan Ilir, Sumsel"		
@@ -42,11 +67,17 @@
 -364297	10436632	Masjid QOBA Desa Jiwa Baru		
 -363581	10428774	Masjid Darul Falah		Jalan Raya Prabumulih - Baturaja
 -362207	10458025	Masjid Al Ikhlas		
+-362080	10439929	Masjid Al Ubaisy		Gunung Raja-Lubai، Kotabaru
 -360982	10428300	Masjid Al - Hasyimi Mandi Angin Sukamerindu		Jalan Raya Prabumulih - Baturaja
 -359789	10428028	Masjid DARULMUTTAQIN		Jalan Raya Prabumulih - Baturaja
 -359199	10427568	Masjid Bathah		Jalan Raya Prabumulih - Baturaja
+-358132	10409521	Mushola Al Ghaisan		Unnamed Road، Rambang
+-356619	10479793	Masjid Nurul Hidayah		Tlk، Ogan Komering Ilir
 -356499	10459010	Masjid LDII KHOIRUL HUDA		
+-355460	10425777	masjid Al Ikhlas		kelurahan tanjung rambang rt 02 rw 04، Prabumulih
+-355335	10417792	Masjid Baiturrahman		Jl. Raya Desa Sugih Waras، Pagar Agung
 -355315	10426854	Masjid Jami' Al Furqon Mosque		
+-355097	10420758	Masjid Darusallam		Komplek Pertamina EP Region Sumatera Selatan
 -354959	10437338			
 -354238	10446872	Masjid Pangeran Abdul Wahab		
 -354127	10425487	Masjid At-Taqwa		
@@ -54,109 +85,212 @@
 -353520	10425646	Masjid Abu Bakar As-Siddiq		
 -351977	10425652	Masjid Ruhul Islam		
 -351152	10494231	Masjid al-Hikmah		
+-350060	10439133	Masjid Nurul Huda		Tanjung Tiga
+-349714	10483244	Masjid Nurhalim Pedamaran		Pedamaran
+-349539	10483600	Masjid Babul Khoir		Ogan Komering Ilir
+-349230	10482715	Masjid Ar Raudhoh		OPT, Jl. Letda Bustomi Rekap، Pedamaran
+-349190	10482890	Masjid Nurhalim Pedamaran		Pedamaran
+-348874	10411355	Masjid Nurul Iman		Lubuk Raman
+-348545	10483854	Masjid Jami'		Ogan Komering Ilir
+-347663	10407716	Masjid Darul Hikmah		Jl. Lintas Tengah Sumatera، Lubuk Raman
+-347012	10481335	Masjid Nurul Huda		Pedamaran
 -346885	10450722	Mushollah Hasanul Jami'		
+-346616	10423228	Masjid Al-Istiqomah		Gg. Merpati No.2، Prabumulih
 -346418	10451032	Masjid Al-Islah		
+-346082	10438309	Masjid Nurul Iman		Tanjung Bunut
+-346048	10482922	Masjid Al-Hayza		Jl. Lintas Timur Desa. Serinanti Kec. Pedamaran Kab. Ogan Komering Ilir, Sum-Sel
+-345642	10406378	Masjid Jami'k Darussalam		Prabumulih-Belimbing، Muara Enim
 -345585	10451006	Mushola Al-Ihtiar		
+-345550	10406331	Masjid Darussalam Tebat Agung		Tebat Agung، Muara Enim
 -344829	10423683	Masjid LDII		
 -344749	10423822	Mushola Ashabulkahfi		
 -344511	10458937	Masjid Taqwa Betung		
+-344501	10421062	Masjid Nurul Iman		Bar.، Prabumulih
+-344445	10419170	Masjid Nurul Jannah		Jl. Kepodang 1 Perumnas Kepodang Indah، Prabumulih
 -344407	10459282	Masjid Al-Ansor		
+-344361	10467039	Masjid Al-Latif		Ogan Ilir
 -344237	10423676	Masjid Ibnu Hanan		
 -344000	10446186			
 -343983	10464486	Masjid Al Bakti Desa Ketiau		Jl. SM. Badaruddin II
+-343968	10422192	Masjid As-Syuhada		Prabumulih-Belimbing، Prabumulih
 -343965	10423910	Masjid Al-Hijrah		
+-343884	10440918	Masjid Jami' at Taqwa		Belida Darat، Gaung Asam
 -343866	10445982			
+-343845	10466597	Masjid Syuhada Cinta Manis		Lubuk Keliat
+-343689	10425709	Masjid An-Nur		Muara Dua East Prabumulih، Prabumulih
 -343649	10423108			
 -343622	10424855	Masjid An Nur		
+-343620	10422645	Masjid Al-Muhlisin		Muntang Tapus, West Prabumulih، Prabumulih
 -343614	10476413	Masjid Al Falah Tanjung Mas		
 -343578	10475615	Masjid Al Taqwa		
 -343464	10424444	Masjid Nurul Hidayah		
 -343379	10475656	Masjid Riyahdul Jannah		
+-343371	10423802	Masjid Al Kahfi		Prabumulih
+-343301	10425017	Masjid Annangubir		Jl. Sadewa 3، Prabumulih
 -343299	10476203	Masjid Al-Huda		
 -343286	10423102	Mesjid Al Mukhlisin		
 -343280	10424019	Masjid Agung Nur Arafah		
+-343190	10422803	Masjid Nurul Huda Cpm		Asrama Dub Den Pom، Prabumulih
 -343134	10424236	Masjid Al Hadi		
+-343113	10423965	Masjid An-Nuqoba		Jl. Jenderal Sudirman No.3b، Prabumulih
+-343103	10423526	Masjid Besar Ar - Rohmah Prabumulih		Prabumulih
 -342954	10456670	Masjid AR ROHMAH		
 -342940	10456217	Masjid Al Imam Ibnu Hajar Rengas II		Jl. Kerio Bijak
+-342860	10422945	Masjid Nurul Islam		Wonosari, West Prabumulih، Prabumulih
 -342806	10424396	Masjid Sirojul Huda		
+-342793	10423721	Masjid Al Munawwarroh		Gg. Setia، Prabumulih
+-342759	10422996	Masjid Al-Ikhwan		Wonosari West Prabumulih، Prabumulih
+-342615	10427254	Islamic Center		Prabumulih
+-342606	10423837	Masjid al hikmah		Jl. Surip، Prabumulih
 -342517	10426055	Masjid Islam Muara Dua		
+-342372	10424680	Masjid At-Taqarub		Tugu Kecil East Prabumulih، Prabumulih
+-342322	10424163	Masjid At-Taubah		Jl. Mayor Iskandar No.3390، Prabumulih
+-342241	10403383	Perumahan PT. TEL Masjid Baiturrahman		Masjid Baiturrahman، Muara Enim
+-342192	10424432	Masjid Mardhotillah		Jl. Jenderal Sudirman، Prabumulih
+-342126	10425017	Masjid Ar-Raudhoh		Jl. Nur Hasim، Prabumulih
+-341955	10426608	Masjid Baiturrahman		Jalan Padat Karya 1، Prabumulih
+-341908	10423842	Masjid Al-Hijrah		Prabumulih
+-341885	10425213	Masjid Al Muttaqin		Unnamed Road، Prabumulih
 -341859	10481999			
--341766	10481011			
+-341830	10424780	Masjid Al-Azim		Prabumulih
+-341822	10425499	Masjid Mardhotillah		Jl. Jend. Sudirman No. 27 RT 1 RW 7. Kel. Muara Dua Barat، Prabumulih
+-341766	10481011	Masjid Su'latul Muna		
+-341697	10427244	Masjid Al Hidayah		Jl. Sumatera، Prabumulih
 -341565	10478831			
+-341522	10425095	Masjid Mukhlisin		Jl. Sangkuriang No.48، Prabumulih
+-341519	10423663	Masjid Nurul Falah		Prabu Jaya East Prabumulih، Prabumulih
+-341512	10426810	Masjid Al-Hijrah Gunung Ibul		Perumahan Prabu، Prabumulih
 -341476	10478987			
 -341459	10482255			
+-341261	10453868	Masjid Baiturrohim		Payaraman
+-341256	10427508	Masjid Al-Madina		Jl. Padat Karya، Prabumulih
+-341176	10426715	Masjid Athallah		Unnamed Road، Prabumulih
 -341165	10427020	Masjid Raudhatul Jannah		
+-341154	10424394	Masjid Al-Hikmah		Jl. KH. Ahmad Dahlan، Prabumulih
 -340890	10477886			
+-340396	10427350	Masjid Miftahul Jannah		Prabumulih
+-340338	10425852	Masjid Darussaadah		West Gunung Ibul, East Prabumulih، Prabumulih
+-340218	10426562	Masjid Al Hijrah		Jl. Krakatau No.92، Prabumulih
 -340127	10457016	Masjid Taqwa Seri Kembang		
--340098	10482963			
--339796	10483526			
+-340098	10482963	Masjid Al Ikhlas		
+-339967	10482371	Masjid Al-Muslimin		Jl. Lintas Sumatera، Ogan Komering Ilir
+-339926	10426457	Masjid Jami' At-Taqwa		Prabumulih TIMUR، Prabumulih
+-339796	10483526	Masjid Al-Furqon		
 -339622	10456421	Masjid Nurul Yaqin		
+-339611	10482674	Masjid Darusalam YKP		Jl. Veteran، Ogan Komering Ilir
 -339401	10483753			
--339322	10483371			
+-339322	10483371	Masjid Agung Solihin		
+-339196	10426820	Masjid Nur Salimah		Jalan Prabumulih - Palembang، Prabumulih
+-339023	10483285	Mushola Baburrohim (Langgar)		LK. III Rt. 05 Kel. Mangun Jaya Kec. Kayuagung Kab. Ogan Komering Ilir، Kecamata
+-338777	10426547	Masjid Al Hidjrah Perum Griya Kemuning Cambai		Masjid Al Hidjrah Perum Griya Kemuning Cambai، Prabumulih
+-338659	10459767	Masjid Baburrahmah		Jl. Katiman، Ogan Ilir
+-338628	10426978	Masjid Agung Baitur Rahman		Jl jendral Sudirman، Prabumulih
+-338436	10483508	Masjid Ar Rohmah		Ogan Komering Ilir
+-338165	10429787	Masjid Baiturrahman		Payu Putat, Cambai، Prabumulih
 -338100	10459300	Masjid Al Falah		
+-338052	10424254	Masjid At-Taqwa		Muara Sungai، Prabumulih
 -337970	10483039			
 -337952	10483877			
 -337880	10483341			
--337825	10482670			
+-337833	10482413	Masjid Al-Furqon		Ogan Komering Ilir
+-337825	10482670	Masjid Muhajirin		
+-337699	10432677	Masjid Al-Muhajirin		Pangkul، Prabumulih
 -337633	10477294	Masjid Matla'il Fajri		
+-337603	10483627	Masjid Al-Ikhsan		Prumnas Sukadana، Ogan Komering Ilir
+-337039	10482974	Masjid Al Faruq Polres OKI		30611, Ogan Komering Ilir, Indonesia، Ogan Komering Ilir
+-336943	10430902	Masjid Ar-Rahman		Jl. Jenderal Sudirman، Prabumulih
 -336186	10483904			
+-336060	10461948	Masjid Al Falah		Tanjung Batu
 -336042	10474476	Masjid Al Ikhlas		
 -335526	10461923	Masjid Walimah Tanjung Batu		
 -335053	10478408			
 -334855	10475969			
+-334316	10477026	Masjid Al-Barokah		Ogan Ilir
+-334216	10434313	Masjid Ar-Rahman		Simpang Indralaya-Prabumulih، Muara Enim
+-333989	10434602	Masjid Nurul Iman Desa Lembak		Sp. Indralaya-Prabumulih، Muara Enim
+-333859	10465058	Masjid Istiqomah Tanjung Pinang II		Ogan Ilir
+-333679	10465489	Masjid Jamii' Darussalam		Unnamed Road، Tanjung Batu
+-333599	10477525	Masjid Jami' Baitussholihin Tanjung Raja		Jl. Kol. H. Asmuni Has No.4، Ogan Ilir
+-333553	10409734	Masjid Akbar Taqwa Tanah Abang		Dusun II desa Tanah Abang Utara Kecamatan Tanah Abang Kabupaten Penukal Abab Lem
+-333083	10477073	Masjid Agung Nurussa'adah		Ogan Ilir
 -332836	10466070			
--332263	10475419			
+-332730	10426154	Masjid Sabilittaqwa		Alai
+-332263	10475419	Masjid Al Ishlah		
 -332232	10475915	Muhammadiyah		
--332041	10475610			
+-332146	10474120	Masjid Taqwa		Jl. Lintas Sumatera، Ogan Ilir
+-332041	10475610	Masjid Nurul Huda		
+-331845	10439098	Masjid Babul Jannah		Jl.Lintas Palembang Prabumulih Dusun II Karang Endah Selatan، Gelumbang
 -331449	10469884	Masjid Jami Al Ihsan		
--331422	10473328			
+-331422	10473328	Masjid Al-Ikhwan		
 -331380	10467441			
 -331312	10467601			
 -331205	10466790			
 -331200	10476463			
 -331119	10467198			
--331004	10470012			
+-331078	10411400	Masjid Desa Raja Selatan		Raja
+-331004	10470012	Masjid Jamiatur Ridwan Tanjung Dayang		
 -330948	10467570			
 -330860	10467703			
+-330841	10483554	Masjid Darul Muttaqin		Batu Ampar, Sirah Pulau Padang, Ogan Komering Ilir، Sirah Pulau Padang
+-330840	10439651	Masjid Lembak		Prabumulih - Palembang، Palembang
 -330692	10472383			
+-330663	10472783	Masjid Nurul Islah		Ogan Ilir
 -330214	10471214	Masjid Yahyalhaq		
+-329995	10480112	Masjid Al-Hijrah Desa Arisan Deras		Jl. Tembok Baru Dusun II Desa Arisan Deras
 -329829	10469310	Masjid Al Hikmah		
+-329698	10435556	Masjid Nurul Iman		Desa Gaung Telang, Gelumbang، Gaung Telang
 -329497	10474749			
 -329354	10484657			
 -329337	10469160	Masjid Al-Abrar		
--329214	10469849			
+-329214	10469849	Masjid Al Mabruur		
 -329047	10469241	Masjid Darussalam		
 -329002	10469472			
 -328963	10469318			
 -328914	10468608			
 -328557	10469159			
 -328135	10469062			
--327812	10459259			
+-328008	10487816	Masjid Al-Aziz		Ogan Komering Ilir
+-327812	10459259	Masjid Jami Miftahuljannah Desa Burai		
 -327643	10467429			
+-327613	10474686	Masjid Syuhada Jagaraja		Unnamed Road، Indralaya
 -327467	10469040			
 -327448	10468907			
+-327395	10488376	Masjid Taqwa		Ogan Komering Ilir
 -327334	10468810			
 -327220	10466848			
 -327184	10452339			
+-327118	10487863	Masjid Jamik Sirah		Desa sp.padang، Ogan Komering Ilir
 -326892	10468558			
 -326615	10468601			
 -326577	10468206	Masjid Bayumi		
+-326391	10475797	Masjid Nurul Iman Desa Sejangko		Rantau Panjang
 -325923	10468053	Masjid Al-'Abror		
 -325893	10454204			
 -325780	10468095			
+-325665	10485841	Masjid Nurul Iman		Jejawi, Bubusan, Ogan Komering Ilir، Jejawi
 -325657	10465062	Masjid Agung An-Nur		
 -325621	10468366			
 -325604	10468480			
+-325480	10467808	Masjid bayumi wahab		Tanjung Sejaro، Ogan Ilir
 -325416	10468309			
 -325391	10467519			
 -325361	10468623			
 -325321	10467998			
 -325286	10468285			
+-325029	10490194	Masjid Al-Barokah		Berkat, Sirah Pulau Padang, Ogan Komering Ilir، Sirah Pulau Padang
+-324944	10492390	Masjid Baiturrohim		Pampangan
 -324847	10476324			
 -324809	10443269	MASJID NURUL FATTAH GLB		
+-324616	10466450	Masjid Darussalam		Ogan Ilir
+-324439	10465796	Masjid Nurul Iman		Jl. Tj. Raya، Ogan Ilir
 -324438	10466921	Masjid Ali Usman		
 -324407	10475424			
+-324270	10466628	Masjid Al-Khoiriyah		Kompleks Serumpun Blok F، Ogan Ilir
+-324199	10450790	Masjid Bahrul Ulum		Gelumbang
+-324064	10466505	Masjid Al Mulk Amin Serumpun Indah		Ogan Ilir
+-323962	10470861	Masjid Nurul Iman Talang Aur		Indralaya
 -323811	10443640	Masjid Jami Babussalam		
+-323521	10444414	Masjid Jamik Al-Muhajirin		Muara Enim
 -323418	10461451	Masjid Nurul Mukminin		
 -323316	10466489	Masjid Al Muhajirin		
 -323226	10473497			
@@ -164,6 +298,10 @@
 -323168	10472721			
 -323161	10475774			
 -323160	10472920			
+-323010	10466314	Masjid Nurul Persada		JL Lintas Sumatera, Indralaya, Komplek Persada، Ogan Ilir
+-322636	10485488	Masjid Raya At-Tohirin Jejawi		Jejawi
+-322495	10466278	Masjid Al Fath		Ogan Ilir
+-322324	10405990	Masjid Al-Mukhlishin		Desa Babat، Penukal Abab Lematang Ilir
 -322211	10475101			
 -322189	10475906			
 -322042	10465168			
@@ -182,19 +320,28 @@
 -320952	10465264	Masjid Ghuzail Al Ajmi Al Barokah		
 -320915	10474110			
 -320798	10464440	Masjid Ar-Raihan		Jalan Masjid 1، Indralaya Utara
+-320737	10462693	Masjid Nurul Hikmah		Ogan Ilir
+-320675	10405216	Masjid Nurul iman		Jl. Lintas Belimbing-Sekayu، Gunung Raja
 -320612	10464919			
 -320454	10441829			
 -320225	10465572	Masjid Al-Hijrah		
 -320149	10471998			
+-320131	10460614	Masjid Al-Furqon		Ogan Ilir
+-320067	10465720	Masjid Al Hijrah Timbangan 32 Inderalaya Palembang Sumsel		Indralaya، Ogan Ilir
+-319775	10460468	Masjid Al-Akbar		Sp. Indralaya-Prabumulih، Ogan Ilir
+-319618	10473862	Masjid Mu'amilin		Pemulutan Barat
 -319302	10468855			
--319061	10468218			
+-319209	10457186	Masjid Nur Rusman Al Jufrie		Jl. Letnan Muchtar Saleh، Indralaya Utara
+-319061	10468218	Masjid Jami Darusalam		
 -319053	10476404			
+-318572	10475242	Masjid Istiqomah Talang Pangeran		Talangpangeran
 -318530	10469179			
 -318426	10476559			
 -317906	10467879			
 -317610	10476737			
--317417	10468350			
+-317417	10468350	Masjid Baiturrahman		
 -317088	10487768	Masjid Al Ikhlas		
+-317037	10468579	Masjid Al Aqobah		Jalan Prabumulih - Palembang
 -316108	10468560			
 -315899	10475542			
 -315720	10476856			
@@ -221,10 +368,12 @@
 -310269	10465545			
 -309409	10477017			
 -309368	10476717			
+-309121	10401627	Masjid Baitul Amanah		Jl. Merdeka Tempirai، Tempirai Selatan
 -309051	10480161			
 -308902	10477933			
 -308835	10477964			
 -308361	10476231			
+-308327	10459388	Masjid Ar Rahman		Patra Tani
 -307914	10476777			
 -307442	10472765	Masjid Nurul Qur'an		
 -307418	10487485	Masjid Baiturohim Sako		Banyu Asin
@@ -233,101 +382,192 @@
 -306710	10486238	Masjid Pembela Agung Alhusna Desa Pangkalan Gelebak		
 -305711	10486287	Masjid Taufiqurrahman		
 -305408	10486315	Masjid Al-Muttaqin Desa Sungai Dua		
+-305286	10478326	Masjid Jami' An-Nur		Ogan Ilir
+-305145	10478823	Masjid Baiturrahman		Opi Jakabaring, Perum Jl. Opi Raya، Palembang
+-305120	10479167	Masjid Al - Barokah		Jl. Pendidikan Perumahan Sapphire Residence، Palembang
 -304954	10474334	Masjid Istiqlal		
+-304944	10478480	Masjid Al-Muhajirin		Komplek Ogan Permata Indah, Jl. Opi Raya، Palembang
+-304885	10479013	Masjid Babussalam		Jl. Maluku No.1، Palembang
+-304727	10493317	Masjid Nurul Iman		Jl. Kelapa Mas Desa Manggar Raya Kec. Tanjung Lago Kab. Banyuasin Prov. Sumatera
 -304632	10477415			
+-304572	10478290	Masjid Al-Maghfiroh		Jl. Kutilang 6، Palembang
+-304427	10479371	Masjid Tarbiyah Islamiyah Jakabaring Palembang		Jl.Pendidikan Perumahan TPI Jakabaring، Palembang
+-304414	10479170	Mushola AL FIRDAUS, Grand Nirwana Residence		Kel. Jakabaring Selatan, Grand Nirwana Residence, Jl. Pendidikan, RT.28/RW.18، P
 -304206	10474935	Masjid Nurul Huda		
+-304018	10477460	Masjid Al-Firdaus		Jl. K.H. Wahid Hasyim، Palembang
 -303810	10483823	Masjid Al-Mu'minun		
 -303734	10479531			
 -303688	10475147	Masjid Silaturrahmi		
+-303545	10479111	Masjid Nurhuda Perum Atlet Top Jakabaring Palembang		Perum Atlet TOP Jakabaring، Palembang
+-303422	10475906	Masjid Nurul Ma'unah		Jl. Mataram No.37, RT./01/RW/RW.re/02، Palembang
 -303336	10471787	Masjid Baitul Atiiq		
+-303323	10473785	Masjid Baitil Hamdi		Palembang
 -303308	10479163	Masjid Al-Mustanir		
 -303139	10478748			
+-303126	10475408	Masjid Washilatul Khoiriyah		Jl. Kimarogan Lrg. Ngabehi No.RT 13، Palembang
+-303123	10480244	Masjid Irsyadul Umam		Komp. Taman, Jl. Taman Sasana Patra، Palembang
+-303110	10475135	Masjid as-salam		Jl. Ki. Merogan Lrg. Wijaya، Palembang
 -303077	10477992			
+-303032	10474152	Masjid Istiqomah		Jl. Abi Kusno Cokro Suyoso، Palembang
 -303012	10474835			
+-302991	10476091	Masjid Darul Muttaqin		Jalan doktor mohammad isa nomer 38، Palembang
 -302984	10481488			
+-302965	10478111	Masjid Nurhuda Perum Atlet Top Jakabaring Palembang		Perum Atlet TOP Jakabaring، Palembang
+-302911	10474257	musholla nurattaqwa		Jalan Abikus Cokro Suryoso، Palembang
 -302859	10480935			
+-302837	10476543	Musholah Al-Hikmah		Rt.46 Rw.8 Kel.Ogan Baru Kertapati، Palembang
 -302790	10479581			
--302769	10474630			
+-302782	10475856	Masjid Nurul Hidayah Sungki		Jl. Ki Kemas Rindo، Palembang
+-302769	10474630	Masjid Nurul Iman		
 -302766	10474970			
 -302746	10475149	Masjid Al Falah		
--302589	10481045			
+-302708	10480238	Masjid Jamik Sirojul Huda		Jalan Tegal Binangun 6، Palembang
+-302656	10477038	Masjid Syeh M. Azhari		Pulau Seribu، Palembang
+-302631	10477430	Masjid Nur Huda Jakabaring		Jalan Palem Raya، Palembang
+-302589	10481045	Masjid Sirozul Anwar		
 -302446	10478002	Masjid Muhammad Cheng Hoo		Jl. Gading، Surabaya
 -302349	10475187			
 -302342	10483287	Masjid Jami' Ridwanullah		
+-302341	10468081	Masjid Al-Ikhwan		Gandus، Palembang
 -302232	10483430	Musholla Al Ikhlas Bukit Hijau 2		
+-302167	10475088	Masjid Kyai Banten		Jl. Kimarogan، Palembang
+-302133	10476006	Masjid Al-Itihad		Jl. Aiptu A Wahab No.4، Palembang
 -302004	10483444	Masjid Baiturrahman		
+-301989	10474222	Musholla At Taqwa		Palembang
+-301983	10468089	Masjid Annur Muhassan Basri		Jalan TP Demsi Husin Damar Jaya، Palembang
+-301958	10472543	Masjid Al-Ikhlas		Jl. Syakyakirti، Palembang
+-301951	10473844	Masjid Al Saleh		Jl. Pangeran Sido Ing Kenayan، Palembang
 -301945	10483048	Masjid Pajrul Iman		
 -301945	10483048	Mesjid Pajrul Iman		
+-301926	10475629	Masjid 15 Ulu		Palembang
+-301856	10476048	Masjid Al Irsyad		Jalan Mojopahit، Palembang
+-301831	10477441	Masjid Al-Muhajirin		Jalan Pangeran Ratu, Perumahan TOP Amin Mulya Jakabaring 15، Palembang
+-301808	10473070	Masjid Fajar Siddiq Palembang		Palembang
+-301804	10475304	Masjid Jamiul Khoirot		Blkng Psr.، Palembang
+-301776	10474199	Masjid Diniyah		Jl. Pangeran Sido Ing Kenayan No.358، Palembang
 -301756	10478938	Masjid Ar-Rahman		
 -301754	10482623	Masjid Nurul Iman		
+-301704	10475502	Musholla Al Khoiriyyah		Jl. Aiptu A Wahab، Palembang
+-301696	10468859	Nurul Hikmah Mosque		Palembang
 -301682	10482422	Masjid Nurul Imam		
 -301672	10482239	Mesjid Hikmah		
 -301638	10480891			
+-301637	10475143	Masjid Kiai Muara Ogan		Jalan Stasiun، Palembang
+-301604	10475448	Musholla Nur Muttaqien		Jl. Aiptu A Wahab، Palembang
+-301556	10469182	Masjid Jami' Gandus		Jl. Sofian Kenawas، Palembang
 -301543	10482117	Mesjid Sidomukti		
+-301520	10476822	Masjid Istiqlal		Jalan Musi Raya Barat، Palembang
+-301481	10475005	Masjid Muara Ogan		Jalan Inklaring, Kampung Kertapati, Indonesia، Palembang
 -301474	10475502	Majid Charma Ali Basya		
 -301474	10482071	Masjid Istiqomah		
+-301466	10472618	Masjid Fajar Siddiq Palembang		Palembang
 -301457	10482395	Musholla Darussalam		
 -301449	10475271	Musholla Nurul Yaqin		
 -301425	10475369	Musholla Bakti		
 -301390	10477448	Mushollah AAs-Shodiqin		
 -301385	10475263	Musholla Al-Munawaroh		
+-301376	10471584	Masjid Nur Iman		Jalan Lettu Karim Kadir، Palembang
 -301367	10475228	Musholla Al-Islah		
+-301306	10475755	Masjid Nurul Jannah		Jalan Pajajaran 2، Palembang
+-301305	10475936	Masjid Al-Hidayah		Jl. Demak، Palembang
 -301283	10475493	Musholla Ibadu Rahman		
 -301272	10475445	Musholla Hidayatullah		
--301270	10474628			
+-301270	10474628	Masjid Istifadah		
+-301253	10474314	Musholla Nururrohman		Lorong Jambu، Palembang
+-301246	10482027	Masjid Nurul Hidayah		Jalan D.I. Panjaitan Lorong Lama، Palembang
 -301240	10470704			
 -301235	10475129	Musholla Darul Ikhlas		
+-301235	10481361	Masjid Yardan Fawwaz		Jl. Tegal Binangun، Palembang
+-301231	10475705	Masjid Majmussalam		Jalan Wahid Hasyim, Lr Berdikari, Indonesia، Palembang
+-301215	10472913	Masjid Al Mujahidin		Jl. PDAM No.02، Palembang
+-301204	10474390	Musholla Amirul Mukminin		Lorong Jambu، Palembang
 -301203	10475578	Musholla Nurul Huda		
+-301203	10475893	Musholla Al-Ikhwan		Jl. KH Wahid Hasyim Lorong Jeruk, RT.22/RW.05، Palembang
+-301123	10482023	Nurul Huda Mosque		Jl. Kapten Abdullah، Palembang
 -301121	10475172	Masjid Alkautsar		
 -301100	10475716	Masjid Majmaussalam		
--301083	10476789			
+-301083	10476789	Masjid Darut Taqwa		
+-301079	10473125	musholla nurulhaq		Palembang
+-301071	10468973	Masjid Izzatul Islam Patra Sriwijaya		Palembang
 -301067	10475770	Musholla Syuhada		
+-301063	10474649	Masjid Rohmaniyah		Jl. Pangeran Sidong Lautan، Palembang
 -301027	10475663	Musholla Darul Ulum		
 -301000	10475473	Musholla Ash-Shobah		
+-300977	10475165	Mushollah Ar Rahman		Jl. H Faqih Usman، Palembang
+-300900	10474662	Mushola Surya		Jl. Pangeran Sido Ing Lautan Lrg. Surya، Palembang
 -300889	10475311	Musholla Ar-Rido		
 -300869	10479068	Masjid Nur Al Dien		
 -300789	10475822	Masjid Darussalam		
+-300788	10476279	Masjid Nurul Iman		Lorong Pendopo Sekip Ujung، Palembang
+-300781	10475317	Musholah Amanat		Jl. H Faqih Usman، Palembang
+-300780	10469385	Masjid Al Fathul Akbar		Perumahan PNS Pemkot Gandus، Palembang
 -300771	10477269	Mushollah Babussalam		
 -300760	10479773	Mushala Siratul Jannah		
+-300742	10474477	Masjid Jama'atul Ikhsan		Jalan Pangeran Sido Ing Lautan, kedukan bukit 2، Palembang
 -300741	10476125	Masjid Musyawarah		
+-300740	10475954	Masjid Darusalam Jl.jambangan Su1		Palembang
 -300732	10478177	Masjid Ayudha		
 -300724	10480960	Masjid Darussalam		
 -300720	10479897	Mushala Rahmatullah		
 -300717	10471559	Masjid Baiturrahman Poligon		
 -300693	10475360	Masjid Nurul Yaqin		
+-300663	10476643	Masjid Al Ikhlas		Lrg. Mufakat, RT.57/RW.11، Palembang
+-300659	10484056	Masjid Asy-Syahar SungaiRebo		Palembang
 -300619	10480320	Masjid Baitul Iman		
 -300608	10482185	Masjid Darul Ridhwan		
 -300606	10481891	Mesjid Nurul Ilham		
--300598	10472709			
+-300598	10472709	Masjid Nurussalam		
 -300586	10481740	Masjid Nurul Islam		
+-300562	10473729	Musholla Nurul Jannah		Jalan Sultan M Mansyur، Palembang
 -300562	10480030	Masjid Darut Taufiq		
+-300558	10468183	Masjid Al Istiqomah (Masjid Putih)		Jl. TPH Sofyan Kenawas، Palembang
 -300556	10477368	Mushola Al-Istiqomah		
+-300529	10480498	Masjid Hidayatullah		Lorong Nasional Jalan Ki Anwar Mangku, Plaju Ulu، Palembang
+-300517	10482333	Masjid Arrahman Bumi Perkemahan Gandus		Jalan Tanjung Majid، Palembang
 -300511	10477291			
+-300505	10474908	Masjid Zaidin		Jl. Pangeran Sido Ing Lautan، Palembang
+-300497	10476849	Masjid Nurul Falah		Palembang
+-300465	10480608	Masjid Baitul Iman		Jalan Ki Anwar Mangku- Sentosa - Plaju، Palembang
 -300458	10476982	Masjid Nurul Hidayah		
 -300448	10475594	Masjid Uswatun Hasanah		
+-300443	10474231	Masjid Nurul Iman Gelora		Jalan Gelora، Palembang
 -300434	10477509	Masjid SaPa		
+-300432	10477161	Musholah Al-Hijrah		Jl. Gub H Bastari No.562، Palembang
+-300420	10474768	Masjid zaidin lr Familidin palembang		Lorong Familidin 80، Palembang
 -300415	10481489	Mesjid Nurul Islam		
 -300406	10477914	Masjid Baiturrahman		
 -300398	10475841	Masjid Hidayatussholihin		
--300378	10472591			
+-300397	10480791	Masjid Mafatihul Huda		Jl. Sentosa، Palembang
+-300378	10472591	Masjid Al Mualimin		
 -300377	10477566	Masjid Jannatul Ma'wah		
 -300356	10476570	Masjid Al Hijrah		
 -300329	10479676	Mushala Nurhadi		
+-300312	10473588	Masjid Nurul Mu'allimin		Lorong Alir، Palembang
 -300310	10481097	Mesjid Kauman Plaju		
 -300303	10482075	Masjid Jama Aturrohmah		
+-300297	10479394	Masjid Al-Fauzan		Jalan Cahaya Dipati، Palembang
 -300283	10481576	Langgar Al Muttaqin		
 -300271	10482107	Mushola Al Ikhlas		
 -300267	10480060	Langgar Sukalilah		
+-300264	10480237	Masjid Baiturrahmah		Jalan Mega Mendung، Palembang
+-300260	10475863	Musholla Nurut Tauhid		Palembang
 -300253	10475562	Masjid Jami		
 -300247	10476821	Langgar Haqqul Yakin		
 -300243	10476576	Masjid Darusallam		Sepakat Jaya I Adnin، Palembang
+-300230	10471758	Masjid Nurul Mujammi'		Jl. Tj. Rawo، Palembang
+-300214	10474873	Masjid Nurusa'adah		Jl. Ki Gede Ing Suro No.267، Palembang
+-300208	10477236	Masjid Chengho Jakabaring		Jakabaring، Palembang
 -300207	10474494	Mushollah Tanwiril Ghafilin		
 -300184	10477367	Masjid Muawanah		
 -300182	10478919	Masjid Al-Ma'arif		
+-300150	10473932	Masjid Al-Jaatsyiah		Jl. Sultan M. Mansyur، Palembang
 -300150	10476415	Masjid Ilham		
--300149	10477294			
+-300149	10477294	Masjid Baitul Mukminin		
 -300143	10481392	Masjid Syuhada		
 -300114	10480004	Masjid Jamiatul Hasanah		
+-300106	10472839	Masjid Baitullah		Jl. Sultan Mas Mansyur No.361، Palembang
+-300063	10479473	Masjid Al Hakim		Jl. Pertahanan IV No.23، Palembang
 -300061	10477917	Masjid Al Ma'arif		
+-300058	10480415	Masjid Al-Mustaqim		Lorong Talang Kemang 1، Palembang
 -300047	10478789	Mushala Assanadiyah		
 -300009	10477395	Masjid Al Abror		

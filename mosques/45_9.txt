@@ -1,9 +1,15 @@
 4530945	948461	Moschea di Lodi		
+4535675	931291	Mosque Al Baraka Milaniano		Via Rodolfo Morandi, 15، Melegnano
+4535730	965368	Centro Islamico Crema		Via C. Rossignoli, 37، Crema
 4541174	925721	Giovani per il bene. Masjed		Via Bruno Buozzi، San Donato Milanese
+4543274	919964	Mosque Bangladesh Islamic Centre		Via Sibari, 11، Milano
+4543984	923366	DITIB Moschea		Via Vincenzo Toffetti, 27، Milano
+4544188	912085	Dar Al-Hadith Mosque		Via Francesco Gonin, 56، Milano
 4544288	916904	Centro Culturale Imam Alì		
 4549050	926098	Moschea al-Rahmàn		
 4549152	920087	Associazione Culturale Al Nur		Via Giacomo Carissimi، Milano
 4549243	921331	Milan Muslim Center		Via Guido Cavalcanti، Milano
+4549400	923009	Moschea Via Esterle		Via Carlo Esterle, 15، Milano
 4549598	919387	Mosque		Viale Marche، Milano
 4549604	918542	Centro Islamico La Pace di Milano		Via Carlo Farini، Milano
 4549683	917523	Islamic Cultural Institute Onlus		Viale Edoardo Jenner، Milano
@@ -12,11 +18,14 @@
 4550710	917696	Shah Jalal Mosque		Via privata Giovanni Zambelli، Milano
 4551165	925740	Moschea Mariam		Via Padova، Milano
 4551541	914556	Moschea Quarto Oggiaro		Via Sabatino Lopez، Milano
+4554108	923627	Centro Islamico di Milano - Sesto S.G.		Via Torquato Tasso, 37، Sesto San Giovanni
 4555116	924928	Centro Islamico di Milano Sesto		Via Bernardino Luini، Sesto San Giovanni
 4555171	923401	Moschea al Salam مسجد السلام		
 4555407	923124	Comunità Islamica di Cinisello Balsamo		Via Donato Frisia، Cinisello Balsamo
 4557544	927577	Centro Culturale Islamico di Monza e Brianza		Via Giordano Ghilini، Monza
 4559469	912716	Moschea Ammar		Viale Lombardia، Limbiate
 4567219	980687			
+4569669	970141	مسجد قباء		via gleno، Bergamo
 4579571	909430	Moschea		
 4582219	941810	Centro Islamico Assalam		Corso Bergamo، Lecco
+4585660	940428	La Città - Centro Islamico Culturale		Corso Promessi Sposi, 23U، Lecco

@@ -1,30 +1,67 @@
+2302802	8816015	Kamkur Jama Masjid		Khajurdaha
 2302832	8888355	Gatipara New Mosque		
 2302852	8888113	Gatipara Puraton Jame Mosque (গাতিপাড়া পুরাতন জামে )		Benapole
 2303801	8883371			
+2303848	8886968	Jayantipur Masjid		Jayantipur، Bongaon
 2304002	8888770	Boro Anchra Bar-E Jannat Estqbali Jame Mosque বড় আঁচড়া বাগে জান্নাত এস্তেকবালী জ		
 2304088	8889033	Baitul Aman Jame Masjid বায়তুল আমান জামে মসজিদ		
 2304214	8889334	মাহবুবা হক এতিমখানা ও হাফিজিয়া মাদ্রাসা		
 2304490	8890077	বেনাপোল গাজীপুর জামে মসজিদ		
 2304527	8890418	Kurpar jame mosjid		
 2304528	8890266	Torkary Bazar Jame Masjid তরকারী বাজার জামে মসজিদ		
+2305247	8874265	Sanekpur Mosque		Sanekpur Rd، Bongaon
 2305794	8899254	Navaran Jame Masjid		
+2307299	8828448	Pandua Masjid		Grand Trunk Road، Pandua
+2307801	8827418	Balihatta Paka Masjid		Balihatta.Rd، Pandua
+2311402	8835349	Muktikri Pul Juma Masjid		Muktikri، Pandua
+2314482	8856115	Patuli Masjid		Patuli، Ranaghat-II Sub-District
+2315284	8804240	Deulia Jama Masjid		Deule، Memari - I
+2317157	8855383	Srinathpur Masjid		Ranaghat
+2320214	8867213	Krishnagar Jamme Masjid		Kamalpur، Dattapulia
+2320327	8825045	Jhikra Masjid		Kalna-II
+2320794	8876483	Naldugari Masjid		Naldugari، Bagda
+2321119	8823382	Kutubpur Masjid		713157, Kutubpur Nayagram Rd، Kalna-II
+2322567	8836128	Gangapara Masjid, Kalna		Kalna-I
+2323602	8841110	Kalna Road Masjid		Santipur
+2323717	8841531	Madrasa Masjid		Santipur
 2323996	8879109	Lalpur Jame Mosque		সাতপাড়া রোড، Maheshpur
+2324555	8842694	Santipur Natun Masjid		CR Das Rd، Santipur
+2324627	8842393	Sona Sabana Masjid		151 Hazideen Mohammad Street, Bearpara، Santipur
 2325356	8893111	Ramkrishnapur Central Mosque		
 2325785	8820378	Rudrapur Masjid		Rudrapur Village Road
 2325872	8892591	রামকৃষ্ণপুর বাজার জামে মসজিদ		
+2325951	8880959	আন-নূর ইসলামি পাঠাগার বাঁশবাড়ীয়া পশ্চিমপাড়া জামে মসজিদ।		Bashbaria, maheshpur,Jhenaidah، Jhenida
 2326686	8893601			
 2327328	8893978			
+2327954	8857430	Magurkhali Mosque		Byaspur، Ranaghat-I Sub-District
 2328224	8899258	Anderkota Shahi Eidgah		
 2328326	8899246	Anderkora Dokkhin Para Jame Mosque		
 2328526	8899086	Anderkota Uttar Para Mosque		
 2329586	8898952	বাটিকামারী জামে মসজিদ		
+2330100	8821385	Beledanga Masjid		Kalna-I
+2331294	8823990	Karpurdanga Jummah Masjid		Kalna Rd، Kalna-I
+2331895	8810405	Barapalashan Bara Masjid		Chandni Chowk Rd، Memari-II Sub- District
+2331897	8844463	দিগনগর জামে মসজিদ		Dignagar, west bengal\n، Krishnanagar-I Sub-District
 2335386	8891621	Mohespur Central Mosque		
 2335750	8891523	High School Mosque		
 2336002	8891399			
+2337585	8814432	Moynampur Jame Masjid		Muktabul, PS، Manteswar
+2341408	8849366	High Street Baro Masjid		Krishnanagar
+2341540	8841269	South Tiorkhali Jumma Masjid		Nabadwip
+2341704	8840828	Maheshganj quba masjid / মহেশগঞ্জ কুবা মসজিদ		maheshganj ghat road Muslim para، Nabadwip
 2342334	8882603	বাইতুল আমান জামে মসজিদ		
 2343874	8841172			
+2346322	8824741	Kubajpur Masjid		Purbasthali-II
 2346603	8833615	Borojpota Sahi Markaz Masjid		Borojpota، Purbasthali
+2346839	8824308	Bagan Masjid		Jamalpur Rd، Purbasthali-II
+2349246	8849709	Pukhuria Jama Masjid		Pukhuria، Krishnanagar-II Sub-District
+2350660	8822906	Nakadaha Jummah Masjid		Katwa-II
+2351154	8858710	Lakshmipur Jame Masjid		Goaldanga Rd، Chapra
+2353925	8841652	Lohagachha Mosque		Muragacha
+2356436	8850980	Uttar Brittihuda Jame Masjid		Brittihuda Road, Brittihuda، Chapra
+2357026	8814076	Boro Masjid		Katwa-I Sub-District
 2357504	8870938	কার্পাসডাঙ্গা ঈদগাহ		
+2358221	8835465	Sobainagar Jama Masjid		Sabaipur، Nakashipara
 2358486	8893387	Madrasah Mosque		
 2358790	8893676	Sorojgonj Jame Mosque		
 2358932	8893694	Sorojgonj High School Jame Mosque		
@@ -34,29 +71,77 @@
 2359559	8894262	Boalia Paschim Para Eidgah Maidan		
 2359580	8896326	Mohammad Juma Math para Jame Mosque		
 2359725	8894784	Shaheb Nagar Jame Mosque		
+2360293	8837420	Kanthalberia Mosque		Patuli Ghat Rd، Nakashipara
+2360917	8829712	Madandanga Masjid		Madandanga، Nakashipara
 2360996	8885938	Garabaria Jame Mosque		গাড়াবাড়ীয়া، chuadanga
 2361578	8885828	গাড়াবাড়িয়া উত্তরপাড়া জামে মসজিদ		chuadanga
 2363666	8884437			
 2363804	8882898	C & B Jame Masjid		
 2363866	8883328	Kedargonj Jame Masjid		
 2363986	8885315	জান্নাতুল মাওয়া মসজিদ		
+2364189	8812658	Masjid Market		Katwa
 2364213	8884850			
+2364363	8885482	বড় মসজিদ, চুয়াডাঙ্গা		Academy Mor, Chuadanga، চুয়াডাঙ্গা সদর
+2364398	8811968	Katwa Markaj Masjid		Katwa
+2364580	8853219	Sonpukur Baitunnur Jame Masjid		Chapra
 2364991	8859772	Mujibnagar Mosque		
+2365323	8833968	Nagadi Jammah Masjid		Dhubi Road, Nagadi، Nakashipara
+2366638	8897151	খাসকররা উত্তর পাড়া জামে মসজিদ		আলমডাঙ্গা সড়ক، আলমডাঙ্গা উপজেলা
+2367789	8822160	Hijuli Jama Masjid		Kaliganj
+2368906	8836342	Haranagar Pakarastapara Jama Masjid		Harnagar Barobhege، Nakashipara
+2372025	8841200	Surendranathpur Jumma Masjid		Tehatta-II
 2372629	8841775	Barnia Gyamapara Jumma Masjid		Barnia-Kulgachhi Road، Barnia
+2373865	8837375	Bareya Pashchimpara Jama Masjid		Bareya، Tehatta-II
 2375126	8868036	Sheikhpara Jam-E Mosque		মেহেরপুর-চুয়াডাঙ্গা সড়ক
+2375171	8802236	Majhpara Jame Masjid		Ketugram - I
 2375248	8868283	Joarderpara Jam-E Mosque		Joarderpara Rd
 2375728	8861614	বারাকপুর জামে মসজিদ		
 2375842	8894586	দারুস সালাম মসজিদ		
+2375953	8838116	Palsunda Markas Masjid		Tehatta-II
+2376127	8817747	Dhandanga Masjid		Murshidabad
 2376455	8894005			
 2376792	8864111	Meherpur Govt. College Mosque		College Road، Meherpur
+2376974	8863316	হোটেল বাজার জামে মসজিদ		Hotel Bazar، মেহেরপুর
+2377504	8848297	ফতাইপুর সাবেক মসজিদ		Fatepur Mosjid Rd، Tehatta-I
 2377614	8863225	Meherpur Gor Mosque		
+2377857	8830857	Panchkhela Jama Masjid		Panchkhela، Kaliganj
+2378396	8845266	Kalapara Jumma Masjid, Palashipara		Kalapara Jumma Masjid,Palashipara، Nakashipara
+2378421	8888242	উদয়পুর দক্ষিণপাড়া বায়তুল আমান জামে মসজিদ		আলমডাঙ্গা, চুয়াডাঙ্গা، Poltadanga
+2378515	8825502	Plassey Natunpara Jama Masjid		Palasi، Kaliganj
+2380130	8810577	Kandra Bustend Masjid		Kandi Katwa Road، Bharatpur-II Sub-District
 2380582	8862411	Ujalpur Kuthipara Jame Mosque		Ujalpur Main Road
 2380908	8862489	Ujalpur Mollah Para Jame Mosque		Ujalpur Main Road، Meherpur
 2381224	8862912	Ujalpur Baganpara Jame Mosque		Baganpara Road
 2381316	8863237	Ujalpur Sahajipara Jame Mosque		
 2381371	8862512	Ujalpur Uttor Para Jame Mosque		Uttor Para Road
+2381803	8862893	মনোহরপুর জামে মসজিদ		মনোহরপুর জামেমসজিদ সড়ক، মেহেরপুর সদর উপজেলা
 2382083	8874298			"Kahuli Road, Chowgacha, Gangni"، Gangni
+2382351	8849435	Fataipur Sabek Jame Masjid		Baksipur - Fatepur Road، Tehatta-I
 2382386	8886051	হাটবোয়ালিয়া জামে মসজিদ		হাটবোয়ালিয়া-আলমডাঙ্গা، Chuadanga
+2382620	8829140	Teghari Nazirpur Boro Masjid		Beldanga-II
+2383488	8846984	Elamnagar Jumma Masjid		Amtala Road، Nawda
+2383597	8854843	Haripur Jamme Masjid		AK STREET، Tehatta-I
+2385509	8819764	Saktipur North Derpara Masjid		Beldanga-II
+2385734	8812228	Shahpur Shahe Masjid		Bharatpur - I
+2388605	8846262	Mahammadpur Jama Masjid		Mahammadpur
 2388796	8893648			
+2390531	8808112	Angarpur Mosque		Sankarmarui، Bharatpur-I Sub-District
+2391191	8828569	Kapasdanga Puba Math Para Madinatul Jame Masjid		Kapasdanga Purba Mathpara Madinatul Jame Masjid، Beldanga-I
+2391258	8827507	Kapasdanga Majhpara Masjid		Beldanga-I
+2391389	8827872	Kapasdanga Purbapara Masjid		Beldanga-I
+2392017	8829405	Kazisaha Mollapara Jame Masjid		Beldanga-I
+2392391	8824257	Sarulia Gatepara Masjid		Beldanga - I
+2392490	8823999	Sarulia Jumma Masjid		Beldanga-I
+2393124	8848152	Uttar Fazilnagar Jama Masjid		Karimpur-II Sub-District
+2393526	8825586	Beldanga Majhpara জুম্মা মসজিদ Masjit		Beldanga-I
+2393771	8823999	Barua Bazar Jame Masjid		Beldanga-I
+2393841	8825008	Beldanga Hatpara Boro Masjid		Beldanga SRF College Rd، Beldanga-I
+2393876	8824107	Babri Masjid Beldanga		Beldanga Hussenpur Murshidabad West Bengal، Beldanga-I
+2393913	8826369	Mokrampur Paschimpara Jumma Masjid		Mokrampur، Beldanga-I
+2394167	8824046	Barua Markaz Masjid		Beldanga-I
+2394498	8824149	Barua Uttarpara Jama Masjid		Uttarpara, Barua، Beldanga-I
 2396085	8876751	Tekala Bajar Mosque		
 2396124	8876644	Baitun Nur Jame Mosque		Daulatpur، Kushtia
+2398209	8836783	Ramkrishnapur Puratanpara Jama Masjid		Hariharpara
+2398541	8810607	Nutangram Masjid		Srikanthapur، Kandi
+2399179	8865798	Jamsherpur Jama Masjid		Jamsherpur، Karimpur-I Sub-District

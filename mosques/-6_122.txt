@@ -1,17 +1,24 @@
--569281	12248370			
+-569281	12248370	Masjid Jabal Hamid		
+-568914	12247641	Masjid Nurul Hasanah Katampe		Bar.، Buton Selatan
 -568466	12254225	Masjid Kaimbulawa		
 -568260	12267136			
 -568092	12247151			
 -567784	12247336			
 -567666	12267577			
+-567440	12278753	Masjid Rahmatullah Syaikh Abdul Wahid		Buton Selatan
 -566909	12251226			
 -566646	12251300			
 -565688	12251274			
--564857	12251735			
+-564857	12251735	Masjid Al-Muhajirin		
+-564350	12278464	Masjid Al Muhajirin Lapandewa		Buton Selatan
 -563882	12261497			
+-563737	12269706	Masjid Nurul Iman Katilombu		Buton Selatan
+-563607	12269890	Masjid Nurul Hikmah Kaulele		Kaulele Kelurahan Katilombu، Buton Selatan
 -562971	12252503	Masjid Lontoi		
 -562844	12254239	Masjid Karae		
--560939	12259873			
+-561600	12260322	Masjid Miftahul Khair		Kel.laompo, Kec.batauga, Kab. Busel، Buton Selatan
+-560979	12285966	Masjid Nur Muhammad		Buton
+-560939	12259873	Masjid Raya Batauga		
 -560443	12259591			
 -560205	12259790			
 -558890	12259276	Masjid Bandar Batauga		
@@ -22,42 +29,65 @@
 -553881	12247262			
 -553389	12274494			
 -553164	12247420	Masjid Uwemaasi		
--553037	12284778			
+-553037	12284778	Masjid Jabal Nur , Takimpo		
 -553023	12247693	Masjid Uwemaasi		
 -552191	12248944	Masjid Lipu		
+-551893	12284299	Masjid Nurul Huda		Buton
+-550917	12287250	Masjid Jami Nurul Taqwa		Unnamed Rd، Buton
+-550565	12255933	Masjid Al-Jauhari		Kelurahan Sulaa Kec. Betoambari، Bau-Bau
 -550358	12252052	Masjid Banabungi Selatan		
+-550253	12259232	Masjid Ar Rahman		Bau-Bau
 -550229	12252326	Masjid Banabungi		
+-549988	12256435	Masjid At-Tauhid		Jl. Palm Beach Residence، Bau-Bau
+-549356	12256607	Masjid Ar Rahman Samad		Bau-Bau
 -549022	12204785	Mesjid Talaga Besar		
 -549018	12204775	Masjid Talaga Besar		
+-548853	12256975	Mushola Ath-Thoiron		Bandar Udara Betoambari Baubau، Bau-Bau
 -548764	12270143	Mesjid Karya Baru		
 -548576	12269837	Mesjid		
 -548322	12284911	mesjid saragi		
+-548174	12260143	Masjid Quba		JL. La Balawo، Bau-Bau
 -548157	12207616	Masjid Al-Munawarah		
+-547981	12257964	Masjid Munirah Dpd Wahdah Islamiyah Baubau		Bau-Bau
 -547862	12207906	Mesjid Nur Hikmah		
 -547852	12269065	Mesjid		
 -547816	12258785	mushala		
 -547713	12207424	Mesjid Talaga II		
+-547572	12257735	Masjid Al-Kautsar		Jln. Al Kautsar Kelurahan Katobengke، Bau-Bau
 -547558	12268282	Masjid Kabauria		
+-547557	12259778	Masjid Al-Hikmah		Sambali، Bau-Bau
+-547526	12258554	Masjid Nurul Iman		Jalan Lakarambau، Bau-Bau
 -547525	12267858	Masjid Wakaisua		
 -547477	12268782	Mesjid		
--547467	12285511			
+-547467	12285511	Masjid Hidayatullah Wakoko		
+-547437	12261168	Masjid Al'Jami Benteng Sora Wolio		Bau-Bau
 -547412	12268095	Masjid Kompi 725		
 -547381	12260206	Mesjid Keraton Buton		
 -547377	12259693	Mesjid		
 -547207	12262080	Mesjid		
--547149	12259495			
+-547199	12281194	Masjid Ar-Rahman		Jl. Poros Wabula, Kec. Pasarwajo, Kab. Buton, Sulawesi tenggara, Indonesia، Pasa
+-547190	12259162	Masjid Nurussyarif		Bau-Bau
+-547157	12260041	Masjid Al Ikhsan		Atas Jl. Gajah Mada، Bau-Bau
+-547149	12259495	Masjid Ldii Baubau		
 -547130	12267138	Mesjid Komba-komba		
--546992	12259433			
+-547119	12275446	Masjid Kaongkeongkea		Pasarwajo
+-546992	12259433	Masjid Kubah Emas		
+-546969	12258479	Masjid Amal Sholeh Wanggangga		Jalan Lakarambau، Bau-Bau
 -546964	12263346	Mesjid		
+-546947	12261903	Masjid Asden Asmaul Husna		Bau-Bau
 -546940	12263019	Mesjid		
 -546923	12258945	Masjid Panti Asuhan Muslimin Bau - Bau		
 -546891	12260280	Mesjid		
 -546651	12264597	Mesjid		
 -546611	12260776	Masjid Baitul Ma'mur		
--546537	12261878			
+-546537	12261878	Masjid Fastabiqul Khairat Palatiga		
 -546510	12259725	Masjid Al Ikhlas Kantor Kecamatan Murhum		
--546500	12260425			
+-546500	12260425	Masjid Nur Al Bari'i		
+-546413	12259538	Masjid Tamirul Muslimin		Bau-Bau
 -546394	12259951	Mesjid		
+-546335	12262018	Masjid Nurul Hikmah		Jl. Sarikaya، Bau-Bau
+-546323	12265037	Masjid Jabal Rahmah		Lingkungan Jabal Rahmah، Bau-Bau
+-546323	12265488	Masjid Jami Al Muhajirin		Jl. Pahlawan، Baubau
 -546310	12260321			Jalan Burasatongka
 -546284	12261616	Mesjid		
 -546274	12261303	Mesjid		
@@ -65,7 +95,7 @@
 -546224	12259436	Masjid Jabal Nur		
 -546170	12260884	Mesjid Assbabu Salam		
 -546139	12261861	Mushala SMPN 1 Baubau		
--546129	12259761			
+-546129	12259761	Masjid Nurul Jihad		
 -546072	12262278			
 -546044	12260559	Masjid Kanakea		
 -545991	12260723	Masjid Tomba		
@@ -73,10 +103,15 @@
 -545944	12259420	Masjid Wameo		
 -545938	12260084	Mesjid Lanto		
 -545899	12260406	Mesjid Syech Abdul Wahid		
+-545869	12262188	Masjid Khairun Nisa		Bau-Bau
+-545734	12260277	Masjid Ar Rahman Loji Nganganaumala		Jl. Raja Wakaakaa No.3، Bau-Bau
 -545732	12259667			
 -545730	12261461	Mesjid Batulo		
 -545692	12260570	Mesjid Raya Baubau		
+-545667	12263567	Masjid Al-Amin		JL. ANOA WARAMSIO، Bau-Bau
 -545629	12259711	Masjid Kaobula		
+-545594	12259367	Masjid Islamic Center Baubau		Kotamara Green City، Bau-Bau
+-545554	12260916	Masjid Hasanah Al Bahari		Bau-Bau
 -543094	12265016	Mesjid Nurul Sabah		
 -542965	12263032	Mesjid		
 -542928	12262439			
@@ -84,6 +119,7 @@
 -542548	12262383	Mesjid Sukanaeo		
 -542123	12264978	Mesjid Nurul Falaq		
 -541790	12251997	Mesjid Al-Jihad		
+-541203	12255422	Masjid As Salamah		One Waara، Nepa Mekar
 -541101	12256637			
 -541099	12256909	Masjid Desa		
 -540737	12263033	Masjid Al-Arabiyah		
@@ -121,7 +157,10 @@
 -532638	12232047	Mesjid Desa Matara		
 -532606	12226761	Mesjid Napa		
 -532408	12266460	Mesjid Palabusa		
+-532282	12253737	Masjid Babul Khair		Buton Tengah
 -532280	12231460	Mesjid Wasilomata I		
+-532114	12253469	Masjid Agung Nurul Huda (Kh. Abdul Syukur Gu)		Buton Tengah
+-531944	12204392	Masjid Babul Amal		Jl. Pendidikan، Bombana
 -531932	12238725	Masjid Lalibo		
 -531819	12204826			
 -531776	12252939			
@@ -140,6 +179,7 @@
 -528255	12229969	Mesjid Waingga		
 -527916	12229247	Masjid Moluni		
 -527234	12270942	mesjid		
+-527140	12271051	Masjid Jami Nur Sa'diah		Buton
 -526451	12231231	Masjid Oengkolaki		
 -526102	12202455	Masjid Desa Wambuburo		
 -525296	12231913			
@@ -152,10 +192,17 @@
 -519533	12230923	Masjid al Falaq		
 -519120	12231283	Mesjid Terapung		
 -519092	12200324			
+-519090	12258624	Masjid Babul Ikhsan		Muna
 -518800	12231533			
+-518381	12252259	Masjid Darul Falah Labasa		Muna
 -517681	12231921			
+-516165	12251996	Masjid Desa Lianosa		Muna
+-515037	12252957	Masjid Nurul Iman		Muna
+-514552	12252200	Masjid Al Hijrah Tombula		Muna
+-514115	12251880	Masjid Nurul Haq		Muna
 -513835	12252244	Masjid Miftahun Najah		
 -510269	12297097	Masjid Konde		
+-507990	12250144	Masjid Al-Husein		Muna
 -502538	12295232	Mesjid Raya Kambowa		
 -501934	12295038			
 -500026	12295518			

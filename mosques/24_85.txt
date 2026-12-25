@@ -1,5 +1,61 @@
+2400565	8534518	Hashmiya Colony Masjid		Hazaribagh
+2400652	8532352	Baliand Masjid		Baliand، Katkamsandi
+2400674	8534841	Masjid E Ala Hazrat		Hazaribagh-Katkamsandi Road, Hashmiya Colony, Pugmil، Hazaribagh
+2401787	8533611	Masjid E Ibrahimi		Palawa Main Road، Hazaribagh
+2402046	8534854	Mandai Masjid		Hazaribagh
+2403934	8527652	Nawada Village Mosque		Katkamsandi
+2405728	8583501	Jama Masjid		Barai Rd، Bagodar
+2405782	8590811	Doriyo Mosque		Dario، Bagodar
+2411311	8520015	Nawada Masjid Hzb		katkamsandi road Nawada Masjid، Katkamsandi
+2426276	8580023	Maskedih New Mosque		Chalkusa
+2430453	8581749	Jama Masjid		Nadkari، Markacho
+2430471	8560303	Bhandaro Madni Masjid		Jharkhand State Highway 17, Bhandaro
 2432923	8587146	rza Nagar Pandedih Masjid		rza Nagar Pandedih، Nawagarh chatti
+2433776	8534773	Jama Masjid Kewla		Kewla، Chauparan
+2435057	8570374	Pipcho Jama Masjid		Jainagar
+2437486	8564571	Jainagar Jama Masjid		Masjid muhalla، Jainagar
+2438072	8565062	Madina Masjid Lohadanda		Madina Masjid Lohadanda (This Mosque Belongs To Ahle Sunnat Wal Jamat)، Jainagar
+2438104	8594544	Kodadih Masjid		Kodadih، Danwar
+2439568	8587592	Jama Masjid Donatand		Makdiha، Dhanwar
+2441248	8598100	Rajdhanwar Masjid		Rajdhanwar، Dhanwar
+2443507	8552394	Jama Masjid Bhadodih Official		Bhadodih، Domchanch
+2443642	8553480	Jama Masjid Bhadodih Official		Bhadodih، Domchanch
+2443780	8588037	Raza Jama Masjid		Bus Stop, Jharkhand State Highway 13، Dhanwar
+2444321	8554782	Jama Masjid Asnabad		Domchanch
+2446594	8556119	Jama Masjid Bhadodih Official		Bhadodih، Domchanch
+2447566	8560012	Madina Masjid		Madina Nagar Jalwabad، Domchanch
+2450032	8546347	Masjid Gujhandi		Domchanch
+2460922	8598970	Jama Masjid Kakni		Kakni، Tisri
+2464049	8582494	Jama Masjid Gargi		Hethli Kahuai، Gawan
+2469322	8500285	Noorani masjid bakraur		Bodh Gaya
+2475630	8538958	Kopin's Mosque		Meskaur
+2475938	8565744	Kamal Pur Masjid		Kamalpur Village, Nawadah, Bihar، Gobindpur
+2478274	8500076	Shahmir Takiya Masjid		Gaya
+2479573	8500822	Chatta Masjid چھتہ مسجد		Gautam Buddha Rd، Gaya
+2479817	8501184	Kirani Ghat Masjid		Riverside Rd، Gaya
+2479936	8501085	Jama Masjid		Jama Masjid Rd، Gaya
+2479992	8502769	Mazaar Masjid		Manpur
+2480165	8500668	Murarpur Masjid مرارپور مسجد		BN Jha Rd، Gaya
+2480172	8501326	Mourya Ghat Masjid		River Side Road، Gaya
+2480224	8501041	Shia Masjid شیعہ مسجد		Rang Bahadur Rd، Gaya
+2480967	8502367	Ramshila Masjid		Bageshwari Road، Gaya
+2480985	8502627	Manpur Masjid		Gaya
+2481311	8501521	Ramshila Masjid		Bageshwari Road، Gaya
 2481536	8502535	Hussain Masjid		
 2481557	8502562	Pehani Eidgah		
 2481557	8502753	Noori Masjid		
-2482898	8541939			
+2482218	8503094	Chaman Masjid Manpur		State Highway 4 Head Manpur Takiya Head Manpur، Gaya
+2482700	8539738	Chhoti Pali Masjid		Gaya - Nawada - Sikandra Rd، Narhat
+2482898	8541939	Shahi Masjid Hisua		
+2483749	8555275	Shahi Jama Masjid Bareo شاہی جامع مسجد		Akbarpur
+2485192	8570552	Kosi Jama Masjid		मैप में दिखाओukhi، Roh
+2487409	8554535	Jama Masjid		Ansar Nagar, state highway، Nawada
+2487789	8553257	Phulwari Shreef Bhadauni Masjid		Nawada
+2488129	8553994	Badi Dargah Masjid		Nawada
+2488242	8553764	Nurani Masjid		Nawada
+2492657	8585924	Palsa Khurd Purani Masjid		Nawada-Sikandara-Ulakhisarai Rd، Islamnagar Aliganj
+2494120	8582807	Baitul-Haram Masjid ARHA		Pakribarawan
+2495284	8573971	Jama Masjid Pakribarawan		SH 8، Pakribarawan
+2495451	8573507	Gulzarbagh Dostalibigha Masjid		Gulzarbagh Gali, near reliance tower back، Pakribarawan
+2495923	8583004	Jama Masjid Dhamaul		Arha-Sheikhpura Rd، Pakribarawan
+2498327	8501176	Balapur Mosque		Belaganj

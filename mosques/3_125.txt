@@ -1,3 +1,5 @@
+352059	12562151	Masjid Al-Ikhlas		Kepulauan Sangihe
+360584	12550492	Masjid Agung At Taqwa		Jalan Tidore, Tidore Tahuna، Kepulauan Sangihe
 360931	12549297	Masjid An-Nur		
 361173	12549382	Masjid Al Hikmah		
 361239	12546906	GEREJA JALAN SUCI		
@@ -6,7 +8,9 @@
 361583	12556482	Masjid Sabilal Muhatadin		
 361634	12546054	MASJID AT-TAQWA		
 361794	12557322	Masjid Al-Ikhlas		
+362418	12553291	Masjid Al Awwalul Manshurin		Bowongkulu، Sensong
 364129	12541743	MASJID AL fAJAR		
+364669	12555975	Masjid Al-Jihad		Kepulauan Sangihe
 365886	12554811	Masjid Al Falah Kalaleha		
 366273	12555632	Masjid As-Syukur		
 366407	12551809	Masjid Al-Hikmah		
@@ -15,6 +19,7 @@
 366794	12555252	Masjid Khalid Bin Walid Al Awal Moronge		
 367018	12555173	Mushola Al Khoromah Moronge		
 367118	12550942	Masjid Sirajudin Lebuhe		
+367421	12552657	Masjid Al-Jihad Raku		Kampung Raku، Kepulauan Sangihe
 367470	12552072	Masjid Al Mutaqin		
 367635	12551616	Masjid Al Falaq		
 368050	12554053	MASJID DAIRUL AQRAM		
@@ -23,8 +28,10 @@
 368319	12551418	Masjid Al Hidayah		
 368329	12553959	MASJID NURUL HIDAYAH		
 368352	12551304	Masjid Al Fitrah		
+368356	12539972	Masjid As-Salam		Kepulauan Sangihe
 368389	12550744	Masjid Asy Syukur		
 368920	12553573	MASJID AN-NI'IMA		
+369006	12539982	Masjid At Taqwa		Kendahe I
 369043	12553332	Masjid Al Makmur		
 369350	12553182	Masjid Ashabul Kahfi		
 369844	12552836	Masjid Al Hilal Bahang		

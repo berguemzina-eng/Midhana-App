@@ -1,6 +1,7 @@
 3900196	3080495			
 3900448	3051167			
 3900496	3050822			
+3900779	3050680	Hayranveli Türbesi Camii		İhsaniye
 3900876	3050402			
 3901077	3057864			
 3901081	3050214			
@@ -10,6 +11,8 @@
 3902546	3035299			
 3902600	3041461			
 3902739	3034581			
+3902820	3021029	Yolçatı Köyü Camii		Yolçatı Köyü، Adilcevaz
+3903005	3041570	İhsaniye Merkez Camii		Adliye Sokak 15، İhsaniye
 3903017	3034712			
 3903147	3041756			
 3903533	3068920			
@@ -21,7 +24,7 @@
 3905436	3011001			
 3905760	3010583			
 3905793	3002910			
-3906014	3010787			
+3906014	3010787	Altıntaş Ulucamii		
 3906197	3010904			
 3906372	3018557			
 3906427	3010713			
@@ -48,10 +51,13 @@
 3912743	3015626			
 3912847	3039339			
 3912876	3039799			
+3912995	3039711	Döğer Yeni Camii		İhsaniye
 3913275	3040020			
-3913751	3005910			
+3913751	3005910	Yanlızsaray Camii		
 3913877	3090546			
 3914116	3031487			
+3914160	3023364	Yenikaraağaç Köyü Camii		Karaağaç Küme Evler 22، Emirdağ
+3915100	3050506	Sarıcaova Köyü Camii		Sarıcaova Köyü، Sarıcaova
 3915500	3004033			
 3915837	3086255	Hüsrev paşa camii		
 3916170	3013491			
@@ -65,6 +71,7 @@
 3920704	3036286			
 3921062	3042502			
 3921097	3030314			
+3921170	3030529	İhsaniye Köyü Camii		İhsaniye Küme Evler 41، Kütahya
 3921505	3097391			
 3921824	3099536			
 3922627	3010207			
@@ -78,29 +85,37 @@
 3923724	3024536			
 3924491	3082924			
 3925265	3008522			
-3925828	3022883			
+3925828	3022883	Ahiler Köyü Camii		
 3927008	3027835			
 3927628	3067693			
 3927629	3045000	Salihler Camii		
 3927929	3052644			
+3928055	3052848	Kirka Maden Camii		Kirka Mahallesi، Seyitgazi
+3928167	3052548	Kırka Merkez Camii		Kırka mahallesi، Seyitgazi
 3928242	3052723			
+3928523	3052652	Kirka Maden Camii		Kirka Mahallesi، Seyitgazi
+3928635	3001347	Koçak Köyü Camii		Koçak Köyü، Koçak
 3928707	3052202			
 3928837	3052654			
-3930420	3021560			
+3930420	3021560	Belkavak Köyü Camii		
 3930625	3041721			
 3932720	3029119			
 3932766	3056479			
 3933783	3051771			
 3933863	3092302	Osmaniye Koyu Camii		
+3934538	3003556	Porsuk Camii		Kütahya
 3934580	3086921			
 3934712	3049893			
 3934744	3020021			
+3934781	3066934	Sarıcailyas Köyü Merkez Camii		
 3934984	3067130			
 3936376	3016924			
 3936485	3024889			
 3936570	3012544			
 3936983	3013654	Büyüksaka Köyü Camii		
+3937147	3003694	Nedime-Sadık Düver Camii		Hacıazizler Mh. Hacıazizler Yolu Cd. No:36، Kütahya
 3937490	3013462			
+3937823	3014001	Büyüksaka Köyü Camii		Büyüksaka Köyü
 3937865	3007987			
 3938518	3004930	Hazer Dinari Camii		
 3938556	3004608	Valide Sultan Camii		
@@ -110,9 +125,9 @@
 3939027	3030650			
 3939160	3003231			
 3939315	3004771	Porsuk Sitesi Camii		
-3939547	3003162			
+3939547	3003162	Kütahya Mescidi Aksa Camii		
 3939564	3007454			
-3939695	3003968			
+3939695	3003968	Bilal Habeşi Camii		
 3939709	3002681	Şelale Cami		
 3939818	3007426			
 3939880	3001880	Küba Camii		
@@ -142,12 +157,13 @@
 3942160	3000341			
 3942381	3014536			
 3942497	3000224			
-3942764	3000207			
+3942764	3000207	Dergah Mosque		
 3943662	3020754			
 3943882	3003992			
 3943904	3003847			
 3944110	3004283			
 3944205	3069422			
+3944255	3000582	Otogar Camii		Kütahya Arası Otobüs Terminali، Kütahya
 3944330	3069651	Çarşı Cami		
 3944923	3016474			
 3945087	3061491			
@@ -159,7 +175,7 @@
 3947655	3062360			
 3947711	3021730	İnli Köy Camisi		
 3948077	3001934			
-3948521	3014870			
+3948521	3014870	Uluköy Camii		
 3948590	3003914			
 3949069	3053311			
 3949418	3098473			
@@ -182,6 +198,7 @@
 3958635	3028122			
 3959268	3005156			
 3959425	3005793			
+3959667	3088091	Türkmentokat Camii		
 3959762	3056618			
 3961147	3004792			
 3961285	3074490			
@@ -193,6 +210,7 @@
 3965161	3039910			
 3965966	3094356			
 3966619	3054954	Yusufiye Cami		
+3966625	3015374	Sobran Yeni Camii		Sobran Köyü، Kütahya
 3966824	3049712			
 3966890	3000153	Osmaniye Mahallesi Camii		Bilecik
 3968756	3013815			
@@ -201,23 +219,28 @@
 3969961	3006977			
 3970096	3028273			
 3970279	3000627			
-3970877	3061802			
+3970394	3014337	Kümbet Köyü Camii		Kümbet Köyü، İnönü
+3970877	3061802	Hz. Ömer Camii		
 3971491	3012026			
 3971503	3093813			
-3971507	3061655			
+3971507	3061655	Eskişehir Yunusemre Camii		
 3972158	3053447	100. Yıl Camii		
-3972373	3029518			
+3972373	3029518	Aşağıkartal Köyü Camii		
+3972552	3066387	Kanlıpınar Mah Camii		Odunpazarı
 3972764	3022448			
 3972968	3056012			
 3973066	3064861	EOSB KOBİ CAMİİ		
 3973355	3054446			
 3973480	3056263			
+3973496	3056469	Hz. Enes Camii		Odunpazarı
 3973509	3043498			
 3973688	3062253			
+3973745	3045872	Karacaşehir Mosque		Karacaşehir Köyü İç Yolu، Eskişehir
 3973941	3063710			
 3973944	3054883	Mahmutoğlu Cami		
 3973954	3057396			
-3974119	3058538			
+3973954	3061473	Oto Center Camii		75 Yıl Mah Oto Center، Odunpazarı
+3974119	3058538	Fazilet Mosque		
 3974120	3055887	Hz. İbrahim Camii		
 3974294	3064141	Camii		
 3974300	3051875	Kalabak Cami		Eskişehir
@@ -228,53 +251,56 @@
 3974496	3052535	Şöförler Cami		Eskişehir
 3974627	3056482			
 3974630	3044928			
-3974685	3058383			
+3974685	3058383	71 EVLER Merkez CAMİİ		
 3974691	3052093	Yenikent Yunus Emre Cami		Eskişehir
-3974715	3053271			
-3974723	3057813			
+3974715	3053271	Hacı Ali Tına Camiis		
+3974723	3057813	Hilal Mosque		
 3974831	3002559			
 3974834	3055884	Yalçıntepe Cami		
 3974862	3059835			
 3974869	3046128			
-3974874	3055169			
+3974874	3055169	Erenköy Muradiye Camii		
 3974895	3054467			
 3974924	3057058	Tevhit Cami		
 3974955	3050382	Hacı Ali Bolak Camii		Eskişehir
 3974985	3046690			
 3974985	3053772	Müftü Nizamettin Şahin Cami		Eskişehir
-3975002	3056523			
-3975024	3058714			
+3975002	3056523	Dilek Mosque		
+3975024	3058714	71 Evler Haci FİRdevs Er GÖKmen Camİİ		
 3975138	3050202	Sakinler Camii		Eskişehir
-3975196	3056353			
+3975196	3056353	Merve Mosque		
 3975205	3051726	Yenikent Cami Ek Bina		Münir Güney Sokak، Eskişehir
 3975215	3051759	Yenikent Cami		Münir Güney Sokak، Eskişehir
 3975225	3052885	Kocatepe Süleyman Üçkaç Cami		Eskişehir
 3975255	3051240	Ayşe Persak Camii		Eskişehir
 3975262	3054719			
 3975316	3056844			
-3975342	3048539			
+3975342	3048539	Esogü Ilahiyat Camii		
+3975367	3048661	İlahiyat Uygulama Camii		Odunpazarı
 3975378	3054295			
-3975378	3055300			Eskişehir
-3975393	3046932			
+3975378	3055300	Erenköy Ulu Camii		Eskişehir
+3975393	3046932	Orhangazi Mosque		
 3975411	3055927	Emek Camii		
 3975449	3049308	Anadolu Nasrettin Hoca Camii		Eskişehir
 3975516	3058488	Terzievleri Camii		
 3975577	3047070			
 3975599	3053549	Çankaya Cami		Eskişehir
 3975603	3057147			
-3975643	3055765			
+3975643	3055765	Haci Recep Mosque		
+3975650	3049127	İlahiyat Uygulama Camii		Odunpazarı
 3975653	3056259	Hacı Çalıklar Camii		
 3975674	3054917	Erenköy Merkez Camii		
 3975678	3050526	Battalgazi Camii		Eskişehir
 3975821	3049018	Recep Bey Camii		Eskişehir
 3975823	3053374	Maide Bolel Cami		
 3975860	3051031	Halil Yasin Camii		Eskişehir
-3975911	3008991			
-3975933	3054435			
+3975911	3008991	Esnemez Koyu Mosque		
+3975933	3054435	Eskişehir Huzur Camii		
 3975968	3055080	Erenköy Fatih Camii		
+3975997	3051190	Eskişehir Yıldıztepe Camii		Odunpazarı
 3975999	3049138	Abdurrahman Özlü Camii		Eskişehir
 3976027	3043028			
-3976035	3045878			
+3976035	3045878	Karabayır Bonds Mosque		
 3976062	3053047	Karapınar Cami		Eskişehir
 3976112	3053416	Bağlar Camii		Eskişehir
 3976157	3052453	Sivrioğlu Cami		Eskişehir
@@ -283,51 +309,59 @@
 3976263	3052930	Hacı Hasanağa Camii		
 3976270	3055636			
 3976306	3052577	Kurşunlu Cami		Eskişehir
-3976326	3054213			
+3976326	3054213	Haci Mehmet Alaca Mosque		
 3976327	3095784			
 3976340	3051280	Akarbaşı Yunus Emre Mescidi		
 3976350	3052702	Orta Işık Camii		
 3976354	3052029	Cunidiye Camii		Eskişehir
+3976356	3055018	Yenidogan Mosque		Taşıt Sk. No:13، Odunpazarı
 3976412	3052935	Alanönü Camii		
 3976440	3049741	Mihrimah Hanım Camii		Eskişehir
-3976446	3056998			
+3976446	3056998	Gündoğdu Mahallesi Imam-I Azam Camii		
 3976465	3052390	Tiryakizade Hasan Paşa Cami		Eskişehir
 3976505	3052661	Ak Camii		
 3976534	3050519	Mahmut Sami Ramazanoğlu Cami		Eskişehir
 3976536	3057056			
 3976568	3052131	Akarbaşı Camii		Eskişehir
-3976583	3053537			
+3976583	3053537	Havacilar Mosque		
 3976626	3053040	Akoğlan Cami		
 3976673	3052398	Alaaddin Camii		
 3976675	3046768	Sazova Cami		Eskişehir
 3976676	3048691	Sümer Camii		Eskişehir
 3976680	3051823	Bedrettin camii		Eskişehir
 3976713	3055460			
-3976793	3095925			
+3976735	3095142	Alpu Yıldıztepe Camii		Alpu
+3976793	3095925	Alpu Merkez Camii		
 3976796	3048167	Basma Fabrikası Camii		Eskişehir
 3976819	3052925			
 3976831	3057076			
 3976856	3051079	Vişnelik Camii		
-3976903	3053972			
-3976928	3054877			
+3976903	3053972	Ziyapasa Mosque		
+3976928	3054877	Gokmeydan Mosque		
 3976951	3050104	Vişnelik Beyazıt Camii		
 3977027	3056542			
-3977041	3053271			
+3977041	3053271	Eskişehir Kurtuluş Camii		
 3977069	3096589			
 3977094	3053576	Haci Hulusi Dogruyol Camii		Eskişehir
 3977114	3084367			
 3977129	3051687	Reşadiye Cami		Eskişehir
 3977165	3048022	Ertuğrulgazi Camii		Bahadır Caddesi، Eskişehir
 3977217	3049370	Osman Gazi Yeraltı Camii		Eskişehir
+3977240	3052145	Haci Havva Mosque		Gürman Sk. No:12، Odunpazarı
 3977341	3050872	Alem Cami		
-3977372	3051926			
+3977372	3051926	Çarşı Camii		
+3977490	3053838	Eskişehir Şeker Fabrikası Camii		Tepebaşı
 3977538	3054322			
 3977553	3045501	Kutlu Doğum Cami		
 3977554	3047531	Altınevler Cami		Eskişehir
+3977565	3035314	Turgutlar Köyü Camii		Eskişehir
+3977570	3050789	Sami Sipahi Mosque		Özden Sk. No:25، Odunpazarı
 3977584	3046149			
 3977604	3051438	Yalaman Camii		Eskişehir
+3977614	3053058	Kutlu Doğum Camii		Tepebaşı
+3977652	3046928	Hacı Zeynep Camii		Camiler Sk. No:7، Tepebaşı
 3977692	3052894			
-3977707	3052305			
+3977707	3052305	Hacı Halit Camii		
 3977718	3052486			
 3977743	3045841			
 3977814	3051054	Gümülcine Camii		Eskişehir
@@ -337,39 +371,47 @@
 3977935	3048962	Beşveler Camii		Eskişehir
 3977950	3048256	Hacı Mehmet Özel Cami		
 3977950	3053089			
+3977955	3052366	Mamure Mosque		Ertuğrul Sk. No:1، Tepebaşı
+3978106	3052085	Hayriye Camii		Ulutaş Sk. No:14، Tepebaşı
 3978125	3045758			
 3978193	3068934	Sevinç Mahallesi Eski Camii		
+3978194	3051441	Halime Hatun Camii		Talat Paşa Sk. no 16، Tepebaşı
 3978208	3051883	Ömerağa Camii		Eskişehir
 3978246	3054316	Hz. Ömer Camii		
 3978261	3051193	Hal Camii		Eskişehir
 3978330	3051593	Süleyman Hoca Camii		Eskişehir
 3978409	3047032			
 3978427	3045085			
+3978462	3051951	Şerefeli Camii		Tepebaşı
+3978481	3050873	Yeni Bağlar Camii		Çayır Sk. No:11، Tepebaşı
 3978509	3052174	Ali Çavuş Cami		Eskişehir
 3978619	3048422			
+3978622	3050170	Uluonder Camii		Tepebaşı
 3978653	3053594	Emirgazi Cami		Eskişehir
 3978657	3046185	Fatih Cami		Eskişehir
 3978688	3052531	Üç Şerefeli Cami		Eskişehir
-3978693	3044613			
+3978693	3044613	Medine Camii		
 3978763	3049218	Fatih Camii		
 3978788	3051473	Sarısu Kurşunlu Cami		Eskişehir
 3978805	3055145			
 3978909	3052280	Tunalı Cami		
 3978949	3048468	Uluönder Camii		
 3978950	3054990	Çıldır Cami		Eskişehir
-3978967	3044486			
+3978965	3044631	Şahver Sultan Engelsiz Camii		Coştu Sk. No:113، Tepebaşı
+3978967	3044486	Şahver Suktan Camii		
 3978976	3053831			
 3978983	3052830			
 3979038	3045179	Eyüp Sultan Camii		
 3979047	3048809	Park Cami		
 3979072	3052005	İbrahim Rukiye Demirel Cami		
 3979094	3046556			
-3979094	3050127			
+3979094	3050127	Anadolu Üniversitesi Yunus Emre Kampüsü Camii		
 3979112	3054492			
 3979119	3051339	Seylap Camii		Civan Sokak، Eskişehir
 3979149	3055604			
 3979151	3048260	Şirintepe Camisi		Eskişehir
-3979199	3043920			
+3979170	3055471	Coşkunlar Camii		Tepebaşı
+3979199	3043920	Hacı Selim üçler Camii		
 3979261	3006972			
 3979279	3052876			
 3979292	3052238	Aydın Camii		Kumlubel Mahallesi
@@ -380,6 +422,7 @@
 3979342	3050697			
 3979356	3053814	Fevzi Çakmak Camisi		
 3979531	3047332	H. Halil Alkan Yeni Cami		
+3979538	3052685	Haci Ahmet Yavuzer Camii		Odunpazarı
 3979573	3053444	İlahiyat Camii		
 3979586	3048713	Yayla Cami		Eskişehir
 3979665	3050237			
@@ -389,9 +432,11 @@
 3979798	3049551			
 3979894	3056291			
 3979915	3048462			
+3979992	3043752	Sumer Mahallesi Camii		Tepebaşı
+3980006	3051382	Haci EmİNe Soyer Camİİ		Aşağı Söğütönü Toki، Odunpazarı
 3980028	3084409			
 3980055	3051685			
-3980069	3045955			
+3980069	3045955	Zincirlikuyu Muradiye Camii		
 3980071	3049134			
 3980084	3051023	Hacı Kadir Camii		Eğitimciler Caddesi، Eskişehir
 3980128	3048560			
@@ -400,17 +445,21 @@
 3980459	3053856			
 3980500	3044805			
 3980839	3034621			
+3981028	3039174	Eskisehir Reşadiye Camii		Tepebaşı
 3981117	3044140			
-3981288	3014690			
+3981288	3014690	İsmet Paşa Mahalle Camii		
 3981377	3014390	Şeyh Kuddusi Cami		İnönü/Eskişehir
 3981409	3014129	Sultan Alaaddin Camii		İnönü/Eskişehir
 3981430	3013815	Orta Mahallesi Cami		İnönü/Eskişehir
 3981510	3013289	Mescit Cami		İnönü/Eskişehir
 3981515	3023739			
 3981521	3013567	Yenice Mahallesi Çarşı Cami		İnönü/Eskişehir
+3981521	3014092	Inönü Tarihi Camii		İnönü
 3981622	3014689	Yeşil Camii		
 3981719	3024577			
-3981909	3025312			
+3981792	3044665	Haci EmİNe Soyer Camİİ		Aşağı Söğütönü Toki، Tepebaşı
+3981909	3025312	Oklubalı Merkez Camii		
+3981959	3014729	Sultan Alaaddin Çarşı Camii		İnönü
 3982005	3044516	Yavuz Sultan SElim camii		
 3982008	3054073			
 3982131	3044085			
@@ -419,55 +468,57 @@
 3982349	3088101			
 3982465	3042403			
 3982730	3032467			
-3982975	3031882			
+3982975	3031882	Çukurhisar Camii		
 3983148	3064334			
 3983355	3088942			
 3983826	3055034			
-3983901	3055215			
+3983901	3055215	Muttalip Ak Camii		
 3983930	3054454			
 3984057	3054190			
 3984060	3090739			
-3984099	3054771			
+3984099	3054771	Yukarı Camii		
 3984289	3091055			
 3985906	3039002			
 3986633	3044792	Alınca köyü camii		
 3986691	3026841			
 3986781	3046920			
-3987103	3010286			
+3987103	3010286	Akpınar Camii		
 3987334	3019625			
 3987401	3049287			
-3987515	3019798			
+3987515	3019798	Poyra Koyu Buyuk Mosque		
 3989080	3006470			
+3989103	3003040	Bozüyük Manişar Osngazi Camii		Yenidoğan Mhl. Manişar Cd.، Bozüyük
 3989154	3007069			
 3989200	3004097			
 3989344	3040722			
 3989435	3014246			
 3989477	3001882			
-3989508	3004530			
+3989508	3004530	Yediler Camii		
 3989523	3009797			
 3989556	3002894			
 3989556	3005028			
 3989569	3003672			
 3989671	3002479			
-3990011	3004364			
-3990127	3002705			
-3990127	3003339			
+3990011	3004364	Sümerler Camii		
+3990127	3002705	Yenidoğan Camii		
+3990127	3003339	BozÜYÜK Kuveyt Camİİ		
 3990245	3005003	Sanayi Camii		
-3990352	3006597			
-3990359	3005873			
+3990352	3006597	Bozüyük Osmanlı Camii		
+3990359	3005873	Kumral Abdal Camii		
+3990455	3003329	Sogukpinar Mosque		Bozüyük
 3990599	3003717	Kasımpaşa Camii		
-3990611	3004599			
-3990627	3004005			
-3990680	3003191			
-3990754	3005269			
-3990833	3003650			
+3990611	3004599	Bozüyük Ulu Camii		
+3990627	3004005	Bozüyük Yeni Mahalle Camii		
+3990680	3003191	Gazozcu Camii		
+3990754	3005269	Bozüyük Yeni Mahalle Camii		
+3990833	3003650	Kasım Paşa Orta Camii		
 3990861	3059474			
 3990954	3002817			
 3991238	3003108			
 3991286	3023028	Aşağı mahalle Camii		
 3991419	3003727			
 3991671	3033259	Şeyh Süleyman Türbesi mescidi		
-3991834	3033048			
+3991834	3033048	Uludere Alaattin Camii		
 3992403	3023883			
 3993236	3044884			
 3994364	3005144			

@@ -15,6 +15,7 @@
 3542426	7409387			
 3572051	7482516			
 3572502	7481719	Shengus Mosque		
+3587631	7443221	Jamia Imamia Masjid Minawar Gilgit		Gilgit
 3589657	7436846	Jamia Masjid Faizan e Madina		
 3590106	7434560	Upper Jutial Jamat Khana		
 3590521	7439385	JK # 6 Chashma Chowk		KKH-Jalalabad Road
@@ -35,6 +36,7 @@
 3591945	7430738	امام بارگاہ		
 3591966	7438862	Jamat Khana # 1 Baig Market		Baig Market
 3591991	7439916	Jamatkhana No 13		
+3592084	7437857	Markazi Imamia Masjid Danyore,gilgit Gb		Alamdar chowk KKH Danyore, Gilgit GB، Gilgit
 3592088	7438236	Jamatkhana No 4		
 3592114	7434691	مسجد توحید		
 3592193	7430919	بیت الاحمدیہ		جماعت خانہ بازار، گلگت

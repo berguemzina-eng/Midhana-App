@@ -3,17 +3,28 @@
 1017670	1147226			
 1021000	1138692	Deba		
 1021462	1138667	IZALAH 2 MASJID		
+1027374	1117705	Izala Jum'at Mosque		Gombe
 1027680	1128627	Kwadom Central Mosque		
+1027861	1116478	Alhaji Yusuf Pantami Islamic Center Masjidut-taqwa, New GRA, Gombe		Alabura S. Kudi Crescent, New GRA، Gombe
+1028027	1116840	Bolari Jumu'at Mosque		bolari street، Gombe
 1028154	1117789			
+1028196	1115934	Sheikh Muhammad Adam Ardo, Cheif Imam Masjid Taqawa New GRA, Gombe		MASJID TAQWA NEW G.R.A. GOMBE-GOMBE STATE، Gombe
+1028330	1116670	Masjid Ummina Hauwa		Gombe
 1028556	1118464	Late. Alh. Mamman Muri Mosque.		
+1028749	1109599	IMAN Mosque SSHG		Jekadafari.، Gombe
 1028804	1116100	Bello Doma Mosque		
 1028808	1116025	Alhaji Baba Mosque		
 1029042	1118956	Izala jumat masjid		Unguwa Uku
+1029117	1116188	Jibwis jumma'at mosque no. 4 jankai		Gombe
 1029147	1118364	Bappa jauro mosque		Pz Street، Gombe
+1029264	1116636	IMAN Mosque SSHG		Jekadafari.، Gombe
 1029266	1118919	Nasrul Islam juma at masjid		aban bala street
 1029315	1118925	Mal adamu mosque		Uban Bala street، Gombe
+1029365	1115563	Masjidu Babayo Abare		Opp. federal Teaching Hospital, Federal lowcost Gombe، Gombe
 1029374	1118664	Alh Nahabu Masjid		Uban bala street، Gombe
 1029412	1116810	Central Mosque Emir Palace		Emir Palace Road، Gombe
+1029637	1115715	Checheniya Jumma at Mosque		Gombe، Gombe
+1029884	1114720	Habu Mu'azu Masjidit Gombe		Federal Lowcost، Gombe
 1030275	1117352			
 1030318	1116264	central mosque		
 1030327	1117059			
@@ -24,5 +35,6 @@
 1031004	1117025			
 1031011	1117322	Izala Mosque No. 4		
 1031072	1117069			
+1085857	1143076	Mus'ab Bn Umair Central Masjid		Guna Kaye Local Government Bajoga، Bajoga
 1091763	1148330	Mosque		
 1091906	1148270	Mosque		

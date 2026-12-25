@@ -1,12 +1,54 @@
+304702	11391544	Masjid Al-Fattah		Pekan Sungai، Sungai Asap
+310787	11327017	Masjid Ar-Rahman		Sebauh
+312408	11302347	Surau Awam, Tingkat 1, Lapangan Terbang Bintulu		Bintulu
+312614	11306670	Surau Al-Jazari ADTEC Bintulu		Lot 903، Bintulu
+312630	11304925	Surau Al-Istiqbal PPR Bandara Park		Bintulu
+313565	11305196	Surau IKM Bintulu		Institut Kemahiran MARA Bintulu، Bintulu
+315668	11311268	Masjid Al-Hijrah BPSB		Bintulu
 315871	11304239	Masjid Darul Makmur		
+316099	11303880	Surau Darul Dakwah Kampung Jepak		Bintulu
+316201	11305377	surau kampung baru laut		Bintulu
+316244	11304651	Surau Darul Iman		Bintulu
+316658	11305067	Surau Darul Taqwa		Jln Kampung Sebiew، Bintulu
+316723	11304722	Masjid Bintulu		Kg. Masjid, 97000 Bintulu، Bintulu
+316730	11305383	Masjid Darussalam Kampung Baru Bintulu		Jln Kemena، Bintulu
+317066	11304404	Surau Darul Falihin		Bintulu
 317237	11304969	Masjid At-Taqwa RPR Sebiew Bintulu		
+317252	11305902	Surau Darul Aman		Jalan Sibiyu، Bintulu
+318528	11304221	Surau Darul Furqan		Jalan Sultan Iskandar، Bintulu
+318565	11303619	Masjid Darul Islam		Lot 334, Kampung Jabai Jalan Tanjung Batu، Bintulu
+318675	11305516	Surau Darul Furqan		Jalan Sultan Iskandar، Bintulu
+318686	11310429	Masjid At-Taqwa Bintulu		Rancangan Perumahan Rakyat Sebiew, 97000 Bintulu Sarawak.، Bintulu
+319149	11305872	Surau Kastam		Bintulu
+319429	11306691	Masjid Ar-Rahman, Sebauh		PEKAN SEBAUH، Bintulu
+319630	11306306	Surau IPD Bintulu		Bintulu
 320210	11305469	Masjid Assyakirin		
-320508	11309030			
+320271	11305918	Surau An Najah-SK Agama MIS Bintulu		Jalan Tanjung Kidurong، Bintulu
+320508	11309030	Masjid UPM		
 321337	11304888	seaside mosque		
-323376	11307828			
-323692	11309046			
-327692	11311063			
-337749	11345414			
+321714	11314712	Masjid Darul Falah Kampung Penan Muslim Bintulu		Bintulu
+321887	11315163	Masjid Darul Falah		Bintulu - Miri Hwy، Bintulu
+323264	11318063	Surau Serambi Ar Raudhah IKM Bintulu		Bintulu
+323376	11307828	Masjid Darul Hidayah Kidurong Bintulu		
+323692	11309046	Al-Mustaqim Mosque, R. P. R. Kidurong		
+323749	11309268	Surau An Najah-SK Agama MIS Bintulu		Jalan Tanjung Kidurong، Bintulu
+326643	11306893	Surau An Najah-SK Agama MIS Bintulu		Jalan Tanjung Kidurong، Bintulu
+326775	11310442	Masjid Al-Muttaqin		Jalan Al Amin، Bintulu
+327132	11307150	Masjid Al-Falah ABF Tanjung Kidurong		Unnamed Road، Bintulu
+327692	11311063	Surau Nur Islam MACMA		
+327933	11307902	Surau Annex		Bintulu
+328127	11307820	Surau Darus Syakirin		Kg Assyakirin، Bintulu
+337592	11344440	Surau Darul Falah		Rajawali Complex
+337749	11345414	Masjid Kampung Wawasan Darul Falah		
+337799	11359492	Masjid An-Nur Desa Lavang		Desa Lavang, Lavang Special، Sebauh
+374822	11388506	Surau Nurul Hidayah		Batu Niah، Niah-Suai
+379079	11363264	Masjid Darul Naim Kpg Iran		Surau Darul Naim، Kampung Iran
+384291	11375524	Surau Darul Makmur Kampung Tanjung Belipat		Batu Niah
 385483	11371821	Masjid Al-Jabbar		
+386577	11372356	Surau Al-Akid		Miri
+386611	11372794	Surau Darussalam, Kampung Padang Niah		Niah-Suai
+386803	11373296	Surau Darussalam, Kampung Padang Niah		Miri
 386941	11388534	Surau		
 387450	11388998	Masjid Almukarrabin		
+387618	11389024	Masjid Al-Muqarrabiin, Ladang Tiga, Niah, Miri		lkts ldg3 jln miri bintulu، Sibuti
+396610	11376112	Masjid Kg Pejuang Kelulit		Bekenu

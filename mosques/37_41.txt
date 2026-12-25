@@ -9,6 +9,7 @@
 3703078	4121939	جامع صلاح الدين . حلكو		
 3703224	4123703			
 3703245	4122808	جامع المصطفى		
+3703291	4122559	جامع الشيخ محمد معشوق الخزنوي - حلكو / القامشلي		حلكو / القامشلي
 3703415	4122477			
 3703429	4123875			
 3704050	4120658			القامشلي
@@ -75,6 +76,7 @@
 3708731	4122984	Melle Sait Zam Cami		Nusaybin
 3708734	4124603	Nusaybin Esnaf Sanatkarlar Odası Camii		Mardin
 3708806	4121736	Muzaffer Demir Camii		Mardin
+3708866	4122497	Hacı Nuri Dilman Camii		Sakin Sk.، Nusaybin
 3708995	4120482	Hacı Nasrettin Cami		Mardin
 3709112	4121294	Bilali Habeş Cami		Nusaybin
 3709179	4130983	Duruca Camii		Mardin
@@ -92,6 +94,7 @@
 3710892	4190342	مزجفتا جوند		قرغو
 3710935	4110366	Çölova Mahallesi Camii		
 3711055	4138699	Zeynep Ada Camii		Mardin
+3711279	4142708	Girêmîra Merkez Camii		İstikal Cad، Nusaybin
 3711321	4122724			
 3711348	4138272	Kemal Yıldırım Camii		Mardin
 3711357	4154325	Ocaklı Mahallesi Camii		Mardin
@@ -201,6 +204,7 @@
 3740328	4132552	Yeni Toki Camii		1145. Sokak
 3740455	4136593	Hacı Abdullah Akçay Cami		Mardin
 3740491	4148551	Hz. Muhammed Camii		Mardin
+3740656	4139513	Cevatpaşa Camii Midyat		Midyat
 3740731	4137653	Kuba Camii		Mardin
 3741147	4136938	İhlas Cami		
 3741232	4111171	Çamyurt Mahallesi Camii		Mardin
@@ -324,6 +328,7 @@
 3752433	4135203			
 3752477	4135112			
 3752575	4135299			
+3752630	4134848	Yolağzı Köyü Camii		
 3752640	4119270			
 3752648	4160743	Gürışık		Mardin
 3752766	4135382			
@@ -378,9 +383,9 @@
 3756427	4128598			
 3756442	4181631	Karabayır Mahallesi Camii		
 3756469	4138634			
-3756506	4138220			
+3756506	4138220	Gercüş Pınarbaşı Mah. Çarşı Camii		
 3756513	4166000	Alayunt Mahallesi Karşı Camii		
-3756534	4138437			
+3756534	4138437	Gercüş Ulu Camii		
 3756605	4128974			
 3756720	4138109			
 3756735	4138770			
@@ -397,6 +402,7 @@
 3758889	4176824	Suçatı Mahallesi Camii		Mardin
 3758973	4186147	Yoncalı Mahallesi Camii		Mardin
 3758984	4152086			
+3759333	4122370	Hisar Köyü Camii		Hisar KÖYÜ، Gercus
 3760046	4122932			
 3760130	4117262	Bağözü Köyü Camii		Batman
 3760161	4168980	Kuşluca Mahallesi Camii		Mardin
@@ -558,6 +564,7 @@
 3788037	4112387	Saadet Camii		1103. Sokak، Batman
 3788066	4115639	Bekir Hazer Camii		140. Sokak، Batman
 3788075	4114535	İmam Abdullah Cami		Diyar Caddesi، Batman
+3788098	4112528	2000 İş Merkezi Camii		Batman
 3788128	4118174	Neva Mescidi		Batman
 3788129	4111118	Hayriye Camii		914. Sokak، Batman
 3788132	4111844	Şeyh Muhammed El-Haznevi Kubbeli Camii		Veysel Karani Caddesi، Batman
@@ -654,6 +661,7 @@
 3790767	4112913	Esentepe Camii		Batman
 3790807	4113728	H. Vahdullah Kubba Cami		3229. Sokak، Batman
 3790864	4114363	Özalp Sitesi Mescidi		3229. Sokak، Batman
+3790889	4115386	Çamlıtepe Camii		Batman
 3790899	4124028			
 3791003	4125043	Kani Rawal Camii		Batman-Siirt yolu، Batman
 3791039	4114811	Ebuzer Camii		4048. Sokak، Batman
@@ -668,6 +676,7 @@
 3791411	4113693	Kanaat Camii		5306. Sokak، Batman
 3791508	4129279	Merkez Cami		Beşiri/BATMAN
 3791533	4100906	Mirzabey Köy Cami		
+3791633	4129258	Beşiri Merkez Camii		Beşiri
 3791642	4114917	Demiryolu Camii		Batman
 3791647	4170044	Fatih Cami		
 3791761	4129755	Nur Cami		Beşiri/BATMAN
@@ -707,7 +716,7 @@
 3792623	4169321			
 3792623	4194810			
 3792644	4170227	Ulu Cami		Kurtalan
-3792647	4194312			
+3792647	4194312	Çarşı camii		
 3792688	4194677			
 3792716	4194581			
 3792716	4194933			
@@ -720,6 +729,7 @@
 3792920	4170134			
 3792939	4128872	Uğrak Camii		Batman
 3792939	4194140			
+3793001	4194790	Seyh Farac Camii Serifi		106 Sok، Siirt
 3793010	4152374			
 3793059	4121067	Kayabağı Köyü Camii		Batman
 3793064	4182519			
@@ -733,9 +743,10 @@
 3793306	4195552			
 3793312	4192877			
 3793343	4194352			
+3793353	4194464	Halid Bin Velid Camii		Gül Sokak، Siirt
 3793375	4117167	Güvercin Köyü Cami		Güvercin / Batman
 3793376	4194868			
-3793393	4193966			
+3793393	4193966	İsa-Musa Akyüncü Camii		
 3793425	4193860			
 3793464	4189789			
 3793507	4193668			
@@ -750,7 +761,7 @@
 3793838	4193054	H. Mecit Camii		
 3793890	4192768			
 3793918	4126201			
-3793937	4193783			
+3793937	4193783	Halid Bin Velid Camii		
 3794055	4189906			
 3794140	4193486	Muhammed Tarmili Cami		Siirt
 3794151	4193069			

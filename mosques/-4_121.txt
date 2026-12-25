@@ -1,11 +1,22 @@
 -398491	12174550	MASJID		
+-397372	12173286	Masjid Babussalam		Kolaka
+-395433	12173374	Masjid Raodhatul Jannah		BTN Jene Cinnong, Pallangga, Pisang Utara, Kec. Makassar، Kolaka
 -390935	12134373	Masjid Ummi Fatimah		
+-389698	12133793	Masjid Raya Lapao Pao		Sulawesi
 -387516	12134325			
+-386012	12132291	Masjid Baburrahim		Jl. Poros Ranteangin - Kolaka، Sulawesi
+-383251	12127364	Masjid Nurul Yaqin		Kel Ulo Wolo Kec. Wolo، Wolo
+-382662	12124908	Masjid Babul Iman		Sulawesi
+-382472	12117376	Masjid Al-Mubaraq Iwoimendaa		Iwoimendaa، Kolaka
 -379086	12115510			
 -378598	12115151			
+-378501	12196486	Masjid Desa Walay		Sulawesi
+-375398	12192071	Masjid Baiturazak Nur Aminah		Konawe
 -371210	12179793	Masjid Arrazaq		
+-371156	12188669	Masjid Miftakull Jannah		Padang Mekar، Sulawesi
 -370117	12106274			
 -369999	12105678			
+-368836	12103526	Masjid Raya Wawo		Wawo Kolaka Utara، Lasusua
 -368505	12104155			
 -368316	12104569			
 -368006	12104067			
@@ -17,7 +28,11 @@
 -364564	12100483			
 -364109	12101006			
 -329794	12100502			
+-329753	12100089	Masjid Beringin		Jalan Drs Abdullah Cilondae، Kolaka Utara
 -326432	12102628	MESJID DESA SUWWWA KEC. PAKUE		
+-322776	12105254	Masjid Nurul Iman		Sulawesi
 -320768	12105105	MASJID SIPAKAINGE		
 -312506	12109593			
 -312129	12107576	Mesjid		
+-307514	12109278	Masjid Al ikhlas		Jl. Poros Malili - Batuputih، Sulawesi
+-307510	12108192	Masjid Nurul Iman		Sulawesi

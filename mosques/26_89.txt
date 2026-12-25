@@ -1,7 +1,14 @@
 2600220	8943628	Jama Masjid জামে মসজিদ		
 2600853	8928365			
 2600886	8928743			
+2601280	8997687	Newghat Jame Masjid		Dhubri
+2601574	8997103	Islamnagar Masjid		Dhubri
+2601731	8997337	Bidyapara Uzan Gaon Jame Masjid		Indira Gandhi Rd، Dhubri
+2602165	8998260	Bidyapara Markaaz Masjid		Dr Zakir Hussain Rd، Dhubri
+2602183	8998170	District Markaz Jama Masjid		Ward Number 9, Bidyapara، Dhubri
+2602264	8996649	Noya Masjid		Bagulamari، Dhubri
 2602649	8930555	Nawdabas Mosque		
+2602976	8906224	Baitul Aman Jame Masjid - Jaldhaka Nilphamari		Bogulagari Village, Chowdhury North Para, Jaldhaka, Nilphamari, Bangladesh
 2602985	8929291	Chandrapur Mosque		
 2603511	8929193			
 2603551	8928992			
@@ -12,6 +19,7 @@
 2606531	8914186	Baytul hassan jame mosjid		
 2606912	8914008	"বাইতুল মামুর জামে মসজিদ,দক্ষিণ পারুলিয়া"		
 2607590	8913654	Parulia Jame Masjid		
+2609622	8996671	Panbari Mosque		Panbari، Dhubri
 2610272	8975916	Shonahat mosque		
 2610549	8967128	কলেজ পাড়া মসজিদ		
 2610892	8967383	বাস স্ট্যান্ড মসজিদ		
@@ -20,15 +28,31 @@
 2611437	8966734	তাবলিক মসজিদ		
 2611581	8966835	পাইলট স্কুল জামে মসজিদ		
 2612134	8914147	Hatibandha Medical Mosjid		
+2612300	8914323	উপজেলা মডেল মসজিদ ও ইসলামি সাংস্কৃতিক কেন্দ্র, হাতীবান্ধা, লালমনিরহাট।		Hatibandha, Lalmonirhat، Rangpur
 2612410	8914234	School mosque স্কুল মসজিদ		
 2612726	8913975	Market mosque Hatibandha হাতিবান্ধা বাজার মসজিদ		
+2613159	8945348	Jannati Masjid		Masjid Para Road, Ward No 16، Dinhata
 2613180	8913429	দঃ গড্ডিমারী জামে মসজিদ		
 2614977	8979706	masjid		
+2615111	8986166	Barundanga Masjid		Golokganj
 2620351	8911185	Jame Barakhata Masjid		
+2620539	8910831	Al Ahbab Mosque		BanJan, Dolapara, Barakhata, Hatibandha، Lalmonirhat
 2620622	8910666			
 2625072	8908045	Baura Rail Station Mosque বাউরা রেল স্টেশন মসজিদ		
+2625368	8977477	Halakura Jamme Masjid		NH31، Agomani
 2625373	8907320	বাউরা বাজার পুরাতন জামে মসজিদ		
+2631631	8966570	Madrasa Arabia Darul Quran and Jamia Mosque		Tufanganj-I
+2631792	8966650	Tufanganj Town Masjid		Tufanganj Main Road، Tufanganj-I
+2632421	8944527	Natun Masjid		Cooch Behar Bazaar، Cooch Behar
 2633509	8903058	"Baitul Hamd Mosque, Mirzarcoat."		
+2634522	8901845	কেন্দ্রীয় কবরস্থান জামে মসজিদ		পাটগ্রাম শহর
 2634557	8902125	বাইতুল আমান জামে মসজিদ		
 2634630	8902006	বড় মসজিদ		
+2634870	8921129	Mathabhanga Jama Masjid		Nazrul pally, Ward No- 12, Hospital Rd. WestBengal، Mathabhanga
 2635242	8901280			
+2648227	8952716	Alipurduar Jama Masjid		State Highway 12A, Shanti، Alipurduar
+2652312	8956393	Dakshin Panialguri Jama Masjid		Dakshin Panialguri، Alipurduar
+2655360	8957509	Dakshin Panialguri Jama Masjid		Dakshin Panialguri، Alipurduar
+2659093	8924477	Golakata Masjid		Lachhmandabri، Falakata
+2679368	8936395	Raza Jama Masjid		Hasimara Bhutan Road، Kalchini
+2685834	8938303	Noori Jama Masjid		Devkota Tol، Kalchini

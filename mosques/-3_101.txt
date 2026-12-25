@@ -1,13 +1,16 @@
--299783	10149226			
+-299783	10149226	Masjid Jamik An Nur		
 -299732	10149546			
 -299599	10150306	Masjid Taqwa		
 -299511	10149486			
 -297861	10159839	Masjid Taqwa		
 -290563	10143782	Masjid Al-Muhajirin		Jl. Lintas Barat Bengkulu - Padang
 -290296	10142602	Masjid Al-Hikmah		
+-289442	10143288	Masjid Nurul Ikhlas Desa Gading Jaya		Jalan Lintas Bengkulu - Sumatera barat
+-289161	10144587	Masjid At-Taqwa		Desa Mekar Sari
 -288823	10142874	Masjid Al-Furqon		
 -288694	10145410	Musholla Al-Hidayah		
 -288462	10144299	Masjid Darussalam		
+-282599	10142074	Laskar Masjid Al-Ikhsan		Desa Bumi Mulya، Mukomuko
 -282555	10142262	Masjid Nurul Ikhlas		
 -282425	10141637	Masjid Darussalam		
 -282116	10140343	Masjid Nurul Yaqin		
@@ -21,15 +24,19 @@
 -262143	10135137	Masjid Darussalam		
 -261601	10186402	Masjid Baiturrahmah		
 -261053	10114395			
+-261041	10130531	Masjid Besar Nurul Fallah Kec Penarik		Mukomuko
 -260706	10115872			
 -260395	10121729			
 -260235	10114624			
+-259304	10111897	Masjid Koto Jaya		Mukomuko
 -259077	10111949			
 -258747	10111465			
 -258432	10128295	Masjid Al-Falaq		
 -258323	10126700	Masjid Baiturrahman		
+-258067	10111784	Masjid Alhuda Mukomuko		Mukomuko
 -257796	10111743	Masjid Jamik Al-Falah		
 -257705	10111719			
+-257243	10112072	Masjid Al-Abror		Jl. Sultan Hidayat Ullah، Sumatera
 -257206	10129831	Masjid Al Hikmah		
 -256882	10111120	Masjid Al-Muttaqin		
 -256107	10110584	Masjid Al-Ikhlas Muhammadiyah		
@@ -37,12 +44,14 @@
 -255987	10110395	Masjid Jamik Nurul Falah		
 -255239	10110242	Masjid Agung		
 -253105	10181462	Masjid Radhatul Jannah		
+-253075	10113023	Miftahul Jannah Mosque		Jalan Danau Nibung، Mukomuko
 -252875	10131903			
 -252675	10132749	Masjid Jamik Al-Mukminin		
 -252585	10133529			
 -252385	10133242			
 -251222	10106746	Masjid Al Ikhlas		
 -251041	10106979			
+-250647	10118460	Masjid Ar Rahman Pondok Makmur		Sumatera
 -250197	10108474	Masjid Jamik Al-Ikhlas		
 -250099	10108491	Masjid Al-Iklas		
 -249731	10111398	Masjid Al-Hidayaturro'iyah		
@@ -52,12 +61,17 @@
 -247392	10120221	Masjid Al-Amin		
 -246938	10125233	Masjid Al-Muttaqin		
 -244268	10100240	Mesjid Pantai Sambungo		
+-243555	10111873	Masjid Al Falah		Mukomuko
 -243167	10118125	Masjid Abu Sa'id Al-khudri Lubuk Pinang		Jalan Bendungan Air Manjuto، Lubuk Pinang
 -242915	10118724	Masjid Assakinah		
+-242886	10116553	Masjid Al-Hidayah Desa Ranah Karya		Sumatera
 -242764	10102041	Mushola		
+-242752	10116058	Masjid Al Mabrur		Unnamed Road، Mukomuko
 -242731	10102427	Mushola		
+-242584	10116253	Masjid Muhajirin Lubuk Pinang		Sumatera
 -242397	10108207	Mesjid Al Hidayah		
 -242375	10102754	Mesjid Sambungo		
+-241996	10116430	Masjid At Taqwa Lubuk Pinang		Sumatera
 -241853	10103290	Mushola		
 -241794	10110504	Mushola Sabbilli Mutaqin		
 -241703	10109832	Mushola		
@@ -76,6 +90,7 @@
 -239354	10104726	Mushola		
 -239349	10105261	Mushola		
 -239343	10105551	Mushola		
+-239244	10104610	Islamic Center Masjid Umar Bin Khotob KTM Lunang Silaut		Tj. Makmur Silaut I, Kec. Silaut, Pessel, Sumbar.، Pesisir Selatan
 -239239	10112276	Mesjid		
 -239127	10105029	Mesjid Umar bin Khotob		
 -239105	10104709	Mushola		
@@ -110,7 +125,7 @@
 -228843	10108457			
 -227541	10109653	Mushola		
 -227465	10114774			
--227400	10114329			
+-227400	10114329	Masjid Raya As-Syakirin		
 -227322	10109548	Mesjid Baitussalam		
 -227159	10109112	Mushola		
 -227140	10109334	Mushola		
@@ -128,15 +143,19 @@
 -226436	10109868	Mushola		
 -226416	10114235			
 -226219	10113988			
+-225901	10153459	Masjid Desa Baru Lempur		Kerinci
 -225782	10113750			
 -225678	10153628	Masjid Jabal Rahmah		
+-225577	10153956	Masjid Nurul Huda Lempur Tengah		Kerinci
 -225201	10153401	Masjid At-Taqwa		
 -224213	10112643			
 -223591	10151282	Masjid Raya Talang Kemuning		
+-222912	10158464	Masjid Kebun Lima		Gunung Raya
 -222860	10173185	Masjid Al-Hijrah		
 -222491	10168218	Musholla Nurul Islam		
 -222375	10168172	Masjid Nurul Islam		
 -222298	10153391	Masjid Raya Lolo Gedang		
+-221722	10150843	Baiturrahim Mosque Tanjung Syam		Bukit Kerman
 -220335	10166555	Nurul Hikmah		
 -219921	10165327	Nurul Ikhsan		
 -219704	10176266	Al-Ikhlas		
@@ -144,8 +163,11 @@
 -219199	10161570	Nurul Ihksan		
 -218886	10162742	Masjid Nurul Ikhlas		
 -218292	10163384	Masjid Taqwa		
+-218230	10150874	Masjid Baiturrahmah		Kerinci
 -218190	10178873	Nurul Islam		
 -218013	10163582	Nurul Huda		
+-217982	10150658	Masjid Raya Jujun		Jalan Danau Kerinci، Kerinci
+-217830	10151315	Masjid Al-Munawarah Desa Keluru		Jalan Danau Kerinci، Kerinci
 -217732	10151615			
 -217186	10146713	Mushalla Radhatul Jannah		
 -217155	10146772	Masjid Al-Mubarak		
@@ -154,8 +176,10 @@
 -217003	10146693	Masjid Keramat		
 -216990	10153128			
 -216849	10106080	Mushalla Al-Jannah		
+-216830	10106214	Masjid Sabilillah Alang Rambah Tapan		Pesisir Selatan
 -216728	10106898	Masjid Taqwa		
 -216710	10159287	Masjid Istiqomah		
+-216667	10106699	Masjid Sabilillah Alang Rambah Tapan		Pesisir Selatan
 -216626	10159425	Masjid Mujahidin		
 -216604	10153091			
 -216390	10109003	Baitul Gafur		
@@ -163,9 +187,10 @@
 -215692	10108159	Masjid Nurul Haq		
 -215155	10144468	Musholla Baitul Nur		
 -215057	10108583	Masjid Nurul Falah		
+-214870	10107757	Masjid Baitul Makmur		Pesisir Selatan
 -214504	10109126	Masjid Baiturrahman		
 -214439	10144063	Mushalla Nurul Ikhsan		
--214405	10144223			
+-214405	10144223	Masjid Akbar Kedepatian Semerap		
 -214087	10109506	Masjid Nurul Muslimin		
 -213955	10192860	Masjid Baiturrahman		
 -213784	10190926	At-Taqwa		
@@ -180,6 +205,7 @@
 -212872	10155500	Masjid Subulussalam		
 -212838	10156686	Nurul Iman		
 -212747	10156187	Baiturrahim		
+-212691	10107723	Masjid Taqwa Muhammadiyah		Indapura-Tapan
 -212491	10112424	Masjid Baitul Ikhsan		
 -212295	10152238	Masjid Nurul Ikhsan		
 -212170	10146145	Masjid Raya Koto Tuo Ujung Pasir		
@@ -195,6 +221,7 @@
 -211319	10199878	Masjid Baitul Quddus		
 -210998	10151459	Masjid Taqwa		
 -210979	10142859	Masjid Raya Tanjung Pauh Mudik		
+-210937	10147057	Masjid Ukhuwah Desa Koto Salak		Tanah Cogok
 -210813	10149871	Masjid Raya Koto Tengah Seleman		
 -210737	10149643	Nurul Hasanah		
 -210735	10148540	Babussalam		
@@ -204,9 +231,11 @@
 -210461	10146879	Monumen Gempa Kerinci		
 -210408	10148964	Mushollah Raudatul Abadin		
 -210372	10142696			
+-210355	10144939	Masjid Raya Nurul Ikhsan (PONDOK BERINGIN)		Pondok Beringin, Tanah Cogok, Kabupaten Kerinci, Jambi 37171 Pondok Beringin, Se
 -210135	10146577	Masjid Agung Koto Iman		
 -209950	10144024	Masjid Pahlawan		
 -209601	10145751	Masjid Raya Sebukar		
+-209415	10141382	Masjid Baitun Naim		Unnamed Road، Sungai Penuh
 -209413	10148520	Masjid Istiqomah		
 -209254	10141681	Masjid Jamik Kumun		
 -209145	10141644			
@@ -216,6 +245,7 @@
 -208821	10144861	Masjid Baiturrohmi		
 -208635	10142083			
 -208613	10148375	Masjid Baitul Wahid		
+-208471	10145264	masjid nurul islam		Jl. R.E. Martadinata No.444، Kerinci
 -208469	10146441	Masjid Al Munawarah Angkasa Pura		
 -208366	10144566	Masjid Nurul Abrar		
 -208294	10142754	Masjid Al-Ikhlas		
@@ -223,6 +253,7 @@
 -208059	10146885			
 -207963	10146961	Masjid Ad Din		
 -207943	10146813	Masjid Akbar Koto Baru Hiang		Kerinci
+-207865	10137859	Musholla nurusshabah riojayo kota sungai penuh		Tanah mendapo, lurah Rio JAYO,kota sungai penuh، Sungai Penuh
 -207821	10145535			
 -207809	10145290	Masjid Jami'atul Hikmah		
 -207809	10147473			
@@ -232,12 +263,15 @@
 -207708	10147021	Masjid Sabilul Huda		
 -207690	10145947	Masjid Addarain		
 -207602	10143706	Masjid Jamiatul Ikhlas		
--207587	10147631			
+-207587	10147631	Masjid Hidayatullah		
 -207498	10147315			
 -207363	10143360	Masjid Taqwa		
 -207167	10140053	Masjid Taqwa		
+-207041	10140196	Masjid Raya Jam'iyyatul Islamiyah		Sungai Penuh
 -207011	10139936	Masjid Hidayatussalam		Jalan Depati Parbo، Sungai Penuh
+-206849	10140071	Masjid Syatariah		Sungai Penuh
 -206802	10138695	Masjid Syuhada		
+-206797	10138837	Musholla nurusshabah riojayo kota sungai penuh		Tanah mendapo, lurah Rio JAYO,kota sungai penuh، Sungai Penuh
 -206758	10139994	Masjid Nurul Huda		Jalan R.E. Martadinata، Sungai Penuh
 -206616	10139370	Masjid Agung Pondok Tinggi		Sungai Penuh
 -206569	10139775	Masjid Baiturrahim		
@@ -246,14 +280,20 @@
 -206347	10139350	Masjid Baiturrahman		Jalan Jenderal Ahmad Yani، Sungai Penuh
 -206233	10140044	Masjid Al-Akbar		Jalan Yos Sudarso، Sungai Penuh
 -206193	10142390	Nurul Islam		
--206110	10139443			Sungai Penuh
+-206110	10139443	Masjid Nurul Iman		Sungai Penuh
 -206102	10139656	Masjid Raya Sungai Penuh		
 -206093	10139810	Mushalla Nurul Ikhlas		
+-206017	10139234	Masjid Al Mukhlisin		Jl. Muradi No.53، Sungai Penuh
+-205993	10139791	Musalla Darul Ulum Rio Mendiho		Sungai Penuh
 -205894	10141959	Arraudhah		
+-205801	10139855	Musholla nurusshabah riojayo kota sungai penuh		Tanah mendapo, lurah Rio JAYO,kota sungai penuh، Sungai Penuh
+-205670	10139169	Masjid Taqwa		Jl. Muradi No.53، Sungai Penuh
 -205206	10139152	Masjid Raya Koto Keras		Sungai Penuh
 -205057	10102126	Nurul Haq		
 -204783	10139011	Masjid Raya Koto Lolo		Jl. Pelita IV Koto Lolo، Sungai Penuh
+-204253	10144574	Masjid Babussalam		Kerinci
 -204220	10140803	Masjid Jamiatul Falah		
+-203856	10140089	Masjid Al Falah		Sungai Penuh
 -203605	10140379	Masjid Raya Rawang		
 -203507	10140249	Baiturrahim		
 -203479	10140409	Masjid Al-Furqon		
@@ -263,8 +303,11 @@
 -203324	10139629	Masjid Jami' Koto Baru		
 -203125	10140385	Masjid Raudhatul Jannah		
 -202787	10140312	Masjid Baiturrahmi		
+-202781	10143642	Masjid Nurul Falah		Desa Baru Sungai Deras, AHT, Kerinci.، Sungaitutung
 -202578	10137770	Masjid Syuhada		
 -202408	10140099	Nurul Iman		
+-202231	10139977	Masjid Al Ikhlas		masjid al ikhlas، Kerinci
+-202093	10142220	Masjid Nurul Falah		Desa Taman, Jernih، Air Hangat Timur
 -202032	10139066	Masjid Taqwa		
 -202025	10139304	Masjid Jamik Kubang		
 -202008	10138553	Masjid Jamik		
@@ -274,6 +317,8 @@
 -201381	10138362	Masjid Nurul Huda		
 -201342	10141249	Nurul Hidayah		
 -201131	10137677	Al-Falah		
+-200884	10138136	Masjid Istiqomah		Belui، Kerinci
+-200794	10137573	Masjid Baitul Ikhsan		Kerinci
 -200761	10138483	Baitul Ihsan		
 -200510	10138297	Al-Jihad		
 -200172	10140173	Al-Falah		

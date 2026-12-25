@@ -1,9 +1,10 @@
 1500547	7403132	Jamia Masjid		
 1516885	7471046	Bommanahalli Farooq Masjid		
-1516979	7400822			
+1516979	7400822	Cuncolim Masjid		
 1522744	7414760			sanguem
 1522901	7414979	Jama Masjid		Sanguem
 1523649	7461740	Jamia Masjid		
+1525469	7461682	Faisal Masjid		Ramnagar، Haliyal
 1525668	7411188	Sunni Jamiya Masjid		
 1525769	7461123	Rehmania Masjid		
 1532306	7476870	Masjid E Yousuf		
@@ -11,15 +12,20 @@
 1532887	7476207	Masjid E Umar		
 1532946	7476341	Kakar Masjid		
 1533528	7475294			
+1540055	7401263	Safa Shahouri Masjid		Ponda
+1540382	7400954	Jamia Masjid Ponda		Safa (Mulam/Mulla Family) Masjid Committe Haji Eng Mulam Mamod Iqbal, Ponda, Goa
 1540662	7400002	Safa Masjid		
 1540686	7400682	Masjid-e-Noorani		
+1540821	7401030	Sunni Shahi Madina Masjid		Haveli, H. No 21/9، Ponda
 1541109	7494577	Jamia Masjid		
+1542508	7474095	Masjid Al Nimra		Khanapur
 1542677	7474198	Jamia Masjid Alnavar		
 1542746	7499475	Imamuddin Masjid		
 1542758	7473662	Madani Masjid Alnavar		
 1542949	7474100	Quba Masjid		
 1547296	7499802	Al Qasim Masjid		
 1547382	7499894	Quba Masjid		
+1549772	7401863	Surla Mosque		Bicholim
 1551268	7497325	Abubakar (r.a) Masjid		
 1552866	7478766	Jamiya Masjid Kulavalli		
 1553379	7413669	Jamiya Masjid Valpoi		
@@ -35,7 +41,10 @@
 1561405	7498530	Jammiay Masjid Kallur		
 1564008	7451384	Gajbarsab Sab Darga		
 1564098	7451124	Jamia Masjid		
+1564414	7451183	Masjid-e-Quba		Khanapur Rd، Khanapur
+1565545	7450122	Masjid-e-Ayesha		Azad Nagar، Khanapur
 1567609	7459079	Jama Masjid		
+1569053	7462339	Jamiya Masjid		Belagavi Sub-District
 1570879	7462283	Quba Masjid		
 1571543	7469560	Noorani Masjid		
 1572278	7469725	Aqsa Masjid		
@@ -48,21 +57,27 @@
 1577732	7463844	Rahmat Masjid		
 1579284	7448411	Jamiya Masjid		
 1579414	7446609	Madina Masjid		
+1579466	7446820	Peeranwadi Mosque		Belagavi
 1579487	7447487	Bilal Masjid		
 1580046	7447910	Ansar Masjid Piranwadi		
 1580544	7449340	Jamiya Masjid		
 1580920	7448772	Masjid-e-huda		
 1581079	7447571	Jamiya Masjid Khadarwadi		
+1581256	7486212	Markaz Masjid		Naya Mohalla، Sampgaon
 1581863	7450591	Ansar Masjid Angol		
 1582253	7450102	Rehmat Masjid		
+1583070	7452514	Nizamiya Masjid		Belagavi
 1585028	7450937	Hazrat Sayyad Muradullah Shah Quadri		
 1585164	7450360	Hazrat Sayyed Sadat		
 1585587	7450430	Badi Masjid		
 1585731	7452430	Safa Masjid		
 1585978	7451136	Shahi Masjid		
+1586113	7451799	Kasai Galli Masjid		Belagavi
 1586131	7450432	Madina Masjid		
 1586158	7451566	Jamiya Masjid		
 1586228	7451664	Fatima Masjid		
+1586349	7451783	Masjid-e-Ahle Hadees		Shetty Galli، Belagavi
+1586805	7450827	Makkah Masjid		Makka Masjid، Belagavi
 1587017	7463327	Jamia Masjid		
 1587032	7452321	Bilal Masjid		
 1587202	7451238	Noorani Masjid		

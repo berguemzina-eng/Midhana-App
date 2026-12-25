@@ -1,6 +1,18 @@
+4209566	-7119526	Islamic Center of New England		74 Chase Dr، Sharon
+4215160	-7151007	NEJAF Islamic Center		49 Cedar St، Milford
+4221185	-7155056	Masjid Al-Ikhlaas		2 W Elm St، Hopkinton
 4226850	-7179161	The Islamic Center of Greater Worcester		Laurel Street
+4228442	-7142143	Islamic Society Of Framingham (masjid E Basheer )		234 Union Ave، Framingham
+4230827	-7108278	Muhammad Mosque #11		10 Washington St، Boston
+4230885	-7110536	Boston Islamic Center		3381 Washington St، Boston
+4231158	-7108034	Masjid Al-Quran		35 Intervale St #37، Boston
+4231240	-7107976	Alrowda Mosque		5 Creston St، Boston
 4231540	-7177379	Worcester Islamic Center		
+4231892	-7110066	Al-Furqan Islamic Center		109 W Walnut Park، Roxbury
+4232047	-7109342	Boston Islamic Center		2870 Washington St، Roxbury
+4232337	-7108600	Masjid Noor		28 Circuit St، Boston
 4233090	-7109338	Islamic Society of Boston Cultural Center		Malcolm X Boulevard، Roxbury
+4233278	-7108334	Mosque for Praising Allah		724 Shawmut Ave، Roxbury
 4234089	-7115455	Yusuf Mosque		Chestnut Hill Avenue، Brighton
 4235171	-7113440	Arabic Jumaa Mosque		Quint Avenue
 4235449	-7113784	Allston Brighton Islamic Center		
@@ -8,10 +20,19 @@
 4237027	-7110007	Islamic Society of Boston		Prospect Street، Cambridge
 4237765	-7123505	Waltham Islamic Society		Park Place، Waltham
 4239379	-7113903	Islamic Center of Rindge Ave		Rindge Avenue، Cambridge
+4241629	-7107813	Malden Islamic Center		405 Pearl St #1، Malden
+4242140	-7125098	Lexington Mosque		166 Spring St، Lexington
+4242496	-7106488	Masjid At-Taqwa		105 Ferry St، Malden
+4242625	-7104207	At-Taqwa Society Mosque		88 Broadway، Malden
+4242636	-7106781	Malden Islamic center - OCRC		Malden
+4242875	-7102030	Revere Mosque		Revere
 4248775	-7121380	Islamic Center of Burlington		Lexington Street، Burlington
+4252196	-7110646	NAFIS Reading Mosque		25 Haven St، Reading
+4252259	-7143360	ABRICC- Acton Boxborough Regional Islamic Community Center- Acton Masjid		30 Nagog Park #105، Acton
 4258210	-7179609	Al Noor Masjid - Fitchburg Islamic Society		
 4258231	-7179751	Masjid Bait-ul-zikr		Main Street، Fitchburg
 4262733	-7115818	Andover Islamic Center		Andover Street، Andover
+4272019	-7119140	Selimiye Mosque		105-A Oakland Ave، Methuen
 4275883	-7147391	Islamic Society of Greater Nashua - ISGN		Pine Street Extension #1C، Nashua
 4281488	-7135916	Windham Muslim Community Center mosque		Mammoth Road، Londonderry
 4296773	-7145343	Islamic Society of New Hampshire		South Willow Street، Manchester

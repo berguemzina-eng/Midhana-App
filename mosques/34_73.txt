@@ -2,9 +2,14 @@
 3402870	7314043			
 3404597	7321890	bandi atai khan's masjid		
 3404660	7364418	Jamia Masjid Bilal Rangla		rangla
+3404711	7375500	Jama Masjid Birpani		Sudhan Galli Rd، تحصیل ہاڑی گہل
 3404845	7322288	Barseen Masjid		
+3405420	7314841	مرکزی جامع مسجد اہل حدیث،محلہ اہل حدیث حویلیاں شہر		محلہ اہل حدیث عقب بینک الفلاح مین بازارحویلیاں، Havelian
+3407666	7308039	Jammiya Masjid Faizan-e-Madina		Mandanakkka,Noorpur,Haripur,kpk,pk، Haripur
 3411542	7356953	دربارِ عالیہ کلیان شریف		Danna Kacheeli، Muzaffarabad
+3413945	7321313	Al Surriya Masjid		AL-SURRIYA Road, Kunj Rd، تحصیل ایبٹ آباد
 3413986	7327198	Masjad e Quba		Dhamtour Bazar Road، Abbottabad
+3414201	7321942	مسجد ام القر'ى و مدرسہ شاہدالاسلام ایبٹ آباد		\nکنج کیہال ایبٹ آباد پاکستان، Abbottabad
 3414365	7321337			
 3414575	7321658	قوت الاسلام مسجد		
 3414617	7321868			Abbottabad
@@ -21,12 +26,14 @@
 3416808	7322414	Jamia Masjid Supply		Karakoram Highway، Abbottabad
 3417091	7323376	Billal Masjid		Abbottabad
 3417106	7325878	Ilyasi		Abbottabad
+3417140	7323089	Bilal Masjid		
 3417544	7322422	Masjid Noor		Iqbal Road، Abbottabad
 3417642	7322778	Sethi Masjid		Karakoram Highway، Abbottabad
 3417731	7321080	Masjid Khilafat E Rashida Banda Ghazan Khan		
 3417763	7321366	Masjid Haleema Sadia Banda Ghazan		
 3418335	7323051	Irrigation colony Masjid		
 3418432	7322745	قباء مسجد		
+3418529	7323479	Saithi Masjid		
 3418880	7324069	Jamia Masjid Commerce College		Commerce College Road، Abbottabad
 3419307	7322888	الہی مسجد		Madni Street
 3419332	7323569	Jamia Masjid Mandian		Abbottabad
@@ -46,10 +53,12 @@
 3420712	7370188	Bilal Masjid Patti Ban		tehsil and district، muzaffarabad azad kashmir
 3420864	7322965	DSP Masjid		
 3422412	7323934			
+3423190	7322969	Jami’ Masjid Imdad		Al Imdaad Street, Lower IslamKot, Mirpur II، تحصیل ایبٹ آباد
 3426549	7323682	Qalander-Abad City Main Masjid		
 3427550	7321632			
 3427677	7321873			
 3431581	7347859	Al Dawa Water Rescue Masjid		Kohala-Muzaffarabad Road
+3431618	7319539	Masjid Khulafa-e-Rashideen Major Ayub Road Mansehra		Street No 13 Major Ayub Road، Mansehra
 3433159	7347058	Jamia Masjid Bilal Ambor		
 3434358	7346582	مسجد بلال		
 3434548	7319775	جامع مسجد تبلیغی مرکز مانسہرہ		
@@ -59,7 +68,8 @@
 3435780	7347753	Jalalabad Masjid		
 3435806	7347347	Syed Saheli Sarkar Darbar's Mosque		Kohala-Muzaffarabad Road
 3436690	7347577	Jamia Masjid Ayesha Sadiqa		
-3437656	7347177			
+3437081	7347203	Qadeemi Hamam Wali Masjid		Muzaffarabad Azad Kashmir، Muzaffarabad
+3437656	7347177	Eid Gah Sheikh Fahad Bin Abdul Aziz Mosque		
 3438377	7323062	مسجد بٹریڑ		
 3438408	7345805	Hafeez Shaheed Mosque		Pirzada Street
 3438583	7345691	Bilal Mosque		Shawai Road
@@ -70,8 +80,10 @@
 3442234	7324640	Hu Mosque		
 3443899	7349480	مسجد		
 3444108	7398964			Chowkibal Karnah Road
+3444211	7369584	Jamea Masjid Imam Ahmad Raza		Muzaffarabad
 3444613	7322839	Jamia masjid mujahidabad		
 3444786	7323093	jamia masjid abubakar ra		
+3446670	7328330	جامع مسجد خاتم النبیین و جامعہ ثروت العلم بیدادی		Shinkiari
 3447421	7327989	Darbar Pir Syed Nadir Ali Shah (Baji Sarkar)		
 3451526	7321584	Mosque Kotli Bala		
 3453584	7337396	"Faizan e Haidar e Karrar, Haidari Muhalla, Magra, Josacha, Balakot"		Balakot
@@ -82,6 +94,7 @@
 3456260	7319004	Eid Gah Jalgali		
 3458062	7313114			
 3458321	7313172			
+3461077	7303230	Muslim Abad mosque		Dagai، تحصیل بٹگرام
 3463007	7343667			
 3466105	7349609			
 3467827	7301681	Tableeghi Markaz Battagram		
@@ -139,5 +152,5 @@
 3485900	7321059			
 3485992	7321965			
 3486646	7314556	Qala masjid		
-3490408	7364815			
+3490408	7364815	Naran Jamia Masjid		
 3491241	7315848	Kot Mosque		Kot loya laar، Allai

@@ -1,4 +1,6 @@
--890930	11768435			
+-899322	11720792	Masjid Jami' Al-Ikhsan Padasuka		Sumbawa
+-896912	11721576	Masjid Al-Fatah		Nusa Tenggara
+-890930	11768435	Masjid Al-Mukhlisin Jaya Makmur		
 -890791	11775905			
 -890414	11774950			
 -890393	11771483			
@@ -17,13 +19,16 @@
 -882956	11777553			
 -881943	11776979			
 -881728	11743520			
+-881561	11780863	Masjid Miftahul Janna		Jalan Balai DesaMenggala, MENGGALA, Indonesia، Sumbawa
 -881496	11776734			
 -881067	11744351			
 -880964	11777024			
 -880178	11712027			
--879956	11777897			
+-880000	11780000	Masjid Al Mukmin		Sumbawa
+-879956	11777897	Masjid Al Ikhlas Plampang		
 -879808	11734768	Mesjid		
 -879707	11777890			
+-879510	11777723	Masjid Al Mukmin		Sumbawa
 -878850	11727701			
 -878776	11721977			
 -878135	11783594			
@@ -33,13 +38,15 @@
 -877025	11794124	Masjid Dusun Gapit		
 -876950	11793876			
 -876664	11793752	Masjid Dusun Abadi		
--876515	11782417			
+-876515	11782417	Masjid Darussalam		
 -875894	11718661			
 -875480	11752448			
+-875166	11799520	Masjid Nurul Ihsan		Sumbawa
 -875065	11712693			
 -874564	11729193			
 -874425	11799348	Masjid Bonto		
 -873601	11786292	Masjid Ai Boro		
+-873541	11736539	Masjid At Taqwa Desa Lenangguar		Nusa Tenggara
 -873378	11736412	Mushalla		
 -872540	11711899			
 -872276	11788833			
@@ -53,22 +60,27 @@
 -866857	11770600			
 -866850	11769039			
 -866610	11711083			
--866585	11747934			
+-866585	11747934	Masjid Batu Tering		
 -866522	11714568	Masjid Agung Baturotok		
 -866309	11748856			
--866278	11748301			
+-866278	11748301	Masjid Dusun Sela		
 -866155	11748879			
 -866045	11717386	Masjid Agung Tangkam Pulit		
 -865501	11736290			
 -865450	11717990			
 -865190	11736913			
+-865161	11742867	Masjid Baiturrahman		Nusa Tenggara
+-864986	11744514	Masjid Nurul Iman Desa Sebasang		Nusa Tenggara
 -864310	11743858			
+-864252	11744826	masjid sebasang unter		unter,margakarya, Nusa Tenggara Bar.، Sumbawa
 -863924	11715118	Masjid Bao Desa		
 -863524	11714022			
 -863508	11712882			
+-863258	11760714	Masjid Besar Darusalam Lape		Jalan Lintas Sumbawa، Sumbawa
 -862880	11760186	Masjid Nurul Iman		
 -862875	11704257			
 -861925	11743193			
+-861544	11775179	Masjid Nurul Iman		Desa Labuhan Sangoro، Sumbawa
 -860451	11746877	Mesjid		
 -860081	11745248			
 -859576	11743204			
@@ -87,35 +99,65 @@
 -853636	11746203			
 -853597	11741308	Masjid Al-Amin		
 -852078	11741587	Mesjid Al-Mutmainnah		
+-850916	11742836	Masjid Al-Iman		Jl. Lintas Sumbawa - Bima، Sumbawa
+-850874	11742428	Masjid An Nur		RT 002/RW 002, Kelurahan، Sumbawa
 -850568	11740935			
 -850477	11742978	Mushola Al Ikhlas		
 -850458	11740884	Masjid Al Ihklas		
--850440	11742648			
+-850440	11742648	Masjid Agung Nurul Huda		
 -850326	11743012			
+-850314	11742809	Masjid Al Mujahidin		Seketeng, Sumbawa Besar, NTB، Besar
+-850277	11742533	Masjid Agung Sumbawa		Jalan Jenderal Sudirman, Sumbawa Besar، Sumbawa
 -850277	11743409	Al Munawarah		
 -850241	11741874	Musholah		
--850192	11741656			
+-850192	11741656	Masjid Baitul Makmur		
 -850147	11741477			
 -850115	11743188	Al Mutaqin		
+-850000	11743301	Masjid Babul Jannah		Dusun telaga baru Desa Dalam، Sumbawa
+-849964	11750388	Masjid Dusun Sengkal		Dusun Sengkal, Desa، Sumbawa
+-849928	11742922	Masjid Jami Nurul Islam		Kampung Irian Atas Kelurahan Seketeng، Sumbawa
 -849886	11741093			
+-849872	11741772	Masjid Al Falah		Pelabuhan Badas, Labuhan Badas، Sumbawa
+-849851	11742364	Masjid At Taqwa		Jl. Diponegoro No.20a، Sumbawa
 -849850	11741299			
+-849849	11741524	Masjid Al Muttaqin		Bina Karya Ongko, Empang, Kerato, Kec. Sumbawa، Sumbawa
+-849794	11741715	Masjid As Syukur		Suka Jaya, Lunyuk, Brang Bara, Kec. Sumbawa، Sumbawa
 -849733	11740544			
+-849674	11743345	Masjid Nurul Hikmah		Jln.Lintas Kebayan PPN Bukit Indah، Sumbawa
+-849574	11742050	Masjid Al Hakim		Jl. Hasanudin No.20a، Sumbawa
 -849088	11741931	Masjid Suhada		
 -849010	11741808	Mushola		
 -848976	11747696	Masjid Senampar		Jl. Lintas Sebewe - Moyo، "Senampar, Sebewe Moyo Utara"
 -848975	11747696	"Masjid Nurul Iman, Senampar"		
 -848971	11741784	Musholah RSUD		
 -848778	11741718			
+-848683	11742219	Masjid Darussalam		Jalan Kebayan 9، Sumbawa
+-848615	11741863	Masjid Al Ikhlas		Sumbawa
+-848577	11749825	Masjid Jami Al-Mujahidin		Jl. Lintas Pungkit، Nusa Tenggara
+-848559	11741488	Masjid al mutaQin Lempeh		Gg Karya III Lempeh، Sumbawa
+-848436	11741063	Masjid Jami' Al-Falah		Jl. Garuda No.57، Sumbawa
+-847817	11739188	Masjid Baiturrahman		Krang Dima Labuhan Badas، Sumbawa
+-847781	11741338	Masjid Baiturrahman		Jl. Cendrawasih No.143، Sumbawa
+-847562	11739867	Masjid Nurul Iman		Kauman, RT 09, Labuhan Badas، Sumbawa
 -847345	11739455			
+-847264	11740255	Masjid An-nur		Jl. Kauman 1، Sumbawa
+-847201	11738105	Masjid Al-Fallah		Jalan Raya Tano، Sumbawa
 -847091	11740093	Mesjid		
+-847060	11740405	Masjid Baitussalam		Labuhan Sumbawa Besar، Besar
 -846756	11737565			
--846094	11704067			
--845386	11705111			
+-846306	11736758	Masjid Al Hidayah		Sumbawa
+-846094	11704067	Masjid Nurul Iman		
+-845962	11704330	Masjid Baitur Rahman		RSumbawa egency, RT.RSumbawa/RW.egency، Sumbawa
+-845386	11705111	Masjid Nurul Yaqin Propok		
 -845302	11703570			
 -844595	11706149			
 -843833	11795731	Mesjid		
+-843345	11723608	Masjid Jami At Taqwa Rhee Loka		Nusa Tenggara
+-841756	11713028	Masjid Desa Tengah		Sumbawa
 -841703	11795579			
 -841456	11712962			
+-841199	11713457	Masjid Nur Attaqwa Desa Jorok		Sumbawa
+-839637	11709847	Masjid Agung Baitul Qudus		Labuhan Padi، Sumbawa
 -839018	11715723			
 -838398	11786709	Mesjid		
 -836771	11784900	Mesjid		
@@ -197,7 +239,7 @@
 -818002	11771702	MAsjid Nurul Iman Karombo 1		
 -817980	11772774	Mushollah Nurul Haq		
 -817905	11772872	MESJID HAQQUL YAQIN		
--817881	11773822			
+-817881	11773822	Masjid Agung Al		
 -817867	11773598	Musholla		
 -817696	11773785	Mushollla Nurul Huda		
 -817690	11775086			

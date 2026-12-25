@@ -1,16 +1,26 @@
+-878303	12203145	Masjid Ridwan Maulolo		Wolowiro
 -877726	12204564	Masjid Baiturrahman		
 -874487	12206402	Masjid Baabul Khair		
--863098	12224181			
--862381	12221154			
+-864282	12228917	Masjid Al-Mujahidin		Sikka
+-864079	12228475	Masjid Ar Razak		Sikka
+-863098	12224181	Masjid Jami' Darussalam Waooti		
+-862381	12221154	Masjid Al-Muhajirin		
 -862138	12222290			
+-861998	12221989	Masjid Baitul Maal Wattamwil		Jalan Sultan Hasanuddin,, Beru, Alok، Maumere
+-861967	12221786	Masjid Baiturahman		Maumere
+-861429	12221761	Masjid Al-Hidayah		Uneng City Alok، Maumere
+-861146	12221031	Masjid Al-Anshor		Kilometer Dua، Maumere
 -860398	12220131	Musholla		
 -860184	12220139	Mushola		
 -860102	12220236	Masjid Ar Rahmat Wuring		Jalan Wuring
 -859801	12220368	Masjid Terapung An-Nur		Jalan Wuring، Maumere
 -859798	12220363	Mesjid Terapung		Jalan Wuring، Maumere
+-855806	12250706	Masjid Baitushshodiq		Nangahale
+-855777	12215953	Masjid Al Hikmah Nangahure Lembah		Nangahure Lembah, Alok، Sikka
 -854731	12213415	Masjid Al Ikhlas Waturia		
 -854450	12205067	Masjid Ada'wah Bugis		
 -852971	12203693	Masjid Nurul Yakin Reroroja		
+-852750	12271336	Masjid Nurul Asbah		Flores Timur
 -849611	12239815			
 -848848	12239516			
 -847561	12241304			
@@ -19,4 +29,6 @@
 -843591	12239245			
 -843428	12250334			
 -840366	12259603			
--833388	12299611			
+-835038	12232172	Masjid Al-Fatah Pemana		Sikka
+-833388	12299611	Masjid Agung As-Syuhada		
+-832632	12298216	Masjid Ash Shamad Postoh		Postoh، Larantuka

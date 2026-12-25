@@ -13,14 +13,22 @@
 4816392	754841			
 4825134	719080	Mosquée As Salam		
 4826019	745789			
+4833519	781220	Ditib Türkische-Islamische Gemeinde Moschee		Tiergartenstraße، Lahr
 4833535	783393	Ulu Moschee Lahr		Vogesenstraße، Lahr/Schwarzwald
+4841523	767093	Mosquée Erstein 2		12 Rue de la Sucrerie، Erstein
 4846597	794620	DiTiB Zentralmoschee Offenburg		Stegermattstraße، Offenburg
+4847776	721496	Mosquée Mevlana DITIB Schirmeck		25 Rue de la Gare، La Broque
+4854419	775382	Mosquée de la Fraternité - Meinau		8 Rue du Baggersee، Strasbourg
 4855219	776197	Mosquée du Neuhof		
+4855492	769376	Mosquée d'Ostwald		3 Rue des Rossignols، Ostwald
 4855589	774222	Mosquée (Association Semerkand)		Rue Saglio، Strasbourg
 4855989	776557	Mosque selimiye		Rue d'Altkirch، Strasbourg
+4856196	774338	مسجد الكبير أيوب سلطان بستراسبورغ		8 Rue La Fayette، Strasbourg
+4856197	773097	Mosquée Elsau		101 Rue de l'Unterelsau، Strasbourg
 4856232	774475	Mosquée Turque Eyyub-Sultan		
 4856437	770670	Mosquée SALAM		Rue d'Ostwald، Strasbourg
 4856636	777966	Mosquée Dar Al Arqam		Rue du Maquis، Strasbourg
+4856681	771272	Mosquée Salam Montagne Verte		3 Quai du Murhof، Strasbourg
 4857317	779410	Mosque Al Ihsane Strasbourg		Rue Coulaux، Strasbourg
 4857318	773716	Grande Mosquée de Strasbourg	مسجد ستراسبورغ	Rue Averroès، Strasbourg
 4857758	780794	Camii Moschee		Hafenstraße، Kehl
@@ -28,6 +36,7 @@
 4858111	769929	Mosquée AL IMANE		
 4858205	773207	Mosquée AL IMANE		
 4858302	776091	Mosquée Al Fateh		
+4858492	773848	Mosquée De La Gare		Rue Kuhn، Strasbourg
 4858815	774488			
 4858921	771126	DİTİB Strasbourg		
 4858925	771172	Union des affaires culturelles Turco-Islamiques de Strasbourg		
@@ -35,5 +44,9 @@
 4861247	777483	Mosquée de la Robertsau		
 4861416	775508	Moquée de Bisccheim		
 4861772	760016	Mosquée Mahdi	مسجد المهدي	Route des Romains، Hurtigheim
+4874454	706110	Mosquée de Sarrebourg		13 Rue de Sarreguemines، Sarrebourg
 4876523	786845	Mosquée de Bischwiller		Rue de Rohrwiller، Bischwiller
 4879857	779900	Mosquée El Fath ACMH		
+4880762	777996	ACFT Haguenau - Haguenau Ulu Camii		6A Rue du Foulon، Haguenau
+4882082	779236	Association Culturelle Islamique Mosquée El Fath		5 Rue Saint-Nicolas، Haguenau
+4888542	746869	Ingwiller Selimiye Camii		1 Rue du Rauschenbourg، Ingwiller

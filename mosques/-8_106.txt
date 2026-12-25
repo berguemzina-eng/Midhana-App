@@ -18,7 +18,7 @@
 -741978	10690219			
 -741894	10690131			
 -741891	10678261	Masjid Jami Al Istiqomah		
--741751	10689919			
+-741751	10689919	Masjid Kaum Agrabinta		
 -741575	10677704			
 -741330	10689934			
 -740940	10689811	Masjid Jami Al Hidayah		
@@ -39,20 +39,28 @@
 -738917	10685234	Masjid Jami Al Mukaromah		
 -738816	10679510			
 -738816	10682619			
+-735995	10641065	Masjid Jami Miftahul Ulum		Sukabumi
 -735597	10664666			
+-735402	10643886	Masjid Nurul Ikhsan		Sukabumi
 -734977	10660721	Masjid Jami Istikmal		
 -734933	10660989			
 -734882	10660367			
 -734787	10659847	Masjid Jami Al Ikhlas		
 -734560	10640308			
+-734525	10693384	Masjid Nurul Iman		Masjid Nurul Iman Kp Awilega Desa Bunisari Agrabinta، Cianjur
+-734464	10655667	mushola terminal baru		Sukabumi
+-734180	10656528	Masjid Jami at-Taqwa		Jalan Raya Surade، Sukabumi
 -733923	10640943			
+-733589	10656024	masjid SLBN surade		Sukabumi
+-733278	10643177	Masjid Jami Hunafa		Sukabumi
 -733274	10657450	Masjid Jami Asy Syifaa		
 -733259	10657696	Masjid Jami At Taqwa		
+-733039	10652020	Masjid Besar Kecamatan Ciracap		Jl. Raya Ciracap، Sukabumi
 -732755	10658322			
 -732592	10642053			
 -732262	10658244			
 -731845	10689187			
--731746	10683863			
+-731746	10683863	Masjid Besar Nurul Islam		
 -731662	10658560			
 -731603	10658797			
 -731336	10689875			
@@ -64,54 +72,85 @@
 -729938	10688417			
 -729221	10690304			
 -729035	10691203			
+-728957	10661814	Masjid Simpang Bungur		Jalan Cibarehong، Sukabumi
+-728854	10648936	Masjid Jami Cipeundeuy Girang		kp cipeundeuy، Sukabumi
 -728802	10689676			
+-728664	10664637	Masjid Al Ikhlas		Jalan Cilempung، Bojongsari
 -728441	10684137			
+-728148	10663967	Masjid Baetul Mutaqin		Jl. Curug Hilir، Sukabumi
 -728129	10662170	Masjid Jami Nurul Hidayah		
 -727975	10691013			
 -727967	10662249			
 -727460	10662391	SMAN 1 JAMPANGKULON - Mesjid		
 -727138	10662441			
 -727081	10683390			
+-726924	10693095	Masjid Al-Ikhlas		JL. Cidadap, RT. 03 / RW. 03, Cidadap، Sukabumi
+-726862	10698615	Masjid Cep Daman Huri		Pasirmuncang، Cianjur
+-726849	10665209	Masjid Asyifa		Jalan Pasir Kapau Tilkam، Sukabumi
 -726840	10683376	Masjid Al Jamii'ah		
 -726726	10683424			
 -726499	10697716			
 -726291	10683454	Masjid Jami As Salamah		
 -725940	10662523	Mesjid Yamp		Jl. Jampang Kulon، Sukabumi
 -725887	10683730			
+-724872	10662530	Masjid Jami An-Nur		Jampangkulon، Sukabumi
 -724571	10683537			
+-724177	10694788	Masjid AlhFatah Tembongsari		Jl. Cikuda، Sukabumi
 -724174	10683164			
+-722274	10680437	Masjid Jami Almubarokah Cicadas		Sukabumi
+-722193	10680153	Masjid Jami Al Muawanah		Sukabumi
+-722177	10696215	Masjid Sumur Agung		Sukabumi
+-722150	10679568	Masjid Jami Al Ikhsan Nagrak		Jalan Cibadak 20، Sukabumi Kabupaten
 -721878	10688486	Mesjid Agung Sagaranten		
+-721674	10693892	Masjid Cikadu		Jl. Sindangkerta 2، Sukabumi
+-721504	10693855	Masjid Nurul Iman		Sukabumi
 -721422	10688401			
 -721311	10690652			
+-721187	10691769	Masjid Babussalam Desa Cimenteng Kec.Curugkembar,Sukabumi		Sukabumi Kabupaten
 -721088	10688314			
 -721061	10688213			
+-721007	10645724	Mosque Desa Mandrajaya		Jl. Cibenda-Cikadal، Sukabumi
 -720937	10693305	Mesjid Agung Kec. Curugkembar		
 -720857	10683640			
 -720738	10688145	Mesjid SMKN 4 Kabupaten Sukabumi		
+-720573	10683115	Masjid Jami Al-Muawwanah		Sukabumi
 -719977	10683123			
+-719627	10688125	Masjid At Tawakal		Jalan Babakansima، Sukabumi Kabupaten
 -719557	10684463			
 -719346	10683391			
+-718850	10692085	Masjid Jami Al Falah Ciawitali		Masjid Al Falah Ciawitali Curugkembar، Cigembong
 -718650	10686862			
 -717139	10679542			
 -716649	10687762			
+-715671	10676009	Masjid Jami Al-Istiqomah		Bojong Haur-Pabuaran، Sukabumi
 -715438	10674993			
 -715026	10687829	Masjid Al Hajjah Al Misfaroh		
+-713299	10669470	Masjid Jami Al Muhajirin		Kp. Cimenyan، Sukabumi
 -712876	10687584			
+-712836	10671606	Mushollah Al Musafirin		Jalan Raya Lengkong
 -712571	10673996			
--710886	10687765			
+-710886	10687765	Masjid Agung Purabaya		
 -710810	10687915			
+-710628	10687984	Masjid JAMI AL HUDA		Sukabumi
 -710462	10675924	Masjid Raya Al Maksum		
+-710385	10693492	Masjid Jami Darul Huda		Jl. Nangerang-Cisewer، Sukabumi
+-710063	10688065	Masjid Al Ummah Purabaya Tengah		Purabaya، Sukabumi
 -709799	10688201			
 -709782	10688275	Muhsalla Al Firdaus		
 -709746	10676192	Masjid Jami Al Ikhlas		
+-708841	10658398	Masjid Ciawitali		Jl. Pelabuhan Ratu، Sukabumi
 -705918	10679787			
 -705713	10688563	Masjid Al Ikhlas		
 -705673	10680071	Masjid Besar Al Hurriyah		
 -705598	10687936	Masjid Al Hidayah		
+-705594	10688781	Masjid Jami Al Choeriyah		Kp. Caringin Jl. Bojong Lopang-Cimerang No.43187، Sukabumi
 -705587	10684039			
+-704366	10698141	Masjid Al Wasilah Citalun		Jl. Citalun، Cianjur
 -704315	10659094	Mushola kp bbkn baru		
 -704294	10659302	Masjid jami isaul fadih		
 -704292	10658964	Masjid jami bbkn baru		
+-704272	10694286	Masjid Al Furqon		Jl. Raya Nyalindung، Sukabumi
+-704259	10678963	Masjid Ad Dawah		JL. Cimaja, RT. 14 / RW. 4, Jampang Tengah، Sukabumi
 -704155	10659478	Masjid kw luwuk		
 -704117	10680451	Masjid Jami Shodiqul Amin		
 -704026	10658511	Masjid jami sabilul huda		
@@ -149,24 +188,33 @@
 -702352	10655971	Masjid Jami algofur		
 -702316	10655870	Mushola annur		
 -702314	10656191	mushola rc renghas		
+-702115	10654436	Masjid Nurul Iman		PLTU Jawa Barat 2، Sukabumi
 -702105	10656490	Mushola Al amal		kp cikiray RT 002 RW 004
 -702104	10656280	Masjid Jami Al ikhlas		jln raya Cidadap RT 001 RW 005
 -702091	10655727	Masjid Nurul huda		
 -702070	10655769	Masjid Nurul hidayah		
 -701956	10655825	Masjid Nurul falah		
 -701937	10655974	Mushola albarokah		
+-701909	10695367	Masjid Nurul Wahidin		Jalan Mekarsari, Kecamatan Nyalindung، Sukabumi
 -701784	10656634	Masjid al mansuryah		
 -701776	10656709			
 -701766	10656183	Masjid Jami nurhayatiah		
 -701690	10656520	Masjid jami attaufik		
 -701682	10656102	Mushola alikhlas		
 -701674	10656344	Mushola almumin		
+-701555	10695708	Masjid Jami Nurul Wahidin		Cireundeu mekarsari، Sukabumi
 -701497	10656354	Masjid Jami Nurul amal		
+-701482	10654221	Masjid Jami Albahri		kp Jl. Pelita - Cipatuguran, RT.02/RW.021 kelurahan، Sukabumi
 -701436	10657288	Masjid Al Ikhlas		
 -701429	10656989	Masjid Al Rahman		
 -701397	10656866			
 -701386	10656634	Masjid Jami Misbahul huda		
+-701299	10655714	masjid jami al hadi		Jl. Jayanti، Sukabumi
+-701105	10658096	Masjid Al Hidayah		Nasional3، Sukabumi
 -701091	10695414	Masjid Jami Ar Rohmah		
 -700625	10696652			
+-700579	10658764	Masjid Jami Nurul Huda Cisaat		NASIONAL3، Sukabumi
+-700448	10678992	Masjid Jami Panyindangan		Sukabumi
 -700123	10679757			
 -700111	10659859	Masjid Al-Ikhlas		Pelabuhanratu
+-700070	10680359	Masjid Jami' Al-Arsy		Jl. Pangleseran - Cibatu، Sukabumi

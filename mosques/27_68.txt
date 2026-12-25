@@ -1,9 +1,13 @@
 2705288	6821563	Dargah Allahabad Kandiaro		National Highway 5، Kandiaro
+2707163	6829571	جامعہ عربیہ انوار العلوم کنڈیارو		Kandiaro
 2708502	6831897	Madni Eid Gah Halani		National Highway 5، Halani
 2708579	6831799	Jamia Masjid Daar Ul Uloom Halani		Halani
+2709613	6854327	Jamia masjid changul malik		تعلقہ ٹھری میرواہ
+2709908	6842489	Masjid-e-Jamil Mehrabpur		Plot No. 26 Pak Colony New Town، Mehrabpur
 2714225	6836541	Mosque at Al Kabir Kanta		National Highway 5، Kotri Muhammad Kabir
 2714547	6836723			
 2714563	6836822	Mosque Ice Factory		National Highway 5، Kotri Muhammad Kabir
+2720729	6841587	Jamia Muhammadi Masjid Gillal Muhala		تعلقہ صوبھو دیرو
 2720984	6841193	Markazi Imam Bargah Darbar e Hussain Hingorja		Hingorja
 2724963	6852174	Jamia Mosque Gul Muhammad Jamro		
 2728862	6850798	Masjid Noor e Mustafa		Ranipur Riyast
@@ -21,17 +25,25 @@
 2749622	6875868			
 2751558	6876237	Tablikh Markaz		
 2751601	6876116	Masjid-e-Bilal		
+2752633	6875765	Jamia Masjid Almadina Khairpur Mirs Sind Pakistan		madina street، Khairpur
+2752823	6873026	Jamia Masjid Aqsa Muhallah Maitla Luqman		تعلقہ خیرپور
+2753327	6876670	Jamia Masjid Almadina Khairpur Mirs Sind Pakistan		madina street، Khairpur
+2753341	6821416	Bargah-e-Ruqia, Masjid and Madrasa Hussainiyan		تعلقہ لاڑکانہ
 2753606	6871388	Norani Masjid		National Highway 5، Khairpur Mirus
+2754258	6819649	Masjid Syed Ul Shuhada		Nazar Muhallah، Larkana
 2754433	6820484	Dargah Rahmatpur Sharif		Larkana
+2755023	6821276	Taj Masjid		Dari Rd، تعلقہ لاڑکانہ
 2755155	6821824	Khichi Imam Bargah & Eid Gah		Larkana Naudero Lakhi Highway، Larkana
 2755214	6820920	مسجد		لاڑکانہ
 2755387	6821886	Jaffri Imam Bargah Larkana		Larkana Naudero Lakhi Highway، Larkana
 2755401	6821398	Qamiya Jamia Mosque		Bunder Road، Larkana
 2755796	6821973	Madina Masjid		Naudero Road، Larkana
+2755958	6820835	Jamia Masjid Lahori Mohallah		Jammia Masjid Small Bazar Lahori Mohallah، Pakistan
 2756008	6822105	Bargah Qamar Bani Hashim		Naudero Road، Larkana
 2756050	6821765	Mujahid Masjid		Akil Road، Larkana
 2756050	6822021	Sultania Masjid		Akil Road، Larkana
 2756392	6822308	Jamia Mosque		Naudero Road، Larkana
+2756540	6821819	Hussaini Mosque		تعلقہ لاڑکانہ
 2758677	6800239	Gopang Masjid		
 2759466	6861886			
 2759852	6862824	Sibghatullah Shah Masjid		
@@ -40,13 +52,21 @@
 2761088	6861395	Waddi Masjid		
 2761145	6861506	Nandhi Masjid		
 2763376	6879411	"Lal Masjid Larik, Hadi Bukhsh Larik Village"		
+2764580	6893645	Historical Mosque Muhammad Bin Qasim Sukkur		تعلقہ روہڑی
+2764877	6883222	Jamia Masjid Doonhon Ibrahim Shah Doonhon Babarloi		تعلقہ خیرپور
+2766013	6885186	Masjid Al Farooq		نزد گھنٹہ گھر بیراج روڈ سکھر
 2767569	6835731	IMAM BARGAH SITE		Ratodero Road، NAUDERO
 2768611	6888613	Noorani Masjid		National Highway، Rohri
 2768663	6885067	مسجد فاطمة		Lab e Mehran Road، Sukkur
+2768908	6886126	Makrani Masjid Sukkur		Acher Gitti Mohalla, Nusrat Colony, Bunder Rd، تعلقہ سکھر شہر
 2768991	6886450	Masjid Allah Wali		Labe Mehran Road، Sukkur
 2769067	6886702	Jama Masjid		Labe Mehran Road، Sukkur
+2769078	6889278	Jamia Waiz Wali Masjid Sukkur		Shah Lateef Chowk Rohri، Rohri
+2769086	6889570	Mustafa Masjid		تعلقہ روہڑی
+2769168	6886811	Jamia Ghousiya Masjid Sukkur		Cloth Market Near March Bazar Sukkur، Sukkur
 2769221	6887206	Bab E Rehmat Masjid		Sarafa Bazar، Sukkur
 2769231	6886133	Sheikh Sheen Badshah Mosque		Cinema Road، Sukkur
+2769265	6886944	Qadri Jamia Masjid Thallah Sukkur		Baber Ki Bazar Thallah، تعلقہ سکھر شہر
 2769270	6885870	Hudda Masjid		Cinema Road، Sukkur
 2769417	6884659	Jama Masjid		High Ct Rd، Sukkur
 2769421	6886496	Masjid E Shuhda		Shaheed Gunj Road، Sukkur
@@ -56,20 +76,28 @@
 2769559	6887224	Makki Masjid		Queen's Road، Sukkur
 2769722	6888993	Hazrat Syed Sadar ud Din Shah Rizvi al Naqvi Mazar		Lansdowne Bridge Road، Sukkur
 2769729	6885310			
+2769737	6885850	Jamia masjid police line		تعلقہ سکھر شہر
+2769820	6885971	Jamma-E-Masjid Police line Sukkur		Sukkur
 2769893	6884589	Masjid Hussani		Military Road، Sukkur
 2769948	6884603	masjid hussani		Military Road، Sukkur
 2770204	6888039	Jamia Masjid Khatam Ul Anbiya		Masoom Shan Minar Road، Sukkur
 2770334	6884449	Public Mosque		Military Road، Sukkur
 2770484	6884091	Masjid Bait ul Mukaram		Behari Colony، Sukkur
+2770653	6888205	masjid hussaini masoomi sadat		تعلقہ سکھر شہر
 2770679	6884823	Mustfai masjid Micro Tower sukkur		Shikarpur Road، Sukkur
+2770774	6887801	جامعہ انیس المدارس سکھر		جامعہ انیس المدارس نزدشکارپورسوئیٹ پرانہ سکھر، Sukkur
 2770777	6882630	Township Masjid		Sukkur Township، Sukkur
 2770986	6883979	Jama Masjid Gulzar E Habib		Hamdard Cooperative Housing Society، Sukkur
 2771128	6883675	Masjid Akhuwat ul Islam		Friends Cooperative Housing Society، Sukkur
 2771285	6885464	Masjid Farooq		Golimar Area، Sukkur
 2771300	6884058	Jama Masjid Yousaf		Shikarpur Road، Sukkur
 2771309	6885382	Khadija Masjid		Golimar Area، Sukkur
+2772160	6882430	Qazi Masjid		Unit No. 2 Qazi Muhalla Noushahro feroze، Sukkur
 2772176	6882171	Masjid Al Hakeeem		Sindh Cooperative Housing Society، Sukkur
 2772577	6881986	Sukkur IBA University Masjid		IBA Sukkur، Sukkur
+2773443	6880001	Jamia Masjid Hussaini Arain		تعلقہ نیا سکھر
 2773628	6881998	Muslim Bin Aqeel		Sukkur Bypass link road، Sukkur
 2783690	6859159	Amroti Masjid		
+2785375	6884098	Masjid Hyder Shah Haqani Trust - Regtd. Rohri		Karbala Maidaan، Rohri
+2792463	6851052	Faizan e Madina Masjid Garhi Yasin		Garhi Yasin
 2795445	6864604	جامعہ مسجد پرانا صدر		

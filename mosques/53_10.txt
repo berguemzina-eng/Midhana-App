@@ -2,7 +2,9 @@
 5325429	1041979	Moschee		
 5333037	1044593	Deutsch libanesische Kulturgemeinschaft e.V.	مسجد المجتمع الثقافي اللبناني الألماني	Bundesstraße، Brietlingen
 5335670	1021102			Niedersachsenstraße، Winsen (Luhe)
+5336446	1021118	Muradiye-Moschee		Bleiche 10، Winsen (Luhe)
 5337385	1054984	DITIB		Hamburger Straße، Lauenburg/Elbe
+5342148	1002537	Xhamia e Gjelbër - Seevetal		Mattenmoorstraße 2، Seevetal
 5343703	1037247	Ebu Bekir Camii		Berliner Straße، Geesthacht
 5347793	1000468	Gebets- und Waschhaus		
 5348534	1001808	Islamische Gemeinde Kirchdorf		
@@ -15,20 +17,33 @@
 5354298	1020111	Islamische Gemeinde Glinde		
 5354603	1008629	IKC der Bosniaken Hamburg		Horner Brückenweg، Hamburg
 5354880	1001328	Islamischer Verein Tawba		
+5354907	1002639	Al-Irschad Moschee		Frankenstraße 29، Hamburg
 5354964	1006575	Rayyan Moschee	مسجد الريان	Eiffestraße، Hamburg
+5354975	1002368	Masjid Rahma مسجد الرحمة		Wandalenweg 14-20، Hamburg
+5355023	1010053	Uludag Camii		Stegerwald Ring، Hamburg
 5355215	1005367	Türkisch-Islamische Gemeinde		Borstelmannsweg، Hamburg
+5355283	1001525	Bangladesh Islamic Center		Adenauerallee 32، Hamburg
+5355354	1001348	Islamisches Kulturzentrum Köln		Kreuzweg 14، Hamburg
+5355399	1001505	Islamic Center Hamburg		Kleiner Pulverteich 19، Hamburg
 5355424	1001656	Centrum Moschee		Böckmannstraße، Hamburg
+5355438	1003225	جمعية المغاربة بهامبورغ - مسجد الإمام مالك		Borgfelder Straße 34، Hamburg
 5355501	1001465	Vahdet Moschee		
 5355503	1001419	Pak-Alem Moschee		
 5355556	1000737	MuhajJirien Moschee - Der islamische Bund e.v.		Kirchenallee، Hamburg
 5355628	1008121	Al-Nour-Moschee		Sievekingsallee، Hamburg
+5355694	1001944	Al-Quds Mosque Hamburg		Hamburg
+5357170	1013535	Haymana Moschee		Rodigallee 303، Hamburg
 5357466	1000858	Imam-Ali-Moschee	مسجد الإمام علي	Schöne Aussicht، Hamburg
 5357498	1008376	Belal-Moschee		Efftingestraße، Hamburg
 5357910	1003895	Ali Paşa Camii		Hamburger Straße، Hamburg
 5358598	1005088	Selimiye Camii Moschee		Bramfelder Straße
 5358749	1006393	Nasr-ul-Faida-Moschee		
+5358940	1013247	Islamische Gemeinde Jenfeld e.V - Kuba Moschee		Tonndorfer Hauptstraße 132، Hamburg
 5359627	1004368	Assahaba Moschee	مسجد الصحابة	Fuhlsbüttler Straße، Hamburg
+5361016	1005470	Steilshoop Moschee/Camii		Schreyerring 11، Hamburg
+5361066	1006014	Tawheed Moschee		Schreyerring 51، Hamburg
 5362981	1069186	DİTİB-Moschee Mölln		
+5363332	1000472	Mosque		Terminal 1، Hamburg
 5367509	1024249	Ditib		Woldenhorn، Ahrensburg
 5379707	1013811	Bait-ul-Baseer Moschee	بيت البصير	Wakendorfer Straße، Nahe
 5380713	1038621	Mevlana Moschee Bad Oldesloe		
@@ -36,6 +51,7 @@
 5384820	1067948	Bait-ul-Afiyat Moschee		Kaninchenborn، Lübeck
 5386302	1068788	Yeni Cami		
 5386674	1069012	Türkisch Deutsches Kulturzentrum DITIB Lübeck e. V.		
+5386683	1068268	Al-Amanah Moschee		Braunstraße 11، Lübeck
 5387257	1067552	Fatih Moschee		
 5390382	1080448	Kücknitz Moschee		Bäckereistraße
 5393281	1030712	DITIB Türkisch Islamische Kultur Verein e.V.		

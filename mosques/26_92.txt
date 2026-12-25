@@ -1,6 +1,58 @@
 2600487	9285260			
+2601816	9285704	Gopal Nagar Masjid		Hojai
+2602006	9286329	Danki Gaon Tayyab masjid		Hojai
+2602066	9286011	Daulat Masjid		Gopal Nagar Road، Hojai
+2605618	9262393	Singimari Bazar Mosque		Kampur Rd، Kampur
+2606878	9289932	Nilbagan Bazar Jame Masjid		Doboka
+2610864	9286699	Nahargaon Masjid		Doboka
+2611112	9216948	Kakikuchi Jama Masjid		Mayong
+2611271	9286736	Imambari Masjid		Diphu Road، Doboka
+2611331	9286455	Doboka Bodo Masjid		Doboka
+2611400	9285365	Binnakandi Block Masjid		Doboka
+2611526	9285902	Chowdhury Nagar Jame Masjid		College Rd، Doboka
+2611848	9288889	Kacharipara Masjid		Doboka
+2612162	9285880	Gastola Masjid		NH 36، Doboka
+2612204	9220356	Indira Nagar Jame Masjid		Kabarasthan Rd، Mayong
+2615849	9264130	Ghilani Jame Masjid		Burhapatia Gaon Rd، Kampur
+2619764	9237337	Telahi Belpukhuri Jame Masjid		Marigaon
+2620122	9238761	Janpar Masjid		Marigaon
+2623034	9211252	Buraburi Ahmadiyya Jame Masjid		Mayong
 2623062	9252217	Raha Mosque		
+2625311	9235511	Town Masjid		Marigaon
+2630159	9236208	Shahi Suleman jama masjid		lengribori \n، Bhuragaon
+2634036	9268725	Fauzdaripatty Masjid		Nagaon
+2634321	9271073	Dimoruguri Bhutaiati Jamme Masjid		Unnamed Road، Nagaon
+2634446	9268653	Daccapatty Jame Masjid		Nagaon
+2634645	9268630	Mandhan Saikia Jame Masjid		Saikia market، Nagaon
+2634705	9270434	Panigaon Kachalukhowa Jame Masjid		panigaon kachalukhowa، Nagaon
+2634935	9267802	Nagaria Patty Jame Masjid		Nagaria Patty, South Haibargaon, L.N.B. Road, Nagaon - Morigaon Rd، Nagaon
+2636592	9278603	Puranigudam Jame Masjid		Assam Trunk Rd، Samaguri
+2637366	9262982	Bhakatgaon Mazar Masjid		Nagaon
+2637570	9263767	Chamragudam Masjid		Shillonagni Chamragudam, Jama Masjid, Singari Juria Raod، Nagaon
+2642473	9274165	Fakali Eidgah Masjid		Rupahi Town، Nagaon
+2643120	9274418	Pam Kalia Dinga Jama Masjid		Maheripar، Rupahi
+2643816	9203076	Mangaldai Boro Masjid		Mangaldoi
+2644564	9283540	Barma Bazar Jame Masjid		Samaguri
+2644606	9274133	Saidaria Jame Masjid		Saidaria، Rupahi
+2646184	9260368	Kandhulimari Markaz Masjid		Dhing
+2647909	9269032	Pam Kalia Dinga Jama Masjid		Maheripar، Rupahi
+2651944	9213837	Nagajani Masjid Kharupetia Darrang		Dalgaon
+2652848	9214931	Hospital Road Town Masjid		SH13, Udalguri, Kharupetia - Udalguri Rd، Dalgaon
 2655216	9219909	Sahinagar Jaame Masjid		Dalgaon Sahinagar street
 2655246	9219924	Bulbulnagar mosque		Dalgaon Sahinagar street
 2655337	9219895	Sahinagar Mosque		Dalgaon Sahinagar street
+2661259	9210669	Mousita Juma Masjid		Dalgaon (Pt)
+2662795	9278886	Jama Masjid, Tezpur		Tezpur
+2663330	9280000	Jama Masjid, Tezpur		Tezpur
 2664025	9281247	Gotlong Eidgah Moidan		
+2664211	9216637	Alisinga Jama Masjid		Alisinga Gaon, P.O.- Lalpul Bazar, Dist.- Darrang, Assam, PIN.- 784514, Alisinga
+2664757	9280844	Gotlong Bara Masjid		Gotlong, Kaliabhomora, TEZPUR, Sonitpur، Tezpur
+2664844	9280305	Gotlong Bara Masjid		Gotlong, Kaliabhomora, TEZPUR, Sonitpur، Tezpur
+2665120	9278569	Gotlong Bara Masjid		Gotlong, Kaliabhomora, TEZPUR, Sonitpur، Tezpur
+2665682	9212698	Bakultala Jama Masjid		Udalguri
+2666068	9284747	Uriamguri Masjid		Chataichapori، Tezpur
+2666537	9285014	Uriamguri Masjid		Chataichapori، Tezpur
+2670187	9282915	Uriamguri Masjid		Chataichapori، Tezpur
+2671894	9277695	Goroimari Masjid		Near, Air Force Rd، Tezpur
+2678077	9293369	Bakula Masjid		Sonitpur district
+2682500	9277364	Balipara Masjid		Balipara-Old Missamari Rd، Chariduar

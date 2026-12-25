@@ -1,45 +1,84 @@
+400124	9649015	Masjid Besar Lamie		Darul Makmur
+406181	9623954	Masjid Nurul Ikhlas Langkak		Nagan Raya
+408490	9627188	Masjid Jami Baitul Taqwa		Jalan Lintas Barat Sumatera، Kecamatan Kuala
+409480	9620858	Masjid Baiturrahim Gampong Suak Puntong		Kuala Pesisir
 411830	9629222	Masjid Besar Baiturahim Simpangpeut		
+412679	9617808	Masjid Nurul Hidayah		Meureubo
+413420	9613086	Masjid Baitul Hikmah Gampong Pasar Aceh		Jalan Letnan Razali No.13، Aceh Barat
 413600	9616825			
+413657	9630195	Gudang Buloh Mosque		Kuala
 413684	9617931			
+413723	9612971	Masjid Nurul Huda		Jl. Teuku Umar Jl. Tgk Chik Ditiro، Aceh Barat
 413996	9616193	Masjid At Taqwa		
 414005	9617010			
+414102	9612764	Masjid Al-Mabrur		Jl. Teuku Umar، Aceh Barat
+414634	9612298	Masjid al Muttaqin		Meulaboh
 414674	9619837	Masjid Nurul Ilmi		
-414934	9612722			
+414934	9612722	Masjid Baiturrahim		
+415076	9613371	Masjid Agung Meulaboh		Meulaboh
 415086	9612699			
 415166	9613363	Masjid An-Nuur		
 415297	9613259	Masjid Sunnah An-Nuur		
+415382	9614167	Masjid Nurul Mukminin Gampong Pasi Pinang		Meulaboh
 415416	9613088	Masjid Labu		
+415636	9613286	Masjid Jabir Al-Ka'Biy		Jl. Sentosa، Aceh Barat
 415756	9614003	Mesjid Gp. Darat		
 415868	9612474	Masjid Agung Meulaboh		
+415892	9612613	Masjid Raya Meulaboh		Jalan Aceh Barat-Kota Meulaboh، Meulaboh
+415985	9612532	Yayasan Masjid Baitul Makmur Meulaboh		JL. Imam Bonjol, Meulaboh, Banda Aceh، Aceh Barat
+416070	9612444	Masjid at-Taqwa		Meulaboh
 416574	9611987	Masjid Asyura		
-417100	9632152			
+416636	9613237	Masjid Al-Isra		Jl. SM Raja, Desa Gampa، Meulaboh
+417100	9632152	Masjid Giok Agung		
 417164	9611307	mesjid		
+417605	9630648	Masjid Jami' Syuhada Lueng Baro		Jl. Meulaboh - Beutong Ateuh، Suka Makmue
+418680	9613963	Masjid Leuhan		Aceh Barat
+420101	9603278	Masjid Teuku Umar		Samatiga
 422636	9606655	Masjid Baitul Izzah		
 423058	9630630	Mesjid baburayyan		
 423458	9607562	istiqamah		
+424627	9632578	Masjid Muhajirin Kuba		Jl. Meulaboh - Beutong Ateuh، Nagan Raya
+426419	9634853	Masjid Al Ikhlas		Keude Linteung، Seunagan Timur
 426824	9640420			
+437568	9675854	Masjid Raya Pancasila		Aceh Tengah
+438460	9605899	Masjid Nurul Ula		Woyla
 443710	9618563	Masjid Gampong Baro Paya		Meulaboh - Tutut، Aceh Barat
 445823	9651826			
+445951	9688370	Masjid Malik Ishak		Linge
 446153	9651358			
-461439	9681344			
+456953	9681418	Masjid Ar-Raudah		Takengon
+459468	9681738	Masjid Istiqamah simpang kelaping		Sp Kelaping Toa، Takengon
+460081	9689370	Masjid Baiturrahim		Jl. Takengon - Bintang، Lut Tawar
+460871	9674677	Masjid Nurul Iman		Silih Nara
+461439	9681344	Masjid Al Munawwarah Uning		
 461727	9685033	Masjid At Taqwa		
-461780	9684598			
+461780	9684598	Masjid Jami al-Jihad		
 461787	9684782	Meunasah Padang		
 461865	9684602			
 462093	9684857			
 462097	9684680	Mesjid Raya		
 462102	9672360			
 462103	9684679	Masjid Agung Ruhama Kota Takengon		
-462201	9682901			
+462201	9682901	Masjid Ridwan Saril		
+462282	9683862	Masjid Al Hasanah		Jalan Commodore Jl. Yos Sudarso، Aceh Tengah
 462320	9673345			
 462352	9684135			
-462357	9672218			
+462357	9672218	Masjid Raya Babul Jannah		
 462402	9685294			
 462466	9674784			
-462796	9684532			
-462965	9672576			
+462618	9680553	Masjid Rahmatullah		Kampung Blang Gele، Takengon
+462796	9684532	Masjid Babussalam Kemili		
+462797	9684335	Masjid Musyahadah		Takengon
+462965	9672576	Masjid Babutthayyibah		
+462967	9683463	Masjid Baitul Iman		Aceh Tengah
+463259	9685200	Masjid Al Amiin		Jln.Lintang، Takengon
+463294	9684261	Masjid Simpang Empat		Simpang Empat, Bebesen، Aceh Tengah
+463491	9683813	masjid Quba bebesen		Bebesen، Takengon
 463627	9674064			
+463907	9685014	Masjid Al-Abrar		Aceh Tengah
+463911	9685587	Masjid Adz Dzikra		Jl. Putri Pukes، Aceh Tengah
 464312	9673380			
+464416	9684122	Masjid Gunung Teritit,Bener Meriah		Jl.Teritit-Simpang Tiga، Takengon
 465136	9683194			
 465157	9674200			
 466209	9674639			
@@ -48,10 +87,10 @@
 466625	9674083			
 467311	9674457			
 467960	9681694			
-468382	9684507			
-468723	9683441			
+468382	9684507	Masjid Mardhatillah		
+468723	9683441	Masjid Jami Al-Munawarah		
 468775	9681068			
-468831	9685411			
+468831	9685411	Masjid Gunung Teritit,Bener Meriah		
 469165	9679182			
 470223	9678407			
 470370	9679734			
@@ -73,15 +112,19 @@
 473031	9681170			
 474092	9678279			
 474872	9691051			
+475346	9691197	MASJID Al FALAH KECAMATAN BANDAR KAB BENER MERIAH		Janarata, Bandar, Bener Meriah، Bener Meriah
 475373	9691399			
 475534	9691151			
-475886	9676500			
+475886	9676500	Masjid Nurul Iman		
 476362	9672985			
 476722	9673257			
 478388	9673751			
 478669	9673758			
-480776	9673788			
-481715	9673792			
+480776	9673788	Babunnashihin Mosque		
+481715	9673792	Masjid Besar Babussalam		
 481773	9691350	Masjid Baiturrahim		
 483677	9674277	Mesjid Ubudiyah		"Km. 60 Kedai, Rime Raya, (Jl. Bener Meriah - Takengon), Bener Meriah, Aceh, Ind
-485987	9674547			
+484343	9612685	Masjid Syuhada		Pidie
+484789	9613162	Masjid Leupu		Geumpang
+485987	9674547	Masjid Ridha		
+496938	9693694	Masjid Dayah Teuku Abdul Jalil		Nisam Antara، Kecamatan Nisam Antara

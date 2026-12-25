@@ -1,6 +1,10 @@
 1702255	7700312	Astana-E-Quadeeri		
 1703920	7725202	Masjid-e-madina Siddipet Kodla		
+1704534	7779620	Mallepally Mosque		Mallepally، Doma
+1705876	7796464	Masjid E Zehra		Veerannapet، Kondurg
+1706227	7791756	Masjid E Qutub Shahi		Mujahidpur, Kalakacherla، Mujahidpur
 1706251	7795473	JAMIA MASJID ABDULLAH SALEH		
+1707145	7764970	Parsapur Masjid		Kodangal
 1710791	7762340			kodangal
 1710908	7762017	Masjid-e-Ibrahimiya		
 1711734	7708524	Madina Masjid		
@@ -12,10 +16,16 @@
 1719179	7735832	Markaz Masjid E Mahmood Madina Nagar Mominpura Kurgunta City		
 1719336	7715597	Kala Masjid		
 1719420	7715663	Masjid-e-moghal Shia Isna Ashari		
+1724755	7757716	Old Tandur Mosque		Tandur
+1725313	7758465	Tandur Madina Masjid		Tandur
 1725597	7758109	Mushadh Darga		
+1725676	7758632	Quraish Masjid		Ghanapurward، Tandur
+1726371	7758586	Tandur Madina Masjid		Tandur
+1726570	7758714	Makka Masjid		Tandur
 1727332	7723345	Zamiya Masjid		
 1729059	7737601	Madina Masjid Nidgunda		
 1730180	7722891	Jamia Masjid		
+1733675	7790734	Jama Masjid Vikarabad		no 4, 7-56 H، Vikarabad
 1734215	7788750	Masjid-a- Ayesha		
 1741307	7799213	Mosque		
 1744396	7743511	Madina Masjid		
@@ -25,9 +35,14 @@
 1747032	7742939	Mecca Masjid		
 1751844	7717843	Jamia Masjid		
 1757172	7705495	Masjis E Mazhar		Kalmuda
+1760164	7771345	Jama Masjid Kohir		Kohir
 1761325	7768331			
+1761591	7795419	Al Madina Masjid		NH9 Road، Sadasivpet
 1761767	7749862	Mosque		
 1762958	7738477	Jamia Masjid		
+1766600	7770824	Masjid Arfaat Digwal		Kohir
+1767440	7761235	Masjid e firdous		Zahirabad
+1767640	7761779	Moosa Mosque		Zahirabad
 1768301	7760327	Hari Masjid		
 1770680	7741116	Eidga Masjid		
 1770901	7741652	Jamia Masjid		
@@ -39,8 +54,10 @@
 1775701	7773676	Mosque		
 1776350	7717854	Jamia Masjid		
 1777179	7713062	Jamia Masjid		
+1777280	7712746	Noor Khan Masjid		Road Number 19، Homnabad
 1777329	7713429	Madina Masjid		
 1778568	7719608	Jamia Masjid		
+1779534	7793058	Manthoor Mosque		Hunnapur، Pulkal
 1779770	7704401	Hussaini Masjid		
 1780238	7701465	Madina Masjid		
 1780892	7762686			
@@ -56,6 +73,7 @@
 1789349	7754659	Peer Pasha Alvi dargah		
 1789390	7750776	Bilal Masjid		
 1789416	7754698	Shaik Noor Samdani dargah		
+1789440	7701275	Masjid e Mohammadia		Block #02 ,Panchayat Road ,Kitta، Basavakalyan
 1789491	7750537			
 1790049	7753466	Hazrat Bande Ali Shah dargah		
 1790262	7753798	Hazrat Khwaja Abul Faiz dargah		
@@ -65,11 +83,13 @@
 1791119	7753643	Hazrat Syed Shah Badruddin Habeebullah Qadri dargah		
 1791456	7751877	Masjid - e - Eilahi		
 1791459	7752817	Hazrat Noor Badsha Qadri Rahmatullah dargah		
+1791486	7753039	Mahmood Gawaan Masjid and Madarsa		Fort Rd، Bidar
 1791515	7756124			
 1791539	7752463	Osmaniyah Masjid		
 1791739	7750090	Kunjenasheen Junaidi Al Baghdadi dargah		
 1791748	7752336	Masjid E Omar Farooq		
 1791821	7752554	Hazrat Multani Pasha Rahmatullah dargah		
+1792033	7753145	Masjid E Muzaffar Hussaini and Darul Uloom Jamia Islamia		Bidar
 1792082	7752806	Solah Khamba Masjid		
 1792343	7750647	Eidgah		
 1792747	7749521	Hazrat Dada Peer dargah		

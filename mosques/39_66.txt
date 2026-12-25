@@ -117,6 +117,7 @@
 3966069	6697762	Maddohi majmuasi		Chorraha Street
 3966069	6698006	Bibi Xonim masjidi		
 3966117	6699739	Qo'shboqqolli jom`e masjidi		
+3966129	6697549	Hodja Zudmurad Mosque		Charaga street، Samarqand
 3966142	6697413	Xo'ja Zudmurod jom`e masjidi		
 3966159	6697905	Tahoratxona		
 3966161	6697870	Asr Havasi majmuasi		
@@ -144,6 +145,7 @@
 3970461	6692120	МЕЧЕТЬ		
 3970917	6665243	Nuril Islom jom'e masjidi		
 3970919	6665229	jom'e masjid		
+3970987	6696476	Tamerlan Mosque		
 3971029	6673688	jom'e masjid		
 3971445	6676585	jom'e masjid		
 3973009	6660533	jom'e masjid		

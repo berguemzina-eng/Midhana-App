@@ -1,52 +1,103 @@
-367231	10099316			
+366667	10098334	Masjid Taman Padu Permai		Jalan PP 2/5، Sungai Besar
+366703	10099405	Surau Assyakirin Taman Setia Jaya		Taman Setia Jaya، Sungai Besar
+367000	10098665	Surau taman berkat		Sungai Besar
+367231	10099316	Masjid Sg Besar		
+367252	10098399	Surau Al Hijriah		Surau Al Hijriah Kampung Hala Cara Baru,Sungai Panjang، Sungai Besar
+367398	10098315	Masjid Muhammadiah Kampung Panchang Bedena		Batu 4 Kampung Panchang Bedena، Sungai Besar
+367429	10097478	Surau Ulumuddin		Jalan Surau، Sungai Besar
+367441	10099986	Surau At Tarbiatul Islamiah		Jalan Parit 1 Timur، Sungai Besar
+367472	10099055	Masjid Kristal Terengganu		Sungai Besar
 368083	10098926	Masjid Makmuriah		
+368126	10097346	Surau Nurul Huda		Jalan Panchang Bedena، Sungai Besar
 368372	10098005	Surau Dakwatul Ubudiah Batu 16 Sungai Lias		
+368633	10099678	Surau Muhammadiah Parit 2 Timur		Sungai Besar
+369620	10095950	Masjid Lama		Jalan Kuala Selangor Lama، Sungai Besar
 369874	10096356	Masjid Muhammadiah		Sungai Besar
 370471	10096199			
+371144	10099678	Surau Parit 3½ Timur		Sungai Besar
+371897	10099339	Masjid Makmuriah Pekan Sungai Besar - RASMI		Jalan Parit Satu، Sungai Besar
+372284	10097724	Masjid Ijtuma'ie Kg Tebuk Pulai, Sabak Bernam		Kg. Tebuk Pulai
 372781	10096485	Surau Al Taufik		
+373223	10093933	Masjid Kg Sekendi, Sabak Bernam		Sungai Besar
+373354	10092029	Surau Iskandariah		Unnamed Road، Sabak
 373594	10097019	Surau Hidayatul Musolli		Sabak Bernam
 373767	10095643	Masjid An-Naim		Sabak Bernam
+374530	10091238	Surau Ilmiah		Jalan Surau Ilmiah، Sabak
 374607	10097590	Surau Ar-Rahmaniah		
 375281	10095582	Masjid At-Takwa Batu 38		Sabak Bernam
 375405	10090546	Surau		
 375469	10098073	Surau Raudhatul Jannah		
+375555	10091362	Surau Jamaliah		Jalan Sungai Air Tawar، Bagan Nakhoda Omar
 375872	10092357	Masjid Al-Fitrah		Sabak Bernam
-376016	10097932			
+375913	10096311	Surau Shahrumiah Batu 39		Jalan Bagan Terap، Sabak Bernam
+376016	10097932	Surau Al-Muhibah		
+376536	10097246	Surau Sabakiah Batu 40		1, Jalan TR 2، Sabak Bernam
 376646	10098113	Surau		
-377062	10098507			
+376664	10098386	Surau Ismailiah		Sabak Bernam
+377062	10098507	Masjid Jamek Sultan Hishamuddin		
+377081	10099486	Surau Haruniyyah		Sabak Bernam
 377171	10098042	Masjid Kampung Kota		Jalan Kampung Kota، Hutan Melintang
+377525	10093181	Masjid Annaim		Sabak
 377779	10088230	Masjid Ubudiah		
 377970	10090886	Masjid Al-Islakhiah		Sabak Bernam
+378762	10097621	Masjid Kampung Sungai Keli		Kampung Sungai Keli، Sabak Bernam
 378766	10095597			
+379050	10099368	Surau Wataniyyah,Jalan Ferry,Sabak Bernam		Jalan Ferry، Sabak Bernam
 379197	10097617	Masjid Kampung Sungai Keli		Jalan Kampung Kota، Hutan Melintang
-379350	10085176			
+379350	10085176	Masjid Teluk Rhu		
 379629	10082925			
 380199	10082580	Surau		
 380260	10091880	Masjid Kampung Tebuk Mufrad		
+380267	10083453	Masjid Ar Rahman Sg Apong		Jln Parit Hj Hassan, Sg Apong، Bagan Nakhoda Omar
+380813	10083643	Masjid al ma'ruffiah kampung parit baru		Bagan Nakhoda Omar
+380904	10088164	Masjid Tebuk Sultan		Selatan, Jalan Sultan, Kampung Sungai Tengar، Sungai Air Tawar
 380998	10082959	Surau		
 381086	10098257	Masjid Kampung Teluk Buloh		Jalan Kampung Kota، Hutan Melintang
 381222	10081510			
 381410	10099768	Masjid Kampung Seri Perkasa		Jalan Sungai Samak، Hutan Melintang
-381670	10084427			
+381663	10083922	Masjid ILDAS, Sabak Bernam		Bagan Nakhoda Omar
+381670	10084427	Masjid Al-Ma'arufiah		
+381712	10083112	Masjid Al Fitrah Kampung Banting		Jalan Masjid Kampung Banting، Bagan Nakhoda Omar
+381893	10098239	Masjid Kg.Teluk Buloh,Hutan Melintang,Perak		Hutan Melintang
+381963	10083552	Masjid al ma'ruffiah kampung parit baru		Bagan Nakhoda Omar
+382436	10086015	Surau Nurul Huda,Tbk Sirang		Sungai Tengar
 382447	10087414	Surau		
+382474	10085824	Masjid Maasumiah		Jalan Sungai Tengar، Bagan Nakhoda Omar
 382507	10085899	Masjid Kampung Sungai Tengar		
 382913	10081948			
 384308	10089689	Masjid Ar-Rahmaniah		
+386753	10086120	Masjid At-Taqwa		Parit 9 Baroh, Kampung, Parit 9، Sungai Sumun
+387140	10086711	Masjid Al-Maaruf		parit 11, batu 16، Sungai Sumun
 387569	10093344	Masjid Jamek Pekan Hutan Melintang		Jalan Hutan Melintang، Hutan Melintang
-387862	10084508			
+387862	10084508	Masjid Parit 5		
+388846	10091459	Surau An-Nur Parit 25		Parit 25، Hutan Melintang
 388946	10077263	Masjid Sungai Haji Muhammad		Selekoh
 388948	10089707	Masjid Ubudiah		Hutan Melintang
 388986	10081847	Masjid Al-Aziziah		Jalan Bagan Datuk، Selekoh
+388988	10086718	Masjid Al-Falah		Batu 16, Jalan Simpang Empat - Bagan Datuk، Hutan Melintang
+389210	10076054	Surau al Khairiah Tebuk Che Agus		Rungkup
+389255	10077465	Masjid Al-Wastiah Kampung Sungai Haji Muhammad		Rungkup
+389387	10093684	Masjid Kampung Sungai Keli		Kampung Sungai Keli، Hutan Melintang
 389515	10079073	Masjid Ahmadiah		Selekoh
+389550	10093947	Surau Simpang Empat		Jln Kuala Selangor - Teluk Intan، Hutan Melintang
+389574	10093851	masjid kg sungai manila		Hutan Melintang
 389577	10092975	Masjid Al-Aula		Hutan Melintang
+389678	10093823	Masjid At-Taqwa		Parut 11 Baruh Batu 14، Hutan Melintang
 390631	10071846	Masjid Idris Shah II		Selekoh
 390647	10077377	Masjid Al-Khairiah		Jalan Bagan Datuk، Selekoh
+390738	10071628	Masjid Sungai Tiang Baroh		Rungkup
 390934	10094247	Masjid Aziziah		Hutan Melintang
 393213	10071496	Surau		
+393345	10077808	Masjid al-Khairi		Simpang Tiga، Bagan Datuk
+393693	10095982	Masjid Al-Ghazali		Jalan، Teluk Baru
 393839	10071348	Masjid Ar-Rahmaniah		Jalan Hutan Melintang، Selekoh
+394291	10074165	Masjid Al-Falah Kg Sg Nipah Darat		A128، Rungkup
+394873	10073186	Masjid Jamek Jawi Sungai Balai Darat		Sungai Balai Darat,، Bagan Datuk
 394940	10071355	Surau Teluk Intan		Jalan Rungkup، Selekoh
 395197	10086731	Madrasah Al-Khairiah		Sungai Sumun
+395231	10073195	Masjid Jamek Jawi Sungai Balai Darat		Sungai Balai Darat,، Bagan Datuk
 395431	10081043	Masjid Al-Khairiah Wataniah		Bagan Datuk
+395770	10097176	Surau Ubudiah Taman Desa Aman Teluk Intan Perak - Sutdatip		Jalan Desa Aman 11، Teluk Intan
 395890	10073191			
 395925	10076511	Masjid Matang Kunda		Bagan Datuk
 396092	10071127	Masjid At-Tahiriah		Bagan Datuk
@@ -57,6 +108,9 @@
 398131	10071828	Masjid Ismailiah		Jalan Hutan Melintang، Bagan Datuk
 398132	10087531	Masjid Nurul Jama'iyah		Kota Setia
 398174	10074140	Masjid Abbasiah		Bagan Datuk
-399006	10078701			
+398765	10099086	Masjid Jamek Kampung Batak Rabit		58، Teluk Intan
+399006	10078701	Masjid Al-Aziziah		
+399298	10091098	Masjid Kampung Sungai Rubana, Teluk Intan		Sungai Durian
 399382	10078852	Masjid Tuminah Hamidi		
+399664	10099127	Surau Al-Muddhasir		Lorong 5، Teluk Intan
 399956	10097962	Masjid Ubudiah		Teluk Intan

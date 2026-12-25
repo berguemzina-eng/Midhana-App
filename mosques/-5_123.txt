@@ -3,6 +3,7 @@
 -478318	12316984	Masjid Lasora		
 -478177	12317721	Masjid At-Taufik		
 -477825	12317413	Masjid Nur Amal		
+-477449	12317664	Masjid At-Tawwab		Buton Utara
 -475926	12317659	Mesjid Al Muhadjirin		
 -474636	12317631			
 -472032	12319942	mesjid		
@@ -10,5 +11,6 @@
 -468436	12303468			
 -466797	12306483	Mesjid		
 -465561	12304590	Mushallah		
+-465357	12305622	Masjid Nurul Iman Marga Karya		Marga Karya, Kulisusu Barat, Buton Utara، Loea
 -423965	12305899			
 -422735	12303942			

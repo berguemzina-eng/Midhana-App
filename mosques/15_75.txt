@@ -7,6 +7,7 @@
 1512670	7547084	Jamia Masjid		
 1512884	7547034	Noorani Masjid (ahle Sunnatul Jamat)		
 1513040	7547007	Siddique Masjid		
+1513335	7547044	Jumma Masjid		SH 6، Shirhatti
 1517586	7519102	Jamiya Masjid		
 1520367	7588311	Jamiya Masjid		
 1520676	7529981	Aminiya Masjid		
@@ -14,24 +15,38 @@
 1527973	7552175	Jamiya Masjid		
 1529705	7577241	Jumma Masjid		
 1532526	7511404	Masjid E Quba		
+1532527	7512265	Ajmer Nagar Masjid		Nekar Nagar Main Road, Old Hubli، Hubballi
 1532645	7513737	Abubakar Siddiq Masjid		
 1532717	7512726	Noorani Masjid		
+1532921	7512874	Bilal Masjid Tipu Nagar		Tipu Nagar Nekar, Nagar Road, Old Hubli، Hubballi
 1533190	7512647	Sadashiva Nagar Masjid		
+1533217	7512878	Maheboob Nagar Masjid		Mavanur Road, Nava Ayodhya Nagar, Old Hubli، Hubballi
 1533406	7513107	Jumma Masjid		
 1533506	7514269	Qadriya Masjid Pendar Galli Bankapur Chowk		
 1533572	7513455	Bilal Masjid		
+1533621	7513271	Mastan Sofa Mosque		Kolekar Plot، Hubballi
 1533648	7510564	Abubakar Masjid		
 1533675	7510794	Al_mehraj Masjid		
+1533687	7514446	Gausiya Masjid		Durgad Bail, New Hubli، Hubballi
 1533817	7512772	Madina Masjid		
 1533846	7510858	Noraani Masjid		
+1533870	7512994	Asar Masjid		Islampur Rd، Hubballi
 1533948	7515492	Masjid-e-Nimra		
 1533990	7511128	Madina Masjid		
+1534164	7515472	Masjid E Abrar		Abrar Nagar, Priyadarshini Colony, Mantur Road, Krupa، Hubballi
 1534213	7513022	Masjid E Umar		
+1534298	7513962	Mulla Bada Masjid		Aralikatti Oni, Mulla Oni, Herepet، Hubballi
+1534324	7514476	Shah Masjid		Gavali Gali، Hubballi
+1534353	7514714	MAkandar Galli masjid		4589, Shettar Oni، Hubballi
 1534370	7514584	Jama Masjid		
+1534371	7515696	Masjid Aboobakar		Hubballi
 1534387	7513818	Mecca Masjid		
 1534473	7514120	Noorani Masjid		
 1534552	7510779	Madani Masjid		
 1534571	7515014	Madani Masjid		
+1534696	7515837	Masjid E Abuhuraira		Byali plot, 4th cross, Mantur Rd، Hubballi
+1534746	7514696	Badi Masjid		Shettar Oni، Hubballi
+1534814	7514525	Anjumane Islam Masjid		Anjuman Complex, Station Road، Hubballi
 1534827	7526582	Dargah		
 1535046	7513812	Eidgah		
 1535210	7514667	Anjuman Masjid		
@@ -40,6 +55,8 @@
 1536160	7514681	Jamiya Masjid		
 1536238	7514841	Mosque		
 1536669	7512896	Noorani Masjid		
+1536828	7514722	Masjid e shahid		Venkatesh Magadi Road، Hubballi
+1537135	7514740	Masjid E Nabwi		Hubballi
 1537669	7512891			
 1537889	7511712	Unkal Masjid		
 1538828	7571635	Jamiya Masjid		

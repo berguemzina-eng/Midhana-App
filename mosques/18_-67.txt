@@ -1,5 +1,10 @@
 1801003	-6661245	Centro Islámico de Ponce - Uthman ibn Affan		Calle Luna، Ponce
+1833062	-6605922	Centro Islámico de Puerto Rico		Bo Caimito، San Juan
 1833487	-6606354	Centro Islámico del Caribe		
+1833747	-6606671	Mosque De Montehiedra		San Juan
 1839931	-6604502	Centro Islámico de Puerto Rico - Masjid Río Piedras		Calle Padre Colón، San Juan
+1841984	-6604657	Islamic Center Rio Piedras		215 Calle Padre Colón، San Juan
 1843401	-6634387	Masjid Al-Farooque		Calle Caimán، Vega Alta
-1848635	-6678189			
+1843473	-6634452	Masjid Al Farooq, Vega Alta, PR		calle caiman، Vega Alta
+1846312	-6608574	Mezquita Al Farooq		San Juan
+1848635	-6678189	Mezquita Hatillo		

@@ -1,13 +1,66 @@
 2502139	8324275	Baba Latif Shah Dargah		"Chakia, Uttar Pradesh 232103"
+2502321	8324074	Latif Saha Mosque		Chakia
+2504527	8379134	Shahi Jama Masjid Kudra		Kudra Market Rd، Kudra
+2504958	8346237	Azhari Jama Masjid		Hatta - Kharigawa - Durgawati Rd، Chainpur
+2507783	8365274	Noori Shahi Sunni Masjid		Main Road of Sikathi Ujari، Bhabua
 2520633	8307531	nurani masjid		
 2520721	8307683	jama masjid		
+2527118	8311376	Islampur Masjid		Mughalsarai
+2528496	8312395	Minara Masjid Qassab Mohal		Mughalsarai
+2530179	8300088	Baitussalam Mosque		Varanasi
+2530411	8300264	Malti Bagh Masjid		Varanasi
 2531124	8301042	Gyanvapi Mosque		Varanasi
+2531273	8300467	Langre Hafiz Ki Masjid		Daalmandi Rd, Benia Bagh Road، Varanasi
+2531355	8300494	Nad E Ali Masjid Chahmama Dalmandi		Varanasi
 2531492	8300329	Muslim Turbah		
 2531523	8301776	Alamagir Mosque		Panchganga Ghat، Varanasi
+2532134	8301031	Masjid-Daranagar		Varanasi
+2532169	8302037	Gyanwapi Masjid		Varanasi
+2532427	8302034	Nai Masjid Alampura		Narkatyya gadhi، Varanasi
 2532604	8303465	Lal Khans Mosque		
+2532752	8301389	Jama Masjid Piyale Gadhha		Piyale Gadhha، Varanasi
+2532863	8301747	Minar Wali Masjid		Varanasi
+2533157	8301447	Nai Masjid		Munshi Kalika Prasad Gupta Marg، Varanasi
+2533196	8301590	Jamea Masjid Matlaul Uloom Madarsa		Ram Nagar Road، Varanasi
+2533331	8300732	Pahadi Shaheed Masjid		Bari Bazar Rd، Varanasi
+2533480	8301229	Bakariya Kund Masjid		Varanasi
+2540067	8365324	Noori Masjid Lathpar		Dildar Nagar Bypass، Zamania
+2541054	8375465	Amoura Masjid		Amoura
 2541742	8368021	Jamia Arabia Makhjunul Uloom		Dildarnagar
 2542149	8367088	Jama masjid		
+2542851	8365641	Haqqani Masjid Tajpur Kurrah Ghazipur-UP		Dildarnagar
+2545078	8327805	Masjid Badi		Dharavn، Sakaldiha
+2545113	8327697	Jama Masjid Minar Dharaon		Dharavn، Sakaldiha
 2548874	8324113	mosque		
+2549571	8370272	Trilokpur Masjid		Zamania
+2550792	8384352	Rehmat Jama Masjid		Wah Saroop، Zamania
+2555428	8396468	Bari Masjid Naya Bazaar		Buxar
+2556342	8355457	Jama Masjid Gorabazaar		Ghazipur
+2558265	8358786	Satti Masjid		20, Barbarahana، Ghazipur
+2558412	8356565	Shahi Masjid		Fatehpur Sikandar، Ghazipur
+2558661	8359898	Ruhimandi Masjid Ghazipur		Ghazipur Road، Ghazipur
+2558887	8359035	Muftipura Masjid		Tulsia Ka Pool، Ghazipur
+2558948	8359404	Jamlapur Masjid		Ghazipur
+2562864	8375434	Yusufpur Choti Masjid		Mohammadabad، Mohammadabad
+2564339	8350446	Jama Masjid Bhugurga		Jakhanian
+2574687	8383298	Masjid Maura		masjid mosque، Mohammadabad
+2580052	8398000	Masjid Aundi		Rasra
 2585153	8385659	Maddu masjid		
+2585396	8385844	Purani Masjid		Purab mohalla nai masjid، Rasra
+2592645	8356184	Masjid Faizanul Islam		Sale Tax Road، Maunath Bhanjan
+2592886	8308028	Bisham Juma Masjid		Mehnagar
 2593418	8356189			
+2593475	8307301	Banawan Masjid		Mehnagar
+2593623	8355679	Jama Masjid Sabree		pahadpura road، Maunath Bhanjan
+2593653	8307764	Ganga Pur Masjid		Banawe، Mehnagar
 2593788	8356155			
+2594373	8356099	Bagcha Masjid		Maunath Bhanjan
+2594501	8356085	Baz Ki Masjid		Qasimpura, Baz Ki Masjid، Maunath Bhanjan
+2594507	8356297	Rauza Masjid		Maunath Bhanjan
+2594591	8356078	Jamia Masjid Faiz E Aam		near Sadar Chowk, Chattar Pura-Chandpura Rd، Maunath Bhanjan
+2594877	8355755	Keyari Tola Masjid		Maunath Bhanjan
+2594907	8355616	Jama Masjid Ahle Hadees		Kyari Tola Rd، Maunath Bhanjan
+2595581	8355144	Farak Wali Masjid		SH-34، Maunath Bhanjan
+2596972	8354469	Masjid Mohallah		Khedupura، Maunath Bhanjan
+2597239	8354522	Masjid Mohammadia		Maunath Bhanjan
+2599188	8362042	Masjid Karimabad		Shahpur، Maunath Bhanjan Sub-District

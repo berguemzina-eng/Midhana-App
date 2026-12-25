@@ -2,46 +2,159 @@
 504106	11642573			
 504362	11644237	Masjid Al-Hidayah		
 504368	11644088			
+506579	11645374	Masjid Pekan Nabawan		Nabawan
 508989	11644108			
 510235	11646908	Masjid Al-Baiah		
-515036	11630299			
+515000	11633299	Masjid Ar Raudah Pekan Sook		Sook
+515036	11630299	Masjid Al Raudah		
 516878	11622681	Masjid As-Sobirin		
-530707	11615697			
+520053	11634319	Masjid Kampung Malima		Keningau
+521239	11683383	Masjid Ar-Rohman		Tongod
+527148	11698288	Masjid ad'dawatul Khair tongod		Tongod
+530705	11613018	Masjid Kg. Kauran		Keningau
+530707	11615697	Masjid Jamek IPG Kampus Keningau		
+531450	11613111	Masjid Kg. Kauran		Keningau
 531726	11619576	Masjid Jamek Al-Hikam		
 531730	11615620	Surau Nur Hidayah		
+531768	11618832	Masjid Jamek Al-Hikam Kg.Minawo Ulu		Kg Minawo Ulu Keningau Peti Surat 184، Keningau
+532279	11608382	Surau An-Nur PPR Taman Anggerik		Batu 27 Jalan Tenom، Keningau
 532864	11611619			
+533049	11615289	Kg Masjid Keningau		Keningau
 533209	11615175	Masjid Ar Rahim Pekan Keningau		
+533333	11616701	Masjid Al-Malik Kg. Baginda Keningau		Kg. Baginda Keningau Sabah.، Keningau
+533497	11615495	Masjid Ar Rahim		Pekan، Keningau
+533613	11615495	Masjid Waqaf Al Usra Nik Kg.Keningau		89007, Keningau, Sabah, Malaysia، Keningau
 533671	11617252			
+534123	11615199	Masjid Ar-Rahman Keningau		Keningau
+534394	11616432	Masjid AtTaqwa		Taman Luagan، Keningau
+534981	11618732	Masjid Ar-Rasyid Kota Ayangan		Kampung Kota Ayangan، Keningau
+535427	11612936	Masjid Al-Hikmah Kg. Bulu Silou		
 536281	11617471	Masjid Al Taqwa Daerah Keningau		
 536668	11616914	surau kg. Sondoton Baru		Jalan Sondoton Baru، Keningau
+537191	11618278	Masjid Ukhuwah Apin-Apin Keningau		Masjid Ukhuwah Apin-Apin Keningau، Keningau
+537847	11618108	Masjid Ukhuwah Apin-Apin Keningau		Masjid Ukhuwah Apin-Apin Keningau، Keningau
+538115	11620908	Masjid Al-Malik Kg. Baginda Keningau		Kg. Baginda Keningau Sabah.، Keningau
+538198	11619407	Masjid Al-Zilal Kg Bayangan		GDW Kg Bayangan، Keningau
+539271	11616666	Masjid Tanah Merah		Keningau
+539708	11615241	Masjid Al-kauthar Tanah Merah Keningau		KG.TANAH MERAH KENINGAU SABAH، Keningau
+540517	11618943	Masjid Nur Hidayah Pekan Bingkor		Keningau
 545186	11625654	Masjid Al-Huda		
 546689	11626748	Masjid Ukhuwah		
+547101	11620022	Masjid Apin-Apin, Keningau, Sabah.		MASJID PEKAN APIN-APIN KENINGAU، Keningau
+564184	11645224	Komuniti Masjid An-Najm Kg. Tinompok Liwan		Kg Tinompok Liwan، Tambunan
+566847	11636530	Surau Al Amin Kg Sunsuron Tambunan. Sabah.		Tambunan
 566858	11636174	Masjid Nurul Iman Tambunan		
+566887	11636271	Masjid Pekan Tambunan		Pekan، Tambunan
+568259	11637085	Masjid An-nur RAY Kg Kepayan Tambunan		Rumah Anak Yatim، Tambunan
+568328	11600123	Masjid An Nur		Jalan Kabang، Papar
 569825	11601106			Papar
+570066	11638118	Masjid Mersilou		Mersilou, Kundasang، Tambunan
+572285	11640324	Masjid An-nur RAY Kg Kepayan Tambunan		Rumah Anak Yatim، Tambunan
 577136	11601879			
+577146	11602251	Masjid Nurul Iman, Kg. Kawang		Papar
 577191	11602015			
 577289	11601614			
-583143	11604366			
-588957	11604751			
+578988	11681767	Masjid Nurul Iman Kampung Matupang Ranau		Kg matupang Ranau، Ranau
+579279	11681696	Surau Nurul Hidayah Kg Minihas/Matupang.		Ranau
+580345	11601907	Surau Al-Awwabin Puncak Gloxinia		Papar
+581441	11603289	Masjid An Nur Taman Limauan Kinarut		LORONG 1 TAMAN LIMAUAN KINARUT، Papar
+581473	11601218	Surau as-Shakirin		Papar
+582237	11604057	Masjid Al-Hikmah Kinarut		Kampung Tengah Kinarut، Papar
+582556	11602480	Surau Rahmat		Km 17, Jalan Baru Papar، Papar
+583096	11604056	Surau Kg. Suangon		Jalan Souangan، Papar
+583121	11604498	Masjid Pekan Kinarut		kg tgh kinarut، papar
+583143	11604366	Masjid Puncak Taqwa		
+583494	11604025	Surau Al-Amal Kampung Pituru,Taman Pantai Lok Kawi		Kampung Pituru,Taman Pantai Lok Kawi، Papar
+584054	11604093	Masjid Nurul Iman		Pekan Lok Kawi، Papar
+585477	11604731	Masjid As-Salam		Kem Lok Kawi، Putatan
+585698	11606380	Masjid Du Yu Fur Rahman		Penampang - Kinarut/Papar Old Highway، Putatan
+586709	11604778	masjid nurul hidayah		KG.MERUNTUM، Putatan
+586831	11605608	Surau Al-Fateh PPR Taman Sri Serigai, Putatan		PPR TAMAN SRI SERIGAI Jalan Tombovo Meruntum، Putatan
+587302	11606233	Masjid Taman Ketiau		Taman Ketiau، Putatan
+587334	11658364	Masjid At-Taqwa		Jalan Randagong Himbaan، Ranau
+587605	11605439	Masjid Al-Amin		Lorong 6، Putatan
+587876	11605078	Surau Babussalam		Jalan KMB. 8, Jalan Papar، Putatan
+588230	11606210	Surau CP		Space Korean Charcoal BBQ, 3 Lorong Bernam، Kota Kinabalu
+588428	11605324	Masjid Kg Ketiau		Kg Ketiau، Putatan
+588770	11604510	Surau Perumahan JKR Putatan		Jalan Perumahan JKR Putatan، Putatan
+588930	11604939	Masjid Kg Sailan		Putatan
+588957	11604751	Masjid As-Sobirin		
 589192	11604345	Masjid Daerah Putatan		
 589725	11604359	Masjid Nurul Iman		Jalan Access Kampung Pasir Putih، Putatan
+589731	11603645	Masjid Ubudiyyah Pekan Tamparuli		Putatan
+590011	11605309	Masjid JAMEK Putatan		Kereta Sewa Kota Kinabalu, 3 Jalan Putatan، Putatan
+590255	11604182	Masjid Al Firdaus		Putatan
+590350	11604364	surau nurul huda		Jalan Taman Bersatu، Putatan
+590484	11603952	Masjid Al Hilal		Jln Bukit Vor، Putatan
 590754	11608708			
+590928	11604408	Masjid Nurul Iman Petagas		Taman Peringatan، Kota Kinabalu
+591219	11604492	Masjid As-Salam		68, Jalan Masjid، Putatan
 591337	11663211	Surau		
-591372	11605388			
+591340	11610670	Al-Fattah IPD Penampang Mosque		Jalan Donggongon Kasigui، Penampang
+591372	11605388	Masjid Nur Al Jannah		
+591481	11604758	Masjid Al Mahabbah Kg Muhibbah Tmn Jombo		Putatan
+592056	11606192	Surau Istiqomah Taman Olivia		Lorong Olivia 2، Penampang
+592060	11605470	Masjid Nurul Islam		Unnamed Road، Kota Kinabalu
+592145	11606207	Surau Kepayan, Ph 2		Penampang
+592473	11609235	Masjid Baiturrahman JPJ Negeri Sabah		Jalan Bundusan, 88998، Penampang
+592842	11667432	Masjid Nur Hikmah Kg. Silou		Ranau
 592947	11606723	RTM Mosque		
+592978	11610830	Masjid Baitus Salaam		Lorong Vista Minintod، Penampang
 593154	11606162	Surau IPD Kota Kinabalu		
+593347	11605585	Masjid Nur Islam Ibu Pejabat Kontinjen Sabah		Kota Kinabalu
+593406	11663095	Surau baabul rahmah		Kg Purakagis، KANDAWAYON
+593952	11606668	Masjid Al-Falah Kepayan		Lorong Bunga Patuma 9، Kota Kinabalu
+594059	11606802	Surau Riyadhus Solihin		Lorong Austral 10، Kota Kinabalu
+594237	11665979	Masjid Besar Ranau		Pekan، Ranau
+594265	11662320	Surau Kampung Kaparingan		Kampung Kaparingan، Ranau
 595027	11666645	Masjid Ar Rahman		
+595093	11604459	Masjid Al-Ikhwan Taman Kuala Menggatal		Jalan Sepanggar، Kota Kinabalu
 595430	11610693	Masjid Nurul Hikmah		Jalan Khidmat، Kota Kinabalu
-595752	11605318			
+595752	11605318	Al Kauthar Mosque		
+595758	11605157	Surau Al Amin Kg Tanjung Aru Baru		Tanjung Aru، Kota Kinabalu
+595767	11606001	Masjid Nahdatul Ilmiah		Selungsung D 88200, 23, Jalan Sembulan، Kota Kinabalu
+595782	11606126	Masjid negeri sembulan,k.kinabalu		Kota Kinabalu
+595947	11606641	Masjid negeri sembulan,k.kinabalu		Kota Kinabalu
 596000	11606736	Masjid Negeri Sabah		
+596000	11607603	Masjid Maktab Perguruan Gaya		Surau, 22, Jalan Family Planning Center، Kota Kinabalu
+596132	11607977	Masjid Al-Mawaddah		Jalan Maktab Gaya، Kota Kinabalu
+596238	11608018	Surau Al-Hikmah		Kota Kinabalu
+596336	11606956	Masjid Al-Falah Kepayan		Masjid Al-Falah Kepayan، Kota Kinabalu
+596414	11606728	Masjid Kampung Sembulan		Kampung Sembulan، Kota Kinabalu
+596607	11609349	Surau SMC		Level 1 SMC-QEH2، Kota Kinabalu
 596609	11606832			
+596758	11605767	Surau		Sutera Harbour Marina Club، Kota Kinabalu
+596964	11606507	Surau Beras Corporation Sdn Bhd		Wawasan Plaza، Kota Kinabalu
+597023	11606590	IMAGO SURAU BASEMENT		Sembulan، Kota Kinabalu
+597069	11605741	Surau Beras Corporation Sdn Bhd		Wawasan Plaza، Kota Kinabalu
+597140	11609499	Floating Mosque, Kota Kinabalu		Kota Kinabalu
+597155	11667648	SURAU Annajah SMK RANAU		Ranau
+597274	11606821	Surau Beras Corporation Sdn Bhd		Wawasan Plaza، Kota Kinabalu
 597382	11606678			
 597392	11608850	Masjid Taman Keramat		
 597503	11611178	Masjid An-Nur		
+597552	11609274	Musholla @ Rumah Bukit		Kota Kinabalu
+597641	11619742	Masjid Al Aqsa		Jalan Kionsom، Kota Kinabalu
+597790	11609587	Surau al-Muhajirin		Jalan Kompleks Sukan، Kota Kinabalu
+597853	11607191	Surau Centre Point		3rd Floor، Kota Kinabalu
+597904	11607603	Masjid Bandaran Sabah		Kota Kinabalu
 597934	11609584			
+597940	11612484	Surau Firdaus Taman Nelly		25, Lor Mewah، Kota Kinabalu
 597977	11608320			
-598136	11607186			
+598136	11607186	Masjid Al Aman		
+598140	11607404	Surau AnNur, Kg Gusung, Likas		Kg Gusung, Likas، Kota Kinabalu
+598195	11612573	Bandaraya Mosque Likas		1 Lorong Mepo، Kota Kinabalu
+598231	11607423	Surau Al-Falah SK Likas Kota Kinabalu Sabah		Kota Kinabalu، Kota Kinabalu
 598414	11657513	Masjid Jamek Kundasang		
+598415	11607501	Floating Mosque, Kota Kinabalu		Kota Kinabalu
+598727	11614570	Masjid Kg Tatahan		Kota Kinabalu
+598766	11607710	Surau Tingkat 5 Suria Sabah		5, Lorong Satu، Kota Kinabalu
 599111	11610758	Surau		
+599162	11610909	Masjid Bandaraya Kota Kinabalu		Jalan Pasir, Teluk Likas، Kota Kinabalu
+599350	11613647	Masjid al-ikhwan sabah port		Sepanggar، Kota kinabalu
+599462	11610741	水上清真寺 Masjid Bandaraya		Kampung Likas، Kota Kinabalu
+599538	11608456	Masjid Kampung Pulau Gaya		Kota Kinabalu
 599579	11610772	Kota Kinabalu City Mosque		
+599669	11613251	Masjid Tun Ahmad Shah		E66, Jln Inanam Laut، Kota Kinabalu
+599691	11612744	Surau Kampung Inanam Laut		Jln Inanam Laut، Kota Kinabalu
 599826	11611289	Masjid Jamek Likas		

@@ -1,75 +1,101 @@
 -299997	12019639			
 -299980	12019062			
--299927	12019429			
+-299927	12019429	Masjid Al Furqan		
+-299897	12019996	Masjid Nurul Bahri		Dusun Muara Selatan, Suli, Luwu, Surutanga, Wara Tim، Palopo
+-299835	12019872	Masjid Nur Ainin		Jl. Abd Kadir Daud No.1، Palopo
 -299745	12018640			
+-299601	12019846	Masjid Al Mujahidin		Palopo
+-299493	12019586	Masjid baburrahmah		Jalan Jenderal Sudirman 138، Palopo
 -299476	12018961			
 -299449	12019194	Mesjid Agung Palopo		
 -299423	12018808			
 -299409	12019526	Mejid Jami Tua Palopo		
--299346	12018704			
--299332	12017887			
+-299346	12018704	Masjid Al-Hidayah Salolo		
+-299332	12017887	Masjid Nurul Haq		
+-299289	12019427	Masjid Darussalam Agung		JL. K.H.M. Ramli No.2، Palopo
+-299192	12019695	Masjid Al-Awwabin		Jl. Datuk Sulaiman No.51، Palopo
+-299162	12018914	Masjid Humaerah		Jl. Palopo - Masamba No.37، Palopo
 -299054	12019209			
--299052	12018907			
+-299052	12018907	Masjid Riyadhul Jannah		
 -299044	12020145			
--298856	12018392			
--298824	12019669			
+-298916	12019360	Masjid Radhiyah Mardhiyah Sabbamparu		Jl. Sungai Rongkong Sabbamparu، Palopo
+-298856	12018392	Masjid Ad-Dawah		
+-298850	12019842	Masjid Nur Ilahi Pontap		Jl. Poros Enrekang-Makale، Palopo
+-298824	12019669	Masjid nurul Jalil		
 -298594	12016777			
 -297167	12018237			
 -296995	12018399			
--296907	12018757			
+-296944	12017679	Masjid Alauddin Iain		Palopo
+-296907	12018757	Masjid al-Qadr		
 -296883	12018143			
+-296831	12014635	Masjid Nurul Haq Battang		Jl. Poros Rantepao-Palopo، Palopo
 -296793	12018033			
 -296615	12018364			
--296455	12018005			
--296147	12018229			
+-296455	12018005	Masjid Ibadurrahman		
+-296147	12018229	Masjid Besar Al Jihad		
 -296101	12017805			
 -295728	12018563			
--295617	12017975			
+-295617	12017975	Masjid Jabal Rahmah		
 -295480	12018118			
 -295413	12018336			
--295321	12017762			
+-295321	12017762	Masjid Jabal Nur.		
 -295193	12018075			
 -295054	12018467			
+-295000	12017575	Masjid At Taubah Buludatu		Jl. Merak No.5، Palopo
 -294689	12018349			
 -294557	12017768			
 -293927	12018218			
+-292104	12018192	Masjid Ar-Rasyidin		Palopo
+-291853	12017959	Masjid Al-Muhajirin		Jl. Poros Masamba - Tomoni، Palopo
+-290568	12017504	Masjid Darul Qaanithin		Jl. Poros Masamba - Tomoni، Palopo
+-290391	12021049	Masjid Nurul Khair Sangking		Lingkungan Sangking, Kelurahan Salubattang, Kecamatan Telluwanua، Palopo
+-289559	12021815	Masjid Nurul Fajeri		Mesjid Nurul Fajri Dusun Singgasari، Palopo
 -289519	12013945			
 -288996	12015935			
 -288520	12013426			
+-288214	12015253	Masjid Baiturrahman		Luwu
 -287929	12014459			
 -287467	12013217			
 -287265	12027941			
 -287009	12014348			
 -286943	12024005			
 -286318	12012774			
--286035	12013531			
+-286035	12013531	Masjid Nurul Haq Lalong		
 -285803	12030577			
--285784	12018190			
+-285784	12018190	Masjid Hablul Yaqin		
 -285528	12029802			
 -284615	12012111			
--284191	12012124			
+-284191	12012124	Masjid Al-Khaeriyah		
 -284131	12014261			
 -283777	12016303	Mesjid		
 -283243	12012284			
 -282513	12017215			
 -282290	12017335			
+-282280	12035460	Masjid Hidayatullah Amassangan		Amassangan II, desa Pao، Luwu Utara
 -282019	12043150	Masjid Babun Munawwara		Jalan Poros Tokke
 -281827	12017540	masjid		
 -281748	12016642			
 -281710	12017659			
+-281608	12035532	Masjid Nurjannah		Bar.، Luwu Utara
+-281537	12017932	Masjid Nurul Hayat		Jl. Perikanan، Luwu
+-281315	12019296	Masjid Jami Nurul Ihsan		Luwu
 -281256	12043480	Masjid Hidayatul Muttaqin		
 -280873	12019513			
 -280842	12019743			
 -280842	12022017			
 -280726	12022518			
 -280003	12020801			
+-279845	12035838	Masjid Baitul Taqwa		Katonantana Arusu
 -279526	12043347			
+-279246	12017822	Masjid Raya Nurul Iman		Luwu
+-278369	12013425	Masjid Nurul Jihad		Jl. Poros Masamba - Tomoni، Luwu
 -277939	12028338			
 -277918	12015198			
 -277606	12026738			
 -277383	12027829			
 -277055	12045650			
 -277048	12029735			
+-276862	12013560	Masjid Nurul Falah		Luwu
 -276698	12048783			
 -276644	12031061			
 -276443	12031089			
@@ -79,6 +105,7 @@
 -275316	12031002			
 -274999	12045654			
 -274994	12036991			
+-274869	12015014	Masjid Babul Ar Rahman		Lamasi
 -274839	12030456			
 -274804	12028380			
 -274168	12043175			
@@ -93,16 +120,18 @@
 -271424	12044966			
 -271414	12027990			
 -270869	12042056			
+-270056	12053500	Masjid Ar-Rahman Pongko		Pongko'، Pongko
 -269429	12037519			
 -269362	12036774			
 -268983	12029235			
 -268970	12018227			
 -268473	12035777			
 -268268	12029339	Masjid Jami Lara		
--268133	12018663			
+-268133	12018663	Masjid Nurul Yaqin		
 -267754	12046410	Masjid Jamiatul Muttaqin		
 -267536	12032450	Masjid Darut Taqwa		
--266859	12027134			
+-267473	12019180	Masjid Miftahul Jannah		Jl. Poros Masamba - Tomoni، Luwu Utara
+-266859	12027134	Masjid Nurul Iman Awo-Awo Desa Tarobok Baebunta Luwu Utara		
 -266850	12034689			
 -266812	12040702	Masjid Baburrahman		
 -266643	12046478	Masjid Nur Islam		
@@ -112,15 +141,17 @@
 -266381	12020076			
 -266253	12041166	Masjid Raya Baitul Makmur		
 -266141	12040906	Masjid Babul Khair Mekar Jaya		
+-265966	12034282	Masjid Nur Hidayah Mario		Luwu Utara
 -265942	12046543	Masjid Miftahul Jannah		
 -265694	12047196	Masjid Jami Al Huda		
 -265640	12046434	Musholla Nurul Falaq		
+-265569	12047046	Masjid Jami Mulyorejo		Sukamaju
 -265151	12046213	Musholla Al Ichwan		
 -265148	12047015	Masjid Al Ikhlas		
 -265100	12021154	mesjid		
 -265023	12046515	Musholla Nurul Huda		
 -264948	12052505	Masjid Nurul Huda		Jalan Poros Sukaraya
--264715	12057839			
+-264715	12057839	Masjid Jami Rampoang		
 -264103	12062010	Masjid Nurul Yaqin		
 -264090	12026994			
 -263875	12057805			
@@ -130,12 +161,17 @@
 -262869	12056765	Masjid Al Jihad		
 -262791	12063638	Masjid Raya Nurul Mukmin		
 -262643	12065726			
+-262421	12046545	Masjid Nurul Haq		Desa Tolangi، Sukamaju
 -262344	12066248			
 -262330	12010690			
 -262116	12067069			
 -262078	12065681			
+-262049	12087181	Masjid Miftahul Khair Tarebbi		Tabaroge, Jl. Muhamadiah، Luwu Timur
 -262001	12067361	Masjid Besar At-Taqwa Burau		Poros Malili - Masamba
+-261987	12037897	Masjid Raya Nurul Falah		Kec.Mappedeceng، Masamba
+-261905	12023116	Masjid Hubbulwathan		Luwu Utara
 -261798	12050888	Nurul Iman		
+-261794	12039925	Masjid Baiturrahman		Desa، Luwu Utara
 -261718	12062245			
 -261624	12052870	Masjid LDII		
 -261460	12052940	Masjid Al Mahmud		
@@ -162,10 +198,12 @@
 -260450	12053093	Masjid Nurul Iman		
 -260418	12099094	Al-Hidayah		
 -260343	12052889	Masjid KH. M Soejoeti		
--260288	12024193			
+-260298	12025652	Masjid Nurhidayah		Luwu Utara
+-260288	12024193	Masjid Nurul Masita		
 -260265	12052052	Masjid Al-Hijrah		
 -260263	12052720	Masjid Jami' Bone-Bone		
 -260231	12025544			
+-260200	12024023	Masjid Baburrahman Rampoan		Unnamed Road، Luwu Utara
 -260200	12052466	Nurul Hidayah		
 -260181	12051449	Masjid Miftahul Jannah		Jalan Trans Sulawesi، Luwu Utara
 -260163	12099093	Masjid Jami Al-Azhar		
@@ -173,19 +211,23 @@
 -260123	12053161	Masjid Babul Salam		
 -260118	12052077			
 -260077	12050604	Musholla Darussalam		
+-260063	12024510	Masjid Al-Hidayah		Jl. Palopo - Masamba، Luwu Utara
 -260039	12051466	Gazebo An-Nur Al-Ghifari		
 -259947	12051045	Musholla Daarunnajah		
 -259936	12050883	Musholla Al-Falah		
 -259932	12096266	mesjid		
 -259924	12051192	Musholla Nurul Iman		
 -259919	12091025	mesjid al muttaqin		
+-259901	12070591	Masjid Nurul Yaqin		Luwu Timur
 -259884	12052094	Masjid Ruhul Amin		
 -259859	12051651	Musholla Al-Islah		
 -259854	12051507	Musholla Al-Ukhuwah		
+-259827	12024892	Masjid Raya Nurul Hijriah Salassar		Luwu Utara
 -259814	12050882	Musholla Nurul Huda		
 -259790	12052937	Masjid Babul Hasanah		
 -259777	12050432	Masjid Babussalam		
 -259773	12049827	Musholla At-Taqwa		
+-259719	12024699	Masjid NURUL IKHLAS dusun salu langgara desa sassa		Luwu Utara
 -259685	12049695	Masjid Al-Ikhwan		
 -259684	12025662			
 -259652	12098158			
@@ -195,15 +237,23 @@
 -259416	12046399	Masjid Al Machzar		
 -259339	12098954	mushallah H. M. Saleh		
 -259321	12026009	Masji Nurul Ichsan		
+-259297	12080311	Masjid Jabal Rahmah Saluborro		Luwu Timur
+-259286	12080838	Masjid As-syurah jambu-jambu		Luwu Timur
 -259165	12026412	Masjid Nur Maryam		
 -259127	12034600			
+-259035	12032848	Masjid Miftahul Jannah		Luwu Utara
+-258876	12079948	Masjid Badawi		Luwu Timur
+-258831	12099381	Masjid Baitussalam		Jl. Poros Wotu - Malili، Luwu Timur
 -258812	12033410			
 -258759	12053071	Masjid Alauddin		
+-258735	12073444	Masjid Al-Hamidi		Luwu Timur
 -258701	12046115	Masjid An Nasrum		
 -258633	12027100			
 -258524	12034866			
 -257968	12045895	Masjid Nurul Yaqin		
+-257940	12080620	Masjid Al-Ikhlas		Jl. Trans Sulawesi، Luwu Timur
 -257915	12032595			
+-257889	12031338	Masjid Jami Babul Jannah		Beringin jaya Lara 1 Baebunta Selatan Luwu Utara، Masamba
 -257530	12027894	Masjid Nurul Taqwa		
 -257479	12032453			
 -257348	12027942			
@@ -211,48 +261,77 @@
 -256830	12028930			
 -256765	12035083			
 -256734	12029021	Mushala Nurul Ichsan		
+-256725	12036860	Masjid Al Ikhlas Tubulo		Luwu Utara
 -256555	12029457			
 -256457	12028656			
 -256433	12032773			
 -256209	12001802			
+-256165	12029910	Masjid Nurul Hijrah Salassa		Luwu Utara
 -256149	12033173			
 -256144	12001945			
+-256077	12068557	Masjid Baburrahman		Luwu Timur
 -256057	12029748	Masjid Al Istiqamah		
 -255939	12081109	Masjid Babul Jannah		
 -255883	12023376			
 -255706	12035090			
+-255550	12032104	Masjid Al-Fajar		Unnamed Road، Luwu Utara
 -255504	12033074			
 -255432	12032762	Masjid Agung Syuhada		
 -255396	12033569	Masjid Nurul Muttakin		
--255352	12034740			
+-255352	12034740	Masjid Al Hafid		
 -255335	12032953			
 -255330	12031645	Masjid Nurul Hikmah		
+-255300	12031139	Masjid Athira		dekat kappuna، Luwu Utara
 -255297	12033194			
+-255278	12037183	Masjid Raya Syuhada Masamba		Luwu Utara
+-255277	12034209	Mushollah SPBU		Luwu Utara
+-255228	12078676	Masjid Jami Al Huda		Luwu Timur
 -255221	12032130	Masjid Nurul Haq		
+-255171	12038087	Masjid Nurul Iksan		Luwu Utara
+-255146	12034789	Masjid An-Nur Baliase		Jl. Poros Masamba - Tomoni، Luwu Utara
 -254984	12034551			
--254976	12032277			
+-254976	12032277	Masjid ST. Nur Annas Maddarangan		
 -254950	12031823			
 -254936	12032496			
--254874	12035621			
+-254874	12035621	Masjid Al-Kautzar		
 -254829	12029410	Masjid Al Amin		
 -254536	12033126			
 -254524	12032407			
--254404	12033274			
+-254414	12036033	Masjid Jami Baliase		Luwu Utara
+-254404	12033274	Masjid Al-Jihad		
 -254313	12096431			
 -254083	12033234			
 -253781	12033481			
--253747	12032944			
+-253747	12032944	Masjid Al Ikhlas Kamiri		
 -253642	12024035			
 -253498	12033386			
 -252348	12096770			
 -252236	12096546			
 -252104	12097133			
 -252003	12097383			
+-251867	12081178	Masjid Jami Nurul Hijrah		Luwu Timur
+-251512	12081094	Masjid Al Ansor		Luwu Timur
+-251450	12085033	Masjid An-Nur'ain		Purwosari, Tomoni، Luwu Timur
+-251435	12081142	Masjid Al Anshar Tomoni Luwu Timur		Luwu Timur
+-251101	12081468	Masjid Fastabiqul Khoirat		Dusun SIDOREJO, desa bangun jaya, kecamatan tomoni، Luwu Timur
+-250990	12080435	Masjid Al Ikhlash		Luwu Timur
+-250971	12080830	Masjid Nurul Iman		Luwu Timur
+-250736	12080861	Masjid Assyakirin		Luwu Timur
 -250463	12070429	Majid		
+-248919	12081158	Masjid Raya Mangkutana Nurul Yaqin		Luwu Timur
 -248850	12010721			
+-247916	12081502	Masjid Al-Musyafir		Trans Sulawesi Pancakarsa ,Mangkutana Luwu Timur، Luwu Timur
 -245994	12086391			
 -245274	12086579			
 -243875	12087312			
+-243520	12082076	Masjid Al-Mudatsir Teromu		Desa، Luwu Timur
 -243262	12088877			
 -242631	12099060			
 -242265	12098247			
+-239372	12079143	Masjid Amal Bakti		Jalan Trans Sulawesi، Mangkutana
+-236611	12035744	Masjid Al Muhajirin Belawa Baru		Masamba
+-230501	12077142	Masjid Abu Bakar Ash Shiddiq		Mangkutana
+-215507	12073115	Surau Qutubulkarim Mayoa		jln tras sulawesi، Mayoa
+-214621	12075259	Masjid Rahmatullah		Desa Mayasari، Kecamatan Pamona Selatan
+-212741	12070930	Masjid Panda Jaya		Poso
+-212462	12071172	Masjid Nurul Wathon Pandajaya		Jl. Adam Malik، Poso

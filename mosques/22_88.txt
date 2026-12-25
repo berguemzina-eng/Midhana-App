@@ -1,44 +1,603 @@
+2205634	8807734	Gandhinagar Masjid		Gandhi، Haldia
+2206326	8803703	Chakdwipa Jama Masjid Haldia		Balughata road، Haldia
 2206671	8807464	Bhabanipur Mosque		
+2208601	8803915	চকদ্বীপা জামা মসজিদ		Chakdwipa, Balughata Road، Haldia
+2208699	8803915	𝐂𝐡𝐚𝐤𝐝𝐰𝐢𝐩𝐚 𝐌𝐨𝐬𝐪𝐮𝐞 - مسجد شكدويبا		chakdwipa، Haldia
 2208916	8804217			Haldia Mecheda Highway، Haldia
+2211006	8842528	Katandighi Mosque		Mathurapur-I
+2213588	8808332	চকদ্বীপা জামা মসজিদ		Chakdwipa, Balughata Road، Haldia
+2213632	8843950	Ranaghata Nutun Masjid		Vola Dakat Road, Purba، Mathurapur-I
+2218528	8819092	Rabindra Nagar Jame Masjid		Diamond Harbour-I
+2218626	8831750	Sekendarpur Gederhat Jama Masjid		Diamond Harbor
+2218830	8845586	Chandipur Masjid		Jaynagar - II
+2219214	8818611	Dh Jame Masjid		Diamond Harbour-I
+2220881	8825661	Nodiya Mosque		Diamond Harbour-I
+2222487	8832847	Sangrampur Masjid		Samashat، Magrahat-I
+2223361	8837317	Bilendapur Jame Masjid		Magrahat-II
+2223693	8837548	Mir Para Jame Masjid		Magrahat-II
+2223835	8837464	Magrahat Bazar Jame Masjid		Magrahat-II
+2224932	8834632	Gazi Para Jame Masjid		Magrahat-II
+2225114	8834539	Dihi Kalash Jame Masjid		Magrahat-II
+2225391	8834524	Kalash Bazar Jame Masjid		Magrahat-II
+2227475	8846644	Neutala Jame Masjid		Baruipur
+2228643	8837021	Ranganberia New Jame Masjid		Ranganberia Road, Ranganberia، Magrahat-II
+2228765	8835955	Golabari Jame Masjid		Magrahat-II
+2228966	8837941	Gazipara Jame Masjid		Dhamua Panchayed Road, Alida، Magrahat-II
+2229334	8836842	Salika Moti Masjid		Shalika، Magrahat-II
+2229666	8836846	Salika Notun Jame Masjid		Salika Panchayat Rd، Magrahat-II
+2230142	8846498	Surjapur Hat Waktia Masjid		Surjapur Hat, Kulpi Road، Baruipur
+2230464	8861849	Tangra Khali College Hat Waqatia Masjid		Tangrakhali, Uttar Angad، Canning-I
+2233239	8871669	Talda Charpara Masjid		Basanti - Malancha Hwy، Canning - II
+2234426	8875047	Atharo Banki Notun Jame Masjid		Basanti - Malancha Hwy، Canning-II
 2234782	8843664			
+2234869	8832614	Kastekumari Modina Masjid		Nazimuddin Road, Chamni، Bishnupur-I
 2236475	8843235	Baruipur Mosque		
+2236744	8840271	Dhopagachhi Jame Masjid		Baruipur
+2236780	8827008	Amtala Jama Masjid		Amtala Bakrahat Road، Bishnupur-I
+2236874	8827090	Amtala Fakir Para Mosque		Nibaran Dutta Road, Borhanpur Village، Bishnupur-I
+2237243	8842309	Kazipara Masjid		Baruipur
+2237686	8842321	Khasmallick Jame Masjid		Jogibattala، Baruipur
+2238683	8824249	Moukhali Jame Masjid		Nibaran Dutta Rd، Bishnupur-II
+2239695	8844394	Molla Para Jame Masjid		Baruipur
+2239742	8844029	Gonima Masjid		Baruipur
+2239977	8843650	Jan Masjid		Malancha, Mahi، Baruipur
+2240253	8843503	Saleh Jame Masjid		Sonarpur
+2240613	8844565	Panchghara Masjid		Sonarpur
+2241164	8839503	Poleghat Jama Masjid		Palghat، Kolkata Metropolitan Area
+2241302	8807447	Gumukberia Jama Masjid		Tapna، Uluberia-I Sub-District
+2241652	8826130	Samali Jame Masjid		Bishnupur-II
+2242027	8840801	KM Roychowdhury Road Jame Masjid		Sonarpur
+2242960	8830214	Daulatpur Masjid		Bishnupur-I
+2242965	8801885	Rabibhag Juma Masjid		Rabibhag، Bagnan - II
+2243030	8815130	Baganberia Masjid		Budge، Budge Budge-II
+2243184	8816530	Hasnecha-Chandipur Jumah Masjid		Hasecha,Chandipur، Budge Budge-II
+2243261	8837925	Masumpara Jama Masjid		1, Mohan Ghosh Rd, near jama Masjid، Kolkata
+2243301	8837415	Hakkani Masjid		Kolkata
+2243309	8840597	Ukhila Masjid		Sonarpur
+2243380	8816650	Baytul Mamur Masjid		Budge Budge-I
+2243532	8804647	Mahirampur Kuraniya Masjid		711316, Lalitagari Rd، Uluberia-I Sub-District
+2243641	8827104	Rasapunja Jame Masjid		Kolkata
+2243680	8824229	Amraberia Jame Masjid		Kolkata
+2243955	8840267	Narendrapur Ukhila Masjid		Shimultala, Narendrapur Road, Narendrapur، Sonarpur
+2244072	8836355	Danga Kazi Para Jame Masjid		Nepalgunge Natunhat Road، Kolkata
+2244105	8817471	Birlamore Jame Masjid		Budge Budge-I
 2244160	8840827	Al Masjid ul Aman		
+2244195	8837425	Mallickpara Jamea Mosque		Kolkata
 2244442	8840966	Shimultala Jame Masjid		
+2244495	8837054	Hatkhola Para Jame Masjid		Phanibhushan Bose Rd، Kolkata
+2244508	8836029	Chiary Jame Masjid		Chiyari Public Road، Kolkata
+2244576	8840258	Sonarpur Station Road Masjid		Kolkata
+2244762	8839165	Kamalgazi Mosque		Ns Road، Kolkata
 2244772	8840993	Halderpara Jame Masjid		
+2244842	8817713	Gobar Jhuri Jumma Masjid		Kolkata
+2244860	8839152	Kamal Gazi Masjid		Ns Road، Kolkata
+2244992	8811543	Jagadishpur Bastola Masjid		Jagadishpur, Kalibari، Uluberia
+2245000	8829044	Khalpol Chhoto Jame Masjid		Thakurpukur - Bibirhat - Bakhrahat - Raipur Rd، Kolkata
+2245006	8810896	Jagdishpur Mosque		Uluberia Shyampur Road، Uluberia
+2245119	8823576	Mosgot Jame Masjid		Bishnupur-II
+2245444	8814584	Raghunathpur Jame Masjid		Kolkata
+2245592	8839553	Masjids Ayesha Ra		Kolkata
+2245982	8812727	Rajibpur Jame Masjid		Budge Budge-I
 2245992	8836451	Brahmapur Badamtala Jame Masjid		Rishi Raj Narayan Rd، Kolkata
+2246073	8830457	Masjid E Aksha		Biswas Para, Joka، Kolkata
+2246173	8811045	Mistripara Masjid		Jagadishpur(N), Due Road، Uluberia
+2246182	8819249	Mithapukur Baytul Mahmud Jame Masjid		Budge Budge-I
+2246195	8859004	Baba Babonpir Masjid		Shaksahar، Kolkata Metropolitan Area
+2246363	8819106	shankpukur Paschim Para Natun MASJID		Budge Budge-I
+2246510	8830497	Barisha Jama Masjid		144, Panch Masjid Rd، Kolkata
+2246534	8870228	Maliary Masjid		Maliari، Minakhan
+2246565	8837712	Garia Jame Masjid		26, Netaji Subhas Chandra Bose Rd، Kolkata
+2246765	8803888	Ghatampur Adi Jame Masjid		Uluberia-I Sub-District
+2246772	8836294	Raynagar Mete Masjid		Rishi Raj Narayan Road، Kolkata
+2246904	8805286	Howrah Jilla Markaj Masjid مسجد		Birshibpur Village Rd, Khan Jadapur, Birshibpur، Howrah
+2246907	8810954	Uluberia Jame Masjid		Sizberia، Uluberia
+2247011	8835671	Jama Masjid		Kolkata
+2247046	8816557	Kalipur Jama Masjid		Bbt Road, Kalipur، Budge Budge-I
+2247080	8804708	Rathtala Jame Masjid مسجد		Harinarayon Chok, Rattola, Birshibpur، Howrah
+2247105	8831010	Kadamtala Masjid		615, Diamond Harbour Rd، Kolkata
+2247137	8804278	Chandipur Mandalpara Khajurtala Nuruni Jami Masjid		Orisha Trunk Road، Uluberia-I Sub-District
 2247174	8830138	Ostajee Para Jama Masjid		Amritlal Mukherjee Rd، "Natore Colony, Paschim Barisha, Kolkata"
+2247204	8802042	Kulgachia Station Mosque		Railway Station Ticket Counter, Kulgachia، Uluberia-I Sub-District
+2247319	8809396	Uluberia Jama Masjid		Uluberia
+2247333	8824287	Masjidul Aksha		Kolkata Metropolitan Area
+2247369	8831017	Kanch Masjid		Diamond Harbour Rd، Kolkata
+2247466	8833921	Bara Masjid		Mahatma Gandhi Road, Arobindo Pally, Paschim Putiary، Kolkata
+2247468	8836858	Patuli Masjid		Kolkata
+2247482	8817664	Charial Markaz Masjid		164, Mahatma Gandhi Rd، Budge Budge-I
+2247497	8838505	Patuli Jame Masjid		142, Patuli Main Rd، Kolkata
+2247524	8823672	Mollick Para Masjid		Kolkata
+2247559	8820403	Kalim Beria Jame Masjid		Kalim beria Budge budge, Shyampur - Kalikapur Rd، Budge Budge-I
+2247647	8817191	Darul Aman Jame Masjid		Budge Budge-I
+2247705	8831023	Kanch Masjid		Kolkata
+2247748	8817595	Koilasarak Jame Masjid		Budge Budge-I
+2247763	8823983	Chatta Rahamania Masjid		Chatta Kalikapur Kabala Ali Rd، Kolkata
+2247977	8824049	Masjid E Baitul Aman		Chatta Charial Road، Kolkata
+2248219	8812833	Bele Sijberia Jumma Masjid		Ulama، Uluberia-II Sub-District
+2248285	8833245	Lal Masjid		Hafiz Md Ishaque Rd، Kolkata
+2248287	8824406	Chatta Karbala Jumma Masjid		Kolkata
+2248299	8819564	Pokpari Muktipara Masjid		Budge Budge-I
+2248375	8823195	Laskar Para Jame Masjid		Sunni jumaa masjid, Laskar Para، Kolkata
+2248560	8837683	Kajipara Masjid		1Y، Kolkata
+2248830	8830277	Basudevpur Mosque		Ramnarayan Government Colony, Behala، Kolkata
+2248905	8833331	Siriti Majlishara Jame Masjid		Raja Ram Mohan Roy Road، Kolkata
+2249109	8832011	Atharo Bigha Jumma Masjid		Muradpur, Sarada Pally، Kolkata
+2249136	8836612	Narikel Danga Jame Masjid		Hasim Nagar, Falta, South 24 Pgs, Narikel، Kolkata
+2249737	8817282	Fort Gloster Jama Masjid		Sankrail
+2249820	8815486	Piada Para Jumma Masjid		Chengail، Uluberia-II Sub-District
 2250111	8834508			
 2250114	8834734			
 2250178	8834544	Tipu Sultan Mosque		
+2250220	8815580	Burikhali Kajir Chara Jame Masjid		Uluberia-II Sub-District
+2250239	8824067	Markaj Masjid		Kolkata
+2250260	8830872	Kazipara Mosque		Maharani Indira Devi Road, Behala، Kolkata
+2250386	8836074	Hazrat Bilal Masjid		162/B/193, Prince Anwar Shah Rd، Kolkata
+2250388	8837256	Salimpur Jama Masjid		58A، Kolkata
+2250503	8810029	Khaldharpara Jumma Masjid		Bindapur Rd، Uluberia-II Sub-District
+2250833	8826489	Chakmir Jumma Masjid		Gauripur، Kolkata
+2251026	8818010	Chokwli JM Masjid		Chokwli، Sankrail
 2251131	8835562			
+2251204	8824319	Magura chhoto Masjid		Kolkata
+2251245	8824818	Masjid-E-Belal		Akra Station Rd، Kolkata
+2251255	8860571	Dighirpar Jame Masjid		Darika Rd، Bhangar-I
+2251511	8836121	Keyatala masjid		12/1/A, Cockler Lane, Keyatala Rd، Kolkata
+2251582	8829324	Natunnagar Jaame Masjid		Natunnagar Road, Budge Budge, Trunk Road, Sarkarpool, Taratala، Kolkata
+2251620	8838448	Bosepukur Jame Masjid		76A, Bose Pukur Rd، Kolkata
+2251621	8833710	Chetla Masjid		16A Peary Mohan Roy Road، Kolkata
+2251717	8819054	Raghudebbati Jumma Masjid		Raghudevbati Rd، Sankrail
+2251764	8824715	Hussainia Masjid		Akra Station Road,Gaptala، Kolkata
+2251813	8834220	Delanipur Juma Masjid		Kolkata
+2251892	8824704	Akra Puratan Bazar Masjid		Kolkata
+2251896	8836596	Gariahat Masjid		2-2, Gariahat Flyover، Kolkata
+2251974	8825124	Bhangi Para Masjid		Kolkata
+2251989	8826979	Santoshpur Mollapara Bada Masjid		Thandar Para Rd، Kolkata
+2252052	8819814	Gandharbpur Jame Masjid		Sankrail
+2252160	8821320	Sarenga Kheyaghat Mosque		Sankrail
+2252215	8827287	Khalpole Masjid		Kolkata
+2252310	8837069	Jamir Lane Masjid		16/1A, Jamir Ln، Kolkata
+2252331	8828316	Paharpur Masjid		Kolkata Metropolitan Road، Kolkata
+2252439	8827389	Santoshpur Bazaarpara Masjid		Kata Potti, Makalhati Mauza، Kolkata
+2252559	8832351	Kobhikhet Mosque		H/34, 13, Braunfeld Row, Mominpore، Kolkata
+2252695	8831989	Hossain Shah Masjid and Mazaar		Hossain Shah Rd، Kolkata
+2252701	8832120	Budhi Masjid		Hossain Shah Road، Kolkata
 2252711	8838216	Bedia Danga Masjid		
+2252771	8825902	Satghara Baro Jame Masjid		Mir para jame masjid، Kolkata
+2252928	8837489	Makkah Masjid		11C, 1, Kustia Road, Picnic Garden, Tiljala، Kolkata
+2252939	8837402	Bondel Jama Masjid		9B, Bondel Road, Kustia، Kolkata
+2252954	8836669	Ballygunge Masjid		Kolkata
+2252956	8832570	Shahani Begum Masjid		49, Diamond Harbour Rd، Kolkata
+2252966	8827454	Padirhati Masjid		Makalhati Mauza، Kolkata
+2253003	8832207	Mohammed Wasim Samad Masjid		8, 2/1/C, Mominpore Rd، Kolkata
+2253011	8840334	Masjid-e-Quba		B/26، Kolkata
+2253046	8840137	Garib Nawaz Masjid		Gulshan Colony, Uttar Panchanna Gram، Kolkata
+2253113	8817686	গওসুল আজম জুম্মা মসজিদ, Gousul Ajam Jumma Masjid.		Sankrail
+2253222	8832450	Lal Masjid		16B, Ekbalpore Ln، Kolkata
+2253223	8838820	Sapgachi Jama Masjid		5H, Sapgachi 1st Ln، Kolkata
+2253223	8851714	Beonta Mosque		Bantala, Benota، Kolkata Metropolitan Area
+2253243	8832210	Haji Gulam Mohd Dotalla Masjid		35 Ekbalpur Lane, Mominpur Road, Lala More، Kolkata
+2253243	8839899	Vip Jame Masjid		Al-Barakah Chicken Center, Topsia Rd، Kolkata
+2253257	8832063	Haji Amjad Ali Masjid		20, Mominpore Rd، Kolkata
+2253268	8838990	Noori Mohammadi Masjid		Chandra Nath Roy Road، Kolkata
+2253279	8835684	Moti Shah Baba Dargah and Masjid		Opposite Calcutta Punjab، Kolkata
+2253297	8838666	Masjid E Belal		Belal Complex, 26, Topsia Rd، Kolkata
+2253306	8828811	Alampur 16 Anna Jame Masjid		16, anna Jame masjid، Kolkata
+2253328	8831678	Chishtia masjid		1/9, kanta pukur driver quarter، Kolkata
+2253339	8885734	Bhabanipur Madrasamor juma mosque		Hasnabad
+2253353	8828215	Bhangipara Masjid		B-318، Kolkata
+2253355	8838867	Gabtala Jama Masjid		52&53, Topsia Rd، Kolkata
+2253356	8837698	Bedia Danga Masjid		8 Tiljala Masjid Bari Lane، Kolkata
+2253362	8826492	Panchur Laskar Para Jama Masjid		Panchur Laskar Para Rd، Kolkata
+2253367	8837875	Masjid-e-Hasnain		37D/3, Tiljala Masjid Bari Ln، Kolkata
+2253377	8838165	Kustia Masjid		Rai Charan Ghosh Lane، Kolkata
+2253382	8826311	Malipara Jama Masjid		Bidhangarh Ghoshpara, Panchur Mauza، Kolkata
+2253410	8829168	TG Road Masjid		T. G. Road، Kolkata
+2253418	8838511	Jamhuri Masjid		Topsia Rd، Kolkata
+2253428	8837643	Tiljala Masjid		241 Tiljala Road، Kolkata
+2253432	8835485	Hozrat Hamza Wali Sha Masjid		Chakraberia Lane، Kolkata
+2253432	8837046	Bahu Bibi Masjid		25 A, Palm Ave، Kolkata
+2253444	8826730	Panchur Boro Masjid		V 180/3, Talpukur Ara, Metiabruz، Kolkata
+2253452	8832190	Sola Ana Masjid		Kavi Mohammad Iqbal Road، Kolkata
+2253469	8827105	Makahati Mosque		Makalhati Mauza، Kolkata
+2253513	8838175	Masjid E Muhammadi		Sports Federation, 86, Topsia Rd, near Topsia، Kolkata
+2253536	8838881	Tali Khola Masjid		Golam Jilaini Khan Road, Topsia، Kolkata
+2253579	8832029	Jamia Qasim-ul-Uloom and Kolupara Masjid		Kolkata
+2253580	8825659	Akra Phatak Jama Masjid		Rabindra Nagar Rd، Kolkata
+2253589	8836858	Bright Street Choti Masjid		58, Bright St، Kolkata
+2253604	8837896	Makka Masjid Topsia		10/R, Tiljala Sibtala Lane، Kolkata
+2253623	8838309	Topsia Lal Masjid		86B-1 Topsia Road، Kolkata
+2253656	8837174	Gulam Rasool Masjid		37/A, Samsul Huda Rd، Kolkata
+2253661	8838593	Jinnati Masjid		25f, Topsia 2nd Ln، Kolkata
+2253724	8832423	Masjid Gali 41/h/5 DR Sudhir Basu Road Calcutta-23 WB India		Dr Sudhir Basu Road. Kidderpore. Opposite Gulistan Hotel.، Kolkata
+2253733	8826181	Kazi Masjid		W-65, Hazi Ratan Ln، Kolkata
+2253756	8836139	Ahiri Pukur Masjid		Kolkata
+2253777	8836637	Bari Masjid		Shamsul Huda Road، Kolkata
+2253781	8836306	SK Mahaboob Ali Karaya Masjid		58, Karaya Rd، Kolkata
+2253789	8832275	Hussaini Masjid		16, Dent Mission Rd, Near Zam Zam Hotel، Kolkata
+2253808	8836893	SK Tanvir Masjid		Park Circus, Ballygunge، Kolkata
+2253813	8834410	Hafiz Wali Mohammad Jama Masjid		8/1B, Harish Mukherjee Rd، Kolkata
+2253816	8839137	Burhani Masjid		Dr BN Dey Rd، Kolkata
+2253843	8837434	ahl e sunnat wa jamat lohapool masjid		217 Tiljala Road، Kolkata
+2253847	8826797	Thander Para Masjid		V 219, Karbala Road, Sekhpara, Metiabruz، Kolkata
+2253868	8832040	Masjid Gali 41/h/5 DR Sudhir Basu Road Calcutta-23 WB India		Dr Sudhir Basu Road. Kidderpore. Opposite Gulistan Hotel.، Kolkata
+2253875	8832132	Masjid Ismail		39 Km Sarani, Babu Bazar، Kolkata
+2253887	8838306	Ahle Sunnat Nai Masjid		43، Kolkata
+2253889	8827589	Gulisthan Masjid		Kolkata
+2253890	8837703	Millat Nagar Masjid		54/B Ambedkar Sarani، Kolkata
+2253910	8838562	Millat Nagar Masjid		54/B Ambedkar Sarani، Kolkata
+2253916	8826984	Karbala Jame Masjid		V-231, Thander para, 18, road, nearby Thandar Para Lane، Kolkata
+2253925	8835870	Ghansi Data Masjid		66, Ballygunge Circular Rd, opposite Tivoli Court، Kolkata
 2253964	8836962	Arathdar Masjid		Bright Street
+2253994	8837312	Madrasa Isha Atul Uloom Jama Masjid		Tiljala Rd، Kolkata
+2254007	8836111	Lal masjid		32, Beck Bagan Row، Kolkata
+2254021	8838015	Masjid E Taqwa		2 Gobra، Kolkata
+2254027	8836530	Sunni Madina Masjid		37 Syed Amir Ali Avenue, Beck Bagan, Ballygunge، Kolkata
+2254058	8827866	Tutakal Jama Masjid		Tatakal Garden Reach، Kolkata
+2254060	8829034	Fathepur Village Masjid		Kolkata
+2254063	8836449	Balu Hakkak Masjid		Kolkata
 2254073	8836903	مسجد احمدیہ کولکتا		Park Street، Kolkata
+2254093	8826893	Karbala Amtala Jame Masjid		V-209, 1st By Ln، Kolkata
+2254130	8836829	Talbagan Masjid		12, Talbagan Ln، Kolkata
+2254131	8836521	Nasiruddin Road Masjid		Nasiruddin Road، Kolkata
+2254140	8836690	Quadri Masjid		Kimber Street، Kolkata
+2254142	8837698	Noorani Masjid		7/1A, Abinash Chowdhury Ln، Kolkata
+2254143	8837279	Noorj Masjid		Tiljala Road، Kolkata
+2254157	8831094	Hooghly Masjid		Bnr South Colony, Garden Reach، Kolkata
+2254157	8839492	Burhani Masjid		Kolkata
+2254221	8828927	Village Road Badi Masjid		Villas Road, Garden Rech، Kolkata
+2254236	8826546	Bartala Jama Masjid		Sa Farooque Road, Bartala, Metiabruz، Kolkata
+2254239	8836237	Ustad Enayet Khan Avenue Masjid		Kolkata
 2254249	8832730	Syed Jalal Shah Masjid		
+2254263	8827757	Barkati Masjid		Gulam Molla Lane Garden Reach Metiabruz، Kolkata
+2254277	8827250	Beltala Karbala Jama Masjid		U/49/2/6, Karbala Road, Slaughter House Basti, Garden Reach، Kolkata
+2254278	8830798	BNR Masjid		11 Garden Reach Road، Kolkata
+2254297	8837585	Gobra Masjid		G. K., 11/1, Gobra Rd، Kolkata
+2254298	8837370	Khadim-Syad Abdul Ghazi Shah Medanne Masjid		Tiljala Road، Kolkata
+2254314	8836358	Circus Row Mosque		Circus Row، Kolkata
+2254352	8826167	Illaha Jame Masjid		Kolkata
+2254356	8827796	Mulla Bagan Masjid		Kolkata
+2254376	8836515	Theatre Road Mosque		Park Street, Arsalan, Park Sreet, Mullick Bazar, Elgin، Kolkata
+2254384	8828615	Mudiyali Mosque		J-210, Paharpur Rd، Kolkata
+2254403	8836617	Hanif Masjid		Kimber St، Kolkata
+2254408	8832388	Watgunge Badi Masjid		39 Ab, Kabitirtha Sarani, Kidderpore, Watgunj Redlight Area, Watganj، Kolkata
 2254418	8837838	Lal Baba Majar		
+2254431	8836193	Bazloo Hussain Mosque		143, Karaya Rd، Kolkata
+2254435	8836848	Rahamani Masjid		P-7, Suhrawardy Ave، Kolkata
+2254446	8832760	Hazrat Shah Jalal Masjid		Kolkata
+2254480	8832324	Watgunj Choti Masjid		35K, Kabitirtha Sarani, Watganj، Kolkata
+2254497	8828925	Dhankheti Jama Masjid		J, 113, Dhankheti Ln، Kolkata
+2254503	8829036	Nannu Masjid		Ram Nagar Lane, Metiabruz، Kolkata
+2254523	8829149	Meher Manzil Masjid		Meher Manzil Road, Garden Reach, Ram، Kolkata
+2254546	8837513	Madrasa Masjid		2,3, 9/1, Ram Mohan Bera Ln، Kolkata
+2254580	8828648	Badi Masjid Muhammadi		azad schoolHanuman Mandir Basti, Paharpur Rd، Kolkata
+2254589	8836668	Eidgah Gali Mosque		Eidgah Gali, Jannagar Rd، Kolkata
+2254590	8837006	Kobi Bagan Masjid		Gora Chand Road، Kolkata
+2254630	8829264	Shahid Astab Masjid		Garden Reach Road, Metiabruz، Kolkata
 2254635	8894376			
+2254652	8827500	Gazi Para Jame Masjid		S/96، Kolkata
+2254652	8832204	Karbala Masjid		90/A, Garden Reach Road، Kolkata
+2254700	8837199	Makki Masjid		27, Rameshwar Shaw Rd, behind Chittaranjan (CNMC) Hospital، Kolkata
+2254704	8836777	Beniapukur Thanewali Masjid		Bijli Rd، Kolkata
+2254706	8829155	Battikal Masjid		G-227، Kolkata
+2254713	8827654	Doctor Para Jame Masjid		R, 183, SA Farooquie Rd، Kolkata
+2254729	8828920	Maktab Islamia Jame Masjid8		G-189, Shyam Lal Ln، Kolkata
+2254731	8827254	Murray Road Hanafi Masjid		Murray Road, Damdama, Metiabruz، Kolkata
+2254751	8827788	Barik Molla Masjid		A, Q 570, SA Farooquie Rd, near Barik Mulla Masjid، Kolkata
+2254803	8828434	Madina Masjid		P/68B، Kolkata
+2254814	8828848	Jama Masjid		H-27, Garden Reach Road, Kachi Sarak، Kolkata
+2254818	8827949	Lal Masjid		Q/77/1, SA Farooquie Rd، Kolkata
+2254820	8828537	Noori Masjid		Metiaburz, Rameshwarpur Rd، Kolkata
+2254868	8827113	Mitha Talab Masjid		Kolkata
+2254920	8859856	Shonepur Jame Masjid		Lauhati - Bhangar Rd، Bhangar-II
+2254959	8853035	Gabtala Jama Masjid		Hatisala، Bhangar-II
+2254979	8826982	Panchpara Makka Masjid		Panch Para Rd، Kolkata
+2255043	8828642	Gousia Jame Masjid		Kolkata
+2255062	8826730	Majher Para Masjid		Y/64، Kolkata
+2255079	8825859	Satghara Boro Masjid		P.S-Nadial, Y-2/121, Satghara Rd، Kolkata
+2255103	8827027	Molla Para Masjid		Panch Para Road، Kolkata
+2255108	8837241	Rahmania Masjid		38, Dr. Suresh Sarkar Rd، Kolkata
+2255120	8836636	Tanti Bagh Badi Masjid		3, Anjuman Rd، Kolkata
+2255123	8836903	Saranki Masjid		Podo Pukur, Entally، Kolkata
+2255147	8835770	Elliot Masjid		Kolkata
+2255149	8838734	Bibi Bagan Sunni Jama Masjid		tangra، Kolkata
+2255163	8836720	Khankah Masjid		Beniapukur Rd، Kolkata
+2255174	8835928	Ripon Lane Masjid		Kolkata
+2255208	8822967	Shahiya Masjid		Paschimpara، Howrah
+2255244	8836356	Ripon Street Mosque		Ajc Bose Road, Taltala، Kolkata
+2255250	8826630	Amtala Soloana Jama Masjid		Kolkata
+2255253	8835891	Nawab Sirajul Islam Masjid		Nawab Serajul Islam Lane، Kolkata
+2255274	8826175	Nadial Jam E Mosque		Dr Abdul Kabir Road، Kolkata
+2255287	8836746	Lal Dada Masjid		Sir Syed Ahmed Road، Kolkata
+2255294	8809072	Mojaddedia Zame Masjid		Samanti، Panchla
+2255312	8825761	Masjid Ul Firdous		Dr Abdul Khabir Rd، Kolkata
+2255355	8826389	Khan Para Masjid		Rajabagan، Kolkata
+2255395	8854277	Chhayani Dakshinpara Jame Masjid		Chhayani، Bhangar-II
+2255410	8835902	Khalifa Masjid		13/2 Pemantle St, Ripon St، Kolkata
+2255439	8836827	Laal Masjid		43, Ismail St، Kolkata
+2255473	8824994	Badartala Jame Masjid		Jelia Para Rd، Kolkata
+2255482	8836304	Masjid-e-Khalid		700016, 32, Alimuddin St، Kolkata
+2255491	8835619	Collin Street Mosque		Collin Street, Ripon Street, Esplanade, Taltala، Kolkata
+2255496	8824665	Badartala Molla and Laskarpara Masjid		Badartala Rd (metiabruz، Kolkata
 2255505	8839164	Dhapa Masjid		D C Dey Road، kolkata
+2255556	8826012	Qadri Masjid		Maqbool Mohalla, Birju Nala Road, Badartala، Kolkata
 2255567	8835448	Madina Masjid		
-2256053	8836692			
+2255571	8836023	Alimuddin Street Bali Masjid		Kolkata
+2255589	8854816	Gangait Baitus Salam Jama Masjid		Pitha Pukuria، Bhangar-II
+2255645	8836172	Mehdi Bagan Masjid		Tal Tala, Aga Mohd Street، Kolkata
+2255711	8838654	Noorani Masjid Muslim Camp		66 D C Dey Road, Tangra، Kolkata
+2255718	8835404	Jame Masjid, Lindsay Street, Kolkata		Kolkata
+2255723	8824900	Fakir Para Jama Masjid		Badartala، Kolkata
+2255731	8835555	Marquis Lane Masjid		Kolkata
+2255743	8837354	Baitul Mamoor Jame Masjid		1B/H/8, Chatu Babu Ln، Kolkata
+2255760	8831256	Shalimar jama masjid		22, Shalimar Rd، Howrah
+2255796	8837720	Haji Munshi Murad Ali Masjid		Seal Lane, Tangra، Kolkata
+2255838	8836140	Taltala Bazar Masjid		Kolkata
+2255853	8837588	Dr Hajra Jame Masjid		7c, Mati Jhil Ln، Kolkata
+2255860	8835420	Cowie lane masjid		Park St، Kolkata
+2255862	8835907	Lakhi Bibi Masjid		Smith Lane، Kolkata
+2255906	8836507	Masjid		86, Durga Charan Doctor Rd، Kolkata
+2255921	8837156	Kathal Bagan Masjid		110B, Philips Bus Street، Kolkata
+2255933	8838137	Bibi Bagan Sunni Jama Masjid		8, Bibi Bagan Ln، Kolkata
+2255949	8828233	Lichu Bagan Masjid		Howrah
+2255955	8838388	28 No Sunni Jama Masjid		Debendra Chandra, 29A/1, Dey Road, Tangra، Kolkata
+2255990	8828513	S B Road Masjid		S N Bose Road، Howrah
+2256011	8838248	Kilkhana Sunni Masjid		27A/1 D C Dey Road، Kolkata
+2256053	8836692	Moula Ali Mosque		
+2256106	8835944	S.N.Banerjee Masjid		40, SN Banerjee Road، Kolkata
+2256156	8849384	Chhapna Old Jama Masjid		Chhapna Road, Action Area 3, Newtown, Chhapna، Rajarhat
+2256208	8831767	Shardarpore Jama Masjid		331 Gt Road, Shibpur، Howrah
+2256231	8836781	Moulali Masjid		Ajc Bose Road, Sealdah, Raja Bazar، Kolkata
+2256244	8835511	Ashrafi Masjid		6/25, Nilani Halder Road, Esplanade، Kolkata
+2256253	8839830	Kori Munnasha Bibi Masjid		18/4 Beliaghata Main Road، Kolkata
+2256342	8837617	Guri para Masjid		Beleghata Main Rd، Kolkata
+2256370	8828728	Bakultala Jama Masjid		S N Bose Road، Howrah
+2256403	8835521	Grant Street Masjid		Kolkata
+2256409	8815580	Jama Masjid		Amta Ranihat Road، Howrah
+2256436	8835846	Sufi Fate Ali Masjid		Princep Street، Kolkata
+2256438	8825913	Panchpara Baro Jame Masjid		Howrah
+2256489	8831876	Molla Para Masjid		38, Molla Para Ln، Howrah
+2256496	8832323	Noorani Masjid		22، Howrah
 2256550	8835209	Tipu Sultan Mosque		
+2256552	8835822	Madina Masjid		Princep Street، Kolkata
+2256556	8826699	Masjid Podrah		Howrah
+2256576	8835581	Tipu Sultan Islamic Centre		2nd floor, 19, Temple St، Kolkata
+2256658	8850127	Chhapna Old Jama Masjid		Chhapna Road, Action Area 3, Newtown, Chhapna، Rajarhat
+2256677	8828708	Malipara Masjid		48/1، Howrah
+2256738	8832706	Jama Masjid		80, Cowies Ghat Rd، Howrah
+2256807	8835507	Khairul lane Masjid		14/1, Khairu Place, Princep St، Kolkata
+2256859	8832627	Baitul Mukaram Masjid		Howrah
 2256863	8836529	Peshawar Masjid		
-2257073	8839969			
+2256958	8832620	Masjid Ahle Hadees Shibpur		493B/3 G T Road، Howrah
+2256959	8816606	Khanpara Masjid		Khanpara, Kanduah، Howrah
+2257039	8836991	Muchipara Masjid		Manindra Nath Mitra Row، Kolkata
+2257041	8837231	Boo Ali Mosque		301,, 223, Kaiser St، Kolkata
+2257073	8839969	Moulana Azad Jame Masjid		
+2257174	8835772	Shahar Sahi Masjid		28, 1, Giribabu Ln, behind Bowbazar، Kolkata
+2257281	8835679	Himayatul Islam Masjid		4A, Hide Lane، Kolkata
+2257317	8832757	Shibpur Bagan Badi Masjid		Howrah
+2257378	8837949	Noori Masjid		Narkel Danga, Narkel Danga Main Road، Kolkata
+2257380	8837537	Musa Seth Masjid		11/1 Harshee Street، Kolkata
+2257419	8835389	Moqami Jamiat Ahle Hadith-colootola Lal Masjid		SASCO --33 HARIN BARI LANE-KOLKATA WEST BENGAL، Kolkata
+2257495	8837027	Etarwali Attarwali Masjid		78, Baithakkhana Rd، Kolkata
+2257500	8838020	Narkeldanga Bari Masjid		100 Narkeldanga Main Road، Kolkata
+2257615	8835202	Saifee Mosque		Biplabi Trailokya Maharaja Road، Kolkata
+2257622	8835664	Colootola Markaz Masjid - Tablighi Jamaat (Sunni Hanafi)		77, Colootola St، Kolkata
 2257645	8837794	BARI MASJID		CANAL EAST ROAD، KOLKATA
+2257669	8835506	Basravi Wakf Estate Masjid		61, Canning St، Kolkata
+2257674	8837294	Jama Masjid Raja Bazar		151/153, Keshab Chandra Sen St، Kolkata
+2257730	8835244	Cannig Street Masjid		40/A, Biplabi Trailakya Sarani Road, Chitpur, Bbd، Kolkata
+2257730	8838024	Iqra Mosque		15/4 Patwa para lane, Narkeldanga N Rd، Kolkata
 2257761	8835610	Nakhoda Mosque		
+2257763	8837264	Choti Masjid		18, H/1، Kolkata
+2257781	8836842	Abdul Kalim Masjid		Raja Lane، Kolkata
+2257798	8836227	Shazada Masjid		Mahatma Gandhi Road, Kolkata University, College Square، Kolkata
+2257847	8838845	China Mosque		Kolkata
+2257868	8886011	Makhalgachha Masjid		Taki Road، Hasnabad
+2257877	8817493	Dhulagori Masjid		Howrah
+2257943	8835666	Hafiz Jamaluddin Masjid		149/B, Rabindra Sarani، Kolkata
+2257961	8836083	Panchayat AC Masjid		Metro Station, 147, Chittaranjan Ave, near Mahatma Gandhi Road, opp. BSNL office
+2257968	8834171	Lottan Masjid		Grand Foreshore Road، Howrah
+2257968	8836188	Cholia Masjid		Madan Mohan Burman Street، Kolkata
+2257979	8836437	Tantaniea Phool Bagan Masjid		Mechuabazar Lane, College Street Market Area، Kolkata
+2258129	8836003	Mohammadi Masjid		25/1B, Munsi Sadaruddin Lane, Central Avenue, Kolutolla, Jorasanko، Kolkata
+2258172	8837516	Kasai Basti Masjid		Kolkata
+2258482	8830726	Chakraberia Jumma Masjid		139, MB Rd، Howrah
+2258891	8833041	Gausia Masjid		31, Satkari Chatterjee Ln، Howrah
+2258902	8849492	Mohammadpur Daksinpara Jame Masjid		Rajarhat
+2258974	8832962	Jolapara Ajmeri Masjid		Noor Md Munshi Lane، Howrah
+2258977	8818330	Dhulagori Masjid		Howrah
+2259004	8833075	Noori masjid		Jolapara Masjid Ln، Howrah
+2259022	8833170	Kela Bagan Masjid		Howrah
+2259047	8825294	Unsani Puraton Jame Masjid		Howrah
+2259070	8848549	Hajj House Mosque		Kadampukur، Rajarhat
+2259114	8836509	Masjid E Noor		Darjipara, Maniktala، Kolkata
+2259121	8833936	Masjid -E- Taiba		15, Rose Merry Ln، Howrah
+2259122	8833042	Tikiapara Jama Masjid		Belilious Road، Howrah
+2259236	8846394	Jattragachi Jama Masjid		Jatragachhi, Deshbandhu، Rajarhat
+2259240	8818082	Kushadanga Rahmania Jumma Masjid		munshi, Kusadanga، Howrah
+2259267	8833218	Madina Masjid		Howrah
+2259323	8827643	Nayabazar Masjid		Howrah
+2259408	8833855	Pilkhana Masjid		Howrah
+2259734	8835616	Beniatolla Masjid		Beniatola Lane، Kolkata
+2259819	8832492	Masjid E Amir Hamza		122 Mspc Lane, East West By Pass Road، Howrah
+2259907	8837520	Fariapukur Masjid		231 Acharya Prafulla Chandra Road, Khanna, Shyam Bazaar، Kolkata
+2259950	8845540	Ghuni Sajarpota Jame Masjid		Ghuni Road, Vill.& P.O. - Ghuni, P.S. - New Town, Pin - 700157، Rajarhat
+2260086	8846041	Jatragachi Jame Masjid		Main Road, Ghuni، Rajarhat
+2260226	8838473	Masjid Mirja Bagan		Jiban Krishna Ghosh Road، Kolkata
+2260239	8826170	Nibra Markaj Masjid		Howrah
+2260313	8828005	Piyadapara Masjid		Howrah
+2260340	8827190	Bankra Natunpara Aktia Masjid		Howrah
+2260369	8838314	Madina Masjid		Jiban Krishna Ghosh Road, Belgachia، Kolkata
+2260370	8836777	Jame Masjid Baghbazar		74-6A Baghbazar Street، Kolkata
+2260440	8828622	Muhammadi Masjid		Bankra New mondal Para, Bankra Howrah 711403، Howrah
+2260482	8827457	Bankra Badamtala Masjid		Howrah
+2260533	8829168	Jumma Masjid		Howrah
+2260541	8825484	Nibra Jamay Masjid		Howrah
+2260583	8820693	Sankharidaha Lichutala masjid		Howrah
+2260621	8819272	Kolorah Bodo Masjid		Howrah
+2260694	8825540	Al Aksa Jumma Masjid		Laskar، Howrah
+2260704	8819864	Baitul Masjid		Howrah
+2260806	8828196	Jama Masjid		Purbo Molla Para Road, Pachmi Molla، Howrah
+2260958	8840225	Jame Masjid		Patipukur Road، Kolkata
+2261002	8819285	Uttar Kolorah Chandni Jame Masjid		Howrah
+2261028	8851566	Lauhati Jama Masjid		Srcm Road, Vedic Village, Lauhati، Rajarhat
+2261049	8827640	Natunpara Masjid		Howrah
+2261058	8852161	Chandpur Bazar Jama Masjid		SRCM Rd، Rajarhat
+2261132	8837465	Churipara Jame Masjid		8, Krishna Lal Das Rd، Kolkata
+2261195	8824817	Ankurhati Uttar Para Mosque		Howrah
+2261491	8837664	Saudagarh Patti Jama Masjid		14/A, Lock Gate Road, East Kolkata Township, Ghosh Bagan, Cossipore، Kolkata
+2261518	8844411	Hatiara Jame Masjid		Majher Para, Hatiara Rd، Kolkata
+2261520	8844818	Purbapara Masjid		Kolkata
+2261569	8852858	Chandpur Masjid		Chandpur، Rajarhat
+2261732	8860446	Pashchim Bhayda Jame Masjid		Bhayda، Haroa
+2261813	8837609	Noori Masjid Shahar Bangla Muslim Burial Ground		1/5, Khagendra Chatterjee Rd، Kolkata
+2261893	8835551	Khairati Masjid		Howrah
+2261977	8840184	Chasipara Masjid		455 Daga Colony Road، Kolkata
+2262124	8837481	Baishak Bagan Jama Masjid		96 H/28, Cit, Satchashi Para, Kasipur Road، Kolkata
+2262282	8841467	Sahi Masjid		Jessore Road، Kolkata
+2262363	8824240	Makardah Jumma Masjid		Howrah
+2262467	8844498	Atghara Adi Jame Masjid		108، Kolkata
+2262477	8840800	Jama Masjid		Kolkata
+2262572	8844196	Atghara Noi-Masjid		Kolkata
 2262781	8848449	Naipukur Masjid		
 2262822	8849077	Masjid		Nath Para Road، Rajarhat
+2262903	8851295	Langalpota Jama Masjid		Bhatenda, Matiagachha، Barasat-II Sub-District
+2263026	8829104	Eksara Baro Jame Masjid		Howrah
 2263190	8848535	Rajarhat Masjid		
+2263215	8822243	Domjur Jumma Masjid		Baruipara، Howrah
+2263330	8846482	Hodra Masjid		Rajarhat Road، Kolkata
+2263407	8843237	Mondal Ganthi Jam E Masjid		Kaikhali, Baguhati, Mondal Ganthi، Kolkata
+2263696	8849949	Galashia Baitul Hamd Jame Masjid		Galashia Rd، Barasat-II Sub-District
+2263802	8844908	Gopalpur Jame Masjid		Kolkata
+2264001	8835143	Badamtala Masjid		Howrah
+2264083	8848315	OLD Jama Masjid		Rajbati, Chowgharia-Rohanda Road, Bhatenda، Kolkata
+2264119	8838580	Nawpara Jame Masjid		Kolkata
+2264334	8845943	Nehaliya Mosque		Narayanpur, Gopalpur Gram، Kolkata
+2264335	8842187	Masjid P K Guha Road		Kolkata
+2264502	8836207	Alambazar Jama Masjid		Maharaja Nand Kumar Rd، Kolkata
+2265036	8846295	Narayanpur West Bera Beri Jame Masjid		Narayanpur, Gopalpur Gram، Kolkata
+2265038	8888052	Paschim Dandirhat Jama Masjid		Basirhat
+2265101	8872346	Gouribhoje Jame Masjid Hajratala		Amtona، Deganga
+2265110	8884451	Neora Masjid		Dighi Rd، Basirhat
+2265157	8848566	Chowgharia Siddiqiya Jama Masjid		Chowgharia - Rohanda Rd، Kolkata Metropolitan Area
+2265379	8833672	Al Falah Jame Masjid		Rameswarbati, Bauria، Howrah
+2265425	8868393	Hamadama Jame Masjid		Deganga
+2265597	8872818	Chandpur Mosque		Basirhat-II Sub-District
+2265669	8844193	Gouripur Jame Masjid		Kolkata
+2266159	8841140	Fakirpara Masjid		Madhusudan Banerjee Road, Nimta، Kolkata
+2266206	8886174	Shahi Masjid		Basirhat
+2266333	8845374	Donnagar Baitul Aamaan Jame Masjid		Donnagar، Kolkata
+2267016	8846732	Gopalpur Chandigor Matpara Masjid		Gopalpur Battala Road, Doharia Shailesh Nagar, Madhyamgram, Gopalpur Chandigar، 
+2267294	8828504	Mothur-dangi Jama Masjid		M7FPeis+52F Mothur dangi, Mrigala Mollick Para Rd، Chanditala-II
+2267305	8840894	Masjid E Umar Faruk		Abdul Aziz Rd، Kolkata
+2267604	8862287	Hansia Tentulia Masjid		Tentulia، Deganga
+2267629	8836760	Kamarhati Badi Jame Masjid		New Line, Sabji Bagan Rd، Kolkata
+2267760	8841058	Fatullapur Dakshin Para Masjid		Kolkata
+2267780	8840604	Fakir Para Masjid		Nimta Fakir Para Lane، Kolkata
+2267790	8828192	Mrigala Masjid		Mrigala، Chanditala-II
+2267929	8836851	Gaushia Islahi Masjid		19 Craig Street، Kolkata
+2268218	8837007	Nooria Masjid		Moulana Salim Road، Kolkata
+2268280	8805346	Barue Nurani Jame Masjid		Mato Road، Amta-I
+2268314	8842170	Chota Finga Mosque		Khairatail Road, Bado Finga, Birati، Kolkata
+2268660	8841738	Tegharia Jame-Un-Nur Masjid		Nimta، Kolkata
+2268942	8845272	Old Masjid		Madhyamgram Main Road, Bireshpally، Kolkata
 2269182	8843993			Netaji Subhash Bose Road، New Barrackpore
+2269254	8835893	Gaji Abdul Sarani Masjid		Serampur Uttarpara
+2269544	8829021	Dankuni Masjid		Chanditala-II
+2269705	8861071	Beliaghata Bazaar Masjid		Taki Road، Barasat-II Sub-District
+2269863	8828640	Akdanga Jamo Masjid		Chanditala-II
+2270019	8829813	Chakundi Masjid		Chanditala-II
+2270021	8861259	Beliaghata Benapur Markaj Masjid		Basna Benapur، Barasat-II Sub-District
 2270240	8863424	Biswanathpur Baitul Mokaram Masjid		Biswanathpur
+2270289	8857345	Golabari Jame Masjid		01 Golabari Taki Road, Golabari Bazar، Barasat-I Sub-District
+2270576	8843972	Panihara Masjid		Bharat، Barrackpur-II Sub-District
 2270626	8863328	Biswanathpur Baitul Moazzem Masjid		Biswanathpur
+2271019	8834923	Mukherjee Baghan Masjid		Mukherjee Bagan, Bye lane، Serampur Uttarpara
+2271057	8822720	Kumir Mora Jame Masjid		Chanditala-II
+2271077	8831125	Mirpur Masjid		Kolkata Metropolitan Area
+2271806	8843191	Bhatpara Noapara Jama Masjid		Barrackpur-II Sub-District
 2271841	8846966	Amanati Mosque		
+2272041	8829943	Gumodanga Masjid		Serampur Uttarpara
+2272085	8825008	Janai Subedar Mosque		Chanditala-II
+2272309	8850185	Berpara Modina Jame Masjid		Hazrat Ekdil Shah Road، Barasat
+2272672	8835212	Kacchi Masjid		18A، Serampur Uttarpara
+2272737	8836729	Khardah Masjid		N. B. Road، Titagarh
+2272880	8835294	Jama Masjid Rishra		Serampur Uttarpara
+2272927	8836853	Choti Masjid		Titagarh
+2272992	8850130	Kazipara Masjid		Jessore Road، Barasat
+2273278	8834833	Telinipara Jama Masjid		Khatir Bazar Lane، Serampur Uttarpara
+2273340	8850053	Palpakuria New Masjid		Masque، Barasat
+2273637	8800026	Harihar Pur Jama Masjid		Hugli
+2273725	8838244	Titagarh Mathpara Masjid		Gc Road، Titagarh
+2273866	8837034	Titagarh Ata Mohammed Khan Masjid		4, AP Devi Path، Titagarh
+2273945	8840165	Dangadighila Masjid e Hassan		Nilganj Rd، Titagarh
+2273953	8837302	Bangla Jama Masjid		20/18, Barrackpore Trunk Rd، Titagarh
+2274331	8837228	Isha Khan Masjid		Titagarh
+2274619	8825665	Baratajpur Bara Mosque		Chanditala-II
+2274746	8837686	Roy Bagan Masjid		Barrackpur
 2274769	8821817	HOJAGHATA		
+2274856	8833659	Mallickpara Choto Masjid		272، Serampur Uttarpara
+2274911	8839055	Ruiya Mosque		Village Ruiya Madhyapara، Titagarh
+2275038	8835101	Serampore Jama Masjid Welfare Association		23/1 N L Bhattacharya Street، Serampur Uttarpara
+2275249	8886436	Nayabastia Jame Masjid		Nayabastia Road، Baduria
 2275282	8834402	Jhautala Masjid		
 2275523	8834168	Buro Bibir Mazar		
+2275568	8848841	Algaria Jama Masjid		Algaria Barasat Duttapukur، Barasat-I Sub-District
 2275587	8834503	Sil Bagan Masjid		
+2275779	8866578	Subarnapur Jame Masjid		Lichutala Subarnapur Deganga, Chakla Rd، Deganga
+2276582	8841641	Gheedah Masjid		Barrackpur
 2276715	8835161	pir baba mosque		
+2277005	8876344	Narayan Pur Bazaar Mosque		Shimla، Baduria
+2279146	8832746	Kajipara Baro Jame Masjid		Serampur Uttarpara
+2279570	8836665	3 No Masjid		Kanthadhar, Ichapur، Ichapur
+2280040	8850525	Khelia More Masjid		Amdanga
+2280131	8833844	Masjid Aklu Mistry		R.B.S. Road Karhaikal، Singur
+2280198	8834684	Dalhousie Jama Masjid		SM Rd، Singur
+2280249	8834464	Eid Gaah Raza Masjid		Champdani، Singur
+2280393	8833981	Champdani Masjid		Singur
+2281346	8869329	Rudrapur Tunighata Jame Masjid		Kashipur Bazar، Habra-I
+2281367	8834712	Ahle Sunnat Jama Masjid		Singur
+2281558	8864320	Hirapole Masjid		Hirapol، Habra-I
+2281622	8851280	Amdanga Road Masjid		NH-34، Amdanga
+2281950	8836874	Rabbani Jame Masjid		Madaldanga Road، Ichapur
+2282405	8836776	Garulia Badi Masjid		Ichapur
+2282743	8877991	Nayabastia Jame Masjid		Nayabastia Road، Baduria
+2282852	8850269	Rampur Road Masjid		Kakinara Road، Amdanga
+2283454	8837018	Telenipara Jama Masjid		Kalbasti Ln، Singur
+2283456	8836471	Telinipara Choti Masjid		Singur
+2284247	8858261	Kamarpur Masjid		Kamarpur، Habra-II
 2284470	8809393	Kalakarpara Hanafi Masjid		
+2284954	8854865	Boro Masjid Suria		Suria، Naihati
+2285155	8839046	Jagatdal Jama Masjid		Barrackpur-I Sub-District
+2285433	8838496	Mominpara Choti Masjid		Jagatdal، Barrackpur-I Sub-District
+2285501	8838044	Jagatdal Badi Masjid		1,13/3/1, State Highway 1, Authpur, Shyamnagar، Barrackpur-I Sub-District
+2285682	8852954	Awalsidhi More Jame Masjid		Amdanga
+2286025	8839705	Manilpir Jama Masjid		Barrackpur-I Sub-District
+2286238	8816568	Donk Masjid		Donk, Dilalpur، Haripal
 2286386	8837096	Mosquée Kutir Math		
+2286389	8839194	Gawal Para jama masjid		Barrackpur-I Sub-District
 2286564	8836825			
+2286655	8840546	Masjid Manbodh Sardar		East Ghospara Road, Kankinara 24 Parganas North، Barrackpur-I Sub-District
+2286757	8840337	Manikpir JAMA Masjid		MANIKPIR, B.L. NO.17,، Barrackpur-I Sub-District
+2286847	8833662	Bilkuli Jumma Masjid		Bilkuli, Majar، Kolkata Metropolitan Area
+2288092	8838345	Kajipara Bhanga Masjid		Taldanga Rd، Singur
+2288322	8801096	Tarakeswar Masjid		panikal، Tarakeswar
+2288795	8839061	Fulpukur Masjid		Chinsurah-Magra
+2289888	8841521	Bari Jama Masjid		Jama Masjid Rd، Barrackpur-I Sub-District
+2290545	8839510	Pankhatuli Mosque		9/360, B.Dey Rd، Chinsurah-Magra
+2291015	8840910	Hazinagar Jama Masjid		Dhali Para Ln، Kanchrapura
+2291092	8821408	Mulgram Masjid		Uttarbabnan، Polba-Dadpur
+2291098	8840966	Haiinagar Choti Jame Masjid		Choti Masjid, Babita Road، Kanchrapura
+2291539	8850084	Gajipir Masjid		Majhi، Kolkata Metropolitan Area
+2291889	8841116	Marwarikal Jama Masjid (Grand Mosque)		Nelson road، Kanchrapura
 2292680	8863277	Jame Masjid		
+2293958	8819134	Jampur Masjid		Chunchura Dhaniakali Road، Polba-Dadpur
+2294553	8803264	Sahbazar Masjid		Sahbazar، Dhaniakhali
+2294861	8840167	Jinnati Masjid		shibpure bye lane، Chinsurah-Magra
+2296048	8836959	Sayed Jamaluddin Mosque		Opposite to sayed jamala uddin mosque، Chinsurah-Magra
+2297215	8839654	Bansberia Jama Masjid		Old Lane Near Ganges Jute Mill Bansberia Hooghly,712502، Chinsurah-Magra
+2297230	8839075	Madina Masjid		Shankhanagar، Chinsurah-Magra
+2297625	8839220	Iqra Masjid		Chinsurah-Magra
 2297629	8827914	Sudarsan Mosque		
+2298008	8840079	Jinnati Masjid		shibpure bye lane، Chinsurah-Magra
+2299408	8852489	Masjid-Birohi		SH-1، Chakdah
+2299493	8820284	Amra Majherpara Jama Masjid		Pandua Belmuri Road, Amra
+2299587	8817253	Kamkur Jama Masjid		Khajurdaha

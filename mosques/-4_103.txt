@@ -1,11 +1,50 @@
 -398825	10380591	Masjid Al-Furqon		
 -397509	10380200			
 -395436	10327507			
+-394548	10357781	Masjid Ar Rohman Desa Danau		Merapi
+-394424	10379649	Masjid Al-Ikhlas		Muara Emil
+-393690	10355601	Masjid Taqwa		Pagar Gunung
 -381087	10353489	Masjid Jami' Al-Kautsar		Jl. Raya Tanjung Payang، Lahat
+-379848	10352887	Masjid Baiturrohman		Rd. Pjka Lahat, Lahat Sub-District، Lahat
+-379766	10379272	Masjid Nur Aqsha		Keban Agung
+-379746	10353098	Masjid Al-Amanah		Jl. Letnan Amir Hamzah I No. 09، Lahat
+-379366	10353580	Masjid At Taqwa		Jalan Benteng Pasar Baru, Pasar Baru, Ps. Baru, Kec. Lahat، Lahat
+-379273	10353796	Masjid Raya Muhammadiyah		Jalan Raya Pasar Lama، Lahat
+-379026	10353036	Masjid An-Nur		Lahat
 -379026	10353440			
+-378864	10353983	Masjid Agung lahat,sumatera selatan		Lahat
+-378751	10352752	SMA Islamic Center		Unnamed Road، Lahat
+-378743	10352842	Masjid Al Muttaqien		Belakang masjid almutaqin rt02 rw01 Pagar Agung Kota، Lahat
+-378679	10355277	Masjid Al Ikhlas		Jl. RE Martadinata Bandar Agung، Lahat
+-378662	10354292	Masjid Baitul Hadi		Jalan Lubuk Layang Ilir, Kikim Timur, Ps. Lama, Kec. Lahat، Lahat
+-378605	10354868	Masjid Baiturrohman Lahat		Jalan Kirab Remaja, RD-PJKA، Lahat
+-378519	10365312	Masjid al Jihad Desa Negeri Agung Kec Merapi Barat		Lahat
+-378483	10352390	Masjid Muhajirin		jln a.yani rt.06 rw.02 gg masjid al muhajirin pagar agung lahat,، Lahat
+-378477	10354682	Masjid Al-Muhajirin		JL. Kebur, Merapi، Lahat
+-378443	10355093	Masjid Muslimin		Jalan Nantal, Lahat, Ps. Lama, Kec. Lahat، Lahat
+-378405	10353802	Masjid Nurul Huda		Lahat
+-378359	10355026	Masjid Al-Iman		JL. Belimbing, Muara Pinang، Lahat
+-378298	10354908	Masjid Jami		JL. Penantian, Pasemah Air Keruh، Lahat
+-378261	10356313	Masjid Nur Rohman		Jl. Lembayung، Lahat
+-378157	10357295	Masjid An- Nur		Lahat
+-378067	10379816	Masjid At-Taqwa		Muara Enim
+-377860	10362453	Masjid al Ahya		Muara Enim-Lahat، Merapi
+-377858	10355833	Masjid Thoriqul Huda		Jl. Lubuk Beringin، Lahat
+-377632	10379803	Masjid Miftahul Jannah		Muara Enim
+-377621	10356304	Masjid Baitussalam		Jl. Rukun II, RT./RW/RW.22/02، Lahat
+-377486	10355918	Masjid Nurussalam		Perumnas Gg. Nusa Indah III، Lahat
+-377435	10380259	Masjid Al Hikmah		Kompleks Air Paku Tanjung Enim، Muara Enim
+-377300	10355229	Masjid Al-Kautsar		Jl. Penghijauan II No.24، Lahat
+-377192	10380291	Masjid Al Hikmah Btn Air Paku Tanjung Enim		Btn Air Paku، Muara Enim
 -377092	10380481	Masjid Jami Al-hikmah		
+-376921	10379145	Masjid Al Mujahidin		Jl. Teratai، Muara Enim
+-376723	10383524	Masjid Al-Ittihadiyah		Desa Air Paku, Lawang Kidul، Tanjung Enim Selatan
+-376703	10380190	Masjid Al-Munawaroh		Muara Enim
+-376375	10376762	Musholla Nurul Hidayah		Kompleks PLH Townsite Perumahan Bukit Asam Baru، Tanjung Enim
 -376149	10382937	Masjid		
+-376039	10379286	Masjid Nurul Iman Talang Jawa		Muara Enim
 -375444	10379104	Masjid Jamik		
+-375267	10380096	Masjid At Taqwa		Muara Enim
 -375204	10381149	Masjid Alkurnia		Jalan Dulrasyid، Tegal Rejo
 -375174	10379720	Masjid Istiqomah		
 -375150	10379876	Masjid		
@@ -13,31 +52,87 @@
 -375074	10380158	Masjid Pasar Baru		
 -374930	10380754	Masjid Nurul Khasanah		Jalan Dulrasyid، Tegal Rejo
 -374914	10379840	Masjid Al Ikhsan		
--374862	10380202			
+-374862	10380202	Masjid Jamik Al-Falah		
+-374608	10380090	Masjid Al Mu’awanah		Jl. H. Rakhyah, RT.12/RW.02، Muara Enim
+-374488	10379570	Masjid Al-Ikhlas		Jl. Lintas Sumatera No.200، Muara Enim
+-374049	10380209	Masjid Jami' Bukit Asam		Muara Enim
 -373576	10379085			
+-372775	10368300	Masjid Alfalah		Desa Sirah Pulau، Lahat
+-372225	10368871	Masjid Nurul Hidayah Pltu Banjarsari		Merapi Timur, Prabu Menang, Kecamatan Lahat، Kabupaten Lahat
+-370112	10337407	Masjid Al-Mubarokah-Kikim Timur-Lahat		Lahat
+-370099	10337836	Masjid Al-Mubarokah-Kikim Timur-Lahat		Lahat
+-369337	10326411	Masjid Ar Ridho		Jl. Lintas Tengah Sumatera
+-367904	10369553	Masjid at Taqwa Desa Arahan		Merapi
 -367716	10379441	Masjid		
 -367078	10377437	Masjid Fastabiqul Khoirut		
+-366896	10377187	Masjid ASSA'I		Jalan proklamasi، Muara Enim
+-366873	10378216	Masjid Ldii Muara Enim		Muara Enim
+-366389	10377794	Musholla Syekh Burhanuddin		Muara Enim
 -366360	10377656	Masjid At Taqarub		
+-366283	10376914	Masjid Al-Muhajirin		Jln Laskar A Tohir Kelurahan Pasar III Muara Enim، Muara Enim
+-366232	10377831	Masjid As-Sa'adah Tanjung Enim		Ps. Tj. Enim, Kec. Lawang Kidul, Kabupaten Muara Enim, Sumatera Selatan 31711، M
+-366168	10377524	Masjid Agung Muara Enim		Jl. A.Yani، Muara Enim
+-366120	10377959	Masjid At Taqwa		Muara Enim
+-366066	10377161	Masjid Muta'allimin		Jl. Kol. H. Burlian TANAH ABANG KEL No.5، Muara Enim
 -365913	10377578	Masjid Al Hikmah Baru		
+-365872	10377176	Masjid Al-Falah		Jl. Al Falah، Muara Enim
 -365809	10376686	Masjid AL Akbar		
 -365790	10377525	Mushola		
 -365762	10377677	Masjid Al Ittihadiyah		
+-365459	10377661	Masjid Agung Muara Enim		Jl. Ahmad Yani، Muara Enim
 -365384	10376918	Masjid Jami Nur Arafah		
 -365368	10377104	Masjid AL Hijriah		
+-365221	10377342	Jamik Assyech Yahya Mosque		jln H. pangeran dan al nmr resinya 02 rt 01 gg melati nmr 22 masjid jami' assyec
+-365194	10377945	Masjid besar Al-Amin		Pelitasari، Muara Enim
+-365000	10380000	Masjid Imam Asy Syafi'i Ujan Mas		Jl. Jenderal Sudirman, Ujan MAS Baru, Kec. Ujan MAS, Kabupaten Muara Enim, Sumat
+-364221	10377748	Masjid Drs Jamiatul Muhajirin		Jalan Tohir Masjid,Pasar III,Muaraenim، Muara Enim
+-361145	10310674	Masjid Al-Kahfi		Jl. Trans Sumatera Lahat - Lubuk Linggau، Tebing Tinggi
+-360750	10310346	Masjid Nurul Hidayah		Unnamed Road، Empat Lawang
+-360749	10303614	Masjid Al Khoryah		JL. Kopral Danil No.31، Tebing Tinggi
 -359287	10307975	Masjid Baitul Ikhwan		
+-359153	10308460	Masjid Al-Huda		Empat Lawang
+-359001	10308002	Masjid Nurul Falah		Empat Lawang
 -358896	10308221	Masjid Al Qoriyah		
+-358670	10377493	Masjid Al Muzakir Muara Gula		Muara Gula Baru
 -358623	10320990	Mushola Al Qona’ah		
+-358513	10308440	Masjid Raya Tebing Tinggi.		Empat Lawang
 -358472	10308259	Masjid Daarus Saaddah		
 -358423	10321259	Masjid Al Ikhlas		
 -357615	10320857	Masjid Al Muhajirin		
+-354702	10376252	Masjid Al Bania Ujanmas		Jln.prabumulih-muara Enim.ujanmas Lama Kecamatan Ujanmas Labupaten Muara Enim، U
+-353687	10377080	Masjid Al-Ikhlas		Ujan Mas Baru
 -353072	10307567	Masjid Fisabilillah		
+-353065	10377602	Masjid Istiqomah Ujanmas Baru		Belimbing-Muara Enim، Muara Enim
 -350092	10305878	Masjid Nurul Iman		
+-350021	10334682	Masjid Adzan Al-Karomah		Unnamed Road، Bulang Tengah Suku Ulu
+-345407	10392941	Masjid Jami Nurul Iman		Tanjung Terang
+-344105	10396297	Masjid Jami Nurul Iman		Tanjung
+-342384	10336301	Mushola Al Barokah		Rt:01 Rw:05، Bulang Tengah Suku Ulu
+-340438	10396667	Masjid Al-Iman		Muara Enim
+-338425	10305938	Masjid Syuhada		Tebingtinggi-Muara Beliti
 -331598	10304986	Masjid Almuhajirin Darussalam		
+-329496	10384888	Masjid Syuhada		Handayani Mulya, Talang Ubi, Penukal Abab Lematang Ilir, Sumatera Selatan 31212،
+-328333	10386700	Masjid Jamik Komperta Pendopo Bukit Tudung		Masjid JAMIK Bukit Tudung KOMPERTA، Penukal Abab Lematang Ilir
+-328013	10382687	Masjid Al-Iman		Penukal Abab Lematang Ilir
 -327974	10327526	Mushola		
 -327333	10327623	Masjid		
+-326906	10382124	Masjid Al-Istiqomah		Penukal Abab Lematang Ilir
 -326700	10305402	Masjid Al-Muhajirin		
+-326574	10381667	Masjid Jamik Komperta Pendopo Bukit Tudung		Masjid JAMIK Bukit Tudung KOMPERTA، Penukal Abab Lematang Ilir
+-326482	10383293	Masjid Taqwa		Rejosari, Utara, Talang Ubi، Talang Ubi Utara
+-326263	10382951	Masjid Al-Hidayah		Desa Sungai Baung, Talang Ubi، Penukal Abab Lematang Ilir
 -325608	10304971	Masjid Al-Ikhlas		
 -325078	10330734	Masjid Desa Pelawe		
+-324344	10304012	Masjid Taqwa		lingkungan 2 No.kelurahan، Musi Rawas
 -324195	10300998	Masjid Agung Darussalam		
+-324133	10315955	Masjid Nurul Yaqin Desa Bangun Rejo		Musi Rawas
+-323643	10316447	Masjid Muhajirin		Sukakarya
+-318353	10308054	Masjid Alma'ruf		Jl. Sekayu - Lubuk Linggau، Musi Rawas
+-316601	10318787	Masjid Nida'ul Jannah		Jl. Bandung Banpres، Lubuklinggau
+-309835	10310008	Masjid Nurul Islam		Tuah Negeri
 -309677	10319145	Masjid Ruhul Mukminin		
+-307914	10322730	Masjid Rahmat		Jalan Lintas Palembang Lubuk Linggau
+-306814	10391410	Masjid Nurul Iman		Sekayu
+-304903	10301033	Masjid Nur Al-Iman		Desa Wonosari Kecamatan Megangsakti Kabupaten Musi Rawas Provinsi Sumatera Selat
+-303454	10302252	Masjid Besar Taqwa		Megang Sakti I Megang Sakti، Musi Rawas
 -300932	10357071	Masjid Jami' Nurrohim Bukit Indah		

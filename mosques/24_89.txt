@@ -1,8 +1,13 @@
 2400080	8960124	Masjid-E Umme Habiba (RA:) মসজিদে উম্মে হাবিবা (রাঃ)		
+2400339	8923822	Dilalpur Jame Mosque		Pabna Boro Bazar Rd، পাবনা
 2400380	8924713			
+2400465	8955238	ChiniMasjid চিনিমসজিদ, Saidpur		Islambagh، Saidpur
 2400613	8924756	Eidgah		
 2400651	8925419	Dokkhin Raghabpur Ahale Hadith Jame Mosque		
+2400704	8923763	যশমন্তদুলিয়া কেন্দ্রীয় জামে মসজিদ		Bangladesh، পাবনা
+2400717	8923991	চাপা মসজিদ		Ataikula ROAD PABNA، পাবনা
 2400836	8926535	Mahendrapur Jame Mosque		
+2400883	8924021	পাবনা সদর থানা জামে মসজিদ		পাবনা
 2400949	8947148	Gangguahati Central Eidgah		
 2400978	8926892	Jubo Unnayan Kendro Jame Mosque		
 2401174	8923850	College Central Mosque		
@@ -30,6 +35,7 @@
 2403564	8986401	Barapusha North Para Jame Masjid		
 2403568	8934419	Dhormogram Jame Mosque		
 2403863	8902232	"Hazrat Fatematuz Zahura R.A. Jame Masjid, Mosque"		
+2403888	8909715	বাবুলচারা উত্তরপাড়া জামে মসজিদ		বাবুলচারা কামালপুর রোড، Paksey
 2403905	8921928	Monohorpur jame Mosque		
 2404207	8986466	Kathuri Baitul Mamur Jame Masjid		
 2405475	8920666	Maligacha Majidpur Jama Masjid মালিগাছা মজিদপুর জামে মসজিদ		
@@ -40,6 +46,7 @@
 2406159	8987957	নাগরপুর থানা মসজিদ		
 2406234	8988139	"Nagarpur Upazila Parishad Jame Masjid, Mosque"		
 2406318	8987902	"Ghiorkul Central Jame Mosque, Mosque"		
+2406698	8984214	গয়হাটা বায়তুন নুর জামে মসজিদ		নাগরপুর উপজেলা
 2406938	8988231	"Danga Dhalapara Jame Masjid, Mosque"		
 2407185	8905120	Ruppur Mor Jame Masjid		
 2407230	8917109	Borodikshail Eidga		Borodikshail
@@ -61,6 +68,7 @@
 2408139	8988978	Chardanga Sahwatpur Jame Masjid		
 2408146	8962700	Shah Para Jame Mosjid		Dakbanglo Road، Bera
 2408194	8963128	Bera Thana Mosque		Bera Thana، Bera
+2408197	8957410	Aftabnagar Jame Mosque		সাঁথিয়া উপজেলা
 2408204	8917617	Atmail Mosque Dapunia -Atmail Road আটমাইল		
 2408205	8962987	থানা পাড়া জামে মসজিদ		Bera Thana Road، Bera
 2408335	8961902	বেড়া পৌর কেন্দ্রীয় জামে মসজিদ		Bera Bazar Road، Bera
@@ -82,14 +90,20 @@
 2411297	8907933			
 2411604	8912366	দাশ্তড়িয়া উত্তর পাড়া জামে মসজিদ দাশ্তড়িয়া উত্তর পাড়া জামে মসজিদ		
 2411755	8907318	Aminpara jame masjid		pabna
+2412112	8907375	Koba Mosque More, Ishwardi, Pabna.		Koba-Mosque، লালপুর
 2412334	8906439	Bus Terminal Mosque বাস টার্মিনাল মসজিদ		
+2412500	8906212	আল-হেরা জামে মসজিদ		Kacaripara,Biman Bandar Sarak (কাচারীপাড়া,বিমানবন্দর সড়ক)، ইশ্বাদী
 2412538	8989398	Ag-Elasin Mosque		
 2412831	8957990	Jame Mosque জামে মসজিদ		
 2413076	8906178	ঈশ্বরদী মার্কাজ মসজিদ		
 2413220	8905987	বাবুপাড়া মসজিদ		
+2413260	8996054	বেতবাড়ি জামে মসজিদ		Fazilhati,deldur,tangail، Delduar
+2413281	8929841	নেংড়ী পূর্বপাড়া কেন্দ্রীয় জামে মসজিদ		Pabna
+2413330	8908331	আল-হেরা জামে মসজিদ		Kacaripara,Biman Bandar Sarak (কাচারীপাড়া,বিমানবন্দর সড়ক)، ইশ্বাদী
 2413498	8905549	স্কুল পাড়া জামে মসজিদ		
 2413593	8989799	"Elashin Sunbari Jame Masjid, Mosque"		
 2414003	8990046	"Elashin Bazar Jame Mosque, Mosque"		
+2414269	8919067	Bongshipara Jame Masjid		Bongshipara - Parkhidirpur Rd، আটঘরিয়া উপজেলা
 2414626	8958664	Al Madina Jame Masjid আল মদিনা জামে মসজিদ		
 2415439	8990112	Chaktail Purbopara Jame Mosque		
 2415772	8944733	Banwary Nagar Central Mosque		"Faridpur, Pabna"
@@ -100,10 +114,13 @@
 2416294	8996500			
 2416837	8914095	Rajapur Bazar Mosque		
 2416930	8900305	"Gouripur Jame Masjid, Lalpur - Ishwardi Hwy, Ishwardi Union, Natore"		
+2416955	8995583	Atia Mosque-আতিয়া মসজিদ		Atia, Delduar, Tangail.، দেলদুয়ার
 2416986	8914066	"Rosui Kalai Ruti Ghar,Bazar Mosjid, Rajapur Bazar Road, Gopalpur, Natore"		
 2417273	8913854	"Khalid Bin Waleed Mosque, Rajshahi - Pabna Hwy, Natore"		
+2417592	8949540	আগপুংগলী পূর্বপাড়া জামে মসজিদ		আগপুংগলী পূর্বপাড়া ,ফরিদপুর ,পাবনা।
 2417620	8959526	College Mosjid		
 2417726	8959557	Choyani Para Two Dome Jame Mosque		
+2417775	8960595	Shahzadpur Boro Masjid		Dorgah Para, Shahjadpur - Khukni Rd، শাহজাদপুর উপজেলা
 2418234	8990128	"Gomjani Jame Masjid, Mosque"		
 2418300	8959488	jami mosque জামে মসজিদ		
 2418435	8991133	Atiya Masjid		
@@ -127,10 +144,12 @@
 2420347	8998560	Gulla Poshim Para Jame Masjid		
 2420348	8900130	"Bijaypur Purbapara Jame Masjid, Gopalpur, Natore"		
 2420362	8913348	"Gormati Mosque, Rajshahi - Pabna Hwy, Gormati Bazar, Natore"		
+2420536	8926681	মথুরাপুর বাজার মসজিদ		চাটমোহর উপজেলা
 2420814	8989929	"Alowa tarini mosque, Mosque"		
 2420819	8998013	Bypass Jame Masjid		
 2420827	8998019	Bypass Jame Mosque বাইপাস জামে মসজিদ		
 2420842	8989876	"Bera Buchinia Jame Masjid, Mosque"		
+2420981	8993704	চন্ডী মধ্য পাড়া জামে মসজিদ		Chandi, Pathrail, Delduar, Tangail، দেলদুয়ার
 2421088	8997731	করাতিপারা পশ্চিম পারা জামে মসজিদ		
 2421189	8997249	"Karatipara, Paschim Seema Masjid"		
 2421543	8996886	Virpushiya Purwapara Jannatul Makam Jame Masjid		
@@ -144,6 +163,7 @@
 2422627	8901077	"Bhuiyapara Jame Mosjid, Lalpur - Gopalpur - Banpara Rd, Natore"		
 2422664	8995947			
 2422671	8990048	"Baluchara Jame Masjid, Mosque"		
+2422779	8929415	Chatmohar Baluchor-Soto Shalikha Central Jame Mosque		Chatmohor، চটমোহর
 2422782	8996272			
 2422986	8911941	Dhanaidaha Choto Mosjid		
 2423032	8995932	মসজিদ Masjid		
@@ -152,6 +172,7 @@
 2423301	8990171	"Government M. M. Ali College Jame Masjid, Mosque"		
 2423304	8901468	"Chaknajirpur Baitunnoor Central Jame Masjid, Lalpur - Gopalpur - Banpara Rd, Na		
 2423308	8912052	"Kayen Bazar Mosque, Rajshahi - Pabna Hwy, Natore"		
+2423405	8996830	করটিয়া জমিদার বাড়ি মসজিদ		karatia، Tangail
 2423461	8995551	Bhatkura Kandrio Jame Mosjid		
 2423495	8992012	Bajtpur Hat khola Jame Maszid		
 2423553	8988940	কেন্দ্রীয় মসজিদ		
@@ -165,6 +186,7 @@
 2424072	8994124	Jalfai Central Jame Masjid		
 2424126	8991676	Bokhary Jame Mosque বোখারী জামে মসজিদ		
 2424139	8994275	"Bypass Panjegana Mosque, Mosque"		
+2424165	8937522	উত্তর কলকতি জামে মসজিদ		ভাঙ্গুড়া উপজেলা
 2424222	8992013	Adi Tangail Jame Maszid		
 2424224	8990557	Al-Aksha Jame Masjid		
 2424239	8991367	"Bepari Para Jame Masjid, Mosque"		
@@ -172,6 +194,7 @@
 2424262	8990932	"Tangail Cemetery Jame Masjid, Mosque"		
 2424448	8993464	Nagar Jalfai Uttarpara Central Jame Masjid		
 2424675	8909692	"Paschim Para Jame Masjid, Rajshahi - Pabna Hwy, Natore"		
+2424704	8992393	বাইতুর রহমান আহলে হাদিস জামে মসজিদ		Silimpur, Kalihati Upazila، টাঙ্গাইল
 2424711	8993278	Upazila Parishad Jame Masjid		
 2424804	8991189	College Para Jame Masjid		College Para، Tangail
 2424820	8993053	"Boali Jame Masjid, Mosque"		
@@ -182,11 +205,15 @@
 2425023	8993654	"Hazrat Ayesha(Ra)Jame Masajid, Mosque"		
 2425031	8994049	Baitul Mamur Jame Mosjid		
 2425070	8992895	Baitul Hamad Atpukur Par Jame Masjid		
+2425096	8993418	আশেকপুর কেন্দ্রীয় জামে মসজিদ		১৫নং ওয়ার্ড, আশেকপুর, টাংগাইল সদর।، টাঙ্গাইল
 2425129	8991438	Bindubasini Govt. Boys High School Jame Mosque		
+2425133	8991699	বড় কালিবাড়ি মসজিদ		Kazi Office Rd، টাঙ্গাইল
 2425164	8991102	Central Eidgah		
 2425179	8991947	"Womans Prayer Hall, Mosque"		
 2425184	8991943	"Tangail Old Bus Stand Mosque, Mosque"		
 2425323	8909441	"Deirpara Central Jame Masjid, Rajshahi - Pabna Hwy, Natore"		
+2425580	8991579	তেজপুর আহলে হাদিস জামেমসজিদ		তেজপুর, কালিহাতী, টাঙ্গাইল، টাঙ্গাইল
+2425648	8992604	Ismail-Kulsum Mosque		Unnamed Road، টাঙ্গাইল
 2425679	8993471	Due to Madhyapara Sarkar Bari Jame Masjid		
 2425735	8904419	"Bhavanipur Mollapara Central Jame Masjid, Dhaka - Rajshahi Highway, Bonpara, Na		
 2425743	8904784	"Chandipur Central Jame Masjid, Lalpur - Gopalpur - Banpara Rd, Bonpara, Natore"		
@@ -194,6 +221,7 @@
 2426015	8993263			
 2426193	8991811	"Zila Sadar Zame Mosque, Tangail"		Zilla Sadar Road، Tangail
 2426284	8904615	"Bhavanipur Uttar Para Jame Masjid, Unnamed Road, Lalpur - Gopalpur - Banpara Rd		
+2426359	8992522	Tangail General Hospital Masjid		টাঙ্গাইল
 2426602	8991601	পুলিশ লাইনস জামে মসজিদ		
 2426697	8993696	New Bus station Road Mosque		
 2426711	8992477	Bus Station Mosjid		
@@ -201,21 +229,26 @@
 2426946	8991496	"Kara Jame Masjid, Tangail"		
 2426991	8909066	জামে মসজিদ		
 2427328	8993742	Railway Station Jame Masjid		
+2427731	8991106	বল্লা আহলে হাদীস জামে মসজিদ -কেন্দ্রীয় মসজিদ		Balla Bazar, Maszid Road، Tangail
 2428008	8908605	"South Bonpara Baitul Aman Jame Masjid, Rajshahi - Pabna Hwy, Bonpara, Natore"		
 2428115	8992418	"Jannatu Baki Jame Mosjid Complex, Mosque"		
 2428319	8908237	"Darussalam Jame Masjid, Rajshahi - Pabna Hwy, Bonpara, Natore"		
 2428505	8991683	"Baitul Jannat Jame Masjid, Mosque"		
+2428703	8993871	বার্থা জিয়ান খাঁন রহঃ জামে মসজিদ		
 2428718	8957511	REB Mosque		
+2428725	8969772	Al Aman Bahela Khatun Jame Mosque / আল আমান বাহেলা খাতুন জামে মসজিদ		Sirajganj-Enayetpur Rd، বেলকুচি
 2428730	8908250	"Baraigram Upazila Model Mosque & Islamic Cultural Center, Rajshahi - Pabna Hwy,		
 2428786	8969223	শেরনগর শাহী জামে মসজিদ		Sirajganj
 2429051	8908051	"Bonpara Bazar Central Mosque, Walia Rd, Bonpara, Natore"		
 2429062	8957477	Jamee Mosque		
 2429371	8969687	মুকুন্দগাতী বাজার জামে মসজিদ		Sirajganj
 2429622	8956995	Nobogram Jamee Mosque		
+2429816	8908064	Bonpara Bypass Mosque		বাড়াইগ্রাম
 2429872	8991713	Nayapara Jame Masjid		
 2429901	8908515	"Baitul Falah Jame Masjid, Mahishbhanga Road Bypass Chowrasta, Bonpara, Natore"		
 2429939	8991950	"Pach Bikrom Hati Uttarpara Jame Masjid, Mosque"		
 2430081	8998533	Bankina gram mosque		Bankina village
+2430135	8995239	ভুক্তা উত্তরপাড়া জামে মসজিদ		Bhukta Uttarpara,Kalihati,Tangail، Tangail
 2430393	8992165	Rasulpur East Ward Jame Masjid		
 2430926	8993159	"Mahela Hajipara jame masjid, Mosque"		
 2431154	8993017	Mahela Adarsha Gram Jame Masjid		
@@ -247,6 +280,7 @@
 2434096	8927811	"Hansmary Purwapara Jame Masjid, Dhaka - Rajshahi Hwy, Natore"		
 2434132	8927516	"Hansmary Jame Masjid, Dhaka - Rajshahi Hwy, Natore"		
 2434179	8992821	"Rajabari South Para Jame Masjid, Mosque"		
+2434201	8906104	কায়েমকোলা উত্তরপাড়া জামে মসজিদ		বড়াইগ্রাম উপজেলা
 2434319	8926503	"Baitun-Noor Jame Masjid, Hajirhat, Dhaka - Rajshahi, Charkadah, Natore"		
 2434393	8900750			
 2434436	8907031	"Ahmedpur Jame Masjid, Rajshahi - Dhaka Hwy, Ahmedpur, Natore"		
@@ -259,6 +293,7 @@
 2434859	8928042	"East Majhpara Jame Masjid, Dhaka - Rajshahi Hwy, Hansmary, Natore"		
 2434862	8929232	Kachikata Jame Masjid		
 2434883	8992282	"Rajabari Masjid, Mosque"		
+2434937	8988536	Mogra Bazar Mosque		Mogra, Kalihati، Tangail
 2435015	8906782	Ahmedpur Bridge mosque		
 2435018	8991133	"Char Bhabla Shahi Mosque, Mosque"		
 2435229	8989866	"Dhalatengar Central Jame Masjid, Mosque"		
@@ -266,6 +301,7 @@
 2435360	8993709	Ichapur Gorasthan Jame Masjid		
 2435430	8989346	"Dholatengar Mosque, Mosque"		
 2435501	8930231	"Mashinda Ranigram Jame Masjid, Dhaka - Rajshahi Hwy, Natore"		
+2435539	8908558	বৃ-চাপিলা শাহী জামে বড় মসজিদ		বৃ-চাপিলা, আহম্মেদপুর, গুরুদাসপুর، Natore
 2435547	8993453	"Ichapur Jame Mosjid, Mosque"		
 2435693	8906001	কাদিমসাতুরিয়া জামে মসজিদ		
 2435724	8932255	Charhamkuria Central Jame Masjid		
@@ -297,6 +333,7 @@
 2437593	8986416	Riyajul Jannah Eidgah Jame Masjid		
 2437596	8996992	"BTEC Mosque, Mosque"		
 2437764	8941514	"Khalkula Jame Masjid, Mosque"		
+2437779	8946320	শলী বাজার জামে মসজিদ		উল্লাপাড়া উপজেলা
 2437831	8993512	"Palima Bazar Jame Masjid, Mosque"		
 2437858	8938071	"Naluakandi Jame Masjid, Mosque"		
 2437902	8941206	"Khalkula Bazar Mosque, Mosque"		
@@ -317,6 +354,7 @@
 2438538	8971274	তিনমনি মসজিদ		
 2438563	8999169	Satutiya Baitul Aman Jame Masjid		
 2438611	8992108	"Char-Nagarbari Eidgaon Ground, Mosque"		
+2438617	8969744	Khidir bot tola mosque		সিরাজগঞ্জ জেলা
 2438624	8982554	"An Noor Jame Mosque, Biara Marua, Mosque"		
 2438684	8972946	"Al Arafah Jame Mosque, Mosque"		
 2438729	8946488	"Badekusha Purbo para jame mosjid, Mosque"		
@@ -450,6 +488,7 @@
 2443412	8906300			
 2443438	8900812	Vatodara Mosque		
 2443561	8961087	"Baitul Haque Jame Masjid, Mosque"		
+2443592	8970789	বৈলগাছি দক্ষিণপাড়া কবরস্থান সংলগ্ন বাইতুল আমান জামে মসজিদ		Boilgachi Dakkhinpara, Mango Tree Road,Boilgachi, Rajapur, Belkuchi, Sirajganj، 
 2443681	8900982	"MK College Jame Masjid, Rajshahi - Bogra Hwy, Natore"		
 2443690	8954174	"Dattakusha Kamarpara Jame Masjid, Mosque"		
 2443697	8901917	"Chota Harishpur Jame Masjid, Bogra - Natore Hwy, Natore"		
@@ -468,6 +507,7 @@
 2444539	8982715	"Hupapara Central Jame Masjid, Mosque"		
 2444610	8982320	"Khanurbari Bepari Para Jame Masjid, Mosque"		
 2444718	8904451	Bayatuna Nur Jama Masjid বায়তুন নূর জামে মাসজিদ		
+2444783	8969717	আল্লাহর ঘর মসজিদ		Nurnobi Islam، সিরাজগঞ্জ
 2444955	8969760			
 2444994	8998146	"Dhopajni Jame Masjid, Mosque"		
 2445081	8987954	"Bharai Charpara Jama Masjid, Mosque"		
@@ -476,6 +516,7 @@
 2445151	8969985			
 2445159	8997908	"Kalidashpara Jame Masjid, Mosque"		
 2445179	8982931	"T Road Jame Masjid, Mosque"		
+2445181	8931882	বিনোদপুর জামে মসজিদ		Chalan Beel، বিনোদপুর
 2445230	8968067	Youth Development Mosque		dearbodonath، Sirajganj
 2445290	8969894			
 2445300	8954342	"Dadpur Mahatpara Jame Masjid, Mosque"		
@@ -483,6 +524,7 @@
 2445423	8998379	Shorthorn Jame Masjid		
 2445425	8924544	কাউয়াটিকড়ি ঈদ্গাহ		
 2445502	8905264	"Baruhat central Jame Masjid, Bogra - Natore Hwy, Nowpare, Natore"		
+2445587	8964554	সরাইচন্ডী বাজার পাঞ্জেগানা মসজিদ		সরাইচন্ডী, বহুলী، সিরাজগঞ্জ জেলা
 2445602	8983035	"Kukadair Jame Masjid, Mosque"		
 2445684	8987474	"Upazila Masjid, Upazila Masjid, Mosque"		
 2445726	8983865	"Baitul Aman Jame Masjid, Mosque"		
@@ -516,6 +558,7 @@
 2446828	8964482			6700
 2446877	8928765	"বারুহাস বাজার,জামে মসজিদ"		বারুহাস
 2446881	8929038	বারুহাস ঈদগাহ মাঠ		
+2446896	8991286	ছয়ানী বকশিয়া জামে মসজিদ		ঘাটাইল উপজেলা
 2446997	8953186	"Ghurka Bazar Central Jame Masjid, Mosque"		
 2447077	8997343	"Jamee Mosque, Mosque"		
 2447118	8952665	"Ghurka Notunpara Baitun Noor Jame Masjid, Mosque"		
@@ -545,6 +588,7 @@
 2449325	8950536	"Jame Masjid, Mosque"		
 2449451	8997787	Barobari Jame Mosjid		
 2449462	8950761	Bhuiyagati Central Mosque		
+2449583	8967474	আস- সালাফ জামে মসজিদ		Khokshabari Enayetpur، সিরাজগঞ্জ
 2449632	8997417	Mollah bari Jamemosque		
 2449878	8997277	"Telangana Jama Masjid, Mosque"		
 2449879	8999552			
@@ -557,6 +601,7 @@
 2450267	8914859	মসজিদে আত তাকওযা		
 2450285	8914861	"At-Takoya mosque, Bogra Highway. Baluza Basuza, Nator"		
 2450356	8914435	মাদ্রাসা মোড় মসজিদ		
+2450447	8915027	Masjid At-Taqwa Complex		সিংড়া উপজেলা
 2450460	8914460	উপজেলা কেন্দ্রীয় জামে মসজিদ		
 2450507	8997672	"Cantonment Mor Masjid, Mosque"		
 2450922	8914529	"Singra Damdama Al Jamiyatul Mosjid, Singra, Natore"		
@@ -613,6 +658,7 @@
 2456540	8992768			
 2456633	8988874	Nabagram South Jame Mosque		Madarzani Road
 2456644	8949969	"Betgari Purbo Para Jame Masjid, Mosque"		
+2456650	8992693	201 Dome Mosque - ২০১ গম্বুজ মসজিদ		Gopalpur، গোপালপুর
 2456818	8949061	"Betgari Ahle Hadith Jame Masjid, Mosque"		
 2456835	8947125	"Garoi Mondol Para Jame Masjid, Mosque"		
 2456887	8948417	Dhankundi Eidgah Mosque ফুড ভিলেজ মসজিদ		
@@ -621,6 +667,7 @@
 2457058	8947620	"Dhankundi Shahi Jam-e-Masjid, Mosque"		
 2457330	8946931	"Garoi Bus-Stand Jama Mosque, Mosque"		
 2457528	8916623	Soair Jame Mosque		
+2457710	8946191	নন্দতেঘরী বায়তুছ ছালাম শাহী জামে মসজিদ		Village :Nondoteghory\nPost:Sonka\nU.P:Bhabanipur \nPS:Sherpur\n، Bogura
 2457799	8945763	Nandteghari Baitush Salam Shahi Jame Mosque		
 2457849	8916490	Uttarpara Mosque		
 2457926	8946246	"South Ghoga Jame Mosque, Mosque"		
@@ -720,6 +767,7 @@
 2466290	8941718	"Masjedul Arafah Jame Masjid, Mosque"		
 2466325	8996163	"Hazrabari, Koyapara Baitul Jannat Jame Mosjid, Mosque"		
 2466427	8941063	"Chokpota al - aksa Jame mosgid, Mosque"		
+2466427	8941180	Dublagari Chakpota Jame Masjid		Dublagari, Sherpur، Rajapur
 2466439	8988651	Mushuddi Moulovi Para Masjid		
 2466485	8942777	"Sonarpara Jame Mosjid, Mosque"		
 2466520	8941824	Baitul Mamur Jame Masjid		
@@ -777,6 +825,7 @@
 2468576	8940536	"Mahipur Notun Para Jame Masjid, Mosque"		
 2468628	8930551	"Khengsar Jame Masjid, Mosque"		
 2468680	8995623	"Singata Jame Masjid, Mosque"		
+2468708	8984247	আদাচাকী পশ্চিমপাড়া জামে মসজিদ		Adachaki، Sarishabari
 2468749	8982689	Tarakandi Eidgah Mosque		
 2468789	8940850	"Mohipur Jame Masjid, Mosque"		
 2468828	8918285			
@@ -813,6 +862,7 @@
 2471883	8994486	"Pathalia Bus Stand, Mosque"		
 2471957	8939627	Jamalpur Masjid		
 2472073	8937435	"Baroanjul Central Jame Masjid, Mosque"		
+2472078	8989956	কদমতলী পূর্ব পাড়া বাজার কেন্দ্রীয় জামে মসজিদ		মধুপুর উপজেলা
 2472179	8932153	"Shalikha Okteya Mosque, Mosque"		
 2472258	8931752	"Masjid Al Amin, Mosque"		
 2472307	8938754	"Bamunia Eid-gha, Mosque"		
@@ -842,6 +892,7 @@
 2473362	8933384	"Horingary Jame Moszid, Mosque"		
 2473372	8928782	"Taroil Baitul Noor Jame Masjid, Mosque"		
 2473539	8983462	Sainchirpar Jame Masjid		
+2473558	8983723	Moulbari East Para Baytun-Nur Jame Mosque		Mulbari
 2473588	8987115	Charhatbari Purbopara Jame Mosjid		
 2473613	8933577	"Titakshur Dakshin Para Jame Masjid (Minhaj), Mosque"		
 2473634	8993458	Baniajan Bus Stand Jame Masjid		
@@ -991,6 +1042,7 @@
 2482472	8935932	"Chakkanpara Shahi Jame Mojshit, Mosque"		
 2482505	8936908	মাটির মসজিদ		Bogura
 2482565	8937894	"Baitul Mamur Jame Masjid, Mosque"		
+2482579	8939423	বেজোড়া শ্যামলা কাথী পারা জামে মসজিদ		Bejora Bridge، বগুড়া
 2482588	8935624	Bidyut Samity Masjid বিদ্যুৎ সমিতি মসজিদ		Bogra
 2482660	8937618	"Jamil Madrasa Mosque, Mosque"		
 2482680	8935212	Medical College Central Masjid		
@@ -1045,6 +1097,7 @@
 2483717	8934807	"Baitul Falah Jame Masjid, Mosque"		
 2483762	8936110			
 2483771	8937769	"Baitush Sharif Jame Masjid, Mosque"		
+2483822	8937682	বায়তুল হুদা জামে মসজিদ, রহমান নগর, বগুড়া		বগুড়া
 2483924	8994008	"Titpalla Bus Stand Jam-E Mosque, Mosque"		
 2484001	8937385	"Kanosgari Jame Masjid, Mosque"		
 2484029	8914284	Khanpour torut para		
@@ -1062,6 +1115,7 @@
 2484361	8935082	"Old Bogra Dakshinpara Jame Mosque, Mosque"		
 2484361	8937055	"Sutrapur Ahle Hadith Jame Mosque, Mosque"		
 2484363	8921088	মহিষবাথান উত্তরপাড়া জামে মসজিদ		
+2484379	8958004	মাধবডাঙ্গা নতুন জামে মসজিদ,ধুনট,বগুড়া।		https://goo.gl/maps/JuUxKFkTHDrktVfVA
 2484407	8935588	Jane-Saba Jame Masjid		
 2484407	8935596	Jane Saba Housing Mosque		Bogra
 2484440	8937199	Satani Masjid	مسجد الشيطاني	Bogra
@@ -1073,6 +1127,7 @@
 2484597	8994111	"HaziBari Jame Mosque, Mosque"		
 2484599	8936480	Sheujgari Jame Masjid		Bogra
 2484622	8934943	"Baitul Aman / Jame Masjid, Mosque"		
+2484627	8938593	আল জম জম জামে মসজিদ		Natai Moddo Para، Bogura
 2484696	8936087	"Kamargari Jame Masjid, Mosque"		
 2484708	8937725	"Bogura Collectorate Jame Mosque, Mosque"		
 2484715	8920892	Dip Eidgah		
@@ -1083,10 +1138,12 @@
 2484754	8937301	"Bogura Zilla School Mosque, Mosque"		
 2484766	8937221	Park Masjid		Bogra
 2484767	8937904	Baytur Rahat Jame Mosque		
+2484768	8936507	আল জম জম জামে মসজিদ		Natai Moddo Para، Bogura
 2484793	8937645	"Khaza Para Jame Masjid, Mosque"		
 2484799	8936718	Bogura Railway Jame Mosque		
 2484870	8936209	"Baitul Hamd Jame Masjid, Mosque"		
 2484873	8937233	"Ohida Mohammadi jamea Mosjid, Mosque"		
+2484875	8938655	Baridhara Jame Masjid		বগুড়া
 2484880	8937146	"Daruchalam Masjid, Mosque"		
 2484905	8937353	"Marina Nodi Bangla Complex Owaktia Masjid, Mosque"		
 2484911	8937009	"Baitul Hamd Jame Masjid, Mosque"		
@@ -1097,6 +1154,7 @@
 2484967	8936458	"Choksutrapur Madrasah Mosjid, Mosque"		
 2484969	8937264	Bogra Thana Jame Masjid		
 2484982	8934382	"Palsha Baitul Mamur Jame Masjid, Mosque"		
+2485000	8936670	Baridhara Masjid		Chondon Baisha Road, Baridhara (Opposite of Post Office Staff Quarter, Koipara)،
 2485005	8994587	"Madrasatus Sofa Al Islamia, Mosque"		
 2485008	8936872	Choksutrapur Jame Masjid		Bogra
 2485022	8937266	Bogra Sadar Thana Jame Masjid		Bogra
@@ -1112,6 +1170,7 @@
 2485260	8937360	"Additional Directors Office, Government office"		
 2485282	8913156	Choumuhoni Bazar Jame Masjid চৌমুহনী বাজার জামে মসজিদ		
 2485284	8937205	"Baitun Noor Jame Masjid, Mosque"		
+2485287	8950352	সিংগীমারী আদর্শ পাড়া জামে মসজিদ,সাব-রেজি.অফিস সংলগ্ন,হাতিবান্ধা,লালমনির হাট		Hatibandha، Hatibandha
 2485310	8937370	Noor Jame Mosjid		
 2485348	8937366	"Noor Jame Mosjid, Mosque"		
 2485384	8935270	"Shoylalpara Jame Masjid, Mosque"		
@@ -1201,6 +1260,7 @@
 2488148	8936447	"Matidali Bandar Jame Masjid, Mosque"		
 2488215	8935179	"Barpur (South) Para New Jame Masjid, Mosque"		
 2488303	8935306	"Barpur Dakshinpara Old Jame Masjid, Mosque"		
+2488379	8935574	হক্বের দাওয়াত সিদ্দীক্বিয়া দরবার, সুন্নতী জামে মসজিদ,বগুড়া।		M.M.D Imam Ashraf Siddiqiue Mor, Bogura City Bypass , Bogura، বগুড়া সদর
 2488386	8994399	"Kanchasara Natun Masjid, Mosque"		
 2488412	8936095	"Matidali Uttorpara Baitul Naeem Jame Mosjid., Mosque"		
 2488453	8994274	"Kanchasara Akand Bari Jame Masjid, Mosque"		
@@ -1217,12 +1277,14 @@
 2488903	8994651	"Beltia Kamil Madrasa Jam-E Mosque, Mosque"		
 2488906	8941135			
 2488915	8935782	Baropur Moddhopara Central Jame Masjid		
+2489054	8944569	চাকলা উওর পাড়া সালাতুল জামে মসজিদ		Puran Bogra
 2489096	8987316	ঝাউগড়া কেন্দ্রীয় জামে মসজিদ		Jhawgora، "Melandha, Jamalpur"
 2489121	8994722	Polisha Mollah Bari Jame Masjid		
 2489178	8936009	"South Nawdapara Baitul Mamur Jame Masjid, Mosque"		
 2489333	8995035	Beltia Bazar Jam-E Mosque		
 2489336	8994634	"Jannatul Mawa Jame Masjid, Mosque"		
 2489356	8987646	ঝাউগড়া ঈদগাহ মাঠ		Jhaugara، "Melandha, Jamalpur"
+2489363	8991977	তেঁতুলিয়া উত্তর পাড়া জামে মসজিদ		তেঁতুলিয়া পুরাতন বাজার، জামালপুর সদর উপজেলা
 2489373	8994951	"Baitul Aqsa Jame Masjid Beltia Bazar Jamalpur, Mosque"		
 2489380	8994967	New Masjid		Beltia، Jamalpur
 2489464	8994881	"Beltia Lal Pukurpar Central Jame Masjid, Mosque"		
@@ -1246,6 +1308,7 @@
 2490912	8994832	"ndolpara Jame Mosjid, Mosque"		
 2490961	8995902	"Boro bari Jame Mosque, Mosque"		
 2491015	8995627	"Shahapur Jamtala Mosque, Mosque"		
+2491100	8975481	দিঘলকান্দি বায়তুল আমান জামে মসজিদ		RQV4+5XR Banda Gajaria، Madarganj
 2491155	8996600	Bilpara Madrasha Jame Mosque		
 2491203	8935174	"Upazila Model Mosque And Islamic Cultural Center, Mosque"		
 2491207	8996043	Bonderpara Jame Masjid		
@@ -1259,6 +1322,7 @@
 2491502	8935136	Baghopara Central Masjid		
 2491607	8996393	baitun nur jamee mosque		
 2491703	8996380	Dakpara jamee mosque		
+2491745	8995066	পৌরসভা গেইট জামে মসজিদ, জামালপুর		Mridapara,jamalpur، জামালপুর
 2491753	8934743	Baghopara Moddhopara New Jame Mosque		
 2491809	8994667	Khejur Tola Jam-E-Masjid		Fishary Road، Jamalpur Sadar (জামালপুর সদর)
 2491819	8996233	west dakpara mosque		
@@ -1288,6 +1352,7 @@
 2493256	8994298	"Amlapara Jame Mosjid, Mosque"		
 2493309	8994259	Amlapara Jame Mosque		Jamalpur Zilla School Road، "Amlapara,Jamalpur"
 2493348	8934750	গোকুল কেন্দ্রীয় জামে মসজিদ		
+2493419	8993819	দেওয়ানপাড়া কোর্ট জামে মসজিদ, জামালপুর		জামালপুর
 2493465	8994075	"Dewanpara Jame Mosque, Mosque"		
 2493507	8996215	"Kolorchor jame masjid, Mosque"		
 2493530	8929736			
@@ -1318,6 +1383,7 @@
 2496026	8997145	Khaspara Marakandi Jame Mosque		
 2496055	8952543			
 2496716	8900182	"Chaktaher Masjid, Badalgachhi-Akkelpur Road, Naogaon"		
+2496716	8901752	চক্রপাড়া জামে মসজিদ Chakrapara Jame Mosque		সোনামুখী, আক্কেলপুর, জয়পুরহাট \nSonamukhi, Akkelpur, Joypurhat، আক্কেলপুর
 2496755	8901059	"Amatta Baitun-nur jame masjid,Amatta, Badalgachhi-Akkelpur Road, Joypurhat"		
 2496779	8901386	"Akkelpur Boro Jame masjid, Akkelpur, Joypurhat"		
 2496890	8997155	"Nandirjut puraton Jamhe mosque, Mosque"		
@@ -1337,6 +1403,7 @@
 2497936	8996890	"Tin Rastarmur Jam-E Masjid, Mosque"		
 2497940	8936871	"Nimarpara Jame Mosque, Mosque"		
 2498135	8998073	Chayghari Para Baitun Noor Jame Masjid		
+2498152	8983717	ঝাউগড়া কেন্দ্রীয় গোরস্থান ও জামে মসজিদ		Jamalpur Sadar Upazila
 2498191	8949039			
 2498542	8997419	"Al Falah Jame Mosque, Mosque"		
 2498552	8937098	Kagail Road Mosjid কাগইল রাস্তা মসজিদ		

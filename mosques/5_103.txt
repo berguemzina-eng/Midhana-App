@@ -1,122 +1,365 @@
 500127	10307147			
 500935	10331202	Masjid Gong Balai		
+500995	10307944	Masjid Kuala Besut		Kg. Kua، Ajil
 501893	10330266	Surau Tanah Lot		
-501988	10313257			
+501988	10313257	Masjid Kampung Durian Kassim		
+502104	10329966	Masjid Gong Balai		Mercang
 504270	10310996	Masjid Kampung Bukit Diman		
+504693	10311115	Masjid Kampung Bukit Diman		Penghulu Diman
+506367	10300970	Masjid Kampung Buluh, Kuala Berang, Terengganu		Masjid Kampung Buluh, Jalan Telok Masjid, 21700 Kuala Berang, Hulu Terengganu, T
 506538	10307004	"Surau Ar Rahman, Kg Merbau Pulas"		JLN DATO AMAR، AJIL
 506564	10310113	Masjid Tok Randok		
-507138	10310132			
+507138	10310132	Masjid Kg Tok Randok - Masjid Lama		
+507197	10307169	Masjid Madrasah Ribat Anwarussofa		Lot 1663, Jalan Dato Amar، Ajil
+507391	10301738	Surau At Taqwa		Kuala Berang
 507423	10301268	Masjid Sultan Mahmud		
+507449	10304355	Surau Hospital Hulu Terengganu		Kuala Berang
+507838	10301834	Musolla As-Salam		Jalan Sekolah Seri Berang، Kuala Berang
+507889	10301480	Surau Ar Rahman		Jalan Rumah Murah، Kuala Berang
+507901	10301694	Surau, Jalan Pusara, Kuala Berang		Kuala Berang
 508122	10308842	Surau		
 508273	10308580	Masjid Pekan Ajil		
+508287	10308317	Masjid Kampung Baru Ajil		Tanggul
+508359	10326983	Surau Kg. Kuala Tengah		Pulau Kerengga
+508412	10312191	Masjid Kampung Tok Randok		Kampung Tok Randok, Ajil, Terengganu، Kampong Bukit Penghulu Diman
 508564	10310949	Masjid Kampung Bukit Apit		
+508626	10308743	Surau Al-Muttaqin, Ajil		Tanggul
+508760	10307462	Surau Plaza Tol Ajil		Lebuhraya Pantai Timur، Tanggul
+508806	10316495	Surau Al Ikhwan Tanah Lot		T112، Pulau Kerengga
+508817	10300008	Masjid Kampung Temir		Jalan Masjid Kg Temir، Kuala Berang
 508817	10309648	Masjid Kampung Durian Rendang		
+508868	10326659	Surau Muhammadiah, Penjara Marang		PENJARA MARANG، Pulau Kerengga
+508965	10316883	Masjid Kampung Kubu		No. 18798, Pulau Kerengga, Kampung Kubu، Pulau Kerengga
+509113	10301281	Masjid Kampung Butut		Kampung Butut، Kuala Berang
 509124	10308856	Masjid Kampung Bukit Perah		
 509405	10307815	Masjid Kampung Jak		
 510260	10301259	Masjid Kampung Langgar		
 510428	10300291	Masjid Kampung Tajin		
+510534	10310375	Masjid Kampung Bukit Perpat		Kampung Bukit Perpat, Terengganu، Marang
+510641	10314011	Masjid Pengkalan Berangan		Jerung
 511011	10322395	Masjid Kampung Gong Beris		
 511541	10325390	Surau Kampung Pulau Kerengga		
+511743	10314471	Masjid Kampung Barat		Jerung
+511752	10308556	Masjid Al-Barakah Batu 14 Cerang Cina Wakaf Tapai		Lot PT11978 Cerang Cina, Batu 14, Wakaf Tapai، Bukit Payung
 512235	10303210	Masjid Kampung Kuala Kejir		
 512255	10325075	Masjid Nahdatul Islam		
+512426	10313126	Masjid Kampung Jerong Tuan		Marang
+512521	10324757	Masjid Nahdatul Islam		Kampung Pulau Kerengga
 512607	10301430			
+512664	10319731	Masjid Kampung Jenang		T109، Marang
 513206	10304763	Masjid Kampung Tanggol		
-513309	10308424			
+513309	10308424	Masjid Al-Rahmaniah		
 513341	10303132			
+513394	10308628	Masjid Wakaf Tapai		Pekan Wakaf Tapai، Bukit Payung
+513626	10313027	Masjid Kg. Jerong Seberang		Wakaf Tapai, Kampung Jerong Seberang، Bukit Payung
 513941	10303631	Masjid Kampung Sungai Ular		
+514252	10308612	Masjid Jerung Seberang		Jerung Seberang، Alur Limbat
 514420	10304229	Surau RnR Ajil		
+514620	10315578	Masjid Kg. Bukit Parit		Jerung
 515167	10323802	Surau Tokki Rosdi		
+515238	10322794	Surau kampung bukit kemas		Pulau Kerengga
 515733	10304737			
 515768	10308476			
+515785	10308387	Masjid Al-Barakah Batu 14 Cerang Cina Wakaf Tapai		Lot PT11978 Cerang Cina, Batu 14, Wakaf Tapai، Bukit Payung
+515804	10322733	Masjid Kampung Surau Haji Yaakub		Kampung Kelulut، Kuala Terengganu
+515893	10308348	Surau Tok Haji		Kampung Cherang Cina, Marang، Alur Limbat
 516009	10303278	Masjid Kampung Nasi Dingin		
+516304	10318606	Surau Kampung Star Kanan		T2, Kampung Star Kanan، Rusila
 516553	10323055	Masjid Kampung Kelulut		
+517214	10316740	Masjid Kg Tertak Batu, Marang		Kg Tertak Batu، Rusila
 517718	10319523	Masjid		
 517935	10303564	Masjid Kampung Getang		
 518771	10322229	Masjid Kampung Rhu Muda		
+519037	10310039	Surau Che Jah		5076, T104، Alur Limbat
 519176	10307430	Masjid Kg Alor Limbat		
+519337	10321908	Surau Tok Bilal Soh		Pulau Kerengga
+519426	10320571	Masjid Mujahidin Kampung Bukit Gasing		Kampung Bukit Gasing, Terengganu، Pulau Kerengga
 519622	10321416	Masjid Seberang Marang		
-520390	10304692			
+519666	10321775	Surau Ar Rahman		Pulau Kerengga
+519728	10320795	Masjid Rusila, Marang		Pulau Kerengga
+519824	10310113	Masjid Haji Muda, Kg. Binjai Rendah, Marang, Terengganu		Jalan Almuktafi Billah-Kt، Alur Limbat
+519889	10320701	Surau Pok Sohok		Kampung Bukit Gasing، Pulau Kerengga
+519972	10321236	Masjid Haji Said		Masjid Haji Said Seberang Marang، Pulau Kerengga
+520133	10319789	Surau Sungai Kerak		Rusila
+520290	10310271	Masjid Haji Muda Kg.Binjai Rendah, Marang		Bukit Payung
+520390	10304692	Masjid Kg Pantai Ali		
 520423	10307620	Masjid Rawai		
+520438	10320776	Surau Al-Huda Jalan Sekolah		Jalan Sekolah Keb Seb Marang، Rusila
+520581	10305154	Surau Kubur Kampung Padang Limau Nipis		Alur Limbat
 520625	10320616	Masjid Sultanah Nur Zahirah		
+520716	10320554	Masjid Kg Kelulut & Komuniti		Marang, Terengganu, Malaysia، Pulau Kerengga
+520918	10310391	Masjid Abi Bakri Abdillah		Bukit Payung
+521059	10320068	Surau Ar-Razak		Lot 1878, Kg Padang Raja، Rusila
 521060	10320941	Surau Pulau Kekabu		Jalan Taman Rekreasi Pulau Kekabu، "Pulau Kekabu, Marang"
 521132	10320280	Surau Telaga Tiga		
+521190	10303246	Masjid Kampung Pasir Tinggi		Kuala Telemung
 521196	10309974	Surau Sofiah Fatimah Zaharah		
 521245	10309217	Surau Bilal Hj Mamat		
+521299	10308399	Surau Haji Awang		668, T102، Alur Limbat
 521380	10301246	Surau Kg Pelam		
+521429	10307912	Masjid Kg. Pak Madah		T102، Alur Limbat
 521434	10320261	Masjid As-Salam		
+521435	10301315	Masjid Kampung Jeram Manir		Kampung Jeram Manir، Manir
 521468	10309747	Surau Al-Ikhlas		
-521799	10310524			
+521470	10319958	Surau An-Nur		Ibu Pejabat Polis Daerah، Rusila
+521757	10311560	Surau Kampung Baloh		530, kampung Baloh، Bukit Payung
+521773	10320042	Surau Haji Mad Muda		Rusila
+521799	10310524	Masjid Padang Mengkuang		
+521877	10318849	Surau Darul Ulama Marang		LOT PT14813, JLN BUKIT KOR, KG RHU RENDANG، Rusila
+521984	10303149	Masjid Kampung Bukit Tadok		Kampung Bukit Tadok، Kuala Telemung
 522047	10313011	Masjid Kampung Undang		
+522089	10306720	Masjid KG Tebakang, Bukit Payong		Alur Limbat
+522096	10302834	Masjid Abdul Rahman Limbong, Kuala Telemong		Kuala Telemung
+522185	10307574	Masjid KG Tebakang, Bukit Payong		Alur Limbat
 522193	10308897	Masjid Kampung Binjai Bongkok		
 522218	10302905	Masjid Abdul Rahman Limbong		
 522234	10319750	Surau As Salam Ru Rendang		
+522292	10312000	Masjid Mak Kemas		T171, Kampung Undang، Pengadang Buluh
 522302	10303315	Surau		
 522409	10319651	Masjid Haji Ahmad Ibrahim		
-522507	10307868			
+522507	10307868	Masjid Tebakang		
 522597	10309850	Surau Taman Hidayah		
+522656	10301764	Masjid Kampung Cepoh		Kampung Chepoh، Kuala Telemong
 522814	10303107	Masjid Kg Kubang Palas		
+522899	10310548	Masjid Haji Muda Kg.Binjai Rendah, Marang		Bukit Payung
 523268	10310107	Masjid Bukit Payong		
+523352	10310062	Masjid Pekan Bukit Payong		Pekan Bukit Payong، Bukit Payung
 523504	10318186			
-523627	10312258			
+523526	10318489	Surau Medan Jaya		Jalan Taman Medan Jaya، Rusila
+523627	10312258	Masjid Kampung Surau Haji Yaakub		
+523650	10317866	Surau Alhuda Taman Kalongan Mas		Taman Kalongan Mas، Marang
 523673	10308748	Masjid Kampung Tasek		
-523951	10309799			
+523796	10309014	Surau Pok Kor		5487, T170، Marang
+523811	10313693	Surau Tok Rimau		Pengadang Buluh
+523944	10318914	Masjid Taman Medan Jaya		Medan Jaya، Rusila
+523951	10309799	Surau Taman Mas		
+523987	10310854	Masjid Kampung Surau Haji Mat Zin		T100، Bukit Payung
+524029	10318894	Masjid haji hadi rusila		Rusila
+524098	10309394	Surau Haji Ali		1323 B Kg Wakaf Che Ali، Losong
+524110	10304189	Masjid Tanjung Ketong		Serada
 524257	10318730	Masjid Rusila		
+524273	10303901	Masjid Kampung Tanjung Ketom		Serada, Kampung Tanjung Ketom, Terengganu، Kuala Terengganu
+524375	10303385	Surau Hj Hamid		Kuala Terengganu
+524525	10313888	Surau che Man, kampung surau hj daud		Pengadang Buluh
+524717	10308875	Masjid Kampung Pusu Tiga		Kampung Pusu Tiga، Alur Limbat
+524731	10313668	Masjid Kristal Kuala Terengganu		Pulau Wan Man، Kuala Nerus
+524857	10313242	Masjid Kg Atas Tol		Pengadang Buluh
+524865	10311834	Masjid Kg Sena Rendang		Pengadang Buluh
 524890	10303235	Masjid Pulau Manis		
+524946	10310311	Masjid Padang Tanjung		Jalan Kg Padang Tanjung، Bukit Payung
+525000	10303300	Masjid Kota Pulau Manis, Serada		Belara
+525018	10312299	Masjid Kg Titian Baharu		Pengadang Baru، Pengadang Buluh
+525021	10309196	Masjid Pusu Tiga		Alur Limbat
 525034	10306919			
+525040	10312572	Masjid Titian Baru, Kedai Buluh, Terengganu.		Titian Baru, Kedai Buluh، Atas Tol
 525041	10312670	Surau		
+525107	10308638	Masjid Pusu Tiga		Alur Limbat
+525116	10309434	Masjid Kampung Pusu Tiga		Kampung Pusu Tiga، Alur Limbat
+525158	10303831	Masjid Al-Hidayah, Kg Banggol Karah		Kg Banggol Karah، Serada
+525225	10304967	Masjid Kg Banggol Mempelam		Serada
 525242	10310511	Surau Pak Long Jang		
 525245	10304827	Masjid Al-Hidayah		
+525322	10304594	Surau Kampung Banggol Mempelam		Jalan Kampung Rawai-Kg Penghadang Baharu، Kuala Terengganu
+525338	10318170	Surau Taman Rasidah		Rusila
+525396	10312697	Surau Kg Tanjung, Kedai Buluh		Kg Kedai Buluh، Pengadang Buluh
+525450	10309444	Surau Ustaz Man Azmi		Alur Limbat
+525551	10303888	Masjid Kampung Pulau Manis, Serada		Serada, Kampung Pulau Manis, Terengganu، Serada
+525560	10311398	Masjid Gong Kubur		Gelugur Kedai
 525576	10318144	Surau Rhu Renggeh		
-526318	10312944			
+525685	10310921	Masjid Kampung Paya Resak		Gelugur Kedai
+525710	10317881	Surau Taman Bukit Indah		Rusila
+525980	10310633	Masjid Kg Paya Resak		Kepong
+525982	10313597	Surau Haji Ali Al Amin, Alor Damat		Kampung Alor Damat، Pengadang Buluh
+526026	10309999	Masjid Kampung Padang Midin		Bukit Payong, Kampung Padang Midin، Kepong
+526027	10312510	Masjid Atas Tol		Lorong Haji Musa، Pengadang Buluh
+526029	10309262	Masjid Pdg Midin		1975، Kuala Terengganu, Terengganu
+526040	10305202	Surau Kampung Banggol Tok Ku		Serada
+526145	10316595	Surau Ar-Raudhah UiTMKT		Cenering
+526160	10313452	Surau Tok Ki Ku		1756, Lorong Kampung Bawah، Pengadang Buluh
+526278	10309604	Surau Pok Teh Nawi		Kepong
+526318	10312944	Masjid Atas Tol		
+526343	10311147	Masjid Kg Kubang Panjang		Kg Kubang Panjang، Gelugur Kedai
+526350	10309209	Surau Nur Yakin		Kepong
+526361	10306210	Masjid Kampung Bharu Serada		Kg. Banggol Katong, Serada 20050 Kuala Terengganu, Terengganu Darul Iman.، Serad
 526412	10315793	Masjid Kampung Kubang Ikan		
 526461	10316948			
-526829	10317898			
+526482	10314388	Masjid Belukar Jambu		Jalan Kampung Laut، Pengadang Buluh
+526568	10303680	Masjid Batu Hampar		Jalan Kuala Telemong، Kuala Terengganu
+526677	10315817	Surau taman purnama		Kuala Ibai
+526715	10311933	Masjid Kampung Kubang Durian		Kampung Kubang Durian، Gelugur Kedai
+526719	10307999	Masjid Beladau Selat		No 2388 Kg Kubang Bujuk, Serada، Serada
+526770	10311997	Surau Raja Kampung Barang		103°07'12.1E, 51603, 1، Gelugur Kedai
+526829	10317898	Masjid Al-Furqan		
+526921	10317540	Surau Kg Aur Chendering		T100، Cenering
+526968	10318252	Surau Pantai Pandak		Cenering
+526993	10316755	Masjid Pemin Jaya		Taman Permin Jaya، Cenering
 527059	10304616	Masjid Kampung Batu Hampar		
+527131	10311561	Masjid Kg Kubang Durian		Kampung Kubang Durian, Kuala، Gelugur Kedai
 527220	10316673	Masjid Taman Pemin Jaya		
+527248	10303284	Surau Kampung Binjai Manis		Kuala Terengganu
+527301	10312654	Masjid Kampung Pengkalan Setar		Kampung Pengkalan Setar, Terengganu Kampung Pengkalan Setar، Gelugur Kedai
 527304	10306155			
+527380	10303222	Masjid Batu Hampar		Jalan Kuala Telemong، Kuala Terengganu
+527417	10308273	Masjid Beladau Selat		Manir
 527424	10317537	Masjid Sultan Ismail		
+527451	10314271	Masjid Kampung Laut		Pengadang Buluh
+527477	10308535	Surau Haji Chik, Kg Beladau Kepong		Kg Beladau Kepong، Kuala Terengganu
+527548	10310555	Masjid Lama Pengadang Baru		Masjid Lama, 20050, Jln Kuala Berang، Tok Jamal
+527623	10309602	Masjid Lama Kepong		Tok Jamal
+527661	10317192	Masjid Cendering		Cenering
+527675	10315204	Masjid Terapong Ibai		Kuala Ibai
+527700	10305515	Masjid Kampung Padang Ujib Manir		Kuala Terengganu
+527752	10317645	Surau Pak Long		Jln Sek. Keb. Chendering، Cenering
+527759	10310553	Masjid Jamek Pengadang Baru		Rengas
+527841	10303195	Surau Pujuk Mok Siah		Kampung Pujuk، Belara
+527843	10309947	Masjid Al-Muttaqin		Kampung Kepong، Kuala Terengganu
+527864	10311677	Masjid Kampung Gelugor Haji Tahir		Jalan Haji Tahir، Tok Jamal
 527901	10309552	Masjid Al-Muttaqin		
+527916	10316733	Surau Taman Purnama		Surau Taman Purnama، Kuala Ibai
+527960	10307080	Surau Al-Mukhlisin Padang Machang		Manir
+527999	10306591	Masjid Kampung Padang Machang		4368، Manir
+528006	10312409	Surau Kampung Teluk Paku		Atas Tol، Gelugor Raja
+528128	10313076	Masjid Sg. Derhaka		Bukit Besar
+528246	10317147	Lanskap Masjid Terapong		Kuala Ibai
+528277	10310609	Masjid Baru Sungai Rengas		Rengas
 528378	10314885	Surau Al-Muttaqin		
 528385	10317070	Masjid Tengku Tengah Zaharah		
 528421	10308532	Masjid Kampung Beladau Kolam		
+528471	10312601	Masjid Kampung Gelugor Raja		Kampung Gelugur Raja, Terengganu، Gelugor Raja
 528518	10316655	Surau		
+528578	10314484	Surau Kampung Bukit Depu		4675_C, Jln Gong Tok Nasek، Bukit Besar
+528604	10311408	Masjid Kampung Tok Jamal		Wakaf Mempelam, Kampung Tok Jamal, Terengganu، Tok Jamal
+528687	10313864	Masjid Kg Bukit Bayas Kuala Terengganu		Bukit Besar
+528972	10303542	Masjid Kg Kesom Alur Rekang		Belara
+528992	10304433	Masjid Kampung Kesom Haji Hussin		Kuala Terengganu
+528994	10315133	Surau Gong Baru		Batu Buruk
+529007	10310738	Surau Ar Rahmah Kampung Kubang Tangga		Kampung Kubang Tangga 20050، Tok Jamal
 529024	10316330	Masjid Kolam Kuala Ibai		
+529034	10309943	Masjid Lama Sungai Rengas		Jalan Sungai Rengas، Rengas
+529051	10316592	Surau Nurussyifa' Kampung Dusun		Kuala Ibai
+529052	10311436	Surau Baru		Kg Gong Pauh، Tok Jamal
+529089	10310243	Masjid Lama Kg Sungai Rengas		Kg Sungai Rengas، Kuala Terengganu
+529264	10314965	Masjid Kampung Gong Tok Nasek		NO 1205، Batu Buruk
+529368	10311822	Masjid Kampung Merbau Patah		813, Jln Kuala Berang، Kubang Parit
+529389	10309937	Masjid Baru Kg Sg Rengas		Rengas
+529412	10309345	Masjid Pulau Musang		Kampung Pulau Musang، Rengas
+529414	10312507	Surau Kg.Tuan Nong		Kubang Parit
 529473	10313979	Surau Al Hidayah		
 529581	10315462	Masjid Sheikh Muhyie Al-Azharie		
-530027	10309294			
-530224	10314636			
+529616	10309937	Surau Alhijrah Kampung Padang Jerat Pulau Musang		Kampung Padang Jerat Pulau Musang، Paluh
+529624	10314217	Masjid Haji Kadir		21100, Lorong Masjid Haji Kadir، Batu Buruk
+529627	10311757	Surau Kg. Merbau Patah		Tok Jamal
+529697	10316559	Masjid Tengku Sulong		Kuala Ibai
+529772	10313573	Lorong Surau Baru ( Kg Pasir Panjang )		Bukit Besar
+529783	10309528	Surau Ar-Rahman		Jalan Pulau Musang، Kuala Terengganu
+529821	10310261	Surau Wakaf Che Kapor		Rengas
+529826	10316505	Masjid Engku Sulong Padang Negara		Jalan Batu Buruk، Kuala Ibai
+529835	10308514	Masjid Teluk Menara		1077, T9، Manir
+529866	10313929	Surau Kampung Gong Penaga		Jln Gong Penaga، Bukit Besar
+529881	10310059	Surau kampung kubang kekura		Jalan Kubang Kekura، Rengas
+529904	10313801	Masjid Bukit Besar		Bukit Besar
+529976	10309686	Masjid Ibadurrahman Kuala Bekah		Kampung Kuala Bekah، Paluh
+529982	10315076	Surau At-Taqwa		Alor Haji Daud, Jalan Kampung Mengabang Tengah، Batu Buruk
+530027	10309294	Masjid Ibadurrahman		
+530141	10311315	Masjid Kg.Kubang Parit		Jln. Kubang Parit، kuala terengganu
+530156	10312152	Surau Kampung Wakaf Beruas		Kampung Wakaf Beruas، Kuala Terengganu
+530178	10310743	Surau An-Nur		Kubang Parit
+530209	10314957	Surau Haji Wan Ngah, Kg. Duyung, Seberang Takir		8246 Kg. Duyung, Seberang Takir, 21300 Kuala Terengganu، Bukit Besar
+530224	10314636	Masjid Kampung Nibong		
+530252	10306895	Masjid Kampung Tualang, Manir		Masjid tualang، Manir
+530286	10313828	Surau Dato' Perba Diraja Pasir Panjang		Bukit Besar
+530364	10313979	Surau Haji Abdullah Sri Tanjung		Bukit Besar
+530377	10314912	Masjid Kg Nibong K Terengganu		Kg nibong، Bukit Besar
+530406	10308555	Surau Abu Bakar As-Siddiq		Kg Teluk Menara، Paluh
+530517	10315327	Masjid Hj Muhammad		Kg Mengabang Tengah, Batu Buruk، Batu Buruk
+530537	10307146	Masjid KG Tualang		Kg Tualang Manir، Manir
+530581	10311224	Surau Lama Dalam KG Durian Burung		Kubang Parit
+530582	10315253	Masjid Mengabang Tengah		Batu Buruk
+530604	10312415	Surau Titian Hangus		Simpang Tok Ku، Cabang Tiga
 530613	10312045	Surau Tok Kaya		
+530650	10308213	Surau Soufi Addin		Manir
 530710	10314779	Surau		
 530733	10310972	Masjid Lama Durian Burung		
+530734	10309551	Surau Kg Paloh Sg Kiat		Paluh
 530749	10302727			
 530753	10310478	Masjid Al-Taqwa		
 530797	10308991			
-530877	10314018			
-530887	10308433			
+530818	10311063	Surau Al-amin		Kubang Parit
+530877	10314018	Masjid Sultan Muhammad		
+530878	10310230	Masjid Ibadurrahman Kuala Bekah		Kampung Kuala Bekah، Paluh
+530887	10308433	Masjid Ar-Ridha		
+530912	10308214	Surau Wan Taib		Kampung Banggol Tok Esah, Manir، Manir
+530934	10305699	Surau Kebor Besar		Kuala Terengganu
 530944	10309263	Surau Tanah Lot		
+530973	10305997	Masjid Kampung Kebor Besar		Kuala Terengganu
 531023	10315234	Surau Haji Hussin		
+531068	10311919	Surau Wan Esah		Cabang Tiga
 531103	10312242	Masjid Tok Ku		
+531127	10307675	Masjid KG Tualang		Kg Tualang Manir، Manir
 531131	10309128	Masjid Pulau Rusa		
+531138	10311007	Surau Al-amin		Kubang Parit
+531139	10310840	Masjid Tokku Paloh		Losong
+531155	10315044	Surau Haji Yusof bin Haji Mohd Amin		Jln Kamaruddin، Kuala Terengganu
+531201	10309322	Surau Hijau Kg Pulau Rusa		Paluh
+531210	10311725	Masjid Kampung Maras		Losong
+531279	10308636	Surau Al-Hidayah		T53، Paluh
 531291	10309525	Surau		
+531311	10308402	Surau Muhibbah Tanah Lot Sekati		Manir
 531365	10309729	Surau		
 531404	10311281	Masjid Losong Haji Mat Shafie		
-531488	10312451			
+531420	10305426	Surau Telari		Kuala Terengganu
+531428	10309792	Surau Kuning Paloh		Kg Paloh، Paluh
+531480	10308020	Surau Al-Muttaqin Kg. Padang Air		Kg. Padang Air, Jalan Kelantan، Manir
+531488	10312451	Masjid Hiliran Kuala Terengganu		
 531493	10311043	Surau Lorong Siakap		
+531564	10315324	Masjid Tg Nik Haji		1242, Lorong Kembangan، Batu Buruk
 531576	10310282	Masjid Paloh		
+531592	10314774	Surau Jalan Bakti		25, Jln Bakti، Kuala Terengganu
+531616	10312544	Surau Tanjung		Kuala، Cabang Tiga
+531618	10308637	Surau Ikhwan, Kg Sekati		Kg Sekati، Paluh
 531662	10310039			
+531666	10305444	Masjid As Solihin		Kuala Terengganu
+531670	10308734	Surau Perumahan Taman Bakti		Paluh
+531723	10304266	Masjid Kg. Baru Tetambah		Belara
+531728	10314609	Masjid Al Ukhuwwah Mengabang Telong		Batu Buruk
 531734	10310049	Masjid Tok Ku Paloh		
 531768	10311070	Surau Al-Iman		
+531781	10311887	Surau Haji Latif		Hj Long, 10, Jalan Losong Feri، Losong
+531781	10312180	KG Losong Masjid		Jalan Losong Haji Su > Losong Feri، Cabang Tiga
 531783	10312362	Surau Haji Ali		
-531802	10314954			
+531802	10314954	Masjid Khalifah Taman Jaya		
+531808	10308569	Masjid Kg Teluk Pasu Kuala Terengganu		Paluh
+531824	10312688	Masjid Tokku Tuan Besar		Kuala Nerus
+531842	10314497	Surau Hajah Kalthom,Tmn Alamanda 2		Kuala Terengganu
+531851	10306543	Masjid Kampung Kebor Air		Manir
 531878	10312120	Masjid Losong Haji Mohd		
+531878	10313039	Surau As-Siddiq Kampung Padang Hiliran		Jalan Bukit Kecil, Kampung Padang Hiliran، Cabang Tiga
+531902	10311005	Surau Haji Ali		1323 B Kg Wakaf Che Ali، Losong
 531905	10312815	Surau Baru		
+531916	10307967	Surau Baru Kubang Tepak		Kampung Kubang Tepak, Manir، Manir
+531981	10312397	Surau Losong Haji Mamat		Cabang Tiga
+532030	10305587	Surau Wan Taib		Kampung Banggol Tok Esah, Manir، Manir
+532051	10304429	Surau Ar-Rahman, Taman Sri Kolam		Flat Sri Kolam، Kuala Terengganu
+532052	10311182	Masjid Crystal Trengganu		Losong
+532069	10312518	Surau Kampung Hiliran		Lorong Kuala Hiliran، Cabang Tiga
+532078	10314481	Surau Jalan Tekukur		Kuala Terengganu
+532124	10309964	Masjid Kampung Pulau Sekati		Pulau Sekati, Terengganu، Kuala Nerus
 532140	10310709	Masjid Makmur		
 532216	10312067	Masjid Kristal		
 532222	10313886	Surau Tengku Nik Maimunah Al-Hajjah		
 532329	10309279			
 532349	10308173	Surau Al-Muttaqin		
+532423	10314735	Surau Al Hidayah		Kuala Terengganu
+532531	10304943	Masjid Jamek Banggol Peradong		Belara
+532539	10309353	Surau Haji Hashim		Manir
+532666	10314058	Surau Al Hidayah Ipk Terengganu		Kuala Terengganu
+532722	10310418	Surau Murni		14, Jalan Bukit Datu، Kuala Nerus
+532734	10307185	Surau Al-Mukhlisin Banggol Donas		Manir
 532761	10312088	Masjid Darul Islah Pulau Ketam		
 532770	10314785	Masjid Al-Muktafi Billah Shah		
+532844	10307806	Surau Wan Taib		Kampung Banggol Tok Esah, Manir، Manir
+532863	10311962	Masjid Pulau Ketam		Kg Pulau Ketam، Kuala Terengganu
+532993	10313223	Crystal Mosque		Kuala Terengganu
 533022	10313837	Surau		
 533066	10308469	Masjid Al-Ikhlas		
 533113	10312128			Kampung Duyong Besar
@@ -125,47 +368,149 @@
 533210	10310986	Masjid Kampung Bukit Kandis		
 533210	10313698	Surau		
 533217	10310012	Masjid Kg Tanjung Bunut		
+533253	10307469	Masjid Jamek Kampung Banggol Donas		Manir
+533275	10313853	Surau Tok Lam		Jalan Tok Lam، Kuala Terengganu
+533297	10310828	Surau Kg Bukit Kandis		Jalan Bukit Kandis، Kuala Nerus
+533319	10313544	Surau Hajjah Che Siah		25-A, Jalan Banggol، Kuala Terengganu
+533320	10310531	Surau Pok Su Ghani Kg Seberang Pauh		12494-I, Jalan Bukit Datu، Kuala Nerus
+533322	10314642	Masjid Losong Haji Mohd		Kampung Losong Hj Mohd، Kuala Terengganu
 533348	10310280	Masjid Tebauk - Bukit Tunggal		
+533356	10312233	Surau Haji Muda		Kuala Nerus
+533378	10309824	Surau Hijau Kampung Tanjung Bunut		Kuala Nerus
 533426	10313773	Masjid Abidin		Jalan Masjid Abidin، Kuala Terengganu
+533540	10306920	Surau Az-Zaakireen		Belakang SMK, Jeram، Manir
+533551	10312879	Masjid Pulau Duyong Besar		Kuala Terengganu
 533566	10312741	Masjid Duyong Kecil		
 533566	10314570	Surau Haji Awang Abas		
+533571	10309505	Masjid Buluh Gading		Kampung Buluh Gading، Kuala Terengganu
+533573	10309228	Surau Al Hikmah Buluh Gading		Manir
+533691	10314057	Surau Haji Mohd Kerinci		Jalan Sultan Zainal Abidin، Kuala Terengganu
 533739	10309123			
+533745	10308697	Surau Al Hikmah Buluh Gading		Keropok Lekor Terengganu Dynar Lekor, Lot 8338، Manir
 533781	10311746	Masjid Seberang Bukit Tumboh		
+533887	10310049	Masjid Tebauk / Bukit Tunggal		Kuala Nerus
 533937	10309413	Masjid Pengkalan Arang		
+533968	10310164	Surau Haji Yaakob		Kg tebauk، Kuala Nerus
 533991	10310560	Surau Haji Nuh Gong Kijang		
+534005	10311996	Masjid Gong Kijang		Kuala Nerus
+534061	10311845	Surau Haji Adam		Jalan Kampung Leban، Kuala Nerus
+534066	10306525	Masjid Kg. Tanjung Sabtu		Jalan Lubuk Aji، Manir
 534074	10307881	Masjid Kampung Petai Bubus		
 534163	10300275	Masjid Sungai Ikan		
+534268	10305988	Masjid Kg Jeram Hilir		Kuala Nerus
 534443	10310857			
 534479	10312534	Masjid Kampung Batin		
-534574	10309281			
+534494	10308631	Surau Haji Yahya		Kuala Nerus
+534519	10308713	Masjid Tok Dir Bukit Payung Marang		Kuala Nerus
+534524	10307535	Masjid Kg Padang Air		Kuala Nerus
+534574	10309281	Masjid At-Taqwa, Batu Enam		
+534581	10305192	Masjid Kampung Banggol Binjai		Jalan Kota Bharu-Kuala Terengganu، Kuala Nerus
 534605	10313618	Masjid Kampung Seberang Takir		
 534676	10311656	Surau Al-Mustaqim		
+534681	10311018	Surau Kg. Gong Sentol		Kg. Gong Sentol، Kuala Nerus
 534736	10307916	Masjid Jamek Tok Jiring		
 534753	10308823	Surau Mak Teh Pah		
+534776	10311743	Masjid Kampung Banggol Pauh		Jalan Ulu Takir، Kuala Nerus
 534800	10313321	Surau Tuan Haji Mat Ali		
+534844	10309277	Surau Batu Enam		Jalan Gong Badak، Kuala Nerus
+534876	10305296	Masjid Lerek		Kuala Nerus
+534915	10312353	Masjid Banggol Pauh		Kuala Nerus
+534926	10312187	Surau Al-Hijrah Hulu Takir		Jalan Ulu Takir، Kuala Nerus
 534929	10309889	Surau Taman Desa Jaya		
-535001	10301637			
+535001	10301637	Masjid Kampung Gemuroh		
+535141	10312604	Surau Taman Permint Perdana Kg. Batin Seberang Takir		Taman Permint Perdana، Kuala Terengganu
+535183	10307253	Surau Al-Muttaqin		Kuala Terengganu
+535249	10313039	Surau Ayah Hitam Wan Ali		Kuala Nerus
 535336	10307763	Surau As-Soliheen		
+535422	10312471	Surau Kampung Hulu Takir		Kuala Nerus
 535429	10306013	Surau		
 535441	10309502	Surau		
+535465	10306477	Masjid Kg Bukit Berangan Tepoh		Kg Bukit Berangan، Kuala Nerus
+535586	10309557	Surau Darul Hidayah a.k.a Surau Pok Za Bukit Berangan, Tepoh		Kampung Bukit Berangan Tepoh، Kuala Nerus
+535606	10308639	Surau Dato' Haji Abbas		Kuala Nerus
 535670	10312769	Surau		
 535903	10311874	Surau Al-Barokah		
+536021	10309037	Surau Syed Ali Ali Al Khered		Kuala Nerus
+536034	10309225	Masjid		Jalan Gong Badak، Kuala Nerus
 536096	10306683	Masjid Kampung Bukit Berangan		Tepoh
 536132	10312033	Masjid Bukit Tok Beng		Jalan Fikri
+536176	10309507	Al-Ghazali Mosque (SESMA)		Kuala Nerus
 536245	10309343			
 536423	10309349	Surau		
-537184	10308755			
+536467	10310883	Surau Taman Chonang Jaya		Kuala Nerus
+536497	10312221	Surau Haji Embong Mat Zin		Jalan Ketapang Pasar، Kuala Nerus
+536534	10310484	Surau Arinah (Surau Kariah)		13332, Jalan Tengku Omar، Kuala Nerus
+536652	10308366	Surau Al Furqhan Taman Desa Pusu Tiga		Taman Desa Pusu Tiga، Kuala Nerus
+536767	10304841	Masjid Tepoh, Kuala Terengganu		Kuala Nerus
+536864	10311766	Surau An-Nur		Jalan Ketapang 6، Kuala Nerus
+536896	10308705	Surau Baru Kubang Tepak		Kampung Kubang Tepak, Manir، Manir
+536992	10311989	Surau Al-Firdaus Taman Perumahan Telaga Daing		Kuala Nerus
+537184	10308755	Masjid Nur Bakti Wakaf Baru		
+537199	10311154	Surau Al-Ikhwan		Kuala Nerus
+537223	10311655	Masjid Kem Sri Pantai		Seberang Takir، Kuala Nerus
+537316	10304160	Masjid Tepoh, Kuala Terengganu		Kuala Nerus
+537362	10311899	Surau Al-Mawaddah		Jalan Ketapang 4، Kuala Nerus
 537530	10311489	Masjid Al-Ansar Kem Seri Pantai		
+537684	10303854	Surau Kg Seberang Tepoh		Kampung Seberang، Kuala Nerus
+537710	10308025	Masjid Uniza		Kuala Nerus
+537822	10308434	Surau Al-Muttaqin Sepetir Rendang		Jalan Kampung Sepetir Rendang، Kuala Nerus
+538428	10303321	Masjid Kampung Pagar Ubi		Tmepuh، Kuala Nerus
+538615	10311170	Surau Haji Ibrahim		Kuala Nerus
+538695	10310294	Masjid Baru Tok Jembal - MTJ		Kampung Tok Jembal، Kuala Nerus
+538812	10307979	Surau Taman Purnama		Jalan Taman Purnama، Kuala Terengganu
+538826	10309268	Surau Nurul Amin KTGR		Kuala Nerus
+538834	10303709	Surau Kampung Panchur Kuin		Kampung Panchur Kuin, Padang Kemunting, Batu Rakit، Batu Rakit
+538904	10309679	Masjid Tok Jembal		Kuala Nerus
 538989	10308230	Surau Kita Kampung Jati		
-539152	10306261			
+539152	10306261	Masjid Al-Wathiq Billah		
+539172	10303898	Masjid Kampung Bukit Cempaka		53, Jln Tepuh - Batu Rakit، Batu Rakit
+539196	10304139	Masjid Kampung Bukit Chempaka Kuala Terengganu		Batu Rakit
+539527	10309585	Surau Taman Maidam		Kuala Nerus
+539662	10310268	Masjid Jamek Pantai Tok Jembal		Masjid Jamek Pantai Tok Jembal، Tok Jamal
+539714	10301664	Masjid Bukit Wan		Jalan Tepoh-Lingai، Kuala Nerus
+539753	10302222	Masjid Bukit Wan		Jalan Tepoh-Lingai، Kuala Nerus
+539768	10303833	Masjid Kampung Bukit Chempaka Kuala Terengganu		Batu Rakit
 539817	10308316	Masjid UNISZA		
+539827	10304548	Masjid Gelong Gajah		Batu Rakit
 539953	10307746	Surau Abidin		
+539969	10307861	Pusat Islam Masjid Unisza		Universiti Sultan Zainal Abidin, Kampus Gong Badak، Batu Buruk
+540200	10309508	Surau Kampung Kubang Badak		Kuala Nerus
+540206	10307073	Surau Al-Amin - Surau Kuning		Kg Baru Gong Datok, Jalan Sek Keb Gong Badak، Kuala Nerus
 540220	10308124			
+540222	10307652	Surau Saodah		UniSZA، Kuala Nerus
+540400	10303683	Surau Kampung Panchur Kuin		Jln Tepuh - Batu Rakit، Kampung Pasir Puteh
 540424	10307846			
+540589	10300139	Masjid Kg. Lingai		T149, Kampung Gong Lingai، Kuala Terengganu
 540718	10309041	Pusat Islam Universiti Malaysia Terengganu		
+540775	10304320	Masjid Kampung Padang Kemunting		Jalan Wakaf Tengah-Maras، Batu Rakit
+541047	10307339	Masjid Kampung Padang Nanas		Kampung Padang Nanas، Batu Rakit
+541215	10307098	Surau Istiqamah		7006B, 3685، Batu Rakit
+541271	10308242	Surau Pak Tuyu		Kampung Pak Tuyu، Batu Rakit
+541411	10306622	Masjid Kampung Padang Nanas		Kampung Padang Nanas، Batu Rakit
+541417	10307339	Masjid Jamek Kg. Gong Pak Jin		Kampung Gong Pak Jin، Batu Rakit
+542032	10303675	Surau Kg. Maras		Kampung Maras، Batu Rakit
+542302	10306530	Surau Syed Al-Saggaf		Jln Mengabang Telipot، Batu Rakit
 542534	10307443	Masjid Jamek Mengabang Telipot		
+542596	10306529	Surau Al Ikhwan Kampung Gong Sekolah		Surau Al Ikhwan Kampung Gong Sekolah, Kuala Terengganu, Terengganu Darul Iman، B
+542599	10306062	Surau Al Muhajirin		Batu Rakit
+542822	10303603	Surau Kampung Din		Jalan Kampung Wakaf Mesira-Batu Rakit، Batu Rakit
+542960	10305077	Surau Kampung Alor Darat		Batu Rakit
 542978	10307072	Surau KKJ Kg Kolam		
 542997	10305960	Surau Darul Al Ridhwan		
+543219	10305937	Surau Al-YaQin		Wakaf Tengah، Batu Rakit
 543408	10305716	Masjid Al Ukhuwwah Mengabang Telong		Kuala Nerus
+543483	10306186	Surau Nurul Hidayah Mengabang Telong K.TRG		Surau Nurul Hidayah Kampung Mengabang Telong، Batu Buruk
+543635	10305859	Masjid Al Ukhuwwah Mengabang Telong Batu Rakit		Kampung Mengabang Telong Batu Rakit، Batu Rakit
+544013	10303098	Masjid Ar-Rashidin, Batu Rakit		Kampung Darat, Batu Rakit، Batu Rakit
 544044	10305525	Surau Al-Falah Mengabang Kapal		Kuala Nerus
+544115	10302847	Masjid Kampung Darat Batu Rakit		Kampung Darat، Batu Rakit
+544438	10302525	MasjidAssalam_BatuRakit		Kampung Batu Rakit، Kuala Terengganu
+544552	10305335	Masjid Al Ukhuwwah Mengabang Telong Batu Rakit		Kampung Mengabang Telong Batu Rakit، Batu Rakit
+544979	10304722	Masjid Mengabang Lekor		Batu Rakit
 545002	10304484	Masjid As-Salam		
+545038	10303149	Surau Al Muhajirin		Kampung Sena Rendang، Batu Rakit
+546047	10302431	Surau Kg Pecah Rotan		Kg pecah Rotan، Batu Rakit
+546319	10302488	Surau Kampung Mengabang Lekor		Batu Rakit
+546406	10302806	Masjid Kampung Mengabang Lekar		Kampung Mengabang Lekar, Terengganu، Batu Rakit
+547419	10301604	Masjid Al Ehsan INSTEP		INSTEP، kuala terengganu
+576408	10300974	Masjid Al Ehsan Instep		INSTEP، Kuala Terengganu

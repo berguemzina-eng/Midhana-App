@@ -18,6 +18,8 @@
 -437268	3953272	kinondo masjid		
 -430389	3955314			
 -429270	3956380	Msikiti Nuru		
+-428444	3957237	Masjid Irshad Islamic Centre		Ukunda، Kwale
+-427715	3959516	Masjid Irshad Islamic Centre		Ukunda، Kwale
 -427679	3956787	Markaz		
 -426810	3956728	Tawfiq Mosque		
 -426658	3957241			
@@ -33,38 +35,65 @@
 -419620	3954870	Magomani Mosque		
 -419492	3956218	Voroni Mosque		
 -418079	3959850			
+-417483	3945447	Kwale Mosque		Opposite Equity Bank, Kwale - Kinango Road، Kwale
+-417118	3944901	Masjid Al Hajj Ali Warakah		Kinarini, Ziwani Road، Tsimba Golini ward
 -414247	3945554	MAGAONI MOSQUE		
 -413754	3931712			
+-409467	3966780	Masjid Muzdalifa		Muzdalifa Road، Mombasa
+-408972	3965635	Masjid Maweni		Mombasa
+-408038	3966420	Masjidul Khalid Bin Waleed		Likoni near Pungu Villa Resort، Mombasa
 -407850	3967042	Light House mosque		
+-407317	3967392	Masjid Ummu Kulthum		Next To Mombasa Primary School, Kaunda Ave، Mombasa
 -407165	3967626	Umm Kulthum Mosque		
 -407028	3966883			
 -406662	3966923	Jaffery Islamic Centre		
+-406647	3967194	Bahman Charitable Foundation Mosque		Off Dedan Kimathi Road, Kizingo, Mikindani St، Mombasa
+-406511	3967082	Islamic Centre		Mombasa
+-406358	3966524	Masjid Ibrahim		Kisumu Rd، Mombasa
 -406261	3967486	Mbaruk Mosque		
+-406121	3967311	Masjid Baluchi		along makadara road behind general post office mombasa، Mombasa
+-406099	3967069	Masjid Mahuru		Mombasa
 -406038	3966578	Masjid TSS		
+-406038	3967642	Masjid Mahuru		Masjid Mahuru, Thika Rd، Mombasa
 -406032	3966588	TSS Mosque		
 -406023	3967955	Mandhry Mosque		
 -405994	3967242			
+-405959	3967823	Masjid Ibadhy		Mombasa
 -405914	3967526			
 -405901	3967713	Basheikh Mosque		
 -405880	3967864	Bohra Mosque		
 -405875	3967589			
+-405852	3966844	Masjid Sarigoi		Kwashibu Rd، Mombasa
+-405842	3967772	Husseini Mosque (Ithna Asheri)		pigeout Place Kibokoni Mombasa.، Mombasa
+-405807	3968949	Masjid Noor		Near Mombasa Academy, Off Sea View Road، Mombasa
+-405764	3966288	Masjid Bilal Mombasa		MOMBASA، Mombasa
+-405741	3967643	Masjid Mkanyageni		Old town، Mombasa
+-405714	3967091	New Mosque		Opposite Nawal Centre, Tayari, Mombasa Road، Mombasa
 -405656	3966949	Masjid Shibu		
 -405566	3967339			
 -405531	3967252	Masjid Nur		
 -405497	3966421	Masjid Azhar		
+-405449	3966917	Masjid Konzi		Digo Rd، Mombasa
+-405359	3966879	Masjid Quba		Bondeni Road، Mombasa
 -405349	3966204	Masjid Musa		
 -405326	3968599	Fat-hi Mosque		
 -405285	3967402	Masjid Mswalani		
 -405262	3965764	masjid noor		
 -405152	3967462	Masjid Kilifi		
+-405138	3966390	Sakina Mosque		Muslim Rd، Mombasa
+-405000	3966670	Masjid Konzi		Digo Rd، Mombasa
+-404925	3966506	Kanzul Iman Masjid		Naivasha St، Mombasa
+-404837	3966259	Masjid Bilal		Mombasa
 -404804	3966066	Masjid Qubaa Mosque		Salim Mwamganga road، Mombasa
 -404612	3966797	Loutah Mosque		
 -404471	3965736	Rahman Mosque		Lumumba Road، Mombasa
+-403629	3968283	Masjid Swalihina		Nyali Rd، Mombasa
 -403379	3970969	Masjid Omar Al - Farouq		
 -403166	3962719	masjid fat'hi chaani		
 -402970	3961641	masjid Raudhwa		
 -402945	3960638	masjid salmichai		
 -402840	3961787	masjid taqwa		
+-402741	3968630	Masjid Tawba- Kisauni		old Malindi Road، Mombasa
 -402575	3961454	masjid lilah bomu		
 -402510	3962453	masjid noor		
 -402422	3962244	masjid saada		
@@ -72,3 +101,6 @@
 -402044	3961636	Masjid Mubarak		
 -401789	3960873	Masjid ummu kulthum bokole		
 -400936	3971046	Masjid Abdi Rahman		
+-400832	3970798	Al Azhar Mosque Kanamai		Majengo Kanamai، Mombasa
+-400673	3968944	Darul Hikma Islamic Centre		Vikwatani، Mtopanga ward
+-400362	3969852	Masjid Hussein		Old Malindi Rd، Mombasa

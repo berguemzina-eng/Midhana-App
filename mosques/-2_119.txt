@@ -12,6 +12,7 @@
 -188360	11937235			
 -186118	11937671			
 -185575	11938550			
+-184590	11945654	Masjid Ar Rahmah Karossa SulBar		lara 3 Lotu Karossa Mamuju Tengah Sulawesi Barat\n، Karossa
 -182993	11939697			
 -182652	11935734			
 -182405	11939777			
@@ -19,16 +20,22 @@
 -181681	11937764			
 -180913	11938947			
 -180725	11941482			
--179708	11940015			
+-179708	11940015	Masjid Al Ittihad Kompleks Pasar Karossa		
 -179329	11940633			
 -179258	11937355			
 -179144	11939790			
 -179122	11937683			
 -178492	11941303			
+-177977	11938715	Masjid Miftahul Hasanah		Mamuju Tengah
 -177866	11939424			
 -175563	11941705			
 -175136	11943144			
 -174858	11943750			
+-174421	11933640	Masjid Jami' Al-Mujahidin Limua 2		Pasangkayu
+-174281	11940029	Masjid Al Muhajirin Bennggaulu		Jl. Poros Majene - Mamuju، Pasangkayu
+-173948	11935517	Masjid Al Muhajirin		Jalan Poros Mamuju-Palu
+-170802	11933913	Masjid AGUNG KUMASARI SP2		jln.poros، Pasangkayu
+-158157	11932690	Masjid Taqwa Pantai Batu		Link Pantai batu، Pasang Kayu
 -144818	11998399	Mushalla Al-Ikhlas		
 -144102	11998571	Masjid Raya Kulawi		Sigi
 -143152	11998476			Sigi
@@ -37,6 +44,7 @@
 -141800	11998105	Mushalla Al-Ikhlas		Sigi
 -134763	11936938			
 -134545	11996351	Masjid Al Hidayah		
+-133654	11942159	Masjid Al Huda		Dusun bumi jaya، Pasang Kayu
 -132947	11995861	Masjid Al Hidayah		
 -132133	11995665			
 -131298	11995464	Masjid Al Ikhlas		
@@ -45,15 +53,21 @@
 -123410	11994412	Masjid Istiqamah		
 -122909	11991747			
 -122130	11991318			
+-120532	11944025	Masjid Al Abrar		Maponu, Pasangkayu، Pasang Kayu
 -120214	11990206	Masjid Nurul Hasanah		
+-118318	11943742	Masjid Muhajrin Martajaya		Trans Sulawesi، Pasang Kayu
 -117921	11988694	Masjid Al Munawwarah		
+-117872	11935980	Masjid Nurul Johar		Jl. Reformasi، Pasang Kayu
 -117735	11990258			
+-117442	11940490	Masjid Al-Madaniah Pasangkayu		Jln. Masjid Al-Madaniah، Pasangkayu
+-117422	11936234	Masjid Agung Nurul Huda		Bar.، Pasang Kayu
+-117393	11937281	Masjid Fastabiqul Khairat		Jl. Gagak، Pasang Kayu
 -117085	11988658			
 -116171	11988546			
 -115076	11988345	Masjid Al Furqan		
 -115020	11992276			
 -114945	11990447			
--114370	11992201			
+-114370	11992201	Masjid Al-Amin		
 -113939	11991917			
 -113390	11991643	Masjid SMP Negeri 8 Sibowi		
 -113307	11991647	Masjid Al Istighfar		
@@ -68,6 +82,8 @@
 -111801	11990997	Masjid Rahmatullah		Sigi
 -111643	11987548	Mushaola Darussalam		
 -110333	11990680	Masjid Annury		
+-109823	11998910	Masjid Albayan Bakubakulu		Sulawesi
+-109791	11953259	Masjid Nurullah		Mulyo Sari, Pasangkayu, Gn. Sari، Randomayang
 -109481	11990738	Masjid As Syuhada		
 -109454	11987196	Masjid Al Ikhlas		
 -109143	11992842			
@@ -81,6 +97,8 @@
 -105953	11987100	Masjid Al Rahman		
 -104884	11994245	Masjid Nurul Iman		
 -104171	11986920			
+-103223	11948280	Masjid Nurul Yaqin Desa Wulai		Desa Wulai، Bambalamotu
+-102493	11986423	Masjid Raya Alkhairaat Pewunu		Pewunu Kec. Dolo Barat، Sigi
 -101822	11988070	Masjid Darul		
 -101330	11992131	Mushola		
 -101171	11987941			

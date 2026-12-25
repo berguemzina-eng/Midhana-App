@@ -1,13 +1,24 @@
 3201226	7460465	جامع مسجد		
 3204103	7424690			
+3204652	7414467	Jamia Masjid Noor E Madina		
 3204863	7432953	Rajewala		
 3205826	7420619			
+3205978	7421125	جامعہ دارالقرآن گوجرانوالہ		بینظیرروڈموڑایمن آباد ضلع گوجرانوالہ، Khan Piara
+3206773	7419868	Masjid Ishaq Citi Housing Gujranwala		City Housings Scheme، Gujranwala
+3206949	7428817	جامعہ مسجد غوثیہ ایمن آباد گوجرانوالا		Muhalla Dewan، Eminabad
 3208708	7462006	Ahmadiyya Baitul Zikar		
 3208988	7498847	مسجد بلال ڈلہوزی		ڈلہوزی
+3209268	7418362	Sarkare Madiana Masjid		B1 Wapda Town Gujranwala، Gujranwala
 3209401	7418367	جامع مسجد	مسجد جامع	
+3209714	7487682	Fatima Masjid		Abu Baker Pura، Narowal
+3210000	7488330	Masjid Noor Narowal		Purana Kala Qadar Road Sadiqpura Narowal، Narowal
+3210530	7487270	Jamia Masjid Makki		Zafarwal Road Narowal، Narowal
+3210758	7419709	Jamia Masjid Aqsa		Gt Road Gujranwal، Gujranwala
 3210798	7486950			
 3210899	7487320			
 3210957	7486648			
+3211109	7417986	Jamia Masjid Noor e Mustafa (Hanafi Barelvi, M. Jamil Kamboh Wali)		Bazar Muhammad Jamil Kamboh Wala Khiali Madni Road Muhallah Sardar Colony، Gujra
+3212217	7417570	Masjid Khursheed Alam		mohallah sarfraz abad Khiali, Sheikhupura Rd، تحصیل گوجرانوالہ شہر
 3212366	7419386	Masjid Ibne Abbas		Grand Trunk Road، Gujranwala
 3212568	7419493	Jamia Muhammadia Ahl-e-Hadees		Grand Trunk Road، Gujranwala
 3212677	7420317	Um-Ul-Qura Mosque		
@@ -16,14 +27,24 @@
 3213006	7421056	"Madina-Tul-Bashir, Mosque,Behaari colony, Gujranwala"		
 3213009	7421051	Madina-Tul-Bashir Mosque		
 3213010	7420497	صغرا مسجد		
+3213116	7419532	Jamia masjid hanifan bibi		GT Rd، Pakistan
+3213490	7420038	Jamia Masjid Sabria Qadria -Islamic Center		Kacha Eman Abad Road Sadique Colony، Pakistan
 3213562	7418418	Hospital Mosque		Shaikupura Road، Gujranwala
+3213581	7401372	جامع مسجد حیات النبی		Lari Adda، Qila Didar Singh
+3213749	7420498	Masjid Razae Mujtaba		تحصیل گوجرانوالہ شہر
+3213859	7421041	Lasani Masjid		street L Block Y peoples clony Grw، Gujranwala
+3214556	7414630	جامع مسجد بیت المکرم		Qila Didar Singh
+3214773	7420086	Jamia Masjid Rasheedia		تحصیل گوجرانوالہ شہر
 3214802	7419114			
 3214979	7419141	فیضانِ مدینہ مسجد		گرینڈ ٹرنک روڈ، گوجرانوالہ
+3215000	7418330	Jamia Masjid Arabia ,Asad Colony Gujranwala.		Asad Colony , Shiekhupura Road Gujranwala .اسد کالونی شیخوپورہ روڈ گوجرانوالہ، P
+3215162	7417590	مرکزی جامعہ امامیہ مسجد و امام بارگاہ کھیالی گیٹ گوجرانوالہ		Pakistan
 3215283	7418829	Mian Noor Deen		
 3215325	7433089	Qadar Yar Shrine		
 3215379	7415937	Mubarak Mosque		Gujranwala
 3215397	7417089	Masjid Ali Ahl-e-Hadith		
 3215408	7416950	Sitara Masjid		
+3215443	7418408	Jamia Masjid Imamia Khiyali Darwaza		darwaza، Pakistan
 3215502	7419741	Shaikh Shah Soori Masjid		
 3215605	7418778	Machlion Wali		
 3215628	7417244	Jamia Masjid Siddiqiya Minaar Wali		
@@ -36,27 +57,43 @@
 3215922	7416737	Fatima Masjid		
 3215930	7420069	Al-Rasheed Mosque		Pasrur Road، Gujranwala
 3215982	7417970	Noor		
-3216222	7420344			
+3216089	7419443	Masjid Aqsa		Aqsa Mosque، Pakistan
+3216222	7420344	Markazi Jamia Masjid		
 3216423	7418886	Usmania Mosque		Hospital Road، Gujranwala
 3216540	7417696	Rehmania Masjid		
 3216552	7419455			Kacheri Road، Gujranwala
 3216603	7418953	Jamia Masjid Noor		Hospital Road، Gujranwala
 3216667	7419230	Jamia Masjid Din Mohammad		Hospital Road، Gujranwala
 3216850	7418796	Makki Masjid		Bukhari Road، Gujranwala
+3216861	7417596	Subhani Masjid		Street 8، Gujranwala
+3217031	7418097	Masjid Siddiquia Model Town,Grw		Gujranwala
 3217070	7418378	Molvi Saeed Mosque		
 3217113	7419324			Gill Road، Gujranwala
+3217461	7418044	Al Mukarram Masjid		Plot 438 J/B Model Town Rd، تحصیل گوجرانوالہ شہر
+3217552	7419092	Masjid Siddiqia		Syed Bukhari St، تحصیل گوجرانوالہ شہر
+3217684	7418164	Goal masjid model town		Plot 477 A، تحصیل گوجرانوالہ شہر
+3217868	7419183	Jamia Masjid Madina Razvia		Gill Road Gali Depu Wali، Gujranwala
+3217901	7419573	Markazi Jamia Masjid Eisa bin Maryam		DC Rd، تحصیل گوجرانوالہ شہر
 3217989	7419791	Silsila-e-Idreesia Mosque		Kacha Fatomand Road، Gujranwala
 3218304	7420504	Masjed Bait ul Mukaram		Jinnah Road، Gujranwala
 3218780	7420978	Imam Bargah Qasr-e-Batool		Sialkot Road، Gujranwala
+3218869	7420888	Imam Bargah Qasr-e-Batool & Jammia Masjid ALI a.s		Sadat Colony, Jagna, Sialkot Road، Gujranwala
+3219094	7429727	jamia masjid anwar e farid		تحصیل گوجرانوالہ صدر
 3219125	7417949	Masjid Aman Ahlul Hadith		Service Road، Gujranwala
+3219166	7417717	Jamia Masjid Muhamdia Saddique		Jamia Masjid Muhammadia Siddiquia، Gujranwala
 3219459	7417854	Jamia Masjid Rabaabi Ahlul Hadith		Service Road، Gujranwala
 3219554	7421149	Masjid Zaheer khan		Sialkot Road، Gujranwala
+3219636	7418555	Zainab masjid		Small Estate #1، Gujranwala
 3219707	7421496	GTDMC Mosque		Sialkot Road، Gujranwala
 3219799	7417757	Climax Town Mosque		Service Road، Gujranwala
+3219986	7418415	Masjid and Imambargha Fatimia		Sui Gas Rd، تحصیل گوجرانوالہ شہر
+3220080	7418219	Jamia Masjid Gulzar E Madina Bilal Town Sui Gas Road Gujranwala		Bilal Town Sui Gas Road، Gujranwala
 3220216	7418397	Masjid Zahida Rasheed		"Sui Gas Road, Faisal town"، gujranwala
 3220341	7419441			
 3220699	7417683	Jamia Masjid Wazir		Grand Trunk Road، Gujranwala
+3221202	7419374	Jamia Masjid AbuBakr		Gujranwala
 3222204	7436386	Binna Masjid		
+3222225	7425996	Ali masjid o imam bargah		near govt. High school، تحصیل گوجرانوالہ شہر
 3222490	7439919			
 3222507	7414271			
 3222622	7475467	Masjid Mian Abdullah		Qila Road، Ahmad Abad
@@ -64,23 +101,35 @@
 3222862	7475338	Munawar Masjid		
 3222899	7475681	Jamia Masjid Pulwali		Qila Road، Ahmad Abad
 3223122	7414324	جامع مسجد	مسجد جامع	
+3223310	7415178	Jamia Masjid Shameem		Chenab Block، تحصیل گوجرانوالہ صدر
 3224213	7426444			
 3224294	7426292			
+3224326	7414672	Jamia Masjid Gulzar E Madina Kashmir Colony		Kashmir Colony Rahwali Cantt Gujranwala، Talwandi Rahwali
+3224547	7432365	جامع مسجد نور مدینہ اہل اسلام نواں پنڈ آرائیاں گجراں والا گجرنوالہ		نواں پنڈ آرائیاں گجراں والا \n، Gujranwala
+3225000	7416670	Jamia Masjid Jati Shah Jmal Rahwali		G T Road Rahwali.، Talwandi Rahwali
 3225300	7427031			
 3225840	7465325	Daska-Pasrur Road		Gujranwala Pasrur Road، Pasrur
+3226122	7466296	Lal Masjid Pasrur		Lal Masjid Pasrur، Sialkot
+3226670	7490000	Masjid Qasar Aal e Imran Joekay Thathar مسجد قصر آل عمران جیوکے ٹھیٹھر		Dhamthal
 3227626	7439946			
 3228779	7435612			
+3229304	7459943	Jamia Masjid Godha,Tehsil Pasrur , District Sialkot		تحصیل پسرور
 3229948	7415125	جامع مسجد	مسجد جامع	
+3230000	7415000	Imam Bargah Qasr e Mumtaz & Masjid WALI UL ASR		Railway Station Road، Ghakhar
 3230461	7414734	Bohr Wali Masjid		
 3230577	7414573	Jamia Masjid Faisal Shaheed		
 3230578	7414655	Masjid Ahle-Hadith		
 3230614	7414760	Peer Abdullah Shah Masjid		
 3230704	7414535	Jamia Masjid Shah Suleman		
-3230954	7414243			
+3230855	7417067	Jamia Masjid Ehl E Hadeeth Maulana Sultan Ahmad Nat kalan		Natkalan، Ghakhar
+3230954	7414243	جامعہ نواسہ رسول گکھڑ/قرآن سیکھیں		
 3231118	7470257	Syed Phol Peer Sarkar		
 3231149	7439590			
 3231221	7439691	جامع مسجد	مسجد جامع	
 3231306	7439598	گلزار مدینہ		Sahky
+3231626	7441303	Masjid Faizan E ZamZam		Back Side Sahi Petroleum Service Near Matayki Village, Dhedowali، Dhedowali
+3231670	7441670	Zam-Zam Islamic Centre		Madrassa Tul Madina Road, Dhidowali, Tehsil Daska, Punjab, Pakistan
+3231707	7441071	Zam-Zam Islamic Centre		Madrassa Tul Madina Road, Dhidowali, Tehsil Daska, Punjab, Pakistan
 3231753	7435109			ڈسکہ
 3231849	7433638			
 3231939	7442763			
@@ -93,6 +142,7 @@
 3232559	7433259	Jamia Aqsa		Daska
 3232580	7437220			
 3232629	7434883			
+3232652	7436303	جامعہ محمدیہ عربیہ ڈسکہ		Near Alharam Town pasror road، Daska
 3232800	7432970			
 3232834	7435783	نورانی عید گاہ		Gali #7، Daska
 3232849	7436330	مسجد بی بی سکینہ		پسرور روڈ، Daska
@@ -122,13 +172,17 @@
 3233542	7434874	جامعہ مدینہ		
 3233560	7433674	جامع بلال		Daska
 3233634	7436425	جامعہ انورِ مصطفیٰ		Etihad Street، Daska
+3233729	7435857	Jamia Masjid Haqani		۔Gali doctor bilo wali ۔, Jamke Rd، تحصیل ڈسکہ
 3233791	7434482			ڈسکہ
 3233799	7436279	جامح الفضل		
 3234262	7470052	Jamia Masjid Farooq e Azam		
 3234278	7470546	Jamia Masjid Ali Ul Murtaza		
 3234599	7470523	Anjuman Mosque		
+3234617	7489853	Jamiya Masjid Mohala Sialkoti Zafarwal		Zafarwal Punjab، Zafarwal
 3234765	7470443	Jnazgah + Eidgah		
+3234845	7477696	مرکز اہلسنت جامعہ جلالیہ ریاض المدینہ ڈوگری ہریاں		ڈوگری ہریاں، Chawinda
 3237185	7441820	شاہ بادشاہ مسجد		
+3237507	7407218	پکی مسجد بھروکی چیمہ		بھروکی چیمہ تحصیل وزیرآباد ضلع گوجرانوالہ، Rakh Dhaki
 3238106	7425303	Jamia Masjid Mohamdia		
 3238231	7442591	Jamia Masjid Misbah ul Quran		Badyana Road
 3238277	7442494	Masji Ahal-Hadees		Badyana Road، Maotra
@@ -136,19 +190,25 @@
 3238300	7442365	Sadaq Masjid		Sialkot - Duska Road، Adda Maotra
 3238359	7484278	درگاہ سائیں مسکین		
 3239215	7442249	Darbar of Pir's of Alomahar		Aloo Mahar Road، daska
+3239883	7483532	مرکزی جامع مسجد طیّبہ سبزکوٹ۔		سبزخوٹ، Pindi Bhago
+3240454	7413644	جامع مسجد علی		تحصيل وزير آباد
 3241054	7458895	تاجدار مدینہ		
 3241251	7458305	جامع غوثیہ دارالعلوم		
+3241670	7453330	جامعہ مسجد ہندل		Hundal
 3242298	7453152	Bilal Masjid		
 3242328	7452877	Masjid Hanfia Gosia		Farhan Shah Street، Hundal
 3242463	7452823	Eidgah		
 3242489	7452895	Masjid Khatoon-e-Jannat		Akbar Shah Road، Hundal
 3242513	7453191			
 3243527	7411453	Masjid e Musafran		
+3243919	7412123	جامع مسجد حنفیہ رضویہ ڈسکہ روڈ وزیرآباد		Daska - Wazirabad Rd، Pakistan
 3244068	7447999	لاثانی		
 3244164	7455205	جامع مسجد حیات النبی		
 3244192	7447980	پہاڑ ولی		
+3244258	7412361	Islamic Center Wazirabad		Model Town Rd، Pakistan
 3244282	7455031	جامعہ مسجد خاتون جنت		
 3244308	7411480	madinah masjid		circular road، wazirabad
+3244363	7411876	Jamia Masjid Mannania		Mohallah Purani Sarran، Pakistan
 3244440	7431373			
 3244601	7451806	فیضان مصطفی		
 3244843	7479344	Jamia Bilal		
@@ -159,10 +219,13 @@
 3246618	7450199	پیر بخاری بٹر		
 3246659	7455607	Daska-Pasrur Road		Sialkot - Pasrur - Narowal Road، Sialkot
 3246705	7455946	Madrassah		Javaid Iqbal Chaudhry Road
+3246722	7428577	جامع مسجد محمدی اڈا بیگووالہ		Masjid Al-Hadees Street، Begowala
 3246838	7456096	Jamia Masjid Mehar Town جامع مسجد مہر ٹاؤن		Deen Iqbal Chaudhry Road، "Mehar Town, Sialkot"
 3246838	7456107	Mehar Faqir Mohammad & Mohammad Bibi Quran School مہر فقیر محمد اور محمد بی بی ق		Deen Iqbal Chaudhry Road، "Mehar Town, Sialkot"
+3246998	7451737	Mubarik Masjid		Syed Bashir Shah Colony, Daska، تحصیل سیالکوٹ
 3247012	7429659	Rehman masjid		
 3247083	7451545	Tablighee Markaz		
+3247110	7428689	جامع مسجد محمدی اڈا بیگووالہ		Masjid Al-Hadees Street، Begowala
 3247302	7436199	آلیوالی		
 3247314	7451572	Chiragh		
 3247383	7435696	Khalid		
@@ -175,6 +238,7 @@
 3247600	7435585	Noorani		
 3247612	7455467	Jamia Masjid Doburji Araian		Mian Nadeem Rasool Street
 3247666	7455353	Masjid Jamnu Wali		
+3247789	7454898	Jamai Masjid Hameeda		Gulshan Ibrahim St، تحصیل سیالکوٹ
 3247823	7452696	Ummul Qura		
 3247878	7452397			
 3247898	7451244	Charagh Ahle Hadith		
@@ -190,6 +254,7 @@
 3248229	7451155	Naushahi Darbar Shrine		
 3248248	7452502	Usmania Masjid		
 3248281	7454676	Jamya Masjid Yaadgar Usman Ghanni		Bhagi Wali Rd، Sialkot
+3248408	7452755	Jamiya Masjid Muhammadiya Hanifya Gousiya		Haji Pura Fateh Garh road near Nazir Tea Stall.، Sialkot
 3248476	7453199	Haji Sahib		
 3248527	7454648			
 3248592	7454342	Tibba Memaraan		
@@ -232,6 +297,7 @@
 3249320	7455392	Madina		
 3249330	7454126	Jamia Masjid Hayat Un Nabi		
 3249341	7453890	Deputy Bagh Jama		
+3249352	7453756	Masjid Ibraheemi		Gali molvi ibraheem، Sialkot
 3249355	7454999	Masjid Chaudhriyan		Rung Pura Rd، Sialkot
 3249415	7453133	Chah Bagh		
 3249431	7454321	Khara Khoo		
@@ -239,24 +305,32 @@
 3249469	7455039	Ahle Hadith Majeed Pura		Circular Road، Sialkot
 3249488	7449030	Sachi Sarkar		
 3249508	7453257	Hanfia Ghousia		
+3249574	7458381	Jameah Masjid Waleed Shaheed Rahimahullah		FHWM+7GP, Langeriali, Langreyali لنگڑیالی، Sialkot
 3249575	7455377	Iqbal		
 3249607	7454380	Shrine of Sakhi Shah Chanan Sarkar		
 3249615	7454713	Abu Hanifa		
 3249616	7453705	Ghosia Doongah Bagh		
 3249690	7455249	Babul Shaheed		
-3249722	7453315			
+3249720	7453610	Jamya Masjid Al-Karam Sadra Badra Town Daska Road Sialkot		Matrix، Sialkot
+3249722	7453315	Jamia Masjid Abbot Road		
 3249727	7454087	Rehman Gunj Mundi		Railway Road، Sialkot
 3249781	7454583	Zainabia Imambargah		Manda Rd، Sialkot
 3249828	7454622	Shrine of Sehriyan Wali		
+3249844	7456569	Jamia Masjid Gulzar-e-Madina		Zafarwal Rd, Sialkot, Punjab، تحصیل سیالکوٹ
 3250033	7452108			
 3250058	7455023	Press Club Mosque		Murray College Road، Sialkot
+3250115	7453339	Madina Mosque		Abbot Road
 3250117	7452341	Masjid Baitul Mukarram		
 3250160	7453470	Shrine of Shah Hussain		
 3250200	7451948	Toheed (Ahl-e-Hadees)		
 3250310	7452817	Mubarak		
+3250366	7452912	جامع مسجد سیدہ فاطمة الزھراء سلام اللہ علیھا		ISLAMIA PARK SILVER STAR ROAD SIALKOT، Sialkot
+3250368	7408164	Jamia Masjid Mohla Kalan		Mohla Kalan Gujrat، Gujrat
 3250437	7452104	مسجد بلال		
+3250504	7456099	Jamia Masjid Mohammadi Ahle Sunnat		جامع مسجد محمدی احلےسنت، Sialkot
 3250510	7452814	جامعہ الامیر		
 3250534	7451163	Eid Gah		
+3250538	7452052	Jamia Masjid Mohammed Ahmed		Azam Block Model Town، Sialkot
 3250707	7449347	Masjid Al Furqan		
 3250745	7451190	Masjid Lal Shah		
 3250827	7451348	Darbar Saiyen Manna		
@@ -266,24 +340,35 @@
 3251176	7452386	مسجد بلال		
 3251194	7450425			
 3251331	7455604	Noor		
+3251461	7450019	جامع مسجد مدینہ		Sialkot
 3251657	7455447	Naqshbandiya		
+3251686	7455850	cantt Board Mosque		Sialkot
 3251744	7449627	Muhammadi Masjid		
+3251912	7450747	Jamia Masjid Hanfia Ghosia Gohd Pur		Sialkot
+3252019	7451622	جامع مسجد مدنی ایک مینار والی ہنٹرپورہ		جامع مسجد مدنی ایک مینار والی ہنٹرپورہ سیالکوٹ، Sialkot
 3252031	7451969	Jamia Aysha		
 3252253	7450744			
 3252328	7454152	Khwaja Safdar Mosque		
 3252401	7450396	Jamia Sirate Mustaqeem		
+3252612	7400022	Masjid Madinatul Ilm		تحصیل گجرات
 3252642	7447152			
 3253041	7436793	Airport Masjid		
+3253171	7448830	Jamia Masjid Taqwa ChittiSheikhan		Sialkot
+3253450	7444893	جامع مسجد قباء کپورووالی		Water Supply Street Airport Road P.O Kapurowali
 3253530	7456864			
 3254054	7409356	Lateef Masjid		
 3254468	7409040	Jamia Masjid Jannat-ul-Firdos Kalra Khasa		
 3254548	7409175	Jamia Masjid Munaza		
 3255021	7408456	مسجد بلال		
+3255052	7455957	Jamaya Masjid		Bharath، تحصیل سیالکوٹ
 3255166	7408249	Jamia Masjid Safina Ghosia		
 3255309	7408774	Jamia Masjid Pak Fan		
 3255496	7407633	Masjid Green Town		
 3255547	7407328	مسجد بلال		
+3255712	7448085	جامعہ مسجد گُلزَارِ جنت سندھوالہ		Head-Marala road Sandhwala، Sialkot
+3255781	7407325	Makki Masjid Gujrat		Shadiwal Road، Gujrat
 3255858	7407370	Makki Masjid (Tableegi Markaz)		
+3255884	7405747	Jamia Masjid Rahmania		Khalid Abad Rd، تحصیل گجرات
 3255895	7409785	Jamia Masjid Banth		
 3256209	7406491	Gujrat Station Masjid		
 3256215	7408308	Jamia Masjid Muhammadi		
@@ -293,6 +378,7 @@
 3256269	7405442			
 3256316	7408017	rimsharoad		Gulzar Madina Road، gujrat
 3256325	7405881	Madina Mosque		
+3256377	7405795	Madni Rehmani Masjid		Gujrat
 3256378	7406758	masjid bahare madina		
 3256572	7408543	Jamia Masjid Khayat ul Nabi		
 3256572	7408544	jamia masjid khayat ul nabi		گجرات
@@ -313,6 +399,7 @@
 3257022	7408431	jamia masjid begum aurangzeb alamgir		گجرات
 3257024	7409239	Noor Masjid		
 3257056	7408221	Jamia Masjid Mistrian		گجرات
+3257083	7407819	Shah Faisal Masjid, Gujrat		Gujrat
 3257104	7408033	Jamia Masjid Bari Wali		
 3257123	7408631	jamia masjid haji sahab		Gujrat
 3257128	7408638	"Janaza Gah, Masjid Haji Sahib"		گجرات
@@ -321,6 +408,7 @@
 3257147	7408444	Masjid Shahdoula Darbar		
 3257172	7408461	Shahdoula Darbar		
 3257191	7408242	امامیہ مسجد		گجرات
+3257215	7407734	Khajoor Wali Masjid		Near Islamia High School، Pakistan
 3257225	7406817	Eid gah		
 3257283	7408704	Masjid Chah Kalkati Wali		
 3257289	7408377	Jamia Masjid Sadiqia		
@@ -337,6 +425,7 @@
 3257665	7407462	Masjid Peer Walayat Sah		
 3257665	7408416	Jami Masjid Usman-e-Ghani		
 3257721	7408973	Masjid Anwar e Muhammadi		
+3257898	7406100	Islamic Centre		GT Rd، تحصیل گجرات
 3257904	7409162	Feezan e Madina		
 3257949	7408988	Jami Masjid Al Karam		
 3258089	7408245	Masjid Noor e Madina		
@@ -351,6 +440,7 @@
 3258522	7407895			
 3258676	7409249	Shamim Rashid Masjid		
 3258730	7408891	Masjid Deen e Muhammadi		
+3258772	7406313	Jamia Masjid Owaisia		
 3258955	7405065			
 3259075	7408942	Markaz e Tableeghe Islami		
 3259470	7409730	Quraan Kareem Mahal		
@@ -365,6 +455,7 @@
 3260927	7414877	hajis masjid		
 3260988	7414841	jamia masjid		
 3260990	7423257	Jinaz-e-gah		
+3261070	7409074	Jamia Masjid Madina		Madina Syedan Gujrat، Gujrat
 3261139	7423979	Jamia Masjid Thatha Musa		
 3261206	7407717			
 3263295	7400526	Masjid Station		
@@ -372,18 +463,40 @@
 3263748	7416073	UOG Mosque		
 3263809	7400527			
 3264378	7404594			
+3264596	7427319	جامعہ مسجد گلزار حبیب رامکے۔		Lahore
+3264779	7427423	Jamia Masjid Gulzar-e-Habib		Ramkay، Gujrat
+3264819	7490418	Jama Masjid		Bari Brahmana
+3265761	7449179	Masjid-E dar-E Mustafa PBUH مسجدِ درِ مصطفٰیﷺ		Sialkot
 3266427	7488754			
+3266822	7425095	جامعہ غوثیہ لکھنوال		Lakhanwal Khas
+3266852	7425740	جامعہ غوثیہ لکھنوال		Lakhanwal Khas
 3266938	7410188			
+3267838	7491969	Jamia Masjid Al-Noor		Bhedian Chak 35، Jammu
+3268453	7484849	Jawahar Nagar masjid		Jammu
 3268558	7486123	Jamia Masjid Rani Talab Digiana		
 3269855	7415088	Mahmood Masjid		Mahmood Abad
+3270066	7485888	Jamia Masjid		Gandhi Nagar، Jammu
 3270388	7488476			
+3270445	7487554	Jamia Masjid Rail Head Jammu		Jammu
+3270738	7489848	Ghosiyan Jamiya Masjid		Malik Market, Bathindi، Jammu
+3270741	7490143	Masjid Allama Iqbal		Jammu
+3270748	7490468	Jama Masjid		Nowhatta، Jammu
+3271124	7491409	Masjid Imam e Reza -A. S		Imam Bargah Road, Bathindi.، Jammu
+3271186	7490797	Makkah Masjid		Central chowk، Jammu
+3271194	7490907	MAKKA Masjid Bathindi		Bhatandhi، Jammu
+3271393	7490628	Masjid Imam Reza		Gulmarg Colony,Bhatindi Jammu Jammu and Kashmir، Jammu
+3271605	7489939	Jama Masjid Karyani Talab		narwal bala, opp. EID GAHA GATE، Jammu
+3272003	7489692	Hanfia Jamia Masjid Raheem Nagar		Jammu-Kunjwani Bypass Rd, near chowk، Jammu
 3272180	7485703	Tawi Masjid Jammu		Near Maharaja Hari Singh Statue، "Jammu, Jammu And Kashmir"
 3272427	7487959	Bahu Mosque		
+3272808	7403733	فیصل مسجد شیرگڑھ گجرات پاکستان		فیصل مسجد شیرگڑھ گجرات پاکستان، Gujrat
 3272986	7426180	Darbar jindar sharif		
 3273070	7486801	Jamia Masjid Khatikaan Talab		
 3273070	7486997	مسجد احمدیہ جموں		Jammu
+3273223	7486798	Gosia Masjid Lakhdata Bazaar		Masjid Ladaktha Bazar ,Gujjar Nagar، Jammu
 3274209	7486858	Masjid Al Hijri		
 3274563	7428710			
+3274628	7407800	Jamia Masjid Bilal		Kharian - Jalalpur Jattan Rd، تحصیل گجرات
 3274667	7429751			
 3274696	7486219	Anjuman-E-Haidery Imam Bargah Mosque		
 3274749	7484435	Jamia Masjid Bilal		
@@ -397,11 +510,19 @@
 3276203	7489544	Masjid Farooq e Azam		
 3276305	7490018			
 3276799	7429117	Darbar Pir Kikri		
+3276838	7484740	Qaidirpura Masjid		Qadirpura Gujjar Mohalla، Jammu
+3276963	7485375	Janipur Masjid		Jammu
 3277854	7485553			
 3277905	7429009			
 3279786	7489778	Imam Jamia Masjid Jagati		
+3281535	7406430	جامعہ صفةُ المدینہ رضویہ کیمپس جنڈالہ		Bhimber Road، Jandala
 3284668	7407201	Adnan Masjid Kotla Arab Ali Khan		
 3284841	7407134	Masjid Khaatam un Nabiyyeen		
 3285053	7406871	Jamia Masjid Khilaafat e Rashida		
 3286558	7432146	Jamia Masjid Gulzar-e-Madina Potoyian		
+3292790	7418485	Radyala Masjid		تحصیل برنالہ
+3295131	7416784	jamia masjid aasla south		Aasla S Rd، تحصیل بھمبر
 3296041	7426042	Jamia Masjid Amgha		Thub Road، Amgah
+3297428	7407669	Jamia Masjid Bhimber City		تحصیل بھمبر
+3297658	7407705	Jalali Masjid		jalai masjid، تحصیل بھمبر
+3299393	7404560	Jamia Masjid Ghousia		Village Randyam, Bhimber AK، تحصیل بھمبر

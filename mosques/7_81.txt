@@ -2,7 +2,9 @@
 715805	8172201	Velamathu Mosque		
 720083	8171851			
 721394	8186038			
+721667	8185000	Mullaitivu Jummah Mosque, Akkaraipattu		Akkaraipattu، Akkaraipattu
 721685	8185282	Mahlarathul Quadiriya		Akkaraipattu
+721908	8184425	Akkaraipattu Grand Mosque		Akkaraipattu 7
 722167	8184957	Town Mosque		
 722191	8184113			
 722233	8180689	Mosque		
@@ -17,6 +19,7 @@
 722714	8182139	Jumma Mosque		
 722817	8185083			
 722982	8185063	Markes		
+723060	8184577	Mullaitivu Jummah Mosque, Akkaraipattu		Akkaraipattu، Akkaraipattu
 723128	8185935	Kathiriya Jumma Mosque		Addalachchenai
 723653	8185355	Thaikkanagar Jumma Mosque		
 724091	8171515	Ameer Ali Puram Mosque		
@@ -27,6 +30,7 @@
 724941	8186006	"Rahmaniya bath,jumma mosque"		Beach Road
 725227	8170891			
 725330	8186357	Beach Mosque		
+725624	8186141	Thaikkanagar Jummah Masjid		Thaikkanagar، Addalachenai
 726754	8186218	Riyazul Jannah Jumma Masjid		Palamunai
 726943	8185119	Masjid Ul Rauff		
 726957	8185859	Masjid Ul Thana Al Busairy		Palamunai
@@ -39,15 +43,18 @@
 729032	8185944	Grand Jumm'a Masjith		Oluvil
 729232	8186645	beach aksha mosque		
 729306	8186364	An-Noor Masjith		
+729381	8168155	මුස්ලිම් පල්ලිය Jummah Mosque ஜூம்மா மசுதி		Ampara
 729885	8185884	Mosque		
 732057	8179996			
 732767	8184733	Masjidul Huda		Arasady
 733652	8185010			
+734134	8185979	Firthows Jummah Mosque - Nintavur		beach road، Nintavur
 734211	8185760	Firdus Mosque		Nintavur
 734788	8184644	Masjid Ul Mujahideen		Nintavur
 734814	8179829	Masjithul Bala		Band Road، Sammanthurai
 734877	8179175	Masjithul Muneer		Sammanthurai
 734894	8178224			Sammanthurai
+734918	8184880	Grand Jummah Mosque, Nintavur		Nintavur Grand Jummah Mosque، Nintavur
 734987	8180400	Matherasathul Uswa		Sammanturai-Deeghavapi Road، Sammanthurai
 734990	8179697			Sammanthurai
 735048	8184773	central masjid		
@@ -95,9 +102,11 @@
 738969	8183801	MASJITHUL HIDHAYA		
 739043	8184497	Al Aqsha		Beach Road، Sainthamruthu
 739073	8184214	Jamiul Islah Jumma Mosque		
+739085	8184005	Masjidual Hadhi		Al Hilal S Rd، Ampara District
 739100	8183554	Masjidul Hilal		Sainthamaruthu
 739146	8184273	Masjiduth Takwa		Sainthamaruthu
 739161	8183658	Masjid E Safa		Sainthamaruthu
+739233	8183554	Jummah Grand Mosque-Sainthamaruthu		Sainthamaruthu 11
 739342	8183665	fathima musjith		
 739410	8183441	Jumma Grand Mosque		Sainthamaruthu
 739545	8183785	Masjidul Hudha		Sainthamaruthu
@@ -108,17 +117,20 @@
 739904	8183636	Masjidul Fatah		Sainthamaruthu
 739904	8183877	Masjidul Zahira		Kalmunai
 739999	8184122	Masjidur Rahman		Kalmunai
+740038	8183266	Masjidhul Bakkiyathus Salihath		Main Street, Kalmunai-14، Kalmunai
 740095	8184204	Masjithul Usvathul Hasana		
 740298	8184060	Nooraniya Masjith		
 740354	8124330			
 740428	8183160	Muhaideen Grand Jumma Mosque		Main Road، Kalmunai
 740487	8184102	Masjid Al Huda		Kalmunai
+740513	8183756	Muhammadhiyya Jummah Masjid		Mosque Rd، Kalmunai
 740619	8176797			
 740778	8183357	Al Masjidul Mashoora		Kalmunai
 740818	8183157	Masjidul Kairath		Kalmunai
 741191	8183907	Kadar karai palli		Kalmunai
 741421	8182573	Town Mosque		Kalmunai
 741457	8180914	Natpitimunai Grand Mosque		Kalmunai
+741667	8181671	Kalmunai Muhyiddeen Jumma Grand Mosque & Kadatkaraippallivasal		Main Street, Kalmunai.، Kalmunai
 741763	8181238	Salam Mosque		Kalmunai
 742241	8175956			
 743092	8181851	Masjid Ul Minan		Pandiruppu
@@ -133,17 +145,25 @@
 765859	8172569	Darussunnah Annabawiyya Thowheed Masjith		
 766015	8148725			
 766259	8172683	Mohideen Jummah Mosque		
+767500	8173000	Islamic Centre Kattankudy		Hostel Road، Kattankudi
+767566	8172623	Jamiyullafireen Jumma Masjid		Old Rd، Batticaloa District
 767567	8172354	Kuba Jummah Masjith		
+767665	8172796	Badhriyyah Jumma Masjid		B.J.M. Rd، Batticaloa District
+767729	8172354	kubah masjid		River Road
+767911	8172969	Seyed Zain Moulana Jummah Masjid		A4، Batticaloa District
+767917	8173757	Nooraniya Jumma Masjid		113
 768121	8172614	Meera Meththai Grand Mosque		Methai Palli Road، Kattankudy
 768221	8173201	Islamic Centre Mosque		Public Ground Road، New Kattankudy
-768309	8173405			Beach Road، New Kattankudy
+768309	8173405	Al-Aqsa Grand Jumma Masjid		Beach Road، New Kattankudy
 768345	8173690	Central College Mosque		
 768415	8174110	Anver Mosque		
 768481	8172036	Husainiya Mosque		
+768492	8172431	Meera Jumma Masjid		Kattankudy Division 3
 768610	8173927	Al Manar Mosque		Beach Road، New Kattankudy
 768757	8172646	Masjidussunnah		
 771262	8169910	Jamius Salam Jummah Masjith		
 777245	8160402	Aatrankarai Mohaideen Jumma Mosque		Kathiyar Road، Eravur
+777503	8160435	Zaviya Mosque		Chenkalady
 777579	8160644	JAMIUL AKBAR JUMMA MOSQUE		
 777989	8160302	Markazul islamic masjidh		
 778064	8161092	Suhadha Masjith		
@@ -156,6 +176,7 @@
 779939	8158158	"Mosque, Eastern University"		
 789861	8152147	Bathuriya Jummah Mosque		
 789932	8152606	Hilriya Jumma Masjid		Mancholai
+789994	8152143	Ar-Rahman Jum'ah Masjid		Youth Club Road، Oddamavadi
 790314	8151961	Meera Jumma Mosque		
 790471	8152465	Darus Salam Jumma Masjid		MPCS Road، Meeravodai
 790627	8152504	Buhary Mosque		
@@ -171,6 +192,7 @@
 791431	8152344	Jamie's Sabeel		
 791485	8152598	Huda Jumma Masjid		Oddamavadi
 791646	8151987	Bazar Masjid		Oddamavadi
+791667	8151670	Mohideen grand Jummah Mosque , Oddamavadi		Oddamavadi Ward 2
 791789	8152166	Markaz Masjid		Post Office road، Oddamavadi
 791991	8152751	Baduriya Masjid		Valaichchenai
 792243	8152357	Masjidul Hairath		Valaichchenai
@@ -178,7 +200,7 @@
 792415	8152696	"Aaysha Masjid, Valaichcenai"		Valaichchenai
 792571	8152726	Masjidus Salihath		Valaichchenai
 792574	8126187	Mosque		
-793478	8102938			
+793478	8102938	Majeediya Jumma Mosque		
 794549	8150306	Masuthul Hanthu Jumma		
 794620	8139790	Pothanai Mosque		
 795047	8150615	Masthul akpar thaika mosque		

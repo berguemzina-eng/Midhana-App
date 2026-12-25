@@ -13,6 +13,7 @@
 1002122	-254720			
 1002152	-248620			
 1002218	-254531	Mosque Office		
+1002542	-248309	Ahmadiyya Central Mosque		P. Box 4, Wa. Upper West Region_Ghana، Wa
 1003142	-246883			
 1003208	-246849			
 1003210	-247048	Danko Central Mosque		
@@ -29,7 +30,10 @@
 1006408	-251738			
 1006456	-250208	Wa Central Mosque		
 1006519	-249589	Ahmadiyya Muslim Mission		
-1006830	-249581			
+1006554	-250382	Fongu Mosque Wa		Wa
+1006586	-248194	Ahmadiyya Central Mosque		P. Box 4, Wa. Upper West Region_Ghana، Wa
+1006622	-249991	Jobogu Liman Paalayiri Mosque Wa		Wa
+1006830	-249581	Old Dondoli Mosque		
 1007652	-253206	New Market Mosque		
 1007673	-250250			
 1007915	-249458			
@@ -40,6 +44,7 @@
 1013939	-235331			
 1017349	-254286			
 1017681	-254239			
+1035954	-231399	Tabiasi Mosque		Nadoli
 1041603	-268729			
 1047485	-249899	Bussie Central Mosque		
 1054559	-286299			

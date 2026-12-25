@@ -1,16 +1,72 @@
+2800298	7900503	jama masjid sahukara		Budaun Sub-District
+2803074	7911987	Nahar Khan Sarai Mosque		Budaun
 2803450	7913365			
-2803872	7912169			
+2803872	7912169	Great Mosque, Budaun		
+2804064	7912262	Masjid Noni Kuan		Vaido Tola، Budaun
 2807343	7912987			
 2810863	7913370			
+2820920	7953775	Badi Masjid Kassawan		Faridpur
+2824033	7902901	Khazuri Masjid		Raharia، Bisauli
+2828429	7980074	Qazian Masjid		Bisalpur
+2829078	7980404	Jama Masjid Saani		Bisalpur
+2829275	7980364	Taqia Masjid		Station Rd، Bisalpur
+2830626	7948333	Bhindolia Mosque		Bareilly Sub-District
+2831111	7946083	Alahazrat Masjid		Bareilly Sub-District
+2831136	7948592	Badi Masjid		Unnamed Rd، Bareilly Sub-District
+2831595	7946354	Hamidi Masjid		Bareilly Sub-District
+2832404	7939384	Masjid Hanfiya Gausiya		20, Bareilly - Badaun Rd Mahaveer City Colony, Bareilly - Badaun Rd، Bareilly
+2835714	7943905	Nawada Shekhan Big Mosque		Bareilly
+2836029	7941857	Hari Masjid		Azam Nagar، Bareilly
+2836112	7940474	Masjid Mufti E Aazam		Jasoli Street، Bareilly
+2836196	7940200	Masjid Ansariyan		Mohalla، Bareilly
 2836259	7941088			
-2863580	7980068			
+2836425	7941437	Hari Masjid		Sahu Radhe Raman Lal Marg، Bareilly
+2836600	7943255	Masjid Noorani		Bareilly
+2836639	7940279	Jama Masjid		Bareilly
+2836642	7943513	Masjid Jahan Khan		Opposite Wazir Palace, Kankar Tola, Old City، Bareilly
+2836907	7941092	Gulab Nagar Masjid		196 Gulab Nagar Bareilly، Bareilly
+2838383	7941459	Khajoor Wali Masjid		Izatnagar, Shastri، Bareilly
+2838522	7943930	Shah Noori Masjid		Bareilly
+2839376	7938679	Madar Masjid		Bidhauliya, Cb Ganj، Bareilly
+2840850	7941583	Raza Masjid		Krishna Nagar, Faridapur Chaudhary، Bareilly
+2841172	7945788	Jama Masjid Peer Bahora		Bareilly
+2841853	7942680	Noori Masjid		Bareilly
+2850183	7945093	Do Minara Masjid		Deoria، Bareilly Sub-District
+2850813	7934061	Sunhari Masjid		Sorha، Meerganj
+2852563	7956993	Masjid Mohalla Chaudhary		Sethal، Nawabganj
+2852912	7957270	Jama Masjid		Nawabganj
+2855801	7942549	Jama Masjid Jataua		Jama Masjid, Jatawa، Bareilly Sub-District
+2859203	7942249	Islam Nagar Gontiya Gousia Masjid		Vasudharan Road, Dhanua، Baheri Sub-District
+2863282	7980060	Shahi Jama Masjid		Pilibhit
+2863580	7980068	Vrijdagmoskee van Pilibhit		
+2864051	7980802	Hashmati Masjid		Mohalla Kabir Khan، Pilibhit
+2869634	7952342	Sunni Jama Masjid		Baheri Sub-District
+2871376	7946196	Neem Wali Masjid		Badi Masjid Rd، Baheri Sub-District
+2873538	7989428	Jama Masjid		Pilibhit Sub-District
+2873822	7989217	Hussaini Masjid		Pilibhit Sub-District
+2877116	7949426	Masjid E Aala Hazrat		Baheri
+2877445	7950021	Noori Masjid		Baheri
+2878063	7949240	Bilal Masjid		SH-37، Baheri
+2879611	7902242	Elahi Bagh Masjid		Rampur
+2880210	7903153	Mosque Kaaley Khan		Munshi Majid Road، Rampur
 2880212	7902156	مسجد ملا حمید خان		رام پور
 2880361	7902235	مسجد علاءالدین میاں		رام پور
-2880978	7902310			جامع مسجد روڈ، رام پور
+2880478	7920589	Dargah Wali Masjid		Kemri Road، Bilaspur
+2880483	7920438	Padhan Wali Masjid		Bilaspur
+2880633	7902291	Choti Masjid		Near Jain Inter College, Rampur، Rampur
+2880657	7920433	Jama masjid		post، Bilaspur
+2880978	7902310	Jama Masjid Rampur		جامع مسجد روڈ، رام پور
+2881015	7988359	Jama Masjid Majhola		Pilibhit Sub-District
+2881289	7902266	Moti Masjid		Moti Masjid, A-930, Topkhana Rd, near Moti Masjid، Rampur
 2881600	7902260			
 2881666	7902198	مسجد فاطمہ زہرا محلہ کلکتہ		
 2881731	7901932	شیعہ مسجد رام پور		
 2881812	7901980	مزار اللہ ہو دادا		
 2881838	7901989	مسجد بلال		
 2890726	7950721	Sunheri Masjid		
+2890882	7951692	Jama Masjid		Kichha
+2892111	7997208	Jama Masjid		Nh125، Khatima
+2892472	7970214	Rampura Mosque		National Highway 125، Sitarganj
+2893338	7970241	Jama Masjid		Sitarganj
 2897097	7939593	Sunnii Jama Masjid		
+2897240	7940453	Chaand Masjid		Rudrapur

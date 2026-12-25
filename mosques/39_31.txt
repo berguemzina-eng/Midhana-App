@@ -1,11 +1,14 @@
 3900188	3121125	Yavuz Köy Camii		
+3900785	3114290	Emirdağ Merkez Keskinler Camii		Emirdağ
 3900930	3114952	İmam Hatip Cami		Emirdağ
 3901214	3179341	Bahçelievler Mahallesi Camii		Konya
+3901294	3179293	Çeltik Bahçelievler Camii		70611. Sokak 2، Çeltik
 3901347	3115695	Emirbaba Cami		Emirdağ
 3901460	3113001	Aydın Camii		
 3901559	3178664	Hisar Camii		Konya
 3901703	3114620	Eski Kaçerli Camii		Emirdağ
 3901707	3115174	Yenidoğan Camii		Emirdağ
+3901765	3115735	Emirdag Cumhuriyet Mahallesi Selam Camii		Tekin Sk. No:25, 03630، Emirdağ
 3901791	3114117	Azizye Cami		Emirdağ
 3901831	3114911	Çarşı Cami		Emirdağ
 3901867	3116587	Fatih Cami		Emirdağ
@@ -63,6 +66,7 @@
 3915975	3133130			
 3916879	3107090			
 3917436	3106984			
+3918330	3156670	Yukariada Camii		kurtseyh koyu، Kurtseyh
 3918803	3155922			
 3919616	3130079			
 3919691	3139523			
@@ -71,6 +75,7 @@
 3920510	3144276			
 3921532	3128073			
 3922655	3119274			
+3924499	3140070	Gülnar Camii		Gülçayır Mahallesi Gülçayır Sokak No: 73، Sivrihisar
 3925034	3139955			
 3925156	3126365			
 3925469	3125695			
@@ -91,8 +96,8 @@
 3936609	3186794			
 3937023	3179567			
 3937301	3104436			
-3937326	3103621			
-3937738	3103797			
+3937326	3103621	Sakarya Camii		
+3937738	3103797	Çifteler çarşı camii		
 3937814	3104630			
 3937920	3104438			
 3938113	3103018			
@@ -115,8 +120,9 @@
 3943100	3154532			
 3943402	3180796			
 3943724	3198642	Doğray Mahallesi Camii		Eskişehir
-3944119	3153367			
+3944119	3153367	Sivrihisar Yunusemre Camii Şerifi		
 3944125	3152614			
+3944185	3172264	Hamakarahisar Selçuklu Camii		Tutlu Yol
 3944674	3154067			
 3944749	3153124			
 3944812	3154039	"Ak Minare, Sivrihisar"		
@@ -127,11 +133,12 @@
 3945070	3153503	Aziz Mahmud Hüdayi Camii		
 3945092	3153740	Sivrihisar Ulu Camii		
 3945166	3153156	Yenice Camii		
+3945173	3153542	Hacı Hasan Camii		Karapınar Mahallesi، Sivrihisar
 3946361	3156240			
 3948971	3111636			
-3951555	3118273			
+3951555	3118273	Kaymaz Camii		
 3951714	3156870			
-3951919	3117949			
+3951919	3117949	Kaymaz Camii		
 3952310	3142382			
 3953295	3162830			
 3954217	3173286	Doğan Arslan Mescidi		
@@ -173,7 +180,7 @@
 3977346	3182309			
 3978628	3110178			
 3978922	3160821			
-3979012	3109985			
+3979012	3109985	Bozan mahallesi çarşı camii		
 3979707	3166052			
 3980839	3135083			
 3982112	3154357			

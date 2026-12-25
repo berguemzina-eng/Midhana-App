@@ -1,33 +1,63 @@
+-298482	10301981	Mushola Baitul Khoir Jajaran Baru - MBK		Lubuklinggau
 -294171	10376410	Masjid At-Taqwa		
+-291438	10332265	Masjid Jami		Jl. Sekayu - Lubuk Linggau، Musi Rawas
+-290712	10394155	Masjid Al-Mujahidin		Sekayu
+-290553	10396304	Masjid al asry		sekayu, musi banyuasin، Sekayu
 -289764	10398959	Masjid Al-Mukarromah		
--289543	10384804			
+-289595	10385594	Masjid Al Huda		lk 1 Jalur I، Musi Banyuasin
+-289543	10384804	Masjid Al Muntaha		
+-289492	10331307	Masjid Raudhatus Sa'adah Muara Lakitan, Musi Rawas. Sumatra Selatan		muara lakitan، Lubuklinggau
 -289486	10385569			
--289396	10384166			
+-289431	10384953	Masjid Miftahul Huda		Musi Banyuasin
+-289396	10384166	Masjid Al-Ashri		
 -289242	10389151	Masjid Taqwa		
--288132	10383332			
--287857	10385853			
+-288968	10386184	Masjid At Taqwa		Musi Banyuasin
+-288549	10383596	Masjid Jami An Nur		Jl. Kol. Wahid Udin، Musi Banyuasin
+-288323	10383318	Masjid Agung		Jl. Merdeka، Musi Banyuasin
+-288132	10383332	Masjid Al-Wustha		
+-287857	10385853	Masjid Agung Sekayu		
+-287538	10385561	Masjid Izmir Darussalam		Musi Banyuasin
+-287533	10385461	Masjid Baitul Hasanah		Jl. Beringin 2 Komplek Griya Randik، Musi Banyuasin
 -287495	10383452			
--286996	10382962			
--286995	10384364			
+-287458	10383269	Masjid An Nur Green Villa Selarai		Perumahan Green Villa Selarai، Musi Banyuasin
+-287445	10387170	Masjid Al-Mustaqim		Musi Banyuasin
+-287334	10383463	Masjid Ldii Sekayu		Jalan Letnan Munandar، Musi Banyuasin
+-287216	10388018	Masjid Nurul Iman		Ds Bagan Desa Lumpatan، Musi Banyuasin
+-287174	10385291	Masjid Raya Baitul Makmur Sekayu		Jalan Lingkar Terminal Randik، Musi Banyuasin
+-286996	10382962	Masjid Usman Bin Affan		
+-286995	10384364	Masjid Al Muhajirin Praja Permai		
 -286972	10383779	Masjid Al-Karim Noer		
--286836	10384654			
+-286836	10384654	Masjid Al-Ali		
+-286383	10383656	Masjid Nurul Iman		Musi Banyuasin
+-286166	10383361	Masjid Al-Ikhlas		Jalan Raya Sekayu-Babat Toman، Musi Banyuasin
 -285758	10330730	Masjid Raudhatus Sa'adah		
+-285453	10382706	Masjid Darul Muttaqim		Sekayu
+-284487	10383247	Masjid An Nur Green Villa Selarai		Perumahan Green Villa Selarai، Musi Banyuasin
 -284140	10378091	Masjid Miftahul Falah		
+-281981	10372334	Masjid Al Badr		sekayu، Kecamatan Lawang Wetan
+-281080	10335435	Masjid Baiturrahman		Jl. Sekayu - Lubuk Linggau No.1، Musi Banyuasin
 -280626	10335803	Mesjid Air Balui		
 -279993	10367920	Masjid Maqomin Amin		
 -279873	10378030	Masjid Al-Ikhlas		
 -279084	10369303	Masjid Nurul Hikmah		
 -277523	10359425	Masjid Nurul Yaqin		
 -277521	10357343	Masjid Darussalam		
+-277165	10358485	Masjid Jami		Jl. Sekayu - Lubuk Linggau Kel.Mangun Jaya, RT.11/RW.05، Musi Banyuasin
+-276503	10341004	Masjid Agung Nurul Iman Ngunang		Jl. Sekayu - Lubuk Linggau، Musi Banyuasin
 -276099	10340565	Masjid At-Taqwa		
 -275755	10339061	Masjid Al-Amin		
+-275665	10357098	Mushola Al Kautsar		Desa Beruge, Kecamatan Babat Toman، Kabupaten Musibanyuasin
 -275633	10342204	Masjid Nurul Islam		
 -275276	10355030	Masjid Taqwa		
 -274208	10353507	Mesjid Taqwa		
+-273844	10357011	Masjid Al Ikhlas Pinago Utama Group		Desa Sugiwaras, Kecamatan Babat Toman، Musi Banyuasin
 -273822	10352796	Masjid Ar-Rahman		
+-273798	10363873	Masjid Surro		Jl. Sekayu - Lubuk Linggau No.16، Musi Banyuasin
 -272773	10348468	Masjid Jami' Nur Rusdi		
 -271813	10349651	Masjid Nurul Huda		
 -270532	10362078	Masjid Nurul Iman		
+-268783	10378445	Masjid Darussalam Tanah Abang		Jl. Lintas، Batanghari Leko
+-265388	10390137	Masjid Taqwa		RT.01 RW.01 Kampung Baru، Musi Banyuasin
 -255862	10374586	Musholla Al-Hamiid		Bukit Sejahtera، Kabupeten Musi Banyuasin
 -255695	10374862	Musholla		Bukit Sejahtera، Kabupaten Musi Banyuasin
 -255410	10373530	Musholla		Desa Bukit Sejahtera، Kabupaten Musi Banyuasin
@@ -42,8 +72,16 @@
 -247007	10302460	Mushola B2		
 -246772	10301786	Masjid Blok C		
 -246190	10303268	Masjid Blok D		
+-245885	10393953	Masjid At-Taqwa		Dusun 1 Desa Berlian Makmur، Musi Banyuasin
+-242448	10393750	masjid SUHADA		Jl. Raya Palembang - Jambi Dsn. Bedeng Tujuh، Tungkal Jaya
+-237185	10394197	Masjid Ar Rahman		Jalan Raya Sungai Lilin-Peninggalan، Musi Banyuasin
 -230145	10389563	Masjid Simpang Gas		
+-225407	10380861	Masjid Al Istiqomah		Tungkal Jaya
 -222514	10377741	Al-Ikhlas		
+-216689	10371471	Masjid Nurul Hidayah		Jl. Raya Palembang - Jambi، Bayung Lencir
+-213848	10350084	Masjid Agung Baiturrahman		Bahar Selatan
+-209257	10367481	Masjid Nurul Huda		Jl. Raya Palembang - Jambi، Bayung Lencir
 -205870	10333311	Masjid Al-Muhajirin		
 -205130	10368593	Masjid Jami' At-Taqwa		
+-204630	10369015	Mushola al arfah		Jl. Raya Palembang - Jambi, RT.12/RW/RW.Dusun 1، Musi Banyuasin
 -203010	10334876	Masjid Al-Ikhlas		

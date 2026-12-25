@@ -19,6 +19,7 @@
 2203062	9043184	Abdul Ali Shikder Barir Jami Mosque		
 2204066	9098093	Namar Bazar jame Mosque		
 2204283	9003857	Garjanbunia Jame Masjid		
+2204361	9020728	মুন্সীবাড়ি মসজিদ		Patuakhali، Kalapara
 2204736	9016327			
 2204765	9013168			
 2204797	9014645			
@@ -67,6 +68,7 @@
 2212506	9005740	Makbul Hawlader House Jamay Mosque		
 2212732	9003514	Hashem shikdar bari jamay mosque		
 2212947	9006031	Akhon Bari Jamay Mosque		
+2213009	9023106	আমতলী উপজেলা স্বাস্থ্য কমপ্লেক্স জামে মসজিদ		Amtali Upazila Health Complex, Dhaka-Kuakata Rd، আমতলী উপজেলা
 2213043	9005580			
 2213064	9004036	Khandakar's bary jamay mosque		
 2213307	9005739	Gharami House Jamay Mosque		
@@ -202,6 +204,7 @@
 2222665	9053170	Sharif Barir Jami Mosque		
 2222807	9013875	বারঘর জামে মাসজিদ		
 2222810	9013292	আফসার উদ্দীন খান পাঞ্জেগনা মসজিদ		
+2223453	9016035	কাঞ্চন আলী হাওলাদার বাড়ী, ঈদগাহ জামে মসজিদ।		আংগার পাড়া, আয়লা-চান্দখালি, বরগুনা সদর, বরগুনা।، Tarabania
 2223593	9052709	5no Ward Rari Bari Mosque		
 2223880	9053677	Jowta Baytul Aman Jami Mosque		
 2223936	9014389	গলাচিপা জামে মসজিদ		
@@ -231,6 +234,7 @@
 2235159	9034369	BADC jame Mosque		Patuakhali
 2235207	9034137	S. Shobuz Bag Mosque		"Shobuz Bag Rd, Patuakhali"
 2235270	9033575			
+2235289	9014294	Bibichini Shahi Masjid, Barguna - বিবিচিনি শাহী মসজিদ, বরগুনা		Betagi, Barguna, Barisal، Barisal
 2235334	9033778	PPI Mosque		
 2235482	9034403	ঈদগাঁহ ময়দান		Patuakhali
 2235489	9033904	Alaqsa Mosque		Titas Cinema Hall Road
@@ -253,6 +257,7 @@
 2236030	9031243	বাইতুন নাজাত জামে মসজিদ		Patuakhali
 2236081	9021537	Upazila Central Jami Mosque		"Subidkhali Rd, Mirzaganj"
 2236089	9035002	লঞ্চঘাট জামে মসজিদ		"Sadar Rd, Patuakhali"
+2236121	9077278	রহিমপুর জামে মসজিদ ,রহিমপুর ।		Rahimpur, Harigonj، Bhola
 2236154	9032510	মন্ত্রি বাড়ি জামে মসজিদ		Patuakhali
 2236215	9034830	কেন্দ্রীয় জামে মসজিদ		
 2236236	9034422			
@@ -275,8 +280,10 @@
 2241330	9071104	Mosque Of Mohibullah House		
 2241434	9055850			
 2241473	9072710	Hajir Juma Mosque Borhanuddin		
+2241537	9055918	ছত্রকান্দা কেন্দ্রীয় জামে মসজিদ		১নং কাছিপাড়া ইউনিয়ন, ৬নং ওয়াড’, ছত্রকান্দা, বাউফল, পটুয়াখালী، বাউফল
 2241596	9069948	Mosque of Mosed Hawladar house		
 2241610	9072790	Mosque In Front Of Haider Ali Munsi		
+2241670	9055000	Boro Khanbari Mosque,Madanpura		Madanpura,Bauphal,Patuakhali، বাউফল
 2241733	9071268	Mosque Of Azher Mia Mal House		
 2241862	9070517	Mosque in front of Sordar House		
 2241887	9055391			
@@ -291,6 +298,7 @@
 2242768	9070705	Majhir Hat Mosque		
 2242782	9068525	Dalal bari Jame Mosque		
 2242852	9069529	Bhuiya bari Jame Mosque		
+2243071	9076869	কুঞ্জেরহাট জামে মসজিদ		Kunjer Hat Bus Stop, Charfassion- Bhola Highway Rd، বুরহানুদ্দিন
 2243080	9069901	Mosque in front of Kamal Hawladar		
 2243090	9071239	Mosque in front of Kort House		
 2243100	9072038	Char Algi Fazle Karim Jame Mosque		
@@ -300,6 +308,7 @@
 2243399	9071366	Mosque in front of Ponchom Ali		
 2243427	9068645	Al Fattah Jame Mosque		
 2243439	9073187	Mosque Of Goni Sikder		
+2243528	9053513	Boro Khanbari Jame Masjid		Amir Khan Nayeb Bari Road, Modonpur - Bauphal Rd، বাউফল উপজেলা
 2243712	9073099	Mosque Of Monir Khan House		
 2243841	9072484	Mosque Of Kochor Uddin Sorder House		
 2243865	9070034	Tulatli Jame Mosque		
@@ -319,14 +328,20 @@
 2245794	9071680	Talukdar Hut Jame Mosque		
 2246008	9035304	Lebukhali Anngaria Jame Mosjid		
 2246207	9037797			
+2246246	9038319	কেন্দ্রীয় জামে মসজিদ, পবিপ্রবি; Central Mosque, PSTU		Patuakhali Science and Technology University, Dumki، দুমকী
 2246463	9038806	Combined Mosque		Kreamot Ali Hall Road، Patuakhali
+2246479	9038248	University Central Mosque		PSTU, Road، দুমকী
 2246481	9037403	UNO Mosque		Upozila Road، "Dumki, Patuakhali"
 2246516	9037818	Janata College Mosque		
 2247199	9038661	Talukder Complex		
+2247609	9007981	Purbha Bhandaria Syed-Al Jame Masjid		Mirabari Market, Bhandaria-Kathalia Highway، Bhandaria
+2247831	9019429	Bibichini Shahi Mosque		Niamati، Niamati
 2247959	9034497	Dudhal Mow Esakia Al- Aman Jame Mosjid		
+2248980	9006640	ভান্ডারিয়া সরকারি কলেজ জামে মসজিদ		ভাণ্ডারিয়া
 2249255	9071113	Borhanuddin Upazila Parishad Jame Masjid		
 2249803	9071773	থানা জামে মসজিদ		
 2250926	9070695	Miji Bari Jame Mosque		
+2251114	9003960	আলহাজ্ব ডাঃ আবদুল জলিল মৃধা জামে মসজিদ		মৃধা বাড়ি, দক্ষিন ভিটাবাড়িয়া, ০৬ নং ওয়ার্ড, ভান্ডারিয়া, পিরোজপুর, বাংলাদেশ।، Bha
 2251163	9070979	Sisu & Ganosiksha Centre of Baklai Bari Jame Mosque		
 2251190	9070953	Baklai Bari Jame Mosque		
 2251513	9070721	Milon Bazar Jame Mosque		
@@ -335,6 +350,7 @@
 2251850	9072382	Old bro Manik Unnion Porisod Jame Mosque		
 2251868	9074086	Bro Bari Jame Mosque		
 2251908	9073290	Abdul Malak Melatri Jame Mosque		
+2252020	9048058	আড়াইনাও কেন্দ্রীয় জামে মসজিদ		Arinow, Kalisuri، Bauphal
 2252059	9070482	Keramatgonj Jame Mosque		
 2252085	9074627	Baytulla Aman Jame Mosque		
 2252185	9074588	Kobair Member Jame Mosque		
@@ -667,6 +683,8 @@
 2260702	9065758	Khaemul Insan Marassaye Kamal		
 2260902	9005821			
 2261116	9033345	শিমুলতলা বাজার জামে মসজিদ		Dhaka - Patuakhali Highway
+2261725	9009862	Boulakanda Baitus Salam Jame Masjid		কাউখালী উপজেলা
+2261768	9023755	পূর্ব দেলদুয়ার হাজীবাড়ি জামে মসজিদ		Abdur Rahman Mawlana Street، নলছিটি উপজেলা
 2261806	9066278	Mosque in front of Ujir Ali Boyati		
 2261880	9006335			
 2261916	9006517			
@@ -688,6 +706,7 @@
 2262794	9066189	Mosque in front of Akhon house		
 2262815	9006112			
 2262833	9005766			
+2262937	9037361	বেপারী বাড়ি জামে মসজিদ		রানিরহাট، বাকেরগঞ্জ উপজেলা
 2262973	9005846	বাইতুন্নুর জামে মসজিদ		
 2263018	9067107	Baitul jame Mosque		
 2263094	9066129	Mosque of Ismail forazi house house		
@@ -697,6 +716,7 @@
 2263283	9006621			
 2263349	9006215			
 2263553	9066815	Mosque in front of Hawladar house		
+2263711	9041688	মুগা খান জামে মসজিদ, চরামদ্দি, বাকেরগঞ্জ		Choramoddi, Bakerganj Upazila, Barishal، Badalpara
 2263730	9067092	Mosque of Pondit house		
 2263763	9017259			
 2263818	9019716	ঈদ্গাহ জামে মসজিদ		
@@ -716,22 +736,30 @@
 2265745	9019600	Nesarabad Complex Mosque Jhalokathi		Hazrat Qayed Saheb Rd، Jhalokathi
 2266383	9035121	জান্নাতুল ফেরদৌস জামে মসজিদ		"Gazi Para, Dopdopia Bridge, Barisal"
 2266520	9035122	হাওলাদার বাড়ি জামে মসজিদ		"Dopdopia Bridge, Barisal"
+2267016	9065121	আহলে হাদীস জামে মসজিদ ভোলা - Ahle Hadis Jame Mosjid Bhola		Bhola Sadar.، Bhola
 2267331	9034620	Baytul Aman Jamme Mosque		
 2267379	9065448	Bhola Jela Eidgah Mosjid		
 2267392	9065382	Bhola Jela Eidgah		
 2267714	9034906	Rupatali Housing Estate Jame Masjid		
+2267816	9064967	Nizam-Hasina Foundation Masjid		Charfassion- Bhola Highway Rd، ভোলা
 2267957	9034819	আসলাত খান জামে মসজিদ		"Dhaka - Barisal Hwy, Barisal"
 2268009	9035565	দারোগা বাড়ি জামে মসজিদ		
+2268055	9034966	Lengutia Jame Mosque		Lengutia، বরিশাল
 2268216	9035693	BRRI Mosque		
+2268228	9035239	সাগরদী ইসলামিয়া আলিয়া মাদ্রাসা মসজিদ, সাগরদী, বরিশাল		বরিশাল
 2268345	9035475	সাগরদী বাজার জামে মসজিদ		"Dhaka - Barisal Hwy, Barisal"
 2268424	9035364	ওয়াহেদুজ্জামান জামে মসজিদ		"Sagardi Bazar Road, Barisal"
 2268458	9064710			
 2268705	9064405	Bhola Govt. High School Mosque		
 2268757	9036204	এসবিএমসি কেন্দ্রীয় মসজিদ		
+2268782	9035409	সড়ক ও জনপথ জামে মসজিদ বরিশাল।		বরিশাল
+2268809	9095824	Abdur Rab Bazar Jame Mosque		Abdur Rab Bazar, Char Kadira, Karunanagar, Kamalnagar، Lakshmipur
 2268825	9035578	C & B Office Jame Masjid (সি অ্যান্ড বি অফিস জামে মসজিদ)		"Dhaka - Barisal Hwy, Barisal"
+2268837	9035682	Durani Bari Jame Mosque		Bangla Bazar Rd، বরিশাল
 2268973	9035618			
 2269007	9036810	Chandmari Jame Masjid		Bandh Road، Barisal
 2269030	9067820	Sristytola Jame Mosque		
+2269039	9036207	আল-মেহেদি জামেমসজিদ, আলতাফ স্কুল রোড,বরিশাল।		আলতাফ স্কুল রোড মৃধা বাড়ি,বরিশাল।، বরিশাল
 2269085	9035593	Sarkari Basvobonsto Jame Masjid (সরকারী বাসভবনস্থ জামে মসজিদ)		"Dhaka - Barisal Hwy, Barisal"
 2269121	9067904	Nasir Majhi Bazar Jame Mosque Moqtob		
 2269122	9067909	Nasir Majhi Jame Mosque		
@@ -743,33 +771,43 @@
 2269589	9035979	Hazrat Kalu Shah Road Jame Masjid		
 2269660	9067620	Chowkider Bari Jame Mosque		
 2269670	9067620	Bepari Barir Dorjer Jame Mosque		
+2269762	9036765	আহলে হাদিস জামে মসজিদ		N Hossain Ave، বরিশাল
 2269775	9036923	বরিশাল জিলা স্কুল জামে মসজিদ		
 2269787	9037316			
 2269819	9035311	বি এ ডি সি জামে মসজিদ		Barisal
 2269820	9067712	Korar Hat Jame Mosque		
 2269897	9036473	Technical Masjid		
 2269977	9036309	Amir Kutir Jame Masjid		"Amir Kutir, Barisal"، Barisal
+2270000	9036671	Amina Jami Mosque		Hospital Road, Patharghata, Barguna، বরিশাল
 2270075	9035317	মার্কাজ মসজিদ		
 2270106	9037268			
 2270129	9005790	Toyhabari Dorga Jame Moshjid		
+2270131	9035962	Korapur Mia Bari Masjid - কড়াপুর মিয়া বাড়ি মসজিদ		North Korapur Road, Nobogram Road, Barisal، বরিশাল
 2270147	9036473	Bot Tola Jame Masjid		Alekanda Road. Battola، Barisal
 2270157	9036108	Baitul mamur jame Masjid		
 2270172	9035438	সৈয়দ হাতেম আলী কলেজ জামে মসজিদ		
 2270302	9037096			
 2270328	9037291	জামে কশাই মসজিদ		গির্জা মহল্লা
+2270384	9036626	Peshkar Bari Jame Masjid		বরিশাল
 2270424	9066827	Golder Bari Jame Masjid		
 2270426	9035294	TTC Jame Masjid		"C and B Rd, Barisal"
-2270454	9037088			
+2270454	9037088	Baitul Mukarram Jame Masjid		
+2270486	9036506	Opsonin Pharma Ltd Jame Masjid		Kabi Jibonananda Das Rd، বরিশাল
 2270515	9037380	জামে এবাদুল্লাহ মসজিদ		
 2270549	9035860			
 2270587	9067471	Sluich gate Masjid		
+2270588	9035278	Ttc Lane Jame Mosque		TTC Ln، বরিশাল
+2270622	9037341	বরিশাল আহলে হাদিস জামে মসজিদ		N.H.B.C Police line Road Barishal، বরিশাল
 2270650	9065848	Doctor Bari Jame Masjid		
 2270666	9066629	Talukder Bari Jame Masjid		
 2270720	9067335	Rahman Haowlader Jame Masjid		
 2270756	9035806			
+2270779	9037121	Jail Khana Jame Masjid		বরিশাল
 2270813	9036441			Kali Bari Road
 2270945	9035068	West Bogra Jame Masjid		
+2271022	9037299	বাকলা মসজিদ, স্ব-রোড়, বরিশাল ।		বাকলা মসজিদ, স্ব-রোড়, বরিশাল ।، বরিশাল
 2271060	9066622	Nakri Male Bari Jame Masjid		
+2271208	9037862	দক্ষিণ পলাশপুর জামে মসজিদ		বরিশাল
 2271263	9035423	বিএম কলেজ কেন্দ্রীয় জামে মসজিদ		
 2271265	9036432	কাউনিয়া শাহী জামে মসজিদ		পশ্চিম কাউনিয়া রোড
 2271281	9065690	Foraji House Jame Masjid		
@@ -783,10 +821,13 @@
 2271610	9067610	Tulatuli Bazar Masjid		
 2271630	9067750	Tulatuli Bazar Masjid 2		
 2271729	9067696	Choukidar Bari Masjid		
+2271821	9037368	কাজীবাড়ী জামে মসজিদ ,ভাটিখানা বরিশাল		বরিশাল
 2271825	9034755	Abdullah Darus Salam		
 2271864	9066247	Poshchim Daniya Baliyakhandi Jame Masjid		
 2271933	9034291	বায়তুল্লাহ জামে মসজিদ		
 2271958	9034404	মসজিদ		
+2271963	9034850	এবাদুল্লাহ মসজিদ		barisal، বরিশাল
+2272025	9037464	Jame Jor Mosque		Vatikhana Rd، বরিশাল
 2272120	9065825	Baliyakhandi Masjid		
 2272149	9065825	Barkandaj Jame Masjid		
 2272412	9064407	Mosque in front of Kala Mia Hawlader House		
@@ -807,10 +848,13 @@
 2273504	9032459	West Gonopara Jame Mosque		
 2273580	9010534	মৌলভীবাড়ি বাইতুল মামুর জামে মসজিদ		
 2274915	9059427	Tosildar pol ar pase mosjid		
+2275000	9010001	উ:বালিহারী বাইতুচ্ছুজুদ জামে মসজিদ		Balhari,Sutiakathi، নাসিরাবাদ (স্বরুপকাঠি)
 2275010	9031987	GariarPar Central Jame masjid		
 2275018	9032847	Jamatala Mosque		
 2275025	9059701	Josim sordar house ar jame mosjid		
+2275583	9039716	পশ্চিম আজিমপুর তারা খান বাড়ি জামে মসজিদ এবং নূরানী ও হাফিজিয়া মাদ্রাসা		tara khan bari road، Barisal
 2275624	9059799	Panjekana Mosjid in front of Belayet Mal house		
+2275751	9006764	পঞ্চবেকী মুন্সীবাড়ী জামে মসজিদ		Panchobaki, Rajabari, Nesarabad, Pirojpur، Swarupkati
 2275773	9058964	Mofajol Foraji Bari Jame mosjid		
 2275953	9057730	Gol par jame mosjid		
 2275957	9057734	Moktob of Gol par jame mosjid		
@@ -823,9 +867,11 @@
 2276739	9057000	Jame Mosque of Clozer Bazar More		
 2276759	9058863	Beshu bepari house ar samne mosjid / madrasa		
 2276870	9057645	Panjekana mosque in front of Hawlader house		
+2276876	9033154	মধ্য বকশিরচর বেলতলা জামে মসজিদ		lakutia sarok، Barisal
 2276960	9057520	Jame Mosque in front of Hafijur member house		
 2277021	9026695	CHANDROPARA MOSQUE		স্বরূপকাঠী-বরিশাল রাস্তা، Barisal
 2277560	9060141	Khandaker nurani jame masque		
+2277599	9033018	মধ্য বকশিরচর বেলতলা জামে মসজিদ		lakutia sarok، Barisal
 2277651	9057492	Mosque in front of Sajahan member house		
 2277655	9058088	Hawlader bari Jame mosjid		
 2277735	9061058	South kandrakpur school masque		
@@ -848,19 +894,25 @@
 2279009	9060919	Mijan khan masque		
 2279147	9060145	Al Aksa Jame Mosque		
 2279328	9028592	রামপট্টি বায়তুন নূর জামে মসজিদ		"Rampatty, Babugonj,, Barisal"
+2279795	9019824	বায়তুল আমান জামে মসজিদ, গুটিয়া, বরিশাল		গুটিয়া, বরিশাল، Barisal
+2280108	9012666	ডুমুরিয়া জামে মসজিদ		ডুমুরিয়া، বানারীপারা
 2280447	9029356	Barapir Ab. Kader Jilani Jame Mosque		Saliabakpur Union
 2280721	9030283	Babuganj Upazila Mosque		
 2280919	9030205			
 2281764	9031332			
 2281775	9027234	Rakudia Jame Mosjid		
 2281918	9024130	থানা জামে মসজিদ		
+2281929	9025027	Guthia Mosque		Barisal
 2282018	9024596	Bali Bari Jame Mosque		
 2282049	9032469	Babuganj Thana Eid Gah		
 2283018	9025388	Chairman Bari Jame Masjid		
+2284887	9050946	পশ্চিম হর্নী জামে মসজিদ		Lalkharabad - Patarhat Link، মেহেন্দিগঞ্জ উপজেলা
 2285009	9025165	Jame Mosjid		Dhaka - Barisal Hwy
 2285009	9025166	Munsi Bari Jame Mosjid		
 2285039	9025211	Munsi Bari Jame Mosque		Dhaka - Barisal Hwy
+2285643	9036581	খলিফা বাড়ী জামে মসজিদ		গ্রাম+ পোস্ট- চরকমিশনার, থানা- মুলাদী, জেলা - বরিশাল، Barisal
 2287445	9089418	তেওয়ারীগঞ্জ বাজার জামে মসজিদ		
+2287650	9024564	হস্তিশুন্ড কেন্দ্রিয় জামে মসজিদ		উজিরপুর উপজেলা
 2287759	9026304	Kholna Central Jame Mosjid		"Kholnar Mor,Sanuhar-Dhamura Rd,Uzirpur, Barisal"
 2288960	9025750	বামরাইল বন্দর জামে মসজিদ		
 2289245	9025881	বাটাজোর কেন্দ্রীয় জামে মসজিদ		
@@ -872,6 +924,7 @@
 2293508	9083450	Nur Mia Pandit Bari Masjid		Abdul Gani Headmaster Road، Lakshmipur
 2293591	9083667	Baitul Mamur Masjid		
 2293626	9083284	Hospital Road Jame Masjid		
+2293852	9082867	Chokbazar Masjid , Lakshmipur		লক্ষীপুর সদর
 2294781	9083552			
 2294783	9023029	Kasemabad Bazar Mosque		
 2294802	9023154	Kashemabad Jame Masjid		
@@ -883,4 +936,5 @@
 2297524	9023030	Gournadi Sub Register Mosque (গৌরনদী সাব রেজিস্টার মসজিদ)		Gournadi Bazar Road، গৌরনদী
 2298911	9022070	Kasba Mosque		
 2298912	9022076	Kasba Allah's Mosque		
+2299400	9027875	কয়ারিয়া ঈদগাহ্ কেন্দ্রীয় জামে মসজিদ।		কয়ারিয়া ঈদগাহ্ কেন্দ্রীয় জামে মসজিদ রোড، Kalkini
 2299722	9022149	হযরত মল্লিক দুত কুমার পীর সাহেবের মাজার		

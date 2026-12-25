@@ -9,6 +9,7 @@
 4106994	2054954	Xhamia e Prrenjasit		Prrenjas
 4108168	2057853			
 4109518	2048015			
+4109708	2006667	Xhamia Fushe Mbret		Rruga Belul Berisha، Elbasan
 4109919	2057401			
 4110154	2002233			
 4110524	2008653	Xhamia e Nazireshës		Rruga Zogu i Parë، Elbasan
@@ -16,6 +17,7 @@
 4111010	2007971	Xhamia Sulejman Pashë Vërlaci		
 4111185	2000601			
 4111268	2008342	Xhamia e Ballies		Elbasan
+4111291	2079941	Alaca Camii, Kalkandelen		Охрид
 4111396	2006278			
 4111402	2008120	Xhamia Mbret		Rruga Xhaferr Kongoli، Elbasan
 4111550	2080051	Алипашина џамија		
@@ -24,7 +26,7 @@
 4111789	2079216	Ајдар-пашина џамија		
 4111873	2080558	Џамија Хаџи-Дургут		
 4112000	2081112	Кешанли џамија		
-4112142	2008246			
+4112142	2008246	Xhamia "Zona Universitare" Elbasan		
 4112262	2078454	Хајдар пашина џамија		Гоце Делчев، Охрид
 4112407	2012109			
 4112445	2010722			
@@ -37,10 +39,11 @@
 4115752	2039717			
 4116049	2030057			
 4117163	2064428			
+4117476	2067961	Mosque of Suleyman Arab		Partizanska 29a، Струга
 4117512	2066063			
 4117792	2068348	Halveti Hayati Hasan Baba Tekke		
 4117844	2068098	Џамија Мустафа Челеби		Струга
-4117978	2031582			
+4117978	2031582	Xhamia POLIS		
 4118033	2036477			
 4118458	2063507			
 4119826	2006182			
@@ -50,8 +53,11 @@
 4122250	2055241			
 4122934	2026113	Xhamia Kuturman		
 4123136	2069858			
-4123329	2060536			
+4123184	2072466	Xhamia e Fshatit Livadhi		Struga
+4123248	2061016	Dolna Dzamija - Oktisi		s.Oktisi
+4123329	2060536	Džamija		
 4124409	2031612			
+4124568	2064198	Xhamia e Veleshtës		
 4124587	2004499			
 4125245	2065414			
 4125353	2019165			
@@ -72,7 +78,7 @@
 4128806	2067031			
 4128978	2059780			
 4129175	2018568			
-4129992	2069437			
+4129992	2069437	Xhamia e fshatit Misllodezhdë		
 4130463	2026837			
 4132246	2006955			
 4132297	2039704			
@@ -88,7 +94,8 @@
 4142338	2058793			
 4142773	2043455			
 4143695	2061828			
-4144108	2059814			
+4144108	2059814	Kocacik Camii		
+4144530	2060190	Kocacik Camii		Kocacik CAMİİ، Kodzadzik
 4145340	2002552			
 4145525	2040778	Teqeja e Baba Hasanit		
 4145544	2056083			
@@ -105,10 +112,11 @@
 4148477	2092544			
 4149164	2058436			
 4149477	2039048			
-4150039	2021406			
+4150039	2021406	Xhamia Ebu Hanife		
 4150223	2055612			
 4150364	2035690			
 4150436	2008977			
+4150462	2008757	Xhamia Rripë		Rr. Lagjia Baku, Rripë, Nj.A. Gurrë, Bashkia Klos، Klos
 4150906	2012307			
 4150967	2043442			
 4151214	2096177			
@@ -119,17 +127,19 @@
 4151503	2028668	Teqeja e Dervish Caushit		
 4151595	2096409	Myftinia BFI		
 4151693	2007361			
-4151815	2096585			
+4151815	2096585	Xhamia e Balla Malles		
 4151862	2096267			
-4151981	2052568			
+4151981	2052568	Xhamia E Sahat Kullës, Dibër		
 4152052	2095108	4 Halifet		
-4152213	2052985			
+4152213	2052985	Xhamia Namazjar		
+4152645	2052595	Xhamia e Hynqarit		Ejup Qatipi، Дебар
 4152675	2052747	cami		
+4152822	2052371	Bajram Beg Mosque		Дебар
 4152862	2029956			
 4153037	2098608			
 4153210	2040748			
 4153265	2029031			
-4153298	2042312			Spitalit
+4153298	2042312	Xhamia Shupenzë		Spitalit
 4153585	2043853			
 4154870	2002132			
 4155516	2098267			
@@ -142,6 +152,7 @@
 4157466	2004879			
 4157613	2092741	Xhamia Alikurtaj		
 4157696	2036550	Teqeja e Baba Isufit		
+4157743	2099769	Xhamia e Fshatit TUHIN		Осломеј, 6254 Кичево, Северна Македонија، Oslomej
 4157826	2046577	Xhamia e Allajbegise		
 4158141	2045554	Xhamia Vojnikë		
 4158164	2009456			
@@ -149,6 +160,7 @@
 4158798	2061345			
 4158808	2062724			
 4158914	2048001			
+4159148	2049940	Xhamia “Pocest”		Maqellarë
 4159460	2094007			
 4159520	2096807			
 4159984	2093463			
@@ -163,6 +175,7 @@
 4161679	2059824			
 4161743	2093976			
 4162764	2009190			
+4162778	2059060	Nur mosque		Nur Mosque Trebishte، Trebishte
 4163087	2040354			
 4163454	2091439			
 4164547	2044230			
@@ -181,8 +194,10 @@
 4168409	2049632			
 4168446	2043239	Xhamia e Re		Peshkopi
 4168489	2063343			
+4168521	2042534	Xhamia Peshkopi		Pazari Lagjia Vjeter، Dibër
 4169392	2032442			
 4169675	2047417			
+4170655	2095869	Xhamia e Fshatit Sërmnovë		Serbinovo، Gostivar
 4170669	2096127			
 4170957	2040528			
 4171124	2036634			
@@ -209,32 +224,42 @@
 4177301	2093556	Turçani i Madh Mosque		
 4177745	2090926			
 4177760	2086391			
-4178017	2085718			
+4177822	2086316	L. Mira XH Camii		
+4178017	2085718	Xhamia e Re Raven		
 4178065	2089369	Banjicë e Epërme Mosque		
 4178213	2085285			Равен
+4178405	2090314	Aşağı Banisa Camii		Aşağı Banisa، Гостивар
 4178468	2041817			
 4178547	2092067			
 4178601	2091611			
 4178670	2093736			
+4178878	2090824	Xhamia Lejthia		Kej Vardar Rd 3، Гостивар
+4179153	2091406	Xhamia e Rinisë Gostivar		Beliçica\n، Гостивар
 4179441	2089336	Xhamia e Kadrit		
 4179446	2087596			
 4179528	2091095	Саат Џамија;Bey Mahala		
 4179600	2093338			
-4179668	2090686			
-4180091	2091748			
+4179668	2090686	Xhamia e Mëhallës Gostivar		
+4179676	2087891	Zdunye Camii - Xhamia e f.Zdunjë		ZDUNJE، Zdunje
+4180091	2091748	Xhamia E Muezinit Në Gostivar		
 4180231	2094247			
+4180238	2090483	Xhamia e Rinisë Gostivar		Beliçica\n، Гостивар
 4180430	2093114			
-4180620	2093423			
-4180838	2089728			
+4180620	2093423	Xhamia e Fsh. Çajlë		
+4180838	2089728	Xhamia Turi Sina / Turi Sina Camii		
 4180915	2022318			
+4181520	2088344	Xhamiat e fshatit Debresh		Дебреше, 1234 Гостивар, Северна Македонија، Gostivar
 4181564	2048281			
 4181591	2048475	Xhamia Radomires		
-4181782	2088198			
+4181782	2088198	Xhamia e re		
+4181851	2088752	Mosque Rabia 4 Debreh Gostivar		1234، Гостивар
 4181859	2087786			
+4181934	2088723	Xhamiat e fshatit Debresh		Дебреше, 1234 Гостивар, Северна Македонија، Gostivar
+4182320	2096309	Xhamia e Bedrit Fshati Forinë		RX94+W9H Xhamia e Bedrit Forinë، Гостивар
 4182433	2045547			
-4183239	2088335			
+4183239	2088335	Haci Ahmed Camii		
 4183312	2045951			
-4183452	2097062			
+4183452	2097062	Xhamia E PARË I - Loke Cegran		
 4183534	2088605			
 4183706	2088375	џа́мија		
 4183845	2097473			Chegrane
@@ -244,6 +269,7 @@
 4184540	2097865			
 4185810	2088974	џа́мија		
 4186338	2041903			
+4186621	2088776	Xhamia e Vjetër - Dobërdoll		101 bb، Dobërdol
 4186706	2089205	џа́мија		
 4187415	2031895			
 4187574	2089084	Xhamia Hixhri		
@@ -255,20 +281,27 @@
 4189214	2097855			
 4189453	2086219	Xhamia e Gjurgjevishtit		
 4189499	2098439			
-4189753	2090318			
+4189753	2090318	Xhamia Gradec		
 4190381	2044922			
 4190748	2096511			
+4191004	2091077	Xhamia Pirok		Mosque Pirok، Пирок
 4192133	2089938			Раковец
+4192196	2091696	Xhamia e Bogovines		Боговиње
+4192364	2091639	Xhamia E Re		Bogovinë، Боговиње
 4192524	2091214			Боговиње
 4192781	2037513			
 4193121	2046929			
 4193278	2047391	Teqja e Ismail Dervishit		Buzmadhe
+4194382	2066915	Centralna Dzamija Restelica		Restelicë، Dragash
 4194389	2086180			
-4194481	2092485			
+4194481	2092485	Xhamia e Vjetër		
 4194566	2067054			
 4196655	2040935			
+4196705	2093386	Xhamia e Epërme Pallçisht		Xhamia e eperme Pallçisht، Боговиње
+4196810	2092610	Xhamia e Epërme Pallçisht		Xhamia e eperme Pallçisht، Боговиње
 4197307	2040297			
 4197737	2065942			
+4197747	2093546	Xhamia e fsh -"Kallnik"-		Xhamia e fsh Kallnik ...، Боговиње
 4197781	2066038			
 4198019	2060531			
 4198352	2058753	Xhami		
@@ -276,11 +309,13 @@
 4198951	2094165			
 4198977	2041396			
 4198992	2094413			
+4199012	2096515	Xhamia Firdeus - Tetovë		Van Vardarska، Тетово
 4199115	2070578	Xhamia e Ulët e Brodit;Barbershop		
 4199189	2070849	Xhamia e Epërme e Brodit		
-4199194	2095688			
+4199194	2095688	Xhamia e Hazreti Omerit		
 4199261	2094527			
 4199263	2051135			
 4199499	2041139			
 4199685	2041555			
-4199915	2095296			
+4199897	2096535	Xhamia e Rinisë		Тетово
+4199915	2095296	Xhamia - Çeshma e Kadisë Mosque		

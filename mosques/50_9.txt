@@ -1,14 +1,22 @@
-5001097	928442			Hauptstraße، Laufach
+5001097	928442	Eyüp Sultan Camii Laufach		Hauptstraße، Laufach
 5009365	905979	Alzenau Moschee		Merkurstraße، Alzenau
+5014338	911026	Xhamia Shqiptare "El Buhari" Somborn		Josefstraße 21، Freigericht
+5019636	918620	IGMG Moschee Gelnhausen		Hailerer Str. 26، Gelnhausen
 5019658	919316	Eyüp Sultan Moschee		
-5024881	929165			Industriestraße، Wächtersbach
+5024881	929165	Wachtersbach Türk-Islam Kültür Cemiyeti Merkez Camii		Industriestraße، Wächtersbach
 5028895	902867	Alevitische Gemeinde		
 5040618	901086	Bait-ul-Aman Moschee		Stehfelder Weg، Nidda
+5041199	900667	DITIB Yunus Emre Moschee Nidda		Gerbergasse 25، Nidda
 5054010	968745	Bait-ul-Hamid-Moschee		Edelzeller Straße، Fulda
+5054547	969640	Fulda Camii		Max-Reger-Straße 8، Fulda
 5054722	968810	حرم الإمام علي		
 5054733	967943	Sunnah-Moschee		Von-Schildeck-Straße، Fulda
+5054981	967816	DiTiB Camii		Ohmstraße 18، Fulda
 5063811	940883	D.I.T.I.B Lauterbach		Rhönstraße، Lauterbach
+5071056	976557	DİTİB Sultan Ahmet Camii Witten		Witten
 5074954	927190	Camii Moschee Alsfeld		Steinborngasse، Alsfeld
+5081475	901329	Stadtallendorf Fatih Camii		Stadtallendorf
 5081514	900262	Fatih-Camii-Moschee		
 5082303	901062	VIKZ Moschee		Albert-Schweitzer-Straße، Stadtallendorf
+5084620	911400	DITIB Turkish Mosque		Eichsfelder Str. 2، Neustadt (Hessen)
 5091505	918326	Bildungs- und Kulturverein Schwalmstadt		Walkmühlenweg، Schwalmstadt

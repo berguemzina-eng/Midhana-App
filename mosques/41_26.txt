@@ -16,9 +16,11 @@
 4106052	2665205	Alıç Köyü Camii		
 4106156	2653071	Karaağaç Köyü Camii		
 4106309	2649406	Tevfikiye Camii		
+4106742	2692854	Çinaralti Camii		Malkara
 4107578	2683853	Doğanköy Mahalle Camii		
 4107989	2677819			
 4108185	2693922	Cambazdere Mahallesi Camii		
+4108384	2635806	Adasarhanlı Köyü Köy Camii		Adasarhanli Koyu
 4108614	2667523			
 4109208	2698385	Kutlugün Mahallesi Camii		
 4109362	2660897	Türkobası Köyü Camii		
@@ -53,6 +55,7 @@
 4123353	2652089			
 4123422	2602657			
 4123471	2699425			
+4124390	2668219	Cumhuriyet Mahallesi Camii		Uzunköprü
 4124412	2668431			
 4124777	2661695			
 4124983	2658110			
@@ -64,7 +67,10 @@
 4126134	2679895	Başağıl Köyü Camii		
 4126233	2669685	Gaziturhanbey Cami		
 4126290	2668434	Habib Hoca Camii		
+4126449	2667754	Edirne Selimiye Camii		Uzunköprü
 4126485	2670752	Atatürk Mahallesi Fatih Cami		
+4126575	2668083	Merkez Şehsuvarbey Camii		Uzunköprü
+4126640	2668737	Edirne Selimiye Camii		Uzunköprü
 4126725	2683686	Ömerbey Köy Camii		
 4126756	2668415			
 4126914	2653831			
@@ -81,8 +87,11 @@
 4130697	2682655			
 4133279	2693718			
 4133295	2687687			
+4134395	2676694	Yeniköy Camii		Uzunköprü
 4134687	2692356	Pehlivanköy Müftülüğü Merkez Camii		
+4134729	2691731	Pehlivanköy Camii		Pehlivanköy
 4134807	2649306	Μικρό Τζαμί		Ρήγα Φεραίου، Didymoteicho
+4134904	2649361	Mehmed I Mosque		Theotokopoulou 4، Διδυμότειχο
 4134915	2691832	Pehlivanköy Merkez Camii		
 4134938	2699583	Kadriye Mahallesi Camii		
 4135771	2687859	Sazlımalkoç Camii		
@@ -98,6 +107,7 @@
 4144534	2699602	Ertuğrulköy Köy Camii		
 4145137	2662060			
 4148344	2690572	Naipyusuf Köyü Camii		
+4148414	2660336	Doyran Köy Camii		
 4149927	2670118			
 4150079	2689825	Necatiye Köyü Camii		
 4150266	2669947	Camii		
@@ -106,14 +116,16 @@
 4151476	2665278	Orhaniye Camii		
 4151649	2694799	Yolageldi Köy Camii		
 4153662	2616454			
-4154539	2674324			
+4154539	2674324	Abalar köyü camii		
 4154635	2660809			
 4154976	2682363	Sokullu Mehmet Paşa Camii		
+4154982	2682205	Edirne Selimiye Camii		Havsa
 4155047	2682320	Hacı Süleyman Efendi Camii		
 4155097	2681440	Yeni Mahalle Cami		
-4155875	2682733			
+4155875	2682733	Kazım Dirik Paşa Camii		
 4157578	2666058	Camii		
 4158482	2683752			
+4158640	2683782	Osmanlı Köyü Merkez Camii		OSMANLI KÖYÜ MERKEZ CAMİİ، Havsa
 4161133	2667925			
 4163579	2680517	Söğütlüdere Camii		
 4163841	2661236			
@@ -131,6 +143,7 @@
 4166138	2657726	Sanayi Cami		Edirne
 4166407	2656322	Mezitbey Cami		Edirne
 4166428	2656035	Evliya Kasımpaşa Camii		
+4166582	2656169	Kazasker Salih Camii		Viran Camii Sk. No:16، Edirne
 4166662	2656550	Şüle Çelebi Cami		Edirne
 4166694	2658233	Lala Şahin Paşa Camii		
 4166759	2655760	Süleymaniye Camii		
@@ -162,9 +175,11 @@
 4167821	2656885	Kiyik Merkez Cami		Edirne
 4167868	2654897	Gazi Hoca Camii		
 4167941	2656127	Ali Atik Paşa Cami		Edirne
+4167947	2655818	Sahabettin Pasa Kirazli Mosque		Edirne
 4167997	2655418	Kuşdoğan Cami		Edirne
 4168073	2655352	Arifağa Cami		Edirne
 4168105	2656234	Sofu Beyazıt Cami		Edirne
+4168172	2653001	Gazimihal Bey Camii		Edirne
 4168239	2656480	Muradiye Cami		
 4168266	2652919	Akmescid Camii		
 4168275	2655512	Beylerbeyi Cami		
@@ -174,14 +189,17 @@
 4168567	2654390	Beyazıd II Camii ve Külliyesi		
 4168568	2654434	Bayezid Camii		
 4168733	2653942	Bademlik Cami		Edirne
+4168863	2655157	Beyazıt Camii		Edirne
 4168920	2654211	Bedevizade Ahmed Bey Mescidi		
 4169039	2657871	TOKİ Camii		
 4169127	2688204	Arpaç Köyü Cami		
 4169674	2666074			Musabeyli
+4169720	2673770	Demirhanlı köyü camii		Demirhanlı Köyü İç Yolu، Edirne
 4170189	2642435	Camii		
 4171027	2656390			
 4171359	2636541	Fatih Sultan Mehmet Camii		
 4172300	2662545			
+4173102	2684811	Geçkinli Camii		Süloğlu
 4173210	2669504			
 4173507	2695155			
 4173557	2639453			
@@ -191,7 +209,7 @@
 4176256	2655279			
 4176302	2664008			
 4176866	2643605			
-4176971	2690763			
+4176971	2690763	Süloğlu Merkez Yeni Camii		
 4177886	2647962			
 4178371	2682863			
 4178543	2673620	Ortakçı Camii		
@@ -207,6 +225,7 @@
 4184071	2658650			
 4187116	2699223			
 4189739	2689060			
+4190234	2663478	Dombay Köyü Camii		
 4190926	2682064			
 4191584	2667109	Demirköy Camii		
 4192334	2693026	Ömeroba Camii		
