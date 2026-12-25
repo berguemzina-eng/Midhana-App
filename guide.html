@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل الإمام</title>
+<meta name="claude:search" content="دليل مصور من 5 خطوات لتركيب تطبيق المئذنة على تلفاز المسجد: التنزيل، التثبيت على التلفاز، ربط الهاتف بالرمز، ضبط المواقيت والإقامة، والتشغيل التلقائي، مع حلول للمشاكل. يقرأه الإمام في هاتفه أو يطبعه في صفحة واحدة. Setup guide, installation instructions, mosque TV.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1622);--ink:light-dark(#142a3c,#eef3f7);--soft:light-dark(#4d5f6e,#a9bac8);--line:light-dark(#dbe3ea,#25394b);--tint:light-dark(#e9f0f8,#101f2f);--blue:#0f4586;--gold:#f2b23e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.75 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,Tahoma,sans-serif;line-height:1.35;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px);font-weight:800}h2{font-size:clamp(22px,3vw,28px);font-weight:700}h3{font-size:18px;font-weight:700}
+p{margin:0;max-width:62ch}img{max-width:100%;height:auto;display:block}a{color:inherit}
+.in{max-width:1040px;margin-inline:auto;padding-inline:max(5vw,18px)}
+.band{height:40px;background:url(img/band.svg) center/160px 40px}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 28px;border-radius:14px;font:700 18px/1.4 Alexandria,Tahoma,sans-serif;text-decoration:none;background:var(--gold);color:#1c1503}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+header{background:var(--blue) url(img/wall.svg);color:#fff}
+header .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;padding-block:24px 34px}
+header a.home{display:inline-flex;align-items:center;gap:10px;min-height:44px;font:700 18px Alexandria,Tahoma,sans-serif;text-decoration:none;margin-bottom:10px}header a.home img{width:36px;border-radius:9px}
+header p{color:#dbe8f6;margin-top:6px}.qr{background:#fff;color:#142a3c;padding:8px 8px 4px;border-radius:12px;text-align:center;font-size:14px;width:150px}
+ol{list-style:none;margin:0;padding:0}
+ol>li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px 18px;padding-block:32px;border-bottom:1px solid var(--line)}
+.n{width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:800 22px Alexandria,Tahoma,sans-serif}
+.t{display:grid;gap:10px}.t ul{margin:0;padding-inline-start:22px}.t li+li{margin-top:6px}
+.pic{display:grid;gap:14px;align-items:start;margin-top:8px}.pic img{border-radius:10px;box-shadow:0 0 0 1px var(--line)}
+.warn{background:var(--tint);border-radius:12px;padding:12px 16px}
+.two{display:grid;gap:14px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr;gap:28px}.pic{grid-template-columns:16fr 8fr}.one .t{grid-template-columns:minmax(0,1fr) auto;align-items:center}.one .t>*{grid-column:1}.one .t>.go{grid-column:2;grid-row:1/4}}
+.fix{padding-block:40px 48px}.fix dl{display:grid;gap:18px 40px;margin:20px 0 0}.fix dt{font-weight:600}.fix dd{margin:2px 0 0;color:var(--soft)}
+@media(min-width:760px){.fix dl{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){header .in{grid-template-columns:minmax(0,1fr)}.qr{display:none}ol>li{grid-template-columns:minmax(0,1fr)}}
+@page{size:A4;margin:0}
+@media print{
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}:root{color-scheme:light!important}
+body{font-size:10pt;line-height:1.45}.in{max-width:none;padding-inline:11mm}
+header .in{padding-block:4mm 4mm}h1{font-size:22pt}header a.home{margin:0;min-height:0;font-size:12pt}header p{margin-top:1mm}.qr{width:29mm;font-size:8.5pt;padding:1.5mm}
+h2{font-size:13pt}h3{font-size:11pt}.band{height:5mm;background-size:20mm 5mm}
+ol>li{padding-block:2.3mm;grid-template-columns:9mm minmax(0,1fr);gap:0 3.5mm}.n{width:8.5mm;height:8.5mm;font-size:12pt}
+.t{gap:1mm}.t li+li{margin-top:0}.t ul{padding-inline-start:5mm}.two{grid-template-columns:1fr 1fr;gap:1mm 7mm}.go{display:none}p{max-width:none}
+.wide{grid-template-columns:minmax(0,1fr) 74mm!important;display:grid;gap:1mm 5mm}.wide>*{grid-column:1}.wide>.pic{grid-column:2;grid-row:1/6;grid-template-columns:49mm 22mm;gap:3mm;margin:0;align-self:center}.pic img{border-radius:1.5mm}
+.warn{padding:1.5mm 3mm;border-radius:2mm}.fix{padding-block:3mm 0}.fix dl{grid-template-columns:1fr 1fr;gap:1.2mm 7mm;margin-top:1.5mm}.fix dd{margin:0}
+.web{display:none}
+}
+</style>
+</head>
+<body>
+<header><div class="in">
+<div><a class="home" href="index.html"><img src="img/icon.png" alt="">المئذنة</a>
+<h1>دليل الإمام: من التنزيل إلى أول إعلان</h1>
+<p>5 خطوات. تحتاج هاتف أندرويد، وتلفازا بنظام أندرويد أو Google TV، والاثنان على نفس الويفي.</p></div>
+<div class="qr"><img src="img/qr.png" alt="رمز تنزيل التطبيق">صوّر الرمز للتنزيل</div>
+</div></header>
+<div class="band"></div>
+
+<main class="in"><ol>
+<li class="one"><span class="n">1</span><div class="t"><h2>نزّل المئذنة في هاتفك</h2>
+<p>افتح الملف بعد التنزيل واضغط «تثبيت». إذا طلب الهاتف الإذن، فعّل «السماح من هذا المصدر» ثم ارجع. قد يقول لك الهاتف إن التطبيق غير معروف، لأنه ليس في متجر Play.</p>
+<a class="go" href="https://github.com/berguemzina-eng/Midhana-App/raw/main/Midhana.apk">تنزيل التطبيق</a></div></li>
+
+<li><span class="n">2</span><div class="t"><h2>ثبّت نفس الملف على التلفاز</h2>
+<div class="two"><div><h3>بمفتاح USB</h3><p>انسخ ملف Midhana.apk إلى المفتاح، ضعه في التلفاز، وافتح الملف من مدير الملفات.</p></div>
+<div><h3>بدون مفتاح</h3><p>ثبّت تطبيق «Send files to TV» من متجر Play على الهاتف وعلى التلفاز، وأرسل الملف به ثم افتحه.</p></div></div>
+<p>إذا طلب التلفاز الإذن، اسمح للتطبيق الذي فتحت منه الملف بأن يثبّت.</p></div></li>
+
+<li><span class="n">3</span><div class="t wide"><h2>اربط هاتفك بالشاشة</h2>
+<ul><li>افتح المئذنة على التلفاز، فيظهر رمز من 6 أرقام.</li><li>في هاتفك افتح «المسجد»، واضغط على اسم شاشتك.</li><li>اكتب الرمز واضغط «حفظ».</li></ul>
+<p class="warn">أول هاتف يُربط هو المسؤول الأول، ويستطيع أن يوقف الهواتف الأخرى. فليكن هاتف الإمام.</p>
+<div class="pic"><img src="img/setup.jpg" width="1280" height="720" alt="التلفاز يعرض رمز الربط"><img src="img/p-pin.jpg" width="600" height="761" alt="كتابة الرمز في الهاتف"></div></div></li>
+
+<li><span class="n">4</span><div class="t"><h2>اضبط المواقيت، وقارنها بأوقات مسجدك</h2>
+<p>في الهاتف: المسجد ← شاشتك ← «إعدادات الشاشة».</p>
+<div class="two"><ul><li>اسم المسجد والمدينة</li><li>طريقة الحساب في بلدك</li></ul><ul><li>الإقامة: كم دقيقة بعد كل أذان</li><li>وقت خطبة الجمعة</li></ul></div>
+<p class="warn">قارن الأوقات يوما كاملا قبل أن يعتمد عليها المصلون. إذا وجدت فرقا، صحّحه من «تصحيح الأذان».</p></div></li>
+
+<li><span class="n">5</span><div class="t"><h2>اجعل الشاشة تعمل وحدها</h2>
+<ul><li>على التلفاز اضغط زر الرجوع في الريموت، واختر «التشغيل التلقائي عند تشغيل التلفاز». إذا لم تجده، فلا تحتاج إليه.</li><li>في إعدادات التلفاز أوقف الإطفاء التلقائي وتوفير الطاقة، واجعل التاريخ والوقت تلقائيين.</li><li>افصل الكهرباء ثم أرجعها، وتأكد أن الشاشة رجعت وحدها.</li></ul></div></li>
+</ol>
+
+<section class="fix"><h2>أول إعلان، وحلول سريعة</h2>
+<dl>
+<div><dt>أول إعلان</dt><dd>المسجد ← شاشتك ← «إعلان». اكتب واضغط «إرسال إلى الشاشة». لتعديله أو حذفه اضغط عليه في «ما أرسلته».</dd></div>
+<div><dt>هاتفي لا يجد الشاشة</dt><dd>تأكد أن الهاتف والتلفاز على نفس الويفي. أو اضغط «كتابة عنوان الشاشة»، والعنوان ظاهر على التلفاز مع الرمز.</dd></div>
+<div><dt>أين أجد الرمز مرة ثانية؟</dt><dd>على التلفاز: زر الرجوع ← «ربط هاتف».</dd></div>
+<div><dt>الأذان لا يُسمع</dt><dd>ارفع صوت التلفاز، ثم جرّب: إعدادات الشاشة ← «تجربة الأذان على الشاشة».</dd></div>
+<div><dt>مسؤول ثان</dt><dd>يثبّت المئذنة في هاتفه، ويربطه بنفس الطريقة وبالرمز الظاهر على التلفاز.</dd></div>
+<div><dt>نسخة جديدة</dt><dd>يخبرك هاتفك بها. حدّث الهاتف أولا، ثم شاشتك ← «تحديث التلفاز».</dd></div>
+</dl></section>
+</main>
+<div class="band web"></div>
+</body>
+</html>

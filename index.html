@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>المئذنة لشاشات المساجد</title>
+<meta name="claude:search" content="صفحة تعريف بتطبيق المئذنة: شاشة مواقيت الصلاة لتلفاز المسجد مع التحكم من الهاتف. يضغط الزائر على الأزرار فتتغير الشاشة أمامه، ويرى التصاميم وشاشات رمضان، وينزّل التطبيق أو يفتح دليل الإمام. ألوان الزليج: أزرق وأبيض وزعفران. Prayer times mosque screen app, adhan clock for TV, landing page.">
+<meta name="description" content="مواقيت الصلاة والأذان والإقامة على تلفاز المسجد، والإعلانات والصدقات والملصقات من هاتفك.">
+<meta property="og:title" content="المئذنة: شاشة لمسجدك، تتحكم بها من هاتفك">
+<meta property="og:image" content="https://berguemzina-eng.github.io/Midhana-App/img/times.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1622);--ink:light-dark(#142a3c,#eef3f7);--soft:light-dark(#4d5f6e,#a9bac8);--line:light-dark(#dbe3ea,#25394b);--blue:#0f4586;--gold:#f2b23e;--key:light-dark(#0f4586,#8fc0f5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,Tahoma,sans-serif;line-height:1.35;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}h2{font-size:clamp(26px,3.6vw,38px);font-weight:700}h3{font-size:19px;font-weight:700}
+p{margin:0;max-width:62ch}img{max-width:100%;height:auto;display:block}a{color:inherit}
+.in{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,18px)}
+.band{height:40px;background:url(img/band.svg) center/160px 40px}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 28px;border-radius:14px;font:700 18px/1.4 Alexandria,Tahoma,sans-serif;text-decoration:none;background:var(--gold);color:#1c1503}
+.go.b{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--blue) url(img/wall.svg);color:#fff}
+nav{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap;padding-block:16px}
+nav b{display:flex;align-items:center;gap:10px;font:800 22px Alexandria,Tahoma,sans-serif;margin-inline-end:auto}nav img{width:42px;border-radius:11px}
+@media(max-width:480px){nav .g{display:none}}
+nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.hero{display:grid;gap:34px;padding-block:22px 52px}
+.hero p{font-size:19px;margin-top:14px;color:#dbe8f6}.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.act+p{font-size:15px;margin-top:12px}
+.tv{background:#0a0d11;padding:clamp(6px,1vw,12px);border-radius:10px;box-shadow:inset 0 1px 0 #4a525b,0 26px 44px -14px #03152c;position:relative}
+.tv::after{content:"";position:absolute;inset:auto 42% -7px;height:7px;background:#0a0d11;border-radius:0 0 6px 6px}
+.tv img{width:100%;aspect-ratio:16/9;border-radius:3px}
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:26px}
+.keys button{min-height:52px;border:0;border-radius:12px;background:#ffffff1f;color:#fff;font:600 16px "Readex Pro",Tahoma,sans-serif;cursor:pointer}
+.keys button:hover{background:#ffffff33}.keys [aria-pressed=true]{background:#fff;color:var(--blue)}
+.say{font-size:15px;margin:12px 0 0!important;min-height:1.75em}
+@media(min-width:980px){.hero{grid-template-columns:5fr 7fr;align-items:center;padding-block:40px 72px}}
+</style>
+<header class="top"><div class="in">
+<nav><b><img src="img/icon.png" alt="">المئذنة</b><a href="#walls">التصاميم</a><a href="#ramadan">رمضان</a><a class="g" href="guide.html">دليل الإمام</a></nav>
+<div class="hero">
+<div>
+<h1>شاشة لمسجدك، تتحكم بها من هاتفك</h1>
+<p>المواقيت والأذان والإقامة على تلفاز المسجد. ومن هاتفك ترسل الإعلانات والصدقات والملصقات، فتظهر للمصلين في لحظة.</p>
+<div class="act"><a class="go" href="https://github.com/berguemzina-eng/Midhana-App/raw/main/Midhana.apk">تنزيل المئذنة</a><a class="go b" href="guide.html">دليل الإمام</a></div>
+<p>مجاني، بدون إعلانات وبدون حساب. ملف واحد (7 ميغا) للهاتف وللتلفاز، أندرويد 7 أو أحدث.</p>
+</div>
+<div>
+<div class="tv"><img id="wall" src="img/times.jpg" width="1280" height="720" alt="شاشة المواقيت بتصميم الزليج"></div>
+<div class="keys" id="keys" role="group" aria-label="ماذا تعرض الشاشة">
+<button aria-pressed="true" data-i="times" data-t="المواقيت والإقامة والوقت الباقي على الأذان.">المواقيت</button>
+<button aria-pressed="false" data-i="notice" data-t="إعلان قصير يبقى تحت المواقيت.">إعلان</button>
+<button aria-pressed="false" data-i="sadaqa" data-t="صدقة مع المبلغ الذي جُمع، ورمز يصوره المصلي ليتبرع.">صدقة</button>
+<button aria-pressed="false" data-i="poster" data-t="ملصق جاهز: تكتب الكلام فقط.">ملصق</button>
+<button aria-pressed="false" data-i="week" data-t="دروس الأسبوع، ودرس اليوم بارز.">الدروس</button>
+<button aria-pressed="false" data-i="iftar" data-t="عداد الإفطار في رمضان.">الإفطار</button>
+</div>
+<p class="say" id="say" aria-live="polite">المواقيت والإقامة والوقت الباقي على الأذان.</p>
+</div>
+</div>
+</div></header>
+<div class="band"></div>
+
+<style>
+.send{display:grid;gap:36px;padding-block:clamp(44px,6vw,84px)}
+.phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:560px;margin-inline:auto}
+.ph{background:#0c0e13;border:6px solid #0c0e13;border-radius:28px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}.ph:nth-child(2){margin-top:44px}
+.list{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:18px 32px}
+.list p{color:var(--soft)}
+@media(min-width:620px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:980px){.send{grid-template-columns:7fr 5fr;align-items:center}}
+</style>
+<section class="in send">
+<div>
+<h2>ترسل من أي مكان، وتعدّل ما أرسلته</h2>
+<ul class="list">
+<li><h3>إعلان وجنازة ودرس</h3><p>تكتب الاسم ووقت الصلاة، والتطبيق يكتب إعلان الجنازة.</p></li>
+<li><h3>صدقة</h3><p>المبلغ المطلوب وما جُمع، مع رمز للتبرع. وصل مبلغ جديد؟ تضيفه بلمسة.</p></li>
+<li><h3>ملصقات وصور</h3><p>8 ملصقات جاهزة بالحجم الصحيح، أو حتى 10 من صورك.</p></li>
+<li><h3>صوتك</h3><p>تتكلم في هاتفك ثم ترسل، فيسمعك المصلون من التلفاز.</p></li>
+<li><h3>فيديو</h3><p>من ويفي المسجد، مرة واحدة أو كل مدة تختارها.</p></li>
+<li><h3>كل شاشاتك معا</h3><p>إعلان واحد يصل إلى قاعة الرجال ومصلى النساء.</p></li>
+<li><h3>أكثر من مسؤول</h3><p>لكل هاتف اسم، وترى من أرسل ماذا، وتوقف من تشاء.</p></li>
+<li><h3>أنت تقرر متى</h3><p>تحدد البداية والنهاية والأيام. تعدّل أو تخفي أو تحذف متى شئت، وترى في هاتفك ما يراه المصلون الآن.</p></li>
+</ul>
+</div>
+<div class="phones"><div class="ph"><img src="img/p-board.jpg" width="600" height="1100" loading="lazy" alt="لوحة الإرسال في الهاتف، وفي أعلاها ما يظهر على الشاشة الآن"></div><div class="ph"><img src="img/p-posters.jpg" width="600" height="1100" loading="lazy" alt="الملصقات الجاهزة في الهاتف"></div></div>
+</section>
+
+<style>
+.walls{background:light-dark(#e9f0f8,#101f2f);padding-block:clamp(40px,5vw,72px)}
+.head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap}.head div{flex:1 1 300px}
+.ar{display:flex;gap:8px}.ar button{width:48px;height:48px;border:0;border-radius:50%;background:var(--blue);color:#fff;font-size:22px;cursor:pointer}
+.row{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px max(calc((100vw - 1240px)/2),0px) 14px;scroll-padding-inline:max(calc((100vw - 1240px)/2 + 5vw),18px)}
+.row::before,.row::after{content:"";flex:0 0 max(calc(5vw - 18px),0px)}
+.row figure{flex:0 0 min(78vw,520px);margin:0;scroll-snap-align:start}.row img{width:100%;border-radius:8px;box-shadow:0 0 0 1px var(--line)}.row figcaption{margin-top:10px;font-weight:600}
+</style>
+<section class="walls" id="walls">
+<div class="in head"><div><h2>8 تصاميم، تغيّرها من الهاتف</h2><p>للشاشات العرضية والعمودية، مع لغة ثانية: الإسبانية أو الفرنسية أو الإنجليزية.</p></div><div class="ar" style="flex:none"><button id="prev" aria-label="السابق">→</button><button id="next" aria-label="التالي">←</button></div></div>
+<div class="row" id="row" tabindex="0" aria-label="تصاميم الشاشة"></div>
+</section>
+
+<style>
+.ram{background:#0c0e13;color:#ece6d8;padding-block:clamp(44px,6vw,84px)}
+.ram .in{display:grid;gap:30px}.ram p{color:#b9b4a6}.ram .two{display:grid;gap:20px}.ram img{border-radius:8px;box-shadow:0 0 0 1px #2c313d}
+.ram .tx{display:grid;gap:14px}
+@media(min-width:760px){.ram .two{grid-template-columns:7fr 5fr;align-items:center}.ram .tx{grid-template-columns:1fr 1fr;align-items:end;gap:40px}}
+</style>
+<section class="ram" id="ramadan"><div class="in">
+<div class="tx"><h2>في رمضان، الكل ينظر إلى العداد</h2><p>قبل الإفطار بساعة يظهر عداد كبير، وبعد الأذان دعاء الإفطار. وقبل الفجر عداد السحور. وكل يوم: الإمساك والإفطار والتراويح.</p></div>
+<div class="two"><img src="img/iftar.jpg" width="1280" height="720" loading="lazy" alt="الوقت الباقي على الإفطار"><img src="img/day.jpg" width="1280" height="720" loading="lazy" alt="الإمساك والإفطار والتراويح"></div>
+</div></section>
+
+<style>
+.me{padding-block:clamp(44px,6vw,84px)}.me .in>p{margin-top:10px;color:var(--soft)}
+.tops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}.tops img{border-radius:18px;box-shadow:0 0 0 1px var(--line);width:100%}
+@media(min-width:800px){.tops{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}}
+</style>
+<section class="me"><div class="in">
+<h2>وللمصلي، تطبيق كامل في هاتفه</h2>
+<p>الأذان في وقته، والقبلة بالكاميرا، والقرآن برواية ورش مع الاستماع، والأذكار، وجدول الشهر. وإذا نشر المسجد أوقاته، تصل إقامته وإعلاناته إلى هاتف كل من يصور رمز المسجد.</p>
+<div class="tops"><img src="img/h-tiles.jpg" width="600" height="575" loading="lazy" alt="تصميم الزليج في الهاتف"><img src="img/h-sky.jpg" width="600" height="575" loading="lazy" alt="تصميم الأفق في الهاتف"><img src="img/h-arch.jpg" width="600" height="575" loading="lazy" alt="تصميم القوس في الهاتف"><img src="img/h-page.jpg" width="600" height="575" loading="lazy" alt="تصميم المخطوط في الهاتف"></div>
+</div></section>
+
+<style>
+.ask{padding-bottom:clamp(44px,6vw,84px)}.qs{display:grid;gap:26px 48px;margin-top:26px}.qs p{color:var(--soft);margin-top:4px}
+@media(min-width:760px){.qs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="ask"><div class="in">
+<h2>أسئلة يسألها كل مسجد</h2>
+<div class="qs">
+<div><h3>هل يعمل بدون إنترنت؟</h3><p>نعم. المواقيت تُحسب في التلفاز نفسه، والإرسال من الهاتف يعمل على ويفي المسجد. الإنترنت يلزم للإرسال من الخارج والطقس والتحديث.</p></div>
+<div><h3>هل الأوقات مثل أوقات مسجدنا؟</h3><p>تختار المدينة وطريقة الحساب، ثم تصحح كل صلاة بالدقيقة. قارنها بأوقات مسجدك قبل أن تعتمد عليها.</p></div>
+<div><h3>ماذا بعد انقطاع الكهرباء؟</h3><p>ترجع الشاشة وحدها عندما يشتغل التلفاز، بعد تفعيل «التشغيل التلقائي» من قائمتها مرة واحدة.</p></div>
+<div><h3>ماذا يحدث وقت الصلاة؟</h3><p>تظلم الشاشة وتذكّر بإغلاق الهواتف، ثم تعرض أذكار ما بعد الصلاة. ولا يمر أي إعلان أو صوت أثناءها.</p></div>
+<div><h3>أي تلفاز يلزم؟</h3><p>تلفاز بنظام أندرويد أو Google TV، أو جهاز أندرويد صغير موصول بأي تلفاز. وتصلح أيضا لوحة أو هاتف قديم.</p></div>
+<div><h3>عندي آيفون، هل أستطيع الكتابة؟</h3><p>نعم، على ويفي المسجد: صوّر الرمز الظاهر على التلفاز، فتفتح صفحة تكتب منها الإعلان. التطبيق الكامل لأندرويد فقط.</p></div>
+</div>
+</div></section>
+
+<div class="band"></div>
+<style>
+footer{background:var(--blue) url(img/wall.svg);color:#fff;padding-block:clamp(40px,5vw,64px)}
+footer .in{display:grid;gap:22px;justify-items:start}footer small{font-size:14px;color:#cfe0f2}
+</style>
+<footer><div class="in"><h2>جرّبه اليوم على تلفاز مسجدك</h2><p>التثبيت والربط في 5 خطوات، وكلها مشروحة بالصور في الدليل.</p>
+<div class="act" style="margin:0"><a class="go" href="https://github.com/berguemzina-eng/Midhana-App/raw/main/Midhana.apk">تنزيل المئذنة</a><a class="go b" href="guide.html">دليل الإمام</a></div>
+<small>الصور من البرنامج نفسه. أسماء المساجد والدروس والمبالغ فيها للمثال.</small></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const D=[['d-tiles','الزليج'],['d-sky','الأفق: السماء تتغير مع الوقت'],['d-dial','الأسطرلاب'],['d-page','المخطوط'],['d-big','الخط الكبير، للقاعات الواسعة'],['d-night','ليل الأندلس'],['d-green','زليج فاس'],['d-gypsum','الجبس الأبيض']];
+$('row').innerHTML=D.map(([i,t])=>`<figure><img src="img/${i}.jpg" width="860" height="484" loading="lazy" alt="تصميم ${t}"><figcaption>${t}</figcaption></figure>`).join('');
+$('keys').onclick=e=>{const b=e.target.closest('button');if(!b)return;for(const k of $('keys').children)k.setAttribute('aria-pressed',k===b);$('wall').src=`img/${b.dataset.i}.jpg`;$('wall').alt=b.dataset.t;$('say').textContent=b.dataset.t};
+const go=d=>$('row').scrollBy({left:d*$('row').querySelector('figure').offsetWidth,behavior:'smooth'});
+$('prev').onclick=()=>go(1);$('next').onclick=()=>go(-1);
+$('row').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(d)}};
+}
+</script>
+</body>
+</html>
