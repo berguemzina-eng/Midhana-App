@@ -1,0 +1,106 @@
+# Makes the app here, from the private project, where it is written. It is read with a key that can only read,
+# kept in the secret MIDHANA_READ_KEY. Only started by hand: nobody else's change can reach the key.
+name: App
+on:
+  workflow_dispatch:
+    inputs:
+      ref: { description: 'Commit or branch of the private project', required: true, default: main }
+      what: { description: 'try, or publish', required: true, default: try }
+      tests: { description: 'Which tests, as a list', required: true, default: '["tv", "phone", "new", "tour"]' }
+run-name: "${{ inputs.what }} ${{ inputs.ref }}"
+permissions:
+  contents: read
+concurrency:
+  group: app-${{ inputs.what }}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { KEY: '${{ secrets.MIDHANA_READ_KEY }}' }
+    steps:
+      - name: Is the key there?
+        run: '[ -n "$KEY" ] || { echo "::error::MIDHANA_READ_KEY is missing"; exit 1; }'
+      - uses: actions/checkout@v7
+        with: { repository: berguemzina-eng/Midhana, ref: '${{ inputs.ref }}', token: '${{ secrets.MIDHANA_READ_KEY }}', persist-credentials: false }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: '21' }
+      # The private project made the first sixteen. A version to be tried has an old number, to update from it for real.
+      - run: echo "MIDHANA_NUMBER=${{ inputs.what == 'publish' && '$((GITHUB_RUN_NUMBER + 16))' || '2' }}" >> "$GITHUB_ENV"
+      - run: ./gradlew --no-daemon -q testReleaseUnitTest assembleRelease
+      - run: tools/sign.sh app/build/outputs/apk/release/app-release.apk > /tmp/signed.txt && grep -E "^Verified|Number of signers" /tmp/signed.txt
+      - run: |
+          mkdir out && cp app/build/outputs/apk/release/app-release.apk out/Midhana.apk
+          "$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/aapt2" dump badging out/Midhana.apk | sed -n "s/^package:.*versionName='\([^']*\)'.*/\1/p" > out/version
+          cat out/version; [ -s out/version ]
+      - uses: actions/upload-artifact@v6
+        with: { name: app, path: out, retention-days: 3 }
+  lint:
+    if: ${{ inputs.what == 'try' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with: { repository: berguemzina-eng/Midhana, ref: '${{ inputs.ref }}', token: '${{ secrets.MIDHANA_READ_KEY }}', persist-credentials: false }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: '21' }
+      - run: ./gradlew --no-daemon -q lintRelease || { cat app/build/intermediates/lint_intermediate_text_report/release/lintReportRelease/lint-results-release.txt; exit 1; }
+  emulate:
+    if: ${{ inputs.what == 'try' }}
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        what: ${{ fromJSON(inputs.tests) }}
+    env:
+      IMAGE: ${{ matrix.what == 'tv' && 'system-images;android-29;android-tv;x86' || 'system-images;android-35;default;x86_64' }}
+      DEVICE: ${{ matrix.what == 'tv' && 'tv_1080p' || 'pixel_7' }}
+    steps:
+      - uses: actions/checkout@v7
+        with: { repository: berguemzina-eng/Midhana, ref: '${{ inputs.ref }}', token: '${{ secrets.MIDHANA_READ_KEY }}', persist-credentials: false }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: '21' }
+      - uses: actions/download-artifact@v7
+        with: { name: app, path: out }
+      - name: Start the emulator
+        run: |
+          cp out/Midhana.apk tests/app.apk
+          sudo chmod 666 /dev/kvm
+          sudo rm -rf "$ANDROID_HOME/ndk" /usr/share/dotnet /opt/ghc /usr/local/.ghcup
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+          (yes || true) | sdkmanager --install emulator platform-tools "$IMAGE" > /dev/null
+          export ANDROID_USER_HOME="$HOME/.android" ANDROID_EMULATOR_HOME="$HOME/.android" ANDROID_AVD_HOME="$HOME/avd"
+          mkdir -p "$ANDROID_USER_HOME" "$ANDROID_AVD_HOME" "$HOME/.config/.android"
+          adb keygen "$ANDROID_USER_HOME/adbkey"; cp "$ANDROID_USER_HOME"/adbkey* "$HOME/.config/.android/"
+          export ADB_VENDOR_KEYS="$ANDROID_USER_HOME/adbkey"; echo "ADB_VENDOR_KEYS=$ADB_VENDOR_KEYS" >> "$GITHUB_ENV"
+          adb kill-server; adb start-server
+          echo no | avdmanager create avd -n unit -k "$IMAGE" -d $DEVICE
+          echo 'hw.keyboard=yes' >> "$ANDROID_AVD_HOME/unit.avd/config.ini"
+          nohup emulator -avd unit -no-window -no-audio -no-boot-anim -no-snapshot -no-metrics -gpu swiftshader_indirect -memory 3072 > emulator.log 2>&1 &
+          for i in $(seq 100); do [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && ok=1 && break; sleep 3; done
+          tail -5 emulator.log; [ "$ok" = 1 ]
+          pip install -q cryptography pillow
+      - run: cd tests && python3 ${{ matrix.what }}.py
+        env: { GH_TOKEN: '${{ github.token }}' }
+      - if: always()
+        run: cd tests/shots && (timeout 20 adb logcat -d > log.txt || true)
+      - if: always()
+        uses: actions/upload-artifact@v6
+        with: { name: 'shots-${{ matrix.what }}', path: tests/shots, retention-days: 3 }
+  publish:
+    if: ${{ inputs.what == 'publish' }}
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with: { name: app, path: /tmp/out }
+      # First the file and then its name: a phone that asks in between must find what it was told.
+      - run: |
+          v=$(cat /tmp/out/version); cp /tmp/out/Midhana.apk Midhana.apk
+          git config user.name midhana && git config user.email midhana@localhost
+          git add Midhana.apk && git commit -q -m "Midhana $v"
+          echo "$v $(git rev-parse HEAD)" > version.txt && git add version.txt && git commit -q -m "Version $v" && git push -q
