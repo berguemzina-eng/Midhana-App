@@ -19,7 +19,7 @@ print(len(rows), 'to look at', flush=True)
 tidy = lambda s: re.sub(r'\s+', ' ', re.sub('[\u200e\u200f\u202a-\u202e\u2066-\u2069]', '', s or '')).strip()[:80]
 arab = lambda s: bool(re.search('[\u0600-\u06ff]', s))
 def bare(s): return re.sub(r'[\W_]+', '', ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if not unicodedata.combining(c)))
-NOT = re.compile(r'restaurant|hotel|hostel|apartament|parking|catedral|cathedral|church|iglesia|synagog|sinagoga|temple|gurdwara|school|academy|colegio|shop|store|tienda|hall[aā]l (meat|food)|carnicer', re.I)
+NOT = re.compile(r'restaurant|hotel|hostel|apartament|parking|catedral|cathedral|church|iglesia|synagog|sinagoga|temple|gurdwara|school|academy|colegio|shop|store|tienda|hall[aā]l (meat|food)|carnicer|m[eo][zs]quita de c[oó]rdoba', re.I)
 G = 300  # hundred-thousandths of a degree: some 300 m
 cells, near = collections.defaultdict(list), collections.defaultdict(list)
 def put(m): cells[math.floor(m[0] / 1e5), math.floor(m[1] / 1e5)].append(m); near[m[0] // G, m[1] // G].append(m)
@@ -43,7 +43,14 @@ for name, common, sure, lat, lng, street, town, kind in rows:
     put([a, o, name, ar, '، '.join(x for x in (tidy(street), tidy(town)) if x)[:80]]); extra += 1
 total = sum(map(len, cells.values())); print(before, 'before,', named, 'got a name,', extra, 'new,', total, 'now', flush=True)
 if extra + named > 3 * before: sys.exit('too many to be true')
+def script(m):
+    """Both scripts in one name: each goes to its place."""
+    if not m[3] and arab(m[2]) and re.search('[A-Za-z]{3}', m[2]):
+        ar = ' '.join(re.findall('[\u0600-\u06ff]+', m[2])); la = tidy(re.sub(r'[\u0600-\u06ff\s]+', ' ', m[2])).strip(' -–|/,،()')
+        if len(ar) > 4 and len(la) > 4: m[2], m[3] = la, ar
+    return m
+cells = {k: [script(m) for m in l if not re.search('m[eo][zs]quita de c[oó]rdoba', m[2], re.I)] for k, l in cells.items()}
 for (a, o), l in cells.items(): open(f'mosques/{a}_{o}.txt', 'w').write(''.join('%d\t%d\t%s\t%s\t%s\n' % tuple(m) for m in sorted(l)))
 S = [os.path.getsize(f) for f in glob.glob('mosques/*.txt')]; print(len(S), 'squares', sum(S) // 1000, 'kB, the largest', max(S))
-t = open('mosques/README.md').read().split('\nPlus ')[0]
+t = open('mosques/README.md').read(); old = re.search(r'Plus (\d+)', t); extra += int(old[1]) if old else 0; t = t.split('\nPlus ')[0]
 open('mosques/README.md', 'w').write(t.rstrip('\n') + f'\n\nPlus {extra} that only [Overture Maps](https://overturemaps.org) knows (places, release {R}: Meta, Microsoft, Foursquare and others; CDLA Permissive 2.0 and Apache 2.0), added by `tools/more_mosques.py`.\n')
