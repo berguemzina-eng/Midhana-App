@@ -7,15 +7,5 @@
 {"key": "ma-fouad-1", "land": "ma", "name": "فؤاد أذان 1", "about": "خريبكة", "url": "https://archive.org/download/fouad-jawda_live_2/%D8%A7%D8%B0%D8%A7%D9%861.mp3", "db": -3.3, "seconds": 135, "from": 2, "to": 137},
 {"key": "ma-fouad-2", "land": "ma", "name": "فؤاد أذان 2", "about": "خريبكة", "url": "https://archive.org/download/fouad-jawda_live_2/%D8%A7%D8%B0%D8%A7%D9%862.mp3", "db": -3.2, "seconds": 155, "from": 2, "to": 157},
 {"key": "ma-fouad-3", "land": "ma", "name": "فؤاد أذان 3", "about": "خريبكة", "url": "https://archive.org/download/fouad-jawda_live_2/%D8%A7%D8%B0%D8%A7%D9%86%203.mp3", "db": -3.1, "seconds": 154, "to": 154},
-{"key": "ma-fouad-4", "land": "ma", "name": "فؤاد أذان 4", "about": "خريبكة", "url": "https://archive.org/download/fouad-jawda_live_2/%D8%A7%D8%B0%D8%A7%D9%86%204.mp3", "db": -4.1, "seconds": 141, "from": 2, "to": 143},
-{"key": "dz-blida", "land": "dz", "name": "أذان البليدة", "about": "الإذاعة الجزائرية", "url": "https://archive.org/download/nhichem_gmail_20190620/%D8%A3%D8%B0%D8%A7%D9%86_%D8%A7%D9%84%D8%A8%D9%84%D9%8A%D8%AF%D8%A9.mp3", "db": 1.2, "seconds": 147},
-{"key": "dz-serri", "land": "dz", "name": "سيد أحمد سري", "about": "الجزائر العاصمة", "url": "https://archive.org/download/nhichem_gmail_201906/%D8%A3%D8%B0%D8%A7%D9%86.mp3", "db": -2.5, "seconds": 199, "from": 2},
-{"key": "dz-fergani", "land": "dz", "name": "عدلان فرقاني", "about": "قسنطينة", "url": "https://archive.org/download/20200117_20200117_0734/%D8%A3%D8%B0%D8%A7%D9%86_%D8%B9%D8%AF%D9%84%D8%A7%D9%86.mp3", "db": 10.4, "seconds": 185, "to": 185},
-{"key": "dz-riad", "land": "dz", "name": "رياض الجزائري", "about": "", "url": "https://archive.org/download/Athan_Mawsoa_mp3/078-3.mp3", "db": -6.7, "seconds": 179, "to": 179},
-{"key": "dz-rabeh", "land": "dz", "name": "رابح بن دراح الجزائري", "about": "", "url": "https://archive.org/download/adhan_202402/Adhan.mp3", "db": -7.0, "seconds": 173},
-{"key": "dz-mahsas", "land": "dz", "name": "وليد مهساس", "about": "", "url": "https://archive.org/download/Athan_Mawsoa_mp3/171-4.mp3", "db": 6.7, "seconds": 216},
-{"key": "dz-mukhtar", "land": "dz", "name": "الحاج سليمان مختار", "about": "", "url": "https://archive.org/download/Athan_Mawsoa_mp3/049-1.mp3", "db": -5.6, "seconds": 195},
-{"key": "dz-yasser", "land": "dz", "name": "أبو ياسر الجزائري", "about": "", "url": "https://archive.org/download/Athan_Mawsoa_mp3/092-3.mp3", "db": 5.2, "seconds": 132},
-{"key": "dz-abdallah", "land": "dz", "name": "عبد الله الجزائري", "about": "مسجد قرية آيت علوان", "url": "https://archive.org/download/rachid_samir_yahoo/%D8%A3%D8%B0%D8%A7%D9%86%20%D8%A7%D9%84%D8%B8%D9%87%D8%B1%20%D9%84%D9%84%D9%82%D8%A7%D8%B1%D8%A6%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%20%D8%A8%D9%85%D8%B3%D8%AC%D8%AF%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A2%D9%8A%D8%AA%20%D8%B9%D9%84%D9%88%D8%A7%D9%86.mp3", "db": -3.7, "seconds": 120},
-{"key": "dz-fajr", "land": "dz", "name": "أذان الفجر من الجزائر", "about": "تسجيل قديم", "url": "https://archive.org/download/Athan_Mawsoa_mp3/018.mp3", "db": -2.9, "seconds": 176, "to": 176, "fajr": true}
+{"key": "ma-fouad-4", "land": "ma", "name": "فؤاد أذان 4", "about": "خريبكة", "url": "https://archive.org/download/fouad-jawda_live_2/%D8%A7%D8%B0%D8%A7%D9%86%204.mp3", "db": -4.1, "seconds": 141, "from": 2, "to": 143}
 ]
