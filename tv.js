@@ -4,7 +4,7 @@ var $ = function (i) { return document.getElementById(i); }, V = $("v");
 function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined && text !== null) e.textContent = text; for (var i = 3; i < arguments.length; i++) if (arguments[i]) e.appendChild(arguments[i]); return e; }
 
 /* ---- What it knows ---- */
-var C = { method: "auto", adj: [0, 0, 0, 0, 0, 0], iqama: [20, 15, 15, 7, 15], iqamaAt: [0, 0, 0, 0, 0], lasts: [12, 12, 12, 10, 14], jumua: 0, jumuaLasts: 40, adhkarLasts: 6, theme: 3, hijri: 0, eid: 0, info: "", mosque: "", city: "", spot: null, hadith: true, weather: false, ramadan: true, tarawih: 0, tarawihNote: "", night: false, nightAfter: 60, nightBefore: 45, bell: true, names: true, feasts: 127, myfeasts: [], imams: {}, khatma: {}, helpers: [], book: {}, logo: "", photo: "", accent: 0, table: "", notices: [], lessons: [], chosen: ["fajr", "ma-hassan2", "ma-hassan2", "ma-hassan2", "ma-hassan2"], clip: {}, seen: {}, since: "10m" };
+var C = { method: "auto", adj: [0, 0, 0, 0, 0, 0], iqama: [20, 15, 15, 7, 15], iqamaAt: [0, 0, 0, 0, 0], lasts: [12, 12, 12, 10, 14], jumua: 0, jumuaLasts: 40, adhkarLasts: 6, theme: 3, hijri: 0, eid: 0, info: "", mosque: "", city: "", spot: null, hadith: true, weather: false, ramadan: true, tarawih: 0, tarawihNote: "", night: false, nightAfter: 60, nightBefore: 45, bell: true, names: true, feasts: 127, myfeasts: [], imams: {}, khatma: {}, helpers: [], book: {}, logo: "", photo: "", accent: 0, services: 0, table: "", notices: [], lessons: [], chosen: ["fajr", "ma-hassan2", "ma-hassan2", "ma-hassan2", "ma-hassan2"], clip: {}, seen: {}, since: "10m" };
 try { var old = JSON.parse(localStorage.getItem("midhana") || "{}"); for (var k in old) C[k] = old[k]; } catch (e) { }
 if (!C.id) C.id = secret(8);
 if (!C.topic) { C.topic = "midhana-" + secret(16); C.code = secret(32); }
@@ -250,7 +250,7 @@ function set(v) {
   if ("mosque" in v) C.mosque = text(v.mosque, 60).replace(/\n/g, " ");
   if (v.method === "auto" || DATA.methods[v.method]) C.method = v.method;
   numbers(v, "iqama", 5, 0, 90); numbers(v, "iqamaAt", 5, 0, 1439); numbers(v, "lasts", 5, 1, 90); numbers(v, "adj", 6, -60, 60);
-  [["jumua", 0, 1439], ["eid", 0, 1439], ["jumuaLasts", 5, 180], ["adhkarLasts", 0, 60], ["theme", 0, 7], ["accent", 0, 6], ["hijri", -3, 3], ["feasts", 0, 127], ["nightAfter", 0, 300], ["nightBefore", 0, 180], ["tarawih", 0, 1439]].forEach(function (x) { if (x[0] in v) C[x[0]] = within(v[x[0]], x[1], x[2]); });
+  [["jumua", 0, 1439], ["eid", 0, 1439], ["jumuaLasts", 5, 180], ["adhkarLasts", 0, 60], ["theme", 0, 7], ["accent", 0, 6], ["services", 0, 4095], ["hijri", -3, 3], ["feasts", 0, 127], ["nightAfter", 0, 300], ["nightBefore", 0, 180], ["tarawih", 0, 1439]].forEach(function (x) { if (x[0] in v) C[x[0]] = within(v[x[0]], x[1], x[2]); });
   ["hadith", "weather", "ramadan", "night", "bell", "names"].forEach(function (k) { if (k in v) C[k] = !!v[k]; });
   if ("info" in v) C.info = text(v.info, 400); if ("tarawihNote" in v) C.tarawihNote = text(v.tarawihNote, 80);
   ["logo", "photo"].forEach(function (k) { if (k in v && /^([0-9a-f]{12})?$/.test(v[k])) C[k] = v[k]; });
@@ -302,8 +302,8 @@ async function obey(o, code) {
   return false;
 }
 function state() {
-  var s = { ok: true, id: C.id, web: true, board: 3, tubes: true, extras: 2, now: Date.now(), camera: liveId ? "yt:" + liveId : "", tubeLost: tubeLost, clipLost: "", clipWait: clipWait, clip: C.clip, phones: [], tara: tara && Date.now() < tara.until ? { on: true, r: tara.r, of: tara.of, h: tara.h } : {}, spot: C.spot || {}, mosque: mosque(), sounds: SOUNDS.map(function (x) { return { id: x.id, name: x.name, own: false, key: x.id }; }) };
-  ["city", "method", "adj", "iqama", "iqamaAt", "lasts", "jumua", "jumuaLasts", "adhkarLasts", "theme", "accent", "hijri", "eid", "info", "hadith", "weather", "ramadan", "tarawih", "tarawihNote", "night", "nightAfter", "nightBefore", "bell", "names", "feasts", "myfeasts", "imams", "khatma", "helpers", "book", "logo", "photo", "table", "notices", "lessons", "chosen"].forEach(function (k) { s[k] = C[k]; });
+  var s = { ok: true, id: C.id, web: true, board: 3, tubes: true, extras: 3, now: Date.now(), camera: liveId ? "yt:" + liveId : "", tubeLost: tubeLost, clipLost: "", clipWait: clipWait, clip: C.clip, phones: [], tara: tara && Date.now() < tara.until ? { on: true, r: tara.r, of: tara.of, h: tara.h } : {}, spot: C.spot || {}, mosque: mosque(), sounds: SOUNDS.map(function (x) { return { id: x.id, name: x.name, own: false, key: x.id }; }) };
+  ["city", "method", "adj", "iqama", "iqamaAt", "lasts", "jumua", "jumuaLasts", "adhkarLasts", "theme", "accent", "hijri", "eid", "info", "hadith", "weather", "ramadan", "tarawih", "tarawihNote", "night", "nightAfter", "nightBefore", "bell", "names", "feasts", "myfeasts", "imams", "khatma", "helpers", "book", "logo", "photo", "services", "table", "notices", "lessons", "chosen"].forEach(function (k) { s[k] = C[k]; });
   var t = readTable(C.table) || {}, months = {}; s.tableDays = Object.keys(t).length; Object.keys(t).forEach(function (i) { months[Math.floor(i / 31) + 1] = 1; }); s.tableMonths = Object.keys(months).map(Number); return s;
 }
 async function fetched(url, code) { if (url.indexOf(HOST + "file/") !== 0) throw new Error("not from the relay"); var r = await fetch(url); if (!r.ok) throw new Error("relay"); return open(code, new Uint8Array(await r.arrayBuffer())); }
