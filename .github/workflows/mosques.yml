@@ -1,0 +1,20 @@
+# Takes the mosques of the world from OpenStreetMap again. Only by hand, or when the script changes.
+name: Mosques
+on:
+  workflow_dispatch:
+  push:
+    paths: [tools/mosques.py]
+permissions:
+  contents: write
+concurrency: mosques
+jobs:
+  take:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tools/mosques.py
+      - run: |
+          git config user.name mosques && git config user.email mosques@localhost
+          git add mosques && (git diff --cached --quiet || git commit -q -m "The mosques of the world, from OpenStreetMap")
+          git pull -q --rebase && git push -q
