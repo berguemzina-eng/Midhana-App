@@ -1,0 +1,19 @@
+# The Moroccan adhan that goes inside the app (public domain): as loud as the rest, and without the silence around it.
+name: Adhan
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          (sudo apt-get -qq update; sudo apt-get -qq install -y ffmpeg) > /dev/null 2>&1
+          curl -fsSL -o /tmp/a.mp3 'https://archive.org/download/hassanjamour_202101/adan%20maroc%20orig%20f.mp3'
+          mkdir /tmp/o; ffmpeg -v error -ss 1.6 -to 200.5 -i /tmp/a.mp3 -vn -af 'loudnorm=I=-16:TP=-1.5:LRA=11,afade=t=in:d=0.1,afade=t=out:st=198:d=0.9' -ac 1 -ar 44100 -map_metadata -1 -c:a libvorbis -q:a 4 /tmp/o/ma-asil.ogg
+          ffprobe -v error -show_entries format=duration,size -of csv=p=0 /tmp/o/ma-asil.ogg
+          ffmpeg -hide_banner -nostats -i /tmp/o/ma-asil.ogg -af ebur128=peak=true -f null - 2>&1 | grep -E 'I: |Peak: ' | tail -2
+          cd /tmp/o; git init -q; git checkout -q -b adhan; git config user.name midhana; git config user.email midhana@localhost; git add .; git commit -q -m 'Adhan'
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" adhan
