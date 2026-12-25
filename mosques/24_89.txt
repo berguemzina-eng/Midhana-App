@@ -1,0 +1,1361 @@
+2400080	8960124	Masjid-E Umme Habiba (RA:) মসজিদে উম্মে হাবিবা (রাঃ)		
+2400380	8924713			
+2400613	8924756	Eidgah		
+2400651	8925419	Dokkhin Raghabpur Ahale Hadith Jame Mosque		
+2400836	8926535	Mahendrapur Jame Mosque		
+2400949	8947148	Gangguahati Central Eidgah		
+2400978	8926892	Jubo Unnayan Kendro Jame Mosque		
+2401174	8923850	College Central Mosque		
+2401383	8925392	Jakia Khan Darus Sunnat Jame Mosque		
+2401447	8927916	PUST Central Mosque		
+2401452	8964662	"Adarsha High School, Kaitola Jame Mosque"		"Katiola, Bera"، Pabna
+2401724	8925056	Talbagan Jame Masjid		Salgaria
+2401741	8923484			
+2402074	8901633	বার মাইল জামে মসজিদ		
+2402089	8985170	"Tircha Jame Mosjid, Mosque"		
+2402181	8924908	Jaslin Ahamed dola jame mosjid		Pabna
+2402240	8929690	Jalalpur Bazar Jame Mosque জালালপুর বাজার জামে মসজিদ		
+2402255	8924989	Meril Bypass Jame Masjid		Pabna City Bypass، "Salgaria, Pabna"
+2402327	8929264	College Mosque		
+2402473	8930088	Jalalpur Central Eidgah জালালপুর কেন্দ্রীয় ঈদগাহ		
+2402556	8930340	কুদ্দুসিয়া জামে মসজিদ		
+2402585	8929272			
+2402603	8924619	Singa Bazar Jame Mosque সিংগা বাজার জামে মসজিদ		
+2402879	8985948	"Valkutia East Ward Jame Masjid, Mosque"		
+2403143	8986250	"Barapusha Masjidul Baitullah, Mosque"		
+2403273	8941923	Ataikula Bazar Jame Mosque আতাইকুলা বাজার জামে মসজিদ		
+2403322	8944540	Madhpur Bazar Jame Mosque		
+2403332	8901889	"Moslempur Jame Masjid, Mosque"		
+2403489	8959599	Punduria Eidgah Field		
+2403564	8986401	Barapusha North Para Jame Masjid		
+2403568	8934419	Dhormogram Jame Mosque		
+2403863	8902232	"Hazrat Fatematuz Zahura R.A. Jame Masjid, Mosque"		
+2403905	8921928	Monohorpur jame Mosque		
+2404207	8986466	Kathuri Baitul Mamur Jame Masjid		
+2405475	8920666	Maligacha Majidpur Jama Masjid মালিগাছা মজিদপুর জামে মসজিদ		
+2405627	8987353	"Nagarpur Bus Stand Jame Masjid, Mosque"		
+2405894	8987541	"College Mosque, Mosque"		
+2405897	8987560	Government College Mosque		
+2405945	8987804	নাগরপুর জামে মসজিদ		
+2406159	8987957	নাগরপুর থানা মসজিদ		
+2406234	8988139	"Nagarpur Upazila Parishad Jame Masjid, Mosque"		
+2406318	8987902	"Ghiorkul Central Jame Mosque, Mosque"		
+2406938	8988231	"Danga Dhalapara Jame Masjid, Mosque"		
+2407185	8905120	Ruppur Mor Jame Masjid		
+2407230	8917109	Borodikshail Eidga		Borodikshail
+2407374	8962410	Bera Upazila Mosque		Upazila Road، Bera
+2407452	8962625	Hatigara Jame Mosjid		Upazila Road، Bera
+2407457	8961550	Al Hera Academy Mosque		Alhera Nagar، Bera
+2407597	8960944	Mosque মসজিদ		
+2407608	8906715	Notun Hatt Jame Mosque		
+2407699	8961477	Bera Hospital Mosque		Haspital Road، Bera
+2407753	8904939	Paper Mill's Mosque পেপার মিল এর মসজিদ		
+2407757	8960756	C & B Bazar Jame Mosque সিএন্ডবি বাজার জামে মসজিদ		
+2407757	8963066	নতুনপাড়া পূর্বপাড়া জামে মসজিদ		Kawsar Alam Road، Bera
+2407805	8988526	Baitur Noor Masjid		
+2407870	8962767	নতুনপাড়া পশ্চিমপাড়া জামে মসজিদ		Dakbanglo Road، Bera
+2407890	8961879	Sannalpara jame mosjid		Bera Bazar Road، Bera
+2407968	8963517	সম্ভুপুর বায়তুল মা’মুর জামে মসজিদ		Dakbanglo Road، Bera
+2408026	8962888	মাসজিদুল মুসআব ইবনে উমাইর (রাঃ)		Dakbanglo Road، Bera
+2408076	8962415	Daxin Para Jame Mosjid		Dakbanglo Road، Bera
+2408139	8988978	Chardanga Sahwatpur Jame Masjid		
+2408146	8962700	Shah Para Jame Mosjid		Dakbanglo Road، Bera
+2408194	8963128	Bera Thana Mosque		Bera Thana، Bera
+2408204	8917617	Atmail Mosque Dapunia -Atmail Road আটমাইল		
+2408205	8962987	থানা পাড়া জামে মসজিদ		Bera Thana Road، Bera
+2408335	8961902	বেড়া পৌর কেন্দ্রীয় জামে মসজিদ		Bera Bazar Road، Bera
+2408381	8961248	Bonogram Baitul Mamur Mosque		Bonogram Road، Bera
+2408551	8962125	Brishalika Jame Mosjid		Brishalika، Bera
+2408707	8904828	Al-Baraka Mosque		
+2409010	8988428	"Sahabatpur Central Mosque, Mosque"		
+2409083	8987489	Milejani Jame Mosque		
+2409090	8987466	মাইলজানী মাদ্রাছা		
+2409236	8987727	Milejani Central Jame Mosque		
+2409494	8988133	"Khanpara jame mosjid, Mosque"		
+2410294	8906314	ইস্তা সাঁকো জামে মসজিদ		
+2410632	8958177	Patgari Eidgah		
+2410662	8906172	উত্তর বাঘইল জামে মসজিদ		
+2410696	8906205	উত্তর বাঘইল মডেল ঈদগাহ		
+2410715	8988187	Bhatpara Mosque		
+2411047	8912434	Dashuria Bazar Jame Mosque		
+2411249	8906521	Umirpur mosque		
+2411297	8907933			
+2411604	8912366	দাশ্তড়িয়া উত্তর পাড়া জামে মসজিদ দাশ্তড়িয়া উত্তর পাড়া জামে মসজিদ		
+2411755	8907318	Aminpara jame masjid		pabna
+2412334	8906439	Bus Terminal Mosque বাস টার্মিনাল মসজিদ		
+2412538	8989398	Ag-Elasin Mosque		
+2412831	8957990	Jame Mosque জামে মসজিদ		
+2413076	8906178	ঈশ্বরদী মার্কাজ মসজিদ		
+2413220	8905987	বাবুপাড়া মসজিদ		
+2413498	8905549	স্কুল পাড়া জামে মসজিদ		
+2413593	8989799	"Elashin Sunbari Jame Masjid, Mosque"		
+2414003	8990046	"Elashin Bazar Jame Mosque, Mosque"		
+2414626	8958664	Al Madina Jame Masjid আল মদিনা জামে মসজিদ		
+2415439	8990112	Chaktail Purbopara Jame Mosque		
+2415772	8944733	Banwary Nagar Central Mosque		"Faridpur, Pabna"
+2415912	8945472	রাউৎনাগধা পাড়া জামে মসজিদ		
+2416110	8945669	মসজিদ		
+2416196	8902402	Asna Eidgah		
+2416256	8914163	Muladuli Bazar Jame Mosjid		
+2416294	8996500			
+2416837	8914095	Rajapur Bazar Mosque		
+2416930	8900305	"Gouripur Jame Masjid, Lalpur - Ishwardi Hwy, Ishwardi Union, Natore"		
+2416986	8914066	"Rosui Kalai Ruti Ghar,Bazar Mosjid, Rajapur Bazar Road, Gopalpur, Natore"		
+2417273	8913854	"Khalid Bin Waleed Mosque, Rajshahi - Pabna Hwy, Natore"		
+2417620	8959526	College Mosjid		
+2417726	8959557	Choyani Para Two Dome Jame Mosque		
+2418234	8990128	"Gomjani Jame Masjid, Mosque"		
+2418300	8959488	jami mosque জামে মসজিদ		
+2418435	8991133	Atiya Masjid		
+2418603	8913410	"Narayanpur Jame Mosque, Rajshahi - Pabna Hwy, Natore"		
+2418662	8913829	Munshi Para Jame Mosjid মুন্সী পাড়া জামে মসজিদ		
+2418666	8999499	Baoikhola Poschim Para Jame Masjid		
+2418680	8999970	Baoikhola Hajibari Jame Masjid		
+2418720	8999758	Baoikhola Central Jame Masjid		
+2418754	8999626	Motora Baoikhula Bus Stand Jame Masjid		
+2418962	8913832	Narayanpur Eidgah Field নারায়ণপুর ঈদগাহ মাঠ		
+2419075	8913755	Gopalpur Mosque		
+2419230	8999247	Gullah Shikdar Bari Jame Masjid		
+2419457	8913554	"Baitul Aman Jame Masjid, Rajshahi - Pabna Hwy, Natore"		
+2419612	8959258	Mir Emarat Ali Munshi Mosque		
+2419787	8989606	"Bhurbhuria Jame Masjid, Mosque"		
+2419874	8990108	"Bhurbhuria Bazar Jame Masjid, Mosque"		
+2419883	8998822	"Jamea Rashidia Tangail, Mosque"		
+2419885	8913333	"Garmati Dakshinpara Jame Masjid, Gormati Bazar, Natore"		
+2420219	8968995	Jalalpur		
+2420247	8958922	জুগনীদহ ঈদগাহ ময়দান		
+2420347	8998560	Gulla Poshim Para Jame Masjid		
+2420348	8900130	"Bijaypur Purbapara Jame Masjid, Gopalpur, Natore"		
+2420362	8913348	"Gormati Mosque, Rajshahi - Pabna Hwy, Gormati Bazar, Natore"		
+2420814	8989929	"Alowa tarini mosque, Mosque"		
+2420819	8998013	Bypass Jame Masjid		
+2420827	8998019	Bypass Jame Mosque বাইপাস জামে মসজিদ		
+2420842	8989876	"Bera Buchinia Jame Masjid, Mosque"		
+2421088	8997731	করাতিপারা পশ্চিম পারা জামে মসজিদ		
+2421189	8997249	"Karatipara, Paschim Seema Masjid"		
+2421543	8996886	Virpushiya Purwapara Jannatul Makam Jame Masjid		
+2421556	8997353	Madarjani Masjid		
+2421788	8989667	"Aloya Bhavani Madhyapara Baitul Hamad Jame Masjid, Mosque"		
+2421808	8989937	"Alloa Bhavani Eidgah Maidan, Mosque,"		
+2421937	8990030	"Aloa Bhavani East Ward Jame Masjid, Mosque"		
+2421960	8996483	Birpushia Uttar Purbo Para Mosque		
+2422224	8997985			
+2422439	8990551	"Alloa Muslim Para (Rai Para) Jame Masjid, Mosque"		
+2422627	8901077	"Bhuiyapara Jame Mosjid, Lalpur - Gopalpur - Banpara Rd, Natore"		
+2422664	8995947			
+2422671	8990048	"Baluchara Jame Masjid, Mosque"		
+2422782	8996272			
+2422986	8911941	Dhanaidaha Choto Mosjid		
+2423032	8995932	মসজিদ Masjid		
+2423097	8911990	"Dhanaidah Bazar central mosque, Dhanaidaha, Rajshahi - Pabna Hwy, Natore"		
+2423115	8900843	"Keshobpur Uttarpara Jame Mosjid, Natore"		
+2423301	8990171	"Government M. M. Ali College Jame Masjid, Mosque"		
+2423304	8901468	"Chaknajirpur Baitunnoor Central Jame Masjid, Lalpur - Gopalpur - Banpara Rd, Na		
+2423308	8912052	"Kayen Bazar Mosque, Rajshahi - Pabna Hwy, Natore"		
+2423461	8995551	Bhatkura Kandrio Jame Mosjid		
+2423495	8992012	Bajtpur Hat khola Jame Maszid		
+2423553	8988940	কেন্দ্রীয় মসজিদ		
+2423917	8991589	Adi Tangail Baitul Aman(chapra) Masjid		
+2423918	8991592	Adi Tangail Baitul Aman(chapra) Masjidq		
+2423933	8994747	"Bisik Masjid, Mosque"		
+2423979	8991908	Talukdarbari Jame Maszid		
+2424015	8995263	Vatkura karigor para Jame Mosque		
+2424018	8990531	"Ahle Hadith Jame Masjid, Mosque"		
+2424027	8994799	"Tartia Central Jame Masjid, Mosque"		
+2424072	8994124	Jalfai Central Jame Masjid		
+2424126	8991676	Bokhary Jame Mosque বোখারী জামে মসজিদ		
+2424139	8994275	"Bypass Panjegana Mosque, Mosque"		
+2424222	8992013	Adi Tangail Jame Maszid		
+2424224	8990557	Al-Aksha Jame Masjid		
+2424239	8991367	"Bepari Para Jame Masjid, Mosque"		
+2424244	8990364	"Baytul Atique Jame Masjid, Mosque"		
+2424262	8990932	"Tangail Cemetery Jame Masjid, Mosque"		
+2424448	8993464	Nagar Jalfai Uttarpara Central Jame Masjid		
+2424675	8909692	"Paschim Para Jame Masjid, Rajshahi - Pabna Hwy, Natore"		
+2424711	8993278	Upazila Parishad Jame Masjid		
+2424804	8991189	College Para Jame Masjid		College Para، Tangail
+2424820	8993053	"Boali Jame Masjid, Mosque"		
+2424887	8993328	"Ashekpur Jame Masjid, Mosque"		
+2424909	8991520	Tangail Central Mosque		
+2424913	8992586	Biswas Betka An-Noor Jame Masjid		
+2424934	8991994	Green Road Jame Mosjid		
+2425023	8993654	"Hazrat Ayesha(Ra)Jame Masajid, Mosque"		
+2425031	8994049	Baitul Mamur Jame Mosjid		
+2425070	8992895	Baitul Hamad Atpukur Par Jame Masjid		
+2425129	8991438	Bindubasini Govt. Boys High School Jame Mosque		
+2425164	8991102	Central Eidgah		
+2425179	8991947	"Womans Prayer Hall, Mosque"		
+2425184	8991943	"Tangail Old Bus Stand Mosque, Mosque"		
+2425323	8909441	"Deirpara Central Jame Masjid, Rajshahi - Pabna Hwy, Natore"		
+2425679	8993471	Due to Madhyapara Sarkar Bari Jame Masjid		
+2425735	8904419	"Bhavanipur Mollapara Central Jame Masjid, Dhaka - Rajshahi Highway, Bonpara, Na		
+2425743	8904784	"Chandipur Central Jame Masjid, Lalpur - Gopalpur - Banpara Rd, Bonpara, Natore"		
+2425828	8904807	"Chandipur Jame Masjid, Lalpur - Gopalpur - Banpara Rd, Bonpara, Natore"		
+2426015	8993263			
+2426193	8991811	"Zila Sadar Zame Mosque, Tangail"		Zilla Sadar Road، Tangail
+2426284	8904615	"Bhavanipur Uttar Para Jame Masjid, Unnamed Road, Lalpur - Gopalpur - Banpara Rd		
+2426602	8991601	পুলিশ লাইনস জামে মসজিদ		
+2426697	8993696	New Bus station Road Mosque		
+2426711	8992477	Bus Station Mosjid		
+2426741	8969540	জামতৈল-পশ্চিম বায়তুল মামুর জামে মসজিদ		Sirajganj
+2426946	8991496	"Kara Jame Masjid, Tangail"		
+2426991	8909066	জামে মসজিদ		
+2427328	8993742	Railway Station Jame Masjid		
+2428008	8908605	"South Bonpara Baitul Aman Jame Masjid, Rajshahi - Pabna Hwy, Bonpara, Natore"		
+2428115	8992418	"Jannatu Baki Jame Mosjid Complex, Mosque"		
+2428319	8908237	"Darussalam Jame Masjid, Rajshahi - Pabna Hwy, Bonpara, Natore"		
+2428505	8991683	"Baitul Jannat Jame Masjid, Mosque"		
+2428718	8957511	REB Mosque		
+2428730	8908250	"Baraigram Upazila Model Mosque & Islamic Cultural Center, Rajshahi - Pabna Hwy,		
+2428786	8969223	শেরনগর শাহী জামে মসজিদ		Sirajganj
+2429051	8908051	"Bonpara Bazar Central Mosque, Walia Rd, Bonpara, Natore"		
+2429062	8957477	Jamee Mosque		
+2429371	8969687	মুকুন্দগাতী বাজার জামে মসজিদ		Sirajganj
+2429622	8956995	Nobogram Jamee Mosque		
+2429872	8991713	Nayapara Jame Masjid		
+2429901	8908515	"Baitul Falah Jame Masjid, Mahishbhanga Road Bypass Chowrasta, Bonpara, Natore"		
+2429939	8991950	"Pach Bikrom Hati Uttarpara Jame Masjid, Mosque"		
+2430081	8998533	Bankina gram mosque		Bankina village
+2430393	8992165	Rasulpur East Ward Jame Masjid		
+2430926	8993159	"Mahela Hajipara jame masjid, Mosque"		
+2431154	8993017	Mahela Adarsha Gram Jame Masjid		
+2431250	8914413	"Parkol Ghatpar Central Jame Masjid, Dhaka - Rajshahi Hwy, Natore"		
+2431378	8992430	"Masjid Abu Bakr (RA), Mosque"		
+2431513	8967159	Adachaki Eid Gah Madh		
+2431522	8913260	Agran Daily Namaz Ghar- আগ্রান পাঞ্জেগান নামাজ ঘর		
+2431615	8966834	Mollabari Jame Mosjid		
+2431738	8992742	"Fatikjani Jame Masjid, Mosque"		
+2431748	8967170	Adachaki Purbo Para Jame Mosjid		
+2431823	8965301	Semanto mosjid		
+2431847	8966783	Adachaki Dokkhin Para Mosjid		
+2431969	8916129	"Baraigram, Baitul Aman Jame Masjid, Baraigram, Natore"		
+2432096	8918939	"Raina Bharat Hat Jame Masjid, Dhaka - Rajshahi Hwy, Baraigram, Natore"		
+2432119	8921594	হাবিবাবাদ পুরাতন বাজার জামে মসজিদ		
+2432123	8919157	Jame mosjid		
+2432139	8956436	wapda jame mosque ওয়াপদা জামে মসজিদ		
+2432233	8967069	Adachaki Moddho Para Jame Mosjid		
+2432467	8968508	Tamai Fakir Para Jame Mosjid		
+2432562	8967252	Adachaki Mussoli Bari Jame Mosjid		
+2432720	8967365	Adachaki Uttor Para Jame Mosjid		
+2432851	8968865	Tamai Kandrio Jamel Mosjid		
+2433123	8971462			
+2433364	8907279	কারবালা মসজিদ		
+2433494	8992747	"Baitul Muhtaram Jame Moszid, Mosque"		
+2433880	8929061	"Dharihansamari Ahle-Hadith Jame Masjid, Dhaka - Rajshahi Hwy, Natore"		
+2433893	8925552	"Talbaria Jame Masjid, Dadua, Dharabarisha, Gurdaspur, Natore"		
+2434040	8992979	"Alhaz Abdul Khalek Noorani Madrasa, Mosque"		
+2434096	8927811	"Hansmary Purwapara Jame Masjid, Dhaka - Rajshahi Hwy, Natore"		
+2434132	8927516	"Hansmary Jame Masjid, Dhaka - Rajshahi Hwy, Natore"		
+2434179	8992821	"Rajabari South Para Jame Masjid, Mosque"		
+2434319	8926503	"Baitun-Noor Jame Masjid, Hajirhat, Dhaka - Rajshahi, Charkadah, Natore"		
+2434393	8900750			
+2434436	8907031	"Ahmedpur Jame Masjid, Rajshahi - Dhaka Hwy, Ahmedpur, Natore"		
+2434438	8927604	"Hansmary Model High School Mosque, Dhaka - Rajshahi, Natore"		
+2434504	8991415	"Pathailkandi Central Mosque, Mosque"		
+2434527	8992661	"Rajabari Shahi Jame Masjid, Mosque"		
+2434710	8929536	"Kachikata Madinatul Jame Masjid & Orphanage, Dhaka - Rajshahi Hwy, Natore"		
+2434762	8955733	Jame Mosque		
+2434812	8990474	"Dhalatengar Nayapara Jame Masjid, Mosque"		
+2434859	8928042	"East Majhpara Jame Masjid, Dhaka - Rajshahi Hwy, Hansmary, Natore"		
+2434862	8929232	Kachikata Jame Masjid		
+2434883	8992282	"Rajabari Masjid, Mosque"		
+2435015	8906782	Ahmedpur Bridge mosque		
+2435018	8991133	"Char Bhabla Shahi Mosque, Mosque"		
+2435229	8989866	"Dhalatengar Central Jame Masjid, Mosque"		
+2435312	8992399	"Rouha Dahmin Para Jame Masjid, Mosque"		
+2435360	8993709	Ichapur Gorasthan Jame Masjid		
+2435430	8989346	"Dholatengar Mosque, Mosque"		
+2435501	8930231	"Mashinda Ranigram Jame Masjid, Dhaka - Rajshahi Hwy, Natore"		
+2435547	8993453	"Ichapur Jame Mosjid, Mosque"		
+2435693	8906001	কাদিমসাতুরিয়া জামে মসজিদ		
+2435724	8932255	Charhamkuria Central Jame Masjid		
+2435731	8992455	"Rouha Mosque, Mosque"		
+2435888	8934460	"Hamkuria West-South Para, Mosque"		
+2436001	8994584	Sakrail Central Jame Masjid		
+2436009	8935180	"Hamkuria Kendrio Jame Mosjid, Mosque"		
+2436106	8970628			
+2436392	8995233	"Mulia Central Jame Masjid, Mosque"		
+2436474	8905574	"Diar Saturia Jame Mosque, Rajshahi - Dhaka Highway, Natore"		
+2436685	8936125	"Hamkuria Chowrasta Mosque, Mosque"		
+2436770	8995847	"Bangra mosque, Bus Station"		
+2436866	8922509	বাইতুলহাম জামে মসজিদ		
+2436937	8923163	Gurudaspur Central Eidgah		Kamar Para Road، Gurudaspur
+2436949	8923295	Gurudaspur Central Masjid		Gurudaspur
+2436974	8905055	Hoybotpur Jame Mosque		
+2436982	8989359	"Analia Bari Jame Masjid, Mosque"		
+2437121	8936769	"Chakraouhali Jame Masjid, Mosque"		
+2437178	8921914	মসজিদ		
+2437186	8954711			
+2437316	8922763	গুরুদাসপু রওশন জামে মসজিদ		
+2437317	8922763	Gurudaspur Rawshon Jame Masjid		
+2437323	8921895	মসজিদ		
+2437348	8988576	"Bilsayia Jame Mosque, Mosque"		
+2437382	8993560	"Palima Dokkhin Para Baitul Aksa Jame Masjid, Mosque"		
+2437469	8996592	"DHUNAIL Mosque, Mosque"		
+2437497	8986316	Salla Paschimpara Jame Masjid		
+2437579	8954514	Boalia Jame Mosque বোয়ালিয়া জামে মসজিদ		
+2437593	8986416	Riyajul Jannah Eidgah Jame Masjid		
+2437596	8996992	"BTEC Mosque, Mosque"		
+2437764	8941514	"Khalkula Jame Masjid, Mosque"		
+2437831	8993512	"Palima Bazar Jame Masjid, Mosque"		
+2437858	8938071	"Naluakandi Jame Masjid, Mosque"		
+2437902	8941206	"Khalkula Bazar Mosque, Mosque"		
+2437964	8985600	"Mirhamzani Tikuria para Eidgah, Mosque"		
+2438020	8943356	"Dakshin Para Jame Masjid - Dabirgonj, Mosque"		
+2438050	8984727	"Jokar Chor Shahi Jame Mosjid, Mosque"		
+2438086	8992801	"Soya Bazar Jame Masjid, Mosque"		
+2438138	8968876	"Jarila Jame Masjid, Mosque"		
+2438257	8942154	"Kalupara Jame Masjid, Mosque"		
+2438351	8943305	Dabirganj Purbapara Masjidm Mosque		
+2438361	8943313	Dabirganj Purbapara Masjid		
+2438378	8983973	"Salil Gobindapur Purbopara Jame Masjid, Mosque"		
+2438387	8998623	Kalihati Cemetery and Jame Masjid		
+2438388	8940958	"Bashbaria Purbapara Jame Masjid, Mosque"		
+2438480	8970066	"Khidir Jame A, Mosque"		
+2438487	8943154	"Dabirgonj poschimpara Jame Mosjid, Mosque"		
+2438536	8971277	"Tinmani Jame Masjid, Mosque"		
+2438538	8971274	তিনমনি মসজিদ		
+2438563	8999169	Satutiya Baitul Aman Jame Masjid		
+2438611	8992108	"Char-Nagarbari Eidgaon Ground, Mosque"		
+2438624	8982554	"An Noor Jame Mosque, Biara Marua, Mosque"		
+2438684	8972946	"Al Arafah Jame Mosque, Mosque"		
+2438729	8946488	"Badekusha Purbo para jame mosjid, Mosque"		
+2438732	8972458	"Nurun al nur Jama masjid, Mosque"		
+2438743	8982345	"Thana Jame Masjid, Mosque"		
+2438767	8981508	"Shamshoil Baytun An Nur Jame Mosque, Mosque"		
+2438776	8984070	"Gohaliabari west side mosque, Mosque"		
+2438778	8992396	"Tatihara Jame Masjid, Mosque"		
+2438791	8945613	"Harinchara Uttarpara Jame Masjid, Mosque"		
+2438884	8970559	"Hatsar-Tiya Central Jame Mosque, Mosque"		
+2438912	8982016	"Jamuna Railway Mosque, Mosque"		
+2438920	8982004	ইব্রাহিমাবাদ রেল স্টেশন জামে মসজিদ		
+2438939	8972491	"Baitur Mamur jame Mosjid, Mosque"		
+2438951	8968282	"Varanga Jame Mosque, Mosque"		
+2438960	8942816	"Kumar Gail Jani Single polapan, Mosque"		
+2438961	8981366	Jamuna Resort Jame Masque		
+2438983	8944635	"Pukurpar jame moshjid, Mosque"		
+2439030	8940275	"Vayat Dokkhin para shahi jame mosjid, Mosque"		
+2439040	8946143	"Badekusha West Para Baitur Rahman Jame Masjid, Mosque"		
+2439044	8981192	Jamuna Setu Mosque		
+2439108	8946960	"Vengry Poschim Para Mosque, Mosque"		
+2439113	8999869	South Betdoba Jame Masjid		
+2439123	8970946	"Dukhiabari Central Mosque, Mosque"		
+2439142	8968838	"Vuiapara Al-Falah Mosque, Mosque"		
+2439147	8970629	"Degreer-Chor Graveyard Jame Mosque, Mosque"		
+2439220	8945417	Bhattamajhuria Poschim Para Jame Mosque		
+2439259	8991977	"Tarabari Jame Masjid, Mosque"		
+2439264	8969152	"Porabari Cemetery Mosque, Mosque"		
+2439371	8968975	"Shadanandapur koddar moor Masjidul hujairi, Mosque"		
+2439435	8948765	"Al Mubarak Mosque, Mosque"		
+2439491	8965099	"Kashiahata Puraton Mosjid, Mosque"		
+2439518	8999414	Hamidpur Bus Stand Jame Masjid		
+2439555	8973316	সায়দাবাদ রেলওয়ে স্টেশন জামে মসজিদ		Sirajganj
+2439565	8991575	Nagar Bari Naya Para Jame Masjid		
+2439588	8967218	"Hazibari jame mosjib, Mosque"		
+2439588	8969168	Miyabari Jame Masjid		
+2439630	8967069	"New Market Waktia Mosque, Mosque"		
+2439635	8965940	"Balukol center Mosque, Mosque"		
+2439641	8965408	"Balukol Eidgah Ground, Mosque"		
+2439644	8964642	"Daraipur jam a Mosque, Mosque"		
+2439666	8970341	"Mulibari Jame Masjid, Mosque"		
+2439689	8973744	"Jamuna West Jame Mosque, Mosque"		
+2439705	8969045	Sadanandpur Railway Station Mosque		
+2439787	8981072	"Cantt Mosque, Mosque"		
+2439824	8966809	"Balukol Notun Para Central Mosque, Mosque"		
+2439864	8967472	"Jhawoil Beltola Mosque, Mosque"		
+2439947	8967235	"Chhota Kabilpur Jame Masjid, Mosque"		
+2439951	8965997	"Balukol Uttar Para Jame Masjid, Mosque"		
+2439955	8969026	Kodda Krishnapur Central Jame Masjid		
+2439984	8969283	"Sadanandpur Central Jame Mosque, Mosque"		
+2440078	8967677	Jhawoil Madhyapara Kendrio Jame Mosque		
+2440088	8972437	East Mohonpur Central Mosque		
+2440139	8948848	"Naimuri Uttarpara Jame Mosque, Mosque"		
+2440157	8903093	"Export Import Bank of Bangladesh LTD, Rajshahi - Dhaka Hwy, Natore"		
+2440159	8963645	"Khamar Bordhul Uttor para jame Moshjid, Mosque"		
+2440167	8903101	Dattapara Jame Masjid দত্তপাড়া জামে মসজিদ		
+2440204	8998853	Salenka North Mosque		
+2440287	8948354	"Naimuri Madhubara Jame Musjid, Mosque"		
+2440296	8967625	"Jhawail Uttarpara Jame Masjid, Mosque"		
+2440357	8903040	"Bscic Jame Mosque, Rajshahi - Dhaka Hwy, Natore"		
+2440460	8999020	"Athardana Doctor Bari Jame Masjid, Mosque"		
+2440495	8900173	"Ramaigachi Purvapara Mosque, Natore City Bypass, Natore"		
+2440578	8923438	জ্ঞানদানগর জামে মসজিদ		জ্ঞানদানগর، গুরুদাসপুর
+2440583	8900001	"Natore Textile Institute- Central Mosque, Natore City Bypass, Natore"		
+2440609	8981746	"Talim Islam Darbar Sharif, Mosque"		
+2440614	8990817	Narandia Jame Masjid		
+2440638	8991114	"Narandia Bus Stand Jame Masjid, Mosque"		
+2440659	8962817	"Swalpamahmudpur Central Jame Masjid, Mosque"		
+2440707	8900398	"Ramaigachi Mosjid, Natore City Bypass, Natore"		
+2440775	8951700	"Ramchar Jame Masjid, Mosque"		
+2440789	8951060	"Bada Gonja Central Jame Masjid, Mosque"		
+2440793	8923515	যোগেন্দ্রনগর মধ্যপাড়া জামে মসজিদ		
+2440806	8998800	Bade Parsi Pubpara Jame Masjid		
+2440807	8981649	"Palsia East Para Jame Masjid, Mosque"		
+2440881	8963960	"Konabari Central Jame Masjid, Mosque"		
+2440926	8900901	"Baitur Rohman Jame Masjid, Rajshahi - Dhaka Hwy, Natore"		
+2440956	8999360	Atharodana Mia Para Jame Masjid		
+2441026	8900780	Baitun Noor Jame Masjid		
+2441081	8963031	"Simanto Bazar Jame Masjid, Mosque"		
+2441092	8900884	"PDB Jame Mosjid, Natore City Bypass, Rajshahi - Dhaka Hwy, Natore"		
+2441116	8990465	"Adabari Jame Masjid, Mosque"		
+2441180	8950798	"Baitun Noor Jame Masjid, Mosque"		
+2441251	8998857	"Mosque near shek shimul, Mosque"		
+2441264	8952731	"Kandi para mosjid, Mosque"		
+2441335	8953312	"RAB Office Mosque, Sirajganj Road, Mosque"		
+2441342	8951243	"Qutub Char Jame Masjid, Mosque"		
+2441377	8960394	"Jangaliyagati Jame Masjid, Mosque"		
+2441436	8965194	"Paikosha Bazar Masjid, Mosque"		
+2441446	8990468	Singuria School Para Jame Masjid		
+2441481	8982428	"03 No. Rehabilitation Jame Masjid, Mosque"		
+2441485	8952157	"Hazipara Jame Masjid, Mosque"		
+2441560	8981880	No. 1 Rehabilitation Central Jame Masjid		
+2441617	8965635	"Paikosha Baro Masjid, Mosque"		
+2441844	8999130	Kadamtali Bazar Jamee Mosjid		
+2441938	8989359	"Darus Salam Zame Mosjid, Mosque"		
+2441939	8981905	"Lengra Bazaar Jame Masjid, Mosque"		
+2441961	8900142	"জেলা মডেল মসজিদ, নাটোর"		
+2441987	8998825	Parshi Majar Masjid		
+2442070	8955429	"Radhanagar Purbapara Old Jame Masjid, Mosque"		
+2442073	8960332	"Baniagati Paschim Para Baitun Noor Jame Masjid, Mosque"		
+2442084	8981964	"Authentic Para Jame Masjid, Mosque"		
+2442163	8900169	Judge Court Mosque		
+2442170	8959499	"Jhakri Jame Masjid, Mosque"		
+2442172	8957326	Pachlia Bazar Jame Mosjid		
+2442294	8982031	"Patitapara Sonullah Mandal Jame Masjid, Mosque"		
+2442306	8989157	Singhuria baetun noor jam a mosjid		
+2442344	8960751	"Sengati And Baniyagati Mosque, Mosque"		
+2442346	8900358	"Noor Masjid & Madrasha, Mohonpur Rd, Natore"		
+2442379	8982589	"Matikata Jame Masjid, Mosque"		
+2442448	8958954	Fulzor Degree College Jame Mosjid		
+2442500	8959804	Nalka Kendriya Jame Masjid		
+2442516	8960238	"Nalka Senganti Jame Masjid, Mosque"		
+2442642	8900436	"Mohonpur Jame Masjid, Rajshahi - Bogra Hwy, Natore"		
+2442713	8958394	"Horgati jame mosjid, Mosque"		
+2442739	8998809	Nojunbag Mogolpara Bus-stand Mosque		
+2442749	8955683	"Hasanpur Jame Mosjid, Mosque"		
+2442769	8959767	"Nalka Uttarpara Mosque, Mosque"		
+2442786	8900294	"Natore Sadar Upazila Parishad Jam-E Masjid, Rajshahi - Bogra Hwy, Natore"		
+2442797	8998521	Mughal Para Miyabari Jame Masjid		
+2442834	8982059	"Patitapara Baitul Aman Jame Masjid, Mosque"		
+2442870	8988895	"Singuria Jame Masjid, Mosque"		
+2442969	8999114	Najunbhag Purwapara Jame Masjid		
+2442978	8960187	"Kutirchar Paschim Para Cemetery Jame Mosque, Mosque"		
+2443118	8961318	"Noyapara Jame Mosque, Mosque"		
+2443134	8998792	Najunbhag Madhya Para Jame Masjid		
+2443197	8954742	"Hatikumrul Jaame Masjid, Mosque"		
+2443225	8982343	"Konabari Jame Masjid, Mosque"		
+2443280	8983081	"Ruhuli Charpara Jannatul Mawa Jame Masjid, Mosque"		
+2443308	8954603	"Highway Namaj Khana, Mosque"		
+2443385	8960618	"Kutirchar Puraton Jame Masjid, Mosque"		
+2443412	8906300			
+2443438	8900812	Vatodara Mosque		
+2443561	8961087	"Baitul Haque Jame Masjid, Mosque"		
+2443681	8900982	"MK College Jame Masjid, Rajshahi - Bogra Hwy, Natore"		
+2443690	8954174	"Dattakusha Kamarpara Jame Masjid, Mosque"		
+2443697	8901917	"Chota Harishpur Jame Masjid, Bogra - Natore Hwy, Natore"		
+2443787	8998647	"Brakshan Rule Eidgah Ground, Mosque"		
+2443794	8961945	"Sikh Para Jame Masjid, Mosque"		
+2443827	8982795	"Ruhuli Paschim Para Jame Masjid, Mosque"		
+2443888	8961545	"Bazar Bhadraghat Madrasa Masjid, Mosque"		
+2444003	8982129	"Valkutia Dakshin Para Jame Masjid, Mosque"		
+2444058	8954001	Uttorpara New Madrasa Adjacent Mosque		
+2444065	8901251	Dighapatia Central Jame Mosque		
+2444087	8901814	"Dighapatia PN High School Masjid, PN High School, Dighapatia, Natore"		
+2444169	8902669	"East Haguria South Para Jame Masjid, Bogra - Natore Hwy, Natore"		
+2444181	8954229	"Dattakusha Uttarpara Jame Masjid, Mosque"		
+2444248	8903417	Nowpara Jame Mosque		
+2444422	8988802	"Sialkol Jame Masjid, Mosque"		
+2444539	8982715	"Hupapara Central Jame Masjid, Mosque"		
+2444610	8982320	"Khanurbari Bepari Para Jame Masjid, Mosque"		
+2444718	8904451	Bayatuna Nur Jama Masjid বায়তুন নূর জামে মাসজিদ		
+2444955	8969760			
+2444994	8998146	"Dhopajni Jame Masjid, Mosque"		
+2445081	8987954	"Bharai Charpara Jama Masjid, Mosque"		
+2445101	8969741	Central Bus Terminal Mosque		
+2445118	8969870			
+2445151	8969985			
+2445159	8997908	"Kalidashpara Jame Masjid, Mosque"		
+2445179	8982931	"T Road Jame Masjid, Mosque"		
+2445230	8968067	Youth Development Mosque		dearbodonath، Sirajganj
+2445290	8969894			
+2445300	8954342	"Dadpur Mahatpara Jame Masjid, Mosque"		
+2445407	8987739	"Mosjidul Ferdous, Mosque"		
+2445423	8998379	Shorthorn Jame Masjid		
+2445425	8924544	কাউয়াটিকড়ি ঈদ্গাহ		
+2445502	8905264	"Baruhat central Jame Masjid, Bogra - Natore Hwy, Nowpare, Natore"		
+2445602	8983035	"Kukadair Jame Masjid, Mosque"		
+2445684	8987474	"Upazila Masjid, Upazila Masjid, Mosque"		
+2445726	8983865	"Baitul Aman Jame Masjid, Mosque"		
+2445744	8970644	Sirajganj Central Jame Mosque		S. S. Raod (Monohari Pattry، Sirajganj
+2445757	8954426	"Dadpur Mahatpara, Rayerpara Cemetery, Mosque"		
+2445820	8984206	"Bagbari Bus Stand Jame Masjid, Mosque"		
+2445839	8984738	"Bagbari Mosque, Mosque"		
+2445841	8987460	"Bhuapur Bus Stand Masjid, Mosque"		
+2445850	8998430	"Enayetbari Jame Masjid, Mosque"		
+2445940	8954098	"Dadpur Rayerpara Jame Masjid, Mosque"		
+2445943	8985840	"Chhabbisha Madrasah Mosque, Mosque"		
+2445993	8905382	"Khajurtala Jame Masjid, Bogra - Natore Hwy, Natore"		
+2446003	8971317	Hasna Bagh Jame Masjid		Sirajganj
+2446135	8987157	"Ibrahim Khan College Mosque, Mosque"		
+2446153	8970047	সিরাজগঞ্জ মডেল মসজিদ		
+2446175	8926755	সরিষাবাড়ি জামে মসজিদ		
+2446220	8923829	Berabary Jame Mosjid		
+2446293	8987432	"Hospital Mosque, Mosque"		
+2446328	8926787	সরিষাবাড়ি ঈদগাহ মাঠ		
+2446329	8997925	"Gungram Jame Masjid, Mosque"		
+2446435	8926562	গারাবাড়ি পশ্চিমপাড়া জামে মসজিদ		
+2446482	8926807	গারাবাড়ি পুর্ব পারা জামে মসজিদ		
+2446485	8970425	Janpur Shahi jame mosque		
+2446510	8926725	গারাবাড়ী ঈদগাহ মাঠ		Garabari Road، Singra
+2446630	8953945	"Ghurka Purba Para Jame Masjid, Mosque"		
+2446644	8987225	Fakir Para Central Jame Masjid		
+2446688	8987666	East Bhuapur Jame Masjid		
+2446737	8928902	পূর্ব পাড়া মসজিদ		বারুহাস
+2446783	8928590	জমিদারবাড়ি মসজিদ		Tarash
+2446793	8987431	"Pourasava Jame Masjid, Mosque"		
+2446828	8964482			6700
+2446877	8928765	"বারুহাস বাজার,জামে মসজিদ"		বারুহাস
+2446881	8929038	বারুহাস ঈদগাহ মাঠ		
+2446997	8953186	"Ghurka Bazar Central Jame Masjid, Mosque"		
+2447077	8997343	"Jamee Mosque, Mosque"		
+2447118	8952665	"Ghurka Notunpara Baitun Noor Jame Masjid, Mosque"		
+2447130	8953263	"Al-Aqsa Jame Masjid, Mosque"		
+2447210	8928323	বারুহাস মেলাপাড়া মসজিদ		"তাড়াশ, সিরাজগঞ্জ"
+2447217	8926558	খোলাবাড়িয়া জামে মসজিদ		
+2447373	8907696	"Agpara Shercol School Para Jame Masjid, Singra, Natore"		
+2447540	8997140	"Ghatail Dokkhinpara Jame Mosjid, Mosque"		
+2447636	8997416	"Upazila Mosque, Mosque"		
+2447842	8921163	তিশিখালি মাজার		
+2447928	8909286	"Panchbaria Jame Masjid, Singra, Natore"		
+2447932	8951718	"Royhati Diyarpara Central Mosque, Mosque"		
+2447960	8996940	Ghatail Bazar Jama Masjid		
+2448148	8951843	Baitun Nur Jame Mosque (Diarpara)		
+2448373	8950747	"Babul Akter Jame Mosque Langolmora North para, Mosque"		
+2448395	8997306	"Thana, Ghatail Thana Mosque"		
+2448429	8951438	"Bhuyagaanti Kalikapur Central Jame Masjid, Mosque"		
+2448541	8997390	"Ghatail Madrasa, Mosque"		
+2448620	8974454			Boro Koyra road
+2448641	8997254	"Uttara Abashik Alaka Jama Masjid, Mosque"		
+2448731	8973353	Madrasa		Kawakhola
+2448767	8909791	"Baitul Hamad Jame Masjid, Srirampur, Singra, Natore"		
+2448839	8951081	"Sthansingapur Central Mosque, Mosque"		
+2449069	8973518	Dogasi Mosque		Sirajganj
+2449264	8950191	"Shayamnai Masjid, Mosque"		
+2449272	8951026	"Bhuiyagati Old Bazaar Jame Mosque, Mosque"		
+2449325	8950536	"Jame Masjid, Mosque"		
+2449451	8997787	Barobari Jame Mosjid		
+2449462	8950761	Bhuiyagati Central Mosque		
+2449632	8997417	Mollah bari Jamemosque		
+2449878	8997277	"Telangana Jama Masjid, Mosque"		
+2449879	8999552			
+2449940	8914427	Singra Upazila Model Mosque & Islamic Cultural Centre		
+2450018	8914211	Bus-stand Jame Mosjid বাসস্ট্যান্ডের জামে মসজিদ		
+2450074	8913994	"Godaunpara Masjid, Singra, Natore"		
+2450144	8912833	"Ningoin Vatopara Jame Mosque, Rajshahi - Bogra Hwy, Singra, Natore"		
+2450159	8914750	Balua Basua Central Mosque		Singra
+2450166	8914753	"Balua Basua Central Mosque, Rajshahi - Bogra Hwy, Singra, Natore"		
+2450267	8914859	মসজিদে আত তাকওযা		
+2450285	8914861	"At-Takoya mosque, Bogra Highway. Baluza Basuza, Nator"		
+2450356	8914435	মাদ্রাসা মোড় মসজিদ		
+2450460	8914460	উপজেলা কেন্দ্রীয় জামে মসজিদ		
+2450507	8997672	"Cantonment Mor Masjid, Mosque"		
+2450922	8914529	"Singra Damdama Al Jamiyatul Mosjid, Singra, Natore"		
+2451058	8950268	Paschim Lakshmikola Purbopara Jame Masjid		
+2451078	8950731	"Lakshmi Bishnuprasad Shahi Jame Mosjid, Mosque"		
+2451086	8951373	"Sarai Hajipur Shahi Jame Masjid, Mosque"		
+2451377	8997811	Porabari Bus Stop Jame Masjid		
+2451556	8945885	Protap dighi Jame Masjid		Raiganj، Sirajganj
+2451830	8951195	"Dathia Digar Madhyapara Shahi Jame Mosque, Mosque"		
+2451983	8975052			singgabil
+2451994	8998419	"HAJIPUR MOSQUE, Mosque"		
+2452179	8951576	Tabaripara Jame Masjid		
+2452296	8974773			katinga
+2452464	8952386	"Berabazua Masjid, Mosque"		
+2452598	8920854	ইটালি বাজার জামে মসজিদ		Singra
+2452741	8949309	"Rudrapur Shahi Jame Masjid, Mosque"		
+2452804	8929203	মুশিগাড়ি-কুস্তা জামে মসজিদ		Mushigari road، সিংড়া
+2453198	8951155	Sholo Mile Masjid		
+2453199	8998216	Pakutia kachari bari jame moshjid		
+2453511	8920388	Pakuria		
+2453739	8974796			shingabil
+2453884	8917841	"Chowgram pukur para jame mosjid, Rajshahi - Bogra Hwy, Natore"		
+2453898	8917981	"Gonner Chok Para Jame Mosjide, Rajshahi - Bogra Hwy, Natore"		
+2454010	8950669	"Kodla Digar Darul Hefz Madrasa Mosque, Mosque"		
+2454118	8918484	Boro Chowgram Bus stop Jame Masjid		
+2454196	8998047	"MP Bari Jame Masjid, Mosque"		
+2454338	8999006	"Chakpara Baitun Noor Jame Mosque, Mosque"		
+2454652	8998737	"Chakpara Mathalbari Jame Masjid, Mosque"		
+2454722	8950569	"Chandaikona Shorkarpara Jame Masque, Mosque"		
+2454846	8948453	"Sarutia Dakshin Para Jame Mosque, Mosque"		
+2454864	8950654	Chandaikona Moddho Para Puraton Shahi Jame Masjid		
+2454924	8982891			
+2454952	8949400	"Chalksatra Mosque, Mosque"		
+2455390	8950444	"Chandaikona Central Shahi Jame Masjid, Mosque"		
+2455397	8919026	"Terobariya jame mosjid, Rajshahi - Bogra Hwy, Natore"		
+2455428	8998984	Baitun Noor Jame Masjid		
+2455446	8949897	"Simabari Dakshinpara Jame Masjid, Mosque"		
+2455502	8919616	"Jamtoli Hat Jame Masjid, Bogra - Natore Hwy, Natore"		
+2455525	8950150	College Masjid কলেজ মসজিদ		
+2455789	8950012	Bus Stand Masjid বাস স্ট্যান্ড মসজিদ		
+2455789	8950013	"Bus Stand Masjid, Mosque"		
+2455826	8999687	Ratanbarish sarkarbari jame mosjid		
+2455839	8928626	বামিহাল দশোপাড়া জামে মসজিদ		বিয়াশ-বরগ্রাম-বামিহাল রোড، "সিংড়া, নাটোর, বাংলাদেশ"
+2455927	8931760			
+2455967	8950215	"Chandaikona Bogra Bazar Jame Masjid, Mosque"		
+2456059	8992767	Kazibari Jame Mosque		Gopalpur Road، Gopalpur
+2456091	8947486	Baraidah Purb Para Jame Masjid		
+2456162	8949402	"Rarora Central Jame Masjid, Mosque"		
+2456203	8992832	Gopalpur Tahna Jame Mosque		
+2456255	8992618			
+2456322	8949828	"Raroa Betgari Sheikhpara Al-Quba Jame Masjid, Mosque"		
+2456436	8948173	"Dhankundi Madhyapara Shahi Jame Masjid, Mosque"		
+2456466	8948509	"Dhonkundi Jomider Bari Jame Masjid, Mosque"		
+2456540	8992768			
+2456633	8988874	Nabagram South Jame Mosque		Madarzani Road
+2456644	8949969	"Betgari Purbo Para Jame Masjid, Mosque"		
+2456818	8949061	"Betgari Ahle Hadith Jame Masjid, Mosque"		
+2456835	8947125	"Garoi Mondol Para Jame Masjid, Mosque"		
+2456887	8948417	Dhankundi Eidgah Mosque ফুড ভিলেজ মসজিদ		
+2456888	8948424	"Food Village Eidgah Jame Masjid, Mosque"		
+2457039	8946552	"Garoi Talukder Bari Mosque, Mosque"		
+2457058	8947620	"Dhankundi Shahi Jam-e-Masjid, Mosque"		
+2457330	8946931	"Garoi Bus-Stand Jama Mosque, Mosque"		
+2457528	8916623	Soair Jame Mosque		
+2457799	8945763	Nandteghari Baitush Salam Shahi Jame Mosque		
+2457849	8916490	Uttarpara Mosque		
+2457926	8946246	"South Ghoga Jame Mosque, Mosque"		
+2457985	8916660	Jhorpara Mosque		
+2458247	8945576	"Nizam Bogra Ahle Hadith Jame Masjid, Mosque"		
+2458442	8946162	"Ghoga Madh Para Jame Masjid, Mosque"		
+2458732	8946442	Kadim Hasra Mosque		
+2459151	8922236	"Mathurapur Jame Masjid, Rajshahi - Bogra Hwy, Natore"		
+2459246	8945859	"Italian Ebtedayee Madrasa Jame Masjid, Mosque"		
+2459431	8944534	"Shikhar Purbapara Jame Masjid, Mosque"		
+2459447	8991297	Chatila Jame Mosjid		
+2459472	8923629	KAYDALA JAME MOSQUE		
+2459503	8919618	পাইক প্রহরী মসজিদ		
+2459676	8923972	রণবাঘা মোমিনটলা জামে মসজিদ		
+2459724	8934628			
+2459767	8945253	"Chhonka Dakshin Para Shahi Jame Mosque, Mosque"		
+2459865	8987470	২০১ গম্বুজ মসজিদ		
+2459956	8944594	"Sonka College Road Jame Masjid, Mosque"		
+2459963	8944176	"Kazipur Para Jame Masjid, Mosque"		
+2460289	8944458	"Chonka High School Bazaar Jame Mosque, Mosque"		
+2460632	8944309	"Jamunapara Kajipur Masjid, Mosque"		
+2460803	8922217	"Mazar Mosque, Mosque"		
+2460815	8944758	"Baitun Noor Jame Mosque, Mosque"		
+2460878	8944975	"Chhonka Uor Para Jame Mosque, Mosque"		
+2461131	8944312	"Biril Mazar Jame Masjid, Mosque"		
+2461244	8924703	"Teghri Jame Masjid, Mosque"		
+2461340	8999488	"Golabari Madhyapara Baitul Mamur Jame Masjid, Mosque"		
+2461502	8923446	Isabpur Jame Masjid		
+2461512	8923448	"Isabpur Jame Masjid, Mosque"		
+2461546	8924651	"Teghri Eidgah Ground, Mosque"		
+2461577	8943201	"Rajapur West Para Jame Masjid, Mosque"		
+2461577	8999670	"Baitul Falah Jami Mosque, Mosque"		
+2462223	8999835	"Sangramshimul Jame Masjid, Mosque"		
+2462275	8943169	"Mirzapur Notun Para Jame Masjid, Mosque"		
+2462471	8944117	"Mirzapur Madhyapara Jame Masjid, Mosque"		
+2462550	8998859	"Munsi Bari Jame Mosjid, Mosque"		
+2462723	8923887	Abdullah Omarpur Qawmi Madrasa Mosque		
+2462964	8998531	"Gazibari Dakshin Para Jame Masjid, Mosque"		
+2463054	8933142	Tulasan Jame Mosjid		
+2463096	8943279	"Modonpur Poshchim Para Jame Mosjid, Mosque"		
+2463130	8997720	"Darirampur Jame Masjid, Mosque"		
+2463291	8943758	"Korotoa jame mosque, Mosque"		
+2463301	8943770	korotoa jame mosque		
+2463314	8943603	"Mirzapur Bus Stand Mosque, Mosque"		
+2463479	8923126	"Masjid Baji, Boulgram Dakshinpara Jame Masjid"		
+2463604	8937119	Panishara Jame Masjid		
+2463927	8943114	"Krishnapur Hajibari Jame mosjid, Mosquel"		
+2464064	8984247	Kabariabari Jame Mosjid		
+2464095	8943967	"Bhimjani Natun Para Jame Masjid, Mosque"		
+2464097	8923056	"Bajeapti Bailagram Akand Para Jame Masjid, Mosque"		
+2464194	8996555	"Samatkur Atapara Jame Masjid, Mosque"		
+2464338	8997106	"Bandbetal Jame Mosque, Narilya (Bandbetal), Mosque"		
+2464353	8903531			
+2464361	8943519	"Jamunapara Baitur Rahman Jame Masjid, Mosque"		
+2464446	8943027	"Baitur Rahman Jame Mosque, Mosque"		
+2464518	8923090	"Belgharia Central Eidgah Ground, Mosque"		
+2464575	8996661	"Samatkur Pathagaar Jame Masjid, Mosque"		
+2464588	8996953	"Samatkur Baitul Mamur Jame Mosque, Mosque"		
+2464604	8925577	Monsur Hossain Degree College Mosque		
+2464605	8925575	Nandigram College Mosque নন্দীগ্রাম কলেজে মসজিদ		
+2464671	8925436	"Masjid Maryam, Nandigram Bogra, Mosque"		
+2464680	8996493	"Samatkur Paschim Para Jame Masjid, Mosque"		
+2464721	8924646	Paschim Para Jame Masjid		
+2464730	8925136	Nandigram Central Model Mosque		
+2464731	8996685	"Eidgah Matha, Mosque"		
+2464739	8922839	"Belgharia Jame Masjid, Mosque"		
+2464786	8925283	"Nandigram Kachugari Noor Jame Masjid, Mosque"		
+2464841	8943499	"Baitul Noor Jame Masjid, Mosque"		
+2464902	8942628	"Andikumra Uttarpara Jame Mosjid, Mosque"		
+2465025	8924895	"Majhgram Old Registry Office Jame Masjid, Mosque"		
+2465125	8925908	"Koigari Mor Jama Masjid, Mosque"		
+2465266	8927503	"Singra Khalas Noor Jame Masjid, Mosque"		
+2465309	8987179	Ispinjerpur New Jame Mosjid		
+2465367	8942430	"Sherua Bottola Central jame Mosque, Mosque"		
+2465487	8942265	"Gorerbari Puran Masjid, Mosque"		
+2465503	8996382	"Doyarambari Jame Mosjid, Mosque"		
+2465518	8944876			
+2465600	8942024	"Hamsayapur Kalur Mosque, Mosque"		
+2465646	8996439	"Baitul Karim Jame Masjid, Mosque"		
+2465718	8942520	"Sherua Poshchim Para Mosque, Mosque"		
+2465719	8942688	"Sherua Dahapara Jame Mosque, Mosque"		
+2465727	8942527	Sherua Poshchim Para Mosque		
+2465785	8942145	"Hamsayapur Jame Mosque, Mosque"		
+2465838	8942785	Sherua Purbo Para al-kuba jame Mosque		
+2465876	8942482	"Sherua Uttorpara Mosque, Mosque"		
+2465915	8942356	"Tupi Jame Masjid, Mosque"		
+2465916	8941714	খেরুয়া মসজিদ		
+2465930	8996507	Hazrabari Madhyapara Jame Masjid		
+2465977	8941878	"Hazi Wasim Uddin Jame Mashjid, Mosque"		
+2466082	8942101	Hamsayapur Principal Mosque		
+2466108	8941983	মসজিদে বায়তুল আজিজ		
+2466112	8941931	"Masjid Baitul Aziz And Madrasa-e-Salafia, Mosque"		
+2466195	8942218	"Hamsayapur Hazi Road Jame Mosque, Mosque"		
+2466212	8942219	"Azim Mosjid, Mosque"		
+2466257	8942016	"Dhunat Mor Jame Mosque, Mosque"		
+2466265	8942031	Dhunot Mor Jame Masque ধুনট মোড় জামে মসজিদ		
+2466290	8941718	"Masjedul Arafah Jame Masjid, Mosque"		
+2466325	8996163	"Hazrabari, Koyapara Baitul Jannat Jame Mosjid, Mosque"		
+2466427	8941063	"Chokpota al - aksa Jame mosgid, Mosque"		
+2466439	8988651	Mushuddi Moulovi Para Masjid		
+2466485	8942777	"Sonarpara Jame Mosjid, Mosque"		
+2466520	8941824	Baitul Mamur Jame Masjid		
+2466568	8941537	"Upazila Health Complex Mosque, Mosque"		
+2466690	8942081	"Baaro-Duari Masjid, Mosque"		
+2466693	8941405	"Vanik Para Jame Masjid, Mosque"		
+2466699	8942769	"Ranobirbala Mosque, Mosque"		
+2466707	8942098	Hatkhola Jame Masjid		
+2466726	8993034	Kayra Jame Masjid		
+2466760	8926313	"Katham Eidgah Maidan, Mosque"		
+2466808	8996075	"Kayapara Baitul Aman Jame Musjid, Mosque"		
+2466847	8941514	"Sherpur Town colony Jame Masjid, Mosque"		
+2466887	8987052	Soya Bazar Masjid		
+2466892	8928256	"Teghori central mosjid, Mosque"		
+2466896	8995677	Khaspara Jame Mosque		
+2466901	8941684	Shahi Jame Masjid শাহী জামে মসজিদ		
+2467099	8941443	"Chowdhury Para Jame Mosjid, Mosque"		
+2467161	8941295	"Bagan Bari Jame Masjid, Mosque"		
+2467172	8941553	"Park Math ahalehadith kendrio jame masjid., Mosque"		
+2467274	8995384			
+2467309	8941460	Sherpur Upazila Jame Mosque		
+2467313	8989960			
+2467318	8941781	"DJ. High School Playground Mosque, Mosque"		
+2467330	8941475	Sherpur Upazila Jame Masjid শেরপুর উপজেলা জামে মসজিদ		
+2467330	8982920	Jamuna Fertilizer Factory Mosque		Tarakandi
+2467331	8993906	Takuria Jame Mosque		
+2467337	8941438	"Upazila Accounting Officers Office, Government office"		
+2467353	8926835	"Nizamatkuri New Jame Masjid, Mosque"		
+2467431	8935980			
+2467517	8941074	"Sherpur Degree College Mosque, Mosque"		
+2467537	8994139	Panchpatal Jame Mosjid		
+2467537	8995589	ধনবাড়ী নবাব শাহী জামে মসজিদ		
+2467562	8928450	Baitul Mamur Shahi Jame Masjid		
+2467574	8940898	"Sherpur College Eidgah, Mosque"		
+2467665	8940998	"Moulobi Bagan Baitun-Nur Jame Masjid, Mosque"		
+2467670	8982599			
+2467750	8941683	"Baitun Noor Jame Masjid, Purba Ghoshpara, Mosque"		
+2467782	8995150	"Bus-stand Jame Mosque, Mosque"		
+2467785	8995023	Pathati Jame Mosque		
+2467790	8941297	Ulipur Shahi Jame Mosque		
+2467868	8940846	"Ulipur Gorosthan Jame Mosque, Mosque"		
+2467893	8995418	"Dhanbari Markaz Mosque, Mosque"		
+2467930	8994853	Dhanbari Bazar Jame Masjid		
+2467935	8941309	"Madrasha Mosque, Mosque"		
+2468016	8929438	"Singjani Jame Masjid, Mosque"		
+2468086	8995273	"Al noor jame masjid, Mosque"		
+2468114	8941048	"Power Development Bord Mosque, Mosque"		
+2468119	8927975	"Bhatgram Purbapara Jame Masjid, Mosque"		
+2468128	8992441	Darul Quran Paiska Madrasa Masjid		
+2468209	8995446	Baitul Aman Jame Masjid		
+2468276	8940999	"Upazila Model Mosque And Islamic Cultural Center, Mosque"		
+2468284	8954115	"Upazila Model Mosque and Islamic Cultural Centre, Dhunat"		ধুনট
+2468370	8995020	"Saguna Al-Aqsa Jame Masjid, Mosque"		
+2468575	8941148	"Baitul Mamur Jame Masjid Mohipur Baraipara, Mosque"		
+2468576	8940536	"Mahipur Notun Para Jame Masjid, Mosque"		
+2468628	8930551	"Khengsar Jame Masjid, Mosque"		
+2468680	8995623	"Singata Jame Masjid, Mosque"		
+2468749	8982689	Tarakandi Eidgah Mosque		
+2468789	8940850	"Mohipur Jame Masjid, Mosque"		
+2468828	8918285			
+2468858	8995156	"Pathanbari Jame Masjid, Mosque"		
+2469114	8940555	"Mohipur Jamtola Jame Masjid, Mosque"		
+2469140	8940794	"Mohipur Buritola Jame Masjid, Mosque"		
+2469211	8982844	Tarakandi Uttar Para Mosque		
+2469297	8989640	Kendua Gangpar Jame Masjid		
+2469464	8983126	Paschim Para Mosque		
+2469797	8990330	Hatibanda Jabale Noor Jame Masjid		
+2469813	8994850	"Rupshanti Madhyapara Jame Masjid, Mosque"		
+2469918	8943792			
+2469920	8939892	"Garidah Madrasah Para Jame Mosque, Mosque"		
+2469972	8940086	Garidoho Mosque		
+2470076	8929755	"Kachahar Jame Masjid, Mosque"		
+2470105	8994637	"Masterbari Jame Moshjid, Mosque"		
+2470277	8988850	Bash Niogi Pukurpar Jame Masjid		
+2470295	8939995	"Garidah Rahman Nagar Baitunnur Jame Masjid, Mosque"		
+2470392	8985283	Majalia Jame Mosjid		
+2470589	8907567	Majhipara Oyaktiya Masjid		
+2470595	8938792	"Jamunna Bhadrapara Old Jame Masjid, Mosque"		
+2470727	8939578	Doshmile Jame Mosque দশমাইল জামে মসজিদ		
+2470729	8939646	"Ahle Hadith Jame Masjid, Mosque"		
+2470750	8940619	"Baitul Hamd Jame Masjid, Mosque"		
+2470769	8939553	Eidgah		
+2470781	8931784	"Khadash, Alubari Darus Salam Jame Masjid, Mosque"		
+2470801	8994792	"Nalya Market Jama Masjid, Mosque"		
+2470829	8907748	Khondokarpara Jame Masjid		
+2470860	8938026	"Jamunna Gobindpur Jame Masjid, Mosque"		
+2470995	8981707	Boira Bazar Jame Mosjid		
+2471251	8938863	"Jamunna Bogra Para Jame Mosque, Mosque"		
+2471286	8900678	কচুয়া জামে মসজিদ		
+2471438	8939453	"Jamalpur Dokkhin Para Mosque, Mosque"		
+2471883	8994486	"Pathalia Bus Stand, Mosque"		
+2471957	8939627	Jamalpur Masjid		
+2472073	8937435	"Baroanjul Central Jame Masjid, Mosque"		
+2472179	8932153	"Shalikha Okteya Mosque, Mosque"		
+2472258	8931752	"Masjid Al Amin, Mosque"		
+2472307	8938754	"Bamunia Eid-gha, Mosque"		
+2472309	8938672	"Bamunia Jame Masjid, Mosque"		
+2472318	8937494	"BaroAnjul Bazar Jame Mosjid, Mosque"		
+2472340	8931942	"Shalikha Jama Masjid, Mosque"		
+2472373	8994547	"Pathalia Uttarpara Baitul Aman Jame Masjid, Mosque"		
+2472502	8939654	Noymile Center Mosque		
+2472506	8928363	"Atail Jame Masjid, Mosque"		
+2472510	8930440	Agra West Para Baitul Noor Jame Masjid		
+2472526	8939535	"Hifzul Quran Qawmi Madrasa and Orphanage Mosque, Mosque"		
+2472543	8935098	Darigacha Dokkhin Para Jame Mosjid		Bogura
+2472593	8930582			
+2472652	8932039	"Gohail Jame Masjid, Mosque"		
+2472695	8939702	"Bamunia Baitun Noor Jame Masjid, Mosque"		
+2472704	8939714	বামুনিয়া বাইতুন নূর জামে মসজিদ		
+2472720	8931598	"Sordar Para Jame Mosjid, Mosque"		
+2472729	8928485	"Atail (Intermediate) Jame Masjid, Mosque"		
+2472749	8994125	"Jamtoli Bazar Jame Mosque, Mosque"		
+2472765	8932693	"Al Masjide Aqsa, Mosque"		
+2472775	8930554	"Agra jame mashjid, Mosque"		
+2472822	8933355	"Kajolgouri Baitul Mamur Mosque, Mosque"		
+2472825	8994071	"Jamtoly fokirbari Jame mosque, Mosque"		
+2472953	8993365	Baniyajan Jangalia Jahar Mandal Bari Jame Masjid		
+2473046	8929095	Taroil akondopara And fokirpara baitunnur jame masjid		
+2473205	8913283	Dighirpar jame Mosques		
+2473362	8933384	"Horingary Jame Moszid, Mosque"		
+2473372	8928782	"Taroil Baitul Noor Jame Masjid, Mosque"		
+2473539	8983462	Sainchirpar Jame Masjid		
+2473588	8987115	Charhatbari Purbopara Jame Mosjid		
+2473613	8933577	"Titakshur Dakshin Para Jame Masjid (Minhaj), Mosque"		
+2473634	8993458	Baniajan Bus Stand Jame Masjid		
+2473693	8932955	"Tengamagur Mosjid, Mosque"		
+2473789	8932039	"Latagari Parchim Para Jame Mosjid, Mosque"		
+2473835	8939576	"Katabaria Dakkhin Para Jame Mosque, Mosque"		
+2474033	8939195	"Kairagari (Math Para), Mosque"		
+2474046	8933747	"Titkhur Jame Mosjid, Mosque"		
+2474094	8939882	Dakshin Aria Bazar Jame Masjid দক্ষিণ আড়িয়া বাজার জামে মসজিদ		Bogra
+2474132	8939630	"Katabaria Moddho Para Jame Mosque, Mosque"		
+2474357	8939672	"Baitul Aman Jame Mosjid (Katabaria), Mosque"		
+2474449	8939823	"Rahimabad Rahmania Jame Masjid, Mosque"		
+2474522	8939430	"Katabaria Uor Para Ahle Hadis Jame Masjid, Mosque"		
+2474541	8938632	"Takurgari Jame Mosque, Mosque"		
+2474577	8939970	"Rohimabad Moddhopara Hafejia Madrasa Masjid, Mosque"		
+2474583	8993397	"Baldiata Islamia Model Madrasa, Mosque"		
+2474607	8940085	"Rahimabad Eidgah Ground, Mosque"		
+2474633	8938363	"Tekurgari notun para jame mosjid, Mosque"		
+2474837	8940004	"Riyazul Jannat Jame Masjid (C-Block), Mosque"		
+2474908	8993161	"Munshi Bari Ahle Hadis Jame Masjid, Mosque"		
+2475006	8939766	"Rahimabad Shalukgari, Mosque"		
+2475029	8939754	শালুকগাড়ি জামে মসজিদ		Bogra
+2475081	8939764	"Baitun Noor Jame Masjid, Mosque"		
+2475231	8934550	"Umardighi Ahle Hadith Jame Masjid, Mosque"		
+2475242	8933702	"AGMAJHI JAME MOSQUE, Mosque"		
+2475291	8983757	Upazila Parishad Mosque		
+2475296	8933070	Banbheti Dakshin Para Jame Masjid		
+2475393	8983244	BJMC Jame Masjid		
+2475433	8939878	"B-Block Masjid, Mosque"		
+2475493	8993343	"Natherpara Jame Masjid, Mosque"		
+2475528	8933808	"Banbhiti Mosque, Mosque"		
+2475539	8939631	Board Masjid		
+2475714	8940080	"Aria Bazar Mosque, Mosque"		
+2475756	8939615	Bazar Mosque বাজার মসজিদ		
+2475832	8934950	"Kharna Nadur Pukur Chakpara Baitul Noor Jame Masjid, Mosque"		
+2475952	8939690	"Rahimabad Central Jame Mosque, Mosque"		
+2475959	8939465	College Masjid		
+2476004	8933709	"Bonveti Uttor Para Jamey Moshjid, Mosque"		
+2476229	8937652	"Domon Pukur Madhya Para Jame Masjid, Mosque"		
+2476311	8937198	"Domon Pukur Dewan Para, Baitul Jannat Jame Masjid"		
+2476322	8992576	"Munsi Bari Jame Masjid, Mosque"		
+2476365	8934201	"Chondibor baitul Mamur Jame Mashjid, Mosque"		
+2476368	8992506	MD Bipul Mosque		
+2476563	8939694	Majhira Dokhin Para Jame Mosque		
+2476710	8939178	"Garrisson Mosque 2, Mosque"		
+2476782	8984028	Sarishabari Town Jame Mosjid		
+2476785	8938658	"JNA Mosque, Mosque"		
+2476816	8984257	Sharishabari Old Jame Masjid		
+2476864	8992573	"Digpaith Darul Uloom Islamia Madrasa and Hefzkhana, Mosque"		
+2476937	8992542	Digpaith Ahlul Hadith Central Jame Masjid		
+2476992	8934796	"Birgram Bus Stand Jame Mosque, Mosque"		
+2477059	8936714	"Kharna Bazar Mosque, Mosque"		
+2477154	8984509	Al Modina Jame Mosjid		
+2477156	8934472	"Birgram Dakshin Para Jame Mosque, Mosque"		
+2477173	8935939	"Kharna Sarkarpara jame Mosjid, Mosque"		
+2477205	8933369	Jagannathpur Dakshin Para Jame Mosque		
+2477206	8938768	"Mandalpara and Contractors Para Jame Masjid, Mosque"		
+2477250	8939671	"Md.rokibul islam Shajahanpur Bogura, Mosque"		
+2477327	8933148	Jagannathpur Paschimpara Jame Mosque		
+2477535	8939510	"Baitur Rahman Jame Masjid, Mosque"		
+2477578	8938796	"Sajapur Darikamari para jame Morshid, Mosque"		
+2477679	8934748	"Birgram Uttar Para Jame Mosque, Mosque"		
+2477785	8993102	"Horidrata Jame Mosjid, Mosque"		
+2477902	8935361	Chakvali Jame Mosque		
+2477931	8937628	"Sajapur Paschimpara Jame Masjid, Mosque"		
+2477994	8939314	"Upazila Model Mosque And Islamic Cultural Center, Mosque"		
+2478379	8938200	"Sajapur Jaydar Para Jame Masjid, Mosque"		
+2478467	8993606	"Fakirpada Old Jame Masjid, Mosque"		
+2478646	8909727	Dhakkin Para The mosque		
+2478656	8950128			
+2478715	8939420	"Sajapur Sardar Para Jame Masjid, Mosque"		
+2478736	8993456	"Jamalpur Economic Zone Central Jame Masjid, Mosque"		
+2478952	8937167	"Chalkzora Jame Moshjid, Mosque"		
+2479017	8939502	"Sajapur Chakpara Jame Masjid, Mosque"		
+2479040	8938850			
+2479103	8950279			
+2479138	8937420	"Chalkjora Hazipara Jame Mashjid, Mosque"		
+2479268	8949999			
+2479313	8949475	টেংরাগাড়ি ঈদ গাঁ		
+2479324	8937020	Chakjora Madhyapara Jame Mosque		
+2479343	8934203	"Jora Eidgah Ground, Mosque"		
+2479355	8937790	"Chalkjora Purbopara Baytun Nur Jame Mosjid, Mosque"		
+2479371	8938635	Fultola Jame Masjid ফুলতলা জামে মসজিদ		Bogra
+2479378	8949803	Tollatola Poshcim Para Jame Mosque		তল্লাতলা হতে কালাইহাটা، Tollatola
+2479439	8950418			
+2479466	8935233	"Jora Dakshin Para Baitun Noor Jame Masjid, Mosque"		
+2479513	8935259	"Baitul Mamur Masjid, Mosque"		
+2479534	8911848	Kathola Jame Mashjid		
+2479585	8934035	"Jora Damar Para Jame Mosque, Mosque"		
+2479598	8935116	"Chakjora Purwapara Madina Mosque, Mosque"		
+2479730	8935772	"Ashekpur Central Eidgah Ground, Mosque"		
+2479814	8936300	"Baitul Hamd Jame Moshjid, Mosque"		
+2479817	8938503	"Betgari Dakshin Para Baitul Haque Jame Masjid, Mosque"		
+2479839	8938094	"Cane Baitul Aman Jame Masjid, Mosque"		
+2479854	8935011	"Jora Nazmul Kamil Masters Madrasa Jame Mosque, Mosque"		
+2480006	8935907	"Ashikpur Central Jame Mosque, Mosque"		
+2480026	8949268			
+2480061	8939041	Suzabad Notunpara Makka Mukarram Jame Masjid		
+2480105	8935111	"Jora mridha o akondo para modina jame mosjid, Mosque"		
+2480189	8938447	"Bagbari Uttar Para Jame Masjid, Mosque"		
+2480221	8915680	পরানপুর		
+2480240	8935826	"Ashekpur Uttarpara Madinatul Jame Masjid, Mosque"		
+2480272	8934582	"Jora Fakir Bari Jame Mosque, Mosque"		
+2480333	8993906	"Baitun Noor Jame Masjid, Mosque"		
+2480426	8938477	"Ark mosjid, Mosque"		
+2480441	8938395	"Betgari Old Jame Masjid, Mosque"		
+2480454	8938391	Betgari Puratan Jame Masjid		Bogra
+2480522	8993954	"Baitul Aman Masjid, Mosque"		
+2480586	8938332	Betgari Modina Jamea Mosque		Bogra
+2480626	8935460	"Monsheb Pur Jame Masjid, Mosque"		
+2480687	8934686	"Birahimpur Jame Mosque, Mosque"		
+2480808	8935266	"Baitus Salam Ahle Hadith Jame Mosque, Mosque"		
+2480824	8935600	Ranirhat Baitul Aman Jame Masjid রাণীরহাট বাইতুল আমান জামে মসজিদ		Bogra
+2480877	8935431	"Boyradighi New Para Baitun Noor Jame Masjid, Mosque"		
+2481196	8938205	"Baitul Hamd Shahi Jame Masjid, Mosque"		
+2481260	8935472	"Boyaradighi Central Baitul Mamur Jame Masjid, Mosque"		
+2481308	8938043	Department of Agricultural Extension Shah Sultan (R) Jame Masjid		
+2481354	8994373	"Shauniya Mosjid, Mosque"		
+2481495	8921593	আটাশি জামে মসজিদ		
+2481519	8900817			
+2481573	8937978	"TAndT Jame Masjid, Mosque"		
+2481665	8935612	"Suzabad Uor Para Old Jame Masjid, Mosque"		
+2481789	8936407	"Jahangirabad Cantonment Central Mosque, Mosque"		
+2481806	8936981	"Fuldighi Nursery para jamme Mosjid, Mosque"		
+2481812	8935364	"Darus Sunnah Siddiqia Rafiqia Madrasa Jame Masjid, Mosque"		
+2481817	8937450	"Gundogram Miah para Jame Masjid, Mosque"		
+2481827	8937918	"Mosque, Government Shah Sultan College, Mosque"		
+2481918	8935821	Rahmania Jamea Mosque		Bogra
+2481920	8993580	"Kamal Khan Mor Jame Masjid, Mosque"		
+2481942	8936061	"Cantonment Para, Mosque"		
+2481945	8903925	হযরত বাবা আদম (রহঃ) মাজার শরীফ		
+2481948	8903912	Adamdighi Jame Masjid আদমদিঘী জামে মসজিদ		
+2482047	8938245	"Baitul Hamd Jame Masjid- Latifpur Madhyapara, Mosque"		
+2482083	8903722	Gohat Jame Masjid গোহাট জামে মসজিদ		
+2482114	8935972	Shakpala Bus Stand Jame Masjid		
+2482124	8935655	"Shakpala Poschim Para Baitur Rohim Jame Masjid, Mosque"		
+2482144	8904009	Adamdighi Bus Stand Jame Masjid 5.0		
+2482147	8936964	ফুলদিঘী জামে মসজিদ		Bogra
+2482205	8936331	NACTER JAME MOSQUE		Bogra
+2482208	8938395	Latifpur Moddhopara Jame Mosjid		Bogra
+2482279	8937590	"Bogura Polytechnic Institute Jame Mosjid, Mosque"		
+2482285	8937586	Bogura Polytechnic Institute Jame Mosjid		
+2482295	8935847	"Baitul Mamur Jame Mosjid, Mosque"		
+2482298	8935844	Baitur Mamur Jamea Mosque		Bogra
+2482346	8936412	"Baitul Karim Jama Mosjid, Mosque"		
+2482436	8935897	সাকপালা দিঘীপার ঈদগাহ মাঠ		Bogra
+2482472	8935932	"Chakkanpara Shahi Jame Mojshit, Mosque"		
+2482505	8936908	মাটির মসজিদ		Bogura
+2482565	8937894	"Baitul Mamur Jame Masjid, Mosque"		
+2482588	8935624	Bidyut Samity Masjid বিদ্যুৎ সমিতি মসজিদ		Bogra
+2482660	8937618	"Jamil Madrasa Mosque, Mosque"		
+2482680	8935212	Medical College Central Masjid		
+2482683	8935391	"SZMC Hospital Central Jame Mosque, Mosque"		
+2482707	8993475	"Narayanpur Chaira Para Jame Masjid, Mosque"		
+2482736	8937578	"Chakfarid Baitun Noor Jame Masjid, Mosque"		
+2482741	8936504	"Koigari Jame Mosjid, Mosque"		
+2482745	8938031	"Latifpur Uttarpara Jame Masjid, Mosque"		
+2482769	8922323			
+2482785	8935180	"Boys Hostel Prayer Hall, Mosque"		
+2482807	8935928	"Uttor chock kanpara jame mosque, Mosque"		
+2482848	8936568	"Baitul Atiq Jama Masjid, Mosque"		
+2482876	8937789	"Makki Jame Masjid, Koloni, Mosque"		
+2482889	8937797	Makki Masjid		
+2482902	8938083	"Chaklokman Colony Jame Masjid, Mosque"		
+2482904	8938080	Chaklokman Colony Jame Masjid		Bogra
+2482907	8937858	"Niramay Pharmacy, Near By Makki Masjid"		
+2482924	8936751	"Baitun Nur Jame Mosque(Bottola Jame Mosjid), Mosque"		
+2482951	8937617	"Chak Farid Jame Mosque, Mosque"		
+2482973	8937817	"Colony Market Mosque, Mosque"		
+2483046	8936898	Baitul Ehsan Jame Mosque		
+2483117	8937812	"Baitun Najat Jame Mosque, Mosque"		
+2483135	8936029	Malgram Chaporpara Jam-e Mosque		
+2483161	8936452	"Baitut Taqwa Jame Masjid, Mosque"		
+2483195	8937588	"Popular Diagnostic Center mosque, Mosque"		
+2483234	8937000	"Shahi Jame Mosque, Mosque"		
+2483256	8936602			
+2483269	8935315	"Silimpur Paschimpara Jame Masjid, Mosque"		
+2483284	8935552	"Silimpur Dakshinpara Jame Masjid, Mosque"		
+2483288	8938221	Bangladesh Bank Staff Quarter Jame Masjid		
+2483301	8907498	Muroil bazar mashjid		
+2483332	8993898	"Shimultoly Jam-E Mosque, Mosque"		
+2483339	8937560	"Thonthonia Sufi Mashjid, Mosque"		
+2483364	8907775	Muroil Eidgah মুরইল ঈদগাহ		
+2483373	8937812	"Muhammadiya Jamia Sharif Mosque and Madrasah, Mosque"		
+2483387	8936755	"Baitul Atik Jame Mosjid, Mosque"		
+2483390	8936727	"Riazul Jannat Jame Masjid, Mosque"		
+2483398	8937622	"Sirazul Batpar Hospital, Hospital"		
+2483433	8937879	"Staff Quarter Jame Mosque, Mosque"		
+2483470	8935393	"Chilimpur Uttar Para Idgah, Mosque"		
+2483490	8935394	"Al-Aqsa Jame Masjid, Mosque"		
+2483543	8937466	"Baitul Amin Jame Masjid, Mosque"		
+2483563	8993561	"Titpalla Moddapara Jam-E mosque, Mosque"		
+2483579	8934672	"Baitul Mamur Jame Masjid, Mosque"		
+2483607	8935346	"ছিলিমপুর উত্তর পাড়া জামে মসজিদ, বগুড়া।"		
+2483651	8937817	"Lillah Jame Mosque, Mosque"		
+2483661	8934638	Baitul Mamur Jame Masjid বাইতুল মামুর জামে মসজিদ		Bogra
+2483671	8934876	Chota Belail Ahle Hadith Jama Masjid		
+2483693	8934491	"Belail Eidgah Field, Mosque"		
+2483698	8936791	"Baitul Mamur Jame Masjid, Mosque"		
+2483702	8936380			
+2483717	8934807	"Baitul Falah Jame Masjid, Mosque"		
+2483762	8936110			
+2483771	8937769	"Baitush Sharif Jame Masjid, Mosque"		
+2483924	8994008	"Titpalla Bus Stand Jam-E Mosque, Mosque"		
+2484001	8937385	"Kanosgari Jame Masjid, Mosque"		
+2484029	8914284	Khanpour torut para		
+2484115	8935470	"PDB Office Jame Mosque, Mosque"		
+2484144	8935879	"Baitul Hamd Jame Masjid, Mosque"		
+2484152	8934738	"Mohsen Ali Manson Jame Mosjid, Mosque"		
+2484227	8920821	মহিষবাথান বায়তুল আতিক জামে মসজিদ		
+2484272	8934761	Shahi Jame Masjid শাহী জামে মসজিদ		Bogra
+2484290	8936856	"Masjid-Ul-Aqsa, Mosque"		
+2484301	8937613	"Nur Jame Masjid, Mosque"		
+2484321	8937421	"Uttarbanga Specialized Hospital, Hospital"		
+2484322	8937327	"Masjid Baitullah And Islamic Center, Mosque"		
+2484327	8934888	"Old Bogra Mollah Para Jame Mosque, Mosque"		
+2484331	8935740	"Jamil Nagar Central Jame Mosjid, Mosque"		
+2484361	8935082	"Old Bogra Dakshinpara Jame Mosque, Mosque"		
+2484361	8937055	"Sutrapur Ahle Hadith Jame Mosque, Mosque"		
+2484363	8921088	মহিষবাথান উত্তরপাড়া জামে মসজিদ		
+2484407	8935588	Jane-Saba Jame Masjid		
+2484407	8935596	Jane Saba Housing Mosque		Bogra
+2484440	8937199	Satani Masjid	مسجد الشيطاني	Bogra
+2484450	8935347	"Baytur chhalah jame mosque, Mosque"		
+2484475	8936898			Bogra
+2484495	8935098	"Puran Bogura Jame Mosque, Mosque"		
+2484511	8937359	"Khandakarpara Jame Mosque, Mosque"		
+2484597	8934197	"Palsa Jorgaspara Baitun Noor Jame Mosque, Mosque"		
+2484597	8994111	"HaziBari Jame Mosque, Mosque"		
+2484599	8936480	Sheujgari Jame Masjid		Bogra
+2484622	8934943	"Baitul Aman / Jame Masjid, Mosque"		
+2484696	8936087	"Kamargari Jame Masjid, Mosque"		
+2484708	8937725	"Bogura Collectorate Jame Mosque, Mosque"		
+2484715	8920892	Dip Eidgah		
+2484724	8934729	"Bitul Mamur Mosjid (seq), Mosque"		
+2484730	8937220	"Baitul Bari Pouro Park Jame Masjid, Mosque"		
+2484737	8936679	"Seujgari Eidgah Ground, Mosque"		
+2484747	8936955	"Dakshin Chhatra Central Jame Masjid, Mosque"		
+2484754	8937301	"Bogura Zilla School Mosque, Mosque"		
+2484766	8937221	Park Masjid		Bogra
+2484767	8937904	Baytur Rahat Jame Mosque		
+2484793	8937645	"Khaza Para Jame Masjid, Mosque"		
+2484799	8936718	Bogura Railway Jame Mosque		
+2484870	8936209	"Baitul Hamd Jame Masjid, Mosque"		
+2484873	8937233	"Ohida Mohammadi jamea Mosjid, Mosque"		
+2484880	8937146	"Daruchalam Masjid, Mosque"		
+2484905	8937353	"Marina Nodi Bangla Complex Owaktia Masjid, Mosque"		
+2484911	8937009	"Baitul Hamd Jame Masjid, Mosque"		
+2484916	8937078	বায়তুল রহমান কেন্দ্রীয় মসজিদ		
+2484920	8937077	Baitul Rahman Central Masjid		
+2484923	8937165	"BRTC Bus Depot Mosque, Mosque"		
+2484948	8934935	"East Palsha Bara Jame Masjid, Mosque"		
+2484967	8936458	"Choksutrapur Madrasah Mosjid, Mosque"		
+2484969	8937264	Bogra Thana Jame Masjid		
+2484982	8934382	"Palsha Baitul Mamur Jame Masjid, Mosque"		
+2485005	8994587	"Madrasatus Sofa Al Islamia, Mosque"		
+2485008	8936872	Choksutrapur Jame Masjid		Bogra
+2485022	8937266	Bogra Sadar Thana Jame Masjid		Bogra
+2485045	8937253	Bogura Sadar Thana Jame Masjid		
+2485053	8936536			
+2485054	8937132	Masjide Takwa		
+2485056	8937408	Bogra Central Boro Masjid		Bogra
+2485092	8937525	Ahle Hadith Jame Masjid		Gabtali Road، Bogra
+2485118	8935109	"Dakkhin Soylalpara Mosque, Mosque"		
+2485197	8994297	"Goherpara, Jame Mosjid, Mosque"		
+2485250	8937345	"Raja Bazar Jame Masjid, Mosque"		
+2485258	8910417	Amsotto jame mosjid		
+2485260	8937360	"Additional Directors Office, Government office"		
+2485282	8913156	Choumuhoni Bazar Jame Masjid চৌমুহনী বাজার জামে মসজিদ		
+2485284	8937205	"Baitun Noor Jame Masjid, Mosque"		
+2485310	8937370	Noor Jame Mosjid		
+2485348	8937366	"Noor Jame Mosjid, Mosque"		
+2485384	8935270	"Shoylalpara Jame Masjid, Mosque"		
+2485428	8938113	Naruli Mosque		Bogra
+2485443	8936912	"Darul Islah Qaomi Madrasha, Mosque"		
+2485449	8936743	"Namazgarh Jame Mosque, Mosque"		
+2485471	8934801	"Baitul Hamad Jame, Mosque"		
+2485471	8937352	Kajikhana Jaame Mosque		
+2485495	8935619	"TTC Mosjid, Mosque"		
+2485565	8936078	"Nishindara Kha Para Shahi Jame Mosque, Mosque"		
+2485575	8936337			
+2485580	8993839	"Gaherpara (West) Jame Masjid, Mosque"		
+2485597	8934933	Baitun Nur Mosque		Bogra
+2485621	8937878	Baitul Mamur Jame Masjid		
+2485664	8938913			Bogra
+2485714	8937080	"Moddho Katnarpara Jame Masjid, Mosque"		
+2485730	8936661	"Shottopirtola Jame Moszid, Mosque"		
+2485748	8935158	"Sawj Jame Masjid, Mosque"		
+2485754	8937281	"Madina Masjid, Mosque"		
+2485765	8934899	Char Bus Terminal Jame Masjid চারমাথা বাস টার্মিনাল জামে মসজিদ		Bogra
+2485768	8938974	Allahmia Tolla Eidgah Math		
+2485775	8934924	"Bogura Central Bus Terminal Jaame Mosque, Mosque"		
+2485780	8934247	"Hazrat Abu Bakr Siddique(R.A) Jame Masjid, Mosque"		
+2485826	8934696	"South Godarpara Jame Masjid, Mosque"		
+2485856	8936232	"Minar Masjid, Mosque"		
+2485936	8915022			
+2485942	8937058	"Baitun Nazat Jame Mosjid Uttor Katnar Para, Mosque"		
+2485945	8991089	Kendua Jame Masjid		
+2485969	8935144	বায়তুল মোবারক জামে মসজিদ মাদরাসা ও ইয়াতিমখানা		
+2486003	8937795	Miftahul Ulum Kawmi Madrasah		
+2486027	8935308			
+2486038	8935980	"Armed Police Battalion Mosque, Mosque"		
+2486070	8936352	"Mosjide Iman, Sultanganj Para (Ghunpara), Mosque"		
+2486075	8934566	Godarpara Bazar Jame Mosjid		Bogra
+2486111	8931489	"Air Force Mosque, Bogra এয়ার ফোর্স মসজিদ, বগুড়া"		
+2486135	8926532	Dorgahat Eidgah দরগাহাট ঈদগাহ		
+2486176	8935438			
+2486189	8987718	কাপাশাটিয়া কেন্দ্রীয় ঈদগাহ মাঠ		Hajipur، Jamalpur
+2486196	8994442	"Narikeli Mor Jame Masjid, Mosque"		
+2486210	8935281	"Baitul Hamd Jame Masjid, Mosque"		
+2486236	8937244	"Vandari Mega City (Cotton mill)Jame Mosque, Mosque"		
+2486274	8936383	Misirunnesa Hifzul Qawmi Madrasa Masjid		Bogra
+2486335	8935969	Nishindara Eidgah		Bogra
+2486377	8994740	Uttarpara mosque		
+2486427	8935776	"Housing Estate Jame Masjid, Mosque"		
+2486500	8937195	"Sobil Jamme Mosjid, Mosque"		
+2486512	8937207	Shubil Masjid		Bogra
+2486687	8935110	বাইতুস সালাম জামে মসজিদ		Bogra
+2486732	8935584	"Nisindara uttar para khondokar Jame mosque, Mosque"		
+2486743	8920588	Bablatola Jame Mosjid		
+2486759	8934620	"Choto Kumira Saudi Mosque, Mosque"		
+2486777	8935398	"Nishindara Uttar para,Baitul Mamur Jame Masjid, Mosque"		
+2486788	8923371	Paglapir Mazar Jame Masjid পাগলাপীর মাজার জামে মসজিদ		
+2486798	8994000	"Parpara Fakirbari Jame Masjid, Mosque"		
+2486807	8935735	Uposhohor Jame Masjid		
+2486810	8994525	"Pump Mosque, Mosque"		
+2486885	8937345	"Fulbari Mosque, Mosque"		
+2487017	8934827	Choto Kumira Jame Mosjit		
+2487034	8936891	"Wapda Mosque, Mosque"		
+2487039	8922319	Kazi-Para Jame mosque		
+2487039	8935133	"Tablig Markaj Mosque, Mosque"		
+2487118	8937185	Phulbari Uttor And Madhyapara Goresthan Jame Masjid		
+2487127	8935063	"Bogra Mainstream District Markaj, Mosque"		
+2487194	8935504	"Jhopgari Noor Jaame Masjid, Mosque"		
+2487290	8994498	"Binanderpara Mor Jame Masjid, Mosque"		
+2487328	8994022	"Mollapara Mosque, Mosque"		
+2487335	8936800	"BADC Prayer House, Mosque"		
+2487341	8909331			
+2487370	8935237	"Hajrat Belal Jame Masjid, Mosque"		
+2487402	8936838	"BSCIC Shahi Masjid, Mosque"		
+2487481	8918837	Baromile Stand masjid		
+2487554	8935427	"Dharampur Olir Bazar New Mosque, Mosque"		
+2487604	8917260	Hospital jame mashjid হাসপাতাল জামে মসজিদ		
+2487719	8935198	"Baitul Aqsa Jame Masjid, Mosque"		
+2487725	8936355	"Jaipur Para Madrasa Mosque, Mosque"		
+2487732	8935228	"Baitul Aksa Jame Mashjid, Jhopgari"		Bogra
+2487759	8917763	Ahle Hadith Masjid আহলে হাদীস মসজিদ		
+2487765	8918171	Thana Busstand Baitun Noor Jame Masjid		
+2487812	8917747	Main Bus Stand Jame Masjid		
+2487847	8936528	"Baitul Hamad Jame Masjid, Mosque"		
+2487864	8994547	"Momgalpur Jame- Maszid, Mosque"		
+2487893	8936320	"Sardar Para Jame Mosque, Mosque"		
+2487902	8935335	"Dharampur, Paschim Para, Jame Mosjid."		Bogra
+2487964	8935578	"Dharampur Ziladar Para Mosque, Mosque"		
+2487973	8999133	Rangamatia Jame Mosjid		
+2488017	8944804	Gabtali Central Mosque		
+2488148	8936447	"Matidali Bandar Jame Masjid, Mosque"		
+2488215	8935179	"Barpur (South) Para New Jame Masjid, Mosque"		
+2488303	8935306	"Barpur Dakshinpara Old Jame Masjid, Mosque"		
+2488386	8994399	"Kanchasara Natun Masjid, Mosque"		
+2488412	8936095	"Matidali Uttorpara Baitul Naeem Jame Mosjid., Mosque"		
+2488453	8994274	"Kanchasara Akand Bari Jame Masjid, Mosque"		
+2488528	8936233	"Matidali Purbopara Baytul Mukaddas Jane Mashjid, Mosque"		
+2488583	8945050	Model Masjid and Islamic Foundation Gabtoli		
+2488660	8994441	"Kachasara Tboilpar Mor Jame Masjid, Mosque"		
+2488674	8994304	Polli Biddut Mosque		
+2488690	8936213	"Haqber Daawat Siddiqiya Darbar Sharif, Mosque"		
+2488693	8956794	Sariakandi Bazar Jame Mosque		
+2488710	8987595	দহেরপাড় নতুন জামে মসজিদ		Dohelpar، "Jhaugara, Melandha, Jamalpur"
+2488753	8936072	Upazila Complex Masjid		Bogra
+2488868	8935976	"Baitul Aksa Jame Mashjid, Mosque"		
+2488876	8935984	"Matidali Bypass Mor Jame Mosjid, Mosque"		
+2488903	8994651	"Beltia Kamil Madrasa Jam-E Mosque, Mosque"		
+2488906	8941135			
+2488915	8935782	Baropur Moddhopara Central Jame Masjid		
+2489096	8987316	ঝাউগড়া কেন্দ্রীয় জামে মসজিদ		Jhawgora، "Melandha, Jamalpur"
+2489121	8994722	Polisha Mollah Bari Jame Masjid		
+2489178	8936009	"South Nawdapara Baitul Mamur Jame Masjid, Mosque"		
+2489333	8995035	Beltia Bazar Jam-E Mosque		
+2489336	8994634	"Jannatul Mawa Jame Masjid, Mosque"		
+2489356	8987646	ঝাউগড়া ঈদগাহ মাঠ		Jhaugara، "Melandha, Jamalpur"
+2489373	8994951	"Baitul Aqsa Jame Masjid Beltia Bazar Jamalpur, Mosque"		
+2489380	8994967	New Masjid		Beltia، Jamalpur
+2489464	8994881	"Beltia Lal Pukurpar Central Jame Masjid, Mosque"		
+2489558	8910319	শিংগা ঈদগাহ মাঠ		
+2489713	8910700	সিংগা জামে মসজিদ		shinga
+2489773	8994760	"Waqt Masjid, Mosque"		
+2489854	8932086	Dhawapiction Eidgah Maat		
+2489854	8935806	Noudapara Eidgah		Bogra
+2489859	8935735	"Nawdapara Gorerbari Jame Masjid, Mosque"		
+2489975	8995040	"Jame Masjid, Mosque"		
+2490077	8935708	Highway Masjid TMSS		Bogra
+2490393	8995122	"Beauty Motors, BSCIC Mosque"		
+2490480	8935520			
+2490534	8995000	"Jamalpur Intercity Central Bus Terminal Jame Masjid, Mosque"		
+2490740	8935369	TMMS Central Jame Masjid		
+2490760	8935354	ঠেঙ্গামারা কেন্দ্রীয় জামে মসজিদ		
+2490776	8935395	"Thengamara Central Jame Mosque, Mosque"		
+2490779	8995001	"Doripara Jame Mosjid, Mosque"		
+2490783	8935409	TMSS Central Eidgah		
+2490908	8932015			
+2490912	8994832	"ndolpara Jame Mosjid, Mosque"		
+2490961	8995902	"Boro bari Jame Mosque, Mosque"		
+2491015	8995627	"Shahapur Jamtala Mosque, Mosque"		
+2491155	8996600	Bilpara Madrasha Jame Mosque		
+2491203	8935174	"Upazila Model Mosque And Islamic Cultural Center, Mosque"		
+2491207	8996043	Bonderpara Jame Masjid		
+2491256	8995089	Primary Teachers Training Institute Mosque		
+2491280	8922303	নলডুবি মাজার শরীফ		
+2491321	8905099			
+2491394	8995255	"Munsipara Puraton Jame Masque, Mosque"		
+2491400	8996494	"Pathachari Masjid, Mosque"		
+2491442	8934972	"Baghopara Mandalpara Jame Masjid, Mosque"		
+2491466	8995383	"Jamalpur Railway Station Jame Masjid, Mosque"		
+2491502	8935136	Baghopara Central Masjid		
+2491607	8996393	baitun nur jamee mosque		
+2491703	8996380	Dakpara jamee mosque		
+2491753	8934743	Baghopara Moddhopara New Jame Mosque		
+2491809	8994667	Khejur Tola Jam-E-Masjid		Fishary Road، Jamalpur Sadar (জামালপুর সদর)
+2491819	8996233	west dakpara mosque		
+2491893	8994288	আমিনবাগ জামে মসজিদ		
+2491915	8905036			
+2492003	8995077	"Water Development Board Jame Masjid, Mosque"		
+2492020	8934346	Baitul Aman Jame Masjid		
+2492110	8995236	"Baitullah Jame Mosjid, Mosque"		
+2492132	8913158			
+2492143	8995215	"Sadrabari Jame Masjid, Mosque"		
+2492170	8996365	mosque madrasha		
+2492172	8996342	baniya bazar jame mosque		
+2492316	8934928	Baghopara Uttarpara Eidgha		
+2492363	8935142	"Baitul Falah Jame Mosque, Mosque"		
+2492528	8934830	Uttar Baghopara Central Masjid		
+2492582	8994917	"Ranigonj Bazar Mosque, Mosque"		
+2492586	8994738	"Baitul Mamur Jame Mosque, Mosque"		
+2492630	8996753	"Bridge Mor Jame mosque, Mosque"		
+2492664	8994714	"Washia Jame Masjid, Mosque"		
+2492712	8934842	"Noor Ala Noor Jame Masjid, Mosque"		
+2492714	8934833	Gokul Nurani Mosque গোকুল নূরানি জামে মসজিদ		
+2492853	8994714	Mosk		
+2492875	8994744	Noyon Gybon Madrassa		
+2492986	8994451	Bakulta Mosjid		
+2493071	8934543	"Gokul Dakshinpara Al Madina Jame Masjid, Mosque"		
+2493101	8994106	High School Mosque		jamalpur
+2493256	8994298	"Amlapara Jame Mosjid, Mosque"		
+2493309	8994259	Amlapara Jame Mosque		Jamalpur Zilla School Road، "Amlapara,Jamalpur"
+2493348	8934750	গোকুল কেন্দ্রীয় জামে মসজিদ		
+2493465	8994075	"Dewanpara Jame Mosque, Mosque"		
+2493507	8996215	"Kolorchor jame masjid, Mosque"		
+2493530	8929736			
+2493816	8993735	Collectorate Jame Masjid		
+2493821	8905424			
+2493876	8934584	"Baitun Noor Jame Masjid, Mosque"		
+2493945	8933934	"Baitus Salah Jame Masjid, Mosque"		
+2494079	8934570	"Lovely Dairy And Agro Farm, Mosque"		
+2494422	8935053	"Chhota Dhawakola Jame Masjid, Mosque"		
+2494425	8943797	‌সোনারায় কেন্দ্রীয় ‌জা‌ম‌ে মস‌জিদ		
+2494472	8904588			
+2494564	8995672	"Dakpara Madhyapati 2nd floor Jame Masjid, Mosque"		
+2494665	8992728	Pathalia dutola Mosque		Melandho Road، jamalpur
+2494730	8934593	"Syed Borhan Uddin Gillani Mazar, Mosque"		
+2494781	8945252			
+2494895	8995425	West Dakpara Jame Masjid		
+2494949	8934790	মহাস্থানগড় কেন্ত্রিয় মসজিদ		
+2494980	8934817	"Shah Sultan Balkhi Mahisawar (R,A) Shrine শাহ্ সুলতান বলখী মাহিসাওয়ার (রহঃ) মা		
+2495091	8935446	Mahasthan Purbapara La Ilaha Illallahu Noor Jame Masjid		
+2495144	8934919	"Mahasthan Madrasah Jame Masjid, Mosque"		
+2495253	8935254	"Protabbazur Mosjid, Mosque"		
+2495258	8940209	Baitul Mamur Jame Masjid		
+2495390	8996314	10 No. Charpakshimari Emaj Uddin Central Eidgah Field		
+2495492	8952486			
+2495749	8935591	"Baitul Mamur Mosque, Mosque"		
+2495829	8936111	"Dighalkandi Ashrafia Jame Mosque, Mosque"		
+2495903	8935578	"Hatibandha Jame Masjid, Mosque"		
+2496026	8997145	Khaspara Marakandi Jame Mosque		
+2496055	8952543			
+2496716	8900182	"Chaktaher Masjid, Badalgachhi-Akkelpur Road, Naogaon"		
+2496755	8901059	"Amatta Baitun-nur jame masjid,Amatta, Badalgachhi-Akkelpur Road, Joypurhat"		
+2496779	8901386	"Akkelpur Boro Jame masjid, Akkelpur, Joypurhat"		
+2496890	8997155	"Nandirjut puraton Jamhe mosque, Mosque"		
+2496968	8936187	"Khulakathi Baitun Noor Jame Masjid, Mosque"		
+2497125	8925740	Bokra Jami Mosque (বাখড়া জামে মসজিদ)		
+2497163	8930108			
+2497184	8996493	"Jame Masjid, Sherpur Sadar Tehsil Office Jame Masjid"		
+2497306	8936752	Chondihara Central Masjid		
+2497326	8912017	Thamra Jame Mosque		
+2497373	8901195	"Akkeelpur Chara Jame Mosque, Akkelpur, Joypurhat"		
+2497557	8936892	Chondihara Eidgah Math চন্ডিহাড়া ঈদগাহ মাঠ		
+2497666	8996800	Nandir Bazar Jame Masjid		
+2497755	8911245	Shakhari Back Jame Mosque		
+2497806	8934922			
+2497843	8997060			
+2497849	8996227	"Talia Para Jame Masjid, Mosque"		
+2497936	8996890	"Tin Rastarmur Jam-E Masjid, Mosque"		
+2497940	8936871	"Nimarpara Jame Mosque, Mosque"		
+2498135	8998073	Chayghari Para Baitun Noor Jame Masjid		
+2498191	8949039			
+2498542	8997419	"Al Falah Jame Mosque, Mosque"		
+2498552	8937098	Kagail Road Mosjid কাগইল রাস্তা মসজিদ		
+2498581	8999073	Ghinapara puraton jame Mosjid Kusumhaty Sherpur Mymenshing Bangladesh		
+2498814	8998710	"Ghinapara Dalal Bari Jame Masjid, Mosque"		
+2498816	8931146	Kanupur Central Jame Mosque		
+2498837	8936620	"Chakpara Central Jame Masjid, Mosque"		
+2498850	8997573	"Krishnapur,Fakir bari markaz jame mosjid"		
+2498896	8937047	"Chakpara Soulakandi Eidgah Ground, Mosque"		
+2498919	8937154	"Saulakandi Pukurpar(Al-Aqsa) Jame Masjid, Mosque"		
+2498949	8936177	"Mehd Majhpara Jame Masjid, Mosque"		
+2498951	8937391	"Saulakandi Jame Masjid, Mosque"		
+2498981	8935905	"Amjani pramanik para Jame Moshjid, Mosque"		
+2499050	8904518			
+2499177	8902560	Dokkin Bhandaripara Jame Moszid		
+2499240	8937270	"Malahar Purbapara Baitun Noor Jame Masjid, Mosque"		
+2499528	8937057	"Malahar Paschimpara Jame Masjid, Mosque"		
+2499597	8937506	"Muradpur South Para Eidgah Ground, Mosque"		
+2499607	8902298	Bhandaripara Jam-e-Masjid		
+2499710	8913564	Hinda Kosba Shahi Masjid		
+2499806	8902191	"Kanupur Rail Gate Mosque, Joypurhat"		
+2499993	8936327	"Chowdhury Para Masjid, Mosque"		

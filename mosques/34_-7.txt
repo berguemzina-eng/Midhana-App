@@ -1,0 +1,294 @@
+3400043	-685696			
+3400057	-685045	Mosquée Badr مسجد بدر	مسجد بدر	Avenue Fal Ould Oumeir
+3400156	-685826			
+3400167	-681501	Masjid Attaqwa		
+3400211	-672214	Masjid Tayba		
+3400286	-682493			
+3400457	-660888			
+3400751	-686271	Masjid Chiadmi		
+3400756	-683257	مسجد أهل فاس		
+3400783	-652873	مسجد النصر		
+3400795	-653883	مسجد الرحمة		
+3400960	-653080	مسجد السنة		
+3400962	-685849	Mosquée Akkari مسجد العكاري	مسجد العكاري	
+3400975	-677216	مسجد التضامن		
+3401094	-686511	Masjid Reda		
+3401309	-686059	Masjid		
+3401335	-683293	مسجد السنة		
+3401382	-684768			Avenue Hassan II
+3401383	-685387	Mosquée Al Houda مسجد الهدى	مسجد الهدى	Zenkat Seddik H'sain
+3401388	-676621	مسجد بلال		
+3401497	-685003	Mosquée Attazi		
+3401546	-676473	Mosquée Nasr مسجد النصر	مسجد النصر	
+3401565	-685927	Masjid Douar Askar		
+3401734	-685361			Avenue Al Mouqaouama شارع المقاومة
+3401748	-676787	Mosquée Al Mouhssinin	مسجد المحسنين	
+3401928	-684848			
+3402021	-676148	Mosquée Hssayen	مسجد احصين	
+3402065	-683469	Mosquée Moulina		الرباط
+3402086	-684992	Mosquée Hakam مسجد حكم	مسجد حكم	
+3402090	-677430	Masjid Assafa		
+3402182	-684014	Mosquée Sidi Lghandour		
+3402190	-676805	مسجد الامانة		
+3402202	-676151	Mosquée Ar-Rahma	مسجد الرحمة	
+3402249	-682187	Mosquée Hassan مسجد حسان	مسجد حسان	
+3402261	-676464	Mosquée La Sunna	مسجد السُنّة	
+3402351	-683731	Mosquée Moulay Slimane		الرباط
+3402356	-677170	مسجد شافية		
+3402360	-683872			
+3402378	-674729	Mosquée Al Iman		
+3402418	-684909	Mosquée Taqwa		
+3402450	-683923			الرباط
+3402504	-676221	Mosquée Anas ibn Malik		
+3402546	-682956	Mosquée El Mellah		
+3402564	-683894			الرباط
+3402572	-683691			
+3402580	-683357	Grande Mosquée المسجد الكبير	المسجد الكبير	الرباط
+3402601	-677727	مسجد عثمان		
+3402647	-683651	Mosquée Sidi Kacem جامع سيدي قاسم	جامع سيدي قاسم	الرباط
+3402664	-683903	Mosquée Al Qoubba		الرباط
+3402667	-676701	Masjid Asmae Allah Al-Hossna		
+3402671	-683572	جامع النخلة		الرباط
+3402677	-684297	Mosquée Chouhada مسجد الشهداء	مسجد الشهداء	Boulevard d'Egypte
+3402692	-683641	مسجد الزاوية الناصرية		الرباط
+3402717	-678287			
+3402740	-664914			
+3402758	-684117	Jama Loubira		
+3402760	-683341			
+3402798	-683579			الرباط
+3402830	-683909	Moulay Abdellah		
+3402967	-683660			
+3402974	-683872	مسجد مقبرة الشهداء		
+3403037	-677700	Mokari موكاري	موكاري	
+3403109	-681032	Mosqué Palestine		
+3403207	-683604	Mosquée Al Atiqa المسجد العتيق	المسجد العتيق	
+3403423	-682361	Mosquée Réda		
+3403595	-681181	Masjid Al Nour		
+3403598	-682801	Mosquée Sheikh Zayed		Rue Al Ayachi، Bab Lamrissa باب لمريسة
+3403601	-682150	Masjid Lalla Chahba مسجد لالة الشهباء	مسجد لالة الشهباء	
+3403698	-679243	Mosquée Al Ridouane		
+3403740	-682524			
+3403756	-682202			
+3403806	-681366	Masjid Al-Houda		
+3403878	-679442	Mosquée BenSaïd		
+3403884	-680955	Mosquée Ramadan مسجد رمضان	مسجد رمضان	
+3403976	-681235	Masjid Ohod		
+3403993	-680309			
+3404030	-682744	Grande Mosquée المسجد الأعظم	المسجد الأعظم	
+3404165	-680415	مسجد الموحدين		
+3404276	-678749	Masjid Al-Quds		Avenue Allal Al Fassi
+3404317	-680764	Mosquée Lhihi مسجد الحيحي	مسجد الحيحي	
+3404348	-679209	Mosquée Soudane		
+3404376	-677845	Mosquée Al Fath		
+3404460	-681460	Masjid an Nasr		
+3404501	-682334	Masjid Imam Malik		
+3404505	-679884			
+3404522	-678209	Masjid Al Mohamadi		
+3404531	-677499			
+3404578	-680017	Masjid Haj el Abed		
+3404641	-679668	Mosquée Soudane مسجد السودان	مسجد السودان	
+3404676	-678782	Masjid Al Salam		
+3404890	-680491	Masjid Bellafqih - Tabriquet		
+3405067	-681893	مسجد الفتح		
+3405122	-678690	Masjid Noor Arrahman		
+3405142	-679858			
+3405247	-682225			
+3405372	-678697	Mosquée Salmi		
+3405402	-681679			
+3405457	-681792	Masjid Hamza		
+3405606	-681140	مسجد يوسف ابن تاشفين		Rue Al Arz
+3405606	-677585	Masjid Al Birr		
+3405722	-678465	Masjid Mohammed VI		
+3405853	-677000	Masjid Othman Ibn Affane		
+3405905	-678904	Masjid al Halim		
+3405983	-679450	Masjid Rahman		Rue Es Semara
+3406031	-677163	Mosque Al Mohsinine		
+3406049	-677505	Masjid		
+3406238	-680704	Masjid Koutobia		
+3406258	-676150	مسجد الحديقة لعيايدة		
+3406277	-679410	مسجد الحكيم		
+3406309	-677144	مسجد للا مريم		
+3406359	-676984	مسجد الحاج عمر		
+3406380	-678411	Masjid ar-Rahma		
+3406511	-677953	Masjid Abd Al Moula مسجد عبد المولى	مسجد عبد المولى	
+3406586	-679157	Masjid Di Nouraïne		
+3406656	-678670			Rue Echemmaia
+3406688	-676855	مسجد النصر		
+3406771	-679789	Masjid Hay Chemaou		Avenue Omar Ibn Abdelaziz شارع عمر بن عبد العزيز
+3406771	-677272	مسجد طارق بن زياد		
+3406772	-679049	Mosquée Res Oumkaltoum		
+3406807	-678889	مسجد المؤمنين		
+3406824	-680224			
+3406881	-678153	Mosquée An Naim		
+3406889	-677826	مسجد الألفة		
+3406897	-676241	Mosquée Saada مسجد السعادة		
+3407031	-676801	مسجد تجزئة بلاد بنداود		
+3407047	-678657	Masjid Iqra مسجد اقرأ	مسجد اقرأ	
+3407302	-677006	Masjid Marwa		
+3407625	-675711	Masjid		
+3407627	-678716	Masjid Bilal		
+3407630	-676614	Mosque Of Sidi Abdellah		sale
+3407633	-676618	Area of the mosque sidi abdellah		sale
+3407644	-678983	Mosquée Ali Ibn Abi Talib		
+3407902	-679220	Masjid Al Houda		
+3408107	-677283	Mosquée Al Amir Moulay Rachid مسجد الأمير مولاي رشيد		
+3408167	-678715	Masjid Najah		
+3408334	-675572	مسجد صلاح الدين الأيوبي بيت المستقبل		
+3408471	-675024	مسجد بيتي سكن		
+3408630	-674066	Masjid		
+3408645	-674341	Masjid		
+3408821	-677363			
+3409127	-674618			
+3409217	-676782			
+3409596	-676797	Salle De Prière - Jardins exotiques		
+3410465	-671458	Mosquée al Mountazah		
+3411056	-655921			
+3412075	-673705	Masjid Zerdal مسجد زردال	مسجد زردال	
+3412262	-673320	مسجد أبي هريرة		
+3412511	-656164			
+3412727	-674570	Masjid Jaouharat al Bahr		
+3413368	-671653	مسجد الحنشة الغربية		
+3415531	-671277			
+3417853	-666746	مسجد المكينة معمل الدوم		
+3418107	-669627			
+3418823	-667921	Masjid Elghofran		
+3419137	-668366			
+3419299	-668065			
+3419722	-667998			
+3420857	-667178			
+3421651	-650759			
+3421800	-662246	مسجد الأبرار		
+3422499	-664317	مسجد الحاج محمد نافخ الأزرق		
+3422775	-655285	Masjid al Ansar		
+3422830	-653971	مسجد المعروف		
+3422833	-654423	Masjid al-Shifae		
+3423054	-653255	Masjid Abi Ibn Ka'b مسجد أبي بن كعب	مسجد أبي بن كعب	
+3423138	-655032	Masjid Al Wahab		
+3423171	-653477	Masjid Khalid Bin al-Walid مسجد خالد بن الوليد	مسجد خالد بن الوليد	
+3423212	-660814	Masjid ar-Rahman مسجد الرحمان	مسجد الرحمان	
+3423278	-654044	Salle de prière		
+3423458	-655140	Masjid Kweiti		
+3423469	-652455	مسجد أبوبكر بن العربي		
+3423483	-661309	Masjid Umm al-Muminin Hafsa مسجد أم المؤمنين حفصة	مسجد أم المؤمنين حفصة	
+3423522	-654817	Masjid Al Ghoufrane		
+3423873	-660967	Mosquee Wahda		
+3423877	-663662			
+3423926	-661832	Masjid Al Farouq		
+3424008	-655531	Masjid Salah Eddine Al Ayoubi		
+3424199	-654805	Masjid Taiba		
+3424231	-653892	Masjid Abu Huraira		
+3424272	-660561	Masjid Palestine		
+3424323	-655365	Masjid al-Hamd		
+3424328	-665432	Masjid al Imam Shatibi	مسجد الإمام الشاطبي القنيطرة	
+3424349	-661132	Masjid Imam Malik		
+3424432	-654686	Masjid Hay Safaa		
+3424508	-661531	2 مسجد التوفيق القنيطرة		
+3424564	-658202			
+3424609	-658631			
+3424613	-661411	مسجد التوفيق القنيطرة		
+3424623	-654884	Masjid Al Nuaaman Ibn Baschir مسجد النعمان بن بشير	مسجد النعمان بن بشير	
+3424650	-655487	Masjid Ibn Abbas		
+3424764	-653936	Masjid Anas Ibn Malik		
+3424855	-657961			
+3424877	-659953	Masjid M'chich		
+3424927	-654496	Masjid ad-Diyaa		
+3424931	-654967	Masjid Al Massira		
+3424957	-654131	Masjid Al Imane مسجد الإيمان	مسجد الإيمان	
+3424984	-665713	Mosque Hajj Mohammed Nafakh Al-Azraq	مسجد الحاج محمد نافخ الأزرق	
+3425003	-660853	Mosqueé Mohamed VI		
+3425059	-655358	Masjid Bilal		
+3425065	-662249	Masjid Al Moustafa		
+3425095	-661872	Masjid al-Ihlas		
+3425217	-652173	Masjid Fouarat		
+3425260	-663850	Mosquée At-tissir مسجد التيسير		
+3425279	-654635	Masjid as-Sakinah		
+3425293	-667634	Masjid Mehdia		
+3425316	-655741	Masjid AlFath		
+3425323	-662647	Masjid Oqba Ibno nafea		
+3425374	-655479	Masjid Al Alama مسجد العلامة	مسجد العلامة	
+3425393	-659315	Masjid ZamZam		
+3425412	-658458	Mosquée Lalla Khadija		
+3425428	-654221			
+3425454	-657893			
+3425475	-661964	Masjid Ohod		
+3425482	-661287	Mosquee Assalam		
+3425523	-660314	Mosqueé Badr مسجد بدر	مسجد بدر	
+3425556	-652465	Moschee		
+3425570	-658184	Masjid		
+3425590	-655247	Masjid al-Altaaf		
+3425639	-664843	Mosquée ad-Doha		
+3425661	-655962	Masjid Musa Bin Nasir مسجد موسى بن نصير	مسجد موسى بن نصير	
+3425663	-662022	Masjid ar-Rahma		
+3425722	-662383	Masjid Al Houda		
+3425824	-654657	Masjid Si Bousselham		
+3425910	-656934	Masjid Makarim Al Akhlaq		
+3425927	-661281	Masjid Mouad Ibn Jabal		
+3425949	-658285	Masjid Al Chakirin		
+3425952	-665390	Masjid Salman		
+3426006	-656359	Masjid Indonesia		
+3426022	-658988	Masjid Chaabi		
+3426039	-658032	Mosqueé Saida Aicha		
+3426055	-655147	Mosquée Idriss 1er مسجد ادريس الأول		
+3426065	-659728	Masjid al-Buraq		
+3426082	-662684	Masjid al Khalil		
+3426106	-658585			
+3426137	-661844	Masjid As-Sunna		
+3426159	-657188	Masjid Atiq		
+3426194	-664238	Masjid al-Anwar		
+3426223	-656660	Masjid Sahab Al Shouhadae		
+3426262	-656839			
+3426272	-655767	Masjid Bouchtieen البوشتيين	البوشتيين	
+3426279	-664892	Masjid al-Houda		
+3426293	-656638	Masjid Rayhan		
+3426313	-656701	Masjid al-Khairaat		
+3426323	-656351	Masjid Zubair Ibn Al AWAM		
+3426376	-656046	Masjid Ibn Achir مسجد ابن عاشر	مسجد ابن عاشر	
+3426415	-661271	Masjid Al Taqwa		
+3426467	-656747	Masjid Hana		
+3426475	-664581	Masjid al Ikhlas		
+3426477	-660669	Masjid Le Vallon		
+3426478	-657323	Salle De Prière - Gare routière		
+3426483	-655536	Masjid Salam مسجد السلام	مسجد السلام	
+3426495	-665757	Masjid Kasbah Moulay Ismail		
+3426519	-657976	Mosquee du Port		
+3426547	-662332	Masjid ar-Rayyan مسجد الريّان	مسجد الريّان	
+3426610	-659171	Masjid al-Firdaous		
+3426616	-657209			Rue Sidi Mohamed
+3426647	-664372	salle de prière		
+3426678	-665414	Masjid ar-Rahma		
+3426762	-660594	Masjid Hadiqat Bin al Jaman		
+3426775	-660975	Masjid Fatima Zahra		
+3426820	-655941	Masjid AL QOUDS		
+3426891	-660674	Masjid at-Taouhid		
+3426901	-661299	Masjid Arradoine		
+3426907	-661970	Masjid Hadada		
+3426934	-660583	Masjid ar-Redah		
+3427011	-660181	Masjid Abdu Rahman Bin Aauf		
+3427051	-659474	Masjid Tariq bin Ziad		
+3427103	-656272	Masjid Arsat Qadi مسجد عرصة القاضي	مسجد عرصة القاضي	
+3427168	-660883	Masjid Al Kawtar		
+3427178	-659928	Masjid Taibia		
+3427271	-655865	Masjid Imam al-Bukhari مسجد الإمام البخاري	مسجد الإمام البخاري	
+3427309	-659611	Masjid Salama		
+3427535	-660834	Masjid Ibrahim Al Khaleel		
+3428614	-664487			
+3428825	-653647			
+3429374	-652223	مسجد النخاخصة		
+3429688	-652158			
+3430155	-630451	Mosque Alquds		
+3430717	-630246	Masjid al-Huda مسجد الهدى	مسجد الهدى	
+3430778	-630740	Masjid al-Wahda مسجد الوحدة	مسجد الوحدة	
+3430930	-631035	Masjid al-Atheem المسجد الأعظم	المسجد الأعظم	
+3430932	-629688	Masjid as-Saada		
+3431232	-658173			
+3431341	-651325			
+3432813	-648965			
+3433372	-647417			
+3463446	-630612			
+3467300	-635061			
+3468072	-634742			
+3468776	-630025			
+3468904	-634315			
+3487525	-629541			
+3488531	-626623			
+3488583	-629069			

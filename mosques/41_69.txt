@@ -1,0 +1,345 @@
+4100003	6930407	Tuyabo‘g‘iz jome’ masjidi		
+4100004	6942125	Umar ibn Xattob jome’ masjidi		
+4100038	6936593	Мечеть Чигирик		
+4100047	6936591	jom'e masjid		
+4100507	6924150	Usmon ota jome’ masjidi		
+4101766	6912339	Amir Xamza Asadulloh jome’ masjidi		
+4103768	6912896	Yilqichi jome’ masjidi		
+4104495	6934791	To‘ytepa jome’ masjidi		
+4105962	6953060	Quraysh jome’ masjidi		
+4106429	6944351	Imomi Husain ibn Ali jome’ masjidi		
+4107108	6902961	Gulbaxor jome' masjidi		
+4107226	6930534	Sayd Muhammad vali jome’ masjidi		
+4108401	6932793	Hazrat Umar jome’ masjidi		
+4108990	6903237	Eskiqovunchi jome’ masjidi		
+4109022	6906059	Qirsadaq jom`e masjidi		
+4110172	6908497	Sayid ibn Zayd jome’ masjidi		
+4110722	6908448	Zayd ibn Sobit jome’ masjidi		
+4110810	6968440			
+4110840	6968582			
+4111278	6909933	Gulbog‘ jome’ masjidi		
+4111828	6905500	Yangiyo'l shahar jome’ masjidi		
+4111882	6903936	Oltinobod jome' masjidi		
+4112611	6904843	Pusur oqsoqol jome’ masjidi		
+4113537	6940631	Boboxon ota jome’ masjidi		
+4113974	6914508	Sayid ota jome’ masjidi		
+4114330	6916888	Sultonxon o‘g‘li Murodxon jome’ masjidi		
+4115660	6911593	Badr xoji jome’ masjidi		
+4115702	6955898	Miyam qangli jome' masjidi		
+4115822	6901849	Xalqobod jome’ masjidi		
+4115878	6955799			
+4115950	6911234			
+4116270	6967167	Said Ota jom`e masjidi		Bahor ko'chasi، Angren shahri
+4116665	6912431	Abdujalilbob jome’ masjidi		
+4117062	6901344	Usmoni Zunnurayn jome’ masjidi		
+4117235	6922834	jom'e masjid		
+4117284	6930050	Xo‘ja korsoz jome’ masjidi		
+4117843	6924950	jom'e masjid		
+4117856	6924929	Қора Соқол ота жоме масжиди		
+4118122	6968195	Sirli jome’ masjidi		
+4118350	6970033			
+4118459	6933067	Firdavs jome’ masjidi		
+4118809	6912023	Ikrom xoji jome’ masjidi		
+4119176	6975327	Novdak jome’ masjidi		
+4119213	6977030	Nevich jome’ masjidi		
+4119583	6915798	Мавзолей Анбар Биби		
+4119696	6915792	Zangiota		
+4119814	6975076			
+4120458	6908412	Dorus salom jome’ masjidi		
+4120981	6949345			
+4121014	6912024	Al-Iymon jome’ masjidi		
+4121196	6923903	Куддус Шариф мечеть		Qipchoq ko'chasi
+4121287	6937862			
+4121483	6916027			
+4121656	6933377	Bektemir jome’ masjidi		
+4121936	6917454	Sadr Ota jome’ masjidi		
+4121967	6910513	Imom al-Buxoriy jome’ masjidi		
+4122259	6927035			
+4122355	6913859	Mir Abdullo eshon jome’ masjidi		
+4122448	6906520	Botir jome’ masjidi		
+4122843	6933501	jom'e masjid		Bektemir shoh koʻchasi
+4122927	6919610	Niyozmat ota jome’ masjidi		
+4123201	6916402	Beshqo‘rg‘on jome’ masjidi		
+4123506	6922767			
+4123704	6918819	Choshtepa jom`e masjidi		Chorbog' 2-o'tish ko'chasi
+4123848	6929288	Ittifoq jome’ masjidi		
+4123868	6913318			
+4123890	6932189	Qo‘yliq-ota		Qoʻyliq ota 1-tor koʻchasi
+4124041	6932909			
+4124046	6917161	Bo'ta-buva jome masjidi		
+4124158	6924944	Nurul Islom jome’ masjidi		
+4124349	6920042	jom'e masjid		
+4124398	6935952	jom'e masjid		
+4124408	6935965	Алибек жоме масжиди		
+4124472	6920393	Ma`ruf ota jom`e masjidi		Choshtepa 1-o'tish ko'chasi
+4124805	6978828	Kungay jome’ masjidi		
+4124823	6916550	Abu Saxiy masjid		Bunyodkor shoh ko'chasi
+4124850	6980253			
+4124913	6928054	Qo'shqo'rg'on		
+4124961	6922188	No'g'oy qo'rg'on jom`e masjidi		
+4125019	6915673	Eshonguzar jome' masjidi		Ахунбабаева улица
+4125148	6933759			
+4125213	6919919	Muxsimxon-to'ra jom'e masjidi		
+4125292	6941110	Bordonko‘l jome’ masjidi		
+4125585	6930218	Valixoʻja oʻgʻli Norxoʻja		
+4125718	6920058	NOSIRXON jom`e masjidi		
+4125810	6932741	IMOM A'ZAM jom`e masjidi		
+4125867	6931682	Oq uy jome masjid		Fayzobod 4-berk koʻchasi
+4125928	6918644	Shayh Muhammad Sodiq Muhammad Yusuf jom`e masjidi	مسجد الكاتدرائية الشيخ محمد صادق محمد يوسف	
+4126246	6920922	Do‘mbirobod masjidi		
+4126383	6918766	Bo'rijar jom`e masjidi	مسجد الكاتدرائية برججار	Al-Xorazmiy ko'chasi
+4126472	6917388	TINCHLIK jome masjidi		
+4126479	6917379	jom'e masjid		
+4126508	6919561	Oltinxontora Masjid		Tokzor 2nd passage
+4126648	6922839	Yakkasaroy jom'e masjidi		Yakkasaroy ko'chasi، Tashkent
+4126714	6919564	Qatortol ​Masjid		
+4126791	6913853	Umir jome’ masjidi		
+4126926	6929198	Ал-Бадр жомеъ масжиди		
+4126939	6935544	HOLID IBN VALID jom`e masjidi		
+4127503	6916911	Abdulloh ibn Mas`ud jome` masjidi		
+4127683	6979455	Odil ota jome’ masjidi		
+4127710	6930930	Islom-ota jome masjidi		
+4127747	6903421	Anas ibn Malik jome’ masjidi		
+4127747	6921519	Qozirobod		Chilonzor ko'chasi
+4127939	6937979	Dorul Islom jome' masjidi		Ilgʻor shoh koʻchasi
+4127992	6923325	Мечет Рахимжан-ата		Саади Сиражиддинова، Ташкент
+4128194	6936469	Go‘zal jome’ masjidi		
+4128422	6932743	Ахмад Яссавий жоме масжиди		Xavast 3-tor koʻchasi
+4128438	6932747	jom'e masjid		
+4128651	6914128	Abu Hanifa jome masjidi		
+4128654	6914126	jom'e masjid		
+4128677	6916284	Xazrati Bilol jome' masjidi		
+4128847	6967979	Besh kappa jome’ masjidi		
+4128936	6935111	Al Hudaybiya masjid		Beshariq 5-tor koʻchasi
+4128947	6935106	jom'e masjid		
+4128999	6924579	Rakat jome masjidi		Abdulla Avloni ko'chasi
+4129024	6918384	jom'e masjid		
+4129024	6933567	Pul Emas ota		
+4129094	6919731	jom'e masjid		
+4129106	6919740	Ko`zi Ojizlar		Lutfiy ko'chasi
+4129168	6923098	Sobitxon Xoji jome masjidi		Chilonzor 1-o'tish ko'chasi
+4129393	6922687	Novza		Ташкент
+4129530	6915776	jom'e masjid		
+4129596	6920315	Hasan qori jom`e masjidi		
+4129677	6936400	Abu Ali ibn Tolib		
+4129808	6916516	Азиз Ота		Somoniy koʻchasi
+4129813	6916506	jom'e masjid		
+4129930	6974029	Fayzulloxon boy jome’ masjidi		
+4129988	6967995	Bobo mochin jome’ masjidi		
+4130234	6911078	Imom A’zam jome’ masjidi		
+4130255	6913274	Ammor ibn Yosir jome’ masjidi		
+4130369	6917052	jom'e masjid		
+4130441	6914871	Vaqqos ota jom`e masjidi		
+4130519	6940324	Abdurahmon ibn Avf jome’ masjidi		
+4130568	6923008	Kamolon		Kamolon koʻchasi
+4130584	6909912	Salmon Forsiy jome’ masjidi		
+4130672	6918127			
+4130743	6920459	“Фотимаи Заҳро”		
+4130807	6977466	Xisarak jome’ masjidi		
+4130811	6956630	Ubay ibn Ka’ab jome’ masjidi		
+4130817	6916604	Beshqayragoch jome' masjidi		Quruvchi 7-o'tish ko'chasi
+4130995	6919980	Мечеть		Kizil G'uncha 4-o'tish ko'chasi
+4131008	6919994	jom'e masjid		
+4131038	6962871	Boyqozon jome’ masjidi		
+4131086	6967524	Nurak ota jome’ masjidi		
+4131235	6923009	Eshonguzar masjidi		
+4131246	6917835	jom'e masjid		
+4131246	6917851	Хазрати Умар		Koʻkcha darvoza koʻchasi
+4131293	6914231	Fath jome’ masjidi		
+4131300	6934388	jom'e masjid		
+4131354	6922577	ZANGI - OTA jome masjidi		
+4131359	6934381	Avayxon Jom`e masjidi		
+4131366	6923534	Xo'ja Ahmatboy masjidi		
+4131466	6952284	Abu Hanifa jome’ masjidi		
+4131529	6916926	Burhoniddin Marg‘iloniy		
+4131576	6985593	Khazrati Ali Buva		
+4131578	6922503	Obidxon Mahdum masjidi		
+4131586	6923624	Baland jome masjidi		
+4131723	6925102	Orifjonboy Masjidi		
+4131731	6923237			Qoratosh ko'chasi
+4131792	6922434	Suzuk Ota jom`e masjidi		
+4131809	6917465	Мечеть		Дурбека улица
+4131814	6917467	jom'e masjid		
+4131817	6921454	OQILON jom`e masjidi		
+4131828	6923830	Kok		Ko'k masjid ko'chasi
+4131915	6916520	jom'e masjid		
+4131925	6916547	Mahkamboy Hoji ota jome masjidi		Oqshom koʻchasi
+4132006	6918008	Масжид		Хамкор улица
+4132017	6918011	jom'e masjid		
+4132044	6923278	jom'e masjid		
+4132050	6923267	Ukkosha jome' masjidi		Ташкент
+4132337	6916325	Abdulhamid hoji ota		
+4132340	6917528	jom'e masjid		
+4132341	6923627	Koʻkaldosh madrasasi		Navoiy shoh ko'chasi
+4132350	6916328	jom'e masjid		
+4132372	6923751	Juma mosque		
+4132375	6923714	Ходжа Ахрор Вали		
+4132391	6935818	Олитин тепа		Avayhon ko'chasi، Mirzo Ulug‘bek tumani
+4132525	6922058	jom'e masjid		
+4132765	6935135	jom'e masjid		
+4132772	6935148	Олтин тепа Масжиди		
+4132907	6918952			
+4132929	6942809			
+4132954	6921866	Фирдавс		Bogkucha mavzesi
+4132956	6923358	Toʻxtaboy		Chiqishma ko'cha
+4133003	6922731			
+4133097	6933442	Mulla Qosim domla masjidi		Чуст улица، Ташкент
+4133110	6924190	Eshonguzar Mosque		
+4133111	6915033	Abdulloh ibn Ravoha jome’ masjidi		
+4133113	6923150			
+4133114	6924187	jom'e masjid		
+4133146	6941884	To‘qay tepa jome’ masjidi		Doʻstlik koʻchasi
+4133168	6917572	Abdulloh ibn Huzofa jom`e masjidi		
+4133209	6921151	Munavvar qori masjidi		Алока улица
+4133215	6930180	Oqqurg'on masjidi		
+4133217	6930172	jom'e masjid		
+4133222	6921152	jom'e masjid		
+4133232	6923468	Hofiz Kuhaki masjid		
+4133399	6915420			
+4133399	6922687	SAFABOY OTA jom`e masjidi		
+4133442	6945048			
+4133549	6927524	Минор		
+4133627	6925877	Kox Ota jome' masjidi		Kox ota koʻchasi
+4133640	6911681	Abu Bakr Siddiq jome’ masjidi		
+4133672	6911678	Abu Bakr Siddiq jom'e masjidi		
+4133675	6923990	Tilla Shayx		Qorasaroy ko'chasi
+4133696	6923894	Baroqxon madrasasi		Zarqaynar koʻchasi
+4133702	6913083	Amir Hamza ibn Abdumuttolib jome’ masjidi		
+4133706	6924032	Mo’yi Muborak madrasasi		Qorasaroy ko'chasi
+4133745	6936605	Mulla Xolmirza Ota jom'e masjid		Gulsara ko'chasi
+4133747	6924126	Hazrati Imom masjidi		Zarqaynar ko'cha
+4133759	6925209	AT-TERMIZIY jom`e masjidi		
+4133761	6920104	OQ-TUNUKA jom`e masjidi		
+4133804	6916853	jom'e masjid		
+4133818	6923808	Kaffol Shoshiy maqbarasi		Zarqaynar 18-chi berk ko'cha
+4133891	6922759	Ibroximboy va Orifjonboy		Hurriyat ko'cha
+4133910	6919612	jom'e masjid		
+4133974	6929191	jom'e masjid		
+4133975	6923589	Ismatullo hoji masjidi		
+4133976	6929225	Mirzo Yusuf jom`e masjidi	مسجد الكاتدرائية ميرزا يوسف	Bogishamol ko'chasi
+4134039	6922064	Imomi Buxoriy jom`e masjidi		
+4134303	6933584	Tepamasjid jome masjidi		Tepamasjid ko'chasi، Ташкент
+4134432	6919734	ESHON-BOBOXON jom`e masjidi		
+4134452	6925196	Mevazor jome masjidi		
+4134550	6925819	Iskandarxo`ja masjd		Ahmad Donish ko'chasi
+4134778	6935947	Shayx Ziyovuddin jom'e masjidi		Temur Malik ko'chasi
+4134799	6918441	DORUSSALOM jom`e masjidi		
+4134824	6922875	Islomobod		Sagʻbon koʻchasi
+4134921	6935555			
+4134983	6937626	To‘ra buva		Buyuk Ipak Yo'li ko'chasi
+4135011	6926907	Umar ibn Xattob		
+4135041	6916715	"""Chimir ota"" jom'e masjid"		Toshkent halqa avtomobil yo'li، Ташкент
+4135044	6916715	мечеть Чимраата		
+4135046	6918789	TO'LQIN AKROM O'G'LI jom`e masjidi		
+4135086	6929232	jom'e masjid		
+4135371	6931998	Omina masjidi		
+4135426	6919148	jom'e masjid		
+4135498	6909723	jom'e masjid		
+4135509	6928536	Muhammad Nosir Hoji		
+4135591	6907767			
+4135648	6913312	Abdulloh ibn Abbos jome’ masjidi		
+4135728	6939442			Buyuk Ipak Yo'li ko'chasi
+4135747	6929126	jom'e masjid		
+4135749	6929122	Юнусабадский Мечеть		
+4135777	6955232	Omilxon eshon jome’ masjidi		
+4135967	6934576	Xoji Turob o‘g‘li Abdulloh jome’ masjidi		Мусамухамедова улица
+4135972	6935540	Yalang'och ota jome' masjidi		
+4136031	6919442	AHMADJON QORI jom`e masjidi		
+4136155	6927441	Abdubakir Siddiq		
+4136163	6938470	Cho'daraxt		Choldaraxt ko'chasi
+4136274	6922496	jom'e masjid		
+4136368	6931747	Yunusobod-Oqtepa masjidi		Chinobod ko'chasi
+4136383	6931745	Oqtepa Jome Masjidi		
+4136484	6941933	Do'rmon jome' masjidi		
+4136493	6921774	Said Ota		Maxamat Urozboeva
+4136549	6911762	Hamd jome’ masjidi		
+4136939	6924291	jom'e masjid		
+4137009	6922143	Jom'e Masjid		
+4137255	6937889	Ar - Rahmon jome' masjidi		
+4137831	6916017	Mirxalil hoji ota jome' masjidi		
+4137928	6921915	Абу Бакр Каффол Шоший		
+4138007	6913503	Ramadon jome’ masjidi		
+4138007	6913505	Рамадан жоме масжиди		У.Келесбоев 2 тор кўча، "Тошкент вилояти, Тошкент тумани"
+4138047	6929178	jom'e masjid		
+4138050	6929171	Kulol qo'rg'on masjid		Кулолкургон 5-й проезд
+4138174	6931599	Masjidul Xayr		Мирзаобод улица
+4138246	6926693			
+4138361	6946936	Darvish buva jome’ masjidi		
+4138986	6932111	Raxim ota jome’ masjidi		
+4139224	6920855	Xasanboy ota jome’ masjidi		
+4139241	6934204	O‘nqo‘rg‘on jome’ masjidi		
+4139334	6910494	Навобод		Нарметова، Жартытөбе ауылдық округі
+4139367	6926068	Hasanboy jome masjidi		
+4139531	6911328			М.Ауезов
+4139903	6985346			
+4139948	6911461			О.Ермухамедулы
+4140085	6916742			
+4140387	6928281	Rahbar ota Akbar o‘g‘li jome’ masjidi		
+4140412	6913436			Абылайхан
+4140475	6914068			Абылайхан
+4140858	6926275	Xasan ibn Sobit jome’ masjidi		
+4140911	6921228	jom'e masjid		
+4140914	6918092	Zunnurayn jome’ masjidi		
+4140928	6915743			Турмахан ата
+4140948	6930823	Sa’dulla ota jome’ masjidi		
+4140956	6946128	Dorul omon jome' masjidi		
+4140997	6950743	Baytqo'rg'on jome' masjidi		
+4141053	6940194	O'tkir jome' masjidi		
+4141557	6911647			
+4141646	6942813	Masharip ota jome' masjidi		
+4141667	6920097	Ko‘k terak jome’ masjidi		
+4141673	6958130	Saksonota jome’ masjidi		
+4142408	6918149	Hazrati Bilol jome’ masjidi		
+4142415	6934959	Dada Muxammad xoji Firdavs jome' masjidi		
+4142421	6926676	Eshon xo‘ja ota jome’ masjidi		
+4142463	6931110	Xolmuhammad ota jome' masjidi		
+4142844	6959983	Oq ota jome’ masjidi		
+4143153	6932783	Hoji ota jome’ masjidi		
+4143807	6934556	Ayri ota jome’ masjidi		
+4144284	6944142	Xo‘jaqo‘rg‘on jome' masjidi		
+4144836	6916317			Исмаилова
+4144859	6963307	Qumursqa ota jome’ masjidi		
+4144871	6924284	Chuvalachi jome’ masjidi		
+4144969	6953416	Amir o‘g‘li Xasanboy jome’ masjidi		
+4145012	6914943			
+4145236	6918138			улица Исмаилова
+4145488	6960572	Masat ota jome’ masjidi		
+4145602	6915721			
+4146038	6960637	Qoravoy ota jome’ masjidi		
+4146396	6935927	G‘isht ko‘prik jome’ masjidi		
+4146584	6916227			
+4146781	6921274			улица Байтерек
+4146809	6914909	Кызыл ту		улица Ы.Алтынсарина
+4146852	6937489			
+4146931	6923768	Сыргелі Орталық Мешыты		
+4147062	6913305			улица М Маметова
+4147343	6914127			
+4147663	6918972			улица Ягулвари
+4147837	6964961	Qizil Qang‘li ota jome’ masjidi		
+4148183	6959077	Chirchiq shahar markaziy jome' masjidi		
+4148351	6962858	Xazrat Usmon jome’ masjidi		
+4149049	6928240	Курбанкожа мечеть		
+4149705	6967053	jom'e masjid		
+4150185	6960386	Jalayer O‘rta mahalla jome' masjidi		
+4153368	6965119	Xamza jome’ masjidi		
+4153770	6971233	Sari qangli jome’ masjidi		
+4153897	6967197	Sori eshon Abduali jome’ masjidi		
+4154571	6968546	Sidqiy Xondaliqiy jome’ masjidi		
+4155096	6967924	Mulla Po‘lat ota jome’ masjidi		
+4155628	6977073	Doniyor bin Ozod jome’ masjidi		
+4156653	6972068	Imomi A’zam jome’ masjidi		
+4157059	6978211	Olimjon ota jome’ masjidi		
+4157859	6965748	Акбулак		
+4159748	6987511	Xo‘jaxonto‘ra jome’ masjidi		
+4161145	6977112	Xovuzlik jome’ masjidi		
+4161171	6972367	Sulton xo‘ja eshtoy bobo jome’ masjidi		
+4161314	6987203	Jomboy jome’ masjidi		
+4163490	6993740	Xo‘jakent jome’ masjidi		
+4167570	6995706	Sayitboy o‘g‘li vali Xalfa jome’ masjidi		
+4171396	6901309	Жылга мешити		
+4173851	6902624	мечит		
+4174470	6938863	Қазығұрт орталық мешіті		Конаева
+4176287	6938193	Молалы мешіті		Валиханов
+4187656	6943775			
+4189896	6945657			
+4199625	6948011			

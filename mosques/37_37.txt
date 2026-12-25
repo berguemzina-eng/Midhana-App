@@ -1,0 +1,694 @@
+3700050	3710545			
+3700103	3779173	Hz. Bilal Haşemi Camii		Gaziantep
+3700108	3779573	Rıza Karaduman Camii		Gaziantep
+3700228	3730517			
+3700324	3730751			
+3700352	3780591	Ganime Hatun Camii		Gaziantep
+3700424	3781314	Çarşı Camii		Gaziantep
+3700428	3779082	İstasyon Camii		Gaziantep
+3700447	3779961	Hz. Ebubekir Camii		Gaziantep
+3700510	3781550	Hacı Aynzilha Kara Camii		Gaziantep
+3700517	3738162	Abdülkadir Yüksel Camii		Gaziantep
+3700599	3791728	Günaltı Mahallesi Camii		Gaziantep
+3700611	3778078	Hz. Osman Camii		Gaziantep
+3700781	3779309	Ulu Camii		Gaziantep
+3700874	3780190	Fatih Sultan Mehmet Camii		Gaziantep
+3700912	3734373			
+3700934	3780469	Hz. Ali Camii		Gaziantep
+3700958	3779654	Metin Özmen Camii		Gaziantep
+3700999	3741703			
+3701006	3778754	Bilal Çeker Camii		Gaziantep
+3701016	3778930	Nizip Çarşı Camii		Gaziantep
+3701048	3742836			
+3701090	3735663	Sultan Nebevi Cami		
+3701109	3798673			
+3701120	3779334	Müftülük Camii		Gaziantep
+3701121	3797707			
+3701188	3778011	Hz. Ömer Camii		Gaziantep
+3701196	3706334			
+3701212	3734369			
+3701235	3737083	İbrahim Erpamukçu Camii		Gaziantep
+3701241	3736381	Hasan Şazeli Camii		Gaziantep
+3701246	3780610	Çoşkun Özkaya Camii		Gaziantep
+3701260	3781274	Hatice Kübra Camii		Gaziantep
+3701370	3743480	Hacı Halime Altunkaya Camii		Gaziantep
+3701383	3733954	Mehmet Kırkıncı Hoca Efendi Camii		Gaziantep
+3701383	3779672	Marufoğlu Camii		Gaziantep
+3701401	3750668	Çaybaşı Mahallesi Camii		Gaziantep
+3701467	3778961	Hacı Müslüm Kaya Camii		Gaziantep
+3701472	3735181	Barbaros Ersaatçi Camii		
+3701485	3779355			
+3701486	3733083	Şehit Polis Ali Hacı Arap Camii		Gaziantep
+3701495	3795916	Suboyu Mahallesi Camii		Gaziantep
+3701511	3734541	Emine Nakıpoğlu Camii		
+3701534	3733540	Boyacı Mahmut Zilan Cami		
+3701575	3718639			
+3701603	3778688	Hacı Osman Camii		Gaziantep
+3701605	3736712	Şahinbey Millet Camii		Gaziantep
+3701629	3797238			
+3701647	3780810	Hacı Habeş Pekmez Camii		Gaziantep
+3701674	3719409			
+3701677	3797662			
+3701683	3780153	Selimiye Camii		Gaziantep
+3701686	3735429	Adil Özberk Camii		Gaziantep
+3701782	3738280	İbni Sina Seyyitler Camii		Gaziantep
+3701857	3737172			
+3701886	3733518	Hasan Hoca Efendi Camii		Gaziantep
+3701932	3778765	Kadirefendi Camii		Gaziantep
+3701935	3734416	Nihayet Tahmazoğlu Cami		
+3701936	3736182	Mehmet Ziylan Camii		Gaziantep
+3701982	3748325	Bayramlı Mahallesi Camii		Gaziantep
+3702014	3735191	Karataş Eruslu Camii		Gaziantep
+3702209	3731433	Hacı Firdevsarslan Camii		Gaziantep
+3702267	3791102			
+3702284	3778379	Akevler Camii		Gaziantep
+3702340	3798440			
+3702351	3780297	Hacı Mehmet Kılıç Camii		Gaziantep
+3702360	3732555	Ahmet Muhtar Büyük Çınar Camii		Gaziantep
+3702401	3732076	500 Evler Şahinbey Camii		Şainbey/Gaziantep
+3702424	3779653	Hacı Cuma Kılıç Camii		Gaziantep
+3702482	3745428	Osmanlı Camii		Gaziantep
+3702510	3742941	Nurgana Camii		Gaziantep
+3702511	3723543			
+3702517	3797618			
+3702529	3734570	Kuba Cami		Gaziantep
+3702551	3733188	Abdülkadir Sökücü Camii		Gaziantep
+3702589	3720709			
+3702611	3799266			
+3702627	3731801	Saatçi Abdulkadir Güldiken Camii		Gaziantep
+3702687	3797801	Tekke Camii		
+3702714	3731284	Fatma - Recep Çöl Camii		Gaziantep
+3702733	3732744	Güneykent Mahallesi Camii		
+3702765	3733483	Yeditepe Mahallesi Ömer Homan Cami		
+3702900	3798007	Mahmut Paşa Camii		
+3702907	3732178	Hazreti Ali Cami		Gaziantep
+3702924	3796317			
+3702971	3757913	Sinan Mahallesi Camii		Gaziantep
+3703045	3797966	Çarşı Camii		
+3703079	3704262			
+3703083	3735315	Zeliha Ziylan Camii		Gaziantep
+3703112	3796945	Sadettin Bilgin Camii		Şanlıurfa
+3703128	3777465			
+3703184	3796006	Muhittin Aykılıç Sanayi Camii		Şanlıurfa
+3703187	3777302			
+3703209	3798240	Mağara Camii		
+3703252	3798073	Sadettin Camii		
+3703262	3733712	Dr Oya-Lütfü Büyükuncu Cami		Gaziantep
+3703264	3777454			
+3703332	3734762			
+3703414	3798278			
+3703442	3717915			
+3703460	3736237	Şems-i Tebrizi Camii		Gaziantep
+3703463	3732974	İbn-i Sina Camii		Gaziantep
+3703546	3732040	Tevhid Camii		
+3703589	3707610			
+3703626	3737910	Hacı Fehime Camii		Gaziantep
+3703690	3735623	Muhammed Göymen Camii		Gaziantep
+3703717	3732479	Yeditepe Mahallesi Camii		
+3703735	3736930	Esmaül Hüsna Yücel Camii		Gaziantep
+3703758	3733235	Nezihe Ziylan Şerafittinoglu Camii		Gaziantep
+3703779	3738454	Şehit Karayılan Camii		Gaziantep
+3703832	3734503	Osmanlı Camii		Gaziantep
+3703832	3739036			
+3703849	3733843	İncirlik Cami		
+3703854	3740891	Hz. Ömer Camii		Gaziantep
+3703860	3739239			
+3703972	3725835			
+3703973	3729504	Mescit		
+3703979	3735160	75. Yıl Mehmet Hayri Göymen Camii		Gaziantep
+3704027	3752952	Besi Organize Ali Şeker Camii		Gaziantep
+3704029	3769076			
+3704068	3737799	Hacı Boncuk Camii		Gaziantep
+3704104	3733063	Cebeli Nur Camii		Gaziantep
+3704121	3731065	Ali Eruslu Camii		Gaziantep
+3704130	3741123	Ahmet Rufai Camii		Gaziantep
+3704154	3736329	Tülay Hatun Cemil Usta Camii		Gaziantep
+3704154	3738744	Dumlu Pınar Cami		
+3704160	3706006			
+3704199	3735658	Öz Mimar Sinan Camii		Gaziantep
+3704203	3742326	Toki 2 Camii		Gaziantep
+3704216	3741474	Hz. Ali Camii		Gaziantep
+3704220	3734875	Yeşilevler Cami		
+3704231	3739782			
+3704233	3738452	Hz Musa Cami		
+3704240	3734277	Hz. Talha Camii		Gaziantep
+3704241	3740317	Hz. Yakup Camii		Gaziantep
+3704247	3743695	Mehmet Arslan Camii		Gaziantep
+3704276	3739114	Mehmet Durdu Doğmuş Cami		90005. Sokak
+3704312	3740845	Başsimitci Camii		Gaziantep
+3704390	3736758	Hacılar Camii		Gaziantep
+3704395	3733466	Bülbülzade Cami		Şahinbey/Gaziantep
+3704458	3738748	Mehmet Murat Cami		
+3704464	3734031	60. Yıl Camii		Gaziantep
+3704477	3739786	hacı veli camii		hacı
+3704482	3742083	Arafat Camii		Gaziantep
+3704483	3736448	Kadir Apikoğlu Camii		Gaziantep
+3704491	3740675	Hasip Durri Camii		Gaziantep
+3704503	3738122	Düztepe Şehitler Camii		Gaziantep
+3704541	3732299	Bülent Güllüoğlu Camii		Gaziantep
+3704550	3739057	Geylani Mücahitler Camii		Şanlıdere Caddesi
+3704569	3735284	Hacı Mehmet Özkalkan Camii		
+3704578	3742398	Şehitler Camii		Gaziantep
+3704602	3737126	Ekrem Gazi Camii		Gaziantep
+3704611	3734235	Hacı Hayri Camii		Gaziantep
+3704665	3787619			
+3704667	3736142	Ahmet Atak Camii		Gaziantep
+3704707	3732771	Tevfik Karslıgil Cami		Gaziantep
+3704738	3741443	Abuzer Gaffari camii		Gaziantep
+3704744	3739546	Nur Camii		Gaziantep
+3704748	3734823	Okçular Cami		
+3704749	3733093	Mehmet Selim Memiş Camii		Şahinbey/Gaziantep
+3704782	3733458	Süleyman Kömürcügil Camii		
+3704809	3740141	Hz. Ebubekir Sıddık Camii		Gaziantep
+3704830	3738721	Şahinbey Camii		Gaziantep
+3704869	3707719			
+3704869	3735241	İSTİKLAL CAMİ		
+3704881	3742181	Toki 1 Camii		Gaziantep
+3704890	3707655			
+3704890	3744130	Musab Bin Umeyr Cami		Gaziantep
+3704917	3736695	Yukarıbayır Camii		Gaziantep
+3704939	3733982	Ahmet Muhtar Camii		Gaziantep
+3704951	3738908	Yunus Emre Camii		Gaziantep
+3704957	3732399	Osman Vahide Nakıboğlu camii		Gaziantep
+3704957	3734220	Ekrem Özdil Camii		Gaziantep
+3704960	3713706			
+3704960	3738346	Gaziler Cami		
+3704963	3737186	Kurbanbaba Camii		Gaziantep
+3704970	3736195	Nurşin Dervişoğulları Camii		Gaziantep
+3704979	3741764	İmam-ı Gazali Camii		Gaziantep
+3704982	3741504	Sıdıka Özmen Camii		Gaziantep
+3705007	3743529	Necip Fazıl Kısakürek Cami		Gaziantep
+3705028	3736408	Gümüştekin Camii		Gaziantep
+3705057	3740305	Salavat Camii		Gaziantep
+3705071	3739697	İmam-ı Azam Camii		Gaziantep
+3705074	3738515	Zahide Bacı Camii		Gaziantep
+3705080	3738813	Mehmet Kasapoğlu Camii		Gaziantep
+3705082	3740997	Arifler Camii		Gaziantep
+3705106	3791610			
+3705133	3739145	Mevlana Camii		Gaziantep
+3705145	3738076	Hacı Halil Camii		Gaziantep
+3705181	3731468	İnci Konukoğlu Camii		Gaziantep
+3705186	3735298	Okçular Camii		Gaziantep
+3705196	3738756	Yavuz Sultan Selim Camii		Gaziantep
+3705216	3735576	Özkalkan Camii		Gaziantep
+3705217	3737466	Etiler Camii		Gaziantep
+3705229	3734345	Hatice Yahya Kınacı Cami		Şahinbey/Gaziantep
+3705247	3734916	İyinacar Camii		Gaziantep
+3705262	3733068	Şaban Durur Camii		Gaziantep
+3705263	3745626	Taşlıca Mahallesi Camii		Gaziantep
+3705267	3710795			
+3705267	3735981	Karakoyunlu Camii		Gaziantep
+3705293	3702074			
+3705349	3736989	sanayi camii		
+3705371	3737873	Çamlıca Cami		
+3705381	3739562	Ersoy Camii		Gaziantep
+3705413	3784513			
+3705421	3736154	Ömer Özmimar İmam Hatip Lisesi Camii		Gaziantep
+3705428	3738617	Aydınbaba Camii		Gaziantep
+3705443	3735617	Şehitkamil Camii		Gaziantep
+3705462	3739084	Kılınçoğlu Camii		Gaziantep
+3705468	3794865			
+3705484	3732567	Zahidiye Cami		148076. sk، Gaziantep
+3705491	3739881	Ulucanlar Camii		Gaziantep
+3705500	3734761	M. Said Kazaz Cami		Gaziantep
+3705543	3736465	Hoşgör Cami		Gazianetp
+3705546	3730673	Müjgan Kayalı Camii		Gaziantep
+3705549	3734485	Boztepe Camii		Gaziantep
+3705550	3743203			
+3705574	3740407	Tekstilkent Şehit Duabey Onur Öztürkmen Camii		Gaziantep
+3705590	3733457	İmam Kayalı Camii		Gaziantep
+3705633	3739280	Ahmet Çelebi Camii		Gaziantep
+3705642	3738205	Şeyhbircan Camii		
+3705651	3737374	Ayşe Bacı Camii		Gaziantep
+3705711	3740209	Tevhid Camii		Gaziantep
+3705769	3739152	İhsan Bey Camii		Gaziantep
+3705774	3737646	Kozanlı Camii		Gaziantep
+3705785	3738647	Ali Göymen Cami		
+3705806	3737314	Şahveli Camii		Gaziantep
+3705809	3737960	Hastane Camii		İstasyon Caddesi، Gaziantep
+3705848	3732996			
+3705896	3738879	Ağa Camii		
+3705939	3739116	Şeyh Fethullah Camii		Gaziantep
+3705965	3736502	Yeşil Cami		Gaziantep
+3705980	3739808	Hazreti Fatma Zahra Cami		
+3705991	3734772	Mehmet Akif Ersoy Camii		Gaziantep
+3706004	3731197	Adil Sani Konukoğlu Camii		Gaziantep
+3706025	3737562	Kurtuluş Camii		Gaziantep
+3706026	3733929	Batalhöyük Camii		Gaziantep
+3706031	3737030	Akyol Camii		Gaziantep
+3706061	3738498	Hüseyin Paşa Camii		Gaziantep
+3706066	3737278	Ferhadiye Camii		Gaziantep
+3706068	3797732			
+3706071	3738906	Kozluca Cami		
+3706083	3737818	Eyüpoğlu Camii		Gaziantep
+3706086	3738305	Alabey Cami		Gaziantep
+3706108	3738063	Balıklı Cami		Gaziantep
+3706118	3738655	Hacı Nasır Camii		
+3706123	3738799	Tekke Camii		
+3706153	3725605			
+3706172	3735803	Kavaklık Cami		Gaziantep
+3706182	3738597	Karatarla Camii		Gaziantep
+3706196	3738848	Boyacı Camii		
+3706205	3739525	Emine Mustafa Humuzlu Camii		Gaziantep
+3706205	3744731	Mahrukatçılar Camii		Gaziantep
+3706252	3741665	Şirinevler Camii		Gaziantep
+3706300	3738138	Nuri Mehmet Paşa Camii	جامع نوري محمد باشا	
+3706315	3740369	Abdulkadir Geylani Camii		Gaziantep
+3706334	3737708	Çınarlı Camii		
+3706339	3738386	Karagöz Camii		Gaziantep
+3706340	3738497	Alaüddevle Cami		
+3706363	3739147	Bekir Bey Camii		
+3706368	3736820	Ulu Cami		Gaziantep
+3706374	3738010	Ömeriye Cami		
+3706442	3733907	Mehmet Eruslu Camii		Gaziantep
+3706444	3738758	Türktepe Cami		
+3706484	3738230	Handanbey Cami		
+3706502	3741079	Hafızoğlu Camii		Gaziantep
+3706504	3738477	Tahtani Cami		
+3706536	3734416	Şht. Mehmet Nakıboğlu Camii		Gaziantep
+3706541	3732817	Fatma Meral Uslu Camii		Gaziantep
+3706564	3740157	Fatih Camii		Gaziantep
+3706595	3738179	Şirvani Cami		
+3706616	3739724	Mehmet Bozgeyik Camii		Gaziantep
+3706639	3736504	Muhtar Aratmaz Camii		Gaziantep
+3706688	3738543	Tabak Halil Cami		Gaziantep
+3706708	3740441	Ayyuş Erçelebi Camii		Gaziantep
+3706709	3741143	Demirkardeşler Camii		Gaziantep
+3706735	3739002	Ömer Şeyh Camii		Gaziantep
+3706737	3738124	Ali Nacar Camii		Gaziantep
+3706742	3728289	Ekrem Kayalı Cami		
+3706757	3738698	Bustancı Camii		Gaziantep
+3706786	3737071	Diyanet Camii		Gaziantep
+3706787	3735852	Kemal Akınal Camii		
+3706803	3763424			
+3706831	3734428	Hacı Selime Cami		Şehitkamil/Gaziantep
+3706845	3744727	Taşlıca Sanayi Camii		Gaziantep
+3706866	3740694	Muhammet Nur Cami		
+3706870	3735291	Topçuoğlu Cami		Şehitkamil/Gaziantep
+3706874	3732527	Cami İnşaatı		
+3706897	3739422	Çıksorut Cami		Tüfekçi Yusuf Bulvarı، Şehitkamil/Gaziantep
+3706982	3733665	Asiye Ziylan Camii		Gaziantep
+3707021	3793145			
+3707058	3740316			
+3707085	3739779	Kıbrıs Camii		Gaziantep
+3707092	3733024	H. İbrahim Akınal Camii		Şehitkamil/Gaziantep
+3707094	3736951	Hayri Zengin Cami		Gaziantep
+3707100	3737450	Hacı Perihan - Mustafa Kıymık Camii		
+3707119	3736234	Eruslu Cami		Şehitkamil/Gaziantep
+3707128	3735620	Fevzi Çakmak Cami		Gaziantep
+3707131	3734098	Yaşar Tabur Camii		Gaziantep
+3707148	3741036			
+3707175	3719547			
+3707226	3732299	H. Memik ŞEKER Cami		Gaziantep
+3707231	3731687			
+3707237	3738301	Ahibaba Cami		Gaziantep
+3707252	3739840	Hz Aişe Camii		
+3707255	3737826	Şehitkamil Hatice Hatun Camii		Gaziantep
+3707271	3740520			
+3707284	3741677			
+3707285	3733433	Sağlamcılar Camii		Gaziantep
+3707327	3742133			
+3707377	3734344	Ülgan Konukoğlu Camii		Gaziantep
+3707409	3734907	Süleyman Aytekin Cami		Gaziantep
+3707448	3739154			
+3707504	3735231	H. Mahmut Yıldız Cami		Gaziantep
+3707538	3736342	Mahmudiye Cami		Gaziantep
+3707562	3732612	Mahmut Erbalcı Cami		Gaziantep
+3707594	3772853			
+3707687	3733355	İmam-ı Rabbani Camii		Gaziantep
+3707688	3738274			
+3707728	3742414			
+3707738	3738892			
+3707821	3739261			
+3707835	3745334	25 Aralık Sanayi Sitesi Camii		Gaziantep
+3707836	3741765	Ukkaşe Bin Mihsan Camii		Gaziantep
+3707843	3736896			
+3707866	3788287			
+3707889	3737691	Yeşilova Cami		Gazianetp
+3707892	3744536	Ayakkabıcılar Sitesi Camii		
+3707899	3740867	Hanifi Şireci Camii		Gaziantep
+3707988	3735182	Hz. Hamza Cami		Şehitkamil/Gaziantep
+3707998	3742976	Küçük Sanayi Sitesi Camii		Gaziantep
+3708002	3734126	Mehmet Hayri Akınal Camii		
+3708013	3736630			
+3708058	3738675	Hasırcıoğlu Camii		Gaziantep
+3708063	3736164			
+3708075	3737282	Nesimi Cami		Gaziantep
+3708137	3732214	Tacettin Göymen Camii		Gaziantep
+3708144	3734230	Yükseliş Cami		Şehitkamil/Gaziantep
+3708175	3704549			
+3708191	3714350			
+3708210	3741687			
+3708215	3733325	Hz. Enes Bin Welit Cami		Gaziantep
+3708233	3739298	Yunus Emre Camii		Gaziantep
+3708251	3737753	Dülük Baba Cami		
+3708253	3736526			
+3708261	3712363			
+3708334	3737370	Mehmet Ali Eruslu Camii		Gaziantep
+3708371	3731754	Açıkkol Camii		Gaziantep
+3708391	3732749	Münife Güllüoğlu Camii		Gaziantep
+3708426	3738278	Kocatepe Camii		Gaziantep
+3708433	3736934			
+3708445	3735271	Hacı Fazlı Okkıran Cami		Şehitkamil/Gaziantep
+3708468	3743868	İmamı Azam Camii		Gaziantep
+3708497	3728497			
+3708510	3733904	Sezer Hatun Camii		Gaziantep
+3708532	3738949	Ömer Bin Abdulaziz Camii		Gaziantep
+3708532	3742419	İmam-ı Buhari Camii		Gaziantep
+3708564	3737793	Hz. Yuşa Cami		Gaziantep
+3708612	3736381			
+3708650	3736884			
+3708667	3734782			
+3708668	3735946	Nuri Maviş Camii		
+3708695	3739480	Abdullah Dalar Camii		Gaziantep
+3708767	3738360	Eyüp Sultan Camii		Gaziantep
+3708817	3734374			
+3708831	3738885	Said Nursi Camii		Gaziantep
+3708839	3733539	Akşemseddin Camii		
+3708886	3732775	Remziye Kayalı Camii		Gaziantep
+3708894	3728087			
+3708898	3736482			
+3708930	3743447	Sanko Cami		
+3708936	3740055	Bahaeddin Nakıboğlu Camii		Gaziantep
+3708955	3739116			
+3708968	3737003			
+3708976	3737819			
+3708977	3742576	Hacı Faik Demir Camii		Gaziantep
+3708990	3744394	Hacı Mehmet Yüceler Camii		Gaziantep
+3709020	3770539			
+3709056	3741214	Seyyid Hasan Camii		Gaziantep
+3709079	3728000			
+3709101	3737354	Aliye Hüseyin Gani Cami		
+3709129	3738424			
+3709135	3791354			
+3709154	3735483			
+3709188	3736741	Sait Seyda Cami		Gaziantep
+3709191	3732072	Hacı Celal Yaşamalı Camii		Gaziantep
+3709229	3733879	Hamdiye Camii		Gaziantep
+3709280	3791083			
+3709294	3732888	Cahit Nakıpoğlu Camii		Şehitkamil/Gaziantep
+3709306	3739023			
+3709346	3737562			
+3709354	3739303	Hacı Medine Örs Camii		Gaziantep
+3709403	3742181	Atilla Çiner Cami		Şehitkamil/Gaziantep
+3709503	3742764	Selahaddin Eyyubi Cami		Şehitkamil/Gaziantep
+3709518	3737112			
+3709522	3741891	Rifat Hüner Camii		Gaziantep
+3709550	3738034	Selimiye Cami		Gaziantep
+3709615	3733531	Hayriye - Nuri Bindal Camii		Gaziantep
+3709653	3737596	Nebi Cami		Gaziantep
+3709696	3738527			
+3709698	3742320	Emine Ulus Camii		Gaziantep
+3709711	3727211			
+3709832	3743846	Hayriye Büyükeşi Camii		Gaziantep
+3709867	3741280			
+3709971	3730612	Ahmet Özbay Camii		Gaziantep
+3710006	3743272	Şeyh Muhammed Hazin Camii		Gaziantep
+3710079	3738676			
+3710222	3737616			
+3710228	3732542	Salih Bülbül Camii		Gaziantep
+3710276	3724899			
+3710280	3740210	M.Saip Konukoğlu Camii		Gaziantep
+3710442	3792981			
+3710612	3737738			
+3710868	3759997			
+3711057	3738831			
+3711057	3760568			
+3711336	3796442			
+3711337	3739105			
+3711343	3718911			
+3711410	3727934			
+3711627	3727820			
+3711982	3738614			
+3712008	3739271	Hacı Mustafa Örs Camii		
+3712417	3799396			
+3712451	3739715			
+3712491	3716373			
+3712501	3738844	Beylerbeyi Mahallesi		
+3712559	3740525			
+3712636	3714848			
+3712875	3741162			
+3712913	3754329			
+3713008	3754318			
+3713135	3742095			
+3713164	3742999			
+3713551	3742674			
+3713694	3728720			
+3714166	3738451			
+3714805	3730942			
+3714866	3729389			
+3714990	3740140			
+3715325	3735917			
+3715333	3763495			
+3715822	3747844			
+3716445	3704922			
+3716506	3731449			
+3716555	3788759			
+3716970	3744767			
+3717249	3708790			
+3717346	3739611			
+3717444	3708431			
+3717524	3702104			
+3717564	3775342			
+3717624	3740840			
+3717910	3715447			
+3718308	3728368			
+3718528	3723908			
+3718553	3728673			
+3718566	3728059			
+3719028	3728516			
+3719033	3790340			
+3719126	3750605			
+3719134	3799423			
+3719567	3711352			
+3720043	3736440			
+3720353	3728591			
+3720359	3773303			
+3721033	3796426			
+3721042	3795440			
+3721258	3746934			
+3721278	3743302			
+3721305	3766346			
+3721837	3739121			
+3721852	3740436			
+3721894	3729001			
+3721983	3740771			
+3722087	3737509			
+3722107	3794419			
+3722122	3723968			
+3722124	3736847			
+3722448	3734470			
+3722452	3776802			
+3722453	3737618			
+3722521	3736249			
+3722789	3737448			
+3722820	3795001			
+3723262	3760948			
+3723294	3794435			
+3723375	3738906			
+3723616	3784056			
+3723709	3739046			
+3723754	3752994			
+3723888	3738841			
+3723998	3790381			
+3724008	3771452	Dumanlı Camii		
+3724084	3722444			
+3724582	3746003			
+3724619	3786658	Halfeti Ulu Camii		Şanlıurfa
+3724630	3768865			
+3724941	3732325			
+3725168	3774371			
+3725189	3777385			
+3725200	3725892	Haznevî Tarikati Camii		
+3725305	3755269			
+3725402	3742497			
+3725558	3736385			
+3725705	3790950			
+3725750	3720138			
+3725778	3720066			
+3725887	3730241			
+3725938	3760395			
+3726354	3798344			
+3726400	3702918			
+3726424	3798566			
+3726862	3797754			
+3727021	3797743			
+3727108	3738409			
+3727174	3797948			
+3727801	3727312			
+3727912	3794262			
+3727933	3721117			
+3728825	3774044			
+3729386	3796579			
+3730132	3718453			
+3730454	3751550			
+3730768	3742844			
+3731461	3750247			
+3731701	3756713			
+3731817	3756907			
+3731944	3794054			
+3732419	3789610			
+3732522	3724078			
+3732540	3748273			
+3732624	3730144			
+3733275	3712285			
+3733398	3759586			
+3733616	3799179			
+3733807	3799075			
+3734069	3799065			
+3734079	3799460			
+3734571	3797827			
+3735205	3725638			
+3735495	3728950			
+3735797	3793244			
+3736064	3707694			
+3736071	3733176			
+3736426	3700185			
+3737081	3726414			
+3737522	3796073			
+3737611	3787801			
+3737700	3794228			
+3737711	3788194			
+3738649	3791867			
+3738740	3704555			
+3738757	3798657			
+3739346	3716167			
+3739454	3759488			
+3739487	3714051	Narlı Cami		
+3739736	3753563			
+3739849	3762972			
+3740077	3725485			
+3740418	3797246			
+3740446	3758213			
+3740747	3773466			
+3741861	3799150			
+3742359	3768310			
+3742398	3769077	Merkez Camii		
+3742545	3768594	Yeşilova Cami		
+3742668	3769193			
+3742923	3768743			
+3743037	3714961			
+3743893	3796412			
+3744099	3753072			
+3744101	3701787			
+3744157	3779637	Aşağıkaravaiz Köyü Cami		Gaziantep
+3744351	3793640			
+3744469	3703693			
+3744511	3793633			
+3745064	3728006			
+3745266	3795336			
+3745540	3796854			
+3745965	3781090			
+3746086	3757985			
+3746942	3761789			
+3748011	3729028			
+3748780	3730098			
+3748970	3729535			
+3749117	3730747			
+3749330	3730147			
+3749367	3729736			
+3749570	3730899			
+3749665	3702041			
+3750356	3763892			
+3750629	3733099			
+3750683	3766697			
+3750717	3732139			
+3751783	3795474			
+3752455	3793210			
+3753306	3706061	Cemevi		
+3753681	3700185	Ebubekir Sıddık Camii		
+3753733	3763164			
+3753843	3763315			
+3754047	3710982			
+3754177	3762694			
+3754335	3711020			
+3754490	3784091			
+3755002	3708770			
+3755024	3778142			
+3755627	3772981			
+3755984	3785556			
+3756741	3792379			
+3757982	3706408			
+3758042	3720269			
+3758173	3731841			
+3758203	3702228			
+3758706	3771067			
+3758797	3773501			
+3759095	3708596			
+3759354	3797637			
+3760048	3713345			
+3760532	3700399			
+3760572	3702214			
+3760873	3775773			
+3762216	3763667			
+3762229	3701213			
+3762646	3770547			
+3763220	3784305			
+3763601	3777348			
+3767715	3787417			
+3767889	3786497			Adıyaman
+3768607	3787062			
+3768640	3784516			
+3768751	3786103			
+3768821	3786354			
+3768850	3785009			
+3768866	3782943	Resulullah Cami		
+3768889	3786918			
+3768906	3786484	Çat Cami		
+3769217	3786295	Ümmü Tuğsuz Camiq		
+3769368	3786124			
+3769418	3785543			
+3769541	3786383	Hacı Şerif Cami		
+3771837	3794918			
+3772690	3790312			
+3773105	3756489			
+3774069	3712068			
+3774250	3727124			
+3774684	3728178			
+3774925	3729399			
+3774982	3779594			
+3775189	3729352			
+3775311	3758713			
+3775600	3758997			
+3776016	3754842			
+3776621	3797538			
+3776961	3793775			
+3777123	3734512			
+3777899	3763502			
+3778136	3764403			
+3778173	3763221			
+3778191	3763595			
+3778216	3764052	Ulu Cami		Adıyaman
+3778282	3766132			
+3778496	3763280			
+3778545	3764348	Yeni Cami		Gölbaşı
+3778612	3763990			
+3778683	3762896			
+3778684	3763755			
+3778707	3764994			
+3778850	3790770			
+3778871	3764573			
+3779014	3765435			
+3779242	3746290			
+3779302	3747203	Merkez Camii		
+3779354	3746838			
+3779428	3791491	Tut Ulu Camii		Adıyaman
+3779510	3791622			
+3779632	3791436			
+3780076	3780218	Cami		
+3780185	3701583			
+3780192	3785665			
+3780272	3797271			
+3780665	3753640			
+3781411	3774180			
+3781617	3798389			
+3781714	3775803			
+3783735	3774497			
+3792352	3704604			
+3793037	3794864			
+3793057	3794214			
+3793294	3701815			
+3796996	3767303			
+3797210	3767218			
+3797722	3751486			
+3799743	3754718			

@@ -1,0 +1,524 @@
+-299960	11512841	Masjid		
+-299942	11518372	Masjid		
+-299864	11515161	Masjid		
+-299849	11515571			
+-299727	11517350	Masjid		
+-299563	11517920	Masjid		
+-299386	11515900	Masjid		
+-299206	11517020	Masjid		
+-299180	11513093	Masjid		
+-299010	11515189	Masjid		
+-298880	11511131	Masjid		
+-298845	11517250	Masjid		
+-298678	11508555	Mushola		
+-298578	11510761	Masjid		
+-298573	11513360	Mushola		
+-298333	11510276			
+-298319	11508864			
+-298288	11509546	Masjid		
+-298256	11508866			
+-298230	11508928			
+-298168	11508971			
+-298164	11516996	Mushola		
+-298160	11509467	Masjid		
+-298098	11508982			
+-298095	11517889	Masjid		
+-298046	11513970	Masjid		
+-298011	11509078	Masjid		
+-297786	11514105	Masjid		
+-297766	11525330	Masjid		
+-297739	11518331	Masjid		
+-297703	11509324	Masjid		
+-297628	11518643	Masjid		
+-297606	11516376	Masjid		
+-297494	11509645	Masjid		
+-297299	11509787	Musolah		
+-297297	11511417			
+-297143	11507584	Mushola		
+-297099	11514574	Langgar Al-Mukhlisin		
+-297056	11510332	langgar		
+-296937	11507080	Masjid		
+-296767	11508369	Langgar Miftahul Khair		
+-296708	11513879	Masjid		
+-296660	11515301	Masjid		
+-296635	11512401	Masjid Asy-Syura		
+-296532	11511876	Langgar		
+-296402	11511497	Masjid		
+-296251	11505411	Mushola		
+-296121	11515345	Langgar Darul Falah		
+-296104	11512722	Langgar		
+-296084	11511002	masjid		
+-296042	11527600	Masjid		
+-295883	11513060	Langgar Darul Muttaqin		
+-295755	11513818	Masjid		
+-295681	11509725	Masjid		
+-295584	11512448	Langgar		
+-295159	11510106	Langgar		
+-295155	11511887	Masjid Istiqamah		
+-295127	11509827	Langgar		
+-295099	11526562	Masjid		
+-295089	11529843	Masjid		
+-294955	11509249	Langgar		
+-294903	11508891	Masjid		
+-294778	11526964	Masjid		
+-294715	11512099	masjid		
+-294584	11530260	Masjid		
+-294567	11508640	Mushola		
+-294453	11508360	Mushola		
+-294193	11510988	Langgar		
+-294179	11508186	Mushola		
+-293962	11508063	Mushola		
+-293895	11511142	Masjid		
+-293761	11509630	Musholla Ar-Raudhah		
+-293730	11517986	Masjid Nahdhatussyifa'		
+-293668	11509488	Masjid		
+-293658	11513173	Langgar		
+-293568	11512698	mASJID		
+-293557	11508957	langgar		
+-293532	11507776	Masjid		
+-293485	11515044	Masjid		
+-293260	11507057	Mushola		
+-293066	11507573	Masjid		
+-292977	11510967	Masjid		
+-292941	11507344			
+-292802	11507193	Mushola		
+-292686	11509544	Masjid		
+-292670	11512382	Masjid		
+-292620	11510654			
+-292596	11506969	Mushola		
+-292565	11516882	Masjid Raya Nurul Falah		
+-292442	11510426	Masjid		
+-292378	11510626	Masjid		
+-292208	11512111			
+-292160	11506612	Masjid		
+-292021	11512508	Langgar		
+-291616	11506446	Masjid		
+-291328	11515330	Masjid Al-Mukarramah		
+-291209	11512138	Langgar		
+-290869	11531171	Masjid Nahdatul Muttaqin		
+-290696	11512077			
+-290430	11512970			
+-290251	11512053	Masjid		
+-290167	11511991	Makam Syekh Salman Al-Farisi		
+-290085	11505924	Masjid		
+-289500	11512197	langgar		
+-288842	11504788	Masjid		
+-286767	11503155	Mushola		
+-286146	11502811	Masjid		
+-286118	11502334	Mushola		
+-285578	11501601			
+-285492	11502386	Mushola		
+-285481	11501647	Mushola		
+-285314	11500664	Mushola		
+-285242	11500277	Mushola		
+-285177	11500429	Mushola		
+-285139	11500127	Masjid		
+-284284	11500036	Mushola		
+-284040	11520289	Langgar Al-Muhajirin		
+-283858	11522036	Langgar Darul Huda		
+-283700	11524967	Langgar Al-Amin		
+-283350	11525119	Masjid Besar As-Salam		
+-281931	11529939	Masjid Mujahidin		
+-281912	11540128			
+-281837	11537243			
+-281566	11521333	Langgar Baiturrahman		
+-281476	11520639	Masjid At-Thohir		
+-281306	11521570	Langgar Sabilarrasyad		
+-281181	11541722	Masjid Jannatul Anwar		
+-281043	11549727	Langgar Ar-Raudhah		
+-280993	11521816	Masjid Ba'angkat		
+-280831	11527774	Langgar Baburrahman		
+-280825	11541563			
+-280105	11544865			
+-280079	11522618	Masjid Miftahul Jannah		
+-279873	11545125	Masjid Muara Tanuhi		
+-279380	11549577	Masjid Daarussholihin Loksado		
+-279350	11522923	Masjid Al-Abrar		
+-279103	11543048			
+-278856	11525436	Masjid Qoba		
+-278771	11523627			
+-278718	11527559	Langgar Darussalam		
+-278715	11523481	Langgar Nuruttaqwa		
+-278640	11526832	Masjid Agung At-Taqwa		
+-278508	11524029	Masjid Khusnul Khatimah		
+-278388	11525865	Langgar Nurul Huda		
+-276613	11526744	Langgar Al-Ikhlas		
+-276361	11526910	Langgar Nurul Amin		
+-276240	11537432	Masjid Al-Ubudiyah		
+-276097	11527270	Langgar Darul Muqarrabin		
+-275968	11539185			
+-275955	11527511	Langgar Manba'ussalam		
+-274949	11524570			
+-273926	11538410	Masjid Jami Tumarin		
+-273701	11527636	Masjid As-Sa'adah		
+-273556	11527867	Langgar Nida'ussa'adah		
+-273384	11529030	Langgar Al-Kautsar		
+-272294	11529559	Langgar Nurul Hikmah		
+-271532	11528629	Masjid Al-Aqabah		
+-271131	11535044			
+-270771	11538112	Masjid Daruttaqwa		
+-270749	11535683	Langgar Darussyukur		
+-270584	11530907	Langgar Nurul Huda		
+-268364	11532087	Langgar Al-Hidayah		
+-268190	11532477	Langgar Al-Huda		
+-267678	11532739	Langgar Hidayatussalikin		
+-267238	11532912	Langgar Darul Huda		
+-266589	11534109	Masjid Jami At-Taqwa		
+-265985	11537311	Langgar Idzharul Ulum		
+-265899	11531399	Langgar Nurul Yaqin		
+-265841	11533227			
+-265832	11536915	Langgar Dalilul Falihin		
+-265714	11546052			
+-265097	11536174			
+-264814	11536010	Langgar Darusshalihin		
+-264692	11533035	Masjid At-Taubah		
+-264666	11532748			
+-264564	11534534	Langgar Darul Falah		
+-264542	11532721			
+-264499	11546072			
+-264471	11532532			
+-264211	11533987	Langgar Pusaka		
+-264148	11533465			
+-264095	11532241	Langgar Baiturrahman		
+-263968	11532090	Langgar Darul Istiqamah		
+-263873	11527319	Langgar Mujahidin		
+-263743	11531867	Langgar Darul Ibadah		
+-263592	11531703	Langgar Baitunnashihin		
+-263451	11537888	Masjid As-Salam		
+-263436	11531428	Langgar Nurul Jamaah		
+-263359	11509300	Langgar Nurul Yaqin		
+-263339	11527892	Masjid An-Nashihin		
+-263172	11508147	Langgar Erfan Santi Al-Husaini		
+-263153	11509687	Masjid Haji Bukti		
+-263120	11539326	Langgar Darussalam		
+-262935	11510836	Mesjid Jami Ibrahim		
+-262889	11540003	SD Negeri 1 Murung A		
+-262640	11529928	Langgar Nurul Abrar		
+-262615	11541058	Masjid Mujahidin		
+-262592	11536132	Langgar Darul Mustagfarah		
+-262372	11510365	Masjid Istiqamah		
+-261760	11534780	Langgar Al Jihad		
+-261507	11535043	Masjid At Taubah		
+-261279	11537521	Masjid Baiturrahman		
+-261102	11539014	Masjid Ash-Shalihin		
+-261086	11542657	Masjid Jami Su'ada		
+-261074	11515600	Masjid Sabilal Muttaqin		
+-261036	11545537	Masjid Sidratil Muntaha		
+-260915	11515437	Musholla Darul Abrar		
+-260894	11545379	Masjid Al-Istiqamah		
+-260591	11533675	Masjid Al-Huffazh		
+-260439	11545537			
+-260438	11510092	Masjid Ath-Thahiriyah		
+-260329	11544546	Masjid Al-A'la		
+-260140	11538205	Masjid Asy-Syuhada		
+-259981	11526320	Langgar Darul Muttaqin		
+-259653	11535770	Langgar Al Ibadah		
+-259573	11539492	Langgar Darul Falah		
+-259533	11539816	Masjid Batalion 621		
+-259407	11525936			
+-259391	11536950	Mesjid Al-Ma'shum		
+-259324	11538643	Langgar Al-Marhamah		
+-259260	11536915	Musholla Al Khair		
+-259246	11543956			
+-259226	11538515			
+-259181	11538697	Masjid Dalilul Falihin		
+-259057	11531168	Langgar Rahmatullah		
+-259047	11538419			
+-258923	11537977	Langgar Kampung Arab		
+-258897	11538665	Langgar Gang Vetran		
+-258897	11538737	Langgar Baiturruhama		
+-258838	11538580	Musholla H. Hasan Abzul Azis		
+-258821	11538948	Langgar Kodim		
+-258782	11537577			
+-258782	11538420	Masjid Ash Shulaha		
+-258767	11538653	Langgar Al Wustha		
+-258707	11538069	Masjid Muhammadiyah Al-Mujahidin		
+-258613	11538950	Musholla		
+-258551	11538090	Langgar Shirathal Mustaqim		
+-258539	11538861	Langgar		
+-258509	11538419	Musholla Pemda		
+-258506	11537983	Langgar		
+-258353	11538459	Musholla		
+-258316	11538571			
+-258281	11538674	Langgar Kampung Melayu		
+-258253	11531990	Masjid Al-Munir		
+-258220	11538264	Masjid Agung Riyadusshalihin		Jalan H. Damanhuri، Barabai Utara
+-258157	11538608	Langgar Al-Inayah		
+-258073	11543156	Langgar Da'watul Hasanah		
+-257995	11554221	Masjid Al-Mubarak		
+-257971	11531329	Masjid Al-Mukarram		
+-257882	11539017			
+-257877	11538542			
+-257838	11539124			
+-257808	11538885			
+-257798	11532777			
+-257789	11538973			
+-257781	11545420			
+-257750	11531044	Langgar Darul Muhibbah		
+-257708	11538887	Musala Al Ikhlas		
+-257702	11539061			
+-257653	11538454	Langgar Shahibul Iman		
+-257632	11532939			
+-257558	11538819			
+-257449	11530536	Masjid Da'watus Sa'adah		
+-257416	11539485	Masjid Al Mukhlisin		
+-257396	11538417			
+-257339	11537891			
+-257289	11537813			
+-257284	11538409			
+-257224	11529780			
+-257126	11536453	Masjid Darunnafis		
+-256884	11535086	Langgar Nurul Iman		
+-256755	11538649			
+-256585	11534970	Langgar Darul Mizan		
+-256373	11533179			
+-256355	11534101			
+-256250	11534855	Mesjid Darul Ubudiyah Pandawan		
+-256066	11523119	Langgar Darul Ihsan		
+-256051	11534786			
+-255809	11534704			
+-255547	11534601	Langgar Daruttaqwa		
+-255486	11532634	Masjid Al-Hurur		
+-255446	11533635			
+-255432	11533005			
+-255370	11541786			
+-255240	11547705			
+-255228	11534028			
+-255181	11534449	Langgar Nurul Hidayah		
+-255030	11531424	Masjid Darul Mukarramah		
+-254966	11534369	Masjid Al Azhar		
+-254949	11534997			
+-254740	11542609	Langgar Nurul Huda		
+-254657	11545309			
+-254566	11545314			
+-254497	11535520	Masjid Al-A'la		
+-254491	11545964			
+-254184	11534209			
+-254120	11530529	Masjid At-Taqwa		
+-253960	11534223			
+-253959	11522819	Masjid Jami Bustanul Jannah		
+-253902	11535064	Langgar Darunnajah		
+-253755	11513736	Masjid Jami Al-Mubarak		
+-253545	11513753	Langgar Nurul Ikhlas		
+-253504	11516584	Masjid Ash-Shalihin		
+-253398	11553704	Langgar Miftahul Jannah		
+-253308	11515823	Langgar Ar-Raudah		
+-253009	11534331	Masjid Al-Anwar		
+-252982	11531957	Langgar Darul Aman		
+-252850	11545931	Masjid Syuhada		
+-252762	11537545			
+-252708	11545370	Langgar Darul Ibadah		
+-252703	11537287	Masjid Darud Da'wah		
+-252649	11552877	Langgar Sahibul Iman		
+-252342	11541068	Langgar Nurul Hidayah		
+-252307	11555993	Masjid Asshalihin		
+-252273	11517155	Masjid Jami Agung Al-Badar		
+-252080	11541454	Langgar Al-Hijrah		
+-251669	11595746			
+-251646	11538617	Masjid Darul Faizina		
+-251564	11545019	Masjid Nurul Huda		
+-251542	11538314	Langgar Miftahul Jannah		
+-251381	11548889			
+-250938	11542839	Masjid Al-Mubarakah		
+-250547	11522922	Masjid Ash-Shamadiyyah		
+-250408	11536764	Masjid Al-Mukarram		
+-250394	11517228	Langgar Nurul Fajri		
+-249882	11538328	Masjid Darul Muttaqin		
+-249753	11540286	Langgar Darul Falah		
+-249122	11594284	Masjid Mujahidin		
+-247840	11523154	Masjid Shiratal Mustaqim		
+-247782	11519755	Langgar Darussuada		
+-247089	11510610	Langgar Darul Insan		
+-247047	11546946	Masjid Al-Mukarramah		
+-246830	11522412	Masjid Al-Mujahidin		
+-246816	11549934	Langgar Raudhatul Jannah		
+-245626	11541181	Langgar Darul Muttaqin		
+-245532	11520881	Masjid Jami Pandulangan		
+-245182	11566987	Musholla Al-Ikhlas		
+-244634	11523720	Langgar Nurul Amin		
+-244457	11521709	Masjid Al-Munawir		
+-244402	11514998	Masjid Jami Al-Falah		
+-244358	11515969	Masjid Jami At-Taqwa		
+-244294	11517332	Masjid Al-Khairat		
+-244264	11523913	Langgar Nurul Ikhlas		
+-244099	11562396	Langgar At-Tainah		
+-243958	11524127	Masjid Jami Sungai Banar		
+-243768	11522975	Masjid Baiturrahman		
+-243619	11524176	Masjid Al-Furqan		
+-243341	11518489	Masjid As-Sa'adah		
+-243145	11524231	Masjid Fardatul Jannah		
+-242777	11520791	Masjid Nurul Huda		
+-242663	11524361	Masjid Riyadush Shalihin		
+-242478	11523894	Langgar Nurul Huda		
+-242462	11522362	Langgar At-Taqwa		
+-242421	11524809	Langgar Nurul Hikmah		Jl. Gerilya
+-242420	11551075	Masjid Darul Mubarak		
+-242358	11521821	Masjid Al-Irsyad		
+-242328	11524833	Langgar Nurul Falah		
+-242179	11523374	Masjid Al-Manshur		
+-242169	11526023	Langgar Nurul Halim		
+-242155	11524972	Masjid Al-Jihad		
+-242153	11522847	Langgar Darussalam		
+-242153	11525116	Langgar Al-Muhtar		Jl. Gerilya
+-242040	11525474	Masjid Raya At-Taqwa		
+-241986	11525673	Langgar Nurul Qamar		
+-241982	11525835	Langgar Nurul Fajri		
+-241933	11525712	Masjid Al-Ma'arif		
+-241915	11525960	Langgar Nurul Iman		
+-241817	11526664	Masjid Nurul Ibadah		
+-241612	11524708	Masjid Sabilal Muttaqin		
+-241611	11522024	Masjid At-Taqwa		
+-241383	11520449	Langgar Nurul Huda		
+-241379	11553144	Masjid Nurul Huda		
+-241318	11521278	Masjid Jami Ar-Rasyidah		
+-241058	11525729	Masjid Rasyidiyah Khalidiyah		
+-240694	11524885	Masjid Jami Hidayatuddin		
+-240590	11523072	Masjid Nurul Islam		
+-240493	11531538	Masjid Al-Munawwarah		
+-240037	11522521	Langgar Al-Hidayah		
+-239991	11526280	Masjid Jami Baitul Ma'ruf		
+-239873	11522406	Langgar Al-Ma'unah		
+-238906	11527759	Langgar Darul Mushallin		
+-238903	11529060	Langgar Da'watul Khair		
+-238901	11527442	Langgar Al-Istiqomah		
+-238789	11527779	Masjid As-Sa'adah		
+-238257	11523465	Langgar Sirajul Huda		
+-238184	11531028	Langgar Nurul Huda		
+-237846	11526924	Langgar Nurul Huda		
+-237735	11550916	Langgar Nurul Yaqin		
+-237722	11527652	Langgar Darul Muttaqin		
+-236937	11524491	Masjid As-Su'ada Waringin		
+-236606	11526359	Masjid Jami Darul Wustha		
+-235970	11528245	Masjid Asy-Syuhada		
+-235355	11546832	Masjid Agung Al-Akbar		
+-235177	11527314	Masjid Nurul Kiram		
+-235138	11527981	Langgar Irsyadiah		
+-234781	11527954	Langgar Miftahul Jannah		
+-234522	11527848	Langgar Darul Falah		
+-234499	11526738	Langgar Nurul Fajri		
+-234315	11528269	Langgar Darusshadiqin		
+-234205	11537443	Masjid At-Taqwa		
+-234138	11527649	Langgar Daruttaqwa		
+-234075	11528861	Langgar Darul Aman		
+-234037	11529050			
+-233984	11537620	Langgar Nurul Yaqin		
+-233846	11529058	Langgar Da'watul Khair		
+-233651	11527577	Masjid Faishal Ma'dhahul 'Ajmi		
+-233638	11526606	Langgar Nurul Iman		
+-233568	11537792	Langgar Nurul Fajri		
+-233562	11537690	Langgar Nurul Huda		
+-233486	11529130	Masjid Jami Hidayatullah		
+-233375	11527538	Langgar Baiturrahim		
+-233370	11543311	Masjid Al-Istiqomah		
+-233262	11529158	Langgar Nurul Huda		
+-233140	11537436	Langgar Nurul Ihsan		
+-233055	11538384			
+-233038	11527601	Langgar Khalidiyah		
+-233030	11567749	Langgar Nurul Muslimin		
+-233005	11526131	Langgar Babul Munawwarah		
+-232998	11537286	Langgar Nurul Yaqin		
+-232906	11529185	Masjid Al-Mukarram		
+-232806	11537048	Masjid Nurunnajmi		
+-232724	11546377	Masjid Baitul Ikhsan		
+-232596	11526288	Masjid Sabilal Muttaqin		
+-232390	11529186	Langgar Al-Misbahul Ihsan		
+-232359	11537537	Langgar Al-Mukarramah		
+-232207	11527766			
+-231934	11527519	Langgar An-Nur		
+-231762	11527548	Masjid Pusaka Banua Lawas		
+-231737	11538612	Langgar Nurul Iman		
+-231014	11567725			
+-230623	11529796	Langgar Babuttaqwa		
+-230573	11529496	Masjid Jami Al-Hurriyah		
+-229995	11561704	Langgar Nurul Ibadah		
+-229978	11553348	Masjid Darul Falah		
+-229949	11572911	Masjid Darul Hasanah		
+-229674	11529436			
+-229298	11529434			
+-228993	11539422	Masjid Al-Mujahidin		
+-228526	11566942	Masjid Al-Muhajirin		
+-228194	11529645	Masjid Besar Ar-Ridha		
+-227960	11529685	Langgar Raudhatul Fitrah		
+-227779	11529858	Langgar Raudhatul Jannah		
+-227626	11563699	Mesjid Darul Aman		
+-227371	11535723	Masjid Sirajul Huda		
+-226457	11542769			
+-226381	11542681			
+-226125	11526740	Masjid Baitul Makmur		
+-226027	11565438	Masjid Nurul Jannah		
+-225460	11560578	Masjid Raya Ar-Raudhah		
+-225215	11531783	Masjid Darussajidin		
+-224717	11542486	Masjid Jami Nur		
+-224518	11567273			
+-224243	11527554			
+-223816	11530192	Langgar Misbahul Munir		
+-223704	11534411	Masjid Darul Falah		
+-223470	11531047	Masjid Taqwa		
+-222727	11558835	Masjid Jami Urwatul Wutsqo		
+-222624	11565708	Masjid Jami Nurul Hidayah		
+-222614	11529167	Masjid Nurul Yaqin		
+-222577	11526486	Masjid Al-Irsyad		
+-222320	11529012	Langgar Nurul Iman		
+-221076	11537020	Masjid Darul Huda		
+-219891	11524137	Masjid Fadhilatul Ikhwan		
+-219783	11534173	Masjid Mujahidin		
+-219326	11533742	Langgar Darurrahman		
+-219274	11566062			
+-219247	11562817	Langgar Nurul Hidayah		
+-218975	11562823	Masjid Misbahul Munir		
+-218851	11522718			
+-218842	11536392	Masjid Pusaka Nurul Iman		
+-218693	11540170	Masjid Ashabul Kahfi		
+-218505	11522959	Masjid Baiturrahim		
+-218162	11543979	Masjid Al-Abrar		
+-217853	11541689	Masjid Hasbunallah		
+-217569	11542436	Masjid Muhammadiyah		
+-217411	11525528	Masjid Nurul Mu'minin		
+-217194	11539782	Masjid Wardatusshalihin		
+-217170	11540983	Mesjid Muhajirin		
+-216886	11538201			
+-216621	11538758	Langgar Nurul Ihsan		
+-216455	11538415	Masjid Shiratal Mustaqim		
+-215775	11539138	Langgar Nurusshalihin		
+-215685	11540083	Langgar Nurul Kiram		
+-215508	11525260	Masjid Jami Nurul Yaqin		
+-215347	11540142	Masjid Amaliah		
+-215061	11510762	Musholla Al-Amin		
+-214722	11539506	Masjid As-Syuhada		
+-214420	11539164			
+-214388	11539412			
+-214331	11539772	Masjid At-Taqwa		
+-214180	11519392	Masjid Alamatul Khair		
+-213879	11539696			
+-213226	11515035	Masjid Hasyim Al-Husna		
+-213151	11519185	Masjid Jami Utsman bin Affan		
+-212101	11515977	Musholla Syuhada		
+-211686	11517185	Masjid Agung Ar-Rahman		
+-211666	11546341	Masjid Dia'ul Abidin		
+-211310	11554830	Masjid Al-Mujahidin		
+-210452	11555643			
+-209904	11554761	Masjid Al-Mujahadah		
+-209746	11515195	Langgar Darussalam		
+-209681	11502078	Musholla Nurul Mahabbah		
+-208712	11514309	Masjid Jabal Nur		
+-208465	11546360	Masjid Nurul Subban		
+-208450	11592144			
+-207630	11536811	Masjid Al-Muhajirin		
+-207466	11561506	Masjid Darussa'adah		
+-207284	11552422			
+-207201	11542833	Langgar Nurul Muhajirin		
+-206607	11513642	Masjid Al-Harist		
+-206202	11561922	Langgar Miftahul Jannah		
+-205973	11533438	Masjid Besar Nurul Islam		
+-205644	11545246	Darul Ibadah		
+-205571	11545271			
+-204017	11555380	Masjid At-Taubah		
+-203847	11548055	Masjid Nurul Huda		
+-202729	11544704	Langgar Darul Hasanah		
+-202697	11530985			
+-202579	11544537	Masjid At-Taqwa		
+-201811	11547205			
+-201636	11551008	Miftahul Khair		
+-201597	11593357			
+-200988	11551216	Babul Ilmi		
+-200314	11557146	Masjid As-Sa'adah		

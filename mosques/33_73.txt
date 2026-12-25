@@ -1,0 +1,617 @@
+3300505	7366531	Mosque		گرینڈ ٹرنک روڈ
+3301416	7361896	Faizan-e-Madina		
+3302749	7360058			
+3303158	7379436	Bains Shareef Jamia Masjid		
+3307708	7303162	Jamia Masjid Kalas		
+3310537	7382467	Eidgah KhaliqAbad Town		
+3310647	7381762	جامع مسجد مدینہ		
+3310800	7381748	رحمانیہ مسجد		
+3311213	7341951	Village Mosque		Sohawa
+3311429	7319654			
+3311472	7316172			
+3312079	7361380	Baral Mosque		
+3314514	7374306	Gulzar e Habib Jamia Mosque		
+3314673	7376747			
+3315463	7380997			
+3317083	7381749			
+3319455	7349126	Darbar Shahab-ud-Din Ghori		
+3319465	7349106	Darbar Sultan Shahab-ud-Din Muhammad Ghori		
+3319818	7310549	Masjad Akbar		Link، Jatli
+3320302	7307904			
+3320412	7310727	Masjid Hanfia		
+3320792	7311451			
+3320996	7310653	Eid Gah Jatli		Police Station Street، Jatli
+3321354	7328173			
+3325559	7330448	Markzi Jamia Masjid Fizan-e-Madina		Gujar Khan
+3325634	7330870	Jamia Masjid Molvi Mohd. Ismahail		
+3326756	7307320			
+3327164	7315749			
+3328987	7327364	Jamia Masjid Noor		
+3329198	7344673	Muhammadi Masjid		
+3329604	7308425			
+3331299	7348813			Jabber Road، Jabbah
+3332146	7338077	جامع مسجد		مین اسٹریٹ، چنگا بنگیال
+3332423	7337082			
+3334052	7349565	Jamia Masjid Anwar e Madina		Jamia Masjid Street، Kallar Syedan
+3334112	7341688	Masjid Noor Muhammad		Chani Bahar Street
+3334153	7347928			Sayed Sabar Hussain Sha Rd، Kallar Syedan
+3334399	7324531			Bucha
+3334584	7368574	Masjid Risalat'Ma'ab		Risalat Ma'Ab Road، Dadyal AK
+3334599	7368690	Masjid Nusrat-ul-Islam		Masjid Road، Dadyal AK
+3334859	7368567	Masjid Khair-ul-wara		
+3334877	7325257	جامع مسجد	مسجد جامع	Bucha بُچہ
+3335000	7326332	جامع مسجد	مسجد جامع	
+3335479	7323121	جامع مسجد	مسجد جامع	Kakhri کھکڑی
+3336895	7323869	جامع مسجد	مسجد جامع	Mandra
+3338510	7301683	Gandian Masjid		Gandian Road، راولپنڈی
+3342885	7322780	Masjid Lateefabad		
+3344113	7322783			
+3344859	7373916			
+3346032	7341971	مسجد بھلاکھر		بھلاکھر
+3346042	7326303	Moti Masjid		
+3347124	7334324	Jamia Masjid Pindori		
+3347216	7333915	Talha Masjid		
+3347378	7319086			
+3347460	7319102	Jamia Masjid Grid Station		Islamabad
+3347507	7334443	Masjid Nai Abadi		
+3347599	7334342	Bilal Masjid		
+3348233	7309072	Sector E Masjid		
+3348519	7309580	Janazagah		
+3348557	7311959	Jamia Masjid Sector P		
+3348572	7311127	Masjid Sector G		
+3348644	7307189	Imam Bargah Sector I		
+3348677	7307812	Jamia Masjid D-Block		
+3348786	7309902	Masjid Talha		
+3348888	7309240	Usman Block Mosque		
+3349027	7309817	Hub Commercial Masjid		
+3349129	7310651			
+3349789	7309774	Jamia Masjid Abubakar block		
+3349806	7309084	Lakeview Masjid		
+3349811	7319376	Rawat Killa Masjid		
+3349842	7319665	Jamia Masjid Noor Ul Huda		
+3349898	7310309			
+3349953	7310833	Jamia Masjid Bilal Habshi		
+3350123	7319099	Makki Masjid Jamia Mujajdia Faizan Sultania		Grand Trunk Road
+3350409	7309720	Rafi Commercial Masjid		
+3350437	7310221	Jamia Masjid Rafi		
+3350751	7304334	Jamia Masjid Ummul Baneen Gulshan-i-Shumaal		
+3350771	7309203	Park Masjid		
+3351108	7318590	Jamia Masjid		
+3351257	7390222	Jamia Mosque		
+3351322	7375602	masjid		
+3351367	7308378	Masjid Kashif Naseer		
+3351564	7390274	jamia mosque		
+3351579	7327160	مسجد گلزار مدینہ		
+3351606	7308695	Jamia Masjid Aqsa		
+3351699	7315645			
+3351793	7389596	jamia masjid		
+3351838	7307646	Jamia Masjid DHA 4		Main Link Road، Rawalpindi
+3351889	7311770	Garden City Grand Masjid		
+3351937	7317475			اسلام آباد
+3351965	7327398	جامع قباء		
+3352008	7390562	jamia mosque		
+3352064	7316274	Defense Masjid		
+3352138	7309653	Jamia Masjid Sarwar		
+3352259	7318338			
+3352387	7317664			
+3352391	7314873	DHA Mosque		
+3352479	7321485	Sector H Mosque		
+3352692	7316812	Mosque Sector H		
+3352698	7316102	Mosque Sector F		
+3352755	7312323	Masjid Bilal		
+3352894	7319371	Area Reserved for Mosque		
+3352990	7315233	Mosque Sector C		
+3352997	7320163	Sector B Mosque		
+3353055	7307501	Askari 14 Sector C Mosque		
+3353125	7311416	Jamia Masjid Fatima		
+3353142	7315965	Mosque		
+3353165	7314176	Mosque Sector B		
+3353170	7317269	Mosque Sector G		
+3353175	7307003			Gulshanabad
+3353190	7312197	Masjid Amina		
+3353206	7322735	Mosque Sector H		
+3353218	7306137	Gulshanabad		
+3353485	7320300	Sector C Mosque		
+3353488	7327815	جامعہ غوثیہ		
+3353546	7319120	Sector A Mosque		
+3353597	7313188	Mosque Sector A		
+3353686	7321323	Mosque Sector C		
+3353734	7310729	جامعہ مسجد نیاز علی		
+3353735	7310729	Jamia Masjid Safari Villas 2		
+3353770	7316406	Mosque Sector D		
+3353852	7313865	Qubaa Masjid		
+3353868	7321959	Sector K Mosque		
+3353898	7305983	Mosque		Sector D Mosque، راولپنڈی
+3353903	7307182			
+3353922	7314327	Rehmania Masjid		
+3354045	7313980	Noori Masjid		
+3354062	7309818	جامع مسجد		
+3354104	7315934	Masjid Imam Hussein		
+3354272	7306580	Askari 14 Sector A Mosque		
+3354430	7311299			
+3354747	7306997	Sector A Mosque		
+3354942	7316769	River Gardens Jamia Masjid		
+3355057	7307849	Masjid -e- Akhuwwat o Mohabbat		
+3355261	7307883			
+3355356	7305616	Jamia Masjid Ayub		
+3355369	7315490	Masjid Bilal		Street 21، اسلام آباد
+3355409	7315701	Masjid Ameer Hamza		Yasmin Road
+3355444	7314291	Jamia Masjid Usman Ghani		
+3355464	7316173	Masjid Dar-ul-Toheed		
+3355478	7305519	Jamia Masjid Bahar e Madina		
+3355641	7309477			
+3355715	7313749			
+3355815	7325836			
+3355857	7312035	مسجد عبد المجید	مسجد عبد المجيد	
+3356024	7306380	Askari 7 Mosque Shade		
+3356106	7307081			
+3356118	7312038	مسجد		
+3356168	7306102	Askari 7 Mosque		St-6، راولپنڈی
+3356170	7315430	Jamia Masjid AGOCHS A Block		
+3356238	7306431	Signals Unit Mosque		Adiala Road، راولپنڈی
+3356257	7310566	Gulrez Masjid		
+3356304	7305981			
+3356559	7315590			
+3356572	7315202	n Garden main mosque		
+3356724	7306345	Askari-13		
+3357042	7319792			
+3357138	7303960	Khadija-tul-Kubra		
+3357352	7305818	Shrine of Alif Shah		
+3357387	7301583	Shrine of Muhammad Shah		
+3357906	7304274			
+3357971	7303850	Faisal Colony Mosque		
+3358157	7309422	جامع مسجد	مسجد جامع	
+3358164	7304439			
+3358173	7310082	Ch. Banaras Masjid		
+3358249	7309438	مسجد نور	مسجد النور	اسٹریٹ 18
+3358328	7311309	جامع مسجد	مسجد جامع	
+3358373	7310359	Fatima uz Zahra Masjid		
+3358464	7303578	Allah Wali Mosque		
+3358474	7307886	Askari 4 Mosque		
+3358540	7310166	Quba Masjid		
+3358593	7309025	Masjid Scheme 3		"Chaklala Scheme 3, Rawalpindi"
+3358594	7319459			
+3358786	7309821	مسجد		Street No. 1
+3358832	7310284	جامعہ مسجد تبلیغ لاسلام		Street No 4
+3358888	7307739			
+3358931	7307454			
+3359263	7312789	Masjid-e-Quba		
+3359372	7311901	Jamia Masjid Fatima o Madrassa anas bin maalik	جامع مسجد فاطمة، مدرسہ انس بن مالک	
+3359404	7305328	مسجد الحبیب	مسجد الحبيب	
+3359413	7300641			
+3359494	7305383	Jamia Masjid Ghausia Haji Ahmed Jan		"Bank Road, Canning Road"، راولپنڈی
+3359495	7305713	Jamia Masjid Awaisia		
+3359503	7305566	GARRISON PAKISTAN		FLOOR، صدر
+3359580	7307167			
+3359638	7313052	Ar-Rasheed		
+3359648	7303677	مسجد بلال		راولپنڈی
+3359655	7307154			
+3359659	7307063	Shrine of Chiragh Din		
+3359683	7305310	Ghausia		
+3359741	7307614			
+3359777	7308019			
+3359803	7305545	جامعہ اسلامیہ		
+3359889	7303566	Shuhada		
+3359941	7312861	Jamia Masjid Gulzaar e Quaid		راولپنڈی
+3359972	7305190	حنفیہ		
+3359986	7306366	Jamia Masjid Bait-e-Islam		
+3360007	7321100	Masjid Ameer Hamza Mosque		
+3360081	7311351			
+3360082	7305374	Jamia Mosque Ahle Hadees		
+3360142	7312469	Madni Masjid		
+3360254	7301766	Masjid Qubba		Qubba Masjid Street، راولپنڈی
+3360266	7307822	مسجد بلال		
+3360267	7311370	Jamia Masjid Siddique-e-Akbar		
+3360306	7301341	Jamia Masjid Dawat Ul Haq		
+3360343	7307641	Hanfia		
+3360381	7305707	جامع مسجد	مسجد جامع	
+3360423	7306628			
+3360470	7301850	Jamia Masjid Mosque Muhammadi		Maj Muhammad Suleman Rd، New Awan Town
+3360473	7301481	الہدی مسجد		
+3360482	7308089	Owaisia		
+3360507	7307493	Raheemia		
+3360703	7302007			
+3360716	7304913	Akbari		
+3360797	7307412	Usmania Barelvi		
+3360883	7307058	Jadeed Qabristan Masjid		
+3360901	7307603	Darbar-e-Ghousia		
+3360929	7304718			
+3360939	7302409			
+3360942	7300765	Boharr Masjid		
+3360968	7300681			
+3360984	7308830	مسجد اقبال	مسجد إقبال	
+3361002	7305926	Moti		
+3361004	7308367	Main Jamia Masjid Paf Nur Khan		
+3361012	7307882	Jamia Masjid Hanfia Muslim Abad PAF		Chaklala Road
+3361021	7311962	Jamia Masjid Syeda Hafsa		
+3361083	7305036	Siddiqia		
+3361087	7307105	Mahmood Masjid		
+3361089	7307491	Rizvia		
+3361099	7305337	Dar-us-Salaam		
+3361128	7306553	مسجد		
+3361159	7308042	Umer Farooq		
+3361187	7311587	Jamia Masjid Bilal		
+3361204	7306139	Imambargah Colonel Maqbool Hussain		
+3361270	7307145	Masjid Babba Chup Shah		
+3361273	7307231			
+3361278	7311691	Madni Masjid		
+3361385	7306198	Kaiylaywali		
+3361408	7305765	Mian Fazl-e-Ilahi		
+3361418	7301071	Ghosia Masjid		
+3361431	7312009	Jamia Masjid Aqsa (Ahle Hadith)		
+3361448	7311142	Masjid Imam E Azam		
+3361462	7307257	جامع مسجد	مسجد جامع	Qasimabad
+3361464	7305919	Mialam		
+3361488	7306063	Muhammadi		
+3361491	7311442	Masjid Khalid Bin Waleed		
+3361522	7300794	Masjid Hadir e Karar		
+3361549	7311584	Jamia Masjid Usman Ghani		
+3361553	7311173	Bilal Masjid Bohar Wali		
+3361560	7306510	Masjid Sifi Allah Deen		Murre Road، راولپنڈی
+3361589	7306888	Masjid of Millat Colony		
+3361619	7307095	ؐمسجد		Mohallah Roshandin Mosque
+3361658	7305890	New Sarafa Bazar Jamia		
+3361662	7305992	Noorani Sabri		
+3361667	7311794	Masjid Allah Wali		
+3361699	7303084	نعمانیہ مسجد		ویسٹریج روڈ، ویسٹریج
+3361710	7304666			
+3361713	7313718	masjid riaz ul jannah		Street 2، اسلام آباد
+3361745	7305962	Sunehri Ghosia Masjid		
+3361767	7303702	Aqsa		
+3361772	7311271	Fazaia Masjid		
+3361783	7311884	Masjid Abu Bakar Siddique		
+3361815	7305906	Imambargah Syed Muhammad Agha Rizvi		
+3361834	7301186	Ashab-e-Suffa		
+3361838	7305922	Shah Chan Chiraagh Shrine & Mosque		
+3361839	7305613	Markazi Jamia Masjid		
+3361846	7303955	Umar-e-Farooq		
+3361848	7303588			
+3361870	7305853	Dhoke Matkaal		
+3361929	7305719	Ahl-e-Hadees		
+3361953	7302347	زکریا		
+3362026	7305514	Allah Wali		
+3362045	7306288	Rehmani		
+3362052	7306058	Bab us Salam		
+3362062	7306822	masjid allah waali		
+3362075	7301811	یوسف		
+3362098	7306147	شیشوں والی		
+3362108	7303783	Firdousia		
+3362129	7305950	Molvi Nadar Din		
+3362182	7301945	یوسف کالونی مسجد		
+3362218	7305858	Markazi Imam Bargah Qadeem		
+3362254	7303036			
+3362266	7305904	Qazi Nizzamuddin		
+3362274	7306086	Al-Minar		
+3362332	7303951	Shrine of Sher-e-Khuda		
+3362335	7304916	Anwar-e-Madina		
+3362344	7306499	Ayesha Saddiqa		
+3362350	7302923	Noor-e-Madina		
+3362360	7305165	Shrine of Baba Abdul Wadood Shah		
+3362374	7305131	Rehmania		
+3362378	7309948	Ameer Hamza		
+3362395	7306673	فیروز پور مسجد		
+3362427	7305784	Shrine of Baba Sarkar		
+3362443	7305816	Pir Choa		
+3362453	7304510	Amir Farooq		
+3362465	7306192	Al-Rehman		
+3362487	7305280	Rehmania		
+3362546	7304248	Walayatian		
+3362580	7302928	Quba		
+3362601	7308554	Noori		Street no.1 (on back side of masjid)
+3362610	7305225	TB Centre Mosque		
+3362636	7305126	Shrine of Baba Abdul Rehman Nagpuri		
+3362676	7305860	Al-Habib		
+3362691	7306282	Muhammadi Ahl-e-Hadees		
+3362711	7305615	Astana Alia of Pir Mehboob ur-Rehman		
+3362725	7306920			
+3362725	7308381	Noor		
+3362855	7305639	Shrine of Pir Jamil ur-Rehman		
+3362921	7306784	Hilal		
+3362940	7310718	Abdullah		
+3362964	7305164	Khayaban		
+3362997	7305285	Darbar Aliya Mohra Sharif		
+3363036	7305644			
+3363049	7305985	Sarajia		
+3363072	7315794	Hostel Mosque		
+3363320	7308140	Haji Fazal Kareem		
+3363355	7306133			
+3363371	7305957	Abasia		
+3363392	7304456	Noori		
+3363406	7305551			
+3363418	7308329	New Bhangriyal		
+3363427	7306443			
+3363430	7303965	Ghausia		
+3363483	7303948	Imambargah		
+3363488	7308096	Syed-na-Bilal		
+3363500	7306278			
+3363505	7305992	Siddiquie		
+3363541	7307697	Jamia Masjid Arshi		Iran Road، راولپنڈی
+3363544	7306652			
+3363552	7308269	Muhammadi		
+3363565	7306874	مکی		کمرشل مارکیٹ روڈ، راولپنڈی
+3363604	7306796	مدنی		راولپنڈی
+3363652	7309140	Syeda Amina		Kuri Road
+3363678	7308120	Haji Muhammad Sadiq		
+3363682	7308133	Sadiqia Anwar-ul-Quran		
+3363697	7305920	Al-Faisal		
+3363706	7308535	Ghossia Rizwia		
+3363713	7309632	Muhammadi Masjid		Kuri Road
+3363725	7302648			
+3363764	7307644	Ghausia		
+3363782	7307634	Masjid Ghosia		Murree Road، راولپنڈی
+3363865	7305128	مسجد بلال		
+3363889	7305057	Noorani		
+3363902	7308260	Younus & Madrassa Zia-ul-Quran		
+3363910	7308667	Chudhrian		
+3363934	7306793	Imam Bargah		
+3363965	7305822	HFH		
+3364022	7303328			
+3364053	7307218	Al Furqan Masjid		5th Road، راولپنڈی
+3364062	7308507	Hanfia		
+3364111	7303906	Abdul Qasim Mosque		Street 15، اسلام آباد
+3364116	7303904	Masjid Abul Qasim		
+3364117	7310352	Imambargah Qasr-e-Sakina		
+3364136	7307016	Jamia Rizwia Zia-ul-Uloom		6th Road
+3364155	7308375	Ghossia		
+3364173	7307982			
+3364231	7309450	Jamia Khadija Zia-ul-Banat		
+3364259	7306656	کالج مسجد	مسجد الكلية	
+3364259	7308981	Abu Hanifa		
+3364296	7304132	Jamia Masjid Zahra		Street 16، اسلام آباد
+3364297	7308497	Usman Bin Afan		
+3364311	7310791	jamia masjid imam hussain		
+3364379	7307843	Jamia Masjid Abad		
+3364384	7318274	Jamia Masjid Khokhran		
+3364406	7308878	Astana of Pir Allauddin Siddiqui		
+3364409	7304079	Qasr-e-Imam Moosa Kazim		
+3364438	7308684	Jamia Masjid Syed-ul-Mursaleen		
+3364450	7319414	Masjid Sadiq Akbar(RA)		
+3364454	7318545	Masjid Usman Ghani(RA)		
+3364480	7308437	Jamia Masjid Qadeemi		
+3364514	7309841	Jamia Masjid Syeed-e-na-Muhammad		
+3364533	7303445			
+3364537	7309561	Jamia Masjid Umer-e-Farooq		
+3364550	7318017	Masjid Ghosia		
+3364562	7309121	Masjid Amna Fathima		
+3364569	7308837	Jamia Masjid Tauheed		
+3364572	7306383			
+3364572	7308505	Qadeemi		
+3364583	7317151			
+3364646	7308539	Jamia Masjid Bilal		
+3364653	7318924	Masjid Al Rehman		Lehtrar Road، Farash
+3364674	7317442	مسجد بلال		
+3364701	7318282	Jamia Masjid Khadija		
+3364708	7318891	Masjid Al-Rehman		
+3364736	7318547			
+3364751	7303645	Mosque I-10 Markaz		
+3364752	7308627	Jamia Masjid Pir Anwar Shah Gillani		
+3364817	7306589			
+3364842	7309188	Jamia Masjid Allah Waali Qayumabad		
+3364857	7306812	Madni Masjid		
+3364859	7315513			
+3364958	7305671			
+3364959	7302862			
+3364974	7303250	Masjid Salman Farsi		Street 1
+3365007	7309246	Jamia Masjid Umer-e-Farooq Ghossia		
+3365068	7308735	Jamia Masjid Al-Sabah		
+3365149	7309456	Jamia Masjid Tajj Sher Rabani		
+3365162	7315675	ablution area		
+3365171	7306859			
+3365175	7308965	Ghosia Mosque		
+3365194	7303312	Masjid Chambeli Road		
+3365206	7315590	COMSATS University Mosque		
+3365219	7308038	Gulshan Dadan Mosque		Murree Road، راولپنڈی
+3365224	7315593	ablution area		
+3365599	7305626	Jamia Ali-ul-Murtaza		
+3365624	7305970	Masjid Abu Unaida Bin Jarrah		
+3365656	7321603	Chinar Residencia Mosque		
+3365716	7309192	Shrine of Jhangi Sarkar		
+3365777	7315680			
+3365868	7306996	Raheem Mosque		
+3365991	7300974	Jamia Masjid		
+3366005	7307708	Madni Masjid		
+3366006	7306239			
+3366054	7302575	Central Mosque IIUI		
+3366086	7396594			
+3366165	7306771	Gulshan e Mustafa		
+3366197	7309256			
+3366198	7307205	Zubair Mosque		
+3366291	7300269	Imam Tirmizi Mosque		
+3366296	7306972	Darbar Mosque		
+3366309	7308330			
+3366417	7307644			
+3366515	7300240	Khadija tul Kubra Masjid PHA Appartements G-11/4 Islamabad		
+3366536	7304715	مسجد		
+3366541	7300348			
+3366557	7315552	Jamia Masjid Muhammadi Hanfia		
+3366587	7303403	Darbar Mastal Shareef		
+3366600	7308384	Masjid E Bilal		
+3366679	7307061	Bab ul ilm Masjid		
+3366682	7308053	Noor E Madina		
+3366737	7307689	Jamia Masjid Quba		I-8 Markaz، Islamabad
+3366741	7305102	Numl Masjid		Service Road South H9
+3366802	7300697	Masjid Ali Almurtaza		Street 124، اسلام آباد
+3366828	7306563	Abu Huraira Mosque		
+3366841	7301242	Masjid Rahmatulil Aalameen		Street 35، اسلام آباد
+3366875	7308260			
+3366932	7304522	پی ایم ڈی سی مسجد		اسلام آباد
+3366935	7300746			
+3366953	7307291	Jamia Masjid Al Furqan		Nusrat Fateh Ali Khan Road، Islamabad
+3366954	7300121	Masjid Faizan Madina		Shabir Sharif Road، اسلام آباد
+3367086	7306650	Masjid e Aqsa		
+3367105	7301775	Jammia Masjid Muhammadiya (Ahle Hadees)		Street 36، اسلام آباد
+3367105	7301783	Jamia Masjid Ahmaddiya		
+3367179	7307545	مسجد معاذ بن جبل		
+3367190	7301262	Umar Masjid		
+3367301	7313942	Muhammadi Masjid		islamabad
+3367321	7301286	Masjid Osman		
+3367353	7300296			Street 111، اسلام آباد
+3367423	7306534			
+3367473	7314025	Masjid		
+3367528	7300915	Imam-e-Azam		
+3367530	7300931	Jamia Masjid Imam e Azam		Gali 22E، اسلام آباد
+3367566	7302324	Masjid Tooba		Gali 38، اسلام آباد
+3367586	7301469	Masjid Rizwan		Sawan Road، اسلام آباد
+3367587	7301484	Jamia Masjid Rizwan		
+3367653	7300021	Jamia Masjid Muzammil		
+3367745	7302924	Jamia Masjid Riyadh ul Jannah		Service Road West G-9، اسلام آباد
+3367758	7301817	Masjid & Imambargah Imam Hassan A.S		3rd Road، اسلام آباد
+3367759	7301608	Babari Masjid		Sawan Road، اسلام آباد
+3367769	7300921	Masjid Habibiya Noor		Street 21، اسلام آباد
+3367782	7301180	Masjid Abdur Rehman Bin Auf		
+3367811	7300629	Mosque Ghos-e-Azam		Street 19، اسلام آباد
+3367820	7302455	Jamia Bahar-e-Madina		Gali 70، اسلام آباد
+3368008	7300999	Ibn Taymiyyah Mosque		Street 19، اسلام آباد
+3368012	7302264	Jamia Masjid Anwar-ul-khair		Street 43، اسلام آباد
+3368049	7300572	Masjid Al Qasim		Street 14، اسلام آباد
+3368063	7301775	Masjid Rahmanya Ghausia		Sawan Road، اسلام آباد
+3368079	7396406			
+3368178	7303111			
+3368185	7303647	Jamia Tul Murtaza		Street 55، اسلام آباد
+3368196	7314417			
+3368215	7301659	Rasheedia Masjid G-10/3		Street 51، اسلام آباد
+3368254	7303933	Jamia Masjid Al-Furqan Ahle Hadith		Street 54، اسلام آباد
+3368369	7302096	Khan Market Masjid		Street 69، اسلام آباد
+3368417	7315498			
+3368433	7302975			
+3368461	7304313	Makki Masjid		Street 54، اسلام آباد
+3368484	7303879	Masjid Syedna Hasan		
+3368516	7300190	مسجد ایف-10/1	مسجد إف-10/1	اسٹریٹ 26، اسلام آباد
+3368534	7301643	Mughera bin Sheba Masque		Street 1، اسلام آباد
+3368560	7301271	Jamia Mosque		Ibn-e-Sina Road، اسلام آباد
+3368588	7300571	مسجد ابو ہریرہ	مسجد أبو هريرة	اسٹریٹ 30، اسلام آباد
+3368599	7303030	Karimabad Jamat Khana		Street 53، اسلام آباد
+3368681	7304232	Masjid-e-Qubah		
+3368771	7304897	Arshi Masjid		Street 12، اسلام آباد
+3368778	7301003	مسجد صغیر	مسجد صغير	اسٹریٹ 43، اسلام آباد
+3368861	7302879			
+3368895	7304990	Masjid Anwar e Madina		Street 13، اسلام آباد
+3368897	7303947	Taqwa Masjid		
+3368924	7303249	Masjid AL Ehsan		Mangla Road، اسلام آباد
+3368948	7302223	Jamia Masjid Al-Rehman G-9/2		Street 16، اسلام آباد
+3369037	7305303	G-8/1 Mosque		Street 21، اسلام آباد
+3369052	7302621	Khulfa Rashideen		
+3369052	7303152	Abdullah bin Masood Masjid		
+3369150	7304093	Jamia Naeemia Masjid		Neelum Road، اسلام آباد
+3369185	7303025	Syed-na-Saddiq-Akbar		
+3369223	7301426	Masjid e Seyadina Bilal		Street 57، اسلام آباد
+3369223	7303101	Rehmat-ul-Alaimeen		
+3369231	7321322	Sector A Mosque		
+3369243	7302758	Syed-na-Ali		Ibn-e-Sina Road، اسلام آباد
+3369267	7303880	Farooq-e-Azam Masjid		Street 73، اسلام آباد
+3369304	7304591	Jilania Masjid		Gali 75، اسلام آباد
+3369463	7305226	Jaamia Masjid Al-Rasheed		Jhelum Road، اسلام آباد
+3369561	7305940	Jamia Masjid As-Siddiq		Street 27، اسلام آباد
+3369568	7304694	Jamia Masjid Noor e Hanfia		Gali 5، اسلام آباد
+3369580	7303169	Mosque and Madrassa		Ibn-e-Sina Road، اسلام آباد
+3369588	7303418	Al-Fateh mosque		Street 3، اسلام آباد
+3369610	7301544			
+3369624	7304442	Masjid Abu zar Ghafari (R.A)		Gali 39، اسلام آباد
+3369655	7300763			اسلام آباد
+3369672	7304073	Ashra Mubashra Masjid		Street 8، اسلام آباد
+3369710	7301229	F-10 Markaz Masjid		10th Avenue، اسلام آباد
+3369751	7306005	Masjid Alfateh	مسجد الفتح	اسٹریٹ 30، اسلام آباد
+3369837	7305803	Masjid Imam Bukhari		Street 31، اسلام آباد
+3369887	7304653			
+3369984	7306815	Jama Masjid-e-Murtaza		Street 33، اسلام آباد
+3369996	7304426			
+3370035	7305188	Jamia Masjid PIMS		Hanna Road، اسلام آباد
+3370289	7306742	Jammia Masjid Al-Murtaza		شاہ عبداللطیف روڈ، اسلام آباد
+3370290	7306743	Jamia Masjid		شاہ عبداللطیف روڈ، اسلام آباد
+3370378	7306187			اسلام آباد
+3370408	7302380			
+3370459	7306679	Astana Kairya		Gali 55، اسلام آباد
+3370475	7303116			
+3370523	7304983	Imam Abu Dawood Mosque		
+3370533	7307480	Jama-e-Masjid Mustafa		Street 43، اسلام آباد
+3370595	7307039	Jamia Msjid Al Raza		Rehman Baba Road، اسلام آباد
+3370598	7305910			اسلام آباد
+3370601	7306536	Faizan-e-Madina		اسٹریٹ 36، اسلام آباد
+3370637	7306610	Jammia Masjid Hamza		اسٹریٹ 36، اسلام آباد
+3370671	7308879	Shuhada Masjid		
+3370706	7304611	Jamia Masjid Rahmatulil Alameen		Nazim ud Din Road، اسلام آباد
+3370732	7307369			
+3370873	7304686			
+3370876	7308576			
+3370877	7306418	مسجد الحیرہ		گلی 34، اسلام آباد
+3371005	7308356	Markaz Ahlehadith		Street 49، اسلام آباد
+3371018	7304076	Jamia Masjid Ashrafia		Kaghan Road
+3371049	7308006	Masjid Ulaa		Street 40، اسلام آباد
+3371071	7307435	Qadria Masjid		Service Road East G-7، اسلام آباد
+3371072	7303789	Masjid e Rahmania		Johar Road، اسلام آباد
+3371089	7306754	Jamia Masjid Taqwiat-ul-Islam		Street 52، اسلام آباد
+3371108	7306997	Jam-e-Masjid Al-Habib		
+3371152	7303308	Mujaddiya Masjid		Park Road، اسلام آباد
+3371160	7301463			Iqbal Road، اسلام آباد
+3371250	7307672	Umer Mosque		Street 30، اسلام آباد
+3371253	7309686	جامع مسجد	مسجد جامع	Street 68، اسلام آباد
+3371258	7308403	Ghosia Meheria Mosque		Street 40، اسلام آباد
+3371268	7309265	Jamia Masjid Qutab Shaheed		Street 63، اسلام آباد
+3371281	7308718	Lal Masjid		Masjid Road، اسلام آباد
+3371316	7307261	Jam-e-masjid Chishtia		Street 56، اسلام آباد
+3371393	7306517	Jammia Masjid Abu Bakar Blue Area		
+3371425	7303386	مدنی مسجد		اسٹریٹ 21، اسلام آباد
+3371508	7308104	Ibrahim Mosque		Street 30، اسلام آباد
+3371516	7308963	Imam Bargah		Street 60، اسلام آباد
+3371577	7307813	Dar-ul-Islam Mosque		Street 29، اسلام آباد
+3371591	7302902	Jamia Masjid Dar-ul-Ilm جامع مسجد دارالعلم		
+3371597	7304262	Jamia Masjid Abbasia		Street 1، اسلام آباد
+3371598	7305522	Masjid F-7/1		Street 38، اسلام آباد
+3371599	7301844	PAF Mosque		Younas Avenue، اسلام آباد
+3371607	7304792	Mosque F-8/3		Ismail Zabeeh Road، اسلام آباد
+3371623	7310066	Masjid-e-Aqsaa		Service Road West G5;Service Road West F5، اسلام آباد
+3371707	7308401	Masjid e Usman		Street 92، اسلام آباد
+3371785	7308922	مسجد بلال		Street 8، اسلام آباد
+3371832	7307689			
+3371978	7307643			
+3371980	7305406			College Road، اسلام آباد
+3371991	7306834	Lal Masjid		Street 60، اسلام آباد
+3372053	7308271	Masjid Kausar		
+3372103	7305724			
+3372173	7305231			
+3372196	7306437			Street 61، اسلام آباد
+3372199	7310332			
+3372205	7310698	جامع مسجد	مسجد جامع	
+3372225	7308080			
+3372283	7306005	Masjid Al Huda		College Road، اسلام آباد
+3372352	7303595	Naval Mosque		Street 12، اسلام آباد
+3372415	7307436			
+3372706	7308098			
+3372757	7304802	Masjid Alfurqan		Street 11، اسلام آباد
+3372819	7312246	مسجد الكويت		روڈ 4، اسلام آباد
+3372853	7308940	NTC Mosque		Service Road West G5;Service Road West F5، اسلام آباد
+3372876	7306287			
+3372975	7303805	فیصل مسجد	مسجد فيصل	فیصل مسجد روڈ، اسلام آباد
+3372998	7303804	Faisal Mosque		
+3373042	7306933			
+3373043	7307449			
+3373059	7308099	Sonnet Guest House		Agha Khan Road، اسلام آباد
+3373096	7307892	Motamar Mosque		School Road، اسلام آباد
+3373313	7309100	PTV HQ Mosque		Constitution Avenue، اسلام آباد
+3373374	7307398	مسجد اقصیٰ	المسجد الأقصى	اسلام آباد
+3373412	7310581			
+3373565	7312892	ایران ایمبیسی مسجد	مسجد سفارة إيران	اسٹریٹ 30، اسلام آباد
+3373575	7309481	Secretariat Mosque		Secretariat Road، اسلام آباد
+3373584	7307887			
+3373634	7309539	Secretariat Masjid		
+3373700	7306722			
+3374018	7317800	Rabbani Masjid		Rabbani Street، Barakahu
+3374106	7309025			Constitution Avenue، اسلام آباد
+3374320	7319884	Rehmat Masjid		
+3374471	7311066	Bari Imam Darbar		Nurpur Road
+3374545	7311122	دربار حضرت بری امام سرکار		"University Rd, Nurpur Shahan"، اسلام آباد
+3374667	7318701	Al-Noor		
+3375231	7320584	Masjid Abu Bakar Siddique		Phulgran Road، islamabad
+3375324	7322863	Grand Mosque Bahria Hills		Bahria Hills Avenue، اسلام آباد
+3375339	7314778	Jamia Masjid Mohra Shah Walli		
+3375377	7314384	Jabbi Masjid		
+3376048	7306482			
+3386595	7352488	Jamia Masjid Chalawara		Chalawara Village، Chalawara Kotli Sattian
+3394327	7362206	Masjijd HusnainQaramyn Timruta		
+3394329	7369941			
+3394343	7339601	Jamia Masjid Usmania		
+3395655	7345945			
+3397399	7328759	"Masjid Ameer Hamza, Haro, Marlian Valley"		
+3397420	7328097	Noorani Masjid marlian		
+3397612	7327853	Masjid-E_Sarwar		
+3398153	7377556	جامع مسجد	مسجد جامع	

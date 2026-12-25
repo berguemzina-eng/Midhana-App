@@ -1,0 +1,154 @@
+4200225	1961550	Xhamia Mjedë		
+4200424	1932770	Xhamia e Selitës		
+4200461	1930995	Xhamia e Katërkollës		
+4201287	1935021	Xhamija e Dragajve		
+4201293	1958577	Xhamia Ganjollës		
+4201337	1918498			
+4201441	1924930			
+4201502	1944074			Rruga e Ulqinit، Shkoder
+4201506	1935777	Xhamia e Sukobinës		
+4201615	1939683			
+4201965	1924916	Džamija Krute		
+4202133	1937844			
+4202177	1948631	Xhami		
+4202644	1944525			
+4202929	1916540			
+4203015	1936471	Xhamia e Kravarit Poshtë		
+4203044	1934219	Xhamia e Rashtishës Poshtë		
+4203099	1941541	Xhamia Ana e Malit		
+4203117	1950425			
+4203203	1947582	Xhamia e Zussit		Rruga e Ulqinit، Shkoder
+4203270	1926472			
+4203313	1919823			
+4204077	1949300	Xhamia Bahçallëkut		Rruga e Katalines، Shkodër
+4204231	1989484	Xhamia e Kodër Hanit		
+4204269	1949178	Tyrbe		Shkodër
+4204310	1957405			
+4204373	1989921	Xhamia		
+4204645	1949944	Xhamia e Plumbit		Rruga Tabakeve، Shkoder
+4204747	1932655	Xhamia e Rashtishës Nalt		
+4204766	1950744	Xhamia Ajasmës		Shkodër
+4205099	1948999	Xhamia Pazarit		
+4205145	1951591			Shkodër
+4205148	1914445	Džamija Dobra Voda		
+4205154	1935106	Xhamia e Kravarit Nalt		
+4205244	1983692			
+4205535	1951118	Xhamia Draçinit		
+4205681	1950210	Xhamia e Medresesë		Shkodër
+4205715	1945648			
+4205803	1936528	Xhamia e Shtegvashit		
+4205881	1950592	Xhami		
+4205946	1950911	Xhamia e Perashit		Bulevardi Mehmet Pashë Plaku، Shkodër
+4206019	1950250	Xhamia Tophane		Rruga Haxhi Idriz Boksi، Shkodër
+4206159	1959959			
+4206175	1950043	Xhamia e Dy Vajzave		Shkodër
+4206542	1950870	Xhamia e Parrucës		Rruga Studenti، Shkodër
+4206717	1950137	"Tyrbja ""Sheh Ahmet Shkodra"""		Shkodër
+4206731	1950148	"Teqja ""Sheh Ahmet Shkodra"""		Shkodër
+4206774	1951402	Xhamia Ebu Beker		Rruga Fushë Çelë، Shkodër
+4206968	1913158			
+4207129	1950245	Xhamia Dudas-Ndocej		Shkodër
+4207207	1939773			Rruga Zogej، Zogej
+4207250	1951388	Xhamia e Rusit		
+4207365	1950795	Xhamia Dërgutit		Shkodër
+4207584	1950368	Xhamia e Kirasit		Shkodër
+4207657	1933106			
+4207669	1934171	Džamija Arbnež		
+4207836	1931591			
+4207932	1918853	Džamija Mikulići		
+4208072	1936463			
+4208310	1931050			
+4208649	1930979			
+4208830	1912875	Džamija Selimija		
+4209115	1954980			
+4209118	1913620			
+4209164	1927911			
+4209313	1930730	Džamija Ćurjan		
+4209384	1952650			
+4209441	1913522	Škanjevića džamija		Stari Bar
+4209450	1913431	Omerbašića džamija		Stari Bar
+4209490	1928775	Džamija Runjit		
+4210177	1956650			
+4210356	1924196	Džamija Tejani		
+4210621	1950802			
+4211718	1927118	Xhamija Boboshtit		
+4211985	1957207			
+4212099	1950549			
+4212104	1956023	Xhamia Dragoç		
+4212688	1958806			
+4213003	1955455			
+4213090	1949944			
+4213395	1914514	Džamija Tuđemili		
+4213857	1960139			
+4214193	1952436			
+4214602	1965775			
+4214883	1922379	Džamija Besa		
+4215206	1920170	Džamija Gornji Murići		
+4215723	1948050			
+4215728	1951561	Xhamia e Fshatit Gruemire		Gruemirë
+4215950	1921413	Džamija Donji Murići		
+4216860	1948183			
+4217199	1962393			
+4217732	1947599			
+4218009	1954305			
+4218264	1945874			
+4219503	1956452			
+4220415	1940971			
+4221023	1944026	Xhamia Koplik Qender		Rruga e Xhamisë، Koplik
+4221044	1944022	Myftinia Malesi e Madhe		Rruga e Xhamisë، Koplik
+4221750	1939111			
+4221797	1943127			
+4222296	1946869			
+4222407	1966037			
+4223612	1952813			
+4224048	1954454			
+4224394	1950693			
+4226437	1942124			
+4228590	1950061			
+4231766	1932793	Džamija Kotrabudan		
+4232633	1929721	Džamija Vranj		
+4233316	1921195	Haverića Džamija		
+4234229	1928611	Džamija Vladne		
+4236749	1933152	Nizam Mosque		
+4236767	1932825	Ćazim-beg Mosque		
+4236892	1931446	Džamija Šipčanik		
+4238176	1931116	Džamija u Karabuškom polju		
+4239188	1932297	Džamija u Milješu		
+4239226	1930004			
+4239454	1927821	Džamija Kuće Rakića		
+4240750	1935074	Džamija		
+4241570	1934836	Džamija Dinoša		
+4241839	1929854			
+4243162	1999119			
+4243489	1925752	Osmanagića džamija		
+4243578	1926786	Hadrovića Džamija		
+4243766	1925910	Starodoganjska džamija		Gojka Radonjića، Podgorica
+4252546	1984480	Džamija Vusanje		
+4253014	1984150			
+4254275	1983457	Ćosović Džamija		
+4256036	1983416	Čekića		
+4256165	1986393	Kruševo Džamija		
+4256369	1983158	Vezirova		
+4256384	1983389	Mosque Radoncica		Čaršijska
+4257792	1987998	Martinovića džamija		
+4257976	1991636	Šehidska džamija		
+4258335	1995299	Bogajiće Džamija		
+4259490	1994407	Sabovica		
+4259618	1994624	Redžepagića džamija		
+4259649	1994433	Stara džamija		
+4259742	1994415	Sultanija		
+4260210	1994866			
+4285043	1987776	Džamija Berane		
+4288754	1998261	Džamija Donja Vrbica		
+4290891	1996488	Petnjička džamija		
+4291406	1995013	Mesdžid Johovice		
+4293010	1993514	Džamija Tucanje		
+4293294	1985519	Džamija Bioče		
+4293383	1988115	Džamija Trubina		
+4294405	1995982	Džamija Vrševo		
+4295457	1987628	Džamija Lozna		
+4296665	1994396	Džamija Goduša		
+4297900	1982674	Džamija Laholo		
+4298104	1986975	Džamija Crnča		
+4298212	1988638	Hajdar pašina džamija u Raduliću		
+4299969	1988997	Džamija Godijevo		

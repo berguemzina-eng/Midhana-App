@@ -1,0 +1,504 @@
+4000021	2718601			
+4000211	2702678			
+4000237	2737739			
+4000551	2708670			
+4000954	2704595			
+4001017	2736646			
+4001103	2723655			
+4001198	2797294	Cumhuriyet Camii		
+4001588	2712931			
+4001911	2785617			
+4001937	2786320	Sinan Dede Cami		
+4002199	2705555			
+4002491	2705819			
+4002525	2780892			
+4002553	2704298	75. Yıl Yunus Emre Camii		
+4002734	2704663	Adnan Cahit Demirci Camii		Çanakkale
+4002940	2756082	Dağılıcası Cami		
+4003003	2709550			
+4003085	2705092			
+4003107	2705494			
+4003437	2729929			
+4003482	2705346			
+4003528	2790393	Kubaş Cami		
+4003558	2704774			
+4003667	2725049			
+4003909	2739184			
+4004122	2794871			
+4004265	2784270			
+4004271	2788041			
+4004299	2783860			
+4004380	2797097			
+4004442	2795174			
+4004820	2758317			
+4004850	2796758			
+4004945	2797207			
+4005019	2768489			
+4005127	2738060			
+4005152	2796548			
+4005224	2793460			
+4005333	2759376			
+4005447	2707996			
+4005454	2711415			
+4005553	2702773			
+4005660	2777368			
+4006271	2799091			
+4006317	2784655			
+4006361	2742321			
+4006373	2790592			
+4006466	2758287			
+4006643	2771569	Tütüncü Aşağı Camii		
+4006732	2733268			
+4006734	2758417			
+4006740	2771722			
+4006750	2771896			
+4006808	2788580	Dereköy Cami		
+4006964	2714329			
+4007061	2796348	Kayaca Cami		
+4007104	2789547	Çavuşköy Yukarı Cami		
+4007165	2789895	Çavuşköy Camii		
+4007644	2727484	Camii		
+4008088	2796362	Bölceağaç Yeni Cami		
+4008291	2729066	Aşağıinova Camii		
+4008815	2795298	Bölceağaç Eski Cami		
+4008908	2713521			
+4008935	2788559	Kalebayır Cemevi		
+4009027	2773759			
+4009108	2784583	Şevketiye Eski Camii		
+4009198	2704922			
+4009300	2768981	Koru Değirmen Camii		
+4009432	2784639	Şevketiye Aşağı Camii		
+4009462	2715854			
+4009540	2793112	Zafer Küçük Cami		
+4009661	2764971	Çukurçeşme Camii		
+4009720	2793743	Çarşı Cami		
+4009817	2765378	Plevne Yeni Camii		
+4009829	2766166	Esentepe Camii		
+4009862	2767110	Sanayi Cami		
+4009927	2765661	Reşadiye Cami		
+4010028	2764909	Tırnova Camii		
+4010132	2764548	Şerefoğlu Camii		
+4010144	2765372	Osmanpazar Camii		
+4010147	2766614	Pazar Camii		
+4010148	2765210	Plevne Camii		
+4010155	2765613	Gündoğdu Karatoprak Camii		
+4010181	2767118			
+4010241	2766204	İmam Hatip Lisesi Camii		
+4010261	2764975	Eğrikısık Camii		
+4010285	2754701			
+4010395	2765222	Malkoç Camii		
+4010476	2706543			
+4010555	2766791	Bilal Habeş-i Camii		
+4010658	2765959	Mehmet Efendi Camii		
+4010676	2765081	Çarşı Camii		
+4010699	2765225	Eski Kurşunlu Camii		
+4010733	2702159			
+4010784	2765230	Kurşunlu Camii		
+4010790	2773157	Kalfa Camii		
+4010954	2762063			
+4011028	2763774			
+4011039	2765771			
+4011081	2791115	Hamamlı Cami		
+4011115	2776935	Saraçlar Cami		
+4011127	2780887	Bayramiç Cami		
+4011238	2781290	Bayramiç Gündoğdu Cami		
+4011349	2765889	Eski Sanayi Camii		
+4011381	2758473			
+4011436	2764441			
+4011580	2759409			
+4011704	2744895			
+4011752	2798611	Kebir Camii		
+4012093	2785462			
+4012114	2798701	Hilal Cami		
+4012142	2719076			
+4012155	2764161			
+4012555	2764211			
+4012977	2764445			
+4013393	2701222			
+4013510	2753190	Dumanalan Cami		
+4013660	2713691			
+4014126	2725067			
+4014199	2766541	Tuzakçı Çerkez Camii		
+4014609	2748711			
+4014660	2766689			
+4014789	2760926	Babayaka Cami		
+4014995	2766306			
+4015354	2784389	Kocagöl Yeni Cami		
+4015363	2710055			
+4015565	2784306			
+4015577	2780110			
+4015887	2776509			
+4016757	2763224	Gündoğan Yeni Camii		
+4016817	2758834	Dereköy Cami		
+4016853	2705925			
+4016924	2762803	Gündoğan Yukarı Camii		
+4016947	2721721			
+4016988	2735954			
+4017167	2763151	Gündoğan Aşağı Camii		
+4017223	2719813			
+4017490	2775692			
+4017612	2748360	Geyikli Cami		
+4017642	2753047	Hafızhüseyinbey Cami		
+4017744	2778518			
+4017907	2772741	Çalıoba Cami		
+4017927	2712630			
+4017999	2771720			
+4018186	2717446			
+4018319	2787257			
+4018338	2782838			
+4018491	2769010			
+4018549	2721182			
+4018932	2712942			
+4018940	2753204			
+4019325	2722710			
+4019444	2744987			
+4019480	2777901			
+4019960	2755010	Gelgeç Camii		
+4020037	2782214			
+4020374	2714121			
+4020419	2724987			
+4020427	2759404	Sarıköy Kubbeli Camii		
+4020433	2759784	Sarıköy Çarşı Camii		
+4020499	2758441	Sarıköy Değirmendere Camii		
+4020559	2759446	Sarıköy Şumnu Camii		
+4020654	2759902	Sarıköy Çınarlı Cami		
+4020722	2759711	Sarıköy Fındıklı Camii		
+4021307	2723724			
+4021444	2769132			
+4021582	2732459			
+4021626	2737985			
+4021667	2724098	Fatih Camii		Harmanlı Cad.
+4021807	2732549			
+4021913	2724504			
+4021917	2714049			
+4021983	2776854			
+4022022	2739357			
+4022149	2716356			
+4022278	2725515			
+4022523	2728022			
+4022562	2724057	Hacıveli Camii		
+4022594	2742134			
+4022637	2725324	Köşklübağ Camii		
+4022639	2724787			
+4022677	2724145			
+4022687	2723907	Ulu Camii		
+4022751	2724133	Çarşı Camii		
+4022850	2724216	Kurşunlu Cami		
+4023079	2726717			
+4023186	2733424	Hacıköy Küçük Camii		
+4023216	2717325			
+4023310	2788095			
+4023315	2723576	Yeşil Ada Cami		
+4023462	2718592			
+4023515	2723783	Murat Başarı Cami		
+4023532	2709684			
+4023626	2764475			
+4023679	2733323			
+4023706	2726855			
+4023711	2767778			
+4023748	2774356			
+4023768	2722592	İsmail Biryıldıran Cami		
+4023769	2710080			
+4023999	2726193	Siteler Camii		
+4024025	2762457	Ulukır Cami		
+4024058	2726694			
+4024320	2720639			
+4024436	2731730			
+4024460	2737184	Aşağıdemirci Köyü Camii		
+4024568	2727861			
+4024601	2723380			
+4024609	2752283	Dışbudak Cami		
+4024685	2784222			
+4024766	2741174			
+4024768	2795722			
+4024841	2780545			
+4024844	2718445			
+4024951	2727464			
+4025242	2712753			
+4025246	2743887			
+4025454	2734471			
+4025519	2737376			
+4025947	2792452			
+4025998	2718101			
+4026070	2719031			
+4026143	2709384			
+4026354	2763712			
+4026478	2783287	Çarıkköy Cami		
+4026645	2703079			
+4026763	2714933			
+4026986	2703651			
+4027081	2740509			
+4027093	2766791			
+4027118	2755079	Çifteçeşmeler Cami		
+4027239	2752567			
+4027370	2715035			
+4027375	2750359	Kepekli Köyü Camii		
+4027574	2733344			
+4027914	2715207	Ağaköy Üniversite Camii		
+4028083	2728178			
+4028146	2722459	Güleç Cami		
+4028210	2706682			
+4028214	2759224			
+4028356	2782372	Yukarı Camii		
+4028439	2712462			
+4028630	2746988	Güvemalan		
+4028818	2782322			
+4029184	2742141			
+4029760	2789443			
+4029866	2752771	Denizkent Cami		
+4029876	2738906			
+4030004	2718212			
+4030180	2718360			
+4030256	2724897	Adliye Cami		
+4030825	2767076	Misakça Camisi		
+4030896	2708148			
+4031434	2731166			
+4031505	2711702			
+4031563	2700643			
+4031768	2743929	Kumkent Camii		Çanakkale
+4032567	2797151	Mehmetçik Camii		
+4032962	2705177			
+4033405	2799832	İmam Hatip Tatbikat Camii		146 Sokak، Balıkesir
+4033556	2799026	600 Evler Camii		Akıncılar Sokağı، Balıkesir
+4033729	2786126	Hamidiye Cami		
+4033801	2717810			
+4033820	2706920			
+4033900	2793833	Bandırma Onyedi Eylül Üniversitesi Camii		Şehit Tankçı Teğmen Doğuş Uran Caddesi، Balıkesir
+4033919	2796318	Yunusemre Camii		18031 Sokak، Balıkesir
+4034082	2799587	100. Yıl Cami		100 Sokak، Balıkesir
+4034128	2786102	Buhye Cami		
+4034133	2799062	Yeni Cami		2004 Sokak، Balıkesir
+4034167	2795666	Paşakonak Müftülük Camii		18018 Sokak، Balıkesir
+4034213	2797079	Hz. Ebubekir Camii		Hasan Kaya Sokağı، Balıkesir
+4034339	2794130	Suat Çiftliği Camii		Kıbrıs Caddesi، Balıkesir
+4034344	2792753	Hz. Muhammed Camii		21085 Sokak، Balıkesir
+4034367	2785990	Edincik Çarşı Camii		
+4034461	2793701	Beyazevler Cami		Kemal Aydos Caddesi، Balıkesir
+4034492	2797503	Ahmet Selattin Cami		20044 Sokak، Balıkesir
+4034504	2785858	Edincik Kümbet Cami		
+4034547	2735885	Çeşmealtı Camii		Çanakkale
+4034549	2794942	Hz. Mevlana Cami		Şehit Mustafa Boz Caddesi، Balıkesir
+4034612	2796247	Sofuoğlu Cami		Mehmetçik Caddesi، Balıkesir
+4034639	2798047	17 Eylül Laleli Cami		Şehit İlhan Güncan Caddesi، Balıkesir
+4034666	2713927			
+4034689	2785597	Edincik Ulu Cami		
+4034692	2786615			
+4034716	2796961	Dersadet Cami		20024 Sokak، Balıkesir
+4034766	2796736	Tünel Cami		16010 Sokak، Balıkesir
+4034833	2798324	Şehitlik Camii		Servet Çırpan Caddesi، Balıkesir
+4034839	2790786	Çalışkanlar TOKİ Camii		Balıkesir
+4034894	2786092			
+4034904	2797553	Eski Garaj Cami		Hacı İsa Mescit Sokağı، Balıkesir
+4034973	2797044	Sunullah Camii		Sunullah Caddesi، Balıkesir
+4035004	2795899	Aşağı İstasyon Cami		Faik Candemir Sokağı، Balıkesir
+4035014	2796803	Paşabayır Gürkan Kanarlıoğlu Cami		16002 Sokak، Balıkesir
+4035037	2799053	Muradiye Cami		Asmalı Sokağı، Balıkesir
+4035040	2786404			
+4035067	2797137	Bent Başı Cami		General Ali Hikmet Paşa Caddesi، Balıkesir
+4035082	2793902	Marmara Evleri Cami		4065 Sokak، Balıkesir
+4035169	2797083	Tekke Haci Ali Rıza El-Bezzaz Camii		Hacı Ali Sokağı، Balıkesir
+4035190	2797238	Ulu Camii		Cabi Sokağı، Balıkesir
+4035196	2796907	Habibullah Cami		General Halit Caddesi، Balıkesir
+4035249	2798701	Bandırma Cemevi		7028 Sokak، Balıkesir
+4035277	2797664	İhsaniye Camii		13079 Sokak، Balıkesir
+4035280	2797370	Hal Camii		Kaşif Acar Caddesi، Balıkesir
+4035300	2798302	Çınarlı Cami		Servet Çırpan Caddesi، Balıkesir
+4035413	2797027	Haydar Çavuş Camii		Cumhuriyet Caddesi، Balıkesir
+4035505	2797718	Çınarlı Şevkiye Camii		Şükrü Naili Caddesi، Balıkesir
+4035543	2718434			
+4035565	2794413	Ayyıldıztepe Fatih Cami		4031 Sokak، Balıkesir
+4035619	2793132	Çalışkanlar Camii		Çalışkanlar Caddesi، Balıkesir
+4035640	2797432	Hacı Yusuf Cami		İsmet İnönü Caddesi، Balıkesir
+4035827	2799412	Levent Camii		Küçük Pazar Caddesi، Balıkesir
+4035845	2797536	Valide Camii		Valide Sokağı، Balıkesir
+4036133	2715409			
+4036406	2705175	Ayıtdere Camii		Çanakkale
+4037361	2717330			
+4037649	2791285	BAGFAŞ Camii		
+4038104	2706224	Bekirli Cami		
+4038141	2720477	Örtülüce Cami		
+4038761	2786576	Düzler Cami		
+4039287	2789925	Aşağı Yapıcı Camii		
+4039696	2779735			
+4039708	2779310	Yalı Camii		
+4039909	2779079	Hacı Ömer Camii		Balıkesir
+4039979	2786280			
+4040138	2787757			
+4040330	2729764	Karabiga Ulu Camii		Çanakkale
+4040357	2730466	Yalı Camii		Çanakkale
+4040491	2779502	Kızarandere Ebu Hanife Cami		
+4040644	2730377	Zeytinlik Camii		Çanakkale
+4040821	2783341	Hacı Osman Mırız Cami		
+4040886	2791976	Tatlısu Camii		
+4041840	2706570	Kemer Köyü Camii		
+4042768	2796394			
+4043033	2788133	Yukarıyapıcı Camii		
+4043454	2711903	Değirmencik Köyü Camii		
+4043999	2717171	Aksaz Camii		Çanakkale
+4044281	2775682	Ocaklar Camii		
+4046160	2766040			
+4047383	2769048	Narlı Camii		
+4047865	2760395			
+4048726	2798855	Kestanelik Cami		
+4048804	2760820	Paşalimanı Camii		
+4049056	2797545	Şahinburgaz Cami		
+4049360	2763459	Poyrazlı Yeni Cami		
+4049825	2752324			
+4050582	2790349	Ballıpınar Camii		
+4050593	2777833	Turan Camii		
+4050618	2769558	İlhan Camii		
+4050898	2783978	Ormanlı Köyü Camii		
+4050963	2749892			
+4051056	2749673	Camii		
+4054688	2748621	Ekinlik Camii		
+4058052	2759807	Gündoğdu Merkez Camii		
+4058574	2755484	Marmara Merkez Camii		
+4060395	2766387	Topağaç Camii		
+4060787	2703019	Şenköy Mahallesi Cami		
+4060881	2700001	Kocaali Mahallesi Cami		
+4061257	2712042	Sahil Camii		
+4061411	2710842	Gazi Süleyman Paşa Camii		
+4061492	2711584	Çarşı Camii		
+4061635	2770542	Asmalı Camii		
+4061658	2753604	Çınarlı Köyü Camii		
+4063717	2718244	Eriklice Mahallesi Cami		Eriklice
+4064970	2714643	İğdebağları Mahallesi Camii		
+4065283	2765788	Saraylar Mermer Camii		
+4066179	2701124			
+4066984	2724411	Cami		
+4067422	2718882			
+4067975	2715599			
+4068355	2709492			
+4069345	2725068			
+4070971	2704762			
+4071072	2717820			
+4071313	2731197	Hoşköy Kasaba Cami		
+4071472	2720052			
+4072594	2723541			
+4074146	2729181	Tarihi Güzelköy (Melen) Camii		
+4074321	2709435			
+4074377	2714121			
+4074440	2729433	Güzelköy Camii		Tekirdağ
+4075783	2715738			
+4077546	2708740			
+4078005	2705684			
+4078075	2710729			
+4078122	2711185			
+4078405	2702774			
+4079700	2712546	Kalaycı Camii		
+4079838	2736513	Uçmakdere Camii		Uçmakdere
+4080068	2721893	Ormanlı Mahallesi Camii		
+4080219	2718599	Beyoğlu Mahallesi Camii		
+4080315	2707197			
+4081588	2700077	Balabancık Mahallesi Merkez Camii		
+4081800	2700526	Balabancık Mahallesi Yukarı Camii		
+4082073	2727518			
+4082139	2717309	Sırtbey Mahallesi Camii		
+4082307	2712374	Müstecep Mahallesi Camii		
+4082868	2705562			
+4083346	2705433			
+4084506	2729110			
+4084893	2734147	Işıklar Camii		
+4084937	2717846			
+4085122	2713308			
+4085185	2702766	Kavakçeşme Mahallesi Camii		
+4086880	2714290			
+4086902	2722785	Oğuzlu Camii		
+4086918	2731859	Oruçbeyli Camii		
+4087621	2720672			
+4087631	2742065			
+4087985	2700740	Camii		
+4088260	2702707	Kuyucu Mahallesi Camii		
+4088268	2707108	Ahievren Mahallesi Camii		
+4088438	2737634	Çanakcı Camii		
+4088681	2704375	Küçük Hıdır Mahallesi Camii		
+4088822	2728923	Karaçalı Camii		
+4089411	2714715	Dereköy Camii		
+4090383	2746599	Barbaros Mahallesi Cami		Tekirdağ
+4090800	2709481	Hereke Mahallesi Camii		
+4090964	2746700	Hayrettin Paşa Cami		Tekirdağ
+4091058	2721332			
+4091386	2713304	Yenice Camii		
+4091489	2717293	Kınıklar Camii		
+4092377	2734685	Yukarı Kılıçlı Camii		
+4092599	2712917	Develi Cami		
+4093026	2747354	Topağaç Cami		
+4093582	2728165	Mirliva Hüseyin Paşa Camii		
+4093592	2706673	Yörük Mahallesi Camii		
+4093593	2740741	Yayabaşı Cami		
+4093601	2728309	İnecik Camii		
+4093839	2719559	Mahramlı Mahallesi Camii		
+4093922	2733145	Nusratfakı Mahallesi Camii		
+4093985	2736072			
+4094162	2700616	Karaiğdemir Camii		
+4094282	2748692	Altınova Yeni Cami		Gazi Hasan Paşa Caddesi، Altınova
+4094610	2739062	Karahisarlı Mahallesi Camii		
+4095115	2706676	Kırıkali Mahallesi Camii		
+4095128	2749017	Vedat Çeliker Cami		
+4095134	2708687	Karamurat Mahallesi Camii		
+4095272	2723329			
+4095422	2749301	Millet Bahçesi Camii		
+4095437	2702772	Evrenbey Mahallesi Camii		
+4095619	2744058	Nusratlı Mahallesi Camii		
+4096358	2749497	Hz. Ebubekir Camii		Süleymanpaşa
+4096460	2749161	Hocaoğlu Cami		Recai Şencan Sokak، Tekirdağ
+4096514	2710812			
+4096690	2716361			
+4096806	2749751	Hacı İlbey Camii		
+4096890	2735115	Güveçli Mahallesi Camii		
+4096986	2795648	Camii		
+4096987	2790253	Miraç Camii		
+4097054	2718795			
+4097138	2748616	Yeni Sanayi Cami		
+4097154	2792316	Eseler Hacı Ahmet Camii		
+4097277	2787749			
+4097375	2749460	Tepe Camii		
+4097394	2794721	Durak Camii		
+4097552	2750911	Özdoyuran Camii		Tintinpınar Caddesi، Tekirdağ
+4097643	2793468			
+4097668	2750696	Kamil Ağa Camii		Çeşme Sokak، Tekirdağ
+4097708	2749990	Hacıoğlu Camii		
+4097767	2749305	Kapaklı Cami		
+4097780	2749716	Hacı Hüseyin Karaküçük Camii		
+4097781	2751627	Rüstem Paşa Camii		
+4097787	2751327	Eski Camii		
+4097822	2751471	Orta Camii		
+4097825	2750100	Yeni Kamil Ağa Camii		
+4098002	2786389			
+4098041	2787081			
+4098070	2749552	Hacı Osman Cami		
+4098079	2752216			
+4098095	2751501	Hasan Efendi Camii		
+4098099	2751937	Soğukkuyu Camii		Derya Sokak، Süleymanpaşa
+4098104	2754218	Cami		
+4098183	2750550	Haci Sabri Cami		
+4098184	2753274	Selimiye Camii		
+4098193	2750976	Cami		
+4098199	2737134	Seymenli Mahallesi Camii		
+4098233	2751287	Sohteoğlu Cami		
+4098400	2750089	Çınarlı Yeni Cami		
+4098405	2752607	Cami		
+4098427	2752222	Cami		
+4098495	2755495	Osmanlı Can Cami		Necip Fazıl Kısakürek Caddesi
+4098522	2714102			
+4098530	2756489	Gazi Murat Bey Cami		
+4098543	2750751	Armağan Camii		
+4098648	2751294	Bahçelievler Camii		
+4098696	2751615	Süleyman Mehmet Efendi Cami		
+4098743	2758168	Gazi Süleyman Paşa Camii		
+4098764	2748965			
+4098784	2749428			
+4098898	2753327	Saffet Konmaz Camii		
+4098946	2796103			
+4098971	2760204	Özcanlar Köfte Mescidi		
+4098972	2759328	Seyitler Camii		
+4098982	2755068	Camii		
+4099107	2722301	Selçuk Camii		
+4099162	2759788	TOKİ Cami		
+4099271	2731358			
+4099410	2718579			
+4099449	2785646	Lütfullah Camii		
+4099628	2731254			
+4099798	2784338	Hacılar Camii		
+4099799	2782858	Hacı Yusuf Aksoy Yeniçiftlik Sahil Camii		
+4099977	2759033	Tekirdağ Namık Kemal Üniversitesi Camii İnşaatı		

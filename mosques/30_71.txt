@@ -1,0 +1,164 @@
+3003198	7181058	College Masjid		Jahanian Road، Jahanian
+3003203	7181912	Jamia Masjid Ali Al Murtaza		Jahanian
+3003511	7182308	Hospital Masjid		Jahanian
+3003642	7181864	School Masjid		Ghareeba Abad Road، Jahanian
+3003754	7181867			
+3004088	7181715			Jahanian
+3004200	7181829	Jamia Masjid Usman-e-Ghani		جہانیاں
+3004299	7181495	Jamia Rehmania		RailwayStation Road، جہانیاں
+3004666	7119385	Allah Wali Mosque		
+3005309	7118976			
+3006898	7120798	Maheria Masjid		
+3007203	7119336	Addey Wali Masjid		
+3007830	7118442	Toba Mosque	مسجد طوبى	
+3009666	7134767	Shershah Jamia Masjid		
+3012907	7139931			
+3013322	7145610	Jamia Masjid Madni		
+3014533	7137557	Gausia Masjid		
+3014794	7144864	Jamia Masjid		MNS University of Agriculture، Multan
+3015849	7145721	Jamia Masjid Rehmat E Habibullah		
+3015938	7144244	Almadina Mosque		ملتان
+3016378	7140473	Khalid Bin Waleed		
+3016446	7148490	Jamia Masjid Jannat ul Firdos		Multan
+3016460	7140245	Sahaba Masjid		
+3016489	7143841	Jamia masjid Farooqia		mohallah farooq pura
+3016861	7143113	Masjid Basti Awan Wali		ملتان
+3016861	7143251	Awano Wali Masjid Basti Awan Wali		ملتان
+3017000	7143223	مسجد اسٹریٹ 9		ملتان
+3017042	7145856	Jamia Masjid Anwar e Madina		Jammu wala Road
+3017348	7140612			ملتان
+3017386	7145312	Nimra Mosque		ملتان
+3017389	7144722	Jamia Masjid Farooq e Azam Madina Abad.		ملتان
+3017395	7148593	Noor Mosque		ملتان
+3017416	7148806	Imambargah Mumtazabad		ملتان
+3017603	7148681	Alkhair Mosque		ملتان
+3017749	7144837	Madina Mosque		ملتان
+3017923	7146041	Shrine Complex of Khawaja Awais Kagha		
+3018012	7146621	Murad-e- Rasool		
+3018355	7150022	Faridia Mosque		Shah Rukn e Alam Colony I Block، ملتان
+3018416	7146750	Janaza Gah Mosque		ملتان
+3018457	7147619	Shah Khuram		ملتان
+3018472	7146667	Abu Bakkar Mosque		ملتان
+3018526	7146456	Jamia Mosque Bagh Bagi		ملتان
+3018678	7146567	Shrine Complex of Allah Dad Ghurmani		
+3018793	7147954	Shrine of Munshi Ghulam Hasan Shaheed		
+3018819	7147335	Neem Wali		
+3018822	7143806	Laal		ملتان
+3018835	7148513	Khair-ul-Madaris		
+3018848	7147881	Ahle		
+3018861	7145141	Aik Minar Mosque		ملتان
+3018884	7149103	Janazgah		
+3018919	7147197	Poongran		
+3018984	7144083	Eid Gah Sadar		
+3018986	7148335	Shrine of Sarkar Murad Ali Shah Qalandar		
+3018997	7147000	Inayat Wilayat		
+3019041	7147152	Hafiz Muhammad Jamaluddin Musa Pak		
+3019075	7146607	Reza-e-Mustafa		
+3019103	7149193	Abu Bakr		
+3019140	7146167	Aik Minar Wali Masjid		ملتان
+3019163	7144918	عبدلی مسجد		عبدلی روڈ، ملتان
+3019176	7150343	Jamia Farooq e Azam		ملتان
+3019192	7147348	Hanfia		
+3019192	7147605	Madina		
+3019193	7147192	Ali Mohammad Khan		
+3019217	7146679	Qamarul Masajid		
+3019233	7147575	Noor Muhammad Wali		
+3019245	7148618	Shrine of Pir Roshan Shah		
+3019276	7146376	Shah Wali		
+3019284	7147716	Shrine of Shah Dana Shaheed		
+3019306	7147261			
+3019319	7147608	Banga Bilal		
+3019328	7146555	Darkhana Wali		
+3019364	7148016	Sirajuddin		
+3019371	7147664	Hussain Bux Chishti		
+3019416	7148387	Shrine of Qazi Mithu Sahib		
+3019425	7147249			
+3019439	7146797	Imambargah Havili Mureed Shah		
+3019481	7146649	Shah Yousuf Gardezi Shrine Complex		
+3019492	7146967	کوثر		
+3019494	7146675	Shrine mosque		ملتان
+3019517	7147458	Sirajha		
+3019522	7151437	Jamia Masjid Al-Hafiz Al-Sheikh Muhammad Ameen Bin Abdurehman		408 A shah rukn alam coloney، ملتان
+3019526	7144995	Masjid Kakian Bibi Wali		
+3019558	7148490	Hafiz Jamal Multani		
+3019609	7147730	Shrine of Meeran Shah		
+3019637	7147940	Qadimi Markazi Imam Bargah		
+3019681	7148463	Al-Khalil		
+3019701	7146374	Khuddaka		
+3019719	7146801	Hammam Wali		
+3019841	7146870			ملتان
+3019872	7151841	Ghosia Mosque		ملتان
+3019878	7147731	Qila Kuhna		
+3019897	7147009	Al-Muzaffar		
+3019907	7147419	Shrine Complex of Hamid Ali Khan		
+3019913	7147181	مقبرہ شاہ رکن عالم	قبر شاه ركن علم	ملتان
+3019948	7150913	Ghosia Mosque		ملتان
+3019983	7147412	Shrine of Ghaus Pak Noorani		
+3020061	7147652	Shrine of Bahauddin Zakariya		
+3020068	7148428	Shrine Complex of Shah Shams Sabzwari		
+3020104	7148380	Shrine mosque		
+3020131	7146441	Wazir Khan		Kacheri Rd، ملتان
+3020207	7151538	madni masjad		
+3020395	7151995	Mosque Baqar Abad		ملتان
+3020409	7146424	Sawi Tomb		
+3020432	7152259	"Gulzar E Madina Mosque, Block V,"		
+3020437	7147681	Rehmania		
+3020459	7147958	Dawat-ul-Haq		
+3020474	7151527	Jamia Islamia Anwaar-ul-uoom		
+3020679	7151617	Khizra		
+3020702	7147573	Mehriya		
+3021029	7147816	Darbar Syed Ahmed Saeed Shah Kazmi Sarkar		Khanewal Rd، ملتان
+3021079	7147894	شاہی عید گاہ مسجد		
+3021105	7145104	Mehrban		ملتان
+3021380	7146868	Peer Khursheed Mosque		Pir Khursheed Rd، ملتان
+3021493	7143796	Bahare Madina Mosque		ملتان
+3021511	7154219	پی ایف ایل مسجد		
+3021784	7143803	Shrine Complex of Shah Ali Akbar		
+3021895	7143582	Imam Bargah Sher Shah		Suraj Miani Road، Multan
+3021906	7148316			
+3021912	7148136	Imam Bargah Zainabia		ملتان
+3021983	7143918	Imam Bargah		ملتان
+3022017	7147140	مسجد بلال		
+3022096	7148153	Zain ul Islam		
+3022371	7153679	NFC IET Mosque		
+3022693	7142900			
+3022749	7147306	Haidria Masjid		ملتان
+3022792	7147551	Jlal Mosque		ملتان
+3022847	7183948			Khanewal
+3023013	7183951			
+3023041	7148215	Al Haq masjid		
+3023781	7147555	Jamia Sahib uz Zaman		ملتان
+3024012	7151064	Jamal e Mustafa Masjid		MDA Officers Cooperative Housing Society، Multan
+3024276	7150740	WAPDA Town Mosque		ملتان
+3024712	7146731	Jamia Mosque Muhammadi		ملتان
+3024741	7145112	Masjid Malik Manzzor Wali		
+3024940	7145435	Nandla Jamia Masjid		
+3025118	7151982	ملتان پبلک اسکول مسجد		بوسن روڈ، ملتان
+3025306	7148391	Safari Town Mosque		Safari Town، Multan
+3025442	7148375	Jamia Masjid Ghousia		"Near Safari Town, Mehmoot Kot"، Multan
+3025747	7155682	Al Mustafa Jamia Masjid		
+3026384	7159375	Masjid-e-Ammar		
+3026488	7150693	jamia masjid staff colony		
+3027288	7150706	BZU Jamia Mosque		
+3028436	7163475	جامع مسجد	مسجد جامع	
+3029382	7192030			
+3029586	7134306			
+3029744	7134430			
+3029774	7192094			
+3032073	7100256	Ayesha masjid Chowk sethar		
+3034206	7127642	Al-Imran Mosque		
+3046622	7103090	Jamia Masjid Zaman		Noor Shah Road
+3046917	7103083	Jamia Masjid Ismael		kot addu
+3057975	7123542	Jamia Masjid Faroqia		
+3058334	7123446	Noorani Masjid		Noorani Mohalla
+3058870	7124036			
+3060065	7123795	Jamia Masjid Arafat		
+3065310	7124088			
+3071211	7123421			
+3074618	7169995	Hazrat Mian Hassah Masque		ahmadpur sial
+3077844	7122687	Jamia Masjid Ghousia		
+3081703	7186527	darbar sultan bahu		
+3096364	7121157	Azam Jamia Masjid		
+3096542	7120889	Bilal Masjid Dawat E Islami		
+3098630	7120714	Markaz Imam Bukhari (ahlehadis)		
+3098909	7130750	Jamia Mosque		

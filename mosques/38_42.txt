@@ -1,0 +1,276 @@
+3800060	4294183	Sığırcık Mahalle Camii		Van
+3800613	4224475			
+3800881	4293822	Korulu Mahalle Albucak Camii		Van
+3800906	4297356	Korulu Mahalle Yuvarlıçam Camii		Van
+3801566	4284453	Güneyyamaç Mahalle Özbeyli Camii		Van
+3802036	4274409	Akyayla Mahalle Camii		Van
+3802154	4296461	Çılga Mahalle Camii		Van
+3802206	4277547	Yaşlıkavak Mahalle Atmaca Camii		Van
+3802849	4278453	Yaşlıkavak Mahalle Camii		Van
+3803030	4275758	Akyayla Mahalle Konuk Camii		Van
+3803264	4280790	Güneyyamaç Mahalle İmamlı Camii		Van
+3803305	4278653	Güneyyamaç Mahalle Camii		Van
+3804728	4275714	Kartal Mahalle Camii		Van
+3804782	4285368	Kaşıkçılar Mahalle Camii		Van
+3804863	4271999	Altıntaş Mahalle Camii		Van
+3804909	4278423	Bağcılar Mahalle Camii		Van
+3804917	4285402	Kaşıkçılar Mahalle Lolis Camii		Van
+3805106	4284661	Kaşıkçılar Mahalle Ünsal Camii		Van
+3805330	4286176	Kaşıkçılar Mahalle Aras Camii		Van
+3805698	4278118	Bağcılar Mahalle Evciler Camii		Van
+3805792	4203415			
+3805993	4271716	Yaylakonak Mahalle Camii		Van
+3806338	4202822			
+3806347	4277663	Paşaköy Mahalle Camii		Van
+3806497	4279591	Bağcılar Mahalle Akdere Camii		Van
+3806911	4282514	Cevizbilen Mahalle Rüzgarlı Camii		Van
+3806935	4282562	Cevizlibelen Mahalle Akıncılar Camii		Van
+3806948	4282571	Cevizlibelen Mahalle Keretas Camii		Van
+3807047	4291122	Altındere Mahalle Dikmetaş Camii		Van
+3807162	4282132	Cevizlibelen Mahalle Camii		Van
+3807201	4274598	Çömlekçi Mahalle Oğuzeli Camii		Van
+3807212	4276355	Çömlekçi Mahalle Mengen Camii		Van
+3807289	4274535	Çömlekçi Mahalle Camii		Van
+3808189	4288560	Altındere Mahalle Kırıkhan Camii		Van
+3808459	4289306	Altındere Mahalle Abdulkadir Elbir Camii		Van
+3808692	4279883	Bağcılar Mahalle Gaziler Camii		Van
+3808695	4216004			
+3809107	4279567	Kırmızı Köprü Mrk. Camii		Van
+3809441	4275035	Elmayaka Mahalle Cumacamii		Van
+3809485	4281589	Hakkıbey Camii		Van
+3809660	4279295	Elmayaka Mahalle Veligöl Camii		Van
+3809664	4279258	Elmayaka Mahalle Akhisar Camii		Van
+3809742	4276298	Elmayaka Mahalle Püsküllü Camii		Van
+3809781	4278156	Elmayaka Mahalle Camii		Van
+3809877	4285685	Ünlüce Mahalle Taşköprü Camii		Van
+3809924	4272846	Doğanyayla Mahalle Trakya Camii		Van
+3809995	4276213	Elmayaka Mahalle İri Camii		Van
+3809995	4285847	Ünlüce Mahalle Laleli Camii		Van
+3810020	4272540	Doğanyayla Mahalle Sakız Camii		Van
+3810194	4275610	Şişli Mahalle Camii		Van
+3810230	4272020	Doğanyayla Mahalle Puğunik Camii		Van
+3810279	4285283	Ünlüce Mahalle Camii		Van
+3810377	4282587	Köşk Mahalle Camii		Van
+3810578	4272121	Doğanyayla Mahalle Arvas Camii		Van
+3810607	4269210	İlveli (Çiçekli) Mahalle Camii		Van
+3810637	4270802	Ulubeyli Mahalle Camii		Van
+3810880	4270660	Ulubeyli Mahalle Yukarı Camii		Van
+3811844	4280771	Bahçesaray Selam Camii		Van
+3812352	4280728			
+3812442	4259296			
+3812456	4280685	MERKEZ CAMİİ		
+3812586	4280456	Şehitler Camii		Van
+3812679	4280771	İslam Mahalle Mirhasan Camii		Van
+3812835	4280484	İslam Mahalle Yeni Camii		Van
+3812935	4280165	Yukarı Mahalle Şeyhmend Camii		Van
+3813065	4276918	Sungurlu Mahalle Camii		Van
+3813535	4277692	Balcılar Mahalle Camii		Van
+3814374	4272894	Çatbayır Mahalle Keskin Camii		Van
+3814718	4272684	Çatbayır Mahalle Camii		Van
+3814961	4282163	Liman Mahalle Camii		Van
+3814969	4273089	Çatbayır Mahalle Papatya Camii		Van
+3815330	4262515			
+3816154	4200051			
+3816210	4272780	Düzbaşı Mahalle Camii		Van
+3818082	4239106			
+3818502	4223680			
+3822083	4241652			
+3822484	4242801	Bediüzzaman Ulu Camii		Bitlis
+3822619	4242818			Bitlis
+3825525	4297270	Kayalar Mahalle Camii		Van
+3825773	4289659	Yanıkçay Mahalle Camii		Van
+3826654	4291029	Kocak Mahalle Camii		Van
+3827740	4276030	Anaköy Mahalle Beşadım Camii		Van
+3827818	4292047	Kazanç Mahalle Camii		Van
+3827981	4293395	Kurultu Mahalle Camii		Van
+3828308	4275935	Anaköy Mahalle Camii		Van
+3828330	4297833	İkizler Mahalle Camii		
+3828364	4273528	Daldere Mahalle Camii		Van
+3828524	4282683	Töreli Mahalle Camii		Van
+3828546	4272380	Daldere Mahalle Pullupınar Camii		Van
+3829152	4278771	Anaköy Mahalle Tatlıca Camii		Van
+3829513	4201322			
+3829682	4292818	Yemişlik Mahalle Camii		
+3829711	4296022	Dilmetaş Mahalle Camii		Van
+3829770	4290750	Bağlama Mahalle Seyyid Hüseyin Arvas Mescidi		Van
+3829780	4290807	Bağlama Mahalle Camii		
+3829789	4226434			
+3829967	4280662	Anaköy Mahalle Çığır Camii		Van
+3829970	4271622	Daldere Mahalle Kardeşler Camii		Van
+3830195	4293775	Yemişlik Mahalle Güneş Camii		Van
+3830226	4274034	Duruklu Mahalle Camii		Van
+3831048	4298004	Güzelkonak Mahalle Camii		Van
+3831869	4201964			
+3832022	4290645	Yuva Mahalle Camii		Van
+3832023	4295704	Uysal Mahalle Işıklar Camii		Van
+3832237	4296587	Uysal Mahalle Mevlana Camii		Van
+3832476	4213650			
+3832479	4286012	Değirmitaş Mahalle Dervişbey Camii		Van
+3832570	4297990	Uysal Mahalle İskele Camii		Van
+3833247	4296907	Uysal Mahalle Dereağzı Camii		Van
+3834161	4289303			
+3834219	4289414	Hasbey Mahalle Camii		Van
+3834256	4285198			
+3834332	4284971	Değirmitaş Mahalle Camii		Van
+3834440	4291626			
+3834504	4291592	Göründü Mahalle Camii		Van
+3834658	4216394			
+3835101	4283816	Balaban Mahalle Camii		Van
+3835113	4283273	Kuşluk Mahalle Yenimahalle Camii		Van
+3835117	4281623	Kuşluk Köyü Camii		
+3835165	4281617	Kuşluk Mahalle Camii		Van
+3835911	4209431			
+3835929	4284649	Karşıgecit Mahalle Camii		Van
+3835979	4207226			
+3836308	4208244			
+3836459	4208901			
+3837253	4280254			
+3837870	4274267			
+3838537	4280297	Barışık Mahalle Camii		Van
+3839100	4280344	Yoldöndü Mahalle Camii		Van
+3839208	4284325	Aydınocak Mahalle Camii		
+3839272	4210694			
+3839588	4210982			
+3839613	4211761			
+3839708	4212501			
+3839788	4282765	Timar Mahalle Camii		Van
+3839819	4210796	Hatuniye Camii		Bitlis
+3839847	4210706	Sultaniye Camii		Bitlis
+3839870	4210564	Alemdar Camii		Bitlis
+3839953	4210720	Bitlis Şerefiye Camii		Bitlis
+3840046	4210637	Kalealtı Camii		Bitlis
+3840056	4210765	Meydan Camii		
+3840083	4210483	Kureyşi Camii		Bitlis
+3840096	4210912	Bitlis Ulu Camii		Bitlis
+3840136	4210982	Kızıl Mescit		
+3840150	4211091			
+3840210	4210666			
+3840331	4210938	Aynelbarit Camii		
+3840484	4210850	Gazibey Cami		
+3840617	4210816	Dört Sandık Camii		
+3840657	4289176	Altınsaç Mahalle Camii		Van
+3840799	4210820	Gökmeydan Camii		
+3841138	4210267	Hicret Camii		
+3841274	4211524			
+3842033	4212470			
+3842723	4257981			
+3842737	4213065			Bitlis
+3843298	4228738			
+3843365	4212811			
+3843390	4213629			
+3843511	4215233			
+3844125	4231943			
+3844126	4234972			
+3844142	4214141			
+3844663	4214273	Beşminare Cami		Bitlis
+3845076	4258399			
+3845443	4285485	İn Mahalle Camii		
+3847062	4229968			
+3847428	4216527			
+3847508	4259757			
+3848009	4216056	Eren Ünv. / Memduh Eren Camii		
+3848208	4217226			
+3848367	4229994			
+3848523	4216781			
+3848615	4229047			
+3848999	4218654			
+3849019	4253730			
+3849022	4227941			
+3849072	4229230	Hz. Aişe Camii		Bitlis
+3849112	4228875	Medine Cami		Tatvan/Bitlis
+3849217	4228791	İbadullah Camii		
+3849364	4227873	Hidayat Cami		Bitlis
+3849643	4228137			
+3849684	4228456	Sultan Alparslan İmam Hatip Ortaokulu Cami		
+3849773	4227669	Kültür Cami		Tatvan/Bitlis
+3849915	4228493	Ensar Camii		Bitlis
+3850171	4228208	Fazilet Cami		Bitlis
+3850824	4228490	Saadet Camii		Tatvan/Bitlis
+3851377	4227974			
+3851398	4229012	Hz. Ömer Cami		Tatvan/Bitlis
+3851438	4228584	Bahçelievler Cami		Tatvan/Bitlis
+3851516	4227786			Tatvan/Bitlis
+3852059	4229485	Seyyid Burhanettin Geylani Camii		Bitlis
+3852194	4227843	Hz Osman Camii		mehmet akif caddesi، bitlis
+3852214	4226778			
+3853149	4229997			
+3853269	4231478			
+3854116	4223109			
+3854439	4211243			
+3855727	4204898			
+3855801	4203409			
+3855863	4224730			
+3857126	4205206			
+3857224	4204249			
+3857325	4202415			
+3857527	4201634			
+3857658	4201841			
+3857695	4202524			
+3857764	4202119			
+3861999	4242031			
+3863092	4244047			
+3863903	4209831			
+3863950	4204243			
+3864461	4210096			
+3864919	4243845			
+3866820	4230437			
+3869784	4206755			
+3870242	4233139			
+3872864	4241641			
+3873613	4245689			
+3874034	4247485	İskender Paşa Cami		Bitlis
+3874090	4247522	Kadı Mahmud Cami		Bitlis
+3874280	4246576			
+3874721	4245900	Emir Bayındır Mescidi		
+3874827	4246308	camii		
+3874964	4245129			
+3874998	4247491	Büyük Cami		Ahlat/Bitlis
+3875017	4242645			
+3875043	4247781	Selçuklu Camii		Bitlis
+3875362	4249586	Merkez Ulu Camii		Bitlis
+3875500	4248740	Hacılar Cami		
+3875681	4249716			
+3875842	4250230			
+3875863	4249079			
+3875936	4250897	Tekbir Camii		Bitlis
+3876224	4252797			
+3879278	4277639			
+3879553	4277271			
+3879847	4276360			
+3879928	4273099	Tuğrul Bey Camii		
+3879992	4273018	Adilcevaz Ulu Cami		
+3880030	4273491	Zal Paşa Camii		
+3880066	4275740			
+3880355	4272801			
+3880418	4273518	Merkez Şerefiye Camii		Bitlis
+3880446	4273178			
+3880627	4274530	Alacaatlı Camii		
+3880847	4274117			
+3880885	4275327			
+3881296	4222045			
+3881605	4272746			
+3881847	4272863	Baraj Camii		
+3882218	4232557			
+3883476	4259658			
+3885678	4220038			
+3886674	4277022			
+3887233	4297737			
+3887592	4236250			
+3888984	4293741			
+3890094	4270115			
+3890784	4200205			
+3890784	4232664			
+3890793	4246049			
+3891659	4218562			
+3891821	4254353			
+3894734	4266275			
+3894870	4206851			
+3895284	4206932	Mollakent Camii		
+3896672	4208753			
+3896863	4262353			
+3897986	4230177			
+3898209	4203443			
+3898224	4297246			
+3898520	4299712			
+3898589	4236676			
+3899335	4229103			

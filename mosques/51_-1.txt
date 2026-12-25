@@ -1,0 +1,264 @@
+5106092	-32305	Madina Mosque		Park Terrace East، Horsham
+5109753	-21390	Crawley Mosque		
+5112645	-19267	Noor Mosque		Langley Drive، Crawley
+5113102	-18644	Langley Green Islamic Centre & Mosque		
+5117323	-16119	Gatwick Muslim Centre		
+5119075	-75102	Mubarak Mosque		Sheephatch Lane، Tilford
+5122819	-17209	Redhill Islamic Centre		Earlswood Road، Redhill
+5123399	-32983	Dorking Mosque		
+5124193	-17049	Masjid Al Yaqeen		Warwick Road، Redhill
+5124301	-58875	Islamic Prayer Room		
+5124483	-76014	Harland Hall		St George's Road، Aldershot
+5132172	-55018	Masjid Al-Birr		Maybury Road، Woking
+5132267	-54455	Shah Jahan Mosque		Woking
+5133740	-75686	Camberley Mosque		
+5133883	-26681	Epsom & Ewell Islamic Society		Hook Road، Epsom
+5136244	-18832	Sutton Central Masjid		Carshalton Road، Sutton
+5137443	-47957	Surrey Muslim Centre		
+5138363	-10863	Shahjalal masjid		Handcroft Road، Croydon
+5138398	-10373	Baitus Subhan Mosque		St James Road، Croydon
+5138947	-11263	Croydon Mosque & Islamic Centre		
+5139108	-16512	Baitul Ehsan		Willow Lane، Mitcham
+5139344	-11312	Alhidaya Croydon		Brigstock Road، Thornton Heath
+5139671	-19928	Baitul Futuh Mosque		London Road، Morden
+5139799	-7313	Masjid Uthman		
+5140749	-16412	Makkah Masjid Mitcham		
+5141602	-29790	Kingston Mosque		
+5141640	-18335			Merton High Street، London
+5141672	-15179	Al-Madina Mitcham Islamic Centre		
+5142016	-13654	Hyderi Islamic Centre		
+5142516	-16143	Idara-e-Jaaferiya		Church Lane، London
+5142606	-16539	Taj Daar e Madina		
+5142625	-56906	Muslim Prayer Room		
+5142996	-10169	West Norwood Islamic Centre		
+5143025	-16762	Al Muzzamil Mosque		
+5143074	-40285	Baitul Wahid Mosque		Raleigh Way، Feltham
+5143170	-16265	Tooting Islamic Centre		
+5143394	-96228	Al-Majid Centre		Northumberland Avenue
+5143649	-19725	Wimbledon Mosque		Durnsford Road، London
+5144306	-41417	Feltham Masjid		
+5144653	-14917	Balham Mosque		
+5144702	-45836	Ashford & Staines Community Centre		
+5144823	-95226	Jamme Masjid Reading		Alexandra Road، Reading
+5144875	-12403	Brixton Hill Islamic Centre		
+5145116	-20736	The London Mosque		Gressenhall Road، London
+5145179	-1629	Lewisham Islamic Centre		Lewisham High Street، London
+5145239	-96408	Jamia Masjid Ghousia Reading Islamic Centre		South Street، Reading
+5145371	-94799	Reading Islamic Centre		Amity Road، Reading
+5145389	-94932	Jamiat Ahl-alHadith		Cumberland Road، Reading
+5145397	-40417	Feltham Hira Centre		Hounslow Road، Feltham
+5145410	-98164	Central Jamme Masjid (Reading)		Waylen Street، Reading
+5145494	-93646	Aisha Masjid & Islamic Centre		London Road، Reading
+5145696	-99592	Abu Bakr Masjid		
+5145735	-98435	ShahJalaal Islamic Centre		Stanley Street، Reading
+5145739	-7262	Gousul Azzam Mosque		North Cross Road
+5145920	-37492	Hounslow Jamia Masjid & Islamic Centre		Wellington Road South
+5146273	-38970	Islamic Integration Community Centre		Staines Road، Hounslow
+5146348	-36347			
+5146440	-36907	Faizan-E-Jumu'ah Masjid		
+5146442	-38509	Baitun Noor Mosque		Martindale Road، Hounslow
+5146481	-36945	Madina Islamic Mission		Hibernia Road، Hounslow
+5146533	-11274	Brixton Mosque		
+5146651	-10112	Lambeth Masjid Progressive Community Centre		Coldharbour Lane، London
+5146742	-6961	Peckham Islamic Centre		Choumert Grove، London
+5146745	-11933			
+5146762	-17032	Battersea Mosque		Falcon Road، London
+5146942	-35708	Hounslow Muslim Centre		Hanworth Road، Hounslow
+5147375	-6774	Peckham High Street Islamic Centre		
+5147397	-11304	North Brixton Islamic Cultural Centre		
+5147496	-34589	Husseini Islamic Mission		Thornbury Road، Isleworth
+5147661	-20184	West London Islamic Cultural Centre		Bridges Place، London
+5147830	-40700	Masjid us Sunnah		
+5147873	-9440	Camberwell Islamic Centre		
+5148118	-41549	Heathrow Jamia Masjid		
+5148141	-63397	Medina Mosque		
+5148446	-7615	New Peckham Mosque		London
+5149016	-9665	Walworth Road Mosque		Walworth Road
+5149079	-8149	BECA East Street Islamic Centre		Old Kent Road، London
+5149236	-8360	S.R.I.C.C Baitul Rahman Masjid		Old Kent Road، London
+5149245	-18769	Mosque of the Embassy of Qatar		Collingham Gardens، London
+5149451	-8020	Nasrul-Lahi-i-Fathi Society of Nigeria		
+5149501	-54188	Faizan-e-Madinah		Cheviot Road، Slough
+5149686	-2122	Docklands Community Centre		
+5149759	-9425	Bait-ul-Aziz Islamic Cultural Centre		Dickens Square، London
+5149927	-38478	Central Jamia Mosque		
+5150139	-44058	Hayes Welfare Association & Abdulla Masjid		
+5150538	-14899	Mayfair Islamic Centre		Hertford Street، London
+5150619	-5655	Wapping Noorani Masjid & Cultural Centre		Prusom Street، London
+5150659	-23136	Shepherds Bush Mosque and Muslim Cultural Centre		Uxbridge Road، London
+5150660	-23390	Masjid Almukhbiteen		Uxbridge Road
+5150663	-27032	Acton Mosque		Oldham Terrace، London
+5150683	-41757	Hayes Muslim Centre		Pump Lane، Hayes
+5150870	-42283	Quba Masjid & Islamic Centre		Golden Crescent، Hayes
+5150899	-21190	Islamic Universal Association		Penzance Place، London
+5150948	-1739	Poplar Shahjalal Mosque		Hale Street، London
+5150950	-47436	Jamia Masjid		
+5150989	-57864	Jamia Masjid Ghausia		
+5151005	-37310	Darus Salaam Mosque		Boyd Avenue، Southall
+5151015	-2828	Limehouse Mosque		Stocks Place، London
+5151019	-2840	Limehouse Bangladeshi Cultural Centre		Stocks Place، London
+5151043	-32627	Jamia Masjid UKIM		London
+5151099	-975	Poplar Mosque & Community Centre		Webber Path، London
+5151138	-4368			Cable Street، London
+5151151	-981	Poplar Central Mosque		
+5151170	-6435	Markazi Mosque		Christian Street، London
+5151208	-38383	Abu Bakr Masjid		The Broadway، Southall
+5151211	-23467	White City Musalla		Bloemfontein Road، London
+5151241	-5819	Darul Ummah Mosque		Bigland Street، London
+5151273	-47543	Al Falah Islamic Education Centre		
+5151329	-13453	Islamic Centre		Berwick Street، London
+5151393	-3304	Locksley Estate Mosque		Lydbrook Place، London
+5151404	-24982	Ezzeitouna		
+5151496	-2909	Masjid Al-Fath		Burdett Road، London
+5151524	-1817	Lansbury Mosque		Alton Street، London
+5151593	-5700			
+5151631	-17153	Masjid Salahuddin		Norfolk Place، London
+5151659	-4846	Redcoat Community Centre and Mosque		Stepney Way، London
+5151664	-3156	Turners Road Masjid		Bangla Close، London
+5151709	-2653	Burdett Estate Mosque		Masjid Lane، London
+5151738	-6538	East London Mosque		Whitechapel Road، London
+5151753	-3927	As Sabr		
+5151844	-16645	"Former St Mark's School,"		Old Marylebone Road، London
+5151844	-16645	Edgware Road Mosque	مسجد إدجوير رود	Old Marylebone Road، London
+5151863	-59899	Jamia Masjid and Islamic Centre		Slough
+5151932	-11143	Holborn Muslim Community & Welfare Association		Brookes Court، London
+5151945	-7205	Brick Lane Jamme Masjid		Brick Lane، London
+5151946	-13591	Muslim World League - London Office	رابطة العالم الإسلامي - مكتب لندن	Goodge Street، London
+5151996	-4078	Stepney Shahjalal Mosque & Cultural Centre		Duckett Street، London
+5152111	-5126	Al Huda - Cultural Centre and Mosque		Mile End Road، London
+5152184	-65039	Al-Madani Masjid		Whittle Parkway، Slough
+5152287	-1466	Coventry Cross Mosque		Empson Street، London
+5152297	-19403	Masjid Khalil		Sutherland Avenue، London
+5152337	-46609	Baitul Aman Mosque		Royal Lane، Uxbridge
+5152456	-7479	Shoreditch Masjid Trust		Redchurch Street، London
+5152505	-5259	Baitul Aman Mosque & Cultural Centre		Braintree Street، London
+5152552	-71681	Maidenhead Central Mosque		
+5152690	-35192	West London Islamic Centre & Greenford Mosque		
+5152730	-13745	Shahjalal Jame Masjid Euston Mosque		
+5152820	-12122	King's Cross Mosque and Islamic Centre		Cromer Street، London
+5152850	-20531	Harrow Road Jamme Mosque		Lancefield Street، London
+5152863	-4828	Globe Town Mosque		
+5152899	-16507	London Central Mosque		London
+5152920	-1452	Bow Central Mosque		Bow Road، London
+5152936	-4662	Baitul Mamur Masjid		Roman Road، London
+5152950	-8368	Hoxton Islah		Pitfield Street، London
+5152960	-13069	Somers Town Islamic Cultural and Education Centre		Churchway، London
+5153265	-11957	Al-Nehar Mosque & Education Centre		Caledonian Road، London
+5153279	-20123	UK Albanian Muslim Community & Cultural Centre		Carlton Vale، London
+5153310	-5431	Bishops Way Community Centre		Bishops Way، London
+5153530	-7644	Suleymaniye Mosque		
+5153543	-18899	Islamic Centre of England		London
+5153704	-424	Masjid Taha		Park Lane، London
+5153737	-19592	The Lebanese Welfare Community		Brondesbury Road، London
+5153790	-48392	Uxbridge Muslim Community Centre		
+5153906	-29516	Markaz Us-Sunnah		Sunleigh Road، Wembley
+5153918	-25080	Iqraa Ethiopian Muslim Centre		Craven Park Road، London
+5153941	-20986	Imam Khoei Islamic Centre		London
+5154266	-36397	Husseini mosque		
+5154431	-4692	Hackney Central Masjid		Well Street، London
+5154787	-48033	Uxbridge Eyup Sultan Masjid		
+5154797	-4422	Al-Hudaa Islamic Prayer Group		Homerton High Street، London
+5154988	-22383	Central Mosque of Brent		Station Parade، London
+5154992	-7404	Markazul Uloom		Sandringham Road، London
+5155008	-15051	Kentish Town Baitul Aman Masjid		Weedington Road، London
+5155036	-29789	Central Mosque Wembley		Wembley
+5155042	-33109	Bilal Masjid Trust (Greenford)		Horsenden Lane North
+5155097	-10984	Holloway Mosque		Holloway Road، London
+5155100	-7403	Shacklewell Lane Mosque		Shacklewell Lane، London
+5155272	-8661	London Islamic Turkish Association		Green Lanes، London
+5155313	-463	Masjid Tawhid		High Road Leyton، London
+5155337	-5290	Masjid Daar Al-Hadeeth		Lower Clapton Road، London
+5155355	-21703	Dar al-Islam Foundation		London
+5155537	-7508	Aziziye Mosque and Community Centre		
+5155567	-21648	Mosque and Islamic Centre of Brent		Howard Road، London
+5155711	-31951	Masjid Imam Ali		
+5155731	-8384	Valide Sultan Mosque		Clissold Road، London
+5155755	-12025	Al-Risaalah Mosque & Islington Islamic Centre		Parkhurst Road، London
+5155783	-24693	Indonesian Islamic Centre		
+5155822	-5470	Madina Masjid		Lea Bridge Road، London
+5155957	-25049	Islamic Cultural Centre Neasden		Neasden Lane، London
+5156116	-969	Leyton Jamia Masjid		
+5156222	-28998	Faiza-e-Madinah Wembley		Forty Avenue، Wembley
+5156332	-1703	Al-Birr		Church Road، London
+5156358	-10568	Finsbury Park Mosque		Saint Thomas's Road، London
+5156374	-10729	Muslim Welfare House		Seven Sisters Road، London
+5156490	-6875	North London Mosque		
+5156591	-12072	Masjid e Yusuf		Hornsey Road، London
+5156612	-991	Menzil Trust Masjid		High Road Leyton، London
+5157188	-2152	Lea Bridge Road Mosque		
+5157228	-866	Noor Ul Islam		High Road، London
+5157769	-23909	Hendon Mosque & Islamic Centre		Brent view road
+5157778	-12529	MTO Shahmaghsoudi		Edison Road، London
+5157845	-2328	Masjid-e-Umer		Queens Road، London
+5157965	-493	Faizan-e-Islam Centre		Lea Bridge Road، London
+5158298	-1312	Sakina Trust Centre		Vestry Road
+5158377	-1455	Dar al Aloom Qadmia Jilamia		
+5158488	-2749	Masjid Abu Bakr		Mansfield Road
+5158675	-36003			Harrow
+5158730	-10925	London Islamic Cultural Society		Wightman Road، London
+5158737	-2694	Baitul Ahad		Erskine Road، London
+5158776	-7848	Masjid Ayesha		London
+5158801	-11751	Londra Diyanet Camii		High Street، London
+5158828	-25149	London Fatwa Council		Sheaveshill Avenue، London
+5158908	-33220	Harrow Central Mosque		Station Road، Harrow
+5159009	-366	Faizan-e-Islam Centre		Corbett Road، London
+5159765	-41085	Northwood Hills Masjid and Commnity Centre		
+5160511	-5423	Said Nursi Camii		
+5160800	-27375	Islamic Centre of Edgware		Deansbrook Road، Edgware
+5161104	-1764	Chingford Islamic and Cultural Centre		
+5161144	-17613	North Finchley Mosque		High Road، London
+5161306	-70091	HSJ Outreach Centre		
+5161530	-10474	Palmers Green Mosque		London
+5162068	-6232	Mevlana Rumi		Fore Street، London
+5162929	-77946			
+5162950	-12665	Southgate Mosque and Community Centre		High Street، London
+5162962	-74239	Townfield Totteridge Jamia Mosque		Totteridge Road، High Wycombe
+5163036	-73626	Wycombe Islamic Society		
+5163055	-71193	MIcklefield Mosque		
+5163340	-76695	Wycombe Mosque		
+5163789	-72888	Muslim Education Centre		
+5164234	-41894	Bait-ul-Hadi		Chaffinch Lane، Watford
+5164412	-36102	Jesus Son of Mary Community Centre	مسجد عيسى ابن مريم	High Street، Bushey
+5164595	-4713	Jalalia Jamme Masjeed		"High Street, Ponders End"، Enfield
+5165246	-39512	Watford Jamia Masjid		"Cambridge Rd, Watford"، Watford
+5165258	-8046	Enfield Town Islamic Centre		Silver Street، Enfield
+5165637	-20120	High Barnet Islamic Centre		Bath Place، Barnet
+5168255	-40179	North Jamia Watford Mosque		"167 N Western Ave, Watford"، Watford
+5171190	-61436	Chesham Mosque		Bellingdon Road، Chesham
+5173902	-33330	Masjid Ar Rahman SCT		Abbots Avenue، St Albans
+5174528	-45682	Quwwatul Islam Markazi Jamia Mosque Mehria Ghousia		Saint Albans Hill، Hemel Hempstead
+5175227	-32122	Jamie Mosque and Bangladesh Islamic Centre		
+5175281	-31667	St Albans Islamic Centre		Hatfield Road، St Albans
+5180204	-19157	Welwyn Islamic Society		Martinfield، Welwyn Garden City
+5181048	-82526	Southcourt Islamic Centre		Churchill Avenue، Aylesbury
+5182138	-81033	Aylesbury Mosque		
+5187121	-42896	Farley Hill Jame Masjid		The Crossway، Luton
+5187664	-42090	Luton Turkish Community Centre		Dumfries Street، Luton
+5188446	-43335	Madinah Masjid		Oak Road، Luton
+5188477	-42608	Bury Park Masjid		Bury Park Road، Luton
+5188594	-42716	Kokni Community Luton		Bury Park Road، Luton
+5188669	-42851	Masjid Al-Ghurabaa		
+5188685	-42227	Masjid e Noor		Cromwell Road، Luton
+5188739	-42991	Jalalabad Jame Masjid		
+5188743	-43197	Luton Central Mosque		
+5188849	-46678	Bradley Rd Masjid		Luton
+5188861	-46696	Suffa-tul-islam		
+5188896	-44417	Masjid As-Sunnah		Luton
+5188974	-49206	Dunstable Masjid		Luton Road، Dunstable
+5189088	-43271	Masjid Al Huda		Leagrave Road، Luton
+5189224	-44947	Masjid Al-Hira (Sunni)		
+5189302	-44914	Masjid-E-Ali (Shia)		Beechwood Road، Luton
+5189490	-43843	Baitul Abraar Jami Masjir		
+5189572	-43227	Al-Jalal Masjid		
+5189586	-44541	Jamia Al-Alkbaria		
+5190029	-43521	Saints Area Mosque		
+5190085	-49364	Zakariya Masjid		
+5190143	-46717	Faizan-e-Mushkil Kusha		High Street، Luton
+5190297	-46261	Al Falah Community Centre		Compton Avenue، Luton
+5190317	-45306	Masjid Bilal ... (Sunni)		Luton
+5190319	-45373	Masjid Bilal		
+5190568	-45641	Al Furqan Mosque		Mount Pleasant Road، Luton
+5190604	-46883	Hockwell Ring Masjid		
+5191596	-18166	Stevenage Muslim Community Centre and Mosque		
+5195560	-27101	Hitchin Mosque		Florence Street، Hitchin
+5198935	-72166	Hazrath Shahjahal Jamie Masjid		Manor Road، Milton Keynes

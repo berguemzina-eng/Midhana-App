@@ -1,0 +1,886 @@
+2200023	9043200	Aziz Khalifa Barir Jami Mosque		
+2200112	9042204	Hazi Barir Samner Mosque		
+2200681	9046948	Haridra Khali Motiur Rahman Jami Mosque		
+2200818	9043012	North Noya Vangoni Amanillah Chawdhuryr Barir Samner Mosque		
+2201106	9045159	Mohammad Hawlader Barir Jami Mosque		
+2201162	9042212	Al Modina Jami Mosque		
+2201276	9043965	Matabbar Barir Jami Mosque		
+2201306	9046153	Purbo Vuiya Awla Barir Jami Mosque		
+2201394	9044755	Islam Mridha Barir Jami Mosque		
+2201495	9043463	Choto Baishdia Jami Mosque		
+2201625	9042855	Fazle Ali Bari Mosque		
+2201672	9042136	West Koralia Baitul Al Jami Mosque		
+2201949	9042455	Kazi Barir Jami Mosque		
+2202415	9044803	Chan Chairman Barir Mosque		
+2202431	9045788	Purbo Kawkhali Bot Tola Jami Mosque		
+2202508	9042085	Choto Baishdia Ekabbar Hang Barir Jami Mosque		
+2202741	9041773	Aziz Mridha Barir Jami Mosque		
+2202792	9043973	Kawkhali Govt. Primary School West Side Mosque		
+2203062	9043184	Abdul Ali Shikder Barir Jami Mosque		
+2204066	9098093	Namar Bazar jame Mosque		
+2204283	9003857	Garjanbunia Jame Masjid		
+2204736	9016327			
+2204765	9013168			
+2204797	9014645			
+2204913	9015760			
+2205134	9012555			
+2205160	9016951			
+2205343	9014830			
+2205659	9017793			
+2205801	9017897			
+2206106	9011493			
+2206412	9014975			
+2206438	9013458			
+2206586	9014740			
+2206659	9017088			
+2206975	9016952			
+2207062	9016722			
+2207089	9014716			
+2207165	9015643			
+2207169	9003903	Nali Bazatr Masjid		
+2207365	9013093			
+2207415	9016252			
+2207589	9013373			
+2207614	9004814			
+2207694	9014995			
+2207869	9017749			
+2207972	9013852			
+2208077	9005590	Molla Bari mosque		
+2208109	9015496			
+2208184	9005813	Eidgah		
+2208191	9013997			
+2208428	9003650			
+2208483	9004563	Baitul jame mosque		
+2208633	9004943			
+2209010	9014755			
+2209110	9004074	Akon bari mosque		
+2209175	9003882	Eidgah		
+2209222	9003448	Molla House mosque		
+2209478	9004017	Hamed Akon's house adjucent mosque		
+2209570	9004208	Dofader Bari mosque		
+2209894	9004913			
+2210124	9005006			
+2210389	9004576			
+2210413	9005389	Munsi bari mosque		
+2210571	9004955	Talukdar bari adjucent moaque		
+2212150	9005159			
+2212506	9005740	Makbul Hawlader House Jamay Mosque		
+2212732	9003514	Hashem shikdar bari jamay mosque		
+2212947	9006031	Akhon Bari Jamay Mosque		
+2213043	9005580			
+2213064	9004036	Khandakar's bary jamay mosque		
+2213307	9005739	Gharami House Jamay Mosque		
+2213329	9022465	Amtali Ferighat Jameh Mosjid		
+2213370	9005620			
+2213436	9022868	Amtali Govt. College Mosjid		
+2213584	9054761	3 No Ward Jame Masjid		
+2213614	9022949	আমতলী উপজেলা নির্বাহী কর্মকর্তা অফিস মসজিদ		
+2213632	9006568	Akon House Jamay Mosque		
+2213671	9005020			
+2213690	9023352	হাজীবাড়ি জামে মসজিদ		
+2213834	9054588	Bhulu Mriddha Barir Samner Masjid		
+2213848	9054668	Shanumolla Barir Darja Jame Masjid		
+2213854	9022761	এম ইউ স্কুল মসজিদ		
+2213922	9005036			
+2214193	9023228	মসজিদ আমতলী এ.কে. পাইলট উচ্চ বিদ্যালয়		"Amtali, Barguna"
+2214255	9006378	Rashid Hawlader House Jamay Mosque		
+2214310	9055556	Hafez Khaner Barir Pasher Jame Masjid		
+2214350	9005920	Rashid khan bari jame mosque		
+2214373	9054990	Rawshan Sikdar Barir Jame Masjid		
+2214619	9006500	Latabaria Madinatul Jamay Mosque		
+2214628	9006742	Latabaria Musolliy House Jamay Mosque		
+2214835	9056547	Sadek Barir Jame Masjid		
+2214836	9023744	Korban Haji Bari Jame Masjid		"Dhaka - Kuakata Hwy, Amtali"
+2214879	9055785	Madina Nayar Jame Masjid		
+2214930	9006822	Boroitol Abdur rahim Jame Mosque		
+2214939	9054874	Char Borhan Cyclone Center Bazar Jame Masjid		
+2215172	9008774	Potkakhali goni bari jame mosque		
+2215209	9007877	Aal-hera jame mosque		
+2215349	9013125	পুলিশ লাইন মসজিদ		"Police Line Rd, Barguna"
+2215351	9012726	Jail Mosque		
+2215419	9056623	Shahidul Huzurer Barir Jame Masjid		
+2215431	9010425	ডাক্তার বাড়ী জামে মসজিদ		Barguna
+2215440	9014991			
+2215610	9012750	হাসপাতাল জামে মসজিদ		Hospital Rd
+2215649	9011608	জামে মসজিদ		Barguna
+2215660	9011442	কলেজিয়েট স্কুল মসজিদ		
+2215679	9055449	Naya Miya Barir Pasher Jame Masjid		
+2215754	9011299	বরগুনা কলেজ জামে মসজিদ		Barguna
+2215788	9010534	ওয়াপদা মসজিদ		Barguna
+2215788	9012164	আলিয়া মাদরাসা জামে মসজিদ		"Barguna Branch Rd, Barguna"
+2215832	9010835	পাওয়ার হাউজ মসজিদ		
+2215848	9012386	ডিসি অফিস জামে মসজিদ		Barguna
+2215850	9010981	Cod Masjid		Barguna
+2215880	9007767			
+2215886	9056558	Bow Bazar Er Pasher Jame Masjid		
+2215888	9013104	স্টাফ কোয়াটার মসজিদ		
+2215973	9008059			
+2215974	9009096			
+2215983	9008451			
+2215988	9012144	থানাপাড়া জামে মসজিদ		Barguna
+2216002	9011840	বরগুনা সদরঘাট মসজিদ		"Borguna Hwy, Barguna"
+2216031	9012962	বরগুনা চরকোলনী জামে মসজিদ		
+2216067	9057749	Hamid Barir Samner Jame Masjid		
+2216137	9012542	টাউনহল বাসষ্ট্যান্ড জামে মসজিদ		Barguna
+2216247	9011916	মল্লিক বাড়ি জামে মসজিদ		
+2216301	9012538	মুসলিম পাড়া জামে মসজিদ		
+2216409	9094561	Natun Bazar Jame Masjid		
+2216521	9056933	Joinopur Hujurer Jame Masjid		
+2216626	9011757	Modina Juma Masjid.		
+2216790	9057572	Edris Kha Barir Jame Masjid		
+2217027	9008042			
+2217123	9057476	Saheber Bazar Gram Jame Masjid		
+2217310	9008651			
+2217436	9008093			
+2217471	9008831			
+2217643	9058117	Char-Shahjalaler Jame Masjid		
+2217740	9008658			
+2217787	9032246	Miridha Baari Mosque		
+2217854	9006640			
+2217855	9057915	Dakkhin Char-Shahjalal Mosa Mriddhar Bazar Er Jame Masjid		
+2217869	9032855	Abbas Ali Mredha Mosque		
+2217876	9033358	Musullibari Jame Mosque		
+2218002	9049620	South Ronogopaldi Kha Barir Adha paka Mosjid		
+2218077	9032448	Kukua Bazar Masjid		"Kukua Bazar,Amtali"
+2218139	9007989			
+2218147	9006192			
+2218225	9058185	Baitul Halim Jame Masjid		
+2218329	9007652			
+2218358	9027557	সাহেববাড়ি বাসস্ট্যান্ড জামে মসজিদ Mosque		
+2218499	9006726			
+2218507	9006940			
+2218530	9002947			
+2218593	9028622	সাহেববাড়ি জামে মসজিদ (সোনাউল্লাহ তালুকদার ওয়াকফে স্টেট)		
+2218614	9075851	পৌর খাশ মহল জামে মসজিদ		College Road، Charfasson
+2218633	9094020	সেকান্দর মেম্বার বাড়ি জামে মসজিদ		
+2218647	9007614			
+2218705	9075632	Charfasson Upazila Mosque		কলেজ রোড، Charfasson
+2218753	9005241			
+2218756	9008493			
+2218762	9007907			
+2218933	9077516			
+2218935	9005073			
+2218940	9008313			
+2218959	9004063			
+2218966	9075914	Alia Madrasha Mosjid		
+2218997	9075332	Charfasson College Mosjid		
+2219000	9075332	Charfasson College Mosque		
+2219031	9009450			
+2219071	9004436			
+2219241	9005416			
+2219318	9049980	SP Barir Mosque		
+2219340	9003105			
+2219377	9004575			
+2219377	9010246			
+2219479	9002733			
+2219569	9005943			
+2219573	9051209	Goran Bari Jami Mosque		
+2219596	9006429			
+2219696	9007628			
+2219772	9007391			
+2219808	9003763			
+2219857	9004182			
+2219901	9005740			
+2219986	9095340	Adorshopara Jame mashjid		
+2220012	9051468	Moddho Chargunia Mosque		
+2220016	9004368			
+2220086	9095790	Anor Ali Mia mosjid		
+2220227	9075620			
+2220360	9009941			
+2220404	9008569			
+2220489	9051987	Goli Awlia Jami Mosque		
+2220520	9006071	Mosque and Tube well		
+2220574	9009888			
+2220705	9006954			
+2220892	9052152	Matabbor Barir Jami Mosque		
+2221285	9007625			
+2221295	9053079	6no Ward Chowmohani Bazar Mosque		
+2221476	9028964	চুনাখালী বাজার জামে মসজিদ		Dhaka - Kuakata Hwy
+2221547	9050218	Usuf Jomider Barir Jami Mosque		
+2221811	9098015	হাজী আবুল খায়ের বাড়ির দরজা জামে মসজিদ।		
+2221902	9053776	4no ward Usuf Hang Er Barir Mosque		
+2222665	9053170	Sharif Barir Jami Mosque		
+2222807	9013875	বারঘর জামে মাসজিদ		
+2222810	9013292	আফসার উদ্দীন খান পাঞ্জেগনা মসজিদ		
+2223593	9052709	5no Ward Rari Bari Mosque		
+2223880	9053677	Jowta Baytul Aman Jami Mosque		
+2223936	9014389	গলাচিপা জামে মসজিদ		
+2224030	9053614	Gedu Mridha Barir Mosque		
+2224057	9053418	Jan Mahmud Mridha Jami Mosque		
+2224743	9097251	আলী হায়দর চৌধুরী জামে মসজিদ		
+2224820	9015946	Chandokhali Bazar Jame Mosque		বরিশাল সুবিদখালী সড়ক
+2225056	9096739	Yunus Mawlanar Barir Dorja Mosque		
+2225962	9033656	Badura Bazar Masjid		
+2226131	9034536	Mridha Bari Masjid		
+2227003	9097830	Baitul Khalil Jame mashjid		
+2227460	9097142	Uttor chor jotin Jame mashjid		
+2227917	9016941	West Sultanabad Jame Mosque		বরিশাল সুবিদখালী সড়ক
+2227974	9030781	Khan bari jame mosque		
+2227993	9098607	পূর্ব দহ্মিন সোনারচর জামে মসজিদ		
+2228619	9032572	Boro Bari Mosque		
+2228784	9098368	চৌধুরী বাজাড় জামে মসজিদ		
+2228815	9098882	পূর্ব সোনারচর আদর্শ পাড়া জামে মসজিদ		
+2229498	9018356	Sinbari Jame Mosque		বরিশাল সুবিদখালী সড়ক
+2230239	9098228	মাদ্রাসা মসজিদ		
+2230309	9019513	Kakriabunia Jame Mosque		Subidkhali Rd
+2231841	9019171	Mia Bari Masjid		
+2232187	9097989	Manpura Launch Terminal Jame Mosjid		
+2234546	9031650	Tablig Markaz Masjid		"Dhaka - Kuakata Hwy, Patuakhali"
+2234757	9032990	পটুয়াখালী সদর উপজেলা পরিষদের জামে মসজিদ		Patuakhali
+2235100	9033801	গুলবাগ জামে মসজিদ		Patuakhali
+2235159	9034369	BADC jame Mosque		Patuakhali
+2235207	9034137	S. Shobuz Bag Mosque		"Shobuz Bag Rd, Patuakhali"
+2235270	9033575			
+2235334	9033778	PPI Mosque		
+2235482	9034403	ঈদগাঁহ ময়দান		Patuakhali
+2235489	9033904	Alaqsa Mosque		Titas Cinema Hall Road
+2235512	9033828	আনসার ক্যাম্প জামে মসজিদ		
+2235523	9034984	Al-Amin Bodding Masque		"katpatty, lohalia nodirpar, Patuakhali"
+2235536	9032767	বাবড়ি জামে মসজিদ		Patuakhali
+2235559	9034998	Masjid		Patuakhali
+2235598	9034669	কলের পুকুর পাড় জামে মসজিদ		
+2235683	9032430	মৃধা বাড়ি জামে মসজিদ		
+2235747	9034023	কাজী পাড়া জামে মসজিদ		Patuakhali
+2235768	9031853	বাসস্টান্ড মসজিদ		"Dhaka - Kuakata Hwy, Patuakhali"
+2235775	9035111	পুরান বাজার মসজিদ		Patuakhali
+2235807	9033797	জেলা পরিষদ শিশু পার্ক নামাজের স্থান		Sheikh Rasel Shishu Park، Patuakhali
+2235829	9021449	Upazila Court Jamia Mosque		
+2235836	9032266	খাদেমুল ইসলাম মসজিদ		Patuakhali
+2235901	9034086	PTI Mosque		"P.T.I. Rd, Patuakhali"
+2235931	9032849	Ptuakhali District Model Mosque and islamic Center		
+2235958	9031727	চৌরাস্তা মসজিদ		
+2236011	9033607	DC Bungalow Mosque		
+2236030	9031243	বাইতুন নাজাত জামে মসজিদ		Patuakhali
+2236081	9021537	Upazila Central Jami Mosque		"Subidkhali Rd, Mirzaganj"
+2236089	9035002	লঞ্চঘাট জামে মসজিদ		"Sadar Rd, Patuakhali"
+2236154	9032510	মন্ত্রি বাড়ি জামে মসজিদ		Patuakhali
+2236215	9034830	কেন্দ্রীয় জামে মসজিদ		
+2236236	9034422			
+2236247	9021652	Subidkhli Bazar Jame Mosque		"বরিশাল সুবিদখালী সড়ক, Mirzaganj"
+2236253	9033427	কবরস্থান জামে মসজিদ		
+2236274	9034577	একোরেস্ট্রেট জামে মসজিদ		"Sadar Rd, Patuakhali"
+2236284	9031962	দক্ষিণ বৃদ্ধাশ্রম মসজিদ		
+2236393	9033164	পুরান ফায়ার সার্ভিস জামে মসজিদ		"Old Ferry Ghat Rd, Patuakhali"
+2236395	9034065	কাঠপট্টি জামে মসজিদ		
+2236410	9032930	পুরান বাস স্ট্যান্ড জামে মসজিদ		"Old Ferry Ghat Rd, Patuakhali"
+2236457	9033781	নিউ মার্কেট মসজিদ		
+2236494	9034476	Charpara Jila Prosasok Eidgah		
+2236523	9032391	পুরাতন ফেরিঘাট জামে মসজিদ		"Old Ferry Ghat Rd, Patuakhali"
+2236681	9021823	South Subidkhali Jame Mosjid		"বরিশাল সুবিদখালী সড়ক, Mirzaganj"
+2236867	9021907	Darusunnat Jame Mosjid		"বরিশাল সুবিদখালী সড়ক, Mirzaganj"
+2237091	9021910	Subidkhali College Mosjid		"বরিশাল সুবিদখালী সড়ক, Mirzaganj"
+2240608	9072044	Mosque Of Komor Uddin Hawlader House		
+2240911	9072266	Mosque In Front Of Medan Haji House		
+2241095	9070563	Mosque Of Jomir Uddin Haji House		
+2241330	9071104	Mosque Of Mohibullah House		
+2241434	9055850			
+2241473	9072710	Hajir Juma Mosque Borhanuddin		
+2241596	9069948	Mosque of Mosed Hawladar house		
+2241610	9072790	Mosque In Front Of Haider Ali Munsi		
+2241733	9071268	Mosque Of Azher Mia Mal House		
+2241862	9070517	Mosque in front of Sordar House		
+2241887	9055391			
+2241948	9072911	Mosque Beside Kala Mia Mazi House		
+2242095	9071723	Mosque In Front Of Hawlader House		
+2242204	9069874	Mosque of Mojom Bazar		
+2242422	9070651	Mosque of Mijhi house		
+2242431	9071605	Mosque Of Polpan House		
+2242452	9070097	Mosque Of Rari House		
+2242481	9068018	Jame Mosque of School bari		
+2242752	9071724	Mosque in Front Of Adari House		
+2242768	9070705	Majhir Hat Mosque		
+2242782	9068525	Dalal bari Jame Mosque		
+2242852	9069529	Bhuiya bari Jame Mosque		
+2243080	9069901	Mosque in front of Kamal Hawladar		
+2243090	9071239	Mosque in front of Kort House		
+2243100	9072038	Char Algi Fazle Karim Jame Mosque		
+2243130	9073287	Hajir Hat Bazer Jame Mosque		
+2243262	9069106	Bepary bari Jame Mosque		
+2243346	9069265	Jame Mosque in front of Fokir bari		
+2243399	9071366	Mosque in front of Ponchom Ali		
+2243427	9068645	Al Fattah Jame Mosque		
+2243439	9073187	Mosque Of Goni Sikder		
+2243712	9073099	Mosque Of Monir Khan House		
+2243841	9072484	Mosque Of Kochor Uddin Sorder House		
+2243865	9070034	Tulatli Jame Mosque		
+2244140	9070292	Jame Mosque of Wahed Ali Mia house		
+2244314	9072764	Chan Miar Hat Jame Mosque		
+2244661	9069171	Jame Mosque of Amanuallah Moulavi house		
+2244735	9072561	Mosque of Chan Gazi Hawladar house		
+2244783	9071908	Mosque of Nuru Bepari		
+2244848	9069195	Panjegana mosque of Deula Hosainia Hafijee Madrassa		
+2244991	9069379	Jame Mosque in front of Solimuddin Howlader house		
+2245047	9069895	Rari house jame mosque		
+2245171	9070429	Matabbor house jame mosque		
+2245268	9069831	Chairman Bazar Darus Salam Jame Mosque		
+2245402	9034168	আল-ওলিদ জামে মসজিদ		"ইউনিভার্সিটি স্কয়ার, Dhaka - Patuakhali Hwy"
+2245682	9070443	Akon house Jame Mosque		
+2245745	9034135			
+2245794	9071680	Talukdar Hut Jame Mosque		
+2246008	9035304	Lebukhali Anngaria Jame Mosjid		
+2246207	9037797			
+2246463	9038806	Combined Mosque		Kreamot Ali Hall Road، Patuakhali
+2246481	9037403	UNO Mosque		Upozila Road، "Dumki, Patuakhali"
+2246516	9037818	Janata College Mosque		
+2247199	9038661	Talukder Complex		
+2247959	9034497	Dudhal Mow Esakia Al- Aman Jame Mosjid		
+2249255	9071113	Borhanuddin Upazila Parishad Jame Masjid		
+2249803	9071773	থানা জামে মসজিদ		
+2250926	9070695	Miji Bari Jame Mosque		
+2251163	9070979	Sisu & Ganosiksha Centre of Baklai Bari Jame Mosque		
+2251190	9070953	Baklai Bari Jame Mosque		
+2251513	9070721	Milon Bazar Jame Mosque		
+2251705	9072646	South Batamara Baytunnur Jame Mosque		
+2251780	9070557	Saraj Office Jame Mosque		
+2251850	9072382	Old bro Manik Unnion Porisod Jame Mosque		
+2251868	9074086	Bro Bari Jame Mosque		
+2251908	9073290	Abdul Malak Melatri Jame Mosque		
+2252059	9070482	Keramatgonj Jame Mosque		
+2252085	9074627	Baytulla Aman Jame Mosque		
+2252185	9074588	Kobair Member Jame Mosque		
+2252205	9070475	Sanu Mia Bari Jame Mosque		
+2252222	9073246	Daraga bari Jame Mosque		
+2252286	9072351	Hafaj Sirajul Ulla Jame Mosque		
+2252325	9072620	Naju Doctor Jame Mosque		
+2252332	9071832	Manohar Ali Rari Bari Jame Mosque		
+2252384	9070048	Manikar Hat Jame Mosque		
+2252394	9031577	কালিগঞ্জ মসজিদ		
+2252452	9069448	Hafez Bari Jame Mosque		
+2252492	9074406	Jugi bari Jame Mosque		
+2252494	9071785	Faraji Bari Panje khana Mosque		
+2252503	9074877	Bagulla house Jame Mosque		
+2252568	9070453	Faraji Bari Jame Mosque		
+2252595	9075078	Joinpori Hasnin Ahmed Jame Mosque		
+2252630	9074347	Baytul Aman Jame Mosque		
+2252636	9075135	Soyad Ahmed Howladar bari Jame Mosque		
+2252698	9074050	Maji bari Jame Mosque		
+2252699	9073569	3 no.moddo Batamara govt. Primary school Jame Mosque		
+2252724	9073040	Khanka Bosiriya Jame Mosque		
+2252857	9070211	Easin Munsi Bari Jame Mosque		
+2252860	9072284	Gandi bari Jame Mosque		
+2252872	9069513	Baytul Nur Jame Mosque		
+2252926	9073236	Ponsied bari Jame Mosque		
+2252952	9070860	Manan Hawlader Bari Jame Mosque		
+2252996	9071677	Jomidar Hat Jame Mosque		
+2253015	9071332	Ocinuddin Hawladar Bari Jame Mosque		
+2253021	9043334	West Khodaboxkati Howladarbari Jam-e-masjid		West Khodaboxkati Howladarbari to Hanua Bazar Road، Bakerganj
+2253072	9073091	Mosque of Mollar Hat		
+2253111	9070661	Talukdar Bari Jame Mosque		
+2253117	9072269	Nowa bari Jame Mosque		
+2253180	9072350	shohel house Masque		
+2253202	9070285	Gaji Bari Jame Mosque		
+2253212	9072331	Jami Mosque of Mizan house		
+2253242	9071188	Abdul Ajij Moulabi Jame Mosque		
+2253256	9071733	Male Bari Panjekhana Mosque		
+2253292	9072459	Masque of the Munshi House		
+2253317	9074315	Jonar Bapari bari Jame Mosquse		
+2253356	9072486	Azgar Hawaladar house of the Mosque		
+2253413	9073417	Masque of the Nazir Ahmad house		
+2253419	9071928	Eid Gha field beside of Forije house		
+2253430	9072383	Osun Uddin Forije bari Jame Mosque		
+2253485	9072915	Masque of Mogib mia house		
+2253536	9071288	Patoary Bari Jame Mosque		
+2253540	9072607	Mosque in front of the Jill Hawladar's house		
+2253586	9067404	Sattar Molla house masque		
+2253629	9070077	Adorsha para Baitulfala Jama Mosque		
+2253639	9073426	Osman dapry House Masque		
+2253660	9071646	Gafurgonj Bazar Jame Mosque		
+2253665	9074337	kalam miya asar Mosjid		
+2253666	9071361	Khakon Patoary Barir Jame Mosque		
+2253684	9073910	Midda bari Jame Mosque		
+2253819	9034584	বাকেরগঞ্জ উপজেলা জামে মসজিদ		Bakergonj
+2253877	9067529	Bepari house jame masque		
+2254041	9033836	Rahamgonj Shahi Mosque		"বরিশাল সুবিদখালী সড়ক, Bakergonj"
+2254045	9070848	Dagar hat jame Mosque		
+2254067	9033274	বাকেরগঞ্জ বাস টার্মিনাল মসজিদ		"বরিশাল সুবিদখালী সড়ক, Bakergonj"
+2254130	9070126	Moktab in front of Fajle korim Kholifa House		
+2254172	9071106	Golam Saroar Jame Mosque		
+2254190	9067858	Noni Shikdar house Mosque		
+2254206	9074382	Ahamed Ali Sordar bari Jame Mosque		
+2254210	9034175	বাকেরগঞ্জ কেন্দ্রীয় ঈদগাহ		Bakergonj
+2254253	9072464	Jami Mosque of Mage house		
+2254283	9072699	Masque of Hawlader house		
+2254320	9071095	Kobabbat Ali Jame Mosque		
+2254325	9072631	Jame Masque of Mattbor house		
+2254329	9074202	Noyon bari panjkhn Mosque		
+2254341	9071152	Mokta of Kobabbat Ali Jame Mosque		
+2254345	9067340	Khayer hat Jame masque ( south )		
+2254356	9073742	Kajal Miah Hat Jami Mosque		
+2254464	9069041	5 n. South Joynagar Union Complex masque		
+2254481	9072492	Eid ga Jami Mosque		
+2254567	9069626	Reshot Ali Bepari Jame masque		
+2254577	9067200	Jame mosjid in front of Khan bari		
+2254592	9072639	Pondet house Masque		
+2254628	9072954	Mosque of Boyte house		
+2254639	9074299	Naya house Mosque		
+2254652	9073398	Milon Bepari House Mosque		
+2254673	9069817	Mosque of Ali Mia Ponchayet house		
+2254684	9067442	Al haz abdul goni Karimia Jame mosjid		
+2254739	9071802	Mostafijur Rahaman Jame Mosque		
+2254823	9068653	Mal House Jame Mosque		
+2254833	9069712	Fojullah Mizi jame masque		
+2254974	9068750	Kasamiya Madrasa Mosque		
+2254983	9068148	Yasin Forazi house Jame Mosjid		
+2255010	9073413	Eid ga of Harun Hat		
+2255078	9070299	Ummal Quran Jame Mosque		
+2255137	9071805	Mosque in front of Boyati bari		
+2255139	9072782	Mosque And Maktab beside the of Fonar house		
+2255140	9066682	Fokir bari jame mosjid		
+2255180	9069843	Rahmat Jange jame masque		
+2255209	9070469	Ahmader hat Mosque		
+2255260	9043987	Nasrat Gazi Mosque		Bakerganj-Gobindaganj Rd
+2255314	9067038	Abadulla Foraji house Jame Mosque		
+2255354	9066289	Khonkar bari Jame mosjid		
+2255365	9066930	Jame Mosque in front of Dalal's bari		
+2255371	9070054	Mosque & Madrassa at Dofadar house		
+2255401	9073060	Panjigana Mosque in front of the Haji Munshi house		
+2255416	9070707	Mosque of Shamim Howladar house		
+2255434	9066611	Jame Mosque in front of Minister's house		
+2255510	9071373	Saji Bari Mosque		
+2255530	9067483	Munsi house Jame Mosque		
+2255554	9072945	Zaker Mamber House Mosque		
+2255584	9072991	Zakir Mamber Mosque beside Moktob		
+2255598	9068080	Mosque in front of Akram Uddin Hawlader house		
+2255602	9066848	Zafor bari Jame Mosque		
+2255639	9067607	Bahauddin house Jame Mosque		
+2255696	9068574	Box e Ali Jame Mosque		
+2255706	9070742	Mosque of Chan Hazi Howlader house		
+2255790	9074166	Mosque Abdul Patwari house		
+2255809	9071598	Mosque of Samsal Haque Faraji House		
+2255823	9065824	Mira bari jame mosjid		
+2255851	9065995	Matabbar Bari Jame Mosjid		
+2255852	9073912	Jami Mosque in Patwari Houses		
+2255901	9070388	Sultan Mia house Jame Mosque		
+2255912	9068724	Patoary bari Jame mosque in the Southern side of Miyer hat bazar		
+2255919	9065641	Hashim matabbar bari jame mosjid		
+2255986	9066753	Mal house of Jame Mosque		
+2255996	9068696	Kanchon Miyer bari jame mosjid.		
+2256021	9065128	Jame mosjid of Molla bari		
+2256095	9066343	Bot tola bazar Jame Mosjid		
+2256106	9068941	Rari bari jame mosjid		
+2256112	9074514	Aichak Mor Bazar Jami Mosque and Maktab		
+2256142	9066449	Bottola Jame Mosuqe		
+2256142	9069370	Mira bari jame mosjid		
+2256155	9073494	Borodholi fazil madrasa.		
+2256171	9067058	Hiji house jame Mosque		
+2256178	9073831	Adirso Bazaar Jami Mosque		
+2256183	9074199	Talukder para jame mosque		
+2256189	9071133	Mosque of Emam Uddin Hazi bari		
+2256194	9073557	Borodholi Madrasa jame mosque		
+2256215	9066812	Montaz Bari Jame Mosque		
+2256252	9075044	Aslam Frije Jame Mosque		
+2256297	9065801	Dakkhin koralia madrasha & mosjid		
+2256311	9069956	Nurjahan jame mosjid		
+2256318	9070574	Baitul Falah Jame Mosque		
+2256327	9069412	Basur Dhali jame mosjid.		
+2256338	9074296	Hossen patowary house Jame mosque.		
+2256346	9065294	Shikder bari Jame Mosque		
+2256367	9071467	Nur Mia hat Mosque		
+2256369	9064520	Kordo bari jame mosjid		
+2256376	9066305	Chan Mia Jame Mosque		
+2256380	9072985	Mirada house Jame		
+2256380	9073520	Keramot ali Bepari house Jame mosque.		
+2256381	9074586	Sorkari digir per jame mosque		
+2256382	9064762	Jame mosjid of Kasem kord bari		
+2256397	9069598	Ronju fokir bari jame mosjid		
+2256399	9067058	Howladar house Jame mosque		
+2256399	9073729	Mieanuddin miea jame mosque.		
+2256413	9069922	Bepari house jame masque		
+2256424	9064208	Hazi bari jame mosjid		
+2256427	9071480	Nur Miar hat Mosque & Madrassa		
+2256428	9072189	Islam Howlader house Jame Mosque		
+2256450	9070882	Zonu Talukdar bari Jame Mosque		
+2256453	9071023	Zonu Talukdar bari Jame Mosque		
+2256461	9063616	"Khan bari Jame Mosque with a tube well, toilet and pacca madrassa"		
+2256505	9072732	Afiroddi Forize Jame Mosque		
+2256505	9073557	Mijirhat jame mosque.		
+2256560	9071013	Tazal mamber house Jame Mosque		
+2256605	9072096	Nazimoddin Baperi jama mosque		
+2256611	9063496	Dakkhin Balia Baitul Noor Jame Mosque		
+2256631	9064145	Mosque in front of Ezab Matubbar bari		
+2256675	9073633	Foyjul Haji House jame mosque		
+2256685	9073822	Sahjahan Kerani house jame mosque		
+2256706	9066236	West Joynagar Jame Mosque		
+2256713	9073075	Mahajon bari Jame Mosque		
+2256728	9070740	Mongal house Mosque		
+2256786	9072198	Apporodi Baperi Jame Mosuqe		
+2256856	9071927	Rofik Member Jame Mosque		
+2256897	9069889	Dorbesh Ali Hawloder Jame Masjid		
+2256914	9063848	Mosque in front of the Boro Hawalladar house		
+2256948	9073284	Borodholi Madrasa jame mosque		
+2256969	9065705	Chowkidar bari jame mosjid and madrasha		
+2256974	9064250	Santir hat bazar Mosque		
+2256990	9063410	Haji Khorshed Ali Khan Jame Mosque		
+2257006	9074969	Majirhat bazaar jame mosque.		
+2257010	9064190	Mosque in the western side of Shantir Hat Market		
+2257039	9065747	Patwary bari jame mosjid		
+2257052	9073210	Munshi House jame mosque		
+2257083	9069695	Kader chairman bari jame mosjid		
+2257084	9013968			
+2257098	9014202			
+2257106	9068743	Jame Mosque of Samsuddin Hawladar		
+2257134	9074997	Baitul jannat jame mosque.		
+2257141	9066134	Kadar Khan Nurani Hafezi Madrasha & Mosque		
+2257147	9066106	Miji house jama mosque		
+2257197	9069364	Mosjid infront of Dowan House		
+2257199	9067198	Otorowdi Jame Mosque		
+2257309	9067239	Jame mosjid attached with Biplob Mia's brick field		
+2257323	9068246	Asraful ulum kowmi madrasa mosjid		
+2257352	9072633	Hakim Patwary house Jame Mosque		
+2257402	9069322	Jame mosque in front of Chan kaji bari		
+2257429	9069319	Madrasatul Islamiea Darul Ulum		
+2257436	9068631	Panjegana mosjid of Ajahar Sikder bari.		
+2257455	9064948	Dakkhin Digholdi Masjid A Nabobi Jame masjid		
+2257460	9074398	Talpata jame mosque.		
+2257467	9073380	Baitul Nur jame mosque		
+2257472	9074951	Bosu patowary jame mosque.		
+2257484	9071815	Jame Mosque of Goni Howladar house		
+2257489	9064473	Jame Mosque in front of Daroga Bari		
+2257499	9063282	Jame Mosque of Munshi Khan's house		
+2257503	9074999	Liakot Mia house jame mosque		
+2257504	9063879	Mosque in front of Fakir's house & Madrasah		
+2257507	9065305	Moddi Howlader bari jame mosjid		
+2257593	9074027	Mosjidul Emam Jame mosque.		
+2257613	9074170	Keramotiea jame mosque.		
+2257617	9074160	Keramotiea jame mosque market		
+2257648	9005430			
+2257651	9074527	Khorshed haowlader jame mosque.		
+2257656	9068325	Baitul Noor Jame Masjid		
+2257659	9069139	Jame Masjid Beside Farid Chairman		
+2257724	9073510	Rashid Foundation Jame mosque		
+2257765	9071907	Howladar hat Jame Mosque		
+2257791	9069163	Goni mier bari jame mosjid		
+2257804	9069115	Jame Mosque of Ohab Matabber		
+2257819	9072951	Bokter Howladar house Jame Mosque		
+2257830	9068124	Jame Masjid infront of Seju Bepari		
+2257838	9062900	Mosque in front of Haji Minhaj Uddin Khan Bari		
+2257877	9065379	Mosque in front of Habi Chwokidar house		
+2257893	9074863	Ghosher Hat bazaar jame mosque		
+2257898	9066722	Tajob Ali Munchi Bari Jame Masjid		
+2257913	9073186	Monu Matbor House jame mosque		
+2257925	9064823	Sikdar bari Jame mosjid		
+2257928	9073114	Askor Patwary house Jame Mosque		
+2257936	9075060	Mach Ghat Mosque		
+2257947	9070187	Mosque in front of Babul's house		
+2257952	9070682	Jame Mosque of Obaidul Munshi house		
+2258017	9069040	Jomulla Forazi Bari Jame Masjid		
+2258039	9071685	Jame Mosque of Ummad Ali Mal house		
+2258096	9064239	Rahmat Nagar Mosque with tube well		
+2258097	9074726	Rashid Mia house jame mosque		
+2258103	9063638	Bepari Bary Jame Mosque		
+2258126	9068396	Jame Masjid of Ali Faraji House		
+2258134	9063331	Mosque in front of Dakkhin Paschim Balia Govt. Primary School		
+2258184	9074954	Soyal house jame mosque		
+2258187	9066032	Guhor Sikder Jame Mosque		
+2258198	9070330	Mosque at Nobu Ullah Howlader house		
+2258212	9074111	Habu Midda house jame mosque		
+2258217	9074662	Charshuvi Baitul Aman jame mosque		
+2258250	9074851	Talpata jame mosque.		
+2258317	9067827	Sordar Hat Jame Masjid		
+2258373	9070210	Mosjidul Taqwa at Munsir hat.		
+2258376	9073111	Foyzul Ulum Jame Mosque		
+2258378	9068210	Jame masjid of Ramgaji house		
+2258417	9065939	Polli bidyut jame mosjid		
+2258451	9067177	Soyol Bari Jame Masjid		
+2258456	9065989	Bhola Palli Biddut jama Mosque		
+2258461	9066227	Jame Masjid infront of 87 no. Maddo Joynagar Govt. Primary School		
+2258480	9062846	Mosque in front of Ura Gazi Rari bari		
+2258491	9069931	Munsir hat Jame Mosjid.		
+2258540	9067608	Azim Haowla Jame Masjid		
+2258544	9064916	Moktob beside Deowanbari mosque		
+2258548	9065775	Masuma khanom madrassa mosjid		
+2258554	9069174	Didar Jame Mosque in front of Amir uddin house		
+2258554	9074562	Charshuvi Madrasa Mosque		
+2258581	9075212	Gupto Ganje bazaar mosque		
+2258603	9065417	Rari bari Tero Kandi Jame Mosjid		
+2258646	9074865	Lahari Janggal jame mosque		
+2258663	9070484	Jame Mosque of Rohimuddin howlader house		
+2258685	9074346	Talpata jame mosque.		
+2258687	9074376	Al Aksa jame mosque		
+2258710	9073289	Munaf Bapari Jame Mosque		
+2258713	9073959	Baitl Mamur jame mosque		
+2258716	9070607	Jame Mosque of Gohar Ali Forazi house		
+2258723	9066720	Abdul Aziz Bepari Bari Jame Masjid		
+2258767	9067552	Azim Rari Hawla Jame Masjid		
+2258773	9064968	Mosque in front of Tonni bari		
+2258789	9063695	Mosque in front of Rari bari		
+2258804	9065922	Bangla bazar Fatema khanom Mosque		
+2258817	9074135	Eatimkhana Mosque		
+2258825	9062908	"Madrasa, Mosque & pond in front of Sharif bari"		
+2258828	9068987	Abbas Ali Bepari Bari Jame Masjid		
+2258886	9070053	Dawlotkhan Azimuddin Bazar Jame Mosjid.		
+2258916	9074436	Eatimkhana Mosque		
+2258940	9062037	Bagmara bridge Mosque		
+2258943	9068234	Jame masjid infront of Sofi Bepari House		
+2258977	9069317	Jame mosjid of Kamal Hujur		
+2258992	9062619	Jinnat Ali sorder bari jame Mosque		
+2258996	9062951	Gabtola bazar mosque		
+2258998	9066924	Bangla Bazar Jame Masjid		
+2258998	9074318	Mosque in front of Mahe Alam Patowari house		
+2259005	9064770	Kaji bari mosjid		
+2259037	9066950	Mosque of Sorkar house		
+2259098	9063779	Jinnat Ali sorder bari jame Mosque		
+2259107	9065318	Keomadi Hawlader bari Jame mosque		
+2259150	9067299	Mosque attaching with Shahji bari madrasa		
+2259155	9065787	Al-Rifai Jame Masjid		
+2259193	9064193	Sondi sikder bari Jame Mosque		
+2259257	9067669	Mosque of Midda house		
+2259268	9069057	Mosque in front of Haji Ali Ahammod bari		
+2259279	9064856	Baitul aman jame mosjid and madrasa		
+2259293	9064144	Bottola Bazar Mosque		
+2259362	9068412	Mosjid infront of Uttor Joynagar Dhali House		
+2259378	9074342	Mosque of Chokidar bari		
+2259412	9068180	Queti mosque of Chaltotola		
+2259438	9064456	Sohidulla master bari jame Mosque		
+2259461	9065847	Khaser hat Jame Mosque		
+2259490	9062810	Goni Hajee Jame mosjid		
+2259498	9063685	Modhyo Balia jame mosque		
+2259501	9062402	Goer Kha bari Jame Mosjid		
+2259544	9067467	Mosque of shorif house		
+2259555	9063172	Korban kha jame mosjid		
+2259572	9066156	Jame Mosque of Kobiraz bari		
+2259574	9074097	Purba Chorkholifa Haque Jahan Baitul Aman Jame Mosque		
+2259686	9065675	Mosque of Uttar Joynogor School		
+2259749	9063060	Balia Mosque and madrasha		
+2259806	9064121	Baliarhat Jame Mosque		
+2259843	9074863	Upozila Jame Mosjid		Upozila Road، Daulatkhan
+2259889	9062521	Notun hat Jame Mosque		
+2259964	9066233	Mosque in front of Alom member house		
+2260009	9066326	Mosque of Samsu Bepari		
+2260056	9067511	Queti mosque of Moffazol Chairman house		
+2260102	9074705	Kholipa porti mosjid		"Sadar Road, Daulatkhan"، Daulatkhan
+2260123	9007736	কাঠালিয়া স্কুল মসজিদ		
+2260287	9073859	Jame Mosque in front of Bokshi House		
+2260306	9067254	Eidgah mosque adjacent with Moulovi shako		
+2260370	9074586	Daulatkhan Markaj Mosjid		"daulatkhan, bhola"
+2260389	9074579	Markaj Mosjid		"daulatkhan, bhola"
+2260402	9007743	মাস্টার বাড়ি জামে মসজিদ		
+2260429	9009454			
+2260436	9066135	Mosque of Biswas bari		
+2260489	9062880	Mollik bari mosque		
+2260501	9007734	কাঠালিয়া বাস স্টান্ড জামে মসজিদ		
+2260503	9066650	Queti mosque of Janata bazar		
+2260505	9074577	Hospital Jame Mosjid		
+2260547	9065827	Bottola Notun Mosque		
+2260675	9073642	Mosque in front of Mohammad Ali Master house		
+2260688	9063479	Napit Kopul Jame Mosque		
+2260702	9065758	Khaemul Insan Marassaye Kamal		
+2260902	9005821			
+2261116	9033345	শিমুলতলা বাজার জামে মসজিদ		Dhaka - Patuakhali Highway
+2261806	9066278	Mosque in front of Ujir Ali Boyati		
+2261880	9006335			
+2261916	9006517			
+2261994	9006211			
+2262028	9005827			
+2262033	9010504	College Jame Masjid		
+2262076	9066581	Baitul Falah Jame Mosque		
+2262113	9006405			
+2262135	9016369			
+2262149	9006022			
+2262358	9005763	দক্ষিণ বাজার জামে মসজিদ		
+2262515	9005822	উপজেলা মসজিদ		
+2262611	9005763	থানা মসজিদ		
+2262648	9067074	Baitul Jame Mosque		
+2262721	9006402			
+2262731	9006313			
+2262747	9005678			
+2262752	9006819			
+2262794	9066189	Mosque in front of Akhon house		
+2262815	9006112			
+2262833	9005766			
+2262973	9005846	বাইতুন্নুর জামে মসজিদ		
+2263018	9067107	Baitul jame Mosque		
+2263094	9066129	Mosque of Ismail forazi house house		
+2263170	9005950			
+2263241	9006057			
+2263281	9008881			
+2263283	9006621			
+2263349	9006215			
+2263553	9066815	Mosque in front of Hawladar house		
+2263730	9067092	Mosque of Pondit house		
+2263763	9017259			
+2263818	9019716	ঈদ্গাহ জামে মসজিদ		
+2263837	9007378	Mostofa Hayder Academy Masjid		Amrajuri Road
+2263884	9068181			
+2263945	9066452	Mosque in front of Miji house		
+2263950	9020090			
+2263983	9035233	পশ্চিম দপদপিয়া বায়তুল জামে মসজিদ		
+2264014	9020426			
+2264024	9037745	Purbo para Mosjid		
+2264242	9020077			
+2264328	9021320			
+2264454	9036187	"দারুল হাবিব খানকা শরীফ, দপদপিয়া,"		"Dhaka - Patuakhali Hwy, Barisal"
+2265103	9019863			
+2265681	9009460	জুলুহার জামে মসজিদ		
+2265739	9036198	বরিশাল বিশ্ববিদ্যালয় কেন্দ্রীয় জামে মসজিদ		
+2265745	9019600	Nesarabad Complex Mosque Jhalokathi		Hazrat Qayed Saheb Rd، Jhalokathi
+2266383	9035121	জান্নাতুল ফেরদৌস জামে মসজিদ		"Gazi Para, Dopdopia Bridge, Barisal"
+2266520	9035122	হাওলাদার বাড়ি জামে মসজিদ		"Dopdopia Bridge, Barisal"
+2267331	9034620	Baytul Aman Jamme Mosque		
+2267379	9065448	Bhola Jela Eidgah Mosjid		
+2267392	9065382	Bhola Jela Eidgah		
+2267714	9034906	Rupatali Housing Estate Jame Masjid		
+2267957	9034819	আসলাত খান জামে মসজিদ		"Dhaka - Barisal Hwy, Barisal"
+2268009	9035565	দারোগা বাড়ি জামে মসজিদ		
+2268216	9035693	BRRI Mosque		
+2268345	9035475	সাগরদী বাজার জামে মসজিদ		"Dhaka - Barisal Hwy, Barisal"
+2268424	9035364	ওয়াহেদুজ্জামান জামে মসজিদ		"Sagardi Bazar Road, Barisal"
+2268458	9064710			
+2268705	9064405	Bhola Govt. High School Mosque		
+2268757	9036204	এসবিএমসি কেন্দ্রীয় মসজিদ		
+2268825	9035578	C & B Office Jame Masjid (সি অ্যান্ড বি অফিস জামে মসজিদ)		"Dhaka - Barisal Hwy, Barisal"
+2268973	9035618			
+2269007	9036810	Chandmari Jame Masjid		Bandh Road، Barisal
+2269030	9067820	Sristytola Jame Mosque		
+2269085	9035593	Sarkari Basvobonsto Jame Masjid (সরকারী বাসভবনস্থ জামে মসজিদ)		"Dhaka - Barisal Hwy, Barisal"
+2269121	9067904	Nasir Majhi Bazar Jame Mosque Moqtob		
+2269122	9067909	Nasir Majhi Jame Mosque		
+2269217	9036314	Barobaro Mosque		
+2269420	9036390	Baitul Mamun Jam-e-Mosjid		
+2269422	9036396	Baitul Mamun Jame Masjid		
+2269540	9067831	Abu Raj Mia'r Barir Jame Mosjid		
+2269552	9036658	Police line Mosjid		Police Line Road، Barisal
+2269589	9035979	Hazrat Kalu Shah Road Jame Masjid		
+2269660	9067620	Chowkider Bari Jame Mosque		
+2269670	9067620	Bepari Barir Dorjer Jame Mosque		
+2269775	9036923	বরিশাল জিলা স্কুল জামে মসজিদ		
+2269787	9037316			
+2269819	9035311	বি এ ডি সি জামে মসজিদ		Barisal
+2269820	9067712	Korar Hat Jame Mosque		
+2269897	9036473	Technical Masjid		
+2269977	9036309	Amir Kutir Jame Masjid		"Amir Kutir, Barisal"، Barisal
+2270075	9035317	মার্কাজ মসজিদ		
+2270106	9037268			
+2270129	9005790	Toyhabari Dorga Jame Moshjid		
+2270147	9036473	Bot Tola Jame Masjid		Alekanda Road. Battola، Barisal
+2270157	9036108	Baitul mamur jame Masjid		
+2270172	9035438	সৈয়দ হাতেম আলী কলেজ জামে মসজিদ		
+2270302	9037096			
+2270328	9037291	জামে কশাই মসজিদ		গির্জা মহল্লা
+2270424	9066827	Golder Bari Jame Masjid		
+2270426	9035294	TTC Jame Masjid		"C and B Rd, Barisal"
+2270454	9037088			
+2270515	9037380	জামে এবাদুল্লাহ মসজিদ		
+2270549	9035860			
+2270587	9067471	Sluich gate Masjid		
+2270650	9065848	Doctor Bari Jame Masjid		
+2270666	9066629	Talukder Bari Jame Masjid		
+2270720	9067335	Rahman Haowlader Jame Masjid		
+2270756	9035806			
+2270813	9036441			Kali Bari Road
+2270945	9035068	West Bogra Jame Masjid		
+2271060	9066622	Nakri Male Bari Jame Masjid		
+2271263	9035423	বিএম কলেজ কেন্দ্রীয় জামে মসজিদ		
+2271265	9036432	কাউনিয়া শাহী জামে মসজিদ		পশ্চিম কাউনিয়া রোড
+2271281	9065690	Foraji House Jame Masjid		
+2271330	9036240	বাইতুল মতিন আহলে হাদিস উপাসনালয়		পশ্চিম কাউনিয়া রোড
+2271425	9066044	Barkondaj Jame Masjid		
+2271442	9034757	নথুল্লাবাদ কেন্দ্রীয় বাস টার্মিনাল জামে মসজিদ		
+2271487	9066537	Porir Hat Jame masjid		
+2271525	9035283			
+2271555	9034343	হেলালিয়া জামে মসজিদ		
+2271582	9034970	সিদ্দিকী জামে মসজিদ		"Lutfur Rahman Sarak, Barisal"
+2271610	9067610	Tulatuli Bazar Masjid		
+2271630	9067750	Tulatuli Bazar Masjid 2		
+2271729	9067696	Choukidar Bari Masjid		
+2271825	9034755	Abdullah Darus Salam		
+2271864	9066247	Poshchim Daniya Baliyakhandi Jame Masjid		
+2271933	9034291	বায়তুল্লাহ জামে মসজিদ		
+2271958	9034404	মসজিদ		
+2272120	9065825	Baliyakhandi Masjid		
+2272149	9065825	Barkandaj Jame Masjid		
+2272412	9064407	Mosque in front of Kala Mia Hawlader House		
+2272420	9028895	Mia Bari Mosque		
+2272509	9034037	বায়তুন নূর জামে মসজিদ		
+2272542	9064042	Porangonj Bazar Jame Mosque		
+2272544	9036022			Barisal City Corporation Area
+2272577	9066557	Baitul Noor Jame Mosque		
+2272597	9043830	Chormonai Dorbar Sharif Jame Masjid		
+2272705	9064765	Haoladar barir mosjid		
+2272758	9037906	Mohabaj Jame Masjid		
+2272926	9064075	Mosque in front of Hawlader House		
+2272928	9064329	Mohammodia Jame Mosque		
+2273056	9064888	Mosque beside Tofazzol's house		
+2273074	9064695	Hawlader Bari Mosque		
+2273150	9064920	Mir Bari Dorjay Panjegana Mosque		
+2273285	9065176	Baitul Mamur Jame Mosque		
+2273504	9032459	West Gonopara Jame Mosque		
+2273580	9010534	মৌলভীবাড়ি বাইতুল মামুর জামে মসজিদ		
+2274915	9059427	Tosildar pol ar pase mosjid		
+2275010	9031987	GariarPar Central Jame masjid		
+2275018	9032847	Jamatala Mosque		
+2275025	9059701	Josim sordar house ar jame mosjid		
+2275624	9059799	Panjekana Mosjid in front of Belayet Mal house		
+2275773	9058964	Mofajol Foraji Bari Jame mosjid		
+2275953	9057730	Gol par jame mosjid		
+2275957	9057734	Moktob of Gol par jame mosjid		
+2275964	9059188	Mosque in front of Siddiq Rari house		
+2276133	9059816	Santir hat bazar ar mosjid		
+2276148	9058498	sampur tulatuli mosjid .madrasa		
+2276404	9060397	Mirer jame mosjid		
+2276548	9059514	Mosque in front of Ali Miji house		
+2276677	9057473	Jame mosque in front of Shampur school		
+2276739	9057000	Jame Mosque of Clozer Bazar More		
+2276759	9058863	Beshu bepari house ar samne mosjid / madrasa		
+2276870	9057645	Panjekana mosque in front of Hawlader house		
+2276960	9057520	Jame Mosque in front of Hafijur member house		
+2277021	9026695	CHANDROPARA MOSQUE		স্বরূপকাঠী-বরিশাল রাস্তা، Barisal
+2277560	9060141	Khandaker nurani jame masque		
+2277651	9057492	Mosque in front of Sajahan member house		
+2277655	9058088	Hawlader bari Jame mosjid		
+2277735	9061058	South kandrakpur school masque		
+2277844	9030513	College Mosque		
+2277907	9058707	Buletar badh Jame mosjid		
+2277917	9056893	Jame mosque of Kader Gazi house		
+2277987	9057221	Jame mosque of Gulgulla bazar		
+2278196	9059999	Janata bazaar Masque and Madrassa		
+2278226	9060429	Hawladar bari Jame Mosque		
+2278291	9058318	Anondo Bazar Nurani and Hafijiya Madrasa & mosjid		
+2278307	9023874	Baitul Aman Jame Masjid Complex		
+2278307	9063494	Mofijul haque sardar bari masque		
+2278554	9063047	Pondit bari Mosque		
+2278576	9063864	Rajapur Jame Mosque		
+2278771	9057182	Shohed Jomadar Jame mosjid		
+2278772	9060187	Ismail Shikdar Jame Mosque		
+2278819	9057569	Amir jomadar ar barir pase mosjid		
+2278924	9063351	Midda bari Masque		
+2278967	9061467	Khalek jamadar masque		
+2279009	9060919	Mijan khan masque		
+2279147	9060145	Al Aksa Jame Mosque		
+2279328	9028592	রামপট্টি বায়তুন নূর জামে মসজিদ		"Rampatty, Babugonj,, Barisal"
+2280447	9029356	Barapir Ab. Kader Jilani Jame Mosque		Saliabakpur Union
+2280721	9030283	Babuganj Upazila Mosque		
+2280919	9030205			
+2281764	9031332			
+2281775	9027234	Rakudia Jame Mosjid		
+2281918	9024130	থানা জামে মসজিদ		
+2282018	9024596	Bali Bari Jame Mosque		
+2282049	9032469	Babuganj Thana Eid Gah		
+2283018	9025388	Chairman Bari Jame Masjid		
+2285009	9025165	Jame Mosjid		Dhaka - Barisal Hwy
+2285009	9025166	Munsi Bari Jame Mosjid		
+2285039	9025211	Munsi Bari Jame Mosque		Dhaka - Barisal Hwy
+2287445	9089418	তেওয়ারীগঞ্জ বাজার জামে মসজিদ		
+2287759	9026304	Kholna Central Jame Mosjid		"Kholnar Mor,Sanuhar-Dhamura Rd,Uzirpur, Barisal"
+2288960	9025750	বামরাইল বন্দর জামে মসজিদ		
+2289245	9025881	বাটাজোর কেন্দ্রীয় জামে মসজিদ		
+2289822	9030407	Agarpur Enayet Jame Masjid		Agarpur Bazar Road (আগরপুর বাজার রোড)، Barisal
+2289878	9094144	Shanki Bhanga jameh mosjid		Hospital Road، Shanki Bhanga
+2289931	9030351	Agarpur Bazar Jame Masjid		Agarpur Bazar Road (আগরপুর বাজার রোড)، Barisal
+2291370	9096735	Molla Barir Jame Mosjid		Maijdee - Chandragonj road، Lakshmipur
+2293346	9083460	Baitul Aman Jame Masjid (Markaz Masjid)		Lakshmipur-Ramgati Road، Lakshmipur
+2293508	9083450	Nur Mia Pandit Bari Masjid		Abdul Gani Headmaster Road، Lakshmipur
+2293591	9083667	Baitul Mamur Masjid		
+2293626	9083284	Hospital Road Jame Masjid		
+2294781	9083552			
+2294783	9023029	Kasemabad Bazar Mosque		
+2294802	9023154	Kashemabad Jame Masjid		
+2296201	9022495	Ashokati Mosque (আশোকাঠী মসজিদ)		Dhaka-Barisal Highway، Gournadi
+2297045	9022707	Gournadi Upazila Mosque (উপজেলা মসজিদ)		Gournadi Upazila Road، Gournadi
+2297276	9022610	Baitul Aksa Jame Masjid		
+2297338	9022143	Gournadi Government College Mosque		
+2297359	9023187	Gournadi Thana Mosque (গৌরনদী থানা মসজিদ)		Gournadi Bazar Road، গৌরনদী
+2297524	9023030	Gournadi Sub Register Mosque (গৌরনদী সাব রেজিস্টার মসজিদ)		Gournadi Bazar Road، গৌরনদী
+2298911	9022070	Kasba Mosque		
+2298912	9022076	Kasba Allah's Mosque		
+2299722	9022149	হযরত মল্লিক দুত কুমার পীর সাহেবের মাজার		

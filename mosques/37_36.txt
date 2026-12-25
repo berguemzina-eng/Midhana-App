@@ -1,0 +1,718 @@
+3700340	3662340			
+3700507	3656175			
+3700686	3629713	Olukbaşı Yaylası Camii		Osmaniye
+3700713	3697404	Bozkaya Mahallesi Camii		Kilis
+3701095	3699673	Soğucak Camii		Kilis
+3701211	3611028	Organize Sanayi Bölge Camii		Osmaniye
+3701718	3663307			
+3701736	3662568			
+3701764	3662951			
+3701973	3663536			
+3701978	3662543			
+3702013	3664019	İrşadiye Camii		
+3702090	3664492			
+3702131	3665386			
+3702340	3662840			
+3702472	3663289	Derviş Paşa Camii		
+3702489	3664034	Hacı Ali Öztürk OPET AŞ Cami		
+3702692	3663281	Cahit Köse Camisi		
+3702796	3601756	Dutlupınar Mahallesi Camii		Adana
+3702851	3664429			
+3703582	3659518			
+3704215	3624849	Dereobası Mahallesi Camii		Osmaniye
+3704407	3622624	Sunar-Nuri ÇOMU Camii		
+3704482	3659750			
+3704574	3626901	Karacalar Mahallesi Camii		Osmaniye
+3704784	3609297	Türkmen Beldesi Fatih Camii		Osmaniye
+3704950	3618280	Hastane Camii		Osmaniye
+3705115	3617434	Çamlıkevler Cami		
+3705124	3627051	Nur Camii		Osmaniye
+3705184	3620140	Akyar Mahallesi Camii		Osmaniye
+3705310	3624880	MİMAR SİNAN CAMİİ		
+3705365	3626384	Fetih Camii		Osmaniye
+3705386	3609522	Türkmen Beldesi Camii		Osmaniye
+3705449	3624527	HZ. ÖMER CAMİİ		
+3705457	3622842	Tosyalı Cami		
+3705523	3607204	Lalegölü Mahallesi Camii		Osmaniye
+3705526	3623971	Ziyabey Camii		
+3705531	3686294			
+3705561	3602323	Azizli Mahallesi Camii		Adana
+3705652	3615578	Kışla Camii		
+3705658	3671875			
+3705703	3626776	Sancaklı Camii		
+3705704	3616513	Gazi Osman Paşa Camii		
+3705742	3624604	Reşadiye Camii		Osmaniye
+3705845	3623432	Şeyhler Camii		Osmaniye
+3705884	3625144	Eyüp Sultan Camii		Osmaniye
+3705889	3623740	Bülbül Camii		
+3705922	3612462	Sazlık Mahallesi Camii		Osmaniye
+3705950	3627502	Yıldız Camii		Osmaniye
+3706041	3613923	Tepe Mahallesi Camii		Osmaniye
+3706154	3622307	Sanayi Cami		
+3706156	3626048	Zorkun Yolu Camii		Osmaniye
+3706157	3676385	İncegedik Köyü Camii		
+3706319	3628255	Gebeli Mahallesi Camii		
+3706390	3625345	Ünal Cami		
+3706450	3661933			
+3706544	3621261	OSMANİYE CEBELİBEREKET ŞEHİTLİK CAMİİ		
+3706549	3621338	OSMANİYE CEBELİBEREKET ŞEHİTLİK CAMİİ		OSMANİYE
+3706554	3622157	Şirinevler Mahallesi Camii		Osmaniye
+3706660	3614151	Dağıstan Mahallesi Camii		Osmaniye
+3706678	3625533	Hacı Osmanlı Cami		
+3706681	3625103	Akşamsettin Cami		
+3706685	3680685			
+3706687	3625730	İmam Hatip ( Tatbikat) Camii		
+3706709	3623966	Güvenç Camii		Osmaniye
+3706948	3626290	Mehmet Akif Camii		Osmaniye
+3707051	3624616	Alibeyli Camii		Osmaniye
+3707081	3623498	Şehit İsmet Bal Camii		Osmaniye
+3707200	3637723	Karataş Mahallesi Aşağıbahçe Camii		Osmaniye
+3707207	3613227	Göçmenler Mahallesi Camii		Osmaniye
+3707215	3627055	Selimiye Camii		Osmaniye
+3707295	3622303	Hicret Camii		Osmaniye
+3707329	3626440	Fatih Camii		
+3707381	3624896	Zafer Camii		
+3707438	3625976	Kurtuluş Cami		
+3707536	3623993	Bahçeli Cami		
+3707581	3623500	Cihan Camii		Osmaniye
+3707630	3625265	İhlas Camii		Osmaniye
+3707667	3626371	Yunus Emre Camii		
+3707723	3622712	Şehit Mehmet Çevik Camii		Osmaniye
+3707931	3625975	Nur'u Osmaniye Camii		Osmaniye
+3707950	3625336	Rıza Paşa Camii		Osmaniye
+3707971	3607280	Mustafa Beyli Camii		Adana
+3708010	3626337	Şehit ve Gaziler Camii		Musa Şahin Bulvarı، Osmaniye
+3708013	3624696	Osman Türkoğlu Camii		Osmaniye
+3708027	3619455	Vatan Mahallesi Toki Camii		Osmaniye
+3708043	3683822			
+3708125	3623586	Süleymaniye Camii		
+3708285	3677990			
+3708443	3626487	Sultan Hamit Camii		
+3708470	3625208	İmamı Azam Camii		
+3708490	3664092			
+3708491	3626084	Ahmet Yesevi Camii		
+3708497	3627041	Miraç Camii		
+3708624	3624286	Yeni Mahalle Camii		Osmaniye
+3708656	3628174	Kazım Karabekir Camii		
+3708766	3623847	Şehit Bayram Bozdağan Camii		Osmaniye
+3708857	3610662	Sayhüyüğü Mahallesi Camii		Osmaniye
+3708925	3630080	Çardak Mahallesi Camii		Osmaniye
+3709052	3617393	Şehit Oğuzhan Yılmaz Camii		Osmaniye
+3709182	3627415	Mevlana Camii		Osmaniye
+3709258	3625949	Hz. Muhammed Camii		Osmaniye
+3709402	3624144	Hacı Mustafa Palaıoğlu Camii		Osmaniye
+3709661	3625573	Yeşil Cami		
+3709710	3665050			
+3709752	3624485	Somuncubaba Camii		Osmaniye
+3710138	3663103			
+3710167	3664722			
+3710369	3612243	Aslanpınarı Mahallesi Camii		Osmaniye
+3710411	3631822	Çona Mahallesi Merkez Camii		Osmaniye
+3710505	3683377			
+3710575	3631072	Mangır Mahallesi Camii		Osmaniye
+3710592	3698059			
+3710815	3687442			
+3711672	3623962	Hz. İbrahim Camii		Osmaniye
+3712156	3635587	Issızca Mahallesi Camii		Osmaniye
+3712478	3605218	Tatarlı Mahallesi Camii		Adana
+3712665	3633941	Issızca Mahallesi Yeni Camii		Osmaniye
+3712814	3666947			
+3712834	3621199	Ostim Fıstıkçılar Camii		Osmaniye
+3712924	3652591	Yeşilköy Camii		Osmaniye
+3713083	3687849			
+3713103	3655527	Hasanbeyli Merkez Camii		Osmaniye
+3713264	3679940			
+3713385	3654436	Emine ve Hüseyin Çomu Camii		Osmaniye
+3713434	3630399	Dervişli Mahallesi Camii		Osmaniye
+3713565	3656017	Cumhuriyet Mahallesi Camii		Osmaniye
+3713587	3619708	Cevdetiye Kasabası Merkez Camii		Osmaniye
+3713987	3643099			
+3714088	3678120			
+3714845	3637431	Kayalı Mahallesi Camii		Osmaniye
+3714948	3616427	Yeniköy Camii		Osmaniye
+3715002	3690616			
+3715589	3606746	Burhanlı Mahallesi Camii		Adana
+3715785	3617962	Kesmeburun Mahallesi Camii		Osmaniye
+3715804	3621863	Sarpınağzı Camii		Osmaniye
+3715899	3613074	Kırmıtlı Mahallesi Camii		Osmaniye
+3715989	3686788			
+3716145	3611036	Değirmenocağı Mahallesi Camii		Osmaniye
+3716265	3640680			
+3716339	3636809	Şehit Fatih Şeker Camii		Osmaniye
+3716435	3645584	Kalecik Merkez Camii		Osmaniye
+3716513	3684332			
+3716630	3639028			
+3716635	3670960			
+3717379	3692540			
+3717433	3693561			
+3717510	3674755			
+3717620	3608526	Sakarcalık Mahallesi Camii		Osmaniye
+3717725	3673469			
+3717775	3663519	Zafer Camii		Osmaniye
+3717811	3664097	Kızlaç Merkez Camiİ		
+3717890	3673926			
+3718024	3656335	Savranlı Mahallesi Camii		Osmaniye
+3718194	3606604	Günlüce Mahallesi Camii		Adana
+3718215	3674813			
+3718357	3650628	Selam Camii		Osmaniye
+3718360	3620634	Kazmaca Merkez Camii		Osmaniye
+3718477	3674184			
+3718487	3659702	Gökmustafalı Mahallesi Camii		Osmaniye
+3718570	3673562			
+3718582	3642265			
+3718884	3656396	İstasyon Camii		Osmaniye
+3718989	3655870	Eyyüp El Ensari Camii		Osmaniye
+3719035	3609106	Hemite Camii		Osmaniye
+3719145	3648108	Selamlar Camii		Osmaniye
+3719318	3674157			
+3719341	3656480	İstiklal Mahallesi Yeni Camii		Osmaniye
+3719388	3646496	Burgaçlı Mahallesi Camii		Osmaniye
+3719414	3659701	Aslanlı Mahallesi Camii		Osmaniye
+3719477	3657079	İskanevleri Camii		Osmaniye
+3719502	3652899	Nohut Mahallesi Camii		Osmaniye
+3719623	3643592	Yarbaşı Camii		Osmaniye
+3719635	3696338			
+3719674	3657656	Kale Camii		Osmaniye
+3719852	3658396	Zeynelkaşı Camii		Osmaniye
+3719874	3633363	Aydınlar Camii		Osmaniye
+3720313	3642509			
+3720394	3658245	Ağcabey Camii		
+3720416	3606766	Orhaniye Mahallesi Camii		Osmaniye
+3720454	3651047			
+3720474	3657323	Sultan Abdulhamid Han Camii		402. Sokak، Osmaniye
+3720524	3617433	Bahçe Mahallesi Camii		Osmaniye
+3720587	3604381	Yenikent Köyü Camii		
+3720600	3676106			
+3720715	3640003			
+3720758	3639371			
+3720789	3640398			
+3720835	3605610	Selimiye Camii		Osmaniye
+3720851	3602611	Eskikent Camii		Adana
+3721072	3627154			
+3721154	3643518	Karacaören Camii		Osmaniye
+3721159	3631597	Ayşeler Camii		Osmaniye
+3721174	3638292	Soylar Camii		Osmaniye
+3721199	3637689	Musacıklar Mahallesi Camii		Osmaniye
+3721256	3642957	Hacı Zeki Camii		Osmaniye
+3721289	3627814	Karagedik Mahallesi Camii		Osmaniye
+3721315	3604374	Koçyurdu Mahallesi Camii		Osmaniye
+3721509	3623529	Nergizlik Camii		Osmaniye
+3721562	3637356	Ellek Merkez Camii		
+3721631	3674234			
+3721725	3681466			
+3721743	3697658			
+3721926	3636436	Arıklar Camii		
+3721994	3697710			
+3722213	3644290	Çamiçi Mahallesi Camii		Osmaniye
+3722290	3614244	Tülücüler Mahallesi Camii		Osmaniye
+3722360	3636560	Pemiller Camii		Osmaniye
+3722769	3644404	48 Evler Camiİ		
+3722817	3664095	Yukarıkaradere Camii		Osmaniye
+3722926	3687092			
+3723079	3613432	Gültepe Mahallesi Camii		Osmaniye
+3723261	3644740	Yıldırımhan Camii		
+3723340	3644154			
+3723418	3635582	Yazlamazlı Mahallesi Camii		Osmaniye
+3723553	3645268	Karşıyaka Camii		
+3723587	3651059	Karlıca Mahallesi Camii		Osmaniye
+3723658	3614064	Dereobası Camii		Osmaniye
+3723707	3657993	Çamalağı Mahallesi Camii		Osmaniye
+3723799	3645113	Veysel Karani Camii		
+3723861	3636326	Höbür Camii		Osmaniye
+3723933	3697957			
+3724018	3643040	Osmanlı Camii		Osmaniye
+3724041	3645398	Hacılar Camii		Osmaniye
+3724046	3644637	Uzunbanı Camii		Osmaniye
+3724055	3643609	Kutsal Camii		Osmaniye
+3724083	3641780	Çiflik Mahallesi Camii		Osmaniye
+3724228	3684950			
+3724410	3643877	Hz. Ebubekir Camii		Osmaniye
+3724444	3644907	İmamı Azam Camii		Osmaniye
+3724486	3646538	Boğaziçi Camii		Osmaniye
+3724755	3646104	İrfanlı Camii		Osmaniye
+3724778	3625350			
+3724875	3634627	Kevser Camii		Osmaniye
+3724913	3643770	Şemun Karabacak Camii		Osmaniye
+3725002	3646639	Müftü Mehmet Emin Aksay Camii		Osmaniye
+3725021	3659163	Mercanlar Camii		Osmaniye
+3725133	3640088	Eyüp Sultan Camii		Osmaniye
+3725260	3645964	28 Mart Camii		Osmaniye
+3725287	3644695	Bilali Habeşi Camii		Osmaniye
+3725304	3677288	Yeşiloba Camii		
+3725335	3639150	Bostanlar Mahallesi Camii		Osmaniye
+3725351	3646587	İrfanlı Küçük Camii		Osmaniye
+3725444	3697762	Altınevler Camii		Gaziantep
+3725494	3642429	Harputlu Hoca Camii		Osmaniye
+3725680	3677432	Şekeroba Merkez Camii		Mareşal Fevzi Çakmak Caddesi، Kahramanmaraş
+3725750	3645603	Düziçi Toki Cami		
+3725754	3676929			
+3725762	3646945	Haruniye Camii		
+3725836	3695135	İncirli Camii		Gaziantep
+3725838	3644308	Nafta Ömer Kaybet Camii		Osmaniye
+3725974	3676237	Şekeroba Akçakoyunlu Camii		
+3726024	3634152	Atalan Merkez Camii		Osmaniye
+3726085	3679326	Çamurlugeçit Camii		Şehit Mehmet Akar Caddesi، Kahramanmaraş
+3726128	3646307	Hira Camii		Osmaniye
+3726391	3646914	Karataşlık Camii		Osmaniye
+3726450	3677774			
+3726461	3676990	Keklikkoltuğu Camii		
+3726504	3624625			
+3726926	3646110	Yenice Haruniye Camii		Osmaniye
+3727040	3626601			
+3727133	3642585	Karacaoğlan Mahallesi Camii		
+3727207	3644001	Harun Reşit Camii		Osmaniye
+3727245	3612130	Yukarı Bozkuyu Camii		Osmaniye
+3727299	3633751			
+3727525	3604139	Yalnızdut Mahallesi Camii		Osmaniye
+3727665	3633470			
+3727801	3630014			
+3727846	3646258	Yıldırım Beyazıt Camii		Osmaniye
+3728882	3678648			
+3729081	3646520	Gökçayır Mahallesi Camii		Osmaniye
+3729143	3634161	Celiller Camii		Osmaniye
+3729322	3676966			
+3729333	3673438			
+3729521	3679075			
+3729636	3635982			
+3729753	3610253	Çiğçik Mahallesi Camii		Osmaniye
+3729881	3679607			
+3729950	3603871	Vayvayl Mahallesi Camii		Osmaniye
+3730055	3636218	Boyalı Mahallesi Camii		Osmaniye
+3730059	3674827			
+3730066	3666780			
+3730682	3639415	Manlar Camii		Osmaniye
+3731131	3637742	Bayındırlı Mahallesi Camii		Osmaniye
+3731329	3646627	Arpaçukuru Mahallesi Camii		Osmaniye
+3732077	3646689	Çitli Mahallesi Yeni Camii		Osmaniye
+3732189	3633161	Gümüş Mahallesi Camii		Osmaniye
+3732514	3679492			
+3732939	3641761	Elbeyli Mahallesi Camii		Osmaniye
+3733049	3605307	Şehit Mehmet Aykanat Camii		Osmaniye
+3733360	3602840	Çınar Mahallesi Camii		Osmaniye
+3733463	3604087	Narlıkışla Camii		Osmaniye
+3733531	3632866			
+3733559	3624797	Hacıabdiler Camii		Osmaniye
+3733568	3644660	Kızılali Mahallesi Camii		Osmaniye
+3734118	3606314			
+3734308	3609297	Toki Cami		
+3734426	3672747			
+3734567	3609293	Hoca Ahmet Yesevi Camii		Osmaniye
+3734660	3680463			
+3734686	3691345			
+3734987	3625788	Balcılar Mahallesi Camii		Osmaniye
+3735122	3607928	Orhan Gök Camii		Osmaniye
+3735268	3644861	Kuşcu Mahallesi Camii		Osmaniye
+3735285	3600586	Aydınlar Mahallesi Camii		Osmaniye
+3735352	3637366			
+3735565	3608441	Hz. Ebu Bekir Sıddık Cami		Osmaniye
+3735695	3607610	Hz. Ömer Camii		Osmaniye
+3736020	3608071	Abdulkadir Geylani Camii		Osmaniye
+3736030	3600057	Ahmetfakılar Mahallesi Camii		Osmaniye
+3736043	3609524	Cengiz Topel Camii		Osmaniye
+3736122	3607364	Gençoğlu Camii		Osmaniye
+3736190	3610415	Nur Camii		Osmaniye
+3736197	3692848			
+3736213	3622983	Bekereci Camii		
+3736270	3609296	Mevlana Camii		Osmaniye
+3736308	3611431	Abdulhamid Han Camii		Osmaniye
+3736396	3679565			
+3736473	3610721	İhlas Cami		Kadirli
+3736561	3609867	İmamhatip Camii		Kadirli
+3736565	3609498	Bilalı Habeşi Camii		Osmaniye
+3736571	3610243	Dervişoğlu Cami		Kadirli
+3736687	3607364	Çınar Camii		Osmaniye
+3736774	3611231	Aksa Şehit Musa Çatalbaş Camii		
+3736904	3607916	Hacı Ali Rıza Gençoğlu Camii		Osmaniye
+3736931	3610580	Miraç Şehit Ömer Kocabaş Camii		Osmaniye
+3736949	3610223	Çoşkunlar Camii		Osmaniye
+3736954	3608492	Şifa Camii		Osmaniye
+3737012	3609050	Muhammediye Camii		Osmaniye
+3737073	3696610			
+3737110	3609719	Yeni Camii		Osmaniye
+3737115	3621430	Tekerekli Camii		Osmaniye
+3737258	3609817	Hamidiye Merkez Camii		Osmaniye
+3737285	3611842	Çamlıca Camii		
+3737306	3610280	Ala Cami		Osmaniye
+3737355	3607128	Çiğdem Camii		Osmaniye
+3737405	3609674	Muhammediye Camii		Osmaniye
+3737459	3632998			
+3737467	3608259	Yavuz Sultan Selim Han Camii		Osmaniye
+3737578	3609707	Çizmeli Camii		Osmaniye
+3737810	3610906	Karszül Kadriye Camii		Osmaniye
+3737811	3607229	Fatih Sultan Mehmet Camii		Osmaniye
+3738079	3685219			
+3738091	3609272	Yeni Mahallesi Tufanpaşa Camii		Osmaniye
+3738186	3684748			
+3738238	3624004	Sofular Camii		Osmaniye
+3738519	3609226	Mimar Sinan Camii		Osmaniye
+3738548	3684989			
+3738618	3607274	Ahmet Yüksel Camii		Osmaniye
+3738779	3644574			
+3738809	3684729			
+3738917	3669607			
+3739214	3685312			
+3739445	3609006	Şabablı Mahallesi Camii		Osmaniye
+3739520	3624684			
+3739535	3600111	Kızılömerli Mahallesi		Osmaniye
+3739847	3628012			
+3739939	3677853			
+3740271	3678728			
+3740487	3607735	Şehit Mahmut Yıldırımlı Camii		Osmaniye
+3740611	3687205			
+3740728	3633946			
+3740900	3674864			
+3741033	3688713			
+3741063	3608497	Harkaştığı Camiii		Osmaniye
+3741185	3687653			
+3741254	3624436			
+3741593	3674392			
+3741625	3627143			
+3741679	3620733			
+3741770	3606056	Organize Sanayi İmam Buhari Camii		Osmaniye
+3741788	3688243			
+3741869	3632068			
+3741895	3675626			
+3742202	3671892			
+3742302	3617525			
+3742608	3681990			
+3743371	3671798			
+3744102	3672704	Mustafa Doğan Camii		
+3744380	3632295			
+3744602	3615840	Karakütük Mahallesi Camii		Osmaniye
+3744684	3632069			
+3744727	3619795			
+3744825	3630760			
+3744920	3687357			
+3745354	3601768	Eski Camii		
+3745802	3678114			
+3745896	3625980			
+3745921	3673713	Fındıcak Camii		
+3746058	3604924	Armağanlı Mahallesi Camii		Osmaniye
+3746092	3699430	Cami		
+3746381	3634068			
+3746491	3622430			
+3746692	3692640			
+3747828	3619956	Oruçbey Mahallesi Camii		Osmaniye
+3748162	3605204	Cumhuriyet Mahallesi Camii		Osmaniye
+3748483	3604526	Mehmetli Yeni Mahalle Camii		Osmaniye
+3748547	3681125			
+3748761	3625535			
+3748764	3682116			
+3748973	3660162			
+3749089	3686280			
+3749269	3683420			
+3749293	3633868			
+3749642	3699097			
+3750120	3636921			
+3750173	3623598	Göztaşı Köyü Merkez Cammi		Göztaşı Kümeevleri، Osmaniye
+3750202	3695140			
+3750328	3687453			
+3750377	3681371			
+3750512	3699917			
+3750594	3689323			
+3750648	3697135			
+3750761	3618860	Koçlu Mahallesi Camii		Osmaniye
+3750888	3694063			
+3751075	3682587			
+3751238	3698321			
+3751414	3692765			
+3751547	3690251			
+3751558	3696750			
+3751677	3653824			
+3751840	3689436			
+3751913	3693031			
+3752140	3691978			
+3752370	3679084			
+3752389	3699806			
+3752482	3679887			
+3752647	3676313			
+3752758	3669951			
+3752776	3637121			
+3752783	3698820			
+3752889	3667029			
+3752986	3675024			
+3753120	3699390	Ebubekir Sıddık Cami		
+3753190	3696152	Hacı Murat Demir Camii		
+3753202	3674687			
+3753482	3675614			
+3753638	3663042			
+3753640	3675305			
+3754057	3652938			
+3754110	3692397			
+3754129	3678906			
+3754174	3674250			
+3754287	3678708			
+3754389	3696876			
+3754545	3669544			
+3754648	3693424			
+3754734	3671770			
+3754829	3674630			
+3754830	3669729			
+3754957	3693947			
+3754996	3671633			
+3755111	3677216			
+3755127	3671927			
+3755271	3645188			
+3755289	3677644			
+3755349	3692080			
+3755379	3697067			
+3755408	3673744			
+3755437	3609063	Yeşilyayla Mahallesi Camii		Osmaniye
+3755666	3651535			
+3755722	3692319	Fuar Camii		Kahramanmaraş
+3755933	3693643			
+3756018	3691908	Eyüp Sultan Camii		
+3756048	3645672			
+3756133	3664085			
+3756138	3669686			
+3756165	3679286			
+3756190	3632294			
+3756200	3691430	Üdürgücü Cami		
+3756261	3695857			
+3756280	3694092			
+3756365	3600671	Taşköprü Mahallesi Camii		Osmaniye
+3756408	3692012	Hz. Ömer Camii		
+3756431	3691667			
+3756593	3688448			
+3756819	3690899	Rahmet Cami		
+3756831	3668803			
+3756846	3693752			
+3756871	3695366			
+3756955	3692427	Hz. Osman Camii		Kahramanmaraş
+3757000	3635832			
+3757048	3691073	Kayberli Cami		
+3757053	3687489			
+3757069	3694882	Rızvan Hoca Cami		Kahramanmaraş
+3757109	3692989	Uncular Cami		Kahramanmaraş
+3757148	3635215			
+3757151	3688953			
+3757161	3692587	Fatma Gölcü Cami		Kahramanmaraş
+3757169	3689947			
+3757176	3689378			
+3757177	3696340			
+3757198	3674471			
+3757208	3620918	Yoğunoluk Mahallesi Camii		Osmaniye
+3757216	3694864			
+3757248	3690838	Güllü Hoca Cami		
+3757260	3690261			
+3757271	3693103	Şıh Mat Yusuf Cami		Kahramanmaraş
+3757272	3695437			
+3757322	3693721	Yavuz Selim Cami		Kahramanmaraş
+3757403	3690467	Halil Çavuş Cami		
+3757444	3695991			
+3757457	3693449	Veysel Karani Camii		Kahramanmaraş
+3757465	3685772	Bağziçi Cami		
+3757496	3694664			
+3757505	3690921			
+3757507	3689937	Molla Gürani Cami		
+3757511	3692735			
+3757513	3695293			
+3757578	3666772			
+3757584	3695696			
+3757598	3696216	Şehy Edepali Cami		
+3757599	3635697	Yeni Mahalle Camii		
+3757606	3690733			
+3757617	3689164			
+3757648	3634785			
+3757686	3690359	Nahcivan Cami		
+3757693	3692253	Mehmet Kirişçi Cami		
+3757726	3694595			
+3757728	3693088	Bahçelievler Camii		Kahramanmaraş
+3757749	3634283			
+3757755	3695051			
+3757769	3689637			
+3757770	3691702			
+3757809	3695339			
+3757841	3679495			
+3757852	3691514			
+3757866	3693559			
+3757887	3692561			
+3757914	3690322			
+3757970	3693918			
+3757973	3685397			
+3758017	3695370			
+3758028	3635682	Mağrabaşı Camii		
+3758030	3692236			
+3758037	3691864			
+3758067	3692441	Şazibey Camii		
+3758074	3693315			
+3758115	3690949	Addulhamit Han Camii		Kahramanmaraş
+3758129	3697305			
+3758136	3696224			
+3758150	3691428			
+3758152	3693167			
+3758160	3687417	Rahman Camii		
+3758181	3692640	Arasa Cami		
+3758187	3689877			
+3758194	3693983			
+3758204	3687959			
+3758205	3694785			
+3758239	3692960			
+3758274	3698684	Mehmed Zahid Kotku Cami		Kahramanmaraş
+3758295	3685129			
+3758295	3695750			
+3758307	3688673			
+3758322	3686833			
+3758340	3693084	Şekerli Cami		
+3758344	3692719	Saraçhane Cami		
+3758357	3692848	Hatuniye Cami		
+3758379	3694332	Haznedarlı Cami		
+3758399	3692040			
+3758403	3693230	Nuh Cami		
+3758412	3693341	Kazancı Cami		
+3758431	3686063			
+3758438	3698175	Doğukent Cami		Kahramanmaraş
+3758448	3693722	Duraklı Cami		
+3758452	3692705	Ulu Camii		Kahramanmaraş
+3758462	3691164			
+3758462	3694822			
+3758494	3692785	Büyüksu Cami		
+3758495	3692910	Nakıp Cami		
+3758508	3693105	Şeyh Cami		
+3758525	3687027			
+3758538	3689985	Yunus Emre Camii		Kahramanmaraş
+3758544	3693263	Divanlı Cami		
+3758618	3692716	Boğazkesen Cami		
+3758644	3687916	İshakoğlu Camii		
+3758647	3694159			
+3758653	3689128	Mahmut Esad Coşan Camii		
+3758664	3693512			
+3758666	3687478	Ravza Camii		
+3758672	3681341	KSÜ Merkez Camii		
+3758701	3690658			
+3758724	3692311			
+3758734	3693083	Çukuroba Cami		
+3758754	3686486			
+3758768	3689938			
+3758781	3685813			
+3758810	3683002	Ali Özge Camii		
+3758822	3693157			
+3758835	3694794			
+3758839	3691988			
+3758848	3692962	Keşif Efendi (Çerkez Hoca) Cami		
+3758854	3685461			
+3758905	3691491			
+3758919	3684197	Bekir Sıttık Dokumacı Camii		
+3758929	3689267			
+3758933	3693257	Çiçekli Cami		
+3758937	3688218			
+3758943	3691047			
+3759002	3692515	Beyazıtlı Cami		
+3759012	3692762	Restebaiye Camii		
+3759090	3691876	Mağralı Cami		
+3759093	3692623	Hacı Veli Bey Cami		
+3759113	3687157	Hacı Hasan Gezginç		
+3759134	3688585	Hz. Hamza Camii		
+3759143	3689706			
+3759168	3690391			
+3759198	3695701			
+3759199	3606247	Çiçeklidere Köyü Camii		
+3759229	3691475			
+3759269	3692767			
+3759275	3690771			
+3759280	3689155			
+3759300	3686363			medine cami
+3759309	3693955			
+3759347	3691009			
+3759405	3691613			
+3759436	3691234			
+3759443	3690091	Erkan Malkan Camii		
+3759466	3689601	E.Mustafa Sabancı		
+3759496	3685971			
+3759498	3692211			
+3759517	3685432			
+3759518	3696115			
+3759544	3686610			
+3759554	3683676			
+3759571	3691857	Hz.Ebubekir Camii		
+3759574	3690381			
+3759590	3687328			
+3759632	3683097			
+3759688	3691184			
+3759691	3693514			
+3759717	3676713			
+3759784	3688289	Müzdelife		
+3759785	3689861	Harun Ceyhan Cami		
+3759806	3688845	Vehbi Aslantürk Camii		
+3759860	3682258			
+3759926	3684543			
+3760060	3688631	Bölükemini Hacı Hanifi Camii		
+3760074	3687273			
+3760076	3686742			
+3760235	3685451			
+3760236	3698730			
+3760269	3673148			
+3760401	3648464			
+3760773	3678938	Ali Maçiçek Camii		
+3760804	3626023			
+3760821	3668946			
+3760890	3672850			
+3761263	3679195			
+3761448	3634118			
+3761586	3667354			
+3761810	3669427			
+3761838	3680709			
+3762042	3697054			
+3762084	3638194			
+3762185	3672334			
+3762498	3672688			
+3762912	3635055			
+3762930	3692107			
+3763050	3672391			
+3763124	3674781			
+3763562	3676768			
+3763739	3673749			
+3766226	3680326			
+3766433	3686757			
+3767087	3600131	Kargazpazarı Camii		Adana
+3767727	3602578	Akçalıuşağı Camii		Adana
+3768169	3691789			
+3768455	3648544			
+3770426	3611327	Sarnıç Camii		Göller Yaylası، Adana
+3770724	3611695	Göller Yaylası Uzunkuyu Camii		Adana
+3771316	3611795	Çatalgöl Camii		Akçalıuşağı، Adana
+3772305	3668925			
+3772590	3611145	Çatalgöl Camii		Adana
+3773250	3648885			
+3773386	3653985	Akğümüş Mahallesi Camii		K.Maraş
+3773558	3615456	ZENCİRLİ CAMİİ		
+3774512	3601741	Akoluk Mahallesi Camii		Adana
+3776129	3669857	Cami		
+3777408	3645355			
+3778092	3669271			
+3778391	3645146			
+3778615	3600349	Cami		
+3779966	3678952			
+3780505	3682833			
+3781716	3666464	Çataloluk Camii		
+3782995	3678377			
+3783916	3653594			
+3784233	3668626			
+3784781	3687746	Fatih Cami		
+3784788	3687357	Şifa Cami		
+3785480	3663844			
+3785568	3687880			
+3785797	3665931			
+3786142	3620440	Karakuyu Mahallesi Camii		Adana
+3786688	3698322			
+3787648	3683166			
+3787862	3694186			
+3788151	3661950			
+3788342	3662404			
+3788844	3662668			
+3789225	3662065			
+3790325	3661233			
+3790397	3695254			
+3790493	3662108			
+3791622	3630375			
+3792130	3646673			
+3792668	3647786			
+3793156	3648336			
+3794318	3643881			
+3795248	3695682			
+3795896	3657789			
+3796722	3649799			
+3797240	3627714			
+3797527	3607967	Fatih Camii		Adana
+3798275	3608768	Fatih Camii		Adana
+3799031	3609042	Yeşilbağlar Merkez Camii		Yeşilbağlar، Adana

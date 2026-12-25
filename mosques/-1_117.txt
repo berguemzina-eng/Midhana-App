@@ -1,0 +1,590 @@
+-99709	11713708	Masjid Nurul Hidayah		
+-99604	11713209	Masjid Al-Ikhlas		
+-96801	11700226	Masjid Al-Muhajirin		
+-96375	11700543	Masjid At-Taqwa		
+-93997	11704750	Masjid Jami Al-Ikhlas		
+-90247	11701640	Masjid Istiqlal		
+-88283	11701395	Langgar Al-Muttaqien		
+-85809	11723412			
+-85623	11721582	Masjid Hidayatullah		
+-84886	11719441	Masjid Nurul Hidayah		
+-82945	11723262	Masjid Besar Al Abrar		
+-82642	11724537			
+-82409	11720605	Musholla An-Nur		
+-80507	11719182	Masjid Al-Falah		
+-76816	11724550	Masjid Bittaqwa		
+-76123	11704577	Langgar Al-Firdaus		
+-75166	11705252	Masjid Al-Munawwarah		
+-74050	11727639	Masjid Nur Sa'adah		
+-73929	11706645	Masjid Al-Ma'mur		
+-73020	11707759	Masjid Al-Amin		
+-72127	11708883	Masjid Jami Al-Hidayah		
+-70278	11709636	Masjid Muhammad Cheng Hoo		
+-69187	11708822	Masjid Miftahuddin		
+-68043	11708596			
+-66280	11729073			
+-66275	11727782			
+-66160	11730007			
+-66118	11723259	Masjid Jami Al-Mukarromah		
+-65934	11722939	Masjid Al-Ma'arif		
+-65798	11729442			
+-65349	11722629			
+-63931	11728243			
+-63616	11710123	Masjid Al-Hikmah		
+-62695	11724743			
+-62660	11725064	Musholla Al-Basyar		
+-60506	11728603	Masjid An-Nur		
+-60376	11728479			
+-60159	11728161	Musholla Al-Mujahidin		
+-59874	11727596	Masjid Nurul Haq		
+-59582	11709531	Masjid Sabilal Muttaqin		
+-59510	11707422	Masjid Al-Yaqin		
+-59414	11707683	Langgar Al-Khariah		
+-58196	11756723			
+-57825	11708551	Nurul Jannah		
+-57658	11708692	Baiturrahman		
+-57439	11727271			
+-57330	11726334			
+-56941	11708740	Masjid Baiturrahim		
+-56827	11733825	Masjid Al-Amin		
+-56725	11731306	Masjid Al-Wahidah		
+-56672	11728356	Masjid Jami Ar-Rahim		
+-56603	11708873	Masjid Al-Falah		
+-56484	11707756	Masjid Nurul Hadi		
+-56482	11710962	Masjid Sultan AM Sulaiman		
+-56469	11728719			
+-56255	11722048			
+-56214	11737677			
+-56044	11711793			
+-56043	11723248	Langgar		
+-55966	11723605	Langgar Lion Jaya		
+-55955	11722187	"Mesjid ""Al Mumin"""		
+-55926	11738010			
+-55920	11722771	Langgar Al-Hijrah		
+-55849	11710986			
+-55689	11716766	Masjid Nur As-Sunnah		
+-55667	11720865	Masjid AL-Barqah		
+-55655	11721861			
+-55607	11723441	Masjid Al-Misbah		
+-55588	11722575	Musholla Al-Mujahiddin		
+-55514	11708026	Masjid Nurul Batuah		
+-55456	11708699	Masjid Asy-Syuhada		
+-55430	11707035	Masjid Baitul Musyarrofah		
+-55346	11708066	Masjid Jami Batuah		
+-55301	11706801	masjid al karomah		Flamboyan
+-55298	11738365			
+-55168	11706573	Langgar Al-Muhajirin		
+-55105	11712122	Masjid Qiwamul Ummah		
+-55092	11719553	Musholah Al Fatih		
+-55072	11738573			
+-54972	11738376			
+-54959	11718988	Masjid Sabilal Muttaqin		
+-54515	11710531	Masjid Jami As-Salam		
+-54428	11710516	Masjid At-Taqwa		
+-54393	11708992	Musholla Al-Muhajirin		
+-54312	11710661	Langgar Al-Hidayah		
+-54295	11728200			
+-54283	11710440	Langgar Nurul Huda		
+-54252	11710545	Masjid Al-Ikhlas		
+-54167	11710770	Langgar Nurul Islam		
+-54157	11727594			
+-54138	11710520	Langgar Nurul Haq		
+-54086	11710149			
+-53982	11710874	Masjid Al-Muttaqin		
+-53963	11710642	Langgar Al-Ihsan		
+-53902	11722719	"Mesjid ""Darunnajah"""		
+-53827	11708515	Masjid Al-Falah		
+-53808	11717291	Masjid Ash-Shiddiq		
+-53768	11717605	"Mesjid ""At Taqwa"""		
+-53710	11722839	"Langgar ""Miftahul Ulum"""		
+-53695	11712195	Langgar As Sujud		
+-53658	11717147	Masjid Nurul Yaqin		
+-53593	11722866	Masjid Al Iman		
+-53582	11722148	Masjid Al-Mujammil		
+-53580	11724228	"Mesjid 'Al Falah"""		
+-53554	11708564			
+-53442	11713383	Masjid Al Hidayah		Jl. KH. Harun Nafsi، Samarinda Seberang
+-53407	11722164	"Musholla ""Al Ikhlas"""		
+-53373	11716582	Langgar Darut Taqwa		
+-53362	11709637	Langgar Al-Hidayah		
+-53337	11717054	Masjid Nurul Islam		
+-53331	11712375	Masjid Addinurrasyid Polnes		
+-53290	11710181	Langgar Babussalam		
+-53235	11709171	Langgar Sabilal Muhtadin		
+-53181	11722156	Masjid Silahturahmi		
+-53174	11716225	Langgar Al-Hasanah		
+-53143	11716821	Langgar Al Falah		
+-53069	11710384	Langgar Al-Ikhlas		
+-53059	11709582			
+-53043	11716692	Masjid Darussalam		
+-53012	11716112	Masjid An-Nur		
+-52972	11711196	Masjid Al Anshar Samarinda		
+-52931	11716986	Mesjid As-Sajadah		
+-52928	11711129			
+-52887	11716332	"Musholah ""Al Maarij"" Sei Kapih"		
+-52835	11723175	Masjid Al-Iman		
+-52718	11712881			
+-52699	11718366	Musholah Al Husin		
+-52694	11723138	Langgar Al-Hidayah		
+-52690	11702389			
+-52606	11722908	Langgar Makroman		
+-52601	11716976	Musholla Al-Ikhlas		
+-52592	11710445	Masji Al Asrah Darussalam		Jalan Teuku Umar، Samarinda
+-52559	11715960	Masjid Nurul Mubil		
+-52549	11718209	Langgar Al Idrus		
+-52485	11702450			
+-52288	11702297			
+-52131	11702251			
+-52120	11701663			
+-52073	11719737	Musholla Baiturrahman		
+-52052	11720319	Masjid Al-Anshar		
+-52035	11716632	Musholla Al-Munawaroh		
+-51930	11702447			
+-51913	11702134			
+-51807	11701719			
+-51690	11712321	Langgar Al-Ikhlas		
+-51659	11723787	Langgar Baiturrahim		
+-51638	11700676			
+-51633	11702377			
+-51583	11712418			
+-51563	11715213	Masjid Sirathal Mustaqiem		
+-51558	11715207	Masjid Shiratal Mustaqiem		Pangeran Bendahara، Samarinda
+-51511	11712591	Masjid Ash-Shabirin		
+-51420	11711465	Masjid An Nihayah		
+-51357	11702461			
+-51344	11710994	Mushola Al-Firdaus		
+-51337	11717811	Masjid An-Nur		
+-51315	11714502	Mesjid Al - Firdau		
+-51259	11718092	Masjid Miftahul Jannah		
+-51257	11716459	Masjid Agung		
+-51206	11714914			
+-51202	11711774	Masjid Darunni'mah		
+-51161	11713592	Musholla		
+-51130	11720992	Masjid Al-Fatah		
+-51108	11716833	Masjid As-Shomad		Jalan Pelita 2 Sambutan، Kota Samarinda
+-51076	11712758	Langgar Nurruddin		
+-51060	11720093	Masjid Baiturrahman		
+-51056	11700801			
+-50978	11712974	Masjid Al- Mansyur		
+-50926	11711638	Langgar Al Hikmah		
+-50901	11714378	Mesjid Al Baqa		
+-50884	11708543	Musholla An-Nur		
+-50869	11716653	Langgar Al-Hidayah		
+-50850	11717009	Mushola		Gang Mulia Baru
+-50836	11702003	Masjid Nurul Jannah		
+-50827	11711324	Masjid Ar Rahmah		
+-50801	11711539			
+-50774	11711737			
+-50695	11710685			
+-50693	11711813			
+-50685	11713978	Langgar Nurul Huda		
+-50663	11713671			
+-50589	11711704	Masjid Ali Imron		
+-50579	11715838	Masjid Asy-Syifa		
+-50557	11717737	Masjid Al-Kahsyaf		
+-50543	11717200	Langgar Al-Ikhlas		
+-50480	11716283	Masjid Asy-Syuhada		
+-50426	11710838	Langgar Nurul Jannah		
+-50413	11715897	Langgar Ash-Shobar		
+-50355	11711678	Langgar An Nur		
+-50355	11716041	Langgar Al-Waqaf		
+-50328	11714751	Masjid Raya Darussalam		
+-50296	11714947	Musholla Citra Niaga		
+-50284	11718502	Masjid Sabiqul Amin		
+-50277	11716212	Langgar Darrussalam		
+-50243	11712055	Masjid Islamic Center Samarinda		
+-50197	11712290	Langgar Al-Irsyad		
+-50182	11711585	Masjid Al-Falah		
+-50165	11715973	Masjid Al-Wahab		
+-50143	11715645	Masjid Syamsul Huda		
+-50127	11714231	Masjid Baitussalam		
+-50097	11714105	Masjid Al-Mu'min		
+-50071	11719084	Langgar Al-Hidayah		
+-50066	11712604	Masjid At-Taqwa		
+-50064	11714749	Mushalla Al-Fajri		
+-50058	11715091	Musholla At-Taqwa		Pengeran Diponegoro، Samarinda
+-50050	11718449	Langgar Wal-Asri		
+-50030	11714559	Langgar Nurul Haq		
+-50023	11715749	Masjid Al-Fadhillah		
+-50010	11714070	Masjid Nurul Mu'minin Pemerintah Provinsi Kalimantan Timur		
+-49997	11711925	Langgar Cahaya Rimba		
+-49987	11712793	Masjid Miftahul Jannah		Gg. 1 / Karya، samarinda
+-49976	11715928	Musholla An-Nur		
+-49911	11716829	Masjid Al-Firdaus		
+-49898	11712140	Masjid Adz-Dzikra		
+-49898	11713855	Masjid Al-Ma'un		
+-49891	11712718	Musholla Al-Ijabah		
+-49873	11713074	Masjid Jami' Ar-Raudah		
+-49864	11718546	Langgar Fathul Amin		
+-49862	11713561	Masjid Baitul Jabbar		
+-49860	11715311	MASJID AR-RASYID		
+-49830	11715478	MASJID AR-RASYID		
+-49827	11714565	Musholla Khoirunnisa		
+-49825	11712272	Langgar SDN 001		
+-49818	11715795	Masjid An-Najahur Rahman		
+-49734	11719326	Langgar Al-Hijrah		
+-49733	11713407	Masjid Al-Hikmah		
+-49732	11713403	Masjid Al Hikmah		
+-49724	11712409	Langgar Al-Hidayah		
+-49712	11715728	Langgar Nurul Yaqin		
+-49692	11716093	MASJID YAMP		
+-49672	11714649	Langgar Miftahul Huda		
+-49615	11714467	Musholla An-Nur		
+-49615	11718568	"Langgar ""Darul Jihad"""		
+-49613	11715750	Langgar Nurul Aliyah		
+-49611	11714977	Masjid al-Khairiyah		Jalan KH Abul Hasan، Samarinda
+-49584	11712708	Langgar Al Istiqomah		
+-49570	11714091	Langgar Al-Islah		
+-49565	11720009	Masjid Baitul Mahdi		
+-49553	11710508	Masjid Al Ichsan		
+-49552	11713312	Masjid (Islam)1		
+-49541	11715909	Masjid Al-Misbah		
+-49539	11714142	Masjid An - Nur		
+-49533	11715989	Majelis Nurul Amin		
+-49518	11713488	Langgar Nurul Yaqin		
+-49513	11714646	MASJID AL-MUSYAWARAH		
+-49512	11714646	Masjid Al-Musyawarah		
+-49507	11715205	MUSHALLA NURUL HUDA		
+-49487	11715382	MUSHALLA AR-RAHMAN		
+-49480	11714800	Masjid Al-Ikhsan		
+-49479	11712459	Masjid As-Samadiyah		
+-49441	11715514	MUSHALLA DARUSSALAM		
+-49392	11715955	Masjid Al-Ihsan		
+-49372	11715114	MUSHALLA AL-AMIN		
+-49301	11707412	Masjid Al Fajar		
+-49288	11711911	Mesjid Ibadurahman		Jl. MT Haryono، Samarinda
+-49279	11713813	Masjid Al-Mukarromah		
+-49269	11715739	Mushola Al Manar		
+-49267	11712287	Langgar DDI		
+-49262	11715327	"Masjid ""Maninjau"""		
+-49224	11716439	Masjid Sabulussalam		
+-49174	11715303	"Musholah ""AD DAWAH"""		
+-49171	11713078	Masjid Al Yusuf		
+-49169	11712738	Masjid Al-A'la		
+-49155	11712946	Langgar Al Jihad		
+-49144	11714734	Masjid Sofiatul Amin		
+-49142	11715594	Masjid Baiturrahim		
+-49040	11717934	Langgar Al Du Hasan		
+-49033	11713226	Langgar Permata Hijau		
+-49020	11714051	Masjid al-Ikhlas		
+-49000	11714937	MASJID AL-JIHAD		
+-48962	11715816	Al-Qadar Mosque		
+-48871	11717348	Musholla Al-Barokah		
+-48810	11713763	Masjid Nurul Falah		
+-48809	11713764	Masjid Nurul - Falah		
+-48786	11713186	Masjid Al-Qomar		
+-48771	11716196	Langgar Ar-Rahman		
+-48756	11716691			
+-48730	11714287	Mushalla AL-MUHAJIRIN		
+-48719	11717129			
+-48700	11715887	"Langgar ""Al Wahab"""		
+-48697	11714448	Masjid Jabal Nur		
+-48696	11715310	Masjid Jami An-Nur		
+-48696	11715890	Langgar Al - Wahab		
+-48668	11712778	Masjid		
+-48658	11714568	Masjid Nurul Islam LDII		
+-48653	11716013	Masjid An Noor		
+-48651	11712490	Masjid Langgar		
+-48645	11713982	Masjid Nurul Iman		
+-48630	11717405	Masjid Ummul Mu'minin Aisyah R.A.		
+-48614	11717005			
+-48542	11714289	Masjid Nahdlatun Nur		
+-48540	11717186			
+-48474	11714522	Langgar Jabal Rahmah		
+-48469	11715601	"Masjid ""Al Isra"""		
+-48458	11716739	Masjid Al-Khair		
+-48457	11713790	Langgar An-Nidhol		
+-48433	11712998	Langgar al-Muhajirin		
+-48430	11713371	Masjid Muhajirin		
+-48407	11717562			
+-48399	11717101			
+-48396	11717173			
+-48383	11712646	Masjid Fathul Khair		
+-48367	11715293	Langgar At Taqwa		
+-48343	11713977	Langgar Al-Mahfudz Nurul Iman		
+-48243	11714539	Masjid Al-Muttaqin		
+-48180	11717145	Langgar AL Muallimin		Blok O Dalam II
+-48178	11712374	Langgar Al-Hikmah		
+-48175	11716326	Masjid Agung Pelita		
+-48142	11711639	Musholla Al-Jihad		
+-48087	11714798	Masjid Al-Khair		
+-48086	11715164	Masjid Nurul Iman		
+-48059	11713866	Masjid Bintang Sunnah		
+-48038	11711888	Masjid Nurul Hidayah		
+-47966	11713534	Masjid Ash-Shiddiq		
+-47962	11720718	Masjid Al-Amin		
+-47932	11714964	"Masjid ""Ash Shobirin"""		
+-47902	11714996	Langgar Al-Mujahidin		
+-47894	11714350	Masjid Asy-Syifaulinnas		
+-47887	11718900	Masjid Darul Muhajirin		
+-47886	11715166	Masjid At-Taubah		
+-47853	11713043			
+-47851	11715766	Masjid Ar Rahmat		
+-47817	11714185	Masjid Al-Hijrah		
+-47816	11717054	Masjid Ihya Ulumuddin		
+-47723	11714112	Masjid Al-Hijrah		
+-47704	11712500	Masjid Subulussalam		
+-47690	11712327	Langgar Raudhatul Jannah		
+-47677	11715274	Masjid Babussalam		
+-47591	11717733	Langgar Al-Mukminun		
+-47583	11714578	Masjid Jami Al-Ma'ruf		Ramania Dalam
+-47560	11716703	Masjid (Islam)		
+-47549	11718659	Masjid Nurul Hidayah		
+-47478	11716919	Masjid Nurul Hidayah		
+-47477	11713546	Masjid Al-Husna		
+-47415	11712103	Masjid Al - Musyawarah		
+-47395	11718858	Masjid Al-Muhajirin		
+-47385	11716724	Masjid Al-Hodrie		
+-47346	11720123	Musholla SMP Negeri 26 Samarinda		
+-47337	11714739			
+-47324	11718040	Masjid NURUL HUDA		
+-47298	11713857	Masjid Al-Akbar		
+-47298	11716414	Masjid Al-Muhajirin		
+-47284	11712259	Langgar Al- Husein		
+-47181	11714956	Masjid Cheng Hoo Samarinda		
+-47152	11701208			
+-47131	11713274	Masjid Al Fattah		
+-47109	11715283	Mushola Al Fath		
+-47108	11715283	Mushola Al-Fath		
+-47090	11719330	Langgar Al-Miftah		
+-47034	11714247	Langgar		
+-47034	11714447	Masjid Al-Azhar		
+-47027	11712294	Masjid ArRaudah		
+-47009	11714776			
+-46983	11712990	Mushola At Taqarub		
+-46922	11715281	Musholla Al-Hikmah		
+-46909	11716602	Musholla At-thaha		
+-46866	11714840	Masjid Babussalam		
+-46766	11718353	Masjid Al-Muhaimin		
+-46734	11715242	Musholla Al-Alla		
+-46688	11716920	Musholla Al Ilham		
+-46685	11719638	Langgar Gg. Mukhlis		
+-46652	11712971	Masjid Ainul Yaqin SMA Negeri 1 Samarinda		
+-46637	11719199	Masjid Al-Hikmah		
+-46593	11715534	Masjid Al-Fatihah		
+-46593	11715539	Masjid Al - Fatihah		Jalan Krayan، Samarinda
+-46587	11718581	Masjid Al-Aziziyah		
+-46583	11712008	Masjid At-Taufiq		
+-46554	11714683	Masjid Sultan Sulaiman		
+-46493	11717923	Mushola Al Hidayah		
+-46449	11718973	Mushola Asy Syadid		
+-46428	11715702	Masjid Al-Kautsar		
+-46422	11711473	Masjid Sabilal Muttaqin		
+-46401	11718787	EX.Langgar an-nur		
+-46358	11718764	Masjid An-Nuur		
+-46329	11715053	Mesjid Darul Hannan		Mohammad Yamin، Samarinda
+-46288	11701923			
+-46271	11717892	Langar Al Ikhlas		
+-46192	11718536	Mushola Al-Hidayah		
+-46191	11713415			
+-46145	11717404	Masjid Jami Babul Hafazah		
+-46075	11720687	Langgar Adz-Dzikra		
+-46062	11719796	Masjid Al-Ikhlas Talang Sari		
+-46055	11716779	Masjid An-Nur		
+-46047	11713568	Langgar Al Burhan		
+-46028	11717522	Langgar Al-Amin		
+-46016	11719350	Langar Al Iksan		
+-45946	11718292	Mushola Al-Ikhlas		
+-45930	11714821	Musholla Al-Iklas		
+-45928	11720043	Langgar Talang Sari		
+-45839	11711339			
+-45839	11715427	masjid baitur Ra'Up		
+-45829	11715407	Masjid Baitur Ra'uf		
+-45826	11715030	Masjid Babussalam		
+-45798	11719032			
+-45795	11715025	Mesjid babussalam		
+-45792	11716203	Musholla SMP Negeri 11 Samarinda		
+-45789	11714817	Langgar Ar-Raildhah		
+-45788	11718380	Masjid Al-Ikhlas		
+-45729	11716422	Masjid Darul Muhajirin		
+-45699	11714025	Masjid Fastabiqul Khairat		
+-45630	11718959	Masjid Al- Mubarok		
+-45610	11716005	Masjid AL-Iman		
+-45573	11701156			
+-45534	11714812	Masjid Al-Muhajirin		
+-45527	11714823	Langgar Al-Mujahidin		
+-45480	11701470			
+-45418	11714440	Masjid Al-A'raaf		
+-45412	11717452	Langgar Asy Syuura		
+-45392	11715173	Masjid Al-Barokah		
+-45382	11719050	Masjid Al-Mujahidin		
+-45380	11716208	Masjid Al-Hamid		
+-45254	11719431	Langgar Darul Huda		
+-45189	11717186	Masjid Baburrahmah		
+-45184	11716503	Masjid AS-Salam		
+-45124	11700060			
+-45124	11720141	Masjid Al-Falaq		
+-44985	11717620	Masjid Syahidul Ashfiya		
+-44982	11720312	Masjid An-Nur		
+-44945	11714667	Langgar Al-Arkan		
+-44933	11717444	Langgar Gunung Lingai		
+-44928	11715441	Masjid An-Naja		
+-44907	11714903	Masjid Al-Muhajirin		
+-44907	11716459	Langgar Ash Shabirin		
+-44871	11714650	Masjid M. Yasin		
+-44848	11719463	Langgar At Thaubah		
+-44827	11700904			
+-44824	11716445	Masjid Ash-Shobirin		
+-44811	11717751	Langgar Belum Ada Nama		
+-44792	11717125	Langgar Al-Masnur		
+-44789	11715643	Masjid Al-Anwar		
+-44677	11715767	Langgar Darul Muttaqin		
+-44659	11715956	Langgar Darul Jannah		
+-44564	11715635	Langgar Darul Muttaqin		
+-44505	11719295	Mesjid Arrodiyah		
+-44449	11715355	Masjid Al-Hijrah		
+-44340	11716060	Masjid Al-Falah		
+-44324	11720328	Langgar At Atqwa Lempake		
+-44288	11715576	Langgar Darul Yaqin		
+-44252	11720004	Masjid Al-Mubarokah		
+-44242	11717670	Masjid darul Ilmi		
+-44176	11715131	Masjid Al-Alaq		
+-44070	11715091	Musholla Al-Azmi		
+-43937	11700615			
+-43927	11714429	Langgar Baiturrahman		
+-43923	11721972	Mushola Al Wali		
+-43922	11719311	Mesjid Baitul Magfiroh		
+-43909	11720554	Mushola Al Hidayah		
+-43826	11722327	Langgar Al-Muhajirin		
+-43818	11722513	Mushola Al-Amin		
+-43817	11721948	Langgar Miftahul Huda		
+-43790	11721189	Langgar Bhaitul Rahman		
+-43787	11721645	Langgar Bhaitul Rohim		
+-43743	11722348	Langgar Nurul Huda		
+-43685	11714570			
+-43669	11720209	Mesjid Al Ikhlas Perum Bumi Hijau Abadi		Jalan Purworejo، Samarinda
+-43638	11722399	Langgar Nur - Rachmad		
+-43627	11717582	Masjid Riadhul Mutaqin		
+-43627	11721555	Musholla Turobbul Achmar		
+-43619	11718912	Masjid Nurul iman		
+-43599	11714941	Masjid Nurrutaqwa		
+-43580	11702361			
+-43576	11721213	Mushola Baitul Magfiroh		
+-43576	11721925	Masjid Nurul Hidayah		
+-43575	11722434	Musholla Miftahul Jannah		
+-43572	11718451	Langgar Al Mu'minin		
+-43557	11719460	Langgar SMP Negeri 13		
+-43535	11722059	Musholla Al-Jannatu		
+-43487	11714204	Langgar Al-Amin		
+-43464	11718826	Langgar Nurul Hikmah Lempake		
+-43426	11721228	Musholla Al-Hidayah		
+-43415	11717894	Langgar Al-Qadri		
+-43415	11721675	Langgar An-Nur		
+-43334	11723327	Musholla Al-Barokah		
+-43236	11722020	Musholla Sabilal Muttaqin		
+-43212	11701835			
+-43209	11715972	Masjid Nurul Falah		
+-43184	11718329	Masjid Al-Ikhlas		
+-43148	11719508	Masjid Baitur Rahman		
+-43028	11713712	Langgar Darul Jannah		
+-42866	11718400	Masjid At-Taqwa Lempake		
+-42862	11716174	Masjid Al-Muhajirin		
+-42669	11716605	Langgar Darul Jannah		
+-42662	11719686	Noname		
+-42617	11717112	Langgar Hidayatul Mudtadi'in		
+-42442	11716589	Langgar Amin Al-Madani		
+-42434	11716926	Masjid Darussalam		
+-42401	11719725	Masjid Al-Hikmah		
+-42244	11716750	Mushola Al-Mu'min		
+-42210	11718353	Langgar Fajar Shodiq		
+-42186	11716031	Masjid Al-Firdaus		
+-42074	11706768	Musholla Nurul Hidayah		
+-42055	11716839	Langgar Fastabiqul Khoirot		
+-42009	11719717	Langgar Miftahul Jannah		
+-41922	11702856	Masjid Darul Mukhlisin		
+-41886	11716687	Masjid Al-Jihad		
+-41883	11719479	Daarut Taubah		Jalan H. Abdul Aziz، Samarinda
+-41822	11719673	Masjid Baitul Muslim		
+-41800	11723493	Masjid Nurrus salam		
+-41713	11700168			
+-41656	11716222	Masjid Al-Mu'minun		
+-41636	11718301	Langgar As-Sajadah		
+-41632	11718284	Masjid As-Sajadah		
+-41500	11719395			
+-41307	11716431	Masjid Babul Khair		
+-41263	11732240			
+-40929	11719251			
+-40857	11705468	Masjid Miftahul Falah		
+-40779	11718771	Langgar Miftahul Jannah		
+-40442	11718426	Masjid Nurussalam		
+-40418	11716783	Langgar Al- Ikhwan		
+-40275	11714994	MESJID NUR PADILLAH		
+-40252	11719282	Mushola As Syakuron		
+-40244	11723964	Langgar Al-Ikhlas		
+-40206	11724117	Masjid Darul Muslimin		
+-40174	11741411	Langgar Nurul Huda		
+-40151	11725069			
+-39934	11716740	Langgar Nurul huda		
+-39857	11724430	Langgar Padaidi Al Muhajirin		
+-39680	11717184	MESJID AL-QUBRA		
+-39641	11718516	Musholla Al-Mubarokah		
+-39588	11724861	MESJID SABILAL MUHTADIN		
+-39520	11725139	LANGGAR NURUL HUDA		
+-39294	11717488	Masjid Nurul Fikri		
+-39185	11722654	Masjid Nurul Iman		
+-38873	11724634			
+-38113	11700611			
+-37906	11714874	Langgar Hidayahtullah		
+-37261	11726512	Baiturrahman Mosque		
+-36549	11726635	Nurul Iman Mosque		
+-36382	11700355			
+-36322	11700248	Langgar At Taqwa		
+-35897	11711038	Masjid Jami At-Taqwa		
+-35595	11701372			
+-35087	11701043			
+-35007	11743746	Masjid Besar Ukhuwah		
+-35005	11742848			
+-33966	11744430	Nurul Iman		
+-33715	11708141	Masjid Al-Mujahidin		
+-33367	11738317			
+-33312	11738727	Nur Jannah		
+-33263	11738243			
+-33145	11719023	Musholla Al Muttaqin		
+-32948	11741244			
+-32885	11740919			
+-32865	11742427			
+-32861	11743038	Al-Khifah		
+-32782	11743304	Masjid Al-Istiqomah		
+-32724	11740106	mushola Al-Ikhsan		
+-32716	11741531	Al-Muttaqin		
+-32642	11741783			
+-32600	11731624			
+-32537	11742147			
+-32525	11742299			
+-32505	11736899	Masjid Nurul Yaqin		
+-32436	11741938			
+-32335	11721144	Langgar Al-Amin		
+-32248	11742610	Jabal Nur		
+-31657	11710273	Mesjid Attahiriyah		
+-29546	11743544			
+-27538	11700913	Langgar Jami'atusy-Syakirin		
+-27149	11700190	Masjid Al Azhar		
+-27049	11732365			
+-24045	11734589	Masjid Al-Muhajirin		
+-21977	11733576			
+-21138	11739524			
+-17765	11741883			
+-15241	11732404			
+-14698	11733367			
+-14540	11740804			
+-14349	11733069			
+-12192	11746345			
+-11694	11733498	Musholla Al Huda in Makarti		
+-11679	11742449			
+-11613	11743098			
+-11434	11733710			
+-11060	11743262			
+-10947	11742612			
+-10243	11741233			
+-9954	11746430			
+-9853	11735054			
+-9382	11745661			
+-9109	11746848			
+-8662	11745288			
+-8550	11745773			
+-8277	11736935			
+-7189	11747710	Masjid Raudlatul Muflihien		
+-6013	11748695			
+-5317	11746400			
+-3855	11747783			
+-1041	11745994			

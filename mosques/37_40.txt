@@ -1,0 +1,662 @@
+3700161	4004067			
+3700576	4029902	Korsu Mahallesi Camii		Mardin
+3700878	4016254			
+3701007	4007626			
+3701498	4003077			
+3702046	4023964	Tosunlu Mahallesi Camii		Mardin
+3702341	4011375			
+3703761	4018748	Camii		
+3705863	4039837	İkizler Camii		Mardin
+3707122	4035768	Konuklu Mahallesi Camii		Mardin
+3707957	4022538	Bozhöyük Mahallesi Camii		Mardin
+3708193	4064907	Nayifoğlu Camii		Mardin
+3708989	4041528	Dikmen Mahallesi Camii		Mardin
+3709012	4048651	Belli Mahallesi Camii		Mardin
+3709921	4017273	Kutluca Mahallesi Camii		Mardin
+3711172	4060267	Timurağaoğlu Valide Camii		Mardin
+3711343	4023993	Direkli		Mardin
+3711607	4022554	Başaran Mahallesi Camii		Mardin
+3711847	4054971	Akyüz Mahallesi Camii		Mardin
+3712321	4034025	Yumurcak Mahallesi Camii		Mardin
+3712743	4056146	Günlüce Mahallesi Camii		Mardin
+3712913	4028560	Bağrıbütün Mahallesi Camii		
+3713722	4057548	Alemdar Mahallesi Camii		Mardin
+3713738	4056297	Seyda Molla Ahmet Camii		Mardin
+3713862	4050343	Hoca Mahallesi Camii		Mardin
+3713926	4039709	Başak Mahallesi Camii		Mardin
+3713976	4050608	Hüseyin Ağa Camii		Mardin
+3714067	4051854	Güneştepe Mahallesi Camii		Mardin
+3714161	4095833	Aşağı Yeniköy Mahallesi Camii		Mardin
+3714271	4021000	Beşbudak Mahallesi Camii		Mardin
+3714292	4054806	Arıtepe Mahallesi Camii		Mardin
+3714817	4058873	Halkalı Mahallesi Camii		Mardin
+3714911	4050810	Hoca Mahallesi Bağlar Camii		Mardin
+3714951	4057010	Yeşilli Mahallesi Camii		Mardin
+3715458	4063941	Eşme Camii		Mardin
+3715461	4062395	Aktepe Mahallesi Camii		Mardin
+3715610	4051112	Çaybaşı Mahallesi Camii		Mardin
+3716062	4056810	Akyazı Mahallesi Camii		Mardin
+3716269	4061549	Hacı Fatma Özdemir Camii		Mardin
+3716765	4005784			
+3716834	4061844	Beşevler Camii		Mardin
+3716910	4057641	Yeni Buğday Pazarı Camii		Mersin
+3716946	4068630	Eymirli Mahallesi Camii		Mardin
+3717001	4035942	Küçük Ayrık Mahallesi Camii		Mardin
+3717114	4029402	Çadırlı Mahallesi Camii		Mardin
+3717123	4085440	Kasrı Kalendera Camii		Mardin
+3717267	4073341	Aksa Camii		Mardin
+3717329	4085323	Akıncı Mahallesi Camii		Mardin
+3717494	4059122	Seyda Molla Bedirhan Camii		Mardin
+3717702	4056600	Seyit Davut Camii		
+3718059	4034666	Büyük Ayrık Mahallesi Camii		Mardin
+3718130	4058659	Hacı Hüseyin Anşin Camii		Mardin
+3718176	4056117	Yukarı Bahçelievler Camii		Mardin
+3718209	4059126	Hacı Şükrü Çelik Camii		Mardin
+3718238	4056779	Merkez Pınarbaşı Camii		Mardin
+3718290	4077613	Hicret Camii		Mardin
+3718353	4058444	Merkez Kubbeli Camii		Mardin
+3718366	4060553	Galericiler Sitesi M. Sait Öner Camii		Mardin
+3718443	4064443	Elbeyli Mahallesi Yeni Camii		Mardin
+3718465	4071586	Allahu Ekber Camii		Mardin
+3718525	4056992	Nakışlı Mahallesi Camii		Mardin
+3718574	4060608	Kuba Camii		Mardin
+3718603	4057161	Hacı Salih Camii		Mardin
+3718613	4058116	İpek Altı Mahallesi Camii		Mardin
+3718664	4058747	Seyda Camii		Mardin
+3718693	4060206	Hacı Hasan Kılıç Cami		Kızıltepe/Mardin
+3718750	4056736	Mevlana Camii		Mardin
+3718756	4059406	Kenan Kösen Camii		Mardin
+3718784	4056422	Yukarı Bahçelievler Camii		Mardin
+3718809	4058295	İpek Camii		İpek Yolu Caddesi، Mardin
+3718835	4058956	Hayırseverler Camii		Mardin
+3718924	4060143	Peygamber Camii		Mardin
+3719000	4058635	Haznevi Camii		609 Sokak، Mardin
+3719010	4057651	Ziya Yiğit Cami		Mardin
+3719041	4058810	Hacı Abdal Dalgıç Camii		Mardin
+3719053	4014311	Atlı Mahallesi Camii		Mardin
+3719085	4058170	Hacı Taha Camii		Mardin
+3719240	4059489	Gümüşdere Camii		Mardin
+3719252	4059080	Şeyh Musa Camii		Mardin
+3719256	4057980	Hacı Halit Öner Camii		Ersoylu Caddesi، Mardin
+3719273	4058400	Yeni Camii		P.T.T Caddesi، Mardin
+3719298	4017978	Alanlı Mahallesi Camii		Mardin
+3719298	4049859	Şerif Kahraman Camii		Mardin
+3719311	4057283	Hacı Hadi Cami		Mardin
+3719353	4058104	Koçhisar Ulu Camii		Mardin
+3719383	4059007	İbrahim Kalaycı Yenişehir Cami		Kızıltepe/Mardin
+3719481	4060391	Hacı Ali Aksoy Camii		Mardin
+3719518	4056525	Merkez Ersoy Cami		Mardin
+3719555	4057033	Selahaddin Eyyubi Camii		Mardin
+3719559	4039583	Sürekli Mahallesi Ramazan Camii		Mardin
+3719592	4044364	Akça Mahallesi Camii		Mardin
+3719609	4059763	Hacı Şeyhmus Cami		Mardin
+3719623	4058734	Ulu Cami		
+3719720	4060352	Selman-ı Pak Camii		Mardin
+3719789	4080872	Karademir Mahallesi Camii		Mardin
+3719797	4058095	Hicret Camii		Mardin
+3719847	4058962	Hacı Abdurrahman Enes Camii		Mardin
+3719896	4058532	Hacı Hüseyin Ramazanoğlu Camii		Mardin
+3719916	4060637	Hz. Ebubekir Sıddık Camii		Mardin
+3719995	4050812	Akziyaret Mahallesi Cami		Mardin
+3720077	4055652	Şeğ Cidan Camii		Mardin
+3720127	4075182	Aksa Camii		Mardin
+3720161	4062202	İbrahim El Halil Peygamber Camii		Mardin
+3720197	4058777	Süphan Camii		
+3720268	4058455	Bilal Habeş Camii		Mardin
+3720279	4075437	Yaylı Maahllesi Camii		Mardin
+3720284	4069415	Hacı İsmail Camii		
+3720364	4061397	Veysel Karani Camii		Mardin
+3720412	4069766	Molla İbrahim Camii		
+3720422	4059813	Hacı Abdurrahman Enes Camii		694 A Sokak، Mardin
+3720473	4069421	Hacı Hasan Camii		
+3720614	4058269	Hacı Mehmet Şerif Ökmen Taziye Evi		Mardin
+3720616	4069604	Gökçe Mahallesi Camii		
+3720763	4069226	Menhel Camii		Mardin
+3720891	4060967	Merkez Hacı Halil Camii		Mardin
+3721334	4067709	Eskin Mahallesi Camii		Mardin
+3721396	4060768	Çınarcık Mahallesi Camii		Mardin
+3721567	4062040	Merkez Nebi Camii		Mardin
+3721782	4061658	Hacı Abdulmecit Camii		Mardin
+3721838	4034090	Kovanlı Mahallesi Camii		Mardin
+3721954	4078667	Hafız Halil Camii		Mardin
+3721983	4077726	Cemil-ul Ahlak Camii		Mardin
+3722011	4062367	Hacı Halit Aydemir Camii		Mardin
+3722044	4078113			
+3722070	4006200	Hayırlı Mahallesi Camii		Mardin
+3722148	4055681	Esenli Mahallesi Camii		Mardin
+3722264	4078581	Seyda Camii		Mardin
+3722277	4078298	Ortaköy Mahallesi Eski Camii		Mardin
+3722389	4078861	Molla İsmail Camii		Mardin
+3722511	4030538	Boyaklı Mahallesi Camii		Mardin
+3723016	4084123	Zeytinli Camii		Mardin
+3723108	4062045	Fesih Camii		Mardin
+3723275	4062550	Toki Camii		Mardin
+3723287	4041446	Demet Camii		Mardin
+3723335	4062898	Ensar Camii		Mardin
+3723434	4077928	Ortaköy Mehmet Andinç Camii		Mardin
+3723653	4016608	Kocatepe Mahallesi Camii		Mardin
+3723828	4063123			
+3724177	4063014	Eroğlu Mahallesi Camii		Mardin
+3724507	4068249	Aşağıazıklı Mahallesi Camii		Mardin
+3724863	4081820	Hz. Ali Camii		Mardin
+3724887	4085034	Kütüklü Mahallesi Camii		Mardin
+3724919	4046030	Örencik Mahallesi Camii		Mardin
+3724940	4063067	Taceddin Habeşi Camii		Mardin
+3725057	4071291	Göllü Mahallesi Camii		Mardin
+3725089	4063327	Ziyaret Mahallesi Camii		Mardin
+3725153	4051607	Yüksektepe Mahallesi Camii		Mardin
+3725182	4071577	Hz. Selman-i Farisi Camii		Mardin
+3725535	4064881	Burhan Hedbi Camii		Mardin
+3725871	4059372	Damlalı Mahallesi Camii		Mardin
+3725999	4063307	Sancarlı Mahallesi Camii		Mardin
+3726541	4064201	Kocalar Mahallesi Camii		Mardin
+3726640	4067609	Yukarı Azıklı Mahallesi Camii		Mardin
+3726895	4017814	Tavşanlı Camii		Mardin
+3726928	4013226	Karataş Mahallesi Camii		Mardin
+3727278	4068070	Organize Camii		Mardin
+3727810	4069310	Hacı Mehmet Sümer Camii		Mardin
+3728115	4070033	Kubbeli Camii		Mardin
+3728535	4070540	İstasyon Camii		Mardin
+3728819	4070905	Mescidi Aksa Camiİ		
+3729876	4071220	Nuhoğlu Kireç Fabrikası Camii		Marrdin
+3730502	4076047	Çağlar Camii		Mardin
+3730548	4076416	Darusselam Camii		Mardin
+3730620	4088064	Sancar Mahallesi Camii		Mardin
+3730702	4076197	Firdevs Camii		Mardin
+3730835	4072458	Hicret Cami		Mardin
+3730888	4074296	Peygamber Camii		Mardin
+3730944	4073989	Elemin Camii		
+3730951	4073448	Zarar Camii		Yeni Yol Caddesi، Mardin
+3731099	4074682	Yeni Camii		2. Sokak، Mardin
+3731104	4073260	Necmettin Külliyesi Camii		Mardin
+3731136	4073602	Şirindede Camii		Mardin
+3731144	4073169	Eminettin Camii		Mardin
+3731163	4075048	Aşşolar Camii		1. Sokak، Mardin
+3731201	4073639	Zeyd Camii		Mardin
+3731240	4072853	Halife Camii		
+3731253	4073461	Latifiye Camii		Mardin
+3731266	4073930	Mardin Ulu Camii		Mardin
+3731295	4073183	Şeyh Çabuk Camii		Mardin
+3731315	4073819	Kasım Tuğmaner Cami		Artuklu/Mardin
+3731334	4072534	Bilal-i Habeş Camii		Mardin
+3731347	4074195	Reyhaniye Camii		Mardin
+3731386	4074334	Şehidiye Camii		Mardin
+3731407	4074585	Hamidiye Camii		Mardin
+3731427	4074792	Melik Mahmut Camii		Mardin
+3731452	4073382	Şar Camii		Mardin
+3731540	4074783	Sıti Radviyye - Hatuniyye Medresesi		Mardin
+3731590	4073097	Altınova Camii		Mardin
+3731622	4075108	Hamza-i Kebir Camii		Mardin
+3731639	4075399	Hacı Ramazan Ballı Cami		Mardin
+3731915	4072249	Kuba Camii		Mardin
+3731915	4073064	Pınarbaşı Camii		
+3731949	4071822	Sadık Yay Cami		Artuklu/Mardin
+3732017	4073107	Halid Bin Velid Camii		Mardin
+3732223	4072214	Şakir Nuhoğlu Camii		Mardin
+3732246	4073200	Nuri Saruhan Cami		
+3732475	4073720	Yalım Mahallesi Eski Camii		Mardin
+3732559	4072164	Fuat Yağcı Camii		Mehtap Caddesi، Mardin
+3732680	4075809	Münir Müzeyen Dede Camii		Mardin
+3732691	4072565	Ekrem Oy Camii		Mardin
+3732750	4071094	Halil İbrahim Camii		Mardin
+3732950	4068115	15 Temmuz Şehitleri Camii		Mardin
+3733059	4071351	Mehmet Edip Fatma Yüksel Camii		Mardin
+3733304	4072477	Hz. Ebubekir Camii		Mardin
+3733313	4075493	Ravza Camii		Mardin
+3733395	4069628	Toki Hacı Kazım Ozan Camii		Mardin
+3733571	4069915	Mahmut Feyzi Yedikardeş Camii		Mardin
+3733628	4071389	Hacı Nuri - Şükran Ensari Camii		Mardin
+3733732	4083014	Yeşilli Şeyh Ahmet Demir Camii		
+3733764	4083154	Karşıyaka Camii		Mardin
+3733851	4065771	Çağlar Camii		Mardin
+3733910	4070326	Hz. Muhammed ve Hz. Ali Camii		Mardin
+3733910	4081656	Yeşil Vadi Camii		Mardin
+3733933	4082547	Yeşilli Merkez Camii		
+3733991	4093184	Kaynakkaya Mahallesi Camii		Mardin
+3734060	4079019	Hacı İsmail Kaya Camii		Mardin-Midyat yolu، Mardin
+3734092	4079694	Kayalar Camii		Mardin
+3734096	4082605	Yeşilli İlvaniye Camii		Hanse Hatun caddesi
+3734151	4065563	Çağlar Mahallesi Camii		Mardin
+3734220	4068194	Nasır Camii		Mardin
+3734644	4080064	Haznevi Camii		Mardin
+3734648	4065129	Üniversite Camii		
+3734733	4083772	Hz. Ömer Camii Yeşilli		
+3734753	4080889	Cesur Lokman Camii		Mardin
+3734973	4081075	Nebi Eyyüp Camii		Mardin
+3735260	4084706	Ali Biro Camii		Mardin
+3735307	4080469	Nuhoğlu Camii		Mardin
+3735451	4080635	Şeyh Abdülaziz Camii		Mardin
+3735498	4083966	Bahçebaşı 1. Merkez Camii		Mardin
+3735701	4078933	Hacı Abdullatif Camii		Mardin
+3735900	4027119	Mezarlık Cam		
+3736205	4026774	H. Hamit Cami		Derik/Mardin
+3736414	4027041	Şehit Kaymakam Muhammet Fatih Safitürk Camii		Mardin
+3736619	4026842	Hz. Hamza Camii		Mardin
+3736758	4062426	Harabel Camii		Mardin
+3736791	4015672	Ballı Mahallesi Camii		Mardin
+3736824	4062493	Akbağ Mahallesi Camii		Mardin
+3737023	4026001	Zeytinpınar Mahallesi Camii		Mardin
+3737255	4070273	Şeyh Muhammet Camii		Mardin
+3737607	4096504	Kocakuyu Mahallesi Camii		Mardin
+3737612	4044929	Ürünlü Mahallesi Camii		Mardin
+3738438	4085979	Çınaraltı Mahallesi Camii		Mardin
+3738460	4056820	Cevizli Mahallesi Camii		Mardin
+3739319	4043378	Evciler Mahallesi Camii		Mardin
+3739609	4018532	Hisaraltı Mahallesi Camii		Mardin
+3739630	4033200	Sağmal Mahallesi Camii		Mardin
+3739730	4056220	Aşağı Çeşme Camii		Mardin
+3739901	4095155	Faruk Camii		Mardin
+3739902	4094459	Hz. Ömer Cami		Mardin
+3740072	4095146	Şeyh Muhammed Camii		Mardin
+3740286	4095413	Hz. Ömer Camii		Mardin
+3740353	4098282	Güzelağaç Mahallesi Camii		Mardin
+3740428	4095672	Sıddık Camii		Mardin
+3740721	4003561	Selamet Camii		Mardin
+3740827	4095783	Yeni Mahallesi Camii		Mardin
+3741263	4042034	İkisu Mahallesi Camii		Mardin
+3742535	4086343	Dereyanı Mahallesi Camii		Mardin
+3742791	4000111	Dikmen Camii		Mardin
+3744121	4068417	Yaylacık Mahallesi		Mardin
+3744579	4063223	Sultan Mahallesi Camii		Sultanköy، Mardin
+3744638	4077391	Yaylabaşı Mahallesi Camii		Mardin
+3744739	4074905	Aran Köyü Camii		
+3744829	4061833	Yüce Aksu Camii		Mardin
+3744966	4022424	Sakızlı Mahallesi Camii		
+3745281	4061744	Sultan Şeyhmus Camii		Mardin
+3745283	4075829	Gürağaç Mahallesi Camii		Mardin
+3745373	4062179	Muhammed Ali Camii		Mardin
+3745464	4092144	Kayaüstü Mahallesi Camii		Mardin
+3745522	4089556	Kayadere Mahallesi Camii		Mardin
+3745610	4038209	Deşan Camii		Mardin
+3745623	4062548	Özlüce Eski Camii		Mardin
+3745712	4008161	Derinsu Mahallesi Camii		Mardin
+3745906	4092276	Kayaüstü Maahllesi Ziyaret Camii		Mardin
+3746112	4078779	Yeşilalan Maahllesi Yeni Camii		Mardin
+3746267	4078599	Yeşilalan Mahallesi Yeni Camii		Mardin
+3746521	4062329	Özlüce		
+3747107	4051921	Karaalanı Mahallesi Camii		Mardin
+3747143	4083464	Pnardere Mahallesi Eski Camii		Mardin
+3747242	4083342	Pnardere Mahallesi Yeni Camii		Mardin
+3747575	4048136	tezne camii		mardin
+3747583	4048706	Kubbeli Cami		Mardin
+3747680	4047775	Merkez Yeşil Camii		Zümrüt Sokak، Mardin
+3747704	4048903	Eski Camii		Mardin
+3747816	4048386	Kayalar Camii		Mardin
+3747829	4048704	Merkez Yeni Camii		Kayalar Caddesi، Mardin
+3747906	4049202	Karşıyaka Camii		Ömer Halis Demir Caddesi، Mardin
+3748420	4052528	Görgüze Mahallesi Camii		Mardin
+3748649	4016700	Göktaş Mahallesi Camii		Mardin
+3749004	4006095	Meşeli Mahallesi Camii		
+3749028	4068115	Elmabahçe Mahallesi Camii		Mardin
+3749297	4068346	Elmabahçe Mahallesi Mezarlık Camii		Mardin
+3749362	4096700	Üçkavak Mahallesi Yeni Camii		Mardin
+3749498	4096924	Üçkavak Eski Camii		Mardin
+3749827	4064663	Kışlak Mahallesi Camii		Mardin
+3750734	4051734	Ömürlü Mahallesi Camii		Mardin
+3750856	4028845	Balpınar Mahallesi Camii		Mardin
+3750867	4098926	Yenilmez Mahallesi Yeni Camii		Mardin
+3750997	4099157	Yenilmez Mahallesi Camii		Mardin
+3751745	4092755	Ziyaret Camii		Mardin
+3751756	4044449	Şenyuva Mahallesi Camii		Mardin
+3751788	4037524			
+3752717	4068591	Bağlıca Mahallesi Camii		Mardin
+3753197	4088629	Safa Camii		Lise Caddesi، Mardin
+3753571	4039890	Yetkinler Mahallesi Camii		Mardin
+3753693	4088848	Yeni Camii		Mardin
+3753869	4088746	Savur Ulu Camii		Mardin
+3753922	4088425	Nur Camii		Mardin
+3754194	4055118	Aksu Mahallesi Camii		Mardin
+3754496	4084614	Beşevler Camii		Mardin
+3754908	4095836	Nur Camii		Mardin
+3755030	4088946	Çeşmebaşı Cami		Mardin
+3755082	4086352	Toki Camii		344. Sokak، Mardin
+3755516	4030535	Sürendal Mahallesi Camii		Diyarbakır
+3756261	4088731	Karşıyaka Yeşil Camii		
+3756288	4019858	Yukarı Ortaviran Mahallesi Camii		Diyarbakır
+3756342	4005888			
+3756427	4082344	Serenli Mahallesi Camii		Mardin
+3756568	4088892	Başkavak Mahallesi Yeni Camii		Mardin
+3756670	4089155	Hıdır Camii		Mardin
+3756859	4051854	Yukarıkonak Mahallesi Camii		Mardin
+3758107	4073635	Sürgücü Mahallesi Eski Camii		Mardin
+3758117	4073446	Hacı Musa Akar Camii		Mardin
+3758233	4050037	Yeşilköy Mahallesi Camii		Mardin
+3759370	4001107			
+3761961	4094171	Üçerli Mahallesi Camii		Mardin
+3762256	4049549			
+3762584	4016084			
+3763191	4058987			
+3764352	4078564	Yazır Mahallesi Camii		Mardin
+3764377	4090883	Hisarkaya Mahallesi Camii		Mardin
+3764892	4069329	Şenocak Mahallesi 2. Camii		Mardin
+3765016	4081682	Soylu Mahallesi Camii		Mardin
+3765080	4062056			
+3765144	4069498	Şenocak Mahallesi Camii		Mardin
+3765215	4054464			
+3765380	4054578			
+3765496	4075607	Taşlık Mahallesi Camii		
+3765551	4065752	İşgören Mahallesi		Mardin
+3765936	4096380	Erkuran Mahallesi Camii		Mardin
+3767424	4072846	Kırkdirek Mahallesi Camii		Mardin
+3767563	4005766			
+3769449	4001853			
+3769880	4091225			
+3770396	4078934			
+3770877	4058143			
+3771062	4088438			
+3771191	4053249			
+3771442	4095913			
+3771784	4061754			
+3772121	4041460			
+3772171	4041981			
+3772177	4057031			
+3772316	4074844			
+3772366	4041360			
+3772495	4041582			
+3772621	4037839			
+3772723	4041657			
+3772769	4040722			
+3773105	4099970			
+3773255	4009967			
+3773680	4008927			
+3774180	4000592			
+3774357	4028779			
+3775240	4094637			
+3775365	4065171			
+3775997	4081821			
+3776475	4086204			
+3777048	4059955			
+3777194	4060053			
+3778274	4036430			
+3778514	4087879			
+3778909	4078073			
+3779049	4047760			
+3779101	4077623			
+3779227	4076627			
+3779246	4083927			
+3779256	4043021			
+3779267	4077309			
+3779496	4015747			
+3779742	4077451			
+3779963	4049055			
+3780546	4036514			
+3780604	4076772			
+3781009	4040904			
+3781044	4017460			Diyarbakır
+3781284	4034665			
+3781413	4006529			
+3781462	4027846			
+3782023	4019102			
+3782468	4010579			
+3782507	4040553			
+3782542	4000322			
+3782576	4054395			
+3782981	4055381			
+3782987	4066188			
+3782995	4060868			
+3783074	4067821			
+3783218	4073627			
+3783242	4098581			
+3783264	4064695			
+3783267	4066532			
+3783343	4027396			
+3783617	4016027			
+3783751	4017567			
+3783796	4027016			
+3783885	4060713			Diyarbakır
+3784026	4023417			
+3784154	4089432			
+3784205	4089794			
+3784249	4060763			
+3784336	4022886			
+3784341	4066417	Akpınar Camii		Diyarbakır
+3784453	4067353	Medine Camii		Diyarbakır
+3784455	4023561			
+3784553	4066139	İhsaniye Camii		Diyarbakır
+3784557	4066960	Vahdet Camiİ		Diyarbakır
+3784570	4070391	Hacı Süleyman Camii		Diyarbakır
+3784574	4068142			
+3784582	4068990	Sanayi Camii		Diyarbakır
+3784598	4065669	Direkhane Camii		Diyarbakır
+3784608	4066472	Şeyhmus Arslan Camii		Diyarbakır
+3784609	4024719			
+3784739	4014421			
+3784838	4068748	Nebi Camii		Diyarbakır
+3784933	4067534	Bilal-İ Habeşi Camii		Diyarbakır
+3784979	4068332			
+3784983	4067001	Fatih Camii		Diyarbakır
+3784984	4066521	Yeni Camiİ		Diyarbakır
+3785034	4066280			
+3785090	4067980	Hz. Ebubekir Camii		
+3785091	4069223			
+3785096	4065691			
+3785213	4067584	Hz. Yusuf Camii		Diyarbakır
+3785265	4052704			
+3785278	4067124	Esentepe Camii		Diyarbakır
+3785348	4066616	Şentepe Camii		Diyarbakır
+3785350	4068741			
+3785424	4067324			
+3785459	4065995	Hz. Ömer Camii		Diyarbakır
+3785561	4065397	Nur Camii		Diyarbakır
+3785742	4066266	Muhammediye Camii		Diyarbakır
+3785746	4066487	Hz. Hasan Camii		Diyarbakır
+3785773	4065613			
+3785776	4022155			
+3785886	4066864			
+3785925	4066238	Toki Camiİ		Diyarbakır
+3786002	4035573			
+3786078	4099508			
+3786386	4064090			
+3786527	4024627			
+3786560	4025268			
+3786606	4023922			
+3786648	4024229			
+3786773	4000422			
+3786834	4009188			
+3786834	4024406			
+3786926	4024735			
+3786994	4042062			
+3787013	4023969			
+3787277	4086692			
+3787348	4029972			
+3787507	4017602			
+3788528	4073925			
+3788544	4088308			
+3788588	4059381			
+3788597	4085955			
+3788701	4021239			
+3788744	4023055	Dicle Vadisi Camii		Diyarbakır
+3788903	4094684			
+3789250	4035611			
+3789383	4091754			
+3789538	4022084			
+3789752	4014108			
+3789785	4029613			
+3790117	4000610			
+3790231	4022661	Babüsselam Camii		Diyarbakır
+3790413	4091341			
+3790446	4022050	Şehitlik Cami		Yenişehir/Diyarbakır
+3790573	4020704	Kartal Camii		Diyarbakır
+3790576	4023067	Ali Paşa Camii		Diyarbakır
+3790606	4021822	EBK Cami		Diyarbakır
+3790651	4023528	Ömer Şeddat Camii		Diyarbakır
+3790667	4062793			
+3790669	4058548			
+3790709	4023720	Hüsrev Paşa Camii		Çukurlu Sokak، Diyarbakır
+3790736	4016407			
+3790784	4021036	Alipınar Cami		
+3790802	4074102			
+3790808	4023411	Ayn Minare Cami		
+3790844	4022953	Hançeri Güzar Camii		Diyarbakır
+3790846	4023622	Salos Camii		Diyarbakır
+3790891	4021168	Sıddık-ı Ekber Camii		Diyarbakır
+3790935	4009510			
+3790940	4024346	Arap Şeyh Camii		Yıkıkkaya Sokak، Diyarbakır
+3790944	4023424	Behrampaşa Camii		Diyarbakır
+3790951	4023108	Lala Kasım Bey Camii		Diyarbakır
+3790960	4016699			
+3791012	4021945	Hz. Hasan Camii		Diyarbakır
+3791014	4014998	Hz. Ebubekir-i Sıddık Camii		1158/2. Sokak، Diyarbakır
+3791036	4022485	Eski Hal Yeni Camii		Diyarbakır
+3791064	4023568	Ragıbiye Camii		Diyarbakır
+3791064	4023765	Şeyh Mutahhar Camii		Diyarbakır
+3791082	4023032	Melek Ahmed Paşa Camii		Diyarbakır
+3791122	4023486	Sinoğlu Camii		Diyarbakır
+3791124	4013745			1207/2. Sokak، Diyarbakır
+3791143	4012142	Nur Medine Camii		Diyarbakır
+3791152	4022947	Şeyh Yusuf Camii		Diyarbakır
+3791152	4023239	Parlı Safa Camii		Diyarbakır
+3791158	4081818			
+3791161	4024143	Kurşunlu Camii		Diyarbakır
+3791175	4013007	Demetevler Camii		Ahmet Kaya Caddesi، Diyarbakır
+3791240	4023859	Kadı Camii		
+3791249	4023579	Diyarbakır Ulu Camii		Pirinçler sokak، Diyarbakır
+3791260	4021379	İstasyon Camii		Diyarbakır
+3791262	4023973	İbrahim Bey Camii		Diyarbakır
+3791291	4021737	Sümer Camii		Diyarbakır
+3791311	4017896	Zümrüt Kent Camii		Mehmet Uzun Caddesi، Diyarbakır
+3791313	4048913			
+3791342	4023117	Hanzade Camii		Diyarbakır
+3791344	4024170	Nasuh Paşa Cami		Diyarbakır
+3791349	4023326	İskender Paşa Camii		Diyarbakır
+3791362	4020680			
+3791373	4027365	İlahiyat Fakültesi Camii		Diyarbakır
+3791386	4022533	Köprücü Camii		
+3791399	4015420	Odabaşı Bal Camii		1156. Sokak، Diyarbakır
+3791432	4010851	500 Evler Merkez Cami		Kayapınar/Diyarbakır
+3791435	4023780	Hacı Büzrük Camii		Diyarbakır
+3791478	4020903	Hz. Yusuf Camii		Diyarbakır
+3791495	4024192	Hazreti Süleyman Camii		Hz. Süleyman Caddesi، Diyarbakır
+3791508	4008012			
+3791513	4023649	Nebî Camii		Diyarbakır
+3791522	4019757	Veysel Karani Cami		Diyarbakır
+3791563	4017515	Enç Camii		1154. Sokak، Diyarbakır
+3791600	4013004	Halidiye Camii		Urfa Bulvarı، Diyarbakır
+3791633	4011910			
+3791642	4022132	Berat Camii		Diyarbakır
+3791660	4020224	Seydababa Camii		Hava Limanı Cd.، Diyarbakır
+3791675	4019494			
+3791695	4021871	Abdulcelil Camii		Diyarbakır
+3791740	4016775	Hz. Ömer Camii		
+3791754	4020731	Abide Cami		Girne Caddesi، Diyarbakır
+3791804	4022907	Yeşil Camii (Yıkılmış)		
+3791814	4020483	H. Hüseyin Akyol Cami		Girne Caddesi، Diyarbakır
+3791852	4021034	Hacı Ömer Cami		Diyarbakır
+3791856	4026590	Mustafa Uzan Camii		
+3791865	4021350	Bedir Cami		Diyarbakır
+3791874	4070787			
+3791955	4020137			Diyarbakır
+3791968	4022801	Selahaddin Eyyubi Camii		Diyarbakır
+3791999	4018731	Nur Camii		Diyarbakır
+3792025	4023741	Hastane Cami		Yenişehir/Diyarbakır
+3792031	4012867	Tepeşehir Camii		553. Sokak، Diyarbakır
+3792039	4015966	Selman Farisi Camii		1198. Sokak، Diyarbakır
+3792060	4022070	Ofis Cami		Dicle Sokak، Diyarbakır
+3792066	4013724	Feqiye Teyran Camii		Diyarbakır
+3792115	4017523	Şeyh Said Efendi Cami		Orhan Doğan Caddesi، Bağlar/Diyarbakır
+3792133	4020065			
+3792225	4010454	Hz. İsa Camii		
+3792293	4021251	Küba Cami Şerif		Bağlar/Diyarbakır
+3792305	4021752	Muradiye Camii		Diyarbakır
+3792307	4022206			
+3792363	4020935	Abdürrezzak Camii		Diyarbakır
+3792380	4019638			
+3792395	4016998	Yeni Sebze Hali Camii		Çevlik Caddesi، Diyarbakır
+3792434	4096274			
+3792464	4011342			
+3792581	4026803	Üniversite Fetih Camii		Diyarbakır
+3792645	4023715	Çift Kastal Camii		Diyarbakır
+3792677	4021006	Doğu Yapı Koop. Camii		402. Sokak، Diyarbakır
+3792680	4015553	Çelebi Eser Camii		Nazım Hikmet Caddesi، Diyarbakır
+3792694	4032409			
+3792703	4020041	Kaynartepe Camii		459. Sokak، Diyarbakır
+3792714	4020294	Emniyet Cami		Diyarbakır
+3792760	4019366			
+3792828	4020689	Bayramoğlu Cami		Bağlar/Diyarbakır
+3792838	4014451	Hz. Osman Camii		Diyarbakır
+3792871	4018352	Toptancılar Sitesi Cami		1102. Sokak، Diyarbakır
+3792894	4079035			
+3792897	4032008			
+3792969	4016618	Selahaddini Eyyubi Cami		Diyarbakır
+3792984	4023625	Ferit Köşk Mahallesi Camii		Diyarbakır
+3792994	4020200	Halid Bin Velid Cami		
+3793013	4019850	Direkhane Camii		Diyarbakır
+3793157	4012661	Hacı Mehmet Demir Camii		Diyarbakır
+3793160	4020556	Bayındırlık İl Müdürlüğü M.T.A. Camii		Diyarbakır
+3793201	4015825	Hz. Hamza Cami		Diyarbakır
+3793240	4017311	İsmail Hakkı Demirok Camii		
+3793295	4010459	Yunus Emre Camii		Diyarbakır
+3793413	4019102			
+3793480	4047440			
+3793554	4020183	Huzur Cami		Diyarbakır
+3793576	4013276	Şeyh Ahmed Camii		Diyarbakır
+3793596	4017512	Medine Cami		Diyarbakır
+3793626	4021106	Seyrantepe Şeyh Abdurrezzak Ensarioğlu Camii		Diyarbakır
+3793628	4066710			
+3793711	4017844	Kayapınar Camii		Diyarbakır
+3793838	4014360	Hacı Ali Elbey Camii		Diyarbakır
+3793852	4015350	Yunus Emre Camii		Diyarbakır
+3793882	4019580	Mekke Cami		Diyarbakır
+3793981	4018695	Ahmede Xane Cami		Diyarbakır
+3793999	4015928	İmamı Şafii Camii		320. Sokak، Diyarbakır
+3794003	4027210			
+3794013	4016918	Hz. Mehdi Cami		Diyarbakır
+3794054	4013370	Hoca Ahmed Yesevi Camii		589/1. Sokak، Diyarbakır
+3794063	4021275			
+3794077	4063119			
+3794202	4019671	Abdürrezzak Cami		Diyarbakır
+3794205	4020133			
+3794216	4019067			
+3794253	4018067	Mehmet Ümit Balcı Cami		Kayapınar/Diyarbakır
+3794320	4089150			
+3794401	4025866			
+3794485	4055595			
+3794492	4033744			
+3794516	4030029			
+3794618	4021119			
+3794780	4018085	Diclekent Cami		153. Sokak، Kayapınar/Diyarbakır
+3794782	4017184	Bediüzzaman Camii		
+3794792	4019340			
+3794851	4022818			
+3794864	4019692			
+3795066	4020792			
+3795138	4015808	Hz. İbrahhim Camii		615/2. Sokak، Diyarbakır
+3795219	4017521	Cebeli Nur Cami		Diyarbakır
+3795231	4031852			
+3795331	4045454			
+3795412	4013104			
+3795597	4017791	Gavsi Geylani Cami		Diyarbakır
+3795639	4022179			
+3795642	4016713	Hz. Ali Camii		628. Sokak، Diyarbakır
+3795966	4074288			
+3795985	4018262	Sümer Hz. Yunus Cami		Diyarbakır
+3796088	4018011			
+3796244	4042662			
+3796251	4008273			
+3796256	4090477			
+3796313	4021792	Eshabül Kehyf Cami		Yenişehir/Diyarbakır
+3796388	4015796	Hz. Abbas Camii		Diyarbakır
+3796456	4017297	İmam Hüseyin Camii		Diyarbakır
+3796468	4014680	Sosyal Konutlar Camii		Diyarbakır
+3796835	4017816			
+3796866	4088763			
+3797121	4015006			
+3797273	4053870			
+3797300	4017665			
+3797303	4014215			
+3797474	4014703			
+3797515	4018815			
+3797632	4035719			
+3797735	4016747			
+3797975	4013255	Memur-sen Mehmet Akif İnan Camii		Diyarbakır
+3798095	4014777			
+3798550	4052295			
+3798577	4013735			Diyarbakır
+3798677	4015509			
+3798707	4014446			
+3799012	4037716			
+3799142	4098968			
+3799202	4015928	Toki Üçkuyular Cami		Diyarbakır
+3799389	4039024			
+3799540	4022226			
+3799665	4013776	Ebu Hureyre Camii		

@@ -1,0 +1,969 @@
+-699674	10854764			
+-699514	10829123			
+-699452	10829923			
+-699393	10845906	Mesjid Al-Istiqomah		
+-699275	10830788			
+-699248	10830165			
+-699246	10829250			
+-699174	10829149			
+-699152	10830178			
+-699082	10834390			
+-699076	10849709			
+-699069	10834506			
+-699051	10834329			
+-699020	10851400			
+-698956	10830073			
+-698942	10830898			
+-698926	10830607			
+-698912	10833986			
+-698813	10828768			
+-698791	10833435			
+-698784	10827440			
+-698676	10832710			
+-698675	10830431			
+-698646	10831115			
+-698634	10833370			
+-698621	10827232			
+-698615	10885355			
+-698596	10822847	Mesjid AR Rahmah		
+-698593	10830813	Musholla Al-Hikmah		Majalengka
+-698578	10827392			
+-698575	10833241			
+-698560	10831002	Musholla Al-Barokah		Majalengka
+-698550	10831841			
+-698524	10828381			
+-698441	10830855	Musholla Al-Furqon		Majalengka
+-698433	10828275			
+-698408	10827416			
+-698374	10832463			
+-698373	10848561			
+-698361	10834048			
+-698346	10827148			
+-698334	10830979	Mesjid Al Islah		
+-698274	10827740			
+-698274	10830774			
+-698266	10831284	Mesjid Al Hidayah		
+-698192	10847644	Mesjid Syiarul Islam		
+-698180	10828509			
+-698161	10831198			
+-698118	10827051			
+-698082	10887995			
+-698080	10832842			
+-698054	10830625			
+-698034	10827582			
+-697998	10827026			
+-697922	10830601			
+-697897	10832449			
+-697812	10832682			
+-697802	10831008			
+-697662	10831177			
+-697654	10828610			
+-697615	10853874	Mushola Al Hikmah		Jalan Sindang Agung، Kuningan
+-697603	10827271			
+-697600	10831644			
+-697565	10828683			
+-697459	10827280			
+-697382	10854147	Mushola Al Istiqomah		Jalan Mekarmukti، Kuningan
+-697348	10826691			
+-697345	10826797			
+-697333	10853943	Mushola Nurul Huda		Jalan Mekarmukti، Kuningan
+-697327	10831351			
+-697306	10854011	Masjid Baitul Muttaqin		Jl. Mekarmukti، Kuningan
+-697288	10854204	Mushola Al Hidayah		Jalan Mekarmukti، Kuningan
+-697287	10853817	Mushola Al Munawar		Jalan Mekarmukti، Kuningan
+-697257	10832317			
+-697191	10853792	Mushola Al Amanah		Jalan Mekarmukti، Kuningan
+-697186	10854092	Mushola At Taqwa		Jalan Mekarmukti، Kuningan
+-697126	10827091			
+-697071	10832133			
+-697032	10827284			
+-696992	10828140			
+-696977	10850328			
+-696868	10831471			
+-696845	10845935			
+-696832	10833403			
+-696832	10850529	Masjid Al-Furqon		Kuningan
+-696734	10826566			
+-696579	10827208			
+-696546	10832509			
+-696530	10834423			
+-696474	10824189	Masjid Besar An-Najah Bantarujeg		
+-696441	10852621			
+-696407	10846706			
+-696388	10834283			
+-696388	10846587			
+-696383	10834370			
+-696371	10826309			
+-696340	10827975			
+-696320	10834423			
+-696279	10823866			
+-696269	10826011			
+-696258	10823641			
+-696251	10834436			
+-696241	10846584			
+-696069	10847671	Kuningan Islamic Center		
+-696034	10825392			
+-696009	10834298			
+-695976	10825275			
+-695754	10834804			
+-695653	10847622			
+-695523	10886361			
+-695469	10824641			
+-695456	10888126			
+-695342	10886939			
+-695303	10887927			
+-695193	10854695			
+-695183	10824016			
+-695176	10847894			
+-695167	10815126			
+-695069	10824025			
+-695066	10889154			
+-695033	10887274			
+-695023	10887933			
+-695009	10823739			
+-695005	10813317			
+-695003	10823889			
+-694994	10834491			
+-694815	10834456			
+-694809	10818137			
+-694730	10888800			
+-694726	10887143			
+-694685	10887850			
+-694684	10850702			
+-694555	10833974			
+-694511	10886111			
+-694381	10830446	Masjid Jami Al - Ikhlas		
+-694340	10886289			
+-694246	10890784			
+-694245	10853634			
+-693879	10888979			
+-693528	10889127			
+-693143	10834885			
+-693048	10834843			
+-692970	10834192			
+-692761	10875343	MASJID AL HUDA		
+-692599	10832597			
+-692546	10852040			
+-692468	10868168	Musholla Al-Hidayah		Kabupaten Cirebon
+-692446	10868153	Musholla Jauzaqul Mutaalimin		Kabupaten Cirebon
+-692393	10875282	MASJID AL HIKMAH		
+-692346	10868045	MASJID BAITUSSA'ADAH		
+-692319	10868112	Mushollah Al-Hikmah		Kabupaten Cirebon
+-692317	10867930	Mushola Kyai Ashuri		Kabupaten Cirebon
+-692274	10868243	Mushollah Ustd.Ono		Kabupaten Cirebon
+-692262	10867959	Mushola Ustad Armudi		Kabupaten Cirebon
+-692257	10867801	Mushola Manarul Huda (Lokasi Evakuasi)		Kabupaten Cirebon
+-692242	10868177	Mushola Nurul Falah		Kabupaten Cirebon
+-692206	10867983	Mushola Ustad Nuri		Kabupaten Cirebon
+-692176	10868102	Mushola Nurul Iman		Kabupaten Cirebon
+-692140	10867874	Mushola K Nawi		Kabupaten Cirebon
+-692084	10868596	Musholla Nurul Barakah		Kabupaten Cirebon
+-692071	10867937	Mushola Ustad Rokim		Kabupaten Cirebon
+-692045	10867802	Mushola Ustad Jamak Sari		Kabupaten Cirebon
+-692027	10868629	Musholla Nurul Hidayah		Kabupaten Cirebon
+-692024	10868573	Musholla nurul Hassanah		Kabupaten Cirebon
+-692022	10835894			
+-691986	10867793	Mushola Ustad Anwar		Kabupaten Cirebon
+-691936	10868349	Masjid Nurul Falah		
+-691887	10867937	Mushola Al Khairiyah (Lokasi Evakuasi)		Kabupaten Cirebon
+-691841	10867966	Mushola K Ahmad Shodiqin		Kabupaten Cirebon
+-691833	10868109	Mushalla Al-Karim		Kabupaten Cirebon
+-691832	10868469	Musholla Al-Muttaqin		Kabupaten Cirebon
+-691819	10868089	Mushalla Raudlatus Sidqi		Kabupaten Cirebon
+-691780	10868100	Musollah Al-Ikhlas		
+-691767	10831743			
+-691750	10867957	Mushola Mamba'ul Ulum		Kabupaten Cirebon
+-691746	10868226	Musholla Nurul Mujahidin		Kabupaten Cirebon
+-691735	10868251	Musholla Nurul Mubin		Kabupaten Cirebon
+-691694	10868343	Musholla Al-Khatib		Kabupaten Cirebon
+-691662	10868294	Musholla Riyadhul Aqiyah		Kabupaten Cirebon
+-691644	10867971	MASJID AL MUBAROK (LOKASI EVAKUASI)		
+-691602	10868322	Musholla Baitur Rahmah		Kabupaten Cirebon
+-691549	10868254	Musholla Darul Falah		Kabupaten Cirebon
+-691531	10868070	Mushola K Turmudi		Kabupaten Cirebon
+-691519	10848064	Masjid Al Istiqomah		
+-691514	10869905	Al Miftah		
+-691448	10831793			
+-691400	10883173	Masjid Mundu		
+-691394	10870092	Mushola Baitul Taqwa		Kabupaten Cirebon
+-691392	10867924	Mushola Birul Walidain (Lokasi Evakuasi)		Kabupaten Cirebon
+-691332	10869950	Mushola At Taqwa		Kabupaten Cirebon
+-691314	10869765	Masjid Jami Nurul Iman		
+-691310	10831321			
+-691308	10869811	Mushola Hidayatul Mutadin		Kabupaten Cirebon
+-691293	10835844			
+-691252	10875257	Mushola Baitul Rohim		Kabupaten Cirebon
+-691244	10870060	Mushola Udayatus Sibian		Kabupaten Cirebon
+-691228	10875552	Mushola Baitul Rohman		Kabupaten Cirebon
+-691195	10869962	Masjid Darussalam		
+-691194	10870109	Mushola Al Mujahidin		Kabupaten Cirebon
+-691193	10869902	Baitul Ghofar		
+-691176	10869835	Nurul Johar		
+-691144	10835813			
+-691117	10869993	Musholla		Kabupaten Cirebon
+-691110	10835531			
+-691068	10869918	Musholla		Kabupaten Cirebon
+-691066	10873415			
+-691060	10869726	Musholla		Kabupaten Cirebon
+-691054	10867709	Mushola Kustad Afifi		Kabupaten Cirebon
+-691054	10870042	Musholla		Kabupaten Cirebon
+-691037	10873264			
+-691024	10867602	Mushola Ustad Sholeh		Kabupaten Cirebon
+-690965	10869797	Masjid Baitul Ghofur		
+-690963	10869985	Musholla		Kabupaten Cirebon
+-690886	10831411			
+-690883	10869867	Musholla		Kabupaten Cirebon
+-690874	10848232			
+-690866	10870013	Musholla		Kabupaten Cirebon
+-690837	10831842			
+-690832	10875097	MASJID AL HIDAYAH		
+-690726	10836013			
+-690711	10831312			
+-690609	10850252			
+-690600	10831732			
+-690580	10891550	Masjid Rest Area		
+-690534	10898479			
+-690431	10850220			
+-690361	10831574			
+-690328	10834013			
+-690303	10834853			
+-690274	10898496	Masjid Al Muhajirin		
+-690245	10833064			
+-690230	10833692	Masjid Al-Huda		
+-690191	10832534			
+-690127	10835370			
+-690093	10847295			
+-690088	10835687			
+-689632	10835633			
+-689593	10850805			
+-688923	10852074			
+-688893	10888737			
+-688110	10870336	Masjid Rest Area		
+-688109	10863399	Musola Nurul Huda		Dusun 5 Blok Karanganyar، Kabupaten Cirebon
+-688090	10868816	Musholla Nurul Mubin		Kabupaten Cirebon
+-687987	10899175			
+-687968	10888582			
+-687862	10868699	Masjid Al Bayyinah		
+-687781	10899239			
+-687666	10870742	Musholla Al Hikmah		Kabupaten Cirebon
+-687608	10863378	Musola Nurul Hidayah		Dusun 5 Blok Kebonawi، Kabupaten Cirebon
+-687600	10868699	Musholla Baitul Mu'min		Kabupaten Cirebon
+-687599	10870754	Musholla Baitul Mu'minin		Kabupaten Cirebon
+-687468	10857985	Masjid		Kab.Cirebon
+-687437	10846760			
+-687405	10869962	Musholla Al Ikhlas		Kabupaten Cirebon
+-687262	10870743	Masjid Jami Darussalam		
+-687121	10863950	Musola Fathurrohman		Dusun، Kabupaten Cirebon
+-687118	10864229	Musola Al-Fitroh		Dusun، Kabupaten Cirebon
+-687031	10864001	Mushola Mamba'us Sholah		Kabupaten Cirebon
+-687027	10864134	Mushola Baitul Rohmah		Kabupaten Cirebon
+-686946	10864183	Mushola Al-Mutholib		Kabupaten Cirebon
+-686875	10864282	Masjid Jami Al-Furqon		
+-686873	10879280			
+-686845	10862456	Masjid Kaligawe		
+-686827	10864360	Musola Ar-Rohim		Dusun، Kabupaten Cirebon
+-686817	10847330	Masjid Al-Mukaromah		
+-686813	10864192	Musola Nurul Saiman		Dusun، Kabupaten Cirebon
+-686774	10864363	Musola Darul Ulum		Dusun، Kabupaten Cirebon
+-686719	10849030			
+-686602	10858488	Masjid		Sedongkidul
+-686540	10861996	Masjid Jami'		Kab.Cirebon
+-686481	10858587	Masjid		
+-686415	10858592	Tajug Balong		Sedong، Kab.Cirebon
+-686302	10858474	Masjid Sedong		Sedong
+-686223	10853104	Masjid		
+-686215	10851900	Masjid Al Ikhlas		
+-686056	10857705	Masjid		Sedong، Kab.Cirebon
+-686046	10861669	Masjid Susukantonggoh		Susukantonggoh، Kab.Cirebon
+-686045	10800555			
+-686011	10848517			
+-685994	10863366	Masjid		Curug، Kab.Cirebon
+-685894	10862749	Masjid Balai Desa Wilulang		Cirebon
+-685636	10864492	Masjid		Kab.Cirebon
+-685613	10879885			
+-685515	10864024	Masjid Curug		Kab.Cirebon
+-685396	10859355			Cirebon
+-685320	10856280	Masjid Jami'		Putat
+-685271	10812000	Masjid Al-Munawwar Rohman		
+-685255	10864406	Masjid Pasar Karang Sembung		Cirebon
+-685231	10859025	Musholla		Kabupaten Cirebon
+-685209	10875822	Mushola Baitunajah		Kabupaten Cirebon
+-685169	10875904	Mushola Raudatusa'adah		Kabupaten Cirebon
+-685141	10860117	Masjid		Pesawahan، Kab.Cirebon
+-685041	10859520			Kabupaten Cirebon
+-684974	10875061	Mushola Baiturrohman		Kabupaten Cirebon
+-684939	10862518	Masjid		
+-684924	10875661	Mushola Nurul Huda		Kabupaten Cirebon
+-684917	10875816	Mushola Baitusolihin		Kabupaten Cirebon
+-684916	10875472	Masjid Al Mukaromah		
+-684835	10875833	Mushola Nurul Hidayah		Kabupaten Cirebon
+-684830	10874770	Masjid Baiturrohim		
+-684791	10862007	Masjid Pondok Pesantren		
+-684777	10875053	Mushola At Taqwa		Kabupaten Cirebon
+-684743	10825556	Masjid Nurul Ilmi		Jalan Kebon Kawung، majalengka
+-684739	10854547	Mesjid Hidayatul Mutaqin		"Jalan Ahmad Yani 3B, Kamarang"
+-684729	10875347	Mushola Al Hidayah		Kabupaten Cirebon
+-684724	10861165	Musholla		Pesawahan، Kabupaten Cirebon
+-684717	10875821	Mushola Al Barokah		Kabupaten Cirebon
+-684714	10860944	Masjid Perumahan		Cirebon
+-684679	10861407	Masjid		Kab.Cirebon
+-684679	10875376	Mushola Al Islah		Kabupaten Cirebon
+-684596	10862051	Masjid		Asem
+-684578	10875063	Masjid Tersana		
+-684566	10876261	Musholla		Kabupaten Cirebon
+-684515	10875193	Musholla		Kabupaten Cirebon
+-684512	10875353	Musholla		Kabupaten Cirebon
+-684468	10823273	Mushola Al Furqon		Majalengka
+-684443	10862108			
+-684427	10875525	Musholla		Kabupaten Cirebon
+-684370	10864010	Masjid Perumahan Karang Sembung		Cirebon
+-684369	10862456			
+-684320	10875156			
+-684283	10864143	Masjid Muhammad Abdurrohman Az Zamaan		
+-684277	10880234			
+-684274	10861828			
+-684245	10875463	Musholla		Kabupaten Cirebon
+-684232	10875183	Musholla		Kabupaten Cirebon
+-684208	10864302	Masjid Jami' Nurul Falah		
+-684174	10875660	Mushola Al Hidayah		Kabupaten Cirebon
+-683818	10864020	Mushola Baabussalam		Kabupaten Cirebon
+-683724	10862899	MASJID MUARA BENGKENG		
+-683716	10862100	Mushola AL Hidayah 1		Kabupaten Cirebon
+-683716	10863940	MASJID JAMI DARUSALAM		
+-683712	10863929	Masjid Jami Darussalam		
+-683697	10861974	Mushola Baitul Ilmi		Kabupaten Cirebon
+-683685	10880408			
+-683643	10822875	Masjid As-Salam		
+-683635	10861684	Mushola Nurul Falah		Kabupaten Cirebon
+-683620	10863648	Mushola Nurul Falah		Kabupaten Cirebon
+-683595	10861595	Mushola AL Hidayah 2		Kabupaten Cirebon
+-683594	10862113	Mushola Al Muttaqiin		Kabupaten Cirebon
+-683582	10862880	MASJID AL FALAH		
+-683567	10822136	Mushola Al Falah		Majalengka
+-683549	10822675	Mesjid Agung Al Imam		
+-683546	10822676	Masjid Agung Al Imam Kabupaten Majalengka		
+-683542	10821740	Msjid Al- Manar Majalengka Kulon		
+-683541	10861986	Masjid Al Iman		
+-683540	10861428	Mushola AL Maun		Kabupaten Cirebon
+-683466	10862197	Mushola Baitul Muttaqiin		Kabupaten Cirebon
+-683459	10862954	Musholah Dusun 1		Kabupaten Cirebon
+-683449	10821557	Masjid Assakinah		
+-683435	10821985	masjid jamie kelurahan Munjul		
+-683425	10845550			
+-683415	10861436	Mushola AL Fathonah		Kabupaten Cirebon
+-683382	10858366			
+-683380	10861499	Mushola Miftahul Huda		Kabupaten Cirebon
+-683364	10862729	Mushola Al Hikmah		Kabupaten Cirebon
+-683346	10861352	Mushola Baitul Jamil		Kabupaten Cirebon
+-683334	10861459	Mushola Al Hidayah 3		Kabupaten Cirebon
+-683333	10862554	Mushola Istiqomah		Kabupaten Cirebon
+-683313	10862677	Mushola Al Ikhlas		Kabupaten Cirebon
+-683295	10863519	MASJID AL FURQON		
+-683291	10862877	Mushola Al Fattah		Kabupaten Cirebon
+-683277	10862771	Masjid Darul Mahsinah		
+-683255	10862656	Mushola Al Falah		Kabupaten Cirebon
+-683241	10862676	Mushola Al Mutmainah		Kabupaten Cirebon
+-683199	10862832	Mushola Al Nuri		Kabupaten Cirebon
+-683193	10862735	Mushola Darul Mukhlisin		Kabupaten Cirebon
+-683181	10861888	Masjid Jami' As Syuhada		Cirebon
+-683139	10863240	Masjid Al Barkah		
+-683132	10863048	Mushola Al hadad		Kabupaten Cirebon
+-683109	10847265			
+-683106	10863857	Masjid Griya Martapada		
+-683102	10820705	Masjid Abdul Latif		
+-683099	10862629	Mushola AL Makmur		Kabupaten Cirebon
+-683077	10869694	MASJID BAITU SUADAH		
+-683068	10863054	Mushola Al Furqon		Kabupaten Cirebon
+-683018	10862917	Masjid Muta'alimin		
+-683016	10862745	Masjid An Nur		
+-682982	10869231	MASJID NURUL YAKIN		
+-682947	10862068	Masjid SMKN 1 Lemahabang		Cirebon
+-682928	10877162	Masjid Jami' Gofururahim		
+-682866	10862905	Musholah Baiturrohim		Kabupaten Cirebon
+-682861	10877021	Mushola Baitul Muslimin		Kabupaten Cirebon
+-682857	10862583	Mushola Nurul Hidayah		Kabupaten Cirebon
+-682811	10863107	Mushola Al Furqon		Kabupaten Cirebon
+-682765	10862947	Mushola Nurul Haq		Kabupaten Cirebon
+-682737	10862788	Mushola Al Hikmah		Kabupaten Cirebon
+-682730	10862562	Mushola Nurohman		Kabupaten Cirebon
+-682704	10862694	Mushola At Tasliman		Kabupaten Cirebon
+-682666	10872755	Mushola		Kabupaten Cirebon
+-682639	10862596	Mushola Baitul Mutaqin		Kabupaten Cirebon
+-682625	10861824	mushollah pak sadila		Kabupaten Cirebon
+-682595	10861763	Masjid Al Furqon		Perumahan Sindang Laut Indah، Cirebon
+-682590	10862893	Masjid Al Huda		
+-682580	10861894	Musholla As Shofa		Kabupaten Cirebon
+-682566	10874750	Masjid AL Amin		
+-682544	10861903	masjid muhammadiyah		
+-682532	10862538	Mushola Nurul Huda		Kabupaten Cirebon
+-682528	10862788	Mushola Al Hadad		Kabupaten Cirebon
+-682493	10874696			
+-682475	10857340	MASJID AL HIDAYAH		
+-682448	10874270	Masjdi Abu Bakar		
+-682443	10864857	MASJID AL HIDAYAH		
+-682440	10880647			
+-682429	10874808			
+-682318	10857227	Mushola Al Furqon		Kabupaten Cirebon
+-682287	10873480	PAUD Dahlia		
+-682277	10872400	Masjid Agung Baiturghofur		
+-682266	10873404	Masjid Al Ikhlas		
+-682265	10880474			
+-682234	10872662	Masjid Al-Amriyah		
+-682159	10872686	Masjid Abu Alamah		
+-682116	10872014			
+-682097	10873428	Mushola Baitul Muttaqin		Kabupaten Cirebon
+-682059	10872587	Mushola Baiturahman		Kabupaten Cirebon
+-682055	10873254			
+-682043	10872424			
+-682009	10855992			
+-681980	10880419			
+-681911	10857851	Masjid Al Istiqomah		
+-681904	10872549	Masjid An Najah		
+-681843	10872741	Masjid Al Istigfaro		
+-681796	10872483			
+-681772	10864789	Mushola Nurul Iman		Kabupaten Cirebon
+-681666	10870407			
+-681640	10858688	Masjid Jami Al Falah		
+-681628	10863170	Masjid Al Bakah		
+-681585	10869660	MASJID NURUL HUDA		
+-681475	10880397			
+-681464	10861566	Mushola Mamba'ul Ulum		Kabupaten Cirebon
+-681398	10863713	Masjid Baitul Mutaqien		
+-681335	10863239	Mushola Al Rohman		Kabupaten Cirebon
+-681301	10868082	Mushola Al Karomah		Kabupaten Cirebon
+-681255	10857398	MASJID DESA GUNUNG LEBAK		
+-681076	10863508	Mushola Al Magfiroh		Kabupaten Cirebon
+-681066	10868120	Mushola Nurul Huda		Kabupaten Cirebon
+-681061	10864857	Mushola Nurunni'mah		Kabupaten Cirebon
+-681056	10861404	Mushola Patwa		Kabupaten Cirebon
+-681008	10863578	Mushola Nurjati		Kabupaten Cirebon
+-680996	10863649	Mushola Tarbiyatulaulad		Kabupaten Cirebon
+-680849	10868163	Masjid Jami Nurul Anwar		
+-680806	10868514	Masjid Nurul Huda		
+-680679	10861462	Masjid Baitul Akbar		Kabupaten Cirebon
+-680640	10860873	MASJID AGUNG PONDOK PESANTREN		
+-680619	10860643	Masjid Al Hikmah		
+-680605	10859956	Masjid At Taufiq		
+-680583	10860416	Mushola Al Mujahidin		Kabupaten Cirebon
+-680574	10859332	Masjid An Nur		
+-680569	10860061	Mushola Al Inayah		Kabupaten Cirebon
+-680512	10861019	Mushola Nurul Fajar Sidiq		Kabupaten Cirebon
+-680426	10859233	Masjid Al Barokah		
+-680426	10861378	Mushola Sa'adah		Kabupaten Cirebon
+-680405	10860069	Mushola Al Muawanah		Kabupaten Cirebon
+-680393	10861185	Mushola At Taubah		Kabupaten Cirebon
+-680371	10863771	Mushola		Kabupaten Cirebon
+-680360	10860669	Mushola Babussalam		Kabupaten Cirebon
+-680305	10861412	Masjid Al Hidayah		
+-680258	10861331	Mushola Al Ishlah		Kabupaten Cirebon
+-680254	10863754	Masjid Darul Falihin		
+-680241	10861772	Mushola		Kabupaten Cirebon
+-680203	10861290	Mushola Al Amir		Kabupaten Cirebon
+-680171	10867509			
+-680102	10861516	Mushola Al Anshor		Kabupaten Cirebon
+-680086	10861377	Mushola Al Mustajabah		Kabupaten Cirebon
+-680040	10863734	Masjid Al-Hidayah		
+-680028	10861388	Mushola Al Muhajirin		Kabupaten Cirebon
+-679998	10863808	Mushola dan TK Al-Barokah		Kabupaten Cirebon
+-679664	10865333	Mushola Al Mukorobah		Kabupaten Cirebon
+-679652	10865404	Masjid Darutuqo		
+-679590	10865847	Mushola Al Hidayah		Kabupaten Cirebon
+-679573	10866554	Masjid Darussalam		
+-679559	10865980	Mushola Torikul Janah		Kabupaten Cirebon
+-679499	10866476	Mushola Nurul Hikmah		Kabupaten Cirebon
+-679482	10846163			
+-679318	10866037	Masjid Darul Niam		
+-679190	10806043			
+-679063	10804177			
+-678940	10861774	Masjid Al Karomah		
+-678906	10866131	Mushola Baitulmakmur		Kabupaten Cirebon
+-678898	10854641	Masjid Pondok Pesantren Benda Kerep		
+-678878	10864800	MASJID NURUL HUDA		
+-678842	10861394	Masjid Baiturahman		
+-678693	10847827	Masjid Al Hidayah		
+-678618	10861168	Masjid Nurul Huda		
+-678585	10847837	Mushala SDN 1		
+-678453	10847215			
+-678445	10800020			
+-678444	10862856	Masjid Ar Raudah		
+-678341	10847489	Masjid Al Hikmah		
+-678146	10845953	Masjid Al Salam		
+-678107	10861895	Masjid Baiturahim		
+-678104	10840330	MASJID BAITURROHMAN		
+-677848	10856747			
+-677794	10840387	MASJID ASSOBUR		
+-677744	10840163	MASJID AL HIKMAH		
+-677739	10840513	MASJID NURUL IKHSAN		
+-677622	10840738	MASJID NURUL HUDA		
+-677619	10840411	MASJID JAMI' AL ISHLAH		
+-677556	10856820			
+-677498	10856225			
+-677485	10853198			
+-677469	10852082			
+-677384	10832986			
+-677356	10856401			
+-677350	10856710			
+-677343	10851567			
+-677342	10851402			
+-677332	10832245			
+-677304	10840625	MASJID BAITUL ATIQ		
+-677269	10840786	Mushola Baitul Atiq		Kabupaten Cirebon
+-677208	10853349			
+-677170	10832286			
+-677170	10832475			
+-677130	10832187			
+-677107	10856650			
+-677091	10832389			
+-677042	10845843			
+-677033	10832460			
+-676987	10851075			
+-676919	10854045			
+-676885	10832894	Masjid At-Taqwa		
+-676764	10841509			
+-676751	10859195			
+-676695	10852607	Masjid Shiraathal Mustaqim		
+-676658	10832135	MUSHOLA AL-MUHAJIRIN		MAJALENGKA
+-676480	10852528	Masjid Raudhatul Jannah		
+-676468	10853548			
+-676436	10852882	Mushola		
+-676429	10854346			
+-676372	10859751			
+-676362	10847827	Masjid Agung Sumber		
+-676255	10832020	MUSHOLA MIFTAHUL HUDA		
+-676112	10854396			
+-676075	10852963			
+-676060	10851425			
+-675877	10847009			
+-675806	10849397	Masjid Aswitiyah		
+-675569	10853414			
+-675554	10831423	Masjid Jami Al-Ishlah		Jl. Raya Sindanghaji، Majalengka
+-675445	10847376			
+-675360	10851671	Masjid Desa Kecomberan		
+-675357	10853929			
+-675350	10847347			
+-675277	10847275	Musholah		Kabupaten Cirebon
+-675236	10852569	Masjid At-Taubah		
+-675149	10855947			
+-675030	10854245			
+-674982	10846945			
+-674951	10855870			
+-674898	10854061			
+-674864	10850615			
+-674860	10856145	Masjid Raya Nurul Amal		Jalan Ciremai Raya No.128
+-674844	10855081	Masjid dan Petilasan Sunan Kalijaga		
+-674813	10855439			
+-674774	10852954			
+-674759	10854163			
+-674745	10822936			
+-674740	10856124			
+-674659	10856406			
+-674611	10855156	Masjid Kassiti		
+-674605	10855814			
+-674598	10856615			
+-674520	10854271			
+-674472	10852559			
+-674357	10854285			
+-674340	10854498			
+-674311	10852157			
+-674282	10855233			
+-674274	10856481			
+-674269	10856785			
+-674263	10852309	Masjid At-Taubah		
+-674252	10856387			
+-674249	10852636			
+-674225	10851476			
+-674207	10856926	Mushola		
+-674184	10845390	Masjid Al-Hidayah Desa Getasan		Perempatan Desa Getasan، Cirebon
+-674136	10853608			
+-674110	10857173	Masjid Hijau		
+-674088	10847258			
+-674027	10853537	Mushola Al-Iman		
+-674009	10852850			
+-674008	10853172	Masjid Al Husna		
+-673979	10854043	Masjid Jami' Al Munawaroh Sicalung		
+-673920	10852557	Masjid Al-Hidayah		Kota Cirebon
+-673864	10853637			
+-673855	10851960			
+-673813	10855393			
+-673804	10852527	Musholla Al Fakhriyah		Kota Cirebon
+-673801	10854831			
+-673795	10852411	Masjid Al-Ikhlas		Kota Cirebon
+-673783	10847544	Mushola Al-haqq		jalan ki gedhe mayaguna perumahan telaga cempaka permai، Kabupaten Cirebon
+-673764	10852241	Masjid Al-Sulthan		
+-673758	10852681	Masjid Graha Alwita		Kota Cirebon
+-673724	10851851	Masjid Al-Fatih		
+-673718	10854924	Musholla Shell		Kota Cirebon
+-673709	10853732			
+-673700	10854352			
+-673695	10853024	Masjid Sabilul Huda		
+-673684	10830816	MASJID ABU BAKAR ASSIDIQ		
+-673673	10855389	Masjid Jami Nurul Iman		Jalan Pangeran Drajat، Kota Cirebon
+-673666	10854436	Masjid An-Najah		
+-673662	10855067			
+-673598	10853658	Masjid SMA Negeri 7 Kota Cirebon		
+-673577	10853473	Masjid Al-Istiqomah		
+-673575	10852639	Al-Hidayah		
+-673565	10853742			
+-673563	10855016	Musala Al Barokah		
+-673561	10846913	Masjid Al-Hijrah		
+-673554	10855966			
+-673540	10852066	Masjid Baiturrahman		
+-673536	10853319	Masjid Al-Jami'ah		
+-673525	10854019	Masjid Al-Munawarah		
+-673506	10853855			
+-673500	10853581	Masjid Baitul Muttaqin		
+-673483	10853521	Masjid Luhur Al Kautsar		
+-673470	10854635			
+-673453	10853755			
+-673415	10854061	Masjid Ar-Rasyiduun		
+-673412	10855195	Masjid Sunan Gunung Jati (GARMINI)		Jalan Kesambi، Kota Cirebon
+-673408	10830083	Jami Syiar Islam		Jl. Blok Jaha، Majalengka
+-673406	10829923	as-salam		Jl. Blok Jaha، Majalengka
+-673380	10857235			
+-673374	10853386			
+-673352	10857107			
+-673311	10826153	Masjid Al Huriyah		
+-673295	10858503			
+-673260	10853279	Mushalla Bait Al-Hikmah		
+-673226	10851762	Masjid Miftahul Jannah		
+-673201	10854124	Musholla McD		Kota Cirebon
+-673128	10829799	Mushola		Jl Jahalaksana، Majalengka
+-673071	10853625	Musholla		Kota Cirebon
+-673032	10852162			
+-673031	10829648	Al-Hikmah		Gg Mushola، Majalengka
+-673008	10854283	Masjid Sa'adatul 'Amal		
+-673007	10854770			
+-672991	10855382	Masjid Syarif Hidayatullah		
+-672933	10826713	Masjid Ciborelang		
+-672919	10853408			
+-672919	10854567	Masjid Nurul Ilmi		
+-672917	10854254			
+-672880	10829510	Mushola		Jl Blok Rabu - Lebak، Majalengka
+-672835	10829956	Mushola Pa Ilyas		Jl PNPM، Majalengka
+-672805	10853835			
+-672780	10829846	Mushola Pa Kosim		Gang Rt 3، Majalengka
+-672735	10829755	Baitul Majid		Jl. Palasah-Pasir، Majalengka
+-672725	10829471	Mushola		Majalengka
+-672724	10829282	Mushola		Jl Palasah - Cisambeng، Majalengka
+-672689	10853038			
+-672688	10857054	Langgar Agung		
+-672628	10829570	Mushola		Jl Blok Kamis-Blok Minggu، Majalengka
+-672560	10852017	Masjid King Abdul Chalim		
+-672555	10857000	Masjid Agung Sang Cipta Rasa		Jalan Jagasatru، cirebon
+-672513	10856498	Tirta Sumirat Langgar Keramat		
+-672472	10829302	Mushola Al Jami		Jl Palasah - Cisambeng، Majalengka
+-672472	10852949			
+-672435	10829301	Mushola		Jl Palasah - Cisambeng، Majalengka
+-672378	10854292			
+-672374	10829744	Mushola		Gg Rt 5 Senin، Majalengka
+-672374	10855871	Masjid Jami Nurul Huda		
+-672344	10857492	Masjid Aris Munandar Cangkol Selatan		
+-672309	10854003			
+-672267	10854853	Masjid Al-Bahar TNI AL		
+-672251	10856244	Masjid Lautze 3		
+-672234	10857577	Masjid Jami Bahrul Faraah Lemahwungkuk		
+-672181	10825405	Masjid Jami At-Taqwa		
+-672171	10856691	Masjid Keraton Kanoman		
+-672155	10857132			
+-672142	10857382	Masjid Jami' Al-Abraar		
+-672141	10829730	Jami Al Hidayah		Jl Raya Cirebon-Bandung، Majalengka
+-672070	10857127			
+-672051	10857462			
+-672050	10854710	Musholla Baabusallam		Jalan Sasana Budaya، Kota Cirebon
+-671995	10855998			
+-671979	10855262			
+-671949	10856575	Masjid Jami Jagabayan		
+-671914	10854859	Masjid Az-Zaytun		Kota Cirebon
+-671885	10855142			
+-671844	10855901	Masjid Kusuma Bhakti		
+-671823	10825387	Mushola Nurul Huda Wal Arkam		"Jalan Lemah Putih, Jatisura, Jatiwangi"، Majalengka
+-671801	10855308			
+-671773	10854313	Masjid Al Istiqomah		
+-671747	10856607	Masjid Merah Panjunan		
+-671723	10856055			
+-671707	10855156			
+-671693	10855224			
+-671690	10849046	Masjid Mu'tamarul Huda		
+-671659	10855666	Masjid Jami Al-Hidayah		
+-671618	10856089	Masjid Miftahul Hayat		
+-671589	10850373	Masjid Kramat Megu Gede		
+-671581	10855468	Masjid Jami Al-Mujahidin		
+-671560	10855214			
+-671551	10855117	Masjid Al Barokah		
+-671505	10854949			
+-671497	10855712			
+-671478	10856212	Masjid Jami Baabussalam		
+-671475	10855622			
+-671463	10855424			
+-671461	10856878	Masjid Nur Mina		
+-671409	10856091	Masjid Al-Barokah		
+-671399	10850021			
+-671365	10824264			
+-671353	10810388	Mesjid Al Falah Ujungjaya		
+-671350	10855549			
+-671289	10855066	Musholla MTH		Jalan Dokter Cipto Mangunkusumo، Kota Cirebon
+-671256	10855940			
+-671253	10853193	Mushola		
+-671253	10854919			
+-671233	10855176	Masjid Ar Rahman		Jalan RA Kartini، Kota Cirebon
+-671232	10855300	Masjid Jami Al-Fithroh		
+-671199	10849869			
+-671193	10856056	Tajug Agung Pangeran Kejaksan		
+-671176	10845669			
+-671159	10855554	Musholla		
+-671144	10849557			
+-671139	10855126	Masjid Al-Iman		
+-671109	10854996			
+-671070	10855414			
+-671040	10853447	Masjid Darussalam		
+-671031	10855078			
+-670998	10855831	Masjid Raya At-Taqwa		Jalan RA Kartini، Kota Cirebon
+-670934	10855159			
+-670928	10856164			
+-670926	10856711	Masjid Al-Akhlaq		
+-670914	10855499			
+-670903	10852157	MASJIDRT 03/02		
+-670862	10855222			
+-670847	10855690			
+-670829	10856042	Musala		
+-670828	10855451			
+-670819	10855075	Masjid Al-Falah		
+-670801	10856533			
+-670792	10856026	Masjid Al Ikhlas		
+-670762	10853394	Masjid Ar-Roudhoh		
+-670752	10856464			
+-670742	10847231	Musholla AN NUR		Kabupaten Cirebon
+-670742	10855521			
+-670683	10855729	Masjid Al-Kautsar		
+-670681	10854971			
+-670672	10855912			
+-670668	10848928	Masjid Al Hikmatur Robbi		"Tegalwangi, Weru, Cirebon, Jawa Barat"
+-670654	10855439			
+-670648	10854896			
+-670646	10856719			
+-670633	10847331	Musholla Az ZAHROH		Kabupaten Cirebon
+-670626	10822508			
+-670617	10850461	Masjid Musyawirin		
+-670608	10852758			
+-670573	10855575	Musala		Kota Cirebon
+-670563	10855196			
+-670524	10855414			
+-670522	10855826			
+-670519	10855074	Masjid Al-Mizan		
+-670502	10856114			
+-670475	10847991			
+-670470	10855655	Masjid Jami' Assalam		Jalan Stasiun Kejaksan، Kota Cirebon
+-670438	10855522	Musala		Kota Cirebon
+-670429	10853453			
+-670414	10848582	Mushola Duku Setu		Bodesari، Kabupaten Cirebon
+-670381	10855783			
+-670370	10855505			
+-670359	10850698			
+-670359	10855336	Musala Al-Manfaat		
+-670332	10847725	Masjid Karangmulya		"Karangmulya, Plumbon, Cirebon, Jawa Barat"
+-670330	10856463			
+-670320	10854860			
+-670313	10855013			
+-670302	10856228	Masjid Irsyadul Ula		
+-670294	10836068			
+-670277	10856042			
+-670272	10855266			
+-670252	10846772			
+-670234	10853228			
+-670233	10848220			
+-670217	10854740	Masjid Adz-Dzikra		
+-670214	10847504	Masjid AL MAKMUR		"Plumbon, Cirebon, Jawa Barat"
+-670180	10855862			
+-670162	10854957	Masjid Santun Muhammadiyah		
+-670156	10855653			
+-670155	10848126			
+-670152	10855086			
+-670137	10856298			
+-670136	10855382			
+-670109	10854047	Masjid Al Hasanah		
+-670102	10855969			
+-670091	10856157	Masjid Nurul Huda		
+-670086	10855043			
+-670053	10855881	Masjid Al-Husna		
+-670047	10855392			
+-670044	10855567			
+-670039	10854151			
+-670020	10852559	MASJID PERUM BAD		
+-669963	10856156	Masjid Jami Al Aqobah		
+-669946	10853403			
+-669929	10855254			
+-669915	10855615	Masjid Al Huda		
+-669885	10851024			
+-669834	10856255			
+-669806	10855735			
+-669799	10855895			
+-669776	10855240			
+-669773	10855658			
+-669769	10852040			
+-669767	10850830			
+-669748	10856003			
+-669716	10854905	Masjid Nurul Iman		Jl. Kav. No. III RT 03/RW 04 Adidharma، Cirebon
+-669698	10855522	Masjid Al-Ikhlas		
+-669479	10852420			
+-669332	10852472			
+-669327	10852665			
+-669277	10854611			
+-669262	10855076	Masjid Al-Amin Al-Mubarok		Jl. Sunan Gunung Jati No. 89b، Cirebon
+-668887	10852716	MASJID BAITUL MA'MUR		
+-668713	10818517	Masjid Al-Jabbar		
+-668600	10855899			
+-668513	10847490	Masjid Al Hidayah		
+-668452	10855122	Masjid Pertamina EP Klayan		
+-668335	10855834			
+-668290	10854681	Mushola Ash-Shahabat		Kabupaten Cirebon
+-668194	10836215			
+-668163	10844940	Mesjid		
+-668155	10818915			
+-667894	10807093	Masjid Nurul Amal		
+-667731	10806450	Masjid Al Ikhlas		
+-667503	10854090	Masjid Syarif Abdurachman Cirebon		
+-667437	10854279	Mushola Kyai Dasuki		Kabupaten Cirebon
+-667201	10854105	Mushola Kyai Said		Kabupaten Cirebon
+-667194	10853874	Mushola Parid Tengah		Kabupaten Cirebon
+-667136	10853939	Mushola Pedaleman		Kabupaten Cirebon
+-667122	10853865	Mushola Kang Alim		Kabupaten Cirebon
+-667116	10854069	Masjid Agung Astana		
+-667087	10836465			
+-667056	10854046	Mushola Kyai Kosim		Kabupaten Cirebon
+-667045	10854226	Mushola Pekuncen		Kabupaten Cirebon
+-667041	10853909	Mushola Parid Utara		Kabupaten Cirebon
+-666967	10854034	Mushola Sangulara		
+-666908	10853664	Musholla Fathul Huda		Kabupaten Cirebon
+-666894	10853787	Mushola AL Ikhlas		Kabupaten Cirebon
+-666891	10854171	Masjid Syekh Bayanillah		
+-666771	10854006	Mushola Riyadusholihin		Kabupaten Cirebon
+-666705	10853662	Masjid Al Furqon LDII		
+-666672	10853818	Mushola Al Khoir		Kabupaten Cirebon
+-666650	10853915	Mushola Nurul Anwar		Kabupaten Cirebon
+-666584	10841788	Masjid Ibnu Firnas		
+-666572	10853676	Mushola Annur		Kabupaten Cirebon
+-666543	10853966	Musholla Abu Bakri		Kabupaten Cirebon
+-666524	10853520	Mushola Miftahul Jannah		Kabupaten Cirebon
+-666514	10854011	Musholla Nur Jati		Kabupaten Cirebon
+-666500	10854253	Masjid Syekh Tolha		
+-666461	10853879	Masjid Ar Rodho		
+-666363	10853759	Mushola Baitul Rohim		Kabupaten Cirebon
+-666333	10853910	Musholla Babus Salam		Kabupaten Cirebon
+-666325	10853627	Mushola Atthohiriyah		Kabupaten Cirebon
+-666261	10853430	Mushola Rohmatul ummah		Kabupaten Cirebon
+-666255	10853565	Mushola Nurul Huda		Kabupaten Cirebon
+-666214	10803089			
+-666089	10853839			
+-666065	10853432	Musholla Al-Ikhlas		Kabupaten Cirebon
+-666032	10853382	Masjid Jami Darus Salam		
+-665958	10853965	Musholla Nur Khasanah		Kabupaten Cirebon
+-665956	10854040	Musholla Ar-Ridho		Kabupaten Cirebon
+-665877	10853885	Masjid Subulus Salam		
+-665872	10854145	Mushola Nurul Anwar		Kabupaten Cirebon
+-665821	10853612	Musholla Mualafatul Khuluf		Kabupaten Cirebon
+-665750	10853623	Musholla Al-Karomah		Kabupaten Cirebon
+-665747	10853254	Musholla Toriqatul Iman		Kabupaten Cirebon
+-665731	10853969	Masjid Al-Ikhlas		
+-665693	10853622	Musholla Al-Barakah		Kabupaten Cirebon
+-665693	10853960	Masjid As-Syahadatain		
+-665666	10842654	Masjid Jami Nurul Huda		Jalan Revolusi، Kabupaten Cirebon
+-665616	10853995	Musholla Babul Khair		Kabupaten Cirebon
+-665251	10841049	Musholah Miftakhul Huda		Kabupaten Cirebon
+-665240	10841344	Masjid Nurah Al-Hudaitsi		Jalan Pamungkas، Kabupaten Cirebon
+-664905	10841064			
+-664871	10841196	Musala Al-Maimunah		Kabupaten Cirebon
+-664736	10840693	Masjid Besar Fadlullah		Jalan KH. Syatori، Kabupaten Cirebon
+-664343	10837461	MASJID JAMI BABUSSALAM		Jln Ki Bagus Rangin، Kab. Cirebon
+-664286	10841644	Musala Al-Muhajirin		Kabupaten Cirebon
+-663775	10846464			
+-663565	10803923			
+-663005	10815627			
+-662162	10838058			
+-659348	10842148	Masjid Al Barkah		
+-657441	10839705			
+-657304	10850480			
+-656881	10831901			
+-656549	10830630			
+-653564	10843095			
+-652353	10800588	Masjid Rahmatan lil 'Alamin		Jalan Al-Zaytun، Indramayu
+-652055	10825064			
+-651527	10842774			
+-650866	10842833	Mushola Kiayi Surman		Indramayu
+-650757	10839427	Masjid Jami Nurul islam		
+-650711	10842671	Masjid Nurul Islam		
+-650113	10842608			
+-649946	10840632	Masjid Jami Al - Muttaqin		
+-649415	10842443	Musholla Nurul Huda		Indramayu
+-649024	10842416	Masjid Jamie BAITUL MUTTAQIEN Pipisan		
+-648992	10821791	Masjid Al-Karomah		
+-648118	10830530	Mesjid Al Mu Tadin		
+-647915	10830753	Mesjid BTN		
+-647533	10817260			
+-647452	10828214			
+-647101	10830193	Masjiid		
+-647086	10818338			
+-646856	10816600			
+-646833	10819210			
+-646633	10843722	Masjid Al-Ikhlash		
+-646593	10843833	Masjid Sirotol Mustaqim		
+-646228	10818764			
+-645532	10839680	Masjid Jami' Al-Mujahidin Segeran		Jl. Segeran Mundu، Indranayu
+-644491	10803596	Masjid Jamie Hubaidillah		
+-644280	10809410			
+-644179	10809479			
+-643945	10802785			
+-643525	10809630			
+-642265	10807935			
+-641750	10828917			
+-641685	10808041	Masjid Al-Jannah		
+-641321	10806588			
+-641173	10836908			
+-640679	10805065			
+-640325	10804531			
+-639437	10809409			
+-638561	10810166			
+-638375	10810339			
+-635762	10837998	Masjid Jami Baiturrohiem		Jl. Raya Balongan KM 7 Indramayu
+-635685	10810855			
+-635560	10826607	Masjid Baitul Muttaqim		
+-635481	10838179			
+-635449	10836821			
+-635331	10811124			
+-635279	10824631			
+-635217	10823283			
+-635206	10836580			
+-635200	10832281			
+-635107	10835525			
+-635106	10836004			
+-635063	10837765	M.T Syarif Hidayatullah		
+-634955	10836055			
+-634842	10835431			
+-634714	10825982			
+-634287	10822712			
+-633534	10831877			
+-633460	10808915			
+-633369	10808839			
+-633358	10808647			
+-633277	10808073			
+-632859	10808094			
+-632848	10800850			
+-632844	10808545			
+-632838	10808370			
+-632772	10808489			
+-632687	10832199	Masjid Agung Indramayu		
+-632587	10808667			
+-632493	10808189	At- Taufiq		
+-632481	10808763			
+-632469	10804920			
+-632408	10808889			
+-632393	10808018			
+-632353	10808490			
+-632316	10808243			
+-632213	10807223			
+-632176	10832336			
+-632132	10800651			
+-632057	10832183			
+-631976	10832659			
+-631975	10805701			
+-631860	10804639			
+-631266	10804303	Darussalam		

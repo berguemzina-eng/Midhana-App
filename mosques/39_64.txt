@@ -1,0 +1,98 @@
+3949718	6478875	Abdulloh ibn Muborak jom`e masjidi	مسجد الكاتدرائية عبد الله بن مبارك	
+3963713	6401605	Tursunbobo jom`e masjidi	مسجد كاتدرائية تورسونبا	
+3970934	6416597	Xo'ja Rahmoniy jom`e masjidi	"مسجد الكاتدرائية ""خوجة رحموني"""	
+3971096	6409601	Navrabot jom`e masjidi	جامع نافابات الكاتدرائية	
+3971354	6454635	Shom jom`e masjidi	مسجد كاتدرائية الشام	Kogon
+3971371	6419239	Abdujalil Turkistoniy jom`e masjidi	جامع الكاتدرائية عبد الجليل التركستاني	
+3972050	6457400	Zirabod jom`e masjidi		
+3972167	6456046	Hazrati Bilol jom`e masjidi	مسجد كاتدرائية حضرة بلال	Kogon
+3972190	6418236	Raboto'g'lon jom`e masjidi		
+3972866	6413598	Darveshi jom`e masjidi	"مسجد الكاتدرائية ""دارفيسي"""	
+3973168	6455438	Alisher Navoiy jom`e masjidi	مسجد الكاتدرائية اليشر نافوي	Kogon
+3973535	6426892	Samonchuq jom`e masjidi		
+3973720	6432280	Usmon ibn Affon jom`e masjidi		
+3973771	6422934	Abdulloh ibn Abbos jom`e masjidi	جامع الكاتدرائية عبد الله بن عباس	
+3973963	6418270	Usto Farhod jom`e masjidi	"مسجد الكاتدرائية ""أوستا فرهاد"""	
+3974026	6443714	UMAR IBN HATTOB jom`e masjidi	جامع الكاتدرائية عمر بن الخطاب	
+3974585	6458051	Xo'ja Ka`bul Axbor Vali jom`e masjidi	كاتدرائية خوجة كابول أهرور فالي	
+3974948	6414967	Islom Xo'ja jom`e masjidi	"جامع الكاتدرائية ""إسلام خوجة"""	
+3975025	6448258	Shohi Najaf jom`e masjidi		
+3975204	6442961	Piri-dastgir jom`e masjidi	مسجد الكاتدرائية بيري بيري	Piridastgir koʻchasi
+3975472	6418059			
+3976111	6440323	Xo'ja Ismat jom`e masjidi	مسجد الكاتدرائية خوزا عصمت	Ismat Buxoriy ko'chasi، Buxoro
+3976172	6441202	Namozgoh		
+3976593	6440372	Volidayi Abdulazizxon jom`e masjidi	جامع الكاتدرائية الصالحي عبد العزيز خان	Jo'ybor ko'chasi، Buxoro
+3976649	6440016	Xo'ja Mirali masjidi		
+3976659	6444484	Shayx-ul Islom Sayfiddin Boxarziy jom`e masjidi	جامع الكاتدرائية شيخ الإسلام سيف الدين بوهرجي	Sharq ko'chasi، Buxoro
+3976820	6441956	Мечеть Саллоххона		
+3976875	6439997	Xalifa Xudoydod jom`e masjidi	مسجد خليفة هودويد	Xalifa Xudoydod ko'chasi، Buxoro
+3976880	6439437	XIYOBON jom`e masjidi		
+3976892	6441974	Xo'ja Abdulloh Safedmo'y jom`e masjidi	جامع الخوجة عبد الله صفدي موي الكاتدرائية	Arabon ko'chasi، Buxoro
+3977138	6441249	мечеть Забиён Дабиён		
+3977157	6440504	Masjidi baland jom`e masjidi	مسجد الكاتدرائية مسجد بالياند	
+3977158	6438904	Mahmud Tarobiy jom`e masjidi	جامع الكاتدرائية محمود الطروبي	
+3977205	6442259	Xo'ja Bulg'or masjidi		
+3977246	6457117	Said Amir Kulol jom`e masjidi	مسجد الكاتدرائية سعيد أمير كولول	
+3977254	6440888	Koʻkaldosh Masjidi		Buxoro
+3977264	6441596	Xo'ja Kalon masjidi		
+3977265	6441211	Imom G'azzoliy jom`e masjidi	مسجد الكاتدرائية الامام الجزولي	
+3977265	6441453	Pochchoqul Xo'ja masjidi		
+3977366	6441672	Magʻoki Koʻrpa masjidi		
+3977369	6442303	Oybinok jom`e masjidi		Xo'ja Porso ko'chasi
+3977379	6440952	мечеть Равгангарон		
+3977435	6433372	Chahor Bakr jom`e masjidi	مسجد الكاتدرائية شار بكر	
+3977449	6441683	Bozori kordi masjidi		Xaqiqat koʻchasi
+3977474	6441203	Xo'ja Zayniddin jom`e masjidi		Zayniddin ko'chasi، Buxoro
+3977484	6442002	Poyi Ostona jom`e masjidi	مسجد كاتدرائية بويا أوستونا	
+3977500	6442417	мечеть Абдуллы Кучкара		Gulshan 1-tor koʻchasi
+3977503	6441795	Бозори Гул		
+3977522	6440850	Куй Ханако мечеть 17в		
+3977541	6442554	Xo'ja Tabband jom`e masjidi	مسجد خوجة تابند الكاتدرائية	Chor Minor ko'chasi، Buxoro
+3977589	6441414	Masjidi kalon jom`e masjidi	مسجد الكاتدرائية مسجد كاليان	Xo'ja Nurobod ko'chasi، Buxoro
+3977604	6441913	Said po Bandi Kusho jom`e masjidi		
+3977611	6434732	jom`e masjid emas		
+3977725	6441697	Мечеть Хожахо		
+3977752	6441544			
+3977753	6441419	Tagban Bofon jom`e masjidi	جامع الكاتدرائية تاجان بوفون	Tagban Bofon jom`e masjidi، Buxoro
+3977775	6440738	Boloi Havz jom`e masjidi	مسجد كاتدرائية بولوي هافز	
+3977829	6440995	Jome masjid		Buxoro
+3977851	6441702	Masjidi Huja Sufiyoni Savri		
+3977865	6442060	Shox Axsaviy jom`e masjidi	مسجد الكاتدرائية شاه أحسافي	
+3977933	6443807	Fayziobod jom`e masjidi	مسجد الكاتدرائية فايز آباد	Fayzobod ko'chasi، Buxoro
+3978068	6439711			
+3978413	6444632	SHAYX SA`DIY jom`e masjidi	مسجد كاتدرائية الشيخ سعدي	
+3978488	6443776	Dilkusho jom`e masjidi	مسجد كاتدرائية دلكوشو	
+3978524	6441198	Abu Hafs Kabir jome' masjid		Abu Hayz Kabir ko'chasi، Buxoro
+3978536	6441888	ABU BAKR AS-SIDDIQ jom`e masjidi		
+3978755	6442393	Xo'ja Orif Mohitobon jom`e masjidi	"مسجد الكاتدرائية ""خوجة عريف محيتوبون"""	
+3979033	6443806	Mavlono Shamsuddin Mahbubi jom`e masjidi	مسجد الكاتدرائية مافلونو شمس الدين المخبوبي	
+3980118	6453722	Bahovuddin Naqshband ziyoratgohi		
+3980131	6453720	Muzaffarxon masjidi		
+3980158	6453708	Bahovuddin Naqshband jom`e masjidi		
+3980544	6454027			
+3981247	6425230	XO'JA AHMAD ZINDAFIL jom`e masjidi	جامع خوجة أحمد زندافيل الكاتدرائية	
+3984042	6446460	Xitoyon jom`e masjidi	قبة مسجد الكاتدرائية	
+3984532	6415959	Qizbibi jomʻe masjidi		
+3985974	6445329	jom`e masjidi		
+3986035	6444897	Imom al-Buxoriy jom`e masjidi		
+3986821	6428903	Xoki Mullopir jom`e masjidi	مسجد هوكي الملا بير الكاتدرائية	
+3987867	6448306	Imom A`zam jom`e masjidi	مسجد الكاتدرائية بإمام عزام	
+3989704	6429383	Amir Hamza jom`e masjidi	جامع الكاتدرائية الأمير حمزة	
+3991113	6426724	Xo'ja Ali Rmonitaniy jom`e masjidi	مسجد خوجة علي روميتاني	
+3991164	6421472	Xo'ja Muhammad Boboyi Samosiy jom`e masjidi	مسجد خوجة محمد بوبوي ساموسي الكاتدرائية	
+3991301	6429038	Mahallai-bolo jom`e masjidi	مسجد الكاتدرائية في المحلة بولو	
+3991888	6436772	Hazratibobo jom`e masjidi	مسجد حضرة بوبو الكاتدرائية	
+3992858	6438368	HAZRAT UMAR jom`e masjidi	مسجد حضرة عمر الكاتدرائية	
+3992942	6429776	Eshoni Pir jom`e masjidi	مسجد كاتدرائية أشوني بير	
+3993511	6439397	Bibi Saida jom`e masjidi	مسجد كاتدرائية بيبي سعيد	
+3996411	6473883	MUHAMMAD VOSIX jom`e masjidi		
+3996573	6470034	ABU BAKR SIDDIQ jom`e masjidi		
+3996998	6463711	Chashmai-Ayub jom`e masjidi	مسجد الكاتدرائية الشاشما - ايوب	
+3997155	6455659	So'fidehqon Xonaqo jom`e masjidi	مسجد الكاتدرائية الصوفية دهكان هاناكو	
+3997560	6438877	XO'JA SAID PO'LOT jom`e masjidi	مسجد خوجة سعيد بولات	
+3997722	6461367	Mavlono Yaqubiy Charxiy jom`e masjidi	مسجد الكاتدرائية مافلونو ياكوبي شارخي	
+3998128	6435802	YOZDA AHMAD VALI jom`e masjidi	"مسجد الكاتدرائية ""ركوب أحمد فالي"""	
+3998216	6479408	XO'JA MASHRIFAT NABIY jom`e masjidi		
+3998762	6468903	AZIZOBOD jom`e masjidi		
+3999504	6446630	Qo'qin jom`e masjidi	مسجد الكاتدرائية كوكين	
+3999738	6424605	Mulla Narzi jom`e masjidi	مسجد الكاتدرائية ملا نارزي	

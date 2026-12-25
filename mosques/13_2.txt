@@ -1,0 +1,535 @@
+1304613	267543	Mosquee		Mingui
+1304724	254039	Mosquee		Tanna Beri
+1304837	253624	Mosquee		Tanna Beri
+1305753	266420	Gakoy Jingarey		Guidal
+1306283	261800	Kiri Kambe Guingara		Guidal
+1306313	252488	Mosquee		Tanna Kaina
+1306332	261828	Mosquee de Vendredi		Guidal
+1306386	252450	Mosquee		Tanna Kaina
+1306403	261920	Mosquee		Guidal
+1306477	252289	Mosquee		Tanna Kaina
+1307268	271819	Mosquee		Guiaoudire
+1307462	271948	Mosquee		Guiaoudire
+1308013	293175			
+1308153	290838			
+1308191	291083	Mosque		
+1308455	289852			
+1308599	289341			
+1308649	289430			
+1309752	236811			
+1309870	236905			
+1310084	236894			
+1310092	236608	Grande Mosquée de Say	الجامع الكبير في ساي	
+1310138	285268			
+1311842	269925	Grande Mosquee		Marou Beri Tegui
+1311986	286118	Mosquee		Guillare Peulh
+1312005	269777	Grand Mosquee Windiberi		Marou Beri Tegui
+1312019	250391	Mosquee		Alfa Mamoudou Koira
+1312138	269917	Grand Mosquee Koiratagui		Marou Beri Tegui
+1312158	281358	Mosquee		Tombo Balley
+1312204	285073	Mosquee		Guillare Peulh
+1312257	269886	Mosquee Koiratagui		Marou Beri Tegui
+1312464	269775	Madjid Mohamed		Marou Beri Tegui
+1312575	272834	Mosquee de Diawando Ganga		Diawando Daney
+1312579	278599			
+1312702	278478			
+1312741	285157	Mosquee		Guillare Peulh
+1312772	248665	Koira Tegui Jingarey		Gombewa
+1312781	248532	Koira Tegui Jingarey		Gombewa
+1313003	248418	Mosquee de Gombewa		Gombewa
+1313124	248233	Mosquee de Gombewa		Gombewa
+1313905	274182	Mosquee Diawando		Diawando II
+1314067	273826	Guinguiray		Diawando II
+1314080	274324	Mosquee		Diawando
+1314116	284767	Mosquee		Nioumay
+1314211	282948	Mosquee		Nioumay
+1314302	274016	Mosquee		Diawando
+1314310	286673	Mosquee de Bagawamou		Bagawamou
+1314600	287999	Mosquee de Boulel Gaouri Issaka Koira		Boulel Gaouri issaka
+1314630	273770	Mosquee		Diawando
+1314640	283409	Mosquee		Nioumay
+1314646	284282	Mosquee		Nioumay
+1314810	288164	Mosquee de Boulel Gaouri Modibo		Boulel Gaouri Modibo
+1314826	289539	Mosquee Boulel Gaouri Zarma		Boulel Gaouri Zarma
+1314907	281820	Mosquee		Nioumay
+1315285	271253	Mosquee		Marou Beri Djatinga
+1315682	283566	Masjid Hayul Kaim		Nioumay
+1315705	282783	Mosquee		Nioumay
+1315912	282598	Mosquee Ali		Nioumay
+1315952	251972	Mosquee		Kobodey
+1315965	286860	Mosquee Koira Tegui		Barbe Zarma
+1316041	285926	Mosquee Barbe Gourouberi		Barbe Peulh
+1316056	283977	Bellare Jangarey		N'Gonga Peulh
+1316181	252671	Mosquee		Kobodey
+1316235	288704	Mosquee Zawa		Zawa
+1316275	283749	Mosquee Ballarey		N'Gonga Peulh
+1316302	252424	Kobodey Jingarey		Kobodey
+1316362	252119	Mosquee		Kobodey
+1316424	252634	Mosquee		Kobodey
+1316469	252209	Mosquee		Kobodey
+1316530	252367	Mosquee Principale		Kobodey
+1316689	289189	Mosquee		Zawa
+1317023	290529	Mosquee de Labi Tounga		Labi Tounga
+1317094	286575	Mosquee		Barbe Peulh
+1317115	291144	Mosquee Koyinza Kaina		Kohinza
+1317168	290907	Mosquee		Kohinza
+1317312	265336	Mosquee		Toudou Djerma
+1317367	264340	Mosquee		Toudou Djerma
+1317439	265146	Mosquee		Toudou Djerma
+1317670	282784	Mosquee		N'Gonga Zarma
+1317704	251371	Koira Tegui Jingarey		Gobirko Beri Banizounbou
+1317761	288719	Mosquee de Djassarey		Louloudje Zarma
+1317868	251451	Mosquee Koirazeno		Gobirko Beri Banizounbou
+1317870	291462	Kohinza Jingarey		Kohinza
+1317874	282749	Daba Banda Guingara		N'Gonga Zarma
+1317889	282366	Mosquee		N'Gonga Zarma
+1317926	272046	Mosquee		Madina
+1317930	282674	Gorora Guingarey		N'Gonga Zarma
+1318059	282461	Mosquee		N'Gonga Zarma
+1318139	282537	Kabeyse Guingara		N'Gonga Zarma
+1318182	287012	Mosquee Idi		Barbe Zarma
+1318227	271692	Mosquée Dareslam		
+1318419	271647	Mosquee de Sekou		Marou Beri Sekou Kouara
+1318438	282670	Mosquee		N'Gonga Zarma
+1318572	289826	Mosquee Principale		Kofouno
+1318707	287867	Mosquee Principale		Tinoma
+1318923	287878	Mosquee		Tinoma
+1319115	287868	Mosquee Gawo Taweye		Tinoma
+1319168	250494	Mosquee Gobirko		Gobirko Beri Zanguina
+1319268	250674	Mosquee		Gobirko Beri Zanguina
+1319434	286452	Mosquee Bello		Louloudje Peulh
+1319542	276265	Mosquee		Heda Faraka
+1319753	232236	Mosquée		
+1319850	286564	Mosquee Louga		Louloudje Peulh
+1319865	285665	Mosquee Hainikoye		Louloudje Peulh
+1319957	266804	Mosquee		Kodjale
+1320047	270936	Grande Mosquee Dar Es Salam		Dar Es Salam Koira Zeno
+1320071	291116	Grande Mosquee		Alzanna Fandou
+1320140	284579	Mosquee		Tchede Bonhamni
+1320245	287267	Jangarey Dolli		Louloudje Peulh
+1320310	270653	Mosquee		Dar Es Salam Mali
+1320372	289729	Illo Kourey		Louloudje Zarma
+1320445	293940	Jingarey Kalla Pathé		Kalla Pathé
+1320497	293691	Mosquee Koiratagui		Kalla Pathe
+1320499	270701	Mosquee		Dar Es Salam Koira Tegui
+1320520	285889	Mosquee		Louloudje Peulh
+1320648	289816	Mosquee de Vendredi		Louloudje Zarma
+1320713	282694	Mosquee		Boula Korgui
+1320805	282620	Mosquee		Boula Korgui
+1320809	282680	Mosquee		Boula Korgui
+1320883	278171	Mosquee		Doulouwel Peulh
+1320942	291380	Jangarey Daney		Louloudje Zarma
+1320967	282728	Mosquee		Boula Korgui
+1321001	282868	Mosquee		Boula Korgui
+1321177	282768	Mosquee		Boula Korgui
+1321455	277276	Mosquee		Doulouwel Bella
+1321541	277797	Mosquee		Doulouwel Bella
+1321551	287669	Mosquee de Vendredi		Tinoma
+1321783	287649	Mosquee Ousseini		Tinoma
+1321823	278409	Mosquee		Doulouwel Bella
+1321958	272869	Mosquee		Tomboga
+1322116	278601	Mosquee		Doulouwel Bella
+1322221	291145	Louloudje Juingara		Louloudje Zarma
+1322421	289477	Grande Mosquee		Garoubeye
+1322426	290949	Kindo Baba Fari Djingarey		Louloudje Zarma
+1322598	289681	Petite Mosquee		Garoubeye
+1322815	268786	Makaranta		Kodo
+1322954	269057	Mosquee		Kodo
+1322996	268959	Mosquee de Zango		Kodo
+1324251	276408	Mosquee		Kannare
+1324291	276166	Mosquee		Kannare
+1324476	276348	Mosquee		Kannare
+1324478	276749	Mosquee		Kannare
+1324482	276136	Grande Mosquee		Kannare
+1324668	276181	Mosquee		Kannare
+1324733	276343	Mosquee		Kannare
+1325823	284226	Mosquée de Harikanassou		
+1327618	264533			
+1329226	295741	mosquée de kiota		
+1329690	277561			
+1334070	231437			
+1334600	230790			
+1341298	275573			
+1342929	217019			
+1343269	224992	Mosquée		
+1343323	225341			
+1343664	216490	Mosquée		
+1343812	224023			
+1343853	225109	Mosquée		
+1345152	217384	mosquée sekiré peulh		Goro banda
+1345318	211080	Mosquée		
+1345367	219922	URHC Aéroport		
+1345601	221171	Mosquée Soniloga		
+1345728	218280			
+1345818	218893			
+1346088	210158			
+1346647	218438			
+1346659	214295			
+1346698	217789	Mosque Amir Sultan		Talladje، Niamey
+1346796	213749	Mosquée		
+1346845	214478			
+1346865	214191	مسجد		
+1347087	217965			Trans-Sahelian Highway، Niamey
+1347161	209051			
+1347280	213942	Mosquée Oumar Iboun Alkatab de Saga		
+1347604	213789			
+1347720	211022			
+1347808	209895	Mosquée Musaadah		
+1347990	209864	Mosquée Musaadah		
+1347998	209630	Mosquée		
+1348030	209460	Grande Mosquée		
+1348116	209853	Mosquée Cheick Nassirou Alhazami		
+1348201	211270			
+1348292	210935	Mosquée Kirkisouye		
+1348324	209527	Chafta Banga Bana		
+1348325	215166			
+1348330	211138	Mosquée		
+1348369	211346			
+1348400	210750			
+1348415	212273	Mosquée de vendredi kirkissoye		
+1348416	212271	Mosquée de Vendredi Kirkissoye		
+1348470	209639			
+1348516	212159			
+1348656	210523			
+1348742	209436	Association Alkitab Wa Suna		
+1348757	209225			
+1348855	209682			
+1348900	215398			
+1348944	209933	Mosquée Premier Virage		
+1348972	210374			
+1349026	208823			
+1349038	212741	Mosquée Qatar Charity 54		
+1349069	208961	Mosquée Bangabana		
+1349071	207194	Mosquée		
+1349072	209423			
+1349079	208680			
+1349097	212819			
+1349103	208780	Mosquée Sheikh Khalid Oumar		
+1349110	209511			
+1349120	209746			
+1349154	209332	Mosquée Bonkano		
+1349154	209579			
+1349156	208441	Mosquée Autogare Route Torodi		
+1349238	208672			
+1349252	208928			
+1349252	209541			
+1349258	206990	Mosquée		
+1349260	212766	Mosquée Gamkalé II	مسجد قامكالي 2	
+1349303	209350			
+1349342	209536			
+1349346	209127	Place de lPrière Iyd de Karadjé		
+1349355	208966			
+1349367	207095			
+1349382	212791	Mosquée		
+1349405	209287			
+1349426	214023	Amir Sultan	مسجد	
+1349485	209231			
+1349506	212999	Grande Mosquée		
+1349507	213009	Grande Mosquée de Gamkalé	مسجد قامكالي الكبير	
+1349512	207050			
+1349530	208701			
+1349531	206975			
+1349532	212796	Mosquée		
+1349538	212490	Mosquées		
+1349581	206767	Petite Mosquée Nordiré		
+1349642	212744	Mosquée		
+1349680	212950	Mosquée CFPT Gamkalley		
+1349697	212669	Mosquée		
+1349821	206002	grand mosque de Diamyowé		
+1349861	209709	Mosquée N		
+1349897	209832	Ancienne grande mosquée		
+1349940	219489			
+1349981	209752	Mosquée M		
+1350000	208686	Emig		
+1350015	209567			
+1350019	208867	Mosquée EMIG		
+1350031	208862	Mosquée		
+1350041	209465	Mosquée Agro		
+1350076	209847	Mosquée Aret Bus		
+1350084	215721			
+1350095	209960	Mosquée WIFI		
+1350141	213108			
+1350143	215421			
+1350154	211730	Mosquée		
+1350189	209759	Mosquée Almoustapha		
+1350192	209396	Mosquée FLSH		
+1350195	209842	Mosquée cité Mère		
+1350201	213627			
+1350205	209694			
+1350209	209151	Mosquée ENS		
+1350209	209327	Mosquée Flsh		
+1350247	208734	Mosquée EMIG 2		
+1350247	213282	Mosquée cité Fayçal		
+1350253	211483	Mosquée		
+1350258	212363			
+1350261	213711			
+1350266	209298	Mosquée Soeurs Flsh		
+1350267	213628			
+1350280	208263	Mosquée FSS		
+1350283	207623			
+1350325	207917			
+1350326	209557	Mosquée FAST		
+1350354	213100			
+1350360	208968	Mosquée FSJP		
+1350372	207798			
+1350375	208156			
+1350386	213454			
+1350403	213170	Mosquée Bilal Ibn Rabah		Rue CI - 7
+1350437	213556			
+1350438	211550	Mosquée de Vendredi		
+1350452	207793			
+1350455	209538			
+1350459	219846	Mosquée kobontafa		
+1350462	211306	Mosquée		
+1350466	214022			
+1350470	213944			
+1350486	207611			
+1350534	213333	Mosquée Commune 3		
+1350538	214257			
+1350544	207477			
+1350606	207256			
+1350633	207940			
+1350692	211409	Mosquée		"Rue Grand Hôtel , Terminus"
+1350722	207739	Mosquée Shéhu Lamordé		
+1350811	214588			
+1350826	208873			
+1350836	213018	Mosquée Attaqwa		
+1350845	213749	Kalid Bn Walid		
+1350860	211992			
+1350904	213004			
+1350919	208753	Mosquée Nowaré		
+1350935	212815	Doulla Tondi Djingara		
+1350968	216276	Mosquée Blanche Bassora	المسجد الأبيض باسورا	
+1350989	211858	Mosquée		
+1351033	212180			
+1351044	213966			
+1351050	212622	مسجد		
+1351052	212052	Mosquée		
+1351123	213950			
+1351151	212864	Mosquée		
+1351243	211274			
+1351274	211675	Mosquée		
+1351311	210230			
+1351325	214062			
+1351367	210012			
+1351403	214912	Mosquée Famey		
+1351410	213614	Mosquée CEG 4		
+1351426	212467			
+1351441	217277	Mosquée		
+1351473	214290			
+1351475	213924			
+1351480	216498	Mosquée Al Imam Hafs		
+1351504	211485			
+1351518	211940	مسجد		
+1351544	213866			
+1351551	210998			
+1351575	212406			Rue GM - 49
+1351582	211059			
+1351586	219059			
+1351630	212725			
+1351657	217723			
+1351703	212805			
+1351720	209637			
+1351741	209549			
+1351783	214426	Mosquée de vendredi Al Yatama		Rue des lutteurs
+1351789	212213			
+1351867	209405	Mosquée de l'INS Niger		
+1351883	214545	Mosquée		rue des lutteurs
+1351917	211972	Mosquée Cheick Imam Ibn Hambali		Rue GM - 7
+1351920	212299			
+1351936	211765			
+1351986	211997			
+1352043	209224	Mosquée		
+1352048	212058	مسجد		
+1352057	211340			
+1352057	211821			
+1352091	212336			
+1352127	211650	Mosquée Tchana		
+1352180	211718			
+1352196	215085	Mosquée		Boulevard Tanimoun
+1352212	213289	Grande Mosquée de Niamey	مسجد نيامي الكبير	Avenue de L'Islam، Kalley 1
+1352225	212153	مسجد		
+1352235	209326			
+1352241	212423	Mosquée Ben Wakass	مسجد بن وكاس	Avenue de l'Arewa
+1352279	209547	Mosquée du Château 1		
+1352295	211958			
+1352296	208651	Mosquée		
+1352367	212223	مسجد		
+1352381	206420			
+1352406	212647			
+1352427	211977			
+1352453	210109	Mosquée CEG 5		
+1352508	209349			
+1352512	214038	URHC Dan Gao		
+1352618	212109			
+1352737	212169			
+1352807	212190			
+1352825	210228			
+1352845	207766			
+1352852	213273			
+1352859	210430			
+1352894	212668			
+1352904	209582			
+1352905	210231	Mosquée Chez Oriba		
+1352941	212243	Mosquée Moussa Souleymane		
+1352953	208253			
+1352954	212420			
+1352991	211970			
+1353008	206503	Mosquée de vendredi		
+1353056	212491			
+1353088	207280			
+1353089	219035	Grande Mosquée		
+1353095	210839			
+1353100	210343			
+1353108	212128	Mosquée Malam Maazou		
+1353110	213448			Avenue des Goulbi
+1353112	210764			
+1353116	209396			
+1353127	217722			
+1353140	218050			
+1353152	211860	Mosquée Abi Oubeida		
+1353153	212802	Mosquée		
+1353154	212201	Mosquée Moustâche		Avenue Kaocen
+1353196	212255	Mosquée Elh. Suisse		
+1353197	209529			
+1353206	212050	Mosquée		
+1353240	206413			
+1353243	212191	Mosquée Almahjir		
+1353250	211043	Masquée Kalifa Saoud Ibrahim		
+1353261	209985			
+1353269	217870			
+1353294	217270			
+1353307	206856			
+1353322	210745			
+1353328	212590			
+1353331	214375			
+1353337	212198	Mosquée la Réussite		
+1353351	212347			
+1353428	206471	Mosque de vendredi		
+1353448	209430			
+1353453	212772	Mosquée Rimbo		
+1353601	216874	Mosquée Ar-rayyan		
+1353622	208303	Mosquée		
+1353654	218010			
+1353684	208025			
+1353721	213938			
+1353821	212791			
+1353827	212292	mosquée Sotruni		
+1353895	213819	Grande Mosquée Bonkaney		
+1353971	209995			
+1353991	209674			
+1353998	207927	Mosquée de prière de vendredi		
+1354053	211814			
+1354097	208858			
+1354111	208503	Mosquée Yantala 12		
+1354124	207346	Morgue Cimetière Yantala		
+1354145	212655	Mosquée GEG 11		
+1354208	214210			
+1354215	206304			
+1354219	211191			
+1354231	206426	Mosquée Koira Kano Transition 5		
+1354246	212170			
+1354267	211112			
+1354279	210906	Tiemogo		
+1354288	210607			
+1354305	204679	Mosqué Koubia		
+1354307	210761			
+1354339	211794			
+1354347	210845			Niamey N'yala
+1354348	203015			
+1354348	210651			
+1354379	210936			
+1354416	206779	Mosquée Markaza Tabligh		Avenue des Sy et Mamar، Niamey
+1354438	210773			
+1354445	211199			
+1354455	208433			
+1354475	210404			
+1354486	210881	Al Mouhadjirine		Rue FK - 12
+1354491	202651			
+1354491	213952			
+1354510	210635			
+1354525	207864	Mosquée de vendredi Riyad		
+1354542	211849			
+1354552	211265			
+1354565	210305			
+1354591	210770			
+1354594	210931	مسجد		
+1354617	204971			
+1354618	210523			
+1354655	210395			
+1354689	214225	BZB2		
+1354701	211049	GEG Franco-arabe		
+1354717	207539	Mosquée chez Ibrahim Adamou		
+1354736	210259			
+1354746	211742			
+1354781	214139			
+1354785	210740	Maazou Bin Djabal	مسجد	
+1354815	211832			
+1354972	213214			
+1354975	210178	Mosquée de Vendredi		
+1354998	210836			
+1355046	210927			
+1355076	208781			
+1355082	212882			
+1355126	208005			
+1355167	211251	Mosquée de Vendredi		
+1355187	212173			
+1355192	207083			
+1355207	208192			
+1355236	207783			
+1355310	208744	Mosquée		
+1355368	201945			
+1355438	207223	Djami'a Mosquée Mouss'Ab Ibn Oumaïr		
+1355442	209622	Mosquée		
+1355472	206565	Mosquée		
+1355582	206082			
+1355700	205460	Mosquée		
+1355728	213673			
+1355782	213555			
+1355847	208024			
+1355908	209757	Shafi		
+1355917	213598			
+1355965	214131			
+1355996	206224	Mosquée		
+1356026	213690			
+1356058	213998			
+1356102	214192			
+1356131	213714	Mosquée 3 Portes		
+1356132	214068			
+1356138	207184			
+1356158	210491			
+1356168	213994			
+1356181	211041	Mosquée de vendredi Cité Chinoise		
+1356216	214153			
+1356232	210101			
+1356292	212661			
+1356323	215136			
+1356431	207468			
+1356474	210233	Mosquée		
+1356552	211732			
+1356556	213502			
+1356632	213438	Mosquée Ahmadiyya		
+1356666	212184			
+1356671	205478			
+1356672	214229			
+1356785	210664	Mosquée de vendredi		
+1356820	208984	Mosquée Abdoulamine		
+1356830	209694			
+1357029	209267			
+1357056	208140			
+1357203	212674			
+1357314	207829	Mosquée		
+1357446	202859			
+1357768	209475	Mosquée de Abari		
+1358014	212642			
+1358373	212271	Mosquée Markaza Balla Baba Étage		
+1358876	207706			
+1358961	209126	Mosquée filles		
+1359004	209029			
+1359199	210813			
+1359243	211430			
+1359446	210585			
+1359543	211509	Mosquée Kangaweydo		
+1359657	211647			
+1360252	221529			
+1370668	220997			

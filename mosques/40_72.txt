@@ -1,0 +1,342 @@
+4000561	7297241			
+4006979	7209120			
+4016572	7236297			
+4017703	7208100			
+4020935	7269835			
+4021283	7268214			
+4021633	7265288	mechit		
+4022540	7221118			
+4024126	7204731			
+4024501	7232122			
+4025042	7212604	масжид		Жданова улица
+4025590	7211674			
+4025757	7262424			Мамадиев، Ноокат
+4025878	7258984			
+4025965	7262734	ЭШОНЛАР		
+4026044	7264378			улица Абдижалил ата Бадалов، Ноокат
+4026113	7213202	мечеть		Кызыл-Кия
+4026114	7211624			
+4026158	7211544	Умар Бин Хаттаб		
+4026194	7262724	НУСРАТИЛЛО КОРИ		
+4026228	7262724	МЕДРЕСЕ НУСРАТИЛЛО		
+4026347	7260179	Муйдин кори мечити		
+4026436	7263364			улица Солижон Ахунов، Ноокат
+4026551	7260642	Масжид		Мамарахимова улица
+4026676	7262916			
+4026689	7260851	Беш капа		
+4026744	7261878	Абдулазизхон турам		
+4026788	7263997	Масжид		
+4027023	7263405	ЭРКИН КОРИ		
+4027029	7263496	ЭРКИН КОРИ МЕЧЕТ		улица Ахматов Комилжон، ноокат
+4027036	7213412	Центральная мечеть		
+4027042	7263410	МЕДРЕСЕ		
+4027072	7261615			
+4027453	7260179			Мамарахимова улица، Ноокат
+4029173	7218553			
+4030096	7237193			
+4030222	7228648			
+4030365	7269602	Bargy mechiti		
+4030792	7268579	Жарим топ		
+4031296	7267230	Jatan		
+4031299	7267228	Жатан		
+4046916	7284785			
+4047895	7280923	Мечеть им. Рахматулло Аъла		Ишматова улица، Ош шаары
+4048153	7203025	Musajon xoji jome' masjidi		
+4048248	7225549	Сулаймон сирли		
+4048440	7281888	Хувайдо		Бекмуратова улица، Ош шаары
+4048626	7232169	Marxamat jome' masjidi		
+4048636	7279277			
+4048764	7282237	Ак Суу бою Толойкон Ак Буура		Мамытова улица، Ош шаары
+4048790	7281315	Шафаат Ажы		Пичугина улица، Ош
+4048948	7283058	Эрдем		Насирдина Исанова улица، Ош шаары
+4049454	7207852	Tolmozor jome' masjidi		
+4049654	7283461	Ат-Термизий		Айни улица، Ош шаары
+4049660	7280575			
+4049835	7281893	Усман Бин Афван		Алымбек Датка улица، Ош шаары
+4050018	7282857	Мечеть им. Омаджан уулу Бахтияржана		Мирсаатова улица، Ош
+4050112	7232752	Imom Al- Buxoriy jome' masjidi		42
+4050167	7278524			Калбаева Акбуура көчөсү، Ош шаары
+4050167	7283488	"мечеть имени ""БАДР"""		
+4050171	7283487	"мечеть им. ""БАДР"""		
+4050276	7280842	Роббаний		Суйумбаева улица، Ош шаары
+4050281	7279252	Айша Эне		44-я улица، Ош шаары
+4050415	7282504	Амирхан		улица Абакир уулу Торобека، Ош шаары
+4050460	7278873	Имам Азам		Достук көчөсү، Ош шаары
+4050485	7280118	Мечеть им. Шейха Мухаммад Аль-Ансарий		Канатбека Кулмаматова көчөсү، ош
+4050619	7280843	Имам Муслим		Жунусова улица، Ош шаары
+4050708	7282344	Хидаят Нур		Ташкентская улица، Ош шаары
+4050911	7281480	Мечеть имени Калык уулу Абсаттара		Панфилова улица، Ош шаары
+4050967	7250274			
+4051184	7251083			
+4051197	7202101	Imom Buxoriy jome' masjidi		
+4051206	7279699	Осмон Ата		Токтобай Атабаев көчөсү، Ош шаары
+4051219	7278456	Мамахан уулу Набижан ажы		Уста Абдухалил улица، Ош шаары
+4051382	7279170	Мечеть имени Калан Каары		Ферганский переулок، Ош шаары
+4051470	7296762			
+4051622	7232223	Shomat jome' masjidi		
+4051678	7276193			Мечит، Ош
+4051706	7207047	Abu Hanifa jome' masjidi		
+4051749	7278906	Жылгаз-Бак		Тимирязева улица، Ош шаары
+4051768	7279550	Имам Мухаммадий		Курчатова переулок، Ош шаары
+4051898	7282580			
+4052014	7204017	Qo'shkechik jome' masjidi		
+4052171	7281719	Зайнул-Абидин		Абдуллаева улица، Ош
+4052225	7278493	Ача-Мазар		Инама Саидова көчөсү، Ош шаары
+4052483	7279167	Холходжа эшон		Розияхон Моминовой көчөсү، Ош
+4052743	7278562	Сулайман-Тоо мечити		
+4053051	7279043	Babur's House		
+4053199	7279170			
+4053465	7279999			
+4053536	7282514			
+4053557	7278695			
+4053745	7283789	Имам Ат Термизий Атындыгы Борбордук Мечити		
+4053756	7277279			
+4053788	7234600	Xakimxoʻja Eshonbuva jome' masjidi		106
+4053796	7275747	Намазкана		
+4053818	7284619			
+4053937	7294701			
+4054019	7286486			
+4054078	7209952	Mavlonxon xoji jome' masjidi		
+4054083	7277887			
+4054259	7280203	Аль Бухари		
+4054269	7279099			
+4054439	7290573			
+4054474	7234566	Obidjon Botirov jome' masjidi		
+4054629	7270912			
+4054837	7278417			
+4055112	7277749	Mosque		
+4055300	7223766	Polvontosh jome' masjidi		
+4055310	7223742	Полвонтош		
+4055400	7236765	Bozor boshi jome' masjidi		
+4055436	7272380			
+4055909	7277192			
+4056186	7233402	Sunna jome' masjidi		
+4056398	7279909	Манас-Ата мечити		Салиева улица
+4056708	7276627			
+4056760	7275600			Имам Бухары улица، Ош
+4057586	7275275	Kufa jome' masjid		
+4057593	7212111	Begobod jome' masjidi		
+4057781	7246519	Qaqir jome' masjidi		Нурли замин кўчаси
+4058155	7281270	Мечеть им. Саид ибн Абу Ваккас		Мумина Палвана көчөсү، Нариман
+4058407	7217855	Muxammad soli xoji jome' masjidi		
+4058425	7247478	Shirmonbuloq jome' masjidi		Оқсув кўчаси
+4058498	7276076	Аль Кадири		
+4058564	7278115	Мечеть им. Абу Ханифа		Юлдашева улица، Нурдар
+4058614	7277491	Нурдар		Хайдарова улица، Нурдар
+4058959	7281917	Мечеть имени Имам Ат-Термизия		Нариман көчөсү، Нариман
+4059092	7280858			Жаштар көчөсү، Нариман
+4059175	7281028	Кош Келиниздер		
+4059388	7241114			
+4059446	7219558	Mulla Abdulaziz xoji jome' masjidi		Юкори боз улица
+4059627	7214919	Pastki Qurama jome' masjidi		
+4059644	7262357	Erkaboy devona jome' masjidi		
+4059671	7294947			
+4059693	7279160	Абдулла ибн Умар		Миралимжана Маматова көчөсү، Забдор
+4059937	7279542	Абу-Бакр		Алимова улица، Забдор
+4060003	7273975	Roxiddin xoji jome' masjidi		Ўзбекистоннинг 5 йиллиги улица
+4060114	7251758	Nayman jome' masjidi		Катта-тол кўчаси
+4060254	7272994	Yorqishloq jome' masjidi		Назокатли улица
+4060357	7277441			
+4060456	7234726	Oʻqchi jome' masjidi		116
+4060466	7296438			
+4060614	7230927			
+4060693	7264696	Manak jome' masjidi		Боғ кўчаси
+4060703	7278640	Абу Бакир Сыдык		
+4061005	7286813			
+4061187	7270042	Beshtol jome' masjidi		Умарпошшо кўчаси улица
+4061197	7291781			
+4061457	7237386	Olaychi jome' masjidi		
+4061496	7213674	Mirzaxolik ota jome' masjidi		
+4061646	7276724	Имам Аль-Бухорий		Аскарова Умаржон көчөсү، Алим-Төбө
+4062084	7244941	Uchtepa jome' masjidi		Шамшод кўчаси
+4062260	7282432	Имам Азам		Аэрапорт көчөсү، Кашгар-Кыштак
+4062343	7282290			
+4062417	7250551	Qirgʻizboy jome' masjidi		
+4062822	7278283			
+4063042	7217508	Markayuz jome' masjidi		
+4063229	7238109	Kulla jome' masjidi		Гулзор кўчаси
+4063422	7283159	moscue		
+4063658	7206915	Naynavo jome' masjidi		
+4063718	7286992			
+4063723	7222179	Bobojon qori jome' masjidi		
+4063827	7223896	Xazrati Usmon jome' masjidi		
+4064088	7224430	Xazrati Umar jome' masjidi		
+4064211	7236667	Mexri Kulol Aziz jome' masjidi		Саёхат кўчаси
+4064454	7224201	Axmadali Maxdum jome' masjidi		
+4064587	7264775	Qoʻshtepa jome' masjidi		Guliston ko'chasi
+4064659	7260023	Guliston jome' masjidi		Зарбдор кўчаси
+4064798	7224604	Xolid Ibn Valid jome' masjidi		
+4065018	7225826	Imomi Zufar jome' masjidi		
+4065325	7215819	Xalim kori jome' masjidi		Ганч кўчаси
+4065350	7278654			
+4065803	7285140			
+4065878	7221974	Toshboy Xalfa jome' masjidi		
+4065920	7242360	Suvlugʻota jome' masjidi		Сувлуғ ота кўчаси
+4066349	7216010	Mamir qori jome' masjidi		
+4066767	7210062	Eshon jome' masjidi		Эшон кўчаси
+4067002	7255816	Yetti chinor jome' masjidi		Жоме кўча
+4067061	7217120	Imom Muhammad jome' masjidi		
+4067427	7206612	Nazar Maxram jome' masjidi		
+4067952	7219025	Muxiddin Saxob jome' masjidi		
+4067991	7259785	Abdusalom xoji jome' masjidi		Тошлоқ улица
+4068184	7251514	Mustahkam jome' masjidi		
+4068535	7228022	Fayziobod jome' masjidi		
+4068716	7216196	Xazrati Bilol jome' masjidi		Дўрмон кўчаси
+4068899	7213274	Solmon Forsiy jome' masjidi		Салмони Форсий кўчаси
+4069096	7222417	Mulla Raimjon jome' masjidi		
+4069242	7291886			
+4069520	7283745	Хожи Мухаммад		Кўксарой улица
+4069632	7261492	Shaxidi-Aʼlo jome' masjidi		Т.Тошматов улица
+4069758	7206633	Sulaymonbek jome' masjidi		
+4069874	7286946			
+4069889	7205700	Boiston jome' masjidi		Shaydullayev koʻchasi
+4069982	7204584	Yakka tut jome' masjidi		Хамид Олимжон кўчаси
+4070047	7274067	R.Boboxonov jome' masjidi		Зиё улица
+4070178	7252035	Yusufchek jome' masjidi		Гулдиёр кўчаси
+4070352	7286740			
+4070689	7219814	Mirzo Sharif jome' masjidi		
+4070773	7290736			
+4070965	7255699	Kapa jome' masjidi		Unq'org'on ko'chasi
+4071067	7204895	Namozgoh jome'masjidi		Shahrixon shoh ko`chasi
+4071119	7207470	Gul tepa jome' masjidi		Ravnaq ko'chasi
+4071282	7225030	Ikrom xoji jome' masjidi		Бойгузар улица
+4071319	7208682	Munisxon xoji jome' masjidi		Шокирбой кўчаси
+4071343	7288183			
+4071346	7206120	Muxammad Roziqboy jome' masjidi		Shahrixon shoh ko`chasi
+4071417	7205821	Ponsto jome' masjidi		Шаҳрихон шох кўчаси
+4071523	7239157	Zubayr ibn Avom jome' masjidi		
+4071566	7221242	Imomi Abu Yusuf jome' masjidi		
+4071710	7204741	Жўрабой		"Фурқат кўчаси, 4-берк кўчаси"
+4071729	7264243	Soʻfi qishloq jome' masjidi		Неъмат улица
+4071729	7289229			
+4071973	7206293	Qora-Koʻrpa jome' masjidi		К.Ёқубов кўчаси
+4072059	7275890	Ramazon qori jome' masjidi		Ҳидоят улица
+4072231	7277001	Navroʻz jome' masjidi		Haqiqat ko'chasi
+4072311	7280732	Maʼmurobod jome' masjidi		Намуна улица
+4072383	7202813	Saroy jome' masjidi		Ҳақиқат кўчаси
+4072393	7288640	Yunus Ali Oxun jome' masjidi		Korxona ko'chasi
+4072484	7226597	Siddiq xoji jome' masjidi		
+4073030	7261022	Kutaiba ibn muslim jome' masjidi		Қиличмозор улица
+4073088	7289321	Uch tegirmon jome' masjidi		Янгиланиш улица، Qorasuv
+4073098	7206096			
+4073157	7295610	мечеть села Кыдырша		
+4073390	7242111	Fayziboy xoji jome' masjidi		
+4073396	7233779	Dovudxon toʻra jome' masjidi		Buyuk Turon ko'chasi
+4073488	7237286	Ko'kto'nliota		
+4073967	7200811	Soʻpilar jome' masjidi		Сўзақ кўчаси
+4074060	7205137	Vaxim jome' masjidi		Ваҳим кўчаси
+4074326	7276043	Mirzoqul boʻlish jome' masjidi		Минг чинор улица
+4074346	7235865	Pistamozor jome' masjidi		Bobur shoh ko'chasi، Andijon
+4074410	7237811	Mirpo'stin ota jome' masjidi		Maybog'cha ko'chasi، Andijon
+4074450	7240548			
+4074653	7236627	At-Termiziy jome' masjidi		Navbaxor ko'chasi، Andijon
+4074901	7219245	Xolmatdodxox jome' masjidi		
+4075110	7224992	Xazrati Umar jome' masjidi		Оқ дарё кўчаси
+4075211	7232119	Jalabek ota jome' masjidi		
+4075272	7280473	Qoʻshtepa jome' masjidi		Tanga Topdi ko'chasi
+4075442	7247033	Najmiddin qori Otaboyev jome' masjidi		Обод улица
+4075455	7261175	new mosque		
+4075650	7261548	Ittifoq jome' masjidi		Мехригиё улица
+4075877	7213206	Koʻtarmachek jome' masjidi		Ўзбекистон кўчаси
+4075924	7284164	Toʻrachek jome' masjidi		Қорасув улица
+4076184	7232905	Xonaqox jome' masjidi		Ostona guzar ko'chasi، Andijon
+4076295	7233615	Jiddai Muborak jome' masjidi		Tinchlik ko'chasi، Andijon
+4076436	7238249	Imom al-Buxoriy jome' masjidi		
+4076668	7297359	Axmadjon qori jome' masjidi		Навоий улица
+4077049	7222107	Xondibogʻi jome' masjidi		Ҳақиқат кўчаси
+4077119	7288341	Imom muslim jome' masjidi		Chimyon ko'chasi
+4077146	7230268	Dalvarzin jome' masjidi		
+4077567	7236370	Oq go'r jome' masjidi		N.Xakimov koʻchasi، Andijon
+4077568	7236990	Xazrati Bilol jome' masjidi		Qoʻqon ko'chasi، Andijon
+4078017	7234064	Xoliqberdiboy jome' masjidi		Shaxrixon ko`chasi، Andijon
+4078296	7236828	Uygʻur jome' masjidi		Bobosadin ko'chasi، Andijon
+4078374	7230955	Imomi Azam Raxmatulloxi Alayxi jome' masjidi		O'zbekiston ko'chasi، Andijon
+4078659	7225440	Uyshin jome' masjidi		Уйшин кўчаси
+4078813	7234062	Devonaboy jome' masjidi		Oltinkul ko'chasi، Andijon
+4078987	7234744	Chinor jome' masjidi		Gʻayrat koʻchasi، Andijon
+4079078	7236474	Taxtako'prik masjid		
+4079460	7235493	Gʻishtli jome' masjidi		M.Saidov ko'chasi، Andijon
+4079735	7236401	Qora qoʻrgʻon jome' masjidi		Soy ko'chasi، Andijon
+4079915	7238420	Usmoni Zinnurayn jome' masjidi		
+4079982	7234142	Bobo Tavakkal jome' masjidi		Chuama ko'chasi، Andijon
+4080038	7211263	Oq tepa jome' masjidi		Nurafshon، Oltinko`l
+4080040	7217058	Oltinkoʻl jome' masjidi		
+4080168	7226803	Oq masjid jome' masjidi		Сувюлдуз кўчаси
+4080228	7233202	Eski Gumbaz jome' masjidi		Oxunboboyev koʻchasi، Andijon
+4080832	7237138	Qilich Burxoniddin jome' masjidi		
+4081010	7230944	Shaxidtepa jome' masjidi		Shaxidtepa ko'chasi، Andijon
+4081014	7297214	Xonobod jome' masjidi		Хонобод кўчаси، Xonobod
+4081398	7282678	Dardoq jome' masjidi		Navoiy ko'chasi
+4081463	7235217	Abu Xurayra jome' masjidi		
+4081539	7223672	Maslahat jome' masjidi		Нурафшон кўчаси
+4082378	7202508	Muxammad Raximxoji jome' masjidi		Умурзоқов кўчаси
+4082379	7273769	Tosh masjid jome' masjidi		Тошмасжид улица
+4082816	7232718	Obod jome' masjidi		
+4082844	7211474	Joxongirxon jome' masjidi		Соғлом авлод улица
+4083188	7228607	Mirobod jome' masjidi		Миробод кўчаси
+4083274	7230899	Koʻktoʻnli ota jome' masjidi		
+4083809	7205026	Aʼlam jome' masjidi		Андижон кўчаси
+4084513	7242126	Qorabosh ota jome' masjidi		
+4085291	7213514	Пучугой		
+4085470	7235354	Xazrati Umar Odil jome' masjidi		Жума масжид улица
+4085719	7257932	Mulla Raxmatullo jome' masjidi		Қўқон улица
+4085997	7299258	"Мечеть ""Касым Ажы"""		
+4086069	7230515	Ammor Ibn Yosir jome' masjidi		Kuyganyor
+4086147	7298510			
+4086491	7223950	Katta jome' masjidi		Эзгулик улица
+4086674	7224271	Bobur jome' masjidi		Камолот улица
+4087151	7295420			
+4087686	7210391	Imomi Aʼzam jome' masjidi		Хуррият кўчаси
+4087710	7299516			
+4087956	7202456	Maxamadsoli qori jome' masjidi		
+4087980	7249789	Xoldarboy xoji jome' masjidi		
+4088288	7294751			
+4088312	7256115	Nurmuxammad xoji jome' masjidi		Бек маҳалласи кўчаси، Пахтаобод
+4088541	7218753	Soʻfioxun jome' masjidi		
+4088741	7227644	Имоми Аъзам		Оқ-олтин улица
+4089184	7289373			
+4089716	7291098			
+4090033	7296954			
+4090038	7225074	Axmadali xoji jome' masjidi		Янги бозор улица
+4090077	7292397	Абу Ханифа мечити		Хусанов Ибрагим көчөсү، Сузак
+4090189	7291022			
+4090595	7252250	"Imomi Aʼzam"" r.a. jome' masjidi"		Қўрғонча кўчаси، Пахтаобод
+4090684	7293223	Имам Азам мечити		Тиллабай ажы көчөсү، Сузак
+4090842	7297255			
+4090948	7247869	Eski masjid		
+4090987	7294040	Абу Аюб Ал Ансари		
+4091013	7211973	Badriddin xoji jome' masjidi		
+4091097	7247710	Eski masjid		
+4091466	7251105	Muxammad Sharif Xisoriy jome' masjidi		
+4091679	7235809	Umar Ibn Xattob jome' masjidi		Тўпчинор улица
+4091708	7294821			
+4091747	7298711	Абу Бакр Сиддик		
+4091854	7211579	Xaqqulobod jome' masjidi		
+4092075	7297345			Кочкоров Кимсанбай көчөсү، Жалал Абад
+4092165	7296157	Соолихин мечит		Курманбек Баатыр көчөсү، Жалал-Абад
+4092279	7232922	Qorovul ota jome' masjidi		Узун улица
+4092352	7201220	Abu Iso at-Termiziy jome' masjidi		
+4092361	7298627	Хазрат Билал мечити		Низомий көчөсү، Жалал-Абад
+4092453	7203210	Qozoqovul jome' masjidi		
+4092508	7249520	Muazzimboy jome' masjidi		Муаззинбой кўчаси، Пахтаобод
+4092514	7296931	Казыят		
+4092515	7296953	Аль Мубин		
+4092595	7296560			
+4092677	7295493			
+4092795	7296906			
+4093024	7297519	Айти мечит		Жусуп Абдрахманов көчөсү، Жалал-Абад
+4093048	7299132	Тухфатул Обиддин мечити		Островский көчөсү، Жалал-Абад
+4093091	7297306			
+4093330	7296119	Закиржан ата		Манас проспект، Жалал-Абад
+4093705	7299355	Имам Аль Бухарий мечит		
+4093887	7250096	Abu Bakr Siddiq jome' masjidi		Серсув кўчаси
+4093953	7296514			
+4094476	7296749	Зулпукар сопу мечити		Манас проспект، Джалал-Абад
+4094581	7297077			
+4094599	7295757			
+4094668	7239130	Noʻmonxoji jome' masjidi		Пахтаобод улица
+4094762	7299882			
+4095737	7249188	Koʻk toʻnlik ota jome' masjidi		Кўктўнлик ота кўчаси، Пахтаобод
+4097093	7222095	Imom Husayn jome' masjidi		Хурводий улица
+4097554	7299047			
+4098920	7209951	Shahrixonchek jome' masjidi		

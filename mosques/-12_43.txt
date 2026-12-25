@@ -1,0 +1,215 @@
+-1191920	4347133	Mosquée de vendredi		Simamboini
+-1188688	4350638	الجامع الكبير مالي		مالي
+-1187888	4342092			avenue Fundi Kassim Youssoufa، دوموني Domoni
+-1187842	4341972	ancienne mosquée de vendredi		
+-1186612	4349649	مسجد فوكوتي		فومبوني
+-1186565	4339575	Mosquée de Mboudé-Ambouani		
+-1186464	4349506	مسجد زاوياني يا جوو		فومبوني
+-1186448	4349495	مسجد في المكة (مسجد الشباب)		فومبوني
+-1186396	4349494	الجامع الكبير فوكوني		فومبوني
+-1186394	4349560	مسجد النسائية		فومبوني
+-1185292	4335058	mosquée de vendredi		dzahadjou Hambou
+-1184928	4337569			
+-1184899	4337478	mosquee		
+-1184382	4328798	MOSQUE VENDREDI		
+-1184353	4328750	mosquee 1		
+-1184344	4328779	ancienne mosquee du vendredi 1		
+-1184322	4328699	mosquee de la mer		
+-1184212	4329043			
+-1182622	4329397	Grande Mosquée de Chouani المسجد الأعظم في شواني	المسجد الأعظم في شواني	
+-1182396	4329459	Mosquée centre		
+-1181260	4326821	Mosquée des femmes		
+-1181250	4326813	Mosquée des hommes		
+-1181184	4326836			
+-1181097	4326912	MOSQUE de Vendredi		
+-1181050	4326770	Mosqué		
+-1179932	4343534	Mosquée Zidilher		
+-1179729	4343497	Mosquée Mihambani		
+-1179634	4343530	Mosquée Cheha ali		
+-1179604	4343568	Mosquée salimani		
+-1179551	4343507	Mosquée Madina		
+-1179534	4343547	Mosquée Zawiyat		
+-1179412	4343557	Grande Mosquée de vendredi		
+-1178673	4345371	Grande Mosquée du Vendredi		
+-1177469	4327356			
+-1175636	4325877	Grande Mosquée de Boeni Bambao		
+-1174464	4323290	Zawiya Kadri	زاوية القادرى	
+-1174357	4323346	Grande Mosquée d'Iconi المسجد الكبير في إيقوني	المسجد الكبير في إيقوني	
+-1173633	4326548	Grande Mosquée de Vendredi		Mraboini
+-1173586	4326839	Mosquée Wengna Roumé		
+-1173584	4326643	Mosquée Mze Héri		Nkouhouni، Mkazi
+-1173540	4326478	Mosquée Mze Mlimi		
+-1173473	4326529	Mosquée Foundi		Place des jeunes، Mkazi
+-1173469	4326850	Mosquée Bwedjou		Barakani، Mkazi
+-1173448	4326759	Mosquée Mze Wa Ibouroi		Nkouhouni، Mkazi
+-1173346	4326506	Mosquée Mze hamadi		
+-1173318	4326500	Mosquée hadji Saand		
+-1173280	4327756			
+-1173263	4326667	Mosquée wegna moilim		
+-1172606	4327428	Mosquée de L'hôpital		MVOUNI
+-1172163	4327414	Moquée Mbaba Mhamadi		
+-1172101	4327404	Mosquée Ngazi		
+-1172087	4327203	Mosquée Bakari Abdou		Mvouni
+-1172058	4327419	Mosqué Zawillani		
+-1172057	4327385	Mosquée des Femmes		
+-1172048	4326067	مسجد		مافينقوني
+-1172047	4327326	Ecole Coranique		
+-1172025	4327339	Mosquée du Vendredi		
+-1172005	4326231	Msihiri wa zawiya		
+-1171998	4326306	mosquée KADIRIYYI		Mavingouni
+-1171987	4327430	Mosquée Mzé Rassoul		
+-1171960	4327366	Mosquée Mmadi Gaya		
+-1171948	4324482			
+-1171933	4326144	ancienne mosquée de vendredi مسجد الجمعة القديم	مسجد الجمعة القديم	
+-1171931	4326225	Mosquée mbaba Aboudou		Mavingouni
+-1171927	4327474	Mosquée Mzé Said		
+-1171916	4327403	Mosquée Kadiriyi		
+-1171915	4327499	Mosquée des femmes		
+-1171905	4326173	Masdjid de vendredi مسجد الجمعة	مسجد الجمعة	مافينقوني
+-1171902	4327411	Mosquée Mzé Boina		
+-1171875	4327547	Mosquée des Femmes		
+-1171862	4327540	Mosquée Ahmada Mmadi		
+-1171820	4326110	Msihiri waboini		
+-1171795	4327413	Mosqué Madrassati Nour		
+-1171779	4327474	Mosqué Kubaa		Ambassabena، Mvouni
+-1171766	4327565	Mosquée Chotro		
+-1171739	4324585			
+-1171727	4324509	mosquée de soifa		moroni
+-1171342	4327472	Mosquée Mze Hassani Mmadi		
+-1170614	4325082	Grande Mosquée الجامع الكبير	الجامع الكبير	
+-1170539	4325118	Mosquée de Chadhuli		
+-1170373	4325157	Ancienne Mosquée du Vendredi مسجد الجمعة القديم	مسجد الجمعة القديم	Place Badjanani ساحة باجاناني
+-1170237	4325209			Mvouvou-djou، Moroni
+-1170113	4342166	Idjinkoudzi		
+-1170070	4325439			
+-1170050	4325256			
+-1170009	4325417			
+-1169968	4325151			
+-1169948	4325643			
+-1169899	4325466			
+-1169877	4342905	Idjoindroidja		
+-1169869	4325188			
+-1169813	4325474			
+-1169808	4325742			
+-1169787	4342805	Madjoma		
+-1169747	4325450			
+-1169722	4342798	Midjindzé		
+-1169716	4342922	Mtsangadjou		
+-1169690	4325570			
+-1169616	4325451			
+-1169616	4326203			
+-1169433	4325235			
+-1169327	4326069			
+-1169256	4325653			
+-1169202	4325495			
+-1169179	4325984			
+-1169029	4325413			
+-1169022	4325507			
+-1169018	4325765			
+-1168795	4325368			
+-1168751	4325914			
+-1168634	4326052			
+-1168280	4327600	Grande mosquée de Vendredi de Salimani Itsandra		Salimani Itsandra
+-1168275	4327599	Grande Mosquée de Vendredi Salimani Itsandra مسجد الجمعة الكبير في سليماني إتسند	مسجد الجمعة الكبير في سليماني إتسندرا	Salimani Itsandra سليماني إتسندرا
+-1167697	4326563			
+-1167668	4327706			
+-1167607	4327952	Religieux		
+-1167606	4326238			
+-1167541	4326386			
+-1167502	4327802	Grande Mosquée		Samba Mbodoni
+-1167492	4326601			
+-1167481	4326406			
+-1167478	4326534			
+-1167462	4327878			
+-1167452	4327776	Mosquée Zawiya		
+-1167390	4327752			
+-1167318	4327700			
+-1167274	4327926			
+-1167267	4328343			
+-1167224	4326642			
+-1167056	4326718			
+-1167054	4326626	Mosquée des femmes		Bandamadji-Itsandra
+-1167042	4328300			
+-1167014	4327855			
+-1166625	4327296			
+-1166606	4327573			
+-1166553	4326683			
+-1166543	4327140	Grande Mosquée		
+-1166439	4326664			
+-1166425	4326956	mosquée foumnaou		
+-1166417	4326875	zawiya banguéni		Ntsudjini
+-1166414	4326947	mosquée tibé		Ntsudjini
+-1166381	4327091	mosquée alimpissi		Ntsudjini
+-1166368	4326488			
+-1166348	4327097	mosquée iboudjou		Ntsudjini
+-1166339	4326929			Ntsudjini
+-1166335	4327026	zawiya mbamadi		Ntsudjini
+-1166325	4326641			
+-1166258	4327126			
+-1165784	4327219	zainaba said		
+-1165658	4327284			Ntsudjini
+-1165071	4328430	Mosqué de vendredi		sambakouni
+-1165060	4328344	Mosqué du centre		sambakouni
+-1164920	4328411	Mosquéde vendredi		sambakouni
+-1164575	4339465	Mosquée de Chomoni مسجد تشوموني	مسجد تشوموني	شمني
+-1163398	4326351			
+-1162969	4326934			
+-1162782	4337104	Mosquée du Vendredi		
+-1162765	4336683			koimbani oichili
+-1162709	4336772			koimbani oichili
+-1162623	4336701	Zawia		koimbani oichili
+-1162609	4336675	Mosque wanamdji		koimbani oichili
+-1162594	4336705	Mosque Changani		koimbani oichili
+-1162581	4336672	Plais Trambwe		koimbani oichili
+-1162559	4336678	Mosque Vendredi		koimbani oichili
+-1162544	4336775	zawia		koimbani oichili
+-1162510	4336551	Mosque Hamdi		Koimbani oichili
+-1162325	4336550			
+-1161578	4326296			
+-1161500	4327238	Mosquée principale du vendredi		
+-1161494	4327072			
+-1161440	4327164	Mosquée		
+-1161419	4327167	Ancienne mosquée du vendredi		
+-1161119	4328614	Mosquée Vanadjou		Vanadjou
+-1158836	4327657	MOSQUE DE VENDREDI		Oussivo
+-1158623	4338575	Masjid Joumoi		
+-1158376	4328775			
+-1157827	4328708	Mosquée مسجد	مسجد	بيبافو
+-1157811	4328771			
+-1157667	4328720	Ancienne Mosqué de Vendredi	مسجد	بيبافو
+-1157490	4328707	مسجد		بيبافو
+-1156739	4328693			
+-1156633	4328624	Gande Mosquée		Bouenindi بونيندي
+-1156560	4327097	Mosquée Vendredi		
+-1156347	4327159	Mosque de vendredi de Hahaya		
+-1156217	4332637	Mosquée Saana		
+-1156045	4327363	Grande Mosaquée		Route Nationale 1، هاهايا
+-1156029	4332211	Mosquée Diboini		
+-1155999	4327326	مسجد		هاهايا
+-1155925	4332366	Mosquée volovolo		
+-1155484	4329888	Ancien Mosquée		
+-1155410	4328342	Mosquée de Mbaléni		Mbaléni
+-1155402	4328312	Grande Mosquée		Mbaléni
+-1152187	4338353	Grande Mosquée de Mnoungou الجامع الكبير	الجامع الكبير	امنونغو
+-1151258	4338621	مسجد هامحمد		سليمان يا محمد
+-1150585	4338712			Mbéni
+-1150563	4338841			Mbeni
+-1150425	4338756	Mosquée de vendredi		Mbeni
+-1150394	4339631	Mze Sabiti		
+-1150380	4340006	Zawiya Shadhulyi		
+-1150375	4338580	Mosqué		Mbéni
+-1150343	4339912	Grand Mosq		
+-1149089	4327850	Mosquée de Domoni مسجد دوموني	مسجد دوموني	
+-1147674	4339319	Mosquée Zawiyani		mdjini، Itsandzeni
+-1147655	4339264	Mosquée Femme		Djoumoimdji، Itsandzeni
+-1147651	4339333	Mosquée Ibrahim		Mdjini، Itsandzeni
+-1147587	4339358	Mosquée de Vendredi		Mdjini، Itsandzeni
+-1147537	4339244			
+-1147477	4339390	Mosquée Brakani		Barakani، Itsandzeni
+-1147453	4339221			Lorouvou، Itsandzeni
+-1147201	4339529	Mosquée Igoma		NAOUNI، Itsandzeni
+-1140564	4334809	Mosquée de vendredi		KOUA
+-1140536	4334688			
+-1140534	4334777	Mosquée wahari		Mra wahari
+-1140511	4334852	mosquée		Kopvé، KOUA
+-1137058	4336355	Mosquée Chiounda		Bangoua Kouni

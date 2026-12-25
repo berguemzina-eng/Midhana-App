@@ -1,0 +1,378 @@
+3800153	3249184	Ardıçlı TOKİ 1. Etap Şehit Yasin Sarı Camii		
+3800262	3223788	Zahide Hatun Camii		Konya
+3800316	3283413	Zincirli Mahallesi Camii		Konya
+3800339	3252343	Bosna Ulu Camii		Konya
+3800354	3223978	Başarakavak Mahallesi Yukarı Camii		Konya
+3800355	3253579	Ammar Bin Yasir Cami		Konya
+3800479	3277145	Çengilti Mahallesi Camii		Konya
+3800670	3253135	Hizmetkent Camii		Konya
+3800764	3248499	Ardıçlı Toki 2. Etap Camii		Konya
+3800766	3249015	Ardıçlı Tokş 5. Etap Camii		Kılınçvuran Sokağı، Konya
+3800791	3213283	Selahaddin Mahallesi Cami		
+3800927	3252231	İsmail Hakkı Konyalı Camii		Osmanlı Caddesi
+3801130	3252707	Nebahat-Hilmi Büyükkürekçi Tatbikat Camii		
+3801197	3201728	Hacı Ahmet Camii		Konya
+3801209	3253300	Yunus Emre Cami		Konya
+3801305	3208301	Mülayim Mahallesi Camii		Konya
+3801324	3252916	Yörünge Cami		Konya
+3801338	3201914	Yukarı Mahallesi Camii		Konya
+3801368	3201668	Büyük Camii		Konya
+3801441	3251899	Kayalar Cami		Konya
+3801543	3243253	Ardıçlı Mahallesi Camii		Konya
+3801672	3248057	Meramşah Camii		Konya
+3801676	3253094	Hacı AhmetCevat Akkaya Cami		Konya
+3801997	3252532	Yeşilkaya Kardeşler Camii		Konya
+3802012	3200763	Rahmet camii		
+3802095	3218275			
+3802268	3211701	Güneyköy Mahallesi Camii		Konya
+3802349	3267989	Tömek Mahallesi Cami		Konya
+3802447	3203084			
+3802662	3251252	Selçuk Üniversitesi Kampüs Camii		
+3803623	3260044	Safa Camii		Konya
+3803997	3212017	Tepekent Mahallesi Uzundere Camii		Konya
+3804132	3259825	Filkar Ecdat Cami		Konya
+3805618	3251522	Dokuz Mahallesi Camii		Konya
+3805808	3247868	Şehit Muhammed Aygör Cami		Konya
+3805951	3259296	Yukarı Pınarbaşı Mahallesi Camii		Konya
+3806348	3233104	Hacı Mehmet Ali Ağa Camii		Konya
+3806574	3233074	Yukarı Camii		Konya
+3806849	3247749	Sızma Mahallesi Fatih Camii		Konya
+3807541	3216519	Tepekent Mahallesi Çay Camii		Konya
+3808589	3261139	Sarıcalar Mahallesi Camiİ		Konya
+3808670	3292525	Kızılcakuyu Mahalle Cami		
+3808790	3240277	Sızma Mahallesi Aşağı Camii		Konya
+3808839	3270232	Karaömerler Mahallesi Camii		Konya
+3808976	3240433	Sızma Mahallesi Yukarı Camii		Konya
+3809362	3290781	Kervan Mahallesi Camii		Konya
+3809983	3254716	Hz. Osman Büyük Cami		Konya
+3810471	3255279	Çaltı Mahallesi Camii		Konya
+3810924	3273375	Eğribayat Mahallesi Hafızağa Camii		
+3811920	3248254	Bağrıkurt Mahallesi Bahçecik Camii		Konya
+3812247	3276546	Eğribayat Mahallesi Yeni Camii		Konya
+3812465	3276639	Eğribayat Mahallesi Camii		Konya
+3812848	3211551	Güneypınar Mahallesi Camii		Konya
+3813179	3247698	Bağrıkurt Mahallesi Camii		Konya
+3813228	3260664	Çandır Mahallesi Camii		Konya
+3813435	3208304	Barakmuslu Mahallesi Camii		Konya
+3813601	3215023	Bulgurpınar Mahallesi Camii		Konya
+3813788	3201126	Gökçeyurt Mahallesi Ulu Camii		Konya
+3814093	3223067	Soğukpınar Camii		
+3814108	3201072	Gökçeyurt Mahallesi Yeşil Camii		Konya
+3814396	3211390	Çeşmecik Mahallesi Camii		Konya
+3814439	3211212	Çeşmecik Mahallesi Yeni Camii		Konya
+3815151	3225646	Beykavağı Mahallesi Camii		Konya
+3815220	3226271	Beykavağı Mahallesi Fatih Camii		Konya
+3815236	3245988	Bahçesaray Mahallesi Camii		Konya
+3815902	3273140	Yazıbelen Mahallesi Kuba Mescidi		
+3816047	3222946	Demiroluk Mahallesi Selmani Farisi Camii		Konya
+3816287	3223179	Demiroluk Mahallesi Camii		Konya
+3816310	3274143	Yazıbelen Mahallesi Camii		Konya
+3816354	3241823	Kurşunlu Mahallesi Büyük Camii		Konya
+3816354	3265464	Güvenç Mahallesi Camii		Konya
+3816477	3219056	Pirali Mahallesi Camii		Konya
+3816557	3221252	Hacıoflazlar Mahallesi Camii		Konya
+3816605	3215815	Yağlıca Mahallesi Camii		Konya
+3816648	3241709	Kurşunlu Mahallesi Orta Cami		
+3817088	3226606	Şahören Mahallesi Camii		Konya
+3817167	3252625	Meydan Mahallesi Cami		Konya
+3817169	3241922	Kurşunlu Mahallesi Yeni Camii		Konya
+3817346	3248291	Dağdere Mahallesi Camii		Konya
+3817580	3242532	Kurşunlu Mahallesi Rahmet Camii		Konya
+3817585	3204977	Beykonak Mahallesi Tekke Camii		Konya
+3817741	3204776	Beykonak Mahallesi Büyük Camii		Konya
+3817862	3217919	Söğütözü Mahallesi Camii		Konya
+3818045	3204366	Beykonak Mahallesi Yeni Camii		Konya
+3818050	3286787	Karakaya Mahallesi Camii		Konya
+3818204	3217818			
+3818250	3248330	Dağdere Magallesi Suffa Camii		Konya
+3818305	3203132	Mahmuthisar Mahallesi Orta Camii		Konya
+3818329	3215325	Süleymaniye Cami		Konya
+3818339	3203272	Mahmuthisar Mahallesi Camii		Konya
+3818387	3214482	Bilali Habeşi Cami		Konya
+3818423	3238207	Ladik Mahallesi Cevizli Camiİ		Konya
+3818509	3236261	Selmani Farisi Camii		Konya
+3818510	3237656	Ladik Mahallesi Testiciler Camii		Konya
+3818780	3214754	Salih Hoca Cami		Konya
+3818806	3237370	Ladik Mahallesi Medrese Camii		Konya
+3818919	3214427	Hz.Hüseyin Cami		Konya
+3818949	3238046	Ladik Mahallesi Harmanyeri Camii		Konya
+3818988	3214886	Osmanlı Cami		Konya
+3818989	3237289	Ladik Mahallesi Kaşı Cami		Konya
+3819005	3235850	Ebuzer Gıffari Camii		Konya
+3819049	3214693	Ensar Camii		Konya
+3819117	3237453	Paşa Meydanı Camii		
+3819145	3237028	Ladik Mahallesi Ahmet Hüdai Camii		Konya
+3819176	3236473	Ladik Mahallesi Yayla Camii		Konya
+3819274	3237225	Ladik Mahallesi Büyük Camii		Konya
+3819342	3237349	Ladik Mahallesi Asmalı Camii		Konya
+3819434	3237804	Ladik Mahallesi Yeni Camii		Konya
+3819445	3238049	Ladik Merkez Cami		
+3819467	3294632	Koçyaka Mahallesi Gölçek Camii		Konya
+3819485	3238079	Yeşilbağlar Camii		
+3819735	3242910	Ertuğrul Mahallesi Camii		Konya
+3819867	3238732	Fatih Sultan Mehmet Camii		Konya
+3819960	3237953	Ladik Mahallesi Fatih Camii		Konya
+3820047	3297352	Koçaş Mahallesi Camii		Konya
+3820201	3237641	Ladikli Ahmet Hüdai Anadolu İmam Hatip Lisesi Tatbikat Camii		Konya
+3820351	3254702	Kınık Mahallesi Hediye Nur Solmaz Camii		Konya
+3820405	3238796	Alaeddin Keykubat Camii		Konya
+3820574	3238064	Ladik Mahallesi Bosnalı Camii		Konya
+3820691	3238376	Ladik Mahallesi Petrol Camii		Konya
+3820728	3210922	Karasevinç Mahallesi Camii		Konya
+3820821	3213916	Çıbık Mahallesi Camii		Konya
+3821097	3226190	Alabağ Mahallesi Camii		Konya
+3822072	3248380	Konar Mahallesi Akdoğan Camii		Konya
+3822100	3206888	İhsaniye Mahallesi Camii		Konya
+3822774	3212052	Meydan Mahallesi Camii		Konya
+3823348	3221880	Pınarbaşı Mahallesi Yeni Camii		Konya
+3823382	3252688	Biçer Mahallesi Camii		Konya
+3823437	3221182	Hulisi Altındağ Camii		Konya
+3823520	3222615	Bağlarbaşı Camii		Konya
+3823600	3221179	Çavındır Camii		Konya
+3823614	3221411	Pınarbaşı Mahallesi Camii		Konya
+3823640	3220715	Gölbaşı Camii		Konya
+3823696	3222249	Kabacalı Camii		Konya
+3823716	3221137	Hacıhasanlı Camii		Konya
+3823817	3220934	Turgutlu Mahallesi Camii		Konya
+3823860	3221461	Karamanlı Camii		Konya
+3823902	3220300	Karakaya Mahallesi Meydan Camii		Konya
+3823904	3221741	Tepebaşı Camii		Konya
+3823917	3262989	Çaldere Mahallesi Camii		Konya
+3823930	3222783	İrfaniye Camii		Konya
+3823941	3281628	Sarnıç Mahallesi Cami		Konya
+3823966	3222441	Tepebaşı Mahallesi Sanayi Camii		Konya
+3823977	3221103	Tekke Camii		Konya
+3823998	3221275	İbrahimpaşa Camii		Konya
+3824026	3221442	Kabacalı Camii		Konya
+3824058	3290427	Koçyaka Mahallesi Camii		Konya
+3824123	3220413	Yeşil Camii		Konya
+3824139	3221448	Köylü Camii		Konya
+3824183	3220923	Karahallı Camii		Konya
+3824206	3221207	Hacımehmetli Camii		Konya
+3824233	3219979	Nuraniye Camii		Konya
+3824272	3222521	Mecidiye Camii		Konya
+3824457	3220593	Köprübaşı Camii		Konya
+3824478	3221753	Esentepe Camii		Konya
+3824525	3221149	İbadullah Camii		Konya
+3824544	3268508	Kale Mahallesi Camii		Konya
+3824637	3227377	Kamışlıöz Mahallesi Camii		Konya
+3824669	3220508	Tarlabaşı Camii		Konya
+3824791	3221360	Toki Camii		Çevre Yolu Caddesi، Konya
+3824799	3240507	Hz.Ebubekir Camii		Konya
+3824819	3221065	Hoca Ahmet Yesevi Camii		Konya
+3824875	3241005	Şehit Ömer Halisdemir Camii		Konya
+3825215	3239826	Şehit Kaymakam Muhammed Fatih Safitürk Camii		Konya
+3825236	3240389	15. Temmuz Şehitleri Camii		Konya
+3825343	3247614	Konar Mahallesi Camii		Konya
+3825396	3240771	Saraç Camii		Konya
+3825421	3231936	Büyükzengi Mahallesi Camii		Konya
+3825451	3239962	Mevlana Camii		Konya
+3825731	3240421	Sarayönü Çarşı Camii		Konya
+3825871	3240822	Yeşil Camii		Konya
+3825973	3239406	Musa Topbaş Camii		Konya
+3825977	3241631	Sanayi Camii		Konya
+3826002	3239923	Bahçelievler Camii		Konya
+3826028	3210882	Köylütolu Mahallesi Camii		Konya
+3826266	3239361	Veysel Karani Camii		Konya
+3826373	3230058	Bakırpınar Mahallesi Camii		Konya
+3826419	3291990	Akçaşar Mahallesi Camii		Konya
+3826470	3240677	Dörtyol Fatih Camii		Konya
+3826486	3239741	Bilalı Habeş Camii		Konya
+3826588	3240352	Yeni Cami		Konya
+3826618	3240782	Küçükalioğlu Camii		Konya
+3826741	3203116	Olukpınar Mahallesi Camii		Konya
+3826830	3240864	Pir Hüseyin Bey Camii		
+3826831	3240685	Hatıp Camii		Konya
+3826976	3241262	Saray Camii		Konya
+3827122	3216782	Tosunoğlu Mahallesi Camii		Konya
+3827150	3240093	Şehitler Camii		Konya
+3827176	3280045	Ölmez Mahallesi Camii		Konya
+3827260	3240666	Selimiye Cami		
+3827275	3240947	İnli Mahallesi Camii		Konya
+3827516	3247679	Başhüyük Mahallesi Yeşil Camii		Konya
+3827555	3248123	Başhüyük Mahallesi Büyük Camii		Konya
+3827816	3248428	Başhüyük Mahallesi Doğu Camii		Konya
+3827848	3298370	İpdüşen Cami		Konya
+3828088	3222118	Dabanyaylası Camii		Konya
+3828578	3232377	Değirmenli Mahallesi Camii		Konya
+3828623	3227353	Kızılkuyu Mahallesi Cami		
+3828740	3225244	Küçükkuyu Mahallesi Camii		Konya
+3828823	3218847	Yaylayaka Mahallesi Camii		Konya
+3829446	3200456	Ilgın Şeker Camii		Konya
+3829567	3203200	Zaferiye Mahallesi Camii		Konya
+3830029	3233775	Yenicekaya Mahallesi Camii		
+3830309	3233897	Yenicekaya Mahallesi Yeni Camii		Konya
+3830329	3237163	Konuklar T.İ.M. Camii		Konya
+3830456	3286433	Gürpınar Camii		Konya
+3830667	3286685	Ölmez Mahallesi Cami		
+3830722	3287091	Kale Camii		Konya
+3830758	3286177	Yeni Cami		
+3830778	3286884	Ali Paşa Cami		
+3830846	3230846	Bayramlı Mahallesi Camii		Konya
+3831047	3287321	Fatih Camii		Konya
+3831332	3211972	Konurören Mahallesi Camii		Konya
+3831460	3227879	Karayörüklü Mahallesi Cami		Konya
+3831536	3276836	Akköy Mahallesi Keşlik Camii		Konya
+3831663	3218162	İstasyon Camii		Konya
+3831961	3226528	Kabacalı Mahallesi Camii		Konya
+3832173	3207746	Karaköy Mahallesi Camii		Konya
+3832319	3216021	Hacıpirli Camii		Konya
+3832682	3217504	Kurthasanlı Mahallesi Camii		Konya
+3833086	3220800	Karakurtlu Mahallesi Camii		Konya
+3833130	3271229	Dedeler Mahallesi Büyük Camii		Konya
+3833217	3272055	Dedeler Mahallesi Mevlana Camii		Konya
+3833285	3204425	Kale Mahallesi Camii		Konya
+3833322	3270914	Dedeler Mahallesi Yeni Camii		
+3833523	3271523	Dedeler Mahallesi Küçük Camii		Konya
+3833563	3241261	Karatepe Mahallesi Camii		Konya
+3833665	3223522	Hacımehmetli Mahallesi Camii		Konya
+3833982	3290150	Yenice Mahallesi Camii		Konya
+3834362	3275169	Yeniyayla Mahallesi Camii		Konya
+3835127	3279512	Akköy Mahallesi Camii		Konya
+3835696	3227458	Karahisarlı Mahallesi Camii		Konya
+3837609	3211171	Düğer Mahallesi Camii		Konya
+3837652	3229003	Ebubekir Sıddık Camii		Konya
+3837667	3228759	Kökez Mahallesi Camii		Konya
+3837868	3223855	Pusat Mahallesi Camii		Konya
+3838238	3215821	Çavdar Mahallesi Camii		Konya
+3839060	3298934	Taşpınar Mahallesi Küsedik Camii		Konya
+3839592	3200549	Avdan Mahallesi Camii		
+3840307	3288554	Bilali Habeşi Cami		
+3840458	3289507	Akıncılar Mahallesi Beyazıt Camii		Konya
+3840574	3289170	Akıncılar Merkez Cami		
+3841023	3278834	Ağabeyli Mahallesi Tosunlar Camii		Konya
+3841035	3288942	Fatih Cami		
+3841383	3211304	Mahmudiye Mahallesi Camii		Konya
+3843470	3233876	Gözlü Mahallesi Yeni Camii		Konya
+3843700	3233445	Gözlü Mahallesi Kayabaşı Camii		Konya
+3843822	3233505	Gözlü Mahallesi Büyük Camii		Konya
+3843908	3216776	Atlantı Mahallesi Yeni Camii		Konya
+3843922	3216179	Atlantı Mahallesi Hacı Bayram Veli Camii		Konya
+3844048	3217208	Atlantı Mahallesi Armutlu Camii		Konya
+3844120	3280975	Ağabeyli Mahallesi Hoyukkuyu Camii		Konya
+3844203	3252825	Özkent Mahallesi Yeşil Camii		Konya
+3844613	3252683	Özkent Mahallesi Camii		Konya
+3845161	3252911	Özkent Mahallesi Fatih Camii		Konya
+3845733	3297119	Günyüzü Mahallesi Toprakkale Camii		Konya
+3846420	3274120	Ayışığı Mahallesi Cami		Konya
+3847124	3282933	Ağabeyli Mahallesi Acıöz Cami		Konya
+3847974	3283408	Ağabeyli Mahallesi Camii		Konya
+3849317	3245490	Gözlü Mahallesi T.İ.M. Camii		Konya
+3851252	3285138	Kırkışla Mahallesi Camii		Konya
+3851533	3227041	Kolukısa Mahallesi Mescidi		Konya
+3851674	3226590	Kolukısa Mahallesi Meydan Camii		Konya
+3851899	3226789	Kolukısa Mahallesi Merkez Camii		Konya
+3853300	3203789	Büyükoba Mahallesi Cami		
+3853511	3267392	Hodoğlu Mahallesi Aşağı Camii		Konya
+3854581	3265975	Hodoğlu Mahallesi Camii		Konya
+3855813	3271934	Gülbahçe Hz.Ebubekir Camii		Konya
+3855863	3274711	Karabağ Mahallesi Yeni Camii		Konya
+3855910	3275318	Karabağ Mahallesi Merkez Camii		Konya
+3856382	3275209	Karabağ Mahallesi Yeşil Camii		Konya
+3859092	3213725	Saçıkara Mahallesi Camii		Konya
+3862317	3254839	Çeşmelisebil Mahallesi Camii		Konya
+3862848	3271831	Uzuncayayla Mahallesi Camii		Konya
+3862957	3283460	Sığırcık Mahallesi Camii		Konya
+3864304	3293160	Sanayi Camii		Konya
+3864710	3292602	Mevlana Camii		Ankara Caddesi، Konya
+3864816	3291848	Seher Camii		Konya
+3864931	3293621	Yeşilöz Mahallesi Cami		
+3864964	3292968	Rahmaniye Camii		Konya
+3865331	3291493	Karşıyaka Mahallesi Camii		
+3865423	3252682	Kuyulusebil Mahallesi Hz.Ebubekir Cami		Konya
+3865519	3246238	Kayıören Mahallesi Cami		
+3865608	3253272	Kuyulusebil Mahallesi Hz.Ömer Camii		Konya
+3865612	3292594	Cihanbeyli Yeni Cami		Konya
+3865670	3293499	Selahaddini Eyyubi Camii		Konya Caddesi، Konya
+3865768	3292730	Felahiye Camii		Konya
+3865772	3292208	Cihanbeyli Çarşı Camii		Konya
+3866004	3265039	Pınarbaşı Mahallesi Gulmaç Camii		Konya
+3866074	3292077	Hüdaverdi Camii		Konya
+3866085	3297650	Yeniyayla Mahallesi Cami		
+3866287	3291584	Bahçelievler Mahallesi Ebuzer Camii		Konya
+3866449	3292480	Barbaros Camii		Konya
+3866474	3289661	Pekmeztepe Mahallesi Camii		Konya
+3866537	3224265	Başkuyu Mahallesi Mescidi		Konya
+3866736	3223972	Başkuyu Mahallesi Yeni Camii		Konya
+3868294	3202002	Kuyubaşı Mahallesi Pınar Camii		Konya
+3868442	3282654	İnsuyu Mahallesi Köledağı Camii		Konya
+3868956	3298411	Karatepe Mahallesi Camii		Karatepe Caddesi، Konya
+3868980	3281130	İnsuyu Mahallesi Sametler Camii		Konya
+3869009	3278424	İnsuyu Mahallesi Çobanlar Camii		Konya
+3869858	3276785	İnsuyu Mahallesi Camii		Konya
+3870174	3286284	Kale Camii		Konya
+3870321	3275782	İnsuyu Mahallesi Öksürük Camii		Konya
+3870830	3275476	İnsuyu Mahallesi Çıngırak Camii		Konya
+3870996	3273579	İnsuyu Mahallesi Alibey Camii		Konya
+3871561	3290964	Gemecik Mahallesi Camii		Konya
+3871798	3299373	Üzerliktepe Mahallesi Camii		Konya
+3871849	3217845	Altınova D.Ü.Ç. Camii		Konya
+3872569	3288146	Ahirigüzel Mahallesi Camii		Konya
+3872578	3236288	Karabıyık Mahallesi Camii		Konya
+3872965	3282673	Kayı Mahallesi Cami		Konya
+3873038	3270442	Pınarbaşı Mahallesi Karşıyaka Camii		Konya
+3873439	3270822	Pınarbaşı Mahallesi Camii		Konya
+3873804	3269786	Pınarbaşı Mahallesi Göçmenler Camii		Konya
+3874394	3248967	Kadıoğlu Mahallesi Camii		Konya
+3875986	3227995	Örnekköy Mahallesi Mescidi		Konya
+3876002	3291730	Damlakuyu Mahallesi Camii		Konya
+3876556	3227410	Örnekköy Mahallesi Yeni Camii		
+3876631	3237222	Boyalı Mahallesi Doğu Camii		
+3876908	3236477	Boyalı Mahallesi Batı Camii		Konya
+3878797	3224097	Sarıkaya Mahallesi Hasan Ağa Camii		Konya
+3878965	3224287	Sarıkaya Mahallesi Büyük Camii		Konya
+3879496	3272423	Kuşca Mahallesi Yeşilöz Camii		Konya
+3879725	3258590	Böğrüdelik Mahallesi Camii		Konya
+3879766	3212286	Saray Mahallesi Kelabdullah Camii		Konya
+3880382	3276066	Yeniceoba Mahallesi Karayusuf Camii		Konya
+3881182	3269047	Kuşca Mahallesi Yeni Camii		Konya
+3882829	3267996	Kuşca Mahallesi Camii		Konya
+3883851	3298968	Acıkuyu Mahallesi Camii		Konya
+3883925	3284549	Yeniceoba Mahallesi Küçükkartal Camii		Konya
+3885246	3245046	Beyliova Mahallesi Camii		Konya
+3885520	3277360	Çelikler Camiii		
+3885560	3260008	Korkmazlar Mahallesi Camii		Konya
+3885856	3211079	Altınözü Mahallesi Camii		Konya
+3886721	3240665	Zaferiye Mahallesi Camii		Konya
+3886849	3278142	Yenice Camii		Konya
+3886861	3223888	Çayırbaşı Mahallesi Camii		Konya
+3887050	3280612	Fatih Camisi		
+3887110	3278693	Yeniceoba Mahallesi Yeni Camii		Yeniceoba Caddesi، Konya
+3887171	3279591	Yeniceoba Mahallesi Eski Camii		
+3887220	3279088	Merkez Camii		
+3887340	3278212	Sanayi Camisi		
+3887903	3257992	Kelhasan Mahallesi Erdoğanlar Camii		Konya
+3888231	3298490	Kirklar Camiisi		Ömeranli
+3888415	3234067	Sülüklü Mahallesi Merkez Camii		Konya
+3888529	3233973	Sülüklü Mahallesi Kışla Camii		Konya
+3888755	3261376	Turanlar Mahallesi Camii		Konya
+3889683	3226643	Beşışıklı Mahallesi Camii		Konya
+3890379	3258950	Kelhasan Mahallesi Camii		Konya
+3890528	3258477	Kelhasan Mahallesi Yeni Cami		Konya
+3890694	3292961	Pazarözü Camii		Konya
+3891730	3269413	Kütükuşağı Mahallesi Yukarı Camii		Konya
+3891826	3269798	Kütükuşağı Mahallesi Camii		
+3892309	3265101	Küçükbeşkavak Mahallesi Dulayşa Camii		Konya
+3892354	3250854	Yünlükuyu Mahallesi Camii		Konya
+3892448	3220959	Özyayla Mahallesi Camii		Konya
+3893090	3234075	Hatırlı Mahallesi Camii		Konya
+3893397	3299975	Evliya Camii		Konya
+3893795	3299815	Selahattin Eyyübi Camii		
+3893829	3220416	Özyayla Mahallesi Alabaylar Camii		Konya
+3894248	3248626	Tüfekçipınar Mahallesi Camii		Konya
+3894617	3225227	Sinanlı Mahallesi Kışla Camii		Konya
+3895107	3245820	Kandil Mahallesi Hatip Camii		Konya
+3895174	3265161	Küçükbeşkavak Camii		Konya
+3895178	3260921	Büyükbeşkavak Mahallesi Camii		Konya
+3895667	3275217	Bulduk Camii		
+3895950	3233587	Ortakışla Mahallesi Camii		Konya
+3896340	3250740	Kandil Mahallesi Kuyular Yurdu Camii		Konya
+3896651	3224196	Sinanlı Mahallesi Şişesemti Yukarı Camii		Konya
+3896846	3224315	Sinanlı Mahallesi Şişesemti Camii		Konya
+3897021	3250928	Kandil Mahallesi Şirinevler Cami		
+3897293	3251597	Kandil Mahallesi Camii		Konya
+3897505	3293314	Celep Mahallesi Camii		Konya
+3897758	3221281	Sevinç Mahallesi Yeni Camii		Konya
+3897888	3221891	Sevinç Mahallesi Camii		Konya
+3899015	3261043	Büyükbeşkavak Mahallesi Killik Camii		Konya
+3899350	3233197	Hacı Ömeroğlu Mahallesi Camii		Konya

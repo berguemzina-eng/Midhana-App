@@ -1,0 +1,283 @@
+400028	10101716	Masjid An-Naim		Teluk Intan
+400069	10101358	Surau SMK Sultan Abdul Aziz		Jalan Padang Tembak، Teluk Intan
+400097	10131073	Masjid Jamek Sungkai		Sungkai
+400176	10132170	سور او العثمانيه		
+400297	10103909	Surau Hospital Teluk Intan		Jalan Changkat Jong، Teluk Intan
+400378	10102008	Surau An-Nur		Teluk Intan
+400417	10190036	Masjid Hijrah		
+400450	10130560	Surau Awamiah		Sungkai
+400510	10104629	Surau Hidayatul Islamiah		Teluk Intan
+400572	10191973			
+400760	10103980	Surau Az-Zahidin SEMARAK		Teluk Intan
+400898	10134384			
+401037	10134181	Masjid Jamek Jalan Menderang		
+401085	10193498			
+401243	10102751	Madrasah Al-Jamakyah Al-Islamiah		Jalan Manggis، Teluk Intan
+401383	10167858	Surau Kampung Kela		Raub
+401490	10135263	Surau Al-Ihsan Rancangan Tanah Berkelompok Menderang		
+401650	10103399	Surau Al-Amilliah		Jalan Laksamana، Teluk Intan
+401665	10196690	Masjid Bandar Benta		Jalan Ft 64، Benta
+401826	10136569	Surau Al-Amin Kampung RTB Menderang		
+402019	10103377	Surau Al-Khairiah		Jalan Sungai Nibong، Teluk Intan
+402109	10120195	Masjid Jamek Kampung Ayer Hitam		Teluk Intan
+402233	10104605	Masjid Al-Maaidah		Teluk Intan
+402238	10102171	Masjid Daerah Sultan Idris II		Jalan Sekolah، Teluk Intan
+402488	10103947			
+402642	10102091	Masjid Melayu Teluk Intan		Jalan Selat، Teluk Intan
+402653	10101606	Madrasah Al-Ihsaniah		Teluk Intan
+402797	10101649	Masjid India Muslim		Jalan Ah Cheong، Teluk Intan
+403266	10104393	Masjid As-Saadah		Teluk Intan
+403910	10104903	Surau Al-Hidayah		Teluk Intan
+404509	10131028	Surau		
+406004	10104735			
+406333	10114309	Masjid Jamek Al-Makmur		Jalan Kampar-Changkat Jong، Langkap
+406484	10104604	Masjid Al-Amjad		Jalan Sungai Manik، Teluk Intan
+406635	10124108	Masjid Jamek Jeram Mengkuang		Jalan Bidor-Teluk Intan، Bidor
+407248	10180097			
+407287	10113426			
+407370	10112325	Masjid An-Naim		Chikus
+407374	10114048	Musolla Al-Qamar		Langkap
+407621	10114722	Surau Al-Huda		Langkap
+407982	10124247	Surau At-Taqwa		Bidor
+408186	10116427	Masjid Al-Muhajirin		Langkap
+408622	10106422			
+409195	10112567	SURAU HASANAH PARIT 4 SUNGAI RAMBAI		SUNGAI RAMBAI، CHIKUS
+409239	10108094			
+409444	10113559	Masjid Jamek Kampung Degong		Langkap
+410892	10128839			
+411684	10112957			
+412286	10128844			
+412405	10127721	Surau Al Azhar		
+413570	10127902	Masjid Abu Hurairah		
+413678	10199122			
+413780	10127783	Surau Al-Ikhlasiah		Bidor
+414171	10128596			
+417369	10119265	Masjid Jamek Tapah Road		
+417919	10120010			
+418120	10129047			
+418422	10196702			
+418494	10121290	Surau Al Mustaqim		
+418683	10126149	Surau As-Saadah		Tapah
+418791	10120035	Surau Darul Tarbiah		
+419464	10114234	Masjid Jamek Ayer Kuning		
+419855	10126208	Masjid Sultan Nazrin Muizzudin Shah		Tapah
+420516	10126957	Surau Al-Irshadiah		Tapah
+420820	10125579	Surau An-Nur		Tapah
+421206	10125752	Surau Pasar Awam Tapah		
+421590	10127607	Surau Kampung Pahang		
+421596	10198692			
+421757	10195772	Masjid Berchang		
+421801	10179673	Masjid Sultan Haji Ahmad Shah		
+422455	10128910	"Masjid Al-Mukmin, Tapah"		
+422630	10120291			
+422904	10122104			
+422907	10196632			
+423397	10190713	Masjid As-Syakirin		
+423739	10198814			
+423813	10117736			
+423906	10115463			
+424434	10101543	Surau Al Hidayah		
+424887	10170580			
+424998	10102909	Masjid Al-Makmur		Tanjung Tualang
+425237	10103398	Madrasah Al-Hidayah		Tanjung Tualang
+425682	10192011			
+426340	10123724	Masjid Jamek Rahmaniah		Chenderiang
+427193	10114368			
+427634	10105247	Masjid Al-Falahiah		Tanjung Tualang
+428653	10180417			
+429718	10124671	Masjid Jamik Kampung Kinjang		
+430474	10115710	Masjid An-Nur		
+432224	10114815	Surau Taman Sentosa		
+432556	10176238			
+432667	10105704	Masjid Nurul Hamidiyah		Tanjung Tualang
+434490	10110911	Masjid Al-Muttaqin		
+434804	10111352	Masjid Jamek Malim Nawar		
+435316	10111033	Surau Al-Syukriah		
+435597	10152330			
+435910	10111709			
+436046	10113411	Surau Zaindiniah		
+436481	10192670	Masjid Baru Kampung Aur Gading		
+436511	10115533	Surau At-Taqwa		Kampar
+436874	10133433	Surau An-Nur TNB Jor		
+437705	10115987			
+438037	10114332			
+440584	10115744	Masjid Jamek Jeram		
+441385	10138653	Masjid An-Nur		Cameron Highlands
+442038	10116364	Masjid Al-Azim		
+443411	10149476	Masjid Kuala Boh		
+443855	10136133	Surau Kampung Shum Yip Leong		
+443962	10116780	Masjid Ar-Rahman		
+444215	10138876			
+444652	10137926	Surau Batu 33		
+444945	10141778	Surau Nurul Falah Ladang Boh		
+445281	10116750	Surau		
+445693	10115281			
+446049	10104689	Surau		
+446617	10100939	Surau Al-Ittifaqiyyah		
+446746	10102694	Masjid Imaniah		
+446817	10138603	Surau Mardi		
+446897	10116353	Masjid Jamek Baru Gopeng		
+446915	10104359	Masjid Toh Puan Besar Hatijah		
+447101	10138285	Masjid Abu Bakar		Cameron Highlands
+447360	10116562	Masjid Lama Gopeng		
+447438	10106249			
+447490	10106413			
+447748	10138186	Surau Kampung Taman Sedia		Cameron Highlands
+448230	10105111	Surau Al Solahiah		
+448645	10103919			
+448786	10110523			
+448915	10136944	Surau Kampung Sungai Ruil		
+449271	10138869	Masjid Kayangan		Cameron Highlands
+449294	10115288	Surau RTC Perak		Jalan Gopeng
+449300	10111806	Masjid Ar-Rahmaniah		
+449409	10101163	Masjid Hasni		Pusing
+449443	10139506	Surau Sungai Burung		
+449500	10115515	Surau		
+449643	10101083	Masjid (India Muslim) Ar-Rahman Pusing		
+451679	10141281	Surau Ladang Teh Sungai Palas		Cameron Highlands
+451719	10112433	Masjid Saidina Umar Al-Khattab		"Kampung Serdang Permai, 31300 Kampung Kepayang"
+451836	10113604	Masjid Ahmadiah		
+452467	10112995			
+452828	10112256	Surau An Nur		
+452883	10110351	Masjid Teluk Memali Seri Bougainvillea		
+453041	10108428	Surau Pinji Mewah		
+453311	10112285	Surau Al-Islamiah		
+453385	10113756	Surau Kampong Tanjong		
+453413	10108615	Masjid Al-Hidayah		
+453463	10104565			
+453523	10106901	Masjid Ibnu Salam		
+453699	10112722			
+453744	10110885	Surau Seri Palma		Seri Palma، Ipoh
+454030	10107828	Surau Al-Ikhtisom		
+454180	10105411	Masjid Al-Khairiah		
+454227	10112308	Masjid Jamil Al-Kholidi		
+454339	10110492	Surau Ulul Albab		Seri Margosa، Ipoh
+455347	10109648			
+455491	10111119	Surau Al-Falah		
+455509	10107866	Masjid Al-Furqan		
+456202	10105864	Surau Al-Amaniah		
+456240	10106503	Masjid Jamek Al-Dinniah		
+456521	10112868	Surau Al-Ehsan		
+456582	10110519	Madrasatun Najah		
+456617	10111935			
+456810	10107195			
+456858	10141000	Masjid Kampung Raja		Cameron Highlands
+456945	10114174	Masjid Abdul Rahman Auf		
+456980	10110432			
+457004	10113507	Surau Al-Falah		
+457130	10112520	Masjid Sultan Yussuf		
+457174	10110927	Masjid Jamek Kampung Melayu Sungai Rapat		
+457410	10110294	Surau Rahmaniah		
+457475	10112821	Surau Al-Amin		
+457496	10113722	Surau Al-Ihsaniah		
+457532	10113256	Masjid Solatiah		
+457691	10111995	Surau Al-Ansar		
+457715	10109300	Surau An Nur		
+457806	10111389	Masjid Jamek Iskandar Shah		
+457914	10113411	Surau Al-Hidayah		
+458020	10111319			
+458047	10113712	Surau Al-Ikhlas		
+458128	10112605	Surau Syed Muhammad Jamalullail		
+458168	10111929	Madrasah Al-Mujahideen		
+458199	10113095	Masjid Al-Huda		
+458273	10114268	Surau An Nur		
+458674	10105406	Masjid Al Ansor Buntong		
+458857	10112167	Surau Wakaf		
+458864	10112651	PUSAT ISLAM		
+458947	10112700	Masjid Sultan Azlan Shah		Jalan Raja Musa Mahadi، ipoh
+458988	10107716	Masjid Paloh		
+459278	10112894	Surau Al-Tarbiyyah		
+459340	10108067	Masjid Panglima Kinta		
+459413	10107600	Masjid Pakistani Ipoh		
+459462	10107519	Surau Al-Falah		
+459611	10107582	Masjid Sultan Idris Shah Ke II		
+459680	10143313	Masjid Lojing		Lojing
+460005	10107745	Masjid India Muslim Ipoh		
+460105	10114297	Surau Al-Ansar		Persiaran Sri Tambun 5، Ipoh
+460414	10109229	Masjid Muhibudin Shah		
+460573	10110499			
+460814	10114321	Masjid Jamek Al-Amin		
+460947	10109739	Surau Al-Taufiqiah		
+461106	10106381			
+461177	10114385			
+461499	10113690			
+461507	10105830	Masjid Jamek Taman Kledang Jaya		
+461596	10106908			
+461622	10110633	Madrasah Al-Islamiah		
+461745	10108229	Masjid Al-Aulia		
+461934	10109775			
+462090	10106316	Masjid Ar-Rahman		Ipoh
+462349	10111000			
+462391	10112609	Masjid Al-Ijtimaa'iah		Ipoh
+462443	10115470	Surau		
+462844	10104471	Surau At-Taqwa		
+462937	10114831	Surau Nurulhuda		
+462940	10111315	Surau Taman Anda		
+463076	10106993	Masjid As-Saddah		
+463593	10105697	Surau Ar-Rahim		
+463628	10107777			
+463744	10115063			
+463791	10112031	Masjid Asy-Syakirin		
+463904	10106425	Surau Al-Abidin		Jalan Besar، Ipoh
+464250	10111363	Masjid As-Syarifah		
+464876	10106719	Masjid Al-Muttaqin		
+464950	10110728	Masjid Muhamadiah		
+465085	10109311	Surau Ar-Ridzuaniah		
+465150	10116051	Surau Al-Falah		
+465267	10116350	Surau		
+465433	10115985	Masjid An-Nur		
+465544	10116973	Surau		
+465638	10114348			
+465697	10109735	Masjid Al-Amaniyyah At-Taiyibah		
+465884	10117463			
+465922	10106817			
+465929	10107640	Masjid Muhammad Al-Fateh		
+466107	10114591			
+466264	10107002	Surau Nurul Islamiah		
+466266	10110395			
+466415	10109455	Surau Al-Hidayah		RPT Chepor، Chemor
+466591	10112170			
+466744	10108864	Surau Nur Ar Rahman		
+466833	10115707	Masjid Jamek Tanjong Rambutan		
+467045	10108556	Masjid Al-Ansar		
+467377	10109247	Masjid Al-Amaniyyah		
+467405	10149456			
+467482	10105484			
+467679	10111489			
+467929	10108216			
+467963	10155066			
+468212	10108228	Surau Rafeah		
+468369	10112710			
+469522	10108611			
+469855	10108357	Masjid Ar-Rahmaniah		
+470367	10110539	Surau Diri Jumaat Nur Ain		
+470380	10109001	Surau As-Syakirin		
+470895	10109408	Surau Al-Falah		
+471730	10112090			
+472297	10111897			
+472492	10112888			
+472543	10113485	Masjid At-Taiyibbin		
+472918	10113030	Surau Al-Ikhlasiah		
+476276	10176864			
+481111	10113660	Masjid Al-Falahiah		Kg. Jaya Setia، Sungai Siput
+481388	10196589			
+481395	10108052	Masjid Al-Ghufraniah		
+482226	10106812	Masjid India Muslim Sg Siput (U)		
+482581	10196369	Masjid Mutiara		
+482594	10105350	Surau Al-Bukhari		Sungai Siput
+482677	10196279	Surau Ismail		
+482752	10109497			
+484316	10132758	Madrasah Darul Salam		
+485123	10118598	Surau Jalong Tinggi		
+486546	10196161	Masjid Tengku Muhammad Fa-iz Petra		Gua Musang
+487156	10196366			
+488005	10196287	Masjid Perpaduan Gua Musang		Gua Musang
+488467	10196571	Masjid Razaleigh		Gua Musang
+489692	10102721	Masjid Ismailiah Kg Pulau Mentimun		Kampung Pulau Mentimun، Sungai Siput
+489754	10196911	Masjid At-Taqwa		Gua Musang
+490274	10179210			
+492129	10106582	Masjid Felda Lasah		
+493834	10110234			
+495353	10113757	"Masjid Al-Falahiah Perlop 2, Lasah"		
+495456	10196163	Masjid Mukim Ladang Sungai Terah		
+499686	10113999	Masjid Kampung Bawong		

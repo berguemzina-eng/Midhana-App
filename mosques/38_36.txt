@@ -1,0 +1,330 @@
+3801500	3649498	Ayşe Hatun Cami		Göksun/Kahramanmaraş
+3801740	3650027			
+3802009	3648951			
+3802019	3649460	Ulu Cami		
+3802023	3649495	Ulu Camii Çadırı		
+3802080	3657263	Karaahmet Köyü Camisi		
+3802112	3649972	Kandilli Camii		
+3802191	3650708	Beyazıt Camii		Şehit Er Mustafa Kök Caddesi، Kahramanmaraş
+3802205	3649308			
+3802439	3650028	Şeyma Hatun Camii		
+3802506	3650597			
+3802626	3648519			
+3802686	3649394			
+3802707	3648018			
+3803668	3650973			
+3804611	3698960			
+3805743	3666106			
+3806110	3652483			
+3806629	3695506			
+3806894	3646011			
+3807617	3687516			
+3807823	3687872			
+3809166	3681770			
+3809170	3682400			
+3809856	3623465	Beypınarı Camii		Adana
+3811001	3691428	Oruçlar Camii		
+3811320	3691015			
+3811353	3687340			
+3812159	3695160			
+3813180	3613523	Cami		
+3813423	3646244			
+3814202	3617791	Cami		
+3814379	3650134			
+3814661	3605371	Pekmezli Mahallesi Camii		Pekmezli، Adana
+3815418	3687323			
+3815596	3687582			
+3815680	3679795			
+3815827	3605974	Ortaköy Mahallesi Camii		Adana
+3816184	3670400			
+3816960	3697974			
+3817192	3667896			
+3817825	3616782	Karsavran Mahallesi Camii		Adana
+3817999	3624005	Yamanlı Mahallesi Camii		Adana
+3818273	3692361			
+3818895	3692241			
+3819301	3607880	Çatalcam Mahallesi Camii		Adana
+3819510	3666434			
+3820088	3686877			
+3820393	3696243			
+3821926	3689761			
+3822248	3687750			
+3822846	3695059			
+3823628	3691946	Afşinbey Atlas Camii		Hoca Nasrullah Sokak، Kahramanmaraş
+3823631	3693088	Afşin Fidanlık Camii		
+3823846	3691195	Hazreti Osman Cami		
+3823849	3690258	Cami		
+3823933	3693602			
+3824040	3691614	Cami		
+3824106	3693084			
+3824121	3690885	Ersegunbey Cami		
+3824196	3691846			
+3824239	3689413			
+3824393	3691408	Eshab-ı Kehf Camii ve Külliyesi		
+3824428	3613083	Doğanlı Mahallesi Camii		Adana
+3824508	3691172	Cami		
+3824598	3691495	Afşin Ulu (Pir Ali) Camii		
+3824731	3690386	Cami		
+3824882	3688183			
+3824934	3685439	Eshab-ı Kehf Camii		
+3825037	3692002			
+3825042	3690939			
+3825282	3691322			
+3825442	3691656	Cami		
+3825826	3621925	Toros Merkez Cami		
+3825877	3621388	Kızıltepe Cami		
+3825888	3692086	Cami		
+3825951	3691068			
+3826329	3622466	Tufanpaşa Cami		
+3826333	3622066	Ulu Camii		
+3826416	3691560			
+3826566	3622193	Beşoluk Cami		
+3826713	3676746			
+3827559	3636996	İğdebel Mahallesi Camii		
+3827559	3698871			
+3828027	3628205	Bolatpınarı Mahallesi Camii		Adana
+3828738	3645084	Yeşilkent Camii		Kayseri
+3829213	3681335			
+3829490	3612737	Cami		
+3829569	3643722	Yeşilkent Mahallesi Merkez Camii		Kayseri
+3829618	3639594	Karakoyunlu Mahallesi Camii		
+3829680	3643839	Yeşilkent Mahallesi Yeni Camii		Kayseri
+3829971	3677162			
+3830846	3693277			
+3831753	3690295			
+3831931	3689252			
+3832860	3626794	Kayapınar Camii		Adana
+3833044	3632491	Şar Mahallesi Camii		Adana
+3833160	3646162	Dayoluk Mahallesi Camii		Kayseri
+3833330	3629402	Elemanlı Mahallesi Camii		Adana
+3833851	3641157	Kurudere Mahallesi Camii		Kayseri
+3834551	3682721			
+3834591	3682941			
+3834669	3622867	Cami		
+3834906	3638303	Cami		
+3835100	3642952	Kemer Mahallesi Camii		Kayseri
+3835364	3639700	Mollahüseyinler Mahallesi Camii		Kayseri
+3835772	3600464	Dağyurdu Mah Cami		
+3836585	3687756			
+3836800	3680410	Cami		
+3836815	3687075			
+3836952	3687235			
+3837202	3638629	Sırafakılar Mezrası Camii		Kayseri
+3837634	3600792	Çayinli Mahallesi Camii		Kayseri
+3837949	3614159	Aslantaş Mah. Cami		
+3838968	3691535	Yeşiloba Camii		
+3838983	3645614	İncemağara Mahallesi Camii		Kayseri
+3839202	3631100	İmirzaağa Mahallesi Camii		Kayseri
+3839570	3643837	Karayurt Mahallesi Camii		Kayseri
+3840316	3606829	Işıklar Mahallesi Camii		Kayseri
+3840627	3608191	Üçkonak Mah. Cami		Kayseri
+3840675	3641773	Oğlakkaya Mahallesi Camii		Kayseri
+3841641	3645734	Ayranlık Mahallesi Camii		Kayseri
+3841732	3601406	Toklar Mah. Cami		
+3841780	3692153			
+3841932	3643327	Fettahdere Mahallesi Yukarı Camii		Kayseri
+3841981	3691458			
+3842109	3609437	Avşarobası Mah. Karapınar Cami		Kayseri
+3842322	3642687	Fettahdere Mahallesi Aşağı Camii		Kayseri
+3843743	3633683	Değirmentaş Mahallesi Camii		Kayseri
+3843904	3610830	Çanakpınar Mah. Cami		Kayseri
+3844207	3605478	Güzelce Mah. Cami		
+3844742	3645008	Altısöğüt Mahallesi Camii		Kayseri
+3845363	3603455	Tatar Mahallesi Camii		Kayseri
+3845870	3613442	Karamuklu Mahallesi Camii		
+3846133	3607868	Avşarobası Mah. Fatih Cami		Kayseri
+3846266	3603005	Melikviran Mahallesi Camii		
+3846550	3650809	Kizılpınar Mahallesi Camii		Kayseri
+3847657	3611949	Karamuklu Mahallesi Camii		Kayseri
+3847722	3649826	Günesen Mahallesi Camii		Kayseri
+3847739	3646832	Çörekdere Mahallesi Aşağı Camii		Kayseri
+3847761	3645466	Çörekdere Mahallesi Camii		Kayseri
+3847987	3649818	Sarız Merkez Camii		Kayseri
+3848279	3646339	Hacılar Mezrası Camii		Kayseri
+3848425	3648221	Fatih Camii		Kayseri
+3848563	3617260	İcadiye Mahallesi Camii		Kayseri
+3849032	3697319			
+3849308	3613744	Akin Mah. Cami		
+3849427	3613636	Akın Mahallesi Camii		Kayseri
+3849485	3652271	Kuşcu Camii		Kayseri
+3849675	3611658	Dadaloğlu Merkez Cami		
+3849710	3607705	Göktepe Mah Cami		
+3849716	3609774	Mescid		
+3849732	3650647	Yeşilova Mezrası Camii		Kayseri
+3850001	3611401	Mescidi Aksa Cami		
+3850373	3612667	Hacı Rahime & Hüseyin Çevik Cami		
+3850466	3649148	İncedere Mahallesi Camii		Kayseri
+3850592	3647499	Kurdini Mahallesi Camii		Kayseri
+3851229	3616239	Kaman Camii		Kayseri
+3851259	3663449	Büyüksöbeçimen Mahallesi Camii		Kayseri
+3851435	3681653			
+3851605	3651138	Yaylacı Mahallesi Yukarı Camii		Kayseri
+3851704	3651589	Yaylacı Mahallesi Aşağı Camii		Kayseri
+3852109	3620188	Serinyurt Camii		Kayseri
+3852140	3627593	Hasırcı Camii		Kayseri
+3852457	3602247	Avşarsöğütlü Mahallesi Camii		Kayseri
+3852952	3621635	Gültepe Camii		Kayseri
+3853260	3639821	Büyükkabaktepe Camii		Kayseri
+3854170	3674658	Akoluk Mahallesi Camii		Kayseri
+3854515	3626887	Artmak Camii		Kayseri
+3854545	3616748	Han Camii		Kayseri
+3854695	3654043	Çağlaksu Mezrası Camii		Kayseri
+3854815	3628634	Kızılören Camii		Kayseri
+3854959	3622576	Gazi Alagazi Camii		Kayseri
+3855082	3604568	Kayabaşı Cami		
+3855467	3619465	Şabanlı Camii		Kayseri
+3855698	3645950	Kulaksız Mezrası Camii		Kayseri
+3856272	3627179	Kadili Kurukavak Mezrası Camii		Kayseri
+3856353	3647843	Kıskaçlı Mahallesi Camii		Kayseri
+3856473	3622516	Aslanbeyli Camii		Kayseri
+3856541	3602473	Çaybaşı Camii		Kayseri
+3856548	3643820	Yedioluk Mahallesi Camii		Kayseri
+3856978	3655452	Tekneli Mahallesi Camii		Kayseri
+3857228	3611760	Dilciler Mezrası Camii		Kayseri
+3857382	3631976	Demirci Sıçanlı Mezrası Camii		Kayseri
+3857467	3608543	Çördüklü Camii		Kayseri
+3857809	3624048	Hörkücük Mezrasi Camii		Kayseri
+3857825	3627276	Elmalı Mahallesi Cami		Kayseri
+3857941	3628826	Kadılı Camii		Kayseri
+3858029	3614286	Kurttepe Camii		Kayseri
+3858129	3617179	Cinahmet Camii		Kayseri
+3858207	3603679	Küçük AyvacIk Mezrası Camii		Kayseri
+3858257	3611169	Dilciler Camii		Kayseri
+3858637	3656503	Cesurlar Mezrası Camii		Kayseri
+3859050	3632682	Demircili Eski Camii		Kayseri
+3859058	3632788	Demircili Yeni Camii		Kayseri
+3859077	3603773	Ayvacık Camii		Kayseri
+3859167	3612282	Kavlaklar Camii		Kayseri
+3860027	3622190	Paşalı Camii		Kayseri
+3860892	3631570	Büyükkömearmut Camii		Kayseri
+3861001	3623886	Pulpınar Camii		Kayseri
+3861208	3670034	Damızlık Mahallesi Camii		Kayseri
+3861285	3627608	Küçükkaramanlı Camii		Kayseri
+3861365	3642320	Gölcük Camii		Kayseri
+3861373	3625574	Büyükkaramanlı Camii		Kayseri
+3861433	3618745	Çakılkaya Camii		Kayseri
+3861787	3659293	Karapınar Mahallesi Camii		Kayseri
+3862189	3614576	Saçlı Camii		Kayseri
+3862216	3631040	Küçükkömarmut Camii		Kayseri
+3862342	3644235	Yukaribeyçayır Camii		Kayseri
+3862840	3606290	Samağır Eski Camii		Kayseri
+3862880	3632968	Taşlıoğlu Camii		Kayseri
+3862894	3675446	Gerdekmağara Mahallesi Camii		Kayseri
+3863038	3606196	Samağır Yeni Camii		Kayseri
+3863457	3626409	Kırımuşağı Mezra Camii		
+3863535	3634159	Büyükkaramuklu Camii		Kayseri
+3863798	3638985	Eğrisöğüt Camii		Kayseri
+3864513	3625581	Payaslı Camii		Kayseri
+3864551	3613799	Tokmak Camii		Kayseri
+3865026	3617784	Oğuzlar Camii		Kayseri
+3865281	3611867	Esenköy Camii		Kayseri
+3865699	3635689	Büyükgürleğen Camii		Kayseri
+3865798	3666230	Şarlak Mezrası Camii		Kayseri
+3866183	3645411	Aşağıbeyçayır Camii		Kayseri
+3866545	3623738	Kızılhan Camii		Kayseri
+3866675	3668673	Çavdar Mahallesi Camii		Kayseri
+3866793	3628591	Bahçecik Camii		Kayseri
+3866872	3602792	Köprübaşı Eski Camii		Kayseri
+3866919	3603494	Köprübaşı Yeni Camii		Kayseri
+3867003	3635615	Küçük Gürleğen Camii		Kayseri
+3867098	3636582	Köşkerli Camii		Kayseri
+3867112	3630953	Emeğil Camii		Kayseri
+3867214	3618952	Güzelören Camii		Kayseri
+3867378	3615868	Pazarören Fatih Camii		Kayseri
+3867505	3616466	Pazarören Barbaros Camii		Kayseri
+3867934	3626263	Kızıldere Camii		Kayseri
+3868159	3654948	Kırkgeçit Camii		Kayseri
+3868331	3621303	Kılıçkışla Camii		Kayseri
+3868390	3694704			
+3868423	3615994	Yeregeçen Camii		Kayseri
+3868445	3613088	Oruçoğlu Camii		Kayseri
+3868487	3694724			
+3868562	3623279	İğdeli Camii		
+3868564	3636896	Solaklar Camii		Kayseri
+3868866	3628089	Tahtalı Mezra Camii		Kayseri
+3870267	3620060	Altıparmak Camii		Kayseri
+3870703	3657506	Hanyeri Mezrası Camii		Kayseri
+3870993	3643530	Büyükgümüşgün Camii		Kayseri
+3871406	3605696	Ekinciler Camii		Kayseri
+3871510	3608945	Girveli Camii		Kayseri
+3871713	3639223	Şirvan Camii		Kayseri
+3871849	3641290	Hilal Camii		Kayseri
+3871962	3639642	Mehmet Ali Paşa Camii		Kayseri
+3871980	3639529	Aziziye Camii		Kayseri
+3872155	3637575	Hüma Hatun Camisi		
+3872230	3639421	Karslı Camii		Kayseri
+3872254	3638749	Hacı Adem Özkan Camii		Kayseri
+3872322	3638287	İmam Hatip Lisesi Camisi		
+3872347	3639755	Uzunyol Camii		Kayseri
+3872588	3621730	Melikgazi Camii		
+3872653	3640687	Gümüşgün Mahallesi Cami		Kayseri
+3872878	3629247	Yusuflar Camii		Kayseri
+3872918	3647437	Gebelek Camii		Kayseri
+3873371	3636992	Büyükpotuklu Camii		Kayseri
+3873500	3642200	Yenisanayi Camii		Kayseri
+3873761	3611160	Hassa Camii		Kayseri
+3873863	3662323	Kütüklü Mezrası Camii		Kayseri
+3874033	3692503			
+3874343	3630284	Avşarpotuklu Mahallesi Camii		Kayseri
+3874501	3649865	Yukarı Karagöz Cami		
+3874690	3612254	Tözgün Camii		Kayseri
+3874900	3640795	Kılıçmehmet Camii		Kayseri
+3874932	3627114	Fakiekinciliği Camii		Kayseri
+3875626	3646888	Aşağıkaragöz Camii		Kayseri
+3875682	3636558	Küçükpotuklu Camii		Kayseri
+3875753	3601519	Ağcalı Camii		Kayseri
+3875859	3653787	Yukarıborandere Camii		Kayseri
+3876785	3614041	Panlı Camii		Kayseri
+3877291	3645135	Karaboğaz Camii		Kayseri
+3877614	3651078	Aşağıborandere Camii		Kayseri
+3878175	3609068	Sıvgın Camii		Kayseri
+3879834	3600898	Akçatı Camii		Kayseri
+3879900	3693055			
+3880562	3640123	Yağlıpınar Camii		Kayseri
+3880577	3619588	Kuşçular Camii		Kayseri
+3881609	3616870	Akören Camii		Kayseri
+3881777	3619858	Aygörmez Mahallesi Camii		Kayseri
+3881839	3618304	Devederesi Camii		Kayseri
+3882003	3607356	Topsöğüt Camii		Kayseri
+3882033	3647252	Halitbeyören Camii		Kayseri
+3882174	3685396	Cami		
+3882358	3624343	Cinliören Camii		Kayseri
+3882827	3648229	Altıkesek Camii		Kayseri
+3883088	3626715	İnliören Camii		Kayseri
+3883169	3621588	Demirciören Camii		Kayseri
+3883444	3658864	Yukarıkızılçevlik Camii		Kayseri
+3883508	3602834	Emirören Mahallesi Camii		Kayseri
+3883508	3654634	Aşağıkızılçevlik Camii		Kayseri
+3884233	3664606	Kayaaltı Camii		Kayseri
+3884465	3622604	Çerkezsöğütlü Camii		Kayseri
+3884781	3633120	Tersakan Camii		Kayseri
+3885522	3670975	Olukkaya Camii		Kayseri
+3886438	3655767	Alamescit Camii		Kayseri
+3888045	3682170	Karahalka Camii		Kayseri
+3889060	3656227	Taşoluk Camii		Kayseri
+3889592	3601626	Danışment Camii		Kayseri
+3890171	3645301	Kaynar Camii		Kayseri
+3890669	3673325	Küçük Karakuyu Camii		Kayseri
+3891159	3673361	Karakuyu Camii		Kayseri
+3891435	3601539	Pirahmet Camii		Kayseri
+3891934	3660755	Erikçiler Mezrası Camii		Kayseri
+3892793	3611439	Girinci Mahallesi Camii		Kayseri
+3894247	3654723	Hilmiye Camii		Kayseri
+3894501	3667329	Şerefiye Camii		Kayseri
+3894696	3641325	Yeniyassıpınar Camii		Kayseri
+3894856	3603865	Koyunabdal Camii		Kayseri
+3895187	3612927	Uzunçayır Camii		Kayseri
+3895196	3613142	Uzunçayır Fatih Camii		Kayseri
+3895578	3677562	Kırkpınar Camii		Kayseri
+3897129	3689815	Uzunpınar Camii		Kayseri
+3897178	3613856	Kululu Mahallesi Kale Camii		Kayseri
+3897344	3637940	Çukuryurt Camii		Kayseri
+3897554	3614087	Kululu Mahallesi Ulu Camii		Kayseri
+3898219	3647328	Tahtaköprü Camii		Kayseri
+3898222	3671601	Kurbağalık Camii		Kayseri
+3898943	3659920	Üçpınar Camii		Kayseri
+3899153	3675286	Saçayağı Camii		Kayseri
+3899294	3612377	Akın Mahallesi Camii		Kayseri
+3899564	3623551	Ganişeyh Mahallesi Camii		Kayseri
+3899858	3665036	Örenşehir Camii		Kayseri
+3899908	3623608	Ganişeyh Mahallesi Yeni Camii		Kayseri

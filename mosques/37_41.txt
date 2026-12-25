@@ -1,0 +1,796 @@
+3701139	4194877			
+3701421	4194142			
+3701736	4146549			
+3701819	4195600	جامع المنصور		
+3701881	4196371			
+3702161	4196366	Mezgevte Girkê Legê ya kevn		
+3702422	4146706	مسجد الشيخ إبراهيم حقي		
+3702736	4121780			
+3703078	4121939	جامع صلاح الدين . حلكو		
+3703224	4123703			
+3703245	4122808	جامع المصطفى		
+3703415	4122477			
+3703429	4123875			
+3704050	4120658			القامشلي
+3704098	4121240	جامع الحسين عليه السلام		
+3704226	4120118	جامع الهداية		
+3704290	4122374			
+3704579	4120843	جامع إبراهيم الخليل		
+3704594	4126393			
+3704689	4121684			
+3704746	4115824			
+3704943	4120000	مسجد بدر		
+3705001	4121311	جامع قاسمو		
+3705078	4120352	مسجد ملا طيفور		
+3705101	4124214	جامع البشير		
+3705178	4122259	جامع زين العابدين		القامشلي
+3705373	4130136			
+3705422	4120196	مسجد ملا عبد الله		
+3705565	4122629	المسجد الكبير		القامشلي
+3705592	4123161	جامع الملا احمد جزيري . الشلاح.		
+3705635	4121066			
+3705754	4125119			
+3705987	4123506			
+3706057	4123083			
+3706100	4120398			
+3706107	4123551			
+3706124	4123177	مسجد المقبرة		القامشلي
+3706281	4123836	مسجد خالد بن الوليد		
+3706292	4124628	مسجد أسامة بن زيد		
+3706344	4123253			
+3706606	4121594	H.Cemil Şahin Cami		Nusaybin/Mardin
+3706674	4121426	Zeynel Abidin Camii		Nusaybin/Mardin
+3706858	4121195	Molla Musa Camii		Mardin
+3706913	4121618	Çarşı Cami		Nusaybin/Mardin
+3706940	4125238			
+3706956	4194630			
+3706958	4121258	Selman-i Pak Cami		
+3706977	4120683	Seyyid Şükrü Akay Camii		Mardin
+3707024	4121390	Veli Camii		Mardin
+3707058	4121808	Saffar Camii		Mardin
+3707084	4121153	Paşa Camii		Mardin
+3707201	4121627	Şeyh Reşit Camii		Mardin
+3707243	4122096	Şervan Çelik Camii		Mardin
+3707312	4122303	Hacı Ömer Cami		
+3707410	4121743	Yeni Cami		Mehmetçik Sokak، Nusaybin
+3707488	4120891	Molla Ahmet Cami		Nusaybin/Mardin
+3707488	4122438	İstasyon Cami		
+3707578	4121440	Hz. Yusuf Cami		Nusaybin
+3707667	4121107	Kerimoğlu Cami		
+3707763	4121269	Hacı Hüseyin Özsoy Cami		Nusaybin
+3707798	4122250	Şeyh Bahattin Camii		Mardin
+3707938	4122494	Seyitler Camii		Nusaybin
+3707951	4123589	Hacı Hüseyin Çetin Camii		Mardin
+3707968	4121742			
+3707971	4121016	İbrahim Halil Cami		
+3707993	4122959	Şeyh İzzettin Camii		Mardin
+3708039	4122158	Seyit Feyzullah Cindioğlu Camii		Mardin
+3708212	4123012	H. Ramazan Camii		
+3708224	4121496	Mehmet Masum Bayar Camii		Mardin
+3708313	4122467	Molla Osman CAMİİ		Şirin Bulvarı
+3708424	4122741	TOKİ HZ. ÖMER CAMİİ		Can Sokak، Mardin
+3708425	4123742	Melle Salih Cami		Mardin
+3708450	4120634	Şehidül-Harameyn Camii		Nusaybin/Mardin
+3708717	4120949	Veysel Karani Camii		Mardin
+3708731	4122984	Melle Sait Zam Cami		Nusaybin
+3708734	4124603	Nusaybin Esnaf Sanatkarlar Odası Camii		Mardin
+3708806	4121736	Muzaffer Demir Camii		Mardin
+3708995	4120482	Hacı Nasrettin Cami		Mardin
+3709112	4121294	Bilali Habeş Cami		Nusaybin
+3709179	4130983	Duruca Camii		Mardin
+3709285	4120175	Aydınlar Camii		Mardin-Şırnak yolu، Mardin
+3709523	4121308	Molla Abbas Cami		Mardin
+3709525	4137009	Tepealtı Mahallesi Camii		Mardin
+3709640	4143225	Kantar Mahallesi Camii		Mardin
+3709769	4119556	Aydınlar Çiftlik Camii		Mardin
+3709781	4123127	Gırnavas Camii		Mardin
+3709942	4157133	İkiztepe Mahallesi Cami		Mardin
+3710243	4149487	Çiğdem Köyü Camiisi		Mardin
+3710317	4120529			
+3710529	4141950	Hindizade Siyadet		Mardin
+3710540	4126147	Beylik		Mardin
+3710892	4190342	مزجفتا جوند		قرغو
+3710935	4110366	Çölova Mahallesi Camii		
+3711055	4138699	Zeynep Ada Camii		Mardin
+3711321	4122724			
+3711348	4138272	Kemal Yıldırım Camii		Mardin
+3711357	4154325	Ocaklı Mahallesi Camii		Mardin
+3711583	4142614	Girmeli Mahallesi Merkez Camii		Mardin
+3711861	4118439	Hacı Abdulkadir Zeynebe Camii		Madin
+3711868	4103376	Yeniköy Mahallesi Camii		
+3712354	4156629	Söğütlü Mahallesi Camii		
+3712680	4108436	Günebakan Mahallesi Camii		Mardin
+3712744	4149251	Hasantepe Mahallesi Camii		Mardin
+3712839	4151087	Balaban Camii		
+3714023	4180754			
+3714273	4159930	Bakacık Mahallesi Camii		Mardin
+3714484	4159785	Bakacak Mahallesi Camii		Mardin
+3714588	4112337	Yolindi Mahallesi Camii		Mardin
+3715257	4176614			
+3715455	4172628			
+3715645	4175391			
+3715890	4174000			
+3715920	4178830			
+3716223	4167470			
+3716644	4113433	Açıkköy Mahallesi Camii		Mardin
+3717805	4169378			
+3717913	4197998			
+3718735	4166336	Kocadağ Mahallesi Camii		Mardin
+3718890	4179803			
+3719086	4183388			
+3719770	4176354			
+3720830	4167503			
+3721369	4188655			
+3721763	4172983			
+3722100	4167486			
+3722192	4194185			
+3722602	4133279	Hacı Sabri Yüz Camii		Mardin
+3722618	4167127			
+3722827	4173909			
+3722856	4174154			
+3723380	4105995	Akarsu Mahallesi Camii		Mardin
+3724061	4103347	Kuruköy Mahallesi Camii		Mardin
+3724687	4176163			
+3725158	4186351			
+3726184	4196253			
+3726348	4196265			
+3726518	4197868			
+3727133	4180026			
+3727276	4103344	Büyükkardeş Mahallesi Camii		Mardin
+3727438	4193612			
+3727616	4133472			
+3727701	4193925			
+3728511	4112968	Çalı Mahallesi Camii		Mardin
+3729267	4107366	Karaca Mahallesi Camii		Mardin
+3729703	4167423			
+3729826	4105969	Dallıağaç Mahallesi Camii		Mardin
+3729912	4182324			
+3729914	4167360			
+3730029	4167477			
+3730066	4168135			
+3730078	4170977			
+3730091	4152110	Yayvantpe Mahallesi Camii		Mardin
+3730555	4110443	Doğanlı Mahallesi Camii		Mardin
+3730716	4117577	Kutlubey Mahallesi Camii		Mardin
+3730774	4117822	Kutlubey Mahallesi 2. Camii		Mardin
+3731844	4155457	Güngören Mahallesi Camii		Mardin
+3732480	4134400	Yemişli Mahallesi Camii		Mardin
+3732969	4122823	Kayalıpınar Mahallesi Camii		Mardin
+3733073	4187210	Hacı Ahmet Camii		Şırnak
+3733109	4187612	Hacı Salih Camii		Şırnak
+3733389	4140037	Pelitli Mahallesi Camii		Mardin
+3733569	4187588	Yeni Konutlar Camii		Şırnak
+3733629	4186392			
+3733689	4188408	Hacı Ali Camii		Şırnak
+3733904	4188464	Sefine Camii		
+3733985	4188173	İdil Camii		Şırnak
+3734001	4189184	İdil Merkez Camii		Şırnak
+3734085	4189762	Şeyh Nurullah Camii		Şırnak
+3734119	4188927	Yeni Camii		Şırnak
+3734152	4188678	Allah - Muhammet Camii		Şırnak
+3734239	4187793			
+3734287	4189050	Nur Camii		
+3734300	4188620	Şeyh Hasan Camii		Şırnak
+3734388	4188475	Salihiye Camii		Şırnak
+3734436	4103757	Göllü Mahallesi Camii		Mardin
+3734591	4190247			
+3734612	4188600	Bilali Habeşi Camii		
+3734784	4188071			
+3734887	4151391	Eğlence Mahallesi Camii		Mardin
+3735726	4195819			
+3735980	4129995	Sarıköy Merkez Camii		Mardin
+3736026	4130269	Şeyh Muhammed Kasap Camii ve Türbesi		Mardin
+3736324	4154356	Çandırlı Camii		Mardin
+3736451	4179712			
+3736481	4114071	Kayabalı Mahallesi Camii		Mardin
+3736494	4118521	Çalpınar Mahallesi 2. Camii		Mardin
+3736881	4169047			
+3737033	4109293	Beşikkaya Mahallesi		Mardin
+3737194	4123712	Şeyh Celal Camii		Mardin
+3737913	4134877	Budaklı Maahllesi Camii		Mardin
+3738228	4131447	Yolbaşı Mahallesi Mezarlık Camii		Mardin
+3738345	4181837			
+3738498	4131425	Aşağı Mahallesi Camii		Mardin
+3738598	4131658	Halit Bin Velit Camii		Mardin
+3738738	4131570	Ulu Camii		Mardin
+3738979	4131792	Molla Ebuzeyd Camii		Mardin
+3739092	4102144	Çimenlik Mahallesi Camii		Mardin
+3739139	4127250	Hacı Musa Camii		Mardin
+3739213	4186324			
+3739276	4127214	Düzova Mahallesi Camii		Mardin
+3740328	4132552	Yeni Toki Camii		1145. Sokak
+3740455	4136593	Hacı Abdullah Akçay Cami		Mardin
+3740491	4148551	Hz. Muhammed Camii		Mardin
+3740731	4137653	Kuba Camii		Mardin
+3741147	4136938	İhlas Cami		
+3741232	4111171	Çamyurt Mahallesi Camii		Mardin
+3741312	4136709	Hz. Süleyman Camii		
+3741405	4137918	Nehrozler Camii		Şehit Sabri Aslan Caddesi، Mardin
+3741423	4137325	Cevat Paşa Camii		402. Sokak، Mardin
+3741490	4127186	Hacı Ömer Camii		105. Sokak، Mardin
+3741504	4135452	Nefise Midyat Camii		747. Sokak، Mardin
+3741549	4136134	Seyyit Seyfeddin Camii		452. Sokak، Mardin
+3741565	4126889	Şükrullah Camii		
+3741601	4136464	Melle Haci Camii		İskenderun 1. Cadde، Mardin
+3741678	4127168	Şeyh Ömer Camii ve Külliyesi		
+3741682	4136166	Hz. Muhammed Camii		Cumhuriyet Bulvarı، Mardin
+3741717	4137345	Seyyid Osman Camii		Eski Kışla Caddesi، Mardin
+3741769	4126694	Şehit Er A. Gaffur Aksan Camii		Mardin
+3741823	4134117	Melle Mustafa Derviş Camii		Mardin
+3741834	4137102	Seyit Bilal Camii		Mardin
+3741876	4137820	Hz. Nuh Camii		Cumhuriyet Caddesi، Mardin
+3741888	4136720	Şafak Camii		517. Sokak، Mardin
+3741889	4136145	Hacı Kasım Altunkaya Cami		Midyat/Mardin
+3741910	4134290	H.Mahmut Ak Cami		İhsanoğlu Caddesi، Midyat/Mardin
+3741934	4134954	Hz. Veysel Karani Camii		703. Sokak، Mardin
+3741950	4137373	Molla Zübeyir Camii		Yılmazlar Caddesi، Mardin
+3742032	4133604	Yeni Mahalle Kastalun Camii		Mardin
+3742146	4137086	İsmailiye Camii		Mardin
+3742162	4135206	Hacı İbrahim Hacı Yusufoğlu Camii		Petrol Ofisi Caddesi، Mardin
+3742166	4136435	İmam-ı Gazali Camii		
+3742181	4134195	Bahçelievler Cami		
+3742262	4136798	Hüseyine Cami		Mardin
+3742313	4132746	Şeyh Ömer Cami		Mardin
+3742400	4136993	Hz. Ali Cami		Midyat
+3742406	4134413	H.Hasan Gündüz Camii		Mardin
+3742455	4133299	Hacı Mehmet Oruc Cami		Midyat/Mardin
+3742558	4133087	Gazi Camii		Mardin
+3742569	4133832	Hacı Ahmet Camii		Mardin
+3742570	4133431	Ulu Cami		Batman
+3742581	4133699	Şeyh Osman El Iraki Cami		
+3742614	4134609	Bağlar Mah. Camii		812. Sokak، Mardin
+3742672	4190792			
+3742729	4114366	Üçağıl Mahallesi Camii		Mardin
+3742731	4133529	Hacı Abdurrahman Camii		İstiklal Caddesi، Mardin
+3742789	4133829	H.İsa Cengiz Camii		Mardin
+3742866	4136641	Hacı Şerif ve Hacı Nefya Yeşilçimen Camii		Mardin
+3742936	4134286	Hacı Süleyman Ceylan Ve Kadir Şimşek Cami		Mardin
+3743174	4179715	Bostanlı Mahallesi Camii		Mardin
+3743201	4134615	Hacı Süleyman Demirdağ Camii		Mardin
+3743290	4101166	Yaylatepe Mahallesi Camii		
+3743307	4133527	Hz. Muhammed Cami		
+3743442	4111258	Harmanlı Mahallesi Camii		
+3743540	4172520	Beğendi Mahallesi Cami		
+3743628	4132669	Hacı Nuri - Makbule Yeşilmen Camii		851. Sokak، Mardin
+3744170	4131793	TOKİ Camisi		Midyat
+3744269	4152904	Altıntaş Mahallesi Keferze Camii		Mardin
+3744514	4122178	Göl Camii		Mardin
+3744583	4121903	Söğütlü Mahallesi Ulu Camii		Mardin
+3744614	4122029	Şeyh Ahmet Camii		Mardin
+3744951	4121800	Söğütlü Mahallesi Mezarlık Camii		Mardin
+3745184	4195802			
+3745548	4129363	Hatipler Camii		Mardin
+3745581	4145788	Bağlarbaşı Mahallesi Camii		Mardin
+3745619	4129624	Şeyh İzzeddin El Haznevi Camii		Mardin
+3745622	4129435	Beyler Camii		Mardin
+3745644	4100489	Salih Mahallesi Yeni Camii		Mardin
+3745691	4103879	Anıttepe Mahallesi Camii		Mardin
+3745691	4168678	Tanyeri Mahallesi Camii		Mardin
+3745696	4114687	Ovabaşı Mahallesi Yeni Camiii		Mardin
+3745699	4129352	Ulu Camii		Mardin
+3745720	4154484	Dolunay Mahallesi Camii		Mardin
+3745758	4148654	Narlı Mahallesi Camii		Mardin
+3746082	4122662	Söğütlü Mahallesi Yeni Camii		Mardin
+3746189	4108316	Ziyaret Mahallesi Camii		Mardin
+3746203	4119727	Hacı Ahmet Hasan Camii		Mardin
+3746273	4119216	Şenköy Mahallesi Meydan Camii		Mardin
+3746366	4118904	Şenköy Mahallesi Dörtyol Camii		Mardin
+3746384	4106023	Alıçlı Mahallesi Aşağı Camii		
+3746451	4163541	Yarımca Camii		Mardin
+3746456	4119137	Şenköy Ulu Cami		Mardin
+3746474	4105946	Alıçlı Mahallesi Camii		Mardin
+3746506	4118557	Hicret Camii		Mardin
+3746522	4165719	Yuvalı Mahallesi Camii		Mardin
+3746797	4192568			Şırnak
+3746824	4191888	İmam Şafii Camii		
+3746996	4191304			
+3747067	4191103			
+3747180	4133813	Mercimekli Mahallesi Camii		Mardin
+3747235	4191520			
+3747408	4155519	Ortaca Mahallesi Camii		Mardin
+3747813	4178298	Mehmet Emin Çelik Camii		Mardin
+3747838	4187303			
+3747961	4178335	Kılavuz Merkez Camii		Mardin
+3748070	4178114	Haci Ali Camii		Mardin
+3748081	4177699	Evliya Camii		Mardin
+3748088	4178762	Seyid Abdurrahman Camii		Şeyh Halil Caddesi، Mardin
+3748102	4178466	Şeyh Seyda Camii		
+3748154	4139953	Barıştepe Mahallesi Yeni Camii		Mardin
+3748185	4178127	Camii		
+3748315	4140229	Barıştepe Mahallesi Camii		Mardin
+3748591	4143380	Gülveren Mahallesi 2. Camii		Mardin
+3748706	4191123			
+3748842	4149369	Gülveren Mahallesi 2. Camii		Mardin
+3748896	4192360			
+3748936	4102654	Koşuyolu Mahallesi Camii		Mardin
+3748975	4107356	Gölbaşı Mahallesi Camii		Mardin
+3749865	4124672			
+3749869	4125101	Hz. Ebubekir Camii		Mardin
+3749876	4124906	Meşayih Camii		Mardin
+3749955	4158186	Tavşanlı Mahallesi Camii		Mardin
+3749993	4171160	Kısmetli Mahallesi Camii		Mardin
+3750075	4125069	Çavuşlu Mahallesi Ulu Camii		Mardin
+3750216	4125228	Bilali Habeş-i Camii		Mardin
+3750230	4110631	Bengisu Mahallesi Camii		Mardin
+3750236	4129467	Erişti Mahallesi Camii		
+3750258	4124918	Şemsiye Camii		Mardin
+3750369	4125210	Çavuşlu Mahallesi Yeni Camii		Mardin
+3750679	4124872	Mevlana Camii		Mardin
+3750937	4144581			
+3751040	4185760			
+3751139	4197086			
+3751325	4193834			
+3751687	4114294	Sarıkaya Orta Camii		Mardin
+3752433	4135203			
+3752477	4135112			
+3752575	4135299			
+3752640	4119270			
+3752648	4160743	Gürışık		Mardin
+3752766	4135382			
+3753082	4158939	Kıraç Camii		Mardin
+3753265	4187841			
+3753420	4193813			
+3753487	4182178	DSİ Camii		DSİ Lojmanları، Mardin
+3753598	4189984			
+3753613	4160789	Keklik Camii		Mersin
+3753699	4181893	Ilısu Mahallesi Camii		Mardin
+3753811	4177554	Bağözü Mahallesi Camii		Mardin
+3753815	4171864	Ramazan Yıldız Camii		Mardin
+3753886	4165354			
+3753900	4160357			
+3754100	4172027	Hz. Nuh Camii		Sanat Sokak، Mardin
+3754182	4171622	Mevlana Camii		Lise Sokak، Mardin
+3754193	4165314	Sümer Mahallesi Camii		Mardin
+3754193	4172497	Seyyit Hasan Camii		Kılavuz Caddesi، Mardin
+3754292	4172280	Seyyid Emin Camii		Nur Sokak، Mardin
+3754399	4165312	Şeyh Halil Camii		Mardin
+3754413	4171851	Hicret Camii		Fener Sokak، Mardin
+3754425	4172849	Gerger Camii		330. Sokak، Mardin
+3754480	4172200	Yeni Cami		Mezopotamya Caddesi، Mardin
+3754513	4172077	Sevik Camii		Turgut Özal Caddesi، Mardin
+3754600	4172370	Ulu Camii		Haci Hasan Sokak، Mardin
+3754609	4171615	Murat Camii		Murat Camii Sokak، Mardin
+3754613	4172568	Haci İbrahim Cami		Vural Caddesi، Mardin
+3754675	4171754	Yeni Camii		Kısmetli Caddesi، Mardin
+3754676	4172951	Seyid Bilal Camii		309. Sokak، Mardin
+3754690	4172224	Ensari Camii		Tepe Sokak، Mardin
+3754728	4172655	Seyyidnur Camii		Şeyh İbrahim Sokak، Mardin
+3754810	4146078			
+3754847	4171044	Nebi Camii		Kerkük Sokak، Mardin
+3754860	4172159	Safa Cami		Ilısu Caddesi، Mardin
+3754878	4171396	Seyitler Camii		Şht. Coşkun Nazilli Sokak، Mardin
+3754953	4171729	Bahçebaşı Camii		178. Sokak، Mardin
+3755004	4164926			
+3755052	4116821			
+3755091	4170202	Suffe Camii		Yeni Şehir Sokak، Mardin
+3755117	4191236			
+3755247	4142633			
+3755280	4109356			
+3755323	4109689	İçören Mahallesi Yeni Camii		Mardin
+3755708	4109620	İçören Mahallesi Eski Camii		Mardin
+3755753	4116410			
+3755912	4116599			
+3755935	4109390	İçören Mahallesi Yeni Camii		Mardin
+3756046	4129763			
+3756307	4187858	Kartalkaya Mahallesi Camii		Mardin
+3756341	4116512			
+3756410	4177124	Akçaköy Mahallesi Camii		Mardin
+3756427	4128598			
+3756442	4181631	Karabayır Mahallesi Camii		
+3756469	4138634			
+3756506	4138220			
+3756513	4166000	Alayunt Mahallesi Karşı Camii		
+3756534	4138437			
+3756605	4128974			
+3756720	4138109			
+3756735	4138770			
+3756917	4157965			
+3757260	4151763			
+3757299	4169314	Kumdere Mahallesi Cami		Mardin
+3757507	4184595	Temelli Mahallesi Camii		Mardin
+3757562	4184348	Haci Ali Seyhan Camii		Mardin
+3757565	4144911			
+3757679	4165263	Hırabeke Camii		Mardin
+3758297	4114094			
+3758634	4115629			
+3758756	4148256			
+3758889	4176824	Suçatı Mahallesi Camii		Mardin
+3758973	4186147	Yoncalı Mahallesi Camii		Mardin
+3758984	4152086			
+3760046	4122932			
+3760130	4117262	Bağözü Köyü Camii		Batman
+3760161	4168980	Kuşluca Mahallesi Camii		Mardin
+3760166	4113451			
+3760452	4134068			
+3760521	4156835			
+3760942	4170792			
+3760979	4166996	Yılmaz Mahallesi Camii		Mardin
+3761311	4169785	Gürgen Mahallesi Camii		Mardin
+3761634	4119590			
+3761690	4115208			
+3761906	4101141	Başağaç Camii		Mardin
+3762127	4139090	Yassıca Köyü Cami		
+3762223	4150940			
+3762584	4162229			
+3762631	4113580			
+3762657	4115992			
+3762742	4175006	Akyol Mahallesi Camii		Mardin
+3763004	4155852			
+3763614	4136795			
+3763703	4125603			
+3763867	4113971			
+3764238	4120396			Batman
+3764335	4155813			
+3764474	4178154	Çavuşlu Mahallesi Camii		Mardin
+3764774	4145273			
+3765269	4158065			
+3765509	4180574	Umutlu Camii		Mardin
+3765550	4168512	Yemişli Mahallesi Camii		Batman
+3765685	4162727			
+3765778	4165548			
+3765990	4172291	Altınoluk Mahallesi Cami		Mardin
+3766531	4146701			
+3766585	4163581			
+3766935	4145479			
+3767008	4199810			
+3768103	4174915	Gaziler Köyü Camii		
+3768292	4141258			
+3769504	4179280	Kayıklı Mahallesi Camii		
+3770147	4100835	Harmantepe Mahallesi		Mardin
+3770516	4153145	Saklı Köyü Camii		
+3770520	4146678	Üçyol Mahallesi Camii		Batman
+3770786	4106482			
+3771102	4140805	Tarihi Ulu Camii		Batman
+3771164	4108701	Derei Mezrası Camii		Batman
+3771179	4167669	Palamut Mahallesi Camii		Batman
+3771263	4149244			
+3771272	4157238	Akalın Mahallesi Camii		Batman
+3771285	4173632			
+3771587	4152799	Irmak Köyü Camii		Batman
+3772601	4156801	İncirli Mahallesi Camii		Batman
+3772643	4142649	Er-Rızk Camii		Batman
+3772716	4142791	Süleyman Han Camii		Batman
+3772768	4142830	Koç Camii		Batman
+3772845	4142863	Eyyübi Camii		Batman
+3772901	4141593	Hasankeyf Merkez Selahaddin-i Eyyübi Camii		Batman
+3773095	4138583	Kılıç Mahallesi Camii		Batman
+3773308	4136038	Urganlı Mahallesi Camii		Batman
+3773407	4142305	Hz. Halid bin Velid Camii		Batman
+3773482	4141604	Hz. Ömer Camii		Batman
+3773972	4113710	Kantar Mahallesi Camii		Batman
+3774813	4127577	Hacı Fahrettin Cami		Batman
+3775459	4168798			
+3776192	4113345			
+3776887	4129724	Yakıtlı Köyü Camii		
+3777987	4117108	Mıhemede Musa Camii		Batman
+3778174	4144318			
+3778525	4106553	Üniversite Cami		Batman
+3779015	4110119			
+3782124	4134496			
+3782485	4117452	Hz. Hamza Camii		Batman
+3783176	4108400	Hz. Halid Camii		Adar Caddesi، Batman
+3783451	4111449	Karayün Köyü Cami		
+3783466	4102189	Soğuksu Köyü Camii		Batman
+3783765	4127256			Çevrimova، Batman
+3783777	4187315			
+3783956	4145856			
+3783992	4103681	Şeyhçoban Köyü Camii		Batman
+3784094	4127141	Çevrimova Köyü Camii		Çevrimova، Batman
+3784152	4108206	Kuyubaşı Mahallesi Camii		Batman
+3784292	4109655			4457/A. Sokak، Batman
+3784318	4130232			Batman
+3784351	4110584	Karayün Köyü Okçu Mezrası Cami		Okçu، Batman
+3784365	4129985			
+3784401	4107448	Camii İnşaatı		Batman
+3784581	4160554			
+3784644	4107822	Hüdanur Camii		Yonca Sokak، Batman
+3784671	4121628	Binatlı Mahallesi Camii		Batman
+3784747	4109818	Mescidül-Lillah Camii		Batman
+3785039	4132208			
+3785150	4109558	Hazreti Osman Camii		Berfin Caddesi، Batman
+3785330	4136622			
+3785356	4118402	Akça Köyü Cami		Akça / Batman
+3785802	4111567	İhlas Camii		Burçak Sokak، Batman
+3785980	4114820	Hacı Abdullah Akın Camii		Batman
+3786051	4110955	Seyyid Hasan Camii		Çamlıbel Caddesi، Batman
+3786189	4112579	Hayber Camii		2854. Sokak، Batman
+3786192	4114376	Erköklü Camii		Batman
+3786199	4111936	Şex Said Camii		3065. Sokak، Batman
+3786235	4103869			
+3786267	4113149	Said-İ Nursi Camii		2842. Sokak، Batman
+3786370	4112168	Şeyh Şamil Camii		3061. Sokak، Batman
+3786390	4112850	Adnan Camii		2848. Sokak، Batman
+3786432	4115800	Hz. Ömer Camii		Batman
+3786526	4130949			
+3786533	4103783	Seğirkan Köyü İrşad Camii		Batman
+3786560	4110832	Güneykent Camii		3115. Sokak، Batman
+3786573	4116437	Hacı Süleyman Camii		4824/A. Sokak، Batman
+3786580	4134295			
+3786603	4108141			Batman
+3786608	4111133	Ahmediye Camii		Dostlar Caddesi، Batman
+3786611	4136410			
+3786633	4112389	Ebubekir Es Sıddık Camii		Dicle Caddesi، Batman
+3786705	4103978	Zorkoköyü Camii		Batman
+3786731	4112830	Hz. Nuh Camii		2819. Sokak، Batman
+3786738	4109619	Asiye Ana Cami		Batman
+3786766	4111583	Veysel Karani Camii		3005. Sokak، Batman
+3786791	4110305	Selahattin Eyyubi Camii		3105. Sokak، Batman
+3786792	4105299	Balpınar Köyü Cami		Balpınar / Batman
+3786855	4112154	Firdevs Camii		2805. Sokak، Batman
+3786895	4111415	Miraç Camii		Zübeyde Hanım Caddesi، Batman
+3786904	4105783			
+3786913	4110688	Başak Camii		Hoşgörü Caddesi، Batman
+3786928	4115057	Ayhanlar Camii		4751. Sokak، Batman
+3786997	4111013	Hicret Camii		2423. Sokak، Batman
+3787079	4115490	Hz. Musa Camii		4733. Sokak، Batman
+3787092	4110083	Hz. Ali Camii		2437. Sokak، Batman
+3787099	4112495	Bilal-i Habeş Camii		336. Sokak، Batman
+3787117	4111880	Karşıyaka Yeni Camii		331. Sokak، Batman
+3787133	4109502	Kevser Camii		2484. Sokak، Batman
+3787186	4114840	Zeynel Abidin Camii		4727/A. Sokak، Batman
+3787200	4112739	Korkut Özal Camii		Batman
+3787225	4110859	Masumiye Camii		2409. Sokak، Batman
+3787276	4109680	Ensar Camii		Doğuş Caddesi، Batman
+3787294	4112144	Nebi Cami		315. Sokak، Batman
+3787308	4111456	Hürriyet Camii		408. Sokak، Batman
+3787358	4111150	Çamlıca Camii		2412. Sokak، Batman
+3787387	4111851	Karşıyaka Camii		302. Sokak، Batman
+3787456	4110930	Seyid Bilal Camii		516. Sokak، Batman
+3787541	4115564	Hacı Ömer Kural Camii		4709. Sokak، Batman
+3787563	4110422	Abasiler Camii		515. Sokak، Batman
+3787564	4111175	Mahmudiye Camii		512. Sokak، Batman
+3787639	4116501	Odun Sitesi Camii		4792. Sokak، Batman
+3787707	4114576	Rahmet Camii		117. Sokak، Batman
+3787728	4111400	İluh Camii		603. Sokak، Batman
+3787813	4112037	Bişar Camii		Selehaddini Eyyubi Caddesi، Batman
+3787836	4115064	Zaman Cami		111. Sokak، Batman
+3787849	4112184	Mevlana Cami		Selehaddini Eyyübi Caddesi، Batman
+3787852	4111108	Süleymaniye Camii		628. Sokak، Batman
+3787872	4110845	Haliliye Camii		Kervan Caddesi، Batman
+3787883	4110307	Yeşiltepe Camii		2315. Sokak، Batman
+3787894	4111842	Lale Camii		Fahrettin Yıldız Caddesi، Batman
+3787936	4112063	Ulu Camii		710. Sokak، Batman
+3787939	4112642	Akyürek Camii		İstasyon Caddesi، Batman
+3787957	4111765	Kasrevi Camii		802. Sokak، Batman
+3787980	4111304	Işık Camii		Kazım Arıca Caddesi، Batman
+3788009	4110726	Ebubekir Cami		Pamukçular Caddesi، Batman
+3788011	4111512	Kısmet Camii		816. Sokak، Batman
+3788037	4112387	Saadet Camii		1103. Sokak، Batman
+3788066	4115639	Bekir Hazer Camii		140. Sokak، Batman
+3788075	4114535	İmam Abdullah Cami		Diyar Caddesi، Batman
+3788128	4118174	Neva Mescidi		Batman
+3788129	4111118	Hayriye Camii		914. Sokak، Batman
+3788132	4111844	Şeyh Muhammed El-Haznevi Kubbeli Camii		Veysel Karani Caddesi، Batman
+3788136	4112844	Belediye Mescidi		Batman
+3788145	4128178	Ayrancı Cami		Ayrancı - Beşiri / Batman
+3788179	4114981	Hüseyniye Cami		3532. Sokak، Batman
+3788197	4125811	Danalı Cami		Danalı / Batman
+3788199	4112668	Fatih Camii		Hasankeyf Sokağı، Batman
+3788209	4112347	Muhammediye Camii		1002. Sokak، Batman
+3788214	4112005	Esnaflar Camii		1211. Sokak، Batman
+3788295	4168696			
+3788311	4132907			
+3788332	4110235	El Medine Camii		2116. Sokak، Batman
+3788377	4110817	Hazreti Ömer Camii		927. Sokak، Batman
+3788378	4111802	Biçiciler Camii		1217. Sokak، Batman
+3788385	4114463	İpragaz Camii		3545. Sokak، Batman
+3788428	4115313	Beraat Camii		3545. Sokak، Batman
+3788434	4112130	Şirin Camii		Yunus Emre Caddesi، Batman
+3788442	4113272	Aydınlar Camii		Toptancılar Caddesi، Batman
+3788458	4111318	Enbiya Camii		906. Sokak، Batman
+3788519	4112775	Yıldız Camii		Atatürk Bulvarı، Batman
+3788521	4117297	Ahmed-i Hani Camii		Batman
+3788539	4111576	Şerefiye Camii		1302. Sokak، Batman
+3788540	4115634	Kuba Camii		Saray Bulvarı، Batman
+3788542	4110460	Eshabul Kehf Cami		2111. Sokak، Batman
+3788558	4109628	Hamzalı Camii		2158. Sokak، Batman
+3788570	4116359	Çamlıtepe Selahaddini Eyyubi Camii		5032. Sokak، Batman
+3788599	4111898	Aydınlıkevler Camii		1229. Sokak، Batman
+3788607	4112667	Muhammed Veysel Camii		Edip Solmaz Bulvarı، Batman
+3788612	4112322	Bayram Camii		1805. Sokak، Batman
+3788654	4114526	Eyüp Sultan Camii		3517. Sokak، Batman
+3788671	4113955	Huzur Camii		Bal Sokak، Batman
+3788731	4115184	Yavuz Selim Camii		3525. Sokak، Batman
+3788775	4111588	Peygamber Camii		1304. Sokak، Batman
+3788812	4111342	Eyyübi Camii		Harran Caddesi، Batman
+3788833	4112801	Tillo Mescidi		1704. Sokak، Batman
+3788835	4111001	İmam-i Buhari Camii		1324. Sokak، Batman
+3788889	4111746	Bağlar Camii		Abdulkadir Geylani Caddesi، Batman
+3788905	4113890	Şafak Camii		3414. Sokak، Batman
+3788915	4111450	Geylani Camii		2010. Sokak، Batman
+3788946	4112140	Nur Cami		1917. Sokak، Batman
+3788994	4113031	Bahçelievler Camii		1606. Sokak، Batman
+3789018	4112418	Sağlık Camii		1906. Sokak، Batman
+3789038	4115846	Mevlana Halit Camii		5012. Sokak، Batman
+3789090	4117144	Botan Camii		Batman
+3789101	4114369	El-Aksa Camii		3423/A. Sokak، Batman
+3789115	4110911	Yahya Cami		Komando Caddesi، Batman
+3789161	4115025	Şeyh Hüseyin Camii		3338. Sokak، Batman
+3789172	4111447	Selimiye Camii		Nergiz Caddesi، Batman
+3789238	4110445	Beşevler Camii		1349. Sokak، Batman
+3789264	4112483	Hamidiye Camii		2201. Sokak، Batman
+3789271	4120038	Kösetarla Köyü Cami		Batman
+3789378	4112870	Halil İbrahim Cami		Sevgi Caddesi، Batman
+3789387	4108607	İkiztepe Köyü Camii		İkiztepe / Batman
+3789418	4113646	Kudret Camii		Mimar Sinan Caddesi، Batman
+3789430	4114709	H. Sıdık Geçit Camii		Yağmur Sokak، Batman
+3789470	4111267	Bereket Camii		3740. Sokak، Batman
+3789483	4116363	Aydınkonağı Camii		Batman
+3789489	4170477			
+3789507	4110689	Beytullah Camii		3717. Sokak، Batman
+3789521	4113311	Kardeşlik Külliyesi Camii		Batman
+3789535	4111955	H.Şaban Bicici Camii		Ahmet Kaya Bulvarı، Batman
+3789544	4103735			
+3789604	4111021	Şeyh Selman Kolani Camii		3731/A. Sokak، Batman
+3789618	4112973	World Mar Mescidi		Turgut Özal Bulvarı، Batman
+3789687	4112965	Mehmet Teymur Cami (İş Merk.İçi)		Mahatma Gandi Bulvarı، Batman
+3789704	4113656	Hacı Sabriye Eke Camii		İnsan Hakları Bulvarı، Batman
+3789785	4113133	Seyyidler Camii		2502. Sokak، Batman
+3789792	4112087	H. Hasan Camii		Kıbrıs Şehitleri Bulvarı، Batman
+3789805	4112896	Şemsettin Güneş Camii		2609. Sokak، Batman
+3789862	4112991	Güneş Camii		2602. Sokak، Batman
+3789909	4111443	İmam-ı Şafi Cami		Ahmet Kaya Bulvarı، Batman
+3789922	4153571			
+3789948	4126414			
+3789977	4110995	İbrahim Camii		3745. Sokak، Batman
+3789985	4109414			
+3790022	4113464	Şey Muhammed Kazım Camii		2506/A. Sokak، Batman
+3790098	4112536	Kültür Camii		Av. Zekeriya Aydın Caddesi، batman
+3790124	4113895	Aygün Müftülük Sitesi Camii		3217. Sokak، Batman
+3790151	4123677	OSB Cami		1. Cadde، Batman
+3790158	4117986	Baraj Evleri Şeyh Muhammed Zilan Camii		Batman
+3790165	4113204	Tenzil Camii		2513. Sokak، Batman
+3790306	4187738			
+3790310	4111805	H. Faik Aslan Mescidi		Ahmet Kaya Bulvarı، Batman
+3790351	4114507	Çamlıtepe Camii		Rıhan Caddesi، Batman
+3790353	4113090	Batman Park Mescidi		2606. Sokak، Batman
+3790373	4111589	Zehra Camii		2742. Sokak، Batman
+3790373	4124891			
+3790454	4112710	Hacı Şemsettin Yıldız Mescidi		2629. Sokak، Batman
+3790466	4116098	Furkan Camii		
+3790510	4113972	Şevket Başak Camii		3225. Sokak، Batman
+3790525	4113283	Belde Cami		TPAO Bulvarı، Batman
+3790584	4115060			
+3790767	4112913	Esentepe Camii		Batman
+3790807	4113728	H. Vahdullah Kubba Cami		3229. Sokak، Batman
+3790864	4114363	Özalp Sitesi Mescidi		3229. Sokak، Batman
+3790899	4124028			
+3791003	4125043	Kani Rawal Camii		Batman-Siirt yolu، Batman
+3791039	4114811	Ebuzer Camii		4048. Sokak، Batman
+3791058	4114334	Asrı Saadet Camii		
+3791088	4115908	Hiranur Camii		3876. Sokak، Batman
+3791090	4115433	Mehmet Emin Terece Camii		Batman
+3791099	4113192	Gülkent Sitesi Cami		Batman
+3791101	4136838			
+3791227	4114042	Esen Cami		Fırat Caddesi، Batman
+3791296	4113863	Hacı Tahir Dinç Camii		İbrahim Hakkı Caddesi، Batman
+3791354	4192086			
+3791411	4113693	Kanaat Camii		5306. Sokak، Batman
+3791508	4129279	Merkez Cami		Beşiri/BATMAN
+3791533	4100906	Mirzabey Köy Cami		
+3791642	4114917	Demiryolu Camii		Batman
+3791647	4170044	Fatih Cami		
+3791761	4129755	Nur Cami		Beşiri/BATMAN
+3791846	4113201	Seyyit Hüsnü Genç Camii		5453. Sokak، Batman
+3791891	4192780			
+3791905	4122877	Hacı Ali Nasıroğlu Camii		Batman
+3791906	4194743			
+3791983	4170386			
+3791994	4116524	Mehmet Akif İnan Camii		Şehit Hüseyin Yalvaç Sokak، Batman
+3792028	4106143	Diktepe Camii		Batman
+3792040	4129449	Kültür Camii		Batman
+3792059	4193875	Şeyh Musa El Hamzeviyye Camiİ		
+3792060	4170045			
+3792061	4115020	Hz. Hamza Camii		Batman
+3792098	4113884	Hacı Vahdettin Terece Camii		Aşık Veysal Bulvarı، Batman
+3792129	4166123			
+3792241	4193630			
+3792253	4194574			
+3792282	4193964			
+3792305	4170244			
+3792331	4194711			
+3792348	4113142	Akar Sanayi Camii		Batman
+3792364	4169658	İzgi Cami		
+3792385	4163117			
+3792387	4130087			
+3792398	4129475	Bilali Habeşi Camii		Taşkıran Caddesi، Batman
+3792443	4169933	Kendalan Camii		Siirt
+3792451	4193019			
+3792464	4194140			
+3792465	4192440			
+3792500	4194968			
+3792507	4194533	Siirt Ulu Camii		Siirt
+3792521	4192589			
+3792542	4194263			
+3792555	4193949	Şeyh Davut Camii		
+3792555	4195552			
+3792623	4169321			
+3792623	4194810			
+3792644	4170227	Ulu Cami		Kurtalan
+3792647	4194312			
+3792688	4194677			
+3792716	4194581			
+3792716	4194933			
+3792721	4194421			
+3792745	4192364			
+3792765	4170857			
+3792799	4194601			
+3792825	4194808			
+3792894	4192783			
+3792920	4170134			
+3792939	4128872	Uğrak Camii		Batman
+3792939	4194140			
+3793010	4152374			
+3793059	4121067	Kayabağı Köyü Camii		Batman
+3793064	4182519			
+3793091	4113974	Gültepe Camii		4348. Sokak، Batman
+3793123	4169727			
+3793150	4194742			Siirt
+3793176	4113474	İl Özel İdaresi Berat Cami		Batman
+3793200	4195136			
+3793235	4115504	Kanatlı Camii		
+3793256	4114129	Marangozlar Sitesi Camii		Marangozlar Sitesi، Batman
+3793306	4195552			
+3793312	4192877			
+3793343	4194352			
+3793375	4117167	Güvercin Köyü Cami		Güvercin / Batman
+3793376	4194868			
+3793393	4193966			
+3793425	4193860			
+3793464	4189789			
+3793507	4193668			
+3793515	4193314			
+3793557	4195445			
+3793693	4120480	Kırmataş Mezrası Camii		Batman
+3793783	4194107			
+3793784	4195886			
+3793802	4170757			
+3793828	4170387			
+3793836	4194484			
+3793838	4193054	H. Mecit Camii		
+3793890	4192768			
+3793918	4126201			
+3793937	4193783			
+3794055	4189906			
+3794140	4193486	Muhammed Tarmili Cami		Siirt
+3794151	4193069			
+3794158	4192211	Hacı Ethem Camii		
+3794170	4192769			
+3794183	4190960			
+3794238	4170707			
+3794297	4194194			
+3794312	4191594			
+3794381	4105485			
+3794617	4192045			
+3794682	4188360			
+3794706	4187590			
+3794822	4100966			
+3794881	4188699			
+3794953	4191117			
+3795204	4187644			
+3795614	4198276			
+3795678	4198100			
+3795702	4170448			
+3796027	4193899			
+3796072	4134779			
+3796099	4117463	Demirlipınar Köyü Cami		Demirlipınar / Batman
+3796163	4122599			
+3796405	4122682			
+3796502	4112082			
+3796569	4133643	Fatih Camii		
+3796716	4184924	Siirt Üniversitesi Merkez Camii		
+3796734	4188241			
+3796813	4120238	Yeşilöz Köyü Camii		Batman
+3796834	4133865	Selahaddin Eyyubi Camii		Batman
+3797679	4106053			
+3797729	4145691			
+3797870	4197417			
+3797986	4117103	Yolağzı Camii		
+3798118	4141246			
+3798425	4166619			
+3798431	4114925			
+3798549	4166883			
+3798615	4191603			
+3799224	4106328			
+3799706	4176895			
+3799721	4140720			

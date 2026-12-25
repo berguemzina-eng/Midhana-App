@@ -1,0 +1,104 @@
+1600326	-1650904			
+1600987	-1616681	Mosquée de Niassène		
+1601049	-1648589			
+1601159	-1649437			
+1601171	-1649514			
+1601172	-1648957			
+1601280	-1649214	Mosquee Serigne Fall		Rue LEC-86
+1601477	-1649741	Grande Mosquée des HLM		
+1601813	-1648557	Mosquée Cité Niakh		
+1601824	-1649243	Mame Rawane Ngom		Saint-Louis
+1601884	-1644502	Mosquée de Maka Toubé		
+1601903	-1650593			
+1601948	-1650818	Mosquée Adramé		
+1601954	-1649502			
+1601974	-1650917			
+1601978	-1648826			
+1602085	-1648573	Oudjiouma Samaké		
+1602111	-1648508			
+1602112	-1650929	Mosquée Galou Mar		
+1602115	-1650655			
+1602130	-1649442	Diaka Madieumbe Diop		
+1602187	-1650514	keur cheikh suis Ahmed khoureychi		
+1602244	-1648740	Mosquée Ahmed Sy		
+1602281	-1650760			
+1602312	-1650861	Mosquée Rue Gambetta		
+1602332	-1649492			
+1602341	-1650485	Masjid Al Ihsaan		
+1602440	-1648623	Senefo		
+1602499	-1650800			
+1602528	-1650717			
+1602549	-1647557			
+1602621	-1649255	Alioune Datt		
+1602625	-1650767	Mosquée du Marché		
+1602647	-1650908			
+1602653	-1649646			
+1602684	-1648331			
+1602685	-1648594	Jupiter Badiane		
+1602721	-1649523			
+1602812	-1650747	Mosquée Diaka Mouride		
+1602867	-1650868	Mosquée Aladji Mawa		
+1602887	-1649059			
+1602936	-1650502			
+1602936	-1648738			Route du Cimitière
+1603083	-1648600			
+1603106	-1647101			
+1603126	-1650543	Mosquée de la Prison de Saint-Louis		
+1603172	-1650348	Grande Mosquée de Saint-Louis		
+1603261	-1650852	Mosquée Sidy Tall		
+1603302	-1650824	Mosquée Mame Ablaye Tidiane Niang		
+1603405	-1647146			
+1603508	-1650821			
+1603513	-1644659			
+1603704	-1650269			
+1603926	-1644617	Mosquée Cité Ngallele		Ngallèle Sud
+1603932	-1650702			
+1604185	-1644543	Mosqué de Ngalléle		
+1604214	-1650551	Mosquée Salif Mbengue		
+1604430	-1643323			
+1604448	-1650564	mosquee idrissa mbengue		
+1604656	-1650633	Mosquée de Goxxu mbacc		
+1604794	-1600260	moquée de Mbodjiène		
+1604825	-1650620			
+1604876	-1650819			
+1604992	-1600272	Grande Mosquée de Ndimb		
+1605491	-1633133			
+1605522	-1642256	Noor		
+1605556	-1641289			
+1605771	-1641942			
+1606154	-1642753	Mosquée village K		
+1606225	-1642601	Mosquée village I		
+1606228	-1642782	Mosquée village J		
+1606348	-1642615	Mosquée Village H		
+1606402	-1642681	Mosquée Village L		
+1606403	-1642306	Mosquée de l'UGB		
+1606473	-1642200	Mosquées Village C		
+1606572	-1642085	mosquée village A		
+1606580	-1645092			
+1606623	-1642155	Mosquée Village G		
+1606632	-1642260	Mosquée village F		
+1606643	-1642355	Mosquée village E		
+1606748	-1638979			
+1606771	-1642346	Mosquée Village M		
+1606785	-1642970			
+1608810	-1636912			
+1610597	-1641290			
+1610985	-1634673	Grande Mosquée de Lampsar		
+1613496	-1641091			
+1614792	-1630899			
+1616835	-1651043	Mosquée de N'Diago مسجد اندياكو	مسجد اندياكو	N'Diago اندياكو
+1619608	-1626390			
+1619844	-1626059			
+1620035	-1626173			
+1627829	-1613675			
+1639843	-1607641	Grande Mosquée de Mboundoum Barrage		
+1645940	-1604903			
+1647903	-1602521			
+1652262	-1610827			
+1655399	-1623510	Mosquée de Keur Macène مسجد كرمسين	مسجد كرمسين	Keur Macène كرمسين
+1665259	-1600373	Mosquée El-Tawhid	مسجد امبلل	M'Balel امبلل
+1673556	-1608084	Mosquée El-Islah	مسجد بافريشية	Bavreichiya بافريشية
+1685711	-1609508	Mosquée de Hamadan مسجد همدان	مسجد همدان	Hamadan همدان
+1686602	-1609758	Mosquée Tigomatin مسجد تكماطين	مسجد تكماطين	Tigomatin تكماطين
+1694040	-1611764	Mosquée Dar Al-Salam	مسجد الكصعة	Inimich الكصعة
+1694833	-1611214	Mosquée As Salam	مسجد بتيدومة	Bouteydouma بتيدومة

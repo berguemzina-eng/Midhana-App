@@ -1,0 +1,160 @@
+4003564	4893491	Hacı Yədulla Məscidi		
+4003568	4893473	Cümə Məscid		
+4004521	4894467	Sarı Məscid		
+4004669	4892214	Məscid		Hacıqabul
+4009701	4881877	Azadlıq Məscidi		
+4016121	4867986	Məscid		
+4022082	4890172	Yaşıl Məscid		
+4024022	4890174	Ana Vətən Məscid		
+4025317	4841616	Sığırlı Məscidi		
+4025815	4887788	Ya Hüseyn Məscidi		
+4027209	4834658	Ərşəli kənd Məscidi		
+4030497	4825030	Məscid		
+4030900	4883644	Şərafət Məscidi		
+4031789	4832303	Hacı Zeynalabidin Məscidi		
+4032631	4828715	Adəm Məscidi		
+4033150	4815591	Kəhkəşan Məscidi		
+4033645	4814757	Ağa İmam Rza Məscidi		
+4034224	4837789	Cənnətməkan Məscidi		
+4035847	4841798	Şirvanabad Məscidi		
+4036105	4834469	Əhli-Beyt Məscidi		
+4036866	4844539	İstiqlal Məscid		
+4036928	4847259	İmam Zaman Ağa Məscidi		
+4038608	4814247	Zühur Məscidi		
+4040358	4845219	Məhəmməd Məscidi		
+4040441	4844060	Qızıl Məscid \ Kəndoba		
+4043609	4826325	İmam Həsən Məscidi		
+4044604	4860373	Həzrətlər Məscidi \ Ovçulu		
+4045229	4859348	Ağ Məscid \ Bağırlı		
+4045392	4817086	Havvaxanım Məscidi		
+4045398	4827725	Allahabad Məscidi		
+4047597	4857568	Mədinə Gülü Məscidi		
+4048312	4813299	Kərpicli Məscid		
+4049073	4876136	Cümə Məscidi		
+4049076	4816400	Cümə Məscidi		
+4049170	4844043	Kiçikminarəli Məscid		
+4049220	4825579	Yurd Məscidi 13-cü əsr		
+4049255	4868168	Sahibi Əzzaman Məscidi \ Göylər Dağ		
+4049444	4829687	Mülkabad Məscidi		
+4050171	4838831	Məhşər Məscidi \ Qarabağlı Ağsu		
+4050258	4866806	İmam Həsən Məscidi		
+4050701	4880935	Həzrəti Əli Məscidi \ Bədəlli		
+4050814	4881110			
+4050932	4855686	Şəfayət Məscidi		
+4051101	4845207	İmam Həsən Məscidi		
+4052081	4822656	Ağ Məscid		
+4052296	4824556	Çiyni Məscidi		
+4052366	4893399	Heydər Məscidi		Qobustan Mərəzə
+4052410	4828504	İman Məscidi		
+4052561	4824810	Azan Məscidi		
+4052929	4863430	Seyidxanım Məscidi \ Nüydi		
+4053012	4878603	Şeyx Eyyub Baba Piri		
+4053027	4843670	Sarı Məscid		
+4053315	4820087	Qasımbəyli Məscidi		
+4053332	4834302	Nur Məscid		
+4053357	4892935	Qobustan Mərəzə Cümə məscidi		
+4053396	4850007	Havvaxanım Məscidi		
+4053602	4830517	Məlikşah Məscidi		
+4053647	4822143	Cənnətməkan Məscidi		
+4053702	4817570	İmam Həsən Məscidi		
+4053817	4869041	Əbülfəzl Ağa Məscidi		
+4054914	4838669	Fədailər Məscidi		
+4055347	4864760	Yaşıl Məscid		
+4056294	4840418	Cümə Məscidi		
+4056530	4839349	Nuran Xatun Məscidi		
+4056774	4888269	Məscid		
+4057192	4862151	El Məscidi		
+4057625	4838506	Ağ Məscid 15-ci əsr \ Ağsu		
+4057927	4835959	Cümə Məscidi		
+4057946	4836766	Kənd Məscidi		
+4058336	4855958	İmam Zaman Ağa Məscidi \ Kərkənc		
+4058546	4824737	Bilal Əfəndi Məscidi		
+4058665	4834121	El Məscidi		
+4058815	4873266	Mərzəndiyə kənd Məscidi		
+4058860	4829471	Seyidxanım Məscidi		
+4059165	4823186	Bikəxanım Məscidi		
+4059201	4860708	İmam Hüseyn Məscidi		
+4059413	4870266	Pirsaat Piri		
+4060494	4828889	İmam Rza Məscidi		
+4060916	4864166	Məscid		
+4061224	4856091	Qardaşlıq Məscidi		
+4061526	4801427	Ağpan Məscidi		
+4061550	4819708	Həzrəti Yəhya Məscidi		
+4061857	4863334			
+4062014	4847368	Xanlıq Məscidi		
+4062039	4838640	Göy Məscid		
+4062052	4863569	Yeddi Kümbəz Məqbərəsi		
+4062333	4803996	Ağ Məscid		
+4062686	4864379	Şamaxı Cümə Məscidi		
+4062814	4821882	İnşallah Məscidi		
+4062816	4864603	İmamzadə Məscidi		Şamaxı
+4063361	4832212	İnamlı Bəndələr Məscidi		
+4063418	4854919	Cümə Məscidi \ Qaravəlli		
+4063533	4849721	Əziz Peyğəmbərlər Məscidi		
+4063974	4861031	Qədim Məscid		
+4064223	4834951	İlahi Məscid		
+4064595	4854246	Azadlıq Məscidi		
+4064908	4840835	Kümbəz Məscid		
+4065070	4851381	Ata Yurd Məscidi		
+4066432	4812825	Məsməxanım Məscidi		
+4066461	4852691	Hacılar Məscidi \ Muğanlı		
+4066678	4802041	Məscid		
+4067149	4865032	Haqq Məscidi		
+4067432	4839076	Mömünəxatın Məscidi		
+4067652	4800179	Həqiqət Məscidi		
+4067977	4810939	Camaat Məscidi		
+4068154	4804041	Əmir Məscidi		
+4068796	4828581	Kiçik Məscid \ Şəbiyan		
+4069009	4863089	Xanzadə Məscidi		
+4069165	4831372	Aşağı Məscid \ Keyvəndi		
+4069295	4839784	Gözəl Həyat Məscidi		
+4069475	4834977	Yuxarı Məscid \ Pirəbülqasım		
+4070458	4804398	Çayqırağı Məscid		
+4070622	4818702	Zərzər Məscid \ Tubukənd		
+4070866	4822800	Yaşıl Məscid		
+4071102	4824818	İmam Cavad Ağa Məscidi		
+4071267	4804913	Məcid Məscidi		
+4071495	4863256	Çəhrayı Məscid		
+4072366	4811032	Qardaşlıq Məscidi		
+4072611	4850255	Dilman Məscidi		
+4073142	4805632	Dostluq Məscidi		
+4073241	4810923	Zəkat Məscidi		
+4073452	4832992	Diyarabad Məscidi		
+4074255	4826565	Qələbə Məscidi		
+4074916	4831146	Dərgah Məscidi \ Maçaxı		
+4075589	4828497	Yeni Məscid \ Yeniyol		
+4075782	4807597	Həşt Behişt Məscidi		
+4076935	4823130	Ağqoyunlu Məscidi \ Diyallı		
+4077272	4858376	Yaddaş lövhəsi		
+4077513	4832430	Yeni Məscid		
+4077943	4825085	Bərəkət Məscidi \ Sədiyan		
+4078027	4815948	Baş Məscid		
+4078056	4816276	İsmayilli Cümə Məscidi		
+4078107	4816159	Cümə Məscidi		
+4078283	4822472	Maşallah Məscid \ Güyüm		
+4078346	4811405	İmam Həsən Məscidi		
+4078446	4859751	Şəms məscidi		
+4078578	4807898	Yaşıl Məscid \ Göytəpə		
+4078734	4813498	Xəndan Məscidi		
+4078743	4814715	Qaraqoyunlu Məscidi 15-ci əsr		İsmayıllı
+4079165	4813594	Həzrəti İsmayıl Məscidi		
+4079180	4815450	İsmayilli Məscidi		
+4079310	4815199	Bazarməhlə Məscidi		
+4079469	4857370	Gözəl Kainat məscidi		
+4079537	4856144	Məmləkət məscidi		
+4079764	4820052	Talıstan kənd məscidi		
+4079997	4819830	Karvanlar Məscidi 13-cü əsr		Talıstan
+4081682	4808577	Həzrəti Yunis Məscidi \ Qalıncaq		İsmayıllı rayonu
+4083446	4832983	Namazxan Məscidi		
+4083798	4856120	Məscid \ Dəmirçi		
+4084418	4838051	Zavaro mascidi		
+4084680	4838191	Səfiyyə məscidi 18-ci əsr		
+4084788	4838430	Badüvan Məscidi		
+4085072	4839084	Yuxarı Ərəkit Zəvro Məscidi		
+4085139	4838922	Aşağı Ərəkit Məscidi		
+4085235	4814743	Həzrətlər Məscidi		Xanəgah
+4085265	4841476	Əhən Piri		
+4085274	4841704	Hacı Cahanbəxşə Məscidi \ Əhən		
+4087457	4810503	Şəxsiyyət Məscidi		
+4087844	4806785	Topçu kənd Məscidi		
+4091671	4804777	Şumağallı Məscidi		

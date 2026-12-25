@@ -1,0 +1,2422 @@
+2408870	6761701			
+2409066	6761470	Jamia Masjid Sajan Wari		Kharo Chan، Kharo Chan
+2409816	6759913			
+2409821	6760063			
+2409860	6759478			
+2410103	6760226			
+2410343	6760234			
+2412319	6745150			
+2412592	6745890			
+2412748	6745100			
+2412782	6746017			گاڑھو کیٹی بندر روڈ
+2412795	6746320			
+2412803	6746740			
+2413270	6746909			
+2413393	6746986			
+2413418	6746751			
+2414417	6745179	Jamia Masjid Babe Rahamat Keti Bandar		Keti Bandar، کیٹی بندر
+2430001	6760707	مسجد المدینہ		گاڑھو
+2430199	6760559	جامعہ مسجد نورانی شریف		گاڑھو
+2430246	6760505	جامعہ مسجد		گاڑھو
+2472950	6761437			
+2473899	6759584	Masjid Al Akbar		
+2473940	6761383	Pvc gol masjid		
+2474150	6758399	Jama Masjid Al Rehman		National Highway، Gharo
+2474694	6792790	مسجد شاه جهان		
+2474754	6789469	مسجد سول ہسپتال		قومی شاہراہ، مکلی
+2475195	6790065	مکلی مندر		قومی شاہراہ، مکلی
+2475216	6790041	Bhittai Masjid		قومی شاہراہ، مکلی
+2475220	6752204	Grand Masjid		Dhabeji
+2475575	6792880	مسجد		National Highway، ٹھٹہ
+2476338	6707412	Masjid & Imambargah Abu Talib		
+2476688	6755043	Jama Masjid Faizan e Ali		National Highway، Dhabeji
+2476919	6707696	Masjid-e-Rashid		
+2477793	6708973	Creek Vista Masjid		
+2477794	6708969	کریک وسٹا مسجد		کراچی
+2477806	6740989	Dargah Syed Shah Hassan Sarkar Bukhari		
+2477927	6740895	Masjid Khizar		
+2477941	6707354			
+2478068	6708786	مسجد سکینہ		کراچی
+2478070	6733722	اول رمضان مسجد		Qasim Port Road، Karachi
+2478143	6712720	Nimra Mosque		
+2478568	6734220	Jama Masjid Baab ul Islam		Qasim Port Road، Karachi
+2478573	6706677	ڈی ایچ اے مسجد		کراچی
+2478662	6714126	Fatma masjid Ibrahim tail wali		
+2478807	6734000			
+2478837	6704964	Masjid Jame ul Quran		34th Street، Karachi
+2478846	6714072	Khizar Hayat Masjid		
+2478872	6713554	K.E.S.C. Mosque		
+2478875	6713545	KESC Masjid		Korangi Creek، کراچی
+2478875	6752558	Eid Gah Masjid		Dhabeji
+2478900	6713796	Jama Masjid Aqsa		Korangi Creek، Karachi
+2478993	6713871	Madani Taj Masjid		Korangi Creek
+2479107	6739387	Masjid Ghani Chemical		
+2479132	6713268	EID-GAH Masjid		
+2479181	6713742	Jama Masjid Umer Farooq		Korangi Creek، Karachi
+2479304	6713676	Faqeer Muhammad Masjid		Korangi Creek، Karachi
+2479330	6704833	Baqiyat Ullah Imam Bargah		Saba Ave، Karachi
+2479506	6706052	Masjid-e-Ali		Khayaban e Muhafiz، Karachi
+2479540	6704332	Mubarak Masjid		32nd Street، Karachi
+2479781	6713659	Bahar-e-Madina		Korangi Creek، Karachi
+2479842	6714023	Noorani		Korangi Creek، کراچی
+2479924	6706984	Shrine of Misri Shah Ghazi		
+2480008	6703414	Masjid Usman E Ghani		
+2480031	6713644	Saad bin Abi Waqas		Korangi Road، Karachi
+2480114	6703846	Siddique Akbar Masjid		A Street، Karachi
+2480213	6707751	Masjid Ayesha		Khayaban e Ittehad، Karachi
+2480219	6707788	Ayesha Masjid DHA		Khyaban e Ittehad، Karachi
+2480246	6706309	Masjid e Saheem		Khayaban e Rahat، Karachi
+2480253	6710770	KCIP Jama Masjid		
+2480269	6705344	Masjid e Kabeer		20th Link Street، Karachi
+2480309	6744314	مسجد پاکستان مرین		
+2480445	6712027	Jamia Masjid		
+2480502	6751055	Jamai Masjid Bilal		National Highway
+2480555	6741251	Jamia Masjid Rehman		
+2480817	6702295	Bin Qasim Masjid		Marine Promenade، Karachi
+2480853	6703791	Bilal Masjid- Tauheed Commercial		Karachi
+2480935	6703005	Dargah		
+2480983	6711337	Musarrat MASJID Ghulshan e Mustafa		
+2480993	6706919	Masjid Umar Farooq		Khayaban e Rahat، Karachi
+2480999	6717432			
+2481041	6711138	Masjid Farooq-e-Azam		
+2481070	6703023	Shrine of Abdullah Shah Ghazi		
+2481081	6716894	Majid e Sultan		Korangi Shahfaisal Road، Karachi
+2481091	6705832	Sultan Masjid		Khayaban e Hafiz، Karachi
+2481099	6717039	Qureshi Masjid		Karachi
+2481129	6703593	Masjid Al-Huda Defence		"10 24th St, Shah Rasool Colony"، Karachi
+2481152	6703302	Dewan-e-Mushtaq		
+2481178	6702128	Bab-ul-Islam		
+2481182	6708000	Faizan e Ayub Masjid		"R36J+Q2C, Ayubi Commercial Area Phase 7 Ext"، Karachi
+2481202	6705031	Abdul Aziz Masjid		Khayaban e Muhafiz، Karachi
+2481222	6749961	Jamia Masjid Faizan e Atta		National Highway
+2481254	6702802	Madina		
+2481269	6710359	Masjid E Aasiya		
+2481298	6700861	Hazrat Usman Ghani		
+2481301	6711830	IoBM Mosque		Korangi Road، Karachi
+2481303	6701646	Al-Khair		
+2481323	6701407	Ali Haider Karar		
+2481335	6704927	Khadda Market		Stadium Lane 3، Karachi
+2481352	6711249	Shamim Masjid Bhittai Colony		Korangi Road، Karachi
+2481374	6700364			
+2481428	6713840	Ibrahim Khalil-ul-Lah		Gilgit Colony، Karachi
+2481430	6703543	Jamia Masjid Usman	جامع عثمان	Khayaban e Shujat، Karachi
+2481447	6707209	Masjid Khadiatul Kubra		Lane 9، Karachi
+2481480	6710301	Jama Masjid Quba		
+2481480	6710816	Ghosia Masjid		Korangi Road، Karachi
+2481487	6711139			
+2481490	6710541	Abu Bakar Masjid		
+2481493	6704560	Abbas		
+2481505	6714680			
+2481509	6712517			
+2481516	6711899	Masjid Qasim		Karachi
+2481522	6700990	Hazrat Bilal		
+2481538	6712105			
+2481544	6701909	کلفٹن	كلفتن	کراچی
+2481581	6714499			
+2481617	6711011	Indus Hospital Mosque		
+2481618	6711071	Jama Masjid Lal Ten Wala		Korangi Road، Karachi
+2481624	6703877	Noor-ul-Islam		
+2481635	6707129	Faizan e Islam Dawat e Islami		Khayaban e Seher، Karachi
+2481652	6712969	Ibrahim		Karachi
+2481653	6710900	Masjid-e-Bilal		
+2481701	6704451	Gizri Eidgah		
+2481719	6710670	ama Masjid Shah Abdul Latif Bhittai		
+2481722	6710671	Bhittai		Korangi Road، Karachi
+2481772	6700502			
+2481777	6700844			
+2481783	6702359	Nooria Rizvia		
+2481808	6708436			
+2481820	6718907	Jamia Al Razzaq		Creek Road، Karachi
+2481822	6708045	Fatima Masjid		Khalid Commerial Street 1A، Karachi
+2481826	6706538	Masjid Rehmania		Khayaban-e-Bahria، Karachi
+2481836	6700225	Jama Masjid Mohammadi		Shahrah e Ghalib، Karachi
+2481839	6700667	Bismillah Masjid		Shahrah e Ghalib، Karachi
+2481841	6700454			
+2481845	6700963	Faizan-e-Saifia		Karachi
+2481864	6710342	Masjidi Hamza		
+2481867	6710343	Hamza		Korangi Road، Karachi
+2481891	6705745	مسجد شفقت		کراچی
+2481894	6701071	Furqan		
+2481931	6704390	دار السلام		Gizri Avenue، کراچی
+2481937	6700887	Allah-u-Akbar		
+2481945	6710369	Faizan e Mustufa		Korangi Road، Karachi
+2481991	6707469	Masjid-e-Bilal - Itehad		Khayaban e Seher، Karachi
+2482007	6704763	Mubarak		
+2482034	6711434	دارالسلام		
+2482072	6700447	Abu Bakar		
+2482082	6713226	Zanib		"R4CM+C3F, Chakra Goth Sector 40 B Korangi,"، Karachi
+2482102	6704666	Madni Masjid		Gizri Road، Karachi
+2482115	6712775	Ibrahimia		Landhi Road، Karachi
+2482127	6714101			
+2482128	6710443	White (Sufaid) Masjid		
+2482180	6741987	M.A Oil Mosque		
+2482194	6711800	Faizan-e-Mustafa		Landhi Road، Karachi
+2482210	6712306	Jama Masjid Khateja Tul Kubra		Landhi، Karachi
+2482214	6712241	Muhammadi Masjid		Landhi، Karachi
+2482222	6704619	Ali Masjid		Gizri Road، Karachi
+2482222	6708429	Noor		Creek Avenue، Karachi
+2482226	6702817	Al-Siddique	الصديق	
+2482229	6718193	Al Khizra Masjid		Qabrastan Road، Karachi
+2482240	6705811	Yasrab Imam Bargah		Commercial Avenue، Karachi
+2482248	6708004	Zubair Masjid		Khayaban e Aziz Bhatti Shaheed، Karachi
+2482252	6712938	Jama Masjid Ali (R.A) Salafia Wa Madressah Noor Ibrahim Qureshi		Landhi Road، Karachi
+2482287	6711073			
+2482288	6710758	Mubarak		Korangi Road، Karachi
+2482292	6714043	Imam Bargah		Landhi Road، Karachi
+2482307	6708070	C area qayyumabad Karachi Pakistan		"R3FJ+677, B Area Qayyumabad,"، Karachi
+2482330	6742044			
+2482331	6713754	Sadiq-e-Akbar		Landhi Road، Karachi
+2482366	6710717	Rehmat		Korangi Road، Karachi
+2482373	6713562	Usmania Masjid	مسجد عثماني	Landhi Road، Karachi
+2482385	6703771	Tariq		
+2482390	6706274	Jama Masjid Ibrahim		11th Commercial Street، Karachi
+2482391	6712131	Muhammadi Masjid		Landhi، Karachi
+2482395	6712716	Chistiya Raffai		Landhi Road، Karachi
+2482423	6713132	Madni		Landhi Road، Karachi
+2482438	6713343	مسجد		Landhi Road، Karachi
+2482448	6704831	Ghousia		
+2482501	6714572	Hussaini Imam Bargah		Landhi Road
+2482513	6712108	Masjid Ghous-e-Azam		Lucknow Society، Karachi
+2482526	6704056	Madni		
+2482539	6707995	Tayyaba		1st Street، Karachi
+2482541	6717324	Makki Masjid Korangi 6		
+2482546	6713629	Bab e Rehmat		
+2482566	6708374	Sajawalia		Creek Avenue، Karachi
+2482566	6712438	فیضانِ شیرِ خدا		Nasir Colony Sector 32 D Korangi، Karachi
+2482566	6713187	تاج	جامع مسجد تاج	Landhi Road، Karachi
+2482573	6711660			
+2482576	6715429	Faizan-e-Raza		Landhi Road، Karachi
+2482603	6704354	Jamma Masjid Bab e Rehmat		Gizri Road، Karachi
+2482609	6711995	Bismillah Masjid		Landhi، Karachi
+2482612	6704576	Alfalah		Gizri Road، Karachi
+2482614	6703343	Jamia Islamia		
+2482640	6711489			
+2482651	6710909	Allah Wali		Korangi Road، Karachi
+2482657	6710293	Jama Majid		Korangi Road، Karachi
+2482670	6706961	Umar bin Abdul Aziz Mosque		19th Lane، Karachi
+2482678	6722415	Jamia Abu Hurera		Rehri Road، Karachi
+2482700	6713526	Taj-ul-Masajid		"R4GP+Q3H, Gulzar Colony Sector 32 B Korangi,"، Karachi
+2482704	6711750	Anwar ul Falah		Landhi، Karachi
+2482709	6715898			
+2482711	6717738	Jama Masjid Raees Karim		Landhi، Karachi
+2482720	6708199	Muhammadi		Korangi Road، Karachi
+2482735	6720785	Jamia Masjid Khawaja Aziz-ul-Aulia		
+2482737	6707841	Ghausia		1st Street، Karachi
+2482739	6722165	Sadeque Akbar Gulshan Buneer		Rehri Road، Karachi
+2482744	6702467	Farooq-e-Azam		Service Lane، Karachi
+2482744	6702496	Farooq e Azam Masjid		Khayaban-e-Rumi، Karachi
+2482746	6705432	Jamia Masjid Baitul Salaam		Commercial Avenue، Karachi
+2482759	6706181	Masjid Nisar Shaheed Park		"R3H6+3QC, D.H.A. Phase 4 Phase 4 Defence Housing Authority,"
+2482781	6705971	Masjid Saad Bin Abi Waqqas		Karachi
+2482782	6708104	Madina		Korangi Road، Karachi
+2482790	6715900	Jama Masjid Ahmed Raza		Landhi Road
+2482801	6705871	Masjid Abu Huraira		"R3H5+6F5, 11th Commercial St, D.H.A. Phase 4 Phase 4 Defence Housing Authority,
+2482834	6722201	Rehmania		Rehri Road، Karachi
+2482835	6703180	Clifton Jamatkhana		
+2482839	6710629	Rasheedia Masjid		Korangi Road، Karachi
+2482841	6710004	Jame Masjid Khatm e Nabuwat SAW		
+2482842	6715225			
+2482850	6722402	Ale Karim		Rehri Road، Karachi
+2482854	6710815	Baithullah		Korangi Road، Karachi
+2482856	6713007	Akbari		"R4HJ+C32, Sector 32/C Gulzar Colony Sector 32 B Korangi"، Karachi
+2482867	6711362			
+2482873	6712577	Ghausia Rizvia		Karachi
+2482880	6703705	Hussaini		
+2482885	6712028	Bab-ul-Islam Masjid		Karachi
+2482891	6713578	Jama Musjid Sunahri		Landhi Road، Karachi
+2482905	6712819	Quba		Shah Muhammad Road، Karachi
+2482911	6713320	Raza-e-Mustafa		Landhi Road، Karachi
+2482913	6706607	Baab ul Islam Masjid		Golf Course Road 3، Karachi
+2482926	6711945	Faizan-e-Bilal		Landhi، Karachi
+2482929	6715513			
+2482935	6704914	Qamar-ul-Islam		Khayaban-e-Roomi، Karachi
+2482944	6724278	Jamia Masjid Zone		
+2482947	6704507	Chandio		
+2482957	6717456	مسجد بلال		Landhi، Karachi
+2482974	6707021	Jami Musalla masjid		"R3HC+V3P, D.H.A. Phase 7 Phase 2 Commercial Area Defence Housing Authority,"، K
+2482976	6710846	Rahmat e Alam		Shah Muhammad Road، Karachi
+2482983	6722534	Makki		Road No 7، Karachi
+2483004	6722345	Mustafa		Rehri Road، Karachi
+2483006	6717520	Kubra		Landhi، Karachi
+2483015	6717337	Hanifi		Landhi، Karachi
+2483029	6724456	Jamiya Masjid Anwaar E Bahu		Karachi
+2483040	6704353	Aqsa		
+2483043	6710606	Khadijatul Kubra		Shah Muhammad Road، Karachi
+2483052	6713488	Firdous Masjid Korangi near		"H, 132, Sector 32/C Sector 32 B Korangi 1,"، Karachi
+2483057	6712299	Wafa		Shah Muhammad Road، Karachi
+2483078	6704171	Shamim Masjid		Khaleeq uz Zaman Road، Karachi
+2483082	6717100	Bismillah Mosque		Landhi، Karachi
+2483083	6717524	Badar		Landhi، Karachi
+2483090	6713594	Madina		Shah Muhammad Road، Karachi
+2483098	6717733	Baddar		Landhi، Karachi
+2483101	6703669	Moti		
+2483120	6703663	Moti Masjid		Iqbal Service Road، Karachi
+2483128	6707934	Defence Residency Mosque		Defenceview Main Road، Karachi
+2483138	6712096	Tayyaba Masjid		Shah Muhammad Road، Karachi
+2483139	6722738	Aqsa		Road No 5، Karachi
+2483145	6711330			
+2483148	6712430	Noor		Shah Muhammad Road، Karachi
+2483159	6714302	Jamil		"R4JV+J7C Bismillah Stop, Sector 33 D Korang"، Karachi
+2483160	6716131			
+2483171	6704132	Jama Dehli Masjid		"R2JR+PFX, Block 8 Clifton,"، Karachi
+2483176	6722552	Khizra Jamia Masjid		Road No 7، Karachi
+2483194	6714246	Jamia Masjid RR		"R4JV+Q3W, Sector 34-1 Sector 33 D Korangi,"، Karachi
+2483201	6711714	Yousaf		Landhi، Karachi
+2483235	6717657	Jama Masjid Qudsi		Landhi، Karachi
+2483252	6722408	Baitul Mukarram		Road No 9، Karachi
+2483255	6703928	Faizan-e-Jeelan masjid		Khaleeq uz Zaman Road، Karachi
+2483264	6712891	عائشہ		"R4MH+3HC, Sector 32 A Korangi,"، Karachi
+2483277	6713106	خواجہ والی		"R4MJ+4C4, Sector 32 A Korangi,"، Karachi
+2483297	6713767	Al-Madina		Korangi Sector 33 F، Karachi
+2483309	6713488	Ali		Shah Muhammad Road، Karachi
+2483317	6702735	Faisal		
+2483321	6704651	مسجد المدینہ		کراچی
+2483325	6717972	Akbari		Landhi، Karachi
+2483336	6708103			Shaheed-e-Millat Express Way، Karachi
+2483339	6706878	Mehmood Ayaz		18th Commercial Street، Karachi
+2483345	6717496	Ghosia Masjid		Landhi Road، Karachi
+2483352	6721024	Madina		Landhi، Karachi
+2483354	6710166			
+2483365	6714123	Rehmania		Korangi No.2.5 Road، Karachi
+2483368	6712433	Abu Bakar Siddiqui		
+2483375	6717409	Jae Namaz (Khuddam ul Masajid Dawateislami)		"R5MF+GJ9, Unnamed Road, Sector 36 C Landhi Town,"، Karachi
+2483378	6722766	Madina		D7 Road، Karachi
+2483400	6712815	Umer-e-Farooq		
+2483407	6711513	Jama Masjid Faizan Chishtia		Shah Muhammad Road، Karachi
+2483430	6707932	Marium Masjid		Karachi
+2483432	6707423	Baitul Mukarram Masjid		Street No 10، Karachi
+2483480	6706876	Quran Markaz Phase 2		13th Commercial Street، Karachi
+2483500	6713565	Jamia Masjid Allahwali		"Jamia Masjid Allahwali, Sector 33/F Sector 33 F Korangi,"، Karachi
+2483502	6712503	Jammah masjid uU		"R4PF+2WC Zia colony, Zia Colony Korangi Sector 32 A Korangi"، Karachi
+2483515	6713359	Siddique Akbar		Shah Muhammad Road، Karachi
+2483516	6718776	Abdullah Bin Masood		Landhi، Karachi
+2483519	6714051	Jama Masjad Noor		"R4PR+368, Sector 34-1 Sector 33 D Korangi,"، Karachi
+2483528	6708098	Ibrahim Mosque		Defenceview Main Road، Karachi
+2483529	6713544	Musjid Daira Allah hu wala		"Plot 16, Plot 16, Sector 33/E Sector 33 E Korangi,"، Karachi
+2483529	6715361	Tayyaba		Landhi Road، Karachi
+2483533	6707210	Al Rehman Masjid		Street No 4، Karachi
+2483533	6721424	Siddiq Akbar		Landhi، Karachi
+2483534	6705060			
+2483537	6706121	Abu Bakr		
+2483538	6707646	Imam Muslim Masjid		"R3PG+4JV, Sector B Kashmir Colony,"، Karachi
+2483547	6723908	Muhammadi		Mehran Highway، Karachi
+2483549	6726088	Gol Masjid		Mehran Highway، Karachi
+2483555	6723595	Bait ul Mukarram		Mehran Highway، Karachi
+2483571	6723094	Bait ul Noor		D7 Road، Karachi
+2483573	6721228	Hazrat Bilal		Landhi، Karachi
+2483600	6718128	Rabbani		Landhi، Karachi
+2483606	6717104	Usmania		"R5PC+G95, Sector 36 C Landhi Town,"، Karachi
+2483609	6722660	Abu Hanifa		
+2483622	6707469	Jama Masjid Bait-ul-Mukaram		Street No 8، Karachi
+2483623	6725670			
+2483629	6714037	مکی		"R4PR+G4H, کورنگی روڈ, Sector 33/E Sector 33 E Korangi,"، Karachi
+2483642	6718804	Haqqani		Landhi، Karachi
+2483655	6718442	Shahi Masjid		Landhi، Karachi
+2483662	6722221	Jama Masjid Madina		Mehran Highway، Karachi
+2483674	6714100	Makki Masjid		"R4PR+PC8, Sector 33/E Sector 33 E Korangi,"، Karachi
+2483682	6717481	Lal Masjid		"R5PF+MWF, Sector 36 D Landhi Town,"، Karachi
+2483692	6722090	Jama Masjid Gulzar		Mehran Highway، Karachi
+2483693	6717894	Tayyaba		Landhi Road، Karachi
+2483702	6708144	Masjid-e-Fatima Zehra		"Plot CC 73, Sindh, Phase 1, Defence view Phase 1 Phase 1 Defence View Housing S
+2483735	6721212	Baitul Mukarram		Landhi، Karachi
+2483738	6713525	Jamia Masjid Usman-e-Ghani (RA)		"R4PP+W3M, Sector 33/E Sector 33 E Korangi"، Karachi
+2483753	6709450	Aisha		Karachi
+2483754	6720012	Ishaq		Landhi، Karachi
+2483770	6703492	Gulzar-e-Habib		
+2483776	6707348	Jamia Masjid Abu Tayyab		"Sector-A Street No. 1, Akhtar Colony Sector A Akhtar Colony,"، Karachi
+2483785	6708157	MASJID SIDDIQ E AKBAR		Defenceview Main Road، Karachi
+2483790	6713047	Sayuduna Bilal		"R4QJ+427, Sector 24 Korangi,"، Karachi
+2483790	6719129	Gharib Nawaz Masjid		Landhi، Karachi
+2483797	6720654	Usman Bin Affan		Mehran Highway، Karachi
+2483800	6716600	Eid Ghah Madni		"R5Q8+6C6, K-Area Sherabad Colony Sector 36 A Landhi Town,"، Karachi
+2483803	6729417	Madina Masjid		North West Industrial Zone، Karachi
+2483809	6718304	Mohammadi Masjid		Landhi Road، Karachi
+2483844	6718819	Usmania		Landhi، Karachi
+2483865	6716536	Madni K Areaa		"R5Q8+F55, K-Area Sherabad Colony Sector 36 A Landhi Town,"، Karachi
+2483869	6703763	قادری		کراچی
+2483880	6721564	Jama Masjid Rehmania		Mehran Highway، Karachi
+2483881	6707349	Jamia Masjid Muhammadi		"Mosque, Street No. 2, Hazrat Bilal Colony Sector B Akhtar Colony,"، Karachi
+2483884	6701954	Alla Wala Masjid		
+2483885	6721403	Jamia Masjid Quba		
+2483915	6712031	Naqshbandi		Chumra Chowrangi، Karachi
+2483918	6701374	Bait ul Hajjaj		
+2483923	6717595	Faizan-e-Makatul Mukarma		"R5QG+MCF, Subhani Masjid Rd, Sector 36 B Landhi Town"، Karachi
+2483926	6720464	Jama Masjid Umar Farooq		Landhi، Karachi
+2483928	6719012	Rehmania		Landhi، Karachi
+2483937	6726593	Bilal		Mehran Highway، Karachi
+2483946	6719704	Jama Masjid Noor		Landhi، Karachi
+2483953	6702994	نور		کراچی
+2483959	6707646	Jamia Masjid Al Bilal		"R3QG+QH6, Sector B Kashmir Colony,"، Karachi
+2483961	6718539	Noorani		Landhi Road، Karachi
+2483982	6726680	Allahwali		Mehran Highway، Karachi
+2483986	6702877	Moti		
+2483993	6718064	Madni Jamia Masjid - Landhi		Landhi Road، Karachi
+2484044	6708088	Erum		Defence View، Karachi
+2484064	6716005			
+2484082	6718902	Baitullah		Landhi Road، Karachi
+2484104	6701666	Jama Darul Kitab Madrassa		
+2484110	6721339	Jama Masjid Hussaini Mills		
+2484129	6707238	Noor Masjid DHA Phase 1 Pahari Wali		15th Street East، Karachi
+2484131	6726629	Ahel		National Highway، Karachi
+2484139	6701745	Darul Ghulum Islamic Farooqya		
+2484142	6701747	ghosia		
+2484142	6715530	Allah Wali		Shah Muhammad Road، Karachi
+2484143	6703975	اسلامیہ		کراچی
+2484144	6703224	Gulzar		Dr. Ziauddin Road، Karachi
+2484170	6719248	Alamgir Masjid		Landhi Road، Karachi
+2484184	6716685	Tayyaba		"3, 1559,2/3 Street Number 2, Sherabad Colony Sector 36 A Landhi Town"، Karachi
+2484193	6702879	Kashmir Mujahid Colony		Dr. Ziauddin Road، Karachi
+2484202	6700006	لالہ زار		کراچی
+2484209	6715615	Gazi		Shah Muhammad Road، Karachi
+2484214	6701196	Muhammadi		
+2484231	6718052	Rehmani Masjid		Shah Muhammad Road، Karachi
+2484234	6703487	بلال		
+2484242	6703778	Ghosia		
+2484253	6707743	Masjid Alia		"R3VG+2R4, Sector E Akhtar Colony,"، Karachi
+2484257	6709782	Mairaj		Korangi Industrial Area، Karachi
+2484279	6710524	Jamia Masjid Ataat		Korangi Industrial Area، Karachi
+2484287	6719921	Faroorqui		Landhi، Karachi
+2484297	6707811	Jamia Ghousia		
+2484297	6716063	Usmania		Shah Muhammad Road، Karachi
+2484301	6700249	Bahria Majid		Port Ship Road، Karachi
+2484328	6705413	Tooba Masjid		"R3V3+8MF, Old Korangi Rd, Sabir SRE Karachi Cantonment,"، Karachi
+2484329	6705414	Tooba		Korangi Road، Karachi
+2484332	6711672	Qalandari		Landhi Road، Karachi
+2484334	6707608	Bismillah Masjid		"R3VG+8FP, Sector E Akhtar Colony,"، Karachi
+2484336	6721027	Masjid Sajdagah		
+2484339	6702563	Hashmi		Dr. Ziauddin Road، Karachi
+2484347	6707049	Masjid Yousf		
+2484356	6703999	چھاؤنی اسٹیشن مسجد		کراچی
+2484359	6719573	Medina Masjid		Landhi، Karachi
+2484369	6719918	Muhammadi Suneri		Landhi، Karachi
+2484394	6707496	Muqadas Masji		"418 Street No. 6, Akhtar Colony Sector E Akhtar Colony,"، Karachi
+2484399	6702056	Bismillah Masjid		
+2484413	6702595	Masjid Al Farooq		Dr. Ziauddin Road، Karachi
+2484442	6708181			
+2484467	6719670	Noor		Landhi Road
+2484476	6708466	Jamia Masjid Khulafa-e-Rashideen		Shaheed-e-Millat Express Way، Karachi
+2484523	6706832	Hilal Masjid		
+2484531	6711247	Ummul Quran		Korangi Industrial Area، Karachi
+2484536	6722497	جامع مسجد عائشہ صدیقہ رضی اللہ تعالٰی عنہا		
+2484550	6718036			
+2484556	6708561	Masjid Zia-Ul-Islam		"38, F, Sector E Manzoor Colony"، Karachi
+2484558	6708646	Jamia Masjid Usman Ghani		Shaheed-e-Millat Express Way، Karachi
+2484563	6702866	Bukhari		
+2484577	6707136	Sultan Masjid		
+2484581	6706903	Usman Ghani Masjid		
+2484586	6703149	Muhammadi Masjid - Marriot Hotel		Abdullah Haroon Road، Karachi
+2484603	6720407	Jama Masjid Ghousia		Landhi، Karachi
+2484613	6711200	ahmatul Lil Aalameen		Korangi Industrial Area، Karachi
+2484616	6707966	Khwaja Ghareeb Nawaz		
+2484622	6713653	Mutafa		Korangi Industrial Area، Karachi
+2484624	6722968			
+2484627	6702706			
+2484627	6707113	Aastana Hazrat Data Hayat Shah Shaheed		
+2484639	6711066	Usmania		Korangi Industrial Area، Karachi
+2484651	6708276	Allah Wali		
+2484658	6706986	Noorani Masjid		
+2484661	6710472	Masjid Sheikh Inayatullah Shaheed		Korangi Industrial Area، Karachi
+2484662	6707051	Madarsa Umer Farooq		
+2484680	6707033	Masjid e Farooq e Azam		
+2484690	6711295	Naveed		Korangi Industrial Area، Karachi
+2484708	6710299	Farooqia		Korangi Industrial Area، Karachi
+2484711	6719661	Sonehri		Landhi Road، Karachi
+2484712	6733824	Jamia Masjid Gulzar E Madina		Sindh Goth Main Road، Karachi
+2484715	6714024	Masjid Umar		"R4WR+R2X, Sector 8/B Sector 8 B"، Karachi
+2484719	6707167	Madarsa Arbia Taleem-ul-Qurn Rehmania		
+2484725	6710721	Jama Anwar Ul Uloom Masjid Madarsah		Korangi Industrial Area، Karachi
+2484739	6714474	Masjid E Subhan		Korangi Industrial Area، Karachi
+2484750	6733717	Jamia Masjid Makki Madni		Sindh Goth Main Road، Karachi
+2484751	6707252			
+2484771	6713410	Ghosia Masjid		Korangi Industrial Area، Karachi
+2484781	6708097	Abu Ayub Ansari		
+2484784	6713977	Bandhani Colony masjid quba		"R4XQ+4W8, St 11, Sector 8/B Sector 8 B Korangi Industrial Area,"، Karachi
+2484795	6704854	Shrine of Sakhi Sultan Shah Bukhari		
+2484825	6710541	Usman bin Affan Mosque and Jamia		Korangi Industrial Area، Karachi
+2484826	6711531	Khawaja Ghareeb Nawaz		Korangi Industrial Area، Karachi
+2484828	6722590	Masjidul Hudda		
+2484834	6706683	Masjid Toheed		Waris Shah Road، Karachi
+2484837	6714178	Ghafooria Masjid		Korangi Industrial Area، Karachi
+2484849	6719777	Wasta		Area 37/b Landhi No 1، Karachi
+2484850	6704287	Askari 3 Masjid		
+2484857	6713842	بلال (ایک مینار)		
+2484861	6713514	رحمانیہ		Korangi Industrial Area، Karachi
+2484867	6701867	Barqi		
+2484874	6706482	Al-Falah		
+2484877	6719202	Jamai Masjid Al Bilal		Shahra e Asim Road، Karachi
+2484887	6721320	Jama Masjid khatm e Nabuwat		
+2484903	6707504			
+2484909	6709994	Siddiq-e-Akbar Masjid		Karachi
+2484918	6723071	Jamia Masjid Aaisha Siddiqa		
+2484933	6720973	Jamia Masjid Mufti Mehmood		
+2484934	6711502	Jama Masjid Ameer Moaviya		Korangi Industrial Area، Karachi
+2484939	6711335	Umar bin Khatab		Korangi Industrial Area، Karachi
+2484944	6700600	شہر اسٹیشن مسجد		اسٹیشن روڈ، کراچی
+2484948	6704843	جامع مسجد مصطفیٰ		
+2484949	6708106	Khizra		
+2484951	6704843	جامع مسجدمصطفیٰ		"R2XX+Q9V, Karachi Cantonment"، Karachi
+2484953	6702029	Ranger's		
+2484958	6708762	Noor		Punjab Rd، Karachi
+2484964	6700853	دعوت اسلامی		کراچی
+2484974	6720585	Masjid Amir Hamza		Landhi Road، Karachi
+2484991	6701557	Abu Zar Ghaffar		
+2484992	6701638	Sunehri		
+2484998	6708584	Jamia Ghousa (Eid Gah)		
+2485001	6720127	Khizra		Main Korangi Road، Karachi
+2485015	6705243	Nakshbandia		
+2485015	6705902	Noorani		
+2485023	6710723	تھانوی		
+2485030	6726776	Shuhada-e-Islam		National Highway، Karachi
+2485033	6708846	Maryam		Shaheed-e-Millat Express Way، Karachi
+2485036	6720170	Masjid Ahle Hadees		Main Korangi Road، Karachi
+2485061	6707594	Hasnain Masjid		
+2485063	6705279	Nazeria		
+2485063	6706241			
+2485066	6705776	Bukhari		
+2485068	6717842	Bismillah Masjid		Main Korangi Road، Karachi
+2485072	6700441	سندھ مدرسہ شیعہ مسجد		کراچی
+2485073	6706616	Taj		
+2485092	6705415	Gulzar-e-Madina		
+2485111	6700430	Sindh Madrassa Mosque - Sunni		
+2485115	6701851	"Jamia Masjid Al Habib, Supreme Court"		"V229+FHM, M.R Kyani Rd, Saddar"، Karachi
+2485121	6701897	Supreme Court Mosque		
+2485124	6700010	New Memon Mosque		
+2485129	6720594	Jama Masjid Tyyaba		Main Korangi Road، Karachi
+2485129	6720784	Jama Mosque Machis Factory		Landhi Road، Karachi
+2485131	6713395	Hazrat		Korangi Industrial Area، Karachi
+2485144	6705897	Eid Gah		
+2485147	6713618			
+2485148	6726674	Jamia Masjid Suleman		National Highway، Karachi
+2485152	6700259	Madina		
+2485156	6713891			
+2485168	6706878	Jama Masjid Rehmat_ulil_aalameen		"510 Mehmoodabad Rd, Mehmoodabad"، karachi
+2485171	6704566	JPMC		
+2485187	6702375	آرٹلری میدان		
+2485190	6701337	ٹیلی گراف		کراچی
+2485200	6725838	مسجد بلال		National Highway، Karachi
+2485215	6710447	siddique Masjid		
+2485218	6721430			
+2485225	6701636	Gulzar		
+2485249	6700893	Mustafa		
+2485253	6713494	Allama Banori		Korangi Industrial Area، Karachi
+2485256	6708751	Muhammadi		
+2485263	6700991	Saleh		
+2485263	6708060	Madina		
+2485269	6700851	Tayyebiyah Jamaat Khana		
+2485277	6707200	Madina		
+2485280	6706045	Muhammadi		
+2485283	6705468			
+2485289	6700317	Badri Mosque		
+2485292	6725909	Jamma Masjid Aaman		National Highway، Karachi
+2485293	6701190	Dakhni Jamaat Khana		
+2485301	6700198	Bukhari		
+2485305	6701387	عائشہ		کراچی
+2485305	6713339	Madina		Korangi Industrial Area، Karachi
+2485314	6724602			
+2485350	6708729	Masjid Ibrahim		Karachi
+2485352	6733263	Jama Masjid Bait Ul Mukarram		
+2485358	6719468	Jama Masjid Ghousia		Main Korangi Road، Karachi
+2485358	6721008	Jama Rahimia Masjid		Landhi Flyover، Karachi
+2485367	6700615	Moti		M.A. Jinnah Road، Karachi
+2485367	6724925	Masjid Bilal Ahl-e-Sunnat Baralvi		
+2485370	6700159	Lal		
+2485374	6700119	Shrine of Syed Noor Shah Ghazi		
+2485386	6700292	Muslehuddin Mosque		
+2485393	6719176	Jamia Masjid-e-Tayyaba Jamal Goth		Main Korangi Road، Karachi
+2485398	6700019	Mubarak		
+2485408	6708544	Darul Ehsan		Karachi
+2485419	6708877	Al Mukhtar Masjid		Karachi
+2485426	6700924	Badar		
+2485426	6708542	Bab-ul-Islam (Wahhabi)		
+2485432	6707566	Hanfia		
+2485443	6700097	Adam		
+2485453	6700052	Shrine of Syed Miskeen Shah Gazi		
+2485460	6720219	Makah Jamia Masjid		Main Korangi Road، Karachi
+2485472	6700554	Bohri Adam		
+2485476	6701803			
+2485485	6701584	Ghuraba Ahl-e-Hadis		
+2485489	6724073	Rabbani Masjid		
+2485493	6719994	Madina Masjid Gunbad Wali		Main Korangi Road، Karachi
+2485502	6712325	Jama Masjid		Korangi Industrial Area، Karachi
+2485504	6719773	Jamia Masjid Bait Ul Mukaram		Main Korangi Road، Karachi
+2485506	6707859	Makki		
+2485506	6721539	Ghausia Hotel		National Highway، Karachi
+2485508	6708022	Haft Sultan		
+2485509	6705754			Karachi
+2485509	6721490	Rabani Masjid		National Highway، Karachi
+2485515	6700608	بلال	مسجد بلال	
+2485517	6701985	Maleha Sulemania		
+2485522	6713432	Noman Masjid Darul Uloom Hadiqa Tul Islam		Korangi Industrial Area، Karachi
+2485524	6723877	Noorani		National Highway، Karachi
+2485535	6708119	Masjid Hanif		"Street No. 29-C,"، Karachi
+2485540	6700465	Al-Rehmat		Napier Road، Karachi
+2485551	6702313	Istiqlal		
+2485557	6701601	Jinnah		"Burns Road,"، Karachi
+2485562	6713256	Gulzar Rehmat		Korangi Industrial Area، Karachi
+2485565	6701009	Gari Khata Memon Mosque		
+2485568	6708793	Al-Irfan		Karachi
+2485589	6701246	آرام باغ		کراچی
+2485589	6708553	Hira Masjid		Karachi
+2485604	6700764	KMC Mosque		
+2485604	6719464	Jamia Masjid Madina		Main Korangi Road، Karachi
+2485610	6700030	نورانی صرافہ بازار		
+2485612	6726673	Jamia Masjid Aqsa	الجامع المسجد الأقصى	National Highway، کراچی
+2485630	6701642	Sunehri		"Am 2, Burns Road,"، Karachi
+2485637	6701862	Madina		
+2485664	6700033	Fatima		Embarkment Road، Karachi
+2485664	6705698	Darweshia		SMCHS Block B، Karachi
+2485672	6701435	باب الاسلام		کراچی
+2485683	6702660			
+2485684	6700035	Usman-e-Ghani		
+2485684	6713764	Subhani		Karachi
+2485691	6701433	Bab-ul-Islam		"Ram Talao Rd, Aram Bagh"، Karachi
+2485694	6708602	Usmania		
+2485704	6701110	Dow Medical College Mosque		"New Labour Colony Nanakwara,"، Karachi
+2485706	6700185	Khatri		Ali Akbar Street، Karachi
+2485708	6701172	Liaquat		"Opposite Khaliqdina Hall Muhammad Ali Jinnah Rd, Aram Bagh"، Karachi
+2485711	6708325	Farooqia		
+2485714	6704299	Masjid-e-Arfeen		
+2485717	6713086	Illahi		Korangi Industrial Area، Karachi
+2485729	6704141	Yousuf		Shahrah e Faisal، Karachi
+2485742	6701876	Ahl-e-Hadees		", Court Rd, Saddar Town,"، Karachi
+2485743	6700342	Essa		
+2485743	6701878	Markazi Ahl-e-Hadith		
+2485759	6715104	Bagh e Korangi		Karachi
+2485762	6700853	Usman-e-Ghani		
+2485763	6708972	Jama Masjid Al-Arab-ul-Chishtiya		Shaheed-e-Millat Express Way، Karachi
+2485771	6701910	Green		"Shahrah-e-Liaquat,"، Karachi
+2485777	6720833	PSIT Mosque		National Highway، کراچی
+2485784	6702262	Khizra		
+2485787	6705135	Faran		Faisal Sh Exit to Korangi Rd، Karachi
+2485793	6701239	سروسز ہسپتال		کراچی
+2485834	6700011	Yasin		Embarkment Road، Karachi
+2485843	6708528	Nomania		
+2485849	6701058	Civil Hospital		
+2485850	6701058	Civil Hospital Masjid سول ھسپتال مسجد		"V256+C63, Nanak Wara Nanakwar"، Karachi
+2485853	6720983	Masjid Asab e Kahaf		National Highway، Karachi
+2485855	6708638	Ashrafi		
+2485876	6708061	Owais Qarni Masjid		"Owais Qarni Street, KAECHS"، Karachi
+2485878	6701982	Kutchi Memon		
+2485885	6713882	Dawood		
+2485886	6700024	Ali Muavia		Embarkment Road، Karachi
+2485898	6702958	Katchi Memon		Raja Ghazanfar Ali Road (Somerset Street)
+2485908	6703534	Masoom Shah Bukhari Tomb And Mosque		Mubarak Shaheed Road، Karachi
+2485912	6700391	Masjid and Imambargah Zainabia		کراچی
+2485913	6701454	Shrine of Syed Alam Shah Bukhari		
+2485914	6700126	Turk		
+2485919	6700868			
+2485920	6701380	Eidgah		
+2485930	6704101	MP Unit Mosque		
+2485937	6705474	Moulana Rumi		SMCHS Block B، Karachi
+2485942	6735602	Jamia Masjid Muhammadi		
+2485943	6701379	Qasaban		
+2485956	6708841	Sufia Imamia Noorbakshia		
+2485962	6700632	پیر بخاری ہری		
+2485964	6708879	Ghousia		
+2485986	6703138	Qasaban		
+2485994	6720816	Madina Masjid		National Highway، Karachi
+2486008	6700318	Rehmat		Rehman Masjid Street
+2486011	6700236	Khatri Jamaat Khana		Khatri Jamaat Khana Road
+2486037	6701904	Sadiq-e-Akbar		
+2486037	6702343	Aqsa		
+2486045	6700026	Aqsa		
+2486048	6701831	Sattar		", Rambagh Quarter Rambagh Quarters,"، Karachi
+2486057	6734524	جامع مسجد	مسجد جامع	
+2486067	6704564	Suffa		
+2486071	6705515	Bin Qasim		
+2486084	6700171	Khatri		Siddiq wahab Road
+2486084	6701556	Babul Jannat (Khuddam ul Masajid Dawateislami)		"Iqbal Hoti Rd, Boharpir,"، Karachi
+2486085	6703288	Minara		
+2486089	6726168	Darul Uloom Subhaniya Rahimiya		National Highway، Karachi
+2486094	6701957	Qudsia		"MA Jinnah Rd, Saddar Town, Rambagh Quarters,"، Karachi
+2486098	6728006	Khalid		
+2486100	6703088	Taheri		
+2486100	6737321	Jamia masjid zia ul Quran		
+2486116	6701810	Madina		"Boharpir,"، Karachi
+2486124	6702734	Salih		
+2486125	6704998	Babur Rayan		
+2486126	6700128	Farooq e Azam Masjid - Lee Market		Siddiq wahab Road، Karachi
+2486129	6700403	Mairaj-un-Nabi		Police Line Road، Karachi
+2486130	6704820			
+2486131	6705173	GOR 2		
+2486154	6728040	Bakshi Masjid		
+2486154	6739407	Bori Sarkar		قومی شاہراہ، Karachi
+2486155	6702174	بلال	مسجد بلال	
+2486170	6704016	1 Minara		Jacob Lines، Karachi
+2486175	6702971	Markaz Ahl-e-Sunnat-o-Jamat Pakistan		Saddar، Karachi
+2486178	6739296			
+2486182	6701009	Fire Brigade		
+2486197	6703236	Kutchi Memon Jamaat Khana		
+2486221	6734628	Imam Bargah Steel Town		
+2486222	6702442	Dar-us-Salam		
+2486237	6701802	Chistia		
+2486240	6704309	Hussaini Imambargah		
+2486242	6701801	Chishtia		"No 2, Hawk St, Ranchore Line Bazaar, Saddar Town,"، Karachi
+2486282	6703111	Tiyaba		"V27J+4FJ, Empress Market"، Karachi
+2486311	6701920	Bismillah		"Marston Rd, Saddar Town, Karachi, Sindh, Boharpir,"، Karachi
+2486311	6704704	Sibtain Madarsa		
+2486323	6704815	Sabeel Masoomeen Shrine		
+2486326	6704502	Mosque Ahl E Hadees		Jacob Lines، Karachi
+2486328	6701687	Faizan-e-Madina		
+2486331	6704837	بلال	مسجد بلال	
+2486333	6700215	Rehmania		
+2486337	6700110	Mewa Shah		
+2486339	6704728	Sakina Imam Bargha		
+2486344	6700915	Gulzar-e-Anbia		
+2486363	6733048	Jamia Masjid Al - Noor		
+2486373	6702934	Noorani		
+2486378	6703242	جامع مسجد مہاجر المكي Jama Masjid Muhajir Makki		"V27J+GXP, Central Jacob Lines"، Karachi
+2486378	6720796	Rehman Masjid		"V675+G6W, Agha Town Bin Qasim Town,"، Karachi
+2486386	6701643	Bangi		Marwaari Lines، Karachi
+2486386	6701643	Bhangi		
+2486386	6704460	Dhobhi Ghaat		Jacob Lines، Karachi
+2486400	6704134	Madina Markazi		Jacob Lines، Karachi
+2486421	6702200	Ahlee Hadees		Preedy Quarters، Karachi
+2486441	6700716	Ilyas		Abigail Road، Karachi
+2486446	6702021	Mosque		"Mashal Khan Street, Bara Bandai, Kabal, Preedy Quarters,"، Karachi
+2486459	6728796	Jama Masjd Ali Ul Murtza Dawat Islami		National Highway، Karachi
+2486465	6701068	Quba		
+2486468	6729288	Jamia Masjid Faizan-e-Madina		National Highway، Karachi
+2486495	6702659	Faizan-e-Mi'raj-al-Nabi		"Mezzanine floor, Naz Plaza, Saddar"، Karachi
+2486506	6701994	Kohinoor		Preedy Quarters، Karachi
+2486510	6726525	Abo Zar Ghafari Masjid		National Highway، Karachi
+2486529	6702305	Noorani		Preedy Quarters، Karachi
+2486543	6701686	خلفاءراشدین		", Marwaari Lines"، Karachi
+2486543	6701687	Khulfa-e-Rashideen		
+2486545	6704227			
+2486545	6726362	Umer Farooq Masjid		National Highway، Karachi
+2486555	6700429	Noorani Timber		
+2486561	6700073	Eidgaah Masjid		Ghulam Shah Road، Karachi
+2486569	6701355	Sabri		
+2486579	6701798	Bab Al-Noor		Yusuf Nabi Bux Street
+2486581	6701799	Noor		", Haji Chandu St, Jubilee Chowk"، Karachi
+2486596	6700091	School Road Eid Gah		
+2486602	6703718	Allah Wali		Madina Road، Karachi
+2486606	6700955	Shrine of Chaman Shah		
+2486606	6737264	جامعہ مسجد انور حسین فلک ناز		
+2486616	6703816	Faizan-e-Muhammadi Qutubi		New M.A. Jinnah Road، Karachi
+2486617	6728278	Madni Masjid		National Highway، Karachi
+2486619	6719378			
+2486621	6701474	Pakistani		
+2486623	6701477	Pakistan		"V287+FWJ, Shivdas St, Marwaari Lines"، Karachi
+2486626	6734041	Jama Masjid Gulzar e Madina		
+2486628	6704608	بلال	مسجد بلال	بلال روڈ، کراچی
+2486646	6704000	Naqshbandi		
+2486653	6735246	Masjid Al Tauheed		Gulshan e Hadeed، Karachi
+2486654	6728067	مسجد التوبة		National Highway، Karachi
+2486669	6708389	Siddiq Mosque		Baloach Ramp SE، Karachi
+2486681	6701569	Madinah		
+2486684	6704423	Hijazi		
+2486691	6701571	Faizan e Gareeb Nawaz		"Razzak Mansion, Ramswamy Ramswami,"، Karachi
+2486697	6704890	Dar-us-Salaam		
+2486719	6701357	Najma		", Raghoo St, Ramswamy Ramswami,"، Karachi
+2486734	6719244	Jamia Masjid Hamid		
+2486737	6703707	Mazar qazi roshan salami (R.H)		"V28P+G3Q, Central Jacob Lines"، Karachi
+2486756	6701462	Pakistan		", Jeevan St, Ramswamy Ramswami,"، Karachi
+2486758	6704614	Madni		
+2486768	6730587	Masjid Total Petrol Puml		
+2486781	6703292	Thanvi		
+2486782	6733185	Jama Masjid Shaheed Zulfiqar		
+2486790	6703572	"Imambargah Jafria Sadhora, Lines Area NC Complex"		"V29P+58C, Saqib Shaheed Rd, Central Jacob Lines"، Karachi
+2486792	6702414	Makki		
+2486793	6704112	Dar-us-Salah		
+2486805	6700430	Umrani		
+2486806	6703856	Qudsia Ahle Hadees		
+2486817	6736151	Jamia Masjid Hudaibia جامعہ مسجد حدیبیہ		
+2486822	6702039	Bilal		"Gazdarabad Police Head Quarters,"، Karachi
+2486822	6702040	بلال	مسجد بلال	
+2486833	6707921	Siddiqia		
+2486840	6707940	Masjid Siddiqia		"V39H+8PC, Karachi Memon Co-operative Housing Society Jinnah Housing Society P.E
+2486846	6703839	Muhammadi		
+2486851	6701570	Taha		"Moosa jee St, Ramswamy Ramswami,"، Karachi
+2486852	6708315	Jamia Masjid Maqbool		service lane، Karachi
+2486856	6719044	Jamia Masjid Jamila		
+2486862	6718935	jamia masjid e rehmatulilaalameen		
+2486871	6703732	Hanfia		"V29P+GX2, Unnamed Road, Central Jacob Lines"، Karachi
+2486882	6701539	مسجد نمرہ		"Pitember St, Ramswamy Ramswami,"، Karachi
+2486886	6703928	Ghulaman-e-Mustafa		
+2486889	6700211	Khwaja Mulvi Umar Baloch		
+2486890	6704062	Imambargah-e-Imamia		
+2486893	6702591	Coast Guard		
+2486895	6701649	Faizan e Milad		"Razzak Mansion, Ramswamy Ramswami,"، Karachi
+2486896	6720279	Anwar e Madina Masjid		Karachi
+2486912	6735998	Jama Masjid Muhammadi		Gulshan e Hadeed، Karachi
+2486920	6701527	Nimra		", Raghoo St, Ramswamy Ramswami,"، Karachi
+2486920	6704048	Imambargah Shah E Najaf		Empress Street، Karachi
+2486920	6704113	Dar-ul-Falah		
+2486931	6700655	Ghosia		
+2486936	6735313	Jama Masjid Daiyar e Habib		Gulshan e Hadeed، Karachi
+2486940	6735720	Jama Masjid Muhammadi		Gulshan e Hadeed، Karachi
+2486956	6704392	Dhobhi Ghaat		Jacob Lines، Karachi
+2486956	6708172	Masjid Al Burhani		Burhani Road، Karachi
+2486963	6703543	Bait-ur-Rehman		
+2486964	6720299	مسجد عبداللّٰہ سالار		"Salar Goth, Malir city UC#02, ward#01 Salaar Goth Ghazi Dawood Brohi Malir,"، K
+2486965	6708173	Burhani Masjid Complex		Burhani Ave Road، Karachi
+2486965	6733376	مسجد بلال		
+2486967	6707497	Memon Gol		
+2486972	6703299	Bunyadi		
+2486973	6733555	Masjid Salman e Farsi		
+2486974	6734993	Jama Masjid Al Hadeed		Gulshan e Hadeed، Karachi
+2486982	6720254	سالار گوٹھ مسجد حمد خلیفہ سالم الکعبی		"Malir city, Salaar Goth, UC#10, ward# 01 Salaar Goth Ghazi Dawood Brohi Goth,"،
+2486986	6720035	Masjid e Ayesha		National Highway، Karachi
+2487003	6703364	Imambargah Ali Raza		
+2487003	6719552	AL-Ghaffar Masjid		
+2487004	6703897	Noorani		Empress Street، Karachi
+2487007	6703615	Monara		"V2CP+2FG, Jacob Line, Central Jacob Lines"، Karachi
+2487015	6704596	Quba Deobandi		
+2487021	6737284	Jama Masjid Ibaad Ur Rehman		
+2487026	6701248	Bagdadi Ja-e-Namaz		Ghazi Nagar، Karachi
+2487027	6702646	Khadija tul Kubra		"Bahadur Yar Jang Rd,"، Karachi
+2487036	6720198	Jamia Masjid Siddique e Akbar		National Highway، Karachi
+2487045	6700143	Hanfia	مسجد جامع	Mewa Shah Road، Karachi
+2487057	6708450	bangalore Town Jamia Masjid		Syedna Yousuf Road، Karachi
+2487059	6719544	Dargah Baba Wilayat Ali Shah		شاہ فیصل ٹاؤن
+2487060	6720203	Jama Masjid Gulshan-E-Siddiq-E-Akbar		"Jamia Masjid Siddique e Akbar, Unnamed Road, Gulshan-e-Siddiq-e-Akbar Gulshan E
+2487063	6704848	Akbar		PECHS Block 2، Karachi
+2487072	6701885			
+2487073	6719505	Masjid Baba Wilayat Ali Shah Malir		
+2487074	6702910	Qadri		
+2487084	6712913	Imambargah Karbala Zainab O Ume Kulsoom		Shah Faisal Korangi Link، Karachi
+2487089	6701569	Faizan e ajmer Mosque		Olive Street، Karachi
+2487090	6701677	Allana		"Ramswami Nistar Road, Mama Rd, Hashim Khan Haq Nagri,"، Karachi
+2487091	6719950	Usman Ghani Masid		National Highway، Karachi
+2487095	6701253	مدینہ		"Usmanabad Ghazi Nagar,"، Karachi
+2487097	6700909	Haneefa Jafrani		
+2487108	6704402	Khuda Dad Barelvi		Liaqat Road، Karachi
+2487115	6700659			
+2487118	6712683	Jamia Makkah Masjid - Shah Faisal Block 5		Shah Faisal Block 5، Karachi
+2487136	6736266	Jama Masjid Khalid Bin Waleed		Gulshan e Hadeed، Karachi
+2487137	6705169	Falah		
+2487140	6702689	Gulzar-e-Habib		
+2487142	6709100	Qadri Masjid		Shahrah e Faisal، Karachi
+2487149	6718045	Jamia Masjid		
+2487152	6703322	Zulekha		", Parsi Colony Saddar,"، Karachi
+2487153	6700167	Nomania		
+2487156	6734308	Al-Mustafa Masjid		Sadiq Shah Road، Steel Town
+2487160	6707858	Jamia Masjid Najam		"V3CH+MFR, Dehli Mercantile Co-Operative Housing Society. Karachi Memon Society 
+2487160	6718035	جامع مسجد	مسجد جامع	Old Jamia Millia Road، Karachi
+2487161	6735359	Jama Masjid Quba		Gulshan e Hadeed، Karachi
+2487164	6707857	Najam		Shaheed-e-Millat Service Rd، Karachi
+2487164	6735843	Bab-e-Rehmat		Gulshan e Hadeed، Karachi
+2487169	6701141	Siddique e Akbar		"Narayan Temker Rd, Usmanabad Ghazi Nagar"، Karachi
+2487172	6713135	Jamia Masjid Muhammadi		Shah Faisal Korangi Link، Karachi
+2487175	6700535			
+2487178	6708843	Masjid E Aqsa Shahrah E faisal		Sef Service Road N، Karachi
+2487182	6713029	Siddique Mosque		Shah Faisal Korangi Link، Karachi
+2487183	6705905	Mamoor Masjid		"Block 2 P.E.C.H.S.,"، Karachi
+2487197	6701708	Faizan e Ramzan		"Garden West Bhatti Compound,"، Karachi
+2487201	6718725	Taj Masjid		Karachi
+2487236	6737079	Jama Masjid Huda		Gulshan e Hadeed، Karachi
+2487241	6701544	دولت القرآن		"LR-9/24P2 Orange Street, Garden West Garden West Area,"، Karachi
+2487241	6701792	Gate Wali		", Nishtar Rd, Millat Nagar Garden West Area,"، Karachi
+2487241	6703626	Khatm-e-Nabuwat		"MA Jinnah Rd, Jacob Lines, Saddar Town,"، Karachi
+2487242	6716964	Jamia Masjid Noor		Azeempura Road، Karachi
+2487246	6700133	نور		
+2487248	6700982	Muzammil		"Jama Masjid Muzammil Plot No. 16/6 LY-31 Faqir Muhammad, Faqir M. Dura Khan Rd,
+2487253	6702499	Madni		
+2487257	6703200	Ayesha		
+2487258	6701650	Faizan E Siddique Akberi		Garden West Bhatti Compound، Karachi
+2487260	6703196	Aisha		"Masjid-e-Aisha, Parsi Colony Parsi Colony Saddar,"، Karachi
+2487263	6736457	Faizan e Madina Masjid		Gulshan e Hadeed، Karachi
+2487271	6704439	Madina		PECHS Block 1، Karachi
+2487273	6702136	Baghicha Hashim Khan		", Hiranand St, Gazdarabad Hashim Khan Haq Nari"، Karachi
+2487274	6719244	Al Amin Jamia Masjid		National Highway، Karachi
+2487283	6704648	Ghosia Qadriya		
+2487296	6713444	Mubarak Masjid		Abbasia Masjid Road، Karachi
+2487308	6700695	مدنی		Mehrab Khan Essa Khan Road، Karachi
+2487313	6718692	Masjid Bab-e-Rahmat		Old Jamia Millia Road، Karachi
+2487314	6713554	Imambargah Qasr-e-Abutalib		", Block 5 Roshanabad Shah Faisal Colony,"، Karachi
+2487316	6717399	Ayesha Masjid		Old Jamia Millia Road، Karachi
+2487318	6700337	نبی داد لین		
+2487318	6707339	Fatehpuri Mosque		Lal Muhammad Chaudary Rd، Karachi
+2487318	6713103	Jamia Masjid Allah Wali		Shah Faisal Korangi Link، Karachi
+2487319	6708023	Al Hamra Masjid		Syedna Nooruddin Road، Karachi
+2487322	6701894	Madina		"police wireless building, Nishtar Rd, Millat Nagar Hashim Khan Haq Nagri"
+2487324	6719021	Al-Mustafa Masjid		National Highway، Karachi
+2487335	6701436	Islam Poora		"Garden West Azeem Plaza Garden,"
+2487335	6712808	Jamia Masjid Qadriya		Karachi
+2487336	6706128	Madina Masjid Tariq Road		"Karachi, P.E.C.H.S. Block 2"، Karachi
+2487337	6702846	Qasaban		
+2487337	6703524	Imambargah Syed Shuhada		
+2487340	6701336	Faizan e Sardaar		"Badami St, Usmanabad Aramsiwara"، Karachi
+2487340	6702842	Masjid		"UC-7 Millat Nagar,"، Karachi
+2487343	6701809	Farooqi		"67 Udham Das Tara Chand Rd, Garden West Garden West Area,"، Karachi
+2487343	6701810	Farooqui		
+2487355	6706830	Rohil Khand Masjid		Darul Aman Street 6، Karachi
+2487359	6701461	عظیم پلازہ		"Badshahi Rd, Garden West Azeem Plaza Garden"، Karachi
+2487363	6700096	Sarbazi Ground		
+2487367	6702324	Rahimi		
+2487367	6707419	Union Mosque		Shaheed-e-Millat Service Rd، Karachi
+2487371	6701538	Ghosia		"Garden West Garden West Area,"، Karachi
+2487377	6700727			
+2487378	6736740	Sahib Ul Asr		Gulshan e Hadeed، Karachi
+2487380	6735835	JAMIA MASJID FAROOQ E AZAM		
+2487381	6717078	Jamia Dar e Abdullah Bin Masood		عظیم پورہ روڈ، Karachi
+2487381	6718450	Abdullah Murad Shaheed Masjid		Old Jamia Millia Road، Karachi
+2487394	6701190	Qutb e Madina		", Street 4, Usmanabad"، Karachi
+2487398	6703633	masjid		", Catholic Colony,"، Karachi
+2487398	6713632	Jamia Masjid Aqsa		Abbasia Masjid Road، Karachi
+2487401	6716312	جامع مسجد مدینہ		عظیم پورہ روڈ، کراچی
+2487402	6713298	Jamia Masjid Abbasia		"Block 5 Shah Faisal Colony 5 Shah Faisal Colony,"، Karachi
+2487406	6702718	Harmain		"Plot No. 23, Punjab Town, Garden East,"، Karachi
+2487407	6701028	Faizan e Muzammil		"Noor Muhammad Village,"، Karachi
+2487411	6736870	Jamia Masjid Siddiq e Akbar		Gulshan e Hadeed، Karachi
+2487413	6702718	Al-Harmain		
+2487425	6718702	Anwar-e-Taiba Masjid		Old Jamia Millia Road، Karachi
+2487431	6701799	فیضان جمال مصطفی		Garden West Garden West Area، Karachi
+2487432	6701690	Faizan-e-Bismillah		Garden West Garden West Area، Karachi
+2487436	6713031	Masjid O Imam Bargah Nasiran e Hussain		Azeempura Road، Karachi
+2487442	6704759	Qasim		"559 Pir Shah Bakhsh Rd, Jamshed Quarters Muslimabad,"، Karachi
+2487446	6700319	Hari		
+2487450	6703209	Khazain-ul-Irfan		
+2487460	6718897	Jama Masjid Ali Murtaza		National Highway، Karachi
+2487467	6713340	Gausiya Masjid		Abbasia Masjid Road، Karachi
+2487468	6702851	اللہ والی		", Tagore St, Soldier Bazaar"، Karachi
+2487468	6702856	Allahwalla		
+2487473	6708363	Yousufi Masjid - Shabbirabad		Tipu Sultan Road، Karachi
+2487478	6713803	Jamea Masjid Faizane Gous Al Azam		"Block 5 Shah Faisal Colony 4 Shah Faisal Colony,"، Karachi
+2487481	6719572	Jama Masjid Allahwali		Malir Town، Karachi
+2487491	6701593	Shrine of Arab Shah Bukhari		
+2487494	6701331	Tohid		"tohid masjid, Usmanabad"، Karachi
+2487500	6703585	Alam Pak Shah e Khurasan		", Major Buckland Rd, Soldier Bazaar Catholic Colony,"، Karachi
+2487502	6701861	Noorani		
+2487508	6701798	Zeenatul Islam		Yellow Street، Karachi
+2487509	6717046	Salman Farsi Masjid		Jamia Milla Road، Karachi
+2487510	6703552	Mehfil Shah-e-Khurasan		
+2487518	6708545	مسجد مکہ	مسجد مكة	
+2487520	6701681	Bab-ud-Din		
+2487520	6736394	Maki Masjid		Gulshan e Hadeed، Karachi
+2487522	6702093	Sabri		", Murad Khan Rd, Millat Nagar Hashim Khan Haq Nagri,"، Karachi
+2487525	6709879	Jama Masjid Al Haq		Shahrah-e-Faisal (Drigh Road)، Karachi
+2487528	6702701	Bukhari		"Verley Rd, Garden East Soldier Bazaar,"، Karachi
+2487531	6719415	Madina Masjid		"Mandir, Main Madina Compound Malir,"، Karachi
+2487531	6719439	Siraj-ul-Masjid		Muslimabad Malir City Ghazi Dawood Brohi Goth، Karachi
+2487533	6717831	Jamia Masjid Farooq E Azam		Jamia Milla Road، Karachi
+2487533	6718879	Imam Abu Hanifa Masjid		National Highway، Karachi
+2487536	6734346	Jama Masjid Ashaab e Suffah		
+2487549	6703281	Muhammadi Dawoodi Bohra		", Soldier Bazaar Parsi Colony Saddar,"، Karachi
+2487551	6713915	Jamia Masjid Taj Ul Oliya		Service Lane، Karachi
+2487557	6701529	رحمانی		"Udham Das Tara Chand Rd, Garden West Garden West Area,"، Karachi
+2487567	6700494	Shabir Shah		
+2487569	6703459	Kuba		
+2487571	6713525	Qadriya Subhaniya Masjid o Madarsa		Service Lane، Karachi
+2487573	6702818	Sufaid		"Madina Rd, Gule Rana Colony Gul e Rana Colony Soldier Bazaar,"، Karachi
+2487576	6703458	Quba		"Soldier Bazar #3, Soldier Bazaar Parsi Colony Saddar,"، Karachi
+2487578	6701295	Khajoor Wali		
+2487578	6717334	مسجد بلال		Shamsi Road، Karachi
+2487580	6700645			
+2487581	6709214	Jamia Masjid Usman Bin Affan		Karachi
+2487584	6716815	Al Muntazir Masjid o Imambargah		Al Badar Road، Karachi
+2487591	6706197	جامعJamia		"Shop # 59, 3rd Floor, Rabi Center, タリク・ロード Block 3 P.E.C.H.S.,"، Karachi
+2487596	6703099	Siddiqiya Hanifiya Barelvi		"Amina Manzil, Maneokji St, Soldier Bazaar Garden East,"، Karachi
+2487598	6702955	Ansari		", Gule Rana Colony Gul e Rana Colony Soldier Bazaar,"، Karachi
+2487623	6708713	مسجد بلال		
+2487624	6702107	Auliya		Nishtar Road، Karachi
+2487628	6708217	Jamia Masjid Sabri		Street # 5، Karachi
+2487628	6717185	Masjid E Al Falah		Jamia Milla Road، Karachi
+2487646	6700320	غفور		
+2487647	6701334	Jae namaz Ayesha		"Badshahi Rd, Dhobi Ghat Hamara Lyari,"، Karachi
+2487650	6716026			
+2487658	6703056	Saddiqi Baralve		"flat j 20, Adam square, Clifton face 2, Soldier Bazaar"، Karachi
+2487660	6704472	Saylani		
+2487660	6713821	Jamia Bagdad Masjid		Shah Faisal Colony 1 Shah Faisal Colony، Karachi
+2487660	6727130	alameen masjid		
+2487667	6703585	Imam Bargah Azakhan-e-Zahra		
+2487671	6701449	نورانی صابری		
+2487673	6706551	Riaz		Tariq Road، Karachi
+2487685	6717689	Al Falah Masjid		
+2487687	6707307	Shafi		
+2487690	6703511	Imam Bargah Shah-e-Shaheedan		
+2487693	6717808	Daud Masjid		Jamia Milla Road، Karachi
+2487698	6718966	Sugra Masjid		Malir 15 Flyover، Karachi
+2487711	6718145	Tayyabi Masjid		Jamia Milla Road، Karachi
+2487712	6704627	Masjid E Hasanain		Muhammad Farooq Motlani Road، Karachi
+2487718	6701697	Faqeeri Masjid (JAMIA MASJID FAQEERI)		Garden West Area، Karachi
+2487723	6717998	Jamia Masjid Usman Ghani		Jamia Milla Road، Karachi
+2487724	6708638	مسجد مکہ	مسجد مكة	
+2487726	6707747	Sultan Salahuddin Ayubi Masjid		Ameer Khusro Road، Karachi
+2487728	6701709	Faqeeri Deobandi		
+2487731	6703291	Aza Khana Abu Talib		", Soldier Bazaar Garden East,"، Karachi
+2487734	6710201	Jama Masjid Diyar E Habib		Shahrah e Faisal، Karachi
+2487734	6710207	Jamia Masjid Diyar E Habib		
+2487749	6715891	Jamia Masjid Quba		Azeempura Road، Karachi
+2487750	6701438	Kashti Wali		
+2487750	6701918	Jilani		"LR-9/24P2 Orange Street, Garden West Area"، Karachi
+2487752	6715773	Jamia Masjid Kulsoom		Azeempura Road، Karachi
+2487753	6701915	JIlani		
+2487759	6702636	PASKC Jamatkhana		Prince Aly Khan Street، Karachi
+2487766	6713594	Jaama Masjid e Kausar		عظیم پورہ روڈ، Karachi
+2487770	6703401	Jama e Kubba		", Garden East"، Karachi
+2487775	6706300	Atiq Amna Masjid		Manzar e Alam Road، Karachi
+2487776	6707033	Ek Minara		
+2487786	6714880	Masjid Syanat Ul Muslimeen		Azeempura Road، Karachi
+2487787	6701282	اقصیٰ		
+2487789	6715533	Jamia Masjid Hanfia		Azeempura Road، Karachi
+2487791	6702073	Farooq-e-Azam		
+2487795	6709577	Jamia Masjid Bilal		
+2487798	6704414	Tayyeb Deobandi		
+2487800	6709566	Hamza Mosque		Karsaz Road، Karachi
+2487802	6715259	Jamia Masjid Sehra		Azeempura Road، Karachi
+2487813	6705637	"Jama Masjid Zaitoon Ashraf, Hali Road"		", Block 2 P.E.C.H.S.,"، Karachi
+2487822	6705645	Faizan e Ilyas		Block 2 P.E.C.H.s، Karachi
+2487824	6714761	Masjid-e-Khizra		Azeempura Road، Karachi
+2487827	6716601	Masjid e Akbar		Azeempura Road، Karachi
+2487828	6717756	Usmania		Jamia Milla Road، Karachi
+2487828	6717765	Usmania Masjid Al Falah Society Malir Halt		Jamia Milla Road، Karachi
+2487831	6702005	JAMA MASJID ALI MURTAZA R A GARDEN WEST		"Karachi City, Garden West Area,"، Karachi
+2487844	6702209	Siddique-e-Akbar		
+2487845	6700185			
+2487845	6702017	Masjid Ahl-e-Hadeet		"Karachi City, Garden West Area,"، Karachi
+2487853	6718851	Noorani Masjid		Malir 15 Flyover، Karachi
+2487860	6719802	Jamay Masjid Noorani		Bakra Peri Road، Karachi
+2487863	6717411	Masjid E Tauheed		Masjid E Tauheed Road، Karachi
+2487866	6702701	Mehtab Shah Mosque		"Soldier Bazaar Fidai CHS Garden East,"، Karachi
+2487866	6718635	Gulzar e Madina Masjid		Karachi
+2487867	6701847	Faizan-e-Milad		
+2487867	6713183	Jama Masjid Allah Wali		Shahrah e Kazmain، Karachi
+2487868	6701846	Jama Masjid Faizan E Milad۔ جامع مسجد فیضان میلاد		"Garden Official St, Garden West Area,"، Karachi
+2487868	6708528	Marium Masjid		Ghazi Salahuddin Road، Karachi
+2487870	6703582	Ismail Masjid اسمعیل مسجد۔ جمعہ 1:15		", Nazareth Rd, Soldier Bazaar Garden East,"، Karachi
+2487887	6709109	Jama Masjid-e-Najaf		Karachi
+2487890	6708535	Marriam Mosque		
+2487891	6703872	Sabeel Wali Masjid		", Jamshed Quarters Catholic Colony,"، کراچی
+2487904	6713640	Jamia Masjid e Kuasar		Azeempura Road، Karachi
+2487905	6703029	Ghafooria (Pakola)غفوریہ (پاکولا)		Garden East، Karachi
+2487905	6719589	Jamay Masjid-e-Tayabba		Bakra Peri Road، Karachi
+2487910	6704859	Zainab		Pir Shah Buksh Road، Karachi
+2487916	6700404	Subhani		
+2487918	6707137	Alamgir		Alamgir Rd NW، Karachi
+2487922	6704069	Muhammadi		
+2487926	6704073	Muhammadi Masjid		"Amil Colony, Jamshed Quarters"، Karach
+2487936	6714020	Jamia Masjid Hanfia		Azeem Pura Road، Karachi
+2487940	6716005	Jamia Masjid Al-Umar		"Green Town Pather Road;V5H6+R27, Green Town Pather Rd, Green Town Shah Faisal C
+2487941	6713576	Jamia Masjid Chishtia		Azeem Pura Road، Karachi
+2487946	6703620	Khurram Nazir		", Possman St, Soldier Bazaar Garden East,"، Karachi
+2487946	6715844	Jama Masjid Farooqi		Green Town Pather Road، Karachi
+2487946	6717214	Shamsi Masjid		Shamsi Road، Karachi
+2487947	6717896	Ghareeb Shah Masjid		National Highway
+2487948	6717113	Jama Masjid Osman Bin Affan		Al Badar Road، Karachi
+2487949	6706043	Khizra		Mahmood Hussain Road، Karachi
+2487954	6706134	Noori Masjid بریلوی		"Khalid Bin Walid Rd, Maniya Society Maniya CHS (MCHS) P.E.C.H.S."، Karachi
+2487965	6700291	مدینہ		
+2487965	6706041	Jama Masjid Al Sakhra		"Khalid Bin Walid Rd, MCGP CHS P.E.C.H.S."، Karachi
+2487974	6704862	Faizan-e-Sunnat		
+2487979	6705220	Rehmania Masjid KMC		Aisha Aziz Road، Karachi
+2487980	6700392	Quba		
+2487981	6700589	Allah Wali		
+2487982	6702367	Juman Shah Bukhari Shrine Masjid		"Dargah Juman Shah Bukhari , Pakistan Quaters Signal , Nishter Road., Garden Eas
+2487985	6700652	عالیشان		
+2487985	6703685	KMC Masjid		", Garden East"، Karachi
+2487994	6718715	Imam Bargah Muhammadi Dera		National Highway، Karachi
+2487996	6706273	Masjid Al Wahid		"BLOCK 3, Maniya Society Maniya CHS (MCHS) P.E.C.H.S."، Karachi
+2487996	6718466	Millat Masjid		Karachi
+2488003	6713340	Masjid O Imambargah Kazmain		Azeempura Road، Karachi
+2488009	6713956	Masjid O Imambargah Hussaini Mission		Azeem Pura Road، Karachi
+2488013	6703600	قاسم		"Misquite Rd, Soldier Bazaar Garden East,"، Karachi
+2488019	6704555	Osmania		
+2488019	6710194	Jamia Masjid Halima		
+2488020	6704294	Jama Masjid Zubaidah		"V2JV+2FV, Adnan Ahmed Rd, Jamshed Quarters Amil Colon"، Karach
+2488027	6704531	Jama Masjid Usmania۔ جامع مسجد عثمانیہ		"481 Ghazali Rd, Jamshed Quarters Amil Colony,"، کراچی
+2488031	6703258	Mustafa Garden Mosque		"287 Petro Dsouza Rd, Soldier Bazaar Garden East,"، Karachi
+2488032	6704360	Jama Masjid Zubaidah		"V2JV+2FV, Adnan Ahmed Rd, Jamshed Quarters Amil Colony"، کراچی
+2488034	6715441	Jamia Masjid AQSA		Azeempura Road، Karachi
+2488041	6714934	Jamia Masjid Siddiqia		Azeempura Road، Karachi
+2488045	6715513	Jamia Masjid Qamar		Azeempura Road، Karachi
+2488051	6701915	Muhammadi		
+2488058	6718252	Jamia Masjid Bagh E Malir		Shah Faisal Avenew Road، Karachi
+2488062	6701160	Muhammadi		
+2488064	6714182	Madina Majid		Azeempura Road، Karachi
+2488065	6701594	Hassan Auliya		
+2488072	6713219	Rahmania Masjid		Shahrah e Kazmain، Karachi
+2488077	6716251	Masjid o Imam Bargha Hurr		Street Number 6، Karachi
+2488079	6708139	Jama Masjid Al Farooq		Johar Road، Karachi
+2488081	6707939	Amna Masjid		Ameer Khusro Road، Karachi
+2488084	6709770	Dawood Masjid - Karsaz		NHS Karsaz Road، Karachi
+2488086	6706014	Madni		Union Road No 3، Karachi
+2488086	6716811	Masjid Tayyaba Punjab Town		
+2488087	6709804	Dawood Mosque		
+2488091	6702894	فیضان سنت		"126 Maneokji St, Garden East Soldier Bazaar,"، Karachi
+2488093	6720153	Jamia Mosque Fatima		Bakra Peri Road، Karachi
+2488094	6714614	Jama Masjid Ghousia		Shahrah e Faisal، Karachi
+2488099	6715773	Moti Masjid		Azeempura Road، Karachi
+2488108	6704202	Jamia Masjid New Town		"V2JR+FQX, Jamshed Rd, Jamshed Quarters Allama Binori Town,"، Karach
+2488111	6706707	Qurtaba Masjid		"Bahadurabad Bahadur Yar Jang CHS,"، Karachi
+2488112	6703911	Kanzul Eman		
+2488125	6702047	Jabbar		
+2488127	6713994	Jamia Masjid Usmania		Shahrah e Faisal، Karachi
+2488145	6704094	Jamiat Talba e Islam Sindh		"V2JR+G9V, Jamshed Quarter Rd, Jamshed Quarters"، Karach
+2488145	6712299	جامع مسجد	مسجد جامع	کراچی
+2488145	6718447	Sunehri		National Highway، Karachi
+2488151	6704176	Binoria		
+2488166	6702715	Daee		Soldier Bazaar، Karachi
+2488171	6702938	Bahare Kanzul Imaan		Garden East، Karachi
+2488178	6714822	Husseini Imambargah		Karachi
+2488180	6701760	Hasan Auliya Walij		
+2488181	6705819	Mehfil-e-Murtaza		"163 163rd St, Block 3 P.E.C.H.S."، Karachi
+2488185	6717473	Jamia Farooqia		Karachi
+2488188	6716290	Jamia Masjid Sohrawaedia		
+2488193	6720488	Noor Mosque Ghazi Town		Pir Mahfooz Ali Road، Karachi
+2488194	6704978	Farooqi		M.A.Jinnah Road Extension، Karachi
+2488194	6706474	Ali Masjid		Bmchs Road No 3، Karachi
+2488195	6701587	Habib		"Golimar Sindh Industrial Trading Estate,"، کراچی
+2488195	6718032	Masjid Touheed		Karachi
+2488205	6715045	Jamia Masjid Bismillah		3 Number Chowrangi، Karachi
+2488208	6703229	Garden Jamatkhana		"Bagh-E-Rahat 294/1 Harish, Naresh Chandra St, off D'Cruz Road, Garden East,"، K
+2488208	6713930	Bismillah Masjid		4 Shah Faisal Colony، Karachi
+2488209	6715308	Masjid & Madrasa Muslimeen		3 Number Chowrangi، Karachi
+2488219	6700597	JAMIA MASJID KAUSAR		", Mianwali Colony Khamosh Colony Sindh Industrial Trading Estate,"، کراچی
+2488221	6708911	Masjid Mudassir		Tipu Sultan NE، Karachi
+2488222	6707248	Usmania		
+2488230	6709362	Karsaz Mosque		
+2488239	6719253	Hanfia Masjid		Khulfa-e-Rashideen Chowk Road، Karachi
+2488244	6715227	Noor Masjid		3 Number Chowrangi، Karachi
+2488245	6719205	Masjid Aqsa		Khulfa-e-Rashideen Chowk Road، Karachi
+2488249	6718565	Darakshan Society Eid Gha Mosque		Fatima Road، Karachi
+2488253	6704406	Jama Masjid Subhaniya		"V2MV+2J6, Cradas Rd, Jamshed Quarters"، karachi
+2488255	6715505	Hafizia Mosque		Karachi
+2488261	6715921	Makka Masjid		Street 1، Karachi
+2488279	6705196	Jamia Masjid Faizan-e-Abul Qasim		M.A.Jinnah Road Extension، Karachi
+2488280	6717876	Rehman Masjid		Karachi
+2488281	6706809	Saylani Welfare Masjid		Bahadurabad، Karachi
+2488283	6718634	Jamia Masjid Ghausia		Fatima Road، Karachi
+2488285	6719005	Jamia Masjid Qadria		Khulfa-e-Rashideen Chowk Road، Karachi
+2488289	6705186	Siddiqiah Masjid		M.A.Jinnah Road Extension، Karachi
+2488290	6707685	Masjid Al-Fateh		
+2488291	6704836	Ismail Giga Masjid		"Giga Masjid, Nawab Ismail Khan Rd, Jamshed Quarters Shikarpur Colony"، Karachi
+2488296	6719109	"Mehfil e Abidia Masjid, Malir"		"V5MR+6G4, Unnamed Road, Darakhshan Society Darakhshan Cooperative Housing Socie
+2488312	6700043	Usmania		
+2488314	6702800	Abu Ubaida		نشتر روڈ، Karachi
+2488317	6702799	Abu Obaida		", Garden East Soldier Bazaar,"، Karachi
+2488319	6708527			Ameer Khusro Road، Karachi
+2488320	6704879	Jama Masjid Zainab		"Zainab Masjid, Nawab Ismail Khan Rd, Jamshed Quarters Shikarpur Colony"، Karach
+2488327	6719608	Hasnain Mosque		Pir Mahfooz Ali Road، Karachi
+2488330	6705106	Fatimi		M.A.Jinnah Road Extension، Karachi
+2488336	6706588	Jama Masjid Bahar e Shariat		Alamgir Road، Karachi
+2488342	6700386	Halima		"Mewa Shah Rd, Shershah Village,"، karachi
+2488346	6701533	Bohra Qabristan		
+2488346	6707030	Sattar		
+2488347	6716612	Omar Masjid		
+2488348	6711557			
+2488348	6716486	Jamia Masjid Aqsa		
+2488351	6704439	Masjid E Hanfia		"V2MV+CQ2, Jamshed Quarters"، Karach
+2488352	6708136	Al-Kibriya Masjid		Ghazi Salahuddin Rd، Karachi
+2488357	6715492	Masjid Faizal Ghafoor		"Peoples Colony Shah Faisal Shah Faisal Colony, Karachi,"، Karachi
+2488364	6704578	Qudsi Masjid		"V2MW+97V, Jamshed Quarters"، Karach
+2488366	6720453	Ali Bin Abe-Talib Mosque		Karachi
+2488372	6705279	Aqsa		M.A.Jinnah Road Extension، Karachi
+2488377	6701441	Jamia Masjid Katchi Muslim		"Golimar Sindh Industrial Trading Estate,"، Karachi
+2488381	6705944	Memon		
+2488394	6703554	Subhani		", 491 Violet St, Garden East Patel Para,"، Karachi
+2488394	6718905	Jamia Masjid Tooba		Khulfa-e-Rashideen Chowk Road، Karachi
+2488397	6713676	Markazi Jamia Masjid		Shahrah e Faisal، Karachi
+2488400	6717360	Jama Masjid Riaz uz Zahra		Shah Faisal Town، Karachi
+2488401	6716049	Muhammadi Mosque Ahlehadis		Street 1، Karachi
+2488407	6705180	Rehmania		M.A.Jinnah Road Extension، Karachi
+2488407	6720203	Dargah Qazi Syed Turab Ali Nizami		Pir Mahfooz Ali Road، Karachi
+2488416	6719961	Markazi Imambargah Jaffer e Tayyar Society		Pir Mahfooz Ali Road، Karachi
+2488421	6718076	Darakshan Eid Gah		Nisa Street، Karachi
+2488422	6716754	Jamia Masjid Bab E Shamsi		Shah Faisal Avenew Road، Karachi
+2488425	6704999	JAMIA MASJID SIDDIQUI AHL-E-HADEES		"V2MX+MXQ, Younus Rd, Jamshed Quarters Shikarpur Colony,"، Karachi
+2488439	6718526	Jamia Masjid Chistiya		Fatima Road، Karachi
+2488442	6715988	Rehmania Masjid		Street 1، Karachi
+2488444	6705794	Pahardi Wali Masjid		Shaheed e Millat Road، Karachi
+2488444	6720174	Masjid O Imambargah Babul Hawaij		Pir Mahfooz Ali Road، Karachi
+2488445	6704148	Zakaria Masjid		"GRE 597/16 Jehangir Rd, Jehangir Road Quarters Jamshed Quarters,"، کراچی
+2488449	6704845	Faiz-e-Raza		Jamshed Road، Karachi
+2488452	6701783	Tayyaba		
+2488453	6702608	Platinium Jamat Khana		Lobo Street، Karachi
+2488462	6714527	Faizan e Jamal e Mustafa Masjid		Shahrah e Faisal، Karachi
+2488473	6702023	Ghausia		
+2488475	6703232	Fatima		"Abraham St, Garden East"، Karachi
+2488478	6705377	Memon		Achar Gali، Karachi
+2488482	6716558	Madina Masjid Golden Town		
+2488487	6714356	Jamia Masjid Taj Center		Shahrah e Faisal، Karachi
+2488492	6713971	Rahguzar Masjid		Shahrah e Faisal، Karachi
+2488499	6705611	Masjid Faizan e Mustafa		"V3M4+XCW, New M. A. Jinnah Rd, opposite koyla chae, Hyderabad Colony"، Karachi
+2488504	6714018	Jamia Masjid Humza		Karachi
+2488507	6700033	Muhammadi		
+2488507	6708334	Madina Masjid Adamjee Nager		Ameer Khusro Road، Karachi
+2488512	6702842	Madina		
+2488513	6705112	Arain Masjid		"V3P2+2F8, Shikarpur Colony"، karachiv
+2488515	6712265	Bilal Masjid PAF		Shahrah-e-Faisal، Karachi
+2488528	6713778	Jamia Masjid Qasmia Ferozia		Karachi
+2488535	6702496	Ghausia		
+2488542	6704510	Suleimania		
+2488554	6713314	نوری مسجد		کراچی
+2488559	6705401	Makkah		Achar Gali، Karachi
+2488573	6700202	Abu Bakr Siddique		"Mewa Shah Qabristan No. 2, Mohalla Jahanabad, Sindh Industrial Trading Estate,"
+2488576	6706413	CP Berar Masjid		Muhammad Moinuddin Road، Karachi
+2488577	6704911	Noorani		Jamshed Road، Karachi
+2488578	6705241	Jama Masjid Anees-e-Fatima		"V3P2+8X8, Oman Rd, Jamshed Quarters Shikarpur Colony,"، karachi
+2488578	6707256	Na Khuda		
+2488580	6704755	Al-Hamra		
+2488580	6714407	Jamia Masjid Mustufa		Karachi
+2488581	6703228	Jamia Ghousia Masjid Baran Goth Garden East Lasbela Road karachi		"425 Musket Rd, Garden East"، Karachi
+2488592	6700042	Gulzar		
+2488593	6718481	Madina Mosque		Fatima Road، Karachi
+2488596	6712690	جامع مسجد حنفیہ		کراچی
+2488598	6702851	Makkah		Grace Street، Karachi
+2488610	6705131	Laal		Jamshad Road، Karachi
+2488620	6704951	Siddiqiah Masjid		"jamshed road, 3 number,"، Karachi
+2488620	6705154	Baitus Salam		Jamshed Road، Karachi
+2488620	6713527	JAMA MASJID USMAN E GHANI & MADRASA USMANIYA		Natha Khan Bridge، شاہ فیصل ٹاؤن
+2488630	6713062	Jamia Masjid Bilal		Karachi
+2488635	6707908	Mustafa Masjid		Ghazi Salahuddin Rd، Karachi
+2488637	6705120	Jamia Masjid Muhammadiya جامع مسجد محمدیہ		"V3P2+GFG, Jamshed Rd, Jamshed Quarters Government Quarters Jail Road,"، Karachi
+2488640	6700490	Shrine of Mewa Shah		
+2488656	6704269	Gulshan Masjid		"V2PV+J32, Jehangir Rd, Clayton Quarters Jahangir Road Quarters,"، Karachi
+2488659	6713565	Jaami Makki Masjid		Natha Khan Bridge، شاہ فیصل ٹاؤن
+2488664	6704783	Ahmadia		Cummings Road، Karachi
+2488668	6703632	Sunehri		Nusserwanji Road، Karachi
+2488669	6715047	Abu Hanifia		Shahrah e Faisal، Karachi
+2488673	6704684	Imam Bara		
+2488677	6711119	ششید مسجد		
+2488679	6716285	Imam Abu Hanifa Masjid		Shahrah e Faisal، Karachi
+2488683	6704836	Ahmadiyya Mosque Bait ul Hamd		"V2PX+M48, Jamshed Quarters Clayton Quarters,"، Karachi
+2488717	6706227	Darul Uloom Amjadia		
+2488722	6702206	Qadri		
+2488730	6712719	جامع مسجد	مسجد جامع	Shahrah e Faisal، Karachi
+2488740	6713782	Natha Khan Eid Prayer Ground		Shahrah e Faisal، Karachi
+2488743	6701959	Allahwali		
+2488745	6703352	Noman		", Lesbella chowk, near noman masjid, Patel Para,"، Karachi
+2488748	6719768	Jama Masjid Muhammadi		Begum Khursheed Road، Karachi
+2488754	6708884			
+2488761	6707646	Masjid-e-Habibia		Siral ud Dula Rd، Karachi
+2488762	6708253	Jamia Masjid Uzma		G2 Street، Karachi
+2488768	6704230	Usmani		
+2488769	6705038	Faizan Umm-e-Kulsum Masjid		"V3Q2+24W, Jamshed Quarters Usmania Colony,"، Karachi
+2488776	6704410	Moti		
+2488786	6706922	Quba		
+2488805	6704883	Usmania		
+2488806	6706500	Habib		Maqboolaad Society Road 11
+2488828	6700784	Bilal Masjid		"Golimar United Colony,"، Karachi
+2488828	6702834	Masoom Shah		Lyari Expressway، Karachi
+2488829	6718576	Jamia Masjid Hussaini and Imambargah Darbar-e-Hussaini		Begum Khursheed Road، Karachi
+2488845	6703814	Jahangiri		Nishtar Road، Karachi
+2488847	6705188	Jamia Masjid Hoor		"Jamia Masjid Hoor, Central Jail, PIB Colony,"، Karachi
+2488850	6720092	Masjid Hazrat Khadeeja Tul Kubra		Begum Khursheed Road، Karachi
+2488865	6720068	Imambargah Salman Farsi		Begum Khursheed Road، Karachi
+2488877	6703162	Allah Wali		Business Recorder Road، Karachi
+2488883	6706162	Rehmania		Stadium Road، Karachi
+2488887	6702316	Pasban		
+2488887	6713741	Masjid-e-Ebrahim		
+2488889	6703597	Marjan		Nishtar Road، Karachi
+2488891	6705029	جامع مسجد خاتم النبیین		"V3Q2+H43, Usmania Colony"، Karachi
+2488897	6705124	Masjid Umme Kulsoom		"V3Q2+JF4, Usmania Colony"، Karachi
+2488897	6705780	محمدی مسجد Muhammadi Masjid		"V3Q5+G4R Karachi City, Ghousia Colony Gulshan-e-Iqbal"، Karachi
+2488898	6705917	Jamia arabia owais qarni جامعہ عربیہ اویس قرنی		Ghousia Colony Ghausia Colony، Karachi
+2488899	6702009	Afghani		
+2488907	6702157	Jamia Masjid Rehmania		"Golimar Qadeem Mohalla, Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2488911	6704786	Sunehri		Martin Road، Karachi
+2488914	6715230	CAA Colony Masjid		P.I.A F.O Link Road، Karachi
+2488927	6720754	Masjid Rahmatul-lil-Alameen		Karachi
+2488931	6705917	Jamia Masjid Sulemani سلیمانی مسجد		"V3Q5+MMC, Ghausia Colony,"، Karachi
+2488945	6706759	PTV MOSQUE		Shahzad Khalil Road، Karachi
+2488958	6704577	Jamia Bughdadi Masjid		"V2QW+V7W, 1 Cummings Rd, Jamshed town Martin Quarters East"، Karachi
+2488966	6705668			
+2488966	6718707	Jama Masjid Mustafa		Begum Khursheed Road، Karachi
+2488974	6720541	Masjid Batha		Karachi
+2489005	6702710	Moti		
+2489010	6706395	صادق الاسلام		اسٹیڈیم روڈ، کراچی
+2489011	6704320	Jamia Sabri Masjid		"V2RV+28W, Jamshed Quarters Martin Quarters East,"، Karachi
+2489012	6700428	Zubaida Ismail		
+2489015	6719887	Jamia Masjid Faizan-e-Zamzam		Begum Khursheed Road، Karachi
+2489017	6702362	Noorani		
+2489027	6704372	MAKTAB TALIMUL QURAN - MADERSA MARTAN QUATARS JAHANGIR (BANAAT) - Karachi		"V2RV+3FM, Unnamed Road, Jamshed Quarters Martin Quarters East"، Karachi
+2489042	6705097	Faran Idara Al Faizan		Martin، Karachi
+2489044	6704857	Faizan e Ghous e Azam Masjid		"V2RX+5CG, Jamshed Quarters Martin Quarters East,"، Karachi
+2489062	6703672	Noor Subhani		Nishtar Road، Karachi
+2489062	6711049	Jamia Masjid Bait-us-Salam		
+2489075	6714165	Masjid o Imambargah Muslim Bin Aqeel a.s		University Ave Road، Karachi
+2489079	6704860	Martin Quarters		"V2RX+79X, Jamshed Quarters Martin Quarters East,"، Karachi
+2489079	6705699	Masjid faizan-e-oulia مسجد فیضانِ اولیاء		"V3R4+7RF, Ghausia Colony,"، Karachi
+2489080	6702974	Nagina		
+2489087	6705627	Mustafa Masjid		Ghousia Colony، Karachi
+2489088	6703062	Imam Bargah Shahwilayat		Nawab Siddique Ali Khan Road، Karachi
+2489096	6705663	Musawer kasi		"V3R4+8J5, Unnamed Road, Ghausia Colony,"، Karachi
+2489118	6704926	Jamma Masjid Garib Nawaz		"V2RX+FP6, Unnamed Road, Amynabad Colony"، Karachi
+2489121	6701950	Khulfa-e-Rashideen		", Golimar Sindh Industrial Trading Estate,"، Karachi
+2489125	6703092	Quba		Nawab Siddique Ali Khan Road، Karachi
+2489129	6714078	PIA Township Mosque		University Ave Road، Karachi
+2489133	6702389	Noorani Eid Gah		
+2489136	6720047	Hanfia Masjid and Madrasah		Begum Khursheed Road، Karachi
+2489154	6704615	Mubarak Masjid		"V2RW+HFW, Martin Rd, Jamshed Quarters Martin Quarters East,"، Karachi
+2489157	6703079	Haidery		Nawab Siddique Ali Khan Road، Karachi
+2489158	6705426	Madni Masjid		"V3R3+JPR, Ghousia Colony Gulshan-e-Iqbal,"، Karachi
+2489163	6718938	"Jama Masjid Qadria,Malir"		Begum Khursheed Road، Karachi
+2489164	6719545	Tayyaba Masjid		Begum Khursheed Road، Karachi
+2489172	6702605	Kashmiri Imambargah		
+2489173	6704619	Darulifta Faizane Shariat - Mufti Waseem Akhtar Almadni		"V2RW+P6G, Nafees Abad PIB Colony"، Karachi
+2489182	6708229	Jama Masjid Al Noor		
+2489185	6718446	Siddique Akbar Masjid		Jinnah Avenue، Karachi
+2489211	6708103	Masjid AKU		
+2489214	6703108	Madina		Nawab Siddique Ali Khan Road، Karachi
+2489220	6702238	Lahoti		
+2489222	6719873	Ghausia Masjid		Begum Khursheed Road، Karachi
+2489229	6705913	Aeliya Masjid-o-Imam Bargah		"Near Press Quarters, PIB Colony"، Karachi
+2489236	6706352	Rehmania		University Road، Karachi
+2489247	6708809	Maryam Masjid		
+2489248	6702627	Madni		
+2489250	6715500	CAA Jamia Mosque		
+2489251	6704433	Jama Masjid Sirat e Mustaqeem		"V2RV+XM2, Nafees Abad Nafeesabad"، کراچی
+2489265	6702173	Usmania		
+2489266	6702127	Zakireen		
+2489268	6704779	Oliya		Martin Road، Karachi
+2489269	6720235	مسجد بلال		Begum Khursheed Road، Karachi
+2489272	6709703	Mehran Masjid		Pns Karsaz Road، Karachi
+2489281	6710304	Masjid Rehman		NHS Karsaz Road، Karachi
+2489282	6703069	Hyderi		Nawab Siddique Ali Khan Road، Karachi
+2489287	6704653	Jamia Masjid Habibia		"V2VW+37P, Nafees Abad Nafeesabad"، Karachi
+2489306	6711638	Masjid Nimrah Gulshan e Jamal		Karachi
+2489308	6710898	Lailtulqadar Masjid		
+2489313	6705644	Makrani Masjid۔ مکرانی مسجد		"PIB Colony,"، Karachi
+2489318	6705130	Jama Masjid PIB Colony		"V3V2+6HP, PIB Colony"، Karachi
+2489330	6702483	Shrine of Baba Inayat Ali Shah		
+2489335	6703174	Pasban		Nawab Siddique Ali Khan Road، Karachi
+2489335	6706191	Rabbani Jama		University Road، کراچی
+2489335	6718906	Moti Masjid		Begum Khursheed Road، Karachi
+2489346	6720863	NOORANI MASJID		Karachi
+2489349	6702450	Jamia Masjid Hanfia۔ جامع مسجد حنفیہ		"Karachi City, Gulbahar Eidgah Colony, Karachi, Karachi City, Sindh, Pakistan"، 
+2489351	6705483	PIB Jama Masjid		"538 PIB Colony Main Rd, PIB Colony,"، Karachi
+2489352	6705916	Muhammadi Masjid O Madarsah۔ محمدی مسجد و مدرسہ		"V3V5+CJ5, Liaquat basti, near govt press quater, PIB Colony,"، Karachi
+2489368	6702580	Imambargah Jafferia		
+2489378	6706016	Faizan e aaisha siddiqa masjid		"V3V6+52W, Essa Nagri Haji Ayel Goth Liaquat basti PIB Colony"، Karachi
+2489381	6706033	AISHA MASJID۔ مسجد عائشہ		"Sindhi Para Rd, PIB Colony"، Karachi
+2489383	6719796	Farooqi Masjid		Begum Khursheed Road، Karachi
+2489391	6714053	Jama Masjid Hanfia		University Ave Road، Karachi
+2489402	6702337	Ahmed Raza Masjid		"Khajji Cemetery, Gulbahar Eidgah Colony, Karachi, Karachi City, Sindh 74600, Pa
+2489408	6703163	Sikander		Nawab Siddique Ali Khan Road، Karachi
+2489415	6718555	Chishtia Masjid		Jinnah Avenue، Karachi
+2489422	6705438	Jamia Masjid Khatri PIB		"V3V3+MP8, PIB Coloy"، Karachi
+2489424	6719092	Lal Masjid		Begum Khursheed Road، Karachi
+2489433	6703576	Mehboob Subhani		
+2489448	6707716	Jama Masjid Abdul Razzaq		
+2489450	6706824	Faizan-e-Madina		
+2489456	6718387	Jamia Masjid Madni		Moinabad Road، Karachi
+2489463	6708161	Jama Masjid National Bank Stadium Karachi		
+2489467	6706133	Dawat-e-Islami		"Faizan-e-Madina, Main Main University Rd, near Capital Telephone Exchange, Eiss
+2489474	6706113	Faizan e Madina		University Road، کراچی
+2489475	6706042	Hanfia Mujhaidin		Ghosia Road، Karachi
+2489478	6703055	جامع مسجد ذکریا		نواب صدیق علی خان روڈ، کراچی
+2489478	6704353	Jami'a Masjid Baloch		"43rd Street C 1 Area,Liquatabad Town"، Karachi
+2489494	6701650	Asifia		
+2489494	6705195	Masjid Fezan-e- Fatima		"V3V2+WVC, PIB Colony"، Karachi
+2489508	6703315	Firdousia		
+2489513	6702192	اکبری مسجد		
+2489514	6702986	Tàqwa masjid Ahle Hadees		"Imam Bargah to Nazimabad Rd St, Gulbahar Karachi"، Karachi
+2489516	6705667	Faizan E Attar Masjid		Lyari Express Way، Karachi
+2489517	6706465	Masjid		"V3W7+3QF, Ghosia Road, Essa Nagri"، Karachi
+2489528	6702450	Noorani Masjidنورانی مسجد		"Gulbahar Karachi, Karachi City, Sindh 74600, Pakistan"، Karachi
+2489536	6705709	مدرسہ محمودیہ تعلیم القرآن		"مدرسہ محمودیہ تعلیم القرآن فیضان عطار مسجد کے چھوٹے گیٹ کے سامنے والی گلی, PIB 
+2489541	6701691	Shrine of Syed Ashraf Ali Shah		
+2489541	6718063	Noori Masjid		Karachi
+2489544	6719903	Masjid Quba		Begum Khursheed Road، Karachi
+2489558	6720990	Jama Masjid Madina		Khokhrapar Dak khana Road، Karachi
+2489560	6705931	Jama Masjid Rashidia جامع مسجد رشیدیہ		"V3W5+7PV, 538 PIB Colony Main Rd, PIB Colony,"، Karachi
+2489566	6718775	Abdaal Masjid		Moinabad Road، Karachi
+2489582	6711398	Hira Mosque		
+2489583	6705187	Masjid o Imambargha Abul Fazlil Abbas		"V3W2+8QV, PIB Colony"، Karachi
+2489592	6705888	Ghouse Azam Masjid Pib Colony Karachi		"V3W5+9GP, Unnamed Road, PIB Colony,"، Karachi
+2489593	6703048	Jamia Masjid Farooqi		"Main road new, Golimar Gulbahar, Karachi, Pakistan"، Karachi
+2489612	6701513	قادریہ		
+2489614	6715250	PIA Central Mosque		
+2489615	6715239	PIA Jama Mosque		Star Gate، Karachi
+2489619	6719742	Noorani		Begum Khursheed Road، Karachi
+2489630	6703389	Jama Masjid Al-Hameed مسجد الحمید ومدرسہ دارالفلاح		"Street Number 11, Haji Mureed Goth Firdous Colony, Ka"، Karachi
+2489635	6720137	Masjid Ali Bin Abee Talib		Begum Khursheed Road، Karachi
+2489636	6705417	Muhammadi Masjid		Lyari Express Way، کراچی
+2489657	6702181	Gulbahar Eidgah		
+2489660	6704204	Ahnaf Masjid		"C 1 Area, Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2489660	6713936			
+2489661	6705318	Ahmed Raza Masjid		Lyari Express Way، کراچی
+2489662	6704383	"Masjid Asna Ashri, Liaqatabad, Karachi"		"2 S M Taufiq Rd, B 1 Area, Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2489662	6706484	Ghausia		Essa Nagri، Karachi
+2489675	6702544	Kazmain Imambargah		"Gulbahar Muhammadi Colony, Karachi, Karachi City, Sindh 74600, Pakistan"، Karac
+2489680	6702955	Ghousia		Nawab Siddique Ali Khan Road، Karachi
+2489684	6703943	Jamia Masjid Ashraf		"C Area Liaquatabad Town, Karachi,"، Karachi
+2489685	6706021	Jama Masjid Siddiqiah		"2078-B Haji Muhammad Siddique Road, PIB Colony,"، Karachi
+2489693	6703428	Qutbe Rabbani		Nasir Khan Street، Karachi
+2489693	6721615	Jama Masjid Qadimia		Karachi
+2489699	6705964	Masjid Madina PIB Colony		"V3W5+RR5, Mirza Alam Baig Rd, PIB Colony,"، Karachi
+2489702	6719354	Jamia Rasheedia		Begum Khursheed Road، Karachi
+2489704	6705538	 4 photos Qadri Masjid۔ قادری مسجد		"V3W4+V23 Meena Bazaar, PIB Colony"، کراچی
+2489711	6711032	Jamia Masjid Darwaish		
+2489712	6709611	Masjid-e-ammna		
+2489717	6718682	Rehmania Masjid		Moinabad Road، Karachi
+2489718	6705076	Imam Bargah Abidiyah		
+2489728	6704303	JAMIA MASJID BABUL ISLAM		"D/8 Liaquatabad, C 1 Area Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2489732	6703569	JAMIA MASJID TOUHEED		"Haji Mureed Goth Liaquatabad Town, Karachi, Karachi City, Sindh, Pakistan"، Kar
+2489736	6705868	جامعہ رشیدیہ		"V3W5+WF2, PIB Colony,"، Karachi
+2489740	6702390	Azhar		
+2489748	6702263	Astana Niazia		
+2489748	6711533	Jamia Masjid Gulshan e Jamal		Karachi
+2489752	6705804	Hashmi Masjid ہاشمی مسجد		"V3X5+263, PIB Colony,"، Karachi
+2489765	6705889	Jamma madarsa RASHIDIA		"V3X5+2GP, PIB Colony,"، Karachi
+2489770	6706633	Gulshan		University Road، Karachi
+2489771	6707693	Tayyaba		Habib Ibrahim Rahimtoola Road، Karachi
+2489778	6706996	Al Rizwan Masjid;Sindh Building Control Authority		University Road، Karachi
+2489794	6718024	Jama Masjid Hawwa		Karachi
+2489795	6704164	Jamia Masjid Faizan-e-Raza۔ جامع مسجد فیضان رضا		"C 1 Area, Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2489797	6703488	Noorani		
+2489800	6707824	Usman		Habib Ibrahim Rahimtoola Road، Karachi
+2489801	6703768	Masoomia Masjid		"Hasan colony nazimabad #2 Near C1 Area liaquatabad، 1 Haji Mureed Goth, Khamosh
+2489804	6702182	Noor		
+2489806	6703285	Mohammadi		Nawab Siddique Ali Khan Road، Karachi
+2489809	6704481	Qadria		
+2489811	6721412	Mustafa Masjid		Karachi
+2489812	6706063	Jama Elahi Masjid		"V3X6+595, Essa Nagri"، Karachi
+2489813	6706014	Noor Rahim		"V3X6+549, Ghosia Road, Nishter Basti,"، Karachi
+2489822	6702574	Hilal		"V2XG+78M, Gulbahar Waheedabad, Karac"، Karachi
+2489826	6704050	Dhakni Muslim Anjuman Masjid		", Dig Rd, C Area Liaquatabad Town, Karachi,"، Karachi
+2489832	6704051	jamia Masjid Madina Dakhni۔ جامع مسجد مدینہ دکنی		C Area Liaquatabad Town، Karachi
+2489841	6718150	Jama Masjid Bab-e-Rehmat		Moinabad Road، Karachi
+2489843	6719948	Baeza Masjid		Model Colony Road، Karachi
+2489847	6703268	Jamia Masjid Lal۔ جامع مسجد لال		"Firdous Colony Karachi, Karachi City, Sindh 74600, Pakistan"، Karachi
+2489854	6702910	"Imambargah Shah e Karbala,Rizvia"		"Rizvia Society, Nazimabad, Karachi, Sindh, Rizvia Society, Pakistan"، Karachi
+2489860	6707038	Jama Masjid Quba		
+2489863	6702377	Jama Masjid Rahmania		Usmania Colony Liaquatabad، Karachi
+2489863	6702910	Shah-e-Karbala Imambargah		
+2489864	6706747			
+2489868	6704621	Riaz-ul-Jannah		
+2489871	6709640	Masjid-e-Jabal		Stadium Road، Karachi
+2489882	6706151	Madarsa Noor-Ul-Islaam		"SR 30 Ghosia Road, Essa Nagri PIB Colony, Karachi,"، کراچی
+2489888	6703754	JAMA MASJID HUSNAIN		"V2XQ+G2J، behind Khamosh colony، Hassan Colony Khamosh Colony,"، Karachi
+2489894	6721196	Firdous Mosque		Khokhrapar Dak khana Road، Karachi
+2489900	6707675	EXPO Mosque		Sir Shah Muhammad Suleman Road، Karachi
+2489903	6720330	Jamia Masjid Betul Mukarram		Kamran Matloob Hussain Road، Karachi
+2489909	6703763	Faizan Abbas (Website Developer)		"House Number 109 Hasan Colony Nazimabad، 2, Khamosh Colony, Kar"، Karachi
+2489909	6718993	Jame Masjid Umar Bin Khattab (RA)		Hashim Raza Road، Karachi
+2489914	6706117	فاروق اعظم شاہجہانی		"Ghosia Road, نشتر بستی PIB Colony, Karachi,"، کراچی
+2489927	6708747	Masjid e Kausar		
+2489931	6710702	Jamia Masjid Abu Bakkar Siddique		Stadium Road، Karachi
+2489933	6703720	Jama masjid wakeelia		"V2XP+QXR, Firdous Colony Khamosh Colon"، کراچی
+2489934	6704327	Masjid Anwar		"C Area Liaquatabad Town, Karachi"، Karachi
+2489939	6703686	Khanqah Wakeelia Niazia		"V2XP+PQC, Haji Mureed Goth Khamosh Colo"، کراچی
+2489950	6704737	Ghosia Masjid		"Altaf Ali Barelvi Rd, B Area, Karachi"، Karachi
+2489952	6703522	Gulzar e aulia Masjid. گلزار اولیاء مسجد		"Nasir Khan St, Firdous Colony Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2489955	6707058	Mujaddid Alf Sani		University Road، Karachi
+2489956	6707219	Civic Center Mosque		University Road، Karachi
+2489979	6719572	Masjid O Imam Bargah Hussaini Sifarat Khana.		Begum Khursheed Road، Karachi
+2489986	6705947	Hanfia Masjid		Lyari Expy، کراچی
+2489991	6706198	Madni Masjid (FaizUlQuran Head Office)		", Essa Nagri Eissa Nagri, Karachi"، کراچی
+2489995	6709353	Masjid-e-Umar		Stadium Road، Karachi
+2490018	6711567	Masjid Al Hilal		Stadium Road، Karachi
+2490032	6704942	Mansori Masjid		"Block 5 Liaquatabad Town, Karachi,"، Karachi
+2490035	6701961	Muqam-e-Mehmood		
+2490037	6701165	Ajmeri Jama Masjid		"Manghopir Rd, Pak Colony Hasrat Mohani Colony Sindh Industrial Trading Estate,"
+2490037	6706765	Peer Bukhari Masjid bajauri Para		"Essa Nagri Gulshan-e-Iqbal, Karachin"، Karachi
+2490040	6703056	Jama Masjid Yousufi		"Firdous Colony Karachi, Karachi City, Sindh 74600, Pakistan"، Karachi
+2490060	6704004	Jamia Masjid Machis Factory۔ جامع مسجد ماچس فیکٹری		"Altaf husan, Altaf Ali Barelvi Rd, Block 1 Liaquatabad Town, Karachi,"، Karachi
+2490060	6720141	Darul Uloom Qadria Razvia		Begum Khursheed Road، Karachi
+2490061	6711762	Askari IV Mosque (also known as Askari 4 Masjid)		Rashid Minhas Road، Karachi
+2490063	6720700	Aqsa mosque		Kamran Matloob Hussain Road، Karachi
+2490072	6702535	Usmania		Service Road، Karachi
+2490073	6703759	Jamia Masjid Auliya		"C Area Liaquatabad Town, Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2490081	6708101	Umar		Rae Avenue، Karachi
+2490086	6718683	Al Ashraf Masjid		Hashim Raza Road، Karachi
+2490092	6708653	مسجد بلال		
+2490098	6703486	Firdous Masjid		"Firdous Masjid, Firdous Colony Karachi, Karachi City, Sindh 74600, Pakistan"، K
+2490109	6704430	Nayab Jama Masjid		"Block 1 Liaquatabad Town,"، Karachi
+2490114	6706473	Quba Baloch Para		Essa Nagri، Karachi
+2490119	6701505			Karachi
+2490142	6719359	Rabbani Jamia Masjid		Saudabad Road، Karachi
+2490142	6720047	Babul Islam Masjid		Begum Khursheed Road، Karachi
+2490160	6720963	madina mosque		Liaqat Road، Karachi
+2490168	6721941	Jama Masjid Wazir Begham		Karachi
+2490175	6701751			
+2490187	6718167	Amin Masjid		Jinnah Avenue، Karachi
+2490188	6705915	Qadaria Masjid		"Azam Nagar، 1, Nishter Nagar, Karachi,"، Karachi
+2490190	6705169	Farooq e Azam Masjid		Liaquatabad، Karachi
+2490199	6701980	پاک کالونی		
+2490206	6719052	Alamgir Masjid Model Colony		Saudabad Road، Karachi
+2490215	6704999	Tayabba Masjid - Liaquatabad		Altaf Ali Barelvi Road، Karachi
+2490235	6706899	Milk Plant Masjid۔ ملک پلانٹ مسجد		", Essa Nagri Eissa Nagri, Karachi,"، Karachi
+2490239	6703139	Jamia Masjid Ameer Hamza		"Plot # ST/1, Pehli Chowrangi Altaf Ali Barelvi Rd, Block 2 Nazimabad, Karachi, 
+2490241	6702309	Masjid Ibrahim Ahle Hadees		Altaf Ali Berelvi Road، Karachi
+2490241	6703443	Jamia Imamia		"Nazimabad Number 2 Block 2 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakis
+2490252	6720371	Al Habib Masjid		Liaqat Road، Karachi
+2490257	6706136	Jamia Memon Masjid Bantva Nagar		Lyari Express Way، Karachi
+2490260	6718583	Madina Mosque		Saudabad Road، Karachi
+2490265	6709801	Zainab		Dalmia Road، Karachi
+2490266	6710787	Muhammadi		Zaid Khan RD، Karachi
+2490277	6708024	Faizan e Attar		Rae Avenue، Karachi
+2490282	6720908	Masjid O Imam Bargah Hydri mission		Liaqat Road، Karachi
+2490306	6709687	Madina Masjid		Dalmia Road، Karachi
+2490309	6720170	Madni Masjid Indus Mehran		Begum Khursheed Road، Karachi
+2490312	6706354	Baloch Masjid		"Essa Nagri Gulshan-e-Iqbal, Karachi"، کراچی
+2490312	6719939	Farooqi Masjid DarulUloom		Begum Khursheed Road، Karachi
+2490323	6705641	Masjid Darussalam Ahle Hadees Qasimabad		Liaquatabad، Karachi
+2490332	6707031	Jamia Masjid Ahle Hadees		Saba Avenue، Karachi
+2490341	6705485	لیاقت آباد		کراچی
+2490355	6701781	Toheed		Altaf Ali Barelvi Road، Karachi
+2490355	6704623	Jamia Masjid Faizan-e-Muhammadi		"11/6c Shahrah-e-Pakistan, Block 2 Liaquatabad Town, Karachi"، Karachi
+2490365	6705941	مسجد مصطفی		کراچی
+2490379	6702436	Madina Masjid - Nazimabad Block 1		Nazimabad 1، Karachi
+2490402	6710746	Mazar Sharif Hazrat Qibla Sufi Miyan Majid Ali Hasani		Israr Ahmed RD، Karachi
+2490419	6707496	Jama Masjid Al Gillani		"W33G+P24, Block 13 A Gulshan-e-Iqbal, Karachi,"، Karachi
+2490436	6705243	قادری مسجد		کراچی
+2490446	6720711	Jama Masjid Tawheed		Liaqat Road، Karachi
+2490449	6711473	Farhan Apartment Mosque		Professor Ghafoor Ahmed Road، Karachi
+2490450	6709613	Zia Ul Islam		Dalmia Road، Karachi
+2490451	6706428	Masjid Naweed e Mustafa		", Lyari Expy, Essa Nagri Eissa Nagri, Karachi"، کراچی
+2490451	6707099	Civic View Masjid		"R275 Sehba Akhter Rd, Block 13 A Gulshan-e-Iqbal, Karachi,"، Karachi
+2490456	6711602	Harmain Masjid		Graveyard Road، Karachi
+2490457	6721617	Muhammadi Masjid		Liaqat Road، Karachi
+2490459	6707461	Al Markaz ul Qadri		"Block 13 A Gulshan-e-Iqbal, Karachi,"، Karachi
+2490464	6707719	Ibrahim Masjid		University Road، Karachi
+2490467	6720380	Kausar Mosque		Begum Khursheed Road، Karachi
+2490470	6707461	Mazar Sheikh Kamaluddin Syed Abdul Qadir Gilani		"ST-2 Block 13 A Behind, Hasan Square Block 13 A Gulshan-e-Iqbal, Karachi,"، Kar
+2490475	6712490	Gulshan Bungalows Masjid		Gulshan Bungalows Road، Karachi
+2490479	6719029	Masjid Abu Bakr al Siddique		Street 20، Karachi
+2490480	6707035	Masjid Al Ghazali		", Sehba Akhter Rd, Block 13 A Gulshan-e-Iqbal, Karachi"، Karachi
+2490484	6711615	Masjid O Imambargah Mehdi Aakhir-uz-Zaman		Graveyard Road، Karachi
+2490488	6707155	"Civic View Musallah, BlockA2"		"Block 13 A Gulshan-e-Iqbal, Karachi,"، Karachi
+2490498	6703574	Aqsa		Nazimabad 1، Karachi
+2490499	6702693	Jama MasJid Faizan E Makkah		Nazimabad 1، Karachi
+2490501	6709122	Siduique Akbar		Gulshan e Iqbal Block 19، Karachi
+2490511	6702263	Al-Farooq		Nazimabad، Karachi
+2490515	6709993	Char Minar		Dalmia Road، Karachi
+2490518	6721582	Jamia Masjid Ameer Hamza		Liaqat Road، Karachi
+2490534	6706560	Jamia Bab-ul-Quran		
+2490551	6707424	Jamia tul madina (lilbanaat) gulshan e hijri		"Plot A 205, Railway Society Gulshan e Iqbal Block 13 A Gulshan-e-Iqbal, Karachi
+2490562	6711840	Sultan Majid		Cantonment Graveyard Road، Karachi
+2490564	6705107	مسجد قبا		کراچی
+2490566	6720884	Allah Wali Masjid		Liaqat Road، Karachi
+2490575	6721771	Imam Bargh Bait-ul-Azha		Liaqat Road، Karachi
+2490579	6710848	Masjid Habib a tun Nisa		
+2490582	6706774	Aqsa		Sir Shah Muhammad Suleman Raod، Karachi
+2490583	6718500	Omer Mosque		Karachi
+2490595	6712356	Owais Qarni Masjid		Cantonment Graveyard Road، Karachi
+2490596	6702683	Jama		Nazimabad 1، Karachi
+2490599	6709470	Faizan e Hamza		Gulshan e Iqbal Block 19، Karachi
+2490603	6719057	Warsi Mosque		Street 20، Karachi
+2490623	6719260	Masjid Ibrahim		Sunny Street، Karachi
+2490643	6708206	Bait ul Mukarram Masjid		University Road، Karachi
+2490654	6706864	Jamia Masjid Ismaeel		", Noman Complex Rd, Block 13 D 3 Gulshan-e-Iqbal, Karachi,"، Karachi
+2490656	6708256	Baitul Mukarram Jame Masjid		"Block 8, Gulshan-e-Iqbal"، Karachi
+2490657	6705273	جامع مسجد قوۃ الاسلام		کراچی
+2490661	6703325	Jamia Masjid Nazimabad No.2		"Block 2 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"، Karachi
+2490665	6708281	Baitul Mukarram		
+2490678	6721786	Jamia Masjid-e-Rabbani		Liaqat Road، Karachi
+2490683	6718895	Masjid E Bilal Jafar Bagh Model Colony Karachi		Karachi
+2490685	6718401	Madni Masjid		Jinnah Avenue، Karachi
+2490693	6703699	Zamzam		Nazimabad 1، Karachi
+2490696	6706565	Fahad garden mosque		"Unnamed Road, Block 13 E Gulshan-e-Iqbal, Karachi,"، Karachi
+2490699	6709466	Siduique Akbar		Gulshan e Iqbal Block 19، Karachi
+2490703	6710528			
+2490704	6706884	jama Masjid Abdurrazzaq		"Shabbar Apartment, Block 13D-3 Block 13 D 3 Gulshan-e-Iqbal, Karachi,"، Karachi
+2490712	6705877	Sulemania Masjid		Liaquatabad، Karachi
+2490715	6722183	Jamia Masjid Ghosia		Karachi
+2490722	6702186	مسجد بلال		Nazimabad 1، Karachi
+2490734	6704839	Markazi Imambargah Bab e Fatima		", فلائی اوور, Block 4 Liaquatabad Town, Karachi,"، Karachi
+2490735	6707664	Younus Masjid		"W34G+WM2, Sehba Akhter Rd, Railway Society Gulshan e Iqbal Block 13 A Gulshan-e
+2490737	6703990	Darusalat Masjid مسجد دارالصلاة		"Block 3 Liaquatabad Town, Karachi"، Karachi
+2490739	6707023	Sirat-e-Mustaqeem		"Block 13D-3 Block 13 D 3 Gulshan-e-Iqbal, Karachi,"، Karachi
+2490758	6721167	"Masjid e Toheed, Khokarapar 2 1/2"		Liaqat Road، Karachi
+2490759	6704823	Masjid		"= 4 Block 4 Liaquatabad Town, Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2490762	6718670	Sultan Masjid		Karachi
+2490776	6703840	Mustafa Masjid		"Unnamed Road, Block 2 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"،
+2490779	6704355	جامعتہ المدینہ جامعہ مسجد فرقانیہ		"Block 4 Liaquatabad Town, Karachi,"، Karachi
+2490782	6706164	Jamia Masjid Quba جامع مسجد قباء		"Sir Shah Muhammad Suleman Rd, Bundhani Colony, Karachi,"، Karachi
+2490783	6720693	Jama Masjid ALMUSTAFA		Karachi
+2490793	6704471	Rehmania Masjid رحمانیہ مسجد		"Block 4 Liaquatabad Town, Karachi"، Karachi
+2490797	6707782	Rabbani Masjid & Madarsa Arbia		"Gulshan 13-B Block 13 B Gulshan-e-Iqbal, Karachi,"، Karachi
+2490803	6704526	Tayiba Masjid Hashmat		"Block 4 Liaquatabad Town, Karachi"، Karachi
+2490804	6706269	Jama Masjid Gharibabad		Liaquatabad، Karachi
+2490818	6705507	Faizan e Farooq e Azaam Masjid by Dawat e Islami		"A1 square, Laloo Khait Block 10 Liaquatabad Town, Karachi, Karachi City, Sindh,
+2490827	6706605	جامع مسجد فیضانِ صدیقِ اکبر		"Block 13 E Gulshan-e-Iqbal, Karachi, Karachi City, Sindh, Pakistan"، کراچی
+2490833	6705352	Masjid e Rizwan		"Laloo Khait Block 10 Liaquatabad Town, Karachi, Karachi City, Sindh, Pakistan"،
+2490837	6721109	"Tauheed Masjid , malir khokhrapar"		Karachi
+2490843	6713905	Darbar e Aalia Ali Muhammad Shah		Karachi
+2490848	6710542	Markazi Jamia Masjid National Cement Employees Housing Society		
+2490849	6705149	Noor Islam Masjid		"Laloo Khait Block 10 Liaquatabad Town, Karachi, Karachi City, Sindh, Pakistan"
+2490853	6713948	Bukhari Masjid		Pehlwan Goth Road، Karachi
+2490854	6706311	Baloch		Sir Shah Muhammad Suleman Road، Karachi
+2490855	6707979	Jamia Masjid Bilal		"Gulshan 13-B Block 13 B Gulshan-e-Iqbal, Karachi"، Karachi
+2490857	6708838	Usman Ghani		Ansari Saab Road، کراچی
+2490861	6701914	Rehmania Bagh Wale		Nazimabad No 1، Karachi
+2490866	6719125	Masjid Baqiat Ullah		Khadim Ave، Karachi
+2490866	6721197	"Masjid ul Muslimeen, Markaz Jamaat-ul-Muslimeen"		Karachi
+2490878	6704051	Norani		"Block 4 Liaquatabad Town, Karachi,"، Karachi
+2490888	6706647	Jamia Masjid Gohar Tower		"Jamia Masjid, Gohar Towers, Block 13 E Gulshan-e-Iqbal, Karachi, Karachi City, 
+2490893	6721629	Madina Masjid		Liaqat Road، Karachi
+2490897	6703705	Jamia Masjid Bait us Salam		"Block 2 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"، Karachi
+2490901	6704321	Jamia Masjid Halimabatha		"Block 4 Liaquatabad Town, Karachi,"، Karachi
+2490915	6721003	Gilanabad Mosque		Karachi
+2490917	6702111	Nizamia		Nazimabad No 1، Karachi
+2490928	6702875	Qudsia Masjid		Nazimabad 1، Karachi
+2490930	6712596	جوہر چوک مسجد		جوہر چورنگی روڈ، کراچی
+2490951	6705088	مدنی		"Al Azam Square, Sharifabad Block 1 Gulberg Town, Karachi, Karachi City, Sindh, 
+2490966	6702114	Ibrahim Ali Bhai School		Nazimabad No 1، Karachi
+2490970	6707570	Jamia Masjid Faiz e Mohammadi		"Block 13D-2 Block 13 D 2 Gulshan-e-Iqbal, Karachi,"، Karachi
+2490971	6704918	Jamia Masjid Shuhada		"Liaqatabad Underpass, Federal B Area FC Area, Karachi, Karachi City, Sindh, Pak
+2490977	6703714	Shahi Masjid Nazimabad No 2		"2-D1 /4 Sir Shah Muhammad Suleman Rd, Block 2 Nazimabad, Karachi, Karachi City,
+2490981	6707916	Jama Masjid Abrar		"Abrar Mosque, Sehba Akhter Rd, Block 13 D 2 Gulshan-e-Iqbal, Karachi"، Karachi
+2490986	6702329	Azizia		Nazimabad 1، Karachi
+2490990	6711113	Jilani Masjid		Karachi
+2491006	6710946	Jamia Masjid Owais Qarni		Karachi
+2491019	6707292	Faizane Jamale Mustafa		"Block 13D, 2 Sahba Akhtar Rd, Block 13D-2 Block 13 D 2 Gulshan-e-Iqbal, Karachi
+2491020	6703254	Tauheed Masjid		"Block 2 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"، Karachi
+2491026	6719639	Faryal Masjid		Street 24، Karachi
+2491030	6718662	Masjid-e-Hira		University Road;Jinnah Avenue، Karachi
+2491031	6713674	Jamia Masjid Imdad		Karachi
+2491046	6708078	Jamia Masjid Faizan-e-Attar۔ جامع مسجد فیضان عطار		"W36J+698 Al Mustafa, street, Block 13 D 1 Gulshan-e-Iqbal,"، Karachi
+2491055	6722431	Nadi Kinara Masjid		Memon Goth Road، Karachi
+2491062	6701251	Jamia Yahya Masjid		Estate Avenue، Karachi
+2491064	6707158	masjid alsattar		", Sahba Akhtar Rd, near Rofi Center, Block 13D-2 Block 13 D 2 Gulshan-e-Iqbal, 
+2491064	6720051	Jamia Masjid Gulshan e Jaami		Main Road، Karachi
+2491068	6701765	Mosque and Madrasa		Nazimabad Underpass، Karachi
+2491072	6704178	Mosque		"Federal B Area Punjab Colony Nazimabad, Karachi, Karachi City, Sindh, Pakistan"
+2491073	6708527	Masjid-e-Quba		
+2491080	6706258	Amin Masjid		Azizabad Main Road، Karachi
+2491093	6719279	Faiz e Muhammadi Masjid		Khadim Ave، Karachi
+2491104	6707571	Ashraa Mubashera Rufi Heaven Masjid .		", Lyari Expy, Block 13D-2 Block 13 D 2 Gulshan-e-Iqbal, Karachi, Karachi City, 
+2491106	6719036	Gulzar E Muhammadi Masjid		Khadim Ave، Karachi
+2491115	6702912			Karachi
+2491116	6706473	Jamia Masjid Qadria. جامع مسجد قادریہ		"W367+FV2, Sohrab Goth Flyover, Bhangoria Town Azizabad Block 8 Gulberg Town,"، 
+2491117	6709426	al-Quds		Ansari Saab Road، Karachi
+2491126	6702151	Jamia Masjid Muhammadi		"Ibn-e-Sina Rd, Aurangabad Karachi, Karachi City, Sindh 74200, Pakistan"، Karach
+2491131	6701486	مسجد		"حبیب بینک چورنگی، ناظم آباد انڈر پاس، سندھ انڈسٹریل ٹریڈنگ اسٹیٹ، کراچی, ضلع کر
+2491131	6703342	Masjid Khalid Bin Waleed		"Nazimabad No. 4 Block 4 Nazimabad, Karachi,"، Karachi
+2491132	6703336	Masjid Thana Nazimabad		", Nazimabad No. 4 Block 4 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakist
+2491134	6702020	Jama Masjid Qudsia		"3 Nazimabad Underpass, Aurangabad Nital Colony, Karachi, Karachi City, Sindh 74
+2491153	6702597	Jama Masjid Ameer e Hamza R A		Nazimabad 3، Karachi
+2491155	6702127	Faizane oliya masjid & dehli bradran madarsa		"Aurangabad Nital Colony, Karachi, Karachi City, Sindh 74600, Pakistan"، Karachi
+2491162	6702981	Nazimabad Eid Gah Ground		Nawab Siddique Ali Khan Road، Karachi
+2491167	6705373	مسجد الصفا		Karachi
+2491168	6710015	Masjid-e-Tayyaba		"Block 10, Gulshan-e-Iqbal"
+2491183	6719670	Hafsa Masjid		Main Road، Karachi
+2491189	6704791	الفلاح		"Al Falah Masjid F.C Area, FC Area, Karachi, Karachi City, Sindh, Pakistan"، Kar
+2491206	6706962	Jamia Masjid Eid Gah		"W369+VPM, Federal B Area Bhangoria Goth,"، کراچی
+2491208	6704525	Wusta		"Federal B Area FC Area, Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2491210	6708985	Masjid Akhiyar		Karachi
+2491221	6711350	Madarsah ubai bin ka'ab مدرسہ ابی بن کعب		"W477+72F, Block 16-A Block 16 A Gulistan-e-Johar"، Karachi
+2491228	6711154	Jamia Masjid Bilal		"W466+WJM, Syedna Moiyed Rd, Block 10-A Block 10 A Gulshan-e-Iqbal,"، Karachi
+2491251	6701928	Tauheed		Nazimabad 3، Karachi
+2491255	6711919	Masjid e Naheed		"Shop # 9, Naveed Bungalows, Block 17 Gulistan-e-Johar,"، Karachi
+2491273	6713899	Khanqaah Imdaadia Ashrfiya Johar		Pehlwan Goth Road، Karachi
+2491281	6702328	Faizan e Siddiq e Akbar 3H		"Plot H 7, 23C, Block 3 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"
+2491281	6713909	Jamia Masjid Ashraful Madaris		Karachi
+2491283	6707221	Jamia Masjid Bilal(R.A)		"W37C+4VX, Federal B Area Bhangoria Goth,"، Karachi
+2491288	6702592	مسجد بلال		Nazimabad 3، Karachi
+2491290	6704221	Qudsiya		FC Area، Karachi
+2491296	6712180	Masjid-e-Bilal		Safari Road، Karachi
+2491299	6704085	Islami Roohani Mission		F. C. Area، Karachi
+2491315	6705128	Tauheed Masjid		Liaquatabad Flyover، Karachi
+2491316	6702724	Agha Khan Jamat Khana		Nazimabad 3، Karachi
+2491316	6703612	Jama Masjid Faizan e Ali		Shaheed Azmi Road، Karachi
+2491343	6702170	Rehmania Masjid Nazimabad (Madrasa Dar-ul-Qura)		"Block 3 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"، Karachi
+2491345	6704983	Jamia-e-Masjid Sadiq-e-Akbar Sattoki		"Apsara Apartment No. 5, Federal B Area FC Area,"، Karachi
+2491350	6706754	Masjid-ul-muslimeen(Azizabad)(Jamaat-ul-Muslimeen)		"Bhangoria Town، B-533, Near Cafe Bhangoria, Bhangoria Goth"، karachi
+2491363	6712874	خالد بن ولید مسجد		سروس لین، کراچی
+2491372	6710108	Jamat Khana		
+2491373	6714104	Masjid Muaavia		Karachi
+2491378	6710357	Jamia Masjid Umar Farooq		Rashid Minhas Road، کراچی
+2491380	6702975	Tayyaba Masjid		Nazimabad 2، Karachi
+2491387	6701941	Siddiqia Masjid		Nazimabad 3، Karachi
+2491393	6712152	Jamia Masjid Ghousia		"Haroon, Royal City Road, Block 17, Gulistan-E-Johar, Block 17 Gulistan-e-Johar,
+2491404	6705633	Usman Memorial Masjid		Shahrah Humayun، Karachi
+2491417	6711051	Jamia Masjid Aqsa جامع مسجد اقصیٰ (Moon Garden)		"Moon Garden St, 10/A Block 11 Gulshan-e-Iqbal,"، Karachi
+2491423	6709814	Jamia Masjid Al-Aziz		
+2491424	6702023	Aqsa		Nazimabad 3، Karachi
+2491425	6704125	Masjid o Imambargah Dar E Abbas		"W27R+QG7, Civil Lines Liaquatabad Town,"، Karachi
+2491430	6707169	jamia masjid yousuf		"W37C+PP2, Federal B Area Bhangoria Goth"، Karachi
+2491431	6712767	دارالصحت مسجد		Professor Ghafoor Ahmed Road، کراچی
+2491439	6702353	Gole Market Jama		Nazimabad 3، Karachi
+2491444	6706683	Alfalah		Azizabad Main Road، Karachi
+2491447	6708122	Madina		Sahba Akhter Road، Karachi
+2491458	6704713	Masjid Faizan e Ali		"2, F C Area FC Area, Karachi, Karachi City, Sindh 74600, Pakistan"، Karachi
+2491459	6706779	Syed Bachchal Shah Bukhari R.A		Azizabad Main Road، Karachi
+2491472	6705184	مسجد بلال		Liaquatabad Flyover، Karachi
+2491475	6707106	Jamia Masjid Irfaniya۔ جامع مسجد عرفانیہ		"W37C+V9M, Federal B Area Bhangoria Goth"، Karachi
+2491481	6712489	مسجد عثمان غنی		جوہر چورنگی روڈ، کراچی
+2491491	6706402			"Azizabad Main Rd, Federal B Area Azizabad Block 8 Gulberg Town,"، Karachi
+2491493	6708424	Khulfa-e-Rasheedeen Masjid		"W38M+3J3, E4, Block 13D-1 Block 13 D 1 Gulshan-e-Iqbal, Karachi,"، Karachi
+2491503	6707427	Shahada e Uhad		Shahrah-e-Jahangir، Karachi
+2491509	6706772	Imambargah Tanzeem-ul-Momineen		Azizabad Main Road، Karachi
+2491513	6703318	Jama Masjid Hadi Market		M Nasir Street، Karachi
+2491517	6711609	Masjid Khadeeja-tul-kubraa		"W488+29W, Block B Block 16 A Gulistan-e-Johar,"، Karachi
+2491519	6705766	Lal		
+2491523	6705777	Okhai Memon Jama Masjid		Karachi
+2491530	6706187	Suffah		Hussainbad، Karachi
+2491530	6707094	Jamia Masjid Ali مدرسہ علی المرتضیٰ		"Azizabad, Muhammadi Colony, Federal B Area Block 8 Bhangoria Gotth"، Karachi
+2491532	6707062	Al Rayyan Quran Academy		Muhammadi Colony Azizabad Block 8 Bhangoria Goth، Karachi
+2491533	6717337	Masjid E Bilal		
+2491537	6702412	Amma Ayesha Masjid Ahle Hadees		Nazimabad 3، Karachi
+2491538	6706856	Al-lfarooq		Azizabad Main Road، Karachi
+2491555	6704123	Makkah		"W28R+6H8 Makka Masjid Ground, Civil Lines FC Area"، Karachi
+2491563	6706200	Jamia Masjid Suffah		Federal B Area Azizabad Block 2 Gulberg Town، Karachi
+2491568	6705022	Rahmat Qadria		Liaquatabad Flyover، Karachi
+2491574	6701072	Masjid e Ayyubi		Fakhruddin Valika Road، Karachi
+2491574	6702174	Ghousia Masjid		"Aurangabad Jamhuria Colony, Karachi, Karachi City, Sindh 74600, Pakistan"، Kara
+2491581	6707101	Jamia Musjid e Quba		"W38C+8C6, Federal B Area Azizabad No 8 Muhammadi Colony, Karachi, Karachi City,
+2491600	6706957	AL FAJAR NAAT ACADEMY		"Federal B Area Azizabad NMBR 8 Gulberg Town,"، Karachi
+2491600	6717200	Masjid o Imambargha Syeda Bibi Zainab		
+2491602	6702825	Jamia Masjid o Imam Bargah Noor e Iman		Nazimabad 3، Karachi
+2491604	6704695	FaizaneeeAli		"2, F C Area FC Area,"، Karachi
+2491608	6704172	فیضانِ مکّہ		"W28R+7PX, Federal B Area FC Area,"، Karachi
+2491612	6709975	Jamia Masjid Gulzaar-e-Madina		Rashid Minhas Road، Karachi
+2491613	6713765	Masjid e Akhtar		Karachi
+2491627	6705972	Faizan E Zainab Masjid		Hussainabad Street، Karachi
+2491628	6704800	Jamia Masjid Ibrahimi		"Federal B Area FC Area, Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2491652	6713238	Masjid Salman Farsi		Karachi
+2491656	6708108	Masjid O Imam Bargha Jamia tus Sibtain		"Allama Shabbir Ahmed Usmani near ibtain Imambargah, Block 1 Gulshan-e-Iqbal, ,"
+2491663	6703914	Khair ul Amal		
+2491663	6724352	Musq		
+2491667	6707954	Jamia Masjid Al Bilal o Madarsa tul Madina		"Zia Colony Block 1 Gulshan-e-Iqbal, Karachi,"، Karachi
+2491676	6704780	Masjid-o-Imam Bargah Hussaini		"Federal B Area FC Area, Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2491678	6707633	Jama Masjid wali Muhammad		"W38G+MGP, Federal B Area Block 8 Gulberg Town"، Karachi
+2491680	6707638	Alaam Wala Ghar		"R-164, comfort society, Federal B Area Block 8 Bhangoria Goth"، Karachi
+2491685	6702159	Alamgir Masjid		"Aurangabad Karachi, Karachi City, Sindh 74600, Pakistan"، Karachi
+2491687	6705553	Faizan Attar Masjid		Karachi
+2491693	6702172	Jama Masjid Alamgir		"Alamgir Masjid, Aurangabad Karachi, Karachi City, Sindh 74600, Pakistan"، Karac
+2491694	6707485	Gulshan-e-Shamim		Shahrah-e-Jahangir، Karachi
+2491695	6704232	Kadimi		"W28R+QWR, F C Area FC Area,"، Karachi
+2491700	6707191	Muhammadi		Shahrah-e-Jahangir، Karachi
+2491700	6717093	Markazi Jama Masjid Zainab		
+2491704	6705367	Masjid Babar Square		Shahrah-e-Pakistan، Karachi
+2491711	6706678	Jamia Masjid Madina۔ جامع مسجد مدینہ		
+2491735	6724678	Musq		
+2491745	6709067	Aamna		Umraao Tariq Road، Karachi
+2491757	6706976	Almas		Azizabad Main Road، Karachi
+2491767	6705674	Madarsa Ameer Humza		Federal B Area Karimabad Block 3 Gulberg Town، کراچی
+2491769	6704220	Siddique-e-Akbar		"W29R+3VG, Federal B Area Punjab Colony Nazimabad,"، Karachi
+2491780	6702767	Noor-ul-Islam		Nazimabad 3، Karachi
+2491781	6704823	Bahare Madina		Liaquatabad Flyover، Karachi
+2491802	6724536	Musq Building		
+2491806	6704243	یعقوبیہ،		"G - 16/1 Allama Rasheed Turabi Rd, Federal B Area Punjab Colony Nazimabad"، Kar
+2491807	6707773	جامع مسجد صحرائے بغداد دوست محمد بلوچ گوٹھ		"W39G+6WX, Federal B Area Yaseenabad"، Karachi
+2491809	6707272	Yasinabad Jamia		Shahrah-e-Jahangir، Karachi
+2491831	6709493	Hayaat ul Islam		Karachi
+2491835	6703485	Masjid e Wusta		"Nazimabad No. 4 Block 4 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan
+2491840	6714279	Jamia Masjid Khatam-un-Nabiyeen		"Unnamed Road, Block 11 Gulistan-e-Johar, Karachi - كراچى,"، Karachi
+2491853	6703933	Ghumzada		"Nazimabad No. 4 Block 4 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan
+2491862	6706598	Aik Minara		Azizabad Main Road، Karachi
+2491865	6702384	Makki Masjid		"Block 5-E Block 5 E Block 5 Nazimabad, Karachi, Karachi City, Sindh 74600, Paki
+2491868	6724699	Musq		
+2491876	6704886	Barrah Online Quran Academy		Musa colony Fb area، Karachi
+2491878	6702361	Khawaja star imamia jantri		"Plot E 16/13C, Block 5 Block 5 E Block 5 Nazimabad, Karachi, Karachi City, Sind
+2491884	6704881	Aqsa		Shahrah Humayun، Karachi
+2491899	6709480	Madina tul ilm Imam Bargah		
+2491907	6703627	Masjid-e-Olia		"Nazimabad No. 4 Block 4 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan
+2491912	6706311	Noori		Hussainabad Street، Karachi
+2491914	6703029	Ahbab		Tabish Dehlavi Road، Karachi
+2491919	6704140	Farooq e Azam		"Punjab Colony Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"، Karachi
+2491919	6724546	Musq		
+2491923	6703544	Masjid Zubaida Siraj		"Plot F 5/4, Nazimabad No. 4 Block 4 Nazimabad, Karachi, Karachi City, Sindh 746
+2491924	6709997	Roshan Masjid		
+2491927	6712254	Faizan e Attar Masjid		Johar Chowrangi Road، Karachi
+2491931	6707718	Bilal Masjid		
+2491945	6704536	Ghosia - FC Area		Karachi
+2491949	6712267	Masjid Faizan -E- Attar		Johar Chowrangi Road، Karachi
+2491953	6702063	Dar-us-Salam		Nazimabad 5، Karachi
+2491958	6705982	Memon		Hussainabad Street، Karachi
+2491958	6708400	Masjid Siddiq e Akbar		Allama Shabbir Ahmed Usmani Road، Karachi
+2491961	6706991	Masjid Aka-Bareen Islam		"W399+GVV, 667/8 Azizabad Main Rd, Azizabad Block 8 Gulberg Town"، Karachi
+2491969	6704647	Imdadia		Moosa Colony، Karachi
+2491972	6704698	Sultan		Moosa Colony، Karachi
+2491975	6705710	Madina Masjid		"12, Plot ST 12/2, Federal B Area Karimabad Block 3 Gulberg Town, Karachi, Karac
+2491979	6704972	ربانی		"W29X+VRM, Federal B Area Musa Colony Gulberg Town"، Karachi
+2491980	6727493	Masjid Fazan		
+2491987	6704957	مدرسہ نصرت الاسلام		"FB, area Musa Colony Gulberg Town"، Karachi
+2491992	6705368	Masjid Umar Farooq (مسجد عمر فاروق)		FB Area Block 4 Block 4 Gulberg Town، Karachi
+2491996	6706779			
+2492001	6706380	Madni		Hussainabad Street، Karachi
+2492018	6724950			
+2492027	6705134	مسجد بلال		Shahrah Humayun، Karachi
+2492027	6724300	Musq Building		
+2492028	6704784	Khaliliah		Moosa Colony، Karachi
+2492034	6704993	مدرسہ تاج القرآن والعلوم الاسلامیہ		"W29X+XW8 Humayun, Liaqatabad Flyover, Moosa Colony Musa Colony Gulberg Town,"، 
+2492035	6715119	Masjid Ummul Qurra		"W5C2+5F3, Bhittai Abad Dhani Bakhsh Goth Block 9 A"، Karachi
+2492045	6702678	Noor Masjid		Nazimabad 5، Karachi
+2492049	6715176	Khulafa rashdeen masjid		"W5C2+6P2, KB Rd, Bhittai Abad Dhani Bakhsh Goth Block 9 A"، Karachi
+2492052	6704494	Norani Toheed		"W2CV+6W6, Moosa Colony Musa Colony Gulberg Town,"، Karachi
+2492056	6715302	Jamia Masjid Rehmaniya Bhittai Abad Karachi		"W5C3+427, Bhittai Abad Dhani Bakhsh Goth Block 9 A"، Karachi
+2492060	6706844	Imam Bargah Buturab		Shahrah-e-Jahangir، Karachi
+2492063	6703494	Bari Madina Masjid		"Mujahid Colony, Karachi, Karachi City, Sindh 74600, Pakistan"، Karachi
+2492063	6710460	Darul Uloom Barkatiyya		University Road، Karachi
+2492079	6704120	Jamia Masjid Islamia Dawateislami		"W2CR+7FX Moosa Goth, Block-B Block B North Nazimabad Town"، Karachi
+2492080	6704243	Masjid Noor E Bilal		"W2CR+7WC, Allama Rasheed Turabi Rd, Wahid Colony"، Karachi
+2492083	6707681	Quba Masjid		
+2492084	6710451	Jamia Masjid Bilal		University Road، Karachi
+2492085	6709947	Imam ibn Timia		
+2492086	6708078	Jamia Masjid Haqani. جامع مسجد حقانی		", Jamia Masjid Haqani Zia ul haq colony, Block 1 Gulshan-e-Iqbal, Karachi,"، Ka
+2492086	6711673	Masjid Ul Kibriya		Safari Road، Karachi
+2492088	6702120	Jamia Masjid e Muhammadi Chandni Chowk Paposh		"218/6,7,8 Plot#6,7,8, near Akram Pakwan, Aurangabad Nazimabad, Karachi, Karachi
+2492088	6709018	Madni		Karachi
+2492088	6713536	Al Siddique Masjid Ahl e Hadees		"B-181 Jauhar Chowrangi Rd, Block 11 Gulistan-e-Johar,"، Karachi
+2492097	6706666	Jamia-tus-Saulihaat (Lilbanat) Madarasa		"351/8 Azizabad Main Rd, Federal B Area Azizabad Block 8 Gulberg Town,"، Karachi
+2492105	6707537	مدرسہ وقار النسإ		"9, Federal B Area Yaseenabad,"، Karachi
+2492107	6714022	Ayesha Masjid		"W4CR+C3M, Sufi St, Scheme 36 Block 11 Gulistan-e-Johar,"، Karachi
+2492113	6713544	Al Siddiqui Masjid		Professor Ghafoor Ahmed Road، Karachi
+2492116	6704956	Hilal		"W2CX+CRM, Unnamed Road, Federal B Area, Moosa Colony Musa Colony Gulberg Town"،
+2492116	6705889	Madrassat Ul Maimoonah		"siddiq Abad Fb.com area karachi (Mufti Khalid Mehmood, kagani, Karimabad Block 
+2492117	6707428	Shah Wali Ullah		asinabad F.B.Area block 9، Karachi
+2492134	6713056	Jawahar ul Madaris		Farhat Sarwar Road، Karachi
+2492137	6704956	Allah Wali		Shahrah Humayun، Karachi
+2492138	6709952	Jamia Masjid Imam Ibne Tamiya		"W3CX+FV7, Main University Rd, Block 6 Gulshan-e-Iqbal"، Karachi
+2492140	6704543	مدینہ منورہ		"W2CW+J3C, Moosa Colony Musa Colony Gulberg Town,"، Karachi
+2492154	6702391	Jama Masjid Faizan e Raza		"e block, Karachi City, E Block 5, 5, Block 5 E Block 5 Nazimabad, Karachi, Kara
+2492169	6704855	Madinah		Shahrah Humayun، Karachi
+2492171	6714694	Jamia Masjid Hanifa		"W4CW+VVH, PIA ECH Society Pia Housing Scheme Block 9 PIA Housing Scheme,"، Kara
+2492176	6703101	Masjid e Quba		"Block 3 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"، Karachi
+2492176	6706539	Yaadgaar e Shuhdaa e Haq		Hussainabad Street، Karachi
+2492186	6715260	مسجد رفیق النساء ۔ Masjid Rafiqunisaa		"W5C3+Q23, Bhittai Abad Dhani Bakhsh Goth Block 9 A"، Karachi
+2492196	6705964	Ismail Sayani Masjid O Madrasa (Dawateislami)		"Federal B Area Karimabad Block 3 Gulberg Town, Karachi, Karachi City, Sindh, R7
+2492199	6705434	Masjid Gulfishan		Service Road، Karachi
+2492202	6705429	Gulfishan		Shahrah-e-Pakistan، Karachi
+2492211	6711565	Masjid Abdullah Apartments		Safari Road، Karachi
+2492213	6724849			
+2492228	6704795	Rehmania		"W2CX+Q4G, Hadi Road, Musa colony, Federal B Area Musa Colony Gulberg Town"، Kar
+2492231	6724604	Musq		
+2492238	6708414	Noor Masjid		"W3CM+WJH Plot No. ST-11/3, Block 1 GulshanW3CM+WJH Plot No. ST-11/3, Block 1 Gu
+2492239	6702344	Usmania		Nazimabad 5، Karachi
+2492241	6707824	Madarsa Shah Turab ul Haq Qadri		"Federal B Area Block 15 Dastagir Railway society,"، Karachi
+2492243	6715113	ALI WARIS MASJID & IMAM BARGHA		"W5F2+5GR, Unnamed Road, Bhittai Abad Dhani Bakhsh Goth Block 9 A"، Karachi
+2492251	6702777	Zakaria Masjid		"Block 5-C Block 5 C Block 5 Nazimabad, Karachi, Karachi City, Sindh 74600, Paki
+2492257	6704474	Numan		"G-16/1 Allama Rasheed Turabi Rd, Wahid Colony, Karach"، Karachi
+2492258	6714126	Jamia Masjid Fatmat UL Zuhra Chishti Nagar		"W4CR+XF6, Chishti Colony Rd, Block 10 Gulistan-e-Johar,"، Karachi
+2492265	6710413	Masjid Allah Rasool (s.a.w.w) Erum Appartment مسجد اللّٰہ رسول صہ ارم اپارٹمنٹ		"W4F3+2GG, Staff Colony Block 11 Gulshan-e-Iqbal,"، Karachi
+2492279	6711795	Red Mosque		Johar Chowrangi Road، Karachi
+2492282	6705952	Karimabad Jamatkhana		Shahrah-e-Pakistan، Karachi
+2492288	6706099	JAMIA MASJID AL FALAH MEMON COLONY BLOCK 3 جامع مسجدالفلاح میمن کالونی بلاک 3		Federal B Area Memon Colony black 3 Gulberg Tow، Karachi
+2492288	6714978	Jamia MASJID Ghosia Makhdoomia		"W4FX+4WF, Jamia MASJID Ghosia Makhdoomia Bakhtawar Colony, Block 9 Bakhtawar Go
+2492290	6710136	Masjid Muaz Bin Jabal		
+2492292	6710131	Muaz bin Jabal		Olympian Islah Uddin Road، Karachi
+2492300	6708862	Ashraf Al Madaris		", Block 2 Gulshan-e-Iqbal, Karachi,"، Karachi
+2492304	6715446	Muqeem Masjid. مقیم مسجد		"W5F3+6QF, Bhittai Abad Dhani Bakhsh Goth Block 9 A"، Karachi
+2492311	6724824	Masjid Oulya		
+2492315	6706474	Madni Masjid		"Plot CS 65,Fedral B Area, Block 7, Gulberg Town"، Karachi
+2492315	6714749	Masjid Ameer Hamza		کراچی
+2492318	6710292	Time Square Park Masjid		
+2492324	6715149	Jamia Masjid Anwar-e-Mustafa		"W5F2+8H5, Unnamed Road, Bhittai Abad Dhani Bakhsh Goth Block 9 A"، Karachi
+2492325	6714502	Masjid-e-Sulaimaan		"W4FW+73F, Unnamed Road, Block 10 Gulistan-e-Johar,"، Karachi
+2492332	6707720	al madni masjid		"W3FG+8WM, Railway Colony Road, near Gohrabad Ground, Federal B Area Railway Col
+2492332	6713985	Masjid o Imam bargah abdullah shah ghazi		"W4FQ+FX, Block 10 Gulistan-e-Johar,"، Karachi
+2492336	6707439	فیضانِ غوثِ اعظم مسجد		"Federal B Area, Dastagir Block 9 Dastagir Block 9 Gulberg Town"، Karachi
+2492338	6702023	Rehmania Masjid		Nazimabad 5، Karachi
+2492341	6704679	Alfalah		"W2FW+CM3, Wahid Colony"، Karachi
+2492342	6713716	Rehmania Masji		Johar Road، Karachi
+2492345	6725009	Musque		
+2492353	6703378	Ali Murtaza		North Nazimabad Block B، Karachi
+2492354	6707221	Masjid O Imambargah Askari		
+2492366	6703316	Jamia Masjid Faizan E Ramzan Dawateislami		"Al-Fazal Plaza, Block-B Block B North Nazimabad Town"، Karachi
+2492366	6724629	musq		
+2492372	6708776	Masjid Ahsan Ul Uloom		Karachi
+2492384	6715581	Jamia Masjid Madina		"W5F4+G8F, Bhittai Abad Dhani Bakhsh Goth Block 9 A"، Karachi
+2492384	6717576	Jamia Masjid Sohni		
+2492389	6703948	Al-Fatah		North Nazimabad Block B، Karachi
+2492393	6707858	Jamia Masjid Madni Goharabad۔ جامع مسجد مدنی گوہر آباد		"W3FH+GFV، Madni Jama Masjid Goharabad,, Dastagir Colony, Dastagir Society Yasee
+2492413	6706640	Iqbal Autos;madina masjid;Fashion AND Style Stltchlng Polnt		"Shahrah-e-Jahangir;, Federal B Area Azizabad Block 8 Gulberg Town,;Liaquat Ali 
+2492428	6715353	Jamia Masjid Farooqi		"W5F3+P95, Bhittai Abad Dhani Bakhsh Goth Block 9 A"، Karachi
+2492429	6706879	Muhammadi		"W3F9+PGF, Block 7 Dastagir Block 9 Gulberg Town, Karachi, Karachi City, Sindh, 
+2492434	6702549	Jama Nazimabad 5		Nazimabad 5، Karachi
+2492441	6708334	Masjid Abid Town۔ عابد ٹاؤن مسجد		"W3FM+P87, Block 1 Gulshan-e-Iqbal"، Karachi
+2492454	6703509	Al-Markaz		North Nazimabad Block B، Karachi
+2492467	6704588	Dr Ziauddin Hospital Mosque۔ مسجد ڈاکٹر ضیاء الدین ہسپتال		"W2FW+RC2, Wahid Colony"، Karachi
+2492467	6707350	Ghousia		Karachi
+2492470	6701953	Khyber		Nazimabad 5، Karachi
+2492471	6705124	Sultan		FB area block 6، Karachi
+2492473	6700068	Dar-us-Salaam		
+2492474	6703518	Islamic Centre		"W2FP+V3F, Block-B Block B North Nazimabad Town"، Karachi
+2492475	6707799	Al-Akhwan		Lyari Express Way، Karachi
+2492479	6715854	Masjid Ibrahim		"W5F5+WCG, Dhani Bakhsh Goth Block 9 A"، Karachi
+2492481	6706564	Madrasa Ayesha Siddeeqa		"Esa Goth, Ayesha manzil, Federal B Area Block 7 Gulberg,"، Karachi
+2492498	6709588	Shah Faisal		Allama Shabbir Ahmed Usmani Road، Karachi
+2492505	6704784	Jamia Masjid Hussain bin Ali		"W2FX+W3J, K-167, Jamia Masjid Hussain bin Ali Razi Allah ho anhuma, Kausar Niaz
+2492505	6724846	Almutaza Musq Qalandar Basti		
+2492528	6705398	Masjid-e-Darus Salaam		Josh Malih Abadi Road، Karachi
+2492531	6717984	Masjid Ayesha		
+2492533	6706396	Muslim Ismalia Masjid		Hussainabad Street، Karachi
+2492538	6715140	Jamia Masjid Faizan e Bilal		"W5G2+5H8, Bhittai Abad Bakhtawar Goth Block 9 A Bakhtawar Goth (Gulistan e Jauh
+2492539	6704750	جامع مسجد حیدری		"W2GW+2R9, Kausar Niazi Colony"، Karachi
+2492540	6703793	Jama Masjid Azizia		North Nazimabad Block B، Karachi
+2492555	6706739	Masjid Farooq-e-Azam		"W3G8+MQQ, Block 5 Naseerabad Block 7 Gulberg Town,"، Karachi
+2492562	6715100	Masjid Rahman		"W5G2+69G, Bhittai Abad Bakhtawar Goth Block 9 A Bakhtawar Goth (Gulistan e Jauh
+2492567	6704683	Hussainia Sajadia Imambargah حسینیہ سجادیہ امام بارگاہ		"W2GW+5GP, Shadman Block B North Nazimabad Town"، Karachi
+2492568	6704723	Hussainiyah Sajjadiyah		"Kausar Niazi Colony,"، Karachi
+2492573	6703011	Sabih		Sher Shah Suri road، Karachi
+2492577	6720396	Malir Cantt Masjid		Mallir Cantt Road، Karachi
+2492595	6705027	Masjid-E-Ayesha		Allama Rasheed Turabi Road، Karachi
+2492599	6707984	Masjid o Imambarghah Kubbey Sakina (s.a)		"W3GH+8XR, F.B. Area, Block 15 Yaseenabad,"، Karachi
+2492603	6704409	Al-Huda		Shahrah e Humayun، Karachi
+2492603	6704713	Imam Bargah Jannat ul Baqi		"W2GW+9Q3, Kausar Niazi Colony"، Karachi
+2492605	6709271	Masjid Faizane Hussain		"Sindh، A, 113 Allama Shabbir Ahmed Usmani Rd, Block 3 Gulshan-e-Iqbal"، Karachi
+2492606	6715130	Sarwari masjid سروری مسجد		"W5G2+5H8, Bhittai Abad, A Bakhtawar Goth Bakhtawar Goth Block 9 Gulistan-e-Joha
+2492607	6708676	Jamia Masjid O Madarsa Faizan-e-Imam-e-Azam Abu Haneefa		"W3GP+CM5, Block 2 Gulshan-e-Iqbal"، Karachi
+2492610	6702137	Zakia		
+2492615	6706525	Jamia Masjid Ilyas (Ahl-e-hadith)		"Federal B Area Block 7 Gulberg Town, Karachi, Karachi City, Sindh, Pakistan"، K
+2492622	6703873	Masjid Rozatul Uloom		"W2GQ+FFP, Block-B Block B North Nazimabad Town"، Karachi
+2492623	6702226	Khanqah Gulzaar-e-Saeedia		
+2492625	6708484	Abi Yousuf Masjid		"W3GM+FXP, Ayaz Town Block 2 Gulshan-e-Iqbal"، Karachi
+2492628	6707963	Jame Masjid Rehmania		Block 15 Gulberg Town، Karachi
+2492631	6708745	Masjid Aqsa - Ambreen Apartments		"W3GP+FXX, Block 2 Gulshan-e-Iqbal"، Karachi
+2492637	6706861	Faizan-e-Oliya Masjid		Karachi
+2492646	6713968	Ghausia Masjid		Abul Asar Hafeez Jalandhari Road، Karachi
+2492651	6703362	Masjid		"W2GM+JC8, Block B North Nazimabad Town"، Karachi
+2492658	6704913	Farooqia Masjid		"W2GX+JMQ, Kausar St, Kausar Niazi Colony"، karachi
+2492659	6713447	Masjid Imamul Anbia		Gulistan e Johar، Karachi
+2492661	6702307	Tasmeenia		
+2492661	6706703	Farooq-e-Azam		
+2492661	6710630	Markaz Taqwa		University Road، Karachi
+2492686	6715500	Jamia Masjid Muhammadiya And Noorani Islamic Center		"D-39 Gulistan-e-Jauhar-Malir Cantt Rd, Gulistan-e-Johar Block-8 Gul Housing Soc
+2492691	6705093	Jamia Masjid Hanfia		"W3G2+R54, Kausar Niazi Colony"، karachi
+2492704	6708766	Masjid Quba		"W3GQ+R32, Block 2 Gulshan-e-Iqbal"، Karachi
+2492705	6711479	Jama Masjid		Johar Chowrangi Road، Karachi
+2492712	6702092	Hazrat Kamil Shah		
+2492717	6713416	Anwar-e-Attar Masjid		Gulistan e Johar، Karachi
+2492718	6708591	Masjid e Shadab		"4 Street, Block 2 Gulshan-e-Iqbal"، Karachi
+2492735	6702559	Ayesha		
+2492747	6706347	IIRC Imam Bargha		Ayesha Manzil Fly Over، Karachi
+2492747	6707455	Khanqah Yousufia Chishtia Zakaria		"Block 15 Gulberg Town,"، Karachi
+2492750	6710116	Masjid e Qaba		University Road، Karachi
+2492754	6706306	Sayyid al Shuhada		Shahrah-e-Jahangir، Karachi
+2492767	6701505	Noor Elahi		Manghopir Road، Karachi
+2492767	6707720	Qazi Hafiz Nadeem		"W3HG+3WJ, Federal B Area Block 15 Gulberg Town"، Karachi
+2492768	6709018	Masjid o Madressa Faizan-e-Jamal-e-Mustafa		"2, near Abid plaza, Block 3 Gulshan-e-Iqbal"، Karachi
+2492776	6706910	مسجد مرکز الفرقان		"W3H9+3MR, Block 7 Naseerabad Block 14 Gulberg Town,"، Karachi
+2492777	6702364	Khair-ul-Bashar		
+2492780	6702196	Shrine of Syed Khawaja Sami Ul Hassan Naqshbandi		
+2492791	6715269	Abu Bakar Masjid		"W5H3+43G, Gulistan e Johar Block 9 Gul Housing Society Block 9 A Gulshan-e-Iqba
+2492794	6707758	Aqsa		Karachi
+2492794	6707764	Masjid Aqsa		
+2492822	6713047	Nomania Masjid Gulistan e johar		Gulistan e Johar Block 2، Karachi
+2492833	6715363	Ashaab e sufha Masjid		Gulistan e jauhar Malir Cantt Road، Karachi
+2492843	6709337	Jamia Masjid Siddique-e-Akbar		"Plot A, 262, Block 3 Gulshan-e-Iqbal"، Karachi
+2492850	6707514	Jamia Masjid Ummul Qura Ahle Hadees		", Federal B Area Naseerabad Block 14 Gulberg Town"، Karachi
+2492857	6709789	Akbar Masjid		Olympian Islah Uddin Road، Karachi
+2492858	6703126	Al-Falah Masjid (Block A)		"W2HJ+CGC, Block A North Nazimabad Town"، Karachi
+2492866	6713869	Mosque Mughal Hazara		Johar Road، Karachi
+2492868	6703912	Madina Masjid		"Madina Masjid, Block-B Block B North Nazimabad Town"، Karachi
+2492877	6700165	Madina		
+2492878	6706767	Aisha Manzil mosque		"W3H9+F3P, Block 7 Naseerabad Block 14 Gulberg Town,"، Karachi
+2492888	6708123	Jama Masjid Zubaida		Federal B Area Block 15 Gulberg Town، Karachi
+2492900	6720857	AlKhair Mosque		Karachi
+2492908	6717764	Tipu Sultan Mosque		Malir Link to Super Hwy، Karachi
+2492910	6708118	Darul-uloom -Naeenia		
+2492912	6704570	Jamia Ashrafia		"Plot No, ST-3A AO Street, opposite Usman Public School, behind Fateh Park, Bloc
+2492921	6703440	Hajra		Ansar Burney Street، Karachi
+2492933	6709087	Dewa Masjid		"W3HR+P8X, Street #9, Block 3 Gulshan-e-Iqbal"، Karachi
+2492936	6708373	"Madina Masjid, Gulshan E Mustufa"		"W3HM+RF8, Block 15 Yaseenabad,"، Karachi
+2492954	6709731	Farooq - e - Azam Masjid		"Block-4 toBlock-7 Gulshan Iqbal, Block-4 toBlock-7 Gulshan Iqbal Olympian Islah
+2492957	6710202	Huda Masjid		Karachi
+2492960	6720664	Masjid Ul Furqan		X20 Roundabout، Karachi
+2492975	6701799	Madina Misjid		Dr Adeeb Rizvi Road، Karachi
+2492989	6707293	Al-Falah		Shah Jahan Avenue، Karachi
+2492989	6707651	Imam Bargah Masoomeen		Karachi
+2493011	6702088	مسجد بلال		کراچی
+2493017	6701593	Shahi		Manghopir Road، Karachi
+2493020	6700324	Jama Elahi Masjid		Badar Chowk Road، Karachi
+2493031	6704445	Noor		North Nazimabad Block F، Karachi
+2493031	6707371	Al Baari		Shah Jahan Avenue، Karachi
+2493040	6713347	Masjid Nimra		Shaeen School Road، Karachi
+2493063	6705058	GSEZIT Masjid		Allama Rasheed Turabi Road، Karachi
+2493067	6713612	Mohammadi Masjid		Shaeen School Road، Karachi
+2493077	6705704	Bab-ul-Jannat		
+2493087	6713810	Halima Masjid		Johar Road، Karachi
+2493088	6708781	Al-Yousuf		Rashid Minhas Road، Karachi
+2493098	6715597	Jamia Masjid Al-Furqan		Pehlwan Goth Road، Karachi
+2493105	6705299	Jamia Masjid Muhammadi		"W3J3+C7F, Sir Syed Ahmed Rd, Kausar Niazi Colony"، Karachi
+2493147	6720303	Masjid e Jaffari		Fouji Road، Karachi
+2493171	6709356	Masjid Faizan e Attar		Olympian Islah Uddin Road، Karachi
+2493176	6705305	Ghazi Villa		Allama Rasheed Turabi Road، Karachi
+2493196	6706522	Medina		
+2493202	6703703	Allah Wali		Shahrah e Humayun، Karachi
+2493206	6703250	Aleemia		
+2493219	6709511	Masjid Ibrahimi		"C17, New Dhoraji Colony Apartments, near Disco Bakery, Block 4 Gulshan-e-Iqbal"
+2493220	6705317	Masjid Ramadan North Nazimabad		"W3J3+QGQ, Block H Kausar Niazi Colony"، کراچی
+2493221	6709909	Futurus Technology		"B-20, near Rabbani Masjid, Block 4 Gulshan-e-Iqbal,"، Karachi
+2493231	6709485	Jamia Masjid Memon		"W3JV+VWX, Block 4 Gulshan-e-Iqbal"، Karachi
+2493239	6702899	Ibrahim		Nazim Street، Karachi
+2493256	6705890	Noor		Shahrah-e-Jahangir، Karachi
+2493262	6709911	Jamia Masjid Rabbani		Allama Shabbir Ahmed Usmani Road، Karachi
+2493265	6707898	Rizwan		
+2493270	6707610	Al-Mustafa		
+2493270	6707906	Masjid Rizwan		
+2493277	6710315	Bilal Mosque		
+2493278	6714089	Aamna Majid		Johar Road، Karachi
+2493320	6705119	Jamia Masjid Al-Mua'arif		Maarif Street، Karachi
+2493338	6700502	Shahi		
+2493354	6701735	Muhammadi		Karachi
+2493358	6708933	Al-Ghani		"W3MQ+CQ5, Federal B Area Block 21 Gulberg Town,"، Karachi
+2493363	6705434	Dargha Hazrat Syed Jeyal Shah Jilani		Allama Rasheed Turabi Road، Karachi
+2493368	6706533	Bilal Masjid بلال مسجد		"Block 10, F.B. Area,"، Karachi
+2493369	6706898	Jamia Masjid Hassanجامع مسجد حسن		", Block 10 Gulberg Town"، Karachi
+2493374	6706817	Jamaat E Durood O Salam۔ جماعت درود و سلام		"Block 10 Gulberg Town,"، Karachi
+2493375	6701368	Allah Wali		Orangi Town، Karachi
+2493381	6709290	Madina Masjid		Lyari Express Way، Karachi
+2493384	6708532	jama Masjid Umer Farooq		Rashid Minhas Road، Karachi
+2493387	6704164	Hakimi		Samiullah Road، Karachi
+2493397	6706157	Shadab Masjid		Ziauddin Road، Karachi
+2493400	6704655	M.Y Masjid		"W2MW+JJ3, Block G North Nazimabad Town"، Karachi
+2493405	6709529	Maymar Avenue Masjid		"W3MW+J44, Block 4 Gulshan-e-Iqbal"، Karachi
+2493411	6707353	RUQAIYA MASJID		"Shop No.1, Ruqaiya Square, Federal B Area Naseerabad Block 14 Gulberg Town"، Ka
+2493415	6703591	Al-Masjid al-Fatemi		"Plot C, 35 Syed St, Block C North Nazimabad Town"، Karachi
+2493423	6708072	Gufran		Hashmi Street، Karachi
+2493426	6701546	مسجد بلال		Orangi Town، Karachi
+2493430	6709666	Masjid Faizan e Ali		"A 27, Block 4 Gulshan-e-Iqbal"، Karachi
+2493445	6701049	Khaybar Masjid		Orangi Road، Karachi
+2493451	6714911	Jame' Masjid Ta'aha		Gulistan e jauhar Malir Cantt Road، Karachi
+2493468	6709459	Khanqah-o-Masjid Shaheed-e-Islam		"b 197 Gulshan-e-Iqbal, Block 4 A Gulshan-e-Iqbal"، Karachi
+2493472	6704592	Jama Masjid NAGINA		"Nagina Square, Hyderi Phase1, Block G North Nazimabad Town"، Karachi
+2493493	6709248	Ghousia Masjid		Lyari Express Way، Karachi
+2493494	6700325	Madina		
+2493525	6713255	SZIC Masjid		University Road، Karachi
+2493539	6703886	Husamiyah Masjid Al Mohallatul Burhaniya		"A-216 Qamar Jalalvi Road, Block C North Nazimabad Town"، Karachi
+2493544	6703017	Block A Jama		
+2493544	6703912	Dawoodi Bohra Hussani		Karachi
+2493552	6709679	Masjid Zubaida		"ST-18 ST-18, Block 4 Gulshan-e-Iqbal"، Karachi
+2493558	6709626	Jamia masjid umar bin khattab		"Plot A, 54, Block 4 Gulshan-e-Iqbal"، Karachi
+2493565	6701206	علی گڑھ		کراچی
+2493571	6710118	Abu Zar Masjid		"W4P2+7C5, Block 4 Gulshan-e-Iqbal"، Karachi
+2493585	6705526	MASJID AISHA		"W3P4+837, Kausar Niazi Colony"، Karachi
+2493590	6707526	Car Decorum		"Al-Siraj Square, Pakistan Ave, Block 14, Federal B Area,"، Karachi
+2493592	6707265	Bargah E Mujtaba		"Plot B 163, Block 13 Gulberg Town,"، Karachi
+2493593	6705411	Usman		Allama Rasheed Turabi Road، Karachi
+2493600	6703343	Rahmaniya		Shahrah Noor Jahan، Karachi
+2493601	6702948	مسجد بلال		Shahrah Noor Jahan، Karachi
+2493606	6706562	Jama Masjid Madrasa Anwar-Ul-Olum		Ziauddin Road، Karachi
+2493617	6701363	نورانی مسجد		کراچی
+2493617	6705667	Ghosia Masjid Block 11		"W3P4+FJP, Shahrah-e-Jahangir Rd, Federal B Area Block 11 Gulberg Town,"، karach
+2493617	6717120	Hajra Masjid		"Hajra Masjid, Syed Village, Opposite Race course, Safoora, University Road, Kar
+2493630	6701092	Abu Zar Ghaffari		Orangi Town، Karachi
+2493634	6705641	Jamia Masjid Ghosia		Shahrah-e-Jahangir، Karachi
+2493641	6704535	Faizan e Ameer Hamza رضي الله عنه		"B 59, Block H North Nazimabad Town"، Karachi
+2493645	6702446			
+2493647	6707098	Farooq-e-Azam Masjid		Shahrah e Aal-e-Aba، Karachi
+2493662	6701692	Madina		Manghopir Road، Karachi
+2493665	6714032	Jamia Masjid Al-Rahim Trust		Suparco Rd، Karachi
+2493680	6715972			Pehlwan Goth Road، Karachi
+2493689	6707536	Masjid Usmania		Shah Jahan Avenue، Karachi
+2493702	6703215	Najmi Masjid		"Flt#A439Block C, North Nazimabad Town"، Karachi
+2493713	6704944	Alfalah		North Nazimabad Block H، Karachi
+2493728	6706886	Masjid O Imambargah Aal-e-Aba		Shahrah e Aal-e-Aba، Karachi
+2493732	6700263	Ghosia Hanfia		
+2493734	6701541	محمدی مسجد		کراچی
+2493738	6705825	Jamia Masjid Faizan e Auliya		"W3P5+X82, Madarsa Abu Zar Rd, Arafat Town Batha Town"، Karachi
+2493757	6704414	Taimuria		
+2493768	6706556	Imam Shah Ahmed Noori		Street 1، Karachi
+2493774	6704127	Jamai Masjid Makki		"E 54, Block E North Nazimabad Town"، Karachi
+2493779	6700567	Markazi Masjid Wa ImamBargah Haider-e-Karrar		Karachi
+2493796	6700459	دار السلام		
+2493813	6701057			کراچی
+2493814	6710502	Abu Al-Alai		
+2493819	6710180			
+2493822	6700659			کراچی
+2493822	6705811	Madrasa-e-Abu Zar		"W3Q5+76W, Arafat Town Batha Town,"، Karachi
+2493836	6705719	Jamia Masjid Rehmat e Alam		
+2493837	6705719	Jama Masjid Rehmat e Alam		Allama Rasheed Turabi Road، Karachi
+2493840	6703821	مسجد بلال		Shahrah Sher Shah Suri، Karachi
+2493842	6701974	Akbari		Orangi Town، Karachi
+2493844	6706564	Bait-e-Ali		block-12 Block 12 Gulberg Town، Karachi
+2493855	6707744	Jama Masjid Taqwa		"W3QG+CW8, Block 17 Gulberg Town,"، Karachi
+2493856	6707734	Taqwa		Service Road، Karachi
+2493860	6705904	Jamia Masjid Arafat		
+2493863	6720077	Masjid Tufail		Tufail Shaheed Road، Karachi
+2493867	6701359	خضرہ		
+2493870	6706095	Masjid Al Qabail		"W3Q6+C99, Qabail Colony Block 11 Gulberg Town,"، Karachi
+2493871	6705897	Jama Masjid Arafat		Allama Rasheed Turabi Road، Karachi
+2493883	6715668	Noor-ul-Nisa		"Tokyo Terrace, Block 7 Gulistan-e-Johar,"، Karachi
+2493888	6701650	Toheed		Shahrah e Qaddafi، Karachi
+2493889	6708278	Noman		Karachi
+2493896	6707962			Shahrah e Pakistan، Karachi
+2493905	6705781	Muslim Masjid		"W3Q5+M53, Peoples Colony North Nazimabad Town"، Karachi
+2493906	6701712	Bab-us-Salat		Shahrah e Qaddafi، Karachi
+2493922	6708471	Masjid-O-Imambargah Al-Mohsin Hall		Rashid Minhas Road، Karachi
+2493925	6703427	Nizari Jamat Khana		Shahrah Noor Jahan، Karachi
+2493931	6702762			
+2493940	6706149	Jamia Masjid Qureshi		Batha Town، Karachi
+2493944	6709396	جامع مسجد رابعہ صحافی کالونی		"W3QV+PHM, Block 4A Block 4 A Gulshan-e-Iqbal"، Karachi
+2493965	6711939	Jamia Masjid Abu Bakar		KU Circular Road، Karachi
+2493977	6704180	Jama Madina Masjid		"W2QR+VPV, Block E North Nazimabad Town"، Karachi
+2493977	6712467	جامع مسجد ابراہیم		
+2493987	6707177	Masjid e Quba		Shahrah e Quba، Karachi
+2493987	6709945	Bilal		Abul Hasan Isphahani Road، Gulshan Town
+2493997	6709953	بلال	مسجد بلال	Abul Hassan Isphani Road، Karachi
+2494004	6710230	Al Arabia		
+2494005	6704204	KARACHI		"W2QR+WRM, Block E North Nazimabad Town"، Karachi
+2494007	6703038			
+2494008	6705817	Jama Masjid Labbaik		North Nazimabad Block L، Karachi
+2494013	6710245	Arabia Islamia		Hijri Road، Karachi
+2494020	6709636	Taqwa		
+2494025	6701645			Orangi Town، Karachi
+2494028	6709557	Jamia Masjid Umer Bin Khatab		"W3RW+365, ST-17A, Block 4A Block 4 A Gulshan-e-Iqbal"، Karachi
+2494030	6709645	Haideria Multimedia		"W3RW+3GG, Block 4A Block 4 A Gulshan-e-Iqbal"، Karachi
+2494046	6701513	Kaali Pahari		Orangi Town، Karachi
+2494046	6706231	جامع مسجد بیت المکرم		"Street 7, faroque azam colony Block 12 Gulberg Town"، Karachi
+2494050	6709419	Mustafa		
+2494055	6706088	Jamia Masjid Rehmania		"W3R6+797, Batha Tow"، Karachi
+2494058	6700187	Ghous-e-Azam		
+2494071	6710405			
+2494074	6703738	Ashraf		Shahrah Noor Jahan، Karachi
+2494075	6702194	مدینہ		
+2494077	6716723	Jamia Masjid Quba		University Road، Karachi
+2494080	6707711	Ghousia		Street 5، Karachi
+2494083	6716534	Jama Masjid Usman Ghani		University Road، Karachi
+2494090	6707676	Ghousia Masjid		Khairul Amal Road، Karachi
+2494096	6705871	Masjid e Hanzala		North Nazimabad Block L، Karachi
+2494103	6718478	Askari-V Masjid		
+2494112	6700375	Arfaat		
+2494123	6704291	Tayyaba		
+2494123	6720553	Garisson Masjid		Masjid Moor، Karachi
+2494126	6700827	Usmania		Orangi Town، Karachi
+2494145	6708549	Gulshane Amin		Rashid Minhas Road، Karachi
+2494156	6703237	Abu Zar Ghaffari		Shahrah e Noor Jahan، Karachi
+2494157	6710036	Ameer Muavia		Abul Hassan Isphani Road، Karachi
+2494158	6707351			
+2494161	6703958	Asha'at ul Islam		Faizan Street، Karachi
+2494163	6701075	Jamia Masjid Al Muslimeen		Shahrah e Qaddafi، Karachi
+2494187	6703075			
+2494199	6714929			
+2494209	6706617	Jama-e-Masjid Gulberg		Street 7، Karachi
+2494211	6709656	Imam Bargah Alamdar (Rabia Flower)		"A-40 Abbas Town Rd, Block 4A Block 4 A Gulshan-e-Iqbal"، Karachi
+2494217	6705375	Munawarra		North Nazimabad Block L، Karachi
+2494221	6706172	Masjid Taif		"W3R6+WMQ, Federal B Area Batha Town,"، Karachi
+2494222	6709613	Jamia Masjid Rabia Flowerجامع مسجد رابعہ فلاور		"A-40 Abbas Town Rd, Block 4A Block 4 A Gulshan-e-Iqbal"، Karachi
+2494226	6706310	Muhammadi Masjid		Street 7، Karachi
+2494232	6715887	KESC Community Centre and Mosque		Khizar Ave، کراچی
+2494240	6700492	Rehmania		
+2494242	6708094	Bait e Ali		"A-63, Federal B Area Ancholi Block 20 gilbert town,"، Karachi
+2494246	6707882	باب رحمت مسجد		کراچی
+2494247	6705195	Farooq-e-Azam		"W3R2+XQ2, Block L North Nazimabad Town"، Karachi
+2494248	6702189	عالمین		
+2494248	6704661	Baab ul Islam		Shahrah e Sher Shah Suri، Karachi
+2494250	6701629	مسجد فاروق		
+2494252	6700773	Banoriya		
+2494260	6702396	ali imam bargah		
+2494260	6704634	Bab ul Ilm		Shahrah Sher Shah Suri، Karachi
+2494260	6704876	Masjid Al Aziz		1st Street، Karachi
+2494261	6702794			
+2494267	6701372	مسجد مصطفی		
+2494270	6709828	Makki Masjid		Abul Hassan Isphani Road، Karachi
+2494281	6701065	Aqsa		
+2494285	6700193	Usmania		
+2494297	6703378	المدینہ		
+2494312	6717701	Saima Jinnah Community Mosque		
+2494315	6707015	Jamia Masjid Fatima tuz Zahra رضی اللّٰہ تعالٰی عنہا		"PLOT ST - 18, Federal B Area Block 7 Gulberg Town"، Karachi
+2494316	6708323	Allama Rasheed Turabi Academy		"C 19, Federal B Area Ancholi Block 20 Gulberg Town,"، Karachi
+2494324	6709713	Jamia Masjid Amna		Moulana Yousuf Ludhianwi Shaheed Road، Karachi
+2494352	6710431	Jama Masjid Siddique-Akbar		Hijri Road، Karachi
+2494353	6702638			
+2494355	6700815	Banaras Hospital Mosque		
+2494363	6710445	Siddique-e-Akbar		Hijri Road، Karachi
+2494368	6703283			
+2494382	6705678	Masjid Faizan e Anbiya		10th Street N، Karachi
+2494384	6716150	Jaima Masjid Yaseen		Saadi Street، Karachi
+2494385	6708155	Shabeeh Zareeh Imam Hussain Ibne Ali (A.S)		"Plot ST 10B1, Block 20 (Saadat Colony, Ancholi) Ancholi Block 20 Gulberg Town,"
+2494387	6708084	Khair-ul-Amal		Khairul Amal Road، Karachi
+2494396	6702955			
+2494399	6721610	Rafiqui camp Masjid		"W6V8+HGV, Unnamed Road, Malir Cantonment,"، Karachi
+2494410	6706384	Jama Masjid Batha		Allama Rasheed Turabi Road، Karachi
+2494416	6701408	Jama Masjid Allah Wali		Orangi Town، Karachi
+2494418	6707601	Mustafa Jama Masjid		Street 9، Karachi
+2494419	6705627	Jama Masjid Faizan e Ambia		North Nazimabad Block L، Karachi
+2494423	6708140	Imambargah Shuhada-e-Karbala		Khairul Amal Road، Karachi
+2494424	6700031	Mohammedi		Orangi Town، Karachi
+2494437	6706120	Quba		North Nazimabad Block N، Karachi
+2494442	6706850	Toheed Masjid		Shah Jahan Avenue، Karachi
+2494454	6706801	Madina Masjid		"Block-12, Block 12 Gulberg Town"، Karachi
+2494457	6700419	Tauheed		Shahrah e Qaddafi، Karachi
+2494471	6706525	Jamia Masjid Al-Quresh		"W3V8+W3J, Peoples Colony Batha Town"، Karachi
+2494481	6714697	Jama Masjid Haleema | Memon medical Institute Hospital		"W4VW+WQP, Gulzar-e-Hijri Gulzar E Hijri Scheme 3"، Karachi
+2494487	6709708	Amna		Moulana Yousuf Ludhianwi Shaheed Road، Karachi
+2494496	6707092			
+2494497	6702062	Rabbani Masjid		Karachi
+2494499	6700612	Noor Ali Shah Bukhari Mosque		Orangi Town، Karachi
+2494505	6708042	Qasar E Ali		"R-1112 apni Street,, Ancholi Block 20 Gulberg Town,"، Karachi
+2494511	6705626	Memon		North Nazimabad Block M، Karachi
+2494518	6702365	Rabbania		
+2494519	6705755	Masjid Faizan e Sahaba		North Nazimabad Block M، Karachi
+2494524	6710859	Jama Masjid-e-Bilal (Qabrustan Wali)		Hijri Road، Gulshan Town
+2494536	6707753	نورانی		Samnabad Road، Karachi
+2494536	6708122	Imam Bargah-e-Fatima Zahra s.a. (Alawa Bibi)		"W3WJ+499, Ancholi, Federal B Area Ancholi Block 20 Gulberg Town,"، Karachi
+2494557	6702915	Jama Masjid Bismillah (Near Katti Pahari)		Karachi
+2494564	6708317	Gulshan-e-Umer		Rashid Minhas Road، Karachi
+2494572	6701200			
+2494578	6706474	MASJID ABU BAKAR SIDDIQ		"Peoples Colony North Nazimabad Town, Karachi, Karachi City, Sindh, Pakistan"، K
+2494598	6700873	Farooq-e-Azam		
+2494609	6706707	Jamia Masjid Islamia		"Peoples Colony Batha Town, Karachi, Karachi City, Sindh, Pakistan"، Karachi
+2494618	6710299			
+2494632	6700390	Khazir		
+2494649	6702369			
+2494653	6706590	Jama Masjid Owais e Qarni۔ جامع مسجد اویس قرنی		"W3W8+J9C, Peoples Colony Batha Town"، Karachi
+2494656	6706776	Bukhari Masjid		"north Karachi, Shah Khalid Bin Abdul Aziz colony, Sector 16 A Buffer Zone, Kara
+2494659	6704013	Jama Masjid Shafi		North Nazimabad Block D، Karachi
+2494660	6721266	Charging bull mosque		"W6W6+CVG, Kims road, Malir Cantonment,"، Karachi
+2494670	6700025	Al-Falah		
+2494681	6705447	Madrassah		Karachi
+2494685	6703102			
+2494692	6700658	Miraj-un-Nabi		
+2494693	6706416	Masjid-e-Haram		", Block N North Nazimabad Town, Karachi, Karachi City, Sindh, Pakistan"، Karach
+2494725	6707313	Jamia Samanabad		Samnabad Road، Karachi
+2494727	6708145	Imambargah Musa e Kazim a.s (Budh Bargah		"Plot R 99, Federal B Area Ancholi Block 20 Gulberg Town,"، Karachi
+2494729	6702631	Mustafa		Karachi
+2494732	6704809	Jamia Masjid Madina		North Nazimabad Block I، Karachi
+2494732	6709586	Umm-e-Qulsoom		Abul Hasan Ispahani Road، Karachi
+2494742	6710638	Jama Masjid Anwar-us-Sahaba		Anwar us Sahaba Road، Gulshan Town
+2494744	6701217	masjid ul Muslameen		"F, Sector 12/L Sector 7 F Orangi Town,"، Karachi
+2494753	6703678	Noor-ul-Islam		Shahrah Noor Jahan، Karachi
+2494757	6702633	Jamia Ayesha tul Binat		Karachi
+2494770	6702921			
+2494773	6701304	Rabbani masjid		"W2X7+46F, Sector 12/L Sector 7 F Orangi Town,"، Karachi
+2494785	6705369	Usmania		North Nazimabad Block M، Karachi
+2494797	6708841	Rahman		Lyari Express Way، کراچی
+2494800	6709064	Suhrab Goth Mosque		Super Highway، کراچی
+2494830	6713842	Mosque		"W4XQ+676, Gulzar-e-Hijri Sector 28 Gulzar E Hijri Scheme 33, K"، Karachi
+2494846	6704900	Madarsa Faizan-e-Aish		Shahrah e Sher Shah Suri، Karachi
+2494848	6700424	Noor-ul-Islam		
+2494850	6705157	Farooq-e-Azam		Shahrah e Sher Shah Suri، Karachi
+2494857	6700612	Madani		Karachi
+2494877	6700059	Farooq-e-Azam		
+2494888	6704151	Masjid Siddiq e Akbar		North Nazimabad Block I، Karachi
+2494897	6710422	Memon Mosque		Moulana Yousuf Ludhianwi Shaheed Road، Karachi
+2494930	6703296			
+2494931	6701485	Bait-ul-firdous masjid		"W2X7+PWH, MPR Colony Road, Baloch Colony,"، Karachi
+2494950	6706011	Madni Masjid		Karachi
+2494950	6706786	Madina Masjid		
+2494951	6713171	Jamia Hamdia Rizvia		
+2494956	6706698	Jamia Masid Bilal		"A109/3-1Block 16-A, Sector 16 A Buffer Zone"، Karachi
+2494964	6706226	Madina Masjid		10th Street N، Karachi
+2494993	6708660	جنت گل		
+2495001	6703291			
+2495007	6704680	Nimra Mosque		Shahrah Noor Jahan، Karachi
+2495008	6707641	النور		Rashid Minhas Road، Karachi
+2495009	6706475	مسجد بلال		Shah Jahan Avenue، Karachi
+2495014	6700077	Subhani		
+2495015	6701740	Hanfia masjed shah Faisal baloch goth monghopir road Karachi		"Baloch Colony,"، Karachi
+2495015	6705883	Suroor		North Nazimabad Block N، Karachi
+2495016	6701237			
+2495021	6711172			
+2495033	6704012	مسجد بلال		Shahrah Noor Jahan، Karachi
+2495034	6700233	Usman-e-Ghani		
+2495052	6700815	Gulzar-e-Madina		Karachi
+2495087	6703610			
+2495100	6701451			
+2495104	6700597	Grid Station Mosque		Karachi
+2495129	6700368	Mosque		Karachi
+2495143	6717790			
+2495168	6704116	Madni Masjid		Shahrah Noor Jahan، Karachi
+2495177	6710988	Madni		Hijri Road، Karachi
+2495184	6700482	Ghausia		
+2495187	6705702	Shrine of Sakhi Hassan		1st Street، Karachi
+2495197	6706952	Rehmania		Syed Raees Ahmed Jaffery Road، Karachi
+2495205	6704767	Batha mosque		
+2495215	6700215	Fatima az-Zohra		
+2495217	6700893	جامعہ مسجد داتا گنج بخش علی ہجویری		"X225+WHP, Data Nagar Gabol Colony,"، Karachi
+2495218	6706272	Aqsa Masjid		Karachi
+2495229	6700739	Masjid		"X224+WWH, Banaras Bazar Chowk, Sector 13 Gabol Colon"، Karachi
+2495233	6700739	Jamia Masjid Wahidiya		"219 Sector 13 G, Sector 13 Gabol Colony,"، Karachi
+2495241	6711546			
+2495261	6705289	Jamia Masjid Quba		North Nazimabad Block J، Karachi
+2495298	6706818	Bait-ul-Mukarram		
+2495312	6707077	Karachi Secondary School of Excellence		Syed Raees Ahmed Jaffery Road، Karachi
+2495314	6707131	مسجد بلال		Syed Raees Ahmed Jaffery Road، Karachi
+2495330	6700113	Muhammadi2		
+2495332	6700311	Mohammadi		
+2495371	6706969	Jama Masjid Dar Ul Salaam		
+2495374	6706966	Darul Islam		
+2495377	6704530	Usman e Ghani Mosque		
+2495389	6705627	Israr Mosque		Shahrah Sher Shah Suri، Karachi
+2495393	6713592	Ghousia Masjid		Sachal Goth Road، Karachi
+2495401	6706002	Jama Masjid Batha		Karachi
+2495420	6706585	Ghous-ul-Azam		
+2495428	6708816			
+2495449	6713423	Masjid E HayatulNabvi		Sachal Goth Road، Karachi
+2495451	6707120	Usman Ghani		Syed Raees Ahmed Jaffery Road، Karachi
+2495466	6707704	Masjid E Aqsa		Rashid Minhas Road، Karachi
+2495473	6707227	Ali		Syed Raees Ahmed Jaffery Road، Karachi
+2495478	6706278	Babul Islam		
+2495489	6705754	Behzad Lakhnavi		
+2495499	6700082	Jamae Masjid Chishtia		
+2495579	6718930	Jamia Masjid Phase I		"Street 8, Phase I"
+2495590	6707151	Masjid Awlia مسجد اولیاء بفرزون		
+2495713	6705893	Makkah		Shahrah Sher Shah Suri، Karachi
+2495714	6707250	Masjid Taqwa		"X34F+V26 Syed Raees Ahmad, Jafri Road, Sector 16/A Sector 16 A Buffer Zone"، Ka
+2495775	6706767	Gulzar-E-Madina Masjid		
+2495779	6706443	Taha		
+2495789	6722043			
+2495796	6709690			
+2495807	6704948	Khair ul Bashr Mosque		Shahrah e Noor Jahan، Karachi
+2495889	6709264			
+2495895	6707544	\Bismillah		Rashid Minhas Road، Karachi
+2495902	6705605	Shrine of Hazrat Tahir Miyan Qasmi		
+2495906	6707117	Al-Huda Masjid		Karachi
+2495911	6708618			
+2495921	6704628	Madina		Shahrah Noor Jahan، Karachi
+2495939	6705902	Taj ul Aulia Mosque		
+2495940	6705912	Taj ul Aulia		Shahrah Sher Shah Suri، Karachi
+2495961	6705101	Qalandaria		
+2496021	6709834			
+2496056	6707243	Jamia Masjid Anwar e Islam		"R 693, Sindh, 4, Sector 15-A Sector 15 A 4 Buffer Zone"، Karachi
+2496075	6706883	Imam Bargah Babul Najaf		
+2496113	6718886	Masjid-e-Tayaba		Street 6، کراچی
+2496138	6701154			
+2496147	6706645	Mehmodia Masjid		Karachi
+2496174	6705127	Mustafa Masjid		Shahrah Noor Jahan، Karachi
+2496206	6705829	Shadman Mosque		
+2496217	6705847	Shadman		Shahrah Sher Shah Suri، Karachi
+2496219	6709335			
+2496244	6707671	Jamia Masjid AlQurania AlArabia		"Jamia Masjid AlQurania AlArabia, Sector 15-B Sector 15 B Buffer Zone"، Karachi
+2496295	6709225			
+2496320	6707501	Jamia Masjid wa Madrasah Farooq-e-Azam		"X37G+72F, Sector 15-B Sector 15 B Buffer Zone"، Karachi
+2496338	6704849	Gulzar-e-Madina		Shahrah Noor Jahan، Karachi
+2496342	6704648	Ghausia		Karachi
+2496348	6716646	Imambargah Ashraf Ul Masajid		Super Link Road، Karachi
+2496351	6706275	Bab-e-Rahmat		Shahrah Sher Shah Suri، Karachi
+2496355	6705411	Khizra		Shahrah Noor Jahan، Karachi
+2496379	6700313	Madrassah Ibn E Abbas Orangi Town		Shahrah-e-Qaddafi، Karachi
+2496393	6706535	Imam Bargah Zain		Khayaban-e-Sher Shah Suri، Karachi
+2496459	6714896	Masjid-e-Aisha		Ghazi Goth، Karachi
+2496480	6705142	Riayaz-ul-Jannah		Shahrah Noor Jahan، Karachi
+2496512	6704545	Jama Masjid		Karachi
+2496525	6711164	Masjid Bilal		Suparco Road، Karachi
+2496545	6705384	Masjid E Habibia		Shahrah Noor Jahan، Karachi
+2496546	6709161	Jamia Masjid Hazrat Bilal جامعہ مسجد حضرت بلال رضہ		"X38R+5MF, Machar Colony Rd, Akakhail Town Scheme 33 Gulzar E Hijri Scheme 33,"،
+2496567	6706769	Siddiq-e-Akbar		Shahrah Sher Shah Suri، Karachi
+2496594	6717203	Masjid e Umar		Super Link Road، Karachi
+2496600	6707482	Mohammadi Masjid		Godhra Road، Karachi
+2496614	6704957	Gulshan-e-Farooq		SN Khan Street، Karachi
+2496661	6719266	Aqsa Masjid		
+2496745	6707000	مسلم ٹاؤن حنفی بریلوی		
+2496753	6708220	رحمانیہ		
+2496808	6710607	Hasnaat Masjid		
+2496811	6707628	Siddiqui		
+2496819	6710305	Masjid Osman Ghani R.A.		
+2496844	6700000	Masjid Yousuf Karachi Ijtimah Gah		Shahrah-e-Qaddafi، Karachi
+2496866	6708412	Rabbani		
+2496907	6704762	Hira		Karachi
+2496974	6705930	Muhammadi		Shahrah Sher Shah Suri، Karachi
+2497000	6707976	Farooq-e-Azam		Godhra Road، Karachi
+2497039	6707174	Ghareeb Nawaz		
+2497044	6710493	MASJID AL AMEEN		
+2497066	6704684	Ahl-e-Hadith		Karachi
+2497076	6707387	Islamia		
+2497132	6705519	Quba		Karachi
+2497167	6710433	Jama Masjid Siddique-e-Akbar		"Plot A, 162, Lawyers' Colony Quetta Town Sector 3 A Gulzar E Hijri Scheme 33,"،
+2497168	6710431	Masjid		
+2497172	6707390	Qadria		
+2497282	6708407	نور		
+2497283	6708094	مکہ		
+2497291	6711081	Masjid		
+2497302	6706831	Jama-e-Masjid CHaman Aziz		Shahrah e Usman، Karachi
+2497402	6706559	Hakimi		Shahrah Sher Shah Suri، Karachi
+2497420	6705446	Jamia Masjid Ahmed Raza		Al-Amna Ave، New Karachi Town
+2497443	6707573	Makki		
+2497463	6710496	Firdoos		"Sector 5 A Gulzar E Hijri Scheme 33,"، karachi
+2497508	6707983	صدیقیہ		
+2497509	6706379	Tayyaba		Shahrah Sher Shah Suri، Karachi
+2497512	6708148	قطب مدینہ		
+2497576	6714504	Ghanwar Gabol Masjid		
+2497593	6705938	Madina		
+2497611	6707619	Baitul Mukarram		
+2497621	6705534	Bab-ul-Islam		
+2497688	6707525	Aishoria Muslim Junejo Jamaat		
+2497703	6706393	Masjid Ayesha		Shahrah e Usmani، Karachi
+2497714	6706043	Faizan-e-Mustafa		
+2497720	6705886	Mehran		
+2497774	6707840	Bahar-e-Madina		
+2497782	6707585	بخاری		
+2497789	6726137			
+2497796	6706671	Saleem center Masjid		Shahrah e Usman، Karachi
+2497820	6727633	Jamia Masjid Noor e Mustafa		"X7HG+9CF Pakistan (Dagar Hotel, Gadap Town,"، Karachi
+2497829	6708144	اقصی		
+2497874	6705310	Usman-e-1Ghani		
+2497883	6727685	Masjid		"Gadap Town,"، Karachi
+2497884	6707251	غوثیہ		
+2497891	6705525	Furqania		
+2497956	6720137			
+2497965	6708244	باغ عطار		
+2497967	6707798	Faizan-E-Madina		
+2498026	6703488	منگھو پیر مزار		
+2498032	6721519	Makki Masjid		
+2498034	6706840	Farooqia		
+2498034	6707707	Quwat-Ul-Islam		
+2498042	6703494	پیر منگھو کا مزار		
+2498081	6708475	خضراء		
+2498083	6723049	مسجد عارفی		
+2498103	6705343	مسجد بلال		Shahrah Noor Jahan، Karachi
+2498123	6713207	Halari Memon Jama Masjid		Karachi
+2498139	6707520	Aqsa		
+2498175	6705290	Khanqa Oliya Rashidia		
+2498194	6707749	Qureshi		
+2498198	6707414	Baghdadi		
+2498255	6705485			Shahrah Noor Jahan، Karachi
+2498255	6705979	Masjid Usman		North Karachi، Karachi
+2498275	6718724	Jamia Masjid Faizan-e-Rozay Dhani		
+2498311	6707211	Tauhidi		
+2498327	6706389	Msjid Siddiq-e-Akbar		Sher Shah Suri road، Karachi
+2498354	6706719	اللّٰہ والی		Sher Shah Suri road، Karachi
+2498392	6707512	Masjid Imam Bargha Karwanay Hyderi		
+2498398	6710281	جامع مسجد خضرا		"X4M3+H5F, Sector 11 A Gulzar E Hijri Scheme 33,"، karachi
+2498427	6707596	اقصیٰ		
+2498456	6708009	حنفیہ		
+2498475	6706827	نور مسجد سیکٹر 11		
+2498480	6706458	Al-Huda Mosque		Power House Chowrangi، Karachi
+2498497	6707093	Madina		
+2498556	6708119	التقویٰ		
+2498566	6707460	نور		
+2498568	6721357	Baqai Musjid		Super Highway، Karachi
+2498580	6721149			
+2498584	6708526	چراغ الاسلام		
+2498606	6710523	جامع مسجد و مدرسہ تقویٰ		"X4P4+C4W, Sector 11 A Gulzar E Hijri Scheme 33,"، Karachi
+2498677	6710361	جامع مسجد فیضان عشق رسول		"X4P3+MFM, ghot, Unnamed Road, Sector 11 A Gulzar E Hijri Scheme 33,"، karachi
+2498681	6706699	mr cone icecream		Service Road، Karachi
+2498707	6707859	Al-Hilal		
+2498719	6708123	خضراء		
+2498747	6708406	باب غوث الاعظم		
+2498773	6706798	Jam-e-Masjid Rizwan		Service Road، Karachi
+2498774	6718575	Masjid Fahad		
+2498802	6706497	Masjid e Quba		New Karachi Sector 5C4، Karachi
+2498808	6707330	Makki		
+2498822	6706087	Jamia Masjid Rehmania Ahle Hadees		New Karachi Sector 5C4، Karachi
+2498822	6708082	Bilal		
+2498869	6706380	Makki Masjid		New Karachi Sector 5C4، Karachi
+2498884	6705453	Hazrat Bilal		
+2498898	6708191	امیر حمزہ		
+2498900	6714684			
+2498921	6707226	مومن		
+2498950	6705242	Rehmania		
+2498957	6706476	Masjid e Ibrahim Khalil Ullah		New Karachi Sector 5C4، Karachi
+2498985	6708333	Siddiqiya		North Karachi Sector 5 G، Karachi
+2498994	6707983	Quba		Godhra Road، Karachi
+2499032	6705649	Noor		
+2499053	6705932	Sakeena		
+2499055	6706161	Aqsa		
+2499076	6731173			
+2499110	6707332	محمدی		
+2499147	6705839	Farooq-e-Azam		
+2499151	6707485	سفید		
+2499154	6708119	راشدیہ		Godhra Road، Karachi
+2499159	6707615	الفلاح		
+2499194	6708037	مسجد و اِمام بارگاه ابو تُراب		
+2499282	6707091	فضان جمال مصطفیٰ		
+2499293	6706475	Masjid Faizan E Imam Hussain		"L-939 Service Ln, Sector 5c/2 Sector 5 C 2 New Karachi Town,"، Karachi
+2499316	6708590	Farooq e Azam		"X3VP+FJ7, Sector 6 New Karachi Town,"، Karachi
+2499360	6708392	رحمانیہ		"X3VM+FG9, Unnamed Road, Sector 5 G New Karachi Tow"، Karachi
+2499378	6718732			
+2499394	6708136	Muhammadi		
+2499396	6707827	کنزالایمان		
+2499412	6707541	صدیق اکب		
+2499435	6707143	Mujahid		
+2499452	6706403	غوث اعظم دستگیر		
+2499475	6706842	شاہ احمد رض		
+2499513	6707246	Aisha Siddiqiya		
+2499534	6732406	Jamia Masjid Umer Farooq		
+2499538	6732442	Jama Masjid Abdullah Bin Omer		Super Highway، Karachi
+2499554	6714045	Noor		Super Highway، Karachi
+2499587	6706453	فیض مدینہ		
+2499592	6707404	قادری		
+2499603	6731022			
+2499604	6705816	Umm-e-Kulsoom		
+2499629	6707706	بلال		
+2499697	6705595	Bilal		
+2499719	6705876			
+2499726	6706024	Qadria Hanfia		
+2499739	6706320	Khuwaja		"Plot ST, 5, SECTOR 5-B-2 Sector 5 B 1 New Karachi Town"، Karachi
+2499815	6708114	Noorani		
+2499838	6707272	Aqsa		Service Road، Karachi
+2499855	6706792	Ameer Hamza		
+2499924	6708692	انوار مدینہ		
+2499937	6707937	Bahar-e-Madina		
+2499960	6706674	Masjid O Imambargah Wali Asar		
+2499985	6708307	محمدی حنفیہ		

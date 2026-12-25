@@ -1,0 +1,828 @@
+3800113	4305969	Yeşil Camii		Van
+3800650	4306310	Hz.Ömer Camii		Van
+3800712	4305930	Merkez Camii		
+3800758	4306371	Selçuklu Mahalle Camii		Van
+3801090	4339550	Oğuldamı Mahalle Camii		Van
+3801190	4307520	Karşıyaka Mahalle Camii		Van
+3801256	4304990	Alaçam Mahalle Camii		Van
+3801403	4305577	Bahçelievler Camii		Van
+3801464	4307508	Y.Karşıyaka Mahalle Camii		Van
+3801472	4305550			
+3801534	4311432	Sözveren Mahalle Kirazlı Camii		Van
+3801688	4353997	Taşnacak Mahalle Münire Hatun Camii		Van
+3801942	4398474	Barış Mahalle Camii		Van
+3802071	4314213	Alacayer Mahalle Karakavak Camii		Van
+3802566	4363239	Dolaylı Mahalle Camii		Van
+3802593	4315219	Alacayar Mahalle Baltacı Camii		Van
+3802674	4334168	Dokuzbaşak Mahalle Camii		Van
+3802707	4379241	Tutak Mahalle Camii		Van
+3802892	4315414	Alacayar Mahalle Camii		
+3802910	4338213	Geçerli Mahalle Camii		Van
+3803384	4302911	Akçabük Mahalle Ekenek Camii		Van
+3803456	4312183	Eliaçık Mahalle Sarıgöz Camii		Van
+3803471	4316556	Alacayar Mahalle Çemik Camii		Van
+3803496	4316581	Alacayar Mahalle Durak Camii		Van
+3803618	4330754	Yaşlıdal Mahalle Camii		Van
+3803748	4314233	Eliaçık Mahalle Gürağaç Camii		Van
+3803772	4310543	Işınlı Mahalle Camii		Van
+3803782	4331841	Dağseven Mahalle Camii		Van
+3803908	4312649	Eliaçık Mahalle Camii		Van
+3803930	4318896	Alacayar Mahalle Tellikaya Camii		Van
+3803937	4302736	Akçabük Mahalle Ubeyt Camii		Van
+3803996	4303562	Akçabük Mahalle Camii		Van
+3804191	4304765	Akçabük Mahalle Değirmen Camii		Van
+3804393	4318989	Alacayar Mahalle Aş.Durak Camii		Van
+3805009	4371832	Çatakdibi Mahalle Camii		Van
+3805014	4334242	Kapıdağı Mahalle Camii		Van
+3805019	4305139	Karşıyaka Mahalle Ağaçköprü Camii		Van
+3806568	4345151	Özlüce Mahalle Camii		Van
+3807442	4342216	Geziyurt Mahalle Camii		Van
+3808080	4348989	Karataş Mahalle Camii		Van
+3808228	4307569	Akçabük Mahalle Elmacı Camii		Van
+3808904	4309700	Işınlı Mahalle Yeni Camii		Van
+3809054	4311206	Işınlı Mahalle Hz.Ebuzer-İ Gıfari Camii		Van
+3809592	4325979	Bilgi Mahalle Camii		Van
+3809613	4326040			
+3810160	4331696	Üçyüzler Mahalle Camii		Van
+3811275	4370649	Güleçler Mahalle Camii		Van
+3811786	4351179	Örmeli Mahalle Camii		Van
+3811790	4351180	Örmeli Mahalle Elemeği Camii		Van
+3812017	4312203	Yapılı Mahalle Camii		Van
+3812721	4379285	Düzgören Mahalle Camii		Van
+3812758	4303844	Yukarı Narlıca Mahalle Camii		Van
+3813208	4309647	Aşağı Narlıca Mahalle Camii		Van
+3813213	4359238	Yedisalkım Mahalle Camii		Van
+3813602	4382937	Arındı Mahalle Camii		Van
+3813838	4349715	Kırkgeçit Mahalle Kale Camii		Van
+3813883	4349698	Kırgeçit Mahalle Camii		Van
+3813984	4318483	Görentaş Mahalle Ş.M.Tayyar Camii		Van
+3814086	4317496	Kayaboğaz Mahalle Camii		
+3814150	4317460	İmam Şafii Camii		Van
+3814175	4321064	Teknecik Mahalle Camii		Van
+3814314	4322679	Teknecik Mahalle Saygın Camii		Van
+3814387	4399604	Gedikbaşı Mahalle Camii		Van
+3815360	4355230	Yoldüştü Mahalle Camii		Van
+3815710	4385406	Doluçıkın Mahalle Camii		Van
+3815731	4308102	Uzuntekne Mahalle Camii		Van
+3815775	4318957	Ağaçlık Mahalle Camii		Van
+3815946	4364732	Koçgüden Mahalle Camii		Van
+3817176	4322948	Boyunpınar Mahalle Camii		Van
+3818539	4370104	Yedisalkım Mahalle Birlik Camii		Van
+3819290	4323370	Onağıl Mahalle Derebaşı Camii		Van
+3819940	4372970	Giyimli Mahalle Camii		Van
+3820173	4358146	Bağrıyanık Mahalle Camii		Van
+3821216	4307739			
+3821278	4307704	Uzuntekne Mahalle İçimli Camii		Van
+3821379	4360945	Sapakonak Mahalle Camii		Van
+3821980	4371290	Alnıak Mahalle Camii		Van
+3822743	4325547	Onağıl Mahalle Camii		Van
+3822839	4358087	Dağarcık Mahalle Camii		Van
+3823070	4378620	Yurtbaşı Mahalle Camii		Van
+3824492	4345951	Kuşdağı Mahalle Camii		Van
+3824640	4373150	Dikenli Mahalle Camii		Van
+3824657	4304502	İliköy Mahalle Camii		Van
+3824862	4359565	Bölmeçalı Mahalle Camii		Van
+3825113	4370676	Tutmaç Mahalle Camii		Van
+3825620	4385370	Murataldı Mahalle Camii		Van
+3825801	4397036	Uzungedik Mahalle Camii		Van
+3825850	4381460	Taşdünderen Mahalle Camii		Van
+3826678	4388851	Ağıldere Mahalle Camii		Van
+3827710	4377080	Mollahüseyin Mahalle Camii		Van
+3828241	4320963	Abalı Mahalle Camii		
+3828334	4316012	Selimiye Mahalle Şaligöl Mez. Camii		Van
+3828670	4334106	Sakalar Mahalle Camii		Van
+3828731	4310428	İmam Şafii		Van
+3828866	4306810	Pınarbaşı Mahalle Camii		Van
+3829163	4318508	Aladüz Mahalle Camii		
+3829177	4310080	Hz.Ebubekir Camii		Van
+3829178	4309053	Elmalı Mahalle Camii		
+3829188	4312721	Selimiye Mahalle Salan Camii		Van
+3829194	4312794			
+3829300	4329603	Gündoğan Mahalle Camii		Van
+3829304	4312317	Bediuzzaman Sikal Camii		Van
+3829420	4315020	Atalan Mahalle Seyda Molla Nezir Camii		Van
+3829465	4302716	Dokuzağaç Mahalle Camii		Van
+3829481	4314796	Mela Hüseyin Batei		Van
+3829503	4313639	Selimiye Camii		
+3829618	4310699	Cami		
+3829620	4313875	Selahaddin Eyyubi Camii		Van
+3829735	4314842	Atalan Mahalle Camii		Van
+3829736	4310508	Kuba Camii		Van
+3829765	4312205	Orta Mahalle Hacı Abdullah Camii		Van
+3829849	4314649	Selimiye Mahalle Norşin Camii		Van
+3829901	4309985	Hz.Halit Camii		Van
+3829937	4343232	Parmakkapı Mahalle Örnek Camii		
+3830071	4343308	Parmakkapı Mahalle Eski Camii		Van
+3830194	4368123	Akbulut Mahalle Camii		Van
+3830215	4324699	Kızıltaş Mahalle Camii		Van
+3830300	4337840	Yukarı Kaymaz Mahalle Camii		Van
+3830511	4313009	Cemil Hakan Camii		Van
+3830534	4387280	Sevindik Mahalle Camii		Van
+3830564	4315590			
+3830676	4363926	Hacı Mahalle Camii		Van
+3831104	4316137			
+3831159	4311238	İzzettinşir Camii		
+3831429	4327024	Köprüler Mahalle Kardeşler Camii		Van
+3831567	4372891	Günbaşı Mahalle Camii		Van
+3831604	4380326			
+3831613	4379989	Hoşab Mahalle Camii		
+3831639	4380075	Güzelsu Mahalle Mollaömer Camii		Van
+3831643	4380067	Güzelsu Mahalle Evliyabey Medresesi Mescidi		Van
+3831702	4343568	Otbiçer Mahalle Camii		Van
+3831850	4380560	Güzelsu Mahalle Hasanbey Medresesi Mescidi		Van
+3831891	4343493			
+3832068	4380626	Albenek Mahalle Camii		Van
+3832085	4338578	Aşağı Kaymaz Mahalle Camii		Van
+3832180	4361660	Işıkpınar Mahalle Camii		Van
+3832236	4340550	Bediüzzaman Camii		
+3832470	4394260	Sevindik Mahalle Toygun Camii		Van
+3832476	4340838	Merkez Büyük Camii		
+3832487	4339249	Değirmendüzü Mahalle Camii		Van
+3832604	4341094	Akpınar Camii		
+3832620	4335160	Arkboyu Mahalle Camii		Van
+3832833	4348813	Yatağan Mahalle Camii		Van
+3832940	4346740	Çakınlı Mahalle Camii		Van
+3833039	4341759			
+3833133	4346752	Çilgi Mahalle Camii		Van
+3833195	4399904	Süngübayır Mahalle Camii		Van
+3833284	4319596	Mülk Mahalle Camii		
+3833651	4329043	Köklü Mahalle Camii		Van
+3833664	4328401	Köprüler Mahalle Camii		
+3833701	4318375	Andaç Mahalle Camii		Van
+3833842	4340764	İmam-Hatip Lisesi Mescidi		Van
+3833932	4316817	Uğurveren Mahalle Camii		
+3833992	4315691	Enginsu Mahalle Camii		
+3834124	4322608			
+3834148	4395630	Yelekli Mahalle Camii		Van
+3834255	4322518	Dönemeç Mahalle Camii		
+3834303	4341951	Koyunyatağı Mahalle Camii		
+3834687	4362976	Zernek Mahalle Camii		Van
+3834847	4345020	Çavuştepe Mahalle Yeni Camii		Van
+3835128	4344983	Çavuştepe Mahalle Camii		
+3835157	4324364	Çayırbaşı Mahalle Camii		Van
+3835322	4320373	Çiçekli Mahalle Bilal-I Habeşi Camii		
+3835510	4355080	Erkaldı Mahalle Camii		Van
+3835638	4318054	Çiçekli Mahalle Veysel Karani Camii		
+3835859	4315008	Köşk Mahalle Camii		Van
+3835943	4388893	Tepegören Mahalle Camii		Van
+3836141	4314716	Dilkaya Mahalle Camii		Van
+3836279	4315678	Köşk Mahalle Konut Camii		Van
+3836373	4378464	Çörekli Mahalle Kırağı Camii		Van
+3836527	4379836	Çörekli Mahalle Camii		Van
+3836582	4363860	Ortaköy Mahalle Camii		Van
+3836583	4316590	Dilkaya Mahalle Mevlana Camii		
+3836737	4318774	Çiçekli Mahalle Hz.Ömer Camii		
+3837230	4361910	Hasankoç Mahalle Camii		Van
+3837477	4363941	Ortaköy Mahalle Sosyal Konutlar Camii		Van
+3837548	4374722	Üçgen Mahalle Camii		Van
+3837824	4331386	Ayazpınar Mahalle Camii		Van
+3837831	4383768	Mustafabey Mahalle Camii		Van
+3837944	4347349	Taşkonak Mahalle Camii		
+3838236	4352024	Bozyiğit Mahalle Sosyal Konutlar Camii		Van
+3838339	4352056	Yolaşan Mahalle H.Sait Tunç Camii		Van
+3838400	4351970	Yolaşan Mahalle Camii		Van
+3838574	4357211	Sabriya Cunni Camisi		Van
+3838638	4357145	Bozyiğit Mahalle Camii		Van
+3838824	4318813	Çiçekli Mahalle Hidroelektrik Santralı Camii		Van
+3838879	4328918	Hz.Hatice Camii		
+3839008	4328398	Abdulmecit Perihan Camii		
+3839151	4384797	Yaramış Mahalle Camii		Van
+3839340	4394200	Öveçli Mahalle Camii		Van
+3839412	4319579	Çiçekli Mahalle Kıyıcak Hz.Osman Camii		Van
+3839559	4328263	Şeyh Edebali Camii		
+3840131	4399999	Yukarı Sütlüce Mahalle Camii		Van
+3840185	4321375	Kıyıcak Mahalle Karayolları Camii		
+3840249	4397106	Sütlüce Mahalle Camii		Van
+3840336	4335174	Doğanlar Mahalle Camii		
+3840462	4324776	Akşemseddin Camii		
+3840470	4328190	İhh Mescidi		Van
+3840494	4387620	Karakoç Mahalle Camii		Van
+3840590	4379803	Cevizalan Mahalle Camii		Van
+3840658	4325094	Dursun Fakih Camii		
+3840906	4324895	İmam-I Azam Camii		
+3840911	4325438	İmam-I Rabbani Camii		
+3840920	4321957	Güzelkent Camii		Van
+3840946	4325933	Mus'Ab Bin Umeyr Camii		
+3841042	4327201	Erdemkent Camii		
+3841085	4388522	Sadon Mahalle Camii		Van
+3841160	4361990	Savacık Mahalle Camii		Van
+3841169	4326531	Mevlana Halid Camii		
+3841170	4330821	Elmalık Mahalle Hz.Ali Camii		Van
+3841208	4337328	Akın Mahalle Camii		Van
+3841221	4330929	Elmalık Mahalle Şifa Camii		
+3841296	4324784	Ahmed-i Cüzeyri Camii		Van
+3841322	4325939	Müftü Ömer Azmi Efendi Camii		
+3841380	4325388	İmam-ı Rabbani Cami		Van
+3841460	4386720	Abdalsincan Mahalle Camii		Van
+3841985	4328139	Mehmet Yaşar Camii		
+3842040	4330550	Selahaddin-İ Eyyübi Camii		Van
+3842168	4325972	Cedid Camii		
+3842170	4324662	Atik Camii		Van
+3842201	4324095	Çimento Camii		
+3842288	4328949	Hz.Ebubekir Camii		
+3842440	4366691	Ongün Mahalle Camii		
+3842445	4327607	Yeni Mahalle Camii		Van
+3842464	4329835	Hicret Camii		Van
+3842533	4326170	Edremit Ulu Camii		Van
+3842711	4330523	Yeni Mahalle Hacı İbrahim Camii		Van
+3842769	4331306	Hira Camii		Van
+3842777	4355530	Gölardı Ky. Camii		Van
+3843213	4355021			
+3843490	4333770	Bakacık Mahalle Camii		Van
+3843781	4331809	Vahide Hatun Camii		Van
+3844030	4332390	Ahmed-İ Hani Camii		Van
+3844760	4333860	Ebuzer El-Ğıfari Camii		Van
+3844827	4332957	Yeni Mahalle Medine Camii		
+3845131	4346567	Yukarı Bakraçlı Mahalle Sosyal Meskenler Camii		
+3845230	4332750	Zümrüt Camii		Van
+3845277	4334452	Eyyüp Sultan Camii		Van
+3845292	4333650	Üçevler Camii		Van
+3845529	4340951	Kurubaş Mahalle Camii		Van
+3845786	4336001	Kavurma Mahalle Toki Camii		
+3845799	4334366	Muhacirler Camii		Van
+3845876	4334010			
+3845880	4343800	Aşağı Bakraçlı Mahalle Camii		
+3846020	4334170	Eğitim Ve Araştırma Hastahanesi Mescidi		Van
+3846142	4336068	Kavurma Mahalle Camii		Van
+3846238	4333805	Otogalericiler Sitesi Camii		Van
+3846260	4335852	Habiburrahman Camii		Van
+3846262	4340587	Kurubaş Mahalle Hacı Yahya Camii		Van
+3846543	4335060	Hayırseverler Suphan Camii		
+3846720	4338320	Selmanı Farisi Camii		Van
+3846750	4339939	Yukarı Su Deposu Camii		Van
+3846782	4398892	Elaçmaz Mahalle Camii		Van
+3846882	4333748	Havaalanı Mescidi		Van
+3846900	4336306	Kundura Fabrikası Camii		
+3846910	4337275			
+3846913	4336958	Pınar Camii		Van
+3846966	4339887			
+3846999	4392792	Yarımağıl Mahalle Camii		Van
+3847127	4340304	Hacı Kaytaran Camii		
+3847156	4335799	Abdullah Bin Abbas Camii		Van
+3847179	4339600	Aydınlar Camii		
+3847249	4334850	Devlet Su İşleri Camii		
+3847312	4336171	Hacı Ali Sağdinç Camii		Van
+3847393	4335516	Tedaş Camii		
+3847441	4338985	Mehmetçik Camii		
+3847491	4344671	Kevenli Mahalle Camii		Van
+3847500	4340288	Yukarı Esentepe Camii		
+3847542	4335143	Hayrat Camii		
+3847544	4336005	Hacı Salih Camii		Van
+3847607	4338102	İşkol Camii		
+3847632	4339461	Sahabe-İ Kiram Camii		
+3847659	4337317	Müşerref Camii		Van
+3847672	4333619	Fidanlık H.Mehmet Yurt Camii		Van
+3847726	4335798	Köy Hizmetleri Bölge Müdürlüğü Camii		Van
+3847787	4337572	Ensar Camii		Van
+3847836	4339713	Hacı Kazım Camii		
+3847840	4335300	Hacı Şükrü Menzilcioğlu Camii		Van
+3847859	4336700	Şehitlik Camii		
+3847881	4336282	Şehadet Camii		Van
+3847885	4342222	Ashab-I Kehf Camii		Van
+3847891	4338050	Hasanbey Camii		
+3847896	4340101	Liceli Seyfullah Kılıç Camii		
+3847925	4338989	Yeni Sebze Hali Camii		
+3847934	4340690	Nur Hecer Aslan Camii		
+3847950	4336030	Hacı Cemil İmamoğlu Camii		Van
+3847954	4338435	İlhan Tekin Camii		
+3848045	4337342	Şabaniye Mahalle Hacı Ömer Camii		
+3848100	4342604	Kevenli Mahalle Toki Camii		
+3848123	4341392	Hacı Yunus Camii		Van
+3848183	4340963	Hacıbekir Mahalle Marünüs Camii		
+3848229	4332949	Hacı Abdurrahman Camii		Van
+3848233	4338322	Sultanoğlu Camii		Van
+3848260	4333280	Eminpaşa Zinnureyn Camii		Van
+3848275	4335796	Sohbetiye Camii		
+3848289	4339705	Hacı Süleyman Camii		Van
+3848299	4337854	Şabaniye Camii		
+3848315	4339401	Hacı Ahmet Camii		Van
+3848376	4339958	Hacı Şerif Camii		Van
+3848388	4334935	Yeni Eminpaşa Camii		Van
+3848388	4338942	Sami Kurban Camii		Van
+3848435	4341248	Karşıyaka Miroğlu Camii		
+3848454	4342879	Kevenli Mahalle Aşağı Kevenli Camii		Van
+3848455	4336330	İpekyolu Hatuniye Camii		Van
+3848470	4333996	Hacı Yusuf Kırmızıtaş Camii		Van
+3848503	4342191	Kevenli Toki Yunus Emre Camii		
+3848516	4336259			
+3848518	4380616	Umut Mahalle Üzengi Camii		Van
+3848528	4340355	Tillo Camii		
+3848546	4338434	Hacı Kasım Camii		Van
+3848599	4336069	Hatuniye Camii		
+3848617	4337884	İbadullah Camii		Van
+3848641	4337268	Seyit Fehim Camii		Van
+3848649	4340090	Fatih Camii		
+3848699	4338392	Kıymet Evren Dede Camii		
+3848720	4339163	Mus'Ab Bin Umeyr Mescidi		Van
+3848748	4338970			
+3848750	4335020	Hz.Nuh Camii		Van
+3848752	4339722	Hacı Naif Camii		
+3848770	4339043	Cevdetpaşa Camii		Van
+3848790	4335279	Buzhane Camii		
+3848796	4337380	Gazailbaba Camii		Van
+3848801	4341065	Hayırseverler Camii		
+3848801	4341519	Seyrantepe Camii		Van
+3848857	4336726	İpekyolu Mehmet Şerif Ve Rehavza Aydın Camii		
+3848859	4384667	Umut Mahalle Camii		Van
+3848932	4340341	Büyükşehir Belediye Camii		Van
+3848953	4332971	Selman-I Farisi Camii		Van
+3848954	4334358	Eminpaşa Camii		
+3848965	4340590	kemal akbulut karşıyaka cami		
+3848978	4333931	Mehmetağa Camii		Van
+3849026	4337852	Güzel Camii		
+3849045	4339621	Sultan Memduh Camii		Van
+3849050	4337033	Yeni Sofubaba Camii		
+3849055	4342389	Furkan Camii		Van
+3849081	4333882	Sefa Camii		Van
+3849136	4339051	Hacı Hüsnü Camii		
+3849177	4339568	Behiye Şavur Camii		
+3849187	4333915	Dörtyol Camii		Van
+3849210	4343290	Ashab-I Bedir Camii		Van
+3849210	4365867	Güvelek Mahalle Ekecek Camii		Van
+3849225	4338224	Yeni Hayratiye Camii		
+3849253	4335640	Merve Camii		
+3849271	4342097	Karşıyaka Merkez Camii		
+3849282	4341763	Hz.Ebubekir Camii		Van
+3849298	4344805	Bostaniçi Toki Molla Hüseyn-İ Batei Camii		
+3849310	4339250	Bozbay Pasajı Mescidi		Van
+3849331	4338211	Başak Camii		Van
+3849344	4336717	Hacı Firdevs Türkmenoğlu Camii		
+3849347	4341338	Çiftçiler Camii		Van
+3849373	4341061	Aksa Camii		Van
+3849403	4338519	Uğur Mescidi		Van
+3849404	4340202	Yenişehir Camii		
+3849496	4342861	Hz.Abbas Camii		Van
+3849511	4337483	Mevlana Camii		Van
+3849542	4334581	Cebel-İ Nur Camii		Van
+3849553	4339162	Nurlu Camii		Van
+3849571	4348607			
+3849597	4341970	Ortaklar Camii		
+3849613	4337917	Hafiziye Camii		
+3849626	4340663	Şengüller Camii		Van
+3849641	4341503	Kuba Camii		Van
+3849652	4341168	Hacı Mehmet Eryiğit Camii		
+3849663	4339292	Sezenler Camii		Van
+3849673	4335561	Mehmet Atıf Camii		
+3849694	4339530	Fakirullah Camii		
+3849697	4339241	Hacı Mehmet Emin Camii		Van
+3849712	4342661	Hacı Kerem Camii		
+3849713	4338811	Hacı Hüseyin Camii		
+3849730	4337660	Müftü Masum Efendi Mescidi		Van
+3849785	4334074	Kaya Çelebi Camii		Van
+3849816	4333870	Hüsrevpaşa Camii		
+3849833	4339501	Ezberciler Camii		Van
+3849874	4338296	Akyıl Camii		Van
+3849882	4340762	Şerefiye Camii		
+3849909	4339185	Hacı Ethem Soydan Camii		Van
+3849923	4339037	Selahaddin Eyyübi Mescidi		Van
+3849923	4344058	Bostaniçi Mahalle Mehmet Atıf Camii		Van
+3849930	4345284	Bostaniçi Toki Molla Gürani Camii		
+3849933	4338586	Hacı Mustafa Mescidi		Van
+3849936	4339323	Yakutlar Mescidi		Van
+3849971	4336728	Hacı Sabah Şavur Camii		
+3849984	4336016	Abdulkadir Geylani Camii		
+3850013	4338371	Hacı Cebrail Arslan Mescidi		Van
+3850018	4339148	Yeni Çarşı Camii		Van
+3850020	4341872	Bağlarbaşı Camii		
+3850024	4339626	Ulu Camii		Van
+3850039	4340320	Dervişoğulları Camii		
+3850052	4337950	Kaval Mescidi		Van
+3850053	4342608	Altmışevler Camii		Van
+3850054	4338926	Semerkant Camii		Van
+3850055	4342336	Seyyid Muhammed Hüseyni Camii		
+3850074	4343081	Hz.Osman Camii		
+3850089	4333890	Van Ulu Camii		Van
+3850106	4339282	Hamdi Yürük Efendi Camii		
+3850129	4337787	Boyalar Camii		Sıhke Caddesi، Alipaşa Mahallesi
+3850166	4341420	Hicret Camii		Van
+3850167	4339010	Hz.Aişe Mescidi		Van
+3850168	4343866	İpekyolu Bediuzzaman Camii		
+3850172	4339805	H.Turan Haydaroğlu Mescidi		Van
+3850178	4339561	Bilal-İ Habeşi Camii		Van
+3850187	4333633	Abbasağa Camii		Van
+3850224	4334476	Şeyh Abdurrahman Gazi Camii		Van
+3850234	4339324	Şenler Camii		Van
+3850240	4333436	Horhor Medresesi Camii		Van
+3850254	4339399	Mahmut Yörük Mescidi		Van
+3850261	4339424	Yüzüncü Yıl İşhanı Mescidi		Van
+3850291	4333800	Süleyman Han Cami		
+3850300	4339870	İmam-I Eşari Mescidi		Van
+3850310	4339840	Türkoğlu Mescidi		Van
+3850310	4340330	Nedim Ebinç Mescidi		Van
+3850320	4338695	Hacı Hidayet Camii		
+3850333	4342632	Sadık Altıntepe Camii		
+3850336	4339087	Çarşı 2000 Mescidi		Van
+3850340	4340706			
+3850374	4339568	Aydın Talay Yeraltı Çarşısı Camii		Van
+3850383	4339919	Halid Bin Velid Camii		Van
+3850387	4338971	Hacı Nurettin Koç Mescidi		Van
+3850389	4342936	Hacı Musa Yavuz Camii		
+3850400	4339752	Handil İş Merkezi Mescidi		Van
+3850408	4339331	Hz.Ömer Camii		
+3850412	4337279	Köy Hizmetleri İl Müdürlüğü Camii		Van
+3850415	4339158	Bağdat Pasajı Mescidi		Van
+3850428	4340229	Hilal Camii		Van
+3850430	4335590	Alipaşa Camii		
+3850433	4339096	Yeni Van Pasajı Mescidi		Van
+3850450	4339656	Zeyd Bin Harise Mescidi		Van
+3850465	4336304	Selimbey Mahalle Medine Camii		
+3850465	4386360	Hazine Mahalle Camii		Van
+3850468	4337406	Yusuf Edhem Mescidi		Van
+3850490	4338112	Arvas Camii		Van
+3850492	4394051	Bağrıaçık Mahalle Akgöl Camii		Van
+3850521	4339688	Seyyit Taha Mescidi		Van
+3850539	4335172	Hz.Ali Camii		
+3850610	4341590	Jandarma Kışla Camii		Van
+3850636	4342175	İbrahim Karslıoğlu Camii		Van
+3850665	4335869	Halidiye Mescidi		Van
+3850670	4338170	Hacı Şemseddin Mescidi		Van
+3850676	4336929	Şifa Camii		
+3850705	4348753	Sarmaç Mahalle Üstad Bediüzzaman Camii		
+3850709	4342220	Seyyid Enver Camii		
+3850731	4338950	Yukarı Norşin Camii		
+3850740	4345067	Karpuzalan Mahalle Beşevler Camii		Van
+3850751	4337280	İl Emniyet Müdürlüğü Mescidi		Van
+3850753	4343584	Bostaniçi Mahalle Merkez Camii		
+3850764	4345733	Karpuzalan Mahalle Camii		Van
+3850767	4336487	Selimbey Mahmud Esad Coşan Camii		
+3850807	4334713	Selimbey Mahalle Hayratiye Camii		
+3850831	4334142	Şafak Camii		
+3850870	4335897	Yeni Fatih Camii		
+3850885	4344265	Bostaniçi Mahalle Çağrı Camii		
+3850903	4337636	Şakir Hoca Camii		Van
+3850917	4339536	Toprakkale Camii		
+3850974	4338173	Aşağı Norşin Camii		
+3850983	4341748	Kılıçlar Camii		Van
+3851017	4335470	Cuma Camii		
+3851017	4339135	Akköprü Hacı Abdulkadir Camii		
+3851024	4347750	Kavuncu Mahalle Burçin Yörük Camii		
+3851035	4342513	Seyyid Abdulkadir Geylani Camii		
+3851107	4346248	Karpuzalan Mahalle Şükrü Camii		
+3851122	4347701	Kavuncu Mahalle Camii		Van
+3851126	4336403	Yeşil Camii		
+3851140	4336865	Seyyid Battal Gazi Camii		
+3851157	4334149	Halil İbrahim Camii		
+3851159	4350321	Değirmen Mahalle Aşağı Camii		Van
+3851175	4345410	Karpuzalan Mahalle Faki-İ Teyran Camii		Van
+3851183	4334855	Kınalı Camii		
+3851220	4342710	Bostaniçi Mahalle Seyyid M. Nurani Camii		Van
+3851307	4337713	Terminal Camii		Van
+3851334	4338407	Akköprü Camii		
+3851357	4351508	Değirmen Mahalle Camii		
+3851412	4333216	Çimen Camii		
+3851414	4335749	Bediüzzaman Camii		Van
+3851415	4339510	Feraset Camii		Van
+3851483	4337400	Hz.Ebuzer Camii		
+3851540	4336907	Marangozlar Sanayi Sitesi Camii		
+3851548	4333876	Kurtbeyoğlu Camii		Van
+3851559	4335208	H.M.Sıddık Bayram Camii		Van
+3851569	4343707	Bostaniçi Hayırseverler Camii		Van
+3851575	4342368	Hacı Enver Camii		Van
+3851588	4356312	Beşçatak Mahalle Camii		Van
+3851607	4339006	Hacı Hüsnü Zor Camii		Van
+3851625	4335818	Akabe Camii		
+3851650	4336668	Et Kombinası Camii		
+3851660	4333000	Yeni Hicret Camii		
+3851680	4339316	Hz.Adem Camii		Van
+3851711	4343210	Bostaniçi Mahalle Yeni Camii		Van
+3851782	4381897	Karlıyamaç Mahalle Camii		Van
+3851788	4333897	Hacı Salman Camii		
+3851823	4342506	Bostaniçi Mahalle Şafak Camii		Van
+3851849	4346697	Veysel Karani Camii		
+3851871	4336358	Tuşba Belediye Mescidi		Van
+3851882	4334869	Tuba Camii		Van
+3852002	4338634	Kömürcüler Sitesi Camii		Van
+3852032	4335879	Afad Mescidi		Van
+3852035	4338058	Tevhid Camii		Van
+3852040	4335470	Gazze Camii		Van
+3852045	4337555	Camii Kebir Camii		
+3852076	4341945	Molla Hamdullah Camii		Van
+3852099	4334417	Zeve Işık Altaylı Camii		
+3852123	4336622	Şeyh Müşerref Mescidi		Van
+3852126	4331877	Şemsi Bey Camii		
+3852129	4337039	Hacı Ali Camii		
+3852177	4336667	Ahmed-İ Hani Camii		Van
+3852183	4338278	İstasyon Gar Camii		Van
+3852186	4332678	Seyyid Ali Camii		
+3852217	4336312	Medine-İ Münevvere Camii		
+3852245	4333592	Fahrettin Kalaycıoğlu Camii		
+3852257	4335128	İhsan Talay Camii		
+3852463	4355688	Beşçatak Mahalle Reşit Nazlı Camii		Van
+3852481	4336876	Şeyh Abdulkadir Geylani Camii		
+3852524	4336727	Esentepe Camii		Van
+3852627	4338595	İstasyon Camii		Van
+3852636	4335991	İsmail Sadıksoy Camii		
+3852641	4395287	Bağrıaçık Mahalle Camii		Van
+3852664	4334719	Hacı Mehmet İleri Camii		
+3852755	4337034	Suffa Camii		
+3852767	4395224			
+3852819	4337683	Hz.Hamza Camii		Van
+3852829	4334410	Altıntepe Hacı Abdullah Camii		
+3852834	4336374	Marangozlar Hz.İbrahim Camii		
+3852891	4332670	Veysel Karani Camii		Van
+3852915	4343036			
+3852937	4343112	Bostaniçi Mahalle Seyyidi Şüheda Hz. Hamza Camii		Van
+3852994	4333965	Altıntepe Cami		
+3853070	4337127	Beyüzümü Hayırseverler Camii		
+3853178	4362034	Güvelek Mahalle Camii		
+3853182	4335720	Yeni Sanayi Sitesi Ali Nihat Yörük Camii		
+3853226	4334993	Oto Sanayi Camii		
+3853272	4333521	Halife Mustafa Camii		Van
+3853296	4339183	Eyyubiye Camii		
+3853374	4346219	Kıratlı Mahalle Camii		
+3853422	4337532	Selahaddin-İ Eyyubi Camii		Van
+3853503	4339928	Hz.Osman Camii		Van
+3853534	4338148	Işıklar Camii		Van
+3853546	4336796	Hz.Lokman Camii		Van
+3853557	4340984	Özalp Yolu Toki İmam-I Şafii Camii		
+3853560	4338643	Beyüzümü Camii		
+3853561	4334246	Malaylar Camii		
+3853614	4333448	Süleymanbaba Camii		
+3853640	4332197	Sütçü İmam Camii		
+3853754	4353720	Köşebaşı Mahalle Camii		Van
+3853772	4337091	Hacıbekir Nur Camii		
+3853825	4341215	Hz.Hasan Camii		
+3853923	4333047	Ümmet Camii		Van
+3853990	4338830	Hacı Türköz Zor Camii		Van
+3854226	4377211	Arıtoprak Mahalle Camii		Van
+3854410	4342660	Bostaniçi Mahalle İrşad Camii		Van
+3854523	4333776	Kalecik Mahalle Camii		Van
+3854606	4334105	Kalecik Mahalle Mehmet Özgökçe Camii		Van
+3854710	4387070	Aşağı Çavarlık Mahalle Camii		Van
+3854835	4332925	Hüseyinbaba Camii		Van
+3854884	4382790	Yukarı Çavdarlık Mahalle Aşağı Çavdarlık Yeni Camii		Van
+3855145	4369922	Ortanca Mahalle Camii		
+3855148	4334124	Kalecik Toki Sultan Selahaddin Camii		
+3855355	4334565	Kalecik Toki Ahmet Yesevi Camii		
+3855534	4334326	Kalecik Toki Cafer-İ Sadık. Camii		
+3855664	4346887	Dereüstü Mahalle Camii		Van
+3855676	4382584	Yukarı Çavdarlık Mahalle Camii		Van
+3855747	4332590	Muhammed Buhaddin Camii		Van
+3856035	4329788	M.T.A. Bölge Müdürlüğü Camii		Van
+3856281	4350298	Aşağı Çitli Mahalle Camii		Van
+3856298	4331144	Şemsibey Mahalle Camii		Van
+3856614	4329409	Zeve Şehitlik Camii		
+3856750	4393982	Gültepe Mahalle Camii		Van
+3856930	4351770	Aşağı Çitli Mahalle Yukarı Çitli Camii		Van
+3856950	4332159	Hz.İsmail Camii		Van
+3856962	4328169	Üniversite Camii		
+3856975	4326474	Bardakçı Mahalle Camii		
+3857130	4339749	Alabayır Mahalle Camii		Van
+3857491	4356639	Yalınağaç Mahalle Camii		
+3857646	4326629	Bardakçı Mahalle Zeve Hacı Hamza Baba Camii		Van
+3857671	4330018	Tıbbiye Camii		
+3857865	4331485	Organize Sanayi Camii		
+3858220	4327530	Bardakçı Mahalle Şeyh Abdurrahmani Taği Mescidi		Van
+3858336	4327800	Bardakçı Mahalle Yurtlu Camii		Van
+3858394	4397398	Emek Mahalle Camii		Van
+3858414	4397613	E.Emek Mahalle Camii		Van
+3858430	4346407	Gölyazı Mahalle Camii		Van
+3858494	4388557	Morçiçek Mahalle Camii		Van
+3858527	4344713	Çobanoğlu Mahalle Camii		Van
+3858706	4377354			
+3858896	4329552	Bardakçı Mahalle Hasan Basri Camii		
+3858899	4398168	Emek Mahallesi Camii		Van
+3859149	4358284	Baklatepe Mahalle Camii		Van
+3859272	4386498	Çamurlu Mahalle Camii		Van
+3859496	4377654	Karakoç Mahalle Camii		Van
+3859530	4353620	Yalınağaç Mahalle Beykuşağı Camii		Van
+3859799	4329992	Bardakçı Toki Suheyb-İ Rumi Camii		
+3859911	4321916	Çitören Mahalle Camii		
+3860015	4349013	Gendelova Mahalle Camii		
+3860122	4328550	Topaktaş Mahalle Çataldere Camii		
+3860412	4328644	Topaktaş Mahalle Camii		
+3860446	4319978	Abdulhakim Arvasi Eğt.Mrk.Mescidi		Van
+3861032	4361558	Irgat Mahalle Camii		Van
+3861422	4347977	Çomaklı Mahalle Camii		Van
+3861960	4322910	Arısu Mahalle Camii		Van
+3861971	4364731	Aktaş Mahalle Camii		Van
+3862392	4388999			
+3862545	4329321	Ziraat Meslek Lisesi Camii		Van
+3862599	4389175	Yukarı Mollahasan Mahalle Camii		Van
+3862707	4323791	Dibekdüzü Mahalle Camii		Van
+3863090	4386880	Y.Ayazca Mahalle Camii		Van
+3863247	4325570	Tevekli Mahalle Camii		Van
+3863403	4339024	Aşit Mahalle Gültepe Camii		Van
+3863556	4339066	Aşit Mahalle Camii		Van
+3863881	4369991	Kaymaklı Mahalle Camii		Van
+3864147	4332007	Yeşilköy Mahalle Toki Evleri Camii		
+3864302	4373594	Değirmenarkı Mahalle Camii		
+3864418	4376937	Çalımlı Mahalle Camii		
+3864450	4377152	Çalımlı Mahalle Yeniçavuş Camii		Van
+3864580	4399360	Bilal-İ Habeşi Camii		Van
+3864598	4344142	Kolsatan Mahalle Camii		Van
+3864720	4399210	Mescid-İ Aksa Camii		Van
+3864798	4396076	Boyaldı Mahalle Camii		Van
+3864903	4396197	Boyaldı Mahalle Yeni Camii		Van
+3864972	4351872	Kozluca Mahalle Camii		Van
+3865034	4385934	A.Ayazca Mahalle Camii		Van
+3865330	4397970	Said-İ Nursi Camii		Van
+3865367	4399432			
+3865378	4389919	A.Mollahasan Mahalle Camii		Van
+3865391	4364918	Erçek Mahalle Nur Camii		
+3865490	4398941	Geylani Camii		Van
+3865493	4330989	Ceza İnfaz Kurumları Kampüs Mescidi		Van
+3865580	4398940	Ahmed-İ Ğani Camii		Van
+3865582	4398668	Hacı Mecit Taştekin Camii		Van
+3865610	4398984	İmam-ı Şafi Cami		
+3865653	4398853	Hz.Ömer Camii		Van
+3865665	4398781	Özalp Büyük Cami		
+3865690	4316067	Mollakasım Mahalle Geylani Camii		Van
+3865741	4335700	Yeniköşk Mahalle Camii		Van
+3865742	4396331			
+3865770	4399089	Evim Pasajı Camii		Van
+3865890	4398930	Hz.Ebubekir Camii		Van
+3865904	4364943	Erçek Mahalle Hacı Mehmet Öner Camii		Van
+3866041	4330839	Yumru Tepe Mahalle Hacı Mehmet Ali Camii		Van
+3866876	4346222	Dilimli Mahalle Camii		
+3867330	4319070	Mollakasım Sadi-İ Şirazi Camii		Van
+3867347	4324316	Alaköy Mahalle Camii		Van
+3867496	4334678	Özkaynak Mahalle Camii		
+3867548	4383449	Dibekli Mahalle Camii		Van
+3867701	4318543	Mollakasım Mahalle Camii		Van
+3867980	4351955	Yalnızağaç Mahalle Camii		Van
+3868025	4330875	Yumrutepe Mahalle Camii		Van
+3868168	4337396	Gülsünler Mahalle Camii		
+3868371	4341429	Kasımoğlu Mahalle Camii		
+3868610	4387540	Sugeçer Mahalle Camii		Van
+3868770	4338351	Otluca Mahalle Köprüköy Camii		Van
+3868950	4348260	Satıbey Mahalle Camii		Van
+3868957	4338418	Otluca Mahalle Camii		
+3869050	4392540	Sevatlı Mahalle Camii		Van
+3869216	4379788	Yatıksırt Mahalle Camii		Van
+3869238	4375848	Ağzıkara Mahalle Camii		Van
+3869272	4344980	Adıgüzel Mahalle Camii		Van
+3869401	4397055	Altınboğa Mahalle Camii		Van
+3869469	4375964			
+3869508	4379992			
+3869699	4348015	Koç Mahalle Ayderesi Camii		Van
+3869883	4325974	Atmaca Mahalle Camii		
+3870186	4321303	Ağartı Mahalle Camii		Van
+3870599	4349375	Koç Mahalle Camii		Van
+3870608	4320345	Ağartı Mahalle Şehit Yılmaz Ergin Camii		Van
+3870609	4349884	Koç Mahalle Kızılbulak Camii		Van
+3870724	4366013	Karagündüz Mahalle Camii		Van
+3871830	4340450	Hıdır Mahalle Camii		Van
+3871849	4331414	Göllü Mahalle Camii		
+3872366	4373537	Yukarı Güneyce Mahalle Aşağı Güneyce Camii		Van
+3872757	4372387	Yukarı Güneyce Mahalle Camii		Van
+3872994	4349645	Akçaören Mahalle Camii		Van
+3873970	4331341	Göveçli Mahalle Camii		Van
+3874218	4346721	Yemlice Mahalle Camii		Van
+3874377	4334411	Güvençli Mahalle Şekerbulak H.Ali Gülgeldi Camii		Van
+3874426	4321244	Özyurt Mahalle Camii		Van
+3874428	4343000	Ocaklı Mahalle Camii		Van
+3874443	4362087	Ilıkaynak Mahalle Kalender Mezrası Camii		Van
+3874480	4392740	Boğazkesen Mahalle Camii		Van
+3874641	4356403	Aşağı Gölalan Mahalle Camii		
+3875055	4361529	Ilıkaynak Mahalle Camii		Van
+3875749	4336496	Tabanlı Mahalle Camii		Van
+3875804	4324645	Dağönü Mahalle Camii		Van
+3876083	4340627	Pirgarip Mahalle Camii		Van
+3876193	4341079	Pirgarip Mahalle Dadaşlar Camii		
+3876365	4357606	Yukarı Gölalan Mahalle Camii		Van
+3876652	4371678	Doğangün Mahalle Camii		Van
+3876823	4353455	Değirmenözü Mahalle Camii		Van
+3876827	4393467	Hacıkışlak Mahalle Camii		Van
+3876901	4350572	Meydancık Mahalle Camii		Van
+3876901	4388321	Kırkçalı Mahalle Ayderesi Camii		Van
+3876954	4388193	Kırkçalı Mahalle Camii		Van
+3876987	4339916	Hz.Ömer Camii		
+3877014	4334761	Şahgeldi Mahalle Camii		Van
+3877568	4344639	Pirgarip Mahalle Eğlence Camii		Van
+3877923	4377367	Dağören Mahalle Camii		Van
+3877933	4329183	Yeşilsu Mahalle Yabalı Camii		Van
+3878155	4329311	Yeşilsu Mahalle Camii		Van
+3878587	4371884	Sarımehmet Mahalle Camii		Van
+3878649	4368560	Sürüyolu Mahalle Camii		Van
+3878759	4368650			
+3879073	4371744			
+3879079	4381150	Akçaçay Mahalle Camii		Van
+3879161	4349407	Derebey Mahalle Camii		Van
+3879524	4386739	Şemsettin Mahalle Camii		Van
+3879768	4384594	Kalecik Mahalle Camii		Van
+3879950	4334618	Esenpınar Mahalle Camii		Van
+3880000	4364540	Kuşçu Mahalle Camii		Van
+3881236	4306359			
+3881716	4336924	Yaylıyaka Mahalle Camii		Van
+3881834	4301879			
+3881885	4398651	Aksorguç Mahalle Camii		Van
+3882033	4398471			
+3882042	4369580	Akbulak Mahalle Camii		Van
+3882109	4341008	Kumluca Mahalle Norşin Camii		Van
+3882134	4380584	Çakmak Mahalle Camii		Van
+3882313	4357890	Akçift Mahalle Camii		Van
+3882697	4350985	Bağdeşen Mahalle Camii		Van
+3882700	4388918	Seydibey Mahalle Akmeşet Camii		Van
+3882714	4384369	Yarımkaya Mahalle Camii		Van
+3882830	4331952	Halkalı Mahalle Camii		Van
+3883190	4395012	Seydibey Mahalle Akçay Camii		Van
+3883265	4365465	Esenkoç Mahalle Camii		Van
+3883473	4385303			
+3883489	4392677	Seydibey Mahalle Camii		Van
+3883543	4385571	Bodurağaç Mahalle Camii		Van
+3883712	4335802	Yaylıyaka Mahalle Döşeme Camii		Van
+3883799	4343746	Gedikbulak Mahalle Camii		Van
+3883809	4368612	Otlakbaşı Mahallecamii		
+3883946	4340304	Kumluca Mahalle Hacı Yusuf Camii		Van
+3884155	4340055	Kumluca Mahalle Camii		Van
+3884179	4349960	Karaağaç Mahalle Camii		Van
+3884698	4349576	Karaağaç Mahalle Tutumlu Camii		Van
+3884826	4389999	Çırak Mahalle Camii		Van
+3885555	4392197	Hacıali Mahalle Nurali Camii		Van
+3885989	4377223	Beşparmak Mahalle Camii		Van
+3886243	4390789	Hacıali Mahalle Camii		Van
+3886362	4350959			
+3886400	4351130	Ermişler Mahalle Camii		Van
+3886763	4364649	Kelle Mahalle Camii		Van
+3887179	4391853	A.Akçagüller Mahalle Camii		Van
+3887603	4389519	Yukarı Akçagüller Mahalle Camii		Van
+3888275	4388283	A.Akçagüller Mahalle Gündüzlü Camii		Van
+3888602	4370944	Topuzarpa Mahalle Camii		Van
+3888749	4373762	Uluşar Mahalle Camii		Van
+3888813	4373669			
+3888821	4373187	Uluşar Mahalle Zinzirli Camii		Van
+3888883	4370516	Topuzarpa Mahalle Aşağı Camii		Van
+3889162	4370068			
+3889751	4360304	Sağlamtaş Mahalle Camii		Van
+3889838	4301499			
+3890428	4368738	Kocasapan Mahalle Camii		
+3890473	4358719	Çakırbey Mahalle Camii		Van
+3890813	4338721	Taşevler Mahalle Camii		Van
+3890815	4354669	Çolpan Mahalle Aşağı Kalecik Camii		Van
+3890830	4354624	Çolpan Mahalle Camii		Van
+3890913	4366125	Ovapınar Mahalle Eski Camii		Van
+3890935	4365935			
+3891054	4396715	Yukarı Sağmalı Mahalle Camii		Van
+3891139	4384370	Gültepe Mahalle Camii		Van
+3891281	4396377			
+3891373	4358999	Sağlamtaş Mahalle Şeyh Burhaneddin Camii		Van
+3891668	4378320	Beydağı Mahalle Camii		Van
+3891691	4378465	Beydağı Mahalle Aşağı Camii		Van
+3892344	4365160	Ovapınar Mahalle Camii		
+3892465	4377145			
+3892834	4383565	Adaklı Mahalle Camii		Van
+3893191	4372193	Köşk Mahalle Camii		Van
+3893304	4376987	Yumaklı Mahalle Camii		Van
+3894380	4365962	Karahan Mahalle Camii		
+3894531	4313705	Bayramlı Mahalle Seyyit Muhlis Camii		Van
+3894770	4371860	Yalındüz Mahalle Camii		Van
+3894788	4371933			
+3894791	4365797	Karahan Mahalle Aşağı Camii		
+3895162	4322040	Bayramlı Mahalle Hacı Kutbettin Camii		Van
+3895386	4367193	Karahan Mahalle Hacı Şevket Camii		Van
+3895440	4307038	Karatavuk Mahalle Hacı Naif Demir Camii		Van
+3895630	4368169	Dürükkaş Mahalle Camii		Van
+3895643	4372789	Balaklı Mahalle Camii		
+3895657	4378437	Yakıncak Mahalle Camii		Van
+3896288	4397999	Çayır Mahalle Camii		Van
+3896690	4395150	Akbaşak Mahalle Camii		Van
+3896727	4306385			
+3896743	4306463	Karatavuk Mahalle Camii		Van
+3897001	4308848	Akçayuva Mahalle Camii		Van
+3897013	4319120	Bayramlı Mahalle Camii		Van
+3897015	4371142	Açıkyol Mahalle Camii		
+3897294	4306800	Karatavuk Mahalle Yağlık Camii		Van
+3897329	4375909	Şehit Şeref Mehmet Camii		Van
+3897387	4363025	Keçikıran Mahalle Hacı Ali Ak Camii		Van
+3897440	4377690	M.Küçükköy Mahalle Camii		Van
+3897496	4373396	Balaklı Mahalle Aşağı Camii		
+3897584	4313854	Tekler Mahalle Camii		Van
+3897680	4377480	Ebul Kasım Camii		Van
+3897690	4326190	Çelebibağı Mahalle Hacı Hayriye Bakınç Camii		Van
+3897801	4364611	Alkasnak Mahalle Camii		Van
+3897950	4377399	Karaoğlan Mahalle Camii		Van
+3898058	4328030	Çelebibağı Mahalle Sondurak Camii		Van
+3898078	4310873	Kırkdeğirmen Mahalle Arnos Camii		Van
+3898130	4329030	Çelebibağ Mahalle Hüseyin Bakınç Camii		Van
+3898135	4375496	Yavuzselim Mahalle Hz.Ali Camii		Van
+3898349	4331210	Çelebibağı Mahalle Camii		Van
+3898371	4375949	Yavuz Selim Mahalle Camii		
+3898393	4331337	Çelebibağı Mahalle Yahyabey Camii		Van
+3898400	4328340	Süleymaniye Camii		Van
+3898424	4358068	Ünseli Mahalle Bey Camii		Van
+3898454	4330797	Çelebibağı Mahalle Hz.Hasan Camii		Van
+3898584	4330531	Çelebibağı Mahalle Medine Camii		Van
+3898590	4359880	Ünseli Mahalle Fevzi Çakmak Camii		Van
+3898656	4358379			
+3898746	4358292	Ünseli Mahalle Ahmedi Hani Camii		Van
+3898838	4331236	Suffa Camii		Van
+3898864	4376717	Geylani Camii		Van
+3898973	4331256	Çelebibağı Mahalle Hz.Hüseyin Camii		Van
+3899052	4375904	Yeni Şehir Merkez Cami		
+3899151	4333553	Kasımbağı Mahalle Camii		Van
+3899153	4330981	Çelebibağı Mahalle Yeni Camii		Van
+3899265	4328854	Çelebibağı Mahalle Çelebiler Camii		Van
+3899302	4335896	Gölağzı Mahalle Hz.Ebubekir Camii		Van
+3899306	4331056	Çelebibağı Mahalle Molla Hurşit Camii		Van
+3899373	4353523	A.Kozluca Mahalle Bediüzzaman Camii		Van
+3899505	4330546	Çelebibağı Mahalle Nur Camii		Van
+3899523	4376675	Eski Merkez Camii		
+3899620	4331990	Çelebibağı Mahalle Hacı Hasan Bakınç Camii		Van
+3899636	4353663	A.Kozlluca Mahalle Bilal-İ Habeşi Camii		Van
+3899638	4330242	Hacı Hasan Bakınç Camii		Van
+3899699	4329787	Çelebibağı Mahalle Veysel Karani Camii		Van
+3899703	4335389	Gölağzı Mahalle Camii		
+3899777	4376754	Merkez Baraj Mahalle Camii		Van
+3899856	4392798	Yuvacık Mahalle Camii		Van
+3899931	4329133	Örene Mahalle Hz.İsmail Camii		Van

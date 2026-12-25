@@ -1,0 +1,64 @@
+5001171	572743	Mosquée Al Imane		Avenue de l'Indépendance، Bastogne
+5050043	509330	El Fath		Rue de la Caserne، Seilles
+5050145	509386	Mosquée El-Fath		Rue de la Caserne، Seilles
+5059053	584607	Mosquée Errhama		Rue du Peignage، Verviers
+5059196	585295	Sultan Ahmet		
+5059363	585416	Bilal		
+5059486	585086	Mosquée Orhan Gazi Camii		
+5059489	585650	Mosquée Süleymaniye Camii		
+5059709	585477	Mosquée kobaa Verviers		
+5059817	587552	Mosjid Assalam Prés-Javais		
+5059946	550648	Mosquée Halil Urrahman		Rue Chapuis
+5060445	551569	As-Sabr		
+5060485	553863	El-Hijra		
+5061234	551221	Masjid Badr		
+5062526	565846	Centre islamique et culturel de Beyne-Heusay		Rue du Huit Mai
+5062909	558791	Mosquée Attakwa		
+5062964	554523	Fatih		Rue de Tilleur
+5062975	571068	Mevlana Cami – Mosquée de Retinne		
+5063907	558053	Mosquée Almowahidine		Rue de Pitteurs، Liège
+5064140	559593	Mosquée du Tabligh		
+5064148	553671	Mosquée Kanuni Sultan Süleyman		Rue des Hotteuses، Liège
+5064216	558427	Al Iman		Rue Gaston-Grégoire
+5064244	557990	Assalam		
+5064264	559455	El Itissam		
+5064305	557694	Merkez Camii – Centre Culturel Turc de Liège		
+5064347	559865	Assabil		
+5064435	553684	Centre Culturel Bilal de Liège		
+5064526	556294	El-Mouslimoune		
+5065090	558525	Mosquée Al-Mouhçinine		Rue Vivegnis، Liège
+5065272	560483	Centre Culturel Pakistanais – Masjid Ya Rasool Allah		
+5066816	552890	CICA Mosquée Assounna		Rue d'Othée، Ans
+5067258	562532	Mosquée Ertugrul Gazi Camii – Centre culturel turc d'Herstal		
+5067283	572414	Mosquée Aksemsettin Camii		Rue de l'Institut، Blegny
+5067620	563615	Mosquée Al ihsan		Rue En Bois، Herstal
+5068301	567003	Mimar Sinan Camii		Rue de Visé، Visé
+5068566	567179	BIF Ayasofya Cheratte Camii Mosquée		
+5068794	567664	Masjid Attakwa	مسجد التقوى	
+5069755	525958	Mosquée Ar Rahma		
+5078494	547720	Al A’Adam moskee		Elderseweg، Tongeren
+5080392	515431	Bait-ul-Hameed		Halmaal-Dorp، Sint-Truiden
+5082116	518549	Arrahma moskee		Haardstraat
+5085458	566693	Moskee El Fath		
+5085476	566632	Tevhid moskee		
+5087293	550860	Diyanet Bilal Habesi Moskee		Nieuwstraat، Bilzen
+5087320	551432	Moskee Al Mouhsinine		
+5087531	526418	Bait-ur-Raheem Mosque		Steenweg، Alken
+5089241	597667	Moskee Nour		Kempkensweg، Heerlen
+5090433	531402	Sheikh Mansour		
+5092856	553132	Moskee Al Farah-Atouba	مسجد الفرح التوبة	Muggenberg، Genk
+5093292	552797	Diyanet Yunus Emre Moskee		Wintergroenstraat، Genk
+5093378	532931	Badr Moskee		Mouterijstraat
+5093931	531225	Turkse Diyanet moskee Ayasofya		Crutzenstraat، Kuringen
+5094134	530253	Bait Ur Raheem Moskee		Grote Baan، Hasselt
+5095325	550593	Diyanet Yildirim Beyazit Moskee		Hooiweg، Genk
+5095540	597366			
+5097331	546320	Marokkaanse Hassan Ebno Tabit Moskee	مسجد حسان بن ثابت	Noordlaan، Genk
+5097720	548479	Imam-i-Gazali moskee		Eikenlaan
+5097744	505913	B.I.F. Takwa		
+5098061	505992	Diyanet Moskee Beraat		Vervoortplaats، Diest
+5098081	546824	Turkse Diyanet Fatih Moskee		Staatstuinwijk، Genk
+5098194	504950	Al Nour Moskee		
+5098258	569075	Mohammedi Moskee		Windelsteenstraat
+5098291	568731	El Islaam Moskee		Valkeniersstraat، Maasmechelen
+5099779	568791	Diyanet Tevhid Moskee		Paul Lambertlaan، Maasmechelen

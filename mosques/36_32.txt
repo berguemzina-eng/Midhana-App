@@ -1,0 +1,369 @@
+3603952	3279860	Eyüp Sultan Camii		Toki Sokak، Mersin
+3604138	3277942	Nasrettin Camii		Nasrettin Caddesi
+3604594	3278090	Ortaköy Camii		Hacıalibeyler Sokak
+3605369	3267957	Demirören Mahallesi Merkez Camii		Mersin
+3605690	3282861	Tekeliler Camii		Tekeliler Caddesi، Mersin
+3605901	3284584	Akın Camii		1427. Sokak، Mersin
+3605961	3278443	Kalemözü Camii		Mersin
+3606476	3277007	Kızılaliler Mahallesi Merkez Cami		Köse Evren Sokak، Mersin
+3606760	3278000	Aaltaş Mahallesi Camii		Mersin
+3607013	3282729	Cengiz Topel Camii		Mersin
+3607015	3278182	Karadere Mahallesi Camii		Mersin
+3607051	3286731	İskele cami		İnönü Caddesi، Mersin
+3607078	3279936	Veysel Karani Camii		Mersin
+3607115	3282450	Emir Sultan Cami		Mersin
+3607182	3283462	Kıbrıs Camii		Mersin
+3607256	3286630	Marulyalı Camii		1704. Sokak، Mersim
+3607524	3282778	Ak Camii		
+3607556	3284007	Akdeniz Cami		1306. Sokak، Mersin
+3607851	3285210	Değirmencikburnu Camii		1211. Sokak، Mersin
+3607943	3281985	Yunus Emre Camii		Mersin
+3607966	3281046	Kalınören Mahallesi Camii		Mersin
+3607972	3283707	Göktaş Camii		Akdeniz Caddesi، Mersin
+3607987	3282976	Anamur Merkez Camii		Mersin
+3607991	3284292	Fatih Camii		714. Sokak، Mersin
+3608120	3289449	Mamure Cami		
+3608215	3279191	Emirşah Mahallesi Merkez Camii		Mersin
+3608287	3284430	Orman İşletme Camii		Mersin
+3608533	3285505	Bahçe Mahallesi Yeni Camii		Mersin
+3608694	3285259	Hocalar Camii		Halide Edip Adıvar Cad.، Mersin
+3608748	3284729	Hacı Mehmet Sol Camii		1116. Sokak، Mersin
+3608780	3290664	Pullu Camii		Mersin
+3608830	3285828	Sanayi Sitesi Camii		Anamur Sanayi Sitesi، Mersin
+3609047	3288001	Bozdoğan Merkez Camiİ		Mersin
+3609190	3284787	Çeltikçi Camii		Mersin
+3609382	3262914	Uçarı Mahallesi Eski Camii		Mersin
+3609874	3297477	Bozyazı Merkez Camii		Mersin
+3609953	3287084	Kocadut Camii		Cumhuriyet Caddesi، Mersin
+3610106	3289344	Bozdoğan Mahallesi Eski Camii		Mersin
+3610243	3299279	Kıyırgedik Camii		Mersin
+3610422	3296959	Denizci Mehmet Camii		
+3610455	3257482	Anıtlı Mahallesi Cami		Mersin
+3610636	3256189	Yakacık Cami		
+3611393	3298467	Kökobası Mahallesi Camii		Mersin
+3611881	3299961	Sıcakyurt Mahallesi Camii		Ali Kaya Caddesi، Mersin
+3611974	3287055	Çarıklar Mahallesi Perçemler Cami		Mersin
+3612019	3296488	Gürlevik Mahallesi Yeni Camii		Mersin
+3612152	3293713	Ağzıkara Camii		Ballılar Sokak، Mersin
+3612202	3258560	Koyak Camii		Mersin
+3612340	3284984	Hacı Ahmet Camii		Güzeller Sokak، Mersin
+3612488	3295077	Manastır Yenice Camii		Mersin
+3612912	3248480			
+3613587	3288708	Hacı Adıgüzeller Camii		Mersin
+3613601	3286087	Kadılar Camii		Kadılar Sokak، Mersin
+3613826	3294651	Kötekler Mahallesi Camii		Mersin
+3614160	3289113	Efeler Camii		Mersin
+3614455	3254654			
+3614760	3293633	Karcı Osman Camii		Mersin
+3615009	3290803	Rışvan Cami		Rışvan Sokak، Mersin
+3615173	3292906	Ak Camii		Mersin
+3615529	3242602	Cami		
+3617563	3244778	Cami		
+3617657	3289932	Ormancık Mahallesi Yukarı Camii		2001. Sokak، Mersin
+3617815	3247351			
+3618759	3286848	Akine Mahallesi Camii		1801. Sokak، Mersin
+3619019	3244357			
+3619054	3279548	Kayabaşı Camii		Mersin
+3619110	3240325			
+3619778	3242130			
+3620056	3279569	Belensazak Camii		Mersin
+3620165	3292466	Pınarlar Camii		Mersin
+3620190	3245057			
+3620357	3237067			
+3620416	3238337	Cami		
+3621495	3248633			
+3621691	3238881	Beyrebucak Camii		
+3621698	3284878	Sarıağaç Mahallesi Merkez Camii		Mersin
+3622697	3234199	Macar Mahallesi Cami		
+3622938	3239243			
+3623447	3236842			
+3624044	3236365	Kızgınlar Camii		
+3625021	3230252			
+3625215	3253361	Doganca Camii		
+3625232	3232758	Ekmel Cami		
+3625328	3281277	Dibek Camii		Mersin
+3625849	3231868	Bakılar Mah. Akça Cami		
+3626285	3237024	Hasdere Cami		
+3626727	3229831	Fatma - Abdullah Kızılateş Camii		
+3626734	3231926	Cami		
+3626817	3231544	Merkez Cami		
+3626895	3235167	Korubaşı Cami		
+3627055	3233077	Yusufağa Kocabaşi Cami		
+3627600	3229945	Kişla Bucağı Cami		
+3627757	3231600	Cami		
+3628095	3230449			
+3628196	3229654	Cami		
+3628442	3246717			
+3628575	3232466	Cami		
+3628709	3229229	Camii		
+3628769	3231953	Akalan Camii		
+3629039	3230282	Beyobası Çıbık Cami		
+3629285	3228833			
+3629307	3231981	Gaffarlar Cami		
+3629372	3229161	Camii		
+3629501	3281726	Boğuntu Mahallesi Merkez Camii		Mersin
+3629605	3283982	Çatak Camii		Mersin
+3629887	3291729	Çukurabanoz Mahallesi Camii		Mersin
+3629926	3227569			
+3630359	3232073			
+3630410	3229249			
+3630474	3234668	Yöreme Camii		
+3630670	3226820	Burhanlar Yukarı Mahallesi Cami		
+3631257	3293447	Çukurabanoz Yayla Camii		Mersin
+3631285	3228023	Kahyalar Değirmenözü Cami		
+3631504	3235130	Küçüklü Cami		
+3632917	3240539	Mühüler Camii		
+3633189	3242825	Çörüş Cami		
+3633256	3234495			
+3633766	3249066			
+3634400	3231529			
+3636228	3252742			
+3636357	3229190			
+3636580	3224805	Cami		
+3638140	3222151			
+3638386	3232301			
+3638449	3219124	Cami		
+3638758	3219504			
+3639165	3221147	Cami		
+3639631	3223933			
+3639822	3218000	Cami		
+3640076	3218730			
+3640926	3249076	Cami		
+3641315	3217235	Cami		
+3642029	3233924	Yeniköy Cami		
+3642377	3236528			
+3642382	3244711	Sugözü Mahallesi Cami		
+3642511	3291028	Demiroluk Camii		Mersin
+3642622	3222609			
+3642644	3219478			
+3642701	3218647			
+3642728	3216924			
+3642732	3219175			
+3642820	3252256			
+3643034	3227900			
+3643215	3216258			
+3643508	3218482			
+3643794	3214256			
+3643928	3217733			
+3644038	3218825			
+3644119	3215615			
+3645129	3231705			
+3645639	3220852			
+3645691	3255896	Örücü Oluk Cami		
+3645714	3235850			
+3645975	3223609	Mehmet Erdinc Camii		
+3646065	3212493			
+3646253	3215128	Cami		
+3646716	3234410			
+3647218	3212754	Fatih Sultan Mehmet Camii		Antalya
+3647389	3211419			
+3647600	3230428	Cami		
+3648151	3239351			
+3648315	3210367	Mahmutlar Merkez Camii		
+3648428	3290942			
+3648795	3210944	Guleviz Cami		
+3648797	3209768			
+3648880	3227830			
+3649242	3209676	Mahmutlar Oktay Cebeci Camii		Isa Küçülmez Caddesi
+3649344	3295000			
+3649669	3212537	Cami		
+3649697	3217343			
+3649698	3210802	Camii		
+3649747	3245717			
+3650068	3223901			
+3650231	3217736			
+3650320	3286019			
+3650529	3229758			
+3650695	3207820	Kestel Merkez Çarşı Camii		
+3650695	3225006			
+3650913	3208934			
+3650993	3228021			
+3651254	3206939	Fatih Camii		
+3651318	3295467			
+3651517	3210583			
+3651582	3231989			
+3651681	3208050			
+3652204	3247512			
+3652251	3205792	Cami		
+3652664	3208529			
+3652680	3209521			
+3652809	3205456	Tosmur Mah. Merkez Camii		Antalya
+3652872	3207463			
+3653106	3206488	Şeremetler Camii		
+3653375	3207604			
+3653462	3204198	Dadaşlar Camii		
+3653560	3204763	Fatma Zaehra Köruglu Camii		
+3653702	3285736			
+3653827	3243561			
+3653840	3204214	Arif-Şerife Ünal Camii		Alanya
+3653955	3220521			
+3654094	3205741			
+3654271	3204461			
+3654293	3200071	Yeni Camii		Antalya
+3654294	3202216			
+3654369	3204758			
+3654389	3201376			
+3654400	3202437	Muhammet Müftüoğlu Camii		Alanya/Antalya
+3654410	3203266	Alış Camii		
+3654413	3200955			
+3654433	3284437			
+3654444	3201440	Cami		
+3654588	3201730	Cami		
+3654633	3214793			
+3654641	3201300	Cami		
+3654642	3200720			
+3654738	3224048			
+3654793	3200106	Nezahat Tokuş Cami		Alanya/Antalya
+3654940	3203014			
+3655011	3201371	Hasan Ve Memnune Alaydın Camii		Antalya
+3655016	3205900			
+3655025	3200313	Ali İmam Cami		Alanya/Antalya
+3655092	3219573	Cami		
+3655116	3201924			
+3655156	3200104	Hacımemişler Camii		Alanya/Antalya
+3655166	3205400			
+3655187	3241951			
+3655194	3202380			
+3655201	3204861			
+3655203	3200679	Hacet Cami		Alanya/Antalya
+3655344	3255495	Dumlugöze Mahallesi Camii		Karaman
+3655374	3201406	Cami		
+3655414	3200927			
+3655457	3200006	El Aksa Camii		Antalya
+3655610	3202860	Taşbaşı Cami		Alanya/Antalya
+3655616	3200708	Küçük Hasbahçe Cami		Alanya/Antalya
+3655709	3206447	Oba Merkez Camii		Çarşamba Cd.، Antalya
+3655803	3200201			
+3655881	3200443			
+3655982	3202338			
+3656002	3217079			
+3656337	3205017			
+3656460	3206760	Cami		
+3656711	3283921			
+3656713	3209114			
+3656919	3200441			
+3657006	3205610			
+3657069	3241840			
+3657098	3200739			
+3657164	3213932			
+3657184	3206546			
+3657278	3225899	Cami		
+3657334	3219191			
+3657797	3227134			
+3658065	3207137			
+3658139	3202066	Nurettin Küllüoğlu Cami		
+3658966	3226246			
+3659331	3229861	Alacmi Cami		
+3659875	3203142			
+3659951	3293762			
+3660251	3211942			
+3660488	3204121			
+3661178	3206595	Cami		
+3661806	3219924	Erikhani Cami		
+3662349	3279350			
+3662391	3291850			
+3662662	3201531			
+3662684	3262705	Gülpazar Camii		Karaman
+3663050	3290592			
+3663089	3262499	Göktepe Merkez Camii		Karaman
+3663216	3202497			
+3663988	3289072			
+3664007	3288852	Sipas Cami		
+3664028	3289524	Ak Cami		
+3664033	3288499	Meydan Rüstempaşa Camii		
+3664141	3289025	Ermenek Ulu Cami		
+3664179	3288577	Ermenek Akmescid		
+3664621	3285657			
+3665912	3203520	Camii		Dereköy
+3666463	3279928	Kışlacık Mahallesi Camii		Karaman
+3666804	3272012	Yolbaşı Camii		Karaman
+3667100	3281108	Aralık Mahallesi Camii		
+3667305	3200714			
+3667398	3281517	Hamidiye Camii		Karaman
+3667913	3262256	Adiller Aşağı Camii		Karaman
+3667972	3280804			
+3668075	3262577	Hacı İsmail Ağa Camii		Karaman
+3668146	3280745			
+3668828	3231451	Gökbel Camii		
+3668838	3260948	Turcalar mahallesi Fatih camii		
+3669358	3231368			
+3671044	3279989	Hafız Efendi Camii		Karaman
+3671552	3271871	Söğütlü Mahallesi Camii		
+3673298	3229258			
+3673454	3224123			
+3674568	3274755	Katranlı Mahallesi Camii		Karaman
+3675326	3267859	Başköy Merkez Camii		Karaman
+3675832	3210976			
+3675944	3247758	CAMİ		
+3676049	3216784			
+3677300	3228290			
+3677878	3200703	Camii		
+3677908	3288698			
+3678122	3213072			
+3678668	3212197			
+3678709	3208898			
+3680796	3206081			
+3680912	3200251			
+3683143	3202393	Camii		
+3683288	3206557			
+3685513	3293618			
+3685658	3253518	Metin Şar Camii		Konya
+3685666	3208239			
+3687145	3261610	Bolay Mahallesi Merkez Camii		Konya
+3687301	3256184			
+3687767	3262320	Çetmi Mahallesi Yeni Camii		Konya
+3687862	3262111	Çetmi Mahallesi Büyük Camii		Konya
+3688880	3268033	Bilali Habeşi Camii		Konya
+3688956	3268732	Balcılar Mahallesi Karşıyaka Camii		Konya
+3689129	3268572	Balcılar Mahallesi Baharlar Mescidi		Konya
+3689215	3268373	Balcılar Mahallesi Belen Camii		Konya
+3689217	3268680	Balcılar Mahallesi Sazak Camii		Konya
+3689238	3268499	Balcılar Mahallesi Yeni Camii		Konya
+3689250	3268277	Balcılar Mahallesi Büyük Camii		Konya
+3689275	3268157	Balcılar Mahallesi Veliler Camii		Konya
+3689279	3268009	Balcılar Mahallesi Araplar Camii		Konya
+3689301	3268372	Balcılar Mahallesi Eminler Cami		
+3689308	3268464	Balcılar Mahallesi Menderes Camii		Konya
+3689323	3268088	Balcılar Mahallesi İmamiye Camii		Konya
+3689348	3268272	Balcılar Mahallesi Kunduzlar Camii		Konya
+3690773	3214872			
+3691298	3255811	Avşar Mahallesi Yeni Cami		Konya
+3691318	3255917	Avşar Mahallesi Büyük Camii		Konya
+3692299	3249185	Yeni Camii		
+3692360	3249350	Çarşı Cami		Konya
+3692387	3249174	Uzun Şıh Cami		
+3692439	3249005	Kuzan Camii		Konya
+3692458	3249394	Kesler Hacı Eyyüp Camii		Konya
+3692557	3249054	Sarılar Mescidi		Konya
+3692648	3254735	Ilıcapınar Mahallesi Boğaziçi Cami		Konya
+3693110	3254800	Ilıcapınar Mahallesi Mevlana Cami		Konya
+3693374	3254508	Ilıcapınar Mahallesi Miraç Camii		Konya
+3693730	3253982	Ilıcapınar Mahallesi Fatih Camii		Konya
+3694195	3253193	Ilıcapınar Mahallesi Ali Kalfa Camii		Konya
+3694371	3231626	Söğüt Mahallesi Yayla Cami		
+3694398	3299132			
+3694686	3259826	Kecimen Mahallesi Camii		Konya
+3694867	3253258	Sazak Mahallesi Camii		Konya
+3694979	3249439	Kongul Mahallesi Camii		Konya
+3695823	3256984	Oduncu Mahallesi Camii		Konya
+3696493	3227836	Dedemli Mahallesi Yağlıpınar Camiİ		Konya
+3696513	3280489	Selahattin Mahallesi Camii		Konya
+3697094	3253944	Sarnıç Mahallesi Aşağı Camii		Konya
+3697172	3253998	Sarnıç Mahallesi Büyük Camii		Konya
+3697469	3250527	Gülpınar Mahallesi Cami		
+3698166	3281727			
+3698341	3278409	Yenikonak Mahallesi Camii		Konya
+3698368	3244615	Hz. Hadimi Camii		Konya
+3698516	3245416	Ebu Said Hadimi Camii		Konya
+3698517	3250973	Aşağı Kızılkaya Mahallesi Camii		Konya
+3698691	3244617	Armağanlar Camii		Konya
+3698732	3245748	Taşpınar Mahallesi Camii		Konya
+3699075	3246465	Şehit Hafız Abdülezel Paşa Camii		Konya
+3699274	3244145	Hocalar Mahallesi Mescidi		Konya
+3699382	3274343	Umurlar Mahallesi Camii		Konya
+3699451	3247376	Aşağı Hadim Büyük Camii		Konya
+3699500	3244256	Hocalar Mahallesi Büyük Camii		Konya
+3699502	3247175	Yukarı Sarı Güney Cami		Konya
+3699516	3277476	Göynükkışla Mahallesi Büyük Cami		Konya
+3699583	3277363	Göynükkışla Mahallesi Yukarı Camii		Konya
+3699841	3277492	Göynükkışla Mahallesi Ömer Faruk Camii		Konya
