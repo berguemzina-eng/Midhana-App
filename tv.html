@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>المئذنة، شاشة المسجد</title>
+<meta name="description" content="شاشة أوقات الصلاة للمسجد في أي متصفح: تلفاز Samsung أو LG أو حاسوب، بدون تثبيت. تتحكم فيها من تطبيق المئذنة.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+@font-face{font-family:"Amiri";src:url(fonts/amiri.woff);font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:10px;height:100%}
+body{height:100%;overflow:hidden;background:var(--back);color:var(--text);font-family:"Readex Pro",sans-serif;cursor:none}
+body.touch{cursor:auto}
+.t{font-family:"Alexandria","Readex Pro",sans-serif;font-weight:800}
+.s{font-weight:600}
+.a{font-family:"Amiri",serif}
+.n{font-family:"Alexandria",sans-serif;font-weight:700;direction:ltr;unicode-bidi:isolate}
+#back{position:fixed;left:0;top:0;width:100%;height:100%;background-size:cover;background-position:center}
+#veil{position:absolute;left:0;top:0;width:100%;height:100%;background:var(--back)}
+.photo #veil{opacity:.8}
+#v{position:fixed;left:0;top:0;width:100%;height:100%;padding:4.8rem 6rem;display:flex;flex-direction:column}
+#film{position:fixed;left:0;top:0;width:100%;height:100%;background:#000;display:none}
+#film iframe,#film>div{position:absolute;left:0;top:0;width:100%;height:100%;border:0;pointer-events:none}
+#hint{position:fixed;left:50%;bottom:1.2rem;transform:translateX(-50%);z-index:5;background:var(--accent);color:var(--onfill);font-size:2.6rem;padding:1.4rem 2.6rem;border-radius:1.6rem;border:0;font-family:inherit;font-weight:600;display:none}
+header{display:flex;justify-content:space-between;align-items:center;height:9rem;flex:none}
+header .name{font-size:5.6rem;display:flex;align-items:center;max-width:60%}
+header .name img{height:8.6rem;max-width:22rem;object-fit:contain;margin-left:2rem}
+.fitline{padding:.8rem 0;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dates{text-align:left;font-size:3.6rem;line-height:1.5}
+.dates small{display:block;font-size:2.9rem;color:var(--soft)}
+.mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0}
+.clock{font-size:26rem;line-height:1;letter-spacing:-.4rem}
+.clock small{font-size:8rem;color:var(--accent);margin-left:2rem;letter-spacing:0;display:inline-block;min-width:11rem;text-align:left}
+.left{font-size:4.4rem;color:var(--soft);margin-top:1.6rem}
+.left b{color:var(--accent);font-size:7rem;margin-right:2.4rem;display:inline-block;min-width:22rem;text-align:right}
+.side{display:flex;justify-content:center;font-size:3.4rem;color:var(--soft);margin-top:1.4rem}
+.side span{margin:0 3rem}.side b{color:var(--text);margin-right:1.2rem}
+.five{display:flex;flex:none;margin:0 -1.2rem}
+.five div.p{flex:1;margin:0 1.2rem;background:var(--panel);border:.3rem solid var(--edge);border-radius:2.6rem;text-align:center;padding:2.2rem 0 1.8rem}
+.five .p.on{background:var(--fill);color:var(--onfill);border-color:var(--fill)}
+.p h3{font-size:4.6rem;line-height:1.3}.p b{font-size:8.6rem;line-height:1.15;display:block}.p i{font-style:normal;font-size:3.1rem;color:var(--soft)}.p.on i{color:inherit}
+.strip{flex:none;margin-top:2.6rem;background:var(--text);color:var(--back);border-radius:1.6rem;border-right:1.6rem solid var(--accent);font-size:4.6rem;font-weight:600;line-height:1.35;padding:1.6rem 3rem;text-align:center;max-height:15.6rem;overflow:hidden}
+.foot{flex:none;display:flex;justify-content:space-between;align-items:flex-end;border-top:.3rem solid var(--edge);padding-top:1.4rem;margin-top:1.6rem;font-size:7.4rem;line-height:1.1}
+.foot span:last-child{font-size:5rem;color:var(--accent)}
+.big{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;min-height:0;overflow:hidden;line-height:1.45;white-space:pre-line}
+.head{flex:none;text-align:center;color:var(--accent);font-size:7rem;line-height:1.35}
+.sub{flex:none;text-align:center;color:var(--soft);font-size:4rem;line-height:1.5}
+.count{font-size:32rem;line-height:1.05;color:var(--accent)}
+.list{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0}
+.row{display:flex;justify-content:space-between;align-items:center;background:var(--panel);border-radius:2rem;padding:0 3.6rem;margin:.8rem 0;font-size:5.2rem;font-weight:600;flex:0 1 14rem;min-height:0}
+.row.on{background:var(--fill);color:var(--onfill)}.row span:last-child{font-weight:400;font-size:.88em}
+.cells{display:flex;flex:none;margin:1.6rem -1rem}.cells div{flex:1;margin:0 1rem;background:var(--panel);border-radius:2.4rem;text-align:center;padding:1.6rem;font-size:3.8rem;color:var(--soft)}
+.cells b{display:block;font-size:6.4rem;color:var(--text)}.cells .on{background:var(--fill);color:var(--onfill)}.cells .on b{color:inherit}
+.grid{flex:1;display:grid;grid-template-columns:repeat(12,1fr);grid-gap:1.2rem;min-height:0;margin-top:1.6rem}
+.grid div{background:var(--panel);border:.2rem solid var(--edge);border-radius:1.4rem;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:4rem;color:var(--soft);overflow:hidden;min-width:0}
+.grid small{font-size:2.2rem;font-family:"Readex Pro",sans-serif;font-weight:400}
+.grid .k1{border:.5rem solid var(--accent);color:var(--accent)}.grid .k2{background:var(--fill);border-color:var(--fill);color:var(--onfill)}
+.shot{flex:1;display:flex;min-height:0}
+.shot .pic{flex:0 0 56%;background-size:contain;background-repeat:no-repeat;background-position:center;margin-left:4rem;border-radius:2rem}
+.shot.only .pic{flex:1;margin:0}
+.shot .words{flex:1;display:flex;flex-direction:column;min-width:0}
+canvas.qr{display:block;margin:1.6rem auto;background:#fff;border-radius:1.6rem;width:32rem;height:32rem;flex:none;image-rendering:pixelated}
+.gauge{flex:none;height:4.6rem;border-radius:2.4rem;background:var(--edge);overflow:hidden;margin:1rem 0 2rem}.gauge div{height:100%;background:var(--accent);border-radius:2.4rem}
+.dark{background:#000;color:#d8d2c2;position:fixed;left:0;top:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8rem}
+.dark .dim{color:#7c786d}
+.full{position:fixed;left:0;top:0;width:100%;height:100%;background:var(--fill);color:var(--onfill);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8rem;line-height:1.35}
+.urgent:before{content:"";position:absolute;left:3rem;top:3rem;right:3rem;bottom:3rem;border:1.8rem solid;border-radius:4rem;animation:b 2s steps(2) infinite}
+@keyframes b{50%{opacity:.4}}
+#pair{position:fixed;left:0;top:0;width:100%;height:100%;background:var(--back);display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4rem}
+#pair h1{font-size:7rem;line-height:1.4}#pair p{font-size:3.8rem;line-height:1.7;color:var(--soft);max-width:150rem}
+#pair .code{font-size:13rem;color:var(--accent);letter-spacing:.6rem;margin:3rem 0;line-height:1.1}
+#pair button{font:600 4rem "Readex Pro",sans-serif;background:var(--accent);color:var(--onfill);border:0;border-radius:2.4rem;padding:2rem 7rem;margin-top:3rem;cursor:pointer}
+#pair button:focus{outline:.8rem solid var(--text);outline-offset:.6rem}
+@media (orientation:portrait){
+#v{padding:5rem}header{height:auto;flex-direction:column}header .name{max-width:100%;font-size:6.2rem}.dates{text-align:center;margin-top:1rem}.dates small{display:inline;margin-right:2rem}
+.clock{font-size:24rem}.left{font-size:4rem}.left b{font-size:6.4rem}.five{flex-direction:column;margin:0}.five div.p{margin:.8rem 0;display:flex;align-items:center;justify-content:space-between;padding:1.6rem 4rem}.p h3{flex:1;text-align:right;font-size:6rem}.p b{flex:1;font-size:9rem}.p i{flex:1;text-align:left;font-size:3.4rem}
+.count{font-size:26rem}.grid{grid-template-columns:repeat(6,1fr)}.shot{flex-direction:column}.shot .pic{flex:0 0 50%;margin:0 0 3rem}.row{font-size:4.4rem}.cells b{font-size:4.8rem}#pair .code{font-size:10rem}
+}
+</style></head>
+<body><div id="back"><div id="veil"></div></div><div id="v"></div><div id="film"></div>
+<button id="hint">اضغط OK لتشغيل الصوت</button>
+<div id="pair"><h1 class="t">المئذنة</h1><p id="say"></p><div class="code n" id="code"></div><p id="how"></p><button id="go">إلى الشاشة، مع الصوت</button></div>
+<script src="tv-data.js"></script><script src="tv-core.js"></script><script src="tv.js"></script></body></html>
