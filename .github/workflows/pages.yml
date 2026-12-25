@@ -1,0 +1,23 @@
+name: Site
+on:
+  push:
+    branches: [main]
+    paths: ["*.html", "*.js", "*.pdf", "*.mp3", "adhans.json", "fonts/**", "img/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.go.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir /tmp/site && cp -r *.html *.js *.pdf *.mp3 adhans.json version.txt fonts img /tmp/site/ && if [ -f Midhana.apk ]; then cp Midhana.apk /tmp/site/; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: /tmp/site }
+      - id: go
+        uses: actions/deploy-pages@v4
