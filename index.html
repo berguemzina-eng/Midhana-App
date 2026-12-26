@@ -15,13 +15,13 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0b1622);--ink:light-dark(#142a3c,#eef3f7);--soft:light-dark(#4d5f6e,#a9bac8);--line:light-dark(#dbe3ea,#25394b);--blue:#0f4586;--gold:#f2b23e;--key:light-dark(#0f4586,#8fc0f5)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Alexandria,Tahoma,sans-serif;line-height:1.35;margin:0;text-wrap:balance}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Plex",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plex",Tahoma,sans-serif;line-height:1.35;margin:0;text-wrap:balance}
 h1{font-size:clamp(32px,5vw,52px);font-weight:800}h2{font-size:clamp(26px,3.6vw,38px);font-weight:700}h3{font-size:19px;font-weight:700}
 p{margin:0;max-width:62ch}img{max-width:100%;height:auto;display:block}a{color:inherit}
 .in{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,18px)}
 .band{height:40px;background:url(img/band.svg) center/160px 40px}
-.go{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 28px;border-radius:14px;font:700 18px/1.4 Alexandria,Tahoma,sans-serif;text-decoration:none;background:var(--gold);color:#1c1503}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 28px;border-radius:14px;font:700 18px/1.4 "Plex",Tahoma,sans-serif;text-decoration:none;background:var(--gold);color:#1c1503}
 .go.b{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -32,7 +32,7 @@ p{margin:0;max-width:62ch}img{max-width:100%;height:auto;display:block}a{color:i
 <style>
 .top{background:var(--blue) url(img/wall.svg);color:#fff}
 nav{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap;padding-block:16px}
-nav b{display:flex;align-items:center;gap:10px;font:800 22px Alexandria,Tahoma,sans-serif;margin-inline-end:auto}nav img{width:42px;border-radius:11px}
+nav b{display:flex;align-items:center;gap:10px;font:800 22px "Plex",Tahoma,sans-serif;margin-inline-end:auto}nav img{width:42px;border-radius:11px}
 @media(max-width:480px){nav .g{display:none}}
 nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .hero{display:grid;gap:34px;padding-block:22px 52px}
@@ -41,7 +41,7 @@ nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}nav a
 .tv::after{content:"";position:absolute;inset:auto 42% -7px;height:7px;background:#0a0d11;border-radius:0 0 6px 6px}
 .tv img{width:100%;aspect-ratio:16/9;border-radius:3px}
 .keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:26px}
-.keys button{min-height:52px;border:0;border-radius:12px;background:#ffffff1f;color:#fff;font:600 16px "Readex Pro",Tahoma,sans-serif;cursor:pointer}
+.keys button{min-height:52px;border:0;border-radius:12px;background:#ffffff1f;color:#fff;font:600 16px "Plex",Tahoma,sans-serif;cursor:pointer}
 .keys button:hover{background:#ffffff33}.keys [aria-pressed=true]{background:#fff;color:var(--blue)}
 .say{font-size:15px;margin:12px 0 0!important;min-height:1.75em}
 @media(min-width:980px){.hero{grid-template-columns:5fr 7fr;align-items:center;padding-block:40px 72px}}
@@ -160,12 +160,23 @@ footer .in{display:grid;gap:22px;justify-items:start}.who{display:flex;flex-wrap
 </style>
 <section class="by" id="by"><style>
 .by{background:light-dark(#f4e9cf,#1c1710);color:light-dark(#2c1d10,#f3e8d0);padding-block:clamp(44px,6vw,84px)}
-.by .in{display:grid;gap:26px;justify-items:center;text-align:center}.by h2{font-size:clamp(20px,2.4vw,25px);color:light-dark(#6b5234,#cdb98f)}
-.by .name{font-family:Amiri,serif;font-weight:700;font-size:clamp(52px,9vw,92px);line-height:1.25;color:light-dark(#a5271a,#f0c368)}
-.by .from{font-size:19px;font-weight:600;max-width:none}.by q{display:block;quotes:none;font:400 clamp(21px,2.6vw,27px)/1.95 Amiri,serif;max-width:34em;text-wrap:balance}
-.by q p{max-width:none}.by q p+p{margin-top:14px}.by i{display:block;width:min(520px,80%);height:26px;background:url(img/band.svg) center/104px 26px;border-radius:13px}
-</style><div class="in"><h2>برنامج في سبيل الله، من عمل</h2><p class="name">قراشي أحمد</p><p class="from">ابن عين بني مطهر، إقليم جرادة، المغرب. مقيم في إسبانيا.</p><i aria-hidden="true"></i>
-<q><p>رأيت ما تعانيه مساجد كثيرة من مشاكل مع شاشات الأوقات والإعلانات، فبدأت هذا البرنامج في سبيل الله.</p><p>أتطلع أن يكون الأول في خدمة المساجد في جميع بقاع العالم: يجد فيه الإمام ما يحتاجه، ويبقى المصلي قريبا من مسجده أينما كان.</p><p>إن وجدت فيه خيرا فلا تنسني من دعائك، وإن وجدت نقصا فاكتب إلي لأصلحه.</p></q></div></section>
+.by header{text-align:center;display:grid;justify-items:center;gap:8px}.by header p{max-width:none}.by header h2{font-size:clamp(38px,6vw,64px)}
+.by header span{color:light-dark(#6b5234,#cdb98f);font-size:18px}.by i{display:block;width:min(520px,80%);height:26px;margin:18px 0 8px;background:url(img/band.svg) center/104px 26px;border-radius:13px}
+.by .lead{font-size:clamp(19px,2.2vw,23px);max-width:40em;margin:14px auto 0;text-align:center;text-wrap:balance}
+.by .parts{display:grid;gap:34px 56px;margin-top:44px}.by h3{font-size:22px;color:light-dark(#a5271a,#f0c368);margin-bottom:10px}.by .parts p+p{margin-top:12px}
+.by ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.by li{padding-inline-start:28px;position:relative}
+.by li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:13px;height:13px;background:light-dark(#b98a2e,#f0c368);clip-path:polygon(50% 0,62% 21%,85% 15%,79% 38%,100% 50%,79% 62%,85% 85%,62% 79%,50% 100%,38% 79%,15% 85%,21% 62%,0 50%,21% 38%,15% 15%,38% 21%)}
+.by blockquote{margin:46px auto 0;text-align:center;font-weight:600;font-size:clamp(21px,2.6vw,28px)}.by blockquote small{display:block;font-weight:400;font-size:16px;margin-top:6px}
+@media(min-width:760px){.by .parts{grid-template-columns:repeat(6,minmax(0,1fr))}.by .parts>div{grid-column:span 2}.by .parts>.w{grid-column:span 3}}
+</style><div class="in"><header><span>برنامج في سبيل الله، من عمل</span><h2>قراشي أحمد</h2><p>ابن عين بني مطهر، إقليم جرادة، المغرب. مقيم في إسبانيا.</p><i aria-hidden="true"></i></header>
+<p class="lead">المئذنة برنامج مجاني لأوقات الصلاة والأذان في الهاتف، وشاشة كاملة للمسجد على التلفاز. عملته في سبيل الله، خدمة لبيوت الله ولمن يعمرها.</p>
+<div class="parts">
+<div class="w"><h3>لماذا المئذنة؟</h3><p>رأيت ما تعانيه مساجد كثيرة من مشاكل مع شاشات الأوقات: أوقات تحتاج إلى التصحيح مرة بعد مرة، وأجهزة يصعب التحكم فيها، وإعلانات لا تصل إلى الناس في وقتها.</p><p>فبدأت هذا البرنامج ليكون لكل مسجد، كبيرا كان أو صغيرا، شاشة دقيقة وجميلة يديرها الإمام من هاتفه، بدون خبرة وبدون تكلفة.</p></div>
+<div class="w"><h3>إلى أين؟</h3><p>أتطلع أن تكون المئذنة الأولى في خدمة المساجد في جميع بقاع العالم. والعمل عليها مستمر، وكل ملاحظة من إمام أو مصل تجعلها أفضل للجميع.</p><p>إن وجدت فيها خيرا فدُلّ عليها مسجدا آخر، ولا تنسني من دعائك. وإن وجدت نقصا فاكتب إلي.</p></div>
+<div><h3>ماذا تقدم للمسجد؟</h3><ul><li>الأذان والإقامة وخطبة الجمعة في وقتها، ولو انقطع الإنترنت</li><li>الإعلانات والدروس والجنائز والصدقات، تُكتب من الهاتف فتظهر للمصلين في لحظة</li><li>شاشات خاصة لرمضان والجمعة والعيد</li><li>تصاميم مستوحاة من الزليج والعمارة المغربية</li></ul></div>
+<div><h3>ماذا تقدم للمصلي؟</h3><ul><li>الأذان بأصوات مغربية، والقبلة بالبوصلة وبالشمس</li><li>القرآن برواية ورش، والأذكار، وسنن الجمعة</li><li>أوقات مسجده وإقامته وأخباره في هاتفه، ولو كان بعيدا</li><li>خريطة تدله على أقرب جماعة يلحقها</li></ul></div>
+<div><h3>على ماذا تقوم؟</h3><ul><li>مجانية لكل مسجد ولكل مصل</li><li>بدون إعلانات تجارية</li><li>بدون حساب ولا تسجيل</li><li>لا يظهر مسجد في الخريطة إلا بموافقة المسؤول عنه</li></ul></div>
+</div><blockquote>«من دل على خير فله مثل أجر فاعله»<small>رواه مسلم</small></blockquote></div></section>
 <footer><div class="in"><h2>جرّبه اليوم على تلفاز مسجدك</h2><p>التثبيت والربط في 5 خطوات، وكلها مشروحة بالصور في الدليل.</p>
 <div class="act" style="margin:0"><a class="go" href="https://github.com/berguemzina-eng/Midhana-App/raw/main/Midhana.apk">تنزيل المئذنة</a><a class="go b" href="guide.html">دليل الإمام</a></div>
 <div><h3>عندك سؤال؟</h3><div class="who"><a href="mailto:berguemzina@gmail.com">البريد <bdi dir="ltr">berguemzina@gmail.com</bdi></a></div></div>

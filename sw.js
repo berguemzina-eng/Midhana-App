@@ -1,5 +1,5 @@
 /* The screen goes on working when the internet goes. What is new is seen the next time it is opened. */
-var KEEP = "midhana-tv-2", FILES = ["m.html", "m.js", "tv.html", "tv.js", "tv-core.js", "tv-data.js", "tv-fajr.mp3", "fonts/fonts.css", "fonts/alex700.woff", "fonts/alex800.woff", "fonts/readex400.woff", "fonts/readex600.woff", "fonts/amiri.woff"];
+var KEEP = "midhana-tv-3", FILES = ["m.html", "m.js", "tv.html", "tv.js", "tv-core.js", "tv-data.js", "tv-fajr.mp3", "fonts/fonts.css", "fonts/plex400.woff", "fonts/plex600.woff"];
 self.addEventListener("install", function (e) { e.waitUntil(caches.open(KEEP).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); })); });
 self.addEventListener("activate", function (e) { e.waitUntil(self.clients.claim()); });
 self.addEventListener("fetch", function (e) {
