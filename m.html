@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مسجدي، المئذنة</title>
+<meta name="description" content="أوقات مسجدك وإقامته وإعلاناته في هاتفك، آيفون أو غيره، بدون تثبيت.">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مسجدي"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0f3a73">
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--bg:#f7f4ec;--card:#fff;--ink:#14283a;--soft:#586674;--line:#dfd8c8;--blue:#12509a;--on:#fff;--gold:#8a5a00;--deep:#0f3a73}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1822;--card:#15242f;--ink:#eef3f7;--soft:#a4b3c0;--line:#2a3d4c;--blue:#8fbcf0;--on:#0d1822;--gold:#efb95c;--deep:#0b2646}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Readex Pro",Tahoma,sans-serif;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:Alexandria,Tahoma,sans-serif;line-height:1.4;margin:0;text-wrap:balance}h1{font-size:26px;font-weight:800}h2{font-size:19px;font-weight:700;margin:34px 0 10px}h3{font-size:17px;font-weight:700}
+p{margin:0}.soft{color:var(--soft)}p.soft{font-size:15px}.pre{white-space:pre-line}
+[hidden]{display:none!important}
+header{background:var(--deep) url(img/band.svg) repeat-x bottom/64px 14px;color:#fff;padding:calc(18px + env(safe-area-inset-top)) 20px 34px}
+.in{max-width:560px;margin:0 auto}main{padding:0 20px}
+header p{color:#d3e2f3;font-size:15px}
+.next{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-top:20px}
+.next div:first-child{font-size:17px;color:#d3e2f3}.next b{display:block;font:700 52px/1.15 Alexandria,sans-serif;color:#fff;font-variant-numeric:tabular-nums;direction:ltr;text-align:right}
+#when{font:700 26px/1.2 Alexandria,sans-serif;color:#ffcf6e}
+.n{font-family:Alexandria,Tahoma,sans-serif;font-weight:700;direction:ltr;font-variant-numeric:tabular-nums}
+#times{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-top:20px;overflow:hidden}
+.row{display:grid;grid-template-columns:1fr 84px 76px;align-items:center;min-height:52px;padding:0 16px;font-size:19px}
+.row+.row{border-top:1px solid var(--line)}.row .small{font-size:15px;color:var(--soft);font-weight:400}.row.soft b{font-weight:400}.row .n{text-align:left}
+.row.on{background:var(--blue);color:var(--on)}.row.on .small{color:inherit}
+.key{font-size:14px;color:var(--soft);margin-top:8px}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;overflow-wrap:anywhere}article>*+*{margin-top:8px}article p{white-space:pre-line}.sad{border-color:var(--gold)}
+input,select,textarea{width:100%;font:inherit;font-size:17px;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:50px}
+textarea{margin-top:8px}article input,article select{background:var(--bg)}
+button,.go{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin-top:10px;border:0;border-radius:12px;background:var(--blue);color:var(--on);font:700 17px Alexandria,Tahoma,sans-serif;text-decoration:none;cursor:pointer}
+button.soft,.go.soft{background:none;color:var(--blue);border:1.5px solid var(--blue)}button:disabled{opacity:.6}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.join{display:grid;grid-template-columns:1fr 1fr;gap:8px}.join input{grid-column:1/-1}.join button{margin-top:0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.tags span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:15px}
+#start{padding-top:28px}#start label{display:block;font-weight:600;margin-bottom:8px}#code{direction:ltr;text-align:center;font:700 22px Alexandria,monospace;letter-spacing:1px;text-transform:uppercase}
+#sorry{min-height:28px;margin-top:12px;font-weight:600;color:var(--gold)}
+#say,#off{position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:528px;margin:0 auto;background:var(--ink);color:var(--bg);border-radius:12px;padding:14px 16px;text-align:center;font-weight:600}
+#off{position:static;margin-top:16px;background:none;color:var(--gold);padding:0;text-align:start}
+#other{margin-top:36px}
+</style></head>
+<body>
+<section id="start"><main class="in">
+<h1>أوقات مسجدي</h1><p class="soft" style="margin:6px 0 24px">الأذان والإقامة والإعلانات، كما في شاشة مسجدك. بدون تثبيت وبدون حساب.</p>
+<form id="form"><label for="code">رمز المسجد</label><input id="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX"><button>متابعة المسجد</button></form>
+<p id="sorry" role="status"></p>
+<p class="soft">الرمز يظهر على شاشة المسجد تحت المربع. وأسهل من كتابته: صوّر المربع بكاميرا هاتفك.</p>
+</main></section>
+<div id="home" hidden>
+<header><div class="in"><h1 id="name"></h1><p id="city"></p><div class="next"><div><span id="what"></span><b id="left"></b></div><div id="when" class="n"></div></div></div></header>
+<main class="in">
+<p id="off" hidden>بدون إنترنت الآن. الأوقات صحيحة، والأخبار من آخر مرة.</p>
+<div id="times"></div><p class="key"><span id="date"></span>. الرقم الصغير هو الإقامة.</p>
+<section id="news"></section><section id="events"></section><section id="ask"></section><section id="about"></section><section id="tips"></section>
+<button id="other" class="soft">متابعة مسجد آخر</button>
+</main></div>
+<p id="say" role="status" hidden></p>
+<script src="tv-core.js"></script><script src="tv-data.js"></script><script src="m.js"></script>
+</body></html>

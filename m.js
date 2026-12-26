@@ -1,0 +1,177 @@
+/* The mosque in the pocket of whoever has no Android: its hours, its news and the way to write to it. Nothing is kept anywhere but in this telephone. */
+"use strict";
+var $ = function (i) { return document.getElementById(i); }, Q = new URLSearchParams(location.search), CODE = "", D = null, T = null, busy = false;
+var BY = { MA: "ma", EH: "ma", DZ: "dz", TN: "tn", FR: "fr", EG: "eg", LY: "eg", SD: "eg", SY: "eg", LB: "eg", PS: "eg", JO: "eg", IQ: "eg", SA: "sa", YE: "sa", PK: "pk", IN: "pk", BD: "pk", AF: "pk", US: "us", CA: "us", TR: "tr", KW: "kw", QA: "qa" };
+var MONTHS = ["محرم", "صفر", "ربيع الأول", "ربيع الآخر", "جمادى الأولى", "جمادى الآخرة", "رجب", "شعبان", "رمضان", "شوال", "ذو القعدة", "ذو الحجة"], DAYS = ["الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"];
+var HAS = ["موقف للسيارات", "مكان للوضوء", "مصلى النساء", "مدخل للكراسي المتحركة", "صلاة الجمعة", "صلاة العيد", "دروس للكبار", "مدرسة القرآن للأطفال", "إفطار رمضان", "مكتبة", "تجهيز الجنائز", "قاعة للمناسبات"];
+var APK = "https://github.com/berguemzina-eng/Midhana-App/raw/main/Midhana.apk", ANDROID = /Android/i.test(navigator.userAgent), IOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+var ALONE = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+
+function keep(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || "null"); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } return null; }
+function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+function readCode(t) {
+  t = (t || "").trim(); if (t.indexOf("://") >= 0) t = (t.split("?c=")[1] || t.split("/").pop()).split("&")[0];
+  t = t.toUpperCase().replace(/[-\s]/g, "").replace(/O/g, "0").replace(/[IL]/g, "1");
+  return t.length === 12 && t.split("").every(function (c) { return LETTERS.indexOf(c) >= 0; }) ? t : "";
+}
+function shown(c) { return c.replace(/(.{4})(?=.)/g, "$1-"); }
+
+/* ---- What the mosque says, checked with the key whose fingerprint is its code ---- */
+async function codeOf(pub) {
+  var h = new Uint8Array(await crypto.subtle.digest("SHA-256", pub)), n = BigInt(0), s = "";
+  for (var i = 0; i < 8; i++) n = (n << BigInt(8)) | BigInt(h[i]);
+  for (i = 0; i < 12; i++) s += LETTERS[Number((n >> BigInt(59 - i * 5)) & BigInt(31))];
+  return s;
+}
+/* Java writes a signature in one way and browsers read it in another. */
+function plainSign(d) {
+  var o = new Uint8Array(64), p = d[1] & 128 ? 3 : 2;
+  for (var k = 0; k < 2; k++) { var n = d[p + 1], b = d.subarray(p + 2, p + 2 + n); while (b.length > 32) b = b.subarray(1); o.set(b, 32 * k + 32 - b.length); p += 2 + n; }
+  return o;
+}
+async function inflate(b) { var s = new Blob([b]).stream().pipeThrough(new DecompressionStream("deflate")); return new TextDecoder().decode(await new Response(s).arrayBuffer()); }
+async function heard(code, m) {
+  var p = (m || "").split("."); if (p.length !== 3) return null;
+  try {
+    var pub = unb64(p[0]), body = unb64(p[2]); if (await codeOf(pub) !== code) return null;
+    var k = await crypto.subtle.importKey("spki", pub, { name: "ECDSA", namedCurve: "P-256" }, false, ["verify"]);
+    if (!await crypto.subtle.verify({ name: "ECDSA", hash: "SHA-256" }, k, plainSign(unb64(p[1])), body)) return null;
+    var o = JSON.parse(await inflate(body)); o.pub = p[0]; return o;
+  } catch (e) { return null; }
+}
+async function lines(topics) {
+  var r = await fetch(HOST + topics + "/json?poll=1&since=12h", { cache: "no-store" }); if (!r.ok) throw new Error("relay " + r.status);
+  return (await r.text()).split("\n").filter(Boolean).map(function (l) { try { return JSON.parse(l); } catch (e) { return {}; } });
+}
+async function bring(code) {
+  var best = null, l = await lines("midhana-f-" + code);
+  for (var i = 0; i < l.length; i++) { var o = await heard(code, l[i].message); if (o && (!best || o.t > best.t)) best = o; }
+  return best;
+}
+
+/* ---- Letters: only the screen of the mosque can open them ---- */
+async function sealTo(pub64, text) {
+  var pub = await crypto.subtle.importKey("spki", unb64(pub64), { name: "ECDH", namedCurve: "P-256" }, false, []);
+  var own = await crypto.subtle.generateKey({ name: "ECDH", namedCurve: "P-256" }, true, ["deriveBits"]), mine = new Uint8Array(await crypto.subtle.exportKey("spki", own.publicKey));
+  var bits = new Uint8Array(await crypto.subtle.deriveBits({ name: "ECDH", public: pub }, own.privateKey, 256)), both = new Uint8Array(bits.length + mine.length); both.set(bits); both.set(mine, bits.length);
+  var key = await crypto.subtle.importKey("raw", await crypto.subtle.digest("SHA-256", both), "AES-GCM", false, ["encrypt"]), iv = new Uint8Array(12); crypto.getRandomValues(iv);
+  var c = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv: iv }, key, new TextEncoder().encode(text))), out = new Uint8Array(mine.length + 12 + c.length);
+  out.set(mine); out.set(iv, mine.length); out.set(c, mine.length + 12); return b64(out);
+}
+function mail() { return (keep("mail") || []).filter(function (x) { return x.m === CODE; }); }
+async function write(o, old) {
+  var x = Object.assign({}, o, { i: secret(8), r: old ? old.r : secret(16), s: old ? old.s : secret(32) });
+  var r = await fetch(HOST + "midhana-q-" + CODE, { method: "POST", body: await sealTo(D.pub, JSON.stringify(x)) }); if (!r.ok) throw new Error("relay " + r.status);
+  x.m = CODE; x.at = Date.now();
+  keep("mail", [x].concat((keep("mail") || []).filter(function (y) { return y.r !== x.r; })).slice(0, 30));
+}
+async function answers() {
+  var l = mail().filter(function (x) { return x.k === "ask" ? !x.a : x.ok === undefined; }).slice(0, 8); if (!l.length) return false;
+  var got = await lines(l.map(function (x) { return "midhana-a-" + x.r; }).join(",")), all = keep("mail") || [], new_ = false;
+  for (var i = 0; i < got.length; i++) {
+    var x = l.filter(function (y) { return "midhana-a-" + y.r === got[i].topic; })[0]; if (!x) continue;
+    try { var o = JSON.parse(new TextDecoder().decode(await open(x.s, unb64(got[i].message)))); } catch (e) { continue; }
+    all.forEach(function (y) { if (y.i !== x.i || o.i !== x.i) return; if (o.a && !y.a) { y.a = o.a; new_ = true; } if (y.ok === undefined) { y.ok = !!o.ok; y.why = o.why || ""; new_ = true; } });
+  }
+  if (new_) keep("mail", all); return new_;
+}
+
+/* ---- What is seen ---- */
+function place() { var p = D.place || {}; return { lat: p.lat, lng: p.lng, zone: p.zone, method: !D.method || D.method === "auto" ? BY[(p.cc || "").toUpperCase()] || "mwl" : D.method, adj: D.adj || [0, 0, 0, 0, 0, 0], table: T }; }
+function setting() { return { iqama: D.iqama || [20, 15, 15, 7, 15], iqamaAt: D.iqamaAt || [0, 0, 0, 0, 0], lasts: [12, 12, 12, 10, 14], jumua: D.jumua || 0, jumuaLasts: 40, adhkarLasts: 6 }; }
+function left(ms) { var s = Math.floor((Math.max(0, ms) + 999) / 1000), h = Math.floor(s / 3600); return (h ? h + ":" : "") + two(Math.floor(s / 60) % 60) + ":" + two(s % 60); }
+function coming(now) {
+  var p = place(), q = setting(), today = dayOf(now, p.zone);
+  for (var d = -1; d < 3; d++) {
+    var day = today + d * DAY, t = timesOf(day, p);
+    for (var i = 0; i < 5; i++) {
+      var a = t[FARD[i]], iq = iqamaOf(day, t, i, p, q), friday = i === 1 && weekday(day) === 5;
+      if (a > now) return { i: i, at: a, friday: friday, iqama: false }; if (iq > now) return { i: i, at: iq, friday: friday, iqama: true };
+    }
+  }
+}
+var last = "";
+function tick() {
+  if (!D) return; var now = Date.now(), c = coming(now), p = place();
+  $("what").textContent = (c.iqama ? (c.friday ? "الخطبة بعد" : "إقامة " + NAMES[FARD[c.i]] + " بعد") : (c.friday ? "الجمعة" : NAMES[FARD[c.i]]) + " بعد");
+  $("left").textContent = left(c.at - now); $("when").textContent = clock(c.at, p.zone);
+  var key = c.i + "/" + c.at; if (key !== last) { last = key; table(now, c); }
+}
+function table(now, c) {
+  var p = place(), q = setting(), day = dayOf(now, p.zone), t = timesOf(day, p), b = $("times"); b.textContent = "";
+  NAMES.forEach(function (n, i) {
+    var f = FARD.indexOf(i), r = el("div", "row" + (f >= 0 && f === c.i && Math.abs(c.at - t[i]) < DAY / 2 ? " on" : "") + (f < 0 ? " soft" : ""));
+    r.append(el("b", "", i === 2 && weekday(day) === 5 ? "الجمعة" : n), el("span", "n small", f < 0 ? "" : clock(iqamaOf(day, t, f, p, q), p.zone)), el("span", "n", clock(t[i], p.zone))); b.append(r);
+  });
+  var h = hijri(day, D.hijri); $("date").textContent = DAYS[weekday(day)] + "، " + h[0] + " " + MONTHS[h[1] - 1] + " " + h[2] + " هـ";
+}
+function part(id, title) { var s = $(id); s.textContent = ""; if (title) s.append(el("h2", "", title)); return s; }
+function draw() {
+  $("start").hidden = true; $("home").hidden = false; T = D.table ? readTable(D.table) : null; last = "";
+  document.title = D.mosque + "، المئذنة"; $("name").textContent = D.mosque; $("city").textContent = (D.place || {}).city || "";
+  var now = Date.now(), s = part("news", "إعلانات المسجد"), l = (D.notices || []).filter(function (n) { return !n.until || n.until > now; }).reverse();
+  if (!l.length) s.append(el("p", "soft", "لا يوجد أي إعلان الآن."));
+  l.forEach(function (n) { var a = el("article", n.kind === "janaza" ? "sad" : "", ""); a.append(el("p", "", n.text)); if (/^https?:\/\//.test(n.qr || "")) { var k = el("a", "go soft", "فتح الرابط"); k.href = n.qr; k.target = "_blank"; k.rel = "noopener"; a.append(k); } s.append(a); });
+  events(); asks();
+  s = part("about", ""); var has = HAS.filter(function (x, i) { return (D.services >> i) & 1; });
+  if (has.length || D.info) { s.append(el("h2", "", "عن المسجد")); if (has.length) { var u = el("div", "tags"); has.forEach(function (x) { u.append(el("span", "", x)); }); s.append(u); } if (D.info) s.append(el("p", "pre", D.info)); }
+  tick();
+}
+function events() {
+  var s = part("events", ""), l = D.events || []; if (!l.length) return; s.append(el("h2", "", "التسجيل في الأنشطة"));
+  l.forEach(function (e) {
+    var m = mail().filter(function (x) { return x.e === e.i; })[0], in_ = m && m.k === "join" && m.ok !== false, a = el("article"), full = e.f === 0;
+    a.append(el("h3", "", e.n)); if (e.d) a.append(el("p", "", e.d));
+    a.append(el("p", "soft", in_ ? (m.ok ? "أنت مسجل: " + m.n + (m.c > 1 ? " (" + m.c + ")" : "") : "أُرسل تسجيلك. ننتظر تأكيد المسجد.") : m && m.k === "join" ? (m.why === "gone" ? "انتهى التسجيل" : "لم تبق أماكن كافية") : e.f < 0 ? "مفتوح للجميع" : full ? "اكتمل العدد" : "بقي " + e.f));
+    if (in_) { var x = el("button", "soft", "إلغاء التسجيل"); x.onclick = function () { if (confirm("إلغاء تسجيلك في «" + e.n + "»؟")) post(x, { k: "leave", e: e.i }, m); }; a.append(x); }
+    else if (!full) {
+      var f = el("form", "join"), n = el("input"), c = el("select"), b = el("button", "", "تسجيل"); n.placeholder = "اسمك، يراه المسؤول فقط"; n.maxLength = 40; n.setAttribute("aria-label", "اسمك"); n.value = keep("me") || ""; c.setAttribute("aria-label", "كم شخصا");
+      for (var i = 1; i <= Math.min(10, e.f < 0 ? 10 : e.f); i++) { var o = el("option", "", i === 1 ? "شخص واحد" : i === 2 ? "شخصان" : i + " أشخاص"); o.value = i; c.append(o); }
+      f.append(n, c, b); f.onsubmit = function (v) { v.preventDefault(); if (!n.value.trim()) { n.focus(); return; } keep("me", n.value.trim()); post(b, { k: "join", e: e.i, n: n.value.trim(), c: +c.value }, m); }; a.append(f);
+    }
+    s.append(a);
+  });
+}
+function asks() {
+  var s = part("ask", ""), l = mail().filter(function (x) { return x.k === "ask"; }); if (!D.ask && !l.length) return; s.append(el("h2", "", "سؤال إلى الإمام"));
+  if (D.ask) {
+    var f = el("form"), t = el("textarea"), b = el("button", "", "إرسال"); t.maxLength = 500; t.rows = 4; t.placeholder = "اكتب سؤالك هنا"; t.setAttribute("aria-label", "سؤالك");
+    f.append(el("p", "soft", "لا يُرسل اسمك ولا رقمك، ولا يعرف الإمام من سأل."), t, b); f.onsubmit = function (v) { v.preventDefault(); if (!t.value.trim()) { t.focus(); return; } post(b, { k: "ask", q: t.value.trim() }); }; s.append(f);
+  }
+  l.forEach(function (x) { var a = el("article"); a.append(el("h3", "pre", x.q), el("p", x.a ? "pre" : "soft", x.a || (x.ok ? "وصل إلى المسجد. افتح هذه الصفحة لاحقا لترى الجواب." : "أُرسل. لم يؤكد المسجد وصوله بعد."))); s.append(a); });
+}
+function say(t) { var e = $("say"); e.textContent = t; e.hidden = false; clearTimeout(say.t); say.t = setTimeout(function () { e.hidden = true; }, 5000); }
+async function post(b, o, old) {
+  if (busy) return; busy = true; b.disabled = true; b.textContent = "جارٍ الإرسال…";
+  try { await write(o, old); say("أُرسل إلى المسجد"); } catch (e) { say("لم يُرسل. تأكد من الإنترنت."); busy = false; b.disabled = false; b.textContent = "إعادة الإرسال"; return; }
+  busy = false; events(); asks();
+  for (var i = 0; i < 6; i++) { await new Promise(function (k) { setTimeout(k, 3000); }); try { if (await answers()) { events(); asks(); break; } } catch (e) { } }
+}
+async function refresh() {
+  if (!CODE || document.hidden) return;
+  try { var o = await bring(CODE); if (o && (!D || o.t > D.t)) { D = o; keep("m-" + CODE, o); if (!/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName)) draw(); } if (D && await answers()) { events(); asks(); } $("off").hidden = true; } catch (e) { $("off").hidden = !D; if (!D) throw e; }
+}
+async function follow(c) {
+  CODE = c; D = keep("m-" + c); if (D) draw();
+  try { await refresh(); } catch (e) { fail("تعذر الاتصال بالإنترنت."); return; }
+  if (!D) { fail("لم نجد هذا المسجد. تأكد من الرمز، ومن أن شاشته متصلة بالإنترنت."); return; }
+  keep("code", c); history.replaceState(null, "", "?c=" + c); tips();
+}
+function fail(t) { CODE = ""; $("start").hidden = false; $("home").hidden = true; $("sorry").textContent = t; }
+/* The address goes with the code, so the icon on the first page of the telephone opens this same mosque. */
+function tips() {
+  var s = part("tips", ""); if (ALONE) return;
+  if (ANDROID) {
+    s.append(el("h2", "", "الأذان في وقته")); s.append(el("p", "", "هاتفك أندرويد. تطبيق المئذنة يؤذن لك ويرسل لك أخبار المسجد، مجانا."));
+    var a = el("a", "go", "فتح في التطبيق"); a.href = "intent://m/" + CODE + "#Intent;scheme=midhana;package=com.berguemzina.midhana;S.browser_fallback_url=" + encodeURIComponent(APK) + ";end"; var b = el("a", "go soft", "تنزيل التطبيق"); b.href = APK; s.append(a, b);
+  } else if (IOS) { s.append(el("h2", "", "ضعها مع تطبيقاتك")); s.append(el("p", "", "في Safari: اضغط زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية». تفتح بعدها مثل أي تطبيق.")); s.append(el("p", "soft", "الآيفون لا يسمح لصفحة أن تؤذن وهي مغلقة. للأذان استعمل منبه الهاتف.")); }
+}
+$("form").onsubmit = function (e) { e.preventDefault(); var c = readCode($("code").value); if (!c) { $("sorry").textContent = "الرمز 12 حرفا ورقما. انظر إلى شاشة المسجد."; return; } $("sorry").textContent = "نبحث عن المسجد…"; follow(c); };
+$("other").onclick = function () { keep("code", ""); CODE = ""; D = null; history.replaceState(null, "", "m"); $("start").hidden = false; $("home").hidden = true; $("sorry").textContent = ""; $("code").value = ""; $("code").focus(); };
+document.addEventListener("visibilitychange", function () { refresh().catch(function () { }); });
+setInterval(tick, 1000); setInterval(function () { refresh().catch(function () { }); }, 60000);
+(function () {
+  if (typeof DecompressionStream === "undefined" || typeof BigInt === "undefined" || !crypto.subtle) { $("sorry").textContent = "هذا المتصفح قديم. حدّث هاتفك (iOS 16.4 أو أحدث)."; return; }
+  var c = readCode(Q.get("c") || "") || readCode(keep("code") || ""); if (c) { $("code").value = shown(c); $("sorry").textContent = "نبحث عن المسجد…"; follow(c); }
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () { });
+})();
