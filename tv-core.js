@@ -94,13 +94,25 @@ function writeTable(t) {
 
 /* ---- What the wall has to show ---- */
 var FARD = [0, 2, 3, 4, 5], NAMES = ["الفجر", "الشروق", "الظهر", "العصر", "المغرب", "العشاء"];
-/* q: iqama[5], iqamaAt[5], lasts[5], jumua, jumuaLasts, adhkarLasts */
+/* q: iqama[5], iqamaAt[5], lasts[5], jumua, jumuas[], seasons[], jumuaLasts, adhkarLasts, hijri */
+/* The part of the year with an iqama of its own: Ramadan comes before any other. */
+function seasonOf(day, q) {
+  var l = q.seasons || [], x = new Date(day), n = (x.getUTCMonth() + 1) * 100 + x.getUTCDate(), r = l.filter(function (s) { return s.r; })[0];
+  if (r && (hijri(day, q.hijri) || [])[1] === 9) return r;
+  return l.filter(function (s) { return !s.r && (s.f <= s.t ? n >= s.f && n <= s.t : n >= s.f || n <= s.t); })[0] || null;
+}
+/* All the sermons of a Friday. Those too close to another, or when it is time for Asr, are left out. */
+function sermonsOf(day, t, p, q) {
+  var l = [iqamaOf(day, t, 1, p, q)];
+  (q.jumuas || []).slice().sort(function (a, b) { return a - b; }).forEach(function (m) { var x = wall(day, m, p.zone); if (x >= l[l.length - 1] + q.jumuaLasts * MIN && x < t[3]) l.push(x); });
+  return l;
+}
 function iqamaOf(day, t, i, p, q) {
   var a = t[FARD[i]];
   if (i === 1 && weekday(day) === 5 && q.jumua > 0) return Math.max(a, wall(day, q.jumua, p.zone));
-  var at = q.iqamaAt[i];
+  var s = seasonOf(day, q), at = (s ? s.h : q.iqamaAt)[i];
   if (at > 0) { var f = wall(i === 4 && at < 240 ? day + DAY : day, at, p.zone); if (f > a && f - a <= 180 * MIN) return f; }
-  return a + q.iqama[i] * MIN;
+  return a + (s ? s.a : q.iqama)[i] * MIN;
 }
 function stageOf(now, p, q) {
   var today = dayOf(now, p.zone);
@@ -110,6 +122,15 @@ function stageOf(now, p, q) {
       var adhan = t[FARD[i]]; if (now < adhan) continue;
       var friday = i === 1 && weekday(day) === 5, iq = iqamaOf(day, t, i, p, q), ends = iq + (friday ? q.jumuaLasts : q.lasts[i]) * MIN;
       if (now < adhan + 3 * MIN && now < Math.max(iq, adhan + MIN)) return { is: "adhan", i: i, at: adhan };
+      if (friday && (q.jumuas || []).length && now >= iq - 20 * MIN) {
+        var all = sermonsOf(day, t, p, q);
+        for (var z = 0; z < all.length; z++) {
+          var at = all[z], over = at + q.jumuaLasts * MIN, turn = all.length > 1 ? z + 1 : 0;
+          if (now < at && (z === 0 || now >= at - 20 * MIN)) return { is: "before", i: i, iqama: at, friday: true, turn: turn };
+          if (now >= at && now < over) return { is: "praying", i: i, friday: true, since: at, turn: turn };
+          if (now >= over && now < Math.min(over + q.adhkarLasts * MIN, z + 1 < all.length ? all[z + 1] - 20 * MIN : Infinity)) return { is: "adhkar", i: i, since: over };
+        }
+      }
       if (now < iq) return { is: "before", i: i, iqama: iq, friday: friday };
       if (now < ends) return { is: "praying", i: i, friday: friday, since: iq };
       if (now < ends + q.adhkarLasts * MIN) return { is: "adhkar", i: i, since: ends };
@@ -203,4 +224,4 @@ function qr(text) {
   for (var right = n - 1; right >= 1; right -= 2) { if (right === 6) right = 5; for (var q = 0; q < n; q++) for (j = 0; j < 2; j++) { var x = right - j, y = ((right + 1) & 2) === 0 ? n - 1 - q : q; if (!fixed[y][x]) { var on = k < out.length * 8 && ((out[k >> 3] >> (7 - (k & 7))) & 1); k++; dark[y][x] = !!on !== ((x + y) % 2 === 0); } } }
   return dark;
 }
-if (typeof module !== "undefined") module.exports = { shortCode: shortCode, timesOf: timesOf, iqamaOf: iqamaOf, stageOf: stageOf, qr: qr, zlib: zlib, pairLine: pairLine, sealPacked: sealPacked, open: open, hijri: hijri, readTable: readTable, writeTable: writeTable, unb64: unb64 };
+if (typeof module !== "undefined") module.exports = { shortCode: shortCode, timesOf: timesOf, iqamaOf: iqamaOf, sermonsOf: sermonsOf, seasonOf: seasonOf, stageOf: stageOf, qr: qr, zlib: zlib, pairLine: pairLine, sealPacked: sealPacked, open: open, hijri: hijri, readTable: readTable, writeTable: writeTable, unb64: unb64 };

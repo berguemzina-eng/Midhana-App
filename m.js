@@ -79,7 +79,7 @@ async function answers() {
 
 /* ---- What is seen ---- */
 function place() { var p = D.place || {}; return { lat: p.lat, lng: p.lng, zone: p.zone, method: !D.method || D.method === "auto" ? BY[(p.cc || "").toUpperCase()] || "mwl" : D.method, adj: D.adj || [0, 0, 0, 0, 0, 0], table: T }; }
-function setting() { return { iqama: D.iqama || [20, 15, 15, 7, 15], iqamaAt: D.iqamaAt || [0, 0, 0, 0, 0], lasts: [12, 12, 12, 10, 14], jumua: D.jumua || 0, jumuaLasts: 40, adhkarLasts: 6 }; }
+function setting() { return { iqama: D.iqama || [20, 15, 15, 7, 15], iqamaAt: D.iqamaAt || [0, 0, 0, 0, 0], lasts: [12, 12, 12, 10, 14], jumua: D.jumua || 0, jumuas: D.jumuas || [], hijri: D.hijri || 0, jumuaLasts: D.jumuaLasts || 40, adhkarLasts: 6 }; }
 function left(ms) { var s = Math.floor((Math.max(0, ms) + 999) / 1000), h = Math.floor(s / 3600); return (h ? h + ":" : "") + two(Math.floor(s / 60) % 60) + ":" + two(s % 60); }
 function coming(now) {
   var p = place(), q = setting(), today = dayOf(now, p.zone);
@@ -88,13 +88,14 @@ function coming(now) {
     for (var i = 0; i < 5; i++) {
       var a = t[FARD[i]], iq = iqamaOf(day, t, i, p, q), friday = i === 1 && weekday(day) === 5;
       if (a > now) return { i: i, at: a, friday: friday, iqama: false }; if (iq > now) return { i: i, at: iq, friday: friday, iqama: true };
+      if (friday) { var more = sermonsOf(day, t, p, q).filter(function (x) { return x > now; })[0]; if (more) return { i: i, at: more, friday: true, iqama: true, next: true }; }
     }
   }
 }
 var last = "";
 function tick() {
   if (!D) return; var now = Date.now(), c = coming(now), p = place();
-  $("what").textContent = (c.iqama ? (c.friday ? "الخطبة بعد" : "إقامة " + NAMES[FARD[c.i]] + " بعد") : (c.friday ? "الجمعة" : NAMES[FARD[c.i]]) + " بعد");
+  $("what").textContent = (c.iqama ? (c.next ? "الخطبة التالية بعد" : c.friday ? "الخطبة بعد" : "إقامة " + NAMES[FARD[c.i]] + " بعد") : (c.friday ? "الجمعة" : NAMES[FARD[c.i]]) + " بعد");
   $("left").textContent = left(c.at - now); $("when").textContent = clock(c.at, p.zone);
   var key = c.i + "/" + c.at; if (key !== last) { last = key; table(now, c); }
 }
@@ -102,7 +103,7 @@ function table(now, c) {
   var p = place(), q = setting(), day = dayOf(now, p.zone), t = timesOf(day, p), b = $("times"); b.textContent = "";
   NAMES.forEach(function (n, i) {
     var f = FARD.indexOf(i), r = el("div", "row" + (f >= 0 && f === c.i && Math.abs(c.at - t[i]) < DAY / 2 ? " on" : "") + (f < 0 ? " soft" : ""));
-    r.append(el("b", "", i === 2 && weekday(day) === 5 ? "الجمعة" : n), el("span", "n small", f < 0 ? "" : clock(iqamaOf(day, t, f, p, q), p.zone)), el("span", "n", clock(t[i], p.zone))); b.append(r);
+    r.append(el("b", "", i === 2 && weekday(day) === 5 ? "الجمعة" : n), el("span", "n small", f < 0 ? "" : f === 1 && weekday(day) === 5 ? sermonsOf(day, t, p, q).map(function (x) { return clock(x, p.zone); }).join(" · ") : clock(iqamaOf(day, t, f, p, q), p.zone)), el("span", "n", clock(t[i], p.zone))); b.append(r);
   });
   var h = hijri(day, D.hijri); $("date").textContent = DAYS[weekday(day)] + "، " + h[0] + " " + MONTHS[h[1] - 1] + " " + h[2] + " هـ";
 }

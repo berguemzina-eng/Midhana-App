@@ -1,11 +1,15 @@
 /*! © 2026 Ahmed Karachi (قراشي أحمد). All rights reserved. https://berguemzina-eng.github.io/Midhana-App/rights.html */
 /* The screen of a mosque in a browser. The phone writes, this one shows. */
 "use strict";
+/* The right time, whatever the clock of the television says: the line to the phone tells it, now and then. */
+var wrongBy = 0;
+function now0() { return Date.now() - wrongBy; }
+function heard(m) { try { var t = JSON.parse(m.data).time * 1000 + 500, d = Date.now() - t; if (t > 1.76e12) wrongBy = Math.abs(d) < 3000 ? 0 : d; } catch (e) { } }
 var $ = function (i) { return document.getElementById(i); }, V = $("v");
 function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined && text !== null) e.textContent = text; for (var i = 3; i < arguments.length; i++) if (arguments[i]) e.appendChild(arguments[i]); return e; }
 
 /* ---- What it knows ---- */
-var C = { method: "auto", adj: [0, 0, 0, 0, 0, 0], iqama: [20, 15, 15, 7, 15], iqamaAt: [0, 0, 0, 0, 0], lasts: [12, 12, 12, 10, 14], jumua: 0, jumuaLasts: 40, adhkarLasts: 6, theme: 3, hijri: 0, eid: 0, info: "", mosque: "", city: "", spot: null, hadith: true, weather: false, ramadan: true, tarawih: 0, tarawihNote: "", night: false, nightAfter: 60, nightBefore: 45, bell: true, names: true, feasts: 127, myfeasts: [], imams: {}, khatma: {}, helpers: [], book: {}, logo: "", photo: "", accent: 0, services: 0, table: "", notices: [], lessons: [], chosen: ["fajr", "ma-hassan2", "ma-hassan2", "ma-hassan2", "ma-hassan2"], clip: {}, seen: {}, since: "10m" };
+var C = { method: "auto", adj: [0, 0, 0, 0, 0, 0], iqama: [20, 15, 15, 7, 15], iqamaAt: [0, 0, 0, 0, 0], lasts: [12, 12, 12, 10, 14], jumua: 0, jumuas: [], seasons: [], jumuaLasts: 40, adhkarLasts: 6, theme: 3, hijri: 0, eid: 0, info: "", mosque: "", city: "", spot: null, hadith: true, weather: false, ramadan: true, tarawih: 0, tarawihNote: "", night: false, nightAfter: 60, nightBefore: 45, bell: true, names: true, feasts: 127, myfeasts: [], imams: {}, khatma: {}, helpers: [], book: {}, logo: "", photo: "", accent: 0, services: 0, table: "", notices: [], lessons: [], chosen: ["fajr", "ma-hassan2", "ma-hassan2", "ma-hassan2", "ma-hassan2"], clip: {}, seen: {}, since: "10m" };
 try { var old = JSON.parse(localStorage.getItem("midhana") || "{}"); for (var k in old) C[k] = old[k]; } catch (e) { }
 if (!C.id) C.id = secret(8);
 if (!C.topic) { C.topic = "midhana-" + secret(16); C.code = secret(32); }
@@ -85,7 +89,7 @@ function bookOf(d) { if (!C.book.show) return null; var l = (C.book.l || []).fil
 var built = "", moving = [];
 function show(key, make) { if (built === key) return; built = key; moving = []; V.textContent = ""; V.className = ""; make(); }
 function live(e, f) { e.textContent = f(); moving.push([e, f]); return e; }
-function clk() { return hm(Date.now()); }
+function clk() { return hm(now0()); }
 function foot(st) { var r = el("div", "foot"); r.appendChild(live(el("span", "n"), clk)); r.appendChild(el("span", "t", (st.friday ? "الجمعة" : FARDS[st.i]) + " " + hm(st.at))); V.appendChild(r); }
 function heading(d) {
   var h = el("header"), n = el("div", "name t"), t = el("span", "fitline", mosque());
@@ -98,10 +102,12 @@ function rows(l) { var b = el("div", "list"); l.forEach(function (x, i) { b.appe
 
 function main(now, st, d, strip) {
   heading(d); var p = place(), t = timesOf(d, p), m = el("div", "mid"), c = el("div", "clock n"); m.appendChild(c);
-  var a = el("span"), s = el("small"); c.appendChild(live(a, clk)); c.appendChild(live(s, function () { return two(Math.floor(Date.now() / 1000) % 60); }));
-  m.appendChild(el("div", "left", "بقي على أذان " + (st.friday ? "الجمعة" : FARDS[st.i]), live(el("b", "n"), function () { return left(st.at - Date.now()); })));
+  var a = el("span"), s = el("small"); c.appendChild(live(a, clk)); c.appendChild(live(s, function () { return two(Math.floor(now0() / 1000) % 60); }));
+  m.appendChild(el("div", "left", "بقي على أذان " + (st.friday ? "الجمعة" : FARDS[st.i]), live(el("b", "n"), function () { return left(st.at - now0()); })));
   var f = d; while (weekday(f) !== 5) f += DAY; var side = el("div", "side"); side.appendChild(el("span", "", "الشروق", el("b", "n", hm(t[1]))));
-  side.appendChild(el("span", "", "الجمعة", el("b", "n", C.jumua ? mins(C.jumua) : hm(timesOf(f, p)[2]))));
+  var fr = sermonsOf(f, timesOf(f, p), p, C);
+  if (fr.length > 1) { var fn = el("i"), ft = el("b", "n"), turn = function () { return Math.floor(now0() / 6000) % fr.length; }; fn.style.fontStyle = "normal"; side.appendChild(el("span", "", null, live(fn, function () { return "الجمعة " + ["الأولى", "الثانية", "الثالثة", "الرابعة"][turn()]; }), live(ft, function () { return hm(fr[turn()]); }))); }
+  else side.appendChild(el("span", "", "الجمعة", el("b", "n", C.jumua ? mins(C.jumua) : hm(timesOf(f, p)[2]))));
   if (C.ramadan && hijri(d, C.hijri)[1] === 9) side.appendChild(el("span", "", "الإمساك", el("b", "n", hm(t[0] - 10 * MIN))));
   m.appendChild(side); V.appendChild(m);
   var five = el("div", "five"); FARDS.forEach(function (n, i) { five.appendChild(el("div", "p" + (st.i === i ? " on" : ""), null, el("h3", "t", n), el("b", "n", hm(t[FARD[i]])), el("i", "", "الإقامة " + hm(iqamaOf(d, t, i, p, C))))); }); V.appendChild(five);
@@ -109,7 +115,7 @@ function main(now, st, d, strip) {
 }
 function counting(label, until, words, who, d) {
   heading(d); var m = el("div", "mid"); if (who) m.appendChild(el("div", "s", who)).style.cssText = "font-size:4.8rem;color:var(--accent)";
-  m.appendChild(el("div", "sub", label)).style.fontSize = "6.6rem"; m.appendChild(live(el("div", "count n"), function () { return left(until - Date.now()); })); m.appendChild(live(el("div", "n"), clk)).style.fontSize = "8rem"; V.appendChild(m);
+  m.appendChild(el("div", "sub", label)).style.fontSize = "6.6rem"; m.appendChild(live(el("div", "count n"), function () { return left(until - now0()); })); m.appendChild(live(el("div", "n"), clk)).style.fontSize = "8rem"; V.appendChild(m);
   V.appendChild(el("div", "a", words)).style.cssText = "text-align:center;font-size:4.8rem;line-height:1.7;flex:none";
 }
 function notice(n, st) {
@@ -117,7 +123,7 @@ function notice(n, st) {
   var ids = n.images || [], said = n.text || sum(n) || n.qr;
   if (n.title && (said || !ids.length)) V.appendChild(el("div", "head t", n.title));
   var box = el("div", "shot" + (ids.length && !said ? " only" : "")), w = el("div", "words");
-  if (ids.length) { var pic = el("div", "pic"); box.appendChild(pic); ids.forEach(function (i) { picture(i, function () { }); }); moving.push([pic, function () { var u = urls[ids[Math.floor(Date.now() / 6000) % ids.length]]; var v = u ? "url(" + u + ")" : ""; if (pic.style.backgroundImage !== v) pic.style.backgroundImage = v; return null; }]); }
+  if (ids.length) { var pic = el("div", "pic"); box.appendChild(pic); ids.forEach(function (i) { picture(i, function () { }); }); moving.push([pic, function () { var u = urls[ids[Math.floor(now0() / 6000) % ids.length]]; var v = u ? "url(" + u + ")" : ""; if (pic.style.backgroundImage !== v) pic.style.backgroundImage = v; return null; }]); }
   if (n.text) { var e = el("div", "big s", n.text); w.appendChild(e); setTimeout(function () { fit(e, 15, 3); }, 0); }
   var q = n.qr ? qr(n.qr) : null; if (q) { var c = el("canvas", "qr"); c.width = c.height = q.length + 8; var g = c.getContext("2d"); q.forEach(function (r, y) { r.forEach(function (b, x) { if (b) g.fillRect(x + 4, y + 4, 1, 1); }); }); w.appendChild(c); }
   if (sum(n)) { w.appendChild(el("div", "sub s", sum(n))); if (n.goal > 0) { var b = el("div"); b.style.width = Math.min(100, 100 * n.got / n.goal) + "%"; w.appendChild(el("div", "gauge", null, b)); } }
@@ -148,7 +154,7 @@ function draw(now) {
   announce(now, st); film(now, st, d);
   if (pk && pk.kind === "now" && st.is !== "praying" && st.is !== "adhan") return show("now/" + pk.id, function () { var f = el("div", "full urgent"); f.appendChild(el("div", "t", pk.title)).style.fontSize = "15rem"; f.appendChild(el("div", "s", pk.text)).style.cssText = "font-size:9rem;white-space:pre-line"; f.appendChild(live(el("div", "n"), clk)).style.fontSize = "8rem"; V.appendChild(f); });
   if (st.is === "adhan") return show("adhan/" + st.at, function () { V.appendChild(el("div", "full", null, el("div", "", "حان الآن وقت صلاة"), el("div", "t", FARDS[st.i]), live(el("div", "n"), clk))); var k = V.firstChild.children; k[0].style.fontSize = "7rem"; k[1].style.fontSize = "26rem"; k[2].style.fontSize = "15rem"; });
-  if (st.is === "before") return show("before/" + st.iqama, function () { var s = st.friday ? sermon(d) : null; counting(st.friday ? "خطبة الجمعة بعد" : "إقامة صلاة " + FARDS[st.i] + " بعد", st.iqama, DATA.dua, st.friday ? (s ? [s.n, s.t].filter(Boolean).join("  ·  ") : "") : imam(d) ? "الإمام: " + imam(d) : "", d); });
+  if (st.is === "before") return show("before/" + st.iqama, function () { var s = st.friday ? sermon(d) : null; counting(st.turn ? "الخطبة " + ["الأولى", "الثانية", "الثالثة", "الرابعة"][st.turn - 1] + " بعد" : st.friday ? "خطبة الجمعة بعد" : "إقامة صلاة " + FARDS[st.i] + " بعد", st.iqama, DATA.dua, st.friday ? (s ? [s.n, s.t].filter(Boolean).join("  ·  ") : "") : imam(d) ? "الإمام: " + imam(d) : "", d); });
   if (st.is === "praying") {
     var first = !st.friday && now - st.since < 40000;
     return show("praying/" + st.since + first, function () {
@@ -229,17 +235,17 @@ function film(now, st, d) {
   if (tube && tube.id === want && tube.live === isLive) { if (tube.still && now - tube.still > 100000) lose("late"); return; }
   if (tube && !tube.live) played(); shut(); if (want) start(want, isLive, isLive || c.sound);
 }
-function played() { fresh = false; if (C.clip.every > 0) nextAt = Date.now() + C.clip.every * MIN; else { C.clip = {}; save(); } }
+function played() { fresh = false; if (C.clip.every > 0) nextAt = now0() + C.clip.every * MIN; else { C.clip = {}; save(); } }
 function shut() { if (!tube) return; try { if (tube.p) tube.p.destroy(); } catch (e) { } tube = null; $("film").style.display = "none"; $("film").textContent = ""; }
-function lose(why) { var t = tube; if (why) tubeLost = why; shut(); if (!t) return; if (!t.live) played(); else if (why === "late" || why === "net") againAt = Date.now() + MIN; else liveId = ""; }
+function lose(why) { var t = tube; if (why) tubeLost = why; shut(); if (!t) return; if (!t.live) played(); else if (why === "late" || why === "net") againAt = now0() + MIN; else liveId = ""; }
 function start(id, isLive, sound) {
-  var t = tube = { id: id, live: isLive, still: Date.now() }, box = el("div"); $("film").appendChild(box); $("film").style.display = "block";
+  var t = tube = { id: id, live: isLive, still: now0() }, box = el("div"); $("film").appendChild(box); $("film").style.display = "block";
   if (!api) api = new Promise(function (ok, no) { window.onYouTubeIframeAPIReady = ok; var s = el("script"); s.src = "https://www.youtube.com/iframe_api"; s.onerror = function () { api = null; no(); }; document.head.appendChild(s); });
   api.then(function () {
     if (tube !== t) return;
     t.p = new YT.Player(box, { width: "100%", height: "100%", videoId: id, playerVars: { autoplay: 1, controls: 0, rel: 0, fs: 0, disablekb: 1, playsinline: 1, iv_load_policy: 3, hl: "ar", mute: sound && awake ? 0 : 1, origin: location.origin }, events: {
       onReady: function (e) { if (sound && awake) { e.target.unMute(); e.target.setVolume(100); } e.target.playVideo(); },
-      onStateChange: function (e) { if (tube !== t) return; if (e.data === 0) lose(""); else if (e.data === 1) { t.still = 0; tubeLost = ""; } else if (!t.still) t.still = Date.now(); },
+      onStateChange: function (e) { if (tube !== t) return; if (e.data === 0) lose(""); else if (e.data === 1) { t.still = 0; tubeLost = ""; } else if (!t.still) t.still = now0(); },
       onError: function (e) { if (tube === t) lose(e.data === 100 || e.data === 2 ? "gone" : e.data === 101 || e.data === 150 ? "owner" : "web"); } } });
   }, function () { if (tube === t) lose("net"); });
 }
@@ -252,6 +258,9 @@ function set(v) {
   if ("mosque" in v) C.mosque = text(v.mosque, 60).replace(/\n/g, " ");
   if (v.method === "auto" || DATA.methods[v.method]) C.method = v.method;
   numbers(v, "iqama", 5, 0, 90); numbers(v, "iqamaAt", 5, 0, 1439); numbers(v, "lasts", 5, 1, 90); numbers(v, "adj", 6, -60, 60);
+  if (Array.isArray(v.jumuas)) C.jumuas = v.jumuas.slice(0, 3).map(function (x) { return within(x, 0, 1439); }).filter(Boolean).sort(function (a, b) { return a - b; });
+  if (Array.isArray(v.seasons)) C.seasons = v.seasons.slice(0, 6).filter(function (s) { return s && Array.isArray(s.a) && s.a.length === 5 && Array.isArray(s.h) && s.h.length === 5; }).map(function (s) { return { n: text(s.n, 30), r: !!s.r, f: within(s.f, 0, 1231), t: within(s.t, 0, 1231), a: s.a.map(function (x) { return within(x, 0, 90); }), h: s.h.map(function (x) { return within(x, 0, 1439); }) }; });
+  if ("tableYear" in v) C.tableYear = within(v.tableYear, 0, 2200);
   [["jumua", 0, 1439], ["eid", 0, 1439], ["jumuaLasts", 5, 180], ["adhkarLasts", 0, 60], ["theme", 0, 8], ["accent", 0, 6], ["services", 0, 4095], ["hijri", -3, 3], ["feasts", 0, 127], ["nightAfter", 0, 300], ["nightBefore", 0, 180], ["tarawih", 0, 1439]].forEach(function (x) { if (x[0] in v) C[x[0]] = within(v[x[0]], x[1], x[2]); });
   ["hadith", "weather", "ramadan", "night", "bell", "names"].forEach(function (k) { if (k in v) C[k] = !!v[k]; });
   if ("info" in v) C.info = text(v.info, 400); if ("tarawihNote" in v) C.tarawihNote = text(v.tarawihNote, 80);
@@ -269,7 +278,7 @@ function set(v) {
   P = null; heatAt = 0; dress();
 }
 async function obey(o, code) {
-  var now = Date.now(), l = C.notices, old = l.filter(function (n) { return n.id === o.id; })[0];
+  var now = now0(), l = C.notices, old = l.filter(function (n) { return n.id === o.id; })[0];
   switch (o.cmd) {
     case "state": case "ping": return true;
     case "shot": return true;
@@ -304,8 +313,8 @@ async function obey(o, code) {
   return false;
 }
 function state() {
-  var s = { ok: true, id: C.id, web: true, board: 3, tubes: true, extras: 3, now: Date.now(), camera: liveId ? "yt:" + liveId : "", tubeLost: tubeLost, clipLost: "", clipWait: clipWait, clip: C.clip, phones: [], tara: tara && Date.now() < tara.until ? { on: true, r: tara.r, of: tara.of, h: tara.h } : {}, spot: C.spot || {}, mosque: mosque(), sounds: SOUNDS.map(function (x) { return { id: x.id, name: x.name, own: false, key: x.id }; }) };
-  ["city", "method", "adj", "iqama", "iqamaAt", "lasts", "jumua", "jumuaLasts", "adhkarLasts", "theme", "accent", "hijri", "eid", "info", "hadith", "weather", "ramadan", "tarawih", "tarawihNote", "night", "nightAfter", "nightBefore", "bell", "names", "feasts", "myfeasts", "imams", "khatma", "helpers", "book", "logo", "photo", "services", "table", "notices", "lessons", "chosen"].forEach(function (k) { s[k] = C[k]; });
+  var s = { ok: true, id: C.id, web: true, board: 3, tubes: true, extras: 3, clock: { sure: true, wrong: Math.round(wrongBy / 1000) }, now: now0(), camera: liveId ? "yt:" + liveId : "", tubeLost: tubeLost, clipLost: "", clipWait: clipWait, clip: C.clip, phones: [], tara: tara && now0() < tara.until ? { on: true, r: tara.r, of: tara.of, h: tara.h } : {}, spot: C.spot || {}, mosque: mosque(), sounds: SOUNDS.map(function (x) { return { id: x.id, name: x.name, own: false, key: x.id }; }) };
+  ["city", "method", "adj", "iqama", "iqamaAt", "lasts", "jumua", "jumuas", "seasons", "tableYear", "jumuaLasts", "adhkarLasts", "theme", "accent", "hijri", "eid", "info", "hadith", "weather", "ramadan", "tarawih", "tarawihNote", "night", "nightAfter", "nightBefore", "bell", "names", "feasts", "myfeasts", "imams", "khatma", "helpers", "book", "logo", "photo", "services", "table", "notices", "lessons", "chosen"].forEach(function (k) { s[k] = C[k]; });
   var t = readTable(C.table) || {}, months = {}; s.tableDays = Object.keys(t).length; Object.keys(t).forEach(function (i) { months[Math.floor(i / 31) + 1] = 1; }); s.tableMonths = Object.keys(months).map(Number); return s;
 }
 async function fetched(url, code) { if (url.indexOf(HOST + "file/") !== 0) throw new Error("not from the relay"); var r = await fetch(url); if (!r.ok) throw new Error("relay"); return open(code, new Uint8Array(await r.arrayBuffer())); }
@@ -314,6 +323,7 @@ async function fetched(url, code) { if (url.indexOf(HOST + "file/") !== 0) throw
 var lines = {};
 function listen(name, topic, code, since) {
   hang(name); var e = new EventSource(HOST + topic + "/sse?since=" + since); lines[name] = e;
+  e.addEventListener("open", function (m) { if (m.data) heard(m); }); e.addEventListener("keepalive", heard);
   e.onmessage = function (m) { chain = chain.then(function () { return take(name, topic, code, m.data); }).catch(function () { }); };
 }
 function hang(name) { if (lines[name]) { lines[name].close(); delete lines[name]; } }
@@ -324,7 +334,7 @@ async function take(name, topic, code, data) {
   // Each phone numbers its orders with the time, so an old one cannot be played again.
   if (!o.from || o.t <= (C.seen[o.from] || 0) || !o.order) return; C.seen[o.from] = o.t; var ok = false, q = o.order;
   try { for (var i = 0; i < (q.files || []).length && i < 10; i++) if (/^[0-9a-f]{12}$/.test(q.files[i].id)) await keep(q.files[i].id, await fetched(q.files[i].url, code)); ok = await obey(q, code); } catch (e) { ok = false; }
-  save(); draw(Date.now()); if (!o.re) return;
+  save(); draw(now0()); if (!o.re) return;
   var a = { ok: ok, re: o.re }; if (!ok && q.cmd === "say") a.why = "salat"; if (q.cmd !== "ping") a.state = state();
   // Whoever has the short code gets the long one, and the short one is of no use any more.
   if (name === "pair") { a.state.relay = { topic: C.topic, code: C.code }; C.paired = true; save(); }
@@ -346,8 +356,8 @@ document.addEventListener("click", function (e) { if (e.target.id === "go" || e.
 document.addEventListener("mousemove", function () { document.body.className = "touch"; clearTimeout(document.idle); document.idle = setTimeout(function () { document.body.className = ""; }, 4000); });
 function weather(now) { if (!C.weather || !C.spot || now - heatAt < 1800000) return; heatAt = now; fetch("https://api.open-meteo.com/v1/forecast?latitude=" + C.spot.lat.toFixed(2) + "&longitude=" + C.spot.lng.toFixed(2) + "&current=temperature_2m").then(function (r) { return r.json(); }).then(function (o) { heat = Math.round(o.current.temperature_2m); }).catch(function () { }); }
 function tick() {
-  var now = Date.now(); try { draw(now); moving.forEach(function (x) { var t = x[1](); if (t !== null && x[0].textContent !== t) x[0].textContent = t; }); weather(now); } catch (e) { if (window.console) console.error(e); built = ""; }
-  setTimeout(tick, 1000 - Date.now() % 1000);
+  var now = now0(); try { draw(now); moving.forEach(function (x) { var t = x[1](); if (t !== null && x[0].textContent !== t) x[0].textContent = t; }); weather(now); } catch (e) { if (window.console) console.error(e); built = ""; }
+  setTimeout(tick, 1000 - now0() % 1000);
 }
 size(); dress(); save(); listen("main", C.topic, C.code, C.since); tick();
 if (C.paired) { $("hint").style.display = "block"; } else menu();
