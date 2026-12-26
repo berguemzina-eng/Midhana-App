@@ -18,7 +18,7 @@ function place() {
 }
 
 /* ---- Looks: the same colours as the app ---- */
-var TINTS = [["08222B", "0E313B", "2A5F69", "F6EFDF", "A9C2C1", "F0AE3C", "1D1503"], ["0A3327", "0F4132", "35755F", "F8F3E6", "B1CDBF", "F3C65A", "1F1803"], ["F4EDDF", "FFFDF7", "CDBD9E", "12313A", "5A6A66", "B4501E", "FFF8EC"], ["0C0E13", "161922", "2C313D", "ECE6D8", "A9A59B", "D9B36C", "1A1408"], ["0E2233", "163046", "274B68", "F0F5F8", "A9BECB", "FFB65C", "2A1600"], ["FBF8F0", "FFFFFF", "DDD4BF", "142A3C", "5B6873", "A63A22", "FFFFFF", "12509A"], ["F4E9CF", "FBF4E2", "B98A2E", "2C1D10", "6B5234", "A5271A", "F8EFD9", "1C3F7C"], ["FFFFFF", "F4F4F4", "C8C8C8", "0A0A0A", "5F5F5F", "007A38", "FFFFFF", "0A0A0A"]];
+var TINTS = [["08222B", "0E313B", "2A5F69", "F6EFDF", "A9C2C1", "F0AE3C", "1D1503"], ["0A3327", "0F4132", "35755F", "F8F3E6", "B1CDBF", "F3C65A", "1F1803"], ["F4EDDF", "FFFDF7", "CDBD9E", "12313A", "5A6A66", "B4501E", "FFF8EC"], ["0C0E13", "161922", "2C313D", "ECE6D8", "A9A59B", "D9B36C", "1A1408"], ["0E2233", "163046", "274B68", "F0F5F8", "A9BECB", "FFB65C", "2A1600"], ["FBF8F0", "FFFFFF", "DDD4BF", "142A3C", "5B6873", "A63A22", "FFFFFF", "12509A"], ["F4E9CF", "FBF4E2", "B98A2E", "2C1D10", "6B5234", "A5271A", "F8EFD9", "1C3F7C"], ["FFFFFF", "F4F4F4", "C8C8C8", "0A0A0A", "5F5F5F", "007A38", "FFFFFF", "0A0A0A"], ["2A110F", "3B1A16", "7A4A34", "F8ECD9", "D6B49C", "E9BE6A", "2A1205"]];
 var ACCENTS = [null, ["7FD08A", "1E6B34"], ["8CC0F5", "1B4F9C"], ["63D2C6", "0B6A66"], ["F59A83", "A83A22"], ["C3A6F0", "5B3A9C"], ["D5D9E0", "444B57"]];
 function dress() {
   var t = TINTS[C.theme] || TINTS[3], light = parseInt(t[0].slice(0, 2), 16) > 128, a = ACCENTS[C.accent], s = document.documentElement.style;
@@ -250,7 +250,7 @@ function set(v) {
   if ("mosque" in v) C.mosque = text(v.mosque, 60).replace(/\n/g, " ");
   if (v.method === "auto" || DATA.methods[v.method]) C.method = v.method;
   numbers(v, "iqama", 5, 0, 90); numbers(v, "iqamaAt", 5, 0, 1439); numbers(v, "lasts", 5, 1, 90); numbers(v, "adj", 6, -60, 60);
-  [["jumua", 0, 1439], ["eid", 0, 1439], ["jumuaLasts", 5, 180], ["adhkarLasts", 0, 60], ["theme", 0, 7], ["accent", 0, 6], ["services", 0, 4095], ["hijri", -3, 3], ["feasts", 0, 127], ["nightAfter", 0, 300], ["nightBefore", 0, 180], ["tarawih", 0, 1439]].forEach(function (x) { if (x[0] in v) C[x[0]] = within(v[x[0]], x[1], x[2]); });
+  [["jumua", 0, 1439], ["eid", 0, 1439], ["jumuaLasts", 5, 180], ["adhkarLasts", 0, 60], ["theme", 0, 8], ["accent", 0, 6], ["services", 0, 4095], ["hijri", -3, 3], ["feasts", 0, 127], ["nightAfter", 0, 300], ["nightBefore", 0, 180], ["tarawih", 0, 1439]].forEach(function (x) { if (x[0] in v) C[x[0]] = within(v[x[0]], x[1], x[2]); });
   ["hadith", "weather", "ramadan", "night", "bell", "names"].forEach(function (k) { if (k in v) C[k] = !!v[k]; });
   if ("info" in v) C.info = text(v.info, 400); if ("tarawihNote" in v) C.tarawihNote = text(v.tarawihNote, 80);
   ["logo", "photo"].forEach(function (k) { if (k in v && /^([0-9a-f]{12})?$/.test(v[k])) C[k] = v[k]; });
