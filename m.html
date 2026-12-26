@@ -21,6 +21,8 @@ p{margin:0}.soft{color:var(--soft)}p.soft{font-size:15px}.pre{white-space:pre-li
 header{background:var(--deep) url(img/band.svg) repeat-x bottom/64px 14px;color:#fff;padding:calc(18px + env(safe-area-inset-top)) 20px 34px}
 .in{max-width:560px;margin:0 auto}main{padding:0 20px}
 header p{color:#d3e2f3;font-size:15px}
+.face{display:flex;align-items:center;gap:14px}.face img{width:76px;height:76px;object-fit:cover;border-radius:18px;flex:none}#logo{width:52px;height:52px;object-fit:contain;border-radius:12px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
 .next{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-top:20px}
 .next div:first-child{font-size:17px;color:#d3e2f3}.next b{display:block;font:700 52px/1.15 "Plex",sans-serif;color:#fff;font-variant-numeric:tabular-nums;direction:ltr;text-align:right}
 #when{font:700 26px/1.2 "Plex",sans-serif;color:#ffcf6e}
@@ -30,7 +32,7 @@ header p{color:#d3e2f3;font-size:15px}
 .row+.row{border-top:1px solid var(--line)}.row .small{font-size:15px;color:var(--soft);font-weight:400}.row.soft b{font-weight:400}.row .n{text-align:left}
 .row.on{background:var(--blue);color:var(--on)}.row.on .small{color:inherit}
 .key{font-size:14px;color:var(--soft);margin-top:8px}
-article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;overflow-wrap:anywhere}article>*+*{margin-top:8px}article p{white-space:pre-line}.sad{border-color:var(--gold)}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;overflow-wrap:anywhere}article>*+*{margin-top:8px}article p{white-space:pre-line}.sad{border-color:var(--gold)}.joy{border:2px solid #c8506a}
 input,select,textarea{width:100%;font:inherit;font-size:17px;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:50px}
 textarea{margin-top:8px}article input,article select{background:var(--bg)}
 button,.go{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin-top:10px;border:0;border-radius:12px;background:var(--blue);color:var(--on);font:700 17px "Plex",Tahoma,sans-serif;text-decoration:none;cursor:pointer}
@@ -43,6 +45,7 @@ button.soft,.go.soft{background:none;color:var(--blue);border:1.5px solid var(--
 #say,#off{position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:528px;margin:0 auto;background:var(--ink);color:var(--bg);border-radius:12px;padding:14px 16px;text-align:center;font-weight:600}
 #off{position:static;margin-top:16px;background:none;color:var(--gold);padding:0;text-align:start}
 #other{margin-top:36px}
+details{margin-top:28px;border:1px solid var(--line);border-radius:14px;padding:0 16px}summary{min-height:52px;display:flex;align-items:center;cursor:pointer;font-weight:600}details form{padding-bottom:16px}
 </style></head>
 <body>
 <section id="start"><main class="in">
@@ -52,11 +55,13 @@ button.soft,.go.soft{background:none;color:var(--blue);border:1.5px solid var(--
 <p class="soft">الرمز يظهر على شاشة المسجد تحت المربع. وأسهل من كتابته: صوّر المربع بكاميرا هاتفك.</p>
 </main></section>
 <div id="home" hidden>
-<header><div class="in"><h1 id="name"></h1><p id="city"></p><div class="next"><div><span id="what"></span><b id="left"></b></div><div id="when" class="n"></div></div></div></header>
+<header><div class="in"><div class="face"><img id="photo" alt="" hidden><img id="logo" alt="" hidden><div><h1 id="name"></h1><p id="city"></p></div></div><div class="next"><div><span id="what"></span><b id="left"></b></div><div id="when" class="n"></div></div></div></header>
 <main class="in">
 <p id="off" hidden>بدون إنترنت الآن. الأوقات صحيحة، والأخبار من آخر مرة.</p>
 <div id="times"></div><p class="key"><span id="date"></span>. الرقم الصغير هو الإقامة.</p>
+<div class="pair"><a id="way" class="go" target="_blank" rel="noopener">الطريق إلى المسجد</a><button id="send" class="soft">أرسل الصفحة</button></div>
 <section id="news"></section><section id="events"></section><section id="ask"></section><section id="about"></section><section id="tips"></section>
+<section id="wrong"></section>
 <button id="other" class="soft">متابعة مسجد آخر</button>
 <p class="soft" style="text-align:center;margin-top:28px"><a href="./#by" style="color:inherit">المئذنة، في سبيل الله، من عمل قراشي أحمد</a></p>
 </main></div>

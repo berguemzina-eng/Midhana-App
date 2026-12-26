@@ -113,6 +113,7 @@ function counting(label, until, words, who, d) {
   V.appendChild(el("div", "a", words)).style.cssText = "text-align:center;font-size:4.8rem;line-height:1.7;flex:none";
 }
 function notice(n, st) {
+  if (n.kind === "nikah" || n.kind === "aqiqa") if (!(n.images || []).length && !n.qr) { var j = el("div", "joy"), z = el("div", "big s", n.text); if (n.title) j.appendChild(el("div", "t", n.title)); j.appendChild(z); V.appendChild(j); setTimeout(function () { fit(z, 11, 3); }, 0); foot(st); return; }
   var ids = n.images || [], said = n.text || sum(n) || n.qr;
   if (n.title && (said || !ids.length)) V.appendChild(el("div", "head t", n.title));
   var box = el("div", "shot" + (ids.length && !said ? " only" : "")), w = el("div", "words");

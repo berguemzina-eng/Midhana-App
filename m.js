@@ -109,14 +109,40 @@ function table(now, c) {
 function part(id, title) { var s = $(id); s.textContent = ""; if (title) s.append(el("h2", "", title)); return s; }
 function draw() {
   $("start").hidden = true; $("home").hidden = false; T = D.table ? readTable(D.table) : null; last = "";
+  var p = D.place || {}; $("way").href = "https://www.google.com/maps/dir/?api=1&destination=" + (+p.lat).toFixed(5) + "," + (+p.lng).toFixed(5); $("way").hidden = !(p.lat || p.lng); faces(); wrong();
   document.title = D.mosque + "، المئذنة"; $("name").textContent = D.mosque; $("city").textContent = (D.place || {}).city || "";
   var now = Date.now(), s = part("news", "إعلانات المسجد"), l = (D.notices || []).filter(function (n) { return !n.until || n.until > now; }).reverse();
   if (!l.length) s.append(el("p", "soft", "لا يوجد أي إعلان الآن."));
-  l.forEach(function (n) { var a = el("article", n.kind === "janaza" ? "sad" : "", ""); a.append(el("p", "", n.text)); if (/^https?:\/\//.test(n.qr || "")) { var k = el("a", "go soft", "فتح الرابط"); k.href = n.qr; k.target = "_blank"; k.rel = "noopener"; a.append(k); } s.append(a); });
+  l.forEach(function (n) { var a = el("article", n.kind === "janaza" ? "sad" : n.kind === "nikah" || n.kind === "aqiqa" ? "joy" : "", ""); a.append(el("p", "", n.text)); if (/^https?:\/\//.test(n.qr || "")) { var k = el("a", "go soft", "فتح الرابط"); k.href = n.qr; k.target = "_blank"; k.rel = "noopener"; a.append(k); } s.append(a); });
   events(); asks();
   s = part("about", ""); var has = HAS.filter(function (x, i) { return (D.services >> i) & 1; });
   if (has.length || D.info) { s.append(el("h2", "", "عن المسجد")); if (has.length) { var u = el("div", "tags"); has.forEach(function (x) { u.append(el("span", "", x)); }); s.append(u); } if (D.info) s.append(el("p", "pre", D.info)); }
   tick();
+}
+/* The photograph and the emblem, each in a message of its own. */
+async function faces() {
+  var want = String(D.pics || "/").split("/"), code = CODE;
+  ["photo", "logo"].forEach(async function (k, i) {
+    var e = $(k), id = want[i] || "", old = keep("f-" + code + "-" + k); if (!id) { e.hidden = true; return; }
+    if (old && old.i === id) { e.src = old.d; e.hidden = false; return; }
+    try {
+      var l = await lines("midhana-f-" + code + "-" + k), best = null;
+      for (var n = 0; n < l.length; n++) { var o = await heard(code, l[n].message); if (o && o.k === k && o.i === id && (!best || o.t > best.t)) best = o; }
+      if (!best || code !== CODE || !/^[A-Za-z0-9+/=]+$/.test(best.d)) return; var u = "data:image/webp;base64," + best.d; keep("f-" + code + "-" + k, { i: id, d: u }); e.src = u; e.hidden = false;
+    } catch (x) { }
+  });
+}
+/* So that the mosque knows how many follow it, and never who. */
+async function here() {
+  var k = "h-" + CODE, o = keep(k) || { i: secret(8), at: 0 }; if (!D || !D.pub || Date.now() - o.at < 5 * DAY) return;
+  try { var r = await fetch(HOST + "midhana-q-" + CODE, { method: "POST", body: await sealTo(D.pub, JSON.stringify({ k: "here", i: o.i })) }); if (r.ok) keep(k, { i: o.i, at: Date.now() }); } catch (e) { }
+}
+var WRONG = ["أذان الفجر", "أذان الظهر", "أذان العصر", "أذان المغرب", "أذان العشاء", "وقت الإقامة", "خطبة الجمعة", "مكان المسجد أو اسمه", "شيء آخر"];
+function wrong() {
+  if ($("wrong").contains(document.activeElement)) return;
+  var s = part("wrong", ""), d = el("details"), f = el("form"), c = el("select"), t = el("input"), b = el("button", "soft", "إرسال البلاغ"); d.append(el("summary", "", "وقت خاطئ؟ أخبر المسؤول"));
+  WRONG.forEach(function (x) { var o = el("option", "", x); o.value = x; c.append(o); }); c.setAttribute("aria-label", "ما الخطأ"); t.placeholder = "ما الصحيح؟ (اختياري)"; t.maxLength = 200; t.setAttribute("aria-label", "ما الصحيح"); t.style.marginTop = "8px";
+  f.append(c, t, b); f.onsubmit = async function (v) { v.preventDefault(); b.disabled = true; try { await write({ k: "wrong", w: c.value, q: t.value.trim() }); f.textContent = ""; f.append(el("p", "", "وصل بلاغك بدون اسمك. جزاك الله خيرا.")); } catch (e) { b.disabled = false; say("لم يُرسل. تأكد من الإنترنت."); } }; d.append(f); s.append(d);
 }
 function events() {
   var s = part("events", ""), l = D.events || []; if (!l.length) return; s.append(el("h2", "", "التسجيل في الأنشطة"));
@@ -156,7 +182,7 @@ async function follow(c) {
   CODE = c; D = keep("m-" + c); if (D) draw();
   try { await refresh(); } catch (e) { fail("تعذر الاتصال بالإنترنت."); return; }
   if (!D) { fail("لم نجد هذا المسجد. تأكد من الرمز، ومن أن شاشته متصلة بالإنترنت."); return; }
-  keep("code", c); history.replaceState(null, "", "?c=" + c); tips();
+  keep("code", c); history.replaceState(null, "", "?c=" + c); tips(); here();
 }
 function fail(t) { CODE = ""; $("start").hidden = false; $("home").hidden = true; $("sorry").textContent = t; }
 /* The address goes with the code, so the icon on the first page of the telephone opens this same mosque. */
@@ -168,6 +194,10 @@ function tips() {
   } else if (IOS) { s.append(el("h2", "", "ضعها مع تطبيقاتك")); s.append(el("p", "", "في Safari: اضغط زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية». تفتح بعدها مثل أي تطبيق.")); s.append(el("p", "soft", "الآيفون لا يسمح لصفحة أن تؤذن وهي مغلقة. للأذان استعمل منبه الهاتف.")); }
 }
 $("form").onsubmit = function (e) { e.preventDefault(); var c = readCode($("code").value); if (!c) { $("sorry").textContent = "الرمز 12 حرفا ورقما. انظر إلى شاشة المسجد."; return; } $("sorry").textContent = "نبحث عن المسجد…"; follow(c); };
+$("send").onclick = function () {
+  var u = "https://berguemzina-eng.github.io/Midhana-App/m?c=" + CODE, t = "أوقات الصلاة والإقامة في " + D.mosque + " وإعلاناته:";
+  if (navigator.share) navigator.share({ title: D.mosque, text: t, url: u }).catch(function () { }); else if (navigator.clipboard) navigator.clipboard.writeText(t + "\n" + u).then(function () { say("تم نسخ الرابط"); }, function () { say(u); }); else say(u);
+};
 $("other").onclick = function () { keep("code", ""); CODE = ""; D = null; history.replaceState(null, "", "m"); $("start").hidden = false; $("home").hidden = true; $("sorry").textContent = ""; $("code").value = ""; $("code").focus(); };
 document.addEventListener("visibilitychange", function () { refresh().catch(function () { }); });
 setInterval(tick, 1000); setInterval(function () { refresh().catch(function () { }); }, 60000);
