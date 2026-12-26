@@ -1,3 +1,4 @@
+/*! © 2026 قراشي أحمد. All rights reserved. https://berguemzina-eng.github.io/Midhana-App/rights.html */
 /* The screen of a mosque in a browser. The phone writes, this one shows. */
 "use strict";
 var $ = function (i) { return document.getElementById(i); }, V = $("v");

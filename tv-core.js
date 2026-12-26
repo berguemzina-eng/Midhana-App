@@ -1,3 +1,4 @@
+/*! © 2026 قراشي أحمد. All rights reserved. https://berguemzina-eng.github.io/Midhana-App/rights.html */
 /* The arithmetic of the screen: times, iqama, secrets and codes. The same as in the app, for browsers of televisions from 2018 on. */
 "use strict";
 var MIN = 60000, DAY = 86400000;
