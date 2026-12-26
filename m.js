@@ -114,7 +114,7 @@ function draw() {
   var now = Date.now(), s = part("news", "إعلانات المسجد"), l = (D.notices || []).filter(function (n) { return !n.until || n.until > now; }).reverse();
   if (!l.length) s.append(el("p", "soft", "لا يوجد أي إعلان الآن."));
   l.forEach(function (n) { var a = el("article", n.kind === "janaza" ? "sad" : n.kind === "nikah" || n.kind === "aqiqa" ? "joy" : "", ""); a.append(el("p", "", n.text)); if (/^https?:\/\//.test(n.qr || "")) { var k = el("a", "go soft", "فتح الرابط"); k.href = n.qr; k.target = "_blank"; k.rel = "noopener"; a.append(k); } s.append(a); });
-  events(); asks();
+  talks(); events(); asks();
   s = part("about", ""); var has = HAS.filter(function (x, i) { return (D.services >> i) & 1; });
   if (has.length || D.info) { s.append(el("h2", "", "عن المسجد")); if (has.length) { var u = el("div", "tags"); has.forEach(function (x) { u.append(el("span", "", x)); }); s.append(u); } if (D.info) s.append(el("p", "pre", D.info)); }
   tick();
@@ -131,6 +131,16 @@ async function faces() {
       if (!best || code !== CODE || !/^[A-Za-z0-9+/=]+$/.test(best.d)) return; var u = "data:image/webp;base64," + best.d; keep("f-" + code + "-" + k, { i: id, d: u }); e.src = u; e.hidden = false;
     } catch (x) { }
   });
+}
+/* The sermons that can be heard again. */
+async function talks() {
+  var k = "t-" + CODE, code = CODE, l = keep(k) || [];
+  function put() { var s = part("talks", l.length ? "خطب ودروس" : ""); l.forEach(function (x) { if (!/^https:\/\//.test(x.u)) return; var a = el("a", "talk"); a.href = x.u; a.target = "_blank"; a.rel = "noopener"; a.append(el("b", "", x.t), el("span", "soft", [x.w, x.d ? new Date(x.d).toLocaleDateString("ar-MA", { day: "numeric", month: "long", year: "numeric" }) : ""].filter(Boolean).join("، "))); s.append(a); }); }
+  if (!D.talks) { keep(k, []); l = []; put(); return; } put();
+  try {
+    var m = await lines("midhana-f-" + code + "-talks"), best = null; for (var i = 0; i < m.length; i++) { var o = await heard(code, m[i].message); if (o && o.k === "talks" && (!best || o.t > best.t)) best = o; }
+    if (best && code === CODE) { l = best.l || []; keep(k, l); put(); }
+  } catch (e) { }
 }
 /* So that the mosque knows how many follow it, and never who. */
 async function here() {
