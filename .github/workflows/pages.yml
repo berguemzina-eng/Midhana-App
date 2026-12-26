@@ -23,7 +23,7 @@ jobs:
         uses: actions/deploy-pages@v4
       - name: It opens
         run: |
-          for p in tv tv.js tv-core.js tv-data.js adhans.json fonts/amiri.woff; do for i in 1 2 3 4 5 6; do c=$(curl -s -o /tmp/x -w '%{http_code}' "${{ steps.go.outputs.page_url }}$p"); [ "$c" = 200 ] && break; sleep 5; done
+          for p in tv tv.js tv-core.js tv-data.js adhans.json fonts/plex400.woff fonts/plex600.woff m m.js; do for i in 1 2 3 4 5 6; do c=$(curl -s -o /tmp/x -w '%{http_code}' "${{ steps.go.outputs.page_url }}$p"); [ "$c" = 200 ] && break; sleep 5; done
           echo "GOT $p $c $(wc -c < /tmp/x)"; [ "$c" = 200 ]
           done
           curl -sIL "https://archive.org/download/adhan-mp3-collection/omar-al-kazabri.mp3" -H "Origin: https://berguemzina-eng.github.io" | grep -i "^HTTP\|access-control-allow-origin" | sed 's/^/GOT /'; curl -sI "https://ntfy.sh/midhana-prueba-x/sse?poll=1" -H "Origin: https://berguemzina-eng.github.io" | grep -i "^HTTP\|access-control" | sed 's/^/GOT /'; echo GOT end
