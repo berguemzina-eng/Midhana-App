@@ -1,4 +1,4 @@
-/*! © 2026 قراشي أحمد. All rights reserved. https://berguemzina-eng.github.io/Midhana-App/rights.html */
+/*! © 2026 Ahmed Karachi (قراشي أحمد). All rights reserved. https://berguemzina-eng.github.io/Midhana-App/rights.html */
 /* The mosque in the pocket of whoever has no Android: its hours, its news and the way to write to it. Nothing is kept anywhere but in this telephone. */
 "use strict";
 var $ = function (i) { return document.getElementById(i); }, Q = new URLSearchParams(location.search), CODE = "", D = null, T = null, busy = false;

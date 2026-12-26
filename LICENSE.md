@@ -1,6 +1,6 @@
 # حقوق المئذنة
 
-**© 2026 قراشي أحمد** ([berguemzina-eng](https://github.com/berguemzina-eng)). كل الحقوق محفوظة.
+**© 2026 قراشي أحمد (Ahmed Karachi)**، [berguemzina-eng](https://github.com/berguemzina-eng). كل الحقوق محفوظة.
 
 المئذنة (Midhana) برنامج مجاني في سبيل الله، من عمل قراشي أحمد، ابن عين بني مطهر، إقليم جرادة، المغرب. مقيم في إسبانيا.
 هذه الشروط تشمل البرنامج واسمه وشعاره وتصاميمه ونصوصه وكوده، وصفحات هذا الموقع.
@@ -42,7 +42,7 @@
 
 ## English
 
-**Copyright © 2026 قراشي أحمد (berguemzina-eng). All rights reserved.**
+**Copyright © 2026 Ahmed Karachi (قراشي أحمد, berguemzina-eng). All rights reserved.**
 
 Midhana (المئذنة) is free to use, for everyone, in any mosque, home, school or phone. The unmodified `Midhana.apk` may be passed on free of charge.
 Without written permission from the author you may not: sell, rent or charge for it, alone or bundled with a device; publish a modified version or add advertising; publish it under another name or remove the author's name; reuse its code, designs, texts or web pages in another work; or use its name or logo for another product.
@@ -50,7 +50,7 @@ Third-party material (the Quran typeface, recordings, fonts, libraries, city and
 
 ## Español
 
-**© 2026 قراشي أحمد (berguemzina-eng). Todos los derechos reservados.**
+**© 2026 Ahmed Karachi (قراشي أحمد, berguemzina-eng). Todos los derechos reservados.**
 
 Midhana (المئذنة) es gratuita para todos, en cualquier mezquita, casa, escuela o teléfono. Se puede compartir gratis el archivo `Midhana.apk` sin modificar.
 Sin permiso escrito del autor no se puede: venderla, alquilarla o cobrar por ella, sola o con un aparato; publicar una versión modificada o con publicidad; publicarla con otro nombre o quitar el nombre del autor; copiar su código, diseños, textos o páginas en otra obra; ni usar su nombre o logotipo para otro producto.

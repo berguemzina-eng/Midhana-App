@@ -1,4 +1,4 @@
-/*! © 2026 قراشي أحمد. All rights reserved. https://berguemzina-eng.github.io/Midhana-App/rights.html */
+/*! © 2026 Ahmed Karachi (قراشي أحمد). All rights reserved. https://berguemzina-eng.github.io/Midhana-App/rights.html */
 /* The screen goes on working when the internet goes. What is new is seen the next time it is opened. */
 var KEEP = "midhana-tv-3", FILES = ["m.html", "m.js", "tv.html", "tv.js", "tv-core.js", "tv-data.js", "tv-fajr.mp3", "fonts/fonts.css", "fonts/plex400.woff", "fonts/plex600.woff"];
 self.addEventListener("install", function (e) { e.waitUntil(caches.open(KEEP).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); })); });
