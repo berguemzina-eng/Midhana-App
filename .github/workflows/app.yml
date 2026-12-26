@@ -46,6 +46,9 @@ jobs:
         with: { repository: berguemzina-eng/Midhana, ref: '${{ inputs.ref }}', token: '${{ secrets.MIDHANA_READ_KEY }}', persist-credentials: false }
       - uses: actions/setup-java@v6
         with: { distribution: temurin, java-version: '21' }
+      # Maven Central tires of being asked for the same things every time.
+      - uses: actions/cache@v5
+        with: { path: "~/.m2\n~/.gradle/caches/modules-2", key: look-1, restore-keys: look- }
       - run: LOOK=/tmp/look ./gradlew --no-daemon -q testReleaseUnitTest --tests '*LookTest*' || echo "::warning::something could not be drawn"
       - run: |
           python3 - <<'P'
@@ -53,6 +56,9 @@ jobs:
           for f in glob.glob('app/build/test-results/**/*LookTest.xml', recursive=True):
               for c in E.parse(f).getroot().iter('testcase'):
                   for x in list(c): print('LOOK', c.get('name'), x.tag, (x.text or '')[:2500])
+              for o in E.parse(f).getroot().iter('system-out'):
+                  for l in (o.text or '').splitlines():
+                      if l.startswith('LOOK'): print(l[:1200])
           P
       - run: |
           cd /tmp/look && git init -q -b shots && git config user.name midhana && git config user.email midhana@localhost
