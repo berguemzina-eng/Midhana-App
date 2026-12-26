@@ -14,6 +14,7 @@ concurrency:
   group: app-${{ inputs.what }}
 jobs:
   build:
+    if: ${{ inputs.what != 'look' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env: { KEY: '${{ secrets.MIDHANA_READ_KEY }}' }
@@ -34,6 +35,28 @@ jobs:
           cat out/version; [ -s out/version ]
       - uses: actions/upload-artifact@v6
         with: { name: app, path: out, retention-days: 3 }
+  # Draws the wall and the pages, without an emulator, and leaves the pictures in a branch of their own.
+  look:
+    if: ${{ inputs.what == 'look' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v7
+        with: { repository: berguemzina-eng/Midhana, ref: '${{ inputs.ref }}', token: '${{ secrets.MIDHANA_READ_KEY }}', persist-credentials: false }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: '21' }
+      - run: LOOK=/tmp/look ./gradlew --no-daemon -q testReleaseUnitTest --tests '*LookTest*' || echo "::warning::something could not be drawn"
+      - run: |
+          python3 - <<'P'
+          import glob, xml.etree.ElementTree as E
+          for f in glob.glob('app/build/test-results/**/*LookTest.xml', recursive=True):
+              for c in E.parse(f).getroot().iter('testcase'):
+                  for x in list(c): print('LOOK', c.get('name'), x.tag, (x.text or '')[:2500])
+          P
+      - run: |
+          cd /tmp/look && git init -q -b shots && git config user.name midhana && git config user.email midhana@localhost
+          git add -A && git commit -q -m "What it looks like" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" shots
   lint:
     if: ${{ inputs.what == 'try' }}
     runs-on: ubuntu-latest
