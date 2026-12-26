@@ -67,7 +67,7 @@ function sum(n) { if (!(n.goal > 0) && !(n.got > 0)) return ""; if (!(n.goal > 0
 function line(n) { return [n.title, (n.text || "").replace(/\n/g, " ")].filter(Boolean).join(": "); }
 function showing(now) {
   var z = place().zone, d = dayOf(now, z), bit = 1 << weekday(d), m = Math.floor((now + offset(z, now) - d) / MIN);
-  return C.notices.filter(function (n) { return !n.hidden && n.from <= now && (!n.until || n.until > now) && (!n.days || n.days & bit) && (n.h1 === n.h2 || (n.h1 < n.h2 ? m >= n.h1 && m < n.h2 : m >= n.h1 || m < n.h2)); });
+  return C.notices.filter(function (n) { return !n.hidden && n.from <= now && (!n.until || n.until > now) && (!n.days || n.days & bit) && (n.h1 === n.h2 || (n.h1 < n.h2 ? m >= n.h1 && m < n.h2 : m >= n.h1 || m < n.h2)) && (!n.halls || n.halls & 1) && (!n.tie || tieOn(now, n, place(), C)); });
 }
 function lessonsOf(now) { var p = place(), d = dayOf(now, p.zone), t = timesOf(d, p); return C.lessons.filter(function (l) { return l.day === weekday(d); }).map(function (l) { return [l, l.after >= 0 ? t[FARD[l.after]] : wall(d, l.at, p.zone)]; }).filter(function (x) { return x[1] > now; }); }
 function lessonTime(l) { return l.after >= 0 ? "بعد صلاة " + FARDS[l.after] : "الساعة " + mins(l.at); }

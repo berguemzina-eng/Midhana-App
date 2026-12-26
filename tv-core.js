@@ -138,6 +138,20 @@ function stageOf(now, p, q) {
   }
   for (var d = -1; d < 3; d++) { var u = timesOf(today + d * DAY, p); for (var j = 0; j < 5; j++) if (u[FARD[j]] > now) return { is: "waiting", i: j, at: u[FARD[j]], friday: j === 1 && weekday(today + d * DAY) === 5 }; }
 }
+/* When a notice that goes with a prayer has its moment: 1 before the adhan, 2 after the salam, 3 after the adhkar. */
+function tieOn(now, n, p, q) {
+  var today = dayOf(now, p.zone), len = (n.tieFor || 10) * MIN, mask = n.ties || 31;
+  for (var k = -1; k < 2; k++) {
+    var day = today + k * DAY, t = timesOf(day, p);
+    for (var i = 0; i < 5; i++) {
+      if (!((mask >> i) & 1)) continue; var a = t[FARD[i]];
+      if (n.tie === 1) { if (now >= a - len && now < a) return true; continue; }
+      var friday = i === 1 && weekday(day) === 5, l = friday ? sermonsOf(day, t, p, q) : [iqamaOf(day, t, i, p, q)];
+      for (var z = 0; z < l.length; z++) { var f = l[z] + ((friday ? q.jumuaLasts : q.lasts[i]) + (n.tie === 3 ? q.adhkarLasts : 0)) * MIN; if (now >= f && now < f + len) return true; }
+    }
+  }
+  return false;
+}
 function asleep(now, p, q, after, before) {
   var today = dayOf(now, p.zone);
   for (var k = 0; k < 2; k++) {
@@ -224,4 +238,4 @@ function qr(text) {
   for (var right = n - 1; right >= 1; right -= 2) { if (right === 6) right = 5; for (var q = 0; q < n; q++) for (j = 0; j < 2; j++) { var x = right - j, y = ((right + 1) & 2) === 0 ? n - 1 - q : q; if (!fixed[y][x]) { var on = k < out.length * 8 && ((out[k >> 3] >> (7 - (k & 7))) & 1); k++; dark[y][x] = !!on !== ((x + y) % 2 === 0); } } }
   return dark;
 }
-if (typeof module !== "undefined") module.exports = { shortCode: shortCode, timesOf: timesOf, iqamaOf: iqamaOf, sermonsOf: sermonsOf, seasonOf: seasonOf, stageOf: stageOf, qr: qr, zlib: zlib, pairLine: pairLine, sealPacked: sealPacked, open: open, hijri: hijri, readTable: readTable, writeTable: writeTable, unb64: unb64 };
+if (typeof module !== "undefined") module.exports = { shortCode: shortCode, timesOf: timesOf, iqamaOf: iqamaOf, tieOn: tieOn, sermonsOf: sermonsOf, seasonOf: seasonOf, stageOf: stageOf, qr: qr, zlib: zlib, pairLine: pairLine, sealPacked: sealPacked, open: open, hijri: hijri, readTable: readTable, writeTable: writeTable, unb64: unb64 };

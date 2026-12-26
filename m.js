@@ -67,7 +67,7 @@ async function write(o, old) {
   keep("mail", [x].concat((keep("mail") || []).filter(function (y) { return y.r !== x.r; })).slice(0, 30));
 }
 async function answers() {
-  var l = mail().filter(function (x) { return x.k === "ask" ? !x.a : x.ok === undefined; }).slice(0, 8); if (!l.length) return false;
+  var l = mail().filter(function (x) { return x.k === "ask" || ((x.k === "meet" || x.k === "fix") && x.ok !== false) ? !x.a : x.ok === undefined; }).slice(0, 8); if (!l.length) return false;
   var got = await lines(l.map(function (x) { return "midhana-a-" + x.r; }).join(",")), all = keep("mail") || [], new_ = false;
   for (var i = 0; i < got.length; i++) {
     var x = l.filter(function (y) { return "midhana-a-" + y.r === got[i].topic; })[0]; if (!x) continue;
@@ -115,7 +115,7 @@ function draw() {
   var now = Date.now(), s = part("news", "إعلانات المسجد"), l = (D.notices || []).filter(function (n) { return !n.until || n.until > now; }).reverse();
   if (!l.length) s.append(el("p", "soft", "لا يوجد أي إعلان الآن."));
   l.forEach(function (n) { var a = el("article", n.kind === "janaza" ? "sad" : n.kind === "nikah" || n.kind === "aqiqa" ? "joy" : "", ""); a.append(el("p", "", n.text)); if (/^https?:\/\//.test(n.qr || "")) { var k = el("a", "go soft", "فتح الرابط"); k.href = n.qr; k.target = "_blank"; k.rel = "noopener"; a.append(k); } s.append(a); });
-  talks(); events(); asks();
+  talks(); events(); asks(); meets(); fixes();
   s = part("about", ""); var has = HAS.filter(function (x, i) { return (D.services >> i) & 1; });
   if (has.length || D.info) { s.append(el("h2", "", "عن المسجد")); if (has.length) { var u = el("div", "tags"); has.forEach(function (x) { u.append(el("span", "", x)); }); s.append(u); } if (D.info) s.append(el("p", "pre", D.info)); }
   tick();
@@ -178,16 +178,44 @@ function asks() {
   }
   l.forEach(function (x) { var a = el("article"); a.append(el("h3", "pre", x.q), el("p", x.a ? "pre" : "soft", x.a || (x.ok ? "وصل إلى المسجد. افتح هذه الصفحة لاحقا لترى الجواب." : "أُرسل. لم يؤكد المسجد وصوله بعد."))); s.append(a); });
 }
+var KINDS = ["استشارة", "عقد زواج", "الدخول في الإسلام", "صلح بين الناس", "أمر آخر"], BROKEN = ["مصباح أو كهرباء", "ماء أو وضوء", "تدفئة أو تكييف", "مكبر الصوت", "نظافة", "باب أو نافذة", "سجاد", "شيء آخر"];
+var MONTH = ["يناير", "فبراير", "مارس", "أبريل", "ماي", "يونيو", "يوليوز", "غشت", "شتنبر", "أكتوبر", "نونبر", "دجنبر"];
+function dayText(d) { var x = new Date(d * DAY); return DAYS[weekday(d * DAY)] + " " + x.getUTCDate() + " " + MONTH[x.getUTCMonth()]; }
+function mins(m) { return two(Math.floor(m / 60)) + ":" + two(m % 60); }
+function choice(l, name) { var c = el("select"); l.forEach(function (x, i) { var o = el("option", "", x); o.value = i; c.append(o); }); c.setAttribute("aria-label", name); return c; }
+function line(name, most) { var t = el("input"); t.placeholder = name; t.maxLength = most; t.setAttribute("aria-label", name); return t; }
+/* The hours of the imam that nobody has yet, for two weeks. */
+function free(now) {
+  var o = D.meet, z = place().zone, today = dayOf(now, z), minute = Math.floor((now + offset(z, now) - today) / MIN), out = [], mine = mail().filter(function (x) { return x.k === "meet" && x.ok !== false; }).map(function (x) { return x.d * 1440 + x.h; }); if (!o) return out;
+  for (var n = 0; n <= 14; n++) { var d = today + n * DAY; o.s.forEach(function (x) { if (x[0] - 1 === weekday(d) && (n || x[1] > minute + 60) && o.x.concat(mine).indexOf(d / DAY * 1440 + x[1]) < 0) out.push([d / DAY, x[1]]); }); }
+  return out;
+}
+function meets() {
+  if ($("meet").contains(document.activeElement)) return;
+  var s = part("meet", ""), l = mail().filter(function (x) { return x.k === "meet"; }); if (!D.meet && !l.length) return; s.append(el("h2", "", "موعد مع الإمام"));
+  l.forEach(function (x) { var a = el("article"), b = el("button", "soft", "إلغاء الموعد"); a.append(el("h3", "", dayText(x.d) + "، " + mins(x.h)), el("p", "pre", x.a || (x.ok === false ? (x.why === "full" ? "سبقك شخص آخر إلى هذا الوقت. اختر غيره." : "هذا الوقت لم يعد متاحا.") : x.ok ? "وصل طلبك. افتح هذه الصفحة لاحقا لترى جواب الإمام." : "أُرسل. لم يؤكد المسجد وصوله بعد."))); if (x.ok !== false) { b.onclick = function () { if (confirm("إلغاء هذا الموعد؟")) post(b, { k: "meetoff" }, x); }; a.append(b); } s.append(a); });
+  if (!D.meet) return; var o = free(Date.now()); if (!o.length) { s.append(el("p", "soft", "لا يوجد أي وقت متاح الآن.")); return; }
+  var f = el("form"), c = choice(o.map(function (x) { return dayText(x[0]) + "، " + mins(x[1]); }), "الوقت"), w = choice(KINDS, "الموضوع"), n = line("اسمك", 40), q = line("رقم هاتفك أو كلمة للإمام (اختياري)", 200), b = el("button", "", "طلب الموعد"); n.value = keep("me") || "";
+  [w, n, q].forEach(function (e) { e.style.marginTop = "8px"; }); f.append(el("p", "soft", (D.meet.w ? D.meet.w + ". " : "") + "ما تكتبه يصل مشفرا إلى المسجد وحده."), c, w, n, q, b);
+  f.onsubmit = function (v) { v.preventDefault(); if (!n.value.trim()) { n.focus(); return; } keep("me", n.value.trim()); var x = o[+c.value]; b.focus(); b.blur(); post(b, { k: "meet", d: x[0], h: x[1], w: +w.value, n: n.value.trim(), q: q.value.trim() }); }; s.append(f);
+}
+function fixes() {
+  if ($("fix").contains(document.activeElement)) return;
+  var s = part("fix", ""), l = mail().filter(function (x) { return x.k === "fix"; }).slice(0, 3); if (!D.fix && !l.length) return;
+  l.forEach(function (x) { var a = el("article"); a.append(el("h3", "", BROKEN[x.w] || "عطل"), el("p", "", x.q), el("p", "soft", x.a || (x.ok ? "وصل بلاغك إلى المسؤول." : x.ok === false ? "توقف استقبال البلاغات." : "أُرسل."))); s.append(a); });
+  if (!D.fix) return; var d = el("details"), f = el("form"), c = choice(BROKEN, "ما الذي تعطل"), q = line("أين؟ وما المشكلة؟", 200), b = el("button", "soft", "إرسال البلاغ"); q.style.marginTop = "8px"; d.append(el("summary", "", "عطل في المسجد؟ أخبر المسؤول"));
+  f.append(c, q, b); f.onsubmit = function (v) { v.preventDefault(); if (!q.value.trim()) { q.focus(); return; } b.focus(); b.blur(); post(b, { k: "fix", w: +c.value, q: q.value.trim() }); }; d.append(f); s.append(d);
+}
 function say(t) { var e = $("say"); e.textContent = t; e.hidden = false; clearTimeout(say.t); say.t = setTimeout(function () { e.hidden = true; }, 5000); }
 async function post(b, o, old) {
   if (busy) return; busy = true; b.disabled = true; b.textContent = "جارٍ الإرسال…";
   try { await write(o, old); say("أُرسل إلى المسجد"); } catch (e) { say("لم يُرسل. تأكد من الإنترنت."); busy = false; b.disabled = false; b.textContent = "إعادة الإرسال"; return; }
-  busy = false; events(); asks();
-  for (var i = 0; i < 6; i++) { await new Promise(function (k) { setTimeout(k, 3000); }); try { if (await answers()) { events(); asks(); break; } } catch (e) { } }
+  busy = false; events(); asks(); meets(); fixes();
+  for (var i = 0; i < 6; i++) { await new Promise(function (k) { setTimeout(k, 3000); }); try { if (await answers()) { events(); asks(); meets(); fixes(); break; } } catch (e) { } }
 }
 async function refresh() {
   if (!CODE || document.hidden) return;
-  try { var o = await bring(CODE); if (o && (!D || o.t > D.t)) { D = o; keep("m-" + CODE, o); if (!/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName)) draw(); } if (D && await answers()) { events(); asks(); } $("off").hidden = true; } catch (e) { $("off").hidden = !D; if (!D) throw e; }
+  try { var o = await bring(CODE); if (o && (!D || o.t > D.t)) { D = o; keep("m-" + CODE, o); if (!/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName)) draw(); } if (D && await answers()) { events(); asks(); meets(); fixes(); } $("off").hidden = true; } catch (e) { $("off").hidden = !D; if (!D) throw e; }
 }
 async function follow(c) {
   CODE = c; D = keep("m-" + c); if (D) draw();
