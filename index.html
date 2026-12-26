@@ -107,7 +107,7 @@ nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}nav a
 .row figure{flex:0 0 min(78vw,520px);margin:0;scroll-snap-align:start}.row img{width:100%;border-radius:8px;box-shadow:0 0 0 1px var(--line)}.row figcaption{margin-top:10px;font-weight:600}
 </style>
 <section class="walls" id="walls">
-<div class="in head"><div><h2>8 تصاميم، تغيّرها من الهاتف</h2><p>للشاشات العرضية والعمودية.</p></div><div class="ar" style="flex:none"><button id="prev" aria-label="السابق">→</button><button id="next" aria-label="التالي">←</button></div></div>
+<div class="in head"><div><h2>9 تصاميم، تغيّرها من الهاتف</h2><p>للشاشات العرضية والعمودية. وسماء «الأفق» تتبع الطقس: مطر وغيوم وثلج كما في الخارج.</p></div><div class="ar" style="flex:none"><button id="prev" aria-label="السابق">→</button><button id="next" aria-label="التالي">←</button></div></div>
 <div class="row" id="row" tabindex="0" aria-label="تصاميم الشاشة"></div>
 </section>
 
@@ -129,7 +129,7 @@ nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}nav a
 </style>
 <section class="me"><div class="in">
 <h2>وللمصلي، تطبيق كامل في هاتفه</h2>
-<p>الأذان في وقته بأصوات مغربية، والقبلة بالكاميرا، والقرآن برواية ورش مع الاستماع، والأذكار، وجدول الشهر. وإذا نشر المسجد أوقاته، تصل إقامته وإعلاناته إلى هاتف كل من يصور رمز المسجد، مع تنبيه «حان وقت الخروج» حسب بعده عن المسجد.</p>
+<p>الأذان في وقته بأصوات مغربية، والقبلة بالكاميرا، والقرآن برواية ورش مع الاستماع، والأذكار، وجدول الشهر. وإذا نشر المسجد أوقاته، تصل إقامته وإعلاناته إلى هاتف كل من يصور رمز المسجد، مع تنبيه «حان وقت الخروج» حسب بعده عن المسجد. وخريطة المساجد تريه أقرب جماعة يلحقها، والشمس تؤكد له القبلة.</p>
 <p>وصاحب الآيفون يصوّر نفس الرمز، فتفتح صفحة مسجده بدون تثبيت: الأوقات والإعلانات والتسجيل والأسئلة. <a href="m">افتح صفحة المصلي</a></p>
 <div class="tops"><img src="img/h-tiles.jpg" width="600" height="575" loading="lazy" alt="تصميم الزليج في الهاتف"><img src="img/h-sky.jpg" width="600" height="575" loading="lazy" alt="تصميم الأفق في الهاتف"><img src="img/h-arch.jpg" width="600" height="575" loading="lazy" alt="تصميم القوس في الهاتف"><img src="img/h-page.jpg" width="600" height="575" loading="lazy" alt="تصميم المخطوط في الهاتف"></div>
 </div></section>
@@ -146,6 +146,8 @@ nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}nav a
 <div><h3>ماذا بعد انقطاع الكهرباء؟</h3><p>ترجع الشاشة وحدها عندما يشتغل التلفاز، بعد تفعيل «التشغيل التلقائي» من قائمتها مرة واحدة.</p></div>
 <div><h3>ماذا يحدث وقت الصلاة؟</h3><p>تظلم الشاشة وتذكّر بإغلاق الهواتف، ثم تعرض أذكار ما بعد الصلاة. ولا يمر أي إعلان أو صوت أثناءها.</p></div>
 <div><h3>أي تلفاز يلزم؟</h3><p>تلفاز بنظام أندرويد أو Google TV، أو جهاز أندرويد صغير موصول بأي تلفاز. وتصلح أيضا لوحة أو هاتف قديم.</p></div>
+<div><h3>كيف يظهر مسجدنا في خريطة المساجد؟</h3><p>من هاتف المسؤول: «إعدادات الشاشة»، ثم «الظهور في خريطة المساجد». فيرى من حولكم أوقاتكم كما كتبتموها. لا يظهر أي مسجد بدون موافقته.</p></div>
+<div><h3>هل يعمل في السيارة والبيت الذكي؟</h3><p>في Android Auto: الأوقات والمساجد القريبة مع الطريق إليها. وفي البيت: الأذان من مكبر الصوت الذي تختاره عبر Home Assistant.</p></div>
 <div><h3>عندي آيفون، ماذا أستطيع؟</h3><p>المصلي يتابع مسجده من صفحة في Safari، لكنها لا تؤذن وهي مغلقة، لأن الآيفون لا يسمح بذلك. والمسؤول يكتب الإعلانات على ويفي المسجد: يصوّر رمز الربط على التلفاز فتفتح صفحة الكتابة. التطبيق الكامل لأندرويد فقط.</p></div>
 </div>
 </div></section>
@@ -163,7 +165,7 @@ footer .in{display:grid;gap:22px;justify-items:start}.who{display:flex;flex-wrap
 <script>
 {
 const $=i=>document.getElementById(i);
-const D=[['d-tiles','الزليج'],['d-sky','الأفق: السماء تتغير مع الوقت'],['d-dial','الأسطرلاب'],['d-page','المخطوط'],['d-big','الخط الكبير، للقاعات الواسعة'],['d-night','ليل الأندلس'],['d-green','زليج فاس'],['d-gypsum','الجبس الأبيض']];
+const D=[['d-tiles','الزليج'],['d-sky','الأفق: السماء تتغير مع الوقت'],['d-hands','ساعة مراكش، وعليها نجوم الصلوات'],['d-rain','الأفق عندما يسقط المطر'],['d-dial','الأسطرلاب'],['d-page','المخطوط'],['d-big','الخط الكبير، للقاعات الواسعة'],['d-night','ليل الأندلس'],['d-green','زليج فاس'],['d-gypsum','الجبس الأبيض']];
 $('row').innerHTML=D.map(([i,t])=>`<figure><img src="img/${i}.jpg" width="860" height="484" loading="lazy" alt="تصميم ${t}"><figcaption>${t}</figcaption></figure>`).join('');
 $('keys').onclick=e=>{const b=e.target.closest('button');if(!b)return;for(const k of $('keys').children)k.setAttribute('aria-pressed',k===b);$('wall').src=`img/${b.dataset.i}.jpg`;$('wall').alt=b.dataset.t;$('say').textContent=b.dataset.t};
 const go=d=>$('row').scrollBy({left:d*$('row').querySelector('figure').offsetWidth,behavior:'smooth'});
