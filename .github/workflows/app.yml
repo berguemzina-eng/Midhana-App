@@ -54,8 +54,8 @@ jobs:
       matrix:
         what: ${{ fromJSON(inputs.tests) }}
     env:
-      IMAGE: ${{ (matrix.what == 'tv' || matrix.what == 'walls') && 'system-images;android-29;android-tv;x86' || 'system-images;android-35;default;x86_64' }}
-      DEVICE: ${{ (matrix.what == 'tv' || matrix.what == 'walls') && 'tv_1080p' || 'pixel_7' }}
+      IMAGE: ${{ (matrix.what == 'tv' || matrix.what == 'walls' || matrix.what == 'fresh') && 'system-images;android-29;android-tv;x86' || 'system-images;android-35;default;x86_64' }}
+      DEVICE: ${{ (matrix.what == 'tv' || matrix.what == 'walls' || matrix.what == 'fresh') && 'tv_1080p' || 'pixel_7' }}
     steps:
       - uses: actions/checkout@v7
         with: { repository: berguemzina-eng/Midhana, ref: '${{ inputs.ref }}', token: '${{ secrets.MIDHANA_READ_KEY }}', persist-credentials: false }
