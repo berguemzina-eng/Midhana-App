@@ -1,0 +1,38 @@
+# The edition for the shop of Google, from the private project. It only makes it and looks at it: nothing is published from here.
+name: Shop
+on:
+  workflow_dispatch:
+    inputs:
+      ref: { description: 'Commit or branch of the private project', required: true, default: main }
+      number: { description: 'Number of the version', required: true }
+run-name: "shop ${{ inputs.number }} ${{ inputs.ref }}"
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env: { MIDHANA_NUMBER: '${{ inputs.number }}' }
+    steps:
+      - uses: actions/checkout@v7
+        with: { repository: berguemzina-eng/Midhana, ref: '${{ inputs.ref }}', token: '${{ secrets.MIDHANA_READ_KEY }}', persist-credentials: false }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: '21' }
+      - run: ./gradlew --no-daemon -q bundlePlay assemblePlay
+      - name: What is in it
+        run: |
+          b=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          a=app/build/outputs/apk/play/app-play.apk
+          "$b/aapt2" dump badging $a | grep -E "^package|^targetSdk|^uses-permission|^sdkVersion|leanback" | sed 's/^/SHOP /'
+          "$b/aapt2" dump badging $a > /tmp/badging
+          for p in REQUEST_INSTALL_PACKAGES UPDATE_PACKAGES REQUEST_IGNORE_BATTERY SPECIAL_USE MAP_TEMPLATES; do if grep -q "$p" /tmp/badging; then echo "::error::$p is still there"; exit 1; fi; done
+          "$b/aapt2" dump xmltree --file AndroidManifest.xml $a | grep -E "midhana\.(News|Drive|UpdateReceiver)|gms.car" && { echo "::error::something was left"; exit 1; } || true
+          unzip -l $a | grep "\.so$" | sed 's/^/SHOP so /' || true
+          unzip -p $a 'classes*.dex' | strings | grep -c "PackageInstaller" | sed 's/^/SHOP installer words /' || true
+          "$b/zipalign" -c -P 16 4 $a && echo "SHOP 16k good"
+          ls -l app/build/outputs/bundle/play/ $a | sed 's/^/SHOP /'
+          mkdir out; cp app/build/outputs/bundle/play/*.aab out/Midhana-play.aab
+      - uses: actions/upload-artifact@v6
+        with: { name: shop, path: out, retention-days: 14 }
+      - name: Lint
+        run: ./gradlew --no-daemon -q lintPlay || { cat app/build/intermediates/lint_intermediate_text_report/play/lintReportPlay/lint-results-play.txt | tail -80; exit 1; }
