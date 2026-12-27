@@ -30,6 +30,10 @@ jobs:
           "$b/aapt2" dump badging $a > /tmp/badging
           for p in REQUEST_INSTALL_PACKAGES UPDATE_PACKAGES REQUEST_IGNORE_BATTERY SPECIAL_USE MAP_TEMPLATES; do if grep -q "$p" /tmp/badging; then echo "::error::$p is still there"; exit 1; fi; done
           "$b/aapt2" dump xmltree --file AndroidManifest.xml $a | grep -E "midhana\.(News|Drive|UpdateReceiver)|gms.car" && { echo "::error::something was left"; exit 1; } || true
+          "$b/aapt2" dump xmltree --file AndroidManifest.xml $a > /tmp/tree
+          for v in AdhanService ListenService; do grep -A8 "midhana.$v" /tmp/tree | grep -q "foregroundServiceType.*=0x2" || grep -A8 "midhana.$v" /tmp/tree | grep -q "foregroundServiceType.*=2" || { echo "::error::$v says nothing of what it is for"; grep -A8 "midhana.$v" /tmp/tree; exit 1; }; done; echo "SHOP services good"
+          grep -q "type.watch\|wearable.standalone" /tmp/tree && { echo "::error::a watch"; exit 1; } || true
+          grep "enableOnBackInvokedCallback" /tmp/tree | sed 's/^/SHOP /'
           unzip -l $a | grep "\.so$" | sed 's/^/SHOP so /' || true
           unzip -p $a 'classes*.dex' | strings | grep -c "PackageInstaller" | sed 's/^/SHOP installer words /' || true
           "$b/zipalign" -c -P 16 4 $a && echo "SHOP 16k good"
