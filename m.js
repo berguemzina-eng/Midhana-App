@@ -59,6 +59,7 @@ async function sealTo(pub64, text) {
   var c = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv: iv }, key, new TextEncoder().encode(text))), out = new Uint8Array(mine.length + 12 + c.length);
   out.set(mine); out.set(iv, mine.length); out.set(c, mine.length + 12); return b64(out);
 }
+var LATER = { stay: 1, ride: 1, lost: 1 };
 function mail() { return (keep("mail") || []).filter(function (x) { return x.m === CODE; }); }
 async function write(o, old) {
   var x = Object.assign({}, o, { i: secret(8), r: old ? old.r : secret(16), s: old ? old.s : secret(32) });
@@ -67,12 +68,12 @@ async function write(o, old) {
   keep("mail", [x].concat((keep("mail") || []).filter(function (y) { return y.r !== x.r; })).slice(0, 30));
 }
 async function answers() {
-  var l = mail().filter(function (x) { return x.k === "ask" || ((x.k === "meet" || x.k === "fix") && x.ok !== false) ? !x.a : x.ok === undefined; }).slice(0, 8); if (!l.length) return false;
+  var l = mail().filter(function (x) { if (x.k === "vote" || x.k === "quiz") return false; if (LATER[x.k] && x.ok !== false) return Date.now() - x.at < 25 * DAY; return x.k === "ask" || ((x.k === "meet" || x.k === "fix") && x.ok !== false) ? !x.a : x.ok === undefined; }).sort(function (a, b) { return (a.a ? 1 : 0) - (b.a ? 1 : 0); }).slice(0, 12); if (!l.length) return false;
   var got = await lines(l.map(function (x) { return "midhana-a-" + x.r; }).join(",")), all = keep("mail") || [], new_ = false;
   for (var i = 0; i < got.length; i++) {
     var x = l.filter(function (y) { return "midhana-a-" + y.r === got[i].topic; })[0]; if (!x) continue;
     try { var o = JSON.parse(new TextDecoder().decode(await open(x.s, unb64(got[i].message)))); } catch (e) { continue; }
-    all.forEach(function (y) { if (y.i !== x.i || o.i !== x.i) return; if (o.a && !y.a) { y.a = o.a; new_ = true; } if (y.ok === undefined) { y.ok = !!o.ok; y.why = o.why || ""; new_ = true; } });
+    all.forEach(function (y) { if (y.i !== x.i || o.i !== x.i) return; if (o.a && (!y.a || LATER[y.k] && (o.v || 0) > (y.v || 0))) { y.a = o.a; y.v = o.v || 0; new_ = true; } if (y.ok === undefined) { y.ok = !!o.ok; y.why = o.why || ""; new_ = true; } });
   }
   if (new_) keep("mail", all); return new_;
 }
@@ -115,7 +116,7 @@ function draw() {
   var now = Date.now(), s = part("news", "إعلانات المسجد"), l = (D.notices || []).filter(function (n) { return !n.until || n.until > now; }).reverse();
   if (!l.length) s.append(el("p", "soft", "لا يوجد أي إعلان الآن."));
   l.forEach(function (n) { var a = el("article", n.kind === "janaza" ? "sad" : n.kind === "nikah" || n.kind === "aqiqa" ? "joy" : "", ""); a.append(el("p", "", n.text)); if (/^https?:\/\//.test(n.qr || "")) { var k = el("a", "go soft", "فتح الرابط"); k.href = n.qr; k.target = "_blank"; k.rel = "noopener"; a.append(k); } s.append(a); });
-  talks(); events(); asks(); meets(); fixes();
+  polls(); quizzes(); project(); talks(); events(); asks(); meets(); stays(); rides(); losts(); fixes();
   s = part("about", ""); var has = HAS.filter(function (x, i) { return (D.services >> i) & 1; });
   if (has.length || D.info) { s.append(el("h2", "", "عن المسجد")); if (has.length) { var u = el("div", "tags"); has.forEach(function (x) { u.append(el("span", "", x)); }); s.append(u); } if (D.info) s.append(el("p", "pre", D.info)); }
   tick();
@@ -206,16 +207,75 @@ function fixes() {
   if (!D.fix) return; var d = el("details"), f = el("form"), c = choice(BROKEN, "ما الذي تعطل"), q = line("أين؟ وما المشكلة؟", 200), b = el("button", "soft", "إرسال البلاغ"); q.style.marginTop = "8px"; d.append(el("summary", "", "عطل في المسجد؟ أخبر المسؤول"));
   f.append(c, q, b); f.onsubmit = function (v) { v.preventDefault(); if (!q.value.trim()) { q.focus(); return; } b.focus(); b.blur(); post(b, { k: "fix", w: +c.value, q: q.value.trim() }); }; d.append(f); s.append(d);
 }
+/* ---- What those who pray do together ---- */
+var NIGHTS = ["العشر كلها", "الليالي الوترية", "بعض الليالي"], PRAYERS = ["الجمعة", "الفجر", "العشاء والتراويح", "كل الصلوات"];
+function kind(k) { return mail().filter(function (x) { return x.k === k; }); }
+function letter(s, x, title, about, off) {
+  var a = el("article"); a.append(el("h3", "", title)); if (about) a.append(el("p", "soft", about));
+  a.append(el("p", x.a ? "pre" : "soft", x.a || (x.ok === false ? (x.why === "full" ? "نعتذر، لم يبق مكان." : "توقف استقبال هذه الطلبات.") : x.ok ? "وصل إلى المسجد. افتح هذه الصفحة لاحقا لترى الجواب." : "أُرسل. لم يؤكد المسجد وصوله بعد.")));
+  if (off && x.ok !== false) { var b = el("button", "soft", off[0]); b.onclick = function () { if (confirm(off[0] + "؟")) post(b, { k: off[1] }, x); }; a.append(b); } s.append(a);
+}
+function form(s, title, fields, name, go) {
+  var d_ = el("details"), f = el("form"), b = el("button", "", name); d_.append(el("summary", "", title)); fields.forEach(function (e) { e.style.marginTop = "8px"; f.append(e); }); f.append(b);
+  f.onsubmit = function (v) { v.preventDefault(); for (var i = 0; i < fields.length; i++) if (fields[i].required && !fields[i].value.trim()) { fields[i].focus(); return; } var o = go(); b.focus(); b.blur(); post(b, o); }; d_.append(f); s.append(d_);
+}
+function must(e) { e.required = true; return e; }
+function phoneLine(t) { var e = must(line(t, 20)); e.type = "tel"; e.value = keep("tel") || ""; return e; }
+function own(n, q) { keep("me", n.value.trim()); if (q) keep("tel", q.value.trim()); }
+function busyIn(id) { return $(id).contains(document.activeElement) && /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName); }
+function stays() {
+  if (busyIn("stay")) return; var s = part("stay", ""), l = kind("stay"), o = D.stay; if (!o && !l.length) return; s.append(el("h2", "", "الاعتكاف"));
+  if (o) { s.append(el("p", "", "بقي " + o.m + (o.w >= 0 ? " للرجال، و" + o.w + " للنساء" : " من الأماكن"))); if (o.x) s.append(el("p", "pre soft", o.x)); }
+  l.forEach(function (x) { letter(s, x, NIGHTS[x.d] || "", x.n, ["إلغاء الطلب", "stayoff"]); });
+  if (!o || l.some(function (x) { return x.ok !== false; })) return;
+  var g = choice(["مكان الرجال", "مكان النساء"], "المكان"), d = choice(NIGHTS, "كم تعتكف"), n = must(line("اسمك", 40)), q = phoneLine("رقم هاتفك، يراه المسؤول فقط"); n.value = keep("me") || "";
+  form(s, "التسجيل", (o.w >= 0 ? [g] : []).concat([d, n, q]), "إرسال الطلب", function () { own(n, q); return { k: "stay", g: o.w >= 0 ? +g.value : 0, d: +d.value, n: n.value.trim(), q: q.value.trim() }; });
+}
+function rides() {
+  if (busyIn("ride")) return; var s = part("ride", ""), l = kind("ride"); if (!D.ride && !l.length) return; s.append(el("h2", "", "رفيق إلى المسجد"));
+  l.forEach(function (x) { letter(s, x, x.o ? "عندي مكان في السيارة" : "أحتاج إلى من يأخذني", PRAYERS[x.w], ["لم أعد أحتاج إليه", "rideoff"]); }); if (!D.ride || l.length > 1) return;
+  s.append(el("p", "soft", "اسمك ورقمك يصلان مشفرين إلى المسؤول، ثم إلى الشخص الذي يختاره لك فقط."));
+  var t = choice(["أحتاج إلى من يأخذني", "عندي سيارة وأساعد"], "ماذا تريد"), w = choice(PRAYERS, "الصلاة"), n = must(line("اسمك", 40)), q = phoneLine("رقم هاتفك"), z = line("الحي أو الشارع", 80), c = choice(["مكان واحد في السيارة", "مكانان", "3 أماكن", "4 أماكن"], "الأماكن"); c.hidden = true; t.onchange = function () { c.hidden = t.value !== "1"; }; n.value = keep("me") || "";
+  form(s, "كتابة طلب", [t, w, n, q, z, c], "إرسال", function () { own(n, q); return { k: "ride", o: t.value === "1", w: +w.value, n: n.value.trim(), q: q.value.trim(), z: z.value.trim(), c: +c.value + 1 }; });
+}
+function losts() {
+  if (busyIn("lost")) return; var s = part("lost", ""), l = kind("lost"); if (!D.lost && !l.length) return; s.append(el("h2", "", "المفقودات"));
+  l.slice(0, 4).forEach(function (x) { letter(s, x, (x.f ? "وجدت: " : "ضاع لي: ") + x.w, x.q); }); if (!D.lost) return;
+  var t = choice(["ضاع لي شيء", "وجدت شيئا"], "ماذا حدث"), w = must(line("ما هو؟", 80)), q = line("أين ومتى؟ وعلامته", 160), n = line("اسمك أو رقمك (اختياري)", 60); form(s, "الكتابة إلى المسؤول", [t, w, q, n], "إرسال", function () { return { k: "lost", f: t.value === "1", w: w.value.trim(), q: q.value.trim(), n: n.value.trim() }; });
+}
+function meter(p) { var o = el("div", "meter"), i = el("i"); i.style.width = p + "%"; o.append(i); return o; }
+function project() {
+  var s = part("project", ""), o = D.project, now = hijri(dayOf(Date.now(), place().zone), D.hijri)[1];
+  if (o) { s.append(el("h2", "", "مشروع المسجد")); var a = el("article"); a.append(el("h3", "", o.t)); if (o.x) a.append(el("p", "", o.x)); a.append(meter(o.p), el("p", "", "أُنجز " + o.p + "%" + (o.g > 0 ? "، وجُمع " + o.got.toLocaleString("en") + " من " + o.g.toLocaleString("en") + " " + o.c : ""))); if (o.s) a.append(el("p", "soft", "آخر ما تم: " + o.s)); if (/^https?:\/\//.test(o.qr || "")) { var k = el("a", "go soft", "ساهم في المشروع"); k.href = o.qr; k.target = "_blank"; k.rel = "noopener"; a.append(k); } s.append(a); }
+  if (D.fitr && (now === 8 || now === 9)) {
+    var b = el("article"), n = el("input"), out = el("p", ""), f = D.fitr; n.type = "number"; n.min = 1; n.max = 40; n.value = keep("family") || 1; n.setAttribute("aria-label", "كم فردا في أسرتك");
+    var sum = function () { var x = Math.max(1, Math.min(40, +n.value || 1)); keep("family", x); out.textContent = "المجموع: " + +(x * f.a).toFixed(2) + " " + f.c; }; n.oninput = sum; sum();
+    b.append(el("h3", "", "زكاة الفطر"), el("p", "", f.a + " " + f.c + " عن كل فرد، قبل صلاة العيد. كم فردا في أسرتك؟"), n, out); if (f.w) b.append(el("p", "pre soft", f.w)); s.append(b);
+  }
+}
+async function quick(o, old, done) { if (busy) return; busy = true; try { await write(o, old); say(done); } catch (e) { say("لم يُرسل. تأكد من الإنترنت."); } busy = false; polls(); quizzes(); }
+function pick(s, l, on, go) { l.forEach(function (t, i) { var b = el("button", "pick" + (on === i ? " on" : ""), (on === i ? "✓ " : "") + t); b.type = "button"; if (go) b.onclick = function () { go(i); }; else b.disabled = true; s.append(b); }); }
+function polls() {
+  var s = part("poll", ""), p = D.poll; if (!p) return; s.append(el("h2", "", "المسجد يسأل"), el("p", "", p.q)); var x = kind("vote").filter(function (y) { return y.e === p.i; })[0];
+  if (!p.on) { var n = p.n || [], all = n.reduce(function (a, b) { return a + b; }, 0); p.o.forEach(function (t, i) { var v = all ? Math.round((n[i] || 0) * 100 / all) : 0; s.append(el("p", "", t + "، " + v + "%"), meter(v)); }); s.append(el("p", "soft", "انتهى الاستطلاع. شارك " + all)); return; }
+  pick(s, p.o, x ? x.o : -1, function (i) { if (!x || x.o !== i) quick({ k: "vote", e: p.i, o: i }, x, "وصل رأيك، بدون اسمك"); }); s.append(el("p", "soft", x ? "شكرا. يمكنك أن تغير جوابك." : "بدون اسم. النتيجة على شاشة المسجد."));
+}
+function quizzes() {
+  if (busyIn("quiz")) return; var s = part("quiz", ""), q = D.quiz; if (!q) return; s.append(el("h2", "", "المسابقة، السؤال " + q.d), el("p", "", q.q)); var l = kind("quiz"), x = l.filter(function (y) { return y.d === q.d && y.w === q.q; })[0], n = line("اسمك كما يظهر إذا فزت. للأطفال: الاسم الأول فقط", 24); n.value = keep("quizName") || "";
+  if (!x) s.append(n);
+  pick(s, q.o, x ? x.o : -1, x ? null : function (i) { if (!n.value.trim()) { n.focus(); return; } keep("quizName", n.value.trim()); if (confirm("جوابك: " + q.o[i] + ". لا يمكن تغييره بعد الإرسال.")) { n.blur(); quick({ k: "quiz", d: q.d, w: q.q, o: i, n: n.value.trim() }, l[0], "وصل جوابك. النتيجة غدا إن شاء الله"); } });
+  s.append(el("p", "soft", x ? "وصل جوابك. الجواب الصحيح غدا." : "تجيب مرة واحدة، قبل منتصف الليل.")); if (q.z) s.append(el("p", "pre", "سؤال أمس: " + q.y + "\nالجواب: " + q.z));
+}
 function say(t) { var e = $("say"); e.textContent = t; e.hidden = false; clearTimeout(say.t); say.t = setTimeout(function () { e.hidden = true; }, 5000); }
 async function post(b, o, old) {
   if (busy) return; busy = true; b.disabled = true; b.textContent = "جارٍ الإرسال…";
   try { await write(o, old); say("أُرسل إلى المسجد"); } catch (e) { say("لم يُرسل. تأكد من الإنترنت."); busy = false; b.disabled = false; b.textContent = "إعادة الإرسال"; return; }
-  busy = false; events(); asks(); meets(); fixes();
-  for (var i = 0; i < 6; i++) { await new Promise(function (k) { setTimeout(k, 3000); }); try { if (await answers()) { events(); asks(); meets(); fixes(); break; } } catch (e) { } }
+  busy = false; events(); asks(); meets(); stays(); rides(); losts(); fixes();
+  for (var i = 0; i < 6; i++) { await new Promise(function (k) { setTimeout(k, 3000); }); try { if (await answers()) { events(); asks(); meets(); stays(); rides(); losts(); fixes(); break; } } catch (e) { } }
 }
 async function refresh() {
   if (!CODE || document.hidden) return;
-  try { var o = await bring(CODE); if (o && (!D || o.t > D.t)) { D = o; keep("m-" + CODE, o); if (!/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName)) draw(); } if (D && await answers()) { events(); asks(); meets(); fixes(); } $("off").hidden = true; } catch (e) { $("off").hidden = !D; if (!D) throw e; }
+  try { var o = await bring(CODE); if (o && (!D || o.t > D.t)) { D = o; keep("m-" + CODE, o); if (!/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName)) draw(); } if (D && await answers()) { events(); asks(); meets(); stays(); rides(); losts(); fixes(); } $("off").hidden = true; } catch (e) { $("off").hidden = !D; if (!D) throw e; }
 }
 async function follow(c) {
   CODE = c; D = keep("m-" + c); if (D) draw();
