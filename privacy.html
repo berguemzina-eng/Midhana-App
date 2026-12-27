@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<!-- © 2026 قراشي أحمد. كل الحقوق محفوظة. -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الخصوصية في المئذنة</title>
+<meta name="author" content="قراشي أحمد, Ahmed Karachi">
+<meta name="description" content="ماذا يبقى في هاتفك وماذا يخرج منه عندما تستعمل المئذنة. Privacy policy of Midhana. Política de privacidad de Midhana.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1622);--ink:light-dark(#142a3c,#eef3f7);--soft:light-dark(#4d5f6e,#a9bac8);--line:light-dark(#dbe3ea,#25394b);--tint:light-dark(#e9f0f8,#101f2f);--red:light-dark(#a5271a,#f2907f);--key:light-dark(#0f4586,#8fc0f5)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.8 "Plex",Tahoma,sans-serif;overflow-x:clip}
+.band{height:40px;background:url(img/band.svg) center/160px 40px}
+main{max-width:760px;margin-inline:auto;padding:36px max(5vw,18px) 64px}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.35;margin:18px 0 10px}h2{font-size:24px;line-height:1.4;margin:38px 0 10px;color:var(--key)}
+p{margin:0 0 12px}ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}li{padding-inline-start:34px;position:relative}
+.dot li::before{content:"•"!important;color:var(--key)!important}h3{font-size:19px;margin:22px 0 6px}li::before{content:"✓";position:absolute;inset-inline-start:4px;font-weight:600;color:var(--key)}.no li::before{content:"✕";color:var(--red)}
+a{color:var(--key);text-underline-offset:4px}code{font:14px/1.6 ui-monospace,monospace;background:var(--tint);padding:2px 8px;border-radius:6px;overflow-wrap:anywhere}
+.back{display:inline-flex;min-height:44px;align-items:center}[lang=en],[lang=es]{border-top:1px solid var(--line);margin-top:44px;font-size:16px}
+</style>
+</head>
+<body><div class="band"></div><main>
+<a class="back" href="./">المئذنة</a>
+<h1>الخصوصية في المئذنة</h1>
+<p>المئذنة (Midhana) برنامج مجاني لأوقات الصلاة والأذان، من عمل قراشي أحمد (<bdi dir="ltr">Ahmed Karachi</bdi>)، مقيم في إسبانيا. هذه الصفحة تقول لك ماذا يبقى في هاتفك وماذا يخرج منه. آخر تعديل: 27 ديسمبر 2026.</p>
+<h2>باختصار</h2>
+<ul>
+<li>بدون حساب ولا تسجيل، وبدون إعلانات تجارية.</li>
+<li>لا نبيع بياناتك، ولا نتتبعك، ولا توجد في البرنامج أدوات إحصاء.</li>
+<li>ليس عندنا خادم يجمع بياناتك. ما تحفظه يبقى في جهازك.</li>
+<li>يخرج من الجهاز فقط ما تحتاجه الخدمة التي تستعملها، وهو مكتوب هنا.</li>
+</ul>
+<h2>ما يبقى في جهازك</h2>
+<p>مدينتك وموقعك، وإعدادات الأذان، والأذكار والورد والصيام، والتسجيلات والصور التي تحفظها. تُحذف كلها عندما تحذف البرنامج، ولا تدخل في النسخ الاحتياطي للهاتف. إذا صنعت بنفسك ملف نسخة احتياطية، فهو عندك أنت.</p>
+<h2>ما يخرج من جهازك، ولمن</h2>
+<h3>الموقع</h3>
+<ul class="dot">
+<li>أوقات الصلاة والقبلة تُحسب داخل الجهاز. موقعك من GPS لا يُرسل إلينا.</li>
+<li>الطقس: يأخذ موقع <bdi dir='ltr'>open-meteo.com</bdi> مكانا تقريبيا، بحوالي 10 كيلومترات في الهاتف وكيلومتر واحد في شاشة المسجد.</li>
+<li>الخريطة والمساجد القريبة: تُطلب صور الخريطة من <bdi dir='ltr'>openstreetmap.org</bdi>، وقوائم المساجد من <bdi dir='ltr'>GitHub</bdi> و<bdi dir='ltr'>ntfy.sh</bdi>، فتعرف هذه الخدمات المنطقة التي تنظر إليها.</li>
+<li>عندما لا يجيب GPS، وأكثره في التلفاز: قد تُرسل عناوين شبكات الويفي القريبة وقوتها إلى <bdi dir='ltr'>beacondb.net</bdi>، أو يُعرف المكان من عنوان الإنترنت عند <bdi dir='ltr'>geojs.io</bdi>. نستعمل الجواب لمعرفة المدينة فقط.</li>
+</ul>
+<h3>متابعة مسجد</h3>
+<ul class="dot">
+<li>الأخبار والأوقات تمر عبر <bdi dir='ltr'>ntfy.sh</bdi>، وهو ناقل عام مجاني. تبقى فيه الرسائل حوالي 12 ساعة والصور 3 ساعات.</li>
+<li>يعرف المسجد كم هاتفا يتابعه، ولا يعرف من. الهاتف يستعمل رقما عشوائيا لا معنى له، يختلف من مسجد إلى آخر.</li>
+</ul>
+<h3>ما تكتبه أنت إلى مسجدك</h3>
+<ul class="dot">
+<li>السؤال للإمام والإبلاغ عن خطأ يُرسلان بدون اسم. والإبلاغ عن وقت خاطئ في الخريطة يصل إلينا أيضا.</li>
+<li>إذا سجلت في نشاط أو اعتكاف أو طلبت رفيقا إلى المسجد أو كتبت عن شيء مفقود، يصل إلى المسجد ما كتبته: الاسم، والهاتف أو الحي أو الصورة إذا وضعتها.</li>
+<li>يُرسل ذلك مشفرا، ولا تفتحه إلا شاشة مسجدك. يراه مسؤولو المسجد. وإذا وافقوا على رفقة، يصل اسمك وهاتفك إلى رفيقك وحده.</li>
+<li>ما يوافق عليه المسؤول من المفقودات والإعلانات يظهر على شاشة المسجد للناس.</li>
+<li>المسجد هو المسؤول عما يصله منك. يبقى عنده حتى يحذفه أو تنتهي مدته، ويمكنك إلغاء طلبك من البرنامج.</li>
+</ul>
+<h3>الظهور في الخريطة</h3>
+<p>هذا للمساجد فقط وباختيارها. يصلنا اسم المسجد ومكانه وصورتان له، مشفرة، لنتأكد أنه مسجد حقا. بعد الموافقة يظهر اسمه ومكانه وأوقاته للجميع. ويمكن للمسجد أن يوقف ذلك.</p>
+<h3>الصوت والفيديو</h3>
+<ul class="dot">
+<li>الأذانات والتلاوات والإذاعات تُحمَّل من أصحابها، مثل <bdi dir='ltr'>archive.org</bdi> و<bdi dir='ltr'>mp3quran.net</bdi>.</li>
+<li>فيديوهات يوتيوب تعمل بمشغل يوتيوب نفسه، وتسري عليها <a href='https://policies.google.com/privacy'>خصوصية Google</a>.</li>
+<li>الكتابة بالصوت تقوم بها خدمة الصوت التي في هاتفك، وغالبا هي من Google.</li>
+</ul>
+<p>كل خدمة تتصل بها عبر الإنترنت ترى عنوان الإنترنت الذي عندك (IP)، كما في أي موقع.</p>
+<h2>الأذونات، ولماذا</h2>
+<ul class="dot">
+<li><b>الموقع:</b> لأوقات الصلاة والقبلة والمساجد القريبة، والبرنامج مفتوح فقط.</li>
+<li><b>الكاميرا:</b> لقراءة رمز المسجد، والقبلة، والصور، والبث إلى شاشة مسجدك.</li>
+<li><b>الميكروفون:</b> لتسجيل أذانك، أو الكلام إلى شاشة المسجد.</li>
+<li><b>الإشعارات والمنبهات:</b> ليرتفع الأذان في دقيقته.</li>
+<li><b>عدم الإزعاج:</b> لإسكات الهاتف وقت الصلاة، إذا فعّلت ذلك.</li>
+<li><b>الظهور فوق التطبيقات:</b> لترجع شاشة المسجد وحدها بعد انقطاع الكهرباء.</li>
+</ul>
+<p>كل إذن يُطلب عند الحاجة إليه، ويمكنك رفضه.</p>
+<h2>الأطفال</h2>
+<p>البرنامج للجميع وليس موجها للأطفال، ولا يطلب منهم أي بيانات. إذا وجدت أن طفلا أرسل شيئا إلى مسجد، فاطلب من المسجد حذفه.</p>
+<h2>حقوقك والحذف</h2>
+<p>احذف البرنامج فيُحذف كل ما في جهازك. ولحذف ما أرسلته إلى مسجد، ألغ الطلب من البرنامج أو اكتب إلى المسجد. ولأي سؤال، أو لطلب الاطلاع أو التصحيح أو الحذف، اكتب إلى <a href="mailto:berguemzina@gmail.com"><bdi dir="ltr">berguemzina@gmail.com</bdi></a>. ولك أن تشتكي إلى هيئة حماية البيانات في بلدك، وهي في إسبانيا <a href="https://www.aepd.es">AEPD</a>.</p>
+<h2>إذا تغيرت هذه الصفحة</h2>
+<p>نكتب التاريخ الجديد في أعلاها.</p>
+<section lang="en" dir="ltr">
+<h2>Privacy policy (English)</h2>
+<p>Midhana (المئذنة) is a free prayer-times and adhan app made by Ahmed Karachi (قراشي أحمد), who lives in Spain and is responsible for this policy. Contact: <a href="mailto:berguemzina@gmail.com"><bdi dir="ltr">berguemzina@gmail.com</bdi></a>. Last changed: 27 December 2026.</p>
+<p><b>In short.</b> No account, no advertising, no analytics or tracking, and no data is sold. We run no server that collects your data. Your settings, place, worship records and recordings stay on your device and are deleted when you uninstall the app.</p>
+<p><b>Location.</b> Prayer times and qibla are computed on the device; the GPS position is not sent to us. An approximate position (about 10 km on phones, about 1 km on mosque screens) is sent to open-meteo.com for the weather. Map images come from openstreetmap.org, and lists of mosques from GitHub and ntfy.sh, so those services learn the area being viewed. Where GPS does not answer, mostly on televisions, nearby Wi-Fi network addresses and signal strengths may be sent to beacondb.net, or the place is estimated from the IP address by geojs.io.</p>
+<p><b>Following a mosque.</b> News travels through ntfy.sh, a public relay that keeps messages for about 12 hours and pictures for 3. The mosque sees how many phones follow it, not whose: each phone uses a random number, different for every mosque.</p>
+<p><b>What you write to a mosque.</b> Questions and error reports are sent without a name; reports of wrong times on the map reach us too. If you sign up for an activity or a retreat, ask for a ride, or report something lost, the mosque receives what you typed: a name and, if you give them, a phone number, a neighbourhood or a picture. It is encrypted so that only that mosque's screen can open it. The people in charge of the mosque see it; if they match a ride, the two people get each other's name and phone. Approved lost-and-found items and announcements are shown on the mosque's screen. The mosque is responsible for what it receives and keeps it until it deletes it or it expires; you can cancel your request in the app.</p>
+<p><b>Mosques on the map.</b> Only by the mosque's own choice. We receive its name, place and two photographs, encrypted, to check that it is a mosque. Once approved, its name, place and times are public, until the mosque turns this off.</p>
+<p><b>Audio, video and dictation.</b> Adhans, recitations and radio stations are loaded from their owners, such as archive.org and mp3quran.net. YouTube videos play in YouTube's own player under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. Dictation is done by the speech service of your phone. Every online service you reach sees your IP address.</p>
+<p><b>Permissions.</b> Location: times, qibla and nearby mosques, only while the app is open. Camera: mosque codes, qibla, pictures and broadcasting to your mosque's screen. Microphone: recording your own adhan or speaking to the screen. Notifications and alarms: the adhan at its exact minute. Do not disturb: silence during prayer, if you turn it on. Display over other apps: so a mosque screen comes back after a power cut. Each is asked for when needed and can be refused.</p>
+<p><b>Children.</b> The app is for a general audience, is not directed at children and asks them for no data.</p>
+<p><b>Deletion and your rights.</b> Uninstalling deletes everything on the device. To delete what you sent to a mosque, cancel it in the app or ask the mosque. For access, correction, deletion or any question, write to <a href="mailto:berguemzina@gmail.com"><bdi dir="ltr">berguemzina@gmail.com</bdi></a>. You may also complain to your data protection authority; in Spain it is the <a href="https://www.aepd.es">AEPD</a>.</p>
+</section>
+<section lang="es" dir="ltr">
+<h2>Política de privacidad (español)</h2>
+<p>Midhana (المئذنة) es una aplicación gratuita de horarios de oración y adhan hecha por Ahmed Karachi (قراشي أحمد), residente en España y responsable de esta política. Contacto: <a href="mailto:berguemzina@gmail.com"><bdi dir="ltr">berguemzina@gmail.com</bdi></a>. Último cambio: 27 de diciembre de 2026.</p>
+<p><b>En resumen.</b> Sin cuenta, sin publicidad, sin estadísticas ni seguimiento, y no se venden datos. No tenemos ningún servidor que recoja tus datos. Tus ajustes, tu lugar, tus registros y tus grabaciones se quedan en tu aparato y se borran al desinstalar.</p>
+<p><b>Ubicación.</b> Los horarios y la alquibla se calculan en el aparato; la posición del GPS no se nos envía. Para el tiempo se envía a open-meteo.com un lugar aproximado (unos 10 km en el móvil, 1 km en la pantalla de una mezquita). El mapa viene de openstreetmap.org y las listas de mezquitas de GitHub y ntfy.sh, que ven la zona consultada. Si el GPS no responde, sobre todo en televisores, pueden enviarse a beacondb.net las direcciones y la intensidad de las redes wifi cercanas, o estimarse el lugar por la dirección IP con geojs.io.</p>
+<p><b>Seguir una mezquita.</b> Las noticias pasan por ntfy.sh, un servicio público que guarda los mensajes unas 12 horas y las imágenes 3. La mezquita sabe cuántos móviles la siguen, no de quién son: cada uno usa un número al azar, distinto para cada mezquita.</p>
+<p><b>Lo que escribes a una mezquita.</b> Las preguntas y los avisos de error van sin nombre; los de horarios equivocados en el mapa nos llegan también a nosotros. Si te apuntas a una actividad o a un retiro, pides compañía para ir o avisas de algo perdido, la mezquita recibe lo que escribas: el nombre y, si los pones, el teléfono, el barrio o una foto. Va cifrado y solo lo abre la pantalla de esa mezquita. Lo ven sus responsables; si unen a dos personas para el trayecto, cada una recibe el nombre y el teléfono de la otra. Los objetos perdidos y los anuncios aprobados se muestran en la pantalla. La mezquita es responsable de lo que recibe y lo conserva hasta que lo borra o caduca; puedes anular tu petición en la aplicación.</p>
+<p><b>Mezquitas en el mapa.</b> Solo si la mezquita quiere. Recibimos su nombre, su lugar y dos fotos, cifrados, para comprobar que lo es. Una vez aprobada, su nombre, su lugar y sus horarios son públicos hasta que lo desactive.</p>
+<p><b>Audio, vídeo y dictado.</b> Los adhanes, las recitaciones y las radios se cargan desde sus dueños, como archive.org y mp3quran.net. Los vídeos de YouTube usan su propio reproductor, con la <a href="https://policies.google.com/privacy">privacidad de Google</a>. El dictado lo hace el servicio de voz de tu móvil. Todo servicio de internet al que te conectas ve tu dirección IP.</p>
+<p><b>Permisos.</b> Ubicación: horarios, alquibla y mezquitas cercanas, solo con la aplicación abierta. Cámara: códigos de mezquita, alquibla, fotos y emisión a la pantalla de tu mezquita. Micrófono: grabar tu adhan o hablar a la pantalla. Notificaciones y alarmas: el adhan en su minuto. No molestar: silencio durante la oración, si lo activas. Mostrar sobre otras aplicaciones: para que la pantalla de la mezquita vuelva tras un corte de luz. Se piden cuando hacen falta y puedes negarlos.</p>
+<p><b>Menores.</b> La aplicación es para el público general, no está dirigida a niños y no les pide datos.</p>
+<p><b>Borrado y derechos.</b> Al desinstalar se borra todo lo del aparato. Para borrar lo enviado a una mezquita, anúlalo en la aplicación o pídeselo a ella. Para acceso, rectificación, supresión o cualquier pregunta, escribe a <a href="mailto:berguemzina@gmail.com"><bdi dir="ltr">berguemzina@gmail.com</bdi></a>. También puedes reclamar ante la <a href="https://www.aepd.es">AEPD</a>.</p>
+</section>
+</main></body></html>
