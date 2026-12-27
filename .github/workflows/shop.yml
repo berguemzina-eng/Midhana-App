@@ -38,4 +38,4 @@ jobs:
       - uses: actions/upload-artifact@v6
         with: { name: shop, path: out, retention-days: 14 }
       - name: Lint
-        run: ./gradlew --no-daemon -q lintPlay || { cat app/build/intermediates/lint_intermediate_text_report/play/lintReportPlay/lint-results-play.txt | tail -80; exit 1; }
+        run: ./gradlew --no-daemon -q lintPlay || { cat app/build/intermediates/lint_intermediate_text_report/play/lintReportPlay/lint-results-play.txt | grep -A3 ": Error:"; exit 1; }
