@@ -18,6 +18,9 @@ jobs:
         with: { repository: berguemzina-eng/Midhana, ref: '${{ inputs.ref }}', token: '${{ secrets.MIDHANA_READ_KEY }}', persist-credentials: false }
       - uses: actions/setup-java@v6
         with: { distribution: temurin, java-version: '21' }
+      # Maven Central tires of being asked for the same things every time.
+      - uses: actions/cache@v5
+        with: { path: "~/.m2\n~/.gradle/caches/modules-2", key: shop-1, restore-keys: look- }
       - run: ./gradlew --no-daemon -q bundlePlay assemblePlay
       - name: What is in it
         run: |
