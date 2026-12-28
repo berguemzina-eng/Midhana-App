@@ -11,7 +11,7 @@ run-name: "${{ inputs.what }} ${{ inputs.ref }}"
 permissions:
   contents: read
 concurrency:
-  group: app-${{ inputs.what }}
+  group: app-${{ inputs.what }}${{ inputs.what == 'try' && inputs.ref || '' }}
 jobs:
   build:
     if: ${{ inputs.what != 'look' }}
