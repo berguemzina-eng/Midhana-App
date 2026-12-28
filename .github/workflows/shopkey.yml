@@ -1,0 +1,31 @@
+# Closes our key for the shop of Google, with the tool and the lock that Google gives, so that both editions are signed the same.
+# What comes out can only be opened by Google. With nothing given, it is only tried with a lock made here, and thrown away.
+name: Shop key
+on:
+  workflow_dispatch:
+    inputs:
+      lock: { description: 'encryption_public_key.pem of Play Console, in base64. Empty: only try', required: false, default: '' }
+permissions:
+  contents: write
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with: { repository: berguemzina-eng/Midhana, token: '${{ secrets.MIDHANA_READ_KEY }}', persist-credentials: false }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: '21' }
+      - env: { LOCK: '${{ inputs.lock }}' }
+        run: |
+          curl -fsSL -o /tmp/pepk.jar https://www.gstatic.com/play-apps-publisher-rapid/signing-tool/prod/pepk.jar
+          if [ -n "$LOCK" ]; then printf %s "$LOCK" | base64 -d > /tmp/lock.pem; else openssl genrsa -out /tmp/try.key 4096 2>/dev/null; openssl rsa -in /tmp/try.key -pubout -out /tmp/lock.pem 2>/dev/null; fi
+          openssl pkey -pubin -in /tmp/lock.pem -noout -text | head -1 | sed 's/^/KEY lock /'
+          mkdir /tmp/out; p=$(cat app/keys/midhana2.pass)
+          java -jar /tmp/pepk.jar --keystore=app/keys/midhana2.p12 --alias=midhana2 --output=/tmp/out/llave-para-google.zip --include-cert --rsa-aes-encryption --encryption-key-path=/tmp/lock.pem --keystore-pass="$p" --key-pass="$p" 2>&1 | sed "s/$p/***/g" | sed 's/^/KEY /'
+          unzip -l /tmp/out/llave-para-google.zip | sed 's/^/KEY /'
+          unzip -p /tmp/out/llave-para-google.zip certificate.pem | openssl x509 -noout -fingerprint -sha256 | sed 's/^/KEY /'
+      - if: ${{ inputs.lock != '' }}
+        run: |
+          cd /tmp/out && git init -q -b shopkey && git config user.name midhana && git config user.email midhana@localhost
+          git add -A && git commit -q -m "Closed for Google" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" shopkey

@@ -7,7 +7,7 @@ on:
       number: { description: 'Number of the version', required: true }
 run-name: "shop ${{ inputs.number }} ${{ inputs.ref }}"
 permissions:
-  contents: read
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -44,3 +44,7 @@ jobs:
       - name: Lint
         run: |
           ./gradlew --no-daemon -q lintPlay || { grep -A3 ": Error:" app/build/intermediates/lint_intermediate_text_report/play/lintReportPlay/lint-results-play.txt; exit 1; }
+      # Where it can be taken from. The file goes to the shop by hand.
+      - run: |
+          cd out && git init -q -b shop && git config user.name midhana && git config user.email midhana@localhost
+          git add -A && git commit -q -m "${{ inputs.number }}" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" shop
