@@ -31,6 +31,15 @@ jobs:
       - uses: actions/cache@v5
         with: { path: "~/.m2\n~/.gradle/caches/modules-2", key: build-1, restore-keys: look- }
       - run: ./gradlew --no-daemon -q testReleaseUnitTest assembleRelease
+      - if: failure()
+        run: |
+          python3 - <<'P'
+          import glob
+          import xml.etree.ElementTree as T
+          for f in glob.glob('app/build/test-results/**/*.xml', recursive=True):
+              for c in T.parse(f).getroot().iter('testcase'):
+                  for x in c.findall('failure'): print('BROKEN', c.get('classname'), c.get('name'), '\n'.join((x.text or '').split('\n')[:14]))
+          P
       - run: tools/sign.sh app/build/outputs/apk/release/app-release.apk > /tmp/signed.txt && grep -E "^Verified|Number of signers" /tmp/signed.txt
       - run: |
           mkdir out && cp app/build/outputs/apk/release/app-release.apk out/Midhana.apk
