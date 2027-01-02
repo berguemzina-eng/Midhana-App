@@ -107,6 +107,31 @@ for i in range(900):
                 lit=GLOW if R.random()<.45 else R.choice([GREEN,WOOD,DARK]); cube((x+q*w*.29,y-l/2-.005,z),(.62,.10,1.05),lit); cube((x+q*w*.29,y-l/2-.06,z-.6),(.85,.16,.1),PLAS)
             if R.random()<.62:
                 lit=GLOW if R.random()<.45 else R.choice([GREEN,WOOD,DARK]); cube((x+w/2+.005,y+q*l*.29,z),(.10,.62,1.05),lit); cube((x+w/2+.06,y+q*l*.29,z-.6),(.16,.85,.1),PLAS)
+LEAF,_,lb=mat('leaf'); lb.inputs['Base Color'].default_value=(.055,.115,.030,1); lb.inputs['Roughness'].default_value=.55; BARK=rough('bark',(.20,.13,.08),b=.9,sc=9)
+def palm(x,y,h,seed):
+    q=random.Random(seed); V=[];F=[]
+    lean=q.uniform(-.5,.5)
+    for j in range(13):
+        f=j/12; rr=.24-.07*f+(.035 if j%2 else 0)
+        for i in range(10): th=i/10*2*math.pi; V.append((x+lean*f*f+rr*math.cos(th),y+rr*math.sin(th),h*f))
+    for j in range(12):
+        for i in range(10): F.append((j*10+i,j*10+(i+1)%10,(j+1)*10+(i+1)%10,(j+1)*10+i))
+    me=bpy.data.meshes.new('trunk'); me.from_pydata(V,[],F); me.materials.append(BARK); C.objects.link(bpy.data.objects.new('trunk',me))
+    V=[];F=[]; tx,ty=x+lean,y
+    for n in range(46):
+        th=q.uniform(0,2*math.pi); up_=q.uniform(-.35,1.15); ln=q.uniform(2.1,2.9); cx,cy=math.cos(th),math.sin(th); P=[]
+        for j in range(15):
+            f=j/14; e=up_-f*1.75; px=(P[-1][0] if P else .1)+ln/14*math.cos(e); pz=(P[-1][1] if P else 0)+ln/14*math.sin(e); P.append((px,pz))
+        for j in range(1,15):
+            f=j/14; wl=.52*math.sin(math.pi*min(1,f*.86+.10))+.05; px,pz=P[j]; qx,qz=P[j-1]
+            for side in(-1,1):
+                for t0 in(0,.5):
+                    bx=qx+(px-qx)*t0; bz=qz+(pz-qz)*t0; b0=len(V); a1=.55*wl; tipx=bx+a1; ox,oy=-cy*side,cx*side
+                    V+= [(tx+cx*bx,ty+cy*bx,h+bz),(tx+cx*(bx+.05),ty+cy*(bx+.05),h+bz+.01),(tx+cx*tipx+ox*wl,ty+cy*tipx+oy*wl,h+bz-.16*wl-.05)]; F.append((b0,b0+1,b0+2))
+    me=bpy.data.meshes.new('fronds'); me.from_pydata(V,[],F); me.materials.append(LEAF); C.objects.link(bpy.data.objects.new('fronds',me))
+# Where they are seen: to the side of the tower, behind the first roofs. (across, depth, height)
+for n,(ac,dp,hh_) in enumerate([(-7.6,-9,9.4),(-9.4,-5,8.0),(8.6,-6,8.8),(10.2,4,10.2),(19,2,9.2),(21.5,-4,8.2),(31,6,10.),(-16,8,9.),(41,0,9.4),(43.5,7,8.4)]):
+    dx,dy=-math.sin(AZ),math.cos(AZ); ex,ey=math.cos(AZ),math.sin(AZ); palm(ex*ac+dx*dp,ey*ac+dy*dp,hh_,50+n)
 bpy.ops.mesh.primitive_plane_add(size=3000); bpy.context.object.data.materials.append(rough('soil',(.42,.30,.21)))
 # ---- light
 w=bpy.data.worlds.new('w'); S.world=w; w.use_nodes=True; t=w.node_tree; N=t.nodes; L=t.links; bg=N['Background']
@@ -117,7 +142,7 @@ def val(op,a,b=None,c=None):
         if isinstance(x,(int,float)): n.inputs[i].default_value=x
         else: L.new(x,n.inputs[i])
     return n.outputs[0]
-CFG={'noon':(44,-52,.062,.0,(1.0,1.0,1.02),11.,.42),'gold':(11,-62,.062,.45,(1.,.76,.52),11.,.43),'dusk':(1.5,64,.26,.35,(1.,.42,.33),3.0,.44),'dawn':(2.4,112,.24,.3,(1.,.60,.56),2.8,.44),'night':(None,0,1,0,(.05,.06,.10),.5,.42)}[LIGHT]
+CFG={'noon':(44,-52,.066,.12,(1.0,1.0,1.02),13.,.43),'gold':(11,-62,.062,.45,(1.,.76,.52),11.,.43),'dusk':(1.5,64,.26,.35,(1.,.42,.33),3.0,.44),'dawn':(2.4,112,.24,.3,(1.,.60,.56),2.8,.44),'night':(None,0,1,0,(.05,.06,.10),.5,.42)}[LIGHT]
 el,az,strg,expo,cc,cs,cov=CFG
 tc=N.new('ShaderNodeTexCoord'); sx=N.new('ShaderNodeSeparateXYZ'); L.new(tc.outputs['Generated'],sx.inputs[0]); up=val('ADD',val('MAXIMUM',sx.outputs[2],0.),.10)
 cv=N.new('ShaderNodeCombineXYZ'); L.new(val('DIVIDE',sx.outputs[0],up),cv.inputs[0]); L.new(val('MULTIPLY',val('DIVIDE',sx.outputs[1],up),1.7),cv.inputs[1]); cv.inputs[2].default_value={'noon':3.1,'gold':5.4,'dusk':8.2,'dawn':1.7,'night':2.6}[LIGHT]
@@ -142,12 +167,16 @@ if k:
         for off in(-2.2,2.2): spot((sx_*13-sy_*off,sy_*13+sx_*off,7.5),(sx_*3,sy_*3,21),9000*k,46,(1,.66,.34))
         spot((sx_*13,sy_*13,16),(0,0,z3+3.4),2600*k,15,(1,.72,.42))
         spot((sx_*3.0,sy_*3.0,H1+.5),(sx_*1.2,sy_*1.2,z3+1.5),520*k,100,(1,.62,.30),.2)
+if k:
+    from mathutils import Vector
+    for p_,en in(((cam[0]*.16,cam[1]*.16,zt-3.0),900*k),((cam[0]*.10+5,cam[1]*.10+3,zt+1.),420*k)):
+        l=bpy.data.lights.new('a','AREA'); l.energy=en; l.size=3.; l.color=(1,.74,.40); o=bpy.data.objects.new('a',l); o.location=p_; o.rotation_euler=(Vector((0,0,zt+1.2))-Vector(p_)).to_track_quat('-Z','Y').to_euler(); C.objects.link(o); o.visible_camera=False
 if LIGHT=='night':
     l=bpy.data.lights.new('moon','SUN'); l.energy=.16; l.color=(.62,.74,1); l.angle=.01; o=bpy.data.objects.new('moon',l); o.rotation_euler=(math.radians(52),0,math.radians(-30)); C.objects.link(o)
 # ---- camera: it looks level, so that what is upright stays upright
 c=bpy.data.cameras.new('c'); o=bpy.data.objects.new('c',c); o.location=cam; o.rotation_euler=(math.pi/2,0,AZ); C.objects.link(o); S.camera=o; c.clip_end=5000
-if SHAPE=='phone': RX,RY,view,lo=1080,2340,50.,2.; c.sensor_fit='VERTICAL'; c.sensor_height=36; c.lens=36*D/view; c.shift_y=(lo+view/2-cam[2])/view
+if SHAPE=='phone': RX,RY,view,lo=1440,3120,50.,2.; c.sensor_fit='VERTICAL'; c.sensor_height=36; c.lens=36*D/view; c.shift_y=(lo+view/2-cam[2])/view
 else: RX,RY,view,lo=1920,1080,66.,5.5; hv=view*9/16; c.sensor_fit='HORIZONTAL'; c.sensor_width=36; c.lens=36*D/view; c.shift_y=(lo+hv/2-cam[2])/view; c.shift_x=.27
 S.render.resolution_x=int(RX*Q); S.render.resolution_y=int(RY*Q); S.render.engine='CYCLES'; y=S.cycles; y.device='CPU'; y.samples=int(40+150*Q); y.use_adaptive_sampling=True; y.adaptive_threshold=.02; y.use_denoising=True; y.denoiser='OPENIMAGEDENOISE'; y.max_bounces=6; y.sample_clamp_indirect=6
-S.view_settings.view_transform='AgX'; S.view_settings.look='AgX - Medium High Contrast'; S.view_settings.exposure=expo
+S.view_settings.view_transform='AgX'; S.view_settings.look='AgX - Medium High Contrast'; S.view_settings.exposure=expo; S.view_settings.use_curve_mapping=False
 S.render.filepath=os.path.abspath(OUT); S.render.image_settings.file_format='PNG'; print('built',time.time()-T0,flush=True); bpy.ops.render.render(write_still=True); print('done',time.time()-T0,flush=True)
