@@ -1,0 +1,18 @@
+name: art
+on: { push: { branches: [art] } }
+permissions: { contents: write }
+jobs:
+  draw:
+    runs-on: ubuntu-24.04
+    strategy: { fail-fast: false, matrix: { light: [noon, gold, dusk, dawn, night], shape: [phone, tv] } }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: |
+          sudo apt-get update -q; sudo apt-get install -yq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libice6 libegl1 > /dev/null
+          pip install -q bpy==4.2.0 opencv-python-headless "numpy<2"
+      - run: mkdir -p out && python scene.py ${{ matrix.light }} ${{ matrix.shape }} $(cat quality) out/${{ matrix.light }}-${{ matrix.shape }}.png 2>&1 | grep -v "^Fra:" | tail -40; test -f out/${{ matrix.light }}-${{ matrix.shape }}.png
+      - run: |
+          git config user.name art; git config user.email art@users.noreply.github.com
+          git checkout -q --orphan art-${{ matrix.light }}-${{ matrix.shape }}; git rm -rqf --cached . ; git add -f out; git commit -qm picture; git push -qf origin HEAD
