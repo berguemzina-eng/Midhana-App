@@ -4,7 +4,7 @@ permissions: { contents: write }
 jobs:
   draw:
     runs-on: ubuntu-24.04
-    strategy: { fail-fast: false, matrix: { style: [red, white, green], light: [noon, gold, dusk, dawn, night], shape: [phone, tv] } }
+    strategy: { fail-fast: false, matrix: { style: [white], light: [noon, gold, dusk, dawn, night], shape: [phone, tv] } }
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
