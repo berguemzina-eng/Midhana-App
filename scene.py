@@ -21,8 +21,14 @@ def tower(W,H,z,plan,P,step,name):
     u=me.uv_layers.new(name='UVMap'); u.data.foreach_set('uv',U[F.ravel()].ravel()); me.polygons.foreach_set('use_smooth',np.ones(len(F),bool)); me.materials.append(m)
     for k in range(4): o=bpy.data.objects.new(f'{name}{k}',me); o.rotation_euler[2]=k*math.pi/2; C.objects.link(o)
     cube((0,0,z+H/2),(W-1.4,W-1.4,H-.02),DARK); cube((0,0,z+H-.06),(W-.02,W-.02,.1),PLAS)
+BOX={}
 def cube(p,s,m,bev=0,rz=0):
-    bpy.ops.mesh.primitive_cube_add(size=1,location=p); o=bpy.context.object; o.scale=s; o.rotation_euler[2]=rz; bpy.ops.object.transform_apply(location=False,rotation=False,scale=True); o.data.materials.append(m)
+    # Built straight from data: going through operators gets slower with every box.
+    k=(tuple(round(v,2) for v in s),m.name); me=BOX.get(k)
+    if not me:
+        x,y,z=[v/2 for v in k[0]]
+        me=bpy.data.meshes.new('box'); me.from_pydata([(-x,-y,-z),(x,-y,-z),(x,y,-z),(-x,y,-z),(-x,-y,z),(x,-y,z),(x,y,z),(-x,y,z)],[],[(0,3,2,1),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)]); me.materials.append(m); BOX[k]=me
+    o=bpy.data.objects.new('box',me); bpy.context.scene.collection.objects.link(o); o.location=p; o.rotation_euler[2]=rz
     if bev: b=o.modifiers.new('b','BEVEL'); b.width=bev; b.segments=2
     return o
 def rough(n,c,r=.9,b=.25,sc=6,var=.35):
